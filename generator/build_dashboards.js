@@ -1,5 +1,10 @@
 /* ============================================================
    build_dashboards.js — dashboard-परिवार का generator (परत-4)
+   v2.22 · 29-Nov-2026 (खेप S-2 v1.1, live-समीक्षा) : referral की सीमा का पाठ server के नियम से मिलाया (Founder 29-Jul: बैज के पहले 3 सप्ताह, हर सप्ताह 1; स्वयंसेवक असीमित);
+     "इस वर्ष:" की जगह "उपयोग:" (गिनती 3 सप्ताह की है, वर्ष की नहीं)।
+   v2.21 · 28-Nov-2026 (खेप S-2 "सदस्यता ज़रूरी"; Founder, 27-Nov: "सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी", 28-Nov: "सब ठीक") : बैज-पैनलों में "वैकल्पिक / आपकी मर्ज़ी / बिना badge भी" की जगह सालाना सदस्यता ज़रूरी;
+     शिक्षक/उस्ताद/सलाहकार की उम्र-fee हटी; नया P_MEMBER_NOW (नियोक्ता, उद्यमी: भुगतान होते ही चालू, RM की क़तार नहीं); P_PAY में सदस्यता की पंक्ति;
+     नियोक्ता के P_EMP_ZERO, P_EMP_FIND नए नियम से; extraPanels की मृत vendor-शाखा (पुरानी तीन दरें) हटी (कोई पन्ना उसे नहीं बुलाता था)।
    v2.20 · 27-Nov-2026 (एक दर v1.0; Founder, 27-Nov: "₹300 की एक ही दर रहेगी", "पुरानी दर निरस्त") : चारों बैज-पैनलों (P_BADGE, P_TU_BADGE, P_INST_BADGE, P_SIMPLE_BADGE) की शुल्क-पंक्ति में गाँव 300 · क़स्बा 600 · महानगर 1,000 की जगह "300 रुपये। हर जगह एक ही दर।"; पिन-खाने की पंक्ति: पिन अब RM की जाँच के लिए। साथ में: दोनों टेम्पलेट पढ़ते समय \r\n → \n (Windows की CRLF checkout पर भी वही पन्ने; LF checkout पर एक byte नहीं बदलता)।
    v2.19 · 25-Nov-2026 (N-4, नेटवर्क का "सुधार का निवेदन") : Founder, Admin, ZM और RM के घर में नया पैनल P_LISTING_EDITS "📝 सूची-सुधार निवेदन"।
    v2.18 · 19-Nov-2026 (E-5b, वेबसाइट पर भी कैमरे से चेहरे की जाँच) : P_EXAM_FACE की पहली पंक्ति में ऐप के साथ वेबसाइट भी।
@@ -216,6 +221,8 @@ function P_PAY(extra){
     '<div class="ph">💳 मेरे भुगतान</div>' +
     '<div class="pd">paid सिर्फ़ ये 6 सेवाएँ: छपने-योग्य अभिरुचि-रिपोर्ट · offline प्रशिक्षण · workshop apprenticeship · ' +
     'counselor सलाह · विदेश-एजेंट connection · शिक्षक का online कोर्स (live या recorded)। बाक़ी सब हमेशा मुफ़्त: पढ़ना, जुड़ना, देखना।</div>' +
+    '<div class="pd"><b>सालाना सदस्यता:</b> इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ' +
+    '₹100 का टेस्ट-चांस और ₹125 का प्रमाण पत्र या रिपोर्ट बिना सदस्यता भी मिलते हैं।</div>' +
     '<div class="pd">ACS के अपने online कोर्स हमेशा मुफ़्त हैं।</div>' +
     (extra || '') +
     '<div class="note">💡 हर paid-सेवा पर भुगतान-बटन के ठीक ऊपर लिखा मिलेगा: सत्यापन असफल = 30 प्रतिशत जाँच-शुल्क। ' +
@@ -274,18 +281,18 @@ const P_JOBS = (
 
 const P_BADGE = (
     '<div class="pcard panel" id="pnl-badge" data-nav="✅ Green Tick badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ Verified Badge (Green Tick)</div>' +
-    '<div class="pd">जुड़ना मुफ़्त है — badge लेना आपकी मर्ज़ी (वैकल्पिक)। badge वाले को नियोक्ता की नज़र में भरोसा व प्राथमिकता मिलती है, ' +
-    'पर बिना badge भी आप हर जगह apply कर सकते हैं। न्यूनतम उम्र 18; कोई उम्र-जोड़ नहीं — सीधा रेट।</div>' +
+    '<div class="ph">✅ सालाना सदस्यता: Verified Badge (Green Tick)</div>' +
+    '<div class="pd">रजिस्ट्रेशन मुफ़्त है। कोई सेवा लेने (जैसे job के लिए apply, offline प्रशिक्षण, सलाह) के लिए यह सालाना सदस्यता ज़रूरी है। ' +
+    '₹100 का टेस्ट-चांस और ₹125 की रिपोर्ट बिना सदस्यता भी मिलती है। न्यूनतम उम्र 18; कोई उम्र-जोड़ नहीं, सीधा रेट।</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
     '<div class="note">वापसी-नियम: सत्यापन से पहले रद्द करें तो 90 प्रतिशत वापस (10 प्रतिशत processing); badge बनने के बाद = ' +
     '(पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
-    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा 3 प्रति बैज-वर्ष (स्वयंसेवक असीमित)।</div>' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
     '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
     '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
-    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · इस वर्ष: <span id="refQuota">—</span></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
     '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
     '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
     '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
@@ -307,7 +314,7 @@ const P_BADGE = (
 const P_BADGE_GOLD = (
     '<div class="pcard panel" id="pnl-badge" data-nav="🏅 Golden Badge" style="grid-column:1/-1">' +
     '<div class="ph">🏅 Student Golden Badge</div>' +
-    '<div class="pd">पढ़ना मुफ़्त है — Golden Pass (Student Golden Badge) लेना आपकी मर्ज़ी (वैकल्पिक)। सक्रिय Golden Pass के साथ पूरा अभिरुचि-परीक्षण ' +
+    '<div class="pd">पढ़ना मुफ़्त है। कोई सेवा लेने (जैसे केंद्र या workshop में सीखना, सलाह) के लिए Golden Pass (Student Golden Badge) ज़रूरी है; यही विद्यार्थी की सालाना सदस्यता है। सक्रिय Golden Pass के साथ पूरा अभिरुचि-परीक्षण ' +
     '365 दिन असीमित मुफ़्त — जितनी बार चाहें दें, नतीजा मुफ़्त देखें। छपने-योग्य अभिरुचि-रिपोर्ट (PDF) ₹125 में — मर्ज़ी हो तो लें।</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> सबके लिए सीधा 300 रुपये — गाँव/क़स्बा/महानगर का भेद नहीं। ' +
     '18 से कम उम्र पर छूट: हर कम-वर्ष पर 12 प्रतिशत — जैसे 10 वर्ष = 12 रुपये · 14 वर्ष = 156 रुपये · ' +
@@ -318,10 +325,10 @@ const P_BADGE_GOLD = (
     'पूरा वापस; अन्यथा (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
-    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा 3 प्रति बैज-वर्ष (स्वयंसेवक असीमित)।</div>' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
     '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
     '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
-    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · इस वर्ष: <span id="refQuota">—</span></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
     '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
     '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
     '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
@@ -331,6 +338,40 @@ const P_BADGE_GOLD = (
     '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 Golden Badge के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
+
+/* (v2.21, खेप S-2; Founder 28-Nov: "नियोक्ता और उद्यमी की सदस्यता भुगतान होते ही चालू") सालाना सदस्यता, तुरंत चालू:
+   नियोक्ता और उद्यमी। id वही (pnl-badge: साझा बैज-इंजन चले); पिन-row नहीं (server इन दोनों से पिन नहीं माँगता);
+   RM की क़तार नहीं (server: enqueueBadgeRM में MEMBER_NOW_ROLES)। उद्यमी पर 18 से कम उम्र की छूट (विद्यार्थी वाला सूत्र, न्यूनतम 16)। */
+function P_MEMBER_NOW(kind){
+  return (
+    '<div class="pcard panel" id="pnl-badge" data-nav="💳 सालाना सदस्यता" style="grid-column:1/-1">' +
+    '<div class="ph">💳 सालाना सदस्यता</div>' +
+    '<div class="pd">रजिस्ट्रेशन मुफ़्त है। कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है।</div>' +
+    '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
+    (kind === "entrepreneur" ?
+      '<div class="pd">18 से कम उम्र पर छूट: हर कम-वर्ष पर 12 प्रतिशत, जैसे 16 वर्ष = 228 रुपये · 17 वर्ष = 264 रुपये। ' +
+      'सही रक़म आपकी जन्मतिथि से अपने-आप बनेगी।</div>' +
+      '<div class="note" style="color:#8a5a00"><b>अभिभावक-नियम:</b> 18 से कम उम्र पर भुगतान अभिभावक की ' +
+      'सहमति/उपस्थिति में ही करें।</div>' : '') +
+    '<div class="note">भुगतान होते ही सदस्यता तुरंत चालू, RM की क़तार नहीं।' +
+    (kind === "employer" ? ' पर सूची में आपका नाम RM की जाँच और approval के बाद ही दिखेगा।' : '') +
+    ' वापसी-नियम: ACS की तकनीकी ग़लती = पूरा वापस; अन्यथा (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
+    '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
+    '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
+    '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
+    '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
+    '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
+    '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
+    '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
+    '<button class="abtn ok" id="refGiftBtn" type="button">🎁 भेजें</button></div>' +
+    '<div id="refMsg" class="msg"></div>' +
+    '<div id="badgeStatus" class="note">स्थिति जाँची जा रही है…</div>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">💳 सदस्यता के लिए भुगतान करें</button>' +
+    '<div id="badgeMsg" class="msg"></div>' +
+    '</div>');
+}
 
 const P_PAY_JOBSEEKER_EXTRA = (
     '<div class="pd"><b>platform-fee:</b> नौकरी मिलने के रास्ते में आप सिर्फ़ ACS को platform-fee देते हैं — ' +
@@ -413,19 +454,19 @@ const P_TU_EARN = (
 
 const P_TU_BADGE = (
     '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ Verified Badge</div>' +
+    '<div class="ph">✅ सालाना सदस्यता: Verified Badge</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
-    '<div class="pd"><b>उम्र-नियम:</b> 45 वर्ष या अधिक उम्र पर badge आपकी मर्ज़ी (वैकल्पिक); 45 से कम उम्र पर ' +
-    'अनिवार्य + उम्र-fee x प्रतिशत (x = 45 में से आपकी उम्र घटाकर)। नवीनीकरण हर साल 1 अप्रैल से 31 मार्च के ' +
-    'हिसाब से — नवीनीकरण-खिड़की 1 से 25 मार्च।</div>' +
+    '<div class="pd"><b>ज़रूरी:</b> सेवा बेचने (पढ़ाना, सिखाना, सलाह) के लिए यह सालाना सदस्यता ज़रूरी है। हर उम्र पर यही दर, उम्र वाली फ़ीस नहीं। ' +
+    'भुगतान के बाद RM जाँच करेंगे; जाँच पूरी होने पर सदस्यता चालू होगी और सत्यापित का निशान मिलेगा। ' +
+    'नवीनीकरण हर साल 1 अप्रैल से 31 मार्च के हिसाब से; नवीनीकरण-खिड़की 1 से 25 मार्च।</div>' +
     '<div class="note">वापसी-नियम: सत्यापन से पहले रद्द करें तो 90 प्रतिशत वापस (10 प्रतिशत processing); ' +
     'badge बनने के बाद = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
-    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा 3 प्रति बैज-वर्ष (स्वयंसेवक असीमित)।</div>' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
     '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
     '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
-    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · इस वर्ष: <span id="refQuota">—</span></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
     '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
     '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
     '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
@@ -705,18 +746,18 @@ function P_INST_VERIFY(extra, opts){
 
 const P_INST_BADGE = (
     '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ Verified Badge (संस्था-स्तर)</div>' +
+    '<div class="ph">✅ सालाना सदस्यता: Verified Badge (संस्था-स्तर)</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर। ' +
-    'यह संस्था-स्तर का badge है — <b>उम्र-fee नहीं लगती</b>। badge आपकी मर्ज़ी (वैकल्पिक); badge वाली संस्था को ' +
-    'सूची में भरोसा व प्राथमिकता, पर बिना badge भी काम चलता रहता है।</div>' +
+    'यह संस्था-स्तर की सदस्यता है, <b>उम्र-fee नहीं लगती</b>। सेवा बेचने (प्रशिक्षण, कोर्स की फीस) के लिए यह सालाना सदस्यता ज़रूरी है। ' +
+    'भुगतान के बाद RM जाँच करेंगे; जाँच पूरी होने पर सदस्यता चालू होगी और सत्यापित का निशान मिलेगा।</div>' +
     '<div class="note">नवीनीकरण हर साल 1 अप्रैल से 31 मार्च के हिसाब से — खिड़की 1 से 25 मार्च। ' +
     'वापसी: सत्यापन से पहले 90 प्रतिशत; badge बनने के बाद = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
-    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा 3 प्रति बैज-वर्ष (स्वयंसेवक असीमित)।</div>' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
     '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
     '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
-    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · इस वर्ष: <span id="refQuota">—</span></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
     '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
     '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
     '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
@@ -864,8 +905,8 @@ const P_EMP_DEMAND = (
 const P_EMP_FIND = (
     '<div class="pcard panel" id="pnl-find" data-nav="🧑‍🔧 worker खोज" style="grid-column:1/-1">' +
     '<div class="ph">🧑‍🔧 worker/job-seeker खोज</div>' +
-    '<div class="pd">dashboard से जुड़े job-seekers खोजना — Green Tick badge वाले सूची में पहले दिखते हैं, ' +
-    'पर बिना badge वाले भी पूरे हक़ से apply कर सकते हैं।</div>' +
+    '<div class="pd">dashboard से जुड़े job-seekers खोजना। job के लिए apply वही job-seeker कर सकते हैं, ' +
+    'जिनकी सालाना सदस्यता (Green Tick) सक्रिय है।</div>' +
     '<div class="pd"><b>पक्के नियम:</b> हर संपर्क सिर्फ़ dashboard के माध्यम से — बाहर के रास्ते नहीं। ' +
     'worker से आदरपूर्ण व सेवा-भाव का व्यवहार अनिवार्य है। worker/job-seeker की निजी जानकारी ' +
     'किसी बाहरी platform पर साझा करना मना है (DPDP)।</div>' +
@@ -875,7 +916,7 @@ const P_EMP_FIND = (
 const P_EMP_ZERO = (
     '<div class="pcard panel" id="pnl-zerofee" data-nav="🆓 शून्य-शुल्क नियम" style="grid-column:1/-1">' +
     '<div class="ph">🆓 शून्य-शुल्क नियम (अत्यंत महत्वपूर्ण)</div>' +
-    '<div class="pd">आपके लिए ACS से जुड़ना अभी पूरी तरह <b>मुफ़्त</b> है। और सबसे बड़ा नियम: ' +
+    '<div class="pd">आपके लिए ACS पर रजिस्ट्रेशन पूरी तरह <b>मुफ़्त</b> है; कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (💳 सालाना सदस्यता पैनल)। और सबसे बड़ा नियम: ' +
     '<b>worker या job-seeker से किसी भी प्रकार का शुल्क लेना पूरी तरह निषिद्ध है</b> — ' +
     'job दिलाने के बदले वसूली गंभीर नियम-उल्लंघन है।</div>' +
     '<div class="note">स्पष्टीकरण: job-seeker अपनी platform-उपयोग फ़ीस सीधे ACS को देता है — ' +
@@ -1032,17 +1073,17 @@ const P_VND_DEAL = (
 /* --- साझा: सादा Verified Badge (vendor · finance-mitra — v1.7/v1.9 दर्ज slab) --- */
 const P_SIMPLE_BADGE = (
     '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ Verified Badge (वैकल्पिक)</div>' +
+    '<div class="ph">✅ सालाना सदस्यता: Verified Badge</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर। ' +
-    'badge लेना आपकी मर्ज़ी — badge वाले को सूची में भरोसा व प्राथमिकता।</div>' +
-    '<div class="note">साफ़ समझ: badge सत्यापन का दरवाज़ा नहीं है — RM भौतिक-सत्यापन व approval-श्रृंखला ' +
-    'हर हाल में अनिवार्य व अलग चीज़ है; badge उसके बाद का अतिरिक्त भरोसा-चिह्न है। बाक़ी शर्तें नियम-पत्र में।</div>' +
+    'सेवा देने या सामान बेचने के लिए यह सालाना सदस्यता ज़रूरी है।</div>' +
+    '<div class="note">साफ़ समझ: आपका रजिस्ट्रेशन approve होने के लिए RM भौतिक-सत्यापन और approval-श्रृंखला अलग से ज़रूरी है। ' +
+    'सदस्यता के भुगतान के बाद भी RM जाँच करेंगे; जाँच पूरी होने पर सदस्यता चालू होगी और सत्यापित का निशान मिलेगा। बाक़ी शर्तें नियम-पत्र में।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
-    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा 3 प्रति बैज-वर्ष (स्वयंसेवक असीमित)।</div>' +
+    'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
     '<div id="refCodeRow" class="pd">🤝 referral-code (वैकल्पिक): ' +
     '<input id="refCode" placeholder="जैसे ACS-2026-907642" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:230px;margin-left:6px"></div>' +
-    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · इस वर्ष: <span id="refQuota">—</span></div>' +
+    '<div class="pd">आपका अपना code (सक्रिय बैज पर): <b id="myRefCode">—</b> · उपयोग: <span id="refQuota">—</span></div>' +
     '<div id="refList"><span class="note">आपके referral यह पैनल खोलने पर दिखेंगे…</span></div>' +
     '<div class="pd">🎁 fund gift करें — लाभार्थी का ACS-नंबर: ' +
     '<input id="refGiftTo" placeholder="ACS-2026-…" style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:200px"> ' +
@@ -1168,7 +1209,7 @@ function jobseekerPanels(){
        + P_RULES_LINK("rules-consent-learner.html","नौकरी-इच्छुक (Job-seeker)") + P_LEDGER + P_HELP;
 }
 function entrepreneurPanels(){
-  return P_UDYAM + P_ECOSYS + P_PARTNERS + P_TOUR + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_EXAMCERT_ENT + P_PAY() + P_COUNSEL
+  return P_UDYAM + P_MEMBER_NOW("entrepreneur") + P_ECOSYS + P_PARTNERS + P_TOUR + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_EXAMCERT_ENT + P_PAY() + P_COUNSEL
        + P_RULES_LINK("rules-consent-learner.html","उद्यमी (Entrepreneur)") + P_LEDGER + P_HELP;
 }
 /* v2.0-सुधार (Founder 18-Jul-2026): online-पढ़ाई कमाई 90/100 — सिर्फ़ teacher
@@ -1211,7 +1252,7 @@ function counselorPanels(){
        + P_RULES_LINK("rules-consent-counselor.html","सलाहकार (Counselor)") + P_LEDGER + P_HELP;
 }
 function employerPanels(){
-  return P_EMP_DEMAND + P_EMP_FIND + P_EMP_ZERO + P_EMP_HIRE + P_INST_VERIFY("", {optional:true})
+  return P_EMP_DEMAND + P_EMP_FIND + P_EMP_ZERO + P_EMP_HIRE + P_MEMBER_NOW("employer") + P_INST_VERIFY("", {optional:true})
        + P_RULES_LINK("rules-consent-employer.html","नियोक्ता (Employer)") + P_LEDGER + P_HELP;
 }
 function foreignAgentPanels(){
@@ -1412,11 +1453,7 @@ function applyStudentMerges(html){
 /* ---------- external roles के अतिरिक्त आरक्षित-पैनल ---------- */
 function extraPanels(key){
   /* v1.5: entrepreneur-branch हटा — वह घर अब entrepreneurPanels() से सुसज्जित */
-  if(key==="vendor") return (
-    '<div class="pcard panel" id="pnl-extra" data-nav="🧾 RM-सत्यापन" style="grid-column:1/-1">' +
-    '<div class="ph">🧾 RM भौतिक-सत्यापन</div>' +
-    '<div class="pd">v1.7 प्रदर्शन-नियम: बिना RM भौतिक-सत्यापन + approval-श्रृंखला के आपका नाम portal पर नहीं दिखेगा। सत्यापन-स्थिति यहीं दिखेगी। Verified Vendor badge (वैकल्पिक, ₹300/600/1000 × 365 दिन) approval के बाद।</div>' +
-    '<span class="soon">आरक्षित — अगले दौर में</span></div>');
+  /* (v2.21) vendor-शाखा हटी: vendor का घर vendorPanels() से बनता है; यह शाखा कभी नहीं चलती थी और उसमें पुरानी तीन दरें लिखी थीं */
   return (
     '<div class="pcard panel" id="pnl-extra" data-nav="🗂️ आगे के पैनल" style="grid-column:1/-1">' +
     '<div class="ph">🗂️ आगे के पैनल</div>' +

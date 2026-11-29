@@ -1,4 +1,5 @@
-/* /assets/rules-gate.js : v1.5 (17-Nov-2026)
+/* /assets/rules-gate.js : v1.6 (28-Nov-2026)
+   v1.6 (खेप S-2 "सदस्यता ज़रूरी"): विद्यार्थी का नियम-पत्र 1.3; परदे का वाक्य अब सही भाग बताता है: नियम 6 (सालाना सदस्यता)। बाक़ी बर्ताव वही।
    v1.5 (बांग्ला ब-1): "वाक्य पैक में मिला या नहीं" की जाँच में "।" और "॥" अब नहीं गिने जाते (ये बांग्ला, असमिया, ओड़िया और पंजाबी का अपना
      पूर्ण-विराम भी हैं); देवनागरी का हर अक्षर पहले की तरह गिना जाता है। हिंदी, English और कन्नड़ में बर्ताव वही।
    v1.4 (कन्नड़ क-1 v1.3, ऑडिट की शर्त): अनुवाद न मिलने की हालत में कड़ी हिंदी नियम-पत्र पर जाती है (परदे के भीतर हिंदी नियम कभी नहीं दिखते);
@@ -31,7 +32,7 @@
 var GATE_HI = {
   h: "📜 नियम-पत्र बदल गया है",
   p1: "विद्यार्थी के नियम-पत्र का नया संस्करण लागू है:",
-  p2: "फ़ीस और वापसी वाला भाग (नियम 6 और 7) बदला है।",
+  p2: "फ़ीस वाला भाग (नियम 6) बदला है: कोई सेवा लेने के लिए अब ₹300 की सालाना सदस्यता ज़रूरी है।",
   rd: "नियम-पत्र पढ़ें ↗",
   rdEn: "नियम-पत्र पढ़ें (English में) ↗",
   legal: "क़ानूनी रूप से हिंदी नियम-पत्र ही मान्य है।",
@@ -96,7 +97,7 @@ export function rulesGate(o) {
           '<div id="rulesGateMsg" style="color:#B71C1C;font-size:16px;min-height:24px"></div>' +
           '<button id="rulesGateOk" type="button" disabled style="' + BTN + 'background:#2E7D32;color:#fff;opacity:.5">' + esc(KO.go) + "</button>" + OUT);
         else if (EO) show('<h2 style="font-size:22px;margin:0 0 8px">📜 The rules letter has changed</h2>' +
-          '<p style="margin:0 0 10px">A new version of the learner rules letter is in force: <b id="rulesGateVer">' + esc(st.current) + "</b>. The part on fees and refunds (rules 6 and 7) has changed.</p>" +
+          '<p style="margin:0 0 10px">A new version of the learner rules letter is in force: <b id="rulesGateVer">' + esc(st.current) + "</b>. The fees part (rule 6) has changed: a yearly membership of ₹300 is now needed to take any service.</p>" +
           '<p style="margin:0 0 10px"><a id="rulesGateLink" href="/en/rules-consent-learner.html" target="_blank" rel="noopener" style="color:#1565C0;font-weight:800">Read the English version of the rules letter ↗</a><br><span id="rulesGateNote" style="' + EN + '">Only the Hindi rules letter is legally valid. <a id="rulesGateHi" ' + HIL + '>Open the Hindi rules letter ↗</a></span></p>' +
           '<label style="display:flex;gap:10px;align-items:flex-start;margin:12px 0 6px"><input type="checkbox" id="rulesGateChk" style="width:24px;height:24px;flex:none;margin-top:5px">' +
           "<span>I have read this version of the rules letter and I agree to it.</span></label>" +
@@ -104,8 +105,8 @@ export function rulesGate(o) {
           '<button id="rulesGateOk" type="button" disabled style="' + BTN + 'background:#2E7D32;color:#fff;opacity:.5">Continue</button>' + OUT);
         else show('<h2 style="font-size:22px;margin:0 0 4px">📜 नियम-पत्र बदल गया है</h2>' +
           '<p style="' + EN + '">The rules letter has changed.</p>' +
-          '<p style="margin:0">विद्यार्थी के नियम-पत्र का नया संस्करण लागू है: <b id="rulesGateVer">' + esc(st.current) + "</b>। फ़ीस और वापसी वाला भाग (नियम 6 और 7) बदला है।</p>" +
-          '<p style="' + EN + '">A new version of the learner rules letter is in force. The part on fees and refunds (rules 6 and 7) has changed.</p>' +
+          '<p style="margin:0">विद्यार्थी के नियम-पत्र का नया संस्करण लागू है: <b id="rulesGateVer">' + esc(st.current) + "</b>। फ़ीस वाला भाग (नियम 6) बदला है: कोई सेवा लेने के लिए अब ₹300 की सालाना सदस्यता ज़रूरी है।</p>" +
+          '<p style="' + EN + '">A new version of the learner rules letter is in force. The fees part (rule 6) has changed: a yearly membership of ₹300 is now needed to take any service.</p>' +
           '<p style="margin:0 0 10px"><a id="rulesGateLink" href="/rules-consent-learner.html" target="_blank" rel="noopener" style="color:#1565C0;font-weight:800">नया नियम-पत्र पढ़ें ↗ (Read the new rules letter)</a></p>' +
           '<label style="display:flex;gap:10px;align-items:flex-start;margin:12px 0 6px"><input type="checkbox" id="rulesGateChk" style="width:24px;height:24px;flex:none;margin-top:5px">' +
           "<span>मैंने नियम-पत्र का यह संस्करण पढ़ लिया है और मैं इससे सहमत हूँ।<br><span style=\"color:#4a5a70;font-size:16px\">I have read this version of the rules letter and I agree to it.</span></span></label>" +

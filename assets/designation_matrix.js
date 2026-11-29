@@ -246,10 +246,10 @@ const ACS_DESIGNATIONS = {
       note: "approval पर teams-record (designation: rm_volunteer) भी बने — v2.0-घ" },
     { key: "finance_mitra", collection: "finance_mitras", dashboard: "/dashboard/finance-mitra/", label: "वित्त मित्र (Finance Mitra)", min_age: 18,
       subtypes: [],
-      note: "Founder-आदेश 12-07-2026: उद्यमी व Vendor के बीच का गुम पद — नए उद्यमियों को सिर्फ़ अधिकृत वित्तीय संस्थाओं (बैंक/सरकारी योजना/NBFC/CSR) से जोड़ने वाला पुल (v1.7-ग सिद्धांत-2)। उद्यमी से शून्य शुल्क — कमीशन संस्था से; badge ₹300/600/1000×365; प्रदर्शन-नियम vendor जैसा" },
+      note: "Founder-आदेश 12-07-2026: उद्यमी व Vendor के बीच का गुम पद — नए उद्यमियों को सिर्फ़ अधिकृत वित्तीय संस्थाओं (बैंक/सरकारी योजना/NBFC/CSR) से जोड़ने वाला पुल (v1.7-ग सिद्धांत-2)। उद्यमी से शून्य शुल्क — कमीशन संस्था से; सालाना सदस्यता ₹300×365 (ज़रूरी, हर जगह एक ही दर — Founder 27/28-11-2026); प्रदर्शन-नियम vendor जैसा" },
     { key: "vendor",        collection: "vendors",        dashboard: "/dashboard/vendor/",        label: "विक्रेता (Vendor)", min_age: 18,
       subtypes: [],
-      note: "v1.7-क: उद्यम-स्थापना का सेवा/सामान प्रदाता; जुड़ना free; Verified Vendor = वैकल्पिक paid badge (₹300/600/1000 × 365 दिन); प्रदर्शन-नियम: बिना RM भौतिक-सत्यापन + approval-श्रृंखला के कोई नाम portal पर कभी न दिखे" },
+      note: "v1.7-क: उद्यम-स्थापना का सेवा/सामान प्रदाता; जुड़ना free; बेचने के लिए सालाना सदस्यता ज़रूरी (₹300 × 365 दिन, हर जगह एक ही दर — Founder 27/28-11-2026); प्रदर्शन-नियम: बिना RM भौतिक-सत्यापन + approval-श्रृंखला के कोई नाम portal पर कभी न दिखे" },
     { key: "team",          collection: "teams",          dashboard: "/dashboard/",               label: "ACS टीम",          min_age: 18,
       subtypes: [],
       note: "designation ऊपर भाग-1 से; routing teams/{uid}.designation से" }

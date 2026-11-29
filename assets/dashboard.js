@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.48.0 · 28-Nov-2026 (खेप S-2 "सदस्यता ज़रूरी"; Founder, 27-Nov: "सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी", 28-Nov: "सब ठीक"):
+            बैज-इंजन में नियोक्ता और उद्यमी (IS_NOW): भुगतान होते ही सदस्यता चालू, पिन नहीं, RM की क़तार नहीं, निशान नीला (💳 सदस्य);
+            हरा ✔ = RM-सत्यापित, गोल्डन = विद्यार्थी (Founder का फ़ैसला 5: "सदस्य" और "सत्यापित" अलग निशान)। स्थिति के वाक्य "लेना वैकल्पिक" की जगह
+            "सेवा के लिए ज़रूरी"; खाता-बही में सदस्यता की पंक्ति; खाता-बही और RM-क़तार में 4 भूमिकाओं के नाम (विद्यार्थी, उद्यमी, नियोक्ता, स्वयंसेवक)।
    v6.47.0 · 27-Nov-2026 (एक दर v1.0; Founder, 27-Nov: "₹300 की एक ही दर रहेगी", "पुरानी दर निरस्त"):
             बैज की पुष्टि में "आपका क्षेत्र: गाँव/क़स्बा/महानगर" की जगह "हर जगह एक ही दर"; खाता-बही और RM की बैज-क़तार की पंक्ति से "क्षेत्र" हटा;
             पिन अब दर के लिए नहीं, RM की जाँच के लिए पूछा जाता है (संदेश का वाक्य बदला)। तीनों TIER_HI तालिकाएँ हटीं। रक़म पहले की तरह server ही तय करता है।
@@ -238,7 +242,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.47.0";
+const DASH_VER = "v6.48.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -480,7 +484,8 @@ function applyBadgePerf(){
   if(!BADGE_INFO) return;
   const d = BADGE_INFO.till ? new Date(BADGE_INFO.till).toLocaleDateString("hi-IN") : "";
   setTxt("perfBadge", BADGE_INFO.kind==="gold" ? ("Golden 🏅"+(d?(" · "+d):"")) :
-    BADGE_INFO.kind==="green" ? ("Green ✔"+(d?(" · "+d):"")) : "—");
+    BADGE_INFO.kind==="green" ? ("Green ✔"+(d?(" · "+d):"")) :
+    BADGE_INFO.kind==="member" ? ("सदस्य 💳"+(d?(" · "+d):"")) : "—");
   updateAcctNav();   /* (सुधार-3) मेनू-नाम = बैज-स्थिति */
   const code = BADGE_INFO.code || window.ACS_REGNO || "";
   if(!code) return;
@@ -489,8 +494,9 @@ function applyBadgePerf(){
   else if(rc) setTxt("pubRef", code + " · हफ़्ता "+rc.wk+"/3 · बचा समय "+rc.dWin+" दिन");
   else setTxt("pubRef", code);
 }
-function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden (v3.7) — हरा ✔ सेवा-भूमिकाओं की अटूट पहचान, विद्यार्थी पर गोल्डन 🏅 */
-  if(verified===true){ DECOR.on=true; if(typeof gold==="boolean") DECOR.gold=gold; }
+function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden (v3.7) — हरा ✔ सेवा-भूमिकाओं की अटूट पहचान, विद्यार्थी पर गोल्डन 🏅;
+     (v6.48.0, खेप S-2) gold="blue" ⇒ सालाना सदस्य (नियोक्ता, उद्यमी: भुगतान होते ही चालू) — नीला निशान, "सत्यापित" से अलग */
+  if(verified===true){ DECOR.on=true; if(typeof gold==="boolean" || gold==="blue") DECOR.gold=gold; }
   verified = verified || DECOR.on;
   gold = DECOR.gold;
   try{
@@ -506,7 +512,8 @@ function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden
       if(im && fb && !wrap.contains(fb)) wrap.appendChild(fb);
     }
     wrap.style.cssText="position:relative;display:inline-block;padding:5px;border-radius:22px;"+
-      (gold ? "background:linear-gradient(135deg,#FACC15 0%,#F9A825 55%,#B8860B 100%);"
+      (gold==="blue" ? "background:linear-gradient(135deg,#90CAF9 0%,#1565C0 55%,#0B1F3A 100%);"
+       : gold ? "background:linear-gradient(135deg,#FACC15 0%,#F9A825 55%,#B8860B 100%);"
             : "background:linear-gradient(135deg,#F9A825 0%,#2E7D32 55%,#0B1F3A 100%);")+
       "box-shadow:0 4px 14px rgba(11,31,58,.25);"+
       "height:fit-content;width:fit-content;line-height:0;align-self:flex-start";
@@ -530,10 +537,10 @@ function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden
         t=document.createElement("span"); t.id="pubBadgeTick";
         wrap.appendChild(t);
       }
-      t.title = gold ? "ACS Student Golden Badge — सक्रिय" : "ACS Verified Badge — सत्यापित (Green Tick)";
-      t.textContent = gold ? "🏅" : "✔";
+      t.title = gold==="blue" ? "ACS सालाना सदस्य: सदस्यता सक्रिय" : gold ? "ACS Student Golden Badge — सक्रिय" : "ACS Verified Badge — सत्यापित (Green Tick)";
+      t.textContent = gold==="blue" ? "💳" : gold ? "🏅" : "✔";
       t.style.cssText="position:absolute;top:-10px;right:-10px;width:40px;height:40px;"+
-        "border-radius:50%;background:"+(gold?"#F9A825":"#2E7D32")+";color:#fff;display:flex;align-items:center;"+
+        "border-radius:50%;background:"+(gold==="blue"?"#1565C0":gold?"#F9A825":"#2E7D32")+";color:#fff;display:flex;align-items:center;"+
         "justify-content:center;font-size:22px;font-weight:900;border:3px solid #fff;"+
         "box-shadow:0 2px 8px rgba(0,0,0,.4);z-index:5";
     } else if(t){ t.remove(); }
@@ -3537,6 +3544,8 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
 if (MODE==="external" && ALLOWED.length>=1) {
   const BADGE_ROLE = String(ALLOWED[0]||"").toLowerCase();
   const IS_GOLD = (BADGE_ROLE === "student");   /* v3.7 काम-5: Golden — पिन/tier/RM-क़तार लागू नहीं */
+  const IS_NOW = (BADGE_ROLE === "employer" || BADGE_ROLE === "entrepreneur");   /* (v6.48.0, खेप S-2) सालाना सदस्यता भुगतान होते ही चालू; पिन और RM-क़तार नहीं (server: MEMBER_NOW_ROLES) */
+  const NO_PIN = IS_GOLD || IS_NOW;
 
   function loadRazorpay(){
     return new Promise((res,rej)=>{
@@ -3597,7 +3606,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     if(!st||!btn) return;
     badgePinWire();
     /* registration में पता/पिन न हो (प्रशिक्षु-roles में खाना ही नहीं) → पिन-खाना दिखाओ */
-    if(!IS_GOLD && !pinFromReg()){ const pr=$("badgePinRow"); if(pr) pr.style.display="block"; }
+    if(!NO_PIN && !pinFromReg()){ const pr=$("badgePinRow"); if(pr) pr.style.display="block"; }
     try{
       const u=auth.currentUser; if(!u) return;
       const qs=await getDocs(query(collection(db,"payments"), where("uid","==",vu(u))));
@@ -3610,8 +3619,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
         let till="";
         try{ const ex=latest.badgeExpiresAt&&latest.badgeExpiresAt.toDate?latest.badgeExpiresAt.toDate():null;
              if(ex) till=" ("+("0"+ex.getDate()).slice(-2)+"-"+("0"+(ex.getMonth()+1)).slice(-2)+"-"+ex.getFullYear()+" तक)"; }catch(e){}
-        st.textContent=(IS_GOLD?"🏅 आपका Student Golden Badge सक्रिय है":"✅ इस भूमिका का आपका बैज सक्रिय है")+till+"।";
-        st.style.color=IS_GOLD?"#8a5a00":"#1b4d20"; btn.style.display="none";
+        st.textContent=(IS_GOLD?"🏅 आपका Student Golden Badge सक्रिय है":IS_NOW?"💳 आपकी सालाना सदस्यता सक्रिय है":"✅ इस भूमिका की आपकी सालाना सदस्यता सक्रिय है, सत्यापित")+till+"।";
+        st.style.color=IS_GOLD?"#8a5a00":IS_NOW?"#1565C0":"#1b4d20"; btn.style.display="none";
         /* v4.9 (Founder-टोक, 27-Jul): बैज सक्रिय ⇒ "RM जाँचेंगे/30%" वाला भुगतान-पूर्व
            नोट अब भ्रामक — छिपाओ (null-सुरक्षित; rejected/नए-आवेदक पर दिखा रहता है)। */
         { const rn=$("badgeRmNote"); if(rn) rn.style.display="none"; }
@@ -3620,18 +3629,19 @@ if (MODE==="external" && ALLOWED.length>=1) {
       }
       if(latest && latest.status==="paid"){
         st.textContent=IS_GOLD?"⏳ भुगतान की पुष्टि हो रही है — कुछ पल में Golden Badge सक्रिय दिखेगा।"
-                              :"⏳ भुगतान हो चुका — RM-सत्यापन जारी है। स्वीकृति पर बैज सक्रिय हो जाएगा।";
+                      :IS_NOW?"⏳ भुगतान की पुष्टि हो रही है। कुछ पल में सदस्यता सक्रिय दिखेगी।"
+                              :"⏳ भुगतान हो चुका। RM की जाँच जारी है। जाँच पूरी होने पर सदस्यता सक्रिय हो जाएगी।";
         st.style.color="#8a5a00"; btn.style.display="none"; clearAptGate(); return;
       }
       if(latest && latest.rmStatus==="rejected"){
         st.textContent="⚠️ पिछला बैज-आवेदन अस्वीकृत हुआ था — आप दोबारा ले सकते हैं।";
         st.style.color="#B71C1C"; btn.style.display="inline-block"; clearAptGate(); return;
       }
-      st.textContent="अभी इस भूमिका में आपका बैज नहीं है (लेना वैकल्पिक)।"; st.style.color="#555";
+      st.textContent="अभी इस भूमिका में आपकी सालाना सदस्यता नहीं है। सेवा लेने या देने के लिए यह ज़रूरी है।"; st.style.color="#555";
       btn.style.display="inline-block"; clearAptGate();
     }catch(e){
       /* status न मिले (rules/network) तो भी बटन दिखे — काम न रुके */
-      st.textContent="बैज लेना वैकल्पिक है।"; st.style.color="#555"; btn.style.display="inline-block";
+      st.textContent="सेवा के लिए सालाना सदस्यता ज़रूरी है।"; st.style.color="#555"; btn.style.display="inline-block";
     }
   }
   LAZY["pnl-badge"] = function(){ loadBadgeStatus(); loadMyReferrals(); };
@@ -3764,12 +3774,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
     }
   });
 
-  function markPhotoBadge(pay){ ensurePhotoDecor(true, IS_GOLD);
+  function markPhotoBadge(pay){ ensurePhotoDecor(true, IS_NOW ? "blue" : IS_GOLD);
     let till=0, from=0;
     try{ till=pay&&pay.badgeExpiresAt&&pay.badgeExpiresAt.toMillis?pay.badgeExpiresAt.toMillis():0; }catch(e){}
     try{ from=pay&&pay.badgeActiveFrom&&pay.badgeActiveFrom.toMillis?pay.badgeActiveFrom.toMillis():0; }catch(e){}
     if(BADGE_INFO===null) BADGE_INFO={};
-    setBadgePerfFrom(IS_GOLD?"gold":"green", till, from,
+    setBadgePerfFrom(IS_GOLD?"gold":IS_NOW?"member":"green", till, from,
       (typeof EXT_REG!=="undefined"&&EXT_REG&&EXT_REG.regNo)||window.ACS_REGNO||""); }
   /* (v4.7, 22-Jul-2026) Jio-नियम v3.7 का बैज-द्वार निशान: learner-बैज (नौकरी-इच्छुक Green /
      भविष्य में विद्यार्थी Golden) सक्रिय → पूरा अभिरुचि-परीक्षण खुले। निशान device-local;
@@ -3803,8 +3813,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
     const btn=$("badgeBuyBtn"), msg=$("badgeMsg");
     if(!btn) return;
     /* पिन: पहले registration-पते से; न हो तो पैनल के पिन-खाने से (server भी यही क्रम मानता है) */
-    let pin = IS_GOLD ? "" : pinFromReg();
-    if(!IS_GOLD && !pin){
+    let pin = NO_PIN ? "" : pinFromReg();
+    if(!NO_PIN && !pin){
       const inp=$("badgePin");
       pin = String((inp&&inp.value)||"").replace(/[^0-9]/g,"");
       if(pin.length!==6){
@@ -3834,7 +3844,16 @@ if (MODE==="external" && ALLOWED.length>=1) {
                " − उम्र-छूट ₹"+Math.round(-o.ageFee/100)+" = ₹"+rupee+" (365 दिन)।";
         }
       }
-      const go=confirm(line+"\n\n"+(IS_GOLD
+      if(IS_NOW){
+        line="💳 सालाना सदस्यता · शुल्क ₹"+rupee+" (365 दिन)।";
+        if(o.ageFee && o.ageFee<0){
+          line="💳 सालाना सदस्यता · मूल ₹"+Math.round(o.baseAmount/100)+
+               " − उम्र-छूट ₹"+Math.round(-o.ageFee/100)+" = ₹"+rupee+" (365 दिन)।";
+        }
+      }
+      const go=confirm(line+"\n\n"+(IS_NOW
+        ? "भुगतान होते ही सदस्यता तुरंत चालू, RM की क़तार नहीं।"+(BADGE_ROLE==="entrepreneur"?"\n18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।":"")+"\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
+        : IS_GOLD
         ? "भुगतान होते ही Badge तुरंत सक्रिय — RM-जाँच नहीं। 18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
         : "भुगतान के बाद RM आपकी जानकारी जाँचेंगे। सत्यापन असफल हुआ तो 30% जाँच-शुल्क कटेगा।\n\nभुगतान करें?"));
       if(!go){ btn.disabled=false; if(msg) msg.textContent=""; return; }
@@ -3842,7 +3861,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
       await loadRazorpay();
       const rzp=new window.Razorpay({
         key:o.keyId, order_id:o.orderId, amount:o.amount, currency:o.currency||"INR",
-        name:o.name||"Applied Computer School", description:IS_GOLD?"Student Golden Badge (365 दिन)":"Verified Badge (365 दिन)",
+        name:o.name||"Applied Computer School", description:IS_GOLD?"Student Golden Badge (365 दिन)":IS_NOW?"सालाना सदस्यता (365 दिन)":"Verified Badge (365 दिन)",
         prefill:{ email:(auth.currentUser&&auth.currentUser.email)||"" },
         theme:{ color:"#0B1F3A" },
         handler: async function(r){
@@ -3852,7 +3871,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
               razorpay_order_id:r.razorpay_order_id,
               razorpay_payment_id:r.razorpay_payment_id,
               razorpay_signature:r.razorpay_signature });
-            if(msg){ msg.className="msg ok"; msg.textContent=IS_GOLD?"✅ भुगतान सफल — 🏅 Golden Badge सक्रिय!":"✅ भुगतान सफल — अब RM-सत्यापन होगा।"; }
+            if(msg){ msg.className="msg ok"; msg.textContent=IS_GOLD?"✅ भुगतान सफल — 🏅 Golden Badge सक्रिय!":IS_NOW?"✅ भुगतान सफल। 💳 सदस्यता सक्रिय!":"✅ भुगतान सफल — अब RM-सत्यापन होगा।"; }
             loadBadgeStatus();
           }catch(e){
             if(msg){ msg.className="msg err"; msg.textContent="भुगतान हुआ पर पुष्टि अटकी — status थोड़ी देर में अपने-आप सुधरेगा।"; }
@@ -3941,9 +3960,11 @@ if (MODE==="external" && ALLOWED.length>=1) {
    ═══════════════════════════════════════════════════════════════ */
 (function(){
   const ROLE_HI={jobseeker:"नौकरी-इच्छुक",teacher:"शिक्षक",ustad:"उस्ताद",counselor:"सलाहकार",
-    center:"केंद्र",workshop:"वर्कशॉप",foreign_agent:"विदेश एजेंट",finance_mitra:"वित्त मित्र",vendor:"विक्रेता"};
+    center:"केंद्र",workshop:"वर्कशॉप",foreign_agent:"विदेश एजेंट",finance_mitra:"वित्त मित्र",vendor:"विक्रेता",
+    student:"विद्यार्थी",entrepreneur:"उद्यमी",employer:"नियोक्ता",volunteer:"स्वयंसेवक"};   /* (v6.48.0) चार नाम जुड़े */
   let LG_ALL=[], LG_SHOWN=0; const LG_PAGE=50;
   function stLine(p){
+    if(p.status==="paid" && p.rmStatus==="approved" && p.badgeType==="member") return ["💳 सदस्यता सक्रिय","#1565C0"];   /* (v6.48.0) नियोक्ता, उद्यमी */
     if(p.status==="paid" && p.rmStatus==="approved") return ["✅ बैज सक्रिय","#1b4d20"];
     if(p.status==="paid" && p.rmStatus==="rejected") return ["⚠️ सत्यापन असफल — वापसी नियम लागू","#B71C1C"];
     if(p.status==="paid") return ["⏳ भुगतान हुआ — RM-सत्यापन जारी","#8a5a00"];
@@ -3970,7 +3991,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
           +'<div class="r2" style="color:'+s2[1]+'"><span>'+s2[0]+'</span></div>';
         box.appendChild(row); continue;
       }
-      row.innerHTML='<div class="r1"><span class="nm">✅ Verified Badge — '+roleHi+'</span></div>'
+      row.innerHTML='<div class="r1"><span class="nm">'+(p.badgeType==="member"?'💳 सालाना सदस्यता — ':'✅ Verified Badge — ')+roleHi+'</span></div>'
         +'<div class="r2">📅 '+dt+' · राशि: '+amt
         +((p.ageFee&&p.ageFee>0)?(' (मूल ₹'+Math.round(p.baseAmount/100)+' + उम्र-fee ₹'+Math.round(p.ageFee/100)+')'):'')+'</div>'
         +'<div class="r2" style="color:'+st[1]+'">'+st[0]+'</div>';
@@ -4016,7 +4037,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
    ═══════════════════════════════════════════════════════════════ */
 (function(){
   const ROLE_HI={jobseeker:"नौकरी-इच्छुक",teacher:"शिक्षक",ustad:"उस्ताद",counselor:"सलाहकार",
-    center:"केंद्र",workshop:"वर्कशॉप",foreign_agent:"विदेश एजेंट",finance_mitra:"वित्त मित्र",vendor:"विक्रेता"};
+    center:"केंद्र",workshop:"वर्कशॉप",foreign_agent:"विदेश एजेंट",finance_mitra:"वित्त मित्र",vendor:"विक्रेता",
+    student:"विद्यार्थी",entrepreneur:"उद्यमी",employer:"नियोक्ता",volunteer:"स्वयंसेवक"};   /* (v6.48.0) चार नाम जुड़े */
 
   async function loadQueue(){
     const box=$("badgeqList"); if(!box) return;

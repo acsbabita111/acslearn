@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v2.4 (परत-4)
+# generator/build_learner_consent_lang.py v2.5 (परत-4)
+# v2.5 (28-Nov-2026, खेप S-2 "सदस्यता ज़रूरी"): संस्करण 1.3; नियम 6 के तीन लंगर नए (R6A: रजिस्ट्रेशन मुफ़्त, सेवा के लिए ₹300 की सालाना सदस्यता; F_J: नौकरी-इच्छुक की सदस्यता; F_E: उद्यमी की सदस्यता)।
 # v2.4 (17-Nov-2026, बांग्ला ब-1): घर की कड़ी उसी भाषा के घर पर और हिंदी मूल की कड़ी का नाम उसी भाषा में अब हर उस भाषा में, जिसकी तालिका में X_HI है (पहले: सिर्फ़ 15 की सूची के बाहर की भाषा)। बांग्ला के वाक्य नए (data में LANGS['bn'])। नया वैकल्पिक खाना X_EG: नाम के खाने का उदाहरण उसी भाषा के शब्द के साथ (बांग्ला और कन्नड़)। बाक़ी 12 पन्ने अक्षर-अक्षर वही।
 # v2.3 (16-Nov-2026, कन्नड़ क-2क): kn जुड़ी। जो भाषा 15 की सूची (L15) में नहीं, उसके पन्ने में वही 15 hreflang + उसका अपना (17 पंक्तियाँ); बाक़ी 13 पन्ने अक्षर-अक्षर वही।
 # v2.2 (14-Nov-2026, खेप 4 भाग 2): संस्करण 1.2; दो नए लंगर R6X (नियम 6 में फ़ीस के नए वाक्य) और R7X (नियम 7 में वापसी के नए वाक्य)।
@@ -41,7 +42,7 @@ K=dict(
  DESC='Rules &amp; Consent — Learner — the rules to read and accept before registering on ACS (Applied Computer School).',
  H1='Rules, Rights &amp; Duties — Learner',
  SUB='Original language: Hindi · role: learner (Student · Job-seeker · Entrepreneur)',
- VER='<b>Version: 1.2</b> · Effective date: 14 November 2026',
+ VER='<b>Version: 1.3</b> · Effective date: 28 November 2026',
  R6X='. '+'Final online exam of a course: free with an active badge (Golden Pass or Verified Badge), otherwise ₹100 per exam; one ₹100 chance is used for the career test or for one course exam and stays valid for 30 days from payment; at most 2 exams in a day, all exams together. Course certificate: ₹125 after passing the exam; its online check runs for 5 years from the issue date, and ₹1000 adds 5 more years (after the valid-till date a late fee is added: ₹500 up to 1 year late, ₹1000 beyond that). The saved career report can be checked online for 5 years',
  R7X='The ₹100 chance is not refunded, except for a technical fault of ACS (not even if it is unused within 30 days). The ₹125 fee (certificate or career report), the certificate validity extension fee and the late fee are not refunded; if a technical error debits the money twice or wrongly, it is corrected after a check (payment correction). The 75% rule for death/disaster covers running services only (training, workshop, course fee, badge); it does not cover the ₹100 chance, the ₹125 fee, the extension fee or the late fee. Full rule: acslearn.com/refund.html',
  TN='🌐 This is an English translation provided for convenience. In case of any difference in meaning, the <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">Hindi original</a> is the legally authoritative text.',
@@ -58,7 +59,7 @@ K=dict(
  R3='Even without login you can view, free of charge: all courses, the list of 950 enterprise opportunities, and tools/training information.',
  R4B='Your main benefits:',
  R5='<b>Police verification (mandatory for Job-seekers only):</b> before contacting/applying to an employer for a real job, you must submit police verification. It will be verified by the HQ Legal Head. Until verification is complete, the employer-contact/apply facility will not be available.',
- R6A='Joining/viewing is always free;', R6Z='. Every fee will be clearly stated in advance.',
+ R6A='Registration and viewing are always free; to buy or sell any service, a yearly membership of ₹300 is required (one rate everywhere; for a Student this is the Golden Pass); the ₹100 chance and the ₹125 certificate or report are available without membership;', R6Z='. Every fee will be clearly stated in advance.',
  R7B='Refund rules:', R8B='Risk disclaimer (must read):',
  R9='Child protection (POCSO) and protection of your personal data (DPDP) — both laws apply in full.',
  R10='Do not share your ID/Password with anyone; fill in only true and correct information at registration.',
@@ -89,8 +90,8 @@ K=dict(
  B_J='View job information/opportunities; at 18+ contact employers directly from the dashboard; the platform fee goes directly to ACS — never separately to any employer/agent.',
  B_E='Bank-finance-ready reports for 950 enterprises, market research, tools lists, courses, the investment ladder (L1-L15), Industrial Tour packages.',
  F_S='money is charged only for these services: printable interest report ₹125 — 24-question preview free; full 120-question test ₹100 per attempt; with an active Golden Pass (₹300; date-of-birth discount under 18) the full test is free, up to 2 times a day · offline training · workshop apprenticeship · counsellor advice · foreign-agent connection',
- F_J='Verified Badge (optional — Village ₹300 · Town ₹600 · Metro ₹1000 · 365 days, flat)',
- F_E='Industrial Tour (if you take one)',
+ F_J='Yearly membership ₹300 (one rate everywhere · 365 days; after payment the RM checks, then the membership starts with the verified mark)',
+ F_E='Entrepreneur yearly membership ₹300 (one rate everywhere · 365 days; date-of-birth discount under 18; active as soon as it is paid) · Industrial Tour (if you take one)',
  RF_S='Interest test: the 24-question preview is free for everyone; the full test is ₹100 per attempt (free with an active Golden Pass); the printable report is ₹125 — take it only if you wish. Counselling: cancel at least 1 hour before the session = 90% refund (whether the Learner or the Counselor cancels). In case of death/disaster = 75% refund.',
  RF_J='Cancel before badge verification = 90% refund (10% processing); after the badge is issued = (full amount − 30%) × remaining days ÷ 365.',
  RF_E='Industrial Tour money stays in escrow; amounts already spent (visa/tickets/booking) are non-refundable, the rest is refunded.',
@@ -150,7 +151,7 @@ if __name__=='__main__':
         for probe in ('rules accepted','Final confirmation','Accept all at once','Guardian consent is mandatory','Send OTP','Your details','printable interest report'):
             assert probe not in out, code+' EN-LEAK: '+probe
         assert out.count('hreflang=')==(16 if code in L15 else 17), code+' hreflang'
-        assert out.count('Version: 1.0')==0 and re.search(r'1\.1(</bdi>)?</b>',out) is None and re.search(r'1\.2(</bdi>)?</b>',out), code+' version'
+        assert out.count('Version: 1.0')==0 and re.search(r'1\.[12](</bdi>)?</b>',out) is None and re.search(r'1\.3(</bdi>)?</b>',out), code+' version'
         if code in RTL:
             for mm in re.finditer(r'data-[sje]="([^"]*)"',out):
                 assert '<' not in mm.group(1), code+' attr में HTML: '+mm.group(1)[:50]

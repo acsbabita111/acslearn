@@ -1,4 +1,4 @@
-/* generator/patch_badge_ek_dar.js : v1.0 (27-Nov-2026) : खेप "एक दर"
+/* generator/patch_badge_ek_dar.js : v1.1 (28-Nov-2026; v1.0 27-Nov-2026) : खेप "एक दर"
    Founder का फ़ैसला (27-Nov-2026): "₹300 की एक ही दर रहेगी" और "पुरानी दर निरस्त"।
    यह यंत्र हाथ से रखे जाने वाले हिंदी मूल पन्नों में बैज की पुरानी तीन दरें (एरिया/गाँव ₹300, ज़िला-मुख्यालय/क़स्बा ₹600, महानगर ₹1000)
    हटाकर एक दर लिखता है: "₹300 · हर जगह एक ही दर"। दायरा:
@@ -17,8 +17,29 @@
 var fs = require("fs"), path = require("path"), ROOT = path.join(__dirname, "..");
 var CHECK = process.argv.indexOf("--check") > -1;
 function count(h, n) { return h.split(n).length - 1; }
-
 var RATE = "₹300 · हर जगह एक ही दर";
+
+/* v1.1 (28-Nov-2026): खेप S-2 "सदस्यता ज़रूरी" (generator/patch_sadasyata_s2.js) ने इन्हीं पंक्तियों को आगे बदला है।
+   उसके बाद यह यंत्र कुछ नहीं लिखता। --check सिर्फ़ इसका अपना नियम जाँचता है: एक दर लिखी है, पुरानी दर का कोई रूप नहीं। */
+(function () {
+  var S2 = ["center", "workshop", "teacher", "ustad", "counselor", "employer", "vendor", "finance-mitra"];
+  var mark = "सालाना सदस्यता (ज़रूरी):";
+  var hits = S2.filter(function (r) { return fs.readFileSync(path.join(ROOT, "rules-consent-" + r + ".html"), "utf8").indexOf(mark) > -1; }).length;
+  if (!hits) return;
+  var bad = 0;
+  if (hits !== S2.length) { bad++; console.log("  ✗ FAIL खेप S-2 का निशान " + S2.length + " में से " + hits + " पत्रों में है"); }
+  S2.map(function (r) { return "rules-consent-" + r + ".html"; }).concat(["registration-guide.html"]).forEach(function (f) {
+    var s = fs.readFileSync(path.join(ROOT, f), "utf8");
+    ["₹600", "₹ 600", "₹1000", "Metropolitan", "Metro ₹", "Town/", "महानगर ₹", "कस्बा ₹", "स्थान-आधारित"].forEach(function (b) {
+      if (s.indexOf(b) > -1) { bad++; console.log("  ✗ FAIL " + f + " : पुरानी दर का शब्द बचा है: " + b); }
+    });
+    if (f !== "registration-guide.html" && s.indexOf(RATE) < 0) { bad++; console.log("  ✗ FAIL " + f + " : एक दर (" + RATE + ") नहीं मिली"); }
+  });
+  if (bad) { console.log("⛔ patch_badge_ek_dar: " + bad + " गड़बड़ी; कुछ नहीं लिखा गया।"); process.exit(1); }
+  console.log("🏁 patch_badge_ek_dar" + (CHECK ? " --check" : "") + ": ये पंक्तियाँ खेप S-2 (patch_sadasyata_s2.js) ने आगे बदली हैं; यह यंत्र अब कुछ नहीं लिखता · 8 पत्रों में एक दर · पुरानी दर 0");
+  process.exit(0);
+})();
+
 /* संस्करण की पट्टियाँ */
 var V_FINAL_NEW = "<b>Version: 1.2</b> · 27-11-2026 · Founder का फ़ैसला: बैज की दर हर जगह एक (₹300)";
 var V_D10 = "<b>Version: 1.0 (मसौदा)</b> · प्रभावी तिथि: Founder-मंज़ूरी की तिथि से</div>";

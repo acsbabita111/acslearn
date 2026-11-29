@@ -1,4 +1,6 @@
-/* generator/dev_cert_guard.js : v1.19 (19-Nov-2026; v1.19 खेप E-4: प्रमाणपत्र पर विद्यार्थी की फ़ोटो (examCertPhoto, तीनों रूपों में QR और हस्ताक्षर के बीच), जाँच-पन्ने पर फ़ोटो नहीं;
+/* generator/dev_cert_guard.js : v1.21 (29-Nov-2026; v1.21 खेप S-2 v1.1: referral की सीमा का पाठ और पुरानी तीन दरों के बचे निशान)
+   v1.20 (28-Nov-2026; v1.20 खेप S-2: विद्यार्थी का नियम-पत्र 1.3 और नया हिस्सा 3-ङ-2 "सालाना सदस्यता ज़रूरी")
+   v1.19 (19-Nov-2026; v1.19 खेप E-4: प्रमाणपत्र पर विद्यार्थी की फ़ोटो (examCertPhoto, तीनों रूपों में QR और हस्ताक्षर के बीच), जाँच-पन्ने पर फ़ोटो नहीं;
    v1.18 (17-Nov-2026; v1.18 बांग्ला ब-1: "।" बांग्ला का अपना पूर्ण-विराम है: dashboard.js की docTr और nameOwn की नई जाँच-पंक्ति, और पैक के साँचों व पक्के वाक्यों की "देवनागरी बची?" जाँच भाषा के हिसाब से (lib_panel_langs.devRe); v1.17 कन्नड़ क-3: प्रमाणपत्र पर कोर्स का नाम पैनल की भाषा में (नाम-तालिका); v1.16 कन्नड़ क-2क-2: अपनी भाषा + English वाला प्रमाणपत्र certTextOwn और काग़ज़ों के साँचे; v1.15 पैनल-4: English प्रमाणपत्र certTextEn पर भी validity और परीक्षा-तिथि के नियम) : खेप 3-क का पहरेदार (प्रमाणपत्र); v1.1 में ऑडिट K3A-H01 से H04 की जाँच
    v1.14 (पैनल-2): dashboard का English अब assets/i18n/panel_en.js में (पुरानी dash_i18n_en.js हटी); वही वाक्य वहीं जाँचे जाते हैं।
    v1.13 (पैनल-1): रजिस्ट्रेशन का संस्करण अब एक ही जगह (expectedRulesVer) से; नियम-परदा सहमति के साथ भाषा भी भेजता है।
@@ -153,10 +155,10 @@ console.log("3-घ. ₹125 की फ़ीस वापस नहीं हो�
   ok(!/lifetime-valid/.test(hq) && !/duplicate\/verify/.test(hq) && /online जाँच की अवधि \(जारी होने से 5 साल\)/.test(hq), "परीक्षा-प्रमुख के नियम-पत्र में \"lifetime-valid\" और \"duplicate\" वाली पुरानी पंक्ति नहीं; 5 साल वाला नियम लिखा है");
 })();
 
-console.log("3-ङ. विद्यार्थी का नियम-पत्र संस्करण 1.2 और दोबारा सहमति (खेप 4 भाग 2; Founder का फ़ैसला 2-ब)");
+console.log("3-ङ. विद्यार्थी का नियम-पत्र संस्करण 1.3 और दोबारा सहमति (खेप S-2, 28-Nov-2026; पहले 1.2: खेप 4 भाग 2; Founder का फ़ैसला 2-ब)");
 (function () {
   var hi = rd("rules-consent-learner.html");
-  ok(/<b>Version: 1\.2<\/b> · प्रभावी तिथि: 14 नवम्बर 2026/.test(hi) && !/Version: 1\.1/.test(hi), "हिंदी नियम-पत्र: संस्करण 1.2, प्रभावी तिथि 14 नवम्बर 2026");
+  ok(/<b>Version: 1\.3<\/b> · प्रभावी तिथि: 28 नवम्बर 2026/.test(hi) && !/Version: 1\.[12]</.test(hi), "हिंदी नियम-पत्र: संस्करण 1.3, प्रभावी तिथि 28 नवम्बर 2026");
   var f6 = (hi.match(/<span id="ruleFeeX">([^<]*)<\/span>/) || [])[1] || "", f7 = (hi.match(/<span id="ruleRefundX">([^<]*)<\/span>/) || [])[1] || "";
   ok(/वरना ₹100 प्रति परीक्षा/.test(f6) && /भुगतान से 30 दिन तक/.test(f6) && /अधिकतम 2/.test(f6) && /परीक्षा पास होने पर ₹125/.test(f6) && /₹1000 देकर 5 साल और/.test(f6) && /1 साल तक की देर पर ₹500, उससे ज़्यादा पर ₹1000/.test(f6), "नियम 6 में नई फ़ीसें लिखी हैं: परीक्षा ₹100, प्रमाण पत्र ₹125, विस्तार ₹1000 और देर का शुल्क");
   ok(/₹100 का चांस वापस नहीं होता, सिवाय ACS की तकनीकी ग़लती के/.test(f7) && /देर का शुल्क वापस नहीं होते/.test(f7) && /भुगतान का सुधार/.test(f7) && /मृत्यु\/आपदा वाला 75% सिर्फ़ चल रही सेवा/.test(f7) && /acslearn\.com\/refund\.html/.test(f7), "नियम 7 में वापसी के नए नियम लिखे हैं, और मृत्यु/आपदा वाले 75% का दायरा भी");
@@ -164,12 +166,12 @@ console.log("3-ङ. विद्यार्थी का नियम-पत्
   ["en", "zh", "es", "ar", "fr", "bn", "pt", "ru", "id", "ur", "de", "ja", "mr", "te"].forEach(function (c) {
     var h = rd(c + "/rules-consent-learner.html"), x6 = (h.match(/<span id="ruleFeeX">([\s\S]*?)<\/span>\S/) || [])[1] || "", x7 = (h.match(/<span id="ruleRefundX">([\s\S]*?)<\/span><\/label>/) || [])[1] || "";
     var t6 = x6.replace(/<[^>]+>/g, ""), t7 = x7.replace(/<[^>]+>/g, "");
-    if (!(/1\.2(<\/bdi>)?<\/b>/.test(h) && !/1\.1(<\/bdi>)?<\/b>/.test(h) && /₹100/.test(t6) && /₹125/.test(t6) && /₹1000/.test(t6) && /₹500/.test(t6) && /₹100/.test(t7) && /₹125/.test(t7) && /75/.test(t7) && /acslearn\.com\/refund\.html/.test(t7))) bad.push(c);
+    if (!(/1\.3(<\/bdi>)?<\/b>/.test(h) && !/1\.[12](<\/bdi>)?<\/b>/.test(h) && /₹100/.test(t6) && /₹125/.test(t6) && /₹1000/.test(t6) && /₹500/.test(t6) && /₹100/.test(t7) && /₹125/.test(t7) && /75/.test(t7) && /acslearn\.com\/refund\.html/.test(t7))) bad.push(c);
     if (c !== "en" && /Final online exam of a course|is not refunded/.test(t6 + t7)) bad.push(c + " (English बचा)");
   });
-  ok(bad.length === 0, "English और 13 भाषाओं के नियम-पत्र: संस्करण 1.2, और नियम 6 तथा 7 के नए हिस्से सब रक़मों के साथ" + (bad.length ? " | दोष: " + bad.join(", ") : ""));
+  ok(bad.length === 0, "English और 13 भाषाओं के नियम-पत्र: संस्करण 1.3, और नियम 6 तथा 7 के नए हिस्से सब रक़मों के साथ" + (bad.length ? " | दोष: " + bad.join(", ") : ""));
   var jn = rd("join.html");
-  ok(/function expectedRulesVer\(\)\{ return isLearnerRomanOnly\(\) \? '1\.2' : '1\.1'; \}/.test(jn) && jn.indexOf("consent_rules_version: (isLearnerRomanOnly() ? expectedRulesVer() : (rulesShownVer || expectedRulesVer())),") > -1 && jn.indexOf("rulesShownLang = rulesLang; rulesShownVer = hv;") > -1, "रजिस्ट्रेशन-फ़ॉर्म विद्यार्थी के लिए संस्करण 1.2 भेजता है (बाक़ी भूमिकाओं के लिए उसी भूमिका के हिंदी नियम-पत्र की संख्या; पैनल-5)");
+  ok(/function expectedRulesVer\(\)\{ return isLearnerRomanOnly\(\) \? '1\.3' : '1\.1'; \}/.test(jn) && jn.indexOf("consent_rules_version: (isLearnerRomanOnly() ? expectedRulesVer() : (rulesShownVer || expectedRulesVer())),") > -1 && jn.indexOf("rulesShownLang = rulesLang; rulesShownVer = hv;") > -1, "रजिस्ट्रेशन-फ़ॉर्म विद्यार्थी के लिए संस्करण 1.3 भेजता है (बाक़ी भूमिकाओं के लिए उसी भूमिका के हिंदी नियम-पत्र की संख्या; पैनल-5)");
   /* (v1.1) दोबारा सहमति अनिवार्य: एक साझा परदा, तीन जगह से बुलाया जाता है; server पर भी वही जाँच */
   var rg = rd("assets/rules-gate.js");
   ok(/export function rulesGate\(o\)/.test(rg) && /o\.httpsCallable\(o\.functions, "rulesStatus"\)/.test(rg) && /o\.httpsCallable\(o\.functions, "rulesAccept"\)/.test(rg) && /okb\.disabled = !chk\.checked/.test(rg) && /accept\(\{ version: st\.current, language: readLang \}\)/.test(rg) && /id="rulesGateRetry"/.test(rg), "साझा परदा (assets/rules-gate.js): server से पूछता है; निशान लगाए बिना बटन बंद; सहमति server को जाती है; जवाब न मिले तो भी परदा (दोबारा कोशिश)");
@@ -180,6 +182,47 @@ console.log("3-ङ. विद्यार्थी का नियम-पत्
   /* (ऑडिट: v1.1 का NO-GO) परदे की फ़ाइल न लदे, तो आगे का काम नहीं चलना चाहिए */
   ok(!/function \(\) \{ then\(\); \}, function \(\) \{ then\(\); \}/.test(ap) && /\.then\(function \(\) \{ then\(\); \}, function \(\) \{ rulesBlock\(then\); \}\)/.test(ap) && /id="rulesBlockRetry"/.test(ap) && (ap.match(/then\(\);/g) || []).length === 1, "करियर टेस्ट का पन्ना: परदे की फ़ाइल न लदे, तो आगे का काम नहीं चलता; पन्ना ढककर \"दोबारा कोशिश\" दिखता है (then सिर्फ़ सफल होने पर)");
   ok(/if \(user\) \{ rulesFirst\(function \(\) \{ gate\(false\); retryPending\(\); \}\); \}/.test(ap) && /e\.details\.code === "rules"/.test(ap) && /import\("\/assets\/rules-gate\.js"/.test(ap), "करियर टेस्ट का पन्ना: login होते ही नियम-पत्र की जाँच; server \"rules\" कहकर रोके, तो परदा");
+})();
+
+console.log("3-ङ-2. सालाना सदस्यता ज़रूरी (खेप S-2, 28-Nov-2026; Founder: \"सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी\", 28-Nov \"सब ठीक\")");
+(function () {
+  var hi = rd("rules-consent-learner.html");
+  ok(hi.indexOf("रजिस्ट्रेशन और देखना हमेशा निःशुल्क; कोई सेवा ख़रीदने या बेचने के लिए ₹300 की सालाना सदस्यता ज़रूरी") > -1 && hi.indexOf("₹100 का चांस और ₹125 वाले प्रमाण पत्र या रिपोर्ट बिना सदस्यता भी") > -1 && !/₹600|Metro ₹/.test(hi) && hi.indexOf('data-e="उद्यमी की सालाना सदस्यता ₹300') > -1,
+    "विद्यार्थी के हिंदी नियम-पत्र का नियम 6: सेवा के लिए ₹300 सालाना ज़रूरी; ₹100 और ₹125 बिना सदस्यता भी; नौकरी-इच्छुक की पुरानी तीन दरें नहीं; उद्यमी की सदस्यता लिखी");
+  var badL = [];
+  ["center", "workshop", "teacher", "ustad", "counselor", "employer", "foreign-agent", "vendor", "finance-mitra", "volunteer"].forEach(function (r) {
+    var h = rd("rules-consent-" + r + ".html");
+    if (h.indexOf("₹300 की सालाना सदस्यता") < 0 && h.indexOf("<b>सालाना सदस्यता (ज़रूरी):</b>") < 0) badL.push(r + " (सदस्यता नहीं)");
+    if (/Badge \(वैकल्पिक|बैज \(वैकल्पिक|आपकी मर्ज़ी|बिना बैज भी|उम्र-fee x%/.test(h)) badL.push(r + " (पुराना वाक्य)");
+    ["en", "kn", "bn"].forEach(function (l) { var t = rd(l + "/rules-consent-" + r + ".html"); if (/\(optional\)|\(optional\/mandatory\)|age fee of x%/.test(t)) badL.push(l + "/" + r + " (पुराना वाक्य)"); });
+  });
+  ok(badL.length === 0, "10 सेवा-नियम-पत्र (हिंदी और en/kn/bn): सालाना सदस्यता ज़रूरी; \"वैकल्पिक\", \"आपकी मर्ज़ी\", \"बिना बैज भी\" और 45 वाली उम्र-fee कहीं नहीं" + (badL.length ? " | दोष: " + badL.join(", ") : ""));
+  var g = rd("registration-guide.html");
+  ok(!/आपकी मर्ज़ी|बिना बैज भी|उम्र 45 या उससे ज़्यादा/.test(g) && (g.match(/₹300 (?:की सालाना सदस्यता|का सालाना गोल्डन पास)/g) || []).length >= 12, "रजिस्ट्रेशन गाइड: हर भूमिका में ₹300 सालाना; \"मर्ज़ी\" और 45 वाला नियम नहीं");
+  var badD = [];
+  ["center", "counselor", "employer", "entrepreneur", "finance-mitra", "foreign-agent", "jobseeker", "student", "teacher", "ustad", "vendor", "volunteer", "workshop"].forEach(function (r) {
+    var h = rd("dashboard/" + r + "/index.html");
+    if (/badge लेना आपकी मर्ज़ी|badge आपकी मर्ज़ी|बिना badge भी|लेना आपकी मर्ज़ी \(वैकल्पिक\)|उम्र-fee x प्रतिशत/.test(h)) badD.push(r);
+    if (h.indexOf('id="pnl-badge"') < 0) badD.push(r + " (सदस्यता का पैनल नहीं)");
+  });
+  /* (v1.21, खेप S-2 v1.1, live-समीक्षा 29-Nov) referral की सीमा का पाठ = server का नियम (Founder 29-Jul: बैज के पहले 3 सप्ताह, हर सप्ताह 1; स्वयंसेवक असीमित) */
+  var badR = [];
+  ["center", "counselor", "employer", "entrepreneur", "finance-mitra", "foreign-agent", "jobseeker", "student", "teacher", "ustad", "vendor", "volunteer", "workshop"].forEach(function (r) {
+    var h = rd("dashboard/" + r + "/index.html");
+    if (h.indexOf('id="refQuota"') < 0) return;
+    if (/सीमा 3 प्रति बैज-वर्ष|इस वर्ष: <span id="refQuota"/.test(h) || h.indexOf("सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।") < 0 || h.indexOf('उपयोग: <span id="refQuota">') < 0) badR.push(r);
+  });
+  ok(badR.length === 0, "referral की सीमा का पाठ server के नियम जैसा (बैज के पहले 3 सप्ताह, हर सप्ताह 1); \"प्रति बैज-वर्ष\" और \"इस वर्ष\" नहीं" + (badR.length ? " | दोष: " + badR.join(", ") : ""));
+  /* (v1.21) पुरानी तीन दरों (300/600/1000) का कोई सार्वजनिक निशान नहीं: वेल्डिंग पाठ-629 और पद-नक़्शे की टिप्पणी */
+  var w629 = rd("courses/hi/welding/wld-629-acs-parivara-se-jude-rahana-age-ki-madada.html"), dm = rd("assets/designation_matrix.js");
+  ok(!/300\/600\/1000/.test(w629) && w629.indexOf("सालाना सदस्यता — ₹300 × 365, हर जगह एक ही दर") > -1 && !/300\/600\/1000/.test(dm), "वेल्डिंग पाठ-629 और पद-नक़्शे (designation_matrix) में पुरानी तीन दरें नहीं; पाठ में एक दर और सालाना सदस्यता");
+  ok(badD.length === 0, "13 बाहरी dashboard: हर घर में सदस्यता का पैनल; बैज को \"मर्ज़ी\" कहने वाला कोई वाक्य नहीं" + (badD.length ? " | दोष: " + badD.join(", ") : ""));
+  var em = rd("dashboard/employer/index.html"), en2 = rd("dashboard/entrepreneur/index.html");
+  ok(em.indexOf('data-nav="💳 सालाना सदस्यता"') > -1 && en2.indexOf('data-nav="💳 सालाना सदस्यता"') > -1 && en2.indexOf("16 वर्ष = 228 रुपये · 17 वर्ष = 264 रुपये") > -1 && em.indexOf('id="badgePinRow"') < 0 && en2.indexOf('id="badgePinRow"') < 0, "नियोक्ता और उद्यमी: \"💳 सालाना सदस्यता\" पैनल (पिन नहीं); उद्यमी की उम्र-छूट (16 = 228, 17 = 264)");
+  ok(/const IS_NOW = \(BADGE_ROLE === "employer" \|\| BADGE_ROLE === "entrepreneur"\)/.test(d) && /let pin = NO_PIN \? "" : pinFromReg\(\);/.test(d) && /ensurePhotoDecor\(true, IS_NOW \? "blue" : IS_GOLD\)/.test(d) && d.indexOf("(लेना वैकल्पिक)") < 0, "dashboard.js: नियोक्ता और उद्यमी की सदस्यता तुरंत (पिन नहीं, नीला निशान); \"लेना वैकल्पिक\" नहीं");
+  var rf = rd("refund.html"), tm = rd("terms.html"), rg = rd("assets/rules-gate.js");
+  ok(rf.indexOf("कोई सेवा ख़रीदने या बेचने के लिए ₹300 की सालाना सदस्यता ज़रूरी है।") > -1 && rf.indexOf("उद्यमी और नियोक्ता की सदस्यता भी भुगतान होते ही चालू हो जाती है।") > -1 && tm.indexOf("ACS टीम के सदस्यों पर यह शुल्क नहीं है।") > -1, "वापसी-नीति और उपयोग-शर्तें: सालाना सदस्यता; तुरंत चालू सदस्यता; ACS टीम पर शुल्क नहीं");
+  ok(rg.indexOf("फ़ीस वाला भाग (नियम 6) बदला है: कोई सेवा लेने के लिए अब ₹300 की सालाना सदस्यता ज़रूरी है।") > -1 && rg.indexOf("नियम 6 और 7") < 0 && rg.indexOf("rules 6 and 7") < 0, "दोबारा सहमति का परदा: नियम 6 (सालाना सदस्यता) बताता है; पुराना \"नियम 6 और 7\" नहीं");
 })();
 
 console.log("4. server की फ़ाइलें repo में नहीं; service worker");

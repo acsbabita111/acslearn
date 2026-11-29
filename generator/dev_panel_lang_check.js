@@ -54,7 +54,7 @@ const DEV = PL.devRe(LG);   /* (v1.9, बांग्ला ब-1) "देवन
 const OWNR = f => fs.existsSync(path.join(ROOT, LG, f));
 const RLG = f => OWNR(f) ? LG : "en";
 const RMISS = f => (OWNR(f) ? ["/" + LG + "/" + f] : []).concat(["/en/" + f]);   /* अनुवाद वाले सब पत्रों के पते (रुकावट की जाँच में इन्हें ग़ायब या बासी किया जाता है) */
-const LF = "rules-consent-learner.html", STALE = t => t.replace("<b>Version: 1.2</b>", "<b>Version: 1.1</b>");
+const LF = "rules-consent-learner.html", STALE = t => t.replace("<b>Version: 1.3</b>", "<b>Version: 1.2</b>");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let pass = 0, fail = 0; const t0 = Date.now(), INV = new Map(), HOLES = { E1: 0, E2: 0, E3: 0, certEn: false };
 function ck(name, ok, info) { if (ok) pass++; else { fail++; console.log("❌ " + name + (info ? "\n     " + String(info).slice(0, 900) : "")); } return !!ok; }
@@ -213,7 +213,7 @@ async function loginSuite() {
   const OPEN = o => openPage("dashboard/index.html", Object.assign({ transform: loginTransform, urlPath: "/dashboard/" }, o));
   const H = {
     "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true }),
-    "rulesStatus": () => ({ applies: true, need: true, current: "1.2" }), "rulesAccept": () => ({ ok: true }),
+    "rulesStatus": () => ({ applies: true, need: true, current: "1.3" }), "rulesAccept": () => ({ ok: true }),
     "requestLoginOtp": () => ({ ok: true }), "verifyLoginOtp": () => ({ ok: true }),
     "requestPasswordResetOtp": () => ({ ok: true }), "verifyPasswordResetOtp": () => ({ ok: true }),
     "__getDoc": () => ({ exists: () => true, data: () => ({ designation: "hq_admin" }) })
@@ -260,7 +260,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
     else if (ck("L6 (E2) परदे की नियम-पत्र वाली कड़ी English पत्र पर (इस भाषा का पत्र अभी नहीं)", gl.getAttribute("href") === "/en/rules-consent-learner.html" && gl.textContent === c.w.ACS_PANEL_I18N.tr("नियम-पत्र पढ़ें (English में) ↗"), gl.getAttribute("href") + " | " + gl.textContent)) HOLES.E2++;
     $("rulesGateChk").checked = true; $("rulesGateChk").dispatchEvent(new c.w.Event("change")); click(c, $("rulesGateOk")); await loginP; await settle(c);
     const acc = c.calls.filter(x => x.name === "rulesAccept").pop();
-    ck("L6 सहमति के साथ भाषा " + RLG(LF) + " और संस्करण (जिस पत्र की कड़ी दी गई, वही)", !!acc && acc.data.language === RLG(LF) && acc.data.version === "1.2", JSON.stringify(acc && acc.data));
+    ck("L6 सहमति के साथ भाषा " + RLG(LF) + " और संस्करण (जिस पत्र की कड़ी दी गई, वही)", !!acc && acc.data.language === RLG(LF) && acc.data.version === "1.3", JSON.stringify(acc && acc.data));
     ck("L6 परदा हटा, सफलता-चरण", !$("rulesGate") && $("c5").classList.contains("show"));
     clean(c, "L6 सफलता-चरण");
   }
@@ -275,7 +275,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
       ck("LGE " + tg + " : कड़ी English नियम-पत्र पर, कड़ी का पाठ इसी भाषा में", !!gl && gl.getAttribute("href") === "/en/" + LF && gl.textContent === TR("नियम-पत्र पढ़ें (English में) ↗") && own(gl.textContent) && !DEV.test(gt), gl && (gl.getAttribute("href") + " | " + gl.textContent));
       G("rulesGateChk").checked = true; G("rulesGateChk").dispatchEvent(new g.w.Event("change")); click(g, G("rulesGateOk")); await lp; await settle(g);
       const ac = g.calls.filter(x => x.name === "rulesAccept").pop();
-      ck("LGE " + tg + " : सहमति में भाषा en दर्ज", !!ac && ac.data.language === "en" && ac.data.version === "1.2", JSON.stringify(ac && ac.data));
+      ck("LGE " + tg + " : सहमति में भाषा en दर्ज", !!ac && ac.data.language === "en" && ac.data.version === "1.3", JSON.stringify(ac && ac.data));
       noErr(g, "LGE " + tg); g.dom.window.close();
     }
   }
@@ -289,7 +289,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
     clean(g, "LGF " + tg + " : परदा");
     G("rulesGateChk").checked = true; G("rulesGateChk").dispatchEvent(new g.w.Event("change")); click(g, G("rulesGateOk")); await lp; await settle(g);
     const ac = g.calls.filter(x => x.name === "rulesAccept").pop();
-    ck("LGF " + tg + " : सहमति में भाषा hi दर्ज (जिस पत्र की कड़ी दी गई, वही)", !!ac && ac.data.language === "hi" && ac.data.version === "1.2", JSON.stringify(ac && ac.data));
+    ck("LGF " + tg + " : सहमति में भाषा hi दर्ज (जिस पत्र की कड़ी दी गई, वही)", !!ac && ac.data.language === "hi" && ac.data.version === "1.3", JSON.stringify(ac && ac.data));
     noErr(g, "LGF " + tg); g.dom.window.close();
   }
   /* L7 session-विफलता */
@@ -546,7 +546,7 @@ async function joinSuite() {
       await joinStep3(k0, { key: "student" }, false); click(k0, k0.d.getElementById("toStep4Btn")); await settle(k0);
       click(k0, k0.d.getElementById("submitBtn")); await waitFor(k0, () => k0.calls.some(x => x.name === "submitRegistration")); await settle(k0);
       const sp = k0.calls.filter(x => x.name === "submitRegistration").pop();
-      ck("JF तब consent_language = " + RLG(LF) + " और संस्करण 1.2 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === RLG(LF) && sp.data.consent_rules_version === "1.2", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
+      ck("JF तब consent_language = " + RLG(LF) + " और संस्करण 1.3 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === RLG(LF) && sp.data.consent_rules_version === "1.3", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
       noErr(k0, "JF (ख)"); k0.dom.window.close();
       if (OWNR(LF)) for (const [tg, o] of [["ग़ायब (404)", { missing: ["/" + LG + "/" + LF] }], ["पुराने संस्करण का", { rewrite: { ["/" + LG + "/" + LF]: STALE } }]]) {
         /* (ख-2, v1.4) सिर्फ़ इस भाषा का पत्र न मिले या बासी हो, English का ठीक हो: English नियम-पत्र + इसी भाषा में सूचना; consent_language = en (सच: English पत्र दिखा) */
@@ -558,7 +558,7 @@ async function joinSuite() {
         await joinStep3(k0, { key: "student" }, false); click(k0, k0.d.getElementById("toStep4Btn")); await settle(k0);
         click(k0, k0.d.getElementById("submitBtn")); await waitFor(k0, () => k0.calls.some(x => x.name === "submitRegistration")); await settle(k0);
         const sp2 = k0.calls.filter(x => x.name === "submitRegistration").pop();
-        ck("JF तब consent_language = en (English पत्र ही दिखा, इस भाषा का नहीं)", !!sp2 && sp2.data.consent_language === "en" && sp2.data.consent_rules_version === "1.2", JSON.stringify(sp2 && { l: sp2.data.consent_language, v: sp2.data.consent_rules_version }));
+        ck("JF तब consent_language = en (English पत्र ही दिखा, इस भाषा का नहीं)", !!sp2 && sp2.data.consent_language === "en" && sp2.data.consent_rules_version === "1.3", JSON.stringify(sp2 && { l: sp2.data.consent_language, v: sp2.data.consent_rules_version }));
         noErr(k0, "JF (ख-2) " + tg); k0.dom.window.close();
       }
       /* (ग) रुकावट में भाषा हिंदी कर दें: हिंदी नियम सामान्य रूप से; वापस इस भाषा में: फिर रुकावट (हिंदी नहीं) */

@@ -231,7 +231,7 @@ async function loginSuite() {
   const OPEN = (o) => openPage("dashboard/index.html", Object.assign({ transform: loginTransform, urlPath: "/dashboard/" }, o));
   const H = {
     "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true }),
-    "rulesStatus": () => ({ applies: true, need: true, current: "1.2" }), "rulesAccept": () => ({ ok: true }),
+    "rulesStatus": () => ({ applies: true, need: true, current: "1.3" }), "rulesAccept": () => ({ ok: true }),
     "requestLoginOtp": () => ({ ok: true }), "verifyLoginOtp": () => ({ ok: true }),
     "requestPasswordResetOtp": () => ({ ok: true }), "verifyPasswordResetOtp": () => ({ ok: true }),
     "__getDoc": () => ({ exists: () => true, data: () => ({ designation: "hq_admin" }) })
@@ -277,7 +277,7 @@ async function loginSuite() {
   clean(c, "L6 सहमति दर्ज न हो पाई");
   c.handlers.rulesAccept = H.rulesAccept; click(c, $("rulesGateOk")); await loginP; await settle(c);
   const acc = c.calls.filter(x => x.name === "rulesAccept").pop();
-  ck("L6 सहमति के साथ भाषा en और संस्करण भेजा", !!acc && acc.data.language === "en" && acc.data.version === "1.2", JSON.stringify(acc && acc.data));
+  ck("L6 सहमति के साथ भाषा en और संस्करण भेजा", !!acc && acc.data.language === "en" && acc.data.version === "1.3", JSON.stringify(acc && acc.data));
   ck("L6 परदा हटा, सफलता-चरण", !$("rulesGate") && $("c5").classList.contains("show"));
   ck("L6 सफलता में भूमिका English", /^Role: /.test($("s-role").textContent), $("s-role").textContent);
   clean(c, "L6 सफलता-चरण");
@@ -299,7 +299,7 @@ async function loginSuite() {
   };
   await gateRun({}, "LG1 हिंदी नियम-परदा", "/rules-consent-learner.html", "hi", /आगे बढ़ें/);
   await gateRun({ ls: { acs_dash_lang: "en" }, expect: "en", missing: ["/en/rules-consent-learner.html"] }, "LG2 English, पर English फ़ाइल नहीं मिली", "/rules-consent-learner.html", "hi", /not ready yet[\s\S]*legal original/);
-  await gateRun({ ls: { acs_dash_lang: "en" }, expect: "en", rewrite: { "/en/rules-consent-learner.html": t => t.replace("<b>Version: 1.2</b>", "<b>Version: 1.1</b>") } }, "LG3 English, पर English फ़ाइल पुराने संस्करण की", "/rules-consent-learner.html", "hi", /in Hindi/);
+  await gateRun({ ls: { acs_dash_lang: "en" }, expect: "en", rewrite: { "/en/rules-consent-learner.html": t => t.replace("<b>Version: 1.3</b>", "<b>Version: 1.2</b>") } }, "LG3 English, पर English फ़ाइल पुराने संस्करण की", "/rules-consent-learner.html", "hi", /in Hindi/);
 
   /* L7 नियम-जाँच नहीं हो पाई + session-विफलता */
   c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, H, { rulesStatus: () => rej("unavailable") }) });
@@ -624,7 +624,7 @@ async function joinExtra() {
   };
   let stale6 = true;
   const c4 = await openPage("join.html", { ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, HJ),
-    rewrite: { "/en/rules-consent-learner.html": t => stale6 ? t.replace("<b>Version: 1.2</b>", "<b>Version: 1.1</b>") : t } });
+    rewrite: { "/en/rules-consent-learner.html": t => stale6 ? t.replace("<b>Version: 1.3</b>", "<b>Version: 1.2</b>") : t } });
   await joinStep1(c4, {}); await joinOtp(c4); await joinRole(c4, { key: "student" }); await settle(c4);
   await blocked(c4, "J6 English learner-नियम पुराने संस्करण के", "rules-consent-learner.html");
   stale6 = false; click(c4, c4.d.getElementById("rulesRetryBtn")); await waitFor(c4, () => c4.d.querySelectorAll("#rulesContainer .rule").length > 15); await settle(c4);
@@ -633,7 +633,7 @@ async function joinExtra() {
   await joinStep3(c4, { key: "student" }, false); click(c4, c4.d.getElementById("toStep4Btn")); await settle(c4);
   click(c4, c4.d.getElementById("submitBtn")); await waitFor(c4, () => c4.calls.some(x => x.name === "submitRegistration")); await settle(c4);
   const sp = c4.calls.filter(x => x.name === "submitRegistration").pop();
-  ck("J6 तब consent_language = en और संस्करण 1.2 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === "en" && sp.data.consent_rules_version === "1.2", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
+  ck("J6 तब consent_language = en और संस्करण 1.3 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === "en" && sp.data.consent_rules_version === "1.3", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
   noErr(c4, "J6");
   c4.dom.window.close();
   /* J7 सलाहकार का English नियम-पत्र बासी (संस्करण अलग) या ग़ायब (404): वही रुकावट */
@@ -720,7 +720,7 @@ async function guideSuite() {
   ck("G2 आवेदन-बटन की कड़ी वही (भाषा join में अपने-आप)", c.d.querySelector("#acc-teacher a.applyBtn").getAttribute("href") === "/join.html?role=teacher");
   ck("G2 <title> English", !DEV.test(c.d.title) && /Registration Guide/.test(c.d.title), c.d.title);
   noErr(c, "G1-G2"); c.dom.window.close();
-  c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", rewrite: { "/en/rules-consent-learner.html": t => t.replace("<b>Version: 1.2</b>", "<b>Version: 1.1</b>") } });
+  c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", rewrite: { "/en/rules-consent-learner.html": t => t.replace("<b>Version: 1.3</b>", "<b>Version: 1.2</b>") } });
   click(c, c.d.querySelector("#acc-student .acc-head")); await settle(c); await settle(c);
   a = ruleA(c, "student");
   ck("G3 English नियम-पत्र पुराने संस्करण का: हिंदी मूल + सूचना", a.getAttribute("href") === "/rules-consent-learner.html" && !note(a).hasAttribute("hidden"), a.getAttribute("href"));
