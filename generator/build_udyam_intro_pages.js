@@ -12,6 +12,8 @@
    चलाना: repo-रूट से → node generator/build_udyam_intro_pages.js
    नतीजा: /udyam/[slug].html (SEO-नामकरण नियम — v2.4-क8 का url-नियम इसी से भरेगा)
 
+   v1.2 (30-Nov-2026, Founder: "सभी होल बंद करो"): पढ़ने वाले पाठ में लंबी रेखा (— –) नहीं। data-फ़ाइलें lib_nodash.js से एक बार साफ़,
+   पन्ने पर फिर वही नियम, और रोबोट-जाँच 6: पन्ने के दिखने वाले पाठ, title, meta और JSON-LD में एक भी रेखा = पन्ना नहीं बनेगा।
    check-robot (fail = पेज नहीं बनेगा):
    1. शब्द-गिनती 3800 से 4800 के बीच (Founder-निर्देश 24-Jul-2026 तीसरा दौर: ऊपरी-सीमा
       4200→4800 बढ़ाई गई, ताकि हर परिचय-पेज को ज़्यादा विस्तृत, संपूर्ण content मिल सके —
@@ -24,6 +26,20 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
+const { noDash } = require("./lib_nodash.js");
+/* v1.2: script, style और <!-- --> को छोड़कर बाक़ी पन्ने पर noDash */
+function noDashHtml(html) {
+  const keep = /<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g;
+  let out = "", last = 0, m;
+  while ((m = keep.exec(html)) !== null) { out += noDash(html.slice(last, m.index)) + m[0]; last = m.index + m[0].length; }
+  return out + noDash(html.slice(last));
+}
+function dashesInReaderText(html) {
+  const t = html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, " ");
+  const hits = []; const re = /.{0,30}[—–].{0,30}/g; let m;
+  while ((m = re.exec(t)) !== null) hits.push(m[0].replace(/\s+/g, " "));
+  return hits;
+}
 
 const ROOT = path.join(__dirname, "..");
 const DATA_DIR = path.join(__dirname, "data");
@@ -116,8 +132,8 @@ const SEC_LABELS = [
   ["outlook", "2026 का नज़ारा (Outlook)"],
   ["bazar", "बाज़ार-आँकड़े (Market Size व Growth)"],
   ["trends", "रुझान (Trends)"],
-  ["leaders", "बड़े नाम (Leaders — Global व India)"],
-  ["lscale", "L1 से L15 — निवेश-सीढ़ी"],
+  ["leaders", "बड़े नाम (Leaders: Global व India)"],
+  ["lscale", "L1 से L15: निवेश-सीढ़ी"],
   ["milte", "मिलते-जुलते धंधे (तुलना)"],
   ["yogyata", "योग्यता"],
   ["asafal", "असफलता के कारण"],
@@ -156,6 +172,38 @@ function checkRobot(bodyHtml){
    न मिलें तो MG_INTRO से (साझा-रूप) लिए जाते हैं — ताकि 24 MG × 1 रिसर्च से 950 उद्यम ढके जा सकें। */
 const MG_SHARED_KEYS = ["bazar", "leaders"];
 
+/* v1.2 (30-Nov-2026, Founder: "सभी होल बंद करो"): छोटी साझा झलक।
+   पूरी साझा झलक (बाज़ार + बड़े नाम) जोड़ने से पन्ना 4,800 शब्द पार करे, या प्रविष्टि पर mg_saajha:false हो,
+   तो उसी सेक्टर की उसी जाँची हुई झलक का छोटा रूप लगता है: कोई नया तथ्य नहीं, सिर्फ़ चुनाव।
+   स्तर 1 से 4 (हर सूची के 5, 4, 3, 2 नाम; बाज़ार के अंक वाले अनुच्छेद 220, 170, 130, 90 शब्द तक); पहला स्तर जो 4,800 में आए।
+   कोई भी स्तर न आए, तभी झलक नहीं लगती (पहले जैसा)। */
+const SHARED_USED = { v: false }, SAAJHA_LVL = {};
+const CHHOTA = [null, { k: 5, b: 220 }, { k: 4, b: 170 }, { k: 3, b: 130 }, { k: 2, b: 90 }];
+function chhotaLeaders(html, k) {
+  const out = ['<p>इस सेक्टर के कुछ जाने-माने नाम नीचे हैं: भारत, ग्लोबल साउथ और दुनिया से। यह पक्की रैंकिंग नहीं है। (बाहरी site: जानकारी ख़ुद verify करें।)</p>'];
+  const re = /<ol[^>]*>[\s\S]*?<\/ol>/g; let m, last = 0, groups = 0;
+  while ((m = re.exec(html)) !== null) {
+    const pre = html.slice(last, m.index); last = m.index + m[0].length;
+    const hm = pre.match(/(<h3[^>]*>[\s\S]*?<\/h3>|<p[^>]*>\s*<b>[^<]*<\/b>\s*<\/p>)\s*$/);
+    const lis = m[0].match(/<li[\s>][\s\S]*?<\/li>/g) || []; if (!lis.length) continue;
+    const kk = Math.min(k, lis.length);
+    let head = hm ? hm[1] : "";
+    head = head.replace(/(\d+)(\s*बड़े नाम)/, kk + "$2");
+    out.push(head + m[0].match(/^<ol[^>]*>/)[0] + lis.slice(0, kk).join("") + "</ol>"); groups++;
+  }
+  return groups ? out.join("\n") : "";
+}
+function chhotaBazar(html, budget) {
+  const blocks = html.match(/<p[\s>][\s\S]*?<\/p>|<div class="udy-svg-wrap"[\s\S]*?<\/div>/g) || [];
+  const wc = (h) => visibleText(h).split(" ").filter(Boolean).length;
+  const paras = blocks.filter((b) => /^<p/.test(b) && !/udy-note/.test(b) && /[0-9]/.test(visibleText(b)));
+  const chosen = new Set(); let used = 0;
+  for (const b of paras) { const w = wc(b); if (used + w <= budget) { chosen.add(b); used += w; } }
+  if (!chosen.size && paras.length) chosen.add(paras.slice().sort((x, y) => wc(x) - wc(y))[0]);
+  const keep = blocks.filter((b) => chosen.has(b) || /udy-note/.test(b) || /^<div class="udy-svg-wrap"/.test(b));
+  return chosen.size ? keep.join("\n") : "";
+}
+
 /* CTA-बटन नियम (Founder, 23-Jul): अलग-अलग पैराग्राफ़/सेक्शन पर फैले हों, एक जगह ढेर न हों।
    key = जिस सेक्शन के ठीक बाद बटन दिखे। */
 function ctaHtml(label, href, emoji){
@@ -175,14 +223,19 @@ function buildCtaAfter(n, udy, K){
   return map;
 }
 
-function buildBody(n, udy){
+function buildBody(n, udy, lvl){
+  lvl = lvl || 0;
   const mg = MG_INTRO[udy.mg] || null;
   const ctaAfter = buildCtaAfter(n, udy, loadCourses(n));
   const secsHtml = SEC_LABELS.map(([key, label]) => {
     let html = udy.parts[key];
     /* 29-Nov-2026 (सेक्टर-सुधार): जिस प्रविष्टि पर mg_saajha:false हो, वह सेक्टर की साझा सूची (बाज़ार, बड़े नाम) नहीं लेती।
        ऐसा उन पन्नों पर है जो पहले बिना साझा सूची के बने थे और नए सेक्टर की सूची जुड़ने से शब्द-सीमा (4800) पार करते (suchi_factory.js) */
-    if (!html && mg && MG_SHARED_KEYS.indexOf(key) >= 0 && udy.mg_saajha !== false) html = mg[key];
+    if (!html && mg && MG_SHARED_KEYS.indexOf(key) >= 0 && mg[key]) {
+      if (lvl === 0) html = mg[key];
+      else if (CHHOTA[lvl]) html = key === "leaders" ? chhotaLeaders(mg[key], CHHOTA[lvl].k) : chhotaBazar(mg[key], CHHOTA[lvl].b);
+      if (html) SHARED_USED.v = true;
+    }
     if (!html) return "";
     /* 29-Nov-2026 (स्वतंत्र ऑडिट F4): saajha_srot = इस प्रविष्टि की «बाज़ार/बड़े नाम» झलक किस सेक्टर की साझा झलक है।
        उद्यम का सेक्टर बदला, पर नए सेक्टर की अपनी झलक अभी बनी नहीं: पन्ना साफ़ बताता है कि यह किस सेक्टर की है। */
@@ -209,7 +262,7 @@ function buildBody(n, udy){
     "</header>\n\n" +
     mgBlock + secsHtml + "\n\n" +
     '<section class="udy-sec udy-demand">\n<h2>यह कोर्स पसंद है?</h2>\n' +
-    "<p>अगर यह परिचय आपको उपयोगी लगा तो हमें लिखें — हम इस उद्यम पर और content बढ़ाएँगे।</p>\n" +
+    "<p>अगर यह परिचय आपको उपयोगी लगा तो हमें लिखें। हम इस उद्यम पर और content बढ़ाएँगे।</p>\n" +
     '<p><a class="lsn-vidbtn" href="https://wa.me/919431210092?text=' +
       encodeURIComponent("मुझे " + udy.title_hi.replace(/\(.*?\)/g, "").trim() + " (n" + n + ") के बारे में और जानकारी चाहिए") +
       '" target="_blank" rel="noopener">💬 WhatsApp पर लिखें</a></p>\n</section>\n\n' +
@@ -220,8 +273,17 @@ function buildBody(n, udy){
 /* ---------- मुख्य पेज-निर्माण ---------- */
 function buildPage(n, udy){
   const seoName = seoNameOf(udy);
-  const body = buildBody(n, udy);
-  const { words, holes } = checkRobot(body);
+  /* v1.2: पूरी साझा झलक (स्तर 0), न समाए तो छोटी (स्तर 1 से 4), फिर भी न समाए तो झलक नहीं (स्तर 5) */
+  let lvl = udy.mg_saajha === false ? 1 : 0, body, words, holes;
+  for (;;) {
+    SHARED_USED.v = false;
+    body = buildBody(n, udy, lvl);
+    ({ words, holes } = checkRobot(body));
+    const over = holes.some((h) => /\(> 4800\)/.test(h));
+    if (!over || !SHARED_USED.v || lvl >= CHHOTA.length) break;
+    lvl++;
+  }
+  SAAJHA_LVL[lvl] = (SAAJHA_LVL[lvl] || 0) + 1;
   if (holes.length){
     console.error("❌ उद्यम n" + n + " check-robot fail:");
     holes.forEach(h => console.error("   • " + h));
@@ -235,9 +297,9 @@ function buildPage(n, udy){
   let page = TPL.slice(0, a + S.length) + "\n" + body + "\n" + TPL.slice(b);
 
   const canonical = "https://acslearn.com/udyam/" + udy.slug + ".html";
-  const metaDesc = seoName + " — परिचय, बाज़ार, कमाई-सीढ़ी, योग्यता व सरकारी योजनाएँ, सरल हिंदी में, ACS पर मुफ़्त।";
+  const metaDesc = seoName + ": परिचय, बाज़ार, कमाई-सीढ़ी, योग्यता व सरकारी योजनाएँ, सरल हिंदी में, ACS पर मुफ़्त।";
   page = page.replace(/<title>[\s\S]*?<\/title>/,
-    "<title>" + seoName + " — पूरी जानकारी | ACS</title>\n" +
+    "<title>" + seoName + ": पूरी जानकारी | ACS</title>\n" +
     '<meta name="description" content="' + metaDesc + '">\n' +
     '<meta name="robots" content="index, follow, max-image-preview:large">\n' +
     '<link rel="canonical" href="' + canonical + '">');
@@ -285,6 +347,11 @@ function buildPage(n, udy){
   page = page.replace('<div id="acsMenuList"></div>', '<div id="acsMenuList">\n' + MENU_HTML + "\n</div>");
   page = page.replace("</body>", MENU_FALLBACK_JS + "\n</body>");
   page = page.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + GEN_NOTE);
+  /* v1.2 (30-Nov-2026): पढ़ने वाले पाठ में लंबी रेखा नहीं (Founder-नियम)। टेम्पलेट से आए पाठ (पैर की पंक्ति, पता) भी इसी नियम से;
+     script, style और टिप्पणी अछूते। फिर रोबोट: पूरे पन्ने के दिखने वाले पाठ, title और meta में एक भी — या – = पन्ना नहीं बनेगा */
+  page = noDashHtml(page);
+  const dashLeft = dashesInReaderText(page);
+  if (dashLeft.length) { console.error("❌ उद्यम n" + n + " check-robot fail:\n   • लंबी रेखा बची: " + dashLeft.slice(0, 3).join(" | ")); return null; }
   return { page, words };
 }
 
@@ -305,6 +372,7 @@ Object.keys(UDYAM_INTRO).forEach(nStr => {
 });
 
 console.log("\n— नतीजा: " + ok + " पेज बने · " + fail + " fail —");
+console.log("  (साझा झलक: पूरी " + (SAAJHA_LVL[0] || 0) + " · छोटी " + [1, 2, 3, 4].map((l) => "स्तर-" + l + " " + (SAAJHA_LVL[l] || 0)).join(", ") + " · बिना झलक " + (SAAJHA_LVL[5] || 0) + ")");
 if (fail) process.exit(1);
 /* 11-Nov-2026 (SEO): अंतिम SEO-परत : 80 अक्षर से लंबे शीर्षक छोटे (नियम lib_seo_hunar.js का udyamTitle) */
 require("./build_seo_meta.js").run({ quiet: true });

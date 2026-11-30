@@ -248,7 +248,7 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") acsCloseMe
           var pal = PAL[H.mg] || PAL[0] || ["#0B1F3A","#1565C0","#2E7D32"];
           if(H.img){
             var im = document.createElement("img");
-            im.src = H.img; im.alt = (h1?h1.textContent:"उद्यम")+" — चित्र";
+            im.src = H.img; im.alt = (h1?h1.textContent:"उद्यम")+": चित्र";   /* 30-Nov-2026: लंबी रेखा नहीं (Founder-नियम) */
             im.loading = "lazy";
             im.onerror = function(){ hero.innerHTML = svgScene(); };
             hero.appendChild(im);

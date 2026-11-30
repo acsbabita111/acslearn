@@ -140,7 +140,7 @@ else {
   if (en.indexOf(w) === -1) ok('forbidden absent: ' + w);
   else bad('forbidden present: ' + w);
 });
-['Career Interest Test', 'ACS GOLDEN PASS', 'RIASEC', '18,943',
+['Career Interest Test', 'ACS GOLDEN PASS', 'RIASEC', '22,651',
  '951 enterprise categories', 'dynamic question selection', 'Golden Pass Included',
  'based on / inspired by', 'Original language: Hindi', 'Also in Hindi',
  'enterprise opportunities', 'Applied Computer School'].forEach(w => {

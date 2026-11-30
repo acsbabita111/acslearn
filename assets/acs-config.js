@@ -58,11 +58,11 @@ const ACS_CONFIG = {
     name_hi:     "अप्लाइड कंप्यूटर स्कूल",
     name_en:     "Applied Computer School",   // अंग्रेज़ी पेज के लिए
     tagline_hi:  "अपनी भाषा में, गाँव से ग्लोबल साउथ तक!",
-    tagline_full_hi: "अपनी भाषा में गाँव से ग्लोबल साउथ तक — मोबाइल फ्रेंडली कोर्स कंटेंट!",
+    tagline_full_hi: "अपनी भाषा में गाँव से ग्लोबल साउथ तक: मोबाइल फ्रेंडली कोर्स कंटेंट!",
     tagline_en:      "In your own language, from village to the Global South!",
-    tagline_full_en: "From village to the Global South in your own language — mobile-friendly course content!",
+    tagline_full_en: "From village to the Global South in your own language: mobile-friendly course content!",
     trust_en:        "Freedom Fighter Gangadhar Prasad Memorial Trust",
-    address_en:      "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar — 851201",
+    address_en:      "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar, 851201",
 
     trust_short: "FFGPMTrust",
     trust_hi:    "फ्रीडम फाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट",
@@ -74,7 +74,7 @@ const ACS_CONFIG = {
     phone:       "+91-9431210092",
     whatsapp:    "https://wa.me/919431210092",
     youtube:     "https://youtube.com/@AppliedComputerSchool",
-    address_hi:  "एसीएस भवन, विद्यार्थी नगर, चौथम, खगड़िया, बिहार — 851201",
+    address_hi:  "एसीएस भवन, विद्यार्थी नगर, चौथम, खगड़िया, बिहार, 851201",
 
     logo:        "logo.png"   // न खुले तो "ACS" text fallback
   },

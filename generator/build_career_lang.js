@@ -217,7 +217,7 @@ if (META.scriptRe) {
   if (out.indexOf(w) === -1) ok('forbidden absent: ' + w);
   else bad('forbidden present: ' + w);
 });
-['ACS GOLDEN PASS', 'RIASEC', '18,943', 'Golden Pass Included', 'Applied Computer School']
+['ACS GOLDEN PASS', 'RIASEC', '22,651', 'Golden Pass Included', 'Applied Computer School']
  .map(w => (META.requiredOwn && META.requiredOwn[w]) || w)   /* v1.6: a language that writes the product words in its own script names its own form here */
  .concat(META.required).forEach(w => {
   if (out.indexOf(w) !== -1) ok('required present: ' + w.slice(0, 40));

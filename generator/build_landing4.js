@@ -1,5 +1,6 @@
 /* ============================================================
    ACS build_landing4.js v1.1 (27-Oct-2026, Founder-आदेश) — 4 landing पेज
+   v1.10 (30-Nov-2026, Founder: "सभी होल बंद करो"): career.html की उद्यम-गिनती अल्पविराम-सहित (1,115) और BRIDGE-चित्र का aria-label भी apt_counts.json से (पहले 951 हाथ से लिखा था)।
    v1.9 bhasha.html (24-Nov-2026, Founder: "भाषा कोर्स पर अब 415/416/417 जो सही हो, दिखेगा"): ऊपर की पट्टी में "N भाषाओं के कोर्स",
    फिर "390 भाषाओं का पूरा कोर्स" और "25 भाषाओं का छोटा परिचय-कोर्स" (तीनों गिनती data से, चलते समय भी); बाक़ी 3 पेज byte-अछूते।
    v1.2 (08-Nov-2026, Founder-आदेश): career.html पूरा पेशेवर रूप : hero-SVG ·
@@ -81,7 +82,7 @@ const CD=loadCourseGlobals();
 const COUNTS=JSON.parse(fs.readFileSync(path.join(__dirname,"data","apt_counts.json"),"utf8"));
 if(!(COUNTS.question_total>18000&&COUNTS.udyam_total>900)) throw new Error("apt_counts.json संदिग्ध: "+JSON.stringify(COUNTS));
 const Q_TOTAL=COUNTS.question_total.toLocaleString("en-IN");
-const U_TOTAL=String(COUNTS.udyam_total);
+const U_TOTAL=COUNTS.udyam_total.toLocaleString("en-IN");   /* v1.10: 1,115 जैसा, प्रश्न-गिनती की तरह अल्पविराम */
 const BH_COUNT=CD.all.filter(c=>c&&c.url&&String(c.url).indexOf("/bhasha/")>-1).length;
 if(!BH_COUNT) throw new Error("भाषा-गिनती 0 — courses_data जाँचो");
 console.log("भाषा-गिनती (build-समय):",BH_COUNT,"| समूह:",CD.groups.length);
@@ -328,7 +329,7 @@ const CTAROW='<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:c
 +'<a href="/aptitude-test.html#apt-start" style="display:inline-block;background:#2E7D32;color:#fff;font-size:21px;font-weight:900;padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 5px 0 rgba(11,31,58,.55),0 10px 16px rgba(11,31,58,.3)">🆓 24 प्रश्न की मुफ़्त झलक दें →</a>'
 +'<a href="/aptitude-test.html#apt-full" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-size:21px;font-weight:900;padding:14px 26px;border-radius:999px;text-decoration:none;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 5px 0 rgba(11,31,58,.55),0 10px 16px rgba(11,31,58,.3)">🧭 पूरा 120-प्रश्न टेस्ट</a></div>'
 +'<p style="font-size:17px;text-align:center;margin:6px 0 0;color:#F5F7FA">English में भी: <a href="/en/aptitude-test.html" style="color:#F9A825;font-weight:800">Free 24-question preview in English →</a></p>';
-const BRIDGE='<svg viewBox="0 0 760 360" role="img" aria-label="6 रुचि से 24 क्षेत्र और 951 उद्यम तक" style="width:100%;max-width:760px;display:block;margin:10px auto;background:#FFFFFF;border:2px solid #0B1F3A;border-radius:14px">'
+const BRIDGE='<svg viewBox="0 0 760 360" role="img" aria-label="6 रुचि से 24 क्षेत्र और '+U_TOTAL+' उद्यम तक" style="width:100%;max-width:760px;display:block;margin:10px auto;background:#FFFFFF;border:2px solid #0B1F3A;border-radius:14px">'
 +'<g font-family="Noto Sans Devanagari,Inter" text-anchor="middle">'
 +'<text x="380" y="34" font-size="20" font-weight="800" fill="#0B1F3A">रास्ता: 6 रुचि → ACS जोड़-इंजन → 24 क्षेत्र → '+U_TOTAL+' उद्यम-श्रेणियाँ</text>'
 +'<g font-size="16" fill="#0B1F3A">'
