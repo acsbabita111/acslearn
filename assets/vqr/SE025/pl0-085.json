@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-085",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "StFmGZvbWcg",
+   "title": "HTML Anchor Tag Day 5 | External Links, Internal Links, target='_blank' Code Sikho with AJ",
+   "channel": "Code Sikho with AJ",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "Crbb83AOVmM",
+   "title": "How to Add Google & Facebook Links in HTML 🧲 Anchor Tag Part 2 Explained in Hindi Ep. 4",
+   "channel": "MBS Coding",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xq_hlZBdUmE",
+   "title": "HTML Tutorial for Beginners in Hindi #15 | Open Link in New Tab (target=\"_blank\")",
+   "channel": "Coding Safar",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "H6YNgyTr8xg",
+   "title": "#17 Hyper Link Tag in HTML with Example | How to Create Hyperlink Tag in HTML? | CTA",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "J2MPbh4CFuQ",
+   "title": "HTML Links & Anchor Tags in Hindi | Web Development Express · Episode 06",
+   "channel": "5 star coder ",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "OzIAhqA4pK8",
+   "title": "HTML Anchor Tag Tutorial in Hindi HTML Links Complete Guide for Beginners  CBSE Computer Application",
+   "channel": "Harendra Classes of Computer",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "qeJ9xNYfnHY",
+   "title": "HTML Lecture 6 🔥 Hyperlink Tag in HTML | Website में Link कैसे लगाएं? | By Pawan Sir #hyperlink #img",
+   "channel": "ExcelTutorialPawan",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "dVtFlRSMQBg",
+   "title": "HTML Link Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "_krwMXt_VE0",
+   "title": "Ep. 65 || What is target in HTML Anchor Tag | _blank, _self, _parent, _top Explained",
+   "channel": "Earning Planer",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "jwfdQCMO_jA",
+   "title": "HTML TARGET ATTRIBUTE (_self, _blank, _top, _parent)|Html5 tutorial-08- in Hindi/Urdu",
+   "channel": "Syed Atif Ali",
+   "duration_sec": 515,
+   "made_for_kids": false
+  }
+ ]
+}

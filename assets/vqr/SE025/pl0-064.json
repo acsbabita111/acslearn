@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-064",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rNlsgPiWZTw",
+   "title": "Comments in HTML | HTML Comments Explained | Best Practices |  HTML Course in Hindi #17",
+   "channel": "Code With Shariq",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ut4RpySLM6Y",
+   "title": "HTML in 9 Minutes (in Hindi) 🌐",
+   "channel": "CodeWithHarry",
+   "duration_sec": 549,
+   "made_for_kids": false
+  },
+  {
+   "id": "uBOyrAwc7yg",
+   "title": "HTML Text Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "-kGMwaROIZk",
+   "title": "What is HTML? | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "6kycPB7RMnY",
+   "title": "Lesson -1 | HTML Structure | HTML Basics (In Hindi)",
+   "channel": "Technical Sagar",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "PJAWLl92J3U",
+   "title": "What is HTML5 With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 574,
+   "made_for_kids": false
+  }
+ ]
+}

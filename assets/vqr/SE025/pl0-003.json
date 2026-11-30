@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-003",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "F2lEAjfY608",
+   "title": "What is Binary Number System? आसान भाषा में समझिए । Computer Basics Part 3",
+   "channel": "Rahul Kumar Gupta",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "U3dJRXRx03o",
+   "title": "CTET 2025 | Maths | BINARY NUMBER | Trending Tricks समझें सिर्फ 5 मिनट में ⏱️ | By Aadesh Sir",
+   "channel": "KD Live Teaching",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "pBegPCYje9M",
+   "title": "Number Systems Introduction - Decimal, Binary, Octal & Hexadecimal | Hindi Explanation",
+   "channel": "Dr. Hemant Mahala Academy ",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "QIyugGzih4k",
+   "title": "5.1 Binary Number System | Guaranteed Placement Course | Lecture 5.1",
+   "channel": "Apna College",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "n5FNuytDFFE",
+   "title": "Basics of Number Systems (Decimal, Binary, Octal, Hexa) -  in Hindi",
+   "channel": "ASHOK ETUTOR",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "pHRVViY3sPM",
+   "title": "Binary to Decimal and Decimal to Binary Conversion | Learn Coding",
+   "channel": "Learn Coding",
+   "duration_sec": 488,
+   "made_for_kids": false
+  }
+ ]
+}

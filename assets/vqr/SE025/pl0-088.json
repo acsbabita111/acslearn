@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-088",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mUAQ4bXSD8w",
+   "title": "How to Find + Fix BROKEN LINKS w/ Link Health (Pretty Links)",
+   "channel": "PrettyLinks",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "4n_oXpc3Yww",
+   "title": "What are BROKEN LINKS? | How do You Find & Fix Broken Links - SEO Tutorial #34",
+   "channel": "My Online Master",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "jBIVvUA7Kto",
+   "title": "How to check broken links in website || find broken links in WordPress Website 2023-24",
+   "channel": "Digital UK07",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "o1_xskHIXEs",
+   "title": "What are BROKEN LINKS? | & How do You Find & Fix Them? - SEO Tutorial",
+   "channel": "WsCube Tech",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "uqzDf9fwRRw",
+   "title": "Fix Broken Image Link in HTML in Notepad   YouTube",
+   "channel": "msaccesstutorials",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "RxhpC0ryeP4",
+   "title": "How To Find Broken Links",
+   "channel": "Screaming Frog",
+   "duration_sec": 180,
+   "made_for_kids": false
+  }
+ ]
+}

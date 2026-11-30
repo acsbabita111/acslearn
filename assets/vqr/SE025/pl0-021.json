@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-021",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Tpm7brvmL_M",
+   "title": "How to create Flowcharts using ChatGPT & AI tools | Ritika AI | Hindi",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "BKaszxA_WLY",
+   "title": "B.Ed 2026: How to Make Flowcharts & Diagrams to Score 90%+ Marks! 📝",
+   "channel": "Aspiring Teachers",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "78tH6gH_rls",
+   "title": "Flow Chart क्या होते हैं, Flow Chart Symbols कौन से होते हैं , क्यूँ बनाते हैं आसानी से समझें",
+   "channel": "Dr. Kapil Govil",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "V5O81rBE1so",
+   "title": "How to make flowchart/Flowchart कैसे बनाये हिंदी मै 2021 | Flowchart in Ms Word | Microsoft WORD",
+   "channel": "Net Diksha",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "MOsHifoaepI",
+   "title": "How to Insert Flowchart with SmartArt in Ms word | How to Create Flowchart with SmartArt in Ms word",
+   "channel": "Sir G",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z-UB0ks50qU",
+   "title": "how to make flow chart in ms word \\ Libre office | how to add text in shapes | formatin shapes",
+   "channel": "Excellent Sunil Sir Tech",
+   "duration_sec": 426,
+   "made_for_kids": false
+  }
+ ]
+}

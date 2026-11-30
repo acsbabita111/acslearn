@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-020",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "78tH6gH_rls",
+   "title": "Flow Chart क्या होते हैं, Flow Chart Symbols कौन से होते हैं , क्यूँ बनाते हैं आसानी से समझें",
+   "channel": "Dr. Kapil Govil",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "KOPKpo-gw_8",
+   "title": "Flowchart & Algorithm क्या है? 🤔 आसान भाषा में सीखें | Computer Education in Hindi",
+   "channel": "Education by J.B.",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "-9k6sirhtRA",
+   "title": "What is Flow Chart | क्या होता है| Flow Chart definition in Hindi| Flow Chart Full Video in Hindi|",
+   "channel": "Make Brain",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "CkeaVDIEeCo",
+   "title": "Flowcharts क्या होता है? Which place is used to flowcharts",
+   "channel": "Rakesh Yadav studio",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "tKkwbeBCVdY",
+   "title": "What is Flowchart || Visual Programming || Lecture in Urdu/Hindi",
+   "channel": "THE FACT SCHOOL",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

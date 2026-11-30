@@ -1,0 +1,78 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-034",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ee572q3mpso",
+   "title": "If-Else Kya Hai? | Programming Fundamentals Lecture 6 🔥",
+   "channel": "Belongs-With-Jawad",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q_po2kigiFU",
+   "title": "प्रोग्रामिंग लैंग्वेज क्या होती है? | Types of Programming Language 🔥programming language in hindi",
+   "channel": "Kushal Gyan",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "og32k9QYOvQ",
+   "title": "nested if else statement in c programming | nested if else statement kya hota h | c tutorial hindi",
+   "channel": "Computer Nagari",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "UFvRgnXQPdU",
+   "title": "Computer Kya Hai? Programming Kya Hai? | Computer & Programming Basics in Hindi | ITWINGS",
+   "channel": "ITWINGS",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "c_mooDFfkF0",
+   "title": "C Programming Language क्या है ? Why learn it? Tutorial / Course for Beginners",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "SvXgHRbG7p4",
+   "title": "C Language kya Hai (What is C programming language in Hindi) #tutorialinhindi #ctutorialinhindi",
+   "channel": "TutorialInHindi",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "SgiVEQB0fPA",
+   "title": "C Language kya hai | C Programming kya hai | What is C Programming Language in Hindi | Info IQ",
+   "channel": "Career Clock ",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "BTClZXWZcxc",
+   "title": "Escape Sequences kya hote hain?? by Programming Protein In HIndi",
+   "channel": "Programming Protein In Hindi",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "To2EtJUqj8Y",
+   "title": "What is C Programming Language ? C क्या है ? Where it is used | Tutorial in Hindi for beginners",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 470,
+   "made_for_kids": false
+  }
+ ]
+}

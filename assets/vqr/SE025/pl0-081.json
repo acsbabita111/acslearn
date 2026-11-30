@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-081",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ffOwoem-2v0",
+   "title": "HTML में Image को Link कैसे बनाएं? 🔥 | img src + Anchor Tag | HTML Tutorial Hindi",
+   "channel": "computer tantra",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "yw19fkn6h9E",
+   "title": "HTML में Image SRC और Image Element का प्रयोग कैसे करें? | HTML Tutorial Part 7 | Computer Tantra ",
+   "channel": "computer tantra",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "25vsPr_A_nE",
+   "title": "#16 Image Tag in HTML with Example | How to use Image SRC Tag in HTML? | Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "3DCDQuH8WWQ",
+   "title": "🔥 #6 HTML Image Tag Explained 🤯 | img tag, src, alt, Width, Height | HTML Tutorial in Hindi",
+   "channel": "Hello World Classes",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "69gd9vareU0",
+   "title": "Learn HTML Image (Hindi Tutorial)",
+   "channel": "Tech Shiva",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "XrCnGY0MoFk",
+   "title": "HTML Links और Images कैसे लगाएं? | Anchor Tag & Image Tag in Hindi | Lesson 5 | CodeWithSachin ",
+   "channel": "code with sachin",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sv5e-YKhb3o",
+   "title": "HTML Tutorial in Hindi | Attributes, SRC Tag, HTML vs CSS Complete Beginners Guide #HTMLTutorial",
+   "channel": "WebSkillLabOfficial",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "A227gg47t2I",
+   "title": "HTML File Paths | html file path in hindi | img src html file path | Html File Path Access-Hindi #62",
+   "channel": "Learnology Education Hub",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "c2_a91kPTX8",
+   "title": "Image, src in HTML Page || HTML - Web Designing Series Part - 9 || HTML Tutorials for beginners ||",
+   "channel": "Anurag Infotech",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "DhQKHRX4wjQ",
+   "title": "Html Class IN HINDI PART 3 img src | Link Creat",
+   "channel": "Website Layout",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

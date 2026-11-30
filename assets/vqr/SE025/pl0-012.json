@@ -1,0 +1,43 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-012",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "d8fFi263-zQ",
+   "title": "Algorithm Kya Hai? 🤔 आसान भाषा में समझिए | Algorithm Explained in Hindi",
+   "channel": "Techno Stack",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "vqldvgKbh38",
+   "title": "Data Structure & Algorithm | In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "LlPAAtZphkg",
+   "title": "ML Workflow & Algorithms in Hindi | Step-by-Step Guide | Data Science Course in Hindi |  Skillfloor",
+   "channel": "SKILLFLOOR ",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4FsPj1KXDQ",
+   "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 379,
+   "made_for_kids": false
+  }
+ ]
+}

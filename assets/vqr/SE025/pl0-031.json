@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-031",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OgXiqZggvzw",
+   "title": "Loops | Patras Cheema | Acoustic  Loops | Music Loops Loops Library",
+   "channel": "Patras Cheema",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "gw3Ar5W_A5M",
+   "title": "Viva La Vida Acoustic Coldplay Cover ( Loop pedal )",
+   "channel": "UlriksMusic Acoustic Covers and Loops",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "-17imzdxCdM",
+   "title": "Acoustic Guitar Loop Picking 88 BPM [ C Am F G ]",
+   "channel": "Mintada Lab",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "TucGfISt00M",
+   "title": "Acoustic Guitar Loop Strumming 100 BPM [ F G Am Em ]",
+   "channel": "Mintada Lab",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "k0xQqtW6mvU",
+   "title": "Acoustic Guitar Loop Strumming 135 BPM [ C# Ab Fm F# ]",
+   "channel": "Mintada Lab",
+   "duration_sec": 519,
+   "made_for_kids": false
+  },
+  {
+   "id": "AVU1xUKroZY",
+   "title": "Acoustic Guitar Loop Strumming 88 BPM [ Em C G D ]",
+   "channel": "Mintada Lab",
+   "duration_sec": 300,
+   "made_for_kids": false
+  }
+ ]
+}

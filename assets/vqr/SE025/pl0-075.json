@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-075",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UbOBwMrOUtU",
+   "title": "Text Formatting Tags in HTML | Bold, Italic, Underline & More | HTML Course in Hindi #6",
+   "channel": "Code With Shariq",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "AElEvaY0VvM",
+   "title": "how to use bold italic and underline tag  HTML in hindi || HTML  में बोल्ड  इटैलिक  और अंडरलाइन  👆👆",
+   "channel": "Code With Technology",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "H4dVGFb1Q-g",
+   "title": "HTML Text Formatting Tags Explained in Hindi | Bold, Italic, Underline | Himalayan Coder",
+   "channel": "Himalayan Coder",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "_fKHdpjQgBA",
+   "title": "How to use Bold , Italic and Underline in HTML | Bold | Italic | Underline (Hindi 2023)",
+   "channel": "Bhavya Computer Academy",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "gsQ6afui_zg",
+   "title": "how to use bold italic underline tag in html | html tutorial for beginners in hindi |",
+   "channel": "Taxila Academy",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "1HfBzIDI78E",
+   "title": "HTML STYLE TAGS | Bold Italic Underline Sup Sub | HTML tutorial in hindi, beginners to advanced",
+   "channel": "CT COMPUTER",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "MyAAkZ1wZL0",
+   "title": "text formeting tag || bold, italic, underline hindi tutorial#HTML",
+   "channel": "Nj tech",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "IuJACyGaRg0",
+   "title": "HTML Basic Video 7 || Bold, Italic, Underline, Strike, Big, Small, Sup, Sub Tag in HTML",
+   "channel": "Aim Computer Academy",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

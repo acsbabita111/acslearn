@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-065",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MPl-X1pH4fM",
+   "title": "Powered by Blogger Kaise Hataye | Footer Mein Apna Naam Lagaye (Urdu Hindi)",
+   "channel": "VoraTemplates",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ihxo_6i_OMM",
+   "title": "mobile display ke niche apna name kaise likhe navber me Naam kaise likhe",
+   "channel": "VLOMANNU",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "S215Qt1SgDE",
+   "title": "Mobile display ke niche apna name kaise likhe | Navbar me apna name kaise likhe | Mobile me name",
+   "channel": "Tech Masala",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "oFjAYHB7-n8",
+   "title": "Instagram stylish name 2026 | instagram stylish name kaise likhe | instagram Followers increases",
+   "channel": "Manish4u",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "WLMVQH0yzsk",
+   "title": "Windows 11 में Screensaver पे अपना नाम कैसे लिखते हैं | Screensaver Kaise lagaye in Hindi",
+   "channel": "Padrauna Institute Of Technology",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

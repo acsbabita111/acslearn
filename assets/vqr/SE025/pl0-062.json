@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-062",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0Sj8ehugmhE",
+   "title": "HTML First Program | Hello World in Notepad & VS Code",
+   "channel": "Akash Padhiyar",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jb1VExbixGI",
+   "title": "C Programming for Beginners | Hello World Program | Explained for beginners",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 600,
+   "made_for_kids": false
+  },
+  {
+   "id": "PnpmpJN5SFg",
+   "title": "Python First Program | Hello World in Python | Hindi Tutorial",
+   "channel": "Akash Padhiyar",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "ANM9kanL3PI",
+   "title": "PHP Syntax & First Program – Hello World! | PHP Tutorial in Hindi for Beginners [Part 3]",
+   "channel": "Explore - The Knowledge Tv",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "2lPNCITRnXo",
+   "title": "Hello World In JavaScript | JavaScript Hello World Program | JavaScript Tutorial in Hindi #3",
+   "channel": "CODE with Sufyan Shaikh",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q3frCkyVC_Q",
+   "title": "First Java Program | Java Hello World program | How to Compile & Run Java Program",
+   "channel": "Learn Coding",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "8mo6hpxXn8A",
+   "title": "C Program to Print \"Hello World\" | First C Program",
+   "channel": "Learn Coding",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "B4k8-wpCSRs",
+   "title": "Explain first Java program - 05 | Theory print Hello World | Learn Java",
+   "channel": "CS Engineering Gyan",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "l7jNVJzJicQ",
+   "title": "First Program in C Language Print Hello World Explained in Hindi l C Language Tutorial for Beginners",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ut4RpySLM6Y",
+   "title": "HTML in 9 Minutes (in Hindi) 🌐",
+   "channel": "CodeWithHarry",
+   "duration_sec": 549,
+   "made_for_kids": false
+  }
+ ]
+}

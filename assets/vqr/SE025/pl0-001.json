@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-001",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kbM3Q8IEme4",
+   "title": "कंप्यूटर का उपयोग | Computer Ka Upyog | कंप्यूटर के उपयोग | Uses Of Computer In Hindi | कम्प्यूटर",
+   "channel": "Information Technology Centre",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "NMvrt9-6nIg",
+   "title": "कंप्यूटर के पार्ट्स के नाम और उनके कार्य// computer parts name and their use",
+   "channel": "😊YATI 😊 kids  learning point",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "MddcK8OhXUI",
+   "title": "Computer ka upyog kha kha kiya jata hai hindi me | कंप्यूटर का उपयोग | Computer ka upyog",
+   "channel": "Yado Pande Official ",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "5dATS643pkc",
+   "title": "What is Basic Computer Course? | Basic Computer Course में क्या क्या सिखाते हैं?",
+   "channel": "E.C.C Education",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "W7-u_w-0zHc",
+   "title": "What is Computer? full Explanation | Introduction to Computer in Hindi",
+   "channel": "Learn Coding",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}

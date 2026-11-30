@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-037",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qfIWEGHATD4",
+   "title": "Simon Says Unplugged Coding Game!",
+   "channel": "Priscilla Sims",
+   "duration_sec": 191,
+   "made_for_kids": true
+  },
+  {
+   "id": "g8yKxrzToJc",
+   "title": "Press and Play Control Game Using Arduino | Button Control Arduino Project",
+   "channel": "Dr. Anu Asokan | Stem A Chip",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "82iTOU9VsIw",
+   "title": "CPx and Makecode: Conditionals",
+   "channel": "Matthew Jadud",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "BXWGso6O9QU",
+   "title": "Conditionals in Arduino part 2",
+   "channel": "catherine geer",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "pD0HoZNUqr4",
+   "title": "Unplugged Coding",
+   "channel": "Tristan Bates",
+   "duration_sec": 390,
+   "made_for_kids": false
+  }
+ ]
+}

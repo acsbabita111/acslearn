@@ -1,0 +1,43 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-043",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aLnf2cTyTps",
+   "title": "Binary Search Explained: How It Works, the Code and Exam Questions | GCSE Computer Science Deep Dive",
+   "channel": "Stella Studio Video",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y269M_Cikao",
+   "title": "What Is Binary Search Actually Doing? Binary Search Explained",
+   "channel": "SysSketch",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "xlg7Fs5Cn6k",
+   "title": "374. Guess Number Higher or Lower | Leetcode Problems | Binary Search | DSA",
+   "channel": "Tejpratap Pandey",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "ywmwWHnnaVw",
+   "title": "Binary Search and Guess the Number",
+   "channel": "Nathan Tomic",
+   "duration_sec": 572,
+   "made_for_kids": false
+  }
+ ]
+}

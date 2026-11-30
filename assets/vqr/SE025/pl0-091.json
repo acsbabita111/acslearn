@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-091",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "V41stOxidrM",
+   "title": "HTML List Tags | UL, OL & LI | Learn HTML for Beginners in Hindi",
+   "channel": "Gaurav Mathur",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "NnnDy5V6Sk4",
+   "title": "HTML Ordered List and Unordered List in Hindi | OL & UL Tag Explained with Examples",
+   "channel": "Code With Murshid",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "jg04fye0CmA",
+   "title": "HTML Ordered List Tag in Hindi | OL & LI Tag का इस्तेमाल कैसे करें? | HTML Lecture 10 #OrderedList",
+   "channel": "ExcelTutorialPawan",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "o4hGm3CjA24",
+   "title": "#8 Order & Unorder List in HTML With Example | HTML Order/ Unorder List | HTML Tutorial in Hindi",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "qhQWtcHiwnA",
+   "title": "HTML Nested List in Hindi 🔥 | Nested UL & OL with Practical Example",
+   "channel": "Gaurav Mathur",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "QoPdoSQG80Q",
+   "title": "HTML Ordered list Unordered list | ol and ul tag in hindi | Lesson-11",
+   "channel": "Techno Brainz",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "pWgWQE52SPQ",
+   "title": "5. Ordered List Unordered List | HTML in Hindi | OL and UL",
+   "channel": "SK Education planet",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wkn3mgdAPpM",
+   "title": "Ordered list in HTML | HTML OL tag in Hindi | ol and li tag in html",
+   "channel": "Uttarakhand Computer",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "rVbtLx3gv2Q",
+   "title": "List (li, ol, ul) tag - html 5 tutorial in hindi/urdu - Class - 54",
+   "channel": "Husain Sir",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "SAdrLARl_h4",
+   "title": "HTML List Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 300,
+   "made_for_kids": false
+  }
+ ]
+}

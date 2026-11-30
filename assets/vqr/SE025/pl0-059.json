@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-059",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2cJKyi6yobU",
+   "title": "Aapka Data Kahan Jata Hai? Data Privacy in Hindi Online Safety & Cyber Security Guide. #dataprivacy",
+   "channel": "Digital Gyaan Mastery",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "smlmM12tGFY",
+   "title": "Online Privacy क्यों ज़रूरी है? | Hackers से अपना Data कैसे बचाएं?",
+   "channel": "Basics ka Bytes",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "fXg0RgCw6ik",
+   "title": "WhatsApp की 3 Secret Privacy Settings 😱 | Online Hide, Blue Tick & Chat Lock",
+   "channel": "E Mitra Desk ",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "cE8jPBNq058",
+   "title": "Children's Online Privacy Protection Act COPPA || COPPA || Childrens Online Privacy Protection Act",
+   "channel": "Tech Tuber",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "jXIZdrCKYQ8",
+   "title": "WhatsApp Privacy Policy Update Explained 🔥 WhatsApp Chat Leak | Live Hindi Facts",
+   "channel": "Live Hindi Facts",
+   "duration_sec": 552,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-045",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pltgfxBSXo8",
+   "title": "CBSE New AI Curriculum 2026 🔥 Classes 3–8 | Computational Thinking Explained",
+   "channel": "Technical N Kumar",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "8W3o0zNy_4Y",
+   "title": "Introduction to Computational Thinking | (Ch2, Lec 1) - Class 12 Computer Science 2026 New book",
+   "channel": "Exam Board Academy ",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "XcFM1ju6Gpw",
+   "title": "Explained in Hindi - Know Everything about Computational Thinking  & Artificial Intelligence",
+   "channel": "Goyal Brothers Prakashan",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "gu1WRiglTj8",
+   "title": "New Subjects 🚨 Computational Thinking & AI Explained | All You Need to Know 🔥",
+   "channel": "Deeksha Vedantu CBSE English",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ee4RcDVVnos",
+   "title": "What is computational thinking.",
+   "channel": "Computer Guru",
+   "duration_sec": 374,
+   "made_for_kids": false
+  }
+ ]
+}

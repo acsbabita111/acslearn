@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-073",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rw1OV102az0",
+   "title": "#23 Paragraph Tag in HTML with Example | How to set align paragraph Left/ Right/ Center in HTML?",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "oifHjyfPRWc",
+   "title": "Paragraph Tag क्या है | HTML Paragraph Tag in Hindi",
+   "channel": "codeash",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "SY5SBJOH2bE",
+   "title": "HTML Tutorial In Hindi | HTML Paragraph Tag Tutorial In Hindi | HTML5 Tutorial In Hindi",
+   "channel": "CODE4EDUCATION",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "3f9HGaYSEh0",
+   "title": "PARAGRAPH TAG IN HTML IN HINDI",
+   "channel": "codeproXB",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "LSzBeYM1EXg",
+   "title": "7. Paragraph Tag in HTML in Hindi by Ramesh Yadav",
+   "channel": "CoDing SeeKho ",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "gCJhB_1yvBE",
+   "title": "HTML Paragraph Tag Line Break Coding | HTML Basic Course For Beginners in HIndi | Web Designing",
+   "channel": "PG Computer Education",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "6P9g8Rm3SGQ",
+   "title": "HTML Paragraph Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "QqlJWADqmRU",
+   "title": "HTML Paragraph  Tag in Hindi",
+   "channel": "Competitive Exams TechPrep",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZY0tft3pREU",
+   "title": "Paragraph Tag | Lesson-3 | HTML In Hindi",
+   "channel": "Developer Works",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "EkMgmej0cGA",
+   "title": "HTML COURSE IN HINDI | PART - 11 |  P TAG | PARAGRAPH TAG | PARAGRAPH ALIGNMENT | DIGITAL BHANDAR",
+   "channel": "Digital Bhandar",
+   "duration_sec": 547,
+   "made_for_kids": false
+  }
+ ]
+}

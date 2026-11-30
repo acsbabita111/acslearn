@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-042",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Swu7lyN7h1k",
+   "title": "🔥 Bug और Debug क्या होता है? | Debugging in Hindi | Programming Errors Explained ",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "zlXoCzfAaSU",
+   "title": "Debugging Techniques | Debugging Kya Hai | Software Engineering in Hindi",
+   "channel": "Dr. Kapil Govil",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "JMk9DbOBEpQ",
+   "title": "USB Debugging क्या है? USB Debugging कैसे काम करता है? USB Debugging enable और disable कैसे करें?",
+   "channel": "Vijay & information ",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "8-PrE-CZ6m8",
+   "title": "USB Debugging क्या है? USB debugging कैसे काम करता है? USB Debugging Enable कैसे करें?",
+   "channel": "Akash Kailashiya",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "mcqpMjCchAk",
+   "title": "Bug और Debug क्या होता है? what is bug and debug  debugging in hindi  python errors  coding mistakes",
+   "channel": "Kushal Gyan",
+   "duration_sec": 180,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-030",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ip6dsk4ID4E",
+   "title": "while loop in Python in Hindi | Infinite Loop & PIN Check | L13",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "BUrdF2TjdZs",
+   "title": "While Loop चलता कैसे है?  i = i + 1 क्यों लिखते हैं? python while loop, i = i + 1 python, increment",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "iUCrR0mp8rw",
+   "title": "क्या होगा अगर आप टाइम लूप में फंस गए तो और उससे बाहर कैसे निकलेंगे | Mysterious Concept of Time Loop",
+   "channel": "अंतरिक्ष TV by Kaushik Bhattacharjee",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "XQEe9al54QE",
+   "title": "#52 Infinity loop Example in python // Complete Python tutorial(2020)💻",
+   "channel": "Tech Info in Hindi",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "z-tGKjsozkQ",
+   "title": "Infinite Loop in C (Urdu/Hindi)",
+   "channel": "IT Series",
+   "duration_sec": 250,
+   "made_for_kids": false
+  }
+ ]
+}

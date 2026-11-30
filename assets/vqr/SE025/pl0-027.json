@@ -1,0 +1,78 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-027",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "p3YUQB9-B1g",
+   "title": "Lec-26: While loop in C++ programming | Control Flow statements | C++ by Varun Sir",
+   "channel": "Gate Smashers",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ankfz39P9gM",
+   "title": "Arduino Programming Series - Tutorial 14 | While Loop [in Hindi]",
+   "channel": "Engineers & Electronics",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "VA8t4ACItsg",
+   "title": "C++ While Loop | Learn Coding",
+   "channel": "Learn Coding",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "I6yCbQJK7Qc",
+   "title": "While Loop in C Language | C Language Free Course | By Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "U1aYtB-ke4c",
+   "title": "While Loop in C | In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "0KzWpgMLDmk",
+   "title": "While Loop In C: C Tutorial In Hindi #14",
+   "channel": "CodeWithHarry",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "l6NKhk_aUg4",
+   "title": "While Loop in C Programming - Hindi Tutorial",
+   "channel": "Tutorials Class",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "kpr_ShvUwZ0",
+   "title": "While Loop in R Programming (In Hindi) | R Programming Tutorial for Beginners #15",
+   "channel": "WsCube Tech",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "A9nld25JvAs",
+   "title": "#13 While, Do-While, For loop C++ tutorial in Urdu/Hindi",
+   "channel": "Afaq Awan",
+   "duration_sec": 572,
+   "made_for_kids": false
+  }
+ ]
+}

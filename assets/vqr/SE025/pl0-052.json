@@ -1,0 +1,64 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-052",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MpFf3bVv1nA",
+   "title": "How to write HTML& CSS in Android Phone | Mobile Me HTML Coding Kaise Kare | Create HTML in Mobile",
+   "channel": "Tanilal Thakur",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "UX8Noc9Vi9g",
+   "title": "Mobile Phone Se HTML Coding Kaise Kare? | Sirf Phone Se HTML Coding 😱 | HTML for Beginners #html5",
+   "channel": "Prm",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "v5R6P4xX8JY",
+   "title": "Convert Any Website or HTML into Android App! @AppMasterZone ",
+   "channel": "Build With Mobile ",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "raQQCMGCJ-Q",
+   "title": "html css in Android phone | spck editor tutorial | learn website design using Android phone| #coding",
+   "channel": "exe learners",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "bEmUt40Ktks",
+   "title": "Convert HTML to Mobile App With Skatchware #nocoding #sketchware_project #aimaster",
+   "channel": "AI MASTER 2.0",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "EzR2HKrGAeE",
+   "title": "Mobile Se Web Development Kaise Kare #learnwebdevelopment",
+   "channel": "Learn Coding With Rahul Upmanyu",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "TQGBUlRk0ik",
+   "title": "Mobile me Html Coding kaise kare | Mobile Me Html kaise chalaye |",
+   "channel": "SP cracker",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

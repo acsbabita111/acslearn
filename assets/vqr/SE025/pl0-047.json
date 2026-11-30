@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-047",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MbMRUVpAvF0",
+   "title": "How To Do Programming in Android Phone | 5 Best App for Coding in Mobile | @Nirajjha1",
+   "channel": "Niraj jha",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "iYPV3RjLRBk",
+   "title": "How to Learn coding from mobile?😏 | Baka Aditya",
+   "channel": "Baka Aditya",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "XW0p2y-nXvQ",
+   "title": "Mobile me python coding kaise kare | mobile me coding kaise kare | python kaise sikhe",
+   "channel": "most india info",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "KuUaS3pEvBM",
+   "title": "मोबाइल फ़ोन पर C प्रोग्रामिंग कैसे करें  | How to learn C programming on mobile phone",
+   "channel": "I T Skills by Satyavan",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "2QT9fDXikHE",
+   "title": "क्या होती है कोडिंग समझिये मेरे साथ अपनी ज़बान में और आसानी से | What is Coding ?",
+   "channel": "NEXT 9 TECH",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "4OuNHtUXQ0M",
+   "title": "Phone से Coding कैसे सीखें ? | How to learn Programming Languages from home #w3schools",
+   "channel": "Pathshala Club Jsr",
+   "duration_sec": 412,
+   "made_for_kids": false
+  }
+ ]
+}

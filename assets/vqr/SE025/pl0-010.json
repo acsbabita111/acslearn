@@ -1,0 +1,78 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-010",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hqXpPls3rS0",
+   "title": "Algorithm Kaise Kaam Karta Hai? 🤖 | Simple Explanation in Hindi | Real Life Examples",
+   "channel": "Odytech Learning Hub",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "d8fFi263-zQ",
+   "title": "Algorithm Kya Hai? 🤔 आसान भाषा में समझिए | Algorithm Explained in Hindi",
+   "channel": "Techno Stack",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "lMDmZQi6lWk",
+   "title": "YouTube Algorithm Kaise Kaam Karta Hai? (2026 Complete Guide)",
+   "channel": "Creator Guide",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "nMtmYE6RmK4",
+   "title": "How The YouTube Algorithm Works",
+   "channel": "Deepak Daiya 2.0",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "XJV0qSkWUoY",
+   "title": "YouTube Algorithm Explained In 5 Minutes (2026)",
+   "channel": "GrowALL",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "FGLPTbPJsyk",
+   "title": "अभी समझ लो | Facebook Algorithm 2025 | Facebook Algorithm Kya Hai | Facebook Algorithm 2025 In Hindi",
+   "channel": "Dr. Shivendra Physio ",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "cOSTc6qBRQw",
+   "title": "What are Data Structures and Algorithms? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "-3ODATBjsAk",
+   "title": "Algorithm क्या है | What is Algorithm | Algorithm full information in hindi",
+   "channel": "Today Tips",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4FsPj1KXDQ",
+   "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 379,
+   "made_for_kids": false
+  }
+ ]
+}

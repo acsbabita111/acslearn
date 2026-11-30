@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-080",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3DCDQuH8WWQ",
+   "title": "🔥 #6 HTML Image Tag Explained 🤯 | img tag, src, alt, Width, Height | HTML Tutorial in Hindi",
+   "channel": "Hello World Classes",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "_5rGoyQHJdU",
+   "title": "How to Use Image Tag in HTML | HTML Image Tag Explained in Hindi",
+   "channel": "Mohsin Ahmad",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "25vsPr_A_nE",
+   "title": "#16 Image Tag in HTML with Example | How to use Image SRC Tag in HTML? | Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "JAGkZkf9fvU",
+   "title": "Image Tag In Html | Adding Images To Your Html Code | Html Tutorial For Beginners | Hindi",
+   "channel": "IT in Hindi",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "btHa6eDzQts",
+   "title": "How to Create Image Tags & Image Links in HTML in Hindi / Urdu | #IKSS33 | हिंदी  / اردو",
+   "channel": "IK Studies Series",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "DVyS-Auh4gw",
+   "title": "Show image in Web Page via img tag HTML Hindi Tutorial-14",
+   "channel": "Jignesh Patel",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "NpmB3hYALMg",
+   "title": "img tag in html in hindi | image tag and its attributes in html | image tag | ms coder",
+   "channel": "ms coder",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "NxPlSg_VJTE",
+   "title": "Img tag in HTML in Hindi / Urdu | How to display / insert image in HTML with attributes",
+   "channel": "Techno Brainz",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "WsdnYwIRTIc",
+   "title": "how to insert image in html in hindi || img tag with all attributes Hindi | html 5 css 3",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "n_FQdUvpAP4",
+   "title": "Img Tag in Html (Hindi)",
+   "channel": "Tech Ravishankar",
+   "duration_sec": 255,
+   "made_for_kids": false
+  }
+ ]
+}

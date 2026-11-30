@@ -1,0 +1,78 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-005",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Dqbe0xmwAMg",
+   "title": "हार्डवेयर और सॉफ्टवेयर में अंतर | Hardware vs Software in Hindi | Computer Fundamentals Series #15",
+   "channel": "The Educational Spot",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "WwUGvFVREkE",
+   "title": "Computer Hardware and Software in Hindi - With Types and Difference | What is Hardware and Software?",
+   "channel": "STP Computer Education",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "PWe3ffazRys",
+   "title": "Computer Hardware and Software Hindi | Input Output Device |System Software |Computer Basic Course-2",
+   "channel": "Gyanyagya",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "d5b6906Ndw0",
+   "title": "Computer Hardware and Software Explain in Hindi | सॉफ्टवेयर और हार्डवेयर | My Computer Course",
+   "channel": "My Computer Course",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "_0fbbi2hcgI",
+   "title": "कंप्युटर हार्डवेयर और सॉफ्टवेयर मे क्या अंतर होता है || Difference between hardware & Software.",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "3CaiZ2Q8Og0",
+   "title": "हार्डवेयर और सॉफ्टवेयर में क्या अंतर है ? Hardware VS Software Explain",
+   "channel": "Subject Go",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "j9vVEleKleE",
+   "title": "हार्डवेयर और सॉफ्टवेयर में अंतर|hardware and software mein defference @psslearning825",
+   "channel": "pss learning",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "NguCeFyN4mI",
+   "title": "हार्डवेयर और सॉफ्टवेयर में क्या अंतर है ?Computer Hardware and Software Explain in Hindi",
+   "channel": "Unusual Technology",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "AA8HRGQi4Ok",
+   "title": "What is Hardware and Software? | Hardware Vs Software | [Hindi]",
+   "channel": "E.C.C Education",
+   "duration_sec": 226,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-079",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fHsZ3Ui6sAQ",
+   "title": "How to Create Story Flipbook in Html | कहानी वाला Flipbook कैसे बनाये",
+   "channel": "Dpp Developer",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "rP3LIAAk0dc",
+   "title": "Google AI Studio Tutorial: Story Website बनाएं 5 मिनट में 🤯|  Blogging Website No Code Tutorial 2025",
+   "channel": "Coding Ninja Learn",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "PJAWLl92J3U",
+   "title": "What is HTML5 With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 574,
+   "made_for_kids": false
+  }
+ ]
+}

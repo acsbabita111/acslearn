@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-076",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a5ZLAacJNHg",
+   "title": "HTML Elements | Nested Element | HTML Tags | Lesson 2 | Hindi/Urdu",
+   "channel": "YOU MAC",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "7sVgjbia9t4",
+   "title": "Advanced HTML List Tags Explained in Hindi 🧾 | Nested, Ordered, Unordered | Lecture 6",
+   "channel": "CodeSetu",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "6FdBqT287E8",
+   "title": "Nested HTML Elements in Hindi🔥 | HTML Tutorial for Beginners #4",
+   "channel": "DesignWithRehana",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "qhQWtcHiwnA",
+   "title": "HTML Nested List in Hindi 🔥 | Nested UL & OL with Practical Example",
+   "channel": "Gaurav Mathur",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "X16zkfVB7XQ",
+   "title": "Nested HTML List | Nested Ordered & Nested Unordered List in Detail with Practical Example",
+   "channel": "Soft Tech 4 You",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "tUsObi42woY",
+   "title": "Nested Marquee in HTML | HTML Marquee Tag Animation (No CSS)",
+   "channel": "Techno Brainz",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "1otKUB2NNPk",
+   "title": "How to create nested list | HTML | hindi",
+   "channel": "CS Tutorials",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "WtUoGwEA2Ww",
+   "title": "Nested List and its properties in HTML in hindi",
+   "channel": "Trading Universe",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "y-PWvb23PSw",
+   "title": "Nested Table In Html (Hindi)",
+   "channel": "Tech Ravishankar",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "v3rL5uVhHB4",
+   "title": "Nested List In HTML In Hindi | HTML Nested List With Example In Hindi |",
+   "channel": "Padhai Ki Batein",
+   "duration_sec": 506,
+   "made_for_kids": false
+  }
+ ]
+}

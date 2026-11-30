@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-017",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hqXpPls3rS0",
+   "title": "Algorithm Kaise Kaam Karta Hai? 🤖 | Simple Explanation in Hindi | Real Life Examples",
+   "channel": "Odytech Learning Hub",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "Res0g7WXoTE",
+   "title": "क्या है Algorithm? आसान हिंदी में AI का पूरा सच",
+   "channel": "Bharat DLM",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oc4EoV3OxlE",
+   "title": " What is Algorithm? |  Algorithm Explained in Hindi",
+   "channel": "Ayushkrmehra",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "pBizyOk6PjE",
+   "title": "What is Algorithm With Full Information? – [Hindi] - Aman Technical Studies",
+   "channel": "Aman Technical",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "cOSTc6qBRQw",
+   "title": "What are Data Structures and Algorithms? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4FsPj1KXDQ",
+   "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 379,
+   "made_for_kids": false
+  }
+ ]
+}

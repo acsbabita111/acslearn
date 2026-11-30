@@ -1,0 +1,64 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-006",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "80zbONRiWog",
+   "title": "Human Brain Vs Computer | इंसानी दिमाग और कंप्यूटर के बीच में अंतर | हमारा दिमाग काम कैसे करता है?",
+   "channel": "Rushil Kumar Tech",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "J5mWRi_NvQo",
+   "title": "कंप्यूटर नेटवर्क और इंटरनेट में क्या अंतर है? । Difference Between Computer Network and Internet",
+   "channel": "The Educational Spot",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "PIyfUzZxnM8",
+   "title": "कंप्यूटर और इन्सान के दिमाग में क्या अंतर है || Difference between Computer and Brain",
+   "channel": "YAKOOL SKOOL",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "jCITSZfec3A",
+   "title": "Write the difference between Computer and Man ||  Difference between Computer and Human Brain",
+   "channel": "Written Notes",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "DCuWG4L8Jrs",
+   "title": "Difference between Computer and Human Brain | Diff  between human and computer | BCA,ADCA,DCA |#bca",
+   "channel": "Chapra Study Point",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "jzMRhfBUEKE",
+   "title": "Difference between human & computer | similiarity between human being & computer | hindi |",
+   "channel": "One Bit Extra",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "PihZv52wwaE",
+   "title": "कंप्यूटर और मानव में क्या अंतर है? कंप्यूटर क्या है? मानव क्या है?COMPUTER kiya hai,what is computer",
+   "channel": "Gokul classes",
+   "duration_sec": 420,
+   "made_for_kids": false
+  }
+ ]
+}

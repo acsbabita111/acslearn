@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-014",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8TwQDZw-6Cw",
+   "title": "The Algorithm Behind Google Maps",
+   "channel": "Petrus",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "OdAcftqUXEY",
+   "title": "How Map Apps Find the Fastest Route: Dijkstra's Algorithm Explained | Grades 6-12 Math",
+   "channel": "Creouts",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "lx-TLoQSKRI",
+   "title": "How Does Google Maps Find the Shortest Route? | Dijkstra’s Algorithm Explained",
+   "channel": "anantganit",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "tZpRjTMkQJ4",
+   "title": "How does Google Maps Work? | Google Map ko shortest aur fastest route कैसे पता चलता है?",
+   "channel": "techknowledgeworld ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "6tGkIPTzAug",
+   "title": "Data Structures and Algorithms - Map",
+   "channel": "Timmy Labs",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "MFeZpGtmFlA",
+   "title": "How Google Map Works? Dijkstra’s Algorithm || Minimum Spanning Tree || Kruksal’s Algorithm || DSA",
+   "channel": "ishan yash",
+   "duration_sec": 520,
+   "made_for_kids": false
+  }
+ ]
+}

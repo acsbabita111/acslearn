@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-094",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "560NGGMnq2E",
+   "title": "HTML Table Tutorial in Hindi | Table, TR, TH, TD Tags Explained | HTML Course",
+   "channel": "Ravi Tells Things",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "_KcDAlRLLg8",
+   "title": "07.How to Create Table in HTML | table, tr, td, th Tags Explained | HTML Table Tag Tutorial in hindi",
+   "channel": "A1 IT Training Institute 20k 2 hourse ago         ",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ic6eVVObobA",
+   "title": "HTML Table Tutorial in Hindi | Table Tag, TR, TD, TH | HTML Basics for Beginners",
+   "channel": "AI Freelance & Projects Hub",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "xMsIXi016aA",
+   "title": "HTML Table in Hindi | HTML Table Tag, TR, TH, TD Explained | HTML Tutorial #07 | KD Tech",
+   "channel": "KD18 Tech",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "eVkZDQHY3Mg",
+   "title": "🔥 #7 HTML Table Explained 🤯 | table, tr, th, td, border, cellspacing & cellpadding in Hindi",
+   "channel": "Hello World Classes",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "q-M-r7cR6Gc",
+   "title": "#18 Table Tag in HTML with Example | How to Create a Table in HTML? | Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "KGf93k8UiJ0",
+   "title": "Table, TR, TH, TD Tag Tutorial 19 in HTML in hindi by Pooja madam",
+   "channel": "CCEK With Pooja",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "dFaPyVz8FGY",
+   "title": "Table in HTML | table, tr, th, td | html full course | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "9M3z6285RD0",
+   "title": "Advance HTML Tutorial - How To Create HTML Table | ( table, tr, th, td ) | in Hindi   (Coding Tech)",
+   "channel": "Coding Tech",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "b559cC8kzLY",
+   "title": "Table in html, table , td, th,tr tags",
+   "channel": "Comlap Guru",
+   "duration_sec": 395,
+   "made_for_kids": false
+  }
+ ]
+}

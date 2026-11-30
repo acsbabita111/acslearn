@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-009",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "34pDN3htqEM",
+   "title": "PART 1 The Only Guide Beginners Need | CODING ROADMAP 2026–27",
+   "channel": "Pranav Tiwary",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "7he4WvI3zY0",
+   "title": "Learn Coding in 2027 & Get ₹20 LPA+ Job! | Complete Roadmap",
+   "channel": "College Wallah",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "l7IUsYF3BSk",
+   "title": "90 दिनों में Coding कैसे सीखें? 🚀 | Complete Coding Roadmap in Hindi | CodeVerse AI",
+   "channel": "wonderVerse AI",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "IAXoZ1CIlvo",
+   "title": "💥BCA Coding Roadmap 1st to 3rd Year! How to Start Programming? Coding in College! #BCA #Coding",
+   "channel": "BCA Fundas by Sunstone",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "qPxvmrtTQ_4",
+   "title": "🎮 How to Become a Game Developer | Complete Roadmap for Game Development 🎮",
+   "channel": "CodeWithHarry",
+   "duration_sec": 588,
+   "made_for_kids": false
+  }
+ ]
+}

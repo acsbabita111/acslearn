@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-049",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ip4iE8-nFzE",
+   "title": "6 Font & Typography Principles every Video Editor should Know",
+   "channel": "Abhay PS Rajawat",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "xSxUfzpa_Tg",
+   "title": "sejda pdf editor me hindi typing kaise kare | hindi pdf ko edit kaise kare | hindi text pdf editor",
+   "channel": "SK Tech",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZMwBPYChezM",
+   "title": "Use of Hex Editor By Professional Hackers | Explaination in Hindi",
+   "channel": "Technical Sagar",
+   "duration_sec": 530,
+   "made_for_kids": false
+  }
+ ]
+}

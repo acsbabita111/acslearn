@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-086",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ffOwoem-2v0",
+   "title": "HTML में Image को Link कैसे बनाएं? 🔥 | img src + Anchor Tag | HTML Tutorial Hindi",
+   "channel": "computer tantra",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "ROuWngGKRKo",
+   "title": "html me image link kaise banaye|| html में image link कैसे लगाए",
+   "channel": "Learn With Hina Naaz",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "BAteHHoK-jo",
+   "title": "Image ka link kaise banaye | how to convert image link | how to make image link to url",
+   "channel": "Vinay Technical Gyan",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "kJswlooA2-s",
+   "title": "Google drive me image ka direct url/link kaise banaye wordpress page post ke liye?",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "25vsPr_A_nE",
+   "title": "#16 Image Tag in HTML with Example | How to use Image SRC Tag in HTML? | Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "7Y7dKgF8hPI",
+   "title": "Google Drive Link Kaise Banaye Mobile Se || How To Share Google Drive Link || Google Drive",
+   "channel": "@Aslam87",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "qMe1HyaG4rI",
+   "title": "How to Create Link of any Document | How to Create Link for Everything | Create Links for All Work",
+   "channel": "ITI GOAL",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cn8znTKnWgw",
+   "title": "Html Image as link | Part - 13.2 | Html tutorial for beginners | Tech Talk Tricks",
+   "channel": "Tutorial007",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "dVtFlRSMQBg",
+   "title": "HTML Link Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "tJaAWmYPPmg",
+   "title": "How to Insert an Image in HTML using Notepad",
+   "channel": "StudySpan",
+   "duration_sec": 398,
+   "made_for_kids": false
+  }
+ ]
+}

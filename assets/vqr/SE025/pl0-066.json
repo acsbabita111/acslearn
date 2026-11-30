@@ -1,0 +1,78 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-066",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "u-rUhu64PHs",
+   "title": "what is HTML Tag in Hindi || HTML for begginer || html टैग क्या है | html टैग attribute",
+   "channel": "PolyTech",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "X4lbAi_BqiE",
+   "title": "Class-4 HTML Tags kya hai Hindi mein #olevel  M2-R5 (Web designing & publishing)",
+   "channel": "CCEK With Pooja",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "orHUGfejETI",
+   "title": "HTML Tags Kya Hote Hain Inka Kya Upyog Hai | HTML Tags Kya Hote H Ye Kitne Prakar Ke Hote H In Hindi",
+   "channel": "Ankit gurukul",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "TOoqSO5BVVU",
+   "title": "What is HTML - HTML क्या है और कैसे सीखे ? || Full Explained हिंदी में || Technical Recap",
+   "channel": "Technical Recap",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "uBOyrAwc7yg",
+   "title": "HTML Text Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "0ZoL_kazncE",
+   "title": "HTML Tag Kya Hota Hai | Web Development Full Course In Hindi For Beginners | By Krishna Sonavane 📌🔥",
+   "channel": "Krishna Sonavane",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "-kGMwaROIZk",
+   "title": "What is HTML? | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "2VCWRKKY_Gc",
+   "title": "html tag kya hota hai?  hindi me",
+   "channel": "Dream Stage",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "NDjUYgRlveQ",
+   "title": "Types of HTML Tags | Use of HTML Tags - HTML Tag Complete Guide in Hindi",
+   "channel": "WsCube Tech",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

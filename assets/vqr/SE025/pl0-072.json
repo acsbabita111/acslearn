@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-072",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a2g-8CppzGY",
+   "title": "Learn HTML Headings in Hindi | H1 to H6 with Live Implementation",
+   "channel": "Bellic Robotics",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "f89yKxHGwUE",
+   "title": "HTML Heading Tags in VS Code | H1 to H6 Explained in Hindi | HTML Tutorial for Beginners",
+   "channel": "computer tantra",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "geX9m4hqALY",
+   "title": "HTML Headings Explained in Hindi  |HTML में Heading Tags क्या होते हैं? (H1 to H6 Explained) #html",
+   "channel": "Code & Commands06",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZcylgeiosIk",
+   "title": "HTML Heading and Paragraph in Hindi | H1 to H6 in Hindi | Himalayan Coder",
+   "channel": "Himalayan Coder",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "iEcRPaidKUg",
+   "title": "HTML H1 to H6 Heading Tags in Hindi | Run HTML File in Chrome | Part 2",
+   "channel": "Code With Murshid",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q35Hw_cU7Fg",
+   "title": "HTML Heading Tags (H1 to H6) in Hindi | Lecture 5 | Complete HTML Course 2026 | Web Dev Academy",
+   "channel": "Web Dev Academy",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "byXVtRwlwjY",
+   "title": "HTML Heading Tags in Hindi | H1 to H6 Explained for Beginners | CodeMatrix",
+   "channel": "codematrix",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "eQuwHbcjjcA",
+   "title": "Html Heading tags (h1,h2,h3,h4,h5,h6) in Hindi Tutorial - heading tags in html",
+   "channel": "Tech IN Sourav",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "uN_5MWLbop4",
+   "title": "#3 Heading Tags (H1 to H6) in hindi | HTML Headings in hindi | #programminggyanhub",
+   "channel": "Programming Gyan Hub",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "kkoSSqw3oLU",
+   "title": "HTML Heading Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 290,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-068",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "C6N5N4sqr-A",
+   "title": "Redirect Error Kaise Thik Kare? (100% Fix) ✅ Blogger Redirect Error Problem Solve 2026 🔥",
+   "channel": "Smart Tech Ajay",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "VUbS6hQAGLY",
+   "title": "Mantra L1 Could not connect vendor server -2100 Error Fix करें| Mantra L1 RD Service Server Problem",
+   "channel": "Hindi World",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "-AoJcFnejh8",
+   "title": "400 error bad request kya hai kaise thik kare | 400 error not found | Website error fix 2027",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "U-0MfyGm_ww",
+   "title": "How To Download New Proxy Server 💯😱🔥, proxy server 500 error ,Proxy Server Network Problem Solution",
+   "channel": "Mr. Mannu Gaming",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "x6TadrGAlHo",
+   "title": "🚨 Mantra L1 New Update 2026 🔥 | Error -1003 Access Denied Problem Fix | New RD Service 1.5.2 Update",
+   "channel": "Hindi World",
+   "duration_sec": 405,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-033",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xITq3Dq5cZY",
+   "title": "Boolean (bool) in C Programming Explained | True, False, 0 vs Non-Zero",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "f55AKQ244WE",
+   "title": "Booleans in Python Explained | True & False in Python Programming with Easy Examples",
+   "channel": "ABroot",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "eUC9TjKbQks",
+   "title": "Java Script Boolean Data Type हिंदी में | True, False और Logical Operators",
+   "channel": "Brijesh Vishwakarma",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "TX8BzT1qS-o",
+   "title": "26. 🚀 Master Python Boolean Data Type | True & False in Python | Hindi Tutorial for Beginners 2025",
+   "channel": "Coding & Programming Tutorials",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "1iVjXjLoNzY",
+   "title": "Python में Boolean Data Type क्या होता है,Python में Boolean (Bool) Data Type का उपयोग कैसे करें",
+   "channel": "SouravTech",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "gBHhUiHzg0k",
+   "title": "Boolean in Python | Python Tutorial in Hindi for Beginners",
+   "channel": "Excellence Technology",
+   "duration_sec": 503,
+   "made_for_kids": false
+  }
+ ]
+}

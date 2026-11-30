@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-025",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QmGuUhgLBLI",
+   "title": "For Loop Explained in Hindi | Programming का सबसे जरूरी Concept",
+   "channel": "Mr. Dattatray Sabne Sir Tutorials",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "wk3_QMX9a2Y",
+   "title": "While Loop कैसे काम करता है? | C Programming in Hindi",
+   "channel": "Mr. Dattatray Sabne Sir Tutorials",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "p3YUQB9-B1g",
+   "title": "Lec-26: While loop in C++ programming | Control Flow statements | C++ by Varun Sir",
+   "channel": "Gate Smashers",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q_po2kigiFU",
+   "title": "प्रोग्रामिंग लैंग्वेज क्या होती है? | Types of Programming Language 🔥programming language in hindi",
+   "channel": "Kushal Gyan",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ip3lPpxeuy8",
+   "title": "Do While Loop का उपयोग C Programming Language में कैसे करे ? Video Tutorial ( Hindi )",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "4A3J4SjQNoE",
+   "title": "What Is Looping in programming? लूपिंग क्या है? Entry/Exit controlled loop",
+   "channel": "Athar Hashmi Sir",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "S3XypNZVVLw",
+   "title": "C++ Loops | Learn Coding",
+   "channel": "Learn Coding",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "ihrvzbDm7EI",
+   "title": "For Loops in JavaScript | JavaScript Tutorial in Hindi | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 581,
+   "made_for_kids": false
+  },
+  {
+   "id": "nFdz5_g1gRM",
+   "title": "Loops in C Programming | What is loop | Types of loops | Syntax, Flowchart, Example | C language",
+   "channel": "Lurn Today",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "yFdhXshl3Zk",
+   "title": "Types of Loop in Programming",
+   "channel": "A Z Computing",
+   "duration_sec": 529,
+   "made_for_kids": false
+  }
+ ]
+}

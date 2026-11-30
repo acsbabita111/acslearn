@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-028",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2MkFToDHTTs",
+   "title": "Python Nested Loop क्या है? 🔥 | Outer & Inner Loop Explained | Python Hindi Tutorial | Episode 23",
+   "channel": "PythonBytes",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "7azau3JVZ1U",
+   "title": "Java tutorial in Hindi for beginners #27 Nested For Loop in Java | JAVA nested for loop",
+   "channel": "Code Step By Step",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "mG51hspoTpg",
+   "title": "(Lecture -09)Nested loop in c plus plus programming|| nested loop क्या है || c plus plus hindi .",
+   "channel": "Professor Sahu ",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "kOU3MwRzG8A",
+   "title": "Php Tutorial in Hindi #31 Nested For Loop",
+   "channel": "Code Step By Step",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "XDHWyeTu0pQ",
+   "title": "PHP Nested Loop Tutorial in Hindi / Urdu",
+   "channel": "YOOBABA",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "qIvWj34Lksk",
+   "title": "365* Learn VBA - Use of Nested For Loop in VBA Part-28 {Hindi}",
+   "channel": "RLR Excel Network",
+   "duration_sec": 473,
+   "made_for_kids": false
+  }
+ ]
+}
