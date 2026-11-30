@@ -26,20 +26,7 @@
 "use strict";
 const fs = require("fs");
 const path = require("path");
-const { noDash } = require("./lib_nodash.js");
-/* v1.2: script, style और <!-- --> को छोड़कर बाक़ी पन्ने पर noDash */
-function noDashHtml(html) {
-  const keep = /<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g;
-  let out = "", last = 0, m;
-  while ((m = keep.exec(html)) !== null) { out += noDash(html.slice(last, m.index)) + m[0]; last = m.index + m[0].length; }
-  return out + noDash(html.slice(last));
-}
-function dashesInReaderText(html) {
-  const t = html.replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, " ");
-  const hits = []; const re = /.{0,30}[—–].{0,30}/g; let m;
-  while ((m = re.exec(t)) !== null) hits.push(m[0].replace(/\s+/g, " "));
-  return hits;
-}
+const { noDashHtml, dashesInReaderText } = require("./lib_nodash.js");   /* v1.1: दोनों helper अब lib में (एक चीज़ = एक जगह) */
 
 const ROOT = path.join(__dirname, "..");
 const DATA_DIR = path.join(__dirname, "data");
@@ -164,6 +151,10 @@ function checkRobot(bodyHtml){
   /* बाहरी कड़ी (target=_blank) के पास verify-नोट अनिवार्य — प्रति-कड़ी नहीं, पेज-स्तर पर कम-से-कम एक बार */
   const extLinks = (bodyHtml.match(/target="_blank"/g) || []).length;
   if (extLinks > 0 && !/बाहरी site/.test(bodyHtml)) holes.push("बाहरी-कड़ी पर verify-नोट (\"बाहरी site\") नहीं मिला");
+  /* v1.3 (30-Nov-2026): भीतरी काम-काज की पंक्तियाँ पाठक तक न पहुँचें (बैच, समूह-गिनती, भीतरी कोड, नियम-संस्करण) */
+  const LEAK = /\(v\d+\.\d+|\bv\d+\.\d+-?\s?क\d*|\bn\d{3,4}\b|MG-\d+|\d+\/\d+ (?:उद्यम )?पूर्ण|इस बैच|उद्यम-बैच|कुल भंडार|उद्यम-भंडार|यथावत/;
+  const lk = vis.match(LEAK);
+  if (lk) holes.push("भीतरी पंक्ति पाठक तक: \"" + lk[0] + "\" (" + vis.slice(Math.max(0, lk.index - 40), lk.index + 40) + ")");
   return { words, holes };
 }
 

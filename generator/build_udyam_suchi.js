@@ -1,5 +1,9 @@
 /* ============================================================
-   build_udyam_suchi.js v1.2 (परत-4, 26-Nov-2026, खेप सेक्टर-नियम v1.1) · v1.1 (26-Nov) · v1.0 (25-Nov-2026, खेप SEO-सफ़ाई)
+   build_udyam_suchi.js v1.4 (30-Nov-2026 रात, Founder ने /udyam/ का प्रिंट भेजा: "950+" और लंबी रेखा)
+   v1.4: शीर्षक, description, og और "नीचे … उद्यमों में से" वाली पंक्ति की गिनती भी हर दौड़ में data से (1,115 जैसा);
+         कार्ड पर कोर्स के नाम lib_nodash.js से (लंबी रेखा नहीं); रेखा-द्वार: दोनों पन्नों के पढ़ने वाले पाठ में
+         (script के दिखने वाले वाक्य समेत) एक भी रेखा बची, तो यंत्र रुकता है। (एक-बार सफ़ाई: fix_udyam_hub_rekha.js)
+   v1.2 (परत-4, 26-Nov-2026, खेप सेक्टर-नियम v1.1) · v1.1 (26-Nov) · v1.0 (25-Nov-2026, खेप SEO-सफ़ाई)
    v1.2 (Founder, 26-Nov-2026: "उद्यम-सूची पूरी website पर एक जैसी दिखे"):
          1. हर सेक्टर की सूची के सबसे नीचे कार्ड «उपरोक्त में कोई नहीं», और 24 के बाद 25वाँ सेक्टर
             «उपरोक्त में कोई नहीं» (ख़ाली कार्ड)। नाम का घर: assets/mg_names.js (MG_NONE, UDYAM_NONE)।
@@ -17,6 +21,7 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const LIBS = require("./lib_sector.js");   /* v1.3: निकली सूची (कार्ड → उसके चालू कोर्स) */
+const { noDash, dashesInReaderText } = require("./lib_nodash.js");   /* v1.4 */
 const PAGE = path.join(ROOT, "udyam", "index.html");
 const CHECK = process.argv.includes("--check");
 const START = "<!-- UDYAM-SUCHI:START (generator/build_udyam_suchi.js से बना; हाथ से न बदलें) -->";
@@ -166,7 +171,7 @@ function mgBlock(lang) {
 function courseLines() {
   const X = LIBS.derive(LIBS.load(ROOT)), rows = [];
   Object.keys(X.card).map(Number).sort((a, b) => a - b).forEach((n) => { const e = X.card[n];
-    rows.push(n + ":{k:" + e.k + (e.l ? ",l:'" + q(e.l) + "'" : "") + ",c:[" + e.c.map((c) => "['" + q(c[1]) + "','" + q(c[3]) + "']").join(",") + "]}"); });
+    rows.push(n + ":{k:" + e.k + (e.l ? ",l:'" + q(e.l) + "'" : "") + ",c:[" + e.c.map((c) => "['" + q(noDash(c[1])) + "','" + q(c[3]) + "']").join(",") + "]}"); });
   return ["/* कार्ड → उसके चालू कोर्स (निकली सूची; स्रोत: assets/courses_data.js के «सेक्टर-कार्ड» कोड) */",
     "const UDY_K={" + rows.join(",\n  ") + "};",
     "function udyCourseLinks(s){",
@@ -199,17 +204,35 @@ function placeMg(src, lang) {
 }
 /* कुल गिनती की तीन जगहें: हर एक ठीक एक बार मिलनी चाहिए */
 function counts(src, n, lang) {
+  const nf = n.toLocaleString("en-IN");   /* v1.4: शीर्षक, description और वाक्य में 1,115 जैसा; बाक़ी तीन जगह पहले जैसा 1115 (रोबोट यही जाँचते हैं) */
   const R = lang === "en" ? [
-    [/(<span class="hs-num">)\d+(<\/span><div class="hs-lbl">Enterprises<\/div>)/g, "$1" + n + "$2"],
-    [/(<div class="sector-count" id="sectorCount">All )\d+( Enterprises<\/div>)/g, "$1" + n + "$2"],
-    [/(filtered\.length===)\d+(\?'All )\d+( Enterprises')/g, "$1" + n + "$2" + n + "$3"]
+    [/(<span class="hs-num">)[\d,]+(<\/span><div class="hs-lbl">Enterprises<\/div>)/g, "$1" + n + "$2", 1],
+    [/(<div class="sector-count" id="sectorCount">All )[\d,]+( Enterprises<\/div>)/g, "$1" + n + "$2", 1],
+    [/(filtered\.length===)\d+(\?'All )[\d,]+( Enterprises')/g, "$1" + n + "$2" + n + "$3", 1],
+    [/(<meta name="description" content="ACS Enterprises: )[\d,]+( enterprise opportunities,)/g, "$1" + nf + "$2", 1],
+    [/(<title>Enterprises: )[\d,]+( Enterprise Opportunities \| )/g, "$1" + nf + "$2", 1],
+    [/(Choose from )[\d,]+( enterprises below\.)/g, "$1" + nf + "$2", 1]
   ] : [
-    [/(<span class="hs-num">)\d+(<\/span><div class="hs-lbl">उद्यम<\/div>)/g, "$1" + n + "$2"],
-    [/(<div class="sector-count" id="sectorCount">सभी )\d+( उद्यम<\/div>)/g, "$1" + n + "$2"],
-    [/(filtered\.length===)\d+(\?'सभी )\d+( उद्यम')/g, "$1" + n + "$2" + n + "$3"]
+    [/(<span class="hs-num">)[\d,]+(<\/span><div class="hs-lbl">उद्यम<\/div>)/g, "$1" + n + "$2", 1],
+    [/(<div class="sector-count" id="sectorCount">सभी )[\d,]+( उद्यम<\/div>)/g, "$1" + n + "$2", 1],
+    [/(filtered\.length===)\d+(\?'सभी )[\d,]+( उद्यम')/g, "$1" + n + "$2" + n + "$3", 1],
+    [/(<title>उद्यम केंद्र: )[\d,]+( उद्यम, स्वरोजगार से सरकारी नौकरी तक \| )/g, "$1" + nf + "$2", 1],
+    [/(<meta property="og:title" content="उद्यम केंद्र: )[\d,]+( उद्यम, स्वरोजगार से सरकारी नौकरी तक \| )/g, "$1" + nf + "$2", 1],
+    [/(content="ACS उद्यम केंद्र: )[\d,]+( उद्यम, 24 सेक्टर। )/g, "$1" + nf + "$2", 2],
+    [/(नीचे )[\d,]+( उद्यमों में से अपना चुनें।)/g, "$1" + nf + "$2", 1]
   ];
-  for (const [re, to] of R) { const m = src.match(re); if (!m || m.length !== 1) stop("कुल गिनती की जगह ठीक एक बार नहीं मिली (" + lang + "): " + re.source.slice(0, 50)); src = src.replace(re, to); }
+  for (const [re, to, k] of R) { const m = src.match(re); if (!m || m.length !== k) stop("कुल गिनती की जगह ठीक " + k + " बार नहीं मिली (" + lang + "): " + re.source.slice(0, 60)); src = src.replace(re, to); }
   return src;
+}
+/* v1.4 रेखा-द्वार: पढ़ने वाले पाठ में (title, meta, JSON-LD समेत) और script के दिखने वाले वाक्यों में लंबी रेखा नहीं।
+   script की टिप्पणियाँ (तारा-स्लैश वाली और पंक्ति की शुरुआत वाली दो-स्लैश) इस जाँच से बाहर हैं। */
+function rekhaDwar(nm2, txt) {
+  const left = dashesInReaderText(txt);
+  txt.replace(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g, (m, js) => {
+    js.replace(/\/\*[\s\S]*?\*\//g, " ").replace(/^\s*\/\/.*$/gm, " ").replace(/.{0,30}[—–].{0,30}/g, (h) => { left.push("script: " + h.replace(/\s+/g, " ")); return h; });
+    return m;
+  });
+  if (left.length) stop(nm2 + ": लंबी रेखा बची (" + left.length + "): " + left.slice(0, 4).join(" | "));
 }
 /* ---------- हिंदी पन्ना ---------- */
 const src = fs.readFileSync(PAGE, "utf8");
@@ -226,6 +249,7 @@ for (const [nm2, txt] of [["udyam/index.html", next], ["en/industries/index.html
   const sc = txt.slice(txt.indexOf("UDYAM-MG:START"), txt.indexOf("/* UDYAM-MG:END */"));
   try { new Function("renderSectors", "activeMG", "searchQ", "document", sc.slice(sc.indexOf("\n") + 1)); } catch (e) { stop(nm2 + ": बने हुए JS में गड़बड़ी: " + e.message); }
   if ((sc.match(/\{id:\d+,name:'/g) || []).length !== 25) stop(nm2 + ": सेक्टर-बटन ठीक 25 नहीं (24 + «उपरोक्त में कोई नहीं»)");
+  rekhaDwar(nm2, txt);
 }
 if (CHECK) {
   if (next !== src) stop("--check: udyam/index.html बासी है (generator चलाएँ)");
@@ -236,5 +260,5 @@ if (CHECK) {
     if (a === b) console.log("✅ पहले जैसा: " + nm2);
     else { fs.writeFileSync(P, b); console.log("✅ लिखा: " + nm2 + " (" + a.length + " → " + b.length + " अक्षर)"); }
   }
-  console.log("🏁 build_udyam_suchi v1.3 (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»)");
+  console.log("🏁 build_udyam_suchi v1.4 (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»; रेखा-द्वार पास)");
 }
