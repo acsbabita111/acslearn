@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-096",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Tm32HtWZq8c",
+   "title": "HTML Nested Lists & Tables | HTML Full Course #02",
+   "channel": "rohit sharma",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "0bSEOT92B2M",
+   "title": "Price List Design Table Tags With HTML 5 | CSS 3",
+   "channel": "Afzal Sami",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "tYkfaLfxVfA",
+   "title": "Interactive Pricing Table with HTML, CSS, and jQuery | Step-by-Step Guide",
+   "channel": "Madras Academy",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "5eKsiSoAxQM",
+   "title": "Pricing Table — best WordPress Plugin 100% best GPL plugin |  Installation guide | download free",
+   "channel": "Srmehranclub",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "ERjJvskIzmY",
+   "title": "How to Add Pricing Table to Squarespace [QUICK GUIDE]",
+   "channel": "WeKnowHow",
+   "duration_sec": 277,
+   "made_for_kids": false
+  }
+ ]
+}

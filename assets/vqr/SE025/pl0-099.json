@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-099",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aP_Gw_Pu7jg",
+   "title": "What is CSS | CSS क्या है | CSS कितने प्रकार के होते हैं?",
+   "channel": "codeash",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "MQNftckauXg",
+   "title": "What are the Differences between HTML, CSS and JavaScript? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "UhGbcUrUM7o",
+   "title": "What is CSS in Hindi || CSS के फायदे , उपयोग क्या है ? || Different Between Html and CSS in Hindi",
+   "channel": "PG Computer Education",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "AP3_V7KXHs4",
+   "title": "CSS in 7 Minutes 🔥",
+   "channel": "CodeWithHarry",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "sHmERYcf3Rc",
+   "title": "CSS Introduction | Importance | in Hindi Part 1 | CSS का परिचय और महत्व | हिंदी में भाग - 1",
+   "channel": "GyanKosh Study",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "M1SthSc34iA",
+   "title": "ASO in CSS | css ASO kya hota hai job profile in Hindi | salary, work load |",
+   "channel": "govt job genuine notification channel",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "6hFstv9o71c",
+   "title": "CSS क्या होता है? 🔥 | What is CSS in Hindi | Types of CSS Explained (Inline, Internal, External)",
+   "channel": "Coding area",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "3lyHNwpfeSE",
+   "title": "What is CSS and Its types ? | CSS Explained in Hindi | HTML Course | #5",
+   "channel": "Umar Tazkeer ",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "igrvPWpvSyo",
+   "title": "CSS क्या है? आसान भाषा में समझें | What is CSS, Types of CSS | CSS Tutorial for Beginners - Part 01",
+   "channel": "WebAniMax Academy",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "du0Eq5UMbGY",
+   "title": "CSS kya hai , CSS full form, CSS kya karta hai, Use of CSS",
+   "channel": "Gyan Laxmi",
+   "duration_sec": 197,
+   "made_for_kids": false
+  }
+ ]
+}

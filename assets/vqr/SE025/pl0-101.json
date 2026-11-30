@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-101",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uccjqzHbSRQ",
+   "title": "CSS में Background Color Property कैसे Use करें? | Complete Guide in Hindi",
+   "channel": "education hub",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "g-VLRiyR5VI",
+   "title": "CSS Color & Background Color Property in CSS | CSS Tutorial for Beginners in Hindi",
+   "channel": "tech & non-tech brothers",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "7pm-qtOBPZg",
+   "title": "Css Color And Background Color Property Tutorial In Hindi | Hexadecimal | RGB",
+   "channel": "KatHosting",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "e0JxnN-aq0k",
+   "title": "CSS Colors Property | Gradient Effect | Web Development Course In Hindi",
+   "channel": "Make Code Fun",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "NZgKSfmuXWw",
+   "title": "CSS Background Property | CSS Tutorial for Beginners in [Hindi] | HTML & CSS",
+   "channel": "Programming GuruJi",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "EEw5OJCsiDs",
+   "title": "CSS Tutorial: Colors In CSS | Web Development Tutorials #18",
+   "channel": "CodeWithHarry",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "lkBRkJ6VwJU",
+   "title": "HTML Color Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "qmK765a8idg",
+   "title": "#37- Web Development | CSS | Color Property | HSL | Learn CSS in Hindi",
+   "channel": "GyaanByte",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}
