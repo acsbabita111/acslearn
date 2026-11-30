@@ -10,6 +10,7 @@
      ङ. मान के नियम (assets/suchi_chunav.js का validate): सही मान पास, ग़लत मान रुकें (server इसी नियम की नक़ल करेगा)
      च. पढ़ने वाले पाठ: लंबी डैश, चौकोर कोष्ठक, «छेद», «खोल» नहीं; हर वाक्य का English रूप
      छ. पैनल-भाषाएँ (en, kn, bn) ताज़ा (--fast में छूटता है)
+   v2.3 (30-Nov-2026): सब नए नंबर छप गए (पन्ना बाक़ी 0), तो ङ1 और ङ6 की «नया नंबर» जाँच 952 के बाद के छपे नंबर पर।
    v2.2 (स्वतंत्र ऑडिट F3, 29-Nov-2026): क6 नाम-पहचान की कुंजी हर लिपि में; पुराने नामों की कुंजी वही; ख़ाली कुंजी वाला नाम नहीं जुड़ता।
    v2.1 (ऑडिट 29-Nov-2026): ङ1 में हर लिपि के नए नाम; ङ7 लिखे हुए हर S4.1 उदाहरण की असली जाँच (--doc <फ़ाइल> से दस्तावेज़ भी);
         ङ8 पुराने browser का रास्ता।
@@ -101,7 +102,9 @@ vm.runInContext(rd("assets/mg_names.js"), ctx); vm.runInContext(rd("assets/suchi
 const S4 = ctx.window.ACS_SUCHI4, DATA = ctx.window.ACS_SUCHI;
 ck("ङ0 डिब्बों की फ़ाइल और सूची node में चलती हैं", !!(S4 && DATA && S4.validate && DATA.c && DATA.c.length === nLive && Array.isArray(DATA.a)));
 const anyOf = (list, want) => (list.find((x) => x[4] === want) || [])[0];
-const NEWC = DATA.c.filter((x) => !x[5]);
+/* v2.3 (30-Nov-2026): 206 नए नंबरों के पन्ने बन गए, अब «पन्ना बाक़ी» कोई नहीं। तब नए नंबर = 952 के बाद वाले (छपे हुए) */
+const NEWC0 = DATA.c.filter((x) => !x[5]);
+const NEWC = NEWC0.length ? NEWC0 : DATA.c.filter((x) => +String(x[0]).slice(1) > 952);
 const V1 = anyOf(DATA.c, "V"), S1 = anyOf(DATA.c, "S"), D1 = anyOf(DATA.c, "D"), PV = anyOf(NEWC, "V"), PS = anyOf(NEWC, "S");
 const five = DATA.c.filter((x) => x[4] !== "V").slice(0, 6).map((x) => x[0]);
 const v = (ds, dv, ls, lv) => "S4.1;ds=" + ds + ";dv=" + dv + ";ls=" + ls + ";lv=" + lv;
@@ -112,7 +115,7 @@ const CASES = [
   ["दोनों-कार्ड दोनों डिब्बों में", v(D1, D1, D1, D1), {}, true],
   ["वस्तु-कार्ड सेवा-डिब्बे में", v(V1, "", "", ""), {}, false],
   ["सेवा-कार्ड वस्तु-डिब्बे में", v("", S1, "", ""), {}, false],
-  ["नया नंबर (952 के बाद, पन्ना बाक़ी) वस्तु-डिब्बे में", v("", PV, "", ""), { need: true }, true],
+  ["नया नंबर (952 के बाद) वस्तु-डिब्बे में", v("", PV, "", ""), { need: true }, true],
   ["नया नंबर (सेवा) वस्तु-डिब्बे में", v("", PS, "", ""), {}, false],
   ["कतार से बाहर का नंबर (सबसे बड़ा + 1)", v(S.ucode(nAll + 1), "", "", ""), {}, false],
   ["जुड़वाँ नंबर (सूची में नहीं; उसका नाम असली नंबर पर ले जाता है)", v(TW.length ? S.ucode(TW[0]) : "U9998", "", "", ""), {}, false],
@@ -167,7 +170,7 @@ if (AL) { const hits = S4.find(DATA, alBox(AL[2]), AL[0], ""), top = hits.find((
 const alNoOwn = DATA.a.every((r) => !DATA.c.some((x) => S.idKey(x[1]) === S.idKey(r[0])));
 ck("ङ5 दूसरे नाम से खोज = वही पुराना नंबर (और «दूसरा नाम» दिखता है); " + DATA.a.length + " दूसरे नामों में से किसी का अपना नंबर नहीं", al5 && alNoOwn);
 const nw = NEWC[0], nwHits = nw ? S4.find(DATA, S4.fits("ds", nw[4]) ? "ds" : "dv", nw[2], "") : [];
-ck("ङ6 नया नंबर (पन्ना बाक़ी) भी खोज में मिलता है: " + (nw ? nw[0] : "?"), !!nw && nwHits.some((x) => x.c === nw[0]));
+ck("ङ6 नया नंबर (952 के बाद) भी खोज में मिलता है: " + (nw ? nw[0] : "?"), !!nw && nwHits.some((x) => x.c === nw[0]));
 
 /* ङ8: पुराना browser (\p{} नहीं जानता) भी हर भारतीय लिपि का नया नाम ले, emoji रोके: फ़ाइल को ऐसे RegExp के साथ चलाकर */
 { const c2 = { window: {}, RegExp: function (src, fl) { if (fl && fl.indexOf("u") > -1) throw new SyntaxError("u नहीं"); return new RegExp(src, fl); } };
@@ -213,5 +216,5 @@ for (const L of ["kn", "bn"]) {
 }
 if (!FAST) for (const L of ["en", "kn", "bn"]) { r = run([path.join(__dirname, "build_panel_i18n.js"), L, "--check"]); ck("छ " + L + " पैनल-पैक ताज़ा (नया खाना उस भाषा में)", r.code === 0, r.out.split("\n").slice(-4).join(" ")); }
 
-console.log((fail ? "⛔" : "🏁") + " dev_suchi_check v2.2: " + pass + " पास, " + fail + " फ़ेल" + (FAST ? " (--fast: पैनल-पैक छोड़े)" : ""));
+console.log((fail ? "⛔" : "🏁") + " dev_suchi_check v2.3: " + pass + " पास, " + fail + " फ़ेल" + (FAST ? " (--fast: पैनल-पैक छोड़े)" : ""));
 process.exit(fail ? 1 : 0);

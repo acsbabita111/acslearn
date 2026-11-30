@@ -1,5 +1,6 @@
 /* ============================================================
-   dev_sector_niyam_check.js v1.3 (29-Nov-2026) : सेक्टर-नियम का पहरा
+   dev_sector_niyam_check.js v1.4 (30-Nov-2026) : सेक्टर-नियम का पहरा
+   v1.4: सब नए नंबर छप गए, तो prakashit-जाँच परख-प्रति में खुद 6 «पन्ना बाक़ी» नंबर बनाकर चलती है
    v1.3: एक नंबर-कतार (Founder, 29-Nov-2026: "पहले अपना सीरियल फिक्स करो"): नया नंबर = कतार का सबसे बड़ा + 1; nambar, upnaam, prakashit
          औज़ार की परख; एक चीज़ को दो नंबर देने की हर कोशिश रुके (हिंदी, English, नुक़्ते का फ़र्क़)।
    Founder का नियम (26-Nov-2026): पूरी website की नींव 24 सेक्टर हैं। कोर्स, नेटवर्क, रजिस्ट्रेशन, जो भी हो,
@@ -25,7 +26,7 @@ const ck = (name, ok, extra) => { if (ok) { pass++; console.log("  ✅ " + name)
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
 const run = (f, a) => cp.spawnSync(process.execPath, [path.join(__dirname, f)].concat(a || []), { encoding: "utf8" });
 
-console.log("== dev_sector_niyam_check v1.3");
+console.log("== dev_sector_niyam_check v1.4");
 console.log("-- अ) आज का data");
 const R = LIB.audit(ROOT);
 R.checks.forEach((c) => ck(c.name, c.ok, c.extra));
@@ -312,7 +313,13 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
     const b = tool(["nambar", "--mg", "3", "--name", "लोहे की वेल्डिंग दुकान (Iron Welding Shop)", "--slug", "lohe-welding", "--prakar", "S", "--srot", "परख सूची"]);
     return a.status !== 0 && new RegExp("U" + String(A1.serial).padStart(4, "0")).test(a.stderr) && u.status === 0 && b.status !== 0 && /U0116/.test(b.stderr) && suchiOk() && good(); });
   t("औज़ार prakashit: पन्ना बने बिना मना; पन्ना बनने पर कार्ड अपनी जगह (बढ़ते क्रम में), «पन्ना बाक़ी» हटे, sitemap तक दरवाज़ा बंद; बीच का नंबर पहले छपे तो भी क्रम ठीक", () => {
-    const D0 = LIB.load(T), pend = Object.keys(D0.LEDGER).map(Number).filter((n) => D0.LEDGER[n].sthiti === "पन्ना बाक़ी"), hi = pend[5], lo = pend[0], c0 = D0.CARDS.length;
+    /* v1.4 (30-Nov-2026): असली कतार में «पन्ना बाक़ी» अब कोई नहीं (206 नए पन्ने बन गए), तो परख-प्रति में औज़ार nambar से 6 नए नंबर पहले बनते हैं */
+    const PK = ["Alpha", "Bravo", "Charlie", "Delta", "Echo", "Foxtrot"], PH = ["अल्फ़ा", "ब्रावो", "चार्ली", "डेल्टा", "इको", "फ़ॉक्सट्रॉट"];
+    const pendOf = (D) => Object.keys(D.LEDGER).map(Number).filter((n) => D.LEDGER[n].sthiti === "पन्ना बाक़ी");
+    for (let i = 0; i < PK.length && pendOf(LIB.load(T)).length < 6; i++)
+      if (tool(["nambar", "--mg", "7", "--name", "परखनाम " + PH[i] + " (Parakh " + PK[i] + " Item)", "--slug", "parakh-" + PK[i].toLowerCase() + "-item", "--prakar", "S", "--srot", "परख सूची"]).status !== 0) return false;
+    const D0 = LIB.load(T), pend = pendOf(D0), hi = pend[5], lo = pend[0], c0 = D0.CARDS.length;
+    if (pend.length < 6) return false;
     if (tool(["prakashit", "--n", String(hi)]).status === 0) return false;
     const sl = (n) => D0.LEDGER[n].u.replace(/^\/udyam\//, "").replace(/\.html$/, "");
     fs.writeFileSync(path.join(T, D0.LEDGER[hi].u), STUB);
@@ -366,4 +373,4 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
 
 console.log("जाँचें: पास " + pass + " · फेल " + fail);
 if (fail) { console.log("⛔ dev_sector_niyam_check रुका"); process.exit(1); }
-console.log("🏁 dev_sector_niyam_check v1.3 : सेक्टर-नियम पास");
+console.log("🏁 dev_sector_niyam_check v1.4 : सेक्टर-नियम पास");

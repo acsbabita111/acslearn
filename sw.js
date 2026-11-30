@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v928';  // 2026-11-30 पायथन (first-code) में laptop की बाईं पाठ-सूची: assets/course-lesson.js v2.0 + assets/course-toc.js v1.1 + assets/toc/SE025.json (नई) + assets/toc/SE026.json (सिर्फ़ made_by) : cache-first असेट
+const CACHE_VERSION = 'v929';  // 2026-11-30 206 नए उद्यम-कार्ड (953-1158) के परिचय-पन्ने (उद्यम-फ़ैक्टरी) : खोज, सूची, भाषा-नाम, नेटवर्क
+// पिछला 'v928'  // 2026-11-30 पायथन (first-code) में laptop की बाईं पाठ-सूची: assets/course-lesson.js v2.0 + assets/course-toc.js v1.1 + assets/toc/SE025.json (नई) + assets/toc/SE026.json (सिर्फ़ made_by) : cache-first असेट
 // पिछला 'v927';  // 2026-11-30 वीडियो-रोबोट (VQR) "पहला कोड: पायथन" पर: assets/vqr-player.js v1.2 (दो कोर्स; पायथन में ऊपर के 4) + assets/course-lesson.js v1.9 (first-code पाठों पर player) : cache-first असेट
 // पिछला 'v926'  // 2026-11-29 सेक्टर-सुधार v1.1: 5 जुड़वाँ वापस, नए सेक्टर की साझा झलक, नमूना-प्रश्नों के सेक्टर
 // पिछला 'v925'  // 2026-11-29 सेक्टर-सुधार v1 (Founder, 29-Nov-2026): 1,158 नंबर की जाँच; 301 का सेक्टर बदला, 205 नाम साफ़, 48 जुड़वाँ; सूची-फ़ैक्टरी और 24 सेक्टर-परिचय

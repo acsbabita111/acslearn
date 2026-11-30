@@ -1,6 +1,7 @@
 # CHANGELOG-sw.md — sw.js version-इतिहास
 (13-Sep ऑडिट H7 नियम: नया इतिहास यहाँ दर्ज हो; v705 तक की पुरानी पंक्तियाँ sw.js की शीर्ष-टिप्पणी में हैं — वहाँ से हटाई नहीं गईं।)
 
+v929 (30-Nov-2026): 206 नए उद्यम-कार्ड (953-1158) के पूरे परिचय-पन्ने और 8 सेक्टरों की साझा झलक (उद्यम-फ़ैक्टरी, Claude Opus 5.5) : बदली cache-first फ़ाइलें assets/apt_udyam_bn.js, assets/apt_udyam_kn.js, assets/apt_udyam_mr.js, assets/search_index.json, assets/suchi_data.js, assets/network/nivedan_data.json। करियर-टेस्ट के 3,708 नए प्रश्न सिर्फ़ server पर।
 v928 (30-Nov-2026): पायथन (first-code) में laptop की बाईं पाठ-सूची, डिजिटल मित्र जैसी (Founder, 30-Nov शाम): assets/course-lesson.js v2.0 (first-code पर भी पाठ-सूची) + assets/course-toc.js v1.1 (दूसरा कोर्स; data का unit/units, "24 हिस्से") + assets/toc/SE025.json (नई; generator/build_course_toc.js v1.1) + assets/toc/SE026.json (सिर्फ़ made_by) + robot dev_vqr_player_check.js v2.2 (168 जाँचें) · cache-first असेट
 v927 (30-Nov-2026): वीडियो-रोबोट (VQR) "पहला कोड: पायथन" (SE025) पर (Founder, 30-Nov: हर पाठ में 3-4 YouTube वीडियो): assets/vqr-player.js v1.2 (कोर्स पते से; डिजिटल मित्र में ऊपर के 3, पायथन में ऊपर के 4) + assets/course-lesson.js v1.9 (first-code के पाठों पर player; बाईं पाठ-सूची सिर्फ़ डिजिटल मित्र पर) + robot के खोज-शब्द generator/data/pl0_vqr_khoj.json और generator/data/pl0_vqr_md (218)
 v926 (29-Nov-2026): सेक्टर-सुधार v1.1: 5 जुड़वाँ वापस, नए सेक्टर की साझा झलक, नमूना-प्रश्नों के सेक्टर
