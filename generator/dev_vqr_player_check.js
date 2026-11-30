@@ -12,6 +12,9 @@
         के बीच में (हर वीडियो का अपना डिब्बा; पहले दो पाठ के बीच, आख़िरी वीडियो-हिस्से में) ·
         डिब्बा हटे तो गिनती/खुलासा/पंक्ति फिर सच · छपाई में वीडियो का पता · laptop पर बाईं
         पाठ-सूची (course-toc.js) की पूरी जाँच · फ़ोन पर पाठ-सूची का data उतरता ही नहीं।
+   v2.1 (Founder, 30-Nov): दूसरा कोर्स "पहला कोड: पायथन" (SE025, first-code): player v1.2 वहाँ भी, ऊपर के 4;
+        218 पाठ-पते = रोबोट के 218 पाठ-ID (generator/data/pl0_vqr_md); वहाँ बाईं पाठ-सूची नहीं;
+        डिजिटल मित्र में अब भी ऊपर के 3 (पुरानी सब जाँचें वैसी ही)।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -27,6 +30,8 @@ const L101 = pick("courses/hi/digital-mitra-basic", /^dmt-1-01-.*\.html$/);
 const L210 = pick("courses/hi/digital-mitra-basic", /^dmt-2-10-.*\.html$/);
 const WLD = pick("courses/hi/welding", /^wld-001-.*\.html$/);
 const TWV = pick("courses/hi/two-wheeler", /^twv-01-01-.*\.html$/);
+const PL131 = pick("courses/hi/first-code", /^pl0-131-.*\.html$/);   /* v2.1: पायथन का एक पाठ (print) */
+const PL001 = pick("courses/hi/first-code", /^pl0-001-.*\.html$/);
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
 
@@ -93,10 +98,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/SE026\//.test(u)) {
+      if (/\/assets\/vqr\/SE02[56]\//.test(u)) {
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+)\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -171,13 +176,27 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     /* वही फ़ाइलें पढ़ो जो server दे रहा है (उलटी जाँच में बदली हुई प्रति) */
     const cl = fs.readFileSync(process.env.VQR_LOADER_FILE || path.join(ROOT, "assets/course-lesson.js"), "utf8"), pl = fs.readFileSync(process.env.VQR_PLAYER_FILE || path.join(ROOT, "assets/vqr-player.js"), "utf8");
     let lre = /^$NAHIN/;
-    try { lre = new RegExp((cl.match(/if\(!\/(\^\\\/courses\\\/hi\\\/digital-mitra-basic[^\n]*?)\/\.test\(location\.pathname\)\) return;/) || [])[1] || "^$NAHIN"); } catch (e) { lre = /^$NAHIN/; }
+    try { lre = new RegExp((cl.match(/var dmt=\/(\^\\\/courses\\\/hi\\\/digital-mitra-basic[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { lre = /^$NAHIN/; }
+    /* v2.1: loader का पायथन-नियम (var pl0=/.../) */
+    let pre = /^$NAHIN/;
+    try { pre = new RegExp((cl.match(/var pl0=\/(\^\\\/courses\\\/hi\\\/first-code[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { pre = /^$NAHIN/; }
     const all = [];
     (function walk(d, rel) { fs.readdirSync(d, { withFileTypes: true }).forEach(e => { if (e.name[0] === "." || e.name === "node_modules") return;
       const r = rel + "/" + e.name; if (e.isDirectory()) walk(path.join(d, e.name), r); else if (/\.html$/.test(e.name)) all.push(r); }); })(ROOT, "");
     const hit = all.filter(u => lre.test(u));
     t("loader सिर्फ़ इन 109 पाठ-पतों पर (repo के " + all.length + " HTML में से)", hit.length === 109 && hit.every(u => u.indexOf("/courses/hi/digital-mitra-basic/dmt-") === 0), hit.length + "");
-    t("loader और player का पता-नियम एक", pl.indexOf("var PATH_RE = /^\\/courses\\/hi\\/digital-mitra-basic\\/dmt-(\\d{1,2})-(\\d{2})-[a-z0-9-]+\\.html$/;") >= 0 && String(lre) === "/^\\/courses\\/hi\\/digital-mitra-basic\\/dmt-\\d{1,2}-\\d{2}-[a-z0-9-]+\\.html$/");
+    t("loader और player का पता-नियम एक (डिजिटल मित्र)", pl.indexOf("{ re: /^\\/courses\\/hi\\/digital-mitra-basic\\/dmt-(\\d{1,2})-(\\d{2})-[a-z0-9-]+\\.html$/, id: \"SE026\", show: 3,") >= 0 && String(lre) === "/^\\/courses\\/hi\\/digital-mitra-basic\\/dmt-\\d{1,2}-\\d{2}-[a-z0-9-]+\\.html$/");
+    /* v2.1: पायथन (SE025) */
+    const plDir = path.join(ROOT, "courses/hi/first-code");
+    const plPages = fs.readdirSync(plDir).filter(f => /^pl0-\d{3}-[a-z0-9-]+\.html$/.test(f));
+    const plIds = plPages.map(f => "pl0-" + f.slice(4, 7));
+    const plMdDir = path.join(ROOT, "generator/data/pl0_vqr_md");
+    const plMd = fs.existsSync(plMdDir) ? fs.readdirSync(plMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(plMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    t("पायथन: 218 पाठ-पन्ने, हर पते से बना पाठ-ID रोबोट के 218 पाठ-ID से मिलता है", plPages.length === 218 && new Set(plIds).size === 218 && plMd.length === 218 && plIds.every(x => plMd.indexOf(x) >= 0), plPages.length + "/" + plMd.length);
+    t("पायथन: हर पाठ में वीडियो-हिस्सा और course-lesson.js", plPages.every(f => { const h = fs.readFileSync(path.join(plDir, f), "utf8"); return h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js') >= 0; }));
+    const phit = all.filter(u => pre.test(u));
+    t("loader का पायथन-नियम सिर्फ़ इन 218 पाठ-पतों पर; डिजिटल मित्र वाले से कोई साझा नहीं", phit.length === 218 && phit.every(u => /^\/courses\/hi\/first-code\/pl0-\d{3}-/.test(u)) && !phit.some(u => lre.test(u)), phit.length + "");
+    t("loader और player का पता-नियम एक (पायथन; ऊपर के 4)", pl.indexOf("{ re: /^\\/courses\\/hi\\/first-code\\/pl0-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"SE025\", show: 4,") >= 0 && String(pre) === "/^\\/courses\\/hi\\/first-code\\/pl0-\\d{3}-[a-z0-9-]+\\.html$/");
 
     /* ---- 1. शून्य: सूची नहीं / टूटी / पुरानी / ग़लत → पन्ना वैसा ही ---- */
     o = await open(browser, base, L611, { json: null }); await settle(o.page); s = await state(o.page);
@@ -545,8 +564,38 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const artTxt = async (dev, tocOn) => { const x = await open(browser, base, L611, { json: null, toc: tocOn ? undefined : null }, dev); await settle(x.page, 900);
       const r = await x.page.evaluate(() => document.querySelector("article").textContent.replace(/\s+/g, " ").trim()); await x.ctx.close(); return r; };
     t("पट्टी आने से पाठ का एक भी अक्षर नहीं बदला", (await artTxt(null, true)) === (await artTxt(null, false)), "");
+
+    /* ---- 8. (v2.1) पहला कोड: पायथन (SE025): ऊपर के 4, पाठ के बीच; बाईं पाठ-सूची नहीं ---- */
+    const PLL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE025" }, over || {}));
+    /* पायथन के पाठों की अपनी पुरानी पंक्ति (वहाँ ":" की जगह "—"); player उसे छूता नहीं */
+    const PL_ORIG = (fs.readFileSync(path.join(ROOT, PL131), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    o = await open(browser, base, PL131, { json: null }); await settle(o.page); s = await state(o.page);
+    t("पायथन, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === PL_ORIG && !!PL_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
+    t("पायथन: सूची का पता /assets/vqr/SE025/pl0-131.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/SE025\/pl0-131\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
+    t("पायथन: बाईं पाठ-सूची की फ़ाइलें उतरी ही नहीं", o.seen.tocJs === 0 && o.seen.toc === 0 && !(await o.page.$("#ctoc")), "tocJs=" + o.seen.tocJs);
+    await o.ctx.close();
+    for (const n of [1, 3, 4, 5]) {
+      o = await open(browser, base, PL131, { json: PLL("pl0-131", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page); s = await state(o.page);
+      const want = Math.min(n, 4), sl = s.slots;
+      t("पायथन, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 4 से ज़्यादा कभी नहीं), क्रम वही", s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join(), s.cards.join());
+      t("पायथन, " + n + " वीडियो: " + want + " डिब्बे, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "), s.nbox === want && sl.every(x => x.cards.length === 1) && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), labs(s));
+      t("पायथन, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच (दो पाठ-हिस्सों के बीच), आख़िरी वीडियो-हिस्से में", sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next) && !/lsn-video/.test(x.prev) && !/lsn-video/.test(x.next)) && sl[sl.length - 1].inSec && !sl[sl.length - 1].mid, JSON.stringify(sl.map(x => [x.inSec, x.mid, x.prev, x.next])));
+      t("पायथन, " + n + " वीडियो: कोई JS-त्रुटि नहीं, पुरानी 👍👎 पट्टी चलती रही", o.seen.errors.length === 0 && s.react, o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["डिजिटल मित्र (SE026) की सूची", list("pl0-131", FIVE)], ["दूसरे पाठ की सूची", PLL("pl0-132", FIVE)], ["पुरानी सूची", PLL("pl0-131", FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, PL131, { json: json }); await settle(o.page); s = await state(o.page);
+      t("पायथन, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === PL_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, PL001, { json: PLL("pl0-001", FIVE) }, PHONE); await settle(o.page, 900); s = await state(o.page);
+    t("पायथन पाठ-1, फ़ोन: 4 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं", s.cards.length === 4 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && o.seen.errors.length === 0, s.cards.length + "");
+    await o.ctx.close();
+    o = await open(browser, base, L611, { json: list("dmt-6.11", FIVE) }); await settle(o.page); s = await state(o.page);
+    t("डिजिटल मित्र में अब भी ऊपर के 3 ही", s.cards.length === 3 && s.cards.join() === [G(1), G(2), G(3)].join(), s.cards.join());
+    await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.1 · course-toc v1.0");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.0");
   process.exit(fail ? 1 : 0);
 })();

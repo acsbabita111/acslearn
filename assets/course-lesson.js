@@ -3,6 +3,8 @@
    v1.7 · 25-Nov-2026 (ChatGPT-ऑडिट कार्य B, वीडियो-रोबोट VQR): सिर्फ़ डिजिटल मित्र के पाठों पर
    /assets/vqr-player.js + .css load (रोबोट के चुने ऊपर के 3 वीडियो)। बाक़ी कोर्सों पर शून्य असर।
    v1.8 · 25-Nov-2026 (Founder): उन्हीं पाठों पर /assets/course-toc.js + .css भी (laptop पर बाईं पाठ-सूची)।
+   v1.9 · 30-Nov-2026 (Founder): "पहला कोड: पायथन" (first-code) के पाठों पर भी वीडियो-player (ऊपर के 4)।
+   वहाँ बाईं पाठ-सूची नहीं (वह माँगी नहीं गई)। बाक़ी कोर्सों पर शून्य असर।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -420,7 +422,9 @@
    109 पाठ-HTML अछूते; player सिर्फ़ इसी कोर्स के पाठ-पन्नों पर उतरता है। ═══ */
 (function(){
   try{
-    if(!/^\/courses\/hi\/digital-mitra-basic\/dmt-\d{1,2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname)) return;
+    var dmt=/^\/courses\/hi\/digital-mitra-basic\/dmt-\d{1,2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname);
+    var pl0=/^\/courses\/hi\/first-code\/pl0-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v1.9 */
+    if(!dmt && !pl0) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";
@@ -429,6 +433,7 @@
     sc.src="/assets/vqr-player.js"; sc.defer=true;
     document.head.appendChild(sc);
     /* v1.8 (Founder, 25-Nov): laptop पर बाईं पाठ-सूची (course-toc.js; फ़ोन पर वह ख़ुद कुछ नहीं उतारती) */
+    if(!dmt) return;   /* v1.9: पाठ-सूची सिर्फ़ डिजिटल मित्र पर */
     if(document.getElementById("ctocCss")) return;
     var l2=document.createElement("link");
     l2.id="ctocCss"; l2.rel="stylesheet"; l2.href="/assets/course-toc.css";

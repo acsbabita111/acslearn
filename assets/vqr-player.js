@@ -1,7 +1,10 @@
 /* ============================================================
-   ACS vqr-player.js v1.1 · 25-Nov-2026
-   डिजिटल मित्र (SE026) के पाठों पर वीडियो-रोबोट (VQR) के चुने वीडियो।
-   ChatGPT-ऑडिट (24-Nov, PILOT GO) का कार्य B; Founder-नियम: सिर्फ़ ऊपर के 3।
+   ACS vqr-player.js v1.2 · 30-Nov-2026
+   वीडियो-रोबोट (VQR) के चुने वीडियो, दो कोर्सों के पाठों पर:
+     डिजिटल मित्र (SE026): ऊपर के 3 (Founder-नियम, 24-Nov)।
+     पहला कोड: पायथन (SE025): ऊपर के 4 (Founder, 30-Nov: "कम से कम 3-4")।
+   v1.2 में सिर्फ़ यही बदला: कोर्स पन्ने के पते से पहचाना जाता है। बाक़ी सब v1.1 जैसा।
+   ChatGPT-ऑडिट (24-Nov, PILOT GO) का कार्य B।
    ------------------------------------------------------------
    - सूची: /assets/vqr/SE026/<पाठ>.json (office-script vqr_khoj.js से बनी)।
    - सूची न हो, टूटी हो, पुरानी (expires_on) हो, या कोई वीडियो न बचे:
@@ -26,16 +29,23 @@
    ============================================================ */
 (function () {
   "use strict";
-  var PATH_RE = /^\/courses\/hi\/digital-mitra-basic\/dmt-(\d{1,2})-(\d{2})-[a-z0-9-]+\.html$/;
-  var m = location.pathname.match(PATH_RE);
+  /* (v1.2) कोर्स पन्ने के पते से: सूची-फ़ोल्डर, पाठ की पहचान और कितने वीडियो दिखें */
+  var COURSES = [
+    { re: /^\/courses\/hi\/digital-mitra-basic\/dmt-(\d{1,2})-(\d{2})-[a-z0-9-]+\.html$/, id: "SE026", show: 3,
+      lesson: function (m) { return "dmt-" + (+m[1]) + "." + m[2]; } },
+    { re: /^\/courses\/hi\/first-code\/pl0-(\d{3})-[a-z0-9-]+\.html$/, id: "SE025", show: 4,
+      lesson: function (m) { return "pl0-" + m[1]; } }
+  ];
+  var CFG = null, m = null;
+  for (var ci = 0; ci < COURSES.length && !m; ci++) { m = location.pathname.match(COURSES[ci].re); if (m) CFG = COURSES[ci]; }
   if (!m) return;
   var sec = document.querySelector("section.lsn-video");
   if (!sec || sec.getAttribute("data-vqr")) return;
   sec.setAttribute("data-vqr", "1");
 
-  var LESSON = "dmt-" + (+m[1]) + "." + m[2];
-  var COURSE = "SE026";
-  var SHOW_MAX = 3;                       /* Founder-नियम: ऊपर के 3 */
+  var LESSON = CFG.lesson(m);
+  var COURSE = CFG.id;
+  var SHOW_MAX = CFG.show;                /* SE026: ऊपर के 3 · SE025: ऊपर के 4 */
   var ID_RE = /^[A-Za-z0-9_-]{11}$/;
   var DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
   var DEAD_DAYS = 30;

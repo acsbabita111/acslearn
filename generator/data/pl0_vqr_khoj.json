@@ -1,0 +1,1968 @@
+{
+ "version": "pl0-vqr-khoj v1.0 (30-Nov-2026)",
+ "note": "YouTube search words for the video robot (VQR), one row per lesson of SE025.",
+ "lessons": [
+  {
+   "n": 1,
+   "q": "computer kya hai aur kahan kahan use hota hai",
+   "s": [
+    "computer in daily life hindi",
+    "कंप्यूटर कहाँ कहाँ है",
+    "embedded computer examples hindi"
+   ]
+  },
+  {
+   "n": 2,
+   "q": "computer ke 4 kaam input process output storage",
+   "s": [
+    "input process output hindi",
+    "कंप्यूटर के कार्य",
+    "IPO cycle computer hindi"
+   ]
+  },
+  {
+   "n": 3,
+   "q": "binary number system kya hai hindi",
+   "s": [
+    "0 aur 1 computer language",
+    "बाइनरी भाषा",
+    "binary code explained hindi"
+   ]
+  },
+  {
+   "n": 4,
+   "q": "apna naam binary code me kaise likhe",
+   "s": [
+    "ASCII code hindi",
+    "text to binary hindi",
+    "अक्षर बाइनरी में"
+   ]
+  },
+  {
+   "n": 5,
+   "q": "hardware aur software me antar",
+   "s": [
+    "hardware software difference hindi",
+    "हार्डवेयर सॉफ्टवेयर",
+    "computer parts hindi"
+   ]
+  },
+  {
+   "n": 6,
+   "q": "computer aur insaan me kya antar hai",
+   "s": [
+    "computer vs human brain hindi",
+    "कंप्यूटर की विशेषताएं",
+    "computer limitations hindi"
+   ]
+  },
+  {
+   "n": 7,
+   "q": "artificial intelligence kya hai hindi",
+   "s": [
+    "AI kya hai bachon ke liye",
+    "एआई क्या है",
+    "AI explained simple hindi"
+   ]
+  },
+  {
+   "n": 8,
+   "q": "computer ko exact instructions kyon chahiye",
+   "s": [
+    "computer program instructions hindi",
+    "कंप्यूटर निर्देश",
+    "unplugged coding activity hindi"
+   ]
+  },
+  {
+   "n": 9,
+   "q": "programming kaise seekhe beginners roadmap hindi",
+   "s": [
+    "coding roadmap hindi",
+    "प्रोग्रामिंग सीखना शुरू",
+    "learn programming from zero hindi"
+   ]
+  },
+  {
+   "n": 10,
+   "q": "algorithm kya hai example ke saath hindi",
+   "s": [
+    "algorithm chai banane ka example",
+    "एल्गोरिथ्म क्या है",
+    "algorithm basics hindi"
+   ]
+  },
+  {
+   "n": 11,
+   "q": "unplugged coding game robot instructions",
+   "s": [
+    "human robot game coding",
+    "निर्देश खेल",
+    "computational thinking activity hindi"
+   ]
+  },
+  {
+   "n": 12,
+   "q": "step by step instructions algorithm example hindi",
+   "s": [
+    "precise instructions algorithm",
+    "अधूरा निर्देश",
+    "sandwich algorithm activity"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "algorithm steps kaise likhe hindi",
+   "s": [
+    "step by step problem solving hindi",
+    "एल्गोरिथ्म के चरण",
+    "break problem into steps"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "directions algorithm map activity",
+   "s": [
+    "grid path coding game",
+    "रास्ता बताने का खेल",
+    "arrow directions coding unplugged"
+   ]
+  },
+  {
+   "n": 15,
+   "q": "algorithm kaise likhe flowchart ke saath hindi",
+   "s": [
+    "algorithm writing hindi",
+    "एल्गोरिथ्म लिखना",
+    "pseudocode hindi"
+   ]
+  },
+  {
+   "n": 16,
+   "q": "efficient algorithm kya hai hindi",
+   "s": [
+    "best algorithm compare hindi",
+    "छोटा रास्ता",
+    "algorithm efficiency simple"
+   ]
+  },
+  {
+   "n": 17,
+   "q": "daily life algorithm examples hindi",
+   "s": [
+    "real life algorithm examples",
+    "घरेलू काम एल्गोरिथ्म",
+    "algorithm practice hindi"
+   ]
+  },
+  {
+   "n": 18,
+   "q": "sequence in programming hindi",
+   "s": [
+    "sequence algorithm example",
+    "क्रम क्यों ज़रूरी",
+    "order of steps coding"
+   ]
+  },
+  {
+   "n": 19,
+   "q": "sequence of instructions activity",
+   "s": [
+    "wrong order algorithm",
+    "उलट पलट खेल",
+    "sequencing for kids coding"
+   ]
+  },
+  {
+   "n": 20,
+   "q": "flowchart kya hai hindi",
+   "s": [
+    "flowchart symbols hindi",
+    "प्रवाह चित्र",
+    "flowchart basics"
+   ]
+  },
+  {
+   "n": 21,
+   "q": "flowchart kaise banaye example hindi",
+   "s": [
+    "daily routine flowchart",
+    "फ्लोचार्ट उदाहरण",
+    "flowchart for beginners"
+   ]
+  },
+  {
+   "n": 22,
+   "q": "sequencing puzzle coding",
+   "s": [
+    "arrange steps correct order",
+    "जमाओ खेल",
+    "sequence activity unplugged"
+   ]
+  },
+  {
+   "n": 23,
+   "q": "program line by line kaise chalta hai hindi",
+   "s": [
+    "sequential execution programming",
+    "कंप्यूटर में क्रम",
+    "top to bottom code execution"
+   ]
+  },
+  {
+   "n": 24,
+   "q": "sequence puzzles practice coding",
+   "s": [
+    "logic puzzles kids coding",
+    "क्रम पहेली",
+    "sequencing worksheet"
+   ]
+  },
+  {
+   "n": 25,
+   "q": "loop kya hai programming hindi",
+   "s": [
+    "loop concept for beginners",
+    "दोहराव लूप",
+    "repetition in coding"
+   ]
+  },
+  {
+   "n": 26,
+   "q": "for loop concept hindi count",
+   "s": [
+    "counting loop example",
+    "गिनती वाला लूप",
+    "repeat 5 times coding"
+   ]
+  },
+  {
+   "n": 27,
+   "q": "while loop concept hindi",
+   "s": [
+    "condition loop example",
+    "शर्त वाला दोहराव",
+    "repeat until coding"
+   ]
+  },
+  {
+   "n": 28,
+   "q": "nested loop kya hai hindi",
+   "s": [
+    "loop inside loop example",
+    "लूप के भीतर लूप",
+    "nested loops pattern"
+   ]
+  },
+  {
+   "n": 29,
+   "q": "loops in real life examples",
+   "s": [
+    "patterns and loops",
+    "दोहराव पैटर्न",
+    "loop examples daily life"
+   ]
+  },
+  {
+   "n": 30,
+   "q": "infinite loop kya hai hindi",
+   "s": [
+    "endless loop example",
+    "अनंत लूप",
+    "infinite loop explained"
+   ]
+  },
+  {
+   "n": 31,
+   "q": "loop practice activities unplugged",
+   "s": [
+    "loop games coding",
+    "लूप खेल",
+    "loops for beginners practice"
+   ]
+  },
+  {
+   "n": 32,
+   "q": "if else concept real life examples hindi",
+   "s": [
+    "conditional statements simple",
+    "अगर तो",
+    "if then examples"
+   ]
+  },
+  {
+   "n": 33,
+   "q": "boolean true false kya hai hindi",
+   "s": [
+    "yes no questions computer",
+    "हाँ नहीं सवाल",
+    "boolean logic basics hindi"
+   ]
+  },
+  {
+   "n": 34,
+   "q": "if else kya hai programming hindi",
+   "s": [
+    "if else example",
+    "अगर नहीं तो",
+    "two way decision coding"
+   ]
+  },
+  {
+   "n": 35,
+   "q": "and or logical operators hindi",
+   "s": [
+    "logical operators simple",
+    "और या शर्त",
+    "AND OR NOT explained"
+   ]
+  },
+  {
+   "n": 36,
+   "q": "flowchart decision symbol diamond hindi",
+   "s": [
+    "flowchart decision box",
+    "फ़ैसले का निशान",
+    "flowchart if else"
+   ]
+  },
+  {
+   "n": 37,
+   "q": "simon says game conditionals coding",
+   "s": [
+    "conditionals game unplugged",
+    "सरदार कहे खेल",
+    "if then game kids"
+   ]
+  },
+  {
+   "n": 38,
+   "q": "if else puzzles practice",
+   "s": [
+    "conditional logic puzzles",
+    "अगर तो पहेली",
+    "decision making coding practice"
+   ]
+  },
+  {
+   "n": 39,
+   "q": "decomposition computational thinking hindi",
+   "s": [
+    "break big problem small parts",
+    "टुकड़े करना",
+    "problem decomposition example"
+   ]
+  },
+  {
+   "n": 40,
+   "q": "pattern recognition computational thinking hindi",
+   "s": [
+    "patterns in maths and nature",
+    "पैटर्न पहचान",
+    "pattern recognition kids"
+   ]
+  },
+  {
+   "n": 41,
+   "q": "abstraction computational thinking hindi",
+   "s": [
+    "abstraction example map",
+    "ज़रूरी बनाम फ़ालतू",
+    "abstraction explained simple"
+   ]
+  },
+  {
+   "n": 42,
+   "q": "debugging kya hai hindi",
+   "s": [
+    "debugging for beginners",
+    "ग़लती खोज",
+    "how to find errors in code"
+   ]
+  },
+  {
+   "n": 43,
+   "q": "binary search guessing game explained",
+   "s": [
+    "20 questions game logic",
+    "आधा आधा काटना",
+    "binary search simple hindi"
+   ]
+  },
+  {
+   "n": 44,
+   "q": "scratch programming hindi tutorial",
+   "s": [
+    "block coding for kids",
+    "स्क्रैच",
+    "scratch beginners"
+   ]
+  },
+  {
+   "n": 45,
+   "q": "computational thinking 4 pillars hindi",
+   "s": [
+    "computational thinking explained",
+    "सोच के हथियार",
+    "computational thinking for kids"
+   ]
+  },
+  {
+   "n": 46,
+   "q": "mobile se coding kaise kare",
+   "s": [
+    "coding on phone beginners",
+    "फ़ोन पर कोडिंग",
+    "programming on android phone"
+   ]
+  },
+  {
+   "n": 47,
+   "q": "mobile me coding kaise kare beginners",
+   "s": [
+    "android coding app hindi",
+    "फ़ोन से कोड",
+    "code on mobile phone"
+   ]
+  },
+  {
+   "n": 48,
+   "q": "file aur folder kya hai hindi",
+   "s": [
+    "file folder difference",
+    "फ़ाइल फ़ोल्डर",
+    "file manager android hindi"
+   ]
+  },
+  {
+   "n": 49,
+   "q": "text editor kya hai hindi",
+   "s": [
+    "text editor app android",
+    "टेक्स्ट एडिटर",
+    "notepad for coding mobile"
+   ]
+  },
+  {
+   "n": 50,
+   "q": "file extension kya hai hindi",
+   "s": [
+    "html file extension",
+    "फ़ाइल का नाम",
+    ".html file kaise banaye"
+   ]
+  },
+  {
+   "n": 51,
+   "q": "web browser kya hai hindi",
+   "s": [
+    "browser kaise kaam karta hai",
+    "ब्राउज़र",
+    "how browser works hindi"
+   ]
+  },
+  {
+   "n": 52,
+   "q": "mobile me html file kaise banaye aur chalaye",
+   "s": [
+    "first html file android",
+    "पहली फ़ाइल",
+    "run html on phone"
+   ]
+  },
+  {
+   "n": 53,
+   "q": "file save kaise kare hindi",
+   "s": [
+    "save karne ki aadat",
+    "सेव",
+    "how to save file mobile"
+   ]
+  },
+  {
+   "n": 54,
+   "q": "file folder practice android hindi",
+   "s": [
+    "file manager tutorial hindi",
+    "फ़ाइल फ़ोल्डर काम",
+    "organize files phone"
+   ]
+  },
+  {
+   "n": 55,
+   "q": "internet kaise kaam karta hai hindi",
+   "s": [
+    "how internet works hindi",
+    "इंटरनेट कैसे काम करता",
+    "data packets explained hindi"
+   ]
+  },
+  {
+   "n": 56,
+   "q": "website kaha rehti hai server kya hai hindi",
+   "s": [
+    "web server hindi",
+    "सर्वर क्या है",
+    "hosting kya hai hindi"
+   ]
+  },
+  {
+   "n": 57,
+   "q": "strong password kaise banaye hindi",
+   "s": [
+    "password security tips",
+    "पासवर्ड",
+    "password safety hindi"
+   ]
+  },
+  {
+   "n": 58,
+   "q": "otp fraud se kaise bache hindi",
+   "s": [
+    "OTP scam awareness",
+    "ओटीपी ठगी",
+    "online fraud awareness hindi"
+   ]
+  },
+  {
+   "n": 59,
+   "q": "online privacy kya hai hindi",
+   "s": [
+    "internet safety for kids hindi",
+    "निजी जानकारी",
+    "cyber safety tips hindi"
+   ]
+  },
+  {
+   "n": 60,
+   "q": "fake message kaise pehchane hindi",
+   "s": [
+    "whatsapp forward sach ya jhooth",
+    "नकली संदेश",
+    "lottery fraud message se kaise bache"
+   ]
+  },
+  {
+   "n": 61,
+   "q": "cyber security tips hindi",
+   "s": [
+    "internet safety rules",
+    "सुरक्षा कसमें",
+    "digital safety awareness hindi"
+   ]
+  },
+  {
+   "n": 62,
+   "q": "html first program hello world hindi",
+   "s": [
+    "html basics hindi",
+    "पहला कोड",
+    "html tutorial for beginners hindi"
+   ]
+  },
+  {
+   "n": 63,
+   "q": "html hello world program run kaise kare",
+   "s": [
+    "first web page html",
+    "नमस्ते दुनिया",
+    "html page in browser"
+   ]
+  },
+  {
+   "n": 64,
+   "q": "html code explained line by line hindi",
+   "s": [
+    "html structure basic",
+    "एचटीएमएल",
+    "html tags meaning"
+   ]
+  },
+  {
+   "n": 65,
+   "q": "html me apna naam kaise likhe",
+   "s": [
+    "edit html page",
+    "नाम बदलो",
+    "html text change"
+   ]
+  },
+  {
+   "n": 66,
+   "q": "html tag kya hai hindi",
+   "s": [
+    "html element tag",
+    "टैग",
+    "html tag basics"
+   ]
+  },
+  {
+   "n": 67,
+   "q": "html body tag hindi",
+   "s": [
+    "head and body html",
+    "बॉडी टैग",
+    "html document structure hindi"
+   ]
+  },
+  {
+   "n": 68,
+   "q": "html errors kaise thik kare",
+   "s": [
+    "missing closing tag html",
+    "टूटा कोड",
+    "html debugging beginners"
+   ]
+  },
+  {
+   "n": 69,
+   "q": "html se pehla web page banaye hindi",
+   "s": [
+    "create simple web page",
+    "पहला पन्ना",
+    "my first website html"
+   ]
+  },
+  {
+   "n": 70,
+   "q": "html basics practice exercises hindi",
+   "s": [
+    "html practice",
+    "अभ्यास",
+    "html beginner exercises"
+   ]
+  },
+  {
+   "n": 71,
+   "q": "html opening closing tag hindi",
+   "s": [
+    "html tags pair",
+    "टैग जोड़ी",
+    "closing tag html"
+   ]
+  },
+  {
+   "n": 72,
+   "q": "html heading tags h1 to h6 hindi",
+   "s": [
+    "html headings",
+    "शीर्षक टैग",
+    "h1 h2 h3 html"
+   ]
+  },
+  {
+   "n": 73,
+   "q": "html paragraph tag hindi",
+   "s": [
+    "p tag html",
+    "पैराग्राफ़",
+    "html paragraphs"
+   ]
+  },
+  {
+   "n": 74,
+   "q": "html br hr tag hindi",
+   "s": [
+    "line break html",
+    "नई लाइन",
+    "horizontal rule html"
+   ]
+  },
+  {
+   "n": 75,
+   "q": "html bold italic underline hindi",
+   "s": [
+    "b i u tags",
+    "मोटा तिरछा",
+    "html text formatting"
+   ]
+  },
+  {
+   "n": 76,
+   "q": "html nested tags hindi",
+   "s": [
+    "nesting elements html",
+    "डिब्बे में डिब्बा",
+    "nested html"
+   ]
+  },
+  {
+   "n": 77,
+   "q": "html comment kaise likhe hindi",
+   "s": [
+    "html comments",
+    "टिप्पणी",
+    "comment tag html"
+   ]
+  },
+  {
+   "n": 78,
+   "q": "html nesting errors hindi",
+   "s": [
+    "html tag mistakes",
+    "उलझी जोड़ियाँ",
+    "fix html errors"
+   ]
+  },
+  {
+   "n": 79,
+   "q": "html me story page banaye",
+   "s": [
+    "html paragraph practice",
+    "कहानी पन्ना",
+    "simple html page project"
+   ]
+  },
+  {
+   "n": 80,
+   "q": "html img tag hindi",
+   "s": [
+    "image in html",
+    "चित्र टैग",
+    "add image html"
+   ]
+  },
+  {
+   "n": 81,
+   "q": "html image src path hindi",
+   "s": [
+    "relative path html",
+    "चित्र का पता",
+    "image path html"
+   ]
+  },
+  {
+   "n": 82,
+   "q": "html alt attribute hindi",
+   "s": [
+    "alt text image",
+    "ऑल्ट",
+    "image alt text accessibility"
+   ]
+  },
+  {
+   "n": 83,
+   "q": "html anchor tag link hindi",
+   "s": [
+    "a tag html",
+    "कड़ी लिंक",
+    "hyperlink html"
+   ]
+  },
+  {
+   "n": 84,
+   "q": "html two pages link kaise kare",
+   "s": [
+    "link between pages html",
+    "दो पन्ने",
+    "multi page website html"
+   ]
+  },
+  {
+   "n": 85,
+   "q": "html target blank external link hindi",
+   "s": [
+    "open link new tab html",
+    "बाहरी कड़ी",
+    "external links html"
+   ]
+  },
+  {
+   "n": 86,
+   "q": "html image link kaise banaye",
+   "s": [
+    "clickable image html",
+    "चित्र पर कड़ी",
+    "image as link html"
+   ]
+  },
+  {
+   "n": 87,
+   "q": "html attributes kya hai hindi",
+   "s": [
+    "html attributes src href alt",
+    "ऐट्रिब्यूट",
+    "html attributes basics"
+   ]
+  },
+  {
+   "n": 88,
+   "q": "html broken link image fix",
+   "s": [
+    "broken image html",
+    "मरी कड़ी",
+    "html troubleshooting"
+   ]
+  },
+  {
+   "n": 89,
+   "q": "html photo album project hindi",
+   "s": [
+    "html gallery page",
+    "एल्बम",
+    "image gallery html beginners"
+   ]
+  },
+  {
+   "n": 90,
+   "q": "html unordered list ul li hindi",
+   "s": [
+    "bullet list html",
+    "बिंदु सूची",
+    "ul li tags"
+   ]
+  },
+  {
+   "n": 91,
+   "q": "html ordered list ol hindi",
+   "s": [
+    "numbered list html",
+    "गिनती सूची",
+    "ol li tags"
+   ]
+  },
+  {
+   "n": 92,
+   "q": "html nested list hindi",
+   "s": [
+    "list inside list html",
+    "सूची में सूची",
+    "nested lists"
+   ]
+  },
+  {
+   "n": 93,
+   "q": "html table kaise banaye hindi",
+   "s": [
+    "html table basics",
+    "तालिका",
+    "table rows columns html"
+   ]
+  },
+  {
+   "n": 94,
+   "q": "html table tr td th hindi",
+   "s": [
+    "table tags html",
+    "टेबल",
+    "th td tr explained"
+   ]
+  },
+  {
+   "n": 95,
+   "q": "html timetable kaise banaye",
+   "s": [
+    "school timetable html table",
+    "समय सारणी",
+    "html table project"
+   ]
+  },
+  {
+   "n": 96,
+   "q": "html price list table",
+   "s": [
+    "html table and list",
+    "भाव पत्र",
+    "table example html"
+   ]
+  },
+  {
+   "n": 97,
+   "q": "html table errors fix",
+   "s": [
+    "html table mistakes",
+    "बिखरी तालिका",
+    "table debugging"
+   ]
+  },
+  {
+   "n": 98,
+   "q": "html lists tables practice",
+   "s": [
+    "html exercises",
+    "अध्याय जाँच",
+    "html practice beginners"
+   ]
+  },
+  {
+   "n": 99,
+   "q": "css kya hai hindi",
+   "s": [
+    "css introduction hindi",
+    "सीएसएस",
+    "html css difference"
+   ]
+  },
+  {
+   "n": 100,
+   "q": "inline css kya hai hindi",
+   "s": [
+    "style attribute html",
+    "इनलाइन स्टाइल",
+    "inline css example"
+   ]
+  },
+  {
+   "n": 101,
+   "q": "css color property hindi",
+   "s": [
+    "text color css",
+    "रंग",
+    "css color names"
+   ]
+  },
+  {
+   "n": 102,
+   "q": "css background color hindi",
+   "s": [
+    "background color css",
+    "पीछे का रंग",
+    "css background"
+   ]
+  },
+  {
+   "n": 103,
+   "q": "css hex color code hindi",
+   "s": [
+    "hex color codes",
+    "रंग कोड",
+    "color codes css"
+   ]
+  },
+  {
+   "n": 104,
+   "q": "css font size hindi",
+   "s": [
+    "font size px",
+    "अक्षर आकार",
+    "css font size readable"
+   ]
+  },
+  {
+   "n": 105,
+   "q": "internal css style tag hindi",
+   "s": [
+    "style tag css",
+    "स्टाइल टैग",
+    "internal stylesheet"
+   ]
+  },
+  {
+   "n": 106,
+   "q": "css class kya hai hindi",
+   "s": [
+    "css class selector",
+    "क्लास",
+    "class in css example"
+   ]
+  },
+  {
+   "n": 107,
+   "q": "css errors fix hindi",
+   "s": [
+    "css not working",
+    "बिगड़े रंग",
+    "css debugging"
+   ]
+  },
+  {
+   "n": 108,
+   "q": "css se web page design hindi",
+   "s": [
+    "style a web page css",
+    "रंगो",
+    "css beginner project"
+   ]
+  },
+  {
+   "n": 109,
+   "q": "css box model hindi",
+   "s": [
+    "box model explained",
+    "डिब्बा",
+    "css box model basics"
+   ]
+  },
+  {
+   "n": 110,
+   "q": "css border hindi",
+   "s": [
+    "border property css",
+    "किनारा",
+    "css border style"
+   ]
+  },
+  {
+   "n": 111,
+   "q": "css padding hindi",
+   "s": [
+    "padding css",
+    "अंदर की जगह",
+    "padding vs margin"
+   ]
+  },
+  {
+   "n": 112,
+   "q": "css margin hindi",
+   "s": [
+    "margin css",
+    "बाहर की दूरी",
+    "margin property"
+   ]
+  },
+  {
+   "n": 113,
+   "q": "css text align hindi",
+   "s": [
+    "text align center css",
+    "बाएँ बीच दाएँ",
+    "text alignment css"
+   ]
+  },
+  {
+   "n": 114,
+   "q": "css width height hindi",
+   "s": [
+    "width height css",
+    "नाप",
+    "css sizing"
+   ]
+  },
+  {
+   "n": 115,
+   "q": "css border radius hindi",
+   "s": [
+    "rounded corners css",
+    "गोल कोने",
+    "border radius"
+   ]
+  },
+  {
+   "n": 116,
+   "q": "html div tag hindi",
+   "s": [
+    "div element html css",
+    "डिव",
+    "div container"
+   ]
+  },
+  {
+   "n": 117,
+   "q": "css layout problems fix",
+   "s": [
+    "margin padding issues",
+    "चिपके डिब्बे",
+    "css layout debugging"
+   ]
+  },
+  {
+   "n": 118,
+   "q": "css poster design html",
+   "s": [
+    "html css poster",
+    "पोस्टर",
+    "simple css design project"
+   ]
+  },
+  {
+   "n": 119,
+   "q": "website planning before coding",
+   "s": [
+    "wireframe website",
+    "खाका",
+    "plan a web page"
+   ]
+  },
+  {
+   "n": 120,
+   "q": "html page structure layout",
+   "s": [
+    "html sections header main footer",
+    "ढाँचा",
+    "page layout html"
+   ]
+  },
+  {
+   "n": 121,
+   "q": "about me page html",
+   "s": [
+    "about section html",
+    "मेरे बारे में",
+    "personal page html"
+   ]
+  },
+  {
+   "n": 122,
+   "q": "html skills list page",
+   "s": [
+    "skills section html",
+    "हुनर सूची",
+    "resume skills html"
+   ]
+  },
+  {
+   "n": 123,
+   "q": "contact link html mailto",
+   "s": [
+    "contact section html",
+    "संपर्क",
+    "html contact link"
+   ]
+  },
+  {
+   "n": 124,
+   "q": "css color theme website",
+   "s": [
+    "color scheme css",
+    "रंग रूप",
+    "website colors css"
+   ]
+  },
+  {
+   "n": 125,
+   "q": "responsive web design basics hindi",
+   "s": [
+    "mobile friendly website",
+    "मोबाइल पर",
+    "viewport meta responsive"
+   ]
+  },
+  {
+   "n": 126,
+   "q": "code review kya hai hindi",
+   "s": [
+    "peer review coding",
+    "जोड़ी जाँच",
+    "pair programming"
+   ]
+  },
+  {
+   "n": 127,
+   "q": "website testing checklist hindi",
+   "s": [
+    "debugging checklist web page",
+    "ग़लती खोज",
+    "test your website"
+   ]
+  },
+  {
+   "n": 128,
+   "q": "html css resume page hindi",
+   "s": [
+    "portfolio website html css",
+    "रिज़्यूमे",
+    "personal website project"
+   ]
+  },
+  {
+   "n": 129,
+   "q": "programming language vs markup language hindi",
+   "s": [
+    "html vs python",
+    "प्रोग्रामिंग भाषा",
+    "python kya hai hindi"
+   ]
+  },
+  {
+   "n": 130,
+   "q": "mobile me python kaise chalaye",
+   "s": [
+    "python on android",
+    "पाइथन फ़ोन पर",
+    "online python compiler hindi"
+   ]
+  },
+  {
+   "n": 131,
+   "q": "python print function hindi",
+   "s": [
+    "python first program",
+    "प्रिंट",
+    "print hello in python"
+   ]
+  },
+  {
+   "n": 132,
+   "q": "python print quotes brackets hindi",
+   "s": [
+    "python string quotes",
+    "कोष्ठक",
+    "python syntax basics hindi"
+   ]
+  },
+  {
+   "n": 133,
+   "q": "python print multiple lines hindi",
+   "s": [
+    "python print poem",
+    "तीन लाइन",
+    "print statements python"
+   ]
+  },
+  {
+   "n": 134,
+   "q": "python error kaise samjhe hindi",
+   "s": [
+    "python error messages",
+    "एरर",
+    "syntax error python hindi"
+   ]
+  },
+  {
+   "n": 135,
+   "q": "python arithmetic operators hindi",
+   "s": [
+    "python calculation print",
+    "जोड़ घटाव",
+    "python math basics"
+   ]
+  },
+  {
+   "n": 136,
+   "q": "python syntax error missing bracket",
+   "s": [
+    "fix python errors",
+    "खोया कोष्ठक",
+    "python debugging beginners"
+   ]
+  },
+  {
+   "n": 137,
+   "q": "python first program project hindi",
+   "s": [
+    "python beginner program",
+    "पहला प्रोग्राम",
+    "python practice beginners"
+   ]
+  },
+  {
+   "n": 138,
+   "q": "python variable kya hai hindi",
+   "s": [
+    "variables in python",
+    "वेरिएबल",
+    "python variables tutorial hindi"
+   ]
+  },
+  {
+   "n": 139,
+   "q": "python integer variable hindi",
+   "s": [
+    "number variable python",
+    "संख्या",
+    "python int"
+   ]
+  },
+  {
+   "n": 140,
+   "q": "python variable value change",
+   "s": [
+    "reassign variable python",
+    "डिब्बा बदलो",
+    "variable update python"
+   ]
+  },
+  {
+   "n": 141,
+   "q": "python print multiple variables hindi",
+   "s": [
+    "print variables python",
+    "दो डिब्बे",
+    "python print comma"
+   ]
+  },
+  {
+   "n": 142,
+   "q": "python string vs integer hindi",
+   "s": [
+    "data types python hindi",
+    "शब्द संख्या",
+    "python data types"
+   ]
+  },
+  {
+   "n": 143,
+   "q": "python variable naming rules hindi",
+   "s": [
+    "variable names python",
+    "अच्छे नाम",
+    "identifier rules python"
+   ]
+  },
+  {
+   "n": 144,
+   "q": "python variable reassignment explained",
+   "s": [
+    "variables memory python",
+    "ताज़ा मान",
+    "python variable misconception"
+   ]
+  },
+  {
+   "n": 145,
+   "q": "python name error kya hai",
+   "s": [
+    "NameError python",
+    "ग़लत नाम",
+    "python variable error"
+   ]
+  },
+  {
+   "n": 146,
+   "q": "python shop bill program hindi",
+   "s": [
+    "python simple calculation program",
+    "भाव हिसाब",
+    "python beginner project"
+   ]
+  },
+  {
+   "n": 147,
+   "q": "python input function hindi",
+   "s": [
+    "input in python",
+    "इनपुट",
+    "python user input hindi"
+   ]
+  },
+  {
+   "n": 148,
+   "q": "python input variable me store",
+   "s": [
+    "input to variable python",
+    "जवाब डिब्बे में",
+    "python input example"
+   ]
+  },
+  {
+   "n": 149,
+   "q": "python input print greeting",
+   "s": [
+    "python string concatenation",
+    "नमस्ते",
+    "python input output"
+   ]
+  },
+  {
+   "n": 150,
+   "q": "python int input hindi",
+   "s": [
+    "int() python",
+    "संख्या पूछना",
+    "type conversion python hindi"
+   ]
+  },
+  {
+   "n": 151,
+   "q": "python calculator program hindi",
+   "s": [
+    "add two numbers python",
+    "कैलकुलेटर",
+    "simple calculator python"
+   ]
+  },
+  {
+   "n": 152,
+   "q": "python age calculator program",
+   "s": [
+    "birth year python program",
+    "उम्र",
+    "python input math"
+   ]
+  },
+  {
+   "n": 153,
+   "q": "python string concatenation error",
+   "s": [
+    "\"5\"+\"3\" python",
+    "उलझन",
+    "python type error"
+   ]
+  },
+  {
+   "n": 154,
+   "q": "python input output program hindi",
+   "s": [
+    "interactive program python",
+    "सवाल जवाब",
+    "python beginner program"
+   ]
+  },
+  {
+   "n": 155,
+   "q": "python input practice questions hindi",
+   "s": [
+    "python exercises beginners",
+    "अभ्यास",
+    "python practice"
+   ]
+  },
+  {
+   "n": 156,
+   "q": "python if statement hindi",
+   "s": [
+    "if in python",
+    "अगर तो",
+    "python if else tutorial hindi"
+   ]
+  },
+  {
+   "n": 157,
+   "q": "python comparison operator == hindi",
+   "s": [
+    "= vs == python",
+    "बराबरी",
+    "python equal to operator"
+   ]
+  },
+  {
+   "n": 158,
+   "q": "python if else hindi",
+   "s": [
+    "if else python example",
+    "पास फ़ेल",
+    "python if else program"
+   ]
+  },
+  {
+   "n": 159,
+   "q": "python comparison operators hindi",
+   "s": [
+    "greater than less than python",
+    "छोटा बड़ा",
+    "relational operators python"
+   ]
+  },
+  {
+   "n": 160,
+   "q": "python elif hindi",
+   "s": [
+    "if elif else python",
+    "कई रास्ते",
+    "python elif example"
+   ]
+  },
+  {
+   "n": 161,
+   "q": "python indentation hindi",
+   "s": [
+    "indentation error python",
+    "हाशिया",
+    "python indent rules"
+   ]
+  },
+  {
+   "n": 162,
+   "q": "python and or operators hindi",
+   "s": [
+    "logical operators python",
+    "दो शर्तें",
+    "python and or not"
+   ]
+  },
+  {
+   "n": 163,
+   "q": "python indentation error fix",
+   "s": [
+    "IndentationError python",
+    "भटका हाशिया",
+    "python errors beginners"
+   ]
+  },
+  {
+   "n": 164,
+   "q": "python pass fail program hindi",
+   "s": [
+    "grade program python",
+    "पास फ़ेल",
+    "python if else project"
+   ]
+  },
+  {
+   "n": 165,
+   "q": "python for loop hindi",
+   "s": [
+    "for loop python tutorial",
+    "फॉर लूप",
+    "python loops hindi"
+   ]
+  },
+  {
+   "n": 166,
+   "q": "python range function hindi",
+   "s": [
+    "range() python",
+    "रेंज",
+    "python for range"
+   ]
+  },
+  {
+   "n": 167,
+   "q": "python table program for loop",
+   "s": [
+    "multiplication table python",
+    "पहाड़ा",
+    "python loop print"
+   ]
+  },
+  {
+   "n": 168,
+   "q": "python even numbers program",
+   "s": [
+    "loop with if python",
+    "सम संख्या",
+    "python even odd loop"
+   ]
+  },
+  {
+   "n": 169,
+   "q": "python while loop hindi",
+   "s": [
+    "while loop python tutorial",
+    "व्हाइल",
+    "python while example"
+   ]
+  },
+  {
+   "n": 170,
+   "q": "python sum of 1 to 100",
+   "s": [
+    "sum of numbers python loop",
+    "जोड़",
+    "gauss sum python"
+   ]
+  },
+  {
+   "n": 171,
+   "q": "python infinite loop break hindi",
+   "s": [
+    "break statement python",
+    "अनंत लूप",
+    "stop infinite loop python"
+   ]
+  },
+  {
+   "n": 172,
+   "q": "python nested loop star pattern hindi",
+   "s": [
+    "star pattern python",
+    "तारे",
+    "nested for loop python"
+   ]
+  },
+  {
+   "n": 173,
+   "q": "python while loop mistakes",
+   "s": [
+    "infinite while loop fix",
+    "कभी न रुकने वाला",
+    "python loop debugging"
+   ]
+  },
+  {
+   "n": 174,
+   "q": "python multiplication table program user input",
+   "s": [
+    "table program python",
+    "पहाड़ा छापू",
+    "python loop project"
+   ]
+  },
+  {
+   "n": 175,
+   "q": "python list hindi",
+   "s": [
+    "list in python tutorial",
+    "लिस्ट",
+    "python lists hindi"
+   ]
+  },
+  {
+   "n": 176,
+   "q": "python list index hindi",
+   "s": [
+    "list indexing python",
+    "गिनती 0 से",
+    "zero based index"
+   ]
+  },
+  {
+   "n": 177,
+   "q": "python append remove hindi",
+   "s": [
+    "list methods python",
+    "जोड़ो हटाओ",
+    "append remove list"
+   ]
+  },
+  {
+   "n": 178,
+   "q": "python list loop hindi",
+   "s": [
+    "for loop list python",
+    "हर चीज़",
+    "iterate list python"
+   ]
+  },
+  {
+   "n": 179,
+   "q": "python len function hindi",
+   "s": [
+    "len() python",
+    "कितनी चीज़ें",
+    "length of list python"
+   ]
+  },
+  {
+   "n": 180,
+   "q": "python string hindi",
+   "s": [
+    "strings in python tutorial",
+    "स्ट्रिंग",
+    "string indexing python"
+   ]
+  },
+  {
+   "n": 181,
+   "q": "python in operator list hindi",
+   "s": [
+    "check item in list python",
+    "सूची में है",
+    "membership operator python"
+   ]
+  },
+  {
+   "n": 182,
+   "q": "python sort list hindi",
+   "s": [
+    "sort() python",
+    "क्रम",
+    "sorting list python"
+   ]
+  },
+  {
+   "n": 183,
+   "q": "python index error hindi",
+   "s": [
+    "IndexError list index out of range",
+    "सीमा के बाहर",
+    "python list error"
+   ]
+  },
+  {
+   "n": 184,
+   "q": "python shopping list program hindi",
+   "s": [
+    "list project python",
+    "ख़रीदारी सूची",
+    "python list practice"
+   ]
+  },
+  {
+   "n": 185,
+   "q": "python function hindi",
+   "s": [
+    "def in python",
+    "फ़ंक्शन",
+    "python functions tutorial hindi"
+   ]
+  },
+  {
+   "n": 186,
+   "q": "python function call hindi",
+   "s": [
+    "calling a function python",
+    "बुलाना",
+    "define and call function"
+   ]
+  },
+  {
+   "n": 187,
+   "q": "python function parameters hindi",
+   "s": [
+    "arguments python",
+    "पैरामीटर",
+    "function with parameters python"
+   ]
+  },
+  {
+   "n": 188,
+   "q": "python return statement hindi",
+   "s": [
+    "return in python",
+    "रिटर्न",
+    "function return value"
+   ]
+  },
+  {
+   "n": 189,
+   "q": "python print vs return hindi",
+   "s": [
+    "difference print return",
+    "दिखाना थमाना",
+    "return vs print python"
+   ]
+  },
+  {
+   "n": 190,
+   "q": "python function reuse code hindi",
+   "s": [
+    "DRY principle code",
+    "दोहराव कम",
+    "why use functions"
+   ]
+  },
+  {
+   "n": 191,
+   "q": "python modular programming functions hindi",
+   "s": [
+    "break program into functions",
+    "टुकड़े",
+    "python program structure"
+   ]
+  },
+  {
+   "n": 192,
+   "q": "python function errors hindi",
+   "s": [
+    "function not called python",
+    "भटका return",
+    "python function mistakes"
+   ]
+  },
+  {
+   "n": 193,
+   "q": "python functions practice programs hindi",
+   "s": [
+    "function examples python",
+    "पुर्ज़े",
+    "python function exercises"
+   ]
+  },
+  {
+   "n": 194,
+   "q": "python number guessing game hindi",
+   "s": [
+    "guess the number python",
+    "खेल का नक़्शा",
+    "python game project hindi"
+   ]
+  },
+  {
+   "n": 195,
+   "q": "python random module hindi",
+   "s": [
+    "random randint python",
+    "रैंडम",
+    "random number python"
+   ]
+  },
+  {
+   "n": 196,
+   "q": "python guessing game input",
+   "s": [
+    "input in game python",
+    "खिलाड़ी से पूछो",
+    "python game input"
+   ]
+  },
+  {
+   "n": 197,
+   "q": "python guessing game if elif else",
+   "s": [
+    "higher lower game python",
+    "ऊपर नीचे",
+    "python if elif game"
+   ]
+  },
+  {
+   "n": 198,
+   "q": "python game loop while",
+   "s": [
+    "while loop game python",
+    "बार बार मौक़ा",
+    "python game loop"
+   ]
+  },
+  {
+   "n": 199,
+   "q": "python count attempts guessing game",
+   "s": [
+    "counter variable python",
+    "कोशिशें गिनो",
+    "python counter"
+   ]
+  },
+  {
+   "n": 200,
+   "q": "python game with functions",
+   "s": [
+    "functions in game python",
+    "पुर्ज़ों में बाँटो",
+    "python clean code"
+   ]
+  },
+  {
+   "n": 201,
+   "q": "python play again loop",
+   "s": [
+    "replay game python",
+    "फिर खेलें",
+    "python game ending"
+   ]
+  },
+  {
+   "n": 202,
+   "q": "python comments hindi",
+   "s": [
+    "comments in python",
+    "टिप्पणी",
+    "python code comments"
+   ]
+  },
+  {
+   "n": 203,
+   "q": "python beginner certificate course hindi",
+   "s": [
+    "python course complete",
+    "प्रोग्रामर",
+    "python next steps"
+   ]
+  },
+  {
+   "n": 204,
+   "q": "programming basics revision hindi",
+   "s": [
+    "coding concepts summary",
+    "दोहराई",
+    "programming fundamentals recap"
+   ]
+  },
+  {
+   "n": 205,
+   "q": "programming languages list and uses hindi",
+   "s": [
+    "which programming language to learn",
+    "भाषाओं का परिवार",
+    "types of programming languages"
+   ]
+  },
+  {
+   "n": 206,
+   "q": "python uses ai data science hindi",
+   "s": [
+    "python for ai hindi",
+    "पाइथन आगे",
+    "python career hindi"
+   ]
+  },
+  {
+   "n": 207,
+   "q": "javascript kya hai hindi",
+   "s": [
+    "javascript for beginners hindi",
+    "जावास्क्रिप्ट",
+    "javascript introduction"
+   ]
+  },
+  {
+   "n": 208,
+   "q": "scratch programming kya hai hindi",
+   "s": [
+    "scratch for kids hindi",
+    "स्क्रैच",
+    "scratch jr app"
+   ]
+  },
+  {
+   "n": 209,
+   "q": "sql kya hai hindi",
+   "s": [
+    "database sql basics hindi",
+    "एसक्यूएल",
+    "sql for beginners"
+   ]
+  },
+  {
+   "n": 210,
+   "q": "excel formulas hindi",
+   "s": [
+    "excel basic formulas",
+    "एक्सेल सूत्र",
+    "excel for office work hindi"
+   ]
+  },
+  {
+   "n": 211,
+   "q": "c language kya hai hindi",
+   "s": [
+    "c programming introduction hindi",
+    "सी भाषा",
+    "embedded c iot"
+   ]
+  },
+  {
+   "n": 212,
+   "q": "android app kaise banaye kotlin java hindi",
+   "s": [
+    "kotlin for beginners hindi",
+    "ऐप बनाना",
+    "android development hindi"
+   ]
+  },
+  {
+   "n": 213,
+   "q": "prompt engineering hindi",
+   "s": [
+    "how to write ai prompts",
+    "प्रॉम्प्ट",
+    "chatgpt prompt tips hindi"
+   ]
+  },
+  {
+   "n": 214,
+   "q": "free coding courses online hindi",
+   "s": [
+    "best free resources learn coding",
+    "मुफ़्त सीखना",
+    "free programming learning websites"
+   ]
+  },
+  {
+   "n": 215,
+   "q": "coding career options hindi",
+   "s": [
+    "jobs after learning coding",
+    "कमाई के द्वार",
+    "freelancing coding hindi"
+   ]
+  },
+  {
+   "n": 216,
+   "q": "small business website kaise banaye",
+   "s": [
+    "local shop website",
+    "पहला काम",
+    "freelance website for shop"
+   ]
+  },
+  {
+   "n": 217,
+   "q": "dca course kya hai hindi",
+   "s": [
+    "computer courses after 10th",
+    "आगे का रास्ता",
+    "computer certificate courses hindi"
+   ]
+  },
+  {
+   "n": 218,
+   "q": "programming career motivation hindi",
+   "s": [
+    "coding journey motivation",
+    "अपना हुनर",
+    "village to world coding"
+   ]
+  }
+ ]
+}
