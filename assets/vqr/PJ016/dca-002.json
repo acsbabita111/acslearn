@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-002",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "EsEUaRQ61B0",
+   "title": "कंप्यूटर के अद्भुत उपयोग | आधुनिक जीवन में भूमिका | Computer ke Upyog",
+   "channel": "Yash Computer Classes",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "oDIIkAHlM7w",
+   "title": "जीवन में कंप्यूटर की उपयोगिता हिंदी निबंध। jeevan mein computer ki upyogita। कंप्यूटर पर हिंदी निबंध",
+   "channel": "Shandar Study",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "3ZfAgO_y7LY",
+   "title": "Uses of Computer in Daily Life | कंप्यूटर के दैनिक जीवन में उपयोग | Computer Knowledge in Hindi.",
+   "channel": "Bretail India",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "xk9FNt-ZinM",
+   "title": "Computer क्या है? | कंप्यूटर की पूरी जानकारी हिंदी में",
+   "channel": "Infomax Computer Academy",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "MddcK8OhXUI",
+   "title": "Computer ka upyog kha kha kiya jata hai hindi me | कंप्यूटर का उपयोग | Computer ka upyog",
+   "channel": "Yado Pande Official ",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLmjX6oqX4Q",
+   "title": "कंप्यूटर पर निबंध हिंदी में | computer par nibandh hindi mein | Essay on Computer in Hindi | lekh",
+   "channel": "Surendra Study Store",
+   "duration_sec": 487,
+   "made_for_kids": false
+  }
+ ]
+}
