@@ -30,6 +30,10 @@ const DATA_DIR = path.join(__dirname, "data");
 
 /* ---------- 24 MG-टुकड़े + साझा-फ़ाइल जोड़ना (v1.1 विभाजन) ---------- */
 const { LEAD, MG_INTRO } = require(path.join(DATA_DIR, "udyam_intro_shared.js"));
+/* 29-Nov-2026 (सेक्टर-सुधार): सेक्टर-परिचय में "N अलग-अलग उद्यम" की गिनती हाथ की नहीं, कार्ड-सूची से (assets/udyam_data.js) */
+const CARD_MG = {};
+new Function(fs.readFileSync(path.join(ROOT, "assets/udyam_data.js"), "utf8") + ";return ALL_SECTORS;")().forEach((c) => { CARD_MG[c.mg] = (CARD_MG[c.mg] || 0) + 1; });
+const liveBody = (g, body) => String(body || "").replace(/\d+ अलग-अलग उद्यम/g, (CARD_MG[g] || 0) + " अलग-अलग उद्यम");
 const UDYAM_INTRO = {};
 for (let mg = 1; mg <= 24; mg++) {
   const mgTag = String(mg).padStart(2, "0");
@@ -176,15 +180,25 @@ function buildBody(n, udy){
   const ctaAfter = buildCtaAfter(n, udy, loadCourses(n));
   const secsHtml = SEC_LABELS.map(([key, label]) => {
     let html = udy.parts[key];
-    if (!html && mg && MG_SHARED_KEYS.indexOf(key) >= 0) html = mg[key];
+    /* 29-Nov-2026 (सेक्टर-सुधार): जिस प्रविष्टि पर mg_saajha:false हो, वह सेक्टर की साझा सूची (बाज़ार, बड़े नाम) नहीं लेती।
+       ऐसा उन पन्नों पर है जो पहले बिना साझा सूची के बने थे और नए सेक्टर की सूची जुड़ने से शब्द-सीमा (4800) पार करते (suchi_factory.js) */
+    if (!html && mg && MG_SHARED_KEYS.indexOf(key) >= 0 && udy.mg_saajha !== false) html = mg[key];
     if (!html) return "";
+    /* 29-Nov-2026 (स्वतंत्र ऑडिट F4): saajha_srot = इस प्रविष्टि की «बाज़ार/बड़े नाम» झलक किस सेक्टर की साझा झलक है।
+       उद्यम का सेक्टर बदला, पर नए सेक्टर की अपनी झलक अभी बनी नहीं: पन्ना साफ़ बताता है कि यह किस सेक्टर की है। */
+    if (udy.saajha_srot && udy.saajha_srot !== udy.mg && MG_SHARED_KEYS.indexOf(key) >= 0 && udy.parts[key]) {
+      const sn = (g) => ((MG_LABEL[g] && MG_LABEL[g].n) || ("सेक्टर " + g));
+      html = '<p class="udy-note"><b>ध्यान दें:</b> ' + (key === "bazar"
+        ? "नीचे की बाज़ार-झलक «" + sn(udy.saajha_srot) + "» सेक्टर की साझा झलक है। यह उद्यम अब «" + sn(udy.mg) + "» सेक्टर में है। उस सेक्टर की अपनी बाज़ार-झलक अभी बन रही है।"
+        : "यह सूची भी «" + sn(udy.saajha_srot) + "» सेक्टर की है। «" + sn(udy.mg) + "» सेक्टर के अपने बड़े नाम अभी जुड़ रहे हैं।") + "</p>\n" + html;
+    }
     const cta = ctaAfter[key] || "";
     return '<section class="udy-sec">\n<h2>' + label + "</h2>\n" + html + cta + "\n</section>";
   }).join("\n\n");
 
   const mgBlock = mg
     ? '<section class="udy-sec udy-mg">\n<h2>यह किस बड़े समूह (Master Group) में आता है</h2>\n' +
-      "<p><b>" + mg.name + "</b></p>\n" + mg.body + "\n</section>\n\n"
+      "<p><b>" + mg.name + "</b></p>\n" + liveBody(udy.mg, mg.body) + "\n</section>\n\n"
     : "";
 
   return '\n<article class="lsn-wrap udy-wrap">\n' +

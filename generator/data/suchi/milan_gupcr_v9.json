@@ -1,0 +1,1903 @@
+{
+ "naam": "मिलान-रिकॉर्ड: GUPCR v9 के 269 नए नाम",
+ "version": "1.0",
+ "date": "2026-11-29",
+ "niyam": [
+  "samaan = वही चीज़, दूसरा नाम: पुराना नंबर। naya = नई चीज़: नया नंबर (953 से)।",
+  "फ़ैसला Claude का (Founder का नियम, 29-Nov-2026 शाम); हर नाम का स्रोत-पंक्ति नंबर साथ में।"
+ ],
+ "srot": {
+  "file": "ACS-GUPCR-ODOP-v9-Skill-Education-Aligned-Master.xlsx",
+  "sha256": "786028dd0fd16dc62148965bc100265fb2058413c34c51952166c069a9a8691f",
+  "rows": "U0952 से U1220 (उस फ़ाइल के ये U-नंबर पक्के नहीं थे)"
+ },
+ "milan": [
+  {
+   "srot": "U0952",
+   "h": "प्याज़ एवं लहसुन",
+   "e": "Onion and Garlic",
+   "faisla": "naya",
+   "serial": 953
+  },
+  {
+   "srot": "U0953",
+   "h": "हरी सब्ज़ियाँ (परवल/भिंडी/बैंगन/लौकी)",
+   "e": "Green Vegetables (Pointed Gourd, Okra, Brinjal, Bottle Gourd)",
+   "faisla": "naya",
+   "serial": 954
+  },
+  {
+   "srot": "U0954",
+   "h": "गोभी एवं पत्तागोभी",
+   "e": "Cauliflower and Cabbage",
+   "faisla": "naya",
+   "serial": 955
+  },
+  {
+   "srot": "U0955",
+   "h": "हरी मटर एवं सेम",
+   "e": "Green Peas and Beans",
+   "faisla": "naya",
+   "serial": 956
+  },
+  {
+   "srot": "U0956",
+   "h": "ओल (जिमीकंद) एवं अरबी",
+   "e": "Elephant Foot Yam and Taro",
+   "faisla": "naya",
+   "serial": 957
+  },
+  {
+   "srot": "U0957",
+   "h": "लीची (शाही/चाइना)",
+   "e": "Litchi (Shahi and China)",
+   "faisla": "naya",
+   "serial": 958
+  },
+  {
+   "srot": "U0958",
+   "h": "अमरूद एवं पपीता",
+   "e": "Guava and Papaya",
+   "faisla": "naya",
+   "serial": 959
+  },
+  {
+   "srot": "U0959",
+   "h": "मखाना (कच्चा गुड़ी व लावा)",
+   "e": "Makhana (Fox Nut, raw and popped)",
+   "faisla": "naya",
+   "serial": 960
+  },
+  {
+   "srot": "U0960",
+   "h": "मसाले (हल्दी/अदरक/धनिया/मिर्च)",
+   "e": "Spices (Turmeric, Ginger, Coriander, Chilli)",
+   "faisla": "naya",
+   "serial": 961
+  },
+  {
+   "srot": "U0961",
+   "h": "फूल एवं नर्सरी पौधे (गेंदा/गुलाब/फलदार पौधे)",
+   "e": "Flowers and Nursery Plants (Marigold, Rose, Fruit Saplings)",
+   "faisla": "samaan",
+   "serial": 64
+  },
+  {
+   "srot": "U0962",
+   "h": "दही, पनीर, देसी घी एवं खोआ",
+   "e": "Curd, Paneer, Desi Ghee and Khoa",
+   "faisla": "samaan",
+   "serial": 53
+  },
+  {
+   "srot": "U0963",
+   "h": "वर्मी कम्पोस्ट (केंचुआ खाद) व गोबर उपले",
+   "e": "Vermicompost and Cow-Dung Cakes",
+   "faisla": "naya",
+   "serial": 962
+  },
+  {
+   "srot": "U0964",
+   "h": "फसल कटाई/रोपाई मजदूर एवं दवा छिड़काव",
+   "e": "Farm Labour (Harvesting, Transplanting) and Pesticide Spraying",
+   "faisla": "naya",
+   "serial": 963
+  },
+  {
+   "srot": "U0965",
+   "h": "राजमिस्त्री (मेसन)",
+   "e": "Mason",
+   "faisla": "naya",
+   "serial": 1024
+  },
+  {
+   "srot": "U0966",
+   "h": "टाइल्स एवं मार्बल मिस्त्री",
+   "e": "Tiles and Marble Mason",
+   "faisla": "naya",
+   "serial": 1025
+  },
+  {
+   "srot": "U0967",
+   "h": "प्लंबर (नल व पाइप फिटिंग)",
+   "e": "Plumber (Tap and Pipe Fitting)",
+   "faisla": "naya",
+   "serial": 1026
+  },
+  {
+   "srot": "U0968",
+   "h": "बढ़ई (कारपेंटर - दरवाज़ा/खिड़की फिटिंग)",
+   "e": "Carpenter (Door and Window Fitting)",
+   "faisla": "naya",
+   "serial": 1027
+  },
+  {
+   "srot": "U0969",
+   "h": "वेल्डर (लोहे का गेट व ग्रिल मिस्त्री)",
+   "e": "Welder (Iron Gate and Grill)",
+   "faisla": "naya",
+   "serial": 1028
+  },
+  {
+   "srot": "U0970",
+   "h": "शटरिंग एवं सरिया बाइंडिंग मिस्त्री",
+   "e": "Shuttering and Steel-Bar Binding Mason",
+   "faisla": "naya",
+   "serial": 1029
+  },
+  {
+   "srot": "U0971",
+   "h": "पीओपी (POP) एवं फॉल सीलिंग मिस्त्री",
+   "e": "POP and False Ceiling Mason",
+   "faisla": "naya",
+   "serial": 1030
+  },
+  {
+   "srot": "U0972",
+   "h": "बोरिंग एवं चापाकल मिस्त्री",
+   "e": "Boring and Hand-Pump Mechanic",
+   "faisla": "naya",
+   "serial": 1031
+  },
+  {
+   "srot": "U0973",
+   "h": "ग्लास एवं एल्युमिनियम फिटिंग मिस्त्री",
+   "e": "Glass and Aluminium Fitting",
+   "faisla": "naya",
+   "serial": 1032
+  },
+  {
+   "srot": "U0974",
+   "h": "मकान ठेकेदार (टर्नकी निर्माण)",
+   "e": "House Contractor (Turnkey Construction)",
+   "faisla": "samaan",
+   "serial": 163
+  },
+  {
+   "srot": "U0975",
+   "h": "लाल ईंट एवं फ्लाई ऐश ईंट",
+   "e": "Red Brick and Fly Ash Brick",
+   "faisla": "samaan",
+   "serial": 565
+  },
+  {
+   "srot": "U0976",
+   "h": "मकान नक्शा एवं अमीन (भूमि मापी) सेवा",
+   "e": "House Map Drawing and Land Survey (Amin)",
+   "faisla": "samaan",
+   "serial": 400
+  },
+  {
+   "srot": "U0977",
+   "h": "माली (बागवानी एवं लॉन देखभाल)",
+   "e": "Gardener (Gardening and Lawn Care)",
+   "faisla": "samaan",
+   "serial": 172
+  },
+  {
+   "srot": "U0978",
+   "h": "चौकीदार / सिक्योरिटी गार्ड",
+   "e": "Watchman and Security Guard",
+   "faisla": "samaan",
+   "serial": 892
+  },
+  {
+   "srot": "U0979",
+   "h": "घर एवं पानी टंकी की डीप क्लीनिंग",
+   "e": "Deep Cleaning of House and Water Tank",
+   "faisla": "samaan",
+   "serial": 758
+  },
+  {
+   "srot": "U0980",
+   "h": "मेहंदी आर्टिस्ट (होम सर्विस)",
+   "e": "Mehndi Artist (Home Service)",
+   "faisla": "naya",
+   "serial": 1084
+  },
+  {
+   "srot": "U0981",
+   "h": "ब्यूटीशियन, मेकअप आर्टिस्ट एवं नाई",
+   "e": "Beautician, Make-up Artist and Barber",
+   "faisla": "samaan",
+   "serial": 755
+  },
+  {
+   "srot": "U0982",
+   "h": "लेडीज़ टेलर (ब्लाउज़, सूट, लहंगा सिलाई)",
+   "e": "Ladies Tailor (Blouse, Suit, Lehenga)",
+   "faisla": "naya",
+   "serial": 1039
+  },
+  {
+   "srot": "U0983",
+   "h": "जेंट्स टेलर (शर्ट, पैंट, कुर्ता सिलाई)",
+   "e": "Gents Tailor (Shirt, Pant, Kurta)",
+   "faisla": "naya",
+   "serial": 1040
+  },
+  {
+   "srot": "U0984",
+   "h": "कपड़े पर कढ़ाई, पिको एवं फॉल काम",
+   "e": "Embroidery, Pico and Fall Work on Cloth",
+   "faisla": "naya",
+   "serial": 1041
+  },
+  {
+   "srot": "U0985",
+   "h": "भागलपुरी सिल्क साड़ी, दुपट्टा एवं कपड़ा",
+   "e": "Bhagalpuri Silk Saree, Dupatta and Cloth",
+   "faisla": "naya",
+   "serial": 1042
+  },
+  {
+   "srot": "U0986",
+   "h": "स्कूल यूनिफॉर्म (जीविका / SHG सिलाई)",
+   "e": "School Uniform (made by Jeevika and Self-Help Groups)",
+   "faisla": "samaan",
+   "serial": 208
+  },
+  {
+   "srot": "U0987",
+   "h": "सिले हुए पेटीकोट, नाइटी एवं कुर्ती",
+   "e": "Stitched Petticoat, Nightie and Kurti",
+   "faisla": "naya",
+   "serial": 1043
+  },
+  {
+   "srot": "U0988",
+   "h": "हाथ से बुने ऊनी स्वेटर, टोपी एवं मोज़े",
+   "e": "Hand-Knitted Woollen Sweater, Cap and Socks",
+   "faisla": "samaan",
+   "serial": 199
+  },
+  {
+   "srot": "U0989",
+   "h": "मिट्टी के कुल्हड़, मटका, सुराही व हांडी",
+   "e": "Clay Kulhad, Pot, Surahi and Handi",
+   "faisla": "samaan",
+   "serial": 493
+  },
+  {
+   "srot": "U0990",
+   "h": "टेराकोटा की मूर्तियाँ एवं सजावटी सामान",
+   "e": "Terracotta Idols and Decor Items",
+   "faisla": "naya",
+   "serial": 1121
+  },
+  {
+   "srot": "U0991",
+   "h": "बांस का सूप, डलिया (दौरा) एवं टोकरी",
+   "e": "Bamboo Soop, Basket (Daura) and Tokri",
+   "faisla": "naya",
+   "serial": 1122
+  },
+  {
+   "srot": "U0992",
+   "h": "बांस का पंखा (बेना), चटाई एवं सीढ़ी",
+   "e": "Bamboo Hand-Fan (Bena), Mat and Ladder",
+   "faisla": "naya",
+   "serial": 1123
+  },
+  {
+   "srot": "U0993",
+   "h": "सिक्की घास के डब्बे, खिलौने व सजावट",
+   "e": "Sikki Grass Boxes, Toys and Decor",
+   "faisla": "naya",
+   "serial": 1124
+  },
+  {
+   "srot": "U0994",
+   "h": "लकड़ी की चारपाई (खटिया), चौकी व पीढ़ा",
+   "e": "Wooden Charpai (Khatiya), Chowki and Peedha",
+   "faisla": "naya",
+   "serial": 1125
+  },
+  {
+   "srot": "U0995",
+   "h": "मधुबनी (मिथिला) पेंटिंग (कागज़/कपड़ा/दीवार)",
+   "e": "Madhubani (Mithila) Painting (paper, cloth, wall)",
+   "faisla": "samaan",
+   "serial": 497
+  },
+  {
+   "srot": "U0996",
+   "h": "टिकुली कला एवं मंजूषा कला (भागलपुर)",
+   "e": "Tikuli Art and Manjusha Art (Bhagalpur)",
+   "faisla": "naya",
+   "serial": 1126
+  },
+  {
+   "srot": "U0997",
+   "h": "पत्थर की मूर्तियाँ, सिल-बट्टा एवं ओखली",
+   "e": "Stone Idols, Sil-Batta and Okhli",
+   "faisla": "samaan",
+   "serial": 500
+  },
+  {
+   "srot": "U0998",
+   "h": "चना एवं मक्का सत्तू (शुद्ध घरेलू)",
+   "e": "Gram and Maize Sattu (home made)",
+   "faisla": "naya",
+   "serial": 999
+  },
+  {
+   "srot": "U0999",
+   "h": "कतरनी चूड़ा एवं मुरही (भुजा)",
+   "e": "Katarni Chura (flattened rice) and Murhi (puffed rice)",
+   "faisla": "naya",
+   "serial": 1000
+  },
+  {
+   "srot": "U1000",
+   "h": "देसी गुड़ (भेली एवं पाउडर)",
+   "e": "Desi Jaggery (block and powder)",
+   "faisla": "naya",
+   "serial": 1001
+  },
+  {
+   "srot": "U1001",
+   "h": "घर का अचार (आम/नींबू/मिर्च/कटहल/लहसुन)",
+   "e": "Homemade Pickle (Mango, Lemon, Chilli, Jackfruit, Garlic)",
+   "faisla": "samaan",
+   "serial": 61
+  },
+  {
+   "srot": "U1002",
+   "h": "पापड़, अदौरी (बड़ी) एवं तिलोड़ी",
+   "e": "Papad, Adauri (Wadi) and Tilauri",
+   "faisla": "naya",
+   "serial": 1002
+  },
+  {
+   "srot": "U1003",
+   "h": "पिसे हुए शुद्ध मसाले (हल्दी/धनिया/मिर्च)",
+   "e": "Ground Pure Spices (Turmeric, Coriander, Chilli)",
+   "faisla": "samaan",
+   "serial": 62
+  },
+  {
+   "srot": "U1004",
+   "h": "ठेकुआ, खाजा एवं अनरसा (पारंपरिक मिष्ठान)",
+   "e": "Thekua, Khaja and Anarsa (traditional sweets)",
+   "faisla": "naya",
+   "serial": 1003
+  },
+  {
+   "srot": "U1005",
+   "h": "तिलकुट एवं लाई (चूड़ा/मुरही/तिल)",
+   "e": "Tilkut and Lai (Chura, Murhi, Til)",
+   "faisla": "naya",
+   "serial": 1004
+  },
+  {
+   "srot": "U1006",
+   "h": "गुजिया (पिड़किया), पेड़ा एवं लड्डू",
+   "e": "Gujiya (Pidkiya), Peda and Laddu",
+   "faisla": "naya",
+   "serial": 1005
+  },
+  {
+   "srot": "U1007",
+   "h": "घर का ताज़ा टिफिन एवं दीदी की रसोई थाली",
+   "e": "Fresh Home Tiffin and Didi-ki-Rasoi Thali",
+   "faisla": "naya",
+   "serial": 1085
+  },
+  {
+   "srot": "U1008",
+   "h": "हलवाई एवं शादी-श्राद्ध कैटरिंग सेवा",
+   "e": "Halwai and Wedding or Shraddh Catering",
+   "faisla": "samaan",
+   "serial": 416
+  },
+  {
+   "srot": "U1009",
+   "h": "रोस्टेड मखाना स्नैक्स एवं नमकीन",
+   "e": "Roasted Makhana Snacks and Namkeen",
+   "faisla": "naya",
+   "serial": 1006
+  },
+  {
+   "srot": "U1010",
+   "h": "प्रिंटर एवं फोटोकॉपी मशीन रिपेयर व टोनर रिफिलिंग",
+   "e": "Printer and Photocopier Repair, Toner Refilling",
+   "faisla": "naya",
+   "serial": 1049
+  },
+  {
+   "srot": "U1011",
+   "h": "टू-व्हीलर (बाइक एवं स्कूटी) मैकेनिक",
+   "e": "Two-Wheeler (Bike and Scooty) Mechanic",
+   "faisla": "naya",
+   "serial": 1086
+  },
+  {
+   "srot": "U1012",
+   "h": "पंखा, कूलर एवं हीटर रिपेयर",
+   "e": "Fan, Cooler and Heater Repair",
+   "faisla": "naya",
+   "serial": 1087
+  },
+  {
+   "srot": "U1013",
+   "h": "वाशिंग मशीन एवं माइक्रोवेव रिपेयर",
+   "e": "Washing Machine and Microwave Repair",
+   "faisla": "naya",
+   "serial": 1088
+  },
+  {
+   "srot": "U1014",
+   "h": "आरओ (RO) वॉटर प्यूरीफायर इंस्टॉलेशन व रिपेयर",
+   "e": "RO Water Purifier Installation and Repair",
+   "faisla": "naya",
+   "serial": 1089
+  },
+  {
+   "srot": "U1015",
+   "h": "टीवी (LED/LCD) एवं डीटीएच (DTH) फिटिंग व रिपेयर",
+   "e": "TV (LED, LCD) and DTH Fitting and Repair",
+   "faisla": "naya",
+   "serial": 1090
+  },
+  {
+   "srot": "U1016",
+   "h": "सिलाई मशीन रिपेयर एवं सर्विसिंग",
+   "e": "Sewing Machine Repair and Servicing",
+   "faisla": "naya",
+   "serial": 1091
+  },
+  {
+   "srot": "U1017",
+   "h": "इन्वटर एवं बैटरी इंस्टॉलेशन व रिपेयर",
+   "e": "Inverter and Battery Installation and Repair",
+   "faisla": "naya",
+   "serial": 1092
+  },
+  {
+   "srot": "U1018",
+   "h": "सीसीटीवी (CCTV) कैमरा एवं बायोमेट्रिक इंस्टॉलेशन",
+   "e": "CCTV Camera and Biometric Installation",
+   "faisla": "samaan",
+   "serial": 893
+  },
+  {
+   "srot": "U1019",
+   "h": "ताला-चाबी एवं जूता-बैग (मोची) रिपेयर",
+   "e": "Lock-and-Key and Shoe-Bag Repair (Cobbler)",
+   "faisla": "samaan",
+   "serial": 768
+  },
+  {
+   "srot": "U1020",
+   "h": "निजी कार एवं टैक्सी ड्राइवर (लोकल व आउटस्टेशन)",
+   "e": "Private Car and Taxi Driver (local and outstation)",
+   "faisla": "samaan",
+   "serial": 310
+  },
+  {
+   "srot": "U1021",
+   "h": "पिकअप, मैजिक एवं छोटा हाथी (माल ढुलाई)",
+   "e": "Pickup, Magic and Chhota Hathi (goods transport)",
+   "faisla": "naya",
+   "serial": 1052
+  },
+  {
+   "srot": "U1022",
+   "h": "अंतर्राष्ट्रीय कमर्शियल ड्राइवर (गल्फ / विदेश)",
+   "e": "International Commercial Driver (Gulf and abroad)",
+   "faisla": "naya",
+   "serial": 1053
+  },
+  {
+   "srot": "U1023",
+   "h": "ठेला चालक एवं पल्लेदार (लोडिंग-अनलोडिंग मजदूर)",
+   "e": "Handcart Puller and Porter (loading and unloading)",
+   "faisla": "naya",
+   "serial": 1054
+  },
+  {
+   "srot": "U1024",
+   "h": "स्कूल बस एवं वैन ड्राइवर",
+   "e": "School Bus and Van Driver",
+   "faisla": "naya",
+   "serial": 1055
+  },
+  {
+   "srot": "U1025",
+   "h": "नाव चालक एवं नदी पार माल ढुलाई (मल्लाह)",
+   "e": "Boatman and River-Crossing Goods Transport (Mallah)",
+   "faisla": "samaan",
+   "serial": 332
+  },
+  {
+   "srot": "U1026",
+   "h": "पत्तल एवं दोना (सखुआ, केला पत्ता व पेपर)",
+   "e": "Leaf Plates and Bowls (Sal leaf, banana leaf, paper)",
+   "faisla": "naya",
+   "serial": 1007
+  },
+  {
+   "srot": "U1027",
+   "h": "झाड़ू (फूल झाड़ू एवं नारियल सींक झाड़ू)",
+   "e": "Broom (Grass Broom and Coconut-Stick Broom)",
+   "faisla": "naya",
+   "serial": 1008
+  },
+  {
+   "srot": "U1028",
+   "h": "फिनाइल, टॉयलेट क्लीनर एवं हैंडवाश",
+   "e": "Phenyl, Toilet Cleaner and Handwash",
+   "faisla": "samaan",
+   "serial": 547
+  },
+  {
+   "srot": "U1029",
+   "h": "सैनिटरी पैड (जीविका / महिला समूह निर्मित)",
+   "e": "Sanitary Pads (made by Jeevika and women groups)",
+   "faisla": "samaan",
+   "serial": 549
+  },
+  {
+   "srot": "U1030",
+   "h": "स्कूल कॉपी, रजिस्टर एवं नोटबुक",
+   "e": "School Notebooks, Registers and Copies",
+   "faisla": "naya",
+   "serial": 1009
+  },
+  {
+   "srot": "U1031",
+   "h": "कागज़ के लिफाफे एवं पेपर बैग",
+   "e": "Paper Envelopes and Paper Bags",
+   "faisla": "samaan",
+   "serial": 553
+  },
+  {
+   "srot": "U1032",
+   "h": "चप्पल एवं हवाई स्लीपर (ग्रामीण इकाई)",
+   "e": "Chappal and Hawai Slippers (rural unit)",
+   "faisla": "samaan",
+   "serial": 214
+  },
+  {
+   "srot": "U1033",
+   "h": "रुई की बत्ती (पूजा बत्ती) एवं कपूर",
+   "e": "Cotton Wicks (Puja Batti) and Camphor",
+   "faisla": "samaan",
+   "serial": 860
+  },
+  {
+   "srot": "U1034",
+   "h": "चॉक (स्लेट/ब्लैकबोर्ड चॉक) एवं डस्टर",
+   "e": "Chalk (slate and blackboard) and Duster",
+   "faisla": "naya",
+   "serial": 1010
+  },
+  {
+   "srot": "U1035",
+   "h": "मच्छरदानी एवं कॉटन गद्दा-रजाई (धुनाई व भराई)",
+   "e": "Mosquito Net and Cotton Mattress-Quilt (carding and filling)",
+   "faisla": "naya",
+   "serial": 1044
+  },
+  {
+   "srot": "U1036",
+   "h": "गोबर से बने दीये, धूप व गमले (गौ-उत्पाद)",
+   "e": "Cow-Dung Lamps, Dhoop and Flower Pots",
+   "faisla": "naya",
+   "serial": 1011
+  },
+  {
+   "srot": "U1037",
+   "h": "होम ट्यूटर (कक्षा 1 से 12)",
+   "e": "Home Tutor (Class 1 to 12)",
+   "faisla": "naya",
+   "serial": 1116
+  },
+  {
+   "srot": "U1038",
+   "h": "स्पोकन इंग्लिश ट्रेनर (ग्रामीण व प्रवासी कामगारों हेतु)",
+   "e": "Spoken English Trainer (for rural and migrant workers)",
+   "faisla": "naya",
+   "serial": 1117
+  },
+  {
+   "srot": "U1039",
+   "h": "सिलाई, कढ़ाई एवं ब्यूटी पार्लर प्रशिक्षक",
+   "e": "Sewing, Embroidery and Beauty Parlour Trainer",
+   "faisla": "naya",
+   "serial": 1118
+  },
+  {
+   "srot": "U1040",
+   "h": "योग एवं प्राणायाम प्रशिक्षक",
+   "e": "Yoga and Pranayama Trainer",
+   "faisla": "samaan",
+   "serial": 861
+  },
+  {
+   "srot": "U1041",
+   "h": "खेलकूद एवं फिजिकल (आर्मी/पुलिस दौड़) ट्रेनर",
+   "e": "Sports and Physical Trainer (Army and Police running)",
+   "faisla": "naya",
+   "serial": 1119
+  },
+  {
+   "srot": "U1042",
+   "h": "प्री-स्कूल, प्ले स्कूल एवं क्रेच सेवा",
+   "e": "Pre-School, Play School and Creche",
+   "faisla": "samaan",
+   "serial": 442
+  },
+  {
+   "srot": "U1043",
+   "h": "लाइब्रेरी एवं सेल्फ-स्टडी रीडिंग रूम सेवा",
+   "e": "Library and Self-Study Reading Room",
+   "faisla": "naya",
+   "serial": 1120
+  },
+  {
+   "srot": "U1044",
+   "h": "CSC (कॉमन सर्विस सेंटर) एवं ऑनलाइन फॉर्म सेवा",
+   "e": "CSC (Common Service Centre) and Online Form Service",
+   "faisla": "samaan",
+   "serial": 952
+  },
+  {
+   "srot": "U1045",
+   "h": "हिंदी-अंग्रेज़ी टाइपिंग, डेटा एंट्री एवं DTP सेवा",
+   "e": "Hindi-English Typing, Data Entry and DTP",
+   "faisla": "naya",
+   "serial": 1050
+  },
+  {
+   "srot": "U1046",
+   "h": "फोटोकॉपी, प्रिंटआउट, लेमिनेशन व स्पाइरल बाइंडिंग",
+   "e": "Photocopy, Printout, Lamination and Spiral Binding",
+   "faisla": "naya",
+   "serial": 1051
+  },
+  {
+   "srot": "U1047",
+   "h": "अकाउंटिंग, GST रिटर्न एवं इनकम टैक्स (ITR) सहायक",
+   "e": "Accounting, GST Return and Income Tax (ITR) Helper",
+   "faisla": "samaan",
+   "serial": 715
+  },
+  {
+   "srot": "U1048",
+   "h": "ACS काउंसलर: सरकारी योजना एवं सब्सिडी मार्गदर्शक",
+   "e": "ACS Counselor: Government Scheme and Subsidy Guide",
+   "faisla": "naya",
+   "serial": 1139
+  },
+  {
+   "srot": "U1049",
+   "h": "ACS काउंसलर: कानूनी सलाह (वकील / पैरा-लीगल)",
+   "e": "ACS Counselor: Legal Advice (Lawyer, Para-Legal)",
+   "faisla": "naya",
+   "serial": 1131
+  },
+  {
+   "srot": "U1050",
+   "h": "ACS काउंसलर: वित्तीय, बैंक लोन एवं SHG क्रेडिट सलाह",
+   "e": "ACS Counselor: Finance, Bank Loan and SHG Credit Advice",
+   "faisla": "naya",
+   "serial": 1153
+  },
+  {
+   "srot": "U1051",
+   "h": "ACS काउंसलर: विदेश रोज़गार एवं सुरक्षित प्रवास मार्गदर्शक",
+   "e": "ACS Counselor: Foreign Jobs and Safe Migration Guide",
+   "faisla": "naya",
+   "serial": 1093
+  },
+  {
+   "srot": "U1052",
+   "h": "ACS काउंसलर: रिटायर्ड अधिकारी / शिक्षक द्वारा निःशुल्क समाज सेवा",
+   "e": "ACS Counselor: Free Social Service by Retired Officers and Teachers",
+   "faisla": "naya",
+   "serial": 1140
+  },
+  {
+   "srot": "U1053",
+   "h": "होम नर्सिंग, ड्रेसिंग एवं इंजेक्शन सेवा (ANM / नर्स)",
+   "e": "Home Nursing, Dressing and Injection Service (ANM, Nurse)",
+   "faisla": "samaan",
+   "serial": 250
+  },
+  {
+   "srot": "U1054",
+   "h": "फिजियोथेरेपी एवं हड्डी-जोड़ मालिश (होम विज़िट)",
+   "e": "Physiotherapy and Bone-Joint Massage (home visit)",
+   "faisla": "naya",
+   "serial": 1046
+  },
+  {
+   "srot": "U1055",
+   "h": "पैथोलॉजी लैब एवं होम ब्लड सैंपल कलेक्शन",
+   "e": "Pathology Lab and Home Blood Sample Collection",
+   "faisla": "naya",
+   "serial": 1047
+  },
+  {
+   "srot": "U1056",
+   "h": "पशु चिकित्सक एवं पशु मित्र (कृत्रिम गर्भाधान / टीकाकरण)",
+   "e": "Veterinary Doctor and Pashu Mitra (Artificial Insemination, Vaccination)",
+   "faisla": "naya",
+   "serial": 1048
+  },
+  {
+   "srot": "U1057",
+   "h": "शादी-विवाह फूल सजावट एवं मंडप डेकोरेशन",
+   "e": "Wedding Flower Decoration and Mandap Decoration",
+   "faisla": "naya",
+   "serial": 1094
+  },
+  {
+   "srot": "U1058",
+   "h": "बैंड-बाजा, शहनाई, घोड़ी एवं रथ सेवा",
+   "e": "Band-Baja, Shehnai, Mare and Chariot Service",
+   "faisla": "naya",
+   "serial": 1095
+  },
+  {
+   "srot": "U1059",
+   "h": "पंडित / पुरोहित / मौलवी / पादरी (पूजा-पाठ व धार्मिक अनुष्ठान)",
+   "e": "Pandit, Purohit, Maulvi, Padri (worship and religious rites)",
+   "faisla": "naya",
+   "serial": 1151
+  },
+  {
+   "srot": "U1060",
+   "h": "वेडिंग प्लानर, वेटर सप्लाई एवं इवेंट मैनेजमेंट",
+   "e": "Wedding Planner, Waiter Supply and Event Management",
+   "faisla": "samaan",
+   "serial": 760
+  },
+  {
+   "srot": "U1061",
+   "h": "शादी कार्ड, बैनर, फ्लेक्स एवं स्क्रीन प्रिंटिंग सेवा",
+   "e": "Wedding Card, Banner, Flex and Screen Printing",
+   "faisla": "naya",
+   "serial": 1096
+  },
+  {
+   "srot": "U1062",
+   "h": "किराना एवं जनरल स्टोर (राशन, तेल, दाल, नमक)",
+   "e": "Kirana and General Store (ration, oil, dal, salt)",
+   "faisla": "samaan",
+   "serial": 364
+  },
+  {
+   "srot": "U1063",
+   "h": "कबाड़ एवं स्क्रैप खरीदारी (लोहा, प्लास्टिक, रद्दी)",
+   "e": "Kabaad and Scrap Buying (iron, plastic, waste paper)",
+   "faisla": "samaan",
+   "serial": 765
+  },
+  {
+   "srot": "U1064",
+   "h": "पीने का ठंडा आरओ (RO) पानी जार सप्लाई",
+   "e": "Cold RO Drinking Water Jar Supply",
+   "faisla": "samaan",
+   "serial": 103
+  },
+  {
+   "srot": "U1065",
+   "h": "सोलर पैनल एवं रूफटॉप सोलर सिस्टम",
+   "e": "Solar Panel and Rooftop Solar System",
+   "faisla": "samaan",
+   "serial": 93
+  },
+  {
+   "srot": "U1066",
+   "h": "सोलर लालटेन, सोलर होम लाइट एवं स्ट्रीट लाइट",
+   "e": "Solar Lantern, Solar Home Light and Street Light",
+   "faisla": "naya",
+   "serial": 1128
+  },
+  {
+   "srot": "U1067",
+   "h": "इन्वटर, यूपीएस (UPS) एवं सोलर बैटरी",
+   "e": "Inverter, UPS and Solar Battery",
+   "faisla": "naya",
+   "serial": 1129
+  },
+  {
+   "srot": "U1068",
+   "h": "सोलर पैनल सफाई एवं वार्षिक मेंटेनेंस (AMC)",
+   "e": "Solar Panel Cleaning and Annual Maintenance (AMC)",
+   "faisla": "naya",
+   "serial": 1130
+  },
+  {
+   "srot": "U1069",
+   "h": "किराए का कमरा एवं लॉज (छात्रों व कामगारों हेतु)",
+   "e": "Rented Room and Lodge (for students and workers)",
+   "faisla": "naya",
+   "serial": 1064
+  },
+  {
+   "srot": "U1070",
+   "h": "किराए का मकान एवं फैमिली फ्लैट",
+   "e": "Rented House and Family Flat",
+   "faisla": "naya",
+   "serial": 1065
+  },
+  {
+   "srot": "U1071",
+   "h": "ज़मीन एवं मकान खरीद-बिक्री (प्रॉपर्टी सलाहकार)",
+   "e": "Land and House Buying-Selling (property adviser)",
+   "faisla": "samaan",
+   "serial": 390
+  },
+  {
+   "srot": "U1072",
+   "h": "पीजी (PG) एवं छात्रावास (हॉस्टल - भोजन सहित)",
+   "e": "PG and Hostel (with meals)",
+   "faisla": "naya",
+   "serial": 1066
+  },
+  {
+   "srot": "U1073",
+   "h": "विवाह भवन एवं कम्युनिटी हॉल बुकिंग",
+   "e": "Marriage Hall and Community Hall Booking",
+   "faisla": "naya",
+   "serial": 1067
+  },
+  {
+   "srot": "U1074",
+   "h": "तालाब एवं बागीचा (आम/लीची) लीज़ पर देना",
+   "e": "Pond and Orchard (Mango, Litchi) on Lease",
+   "faisla": "naya",
+   "serial": 1068
+  },
+  {
+   "srot": "U1075",
+   "h": "ज़मीन रजिस्ट्री, दाखिल-खारिज एवं कातिब (डीड राइटर)",
+   "e": "Land Registry, Mutation (Dakhil-Kharij) and Deed Writer (Katib)",
+   "faisla": "naya",
+   "serial": 1132
+  },
+  {
+   "srot": "U1076",
+   "h": "होटल, लॉज एवं गेस्ट हाउस बुकिंग",
+   "e": "Hotel, Lodge and Guest House Booking",
+   "faisla": "samaan",
+   "serial": 403
+  },
+  {
+   "srot": "U1077",
+   "h": "ढाबा, रेस्टोरेंट एवं लोकल भोजनालय",
+   "e": "Dhaba, Restaurant and Local Eatery",
+   "faisla": "samaan",
+   "serial": 414
+  },
+  {
+   "srot": "U1078",
+   "h": "टूरिस्ट गाइड (तीर्थ स्थल, ऐतिहासिक व बौद्ध सर्किट)",
+   "e": "Tourist Guide (pilgrim, historical and Buddhist circuit)",
+   "faisla": "naya",
+   "serial": 1097
+  },
+  {
+   "srot": "U1079",
+   "h": "ट्रैवल एजेंट (ट्रेन, बस एवं फ्लाइट टिकट बुकिंग)",
+   "e": "Travel Agent (train, bus and flight tickets)",
+   "faisla": "naya",
+   "serial": 1098
+  },
+  {
+   "srot": "U1080",
+   "h": "नदी नौका विहार (बोटिंग) एवं रिवर टूरिज़्म",
+   "e": "River Boating and River Tourism",
+   "faisla": "naya",
+   "serial": 1099
+  },
+  {
+   "srot": "U1081",
+   "h": "सेप्टिक टैंक सफाई (टैंकर एवं मशीन द्वारा)",
+   "e": "Septic Tank Cleaning (tanker and machine)",
+   "faisla": "naya",
+   "serial": 1147
+  },
+  {
+   "srot": "U1082",
+   "h": "पेस्ट कंट्रोल (दीमक, मच्छर, चूहा व कीट नियंत्रण)",
+   "e": "Pest Control (termite, mosquito, rat and insects)",
+   "faisla": "naya",
+   "serial": 1148
+  },
+  {
+   "srot": "U1083",
+   "h": "रेनवाटर हार्वेस्टिंग (वर्षा जल संचयन) सिस्टम फिटिंग",
+   "e": "Rainwater Harvesting System Fitting",
+   "faisla": "naya",
+   "serial": 1149
+  },
+  {
+   "srot": "U1084",
+   "h": "नाली, तालाब एवं जलस्रोत सफाई (गाद निकासी)",
+   "e": "Drain, Pond and Water-Source Cleaning (desilting)",
+   "faisla": "naya",
+   "serial": 1150
+  },
+  {
+   "srot": "U1085",
+   "h": "नदी का बालू (सफेद व पीला बालू)",
+   "e": "River Sand (white and yellow)",
+   "faisla": "samaan",
+   "serial": 566
+  },
+  {
+   "srot": "U1086",
+   "h": "स्टोन चिप्स (गिट्टी) एवं बोल्डर पत्थर",
+   "e": "Stone Chips (Gitti) and Boulder Stone",
+   "faisla": "samaan",
+   "serial": 566
+  },
+  {
+   "srot": "U1087",
+   "h": "चिकनी मिट्टी एवं भराव मिट्टी आपूर्ति",
+   "e": "Clay and Filling Soil Supply",
+   "faisla": "naya",
+   "serial": 995
+  },
+  {
+   "srot": "U1088",
+   "h": "चूना, सुर्खी एवं सफेदी सामग्री",
+   "e": "Lime, Surkhi and Whitewash Material",
+   "faisla": "naya",
+   "serial": 996
+  },
+  {
+   "srot": "U1089",
+   "h": "पेवर ब्लॉक एवं इंटरलॉकिंग टाइल्स",
+   "e": "Paver Block and Interlocking Tiles",
+   "faisla": "naya",
+   "serial": 997
+  },
+  {
+   "srot": "U1090",
+   "h": "टिन शेड, कलर कोटेड रूफिंग शीट एवं एस्बेस्टस शीट",
+   "e": "Tin Shed, Colour-Coated Roofing Sheet and Asbestos Sheet",
+   "faisla": "naya",
+   "serial": 998
+  },
+  {
+   "srot": "U1091",
+   "h": "लकड़ी के तख्ते, प्लाईवुड एवं सनमाइका",
+   "e": "Wooden Planks, Plywood and Sunmica (laminate)",
+   "faisla": "samaan",
+   "serial": 570
+  },
+  {
+   "srot": "U1092",
+   "h": "ब्रेड, पाव, रस्क एवं बिस्किट (लोकल बेकरी यूनिट)",
+   "e": "Bread, Pav, Rusk and Biscuit (local bakery unit)",
+   "faisla": "samaan",
+   "serial": 59
+  },
+  {
+   "srot": "U1093",
+   "h": "नूडल्स, सेवईं एवं पास्ता (लघु उद्योग)",
+   "e": "Noodles, Vermicelli (Sewai) and Pasta (small unit)",
+   "faisla": "naya",
+   "serial": 1012
+  },
+  {
+   "srot": "U1094",
+   "h": "सोया बड़ी (न्यूट्रेला) एवं टोफू (सोया पनीर)",
+   "e": "Soya Chunks (Nutrela) and Tofu (Soya Paneer)",
+   "faisla": "naya",
+   "serial": 1013
+  },
+  {
+   "srot": "U1095",
+   "h": "बर्फ की सिल्ली (आइस फैक्ट्री) एवं आइसक्रीम/कुल्फी",
+   "e": "Ice Slab (ice factory) and Ice Cream, Kulfi",
+   "faisla": "naya",
+   "serial": 1014
+  },
+  {
+   "srot": "U1096",
+   "h": "लोहे की कील, काँटेदार तार (फेंसिंग वायर) व जाली",
+   "e": "Iron Nails, Barbed Wire (fencing wire) and Mesh",
+   "faisla": "naya",
+   "serial": 1015
+  },
+  {
+   "srot": "U1097",
+   "h": "स्टील ट्रंक, बक्सा, अलमारी एवं कूलर बॉडी",
+   "e": "Steel Trunk, Box, Almirah and Cooler Body",
+   "faisla": "samaan",
+   "serial": 114
+  },
+  {
+   "srot": "U1098",
+   "h": "एलईडी (LED) बल्ब एवं ट्यूबलाइट असेंबली इकाई",
+   "e": "LED Bulb and Tube Light Assembly Unit",
+   "faisla": "samaan",
+   "serial": 281
+  },
+  {
+   "srot": "U1099",
+   "h": "सिलाई किया हुआ तिरपाल, टेंट कपड़ा व शामियाना",
+   "e": "Stitched Tarpaulin, Tent Cloth and Shamiana",
+   "faisla": "naya",
+   "serial": 1016
+  },
+  {
+   "srot": "U1100",
+   "h": "फूल माला, बुके एवं सूखे फूलों की अगरबत्ती",
+   "e": "Flower Garland, Bouquet and Dried-Flower Agarbatti",
+   "faisla": "naya",
+   "serial": 1017
+  },
+  {
+   "srot": "U1101",
+   "h": "कॉटन मेडिकल पट्टी, रुई एवं फेस मास्क",
+   "e": "Cotton Medical Bandage, Cotton Wool and Face Mask",
+   "faisla": "samaan",
+   "serial": 202
+  },
+  {
+   "srot": "U1102",
+   "h": "पेपर कप, डिस्पोज़ेबल ग्लास एवं फूड कंटेनर",
+   "e": "Paper Cup, Disposable Glass and Food Container",
+   "faisla": "naya",
+   "serial": 1018
+  },
+  {
+   "srot": "U1103",
+   "h": "ट्रॉफी, मेडल, शील्ड एवं खेल सम्मान सामग्री",
+   "e": "Trophy, Medal, Shield and Sports Award Items",
+   "faisla": "naya",
+   "serial": 1152
+  },
+  {
+   "srot": "U1104",
+   "h": "वृद्धाश्रम एवं निराश्रित सेवा केंद्र संचालन",
+   "e": "Old-Age Home and Destitute Care Centre",
+   "faisla": "samaan",
+   "serial": 249
+  },
+  {
+   "srot": "U1105",
+   "h": "विधिक साक्षरता एवं पैरा-लीगल स्वयंसेवक (PLV) सेवा",
+   "e": "Legal Literacy and Para-Legal Volunteer (PLV) Service",
+   "faisla": "naya",
+   "serial": 1100
+  },
+  {
+   "srot": "U1106",
+   "h": "बाढ़ एवं आपदा राहत स्वयंसेवक सेवा",
+   "e": "Flood and Disaster Relief Volunteer Service",
+   "faisla": "naya",
+   "serial": 1101
+  },
+  {
+   "srot": "U1107",
+   "h": "गौशाला संचालन एवं बेसहारा पशु सेवा",
+   "e": "Gaushala and Stray Animal Care",
+   "faisla": "naya",
+   "serial": 1102
+  },
+  {
+   "srot": "U1108",
+   "h": "सिंचाई पाइप, ड्रिप एवं स्प्रिंकलर सिस्टम",
+   "e": "Irrigation Pipe, Drip and Sprinkler System",
+   "faisla": "naya",
+   "serial": 964
+  },
+  {
+   "srot": "U1109",
+   "h": "चारा काटने की मशीन (कुट्टी मशीन - मैनुअल/इलेक्ट्रिक)",
+   "e": "Chaff Cutter (Kutti Machine, manual and electric)",
+   "faisla": "naya",
+   "serial": 965
+  },
+  {
+   "srot": "U1110",
+   "h": "पोल्ट्री फीडर, ड्रिंकर एवं ब्रूडर उपकरण",
+   "e": "Poultry Feeder, Drinker and Brooder Equipment",
+   "faisla": "naya",
+   "serial": 966
+  },
+  {
+   "srot": "U1111",
+   "h": "पॉलीहाउस शीट, ग्रीन नेट (शेड नेट) एवं मल्चिंग फिल्म",
+   "e": "Polyhouse Sheet, Green Net (Shade Net) and Mulching Film",
+   "faisla": "naya",
+   "serial": 967
+  },
+  {
+   "srot": "U1112",
+   "h": "मिट्टी जाँच किट एवं पीएच (pH) मीटर",
+   "e": "Soil Testing Kit and pH Meter",
+   "faisla": "naya",
+   "serial": 968
+  },
+  {
+   "srot": "U1113",
+   "h": "हाइब्रिड एवं देसी सब्ज़ी-फसल बीज पैकेट",
+   "e": "Hybrid and Desi Vegetable Seed Packets",
+   "faisla": "naya",
+   "serial": 969
+  },
+  {
+   "srot": "U1114",
+   "h": "पशु मिनरल मिक्सचर, कैल्शियम एवं पशु दवा",
+   "e": "Animal Mineral Mixture, Calcium and Animal Medicine",
+   "faisla": "samaan",
+   "serial": 263
+  },
+  {
+   "srot": "U1115",
+   "h": "मछली का दाना (फिश फीड) एवं तालाब चूना/दवा",
+   "e": "Fish Feed and Pond Lime and Medicine",
+   "faisla": "naya",
+   "serial": 970
+  },
+  {
+   "srot": "U1116",
+   "h": "ऑफसेट प्रिंटिंग प्रेस (किताब, पोस्टर, कैलेंडर)",
+   "e": "Offset Printing Press (books, posters, calendars)",
+   "faisla": "naya",
+   "serial": 1103
+  },
+  {
+   "srot": "U1117",
+   "h": "विजिटिंग कार्ड, बिल बुक, रसीद व पैम्फलेट प्रिंटिंग",
+   "e": "Visiting Card, Bill Book, Receipt and Pamphlet Printing",
+   "faisla": "naya",
+   "serial": 1104
+  },
+  {
+   "srot": "U1118",
+   "h": "टी-शर्ट, मग, कैप एवं आईडी कार्ड (सब्लिमेशन) प्रिंटिंग",
+   "e": "T-shirt, Mug, Cap and ID Card (Sublimation) Printing",
+   "faisla": "naya",
+   "serial": 1105
+  },
+  {
+   "srot": "U1119",
+   "h": "बुक बाइंडिंग, लैमिनेशन एवं गोल्ड फॉयल प्रिंटिंग",
+   "e": "Book Binding, Lamination and Gold Foil Printing",
+   "faisla": "naya",
+   "serial": 1106
+  },
+  {
+   "srot": "U1120",
+   "h": "दीवार लेखन (वॉल पेंटिंग विज्ञापन) एवं पेंटर सेवा",
+   "e": "Wall Writing (wall-painting advertisement) and Painter Service",
+   "faisla": "naya",
+   "serial": 1107
+  },
+  {
+   "srot": "U1121",
+   "h": "क्षेत्रीय भाषा अनुवाद एवं वॉयस ओवर (मैथिली/भोजपुरी/अंगिका/मगही)",
+   "e": "Regional Language Translation and Voice-Over (Maithili, Bhojpuri, Angika, Magahi)",
+   "faisla": "naya",
+   "serial": 1108
+  },
+  {
+   "srot": "U1122",
+   "h": "कंटेंट राइटिंग एवं सरकारी प्रोजेक्ट रिपोर्ट (DPR) लेखन",
+   "e": "Content Writing and Government Project Report (DPR) Writing",
+   "faisla": "naya",
+   "serial": 1109
+  },
+  {
+   "srot": "U1123",
+   "h": "वाहन डेंटिंग, पेंटिंग एवं बॉडी रिपेयर वर्कशॉप",
+   "e": "Vehicle Denting, Painting and Body Repair Workshop",
+   "faisla": "naya",
+   "serial": 1056
+  },
+  {
+   "srot": "U1124",
+   "h": "ऑटो इलेक्ट्रिशियन एवं वाहन बैटरी चार्जिंग सेवा",
+   "e": "Auto Electrician and Vehicle Battery Charging",
+   "faisla": "naya",
+   "serial": 1057
+  },
+  {
+   "srot": "U1125",
+   "h": "सीट कवर, हुड एवं वाहन रेक्सिन फिटिंग",
+   "e": "Seat Cover, Hood and Vehicle Rexine Fitting",
+   "faisla": "naya",
+   "serial": 1058
+  },
+  {
+   "srot": "U1126",
+   "h": "नंबर प्लेट (HSRP) एवं रेडियम स्टिकर मेकिंग",
+   "e": "Number Plate (HSRP) and Radium Sticker Making",
+   "faisla": "naya",
+   "serial": 1059
+  },
+  {
+   "srot": "U1127",
+   "h": "ब्रेकडाउन टोइंग वैन एवं रोडसाइड असिस्टेंस",
+   "e": "Breakdown Towing Van and Roadside Assistance",
+   "faisla": "naya",
+   "serial": 1060
+  },
+  {
+   "srot": "U1128",
+   "h": "नए व रीमोल्ड टायर-ट्यूब (बाइक, ऑटो, ट्रैक्टर)",
+   "e": "New and Remoulded Tyre-Tube (bike, auto, tractor)",
+   "faisla": "samaan",
+   "serial": 137
+  },
+  {
+   "srot": "U1129",
+   "h": "सीएनजी (CNG) किट फिटिंग एवं सर्विसिंग",
+   "e": "CNG Kit Fitting and Servicing",
+   "faisla": "naya",
+   "serial": 1061
+  },
+  {
+   "srot": "U1130",
+   "h": "सीलिंग फैन, टेबल फैन एवं एग्जॉस्ट फैन",
+   "e": "Ceiling Fan, Table Fan and Exhaust Fan",
+   "faisla": "naya",
+   "serial": 1069
+  },
+  {
+   "srot": "U1131",
+   "h": "एयर कूलर, रूम हीटर एवं वॉटर गीज़र",
+   "e": "Air Cooler, Room Heater and Water Geyser",
+   "faisla": "naya",
+   "serial": 1070
+  },
+  {
+   "srot": "U1132",
+   "h": "रेफ्रिजरेटर (फ्रिज), वाशिंग मशीन एवं एसी (AC)",
+   "e": "Refrigerator, Washing Machine and AC",
+   "faisla": "naya",
+   "serial": 1071
+  },
+  {
+   "srot": "U1133",
+   "h": "मिक्सर ग्राइंडर, इंडक्शन चूल्हा एवं इलेक्ट्रिक आयरन",
+   "e": "Mixer Grinder, Induction Stove and Electric Iron",
+   "faisla": "naya",
+   "serial": 1072
+  },
+  {
+   "srot": "U1134",
+   "h": "वोल्टेज स्टेबलाइज़र, एमसीबी (MCB) व एक्सटेंशन बोर्ड",
+   "e": "Voltage Stabiliser, MCB and Extension Board",
+   "faisla": "naya",
+   "serial": 1073
+  },
+  {
+   "srot": "U1135",
+   "h": "आरओ (RO) वॉटर प्यूरीफायर एवं फिल्टर कार्ट्रिज",
+   "e": "RO Water Purifier and Filter Cartridge",
+   "faisla": "naya",
+   "serial": 1074
+  },
+  {
+   "srot": "U1136",
+   "h": "सिलाई मशीन (पैडल/मोटर) एवं ओवरलॉक मशीन",
+   "e": "Sewing Machine (pedal and motor) and Overlock Machine",
+   "faisla": "naya",
+   "serial": 1075
+  },
+  {
+   "srot": "U1137",
+   "h": "बायोमेट्रिक फिंगरप्रिंट डिवाइस एवं थर्मल प्रिंटर (CSC हेतु)",
+   "e": "Biometric Fingerprint Device and Thermal Printer (for CSC)",
+   "faisla": "naya",
+   "serial": 1076
+  },
+  {
+   "srot": "U1138",
+   "h": "लाउडस्पीकर, माइक्रोफोन एवं एम्पलीफायर सेट",
+   "e": "Loudspeaker, Microphone and Amplifier Set",
+   "faisla": "naya",
+   "serial": 1077
+  },
+  {
+   "srot": "U1139",
+   "h": "कोरूगेटेड कार्टन बॉक्स (गत्ते का डिब्बा)",
+   "e": "Corrugated Carton Box",
+   "faisla": "samaan",
+   "serial": 558
+  },
+  {
+   "srot": "U1140",
+   "h": "फल-सब्ज़ी पैकिंग क्रेट (प्लास्टिक/लकड़ी की पेटी)",
+   "e": "Fruit and Vegetable Packing Crate (plastic and wooden)",
+   "faisla": "naya",
+   "serial": 1019
+  },
+  {
+   "srot": "U1141",
+   "h": "प्रोडक्ट लेबल, बारकोड स्टिकर एवं पैकिंग टेप",
+   "e": "Product Label, Barcode Sticker and Packing Tape",
+   "faisla": "naya",
+   "serial": 1020
+  },
+  {
+   "srot": "U1142",
+   "h": "पाउच सीलिंग मशीन, वैक्यूम सीलर एवं बैच कोडिंग मशीन",
+   "e": "Pouch Sealing Machine, Vacuum Sealer and Batch Coding Machine",
+   "faisla": "samaan",
+   "serial": 124
+  },
+  {
+   "srot": "U1143",
+   "h": "आलू, फल व सब्ज़ी कोल्ड स्टोरेज चैंबर",
+   "e": "Potato, Fruit and Vegetable Cold Storage Chamber",
+   "faisla": "samaan",
+   "serial": 349
+  },
+  {
+   "srot": "U1144",
+   "h": "धर्मकाँटा (इलेक्ट्रॉनिक ट्रक वेटब्रिज) तौल सेवा",
+   "e": "Dharamkanta (electronic truck weighbridge) Weighing Service",
+   "faisla": "naya",
+   "serial": 1062
+  },
+  {
+   "srot": "U1145",
+   "h": "थोक अनाज मंडी (गेहूँ, धान, मक्का, चावल आढ़त)",
+   "e": "Wholesale Grain Mandi (wheat, paddy, maize, rice commission agent)",
+   "faisla": "samaan",
+   "serial": 370
+  },
+  {
+   "srot": "U1146",
+   "h": "थोक हरी सब्ज़ी एवं आलू-प्याज़ मंडी",
+   "e": "Wholesale Vegetable and Potato-Onion Mandi",
+   "faisla": "naya",
+   "serial": 1078
+  },
+  {
+   "srot": "U1147",
+   "h": "थोक फल मंडी (आम, लीची, केला, सेब आढ़त)",
+   "e": "Wholesale Fruit Mandi (mango, litchi, banana, apple)",
+   "faisla": "naya",
+   "serial": 1079
+  },
+  {
+   "srot": "U1148",
+   "h": "थोक फूल मंडी (गेंदा, गुलाब व सजावटी फूल)",
+   "e": "Wholesale Flower Mandi (marigold, rose and decorative flowers)",
+   "faisla": "samaan",
+   "serial": 67
+  },
+  {
+   "srot": "U1149",
+   "h": "थोक दूध, पनीर व खोआ सप्लाई (डेयरी मंडी)",
+   "e": "Wholesale Milk, Paneer and Khoa Supply (dairy mandi)",
+   "faisla": "naya",
+   "serial": 1080
+  },
+  {
+   "srot": "U1150",
+   "h": "थोक हार्डवेयर, प्लाईवुड एवं बिल्डिंग मटेरियल डीलर",
+   "e": "Wholesale Hardware, Plywood and Building Material Dealer",
+   "faisla": "naya",
+   "serial": 1081
+  },
+  {
+   "srot": "U1151",
+   "h": "FPO (किसान उत्पादक संगठन) एवं जीविका थोक खरीद केंद्र",
+   "e": "FPO (Farmer Producer Organisation) and Jeevika Bulk Purchase Centre",
+   "faisla": "naya",
+   "serial": 1082
+  },
+  {
+   "srot": "U1152",
+   "h": "सिविल एवं ज़मीन विवाद अधिवक्ता (वकील)",
+   "e": "Civil and Land-Dispute Advocate",
+   "faisla": "naya",
+   "serial": 1133
+  },
+  {
+   "srot": "U1153",
+   "h": "फौजदारी (क्रिमिनल) एवं ज़मानत अधिवक्ता",
+   "e": "Criminal and Bail Advocate",
+   "faisla": "naya",
+   "serial": 1134
+  },
+  {
+   "srot": "U1154",
+   "h": "नोटरी पब्लिक, शपथ पत्र (एफिडेविट) एवं स्टाम्प वेंडर",
+   "e": "Notary Public, Affidavit and Stamp Vendor",
+   "faisla": "naya",
+   "serial": 1135
+  },
+  {
+   "srot": "U1155",
+   "h": "श्रम कानून (लेबर कोर्ट), पीएफ व मुआवज़ा अधिवक्ता",
+   "e": "Labour Law (Labour Court), PF and Compensation Advocate",
+   "faisla": "naya",
+   "serial": 1136
+  },
+  {
+   "srot": "U1156",
+   "h": "किरायानामा (रेंट एग्रीमेंट), वसीयत एवं पार्टनरशिप डीड लेखन",
+   "e": "Rent Agreement, Will and Partnership Deed Writing",
+   "faisla": "naya",
+   "serial": 1137
+  },
+  {
+   "srot": "U1157",
+   "h": "कोर्ट मैरिज एवं विवाह पंजीकरण (मैरिज रजिस्ट्रेशन) सेवा",
+   "e": "Court Marriage and Marriage Registration Service",
+   "faisla": "naya",
+   "serial": 1138
+  },
+  {
+   "srot": "U1158",
+   "h": "लोक अदालत एवं आपसी समझौता (मध्यस्थता) सहायक",
+   "e": "Lok Adalat and Mutual Settlement (Mediation) Helper",
+   "faisla": "samaan",
+   "serial": 708
+  },
+  {
+   "srot": "U1159",
+   "h": "चार्टर्ड अकाउंटेंट (CA): ऑडिट, बैलेंस शीट व टैक्स सलाह",
+   "e": "Chartered Accountant (CA): Audit, Balance Sheet and Tax Advice",
+   "faisla": "samaan",
+   "serial": 714
+  },
+  {
+   "srot": "U1160",
+   "h": "जीएसटी (GST) नया पंजीकरण, मासिक रिटर्न व ई-वे बिल सेवा",
+   "e": "GST New Registration, Monthly Return and E-Way Bill Service",
+   "faisla": "samaan",
+   "serial": 715
+  },
+  {
+   "srot": "U1161",
+   "h": "मुद्रा लोन, PMEGP एवं KCC (किसान क्रेडिट कार्ड) फाइल तैयारी",
+   "e": "Mudra Loan, PMEGP and KCC (Kisan Credit Card) File Preparation",
+   "faisla": "naya",
+   "serial": 1154
+  },
+  {
+   "srot": "U1162",
+   "h": "माइक्रोफाइनेंस एवं जीविका समूह (SHG) बैंक लिंकेज सलाहकार",
+   "e": "Microfinance and Jeevika Group (SHG) Bank Linkage Adviser",
+   "faisla": "naya",
+   "serial": 1155
+  },
+  {
+   "srot": "U1163",
+   "h": "पोस्ट ऑफिस बचत, सुकन्या समृद्धि व PPF खाता एजेंट",
+   "e": "Post Office Savings, Sukanya Samriddhi and PPF Account Agent",
+   "faisla": "naya",
+   "serial": 1156
+  },
+  {
+   "srot": "U1164",
+   "h": "सिबिल (CIBIL) स्कोर जाँच एवं ऋण पुनर्गठन सलाह",
+   "e": "CIBIL Score Check and Loan Restructuring Advice",
+   "faisla": "naya",
+   "serial": 1157
+  },
+  {
+   "srot": "U1165",
+   "h": "मनी ट्रांसफर (DMT), बिजली बिल व फास्टैग रिचार्ज केंद्र",
+   "e": "Money Transfer (DMT), Electricity Bill and FASTag Recharge Centre",
+   "faisla": "naya",
+   "serial": 1158
+  },
+  {
+   "srot": "U1166",
+   "h": "MSME (उद्यम) पंजीकरण एवं अपडेट सेवा",
+   "e": "MSME (Udyam) Registration and Update Service",
+   "faisla": "naya",
+   "serial": 1141
+  },
+  {
+   "srot": "U1167",
+   "h": "कंपनी (Pvt Ltd / OPC / LLP / FPO) MCA पंजीकरण",
+   "e": "Company (Pvt Ltd, OPC, LLP, FPO) MCA Registration",
+   "faisla": "samaan",
+   "serial": 710
+  },
+  {
+   "srot": "U1168",
+   "h": "शॉप एंड एस्टैब्लिशमेंट (गुमाश्ता) व ट्रेड लाइसेंस सेवा",
+   "e": "Shop and Establishment (Gumashta) and Trade Licence Service",
+   "faisla": "naya",
+   "serial": 1142
+  },
+  {
+   "srot": "U1169",
+   "h": "ई-श्रम कार्ड, लेबर कार्ड एवं आयुष्मान भारत कार्ड पंजीकरण",
+   "e": "E-Shram Card, Labour Card and Ayushman Bharat Card Registration",
+   "faisla": "naya",
+   "serial": 1143
+  },
+  {
+   "srot": "U1170",
+   "h": "जाति, आय, निवास, जन्म-मृत्यु व राशन कार्ड ऑनलाइन सेवा",
+   "e": "Caste, Income, Residence, Birth-Death and Ration Card Online Service",
+   "faisla": "naya",
+   "serial": 1144
+  },
+  {
+   "srot": "U1171",
+   "h": "बिहार उद्यमी योजना व स्टार्टअप प्रोजेक्ट रिपोर्ट (DPR) सेवा",
+   "e": "Bihar Udyami Yojana and Startup Project Report (DPR) Service",
+   "faisla": "naya",
+   "serial": 1145
+  },
+  {
+   "srot": "U1172",
+   "h": "NGO दर्पण, 12A, 80G एवं CSR-1 पंजीकरण सलाहकार",
+   "e": "NGO Darpan, 12A, 80G and CSR-1 Registration Adviser",
+   "faisla": "naya",
+   "serial": 1146
+  },
+  {
+   "srot": "U1173",
+   "h": "हाइड्रोपोनिक्स (बिना मिट्टी खेती) एवं वर्टिकल फार्मिंग सेटअप",
+   "e": "Hydroponics (soil-less farming) and Vertical Farming Setup",
+   "faisla": "samaan",
+   "serial": 675
+  },
+  {
+   "srot": "U1174",
+   "h": "सोलर ड्रायर (फल, सब्ज़ी, मशरूम व मछली सुखाने का यंत्र)",
+   "e": "Solar Dryer (for fruit, vegetable, mushroom and fish)",
+   "faisla": "naya",
+   "serial": 971
+  },
+  {
+   "srot": "U1175",
+   "h": "सोलर कोल्ड रूम (माइक्रो कोल्ड स्टोरेज यूनिट)",
+   "e": "Solar Cold Room (micro cold storage unit)",
+   "faisla": "naya",
+   "serial": 972
+  },
+  {
+   "srot": "U1176",
+   "h": "सोलर कीट ट्रैप (सोलर लाइट ट्रैप) एवं फेरोमोन ट्रैप",
+   "e": "Solar Insect Trap (solar light trap) and Pheromone Trap",
+   "faisla": "naya",
+   "serial": 973
+  },
+  {
+   "srot": "U1177",
+   "h": "सोलर झटका मशीन (खेत सुरक्षा सोलर फेंसिंग)",
+   "e": "Solar Fencing Machine (farm protection)",
+   "faisla": "naya",
+   "serial": 974
+  },
+  {
+   "srot": "U1178",
+   "h": "अज़ोला (पशु चारा) कल्चर एवं हाइड्रोपोनिक चारा ट्रे",
+   "e": "Azolla (animal fodder) Culture and Hydroponic Fodder Tray",
+   "faisla": "naya",
+   "serial": 975
+  },
+  {
+   "srot": "U1179",
+   "h": "स्कैफोल्डर (मचान निर्माण मिस्त्री - गल्फ/विदेश मानक)",
+   "e": "Scaffolder (Gulf and foreign standard)",
+   "faisla": "naya",
+   "serial": 1033
+  },
+  {
+   "srot": "U1180",
+   "h": "इंडस्ट्रियल पाइप फिटर एवं TIG/MIG वेल्डर",
+   "e": "Industrial Pipe Fitter and TIG/MIG Welder",
+   "faisla": "naya",
+   "serial": 1034
+  },
+  {
+   "srot": "U1181",
+   "h": "HVAC तकनीशियन (सेंट्रल एसी व चिलर प्लांट)",
+   "e": "HVAC Technician (central AC and chiller plant)",
+   "faisla": "naya",
+   "serial": 1035
+  },
+  {
+   "srot": "U1182",
+   "h": "इंडस्ट्रियल सेफ्टी ऑफिसर एवं फायर सेफ्टी सहायक",
+   "e": "Industrial Safety Officer and Fire Safety Assistant",
+   "faisla": "naya",
+   "serial": 1036
+  },
+  {
+   "srot": "U1183",
+   "h": "हाउसकीपिंग एवं होटल रूम अटेंडेंट (अंतर्राष्ट्रीय मानक)",
+   "e": "Housekeeping and Hotel Room Attendant (international standard)",
+   "faisla": "samaan",
+   "serial": 758
+  },
+  {
+   "srot": "U1184",
+   "h": "इंटरनेशनल शेफ, बेकर एवं किचन हेल्पर",
+   "e": "International Chef, Baker and Kitchen Helper",
+   "faisla": "naya",
+   "serial": 1110
+  },
+  {
+   "srot": "U1185",
+   "h": "वेयरहाउस पिकर, पैकर एवं इन्वेंटरी हेल्पर (प्रवासी कार्य)",
+   "e": "Warehouse Picker, Packer and Inventory Helper (migrant work)",
+   "faisla": "naya",
+   "serial": 1063
+  },
+  {
+   "srot": "U1186",
+   "h": "जिप्सम बोर्ड, ड्राईवॉल एवं इंसुलेशन मिस्त्री",
+   "e": "Gypsum Board, Drywall and Insulation Mason",
+   "faisla": "naya",
+   "serial": 1037
+  },
+  {
+   "srot": "U1187",
+   "h": "स्टील फिक्सर एवं इंडस्ट्रियल पेंटर (सैंडब्लास्टिंग)",
+   "e": "Steel Fixer and Industrial Painter (sandblasting)",
+   "faisla": "naya",
+   "serial": 1038
+  },
+  {
+   "srot": "U1188",
+   "h": "होम हेल्थ एड एवं पेशेंट केयर असिस्टेंट (विदेश/मेट्रो)",
+   "e": "Home Health Aide and Patient Care Assistant (abroad and metro)",
+   "faisla": "samaan",
+   "serial": 250
+  },
+  {
+   "srot": "U1189",
+   "h": "महिला होम सैलून एवं ब्राइडल मेकअप (केवल महिला ग्राहक)",
+   "e": "Women's Home Salon and Bridal Make-up (women customers only)",
+   "faisla": "samaan",
+   "serial": 755
+  },
+  {
+   "srot": "U1190",
+   "h": "होममेड केक, कपकेक एवं चॉकलेट (महिला होम बेकर)",
+   "e": "Homemade Cake, Cupcake and Chocolate (women home bakers)",
+   "faisla": "naya",
+   "serial": 1021
+  },
+  {
+   "srot": "U1191",
+   "h": "हस्तनिर्मित राखी, तोरण, बंदनवार एवं त्योहार सजावट",
+   "e": "Handmade Rakhi, Toran, Bandanwar and Festival Decor",
+   "faisla": "naya",
+   "serial": 1022
+  },
+  {
+   "srot": "U1192",
+   "h": "बच्चों का पौष्टिक सत्तू, रागी माल्ट एवं होममेड सेरेलेक",
+   "e": "Children's Nutritious Sattu, Ragi Malt and Homemade Cereal",
+   "faisla": "naya",
+   "serial": 1023
+  },
+  {
+   "srot": "U1193",
+   "h": "पर्दा, सोफा कवर, टेबल क्लॉथ एवं फ्रिज कवर सिलाई",
+   "e": "Curtain, Sofa Cover, Table Cloth and Fridge Cover Stitching",
+   "faisla": "naya",
+   "serial": 1045
+  },
+  {
+   "srot": "U1194",
+   "h": "मोती, ऊन एवं मैक्रैम (Macrame) वॉल हैंगिंग व पर्स",
+   "e": "Bead, Wool and Macrame Wall Hanging and Purse",
+   "faisla": "naya",
+   "serial": 1127
+  },
+  {
+   "srot": "U1195",
+   "h": "डॉग ट्रेनिंग एवं पेट बोर्डिंग (देखभाल गृह) सेवा",
+   "e": "Dog Training and Pet Boarding (care home) Service",
+   "faisla": "samaan",
+   "serial": 757
+  },
+  {
+   "srot": "U1196",
+   "h": "एक्वेरियम (मछली घर), रंगीन मछलियाँ एवं फिल्टर",
+   "e": "Aquarium, Ornamental Fish and Filter",
+   "faisla": "naya",
+   "serial": 1083
+  },
+  {
+   "srot": "U1197",
+   "h": "एक्वेरियम सफाई एवं मेंटेनेंस सेवा",
+   "e": "Aquarium Cleaning and Maintenance Service",
+   "faisla": "naya",
+   "serial": 1111
+  },
+  {
+   "srot": "U1198",
+   "h": "घड़ी, चश्मा एवं छतरी (छाता) रिपेयर सेवा",
+   "e": "Watch, Spectacles and Umbrella Repair Service",
+   "faisla": "naya",
+   "serial": 1112
+  },
+  {
+   "srot": "U1199",
+   "h": "सूटकेस, ट्रॉली बैग एवं स्कूल बैग ज़िप रिपेयर",
+   "e": "Suitcase, Trolley Bag and School Bag Zip Repair",
+   "faisla": "naya",
+   "serial": 1113
+  },
+  {
+   "srot": "U1200",
+   "h": "चाकू, कैंची, हँसुआ व औज़ार धार लगाने वाला (सिकलीगर)",
+   "e": "Knife, Scissors and Sickle Sharpening (Sikligar)",
+   "faisla": "naya",
+   "serial": 1114
+  },
+  {
+   "srot": "U1201",
+   "h": "बच्चों की बर्थडे पार्टी, गुब्बारा सजावट व मैजिक शो",
+   "e": "Children's Birthday Party, Balloon Decoration and Magic Show",
+   "faisla": "naya",
+   "serial": 1115
+  },
+  {
+   "srot": "U1202",
+   "h": "अंजीर",
+   "e": "Fig",
+   "faisla": "naya",
+   "serial": 976
+  },
+  {
+   "srot": "U1203",
+   "h": "अनानास",
+   "e": "Pineapple",
+   "faisla": "naya",
+   "serial": 977
+  },
+  {
+   "srot": "U1204",
+   "h": "अनार",
+   "e": "Pomegranate",
+   "faisla": "naya",
+   "serial": 978
+  },
+  {
+   "srot": "U1205",
+   "h": "आंवला",
+   "e": "Indian Gooseberry (Aonla)",
+   "faisla": "naya",
+   "serial": 979
+  },
+  {
+   "srot": "U1206",
+   "h": "आडू (Peach)",
+   "e": "Peach",
+   "faisla": "naya",
+   "serial": 980
+  },
+  {
+   "srot": "U1207",
+   "h": "इमली",
+   "e": "Tamarind",
+   "faisla": "naya",
+   "serial": 981
+  },
+  {
+   "srot": "U1208",
+   "h": "कटहल",
+   "e": "Jackfruit",
+   "faisla": "naya",
+   "serial": 982
+  },
+  {
+   "srot": "U1209",
+   "h": "कीवी",
+   "e": "Kiwi",
+   "faisla": "naya",
+   "serial": 983
+  },
+  {
+   "srot": "U1210",
+   "h": "खजूर",
+   "e": "Date Palm (Khajoor)",
+   "faisla": "naya",
+   "serial": 984
+  },
+  {
+   "srot": "U1211",
+   "h": "खुबानी",
+   "e": "Apricot",
+   "faisla": "naya",
+   "serial": 985
+  },
+  {
+   "srot": "U1212",
+   "h": "चिरौंजी",
+   "e": "Chironji",
+   "faisla": "naya",
+   "serial": 986
+  },
+  {
+   "srot": "U1213",
+   "h": "चिलगोजा (पाइन नट)",
+   "e": "Chilgoza (Pine Nut)",
+   "faisla": "naya",
+   "serial": 987
+  },
+  {
+   "srot": "U1214",
+   "h": "चीकू",
+   "e": "Sapota (Chiku)",
+   "faisla": "naya",
+   "serial": 988
+  },
+  {
+   "srot": "U1215",
+   "h": "टैपिओका",
+   "e": "Tapioca (Cassava)",
+   "faisla": "naya",
+   "serial": 989
+  },
+  {
+   "srot": "U1216",
+   "h": "नाशपाती",
+   "e": "Pear",
+   "faisla": "naya",
+   "serial": 990
+  },
+  {
+   "srot": "U1217",
+   "h": "बेर",
+   "e": "Indian Jujube (Ber)",
+   "faisla": "naya",
+   "serial": 991
+  },
+  {
+   "srot": "U1218",
+   "h": "महुआ",
+   "e": "Mahua",
+   "faisla": "naya",
+   "serial": 992
+  },
+  {
+   "srot": "U1219",
+   "h": "सीताफल",
+   "e": "Custard Apple (Sitafal)",
+   "faisla": "naya",
+   "serial": 993
+  },
+  {
+   "srot": "U1220",
+   "h": "स्ट्रॉबेरी",
+   "e": "Strawberry",
+   "faisla": "naya",
+   "serial": 994
+  }
+ ],
+ "ginti": {
+  "naya": 206,
+  "samaan": 63
+ }
+}

@@ -15,6 +15,7 @@
 <script src="/assets/panel_i18n.js"></script>
 <script src="assets/designation_matrix.js"></script>
 <script src="assets/roles.js"></script>
+<script src="assets/suchi_chunav.js"></script><!-- SUCHI-KHANA:SCRIPT -->
 <script src="assets/geo/countries.js"></script>
 <script src="assets/acs-pin.js"></script>
 <!-- Firebase SDK (compat) — असली OTP के लिए -->
@@ -1500,6 +1501,9 @@
         '<input type="hidden" '+idAttr+'>'+
         '</div>';
     }
+    if(f.type === 'suchi4'){   /* SUCHI-KHANA:FIELD */ /* «सेवा या वस्तु» के चार डिब्बे: generator/build_suchi_khana.js */
+      return '<div class="row" id="s4Row_'+f.id+'"><label>'+f.hi+reqStar+'</label><div id="s4Mount_'+f.id+'"></div><input type="hidden" '+idAttr+'></div>';
+    }
     if(f.type === 'select'){
       var opts = '<option value="">— चुनें —</option>' + (f.options||[]).map(function(o){
         return '<option value="'+o.v+'">'+o.hi+'</option>';
@@ -1725,6 +1729,7 @@
     var card = R.byKey(r);
     dynamicFields.innerHTML = '';
     step3FieldEls = {};
+    window._suchi4 = null;   /* SUCHI-KHANA:RESET */
     if(!card) return;
     var extraFields = card.fields.filter(function(f){ return f.id!=='name_local' && f.id!=='name_roman'; });
     if(extraFields.length===0){
@@ -1740,6 +1745,14 @@
         var hiddenEl = dynamicFields.querySelector('[data-fid="'+f.id+'"]');
         step3FieldEls[f.id] = hiddenEl;
         wirePincodeAddress(f.id);
+        return;
+      }
+      if(f.type === 'suchi4'){   /* SUCHI-KHANA:WIRE */
+        var s4h = dynamicFields.querySelector('[data-fid="'+f.id+'"]'), s4sec = step3FieldEls['sector'];
+        step3FieldEls[f.id] = s4h;
+        window._suchi4 = window.ACS_SUCHI4 ? window.ACS_SUCHI4.mountWhenReady(document.getElementById('s4Mount_'+f.id),
+          { need: !!f.need, sector: s4sec ? s4sec.value : '', onChange: function(v){ s4h.value = v; validateStep3(); } }) : null;
+        if(s4sec) s4sec.addEventListener('change', function(){ if(window._suchi4) window._suchi4.setSector(this.value); });
         return;
       }
       if(f.type === 'emergency_contact'){
@@ -1785,6 +1798,7 @@
       window._toggleMinor = function toggleMinor(){
         var age = parseInt(ageEl.value,10);
         var isMinor = !isNaN(age) && age>0 && age<18;
+        if(window._suchi4) window._suchi4.setMinor(isMinor);   /* SUCHI-KHANA:MINOR */
         minorFieldIds.forEach(function(fid){
           var row = step3FieldEls[fid].closest('.row');
           row.style.display = isMinor ? '' : 'none';
@@ -2195,6 +2209,8 @@
         if(f.type==='select'){
           var opt = f.options && f.options.filter(function(o){return o.v===val;})[0];
           val = opt ? opt.hi : val;
+        } else if(f.type==='suchi4' && window.ACS_SUCHI4){   /* SUCHI-KHANA:REVIEW */
+          val = window.ACS_SUCHI4.reviewHtml(val, window.ACS_SUCHI);
         } else {
           /* (15-Nov-2026, पैनल-1) आवेदक का अपना लिखा पाठ: अनुवाद-इंजन इसे कभी न छुए */
           val = '<span data-i18n-skip>' + val + '</span>';

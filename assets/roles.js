@@ -125,6 +125,13 @@ window.ACS_ROLES = {
         {v:"22",hi:"खेल",en:"Sports"}, {v:"23",hi:"डिजिटल वित्त",en:"Digital Finance"}, {v:"24",hi:"सुरक्षा",en:"Security"},
         {v:"25",hi:"उपरोक्त में कोई नहीं",en:"None of the above"} ] };
     /* SECTOR-KHANA:END */
+    /* SUCHI-KHANA:START (generator/build_suchi_khana.js से बना; हाथ से न बदलें) */
+    /* रजिस्ट्रेशन के चार डिब्बे «सेवा या वस्तु» (Founder, 27-Nov और 29-Nov-2026)। मान एक पंक्ति है, जैसे
+       "S4.1;ds=U0116,+नया नाम;dv=;ls=;lv=" (नियम: assets/suchi_chunav.js का validate)। सूची: assets/suchi_data.js।
+       need:true = बेचने वाले दो डिब्बों (सेवा या वस्तु) में कम से कम एक नाम ज़रूरी। 18 से कम उम्र पर ख़रीदने वाले डिब्बे नहीं। */
+    F.suchi4 = { id:"suchi4", type:"suchi4", required:true, need:true, hi:"आप क्या बेचते और क्या ख़रीदते हैं", en:"What you sell and what you buy" };
+    F.suchi4Opt = { id:"suchi4", type:"suchi4", required:false, need:false, hi:"आप क्या बेचते और क्या ख़रीदते हैं", en:"What you sell and what you buy" };
+    /* SUCHI-KHANA:END */
 
     return [
       /* ---------------- समूह-1 : Learner (गेटवे नहीं — 3-में-1 फ़ाइल) ---------------- */
@@ -141,7 +148,7 @@ window.ACS_ROLES = {
         fields: [ F.nameLocal, F.nameRoman, F.age(10, "जन्मतिथि (चरण-1) से अपने-आप", "auto from DOB"),
           /* (28-Jul होल-बंदी) server का minor-नियम guardian_name माँगता है — खाना form में था ही नहीं,
              हर नाबालिग-registration रुक जाता था (Founder-test से पकड़ा)। showWhenMinor: 18+ पर नहीं दिखेगा। */
-          F.guardianName ],
+          F.guardianName, F.suchi4Opt ],
         documents: [ F.docPhoto,
           { id:"doc_guardian_id", accept:"image/*,.pdf", required:true, showWhenMinor:true,
             hi:"अभिभावक (Guardian) का पहचान-पत्र — 18 से कम उम्र पर अनिवार्य", en:"Guardian's photo-ID — mandatory under 18" },
@@ -159,7 +166,7 @@ window.ACS_ROLES = {
         fields: [ F.nameLocal, F.nameRoman, F.sector, F.age(18,"न्यूनतम 18 वर्ष"), F.className("जैसे: शर्मा गणित कक्षा"), F.address,
           { id:"subject", type:"text", required:true, hi:"विषय / हुनर का क्षेत्र", en:"Subject / Skill area" },
           { id:"experience", type:"number", min:0, max:60, required:false, hi:"अनुभव (वर्ष)", en:"Experience (years)" },
-          F.nomineeName, F.nomineeRel, F.emergencyContact1, F.emergencyContact2 ],
+          F.nomineeName, F.nomineeRel, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature ]
       },
 
@@ -172,7 +179,7 @@ window.ACS_ROLES = {
         fields: [ F.nameLocal, F.nameRoman, F.sector, F.age(18,"न्यूनतम 18 वर्ष"), F.className("जैसे: रफ़ीक़ बढ़ईगीरी कक्षा"), F.address,
           { id:"subject", type:"text", required:true, hi:"हुनर का क्षेत्र (जैसे सिलाई, मशीन-मरम्मत, दूध-उत्पादन)", en:"Skill area (e.g., tailoring, machine repair, dairy)" },
           { id:"experience", type:"number", min:0, max:60, required:false, hi:"अनुभव (वर्ष)", en:"Experience (years)" },
-          F.nomineeName, F.nomineeRel, F.emergencyContact1, F.emergencyContact2 ],
+          F.nomineeName, F.nomineeRel, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docSkillProof1, F.docSkillProof2, F.docExperience, F.docSignature ] /* v2.2: डिग्री नहीं — हुनर-प्रमाण */
       },
 
@@ -189,7 +196,7 @@ window.ACS_ROLES = {
           F.age(18, "मालिक/संचालक की न्यूनतम उम्र 18 वर्ष — जन्मतिथि से अपने-आप भरती है"),
           { id:"org_name", type:"text", required:true, maxlen:60, hi:"केंद्र का नाम (बोर्ड और बैनर वाला)", en:"Center name (for the board and banner)",
             ph_hi:"जैसे: ज्ञान ज्योति कंप्यूटर केंद्र", hint_hi:BANNER_HI, hint_en:BANNER_EN },
-          F.address, F.emergencyContact1, F.emergencyContact2 ],
+          F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docOwnerPhoto, F.docOwnerId1, F.docOwnerId2, F.docSignature, F.docOrgPhotoOut, F.docOrgPhotoIn, F.docOrgProof, F.docExperience ]
       },
 
@@ -204,7 +211,7 @@ window.ACS_ROLES = {
           F.age(18, "मालिक/संचालक की न्यूनतम उम्र 18 वर्ष — जन्मतिथि से अपने-आप भरती है"),
           { id:"org_name", type:"text", required:true, maxlen:60, hi:"वर्कशॉप का नाम (बोर्ड और बैनर वाला)", en:"Workshop name (for the board and banner)",
             ph_hi:"जैसे: रहमान सिलाई वर्कशॉप", hint_hi:BANNER_HI, hint_en:BANNER_EN },
-          F.estdYear, F.address, F.emergencyContact1, F.emergencyContact2 ],
+          F.estdYear, F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docOwnerPhoto, F.docOwnerId1, F.docOwnerId2, F.docSignature, F.docOrgPhotoOut, F.docWorkshopIn, F.docOrgProof, F.docExperience ]
       },
 
@@ -215,7 +222,7 @@ window.ACS_ROLES = {
         ruleFile:"rules-consent-counselor.html", gateway:true, needsGeo:false, needsRMOffice:false,
         fields: [ F.nameLocal, F.nameRoman, F.sector, F.age(18,"न्यूनतम 18 वर्ष"),
           { id:"experience", type:"number", min:5, max:60, required:true, hi:"अनुभव (वर्ष)", en:"Experience (years)", hint_hi:"न्यूनतम 5 वर्ष अनिवार्य" },
-          { id:"specialization", type:"text", required:true, hi:"विशेषज्ञता का विषय", en:"Specialization" }, F.address, F.emergencyContact1, F.emergencyContact2 ],
+          { id:"specialization", type:"text", required:true, hi:"विशेषज्ञता का विषय", en:"Specialization" }, F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature ]
       },
 
@@ -230,7 +237,7 @@ window.ACS_ROLES = {
             options:[ {v:"individual",hi:"व्यक्तिगत",en:"Individual"}, {v:"shop",hi:"दुकान/Workshop",en:"Shop/Workshop"},
                       {v:"msme",hi:"MSME/छोटा व्यवसाय",en:"MSME/Small Business"}, {v:"company",hi:"Company/Firm",en:"Company/Firm"},
                       {v:"ngo",hi:"NGO/Trust",en:"NGO/Trust"}, {v:"govt",hi:"सरकारी विभाग",en:"Government Dept."},
-                      {v:"international",hi:"International/MNC",en:"International/MNC"} ] }, F.address, F.emergencyContact1, F.emergencyContact2 ],
+                      {v:"international",hi:"International/MNC",en:"International/MNC"} ] }, F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docOwnerPhoto, F.docOwnerId1, F.docOwnerId2, F.docSignature, F.docOrgPhotoOutOpt, F.docOrgProofOpt ]
       },
 
@@ -242,7 +249,7 @@ window.ACS_ROLES = {
         fields: [ F.nameLocal, F.nameRoman,
           { id:"org_name", type:"text", required:true, hi:"Agency/Firm का नाम", en:"Agency/Firm Name" },
           { id:"license_no", type:"text", required:true, hi:"eMigrate/RA लाइसेंस नंबर", en:"eMigrate/RA License No.",
-            hint_hi:"वैध लाइसेंस के बिना पंजीकरण नहीं", hint_en:"No registration without valid license" }, F.address, F.emergencyContact1, F.emergencyContact2 ],
+            hint_hi:"वैध लाइसेंस के बिना पंजीकरण नहीं", hint_en:"No registration without valid license" }, F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature, F.docLicense ]
       },
 
@@ -252,7 +259,7 @@ window.ACS_ROLES = {
         collection:"volunteers", dashboard:"/dashboard/volunteer/",
         ruleFile:"rules-consent-volunteer.html", gateway:true, needsGeo:true, needsRMOffice:true,
         fields: [ F.nameLocal, F.nameRoman,
-          { id:"kshetra", type:"text", required:true, hi:"क्षेत्र", en:"Area/Region", ph_hi:"जैसे: चौथम, खगड़िया" }, F.address, F.emergencyContact1, F.emergencyContact2 ],
+          { id:"kshetra", type:"text", required:true, hi:"क्षेत्र", en:"Area/Region", ph_hi:"जैसे: चौथम, खगड़िया" }, F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4Opt ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature ]
       },
 
@@ -264,7 +271,7 @@ window.ACS_ROLES = {
         fields: [ F.nameLocal, F.nameRoman,
           { id:"affiliation", type:"text", required:true, hi:"किस संस्था/योजना से अधिकृत (जैसे: SBI Bank-Mitra, मुद्रा DSA)", en:"Authorized by which institution/scheme" },
           { id:"experience", type:"number", min:0, max:60, required:false, hi:"अनुभव (वर्ष)", en:"Experience (years)" },
-          F.address, F.emergencyContact1, F.emergencyContact2 ],
+          F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature,
           { id:"doc_empanelment", accept:"image/*,.pdf", required:true, hi:"संस्था-अधिकृति/empanelment प्रमाण की प्रति", en:"Institution authorization/empanelment proof" } ]
       },
@@ -281,7 +288,7 @@ window.ACS_ROLES = {
                       {v:"packaging",hi:"Packaging",en:"Packaging"}, {v:"license_compliance",hi:"License/Compliance सहायक",en:"License/Compliance"},
                       {v:"marketing",hi:"Marketing/Branding",en:"Marketing/Branding"}, {v:"export",hi:"Export सहायक",en:"Export Support"},
                       {v:"other",hi:"अन्य",en:"Other"} ] },
-          F.address, F.emergencyContact1, F.emergencyContact2 ],
+          F.address, F.emergencyContact1, F.emergencyContact2, F.suchi4 ],
         documents: [ F.docOwnerPhoto, F.docOwnerId1, F.docOwnerId2, F.docSignature, F.docOrgPhotoOut, F.docOrgPhotoInOpt, F.docOrgProof ]
       },
 

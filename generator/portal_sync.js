@@ -25,6 +25,7 @@
      1 build_suchi_index      assets/suchi_index.js (कार्ड → कोर्स, कोर्स-पता → कोड)
      2 build_udyam_intro_pages कार्ड के परिचय-पन्ने (कोर्स-बटन निकली सूची से)
      3 build_udyam_suchi      /udyam/ और /en/industries/ (25 बटन, गिनती, पूरी सूची, कार्ड की कोर्स-कड़ियाँ)
+       build_suchi            assets/suchi_data.js (पूरी नंबर-कतार, दूसरे नाम; रजिस्ट्रेशन के «सेवा या वस्तु» डिब्बे)
      4 build_sector_khana     assets/roles.js का सेक्टर-खाना (रजिस्ट्रेशन)
      5 build_panel_i18n       पैनल के भाषा-पैक (en, kn, bn)
      6 build_network          नेटवर्क के पन्ने और निवेदन-फ़ॉर्म की सूची
@@ -50,6 +51,7 @@ const STEPS = [
   ["निकली सूची", "build_suchi_index.js", [], true],
   ["कार्ड के परिचय-पन्ने", "build_udyam_intro_pages.js", [], false],          /* उद्यम-पन्ने से पहले: वह हर कार्ड का पन्ना जाँचता है */
   ["उद्यम-पन्ने (हिंदी, English)", "build_udyam_suchi.js", [], true],
+  ["सेवा-वस्तु की नंबर-सूची (रजिस्ट्रेशन के चार डिब्बे)", "build_suchi.js", [], true],   /* 29-Nov-2026: नंबर-कतार बदले तो यह भी */
   ["रजिस्ट्रेशन का सेक्टर-खाना", "build_sector_khana.js", [], true]
 ].concat(panelLangs.map((l) => ["पैनल का भाषा-पैक " + l, "build_panel_i18n.js", [l], true]))
  .concat([["नेटवर्क के पन्ने और निवेदन-सूची", "build_network.js", [], true]])

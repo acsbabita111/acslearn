@@ -1,5 +1,7 @@
 /* ============================================================
-   dev_sector_niyam_check.js v1.1 (26-Nov-2026) : सेक्टर-नियम का पहरा
+   dev_sector_niyam_check.js v1.3 (29-Nov-2026) : सेक्टर-नियम का पहरा
+   v1.3: एक नंबर-कतार (Founder, 29-Nov-2026: "पहले अपना सीरियल फिक्स करो"): नया नंबर = कतार का सबसे बड़ा + 1; nambar, upnaam, prakashit
+         औज़ार की परख; एक चीज़ को दो नंबर देने की हर कोशिश रुके (हिंदी, English, नुक़्ते का फ़र्क़)।
    Founder का नियम (26-Nov-2026): पूरी website की नींव 24 सेक्टर हैं। कोर्स, नेटवर्क, रजिस्ट्रेशन, जो भी हो,
    इन्हीं 24 में बैठेगा; जो कहीं न बैठे वह 25वें «उपरोक्त में कोई नहीं» में। सेक्टर के भीतर उद्यम-सूची है,
    और हर सूची के नीचे «उपरोक्त में कोई नहीं» कार्ड (कोड 0)। नया कोर्स उसी सूची से मिलाया जाएगा:
@@ -23,7 +25,7 @@ const ck = (name, ok, extra) => { if (ok) { pass++; console.log("  ✅ " + name)
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
 const run = (f, a) => cp.spawnSync(process.execPath, [path.join(__dirname, f)].concat(a || []), { encoding: "utf8" });
 
-console.log("== dev_sector_niyam_check v1.2");
+console.log("== dev_sector_niyam_check v1.3");
 console.log("-- अ) आज का data");
 const R = LIB.audit(ROOT);
 R.checks.forEach((c) => ck(c.name, c.ok, c.extra));
@@ -150,7 +152,8 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
   const T = fs.mkdtempSync(path.join(os.tmpdir(), "acs-sector-"));
   const FILES = ["assets/mg_names.js", "assets/udyam_data.js", "assets/courses_data.js", "generator/data/sector_muhar.js", "generator/data/udyam_serial_ledger.json",
     "generator/data/course_code_ledger.json", "generator/data/network/taxonomy.js", "sitemap-udyam.xml",
-    "assets/suchi_index.js", "assets/network/nivedan_data.json", "bhasha.html"].concat(fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /^apt_udyam_[a-z]{2,3}\.js$/.test(f)).map((f) => "assets/" + f));
+    "assets/suchi_index.js", "assets/network/nivedan_data.json", "bhasha.html",
+    "generator/data/suchi/prakar_card.json", "generator/data/suchi/upnaam.json", "generator/data/suchi/kod.json", "generator/data/suchi/milan_gupcr_v9.json"].concat(fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /^apt_udyam_[a-z]{2,3}\.js$/.test(f)).map((f) => "assets/" + f));
   const APTF = FILES.filter((f) => /apt_udyam_/.test(f));
   /* syncT(): असली औज़ार हर बदलाव के बाद पोर्टल ताज़ा करता है (portal_sync)। नक़ली folder में वही तीन निकली चीज़ें यहाँ ताज़ा होती हैं,
      ताकि हर कोशिश में सिर्फ़ वही नियम परखा जाए जिसकी वह कोशिश है (बासी सूची का अपना परीक्षण अलग है)। */
@@ -175,6 +178,10 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
   const t = (name, fn) => { fresh(); let ok = false, ex = ""; try { ok = fn(); } catch (e) { ex = e.message; } ck(name, ok, ex); };
   const NEW = 'const SELF_EMP_COURSES = [', addCourse = (row) => ed("assets/courses_data.js", (s) => s.replace(NEW, NEW + row + ", "));
   const course = (id) => LIB.load(T).COURSES.find((c) => c.id === id);
+  const nextN = () => Math.max.apply(null, Object.keys(LIB.load(T).LEDGER).map(Number)) + 1;
+  const prakarOf = (n) => JSON.parse(fs.readFileSync(path.join(T, "generator/data/suchi/prakar_card.json"), "utf8")).card[String(n)];
+  const SU = require("./lib_suchi.js"), suchiOk = () => SU.audit(SU.load(T), null).length === 0;
+  const pageAndMap = (slug) => { fs.writeFileSync(path.join(T, "udyam/" + slug + ".html"), STUB); ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/" + slug + ".html</loc></url></urlset>")); };
   /* fillWait(): प्रतीक्षा-सूची को औज़ार से ही सीमा तक भरना (परख आज की सूची के आकार पर न टिके) */
   const fillWait = () => { let i = 0; while (LIB.load(T).seal.PRATIKSHA.courses.length < LIB.HARD_LIMIT.courses) { const id = "SE98" + (i++);
     addCourse('{"id": "' + id + '", "mg": 3, "name_hi": "भराव", "name_en": "Fill", "url": "/courses/hi/bharav-' + i + '/"}');
@@ -223,8 +230,8 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
   t("नेटवर्क में नया सेक्टर चुपके से कोड 0 पर (मुहर के बिना) → रुका", () => { ed("generator/data/network/taxonomy.js", (s) => s.replace("const SECTORS = {", 'const SECTORS = {\n  naya: { id: "NY", slug: "naya", mg: 4, udyam: 0, icon: "x", status: "planned", hi: "नया", en: "New" },')); return bad(); });
   t("नेटवर्क का सेक्टर ग़लत सेक्टर के कार्ड से जोड़ा → रुका", () => { ed("generator/data/network/taxonomy.js", (s) => s.replace("mg: 3, udyam: 132,", "mg: 3, udyam: 310,")); return bad(); });
   /* --- औज़ार का सही रास्ता --- */
-  t("औज़ार: सेक्टर 25 का कार्ड बनाने से मना (25 ख़ाली कार्ड है)", () => tool(["card", "--mg", "25", "--name", "नया (New)", "--slug", "naya-udyam"]).status !== 0 && good());
-  t("औज़ार: उसी नाम का कार्ड दोबारा बनाने से मना (पहले से है → उसी का कोड लगे)", () => { const r = tool(["card", "--mg", "11", "--name", "भाषा संस्थान (Language Institute)", "--slug", "bhasha-sansthan-2"]); return r.status !== 0 && /serial 468/.test(r.stderr); });
+  t("औज़ार: सेक्टर 25 का कार्ड बनाने से मना (25 ख़ाली कार्ड है)", () => tool(["card", "--mg", "25", "--name", "नया (New)", "--slug", "naya-udyam", "--prakar", "S"]).status !== 0 && good());
+  t("औज़ार: उसी नाम का कार्ड दोबारा बनाने से मना (पहले से है → उसी का कोड लगे)", () => { const r = tool(["card", "--mg", "11", "--name", "भाषा संस्थान (Language Institute)", "--slug", "bhasha-sansthan-2", "--prakar", "S"]); return r.status !== 0 && /serial 468/.test(r.stderr); });
   t("औज़ार: कोर्स को दूसरे सेक्टर के कार्ड से जोड़ने से मना (SE021 → 310)", () => tool(["course", "--id", "SE021", "--udyam", "310"]).status !== 0 && good());
   t("औज़ार: पक्का कोड बदलने से मना (PJ018: 468 → 474); --badlo के साथ चलता है और खाता भी बदलता है", () => {
     if (tool(["course", "--id", "PJ018", "--udyam", "474"]).status === 0 || !good()) return false;
@@ -236,11 +243,11 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
   t("औज़ार: नया कोर्स सही रास्ते से (कार्ड का कोड) → जाँच पास, कोड खाते में", () => {
     addCourse('{"id": "SE999", "mg": 3, "name_hi": "नया", "name_en": "New", "url": "/courses/hi/naya/"}'); if (!bad()) return false;
     return tool(["course", "--id", "SE999", "--udyam", "116"]).status === 0 && good() && LIB.load(T).CLEDGER.SE999 === "3-116"; });
-  t("औज़ार: नया कार्ड = सबसे बड़ा serial + 1, खाते में पन्ना + नाम + सेक्टर; पन्ना और sitemap बनने तक दरवाज़ा बंद; फिर रुका कोर्स उस पर आए तो प्रतीक्षा-सूची से अपने-आप हटे", () => {
+  t("औज़ार: नया कार्ड = नंबर-कतार का सबसे बड़ा serial + 1 («पन्ना बाक़ी» वाले नंबर भी गिने), खाते में पन्ना + नाम + सेक्टर + प्रकार; पन्ना और sitemap बनने तक दरवाज़ा बंद; फिर रुका कोर्स उस पर आए तो प्रतीक्षा-सूची से अपने-आप हटे", () => {
     fillWait(); const W0 = LIB.load(T).seal.PRATIKSHA.courses, wid = W0[0], wmg = course(wid).mg;
-    const n0 = LIB.load(T).CARDS.length, r = tool(["card", "--mg", String(wmg), "--name", "कंप्यूटर और प्रिंटर मरम्मत (Computer and Printer Repair)", "--slug", "computer-printer-repair-service"]);
-    const D = LIB.load(T), last = D.CARDS[D.CARDS.length - 1], L = D.LEDGER[n0 + 1];
-    if (r.status !== 0 || D.CARDS.length !== n0 + 1 || last.n !== n0 + 1 || last.mg !== wmg || !L || L.u !== "/udyam/computer-printer-repair-service.html" || L.mg !== wmg || L.n !== last.name) return false;
+    const c0 = LIB.load(T).CARDS.length, nx = nextN(), r = tool(["card", "--mg", String(wmg), "--name", "कंप्यूटर और प्रिंटर मरम्मत (Computer and Printer Repair)", "--slug", "computer-printer-repair-service", "--prakar", "S"]);
+    const D = LIB.load(T), last = D.CARDS[D.CARDS.length - 1], L = D.LEDGER[nx], n0 = nx - 1;
+    if (r.status !== 0 || D.CARDS.length !== c0 + 1 || last.n !== nx || last.mg !== wmg || !L || L.u !== "/udyam/computer-printer-repair-service.html" || L.mg !== wmg || L.n !== last.name || prakarOf(nx) !== "S") return false;
     if (!bad()) return false;                                   /* पन्ना नहीं बना: रुकना चाहिए */
     fs.writeFileSync(path.join(T, "udyam/computer-printer-repair-service.html"), STUB); if (!bad()) return false;   /* sitemap में नहीं: रुकना चाहिए */
     ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/computer-printer-repair-service.html</loc></url>\n</urlset>")); if (!good()) return false;
@@ -254,10 +261,11 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
   t("औज़ार: कार्ड का नाम बदलना (naam): data और खाता दोनों बदलें, serial, पन्ना और सेक्टर वही, जाँच पास", () => {
     const r = tool(["naam", "--n", "468", "--name", "भाषा और लिपि संस्थान (Language and Script Institute)"]); const D2 = LIB.load(T), k = D2.CARDS.find((x) => x.n === 468);
     return r.status === 0 && k.name === "भाषा और लिपि संस्थान (Language and Script Institute)" && D2.LEDGER[468].n === k.name && D2.LEDGER[468].u === k.intro && k.mg === 11 && good(); });
-  t("औज़ार: कार्ड को दूसरे सेक्टर में ले जाना सिर्फ़ --badlo के साथ (कार्ड 949: 24 → 21); खाता भी बदले, जाँच पास", () => {
-    if (tool(["sector", "--n", "949", "--mg", "21"]).status === 0 || !good()) return false;
-    const r = tool(["sector", "--n", "949", "--mg", "21", "--badlo"]); const D2 = LIB.load(T), k = D2.CARDS.find((x) => x.n === 949);
-    return r.status === 0 && k.mg === 21 && D2.LEDGER[949].mg === 21 && D2.LEDGER[949].u === k.intro && good(); });
+  t("औज़ार: कार्ड को दूसरे सेक्टर में ले जाना सिर्फ़ --badlo के साथ (कार्ड 948: 10 → 21); खाता भी बदले, जाँच पास; जुड़वाँ नंबर (949) हिलता ही नहीं", () => {
+    if (tool(["sector", "--n", "948", "--mg", "21"]).status === 0 || !good()) return false;
+    if (tool(["sector", "--n", "949", "--mg", "21", "--badlo"]).status === 0) return false;   /* 949 जुड़वाँ: कार्ड-सूची में नहीं */
+    const r = tool(["sector", "--n", "948", "--mg", "21", "--badlo"]); const D2 = LIB.load(T), k = D2.CARDS.find((x) => x.n === 948);
+    return r.status === 0 && k.mg === 21 && D2.LEDGER[948].mg === 21 && D2.LEDGER[948].u === k.intro && good(); });
   t("औज़ार: जिस कार्ड पर कोर्स के कोड लगे हैं, वह --saath के बिना नहीं हिलता (कार्ड 116); --saath से कोर्स भी साथ जाते हैं; 25 में कभी नहीं", () => {
     if (tool(["sector", "--n", "116", "--mg", "4", "--badlo"]).status === 0 || !good()) return false;
     if (tool(["sector", "--n", "116", "--mg", "25", "--badlo", "--saath"]).status === 0 || !good()) return false;
@@ -278,14 +286,56 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
     const r = tool(["course", "--id", "LJ011", "--udyam", "117", "--badlo"]); syncT(); return r.status === 0 && failNames().indexOf("एक पता, एक कोड") > -1; });
   t("बहुत कोर्स वाले कार्ड (468) की सूची का पन्ना मुहर से हटाया → रुका", () => { ed("generator/data/sector_muhar.js", (s) => s.replace('const SUCHI_PANNA = { 468: "/bhasha.html" };', "const SUCHI_PANNA = {};")); syncT(); return failNames().indexOf("सूची का पन्ना") > -1; });
   t("नया कार्ड बना, पन्ना और sitemap भी; पर निवेदन-फ़ॉर्म की सूची में नहीं → रुका", () => {
-    const r = tool(["card", "--mg", "7", "--name", "परख कार्ड (Test Card)", "--slug", "parakh-card-business"]); const n = LIB.load(T).CARDS.length;
+    const r = tool(["card", "--mg", "7", "--name", "परख कार्ड (Test Card)", "--slug", "parakh-card-business", "--prakar", "V"]); const n = LIB.load(T).CARDS.length;
     fs.writeFileSync(path.join(T, "udyam/parakh-card-business.html"), STUB); ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/parakh-card-business.html</loc></url></urlset>"));
     cp.spawnSync(process.execPath, [path.join(__dirname, "build_suchi_index.js"), "--root", T]);
     const fn = failNames(); return r.status === 0 && fn.indexOf("दोहराई जाती है") > -1 && fn.indexOf("||") === -1 && good() && LIB.load(T).CARDS.length === n; });
   t("नया कार्ड बना, पर अभिरुचि के एक भाषा-पैक में उसका नाम नहीं → रुका", () => {
-    tool(["card", "--mg", "7", "--name", "परख कार्ड (Test Card)", "--slug", "parakh-card-business"]);
+    tool(["card", "--mg", "7", "--name", "परख कार्ड (Test Card)", "--slug", "parakh-card-business", "--prakar", "V"]);
     fs.writeFileSync(path.join(T, "udyam/parakh-card-business.html"), STUB); ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/parakh-card-business.html</loc></url></urlset>"));
-    syncT(); const n = LIB.load(T).CARDS.length; ed(APTF[0], (s) => s.replace('"' + n + '":"x"', '"0":"x"')); return failNames().indexOf("दोहराई जाती है") > -1; });
+    syncT(); const cs = LIB.load(T).CARDS, n = cs[cs.length - 1].n; ed(APTF[0], (s) => s.replace('"' + n + '":"x"', '"0":"x"')); return failNames().indexOf("दोहराई जाती है") > -1; });
+  /* --- v1.3 (29-Nov-2026): एक नंबर-कतार, एक चीज़ = एक नंबर --- */
+  t("औज़ार nambar: नई चीज़ को कतार का अगला नंबर, «पन्ना बाक़ी», प्रकार दर्ज; कार्ड-सूची में अभी नहीं; दोनों जाँच पास", () => {
+    const nx = nextN(), c0 = LIB.load(T).CARDS.length, r = tool(["nambar", "--mg", "7", "--name", "परख सेवा केंद्र (Test Service Centre)", "--slug", "parakh-seva-kendra", "--prakar", "S", "--srot", "परख सूची पंक्ति 1"]);
+    const D = LIB.load(T), L = D.LEDGER[nx];
+    return r.status === 0 && L && L.sthiti === "पन्ना बाक़ी" && L.mg === 7 && L.n === "परख सेवा केंद्र [Test Service Centre]" && D.CARDS.length === c0 && prakarOf(nx) === "S" && good() && suchiOk(); });
+  t("औज़ार: पहले से नंबर वाली चीज़ को दोबारा नंबर देने से मना (हिंदी नाम, English नाम, नुक़्ते का फ़र्क़: तीनों पकड़े), पुराना नंबर बताता है", () => {
+    const nx = nextN(), a = tool(["nambar", "--mg", "1", "--name", "प्याज़ एवं लहसुन (Onion Garlic Farm)", "--slug", "pyaj-1", "--prakar", "V", "--srot", "परख सूची"]);
+    const b = tool(["nambar", "--mg", "1", "--name", "प्याज लहसुन खेती (Onion and Garlic)", "--slug", "pyaj-2", "--prakar", "V", "--srot", "परख सूची"]);
+    const c = tool(["nambar", "--mg", "1", "--name", "प्याज एवं लहसुन (Garlic Onion)", "--slug", "pyaj-3", "--prakar", "V", "--srot", "परख सूची"]);
+    const d = tool(["card", "--mg", "1", "--name", "प्याज एवं लहसुन (Garlic Onion)", "--slug", "pyaj-4", "--prakar", "V"]);
+    return [a, b, c, d].every((x) => x.status !== 0 && /U0953/.test(x.stderr)) && nextN() === nx && good(); });
+  t("औज़ार: दूसरे नाम (upnaam.json) वाली चीज़ को नया नंबर देने से मना; नया दूसरा नाम दर्ज हो तो वह नाम भी नंबर नहीं पाता", () => {
+    const A1 = JSON.parse(fs.readFileSync(path.join(T, "generator/data/suchi/upnaam.json"), "utf8")).upnaam[1];
+    const a = tool(["nambar", "--mg", "1", "--name", A1.h + " (Some Other English)", "--slug", "dahi-x", "--prakar", "V", "--srot", "परख सूची"]);
+    const u = tool(["upnaam", "--n", "116", "--name", "लोहे की वेल्डिंग दुकान (Iron Welding Shop)", "--srot", "परख सूची पंक्ति 2"]);
+    const b = tool(["nambar", "--mg", "3", "--name", "लोहे की वेल्डिंग दुकान (Iron Welding Shop)", "--slug", "lohe-welding", "--prakar", "S", "--srot", "परख सूची"]);
+    return a.status !== 0 && new RegExp("U" + String(A1.serial).padStart(4, "0")).test(a.stderr) && u.status === 0 && b.status !== 0 && /U0116/.test(b.stderr) && suchiOk() && good(); });
+  t("औज़ार prakashit: पन्ना बने बिना मना; पन्ना बनने पर कार्ड अपनी जगह (बढ़ते क्रम में), «पन्ना बाक़ी» हटे, sitemap तक दरवाज़ा बंद; बीच का नंबर पहले छपे तो भी क्रम ठीक", () => {
+    const D0 = LIB.load(T), pend = Object.keys(D0.LEDGER).map(Number).filter((n) => D0.LEDGER[n].sthiti === "पन्ना बाक़ी"), hi = pend[5], lo = pend[0], c0 = D0.CARDS.length;
+    if (tool(["prakashit", "--n", String(hi)]).status === 0) return false;
+    const sl = (n) => D0.LEDGER[n].u.replace(/^\/udyam\//, "").replace(/\.html$/, "");
+    fs.writeFileSync(path.join(T, D0.LEDGER[hi].u), STUB);
+    const r = tool(["prakashit", "--n", String(hi)]); if (r.status !== 0 || !bad()) return false;    /* sitemap में नहीं: रुकना चाहिए */
+    ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/" + sl(hi) + ".html</loc></url></urlset>")); if (!good()) return false;
+    pageAndMap(sl(lo)); const r2 = tool(["prakashit", "--n", String(lo)]); const D = LIB.load(T), ns = D.CARDS.map((c) => c.n);
+    return r2.status === 0 && !D.LEDGER[hi].sthiti && !D.LEDGER[lo].sthiti && ns[c0] === lo && ns[c0 + 1] === hi && good() && suchiOk() &&
+      tool(["prakashit", "--n", String(lo)]).status !== 0; });
+  t("औज़ार nambar --upnaam-se: टीम ने दूसरा नाम अलग चीज़ माना → उसी नाम को नया नंबर, दूसरा नाम हटा, मिलान-रिकॉर्ड «naya», पुराना नंबर अछूता; पिछले संस्करण से तुलना भी पास", () => {
+    const rdj = (f) => JSON.parse(fs.readFileSync(path.join(T, f), "utf8")), UPF = "generator/data/suchi/upnaam.json", MIF = "generator/data/suchi/milan_gupcr_v9.json";
+    const base = { ledger: rdj("generator/data/udyam_serial_ledger.json"), upnaam: rdj(UPF) }, nx = nextN(), A = base.upnaam.upnaam[0], tok = A.srot.split(" ").pop();
+    const oldT = JSON.stringify(base.ledger[A.serial]);
+    if (tool(["nambar", "--upnaam-se", "ऐसा कोई नाम नहीं", "--mg", "10", "--slug", "x-y", "--prakar", "S"]).status === 0) return false;
+    const r = tool(["nambar", "--upnaam-se", A.h, "--mg", String(base.ledger[A.serial].mg), "--slug", "parakh-alag-cheez", "--prakar", "V"]);
+    const L = LIB.load(T).LEDGER, up = rdj(UPF).upnaam, mi = rdj(MIF).milan.find((x) => x.srot === tok);
+    return r.status === 0 && L[nx] && L[nx].srot === A.srot && L[nx].n.indexOf(A.h + " [") === 0 && !up.some((a) => a.srot === A.srot) &&
+      (!mi || (mi.faisla === "naya" && mi.serial === nx)) && JSON.stringify(L[A.serial]) === oldT && SU.audit(SU.load(T), base).length === 0 && good(); });
+  t("नंबर-कतार के बीच से हाथ से एक नंबर हटाया (छूट) → रुका", () => { const n = nextN() - 50; ed("generator/data/udyam_serial_ledger.json", (s) => s.replace(new RegExp(',\\n"' + n + '": \\{[^\\n]*\\}'), "")); return bad(); });
+  t("«पन्ना बाक़ी» वाला नंबर हाथ से कार्ड-सूची में डाला (औज़ार के बिना) → रुका", () => {
+    const D0 = LIB.load(T), n = Object.keys(D0.LEDGER).map(Number).find((k) => D0.LEDGER[k].sthiti), L = D0.LEDGER[n];
+    pageAndMap(L.u.replace(/^\/udyam\//, "").replace(/\.html$/, ""));
+    ed("assets/udyam_data.js", (s) => s.replace('const ALL_SECTORS = [', 'const ALL_SECTORS = [{"n": ' + n + ', "name": ' + JSON.stringify(L.n) + ', "mg": ' + L.mg + ', "invest": "x", "intro": ' + JSON.stringify(L.u) + '}, '));
+    return bad(); });
   t("औज़ार net: नेटवर्क-सेक्टर को «उपरोक्त में कोई नहीं» पर रखने से मना (--muhar बिना); पक्का कोड बदलने से मना (--badlo बिना)", () => {
     const k = Object.keys(LIB.load(T).NET).find((x) => LIB.load(T).NET[x].udyam > 0), N = LIB.load(T).NET[k];
     const other = LIB.load(T).CARDS.find((c) => c.mg === N.mg && c.n !== N.udyam).n;
@@ -298,6 +348,17 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
     const D0 = LIB.load(T), k = D0.seal.PRATIKSHA.network[0]; if (!k) return true; const card = D0.CARDS.find((c) => c.mg === D0.NET[k].mg && !LIB.derive(D0).card[c.n]).n;
     const r = tool(["net", "--key", k, "--udyam", String(card)]); const D2 = LIB.load(T);
     return r.status === 0 && D2.NET[k].udyam === card && D2.seal.PRATIKSHA.network.indexOf(k) === -1 && good(); });
+  /* --- v1.4 (29-Nov-2026): जुड़वाँ (हूबहू एक चीज़ का दूसरा नंबर; generator/suchi_factory.js) --- */
+  const LGF = "generator/data/udyam_serial_ledger.json";
+  const twins = () => { const L = LIB.load(T).LEDGER; return Object.keys(L).filter((k) => L[k].sthiti === "जुड़वाँ"); };
+  const twLine = (k, fn) => ed(LGF, (s) => s.replace(new RegExp('\n"' + k + '": \\{[^\\n]*'), (line) => fn(line)));
+  t("जुड़वाँ नंबर सही हैं (असली नंबर कतार में, सेक्टर वही, कार्ड-सूची में नहीं) → पास", () => twins().length > 0 && good());
+  t("जुड़वाँ का असली नंबर ख़ुद जुड़वाँ (ज़ंजीर) → रुका", () => { const [a, b] = twins(); twLine(a, (x) => x.replace(/"judwa":\d+/, '"judwa":' + b)); return bad(); });
+  t("जुड़वाँ का सेक्टर असली नंबर से अलग → रुका", () => { const [a] = twins(), L = LIB.load(T).LEDGER, g = L[a].mg === 1 ? 2 : 1; twLine(a, (x) => x.replace(/"mg":\d+/, '"mg":' + g)); return bad(); });
+  t("जुड़वाँ का असली नंबर कतार में नहीं (judwa: 99999) → रुका", () => { const [a] = twins(); twLine(a, (x) => x.replace(/"judwa":\d+/, '"judwa":99999')); return bad(); });
+  t("जुड़वाँ नंबर का कार्ड फिर से कार्ड-सूची में डाला → रुका", () => { const [a] = twins(), L = LIB.load(T).LEDGER[a];
+    ed("assets/udyam_data.js", (s) => s.replace(/\}\];/, '}, {"n": ' + a + ', "name": ' + JSON.stringify(L.n) + ', "mg": ' + L.mg + ', "invest": "₹0 से ₹200 करोड़", "intro": ' + JSON.stringify(L.u) + '}];')); return bad(); });
+  t("जुड़वाँ से «जुड़वाँ» हटाया (नंबर फिर अलग, पर कार्ड-सूची में नहीं) → रुका", () => { const [a] = twins(); twLine(a, (x) => x.replace(/,"sthiti":"जुड़वाँ","judwa":\d+/, "")); return bad(); });
   const after = FILES.map((f) => fs.readFileSync(path.join(ROOT, f), "utf8"));
   ck("इन कोशिशों के बाद असली फ़ाइलें byte-दर-byte वैसी ही", before.every((s, i) => s === after[i]));
   fs.rmSync(T, { recursive: true, force: true });
@@ -305,4 +366,4 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
 
 console.log("जाँचें: पास " + pass + " · फेल " + fail);
 if (fail) { console.log("⛔ dev_sector_niyam_check रुका"); process.exit(1); }
-console.log("🏁 dev_sector_niyam_check v1.2 : सेक्टर-नियम पास");
+console.log("🏁 dev_sector_niyam_check v1.3 : सेक्टर-नियम पास");

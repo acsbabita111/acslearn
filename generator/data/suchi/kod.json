@@ -1,0 +1,1417 @@
+{
+ "naam": "सरकारी और दूसरे देशों के नंबर (कार्ड पर सिर्फ़ दिखते हैं)",
+ "version": "1.0",
+ "date": "2026-11-29",
+ "niyam": [
+  "ये नंबर (HSN, SAC, NIC, MSME, दूसरे देशों की सूचियाँ) सिर्फ़ कार्ड पर दिखते हैं, और इनसे खोज और छँटाई होती है। ACS का नंबर इनसे कभी नहीं बदलता।",
+  "कार्ड पर वही नंबर दिखता है जिसकी पुष्टि (pushti: true) आधिकारिक सूची से हो चुकी है।",
+  "अभी के सब नंबर GUPCR फ़ाइल के संकेत हैं, पुष्टि बाक़ी है; इसलिए अभी कोई कार्ड पर नहीं दिखता।"
+ ],
+ "srot": {
+  "file": "ACS-GUPCR-ODOP-v9-Skill-Education-Aligned-Master.xlsx",
+  "sha256": "786028dd0fd16dc62148965bc100265fb2058413c34c51952166c069a9a8691f",
+  "columns": "GST HSN: स्रोत संकेत, GST SAC: स्रोत संकेत"
+ },
+ "kod": {
+  "1": {
+   "hsn": {
+    "v": "1006",
+    "pushti": false,
+    "srot": "GUPCR v9 U0001"
+   }
+  },
+  "2": {
+   "hsn": {
+    "v": "1001",
+    "pushti": false,
+    "srot": "GUPCR v9 U0002"
+   }
+  },
+  "3": {
+   "hsn": {
+    "v": "1005",
+    "pushti": false,
+    "srot": "GUPCR v9 U0003"
+   }
+  },
+  "4": {
+   "hsn": {
+    "v": "0713",
+    "pushti": false,
+    "srot": "GUPCR v9 U0004"
+   }
+  },
+  "5": {
+   "hsn": {
+    "v": "1207",
+    "pushti": false,
+    "srot": "GUPCR v9 U0005"
+   }
+  },
+  "11": {
+   "hsn": {
+    "v": "0804",
+    "pushti": false,
+    "srot": "GUPCR v9 U0011"
+   }
+  },
+  "12": {
+   "hsn": {
+    "v": "0803",
+    "pushti": false,
+    "srot": "GUPCR v9 U0012"
+   }
+  },
+  "19": {
+   "hsn": {
+    "v": "0701",
+    "pushti": false,
+    "srot": "GUPCR v9 U0019"
+   }
+  },
+  "21": {
+   "hsn": {
+    "v": "0401",
+    "pushti": false,
+    "srot": "GUPCR v9 U0021"
+   }
+  },
+  "22": {
+   "hsn": {
+    "v": "0104",
+    "pushti": false,
+    "srot": "GUPCR v9 U0022"
+   }
+  },
+  "23": {
+   "hsn": {
+    "v": "0407",
+    "pushti": false,
+    "srot": "GUPCR v9 U0023"
+   }
+  },
+  "25": {
+   "hsn": {
+    "v": "0302",
+    "pushti": false,
+    "srot": "GUPCR v9 U0025"
+   }
+  },
+  "26": {
+   "hsn": {
+    "v": "0409",
+    "pushti": false,
+    "srot": "GUPCR v9 U0026"
+   }
+  },
+  "953": {
+   "hsn": {
+    "v": "0703",
+    "pushti": false,
+    "srot": "GUPCR v9 U0952"
+   }
+  },
+  "954": {
+   "hsn": {
+    "v": "0709",
+    "pushti": false,
+    "srot": "GUPCR v9 U0953"
+   }
+  },
+  "955": {
+   "hsn": {
+    "v": "0704",
+    "pushti": false,
+    "srot": "GUPCR v9 U0954"
+   }
+  },
+  "956": {
+   "hsn": {
+    "v": "0708",
+    "pushti": false,
+    "srot": "GUPCR v9 U0955"
+   }
+  },
+  "957": {
+   "hsn": {
+    "v": "0714",
+    "pushti": false,
+    "srot": "GUPCR v9 U0956"
+   }
+  },
+  "958": {
+   "hsn": {
+    "v": "0810",
+    "pushti": false,
+    "srot": "GUPCR v9 U0957"
+   }
+  },
+  "959": {
+   "hsn": {
+    "v": "0804",
+    "pushti": false,
+    "srot": "GUPCR v9 U0958"
+   }
+  },
+  "960": {
+   "hsn": {
+    "v": "20081940",
+    "pushti": false,
+    "srot": "GUPCR v9 U0959"
+   }
+  },
+  "961": {
+   "hsn": {
+    "v": "0910",
+    "pushti": false,
+    "srot": "GUPCR v9 U0960"
+   }
+  },
+  "962": {
+   "hsn": {
+    "v": "3101",
+    "pushti": false,
+    "srot": "GUPCR v9 U0963"
+   }
+  },
+  "963": {
+   "sac": {
+    "v": "998611",
+    "pushti": false,
+    "srot": "GUPCR v9 U0964"
+   }
+  },
+  "964": {
+   "hsn": {
+    "v": "8424",
+    "pushti": false,
+    "srot": "GUPCR v9 U1108"
+   }
+  },
+  "965": {
+   "hsn": {
+    "v": "8436",
+    "pushti": false,
+    "srot": "GUPCR v9 U1109"
+   }
+  },
+  "966": {
+   "hsn": {
+    "v": "8436",
+    "pushti": false,
+    "srot": "GUPCR v9 U1110"
+   }
+  },
+  "967": {
+   "hsn": {
+    "v": "3920",
+    "pushti": false,
+    "srot": "GUPCR v9 U1111"
+   }
+  },
+  "968": {
+   "hsn": {
+    "v": "9027",
+    "pushti": false,
+    "srot": "GUPCR v9 U1112"
+   }
+  },
+  "969": {
+   "hsn": {
+    "v": "1209",
+    "pushti": false,
+    "srot": "GUPCR v9 U1113"
+   }
+  },
+  "970": {
+   "hsn": {
+    "v": "2309",
+    "pushti": false,
+    "srot": "GUPCR v9 U1115"
+   }
+  },
+  "971": {
+   "hsn": {
+    "v": "8419",
+    "pushti": false,
+    "srot": "GUPCR v9 U1174"
+   }
+  },
+  "972": {
+   "hsn": {
+    "v": "8418",
+    "pushti": false,
+    "srot": "GUPCR v9 U1175"
+   }
+  },
+  "973": {
+   "hsn": {
+    "v": "9405",
+    "pushti": false,
+    "srot": "GUPCR v9 U1176"
+   }
+  },
+  "974": {
+   "hsn": {
+    "v": "8543",
+    "pushti": false,
+    "srot": "GUPCR v9 U1177"
+   }
+  },
+  "975": {
+   "hsn": {
+    "v": "1214",
+    "pushti": false,
+    "srot": "GUPCR v9 U1178"
+   }
+  },
+  "995": {
+   "hsn": {
+    "v": "2508",
+    "pushti": false,
+    "srot": "GUPCR v9 U1087"
+   }
+  },
+  "996": {
+   "hsn": {
+    "v": "2522",
+    "pushti": false,
+    "srot": "GUPCR v9 U1088"
+   }
+  },
+  "997": {
+   "hsn": {
+    "v": "6810",
+    "pushti": false,
+    "srot": "GUPCR v9 U1089"
+   }
+  },
+  "998": {
+   "hsn": {
+    "v": "7210",
+    "pushti": false,
+    "srot": "GUPCR v9 U1090"
+   }
+  },
+  "999": {
+   "hsn": {
+    "v": "1106",
+    "pushti": false,
+    "srot": "GUPCR v9 U0998"
+   }
+  },
+  "1000": {
+   "hsn": {
+    "v": "1904",
+    "pushti": false,
+    "srot": "GUPCR v9 U0999"
+   }
+  },
+  "1001": {
+   "hsn": {
+    "v": "1701",
+    "pushti": false,
+    "srot": "GUPCR v9 U1000"
+   }
+  },
+  "1002": {
+   "hsn": {
+    "v": "1905",
+    "pushti": false,
+    "srot": "GUPCR v9 U1002"
+   }
+  },
+  "1003": {
+   "hsn": {
+    "v": "2106",
+    "pushti": false,
+    "srot": "GUPCR v9 U1004"
+   }
+  },
+  "1004": {
+   "hsn": {
+    "v": "1704",
+    "pushti": false,
+    "srot": "GUPCR v9 U1005"
+   }
+  },
+  "1005": {
+   "hsn": {
+    "v": "2106",
+    "pushti": false,
+    "srot": "GUPCR v9 U1006"
+   }
+  },
+  "1006": {
+   "hsn": {
+    "v": "2008",
+    "pushti": false,
+    "srot": "GUPCR v9 U1009"
+   }
+  },
+  "1007": {
+   "hsn": {
+    "v": "4823",
+    "pushti": false,
+    "srot": "GUPCR v9 U1026"
+   }
+  },
+  "1008": {
+   "hsn": {
+    "v": "9603",
+    "pushti": false,
+    "srot": "GUPCR v9 U1027"
+   }
+  },
+  "1009": {
+   "hsn": {
+    "v": "4820",
+    "pushti": false,
+    "srot": "GUPCR v9 U1030"
+   }
+  },
+  "1010": {
+   "hsn": {
+    "v": "9609",
+    "pushti": false,
+    "srot": "GUPCR v9 U1034"
+   }
+  },
+  "1011": {
+   "hsn": {
+    "v": "3101",
+    "pushti": false,
+    "srot": "GUPCR v9 U1036"
+   }
+  },
+  "1012": {
+   "hsn": {
+    "v": "1902",
+    "pushti": false,
+    "srot": "GUPCR v9 U1093"
+   }
+  },
+  "1013": {
+   "hsn": {
+    "v": "2106",
+    "pushti": false,
+    "srot": "GUPCR v9 U1094"
+   }
+  },
+  "1014": {
+   "hsn": {
+    "v": "2105",
+    "pushti": false,
+    "srot": "GUPCR v9 U1095"
+   }
+  },
+  "1015": {
+   "hsn": {
+    "v": "7313",
+    "pushti": false,
+    "srot": "GUPCR v9 U1096"
+   }
+  },
+  "1016": {
+   "hsn": {
+    "v": "6306",
+    "pushti": false,
+    "srot": "GUPCR v9 U1099"
+   }
+  },
+  "1017": {
+   "hsn": {
+    "v": "0603",
+    "pushti": false,
+    "srot": "GUPCR v9 U1100"
+   }
+  },
+  "1018": {
+   "hsn": {
+    "v": "4823",
+    "pushti": false,
+    "srot": "GUPCR v9 U1102"
+   }
+  },
+  "1019": {
+   "hsn": {
+    "v": "3923",
+    "pushti": false,
+    "srot": "GUPCR v9 U1140"
+   }
+  },
+  "1020": {
+   "hsn": {
+    "v": "4821",
+    "pushti": false,
+    "srot": "GUPCR v9 U1141"
+   }
+  },
+  "1021": {
+   "hsn": {
+    "v": "1905",
+    "pushti": false,
+    "srot": "GUPCR v9 U1190"
+   }
+  },
+  "1022": {
+   "hsn": {
+    "v": "9505",
+    "pushti": false,
+    "srot": "GUPCR v9 U1191"
+   }
+  },
+  "1023": {
+   "hsn": {
+    "v": "1901",
+    "pushti": false,
+    "srot": "GUPCR v9 U1192"
+   }
+  },
+  "1024": {
+   "sac": {
+    "v": "995411",
+    "pushti": false,
+    "srot": "GUPCR v9 U0965"
+   }
+  },
+  "1025": {
+   "sac": {
+    "v": "995475",
+    "pushti": false,
+    "srot": "GUPCR v9 U0966"
+   }
+  },
+  "1026": {
+   "sac": {
+    "v": "995463",
+    "pushti": false,
+    "srot": "GUPCR v9 U0967"
+   }
+  },
+  "1027": {
+   "sac": {
+    "v": "995476",
+    "pushti": false,
+    "srot": "GUPCR v9 U0968"
+   }
+  },
+  "1028": {
+   "sac": {
+    "v": "995479",
+    "pushti": false,
+    "srot": "GUPCR v9 U0969"
+   }
+  },
+  "1029": {
+   "sac": {
+    "v": "995455",
+    "pushti": false,
+    "srot": "GUPCR v9 U0970"
+   }
+  },
+  "1030": {
+   "sac": {
+    "v": "995472",
+    "pushti": false,
+    "srot": "GUPCR v9 U0971"
+   }
+  },
+  "1031": {
+   "sac": {
+    "v": "995434",
+    "pushti": false,
+    "srot": "GUPCR v9 U0972"
+   }
+  },
+  "1032": {
+   "sac": {
+    "v": "995471",
+    "pushti": false,
+    "srot": "GUPCR v9 U0973"
+   }
+  },
+  "1033": {
+   "sac": {
+    "v": "995455",
+    "pushti": false,
+    "srot": "GUPCR v9 U1179"
+   }
+  },
+  "1034": {
+   "sac": {
+    "v": "995463",
+    "pushti": false,
+    "srot": "GUPCR v9 U1180"
+   }
+  },
+  "1035": {
+   "sac": {
+    "v": "995462",
+    "pushti": false,
+    "srot": "GUPCR v9 U1181"
+   }
+  },
+  "1036": {
+   "sac": {
+    "v": "998399",
+    "pushti": false,
+    "srot": "GUPCR v9 U1182"
+   }
+  },
+  "1037": {
+   "sac": {
+    "v": "995472",
+    "pushti": false,
+    "srot": "GUPCR v9 U1186"
+   }
+  },
+  "1038": {
+   "sac": {
+    "v": "995455",
+    "pushti": false,
+    "srot": "GUPCR v9 U1187"
+   }
+  },
+  "1039": {
+   "sac": {
+    "v": "998822",
+    "pushti": false,
+    "srot": "GUPCR v9 U0982"
+   }
+  },
+  "1040": {
+   "sac": {
+    "v": "998822",
+    "pushti": false,
+    "srot": "GUPCR v9 U0983"
+   }
+  },
+  "1041": {
+   "sac": {
+    "v": "998821",
+    "pushti": false,
+    "srot": "GUPCR v9 U0984"
+   }
+  },
+  "1042": {
+   "hsn": {
+    "v": "5007",
+    "pushti": false,
+    "srot": "GUPCR v9 U0985"
+   }
+  },
+  "1043": {
+   "hsn": {
+    "v": "6204",
+    "pushti": false,
+    "srot": "GUPCR v9 U0987"
+   }
+  },
+  "1044": {
+   "hsn": {
+    "v": "9404",
+    "pushti": false,
+    "srot": "GUPCR v9 U1035"
+   }
+  },
+  "1045": {
+   "hsn": {
+    "v": "6303",
+    "pushti": false,
+    "srot": "GUPCR v9 U1193"
+   }
+  },
+  "1046": {
+   "sac": {
+    "v": "999319",
+    "pushti": false,
+    "srot": "GUPCR v9 U1054"
+   }
+  },
+  "1047": {
+   "sac": {
+    "v": "999316",
+    "pushti": false,
+    "srot": "GUPCR v9 U1055"
+   }
+  },
+  "1048": {
+   "sac": {
+    "v": "998351",
+    "pushti": false,
+    "srot": "GUPCR v9 U1056"
+   }
+  },
+  "1049": {
+   "sac": {
+    "v": "998713",
+    "pushti": false,
+    "srot": "GUPCR v9 U1010"
+   }
+  },
+  "1050": {
+   "sac": {
+    "v": "998599",
+    "pushti": false,
+    "srot": "GUPCR v9 U1045"
+   }
+  },
+  "1051": {
+   "sac": {
+    "v": "998594",
+    "pushti": false,
+    "srot": "GUPCR v9 U1046"
+   }
+  },
+  "1052": {
+   "sac": {
+    "v": "996511",
+    "pushti": false,
+    "srot": "GUPCR v9 U1021"
+   }
+  },
+  "1053": {
+   "sac": {
+    "v": "996511",
+    "pushti": false,
+    "srot": "GUPCR v9 U1022"
+   }
+  },
+  "1054": {
+   "sac": {
+    "v": "996719",
+    "pushti": false,
+    "srot": "GUPCR v9 U1023"
+   }
+  },
+  "1055": {
+   "sac": {
+    "v": "996411",
+    "pushti": false,
+    "srot": "GUPCR v9 U1024"
+   }
+  },
+  "1056": {
+   "sac": {
+    "v": "998714",
+    "pushti": false,
+    "srot": "GUPCR v9 U1123"
+   }
+  },
+  "1057": {
+   "sac": {
+    "v": "998714",
+    "pushti": false,
+    "srot": "GUPCR v9 U1124"
+   }
+  },
+  "1058": {
+   "sac": {
+    "v": "998714",
+    "pushti": false,
+    "srot": "GUPCR v9 U1125"
+   }
+  },
+  "1059": {
+   "hsn": {
+    "v": "8310",
+    "pushti": false,
+    "srot": "GUPCR v9 U1126"
+   }
+  },
+  "1060": {
+   "sac": {
+    "v": "996749",
+    "pushti": false,
+    "srot": "GUPCR v9 U1127"
+   }
+  },
+  "1061": {
+   "sac": {
+    "v": "998714",
+    "pushti": false,
+    "srot": "GUPCR v9 U1129"
+   }
+  },
+  "1062": {
+   "sac": {
+    "v": "996749",
+    "pushti": false,
+    "srot": "GUPCR v9 U1144"
+   }
+  },
+  "1063": {
+   "sac": {
+    "v": "996729",
+    "pushti": false,
+    "srot": "GUPCR v9 U1185"
+   }
+  },
+  "1064": {
+   "sac": {
+    "v": "997211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1069"
+   }
+  },
+  "1065": {
+   "sac": {
+    "v": "997211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1070"
+   }
+  },
+  "1066": {
+   "sac": {
+    "v": "996311",
+    "pushti": false,
+    "srot": "GUPCR v9 U1072"
+   }
+  },
+  "1067": {
+   "sac": {
+    "v": "997212",
+    "pushti": false,
+    "srot": "GUPCR v9 U1073"
+   }
+  },
+  "1068": {
+   "sac": {
+    "v": "997212",
+    "pushti": false,
+    "srot": "GUPCR v9 U1074"
+   }
+  },
+  "1069": {
+   "hsn": {
+    "v": "8414",
+    "pushti": false,
+    "srot": "GUPCR v9 U1130"
+   }
+  },
+  "1070": {
+   "hsn": {
+    "v": "8479",
+    "pushti": false,
+    "srot": "GUPCR v9 U1131"
+   }
+  },
+  "1071": {
+   "hsn": {
+    "v": "8418",
+    "pushti": false,
+    "srot": "GUPCR v9 U1132"
+   }
+  },
+  "1072": {
+   "hsn": {
+    "v": "8509",
+    "pushti": false,
+    "srot": "GUPCR v9 U1133"
+   }
+  },
+  "1073": {
+   "hsn": {
+    "v": "8504",
+    "pushti": false,
+    "srot": "GUPCR v9 U1134"
+   }
+  },
+  "1074": {
+   "hsn": {
+    "v": "8421",
+    "pushti": false,
+    "srot": "GUPCR v9 U1135"
+   }
+  },
+  "1075": {
+   "hsn": {
+    "v": "8452",
+    "pushti": false,
+    "srot": "GUPCR v9 U1136"
+   }
+  },
+  "1076": {
+   "hsn": {
+    "v": "8471",
+    "pushti": false,
+    "srot": "GUPCR v9 U1137"
+   }
+  },
+  "1077": {
+   "hsn": {
+    "v": "8518",
+    "pushti": false,
+    "srot": "GUPCR v9 U1138"
+   }
+  },
+  "1078": {
+   "hsn": {
+    "v": "0701",
+    "pushti": false,
+    "srot": "GUPCR v9 U1146"
+   }
+  },
+  "1079": {
+   "hsn": {
+    "v": "0804",
+    "pushti": false,
+    "srot": "GUPCR v9 U1147"
+   }
+  },
+  "1080": {
+   "hsn": {
+    "v": "0401",
+    "pushti": false,
+    "srot": "GUPCR v9 U1149"
+   }
+  },
+  "1081": {
+   "hsn": {
+    "v": "4412",
+    "pushti": false,
+    "srot": "GUPCR v9 U1150"
+   }
+  },
+  "1082": {
+   "sac": {
+    "v": "996111",
+    "pushti": false,
+    "srot": "GUPCR v9 U1151"
+   }
+  },
+  "1083": {
+   "hsn": {
+    "v": "0301",
+    "pushti": false,
+    "srot": "GUPCR v9 U1196"
+   }
+  },
+  "1084": {
+   "sac": {
+    "v": "999722",
+    "pushti": false,
+    "srot": "GUPCR v9 U0980"
+   }
+  },
+  "1085": {
+   "sac": {
+    "v": "996333",
+    "pushti": false,
+    "srot": "GUPCR v9 U1007"
+   }
+  },
+  "1086": {
+   "sac": {
+    "v": "998729",
+    "pushti": false,
+    "srot": "GUPCR v9 U1011"
+   }
+  },
+  "1087": {
+   "sac": {
+    "v": "998716",
+    "pushti": false,
+    "srot": "GUPCR v9 U1012"
+   }
+  },
+  "1088": {
+   "sac": {
+    "v": "998716",
+    "pushti": false,
+    "srot": "GUPCR v9 U1013"
+   }
+  },
+  "1089": {
+   "sac": {
+    "v": "998716",
+    "pushti": false,
+    "srot": "GUPCR v9 U1014"
+   }
+  },
+  "1090": {
+   "sac": {
+    "v": "998716",
+    "pushti": false,
+    "srot": "GUPCR v9 U1015"
+   }
+  },
+  "1091": {
+   "sac": {
+    "v": "998729",
+    "pushti": false,
+    "srot": "GUPCR v9 U1016"
+   }
+  },
+  "1092": {
+   "sac": {
+    "v": "998716",
+    "pushti": false,
+    "srot": "GUPCR v9 U1017"
+   }
+  },
+  "1093": {
+   "sac": {
+    "v": "998511",
+    "pushti": false,
+    "srot": "GUPCR v9 U1051"
+   }
+  },
+  "1094": {
+   "sac": {
+    "v": "998596",
+    "pushti": false,
+    "srot": "GUPCR v9 U1057"
+   }
+  },
+  "1095": {
+   "sac": {
+    "v": "999622",
+    "pushti": false,
+    "srot": "GUPCR v9 U1058"
+   }
+  },
+  "1096": {
+   "sac": {
+    "v": "998912",
+    "pushti": false,
+    "srot": "GUPCR v9 U1061"
+   }
+  },
+  "1097": {
+   "sac": {
+    "v": "998555",
+    "pushti": false,
+    "srot": "GUPCR v9 U1078"
+   }
+  },
+  "1098": {
+   "sac": {
+    "v": "998551",
+    "pushti": false,
+    "srot": "GUPCR v9 U1079"
+   }
+  },
+  "1099": {
+   "sac": {
+    "v": "996415",
+    "pushti": false,
+    "srot": "GUPCR v9 U1080"
+   }
+  },
+  "1100": {
+   "sac": {
+    "v": "999359",
+    "pushti": false,
+    "srot": "GUPCR v9 U1105"
+   }
+  },
+  "1101": {
+   "sac": {
+    "v": "999359",
+    "pushti": false,
+    "srot": "GUPCR v9 U1106"
+   }
+  },
+  "1102": {
+   "sac": {
+    "v": "999599",
+    "pushti": false,
+    "srot": "GUPCR v9 U1107"
+   }
+  },
+  "1103": {
+   "sac": {
+    "v": "998912",
+    "pushti": false,
+    "srot": "GUPCR v9 U1116"
+   }
+  },
+  "1104": {
+   "sac": {
+    "v": "998912",
+    "pushti": false,
+    "srot": "GUPCR v9 U1117"
+   }
+  },
+  "1105": {
+   "sac": {
+    "v": "998912",
+    "pushti": false,
+    "srot": "GUPCR v9 U1118"
+   }
+  },
+  "1106": {
+   "sac": {
+    "v": "998912",
+    "pushti": false,
+    "srot": "GUPCR v9 U1119"
+   }
+  },
+  "1107": {
+   "sac": {
+    "v": "998361",
+    "pushti": false,
+    "srot": "GUPCR v9 U1120"
+   }
+  },
+  "1108": {
+   "sac": {
+    "v": "998395",
+    "pushti": false,
+    "srot": "GUPCR v9 U1121"
+   }
+  },
+  "1109": {
+   "sac": {
+    "v": "998399",
+    "pushti": false,
+    "srot": "GUPCR v9 U1122"
+   }
+  },
+  "1110": {
+   "sac": {
+    "v": "996331",
+    "pushti": false,
+    "srot": "GUPCR v9 U1184"
+   }
+  },
+  "1111": {
+   "sac": {
+    "v": "999799",
+    "pushti": false,
+    "srot": "GUPCR v9 U1197"
+   }
+  },
+  "1112": {
+   "sac": {
+    "v": "998729",
+    "pushti": false,
+    "srot": "GUPCR v9 U1198"
+   }
+  },
+  "1113": {
+   "sac": {
+    "v": "998721",
+    "pushti": false,
+    "srot": "GUPCR v9 U1199"
+   }
+  },
+  "1114": {
+   "sac": {
+    "v": "998729",
+    "pushti": false,
+    "srot": "GUPCR v9 U1200"
+   }
+  },
+  "1115": {
+   "sac": {
+    "v": "999629",
+    "pushti": false,
+    "srot": "GUPCR v9 U1201"
+   }
+  },
+  "1116": {
+   "sac": {
+    "v": "999293",
+    "pushti": false,
+    "srot": "GUPCR v9 U1037"
+   }
+  },
+  "1117": {
+   "sac": {
+    "v": "999291",
+    "pushti": false,
+    "srot": "GUPCR v9 U1038"
+   }
+  },
+  "1118": {
+   "sac": {
+    "v": "999294",
+    "pushti": false,
+    "srot": "GUPCR v9 U1039"
+   }
+  },
+  "1119": {
+   "sac": {
+    "v": "999292",
+    "pushti": false,
+    "srot": "GUPCR v9 U1041"
+   }
+  },
+  "1120": {
+   "sac": {
+    "v": "998451",
+    "pushti": false,
+    "srot": "GUPCR v9 U1043"
+   }
+  },
+  "1121": {
+   "hsn": {
+    "v": "6913",
+    "pushti": false,
+    "srot": "GUPCR v9 U0990"
+   }
+  },
+  "1122": {
+   "hsn": {
+    "v": "4602",
+    "pushti": false,
+    "srot": "GUPCR v9 U0991"
+   }
+  },
+  "1123": {
+   "hsn": {
+    "v": "4601",
+    "pushti": false,
+    "srot": "GUPCR v9 U0992"
+   }
+  },
+  "1124": {
+   "hsn": {
+    "v": "4602",
+    "pushti": false,
+    "srot": "GUPCR v9 U0993"
+   }
+  },
+  "1125": {
+   "hsn": {
+    "v": "9403",
+    "pushti": false,
+    "srot": "GUPCR v9 U0994"
+   }
+  },
+  "1126": {
+   "hsn": {
+    "v": "9701",
+    "pushti": false,
+    "srot": "GUPCR v9 U0996"
+   }
+  },
+  "1127": {
+   "hsn": {
+    "v": "5609",
+    "pushti": false,
+    "srot": "GUPCR v9 U1194"
+   }
+  },
+  "1128": {
+   "hsn": {
+    "v": "9405",
+    "pushti": false,
+    "srot": "GUPCR v9 U1066"
+   }
+  },
+  "1129": {
+   "hsn": {
+    "v": "8507",
+    "pushti": false,
+    "srot": "GUPCR v9 U1067"
+   }
+  },
+  "1130": {
+   "sac": {
+    "v": "998717",
+    "pushti": false,
+    "srot": "GUPCR v9 U1068"
+   }
+  },
+  "1131": {
+   "sac": {
+    "v": "998211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1049"
+   }
+  },
+  "1132": {
+   "sac": {
+    "v": "998213",
+    "pushti": false,
+    "srot": "GUPCR v9 U1075"
+   }
+  },
+  "1133": {
+   "sac": {
+    "v": "998211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1152"
+   }
+  },
+  "1134": {
+   "sac": {
+    "v": "998211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1153"
+   }
+  },
+  "1135": {
+   "sac": {
+    "v": "998213",
+    "pushti": false,
+    "srot": "GUPCR v9 U1154"
+   }
+  },
+  "1136": {
+   "sac": {
+    "v": "998211",
+    "pushti": false,
+    "srot": "GUPCR v9 U1155"
+   }
+  },
+  "1137": {
+   "sac": {
+    "v": "998213",
+    "pushti": false,
+    "srot": "GUPCR v9 U1156"
+   }
+  },
+  "1138": {
+   "sac": {
+    "v": "998213",
+    "pushti": false,
+    "srot": "GUPCR v9 U1157"
+   }
+  },
+  "1139": {
+   "sac": {
+    "v": "998311",
+    "pushti": false,
+    "srot": "GUPCR v9 U1048"
+   }
+  },
+  "1140": {
+   "sac": {
+    "v": "999359",
+    "pushti": false,
+    "srot": "GUPCR v9 U1052"
+   }
+  },
+  "1141": {
+   "sac": {
+    "v": "998311",
+    "pushti": false,
+    "srot": "GUPCR v9 U1166"
+   }
+  },
+  "1142": {
+   "sac": {
+    "v": "998599",
+    "pushti": false,
+    "srot": "GUPCR v9 U1168"
+   }
+  },
+  "1143": {
+   "sac": {
+    "v": "998599",
+    "pushti": false,
+    "srot": "GUPCR v9 U1169"
+   }
+  },
+  "1144": {
+   "sac": {
+    "v": "998599",
+    "pushti": false,
+    "srot": "GUPCR v9 U1170"
+   }
+  },
+  "1145": {
+   "sac": {
+    "v": "998311",
+    "pushti": false,
+    "srot": "GUPCR v9 U1171"
+   }
+  },
+  "1146": {
+   "sac": {
+    "v": "998221",
+    "pushti": false,
+    "srot": "GUPCR v9 U1172"
+   }
+  },
+  "1147": {
+   "sac": {
+    "v": "999411",
+    "pushti": false,
+    "srot": "GUPCR v9 U1081"
+   }
+  },
+  "1148": {
+   "sac": {
+    "v": "998531",
+    "pushti": false,
+    "srot": "GUPCR v9 U1082"
+   }
+  },
+  "1149": {
+   "sac": {
+    "v": "995423",
+    "pushti": false,
+    "srot": "GUPCR v9 U1083"
+   }
+  },
+  "1150": {
+   "sac": {
+    "v": "999441",
+    "pushti": false,
+    "srot": "GUPCR v9 U1084"
+   }
+  },
+  "1151": {
+   "sac": {
+    "v": "999591",
+    "pushti": false,
+    "srot": "GUPCR v9 U1059"
+   }
+  },
+  "1152": {
+   "hsn": {
+    "v": "8306",
+    "pushti": false,
+    "srot": "GUPCR v9 U1103"
+   }
+  },
+  "1153": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1050"
+   }
+  },
+  "1154": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1161"
+   }
+  },
+  "1155": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1162"
+   }
+  },
+  "1156": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1163"
+   }
+  },
+  "1157": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1164"
+   }
+  },
+  "1158": {
+   "sac": {
+    "v": "997159",
+    "pushti": false,
+    "srot": "GUPCR v9 U1165"
+   }
+  }
+ }
+}

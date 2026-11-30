@@ -74,7 +74,9 @@ console.log("-- अ) उद्यम की पूरी सूची");
   ck("24 सेक्टर, और हर सेक्टर की लिखी गिनती = उसकी कड़ियाँ = data की गिनती",
     det.length === 24 && det.every((d, i) => { const m = /<span class="us-c">(\d+) उद्यम<\/span>/.exec(d); const n = (d.match(/<li><a href="/g) || []).length; return m && +m[1] === n && n === mgCount[i + 1]; }));
   ck("शीर्षक में असली गिनती (" + A.length + "), हाथ का अंक नहीं", blk.indexOf("सभी " + A.length + " उद्यमों की पूरी सूची") > -1);
-  const files = fs.readdirSync(path.join(ROOT, "udyam")).filter((f) => f.endsWith(".html") && f !== "index.html" && f !== "wiki.html").map((f) => "/udyam/" + f);
+  /* 29-Nov-2026 (सेक्टर-सुधार): जुड़वाँ नंबर का पुराना पता अब redirect-पर्ची है (build_moved_stubs.js); वह सूची में नहीं आता */
+  const files = fs.readdirSync(path.join(ROOT, "udyam")).filter((f) => f.endsWith(".html") && f !== "index.html" && f !== "wiki.html")
+    .filter((f) => fs.readFileSync(path.join(ROOT, "udyam", f), "utf8").indexOf("ACS redirect-पर्ची") < 0).map((f) => "/udyam/" + f);
   ck("udyam/ का हर पन्ना इस सूची में है (कोई पन्ना बिना कड़ी के नहीं)", files.every((u) => hs.has(u)), files.filter((u) => !hs.has(u)).slice(0, 5).join(", "));
   const vis = blk.replace(/<style>[\s\S]*?<\/style>/, "");
   ck("दिखने वाले पाठ में चौकोर कोष्ठक नहीं; कोई अक्षर 16px से छोटा नहीं", !/[\[\]]/.test(vis) && (blk.match(/font-size:\s*(\d+)px/g) || []).every((x) => +x.replace(/\D/g, "") >= 16));

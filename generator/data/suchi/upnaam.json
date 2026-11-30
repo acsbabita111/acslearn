@@ -1,0 +1,390 @@
+{
+ "naam": "दूसरे नाम (एक ही चीज़ के और नाम)",
+ "version": "1.0",
+ "date": "2026-11-29",
+ "niyam": [
+  "Founder का नियम (29-Nov-2026): नई सूची का नाम पुरानी सूची की किसी चीज़ का ही दूसरा नाम हो, तो उसे वही पुराना नंबर मिलता है; यह नाम यहाँ दर्ज होता है।",
+  "दूसरे नाम से खोजने पर वही कार्ड मिलता है। दूसरे नाम को अपना नंबर कभी नहीं मिलता।",
+  "बाद में पता चले कि यह अलग चीज़ है, तो इसे यहाँ से हटाकर नया नंबर दिया जाता है (पुराना नंबर नहीं बदलता)।"
+ ],
+ "upnaam": [
+  {
+   "h": "फूल एवं नर्सरी पौधे (गेंदा/गुलाब/फलदार पौधे)",
+   "e": "Flowers and Nursery Plants (Marigold, Rose, Fruit Saplings)",
+   "serial": 64,
+   "srot": "GUPCR v9 U0961"
+  },
+  {
+   "h": "दही, पनीर, देसी घी एवं खोआ",
+   "e": "Curd, Paneer, Desi Ghee and Khoa",
+   "serial": 53,
+   "srot": "GUPCR v9 U0962"
+  },
+  {
+   "h": "मकान ठेकेदार (टर्नकी निर्माण)",
+   "e": "House Contractor (Turnkey Construction)",
+   "serial": 163,
+   "srot": "GUPCR v9 U0974"
+  },
+  {
+   "h": "लाल ईंट एवं फ्लाई ऐश ईंट",
+   "e": "Red Brick and Fly Ash Brick",
+   "serial": 565,
+   "srot": "GUPCR v9 U0975"
+  },
+  {
+   "h": "मकान नक्शा एवं अमीन (भूमि मापी) सेवा",
+   "e": "House Map Drawing and Land Survey (Amin)",
+   "serial": 400,
+   "srot": "GUPCR v9 U0976"
+  },
+  {
+   "h": "माली (बागवानी एवं लॉन देखभाल)",
+   "e": "Gardener (Gardening and Lawn Care)",
+   "serial": 172,
+   "srot": "GUPCR v9 U0977"
+  },
+  {
+   "h": "चौकीदार / सिक्योरिटी गार्ड",
+   "e": "Watchman and Security Guard",
+   "serial": 892,
+   "srot": "GUPCR v9 U0978"
+  },
+  {
+   "h": "घर एवं पानी टंकी की डीप क्लीनिंग",
+   "e": "Deep Cleaning of House and Water Tank",
+   "serial": 758,
+   "srot": "GUPCR v9 U0979"
+  },
+  {
+   "h": "ब्यूटीशियन, मेकअप आर्टिस्ट एवं नाई",
+   "e": "Beautician, Make-up Artist and Barber",
+   "serial": 755,
+   "srot": "GUPCR v9 U0981"
+  },
+  {
+   "h": "स्कूल यूनिफॉर्म (जीविका / SHG सिलाई)",
+   "e": "School Uniform (made by Jeevika and Self-Help Groups)",
+   "serial": 208,
+   "srot": "GUPCR v9 U0986"
+  },
+  {
+   "h": "हाथ से बुने ऊनी स्वेटर, टोपी एवं मोज़े",
+   "e": "Hand-Knitted Woollen Sweater, Cap and Socks",
+   "serial": 199,
+   "srot": "GUPCR v9 U0988"
+  },
+  {
+   "h": "मिट्टी के कुल्हड़, मटका, सुराही व हांडी",
+   "e": "Clay Kulhad, Pot, Surahi and Handi",
+   "serial": 493,
+   "srot": "GUPCR v9 U0989"
+  },
+  {
+   "h": "मधुबनी (मिथिला) पेंटिंग (कागज़/कपड़ा/दीवार)",
+   "e": "Madhubani (Mithila) Painting (paper, cloth, wall)",
+   "serial": 497,
+   "srot": "GUPCR v9 U0995"
+  },
+  {
+   "h": "पत्थर की मूर्तियाँ, सिल-बट्टा एवं ओखली",
+   "e": "Stone Idols, Sil-Batta and Okhli",
+   "serial": 500,
+   "srot": "GUPCR v9 U0997"
+  },
+  {
+   "h": "घर का अचार (आम/नींबू/मिर्च/कटहल/लहसुन)",
+   "e": "Homemade Pickle (Mango, Lemon, Chilli, Jackfruit, Garlic)",
+   "serial": 61,
+   "srot": "GUPCR v9 U1001"
+  },
+  {
+   "h": "पिसे हुए शुद्ध मसाले (हल्दी/धनिया/मिर्च)",
+   "e": "Ground Pure Spices (Turmeric, Coriander, Chilli)",
+   "serial": 62,
+   "srot": "GUPCR v9 U1003"
+  },
+  {
+   "h": "हलवाई एवं शादी-श्राद्ध कैटरिंग सेवा",
+   "e": "Halwai and Wedding or Shraddh Catering",
+   "serial": 416,
+   "srot": "GUPCR v9 U1008"
+  },
+  {
+   "h": "सीसीटीवी (CCTV) कैमरा एवं बायोमेट्रिक इंस्टॉलेशन",
+   "e": "CCTV Camera and Biometric Installation",
+   "serial": 893,
+   "srot": "GUPCR v9 U1018"
+  },
+  {
+   "h": "ताला-चाबी एवं जूता-बैग (मोची) रिपेयर",
+   "e": "Lock-and-Key and Shoe-Bag Repair (Cobbler)",
+   "serial": 768,
+   "srot": "GUPCR v9 U1019"
+  },
+  {
+   "h": "निजी कार एवं टैक्सी ड्राइवर (लोकल व आउटस्टेशन)",
+   "e": "Private Car and Taxi Driver (local and outstation)",
+   "serial": 310,
+   "srot": "GUPCR v9 U1020"
+  },
+  {
+   "h": "नाव चालक एवं नदी पार माल ढुलाई (मल्लाह)",
+   "e": "Boatman and River-Crossing Goods Transport (Mallah)",
+   "serial": 332,
+   "srot": "GUPCR v9 U1025"
+  },
+  {
+   "h": "फिनाइल, टॉयलेट क्लीनर एवं हैंडवाश",
+   "e": "Phenyl, Toilet Cleaner and Handwash",
+   "serial": 547,
+   "srot": "GUPCR v9 U1028"
+  },
+  {
+   "h": "सैनिटरी पैड (जीविका / महिला समूह निर्मित)",
+   "e": "Sanitary Pads (made by Jeevika and women groups)",
+   "serial": 549,
+   "srot": "GUPCR v9 U1029"
+  },
+  {
+   "h": "कागज़ के लिफाफे एवं पेपर बैग",
+   "e": "Paper Envelopes and Paper Bags",
+   "serial": 553,
+   "srot": "GUPCR v9 U1031"
+  },
+  {
+   "h": "चप्पल एवं हवाई स्लीपर (ग्रामीण इकाई)",
+   "e": "Chappal and Hawai Slippers (rural unit)",
+   "serial": 214,
+   "srot": "GUPCR v9 U1032"
+  },
+  {
+   "h": "रुई की बत्ती (पूजा बत्ती) एवं कपूर",
+   "e": "Cotton Wicks (Puja Batti) and Camphor",
+   "serial": 860,
+   "srot": "GUPCR v9 U1033"
+  },
+  {
+   "h": "योग एवं प्राणायाम प्रशिक्षक",
+   "e": "Yoga and Pranayama Trainer",
+   "serial": 861,
+   "srot": "GUPCR v9 U1040"
+  },
+  {
+   "h": "प्री-स्कूल, प्ले स्कूल एवं क्रेच सेवा",
+   "e": "Pre-School, Play School and Creche",
+   "serial": 442,
+   "srot": "GUPCR v9 U1042"
+  },
+  {
+   "h": "CSC (कॉमन सर्विस सेंटर) एवं ऑनलाइन फॉर्म सेवा",
+   "e": "CSC (Common Service Centre) and Online Form Service",
+   "serial": 952,
+   "srot": "GUPCR v9 U1044"
+  },
+  {
+   "h": "अकाउंटिंग, GST रिटर्न एवं इनकम टैक्स (ITR) सहायक",
+   "e": "Accounting, GST Return and Income Tax (ITR) Helper",
+   "serial": 715,
+   "srot": "GUPCR v9 U1047"
+  },
+  {
+   "h": "होम नर्सिंग, ड्रेसिंग एवं इंजेक्शन सेवा (ANM / नर्स)",
+   "e": "Home Nursing, Dressing and Injection Service (ANM, Nurse)",
+   "serial": 250,
+   "srot": "GUPCR v9 U1053"
+  },
+  {
+   "h": "वेडिंग प्लानर, वेटर सप्लाई एवं इवेंट मैनेजमेंट",
+   "e": "Wedding Planner, Waiter Supply and Event Management",
+   "serial": 760,
+   "srot": "GUPCR v9 U1060"
+  },
+  {
+   "h": "किराना एवं जनरल स्टोर (राशन, तेल, दाल, नमक)",
+   "e": "Kirana and General Store (ration, oil, dal, salt)",
+   "serial": 364,
+   "srot": "GUPCR v9 U1062"
+  },
+  {
+   "h": "कबाड़ एवं स्क्रैप खरीदारी (लोहा, प्लास्टिक, रद्दी)",
+   "e": "Kabaad and Scrap Buying (iron, plastic, waste paper)",
+   "serial": 765,
+   "srot": "GUPCR v9 U1063"
+  },
+  {
+   "h": "पीने का ठंडा आरओ (RO) पानी जार सप्लाई",
+   "e": "Cold RO Drinking Water Jar Supply",
+   "serial": 103,
+   "srot": "GUPCR v9 U1064"
+  },
+  {
+   "h": "सोलर पैनल एवं रूफटॉप सोलर सिस्टम",
+   "e": "Solar Panel and Rooftop Solar System",
+   "serial": 93,
+   "srot": "GUPCR v9 U1065"
+  },
+  {
+   "h": "ज़मीन एवं मकान खरीद-बिक्री (प्रॉपर्टी सलाहकार)",
+   "e": "Land and House Buying-Selling (property adviser)",
+   "serial": 390,
+   "srot": "GUPCR v9 U1071"
+  },
+  {
+   "h": "होटल, लॉज एवं गेस्ट हाउस बुकिंग",
+   "e": "Hotel, Lodge and Guest House Booking",
+   "serial": 403,
+   "srot": "GUPCR v9 U1076"
+  },
+  {
+   "h": "ढाबा, रेस्टोरेंट एवं लोकल भोजनालय",
+   "e": "Dhaba, Restaurant and Local Eatery",
+   "serial": 414,
+   "srot": "GUPCR v9 U1077"
+  },
+  {
+   "h": "नदी का बालू (सफेद व पीला बालू)",
+   "e": "River Sand (white and yellow)",
+   "serial": 566,
+   "srot": "GUPCR v9 U1085"
+  },
+  {
+   "h": "स्टोन चिप्स (गिट्टी) एवं बोल्डर पत्थर",
+   "e": "Stone Chips (Gitti) and Boulder Stone",
+   "serial": 566,
+   "srot": "GUPCR v9 U1086"
+  },
+  {
+   "h": "लकड़ी के तख्ते, प्लाईवुड एवं सनमाइका",
+   "e": "Wooden Planks, Plywood and Sunmica (laminate)",
+   "serial": 570,
+   "srot": "GUPCR v9 U1091"
+  },
+  {
+   "h": "ब्रेड, पाव, रस्क एवं बिस्किट (लोकल बेकरी यूनिट)",
+   "e": "Bread, Pav, Rusk and Biscuit (local bakery unit)",
+   "serial": 59,
+   "srot": "GUPCR v9 U1092"
+  },
+  {
+   "h": "स्टील ट्रंक, बक्सा, अलमारी एवं कूलर बॉडी",
+   "e": "Steel Trunk, Box, Almirah and Cooler Body",
+   "serial": 114,
+   "srot": "GUPCR v9 U1097"
+  },
+  {
+   "h": "एलईडी (LED) बल्ब एवं ट्यूबलाइट असेंबली इकाई",
+   "e": "LED Bulb and Tube Light Assembly Unit",
+   "serial": 281,
+   "srot": "GUPCR v9 U1098"
+  },
+  {
+   "h": "कॉटन मेडिकल पट्टी, रुई एवं फेस मास्क",
+   "e": "Cotton Medical Bandage, Cotton Wool and Face Mask",
+   "serial": 202,
+   "srot": "GUPCR v9 U1101"
+  },
+  {
+   "h": "वृद्धाश्रम एवं निराश्रित सेवा केंद्र संचालन",
+   "e": "Old-Age Home and Destitute Care Centre",
+   "serial": 249,
+   "srot": "GUPCR v9 U1104"
+  },
+  {
+   "h": "पशु मिनरल मिक्सचर, कैल्शियम एवं पशु दवा",
+   "e": "Animal Mineral Mixture, Calcium and Animal Medicine",
+   "serial": 263,
+   "srot": "GUPCR v9 U1114"
+  },
+  {
+   "h": "नए व रीमोल्ड टायर-ट्यूब (बाइक, ऑटो, ट्रैक्टर)",
+   "e": "New and Remoulded Tyre-Tube (bike, auto, tractor)",
+   "serial": 137,
+   "srot": "GUPCR v9 U1128"
+  },
+  {
+   "h": "कोरूगेटेड कार्टन बॉक्स (गत्ते का डिब्बा)",
+   "e": "Corrugated Carton Box",
+   "serial": 558,
+   "srot": "GUPCR v9 U1139"
+  },
+  {
+   "h": "पाउच सीलिंग मशीन, वैक्यूम सीलर एवं बैच कोडिंग मशीन",
+   "e": "Pouch Sealing Machine, Vacuum Sealer and Batch Coding Machine",
+   "serial": 124,
+   "srot": "GUPCR v9 U1142"
+  },
+  {
+   "h": "आलू, फल व सब्ज़ी कोल्ड स्टोरेज चैंबर",
+   "e": "Potato, Fruit and Vegetable Cold Storage Chamber",
+   "serial": 349,
+   "srot": "GUPCR v9 U1143"
+  },
+  {
+   "h": "थोक अनाज मंडी (गेहूँ, धान, मक्का, चावल आढ़त)",
+   "e": "Wholesale Grain Mandi (wheat, paddy, maize, rice commission agent)",
+   "serial": 370,
+   "srot": "GUPCR v9 U1145"
+  },
+  {
+   "h": "थोक फूल मंडी (गेंदा, गुलाब व सजावटी फूल)",
+   "e": "Wholesale Flower Mandi (marigold, rose and decorative flowers)",
+   "serial": 67,
+   "srot": "GUPCR v9 U1148"
+  },
+  {
+   "h": "लोक अदालत एवं आपसी समझौता (मध्यस्थता) सहायक",
+   "e": "Lok Adalat and Mutual Settlement (Mediation) Helper",
+   "serial": 708,
+   "srot": "GUPCR v9 U1158"
+  },
+  {
+   "h": "चार्टर्ड अकाउंटेंट (CA): ऑडिट, बैलेंस शीट व टैक्स सलाह",
+   "e": "Chartered Accountant (CA): Audit, Balance Sheet and Tax Advice",
+   "serial": 714,
+   "srot": "GUPCR v9 U1159"
+  },
+  {
+   "h": "जीएसटी (GST) नया पंजीकरण, मासिक रिटर्न व ई-वे बिल सेवा",
+   "e": "GST New Registration, Monthly Return and E-Way Bill Service",
+   "serial": 715,
+   "srot": "GUPCR v9 U1160"
+  },
+  {
+   "h": "कंपनी (Pvt Ltd / OPC / LLP / FPO) MCA पंजीकरण",
+   "e": "Company (Pvt Ltd, OPC, LLP, FPO) MCA Registration",
+   "serial": 710,
+   "srot": "GUPCR v9 U1167"
+  },
+  {
+   "h": "हाइड्रोपोनिक्स (बिना मिट्टी खेती) एवं वर्टिकल फार्मिंग सेटअप",
+   "e": "Hydroponics (soil-less farming) and Vertical Farming Setup",
+   "serial": 675,
+   "srot": "GUPCR v9 U1173"
+  },
+  {
+   "h": "हाउसकीपिंग एवं होटल रूम अटेंडेंट (अंतर्राष्ट्रीय मानक)",
+   "e": "Housekeeping and Hotel Room Attendant (international standard)",
+   "serial": 758,
+   "srot": "GUPCR v9 U1183"
+  },
+  {
+   "h": "होम हेल्थ एड एवं पेशेंट केयर असिस्टेंट (विदेश/मेट्रो)",
+   "e": "Home Health Aide and Patient Care Assistant (abroad and metro)",
+   "serial": 250,
+   "srot": "GUPCR v9 U1188"
+  },
+  {
+   "h": "महिला होम सैलून एवं ब्राइडल मेकअप (केवल महिला ग्राहक)",
+   "e": "Women's Home Salon and Bridal Make-up (women customers only)",
+   "serial": 755,
+   "srot": "GUPCR v9 U1189"
+  },
+  {
+   "h": "डॉग ट्रेनिंग एवं पेट बोर्डिंग (देखभाल गृह) सेवा",
+   "e": "Dog Training and Pet Boarding (care home) Service",
+   "serial": 757,
+   "srot": "GUPCR v9 U1195"
+  }
+ ]
+}

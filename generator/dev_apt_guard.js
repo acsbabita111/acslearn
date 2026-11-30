@@ -159,7 +159,9 @@ NEWL.forEach(function (c) {
   var un = {}; try { var w4 = {}; vm.runInNewContext(rd("assets/apt_udyam_" + c + ".js"), { window: w4 }); un = (w4.APT_UDN && w4.APT_UDN.lang === c && w4.APT_UDN.n) || {}; } catch (e4) {}
   /* (26-Nov-2026, सेक्टर-नियम v1.2) गिनती assets/udyam_data.js से: नया उद्यम-कार्ड जुड़े तो हर भाषा-पैक में उसका नाम भी हो */
   var nCards = new Function(rd("assets/udyam_data.js") + ";return ALL_SECTORS.length;")();
-  ok(nCards >= 951 && Object.keys(un).length === nCards, c + ": उद्यमों के नाम " + nCards + " (उद्यम-सूची जितने): " + Object.keys(un).length);
+  /* (29-Nov-2026, सेक्टर-सुधार) गिनती नंबर-कतार से: छपे नंबर (न «पन्ना बाक़ी», न «जुड़वाँ») = कार्ड-सूची = भाषा-पैक */
+  var LGx = JSON.parse(rd("generator/data/udyam_serial_ledger.json")), nPub = Object.keys(LGx).filter(function (k) { return !LGx[k].sthiti; }).length;
+  ok(nCards === nPub && Object.keys(un).length === nCards, c + ": उद्यमों के नाम " + nCards + " (उद्यम-सूची जितने): " + Object.keys(un).length);
   if (LANGS.L[c].script === "Deva") {
     var unLeak = Object.keys(un).filter(function (k) { return LANGS.hindiMark(c, String(un[k])); });
     ok(unLeak.length === 0, c + ": उद्यम-नामों में हिंदी का रिसाव 0" + (unLeak.length ? " (पहला: " + unLeak[0] + " " + un[unLeak[0]] + ")" : ""));

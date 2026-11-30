@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/lib_sector.js v1.2 (26-Nov-2026) : सेक्टर-नियम का एक ही घर (पढ़ना + जाँचना + दरवाज़ा)
+   generator/lib_sector.js v1.4 (29-Nov-2026) : सेक्टर-नियम का एक ही घर (पढ़ना + जाँचना + दरवाज़ा)
    नियम: generator/data/sector_muhar.js के ऊपर लिखा है (Founder, 26-Nov-2026)।
    v1.1 में नया:
      25वाँ सेक्टर «उपरोक्त में कोई नहीं» (कूट 25, ख़ाली कार्ड) और हर सूची के नीचे का कार्ड (कोड 0)।
@@ -8,6 +8,8 @@
      कार्ड की पहचान अटल (SN-02): खाते में serial के साथ पन्ना, नाम और सेक्टर तीनों दर्ज।
      कार्ड का पन्ना सचमुच मौजूद (SN-01): फ़ाइल और sitemap, दोनों में।
      कोर्स का कोड पक्का: generator/data/course_code_ledger.json (कोर्स → "सेक्टर-कार्ड")।
+   v1.4 में नया (Founder, 29-Nov-2026 रात: "सभी नाम 100% सही सेक्टर में"): खाते में «जुड़वाँ» नंबर (हूबहू एक ही चीज़ का
+     दूसरा नंबर; नंबर रहता है, कार्ड-सूची में नहीं)। पूरा सुधार generator/suchi_factory.js से, सेक्टर-दायरा उसी के data में।
    v1.2 में नया (Founder: "पूरा पोर्टल एक ही भाषा बोले; नया कोर्स आए तो पोर्टल अपने-आप अपडेट हो"):
      निकली सूची: कार्ड → उसके चालू कोर्स, कोर्स का पता → कोड। assets/suchi_index.js इसी से बनती है और
        दरवाज़ा जाँचता है कि वह ताज़ा है। सब निकली चीज़ें एक आदेश से बनती हैं: node generator/portal_sync.js
@@ -170,7 +172,12 @@ function audit(ROOT) {
 
   /* ---- ख) उद्यम-कार्ड, serial और पहचान ---- */
   const ns = D.CARDS.map((c) => c.n);
-  ck("उद्यम-कार्ड: serial 1 से " + ns.length + " तक लगातार, कोई दोहराव या छूट नहीं", ns.every((n, i) => n === i + 1), "पहली गड़बड़ी: " + ns.find((n, i) => n !== i + 1));
+  /* v1.3: कतार 1 से N लगातार है (नीचे खाते की जाँच); कार्ड-सूची में वही नंबर जिनका पन्ना बन चुका, बढ़ते क्रम में। पहले 952 पक्के और सब छपे। */
+  /* v1.4 (29-Nov-2026, Founder: जुड़वाँ): पक्का नंबर या तो छपा है, या खाते में «जुड़वाँ» (हूबहू एक ही चीज़ का दूसरा नंबर) */
+  const LG0 = D.LEDGER || {}, inCards = {}; ns.forEach((n) => { inCards[n] = 1; });
+  const pakkaMiss = []; for (let n = 1; n <= 952; n++) if (!inCards[n] && !(LG0[n] && LG0[n].sthiti === "जुड़वाँ")) pakkaMiss.push(n);
+  ck("उद्यम-कार्ड: serial बढ़ते क्रम में, कोई दोहराव नहीं; पहले 952 (पक्के) सब छपे या «जुड़वाँ»", ns.every((n, i) => i === 0 || n > ns[i - 1]) && pakkaMiss.length === 0,
+    "पहली गड़बड़ी: " + ns.find((n, i) => i > 0 && n <= ns[i - 1]) + " · न छपे न जुड़वाँ: " + pakkaMiss.slice(0, 6).join(",") + " · छपे " + ns.length);
   const badCard = D.CARDS.filter((c) => !okMg(c.mg) || !c.name || !/^\/udyam\/[a-z0-9\-]+\.html$/.test(c.intro || ""));
   ck("उद्यम-कार्ड: हर कार्ड 24 में से एक सेक्टर में, नाम और अपने पन्ने के साथ (25वें सेक्टर में कोई कार्ड नहीं: वह ख़ाली कार्ड है)", badCard.length === 0, badCard.slice(0, 5).map((c) => "n" + c.n + " mg" + c.mg).join(", "));
   const perMg = {}; D.CARDS.forEach((c) => { perMg[c.mg] = (perMg[c.mg] || 0) + 1; });
@@ -178,7 +185,15 @@ function audit(ROOT) {
   const LG = D.LEDGER, lgOk = !!LG && Object.keys(LG).length > 0 && Object.keys(LG).every((k) => LG[k] && typeof LG[k] === "object" && typeof LG[k].u === "string" && typeof LG[k].n === "string" && Number.isInteger(LG[k].mg));
   ck("कार्ड का खाता मौजूद और पूरा (" + F_LEDGER + "): हर serial के साथ पन्ना, नाम और सेक्टर", lgOk, LG ? "खाता पुराने रूप में है या अधूरा है" : "फ़ाइल नहीं");
   if (lgOk) {
-    const lk = Object.keys(LG).map(Number).sort((a, b) => a - b);
+    /* v1.3 (29-Nov-2026, Founder: "पहले अपना सीरियल फिक्स करो"): खाता = पूरी साइट की एकमात्र नंबर-कतार। नया नंबर पहले खाते में
+       (sthiti "पन्ना बाक़ी"), पन्ना बनने पर ही assets/udyam_data.js में (sector_darj.js prakashit)। ऐसे नंबर नीचे की तीन जाँचों से बाहर। */
+    const all = Object.keys(LG).map(Number).sort((a, b) => a - b);
+    const lk = all.filter((n) => !LG[n].sthiti), pend = all.filter((n) => LG[n].sthiti && LG[n].sthiti !== "जुड़वाँ"), tw = all.filter((n) => LG[n].sthiti === "जुड़वाँ");
+    ck("खाते की कतार लगातार (1 से " + all.length + ", कोई नंबर हटा नहीं) · बाक़ी पन्ने वाले नंबर " + pend.length + " (कार्ड-सूची में नहीं)",
+      all.every((n, i) => n === i + 1) && pend.every((n) => LG[n].sthiti === "पन्ना बाक़ी" && !byN[n] && /^\/udyam\/[a-z0-9\-]+\.html$/.test(LG[n].u) && okMg(LG[n].mg)),
+      all.filter((n, i) => n !== i + 1).slice(0, 3).concat(pend.filter((n) => LG[n].sthiti !== "पन्ना बाक़ी" || byN[n] || !okMg(LG[n].mg)).slice(0, 5)).join(","));
+    const twBad = tw.filter((n) => { const T = LG[LG[n].judwa]; return byN[n] || !T || T.sthiti === "जुड़वाँ" || LG[n].judwa === n || T.mg !== LG[n].mg; });
+    ck("जुड़वाँ नंबर " + tw.length + ": हर एक का असली नंबर कतार में (ख़ुद जुड़वाँ नहीं, सेक्टर वही), और जुड़वाँ का कार्ड सूची में नहीं", twBad.length === 0, twBad.slice(0, 6).join(","));
     const moved = lk.filter((n) => !byN[n] || byN[n].intro !== LG[n].u);
     ck("serial अटल: खाते का हर पुराना serial आज भी उसी उद्यम-पन्ने पर (कोई कार्ड हटा या नंबर बदला नहीं)", moved.length === 0, moved.slice(0, 6).map((n) => "n" + n + " खाता " + LG[n].u + " · आज " + (byN[n] ? byN[n].intro : "नहीं")).join(" | "));
     const idn = lk.filter((n) => byN[n] && (normName(byN[n].name) !== normName(LG[n].n) || byN[n].mg !== LG[n].mg));
