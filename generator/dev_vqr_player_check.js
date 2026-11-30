@@ -32,6 +32,7 @@
         वीडियो पाठ के बीच और वीडियो-हिस्सा छोटे टेस्ट (msh-quiz) से पहले · फ़ोन पर आड़ा scroll नहीं · हर DCA पाठ में
         डिजिटल मित्र जैसी 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ) और पुराना अलग "इस खंड के सब पाठ" डिब्बा नहीं ·
         पाठ-फ़ोटो की फ़ाइल नहीं, तो फ़ोटो का टैग भी नहीं। (14 की DCA-पंक्ति अब "player उतरा"।)
+        कोर्स-घर का hero-चित्र (Founder का भेजा): असली WEBP, 1200×675, 200 KB से कम, नाप और alt लिखा, न खुले तो हटे।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -664,6 +665,13 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const dcImg = fs.existsSync(path.join(dcDir, "img")) ? fs.readdirSync(path.join(dcDir, "img")).filter(f => /^dca-\d{3}\.webp$/.test(f)) : [];
     t("DCA: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + dcImg.length + "); टूटी तस्वीर कहीं नहीं",
       dcPages.every((f, i) => { const want = dcImg.indexOf("dca-" + f.slice(4, 7) + ".webp") >= 0; return want === (dcH[i].indexOf('<img class="lsn-photo" src="img/dca-' + f.slice(4, 7) + '.webp"') >= 0) && (dcH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), dcImg.length + "");
+    /* v2.4 (01-Dec, दूसरा रूप): कोर्स-घर का hero-चित्र (Founder का भेजा) */
+    const dcIdx = fs.readFileSync(path.join(dcDir, "index.html"), "utf8"), heroB = fs.existsSync(path.join(dcDir, "img", "dca-hero.webp")) ? fs.readFileSync(path.join(dcDir, "img", "dca-hero.webp")) : null;
+    const heroWH = heroB && heroB.slice(12, 16).toString() === "VP8 " ? [heroB.readUInt16LE(26) & 0x3fff, heroB.readUInt16LE(28) & 0x3fff] : [0, 0];
+    t("DCA कोर्स-घर: hero-चित्र img/dca-hero.webp असली WEBP, 1200×675, 200 KB से कम; पन्ने में ठीक एक बार, नाप लिखा (पन्ना न कूदे), alt में वर्णन, न खुले तो हटे",
+      !!heroB && heroB.length < 200 * 1024 && heroB.slice(0, 4).toString() === "RIFF" && heroB.slice(8, 12).toString() === "WEBP" && heroWH.join("x") === "1200x675" &&
+      (dcIdx.match(/src="img\/dca-hero\.webp"/g) || []).length === 1 && /<img src="img\/dca-hero\.webp" width="1200" height="675" alt="[^"]{10,}" onerror="this\.remove\(\)"/.test(dcIdx),
+      heroB ? heroB.length + " bytes, " + heroWH.join("x") : "फ़ाइल नहीं");
     let dre = /^$NAHIN/;
     try { dre = new RegExp((cl.match(/var dca=\/(\^\\\/courses\\\/hi\\\/digital\\\/dca[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { dre = /^$NAHIN/; }
     const allH = [];
