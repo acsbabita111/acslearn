@@ -1,0 +1,4488 @@
+{
+ "version": "dca-vqr-khoj v1.0 (01-Dec-2026)",
+ "note": "YouTube search words for the video robot (VQR), one row per lesson of PJ016 (DCA, 498 lessons): q = main search, s = 3 supporting phrases.",
+ "lessons": [
+  {
+   "n": 1,
+   "q": "computer kya hai hindi basic jankari",
+   "s": [
+    "what is computer hindi",
+    "कंप्यूटर क्या है",
+    "computer introduction for beginners hindi"
+   ]
+  },
+  {
+   "n": 2,
+   "q": "computer ka upyog dainik jeevan mein hindi",
+   "s": [
+    "uses of computer hindi",
+    "कंप्यूटर के उपयोग",
+    "computer in daily life hindi"
+   ]
+  },
+  {
+   "n": 3,
+   "q": "mobile vs computer kaun behtar hindi",
+   "s": [
+    "mobile aur computer mein antar",
+    "मोबाइल और कंप्यूटर में अंतर",
+    "laptop vs mobile for work hindi"
+   ]
+  },
+  {
+   "n": 4,
+   "q": "computer se paise kaise kamaye hindi",
+   "s": [
+    "computer skills se earning",
+    "कंप्यूटर से कमाई",
+    "computer jobs for beginners hindi"
+   ]
+  },
+  {
+   "n": 5,
+   "q": "types of computer hindi desktop laptop tablet",
+   "s": [
+    "computer ke prakar",
+    "कंप्यूटर के प्रकार",
+    "desktop vs laptop hindi"
+   ]
+  },
+  {
+   "n": 6,
+   "q": "second hand computer kaise kharide hindi",
+   "s": [
+    "used laptop buying tips hindi",
+    "पुराना कंप्यूटर खरीदना",
+    "refurbished laptop check hindi"
+   ]
+  },
+  {
+   "n": 7,
+   "q": "new computer kharidne se pehle kya dekhe hindi",
+   "s": [
+    "laptop buying guide hindi",
+    "कंप्यूटर खरीदने की गाइड",
+    "computer specifications explained hindi"
+   ]
+  },
+  {
+   "n": 8,
+   "q": "low budget computer setup hindi",
+   "s": [
+    "sasta computer setup kaise kare",
+    "कम बजट कंप्यूटर",
+    "budget pc build hindi"
+   ]
+  },
+  {
+   "n": 9,
+   "q": "ups kya hai computer ke liye hindi",
+   "s": [
+    "ups vs inverter hindi",
+    "यूपीएस इन्वर्टर",
+    "computer power backup hindi"
+   ]
+  },
+  {
+   "n": 10,
+   "q": "computer ki dekhbhal dhool garmi hindi",
+   "s": [
+    "computer room setup tips hindi",
+    "कंप्यूटर रखने की जगह",
+    "computer safety tips hindi"
+   ]
+  },
+  {
+   "n": 11,
+   "q": "computer kaise connect kare cables hindi",
+   "s": [
+    "cpu monitor keyboard connection hindi",
+    "कंप्यूटर कनेक्शन",
+    "computer setup step by step hindi"
+   ]
+  },
+  {
+   "n": 12,
+   "q": "computer kaise chalu kare beginners hindi",
+   "s": [
+    "computer on karna sikhe",
+    "कंप्यूटर चालू करना",
+    "computer start first time hindi"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "computer shutdown kaise kare sahi tarika hindi",
+   "s": [
+    "computer band karne ka tarika",
+    "कंप्यूटर बंद करना",
+    "shutdown restart sleep difference hindi"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "mouse kaise chalaye hindi click double click drag",
+   "s": [
+    "mouse use karna sikhe",
+    "माउस चलाना",
+    "mouse practice for beginners hindi"
+   ]
+  },
+  {
+   "n": 15,
+   "q": "keyboard ki jankari hindi keys ke naam",
+   "s": [
+    "keyboard keys explained hindi",
+    "कीबोर्ड की जानकारी",
+    "keyboard basic hindi"
+   ]
+  },
+  {
+   "n": 16,
+   "q": "desktop icons window buttons hindi",
+   "s": [
+    "computer screen parts hindi",
+    "आइकन विंडो",
+    "windows screen basics hindi"
+   ]
+  },
+  {
+   "n": 17,
+   "q": "computer maintenance tips hindi",
+   "s": [
+    "computer ki safai aur dekhbhal",
+    "कंप्यूटर की देखभाल",
+    "pc care daily weekly hindi"
+   ]
+  },
+  {
+   "n": 18,
+   "q": "computer problem troubleshooting basic hindi",
+   "s": [
+    "computer start nahi ho raha kya kare",
+    "कंप्यूटर खराब",
+    "computer common problems solution hindi"
+   ]
+  },
+  {
+   "n": 19,
+   "q": "history of computer hindi",
+   "s": [
+    "computer ka itihas",
+    "कंप्यूटर का इतिहास",
+    "generations of computer hindi"
+   ]
+  },
+  {
+   "n": 20,
+   "q": "computer knowledge kyon zaroori hai ai yug hindi",
+   "s": [
+    "digital skills importance hindi",
+    "कंप्यूटर ज्ञान का महत्व",
+    "future skills ai era hindi"
+   ]
+  },
+  {
+   "n": 21,
+   "q": "digital india computer literacy hindi",
+   "s": [
+    "computer in developing countries",
+    "डिजिटल साक्षरता",
+    "digital divide explained hindi"
+   ]
+  },
+  {
+   "n": 22,
+   "q": "cyber cafe kaise khole hindi",
+   "s": [
+    "computer center business idea hindi",
+    "साइबर कैफे",
+    "cyber cafe business plan hindi"
+   ]
+  },
+  {
+   "n": 23,
+   "q": "computer kaise sikhe ghar par hindi",
+   "s": [
+    "computer seekhne ka tarika",
+    "कंप्यूटर सीखना",
+    "learn computer step by step hindi"
+   ]
+  },
+  {
+   "n": 24,
+   "q": "computer desk setup at home hindi",
+   "s": [
+    "study table computer setup",
+    "कंप्यूटर कोना",
+    "home office setup hindi"
+   ]
+  },
+  {
+   "n": 25,
+   "q": "computer basic questions revision hindi",
+   "s": [
+    "computer fundamentals revision",
+    "कंप्यूटर बेसिक प्रश्न",
+    "computer gk hindi"
+   ]
+  },
+  {
+   "n": 26,
+   "q": "computer ke parts aur unke kaam hindi",
+   "s": [
+    "computer parts name hindi",
+    "कंप्यूटर के भाग",
+    "parts of computer explained hindi"
+   ]
+  },
+  {
+   "n": 27,
+   "q": "cpu kya hai hindi",
+   "s": [
+    "processor kya hota hai",
+    "सीपीयू",
+    "cpu explained hindi"
+   ]
+  },
+  {
+   "n": 28,
+   "q": "ram kya hai hindi",
+   "s": [
+    "ram kaise kaam karti hai",
+    "रैम",
+    "ram explained hindi"
+   ]
+  },
+  {
+   "n": 29,
+   "q": "hard disk vs ssd hindi",
+   "s": [
+    "ssd kya hai",
+    "हार्ड डिस्क",
+    "storage devices explained hindi"
+   ]
+  },
+  {
+   "n": 30,
+   "q": "motherboard kya hai hindi",
+   "s": [
+    "motherboard parts hindi",
+    "मदरबोर्ड",
+    "motherboard explained hindi"
+   ]
+  },
+  {
+   "n": 31,
+   "q": "monitor ke prakar lcd led hindi",
+   "s": [
+    "computer monitor kaise chune",
+    "मॉनिटर",
+    "monitor types explained hindi"
+   ]
+  },
+  {
+   "n": 32,
+   "q": "keyboard mouse types hindi",
+   "s": [
+    "wireless keyboard mouse hindi",
+    "कीबोर्ड माउस",
+    "best keyboard mouse for office hindi"
+   ]
+  },
+  {
+   "n": 33,
+   "q": "smps kya hai hindi",
+   "s": [
+    "computer power supply explained",
+    "एसएमपीएस",
+    "smps working hindi"
+   ]
+  },
+  {
+   "n": 34,
+   "q": "computer ports explained hindi",
+   "s": [
+    "usb hdmi vga ports hindi",
+    "यूएसबी पोर्ट",
+    "types of ports hindi"
+   ]
+  },
+  {
+   "n": 35,
+   "q": "pen drive ka sahi upyog hindi",
+   "s": [
+    "memory card use hindi",
+    "पेन ड्राइव",
+    "pen drive safely remove hindi"
+   ]
+  },
+  {
+   "n": 36,
+   "q": "printer ke prakar inkjet laser hindi",
+   "s": [
+    "types of printer hindi",
+    "प्रिंटर के प्रकार",
+    "inkjet vs laser printer hindi"
+   ]
+  },
+  {
+   "n": 37,
+   "q": "scanner kya hai hindi",
+   "s": [
+    "webcam use hindi",
+    "स्कैनर",
+    "scanner kaise use kare hindi"
+   ]
+  },
+  {
+   "n": 38,
+   "q": "computer speaker mic headphone setup hindi",
+   "s": [
+    "microphone kaise lagaye",
+    "स्पीकर माइक",
+    "headphone mic settings windows hindi"
+   ]
+  },
+  {
+   "n": 39,
+   "q": "laptop parts battery charger touchpad hindi",
+   "s": [
+    "laptop battery care tips hindi",
+    "लैपटॉप बैटरी",
+    "touchpad use hindi"
+   ]
+  },
+  {
+   "n": 40,
+   "q": "mobile ke andar computer parts hindi",
+   "s": [
+    "smartphone hardware explained hindi",
+    "मोबाइल हार्डवेयर",
+    "mobile processor ram explained hindi"
+   ]
+  },
+  {
+   "n": 41,
+   "q": "computer hardware problems symptoms hindi",
+   "s": [
+    "computer slow hardware fault",
+    "हार्डवेयर समस्या",
+    "computer beep sound problem hindi"
+   ]
+  },
+  {
+   "n": 42,
+   "q": "ram upgrade kab kare hindi",
+   "s": [
+    "ssd upgrade laptop hindi",
+    "रैम अपग्रेड",
+    "laptop upgrade worth it hindi"
+   ]
+  },
+  {
+   "n": 43,
+   "q": "computer cleaning dust hindi",
+   "s": [
+    "cpu ki safai kaise kare",
+    "कंप्यूटर सफाई",
+    "laptop cleaning safely hindi"
+   ]
+  },
+  {
+   "n": 44,
+   "q": "computer repair basic hindi",
+   "s": [
+    "chhoti computer repair khud kare",
+    "कंप्यूटर मरम्मत",
+    "hardware repair for beginners hindi"
+   ]
+  },
+  {
+   "n": 45,
+   "q": "second hand computer parts check hindi",
+   "s": [
+    "used ram hard disk test hindi",
+    "पुराने पुर्जे",
+    "refurbished parts buying hindi"
+   ]
+  },
+  {
+   "n": 46,
+   "q": "e waste kya hai hindi",
+   "s": [
+    "e waste management hindi",
+    "ई कचरा",
+    "electronic waste disposal hindi"
+   ]
+  },
+  {
+   "n": 47,
+   "q": "computer bijli bachat tips hindi",
+   "s": [
+    "power saving settings windows hindi",
+    "बिजली बचत",
+    "laptop battery saver hindi"
+   ]
+  },
+  {
+   "n": 48,
+   "q": "computer hardware business ideas hindi",
+   "s": [
+    "computer repair service earning hindi",
+    "हार्डवेयर से कमाई",
+    "computer service business hindi"
+   ]
+  },
+  {
+   "n": 49,
+   "q": "computer configuration kaise dekhe hindi",
+   "s": [
+    "pc specs kaise check kare",
+    "कंप्यूटर कॉन्फ़िगरेशन",
+    "system information windows hindi"
+   ]
+  },
+  {
+   "n": 50,
+   "q": "computer hardware revision questions hindi",
+   "s": [
+    "computer parts quiz hindi",
+    "हार्डवेयर प्रश्न",
+    "hardware basics revision hindi"
+   ]
+  },
+  {
+   "n": 51,
+   "q": "operating system kya hai hindi",
+   "s": [
+    "os explained hindi",
+    "ऑपरेटिंग सिस्टम",
+    "types of operating system hindi"
+   ]
+  },
+  {
+   "n": 52,
+   "q": "windows basics desktop taskbar start menu hindi",
+   "s": [
+    "windows 10 basics hindi",
+    "विंडोज़",
+    "windows 11 basics hindi"
+   ]
+  },
+  {
+   "n": 53,
+   "q": "window minimize maximize close hindi",
+   "s": [
+    "windows kaise chalaye",
+    "विंडो खोलना बंद करना",
+    "multiple windows use hindi"
+   ]
+  },
+  {
+   "n": 54,
+   "q": "file aur folder kya hai hindi",
+   "s": [
+    "file folder difference hindi",
+    "फ़ाइल फ़ोल्डर",
+    "file management basics hindi"
+   ]
+  },
+  {
+   "n": 55,
+   "q": "new folder kaise banaye hindi",
+   "s": [
+    "folder rename kaise kare",
+    "नया फ़ोल्डर",
+    "folder naming tips hindi"
+   ]
+  },
+  {
+   "n": 56,
+   "q": "copy paste cut paste kaise kare hindi",
+   "s": [
+    "copy paste shortcut hindi",
+    "कॉपी पेस्ट",
+    "ctrl c ctrl v hindi"
+   ]
+  },
+  {
+   "n": 57,
+   "q": "recycle bin kya hai hindi",
+   "s": [
+    "deleted file wapas kaise laye",
+    "रीसाइकल बिन",
+    "delete file restore hindi"
+   ]
+  },
+  {
+   "n": 58,
+   "q": "computer mein file kaise search kare hindi",
+   "s": [
+    "windows search tips hindi",
+    "फ़ाइल खोजें",
+    "find lost files windows hindi"
+   ]
+  },
+  {
+   "n": 59,
+   "q": "file extension kya hai hindi",
+   "s": [
+    "file types explained hindi",
+    "फ़ाइल एक्सटेंशन",
+    "show file extension windows hindi"
+   ]
+  },
+  {
+   "n": 60,
+   "q": "pen drive mein file copy kaise kare hindi",
+   "s": [
+    "pen drive virus safety hindi",
+    "पेन ड्राइव फ़ाइल",
+    "pendrive data transfer hindi"
+   ]
+  },
+  {
+   "n": 61,
+   "q": "file organize kaise kare computer mein hindi",
+   "s": [
+    "folder structure tips hindi",
+    "फ़ाइल व्यवस्था",
+    "file management system hindi"
+   ]
+  },
+  {
+   "n": 62,
+   "q": "computer shortcut keys hindi",
+   "s": [
+    "keyboard shortcuts windows hindi",
+    "शॉर्टकट कुंजी",
+    "useful shortcut keys hindi"
+   ]
+  },
+  {
+   "n": 63,
+   "q": "windows settings language time sound hindi",
+   "s": [
+    "computer settings change hindi",
+    "सेटिंग्स",
+    "windows settings tour hindi"
+   ]
+  },
+  {
+   "n": 64,
+   "q": "wallpaper kaise lagaye user account password hindi",
+   "s": [
+    "windows password set kaise kare",
+    "पासवर्ड",
+    "user account create windows hindi"
+   ]
+  },
+  {
+   "n": 65,
+   "q": "software install kaise kare hindi",
+   "s": [
+    "safe software download hindi",
+    "सॉफ़्टवेयर इंस्टॉल",
+    "install program windows hindi"
+   ]
+  },
+  {
+   "n": 66,
+   "q": "software uninstall kaise kare hindi",
+   "s": [
+    "program remove windows hindi",
+    "अनइंस्टॉल",
+    "remove apps windows hindi"
+   ]
+  },
+  {
+   "n": 67,
+   "q": "libreoffice kya hai hindi",
+   "s": [
+    "free office software hindi",
+    "मुफ़्त सॉफ़्टवेयर",
+    "libreoffice tutorial hindi"
+   ]
+  },
+  {
+   "n": 68,
+   "q": "linux kya hai hindi",
+   "s": [
+    "linux for beginners hindi",
+    "लिनक्स",
+    "ubuntu basics hindi"
+   ]
+  },
+  {
+   "n": 69,
+   "q": "computer slow ho to kya kare hindi",
+   "s": [
+    "computer fast kaise kare",
+    "कंप्यूटर धीमा",
+    "speed up windows hindi"
+   ]
+  },
+  {
+   "n": 70,
+   "q": "windows update kya hai hindi",
+   "s": [
+    "windows update kaise kare",
+    "अपडेट",
+    "update settings windows hindi"
+   ]
+  },
+  {
+   "n": 71,
+   "q": "data backup kaise le hindi",
+   "s": [
+    "backup kyon zaroori hai",
+    "बैकअप",
+    "file backup windows hindi"
+   ]
+  },
+  {
+   "n": 72,
+   "q": "windows user accounts hindi",
+   "s": [
+    "multiple user account computer",
+    "यूज़र खाता",
+    "create new user windows hindi"
+   ]
+  },
+  {
+   "n": 73,
+   "q": "computer hindi language setting hindi",
+   "s": [
+    "windows hindi keyboard add",
+    "हिंदी भाषा सेटिंग",
+    "hindi typing setup windows"
+   ]
+  },
+  {
+   "n": 74,
+   "q": "file management practice hindi",
+   "s": [
+    "organize computer files hindi",
+    "फ़ाइल प्रबंधन",
+    "folder management project hindi"
+   ]
+  },
+  {
+   "n": 75,
+   "q": "operating system revision questions hindi",
+   "s": [
+    "windows mcq hindi",
+    "विंडोज़ प्रश्न",
+    "os basics quiz hindi"
+   ]
+  },
+  {
+   "n": 76,
+   "q": "typing kaise sikhe hindi",
+   "s": [
+    "typing se kamai",
+    "टाइपिंग सीखें",
+    "typing for beginners hindi"
+   ]
+  },
+  {
+   "n": 77,
+   "q": "typing posture finger placement hindi",
+   "s": [
+    "typing sahi tarika",
+    "टाइपिंग उँगली",
+    "touch typing basics hindi"
+   ]
+  },
+  {
+   "n": 78,
+   "q": "home row keys typing hindi",
+   "s": [
+    "asdf jkl typing practice",
+    "होम रो",
+    "home row practice hindi"
+   ]
+  },
+  {
+   "n": 79,
+   "q": "top row typing practice hindi",
+   "s": [
+    "qwerty row practice",
+    "ऊपर की पंक्ति",
+    "typing lesson top row hindi"
+   ]
+  },
+  {
+   "n": 80,
+   "q": "bottom row typing practice hindi",
+   "s": [
+    "zxcv row practice",
+    "नीचे की पंक्ति",
+    "typing lesson bottom row hindi"
+   ]
+  },
+  {
+   "n": 81,
+   "q": "number keys typing practice hindi",
+   "s": [
+    "symbols typing practice",
+    "अंक टाइपिंग",
+    "number row typing hindi"
+   ]
+  },
+  {
+   "n": 82,
+   "q": "shift key caps lock use hindi",
+   "s": [
+    "capital letter typing hindi",
+    "शिफ़्ट कुंजी",
+    "shift caps lock typing hindi"
+   ]
+  },
+  {
+   "n": 83,
+   "q": "touch typing bina dekhe hindi",
+   "s": [
+    "blind typing practice hindi",
+    "बिना देखे टाइपिंग",
+    "touch typing practice hindi"
+   ]
+  },
+  {
+   "n": 84,
+   "q": "typing speed wpm kaise nape hindi",
+   "s": [
+    "typing speed test hindi",
+    "टाइपिंग स्पीड",
+    "wpm accuracy explained hindi"
+   ]
+  },
+  {
+   "n": 85,
+   "q": "typing practice daily routine hindi",
+   "s": [
+    "typing speed kaise badhaye",
+    "टाइपिंग अभ्यास",
+    "daily typing practice plan hindi"
+   ]
+  },
+  {
+   "n": 86,
+   "q": "english typing speed increase hindi",
+   "s": [
+    "english typing practice 25 wpm",
+    "अंग्रेज़ी टाइपिंग",
+    "english typing lesson hindi"
+   ]
+  },
+  {
+   "n": 87,
+   "q": "english typing fast kaise kare hindi",
+   "s": [
+    "typing speed 30 wpm practice",
+    "तेज़ टाइपिंग",
+    "improve typing speed hindi"
+   ]
+  },
+  {
+   "n": 88,
+   "q": "hindi typing kaise sikhe hindi",
+   "s": [
+    "inscript remington phonetic hindi",
+    "हिंदी टाइपिंग",
+    "hindi typing layout explained"
+   ]
+  },
+  {
+   "n": 89,
+   "q": "phonetic hindi typing kaise kare",
+   "s": [
+    "google input tools hindi typing",
+    "फ़ोनेटिक हिंदी",
+    "hindi typing english keyboard"
+   ]
+  },
+  {
+   "n": 90,
+   "q": "inscript hindi typing practice",
+   "s": [
+    "inscript keyboard layout hindi",
+    "इनस्क्रिप्ट",
+    "inscript typing lesson hindi"
+   ]
+  },
+  {
+   "n": 91,
+   "q": "hindi typing matra half letter kaise type kare",
+   "s": [
+    "sanyukt akshar typing hindi",
+    "हिंदी मात्रा टाइपिंग",
+    "hindi typing aadha akshar"
+   ]
+  },
+  {
+   "n": 92,
+   "q": "hindi typing speed kaise badhaye",
+   "s": [
+    "hindi typing practice fast",
+    "हिंदी टाइपिंग गति",
+    "hindi typing test practice"
+   ]
+  },
+  {
+   "n": 93,
+   "q": "hindi english typing ek saath office work",
+   "s": [
+    "bilingual typing hindi",
+    "हिंदी अंग्रेज़ी टाइपिंग",
+    "language switch shortcut windows hindi"
+   ]
+  },
+  {
+   "n": 94,
+   "q": "voice typing kaise kare hindi",
+   "s": [
+    "google voice typing hindi",
+    "आवाज़ से टाइपिंग",
+    "voice typing in word hindi"
+   ]
+  },
+  {
+   "n": 95,
+   "q": "grammar check tools hindi",
+   "s": [
+    "ai se typing galti sudhare",
+    "टाइपिंग सुधार",
+    "spelling correction tools hindi"
+   ]
+  },
+  {
+   "n": 96,
+   "q": "typing test government exam wpm hindi",
+   "s": [
+    "ssc typing test kitna wpm",
+    "टाइपिंग टेस्ट",
+    "court typing test speed hindi"
+   ]
+  },
+  {
+   "n": 97,
+   "q": "typing test practice exam pattern hindi",
+   "s": [
+    "online typing test practice",
+    "टाइपिंग परीक्षा",
+    "typing test tips hindi"
+   ]
+  },
+  {
+   "n": 98,
+   "q": "typing thakan bachav aankh kalai hindi",
+   "s": [
+    "computer posture tips hindi",
+    "कंप्यूटर थकान",
+    "eye strain computer tips hindi"
+   ]
+  },
+  {
+   "n": 99,
+   "q": "typing work se paise kaise kamaye hindi",
+   "s": [
+    "typing jobs reality hindi",
+    "टाइपिंग से कमाई",
+    "typing job tips hindi"
+   ]
+  },
+  {
+   "n": 100,
+   "q": "typing speed certificate kaise banaye hindi",
+   "s": [
+    "typing test result save",
+    "टाइपिंग प्रमाण",
+    "typing speed proof hindi"
+   ]
+  },
+  {
+   "n": 101,
+   "q": "english typing speed practice exercise hindi",
+   "s": [
+    "english paragraph typing practice",
+    "अंग्रेज़ी टाइपिंग अभ्यास",
+    "typing drill english hindi"
+   ]
+  },
+  {
+   "n": 102,
+   "q": "hindi typing speed practice exercise",
+   "s": [
+    "hindi paragraph typing practice",
+    "हिंदी टाइपिंग अभ्यास",
+    "hindi typing drill"
+   ]
+  },
+  {
+   "n": 103,
+   "q": "mixed hindi english typing practice",
+   "s": [
+    "typing practice bilingual",
+    "मिश्रित टाइपिंग",
+    "office typing practice hindi"
+   ]
+  },
+  {
+   "n": 104,
+   "q": "typing speed test final practice hindi",
+   "s": [
+    "typing test 10 minute hindi",
+    "गति नाप",
+    "typing test result hindi"
+   ]
+  },
+  {
+   "n": 105,
+   "q": "typing revision questions hindi",
+   "s": [
+    "typing tips summary hindi",
+    "टाइपिंग दोहराव",
+    "typing basics quiz hindi"
+   ]
+  },
+  {
+   "n": 106,
+   "q": "internet kya hai hindi",
+   "s": [
+    "internet kaise kaam karta hai",
+    "इंटरनेट क्या है",
+    "internet explained hindi"
+   ]
+  },
+  {
+   "n": 107,
+   "q": "computer ko internet se kaise jode wifi hotspot hindi",
+   "s": [
+    "mobile hotspot laptop connect",
+    "वाईफाई",
+    "internet connection types hindi"
+   ]
+  },
+  {
+   "n": 108,
+   "q": "web browser kya hai hindi",
+   "s": [
+    "chrome browser use kaise kare",
+    "ब्राउज़र",
+    "browser basics hindi"
+   ]
+  },
+  {
+   "n": 109,
+   "q": "url kya hai hindi",
+   "s": [
+    "website address samjhe",
+    "यूआरएल",
+    "fake website kaise pehchane hindi"
+   ]
+  },
+  {
+   "n": 110,
+   "q": "google search tips hindi",
+   "s": [
+    "google par sahi search kaise kare",
+    "गूगल सर्च",
+    "search tricks hindi"
+   ]
+  },
+  {
+   "n": 111,
+   "q": "google search ads vs real results hindi",
+   "s": [
+    "sponsored result pehchane",
+    "सर्च परिणाम",
+    "search result check hindi"
+   ]
+  },
+  {
+   "n": 112,
+   "q": "internet hindi mein kaise use kare",
+   "s": [
+    "hindi website browsing",
+    "हिंदी में इंटरनेट",
+    "google hindi settings"
+   ]
+  },
+  {
+   "n": 113,
+   "q": "safe download kaise kare hindi",
+   "s": [
+    "file download location hindi",
+    "डाउनलोड",
+    "download virus se bache hindi"
+   ]
+  },
+  {
+   "n": 114,
+   "q": "email id kaise banaye hindi",
+   "s": [
+    "gmail account kaise banaye",
+    "ईमेल खाता",
+    "create gmail account hindi"
+   ]
+  },
+  {
+   "n": 115,
+   "q": "email kaise likhe hindi",
+   "s": [
+    "formal email writing hindi",
+    "ईमेल लिखना",
+    "email subject greeting hindi"
+   ]
+  },
+  {
+   "n": 116,
+   "q": "email attachment kaise bheje hindi",
+   "s": [
+    "gmail mein file kaise attach kare",
+    "अटैचमेंट",
+    "send file by email hindi"
+   ]
+  },
+  {
+   "n": 117,
+   "q": "gmail inbox spam folder manage hindi",
+   "s": [
+    "gmail labels kaise banaye",
+    "ईमेल सफाई",
+    "gmail tips hindi"
+   ]
+  },
+  {
+   "n": 118,
+   "q": "professional email etiquette hindi",
+   "s": [
+    "office email kaise likhe",
+    "दफ़्तरी ईमेल",
+    "business email writing hindi"
+   ]
+  },
+  {
+   "n": 119,
+   "q": "youtube se padhai kaise kare hindi",
+   "s": [
+    "online learning tips hindi",
+    "वीडियो से सीखना",
+    "best way to learn from youtube hindi"
+   ]
+  },
+  {
+   "n": 120,
+   "q": "google maps kaise use kare hindi",
+   "s": [
+    "google maps navigation hindi",
+    "गूगल मैप्स",
+    "maps distance shop search hindi"
+   ]
+  },
+  {
+   "n": 121,
+   "q": "online form kaise bhare hindi",
+   "s": [
+    "online application form fill hindi",
+    "ऑनलाइन फॉर्म",
+    "form filling tips hindi"
+   ]
+  },
+  {
+   "n": 122,
+   "q": "cloud storage kya hai hindi",
+   "s": [
+    "cloud computing basics hindi",
+    "क्लाउड",
+    "cloud kya hai simple hindi"
+   ]
+  },
+  {
+   "n": 123,
+   "q": "google drive kaise use kare hindi",
+   "s": [
+    "google drive file share hindi",
+    "गूगल ड्राइव",
+    "google drive upload hindi"
+   ]
+  },
+  {
+   "n": 124,
+   "q": "internet terms link tab refresh login hindi",
+   "s": [
+    "basic internet words hindi",
+    "इंटरनेट शब्द",
+    "browser tabs use hindi"
+   ]
+  },
+  {
+   "n": 125,
+   "q": "mobile data kitna kharch hota hai hindi",
+   "s": [
+    "mb gb kya hai",
+    "डेटा खर्च",
+    "data saving tips hindi"
+   ]
+  },
+  {
+   "n": 126,
+   "q": "slow internet tips hindi",
+   "s": [
+    "low network mein kaam kaise kare",
+    "धीमा इंटरनेट",
+    "internet speed improve hindi"
+   ]
+  },
+  {
+   "n": 127,
+   "q": "afwah kaise pehchane internet hindi",
+   "s": [
+    "fact check kaise kare hindi",
+    "अफ़वाह पहचानें",
+    "whatsapp forward sach ya jhooth"
+   ]
+  },
+  {
+   "n": 128,
+   "q": "email se job application kaise bheje hindi",
+   "s": [
+    "resume email kaise bheje",
+    "ईमेल से आवेदन",
+    "job application email hindi"
+   ]
+  },
+  {
+   "n": 129,
+   "q": "internet skills practice hindi",
+   "s": [
+    "internet basics project hindi",
+    "इंटरनेट हुनर",
+    "internet practical hindi"
+   ]
+  },
+  {
+   "n": 130,
+   "q": "internet basics revision questions hindi",
+   "s": [
+    "internet mcq hindi",
+    "इंटरनेट प्रश्न",
+    "internet quiz hindi"
+   ]
+  },
+  {
+   "n": 131,
+   "q": "ms word kya hai hindi",
+   "s": [
+    "ms word introduction hindi",
+    "एमएस वर्ड",
+    "word basics for beginners hindi"
+   ]
+  },
+  {
+   "n": 132,
+   "q": "ms word new document save open hindi",
+   "s": [
+    "word file save kaise kare",
+    "वर्ड फ़ाइल सेव",
+    "save as in word hindi"
+   ]
+  },
+  {
+   "n": 133,
+   "q": "ms word undo redo typing editing hindi",
+   "s": [
+    "word mein text edit kaise kare",
+    "अनडू रीडू",
+    "word editing basics hindi"
+   ]
+  },
+  {
+   "n": 134,
+   "q": "ms word bold italic underline hindi",
+   "s": [
+    "text formatting in word hindi",
+    "वर्ड फ़ॉर्मेटिंग",
+    "word font style hindi"
+   ]
+  },
+  {
+   "n": 135,
+   "q": "ms word font size change hindi",
+   "s": [
+    "font kaise badle word mein",
+    "फ़ॉन्ट आकार",
+    "font formatting word hindi"
+   ]
+  },
+  {
+   "n": 136,
+   "q": "ms word alignment left center right justify hindi",
+   "s": [
+    "paragraph alignment word hindi",
+    "अलाइनमेंट",
+    "paragraph formatting word hindi"
+   ]
+  },
+  {
+   "n": 137,
+   "q": "ms word hindi typing font hindi",
+   "s": [
+    "word mein hindi kaise likhe",
+    "वर्ड में हिंदी",
+    "hindi document in word"
+   ]
+  },
+  {
+   "n": 138,
+   "q": "ms word page setup margin orientation hindi",
+   "s": [
+    "portrait landscape word hindi",
+    "पेज सेटअप",
+    "page size margin word hindi"
+   ]
+  },
+  {
+   "n": 139,
+   "q": "ms word bullets numbering hindi",
+   "s": [
+    "list kaise banaye word mein",
+    "बुलेट नंबरिंग",
+    "multilevel list word hindi"
+   ]
+  },
+  {
+   "n": 140,
+   "q": "ms word table kaise banaye hindi",
+   "s": [
+    "insert table word hindi",
+    "वर्ड टेबल",
+    "table in word tutorial hindi"
+   ]
+  },
+  {
+   "n": 141,
+   "q": "ms word table design merge split hindi",
+   "s": [
+    "table formatting word hindi",
+    "टेबल डिज़ाइन",
+    "merge cells word hindi"
+   ]
+  },
+  {
+   "n": 142,
+   "q": "ms word picture insert kaise kare hindi",
+   "s": [
+    "image wrap text word hindi",
+    "चित्र जोड़ना",
+    "picture formatting word hindi"
+   ]
+  },
+  {
+   "n": 143,
+   "q": "ms word header footer page number hindi",
+   "s": [
+    "page number kaise lagaye word",
+    "हेडर फुटर",
+    "header footer tutorial hindi"
+   ]
+  },
+  {
+   "n": 144,
+   "q": "ms word find and replace hindi",
+   "s": [
+    "word mein shabd kaise dhoondhe",
+    "फाइंड रिप्लेस",
+    "find replace tutorial hindi"
+   ]
+  },
+  {
+   "n": 145,
+   "q": "ms word spelling grammar check hindi",
+   "s": [
+    "spell check word hindi",
+    "वर्तनी जाँच",
+    "proofing tools word hindi"
+   ]
+  },
+  {
+   "n": 146,
+   "q": "ms word mein application kaise likhe hindi",
+   "s": [
+    "letter format in word hindi",
+    "अर्ज़ी लिखना",
+    "application writing word hindi"
+   ]
+  },
+  {
+   "n": 147,
+   "q": "sarkari aavedan patra format hindi",
+   "s": [
+    "application form word mein kaise banaye",
+    "आवेदन पत्र",
+    "official letter format hindi"
+   ]
+  },
+  {
+   "n": 148,
+   "q": "mail merge in ms word hindi",
+   "s": [
+    "mail merge kaise kare",
+    "मेल मर्ज",
+    "mail merge tutorial hindi"
+   ]
+  },
+  {
+   "n": 149,
+   "q": "resume kaise banaye ms word hindi",
+   "s": [
+    "biodata format in word hindi",
+    "बायोडाटा",
+    "cv making in word hindi"
+   ]
+  },
+  {
+   "n": 150,
+   "q": "ms word mein bill kaise banaye hindi",
+   "s": [
+    "invoice in word hindi",
+    "बिल बनाना",
+    "bill format word hindi"
+   ]
+  },
+  {
+   "n": 151,
+   "q": "ms word question paper kaise banaye hindi",
+   "s": [
+    "question paper format word",
+    "प्रश्न पत्र",
+    "exam paper typing word hindi"
+   ]
+  },
+  {
+   "n": 152,
+   "q": "shadi card kaise banaye ms word hindi",
+   "s": [
+    "invitation card in word hindi",
+    "निमंत्रण पत्र",
+    "wedding card design word hindi"
+   ]
+  },
+  {
+   "n": 153,
+   "q": "notice poster kaise banaye ms word hindi",
+   "s": [
+    "notice format word hindi",
+    "सूचना पोस्टर",
+    "poster design in word hindi"
+   ]
+  },
+  {
+   "n": 154,
+   "q": "ms word heading styles table of contents hindi",
+   "s": [
+    "index kaise banaye word mein",
+    "शीर्षक शैली",
+    "table of contents word hindi"
+   ]
+  },
+  {
+   "n": 155,
+   "q": "word file ko pdf kaise banaye hindi",
+   "s": [
+    "save as pdf word hindi",
+    "पीडीएफ बनाना",
+    "word to pdf hindi"
+   ]
+  },
+  {
+   "n": 156,
+   "q": "ms word print setting print preview hindi",
+   "s": [
+    "word document print kaise kare",
+    "प्रिंट प्रीव्यू",
+    "printing in word hindi"
+   ]
+  },
+  {
+   "n": 157,
+   "q": "ms word compare documents hindi",
+   "s": [
+    "do document kaise milaye word",
+    "दस्तावेज़ तुलना",
+    "combine documents word hindi"
+   ]
+  },
+  {
+   "n": 158,
+   "q": "ms word template kaise banaye hindi",
+   "s": [
+    "word templates use hindi",
+    "टेम्पलेट",
+    "save template word hindi"
+   ]
+  },
+  {
+   "n": 159,
+   "q": "ms word typing work se kamai hindi",
+   "s": [
+    "typing shop work hindi",
+    "टाइपिंग दुकान",
+    "document typing business hindi"
+   ]
+  },
+  {
+   "n": 160,
+   "q": "ms word practical project hindi",
+   "s": [
+    "word practice exercise hindi",
+    "वर्ड अभ्यास",
+    "word practical questions hindi"
+   ]
+  },
+  {
+   "n": 161,
+   "q": "ms word revision questions hindi",
+   "s": [
+    "ms word mcq hindi",
+    "वर्ड प्रश्न",
+    "word quiz hindi"
+   ]
+  },
+  {
+   "n": 162,
+   "q": "ms excel kya hai hindi",
+   "s": [
+    "excel introduction hindi",
+    "एक्सेल",
+    "excel basics for beginners hindi"
+   ]
+  },
+  {
+   "n": 163,
+   "q": "excel cell row column hindi",
+   "s": [
+    "excel basic terms hindi",
+    "सेल रो कॉलम",
+    "excel worksheet basics hindi"
+   ]
+  },
+  {
+   "n": 164,
+   "q": "excel data entry edit hindi",
+   "s": [
+    "excel mein data kaise bhare",
+    "एक्सेल डेटा",
+    "excel first lesson hindi"
+   ]
+  },
+  {
+   "n": 165,
+   "q": "excel formula kaise lagaye hindi",
+   "s": [
+    "excel addition subtraction formula",
+    "एक्सेल फॉर्मूला",
+    "basic formula excel hindi"
+   ]
+  },
+  {
+   "n": 166,
+   "q": "excel multiplication division percentage hindi",
+   "s": [
+    "percentage formula excel hindi",
+    "प्रतिशत",
+    "excel math formulas hindi"
+   ]
+  },
+  {
+   "n": 167,
+   "q": "excel sum formula hindi",
+   "s": [
+    "autosum excel hindi",
+    "एसयूएम",
+    "sum function excel hindi"
+   ]
+  },
+  {
+   "n": 168,
+   "q": "excel average max min formula hindi",
+   "s": [
+    "average function excel hindi",
+    "औसत",
+    "max min excel hindi"
+   ]
+  },
+  {
+   "n": 169,
+   "q": "excel count counta countif hindi",
+   "s": [
+    "count function excel hindi",
+    "गिनती फॉर्मूला",
+    "countif excel hindi"
+   ]
+  },
+  {
+   "n": 170,
+   "q": "excel fill handle autofill hindi",
+   "s": [
+    "cell reference excel hindi",
+    "ऑटोफिल",
+    "relative absolute reference hindi"
+   ]
+  },
+  {
+   "n": 171,
+   "q": "excel table formatting border color hindi",
+   "s": [
+    "column width excel hindi",
+    "टेबल सजाना",
+    "excel formatting hindi"
+   ]
+  },
+  {
+   "n": 172,
+   "q": "excel sort data hindi",
+   "s": [
+    "ascending descending excel hindi",
+    "सॉर्ट",
+    "sorting in excel hindi"
+   ]
+  },
+  {
+   "n": 173,
+   "q": "excel filter data hindi",
+   "s": [
+    "auto filter excel hindi",
+    "फ़िल्टर",
+    "filter tutorial excel hindi"
+   ]
+  },
+  {
+   "n": 174,
+   "q": "excel pivot table hindi",
+   "s": [
+    "pivot table kaise banaye",
+    "पिवट टेबल",
+    "pivot table tutorial hindi"
+   ]
+  },
+  {
+   "n": 175,
+   "q": "pivot table sales analysis hindi",
+   "s": [
+    "monthly sales report excel hindi",
+    "बिक्री विश्लेषण",
+    "pivot table practice hindi"
+   ]
+  },
+  {
+   "n": 176,
+   "q": "excel mein daily account book kaise banaye hindi",
+   "s": [
+    "cash book in excel hindi",
+    "रोज़ का खाता",
+    "daily hisab excel hindi"
+   ]
+  },
+  {
+   "n": 177,
+   "q": "excel profit loss sheet hindi",
+   "s": [
+    "purchase sale register excel hindi",
+    "मुनाफ़ा",
+    "profit calculation excel hindi"
+   ]
+  },
+  {
+   "n": 178,
+   "q": "excel udhar khata kaise banaye hindi",
+   "s": [
+    "credit register excel hindi",
+    "उधार खाता",
+    "customer due list excel hindi"
+   ]
+  },
+  {
+   "n": 179,
+   "q": "excel marksheet kaise banaye hindi",
+   "s": [
+    "student result sheet excel hindi",
+    "अंक तालिका",
+    "marksheet formula excel hindi"
+   ]
+  },
+  {
+   "n": 180,
+   "q": "excel attendance sheet kaise banaye hindi",
+   "s": [
+    "attendance register excel hindi",
+    "हाज़िरी",
+    "attendance formula excel hindi"
+   ]
+  },
+  {
+   "n": 181,
+   "q": "excel salary sheet kaise banaye hindi",
+   "s": [
+    "payroll basics excel hindi",
+    "वेतन पत्रक",
+    "salary calculation excel hindi"
+   ]
+  },
+  {
+   "n": 182,
+   "q": "excel if formula hindi",
+   "s": [
+    "if function pass fail excel",
+    "इफ़ फॉर्मूला",
+    "nested if excel hindi"
+   ]
+  },
+  {
+   "n": 183,
+   "q": "excel chart kaise banaye hindi",
+   "s": [
+    "graph in excel hindi",
+    "चार्ट",
+    "chart types excel hindi"
+   ]
+  },
+  {
+   "n": 184,
+   "q": "excel date time formula hindi",
+   "s": [
+    "today now function excel hindi",
+    "तारीख़ फॉर्मूला",
+    "date difference excel hindi"
+   ]
+  },
+  {
+   "n": 185,
+   "q": "excel do sheet link kaise kare hindi",
+   "s": [
+    "multiple sheet formula excel hindi",
+    "दो शीट",
+    "sheet reference excel hindi"
+   ]
+  },
+  {
+   "n": 186,
+   "q": "excel print setup page layout hindi",
+   "s": [
+    "excel sheet print kaise kare",
+    "प्रिंट सेटअप",
+    "print area excel hindi"
+   ]
+  },
+  {
+   "n": 187,
+   "q": "excel error value ref div hindi",
+   "s": [
+    "excel formula error solution hindi",
+    "एरर",
+    "excel errors explained hindi"
+   ]
+  },
+  {
+   "n": 188,
+   "q": "excel mein hindi kaise likhe",
+   "s": [
+    "hindi typing in excel",
+    "एक्सेल में हिंदी",
+    "hindi data excel"
+   ]
+  },
+  {
+   "n": 189,
+   "q": "chatgpt se excel formula kaise banaye hindi",
+   "s": [
+    "ai excel formula help hindi",
+    "एआई से फॉर्मूला",
+    "excel ai tips hindi"
+   ]
+  },
+  {
+   "n": 190,
+   "q": "excel data entry fast and accurate hindi",
+   "s": [
+    "data entry speed accuracy hindi",
+    "डेटा एंट्री",
+    "data entry practice hindi"
+   ]
+  },
+  {
+   "n": 191,
+   "q": "excel se kamai kaise kare hindi",
+   "s": [
+    "excel accounting work hindi",
+    "एक्सेल से कमाई",
+    "excel freelance work hindi"
+   ]
+  },
+  {
+   "n": 192,
+   "q": "excel monthly account project hindi",
+   "s": [
+    "shop accounts excel practical",
+    "महीना खाता",
+    "excel practical project hindi"
+   ]
+  },
+  {
+   "n": 193,
+   "q": "ms excel revision questions hindi",
+   "s": [
+    "excel mcq hindi",
+    "एक्सेल प्रश्न",
+    "excel quiz hindi"
+   ]
+  },
+  {
+   "n": 194,
+   "q": "powerpoint kya hai hindi",
+   "s": [
+    "ms powerpoint introduction hindi",
+    "पावरपॉइंट",
+    "presentation basics hindi"
+   ]
+  },
+  {
+   "n": 195,
+   "q": "powerpoint first slide title hindi",
+   "s": [
+    "powerpoint slide kaise banaye",
+    "पहली स्लाइड",
+    "title slide powerpoint hindi"
+   ]
+  },
+  {
+   "n": 196,
+   "q": "powerpoint new slide layout hindi",
+   "s": [
+    "slide layout change hindi",
+    "नई स्लाइड",
+    "slide order powerpoint hindi"
+   ]
+  },
+  {
+   "n": 197,
+   "q": "powerpoint slide design tips hindi",
+   "s": [
+    "presentation text tips hindi",
+    "स्लाइड लिखावट",
+    "good presentation rules hindi"
+   ]
+  },
+  {
+   "n": 198,
+   "q": "powerpoint picture icon insert hindi",
+   "s": [
+    "image in powerpoint hindi",
+    "चित्र आइकन",
+    "icons powerpoint hindi"
+   ]
+  },
+  {
+   "n": 199,
+   "q": "powerpoint color theme hindi",
+   "s": [
+    "presentation colour tips hindi",
+    "रंग",
+    "slide design color hindi"
+   ]
+  },
+  {
+   "n": 200,
+   "q": "powerpoint slide show kaise chalaye hindi",
+   "s": [
+    "slideshow shortcut hindi",
+    "स्लाइड शो",
+    "presenter view powerpoint hindi"
+   ]
+  },
+  {
+   "n": 201,
+   "q": "powerpoint transition animation hindi",
+   "s": [
+    "animation kaise lagaye powerpoint",
+    "ट्रांज़िशन एनीमेशन",
+    "animation tutorial hindi"
+   ]
+  },
+  {
+   "n": 202,
+   "q": "school project presentation powerpoint hindi",
+   "s": [
+    "project ppt kaise banaye",
+    "स्कूल प्रोजेक्ट",
+    "ppt for students hindi"
+   ]
+  },
+  {
+   "n": 203,
+   "q": "business presentation powerpoint hindi",
+   "s": [
+    "shop introduction ppt hindi",
+    "धंधे का प्रेज़ेंटेशन",
+    "business ppt hindi"
+   ]
+  },
+  {
+   "n": 204,
+   "q": "self help group presentation hindi",
+   "s": [
+    "meeting presentation ppt hindi",
+    "स्वयं सहायता समूह",
+    "community presentation hindi"
+   ]
+  },
+  {
+   "n": 205,
+   "q": "excel chart in powerpoint hindi",
+   "s": [
+    "data slide powerpoint hindi",
+    "आँकड़े स्लाइड",
+    "chart in ppt hindi"
+   ]
+  },
+  {
+   "n": 206,
+   "q": "presentation dene ka tarika hindi",
+   "s": [
+    "public speaking tips hindi",
+    "बोलने की तैयारी",
+    "presentation skills hindi"
+   ]
+  },
+  {
+   "n": 207,
+   "q": "ai se ppt kaise banaye hindi",
+   "s": [
+    "chatgpt presentation outline hindi",
+    "एआई स्लाइड",
+    "ai presentation tools hindi"
+   ]
+  },
+  {
+   "n": 208,
+   "q": "powerpoint to pdf hindi",
+   "s": [
+    "ppt ko image kaise banaye",
+    "स्लाइड पीडीएफ",
+    "export ppt hindi"
+   ]
+  },
+  {
+   "n": 209,
+   "q": "laptop ko projector se kaise jode hindi",
+   "s": [
+    "laptop tv hdmi connect hindi",
+    "प्रोजेक्टर",
+    "screen mirroring hindi"
+   ]
+  },
+  {
+   "n": 210,
+   "q": "mobile par ppt kaise banaye hindi",
+   "s": [
+    "powerpoint app mobile hindi",
+    "मोबाइल प्रेज़ेंटेशन",
+    "google slides mobile hindi"
+   ]
+  },
+  {
+   "n": 211,
+   "q": "powerpoint se kamai hindi",
+   "s": [
+    "presentation design work hindi",
+    "प्रेज़ेंटेशन से कमाई",
+    "ppt making service hindi"
+   ]
+  },
+  {
+   "n": 212,
+   "q": "self introduction presentation ppt hindi",
+   "s": [
+    "apna parichay ppt kaise banaye",
+    "अपना परिचय",
+    "10 slide presentation hindi"
+   ]
+  },
+  {
+   "n": 213,
+   "q": "powerpoint revision questions hindi",
+   "s": [
+    "powerpoint mcq hindi",
+    "पावरपॉइंट प्रश्न",
+    "ppt quiz hindi"
+   ]
+  },
+  {
+   "n": 214,
+   "q": "artificial intelligence kya hai hindi",
+   "s": [
+    "ai kya hai aasan bhasha mein",
+    "एआई क्या है",
+    "ai explained hindi"
+   ]
+  },
+  {
+   "n": 215,
+   "q": "chatgpt kaise use kare hindi",
+   "s": [
+    "ai se baat kaise kare",
+    "चैटजीपीटी",
+    "chatgpt for beginners hindi"
+   ]
+  },
+  {
+   "n": 216,
+   "q": "prompt kaise likhe hindi",
+   "s": [
+    "prompt engineering basics hindi",
+    "प्रॉम्प्ट",
+    "good prompt tips hindi"
+   ]
+  },
+  {
+   "n": 217,
+   "q": "chatgpt se application kaise likhe hindi",
+   "s": [
+    "ai se letter likhna",
+    "एआई से चिट्ठी",
+    "ai application writing hindi"
+   ]
+  },
+  {
+   "n": 218,
+   "q": "ai translate hindi english hindi",
+   "s": [
+    "chatgpt translation hindi",
+    "अनुवाद",
+    "google translate tips hindi"
+   ]
+  },
+  {
+   "n": 219,
+   "q": "ai se summary kaise banaye hindi",
+   "s": [
+    "chatgpt summarize hindi",
+    "सार",
+    "text summary ai hindi"
+   ]
+  },
+  {
+   "n": 220,
+   "q": "ai se padhai kaise kare hindi",
+   "s": [
+    "chatgpt for study hindi",
+    "एआई से सीखना",
+    "learn with ai hindi"
+   ]
+  },
+  {
+   "n": 221,
+   "q": "ai se resume kaise banaye hindi",
+   "s": [
+    "chatgpt resume hindi",
+    "रिज़्यूमे सुधार",
+    "ai cv writing hindi"
+   ]
+  },
+  {
+   "n": 222,
+   "q": "chatgpt se excel word help hindi",
+   "s": [
+    "ai for office work hindi",
+    "एआई दफ़्तर",
+    "ai excel formula hindi"
+   ]
+  },
+  {
+   "n": 223,
+   "q": "chatgpt se email kaise likhe hindi",
+   "s": [
+    "ai email writing hindi",
+    "ईमेल मसौदा",
+    "professional email ai hindi"
+   ]
+  },
+  {
+   "n": 224,
+   "q": "ai se advertisement kaise likhe hindi",
+   "s": [
+    "ai poster text hindi",
+    "विज्ञापन",
+    "ai marketing copy hindi"
+   ]
+  },
+  {
+   "n": 225,
+   "q": "ai se image kaise banaye hindi",
+   "s": [
+    "ai image generator hindi",
+    "एआई चित्र",
+    "ai image tools hindi"
+   ]
+  },
+  {
+   "n": 226,
+   "q": "voice ai assistant hindi",
+   "s": [
+    "bolkar ai se kaam kaise kare",
+    "आवाज़ वाला एआई",
+    "gemini voice hindi"
+   ]
+  },
+  {
+   "n": 227,
+   "q": "mobile mein ai kaise use kare hindi",
+   "s": [
+    "ai apps for mobile hindi",
+    "मोबाइल एआई",
+    "google assistant gemini mobile hindi"
+   ]
+  },
+  {
+   "n": 228,
+   "q": "ai galat jawab kyon deta hai hindi",
+   "s": [
+    "ai hallucination hindi",
+    "एआई की गलती",
+    "ai mistakes explained hindi"
+   ]
+  },
+  {
+   "n": 229,
+   "q": "ai jawab kaise check kare hindi",
+   "s": [
+    "fact check ai answer hindi",
+    "एआई जाँच",
+    "verify ai information hindi"
+   ]
+  },
+  {
+   "n": 230,
+   "q": "ai privacy kya na bataye hindi",
+   "s": [
+    "chatgpt personal data safety hindi",
+    "निजी जानकारी",
+    "ai data privacy hindi"
+   ]
+  },
+  {
+   "n": 231,
+   "q": "ai ka sahi upyog padhai mein hindi",
+   "s": [
+    "ai se nakal vs seekhna",
+    "ईमानदारी",
+    "ai ethics students hindi"
+   ]
+  },
+  {
+   "n": 232,
+   "q": "ai se naukri jayegi kya hindi",
+   "s": [
+    "ai and jobs future hindi",
+    "एआई और नौकरी",
+    "ai skills for jobs hindi"
+   ]
+  },
+  {
+   "n": 233,
+   "q": "ai skills for computer operator hindi",
+   "s": [
+    "ai tools for office jobs hindi",
+    "एआई हुनर",
+    "ai productivity hindi"
+   ]
+  },
+  {
+   "n": 234,
+   "q": "ai ka sahi tarike se kaam mein upyog hindi",
+   "s": [
+    "ai output check before use",
+    "ग्राहक काम एआई",
+    "responsible ai use hindi"
+   ]
+  },
+  {
+   "n": 235,
+   "q": "ai se sarkari form samjhe hindi",
+   "s": [
+    "government form ai help hindi",
+    "सरकारी फॉर्म",
+    "form language ai hindi"
+   ]
+  },
+  {
+   "n": 236,
+   "q": "ai se business advice hindi",
+   "s": [
+    "chatgpt business planning hindi",
+    "धंधे का हिसाब",
+    "ai for small business hindi"
+   ]
+  },
+  {
+   "n": 237,
+   "q": "free ai tools list hindi",
+   "s": [
+    "best free ai tools hindi",
+    "मुफ़्त एआई",
+    "ai tools for beginners hindi"
+   ]
+  },
+  {
+   "n": 238,
+   "q": "ai portfolio kaise banaye hindi",
+   "s": [
+    "ai work samples hindi",
+    "सबूत खाता",
+    "ai projects showcase hindi"
+   ]
+  },
+  {
+   "n": 239,
+   "q": "ai se study plan kaise banaye hindi",
+   "s": [
+    "chatgpt study timetable hindi",
+    "पढ़ाई योजना",
+    "ai tutor hindi"
+   ]
+  },
+  {
+   "n": 240,
+   "q": "gaon mein ai ka upyog hindi",
+   "s": [
+    "ai uses in daily life hindi",
+    "गाँव में एआई",
+    "ai for farmers shopkeepers hindi"
+   ]
+  },
+  {
+   "n": 241,
+   "q": "ai safety rules hindi",
+   "s": [
+    "ai use karte samay savdhani",
+    "एआई सुरक्षा",
+    "safe ai use hindi"
+   ]
+  },
+  {
+   "n": 242,
+   "q": "ai practical projects hindi",
+   "s": [
+    "ai se real kaam practice",
+    "एआई अभ्यास",
+    "ai assignments hindi"
+   ]
+  },
+  {
+   "n": 243,
+   "q": "ai revision questions hindi",
+   "s": [
+    "artificial intelligence mcq hindi",
+    "एआई प्रश्न",
+    "ai quiz hindi"
+   ]
+  },
+  {
+   "n": 244,
+   "q": "digital payment kya hai hindi",
+   "s": [
+    "digital money explained hindi",
+    "डिजिटल भुगतान",
+    "cashless payment hindi"
+   ]
+  },
+  {
+   "n": 245,
+   "q": "bank account atm basic jankari hindi",
+   "s": [
+    "atm kaise use kare",
+    "बैंक खाता",
+    "atm card use hindi"
+   ]
+  },
+  {
+   "n": 246,
+   "q": "upi kya hai hindi",
+   "s": [
+    "upi kaise kaam karta hai",
+    "यूपीआई",
+    "upi explained hindi"
+   ]
+  },
+  {
+   "n": 247,
+   "q": "upi app kaise chalu kare hindi",
+   "s": [
+    "bhim upi setup hindi",
+    "यूपीआई ऐप",
+    "upi registration hindi"
+   ]
+  },
+  {
+   "n": 248,
+   "q": "qr code se payment kaise kare hindi",
+   "s": [
+    "qr code scan pay hindi",
+    "क्यूआर कोड",
+    "qr payment shop hindi"
+   ]
+  },
+  {
+   "n": 249,
+   "q": "upi se paise kaise bheje hindi",
+   "s": [
+    "upi money transfer hindi",
+    "पैसा भेजना",
+    "upi name check before pay hindi"
+   ]
+  },
+  {
+   "n": 250,
+   "q": "upi pin safety tips hindi",
+   "s": [
+    "upi pin kisi ko na bataye",
+    "यूपीआई पिन",
+    "upi fraud se bache hindi"
+   ]
+  },
+  {
+   "n": 251,
+   "q": "bank statement kaise padhe hindi",
+   "s": [
+    "upi transaction history kaise dekhe",
+    "बैंक स्टेटमेंट",
+    "passbook entry samjhe hindi"
+   ]
+  },
+  {
+   "n": 252,
+   "q": "galat account mein paise chale gaye kya kare hindi",
+   "s": [
+    "wrong upi transfer refund hindi",
+    "गलत खाते में पैसा",
+    "upi complaint kaise kare hindi"
+   ]
+  },
+  {
+   "n": 253,
+   "q": "mobile recharge bill payment upi hindi",
+   "s": [
+    "bijli bill online kaise bhare",
+    "रिचार्ज बिल भुगतान",
+    "online bill payment hindi"
+   ]
+  },
+  {
+   "n": 254,
+   "q": "online fraud ke prakar hindi",
+   "s": [
+    "online thagi se kaise bache",
+    "ऑनलाइन धोखा",
+    "types of cyber fraud hindi"
+   ]
+  },
+  {
+   "n": 255,
+   "q": "lottery inaam fraud call se kaise bache hindi",
+   "s": [
+    "otp fraud se bachav",
+    "इनाम झाँसा",
+    "fake prize message fraud hindi"
+   ]
+  },
+  {
+   "n": 256,
+   "q": "cyber fraud complaint 1930 kaise kare hindi",
+   "s": [
+    "bank fraud complaint hindi",
+    "साइबर शिकायत",
+    "cyber cell complaint hindi"
+   ]
+  },
+  {
+   "n": 257,
+   "q": "dukan mein qr code payment kaise lagaye hindi",
+   "s": [
+    "merchant upi qr hindi",
+    "दुकान डिजिटल भुगतान",
+    "paytm phonepe business qr hindi"
+   ]
+  },
+  {
+   "n": 258,
+   "q": "excel mein bank transaction record kaise rakhe hindi",
+   "s": [
+    "expense tracker excel hindi",
+    "लेन-देन खाता",
+    "income expense sheet excel hindi"
+   ]
+  },
+  {
+   "n": 259,
+   "q": "net banking kya hai hindi",
+   "s": [
+    "net banking kaise chalu kare",
+    "नेट बैंकिंग",
+    "internet banking basics hindi"
+   ]
+  },
+  {
+   "n": 260,
+   "q": "buzurgon ko upi kaise sikhaye hindi",
+   "s": [
+    "parents ko digital payment sikhaye",
+    "डिजिटल साथी",
+    "senior citizen digital payment hindi"
+   ]
+  },
+  {
+   "n": 261,
+   "q": "digital payment service centre kamai hindi",
+   "s": [
+    "aeps money transfer business hindi",
+    "सहायता केंद्र",
+    "banking correspondent work hindi"
+   ]
+  },
+  {
+   "n": 262,
+   "q": "digital transaction record practice hindi",
+   "s": [
+    "upi payment practice hindi",
+    "लेन-देन पत्रक",
+    "digital payment practical hindi"
+   ]
+  },
+  {
+   "n": 263,
+   "q": "digital payment revision questions hindi",
+   "s": [
+    "upi mcq hindi",
+    "डिजिटल भुगतान प्रश्न",
+    "banking quiz hindi"
+   ]
+  },
+  {
+   "n": 264,
+   "q": "e governance kya hai hindi",
+   "s": [
+    "online sarkari seva kaise le",
+    "ई गवर्नेंस",
+    "digital india services hindi"
+   ]
+  },
+  {
+   "n": 265,
+   "q": "aadhaar card update kaise kare hindi",
+   "s": [
+    "aadhaar correction online hindi",
+    "आधार",
+    "aadhaar safety tips hindi"
+   ]
+  },
+  {
+   "n": 266,
+   "q": "digilocker kaise use kare hindi",
+   "s": [
+    "digilocker account kaise banaye",
+    "डिजीलॉकर",
+    "digilocker documents hindi"
+   ]
+  },
+  {
+   "n": 267,
+   "q": "asli sarkari website kaise pehchane hindi",
+   "s": [
+    "gov.in website check hindi",
+    "सरकारी पोर्टल",
+    "fake government website hindi"
+   ]
+  },
+  {
+   "n": 268,
+   "q": "online form kaise bhare step by step hindi",
+   "s": [
+    "online application form tips hindi",
+    "फ़ॉर्म भरना",
+    "form fill mistakes hindi"
+   ]
+  },
+  {
+   "n": 269,
+   "q": "photo signature resize kaise kare hindi",
+   "s": [
+    "photo kb kam kaise kare",
+    "फ़ोटो हस्ताक्षर",
+    "signature scan resize hindi"
+   ]
+  },
+  {
+   "n": 270,
+   "q": "pdf jpg size kam kaise kare hindi",
+   "s": [
+    "document upload size reduce hindi",
+    "अपलोड",
+    "compress pdf online hindi"
+   ]
+  },
+  {
+   "n": 271,
+   "q": "caste income residence certificate online apply hindi",
+   "s": [
+    "jati aay niwas praman patra online",
+    "प्रमाण पत्र आवेदन",
+    "rtps online apply hindi"
+   ]
+  },
+  {
+   "n": 272,
+   "q": "ration card online seva hindi",
+   "s": [
+    "ration card name add kaise kare",
+    "राशन कार्ड",
+    "ration card status check hindi"
+   ]
+  },
+  {
+   "n": 273,
+   "q": "pension yojana online apply hindi",
+   "s": [
+    "old age pension apply hindi",
+    "पेंशन",
+    "pension status check hindi"
+   ]
+  },
+  {
+   "n": 274,
+   "q": "scholarship online apply kaise kare hindi",
+   "s": [
+    "nsp scholarship form fill hindi",
+    "छात्रवृत्ति",
+    "scholarship status check hindi"
+   ]
+  },
+  {
+   "n": 275,
+   "q": "rojgar portal registration kaise kare hindi",
+   "s": [
+    "ncs portal registration hindi",
+    "रोज़गार पोर्टल",
+    "job portal registration hindi"
+   ]
+  },
+  {
+   "n": 276,
+   "q": "online application form kaise bhare sarkari exam hindi",
+   "s": [
+    "exam form fill step by step hindi",
+    "ऑनलाइन फ़ॉर्म अभ्यास",
+    "form fill photo signature upload hindi"
+   ]
+  },
+  {
+   "n": 277,
+   "q": "exam result online kaise dekhe hindi",
+   "s": [
+    "pravesh patra download kaise kare",
+    "परीक्षा परिणाम",
+    "roll number se result dekhe hindi"
+   ]
+  },
+  {
+   "n": 278,
+   "q": "bijli complaint online kaise kare hindi",
+   "s": [
+    "electricity bill online payment hindi",
+    "बिजली शिकायत",
+    "water bill online hindi"
+   ]
+  },
+  {
+   "n": 279,
+   "q": "pm kisan status check hindi",
+   "s": [
+    "pm kisan registration kaise kare",
+    "किसान सेवा",
+    "kisan yojana online hindi"
+   ]
+  },
+  {
+   "n": 280,
+   "q": "ayushman card kaise banaye hindi",
+   "s": [
+    "ayushman card download hindi",
+    "आयुष्मान कार्ड",
+    "health card online hindi"
+   ]
+  },
+  {
+   "n": 281,
+   "q": "jan seva kendra seva aur rojgar hindi",
+   "s": [
+    "common service centre kaise khole",
+    "जन सेवा केंद्र",
+    "csc registration process hindi"
+   ]
+  },
+  {
+   "n": 282,
+   "q": "application status kaise check kare hindi",
+   "s": [
+    "online aavedan ki sthiti",
+    "रसीद संख्या",
+    "track application hindi"
+   ]
+  },
+  {
+   "n": 283,
+   "q": "online application pending complaint kaise kare hindi",
+   "s": [
+    "grievance portal complaint hindi",
+    "शिकायत",
+    "cpgrams complaint hindi"
+   ]
+  },
+  {
+   "n": 284,
+   "q": "csc services authorisation hindi",
+   "s": [
+    "csc vle id kaise milti hai",
+    "सेवा अधिकृति",
+    "authorized services csc hindi"
+   ]
+  },
+  {
+   "n": 285,
+   "q": "csc service charge rate list hindi",
+   "s": [
+    "seva shulk rasid hindi",
+    "सेवा शुल्क",
+    "fair service charge hindi"
+   ]
+  },
+  {
+   "n": 286,
+   "q": "online seva se kamai gaon mein hindi",
+   "s": [
+    "digital seva kendra business hindi",
+    "ई सेवा कमाई",
+    "village digital service business hindi"
+   ]
+  },
+  {
+   "n": 287,
+   "q": "online application practice hindi",
+   "s": [
+    "sarkari form practice step by step",
+    "आवेदन अभ्यास",
+    "e governance practical hindi"
+   ]
+  },
+  {
+   "n": 288,
+   "q": "e governance revision questions hindi",
+   "s": [
+    "digital india mcq hindi",
+    "ई सेवा प्रश्न",
+    "government services quiz hindi"
+   ]
+  },
+  {
+   "n": 289,
+   "q": "cyber security kya hai hindi",
+   "s": [
+    "online khatre aur bachav",
+    "साइबर सुरक्षा",
+    "internet safety basics hindi"
+   ]
+  },
+  {
+   "n": 290,
+   "q": "strong password kaise banaye hindi",
+   "s": [
+    "password tips hindi",
+    "मज़बूत पासवर्ड",
+    "password manager hindi"
+   ]
+  },
+  {
+   "n": 291,
+   "q": "same password har jagah mat rakho hindi",
+   "s": [
+    "password security tips hindi",
+    "पासवर्ड गलती",
+    "account safety hindi"
+   ]
+  },
+  {
+   "n": 292,
+   "q": "otp kisi ko na bataye hindi",
+   "s": [
+    "otp fraud se kaise bache",
+    "ओटीपी",
+    "otp scam hindi"
+   ]
+  },
+  {
+   "n": 293,
+   "q": "two step verification kaise on kare hindi",
+   "s": [
+    "gmail 2fa on kaise kare",
+    "दो चरण सुरक्षा",
+    "whatsapp two step verification hindi"
+   ]
+  },
+  {
+   "n": 294,
+   "q": "computer virus kya hai hindi",
+   "s": [
+    "virus kaise failta hai",
+    "वायरस",
+    "malware explained hindi"
+   ]
+  },
+  {
+   "n": 295,
+   "q": "antivirus kya hai hindi",
+   "s": [
+    "windows security defender hindi",
+    "एंटीवायरस",
+    "windows defender scan hindi"
+   ]
+  },
+  {
+   "n": 296,
+   "q": "fake website kaise pehchane hindi",
+   "s": [
+    "nakli website se bache",
+    "नकली वेबसाइट",
+    "https lock check hindi"
+   ]
+  },
+  {
+   "n": 297,
+   "q": "phishing kya hai hindi",
+   "s": [
+    "phishing email se kaise bache",
+    "फ़िशिंग",
+    "fake email pehchane hindi"
+   ]
+  },
+  {
+   "n": 298,
+   "q": "unknown link par click na kare hindi",
+   "s": [
+    "link check kaise kare",
+    "लिंक सुरक्षा",
+    "suspicious link safety hindi"
+   ]
+  },
+  {
+   "n": 299,
+   "q": "free wifi ke khatre hindi",
+   "s": [
+    "public wifi safety tips hindi",
+    "मुफ़्त वाईफाई",
+    "public wifi se bache hindi"
+   ]
+  },
+  {
+   "n": 300,
+   "q": "app permissions kaise check kare hindi",
+   "s": [
+    "mobile app permission settings hindi",
+    "ऐप अनुमति",
+    "android permissions hindi"
+   ]
+  },
+  {
+   "n": 301,
+   "q": "social media privacy settings hindi",
+   "s": [
+    "facebook privacy settings hindi",
+    "सोशल मीडिया निजता",
+    "instagram privacy hindi"
+   ]
+  },
+  {
+   "n": 302,
+   "q": "photo misuse se kaise bache hindi",
+   "s": [
+    "personal information online safety hindi",
+    "फ़ोटो दुरुपयोग",
+    "online privacy tips hindi"
+   ]
+  },
+  {
+   "n": 303,
+   "q": "bachon ki online suraksha hindi",
+   "s": [
+    "parental control kaise lagaye",
+    "बच्चों की सुरक्षा",
+    "kids internet safety hindi"
+   ]
+  },
+  {
+   "n": 304,
+   "q": "mahilaon ki online suraksha hindi",
+   "s": [
+    "women cyber safety tips hindi",
+    "महिला डिजिटल सुरक्षा",
+    "women helpline cyber hindi"
+   ]
+  },
+  {
+   "n": 305,
+   "q": "online blackmail dhamki shikayat kaise kare hindi",
+   "s": [
+    "cyber harassment se bachav",
+    "ब्लैकमेल",
+    "online dhamki kya kare hindi"
+   ]
+  },
+  {
+   "n": 306,
+   "q": "cybercrime.gov.in complaint kaise kare hindi",
+   "s": [
+    "1930 helpline cyber fraud hindi",
+    "साइबर शिकायत",
+    "online fir cyber hindi"
+   ]
+  },
+  {
+   "n": 307,
+   "q": "data chori kya hai hindi",
+   "s": [
+    "personal data leak se bachav",
+    "डेटा चोरी",
+    "data privacy hindi"
+   ]
+  },
+  {
+   "n": 308,
+   "q": "customer data security shop hindi",
+   "s": [
+    "grahak data suraksha",
+    "ग्राहक डेटा",
+    "data protection business hindi"
+   ]
+  },
+  {
+   "n": 309,
+   "q": "data backup kyon zaroori hindi",
+   "s": [
+    "google drive backup kaise le",
+    "बैकअप",
+    "backup strategy hindi"
+   ]
+  },
+  {
+   "n": 310,
+   "q": "online fraud hone par turant kya kare hindi",
+   "s": [
+    "fraud ke baad pehla kadam",
+    "ठगी हो जाए तो",
+    "bank account freeze kaise kare hindi"
+   ]
+  },
+  {
+   "n": 311,
+   "q": "mobile security checkup hindi",
+   "s": [
+    "computer security checklist hindi",
+    "सुरक्षा जाँच",
+    "google security checkup hindi"
+   ]
+  },
+  {
+   "n": 312,
+   "q": "cyber safety awareness hindi",
+   "s": [
+    "parivar ko cyber suraksha sikhaye",
+    "सुरक्षा अभियान",
+    "cyber jagrukta hindi"
+   ]
+  },
+  {
+   "n": 313,
+   "q": "cyber security revision questions hindi",
+   "s": [
+    "cyber safety mcq hindi",
+    "साइबर प्रश्न",
+    "online safety quiz hindi"
+   ]
+  },
+  {
+   "n": 314,
+   "q": "mobile aur computer dono ka upyog hindi",
+   "s": [
+    "phone ko computer ki tarah use kare",
+    "मोबाइल कंप्यूटर",
+    "phone laptop connect hindi"
+   ]
+  },
+  {
+   "n": 315,
+   "q": "mobile se computer mein photo kaise bheje hindi",
+   "s": [
+    "usb cable file transfer hindi",
+    "फ़ोटो ट्रांसफ़र",
+    "phone to pc transfer hindi"
+   ]
+  },
+  {
+   "n": 316,
+   "q": "whatsapp web kaise chalaye hindi",
+   "s": [
+    "whatsapp desktop computer hindi",
+    "व्हाट्सएप वेब",
+    "whatsapp business web hindi"
+   ]
+  },
+  {
+   "n": 317,
+   "q": "mobile se document scan kaise kare hindi",
+   "s": [
+    "scan to pdf mobile hindi",
+    "फ़ोन से स्कैन",
+    "google drive scan hindi"
+   ]
+  },
+  {
+   "n": 318,
+   "q": "mobile hotspot se laptop kaise chalaye hindi",
+   "s": [
+    "usb tethering kaise kare",
+    "हॉटस्पॉट",
+    "share mobile data to pc hindi"
+   ]
+  },
+  {
+   "n": 319,
+   "q": "google account sync phone computer hindi",
+   "s": [
+    "google drive phone pc same files",
+    "साझा खाता",
+    "sync files hindi"
+   ]
+  },
+  {
+   "n": 320,
+   "q": "mobile se print kaise kare hindi",
+   "s": [
+    "phone se printer connect hindi",
+    "फ़ोन से छपाई",
+    "wifi printer mobile hindi"
+   ]
+  },
+  {
+   "n": 321,
+   "q": "mobile par office work kaise kare hindi",
+   "s": [
+    "phone se document kaam",
+    "मोबाइल दफ़्तर",
+    "office apps android hindi"
+   ]
+  },
+  {
+   "n": 322,
+   "q": "google docs mobile kaise use kare hindi",
+   "s": [
+    "google docs tutorial hindi",
+    "गूगल डॉक्स",
+    "docs app hindi"
+   ]
+  },
+  {
+   "n": 323,
+   "q": "google sheets mobile kaise use kare hindi",
+   "s": [
+    "google sheets tutorial hindi",
+    "गूगल शीट्स",
+    "sheets app hindi"
+   ]
+  },
+  {
+   "n": 324,
+   "q": "microsoft office app mobile kaise use kare hindi",
+   "s": [
+    "word excel on phone hindi",
+    "ऑफ़िस ऐप",
+    "ms office android hindi"
+   ]
+  },
+  {
+   "n": 325,
+   "q": "mobile se pdf kaise banaye hindi",
+   "s": [
+    "pdf whatsapp email share hindi",
+    "पीडीएफ भेजना",
+    "create pdf on phone hindi"
+   ]
+  },
+  {
+   "n": 326,
+   "q": "gboard hindi typing kaise kare",
+   "s": [
+    "mobile voice typing hindi",
+    "मोबाइल हिंदी टाइपिंग",
+    "hindi keyboard android"
+   ]
+  },
+  {
+   "n": 327,
+   "q": "phone storage full kaise khali kare hindi",
+   "s": [
+    "mobile fast kaise kare",
+    "फ़ोन सफाई",
+    "clear cache android hindi"
+   ]
+  },
+  {
+   "n": 328,
+   "q": "phone backup kaise le hindi",
+   "s": [
+    "contacts photos whatsapp backup hindi",
+    "फ़ोन बैकअप",
+    "google backup android hindi"
+   ]
+  },
+  {
+   "n": 329,
+   "q": "purana phone bechne se pehle kya kare hindi",
+   "s": [
+    "factory reset kaise kare",
+    "फ़ोन रीसेट",
+    "phone data delete hindi"
+   ]
+  },
+  {
+   "n": 330,
+   "q": "customer phone repair privacy hindi",
+   "s": [
+    "grahak ke phone ka data",
+    "ग्राहक का फ़ोन",
+    "mobile service ethics hindi"
+   ]
+  },
+  {
+   "n": 331,
+   "q": "mobile service se kamai hindi",
+   "s": [
+    "mobile shop services earning",
+    "मोबाइल सेवा कमाई",
+    "small mobile business hindi"
+   ]
+  },
+  {
+   "n": 332,
+   "q": "phone computer practical tasks hindi",
+   "s": [
+    "mobile pc connect practice",
+    "फ़ोन कंप्यूटर अभ्यास",
+    "file share practice hindi"
+   ]
+  },
+  {
+   "n": 333,
+   "q": "mobile computer revision questions hindi",
+   "s": [
+    "smartphone mcq hindi",
+    "मोबाइल प्रश्न",
+    "mobile basics quiz hindi"
+   ]
+  },
+  {
+   "n": 334,
+   "q": "database kya hai hindi",
+   "s": [
+    "database basics hindi",
+    "डेटाबेस",
+    "database vs excel hindi"
+   ]
+  },
+  {
+   "n": 335,
+   "q": "field record primary key hindi",
+   "s": [
+    "database table basics hindi",
+    "फ़ील्ड रिकॉर्ड",
+    "primary key explained hindi"
+   ]
+  },
+  {
+   "n": 336,
+   "q": "ms access database kaise banaye hindi",
+   "s": [
+    "access form kaise banaye",
+    "एक्सेस डेटाबेस",
+    "libreoffice base hindi"
+   ]
+  },
+  {
+   "n": 337,
+   "q": "ms access query kaise banaye hindi",
+   "s": [
+    "database query basics hindi",
+    "क्वेरी",
+    "query design access hindi"
+   ]
+  },
+  {
+   "n": 338,
+   "q": "ms access report kaise banaye hindi",
+   "s": [
+    "database report hindi",
+    "रिपोर्ट",
+    "access report tutorial hindi"
+   ]
+  },
+  {
+   "n": 339,
+   "q": "customer database project hindi",
+   "s": [
+    "access database practical hindi",
+    "ग्राहक डेटाबेस",
+    "small database project hindi"
+   ]
+  },
+  {
+   "n": 340,
+   "q": "computational thinking kya hai hindi",
+   "s": [
+    "problem solving steps hindi",
+    "कोड सोच",
+    "logical thinking for kids hindi"
+   ]
+  },
+  {
+   "n": 341,
+   "q": "algorithm kya hai hindi",
+   "s": [
+    "algorithm examples daily life hindi",
+    "एल्गोरिदम",
+    "algorithm explained hindi"
+   ]
+  },
+  {
+   "n": 342,
+   "q": "scratch block coding hindi",
+   "s": [
+    "block coding for beginners hindi",
+    "ब्लॉक कोडिंग",
+    "scratch programming hindi"
+   ]
+  },
+  {
+   "n": 343,
+   "q": "coding thinking aur ai prompt hindi",
+   "s": [
+    "step by step prompt hindi",
+    "कोड सोच एआई",
+    "ai prompts logic hindi"
+   ]
+  },
+  {
+   "n": 344,
+   "q": "html kya hai hindi",
+   "s": [
+    "web page kaise banta hai",
+    "एचटीएमएल",
+    "html basics hindi"
+   ]
+  },
+  {
+   "n": 345,
+   "q": "html mein website kaise banaye hindi",
+   "s": [
+    "simple html page hindi",
+    "एचटीएमएल पेज",
+    "html first webpage hindi"
+   ]
+  },
+  {
+   "n": 346,
+   "q": "computer network kya hai hindi",
+   "s": [
+    "lan wifi ip address hindi",
+    "नेटवर्क",
+    "networking basics hindi"
+   ]
+  },
+  {
+   "n": 347,
+   "q": "dos commands hindi",
+   "s": [
+    "linux basic commands hindi",
+    "कमांड",
+    "command prompt basics hindi"
+   ]
+  },
+  {
+   "n": 348,
+   "q": "computer database coding revision hindi",
+   "s": [
+    "database html mcq hindi",
+    "डेटाबेस प्रश्न",
+    "computer science quiz hindi"
+   ]
+  },
+  {
+   "n": 349,
+   "q": "printing shop business hindi",
+   "s": [
+    "photocopy shop business idea hindi",
+    "छपाई सेवा",
+    "print shop kaise khole hindi"
+   ]
+  },
+  {
+   "n": 350,
+   "q": "printer install kaise kare hindi",
+   "s": [
+    "printer driver install hindi",
+    "प्रिंटर जोड़ना",
+    "first print windows hindi"
+   ]
+  },
+  {
+   "n": 351,
+   "q": "printer settings duplex color hindi",
+   "s": [
+    "print settings paper size hindi",
+    "छपाई सेटिंग",
+    "print both sides hindi"
+   ]
+  },
+  {
+   "n": 352,
+   "q": "printer ink toner refill hindi",
+   "s": [
+    "printing cost calculation hindi",
+    "स्याही टोनर",
+    "ink tank printer hindi"
+   ]
+  },
+  {
+   "n": 353,
+   "q": "printer paper jam solution hindi",
+   "s": [
+    "printer problem fix hindi",
+    "पेपर जाम",
+    "printer lines problem hindi"
+   ]
+  },
+  {
+   "n": 354,
+   "q": "scanner se scan kaise kare hindi",
+   "s": [
+    "document scan settings hindi",
+    "स्कैन करना",
+    "scan to pdf windows hindi"
+   ]
+  },
+  {
+   "n": 355,
+   "q": "passport size photo kaise banaye hindi",
+   "s": [
+    "photo resize for form hindi",
+    "पासपोर्ट फ़ोटो",
+    "photo crop hindi"
+   ]
+  },
+  {
+   "n": 356,
+   "q": "passport photo sheet print kaise kare hindi",
+   "s": [
+    "8 16 32 photo print hindi",
+    "फ़ोटो चादर",
+    "passport photo printing hindi"
+   ]
+  },
+  {
+   "n": 357,
+   "q": "pdf merge split compress hindi",
+   "s": [
+    "pdf kaise jode hindi",
+    "पीडीएफ जोड़ना",
+    "ilovepdf tutorial hindi"
+   ]
+  },
+  {
+   "n": 358,
+   "q": "pdf mein signature kaise kare hindi",
+   "s": [
+    "pdf par stamp kaise lagaye",
+    "पीडीएफ हस्ताक्षर",
+    "sign pdf online hindi"
+   ]
+  },
+  {
+   "n": 359,
+   "q": "lamination machine kaise use kare hindi",
+   "s": [
+    "spiral binding hindi",
+    "लेमिनेशन",
+    "binding machine hindi"
+   ]
+  },
+  {
+   "n": 360,
+   "q": "photocopy machine kaise use kare hindi",
+   "s": [
+    "xerox machine basics hindi",
+    "फ़ोटोकॉपी",
+    "photocopier settings hindi"
+   ]
+  },
+  {
+   "n": 361,
+   "q": "online form and print service shop hindi",
+   "s": [
+    "cyber cafe services list hindi",
+    "फ़ॉर्म भराई सेवा",
+    "csc shop services hindi"
+   ]
+  },
+  {
+   "n": 362,
+   "q": "cyber cafe rate list kaise banaye hindi",
+   "s": [
+    "service price list hindi",
+    "दर सूची",
+    "pricing for services hindi"
+   ]
+  },
+  {
+   "n": 363,
+   "q": "shop daily income expense excel hindi",
+   "s": [
+    "dukan ka hisab excel",
+    "दुकान खाता",
+    "daily sales register excel hindi"
+   ]
+  },
+  {
+   "n": 364,
+   "q": "customer service tips shop hindi",
+   "s": [
+    "grahak se kaise baat kare",
+    "ग्राहक व्यवहार",
+    "customer handling hindi"
+   ]
+  },
+  {
+   "n": 365,
+   "q": "paper bachat tips office hindi",
+   "s": [
+    "reuse paper ideas hindi",
+    "काग़ज़ बचत",
+    "save paper printing hindi"
+   ]
+  },
+  {
+   "n": 366,
+   "q": "cyber cafe common mistakes hindi",
+   "s": [
+    "customer documents safety shop",
+    "दुकान की गलतियाँ",
+    "shop service mistakes hindi"
+   ]
+  },
+  {
+   "n": 367,
+   "q": "cyber cafe ek din ka kaam hindi",
+   "s": [
+    "computer shop daily work hindi",
+    "दुकान सेवा अभ्यास",
+    "print shop practice hindi"
+   ]
+  },
+  {
+   "n": 368,
+   "q": "printing scanning revision questions hindi",
+   "s": [
+    "printer scanner mcq hindi",
+    "छपाई प्रश्न",
+    "office equipment quiz hindi"
+   ]
+  },
+  {
+   "n": 369,
+   "q": "data entry kya hai hindi",
+   "s": [
+    "data entry work explained hindi",
+    "डेटा एंट्री",
+    "data entry basics hindi"
+   ]
+  },
+  {
+   "n": 370,
+   "q": "data entry speed accuracy kaise badhaye hindi",
+   "s": [
+    "fast data entry tips hindi",
+    "तेज़ी शुद्धता",
+    "data entry practice hindi"
+   ]
+  },
+  {
+   "n": 371,
+   "q": "form se excel data entry hindi",
+   "s": [
+    "paper to excel data entry",
+    "प्रपत्र एंट्री",
+    "data entry excel practice hindi"
+   ]
+  },
+  {
+   "n": 372,
+   "q": "handwriting padhkar data entry hindi",
+   "s": [
+    "difficult handwriting reading tips",
+    "लिखावट",
+    "manual data entry hindi"
+   ]
+  },
+  {
+   "n": 373,
+   "q": "naam pata data entry hindi",
+   "s": [
+    "address entry practice hindi",
+    "नाम पता एंट्री",
+    "hindi name typing correct hindi"
+   ]
+  },
+  {
+   "n": 374,
+   "q": "number data entry practice hindi",
+   "s": [
+    "numeric keypad typing hindi",
+    "अंक एंट्री",
+    "10 key typing hindi"
+   ]
+  },
+  {
+   "n": 375,
+   "q": "data entry verification kaise kare hindi",
+   "s": [
+    "data checking tips hindi",
+    "जाँच दोहराव",
+    "double check data hindi"
+   ]
+  },
+  {
+   "n": 376,
+   "q": "bulk data entry tips hindi",
+   "s": [
+    "lambi list data entry thakan",
+    "बड़ी सूची",
+    "data entry productivity hindi"
+   ]
+  },
+  {
+   "n": 377,
+   "q": "survey data entry hindi",
+   "s": [
+    "census data entry work hindi",
+    "सर्वे डेटा",
+    "survey form entry excel hindi"
+   ]
+  },
+  {
+   "n": 378,
+   "q": "office filing system hindi",
+   "s": [
+    "digital filing kaise kare",
+    "दफ़्तर फ़ाइलिंग",
+    "file management office hindi"
+   ]
+  },
+  {
+   "n": 379,
+   "q": "dispatch register kaise banaye hindi",
+   "s": [
+    "inward outward register hindi",
+    "पत्र व्यवहार",
+    "office correspondence hindi"
+   ]
+  },
+  {
+   "n": 380,
+   "q": "office etiquette hindi",
+   "s": [
+    "office manners tips hindi",
+    "दफ़्तरी शिष्टाचार",
+    "professional behaviour office hindi"
+   ]
+  },
+  {
+   "n": 381,
+   "q": "online data entry job fraud se kaise bache hindi",
+   "s": [
+    "real vs fake data entry work hindi",
+    "डेटा एंट्री झाँसा",
+    "work from home scam hindi"
+   ]
+  },
+  {
+   "n": 382,
+   "q": "work sample portfolio kaise dikhaye hindi",
+   "s": [
+    "kaam kaise mange client se",
+    "नमूना काम",
+    "how to get first client hindi"
+   ]
+  },
+  {
+   "n": 383,
+   "q": "data confidentiality office hindi",
+   "s": [
+    "customer data privacy rules hindi",
+    "गोपनीयता",
+    "data security at work hindi"
+   ]
+  },
+  {
+   "n": 384,
+   "q": "typing speed accuracy certificate hindi",
+   "s": [
+    "data entry speed test hindi",
+    "प्रमाण पत्रक",
+    "typing test record hindi"
+   ]
+  },
+  {
+   "n": 385,
+   "q": "data entry job apply kaise kare hindi",
+   "s": [
+    "data entry operator resume hindi",
+    "पहली नौकरी",
+    "data entry interview tips hindi"
+   ]
+  },
+  {
+   "n": 386,
+   "q": "data entry test practice hindi",
+   "s": [
+    "data entry typing test hindi",
+    "एंट्री टेस्ट",
+    "timed data entry practice hindi"
+   ]
+  },
+  {
+   "n": 387,
+   "q": "data entry practice excel 200 rows hindi",
+   "s": [
+    "data entry project practice",
+    "शुद्ध एंट्री",
+    "excel data entry exercise hindi"
+   ]
+  },
+  {
+   "n": 388,
+   "q": "data entry revision questions hindi",
+   "s": [
+    "data entry mcq hindi",
+    "डेटा एंट्री प्रश्न",
+    "office skills quiz hindi"
+   ]
+  },
+  {
+   "n": 389,
+   "q": "customer service skills hindi",
+   "s": [
+    "grahak se vyavhar kaise kare",
+    "ग्राहक सेवा",
+    "customer handling tips hindi"
+   ]
+  },
+  {
+   "n": 390,
+   "q": "customer se baat karne ka tarika hindi",
+   "s": [
+    "polite communication hindi",
+    "बोलचाल सलीका",
+    "greeting customers hindi"
+   ]
+  },
+  {
+   "n": 391,
+   "q": "angry customer ko kaise handle kare hindi",
+   "s": [
+    "difficult customer handling hindi",
+    "कठिन ग्राहक",
+    "customer complaint handling hindi"
+   ]
+  },
+  {
+   "n": 392,
+   "q": "rush hour customer handling hindi",
+   "s": [
+    "stress mein kaam kaise kare",
+    "भीड़ में काम",
+    "queue management shop hindi"
+   ]
+  },
+  {
+   "n": 393,
+   "q": "elderly disabled customer service hindi",
+   "s": [
+    "divyang grahak samman",
+    "दिव्यांग ग्राहक",
+    "inclusive customer service hindi"
+   ]
+  },
+  {
+   "n": 394,
+   "q": "business ethics hindi",
+   "s": [
+    "imandari se dhandha kaise kare",
+    "धंधे की नैतिकता",
+    "fair pricing receipt hindi"
+   ]
+  },
+  {
+   "n": 395,
+   "q": "customer privacy shop hindi",
+   "s": [
+    "grahak ke documents ki suraksha",
+    "ग्राहक गोपनीयता",
+    "data confidentiality hindi"
+   ]
+  },
+  {
+   "n": 396,
+   "q": "galti ho jaye to customer se kaise baat kare hindi",
+   "s": [
+    "apology customer service hindi",
+    "गलती सुधारना",
+    "regain customer trust hindi"
+   ]
+  },
+  {
+   "n": 397,
+   "q": "samaj mein saakh kaise banaye hindi",
+   "s": [
+    "business reputation tips hindi",
+    "साख",
+    "local business goodwill hindi"
+   ]
+  },
+  {
+   "n": 398,
+   "q": "work life balance hindi",
+   "s": [
+    "dukan aur ghar ka samay",
+    "समय प्रबंधन",
+    "time management hindi"
+   ]
+  },
+  {
+   "n": 399,
+   "q": "computer par baithkar kaam health tips hindi",
+   "s": [
+    "sitting job exercises hindi",
+    "बैठे काम की सेहत",
+    "desk exercises hindi"
+   ]
+  },
+  {
+   "n": 400,
+   "q": "screen time aankh neend tanav hindi",
+   "s": [
+    "digital eye strain tips hindi",
+    "आँख नींद तनाव",
+    "stress management hindi"
+   ]
+  },
+  {
+   "n": 401,
+   "q": "bachat kaise kare hindi",
+   "s": [
+    "saving habit tips hindi",
+    "बचत की आदत",
+    "money saving tips hindi"
+   ]
+  },
+  {
+   "n": 402,
+   "q": "insurance kya hai hindi",
+   "s": [
+    "life insurance accident insurance basics hindi",
+    "बीमा",
+    "term insurance explained hindi"
+   ]
+  },
+  {
+   "n": 403,
+   "q": "pmjjby pmsby kya hai hindi",
+   "s": [
+    "sarkari bima yojana hindi",
+    "सरकारी बीमा",
+    "pmsby 20 rupees insurance hindi"
+   ]
+  },
+  {
+   "n": 404,
+   "q": "ayushman bharat yojana kya hai hindi",
+   "s": [
+    "health insurance basics hindi",
+    "स्वास्थ्य सुरक्षा",
+    "medical emergency planning hindi"
+   ]
+  },
+  {
+   "n": 405,
+   "q": "atal pension yojana hindi",
+   "s": [
+    "pension yojana kaise le",
+    "पेंशन योजना",
+    "retirement planning hindi"
+   ]
+  },
+  {
+   "n": 406,
+   "q": "nominee kya hota hai hindi",
+   "s": [
+    "bank account nominee kaise jode",
+    "नामांकित",
+    "family financial planning hindi"
+   ]
+  },
+  {
+   "n": 407,
+   "q": "financial planning for beginners hindi",
+   "s": [
+    "apni bhavishya yojana kaise banaye",
+    "भविष्य सुरक्षा",
+    "personal finance plan hindi"
+   ]
+  },
+  {
+   "n": 408,
+   "q": "life skills revision questions hindi",
+   "s": [
+    "insurance pension mcq hindi",
+    "व्यवहार प्रश्न",
+    "personal finance quiz hindi"
+   ]
+  },
+  {
+   "n": 409,
+   "q": "dca ke baad kya kare hindi",
+   "s": [
+    "computer course ke baad career options",
+    "डीसीए के बाद",
+    "career after dca hindi"
+   ]
+  },
+  {
+   "n": 410,
+   "q": "computer career growth path hindi",
+   "s": [
+    "operator se business owner tak",
+    "कमाई सीढ़ी",
+    "career ladder hindi"
+   ]
+  },
+  {
+   "n": 411,
+   "q": "sarkari job ke liye computer course kaunsa kare hindi",
+   "s": [
+    "computer qualification for government jobs hindi",
+    "कंप्यूटर योग्यता",
+    "o level ccc dca difference hindi"
+   ]
+  },
+  {
+   "n": 412,
+   "q": "dca course value hindi",
+   "s": [
+    "dca course details hindi",
+    "डीसीए कोर्स",
+    "computer diploma benefits hindi"
+   ]
+  },
+  {
+   "n": 413,
+   "q": "computer operator job kaise milegi hindi",
+   "s": [
+    "private computer jobs hindi",
+    "कंप्यूटर ऑपरेटर",
+    "data entry operator job hindi"
+   ]
+  },
+  {
+   "n": 414,
+   "q": "job kaise dhundhe hindi",
+   "s": [
+    "ncs portal job search hindi",
+    "नौकरी खोज",
+    "job search tips hindi"
+   ]
+  },
+  {
+   "n": 415,
+   "q": "job ke liye resume email kaise bheje hindi",
+   "s": [
+    "follow up email after application hindi",
+    "आवेदन भेजना",
+    "job application tips hindi"
+   ]
+  },
+  {
+   "n": 416,
+   "q": "interview ki taiyari kaise kare hindi",
+   "s": [
+    "interview questions answers hindi",
+    "इंटरव्यू",
+    "interview tips for freshers hindi"
+   ]
+  },
+  {
+   "n": 417,
+   "q": "computer operator interview questions hindi",
+   "s": [
+    "computer practical test interview hindi",
+    "कंप्यूटर इंटरव्यू",
+    "office assistant interview hindi"
+   ]
+  },
+  {
+   "n": 418,
+   "q": "freelancing kya hai hindi",
+   "s": [
+    "ghar baithe kaam ki sachai",
+    "फ़्रीलांसिंग",
+    "freelancing for beginners hindi"
+   ]
+  },
+  {
+   "n": 419,
+   "q": "computer shop kaise khole hindi",
+   "s": [
+    "computer center setup cost hindi",
+    "केंद्र खोलना",
+    "cyber cafe setup hindi"
+   ]
+  },
+  {
+   "n": 420,
+   "q": "csc kaise milega hindi",
+   "s": [
+    "csc vle registration process hindi",
+    "सीएससी पात्रता",
+    "csc id apply hindi"
+   ]
+  },
+  {
+   "n": 421,
+   "q": "pehla customer kaise laye hindi",
+   "s": [
+    "naye business ke liye customer",
+    "पहला ग्राहक",
+    "first customer tips hindi"
+   ]
+  },
+  {
+   "n": 422,
+   "q": "service ka rate kaise tay kare hindi",
+   "s": [
+    "pricing strategy small business hindi",
+    "दाम तय करना",
+    "how to price services hindi"
+   ]
+  },
+  {
+   "n": 423,
+   "q": "business ka hisab kitab kaise rakhe hindi",
+   "s": [
+    "small business accounts hindi",
+    "हिसाब किताब",
+    "bookkeeping basics hindi"
+   ]
+  },
+  {
+   "n": 424,
+   "q": "imandari se business kaise badhaye hindi",
+   "s": [
+    "trust building business hindi",
+    "भरोसे की दुकान",
+    "customer trust hindi"
+   ]
+  },
+  {
+   "n": 425,
+   "q": "business kaise badhaye hindi",
+   "s": [
+    "services add karke business growth",
+    "धीरे धीरे बढ़ना",
+    "small business growth tips hindi"
+   ]
+  },
+  {
+   "n": 426,
+   "q": "gaon mein digital seva yojana hindi",
+   "s": [
+    "digital sahayak village hindi",
+    "गाँव योजना",
+    "rural digital business hindi"
+   ]
+  },
+  {
+   "n": 427,
+   "q": "90 din business plan hindi",
+   "s": [
+    "earning plan kaise banaye",
+    "कमाई नक़्शा",
+    "business goal planning hindi"
+   ]
+  },
+  {
+   "n": 428,
+   "q": "career business revision questions hindi",
+   "s": [
+    "employment skills mcq hindi",
+    "रोज़गार प्रश्न",
+    "career quiz hindi"
+   ]
+  },
+  {
+   "n": 429,
+   "q": "csc kya hai hindi",
+   "s": [
+    "common service centre jankari",
+    "सीएससी",
+    "csc services list hindi"
+   ]
+  },
+  {
+   "n": 430,
+   "q": "vle kya hota hai hindi",
+   "s": [
+    "csc vle income hindi",
+    "वीएलई",
+    "vle daily work hindi"
+   ]
+  },
+  {
+   "n": 431,
+   "q": "csc services list hindi",
+   "s": [
+    "csc banking insurance education services",
+    "सीएससी सेवाएँ",
+    "csc digital seva portal hindi"
+   ]
+  },
+  {
+   "n": 432,
+   "q": "csc vle kaise bane hindi",
+   "s": [
+    "csc registration eligibility hindi",
+    "वीएलई बनना",
+    "csc apply process hindi"
+   ]
+  },
+  {
+   "n": 433,
+   "q": "aeps kya hai hindi",
+   "s": [
+    "bank mitra bc kaise bane hindi",
+    "एईपीएस",
+    "aeps cash withdrawal hindi"
+   ]
+  },
+  {
+   "n": 434,
+   "q": "csc vs private cyber cafe hindi",
+   "s": [
+    "csc ya apni dukan kaun behtar",
+    "सीएससी तुलना",
+    "digital shop comparison hindi"
+   ]
+  },
+  {
+   "n": 435,
+   "q": "safal vle ki kahani hindi",
+   "s": [
+    "csc success story hindi",
+    "सफल वीएलई",
+    "csc centre success hindi"
+   ]
+  },
+  {
+   "n": 436,
+   "q": "cyber cafe service menu hindi",
+   "s": [
+    "online services list for shop",
+    "सेवा मेनू",
+    "digital seva shop services hindi"
+   ]
+  },
+  {
+   "n": 437,
+   "q": "csc service charge imandari hindi",
+   "s": [
+    "csc rate list hindi",
+    "सेवा केंद्र नैतिकता",
+    "fair service fee hindi"
+   ]
+  },
+  {
+   "n": 438,
+   "q": "csc revision questions hindi",
+   "s": [
+    "csc mcq hindi",
+    "सीएससी प्रश्न",
+    "common service centre quiz hindi"
+   ]
+  },
+  {
+   "n": 439,
+   "q": "digital marketing kya hai hindi",
+   "s": [
+    "digital marketing for small business hindi",
+    "डिजिटल मार्केटिंग",
+    "online marketing basics hindi"
+   ]
+  },
+  {
+   "n": 440,
+   "q": "google business profile kaise banaye hindi",
+   "s": [
+    "google my business setup hindi",
+    "गूगल बिज़नेस",
+    "google maps par dukan kaise dale"
+   ]
+  },
+  {
+   "n": 441,
+   "q": "whatsapp business kaise use kare hindi",
+   "s": [
+    "whatsapp business catalogue hindi",
+    "व्हाट्सएप बिज़नेस",
+    "quick reply whatsapp business hindi"
+   ]
+  },
+  {
+   "n": 442,
+   "q": "facebook page kaise banaye business hindi",
+   "s": [
+    "facebook business page hindi",
+    "फ़ेसबुक पेज",
+    "facebook page setup hindi"
+   ]
+  },
+  {
+   "n": 443,
+   "q": "instagram business account kaise banaye hindi",
+   "s": [
+    "instagram for small business hindi",
+    "इंस्टाग्राम",
+    "instagram marketing basics hindi"
+   ]
+  },
+  {
+   "n": 444,
+   "q": "local seo kya hai hindi",
+   "s": [
+    "near me search mein kaise aaye",
+    "लोकल एसईओ",
+    "google maps ranking hindi"
+   ]
+  },
+  {
+   "n": 445,
+   "q": "mobile se product photo kaise khiche hindi",
+   "s": [
+    "product photography phone hindi",
+    "धंधे की फ़ोटो",
+    "photo editing mobile hindi"
+   ]
+  },
+  {
+   "n": 446,
+   "q": "business ke liye short video kaise banaye hindi",
+   "s": [
+    "reels for business hindi",
+    "छोटा वीडियो",
+    "video editing mobile hindi"
+   ]
+  },
+  {
+   "n": 447,
+   "q": "poster kaise banaye mobile hindi",
+   "s": [
+    "offer poster design hindi",
+    "पोस्टर",
+    "canva poster hindi"
+   ]
+  },
+  {
+   "n": 448,
+   "q": "google review kaise le hindi",
+   "s": [
+    "customer review reply kaise kare",
+    "ग्राहक समीक्षा",
+    "reviews management hindi"
+   ]
+  },
+  {
+   "n": 449,
+   "q": "referral marketing kya hai hindi",
+   "s": [
+    "customer se customer kaise banaye",
+    "रेफ़रल",
+    "word of mouth marketing hindi"
+   ]
+  },
+  {
+   "n": 450,
+   "q": "repeat customer kaise banaye hindi",
+   "s": [
+    "customer follow up tips hindi",
+    "दोबारा ग्राहक",
+    "customer retention hindi"
+   ]
+  },
+  {
+   "n": 451,
+   "q": "whatsapp catalogue kaise banaye hindi",
+   "s": [
+    "online service list kaise banaye",
+    "डिजिटल कैटलॉग",
+    "product catalogue hindi"
+   ]
+  },
+  {
+   "n": 452,
+   "q": "google business insights kaise dekhe hindi",
+   "s": [
+    "facebook page insights hindi",
+    "एनालिटिक्स",
+    "simple analytics hindi"
+   ]
+  },
+  {
+   "n": 453,
+   "q": "fake advertisement se kaise bache hindi",
+   "s": [
+    "online ad fraud hindi",
+    "झूठे विज्ञापन",
+    "misleading ads hindi"
+   ]
+  },
+  {
+   "n": 454,
+   "q": "ethical marketing hindi",
+   "s": [
+    "sach bolkar marketing kaise kare",
+    "नैतिक मार्केटिंग",
+    "honest advertising hindi"
+   ]
+  },
+  {
+   "n": 455,
+   "q": "festival offer marketing ideas hindi",
+   "s": [
+    "diwali offer poster hindi",
+    "त्योहार ऑफ़र",
+    "seasonal sale planning hindi"
+   ]
+  },
+  {
+   "n": 456,
+   "q": "marketing budget kaise banaye hindi",
+   "s": [
+    "free vs paid marketing hindi",
+    "मार्केटिंग खर्च",
+    "facebook ads cost hindi"
+   ]
+  },
+  {
+   "n": 457,
+   "q": "30 din marketing plan hindi",
+   "s": [
+    "small business marketing plan",
+    "मार्केटिंग नक़्शा",
+    "content calendar hindi"
+   ]
+  },
+  {
+   "n": 458,
+   "q": "digital marketing revision questions hindi",
+   "s": [
+    "digital marketing mcq hindi",
+    "मार्केटिंग प्रश्न",
+    "marketing quiz hindi"
+   ]
+  },
+  {
+   "n": 459,
+   "q": "business income expense profit hindi",
+   "s": [
+    "small business profit kaise nikale",
+    "आमदनी खर्च मुनाफ़ा",
+    "profit and loss basics hindi"
+   ]
+  },
+  {
+   "n": 460,
+   "q": "fixed cost variable cost hindi",
+   "s": [
+    "pakka kharch badalta kharch",
+    "स्थिर खर्च",
+    "cost types explained hindi"
+   ]
+  },
+  {
+   "n": 461,
+   "q": "service cost calculation hindi",
+   "s": [
+    "lagat kaise nikale",
+    "असली लागत",
+    "costing for small business hindi"
+   ]
+  },
+  {
+   "n": 462,
+   "q": "break even point kya hai hindi",
+   "s": [
+    "break even calculation hindi",
+    "ब्रेक ईवन",
+    "break even analysis hindi"
+   ]
+  },
+  {
+   "n": 463,
+   "q": "cash flow kya hai hindi",
+   "s": [
+    "cash flow management small business",
+    "नकद प्रवाह",
+    "cash flow explained hindi"
+   ]
+  },
+  {
+   "n": 464,
+   "q": "receivable payable kya hai hindi",
+   "s": [
+    "udhar lena dena hisab",
+    "उधारी",
+    "accounts receivable payable hindi"
+   ]
+  },
+  {
+   "n": 465,
+   "q": "daily weekly monthly accounts excel hindi",
+   "s": [
+    "business accounting cycle hindi",
+    "हिसाब चक्र",
+    "excel bookkeeping hindi"
+   ]
+  },
+  {
+   "n": 466,
+   "q": "price kab badhaye hindi",
+   "s": [
+    "pricing decision small business hindi",
+    "दाम बढ़ाना",
+    "price change strategy hindi"
+   ]
+  },
+  {
+   "n": 467,
+   "q": "cost profit sheet excel hindi",
+   "s": [
+    "business profit calculator excel",
+    "लागत मुनाफ़ा पत्रक",
+    "excel profit sheet hindi"
+   ]
+  },
+  {
+   "n": 468,
+   "q": "business accounting revision questions hindi",
+   "s": [
+    "accounts basics mcq hindi",
+    "हिसाब प्रश्न",
+    "accounting quiz hindi"
+   ]
+  },
+  {
+   "n": 469,
+   "q": "digital seva kendra kaise khole hindi",
+   "s": [
+    "online service centre business plan",
+    "डिजिटल सेवा केंद्र",
+    "cyber cafe business complete guide hindi"
+   ]
+  },
+  {
+   "n": 470,
+   "q": "cyber cafe ke liye computer printer kaunsa le hindi",
+   "s": [
+    "shop setup budget hindi",
+    "सेटअप चुनना",
+    "cyber cafe equipment list hindi"
+   ]
+  },
+  {
+   "n": 471,
+   "q": "dukan ke liye location kaise chune hindi",
+   "s": [
+    "shop location selection tips hindi",
+    "जगह चयन",
+    "best location for business hindi"
+   ]
+  },
+  {
+   "n": 472,
+   "q": "dukan kiraye par lene se pehle kya dekhe hindi",
+   "s": [
+    "rent agreement kaise banaye",
+    "किराए की दुकान",
+    "shop rent agreement tips hindi"
+   ]
+  },
+  {
+   "n": 473,
+   "q": "dukan ke liye solar inverter generator hindi",
+   "s": [
+    "shop power backup options hindi",
+    "बिजली व्यवस्था",
+    "solar for shop hindi"
+   ]
+  },
+  {
+   "n": 474,
+   "q": "udyam registration kaise kare hindi",
+   "s": [
+    "msme registration online hindi",
+    "उद्यम पंजीकरण",
+    "udyam aadhar registration hindi"
+   ]
+  },
+  {
+   "n": 475,
+   "q": "current account kaise khole hindi",
+   "s": [
+    "business bank account hindi",
+    "चालू खाता",
+    "current account vs savings hindi"
+   ]
+  },
+  {
+   "n": 476,
+   "q": "cyber cafe service list hindi",
+   "s": [
+    "service menu kaise banaye shop",
+    "सेवा सूची",
+    "online services menu hindi"
+   ]
+  },
+  {
+   "n": 477,
+   "q": "cyber cafe rate list hindi",
+   "s": [
+    "service price list kaise banaye",
+    "दर सूची",
+    "csc service charges hindi"
+   ]
+  },
+  {
+   "n": 478,
+   "q": "customer register kaise banaye hindi",
+   "s": [
+    "customer record excel hindi",
+    "ग्राहक रजिस्टर",
+    "customer database excel hindi"
+   ]
+  },
+  {
+   "n": 479,
+   "q": "invoice kaise banaye hindi",
+   "s": [
+    "bill receipt format excel hindi",
+    "रसीद साँचा",
+    "invoice template hindi"
+   ]
+  },
+  {
+   "n": 480,
+   "q": "excel accounting for shop hindi",
+   "s": [
+    "excel ledger kaise banaye",
+    "खाता बही",
+    "bookkeeping excel hindi"
+   ]
+  },
+  {
+   "n": 481,
+   "q": "whatsapp business setup step by step hindi",
+   "s": [
+    "whatsapp business profile hindi",
+    "व्हाट्सएप बिज़नेस सेटअप",
+    "whatsapp business tips hindi"
+   ]
+  },
+  {
+   "n": 482,
+   "q": "online government services process hindi",
+   "s": [
+    "csc service workflow hindi",
+    "सरकारी सेवा अभ्यास",
+    "e seva process hindi"
+   ]
+  },
+  {
+   "n": 483,
+   "q": "resume pdf typing services cyber cafe hindi",
+   "s": [
+    "document services shop hindi",
+    "दस्तावेज़ सेवा",
+    "pdf services hindi"
+   ]
+  },
+  {
+   "n": 484,
+   "q": "cyber security policy for shop hindi",
+   "s": [
+    "shop computer safety rules",
+    "साइबर नीति",
+    "business cyber safety hindi"
+   ]
+  },
+  {
+   "n": 485,
+   "q": "cash upi daily reconciliation hindi",
+   "s": [
+    "daily cash tally kaise kare",
+    "नक़द मिलान",
+    "upi settlement check hindi"
+   ]
+  },
+  {
+   "n": 486,
+   "q": "monthly profit calculation hindi",
+   "s": [
+    "mahine ka munafa kaise nikale",
+    "महीने का मुनाफ़ा",
+    "monthly business report hindi"
+   ]
+  },
+  {
+   "n": 487,
+   "q": "customer complaint handling hindi",
+   "s": [
+    "grahak shikayat kaise sulajhaye",
+    "शिकायत निपटान",
+    "complaint resolution hindi"
+   ]
+  },
+  {
+   "n": 488,
+   "q": "business plan kaise banaye hindi",
+   "s": [
+    "90 day business plan hindi",
+    "बिज़नेस प्लान",
+    "small business plan hindi"
+   ]
+  },
+  {
+   "n": 489,
+   "q": "digital portfolio kaise banaye hindi",
+   "s": [
+    "portfolio for job hindi",
+    "डिजिटल पोर्टफ़ोलियो",
+    "skills portfolio hindi"
+   ]
+  },
+  {
+   "n": 490,
+   "q": "typing word excel portfolio samples hindi",
+   "s": [
+    "office skills portfolio hindi",
+    "पोर्टफ़ोलियो प्रमाण",
+    "work samples hindi"
+   ]
+  },
+  {
+   "n": 491,
+   "q": "ai digital skills portfolio hindi",
+   "s": [
+    "data entry work samples hindi",
+    "पोर्टफ़ोलियो भराई",
+    "skill proof samples hindi"
+   ]
+  },
+  {
+   "n": 492,
+   "q": "skill assessment levels hindi",
+   "s": [
+    "jaano karo sabit karo",
+    "परख",
+    "practical assessment hindi"
+   ]
+  },
+  {
+   "n": 493,
+   "q": "computer mcq practice test hindi",
+   "s": [
+    "120 questions computer test hindi",
+    "नमूना परीक्षा",
+    "computer exam practice hindi"
+   ]
+  },
+  {
+   "n": 494,
+   "q": "computer practical exam hindi",
+   "s": [
+    "live practical test computer",
+    "प्रैक्टिकल परख",
+    "practical exam tips hindi"
+   ]
+  },
+  {
+   "n": 495,
+   "q": "portfolio self check hindi",
+   "s": [
+    "apna kaam kaise jaanche",
+    "स्व जाँच",
+    "self assessment checklist hindi"
+   ]
+  },
+  {
+   "n": 496,
+   "q": "client project presentation hindi",
+   "s": [
+    "capstone project presentation hindi",
+    "ग्राहक काम प्रस्तुति",
+    "project presentation tips hindi"
+   ]
+  },
+  {
+   "n": 497,
+   "q": "weak skills improve kaise kare hindi",
+   "s": [
+    "pehli kamai kaise kare hindi",
+    "कमज़ोर कड़ी",
+    "first income plan hindi"
+   ]
+  },
+  {
+   "n": 498,
+   "q": "digital service provider kaise bane hindi",
+   "s": [
+    "computer operator se business owner",
+    "डिजिटल सेवा प्रदाता",
+    "digital entrepreneur hindi"
+   ]
+  }
+ ]
+}

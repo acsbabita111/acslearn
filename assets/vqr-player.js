@@ -1,8 +1,10 @@
 /* ============================================================
-   ACS vqr-player.js v1.2 · 30-Nov-2026
-   वीडियो-रोबोट (VQR) के चुने वीडियो, दो कोर्सों के पाठों पर:
+   ACS vqr-player.js v1.3 · 01-Dec-2026
+   वीडियो-रोबोट (VQR) के चुने वीडियो, तीन कोर्सों के पाठों पर:
      डिजिटल मित्र (SE026): ऊपर के 3 (Founder-नियम, 24-Nov)।
      पहला कोड: पायथन (SE025): ऊपर के 4 (Founder, 30-Nov: "कम से कम 3-4")।
+     डीसीए (PJ016): ऊपर के 3 (v1.3; Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स")।
+   v1.3 में सिर्फ़ यही बदला: कोर्स-सूची में DCA की एक पंक्ति। बाक़ी सब v1.2 जैसा।
    v1.2 में सिर्फ़ यही बदला: कोर्स पन्ने के पते से पहचाना जाता है। बाक़ी सब v1.1 जैसा।
    ChatGPT-ऑडिट (24-Nov, PILOT GO) का कार्य B।
    ------------------------------------------------------------
@@ -34,7 +36,9 @@
     { re: /^\/courses\/hi\/digital-mitra-basic\/dmt-(\d{1,2})-(\d{2})-[a-z0-9-]+\.html$/, id: "SE026", show: 3,
       lesson: function (m) { return "dmt-" + (+m[1]) + "." + m[2]; } },
     { re: /^\/courses\/hi\/first-code\/pl0-(\d{3})-[a-z0-9-]+\.html$/, id: "SE025", show: 4,
-      lesson: function (m) { return "pl0-" + m[1]; } }
+      lesson: function (m) { return "pl0-" + m[1]; } },
+    { re: /^\/courses\/hi\/digital\/dca\/dca-(\d{3})-[a-z0-9-]+\.html$/, id: "PJ016", show: 3,
+      lesson: function (m) { return "dca-" + m[1]; } }
   ];
   var CFG = null, m = null;
   for (var ci = 0; ci < COURSES.length && !m; ci++) { m = location.pathname.match(COURSES[ci].re); if (m) CFG = COURSES[ci]; }
@@ -45,7 +49,7 @@
 
   var LESSON = CFG.lesson(m);
   var COURSE = CFG.id;
-  var SHOW_MAX = CFG.show;                /* SE026: ऊपर के 3 · SE025: ऊपर के 4 */
+  var SHOW_MAX = CFG.show;                /* SE026: ऊपर के 3 · SE025: ऊपर के 4 · PJ016: ऊपर के 3 */
   var ID_RE = /^[A-Za-z0-9_-]{11}$/;
   var DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
   var DEAD_DAYS = 30;

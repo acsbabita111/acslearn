@@ -1,5 +1,8 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.48.1 · 01-Dec-2026 (Founder का फ़ैसला, विकल्प-अ: DCA की ऑनलाइन परीक्षा पास = «कंप्यूटर एप्लिकेशन में प्रमाणपत्र»;
+            प्रमाणपत्र पर कोर्स का नाम अब courses_data के cert_hi/cert_en से, जहाँ वह खाना हो; अभी सिर्फ़ DCA में।
+            बाक़ी कोर्सों पर वही नाम जो पहले छपता था। सिर्फ़ findCourseName बदला, कोई नया दिखने वाला वाक्य नहीं।)
    v6.48.0 · 28-Nov-2026 (खेप S-2 "सदस्यता ज़रूरी"; Founder, 27-Nov: "सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी", 28-Nov: "सब ठीक"):
             बैज-इंजन में नियोक्ता और उद्यमी (IS_NOW): भुगतान होते ही सदस्यता चालू, पिन नहीं, RM की क़तार नहीं, निशान नीला (💳 सदस्य);
             हरा ✔ = RM-सत्यापित, गोल्डन = विद्यार्थी (Founder का फ़ैसला 5: "सदस्य" और "सत्यापित" अलग निशान)। स्थिति के वाक्य "लेना वैकल्पिक" की जगह
@@ -2741,6 +2744,8 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         (typeof ACADEMIC_COURSES!=="undefined")?ACADEMIC_COURSES:[]
       );
       var hit = all.find(function(x){ return x.id===courseId; });
+      /* (v6.48.1, Founder 01-Dec-2026, विकल्प-अ) कोर्स-सूची में cert_hi हो तो प्रमाणपत्र पर वही (DCA: ऑनलाइन परीक्षा = प्रमाणपत्र, डिप्लोमा सिर्फ़ केंद्र-practical के बाद) */
+      if(hit && hit.cert_hi) return { hi: hit.cert_hi, en: hit.cert_en||"" };
       if(hit && hit.name_hi) return { hi: cleanCourseName(hit.name_hi), en: hit.name_en||"" };
     }catch(e){}
     return { hi: cleanCourseName(fallback), en: "" };

@@ -1,7 +1,7 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v931';  // 2026-11-30 छह हुनर-कोर्स में laptop की बाईं पाठ-सूची: assets/course-lesson.js v2.1 + assets/course-toc.js v1.2 + assets/course-toc.css v1.1 + assets/toc/ में 6 नई (SE009 SE021 SE022 SE023 SE024 PJ016) + SE025/SE026 (सिर्फ़ made_by) : cache-first असेट
+const CACHE_VERSION = 'v932';  // 2026-12-01 DCA (PJ016) डिजिटल मित्र जैसा: assets/vqr-player.js v1.3 (DCA पर ऊपर के 3 वीडियो) + assets/course-lesson.js v2.2 (DCA पाठों पर player) + assets/dashboard.js v6.48.1 (प्रमाणपत्र पर कोर्स का प्रमाणपत्र-नाम) + assets/courses_data.js (PJ016 में cert_hi/cert_en) : cache-first असेट
 // पिछला 'v929'  // 2026-11-30 206 नए उद्यम-कार्ड (953-1158) के परिचय-पन्ने (उद्यम-फ़ैक्टरी) : खोज, सूची, भाषा-नाम, नेटवर्क
 // पिछला 'v928'  // 2026-11-30 पायथन (first-code) में laptop की बाईं पाठ-सूची: assets/course-lesson.js v2.0 + assets/course-toc.js v1.1 + assets/toc/SE025.json (नई) + assets/toc/SE026.json (सिर्फ़ made_by) : cache-first असेट
 // पिछला 'v927';  // 2026-11-30 वीडियो-रोबोट (VQR) "पहला कोड: पायथन" पर: assets/vqr-player.js v1.2 (दो कोर्स; पायथन में ऊपर के 4) + assets/course-lesson.js v1.9 (first-code पाठों पर player) : cache-first असेट

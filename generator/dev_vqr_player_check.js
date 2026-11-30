@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.3 · 30-Nov-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.4 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -26,6 +26,12 @@
         कहीं नहीं और आख़िरी पाठ पर "कोर्स-सूची पर लौटें" · DCA का "यह कोर्स क्यों" पन्ना और कैथी-पाठ: पट्टी नहीं ·
         (css v1.1) लंबे पाठ-नंबर और शीर्षक के बीच जगह, डिजिटल मित्र का नंबर-खाना पहले जितना (42px)।
         (पहले की जाँच "वेल्डिंग/टू-व्हीलर पर पट्टी नहीं" अब उलटी: वहाँ पट्टी चाहिए।)
+   v2.4 (Founder, 30-Nov "डिजिटल मित्र जैसा ही सभी हुनर कोर्स", पहला कोर्स DCA): player v1.3 + loader v2.2 में DCA (PJ016):
+        498 पाठ-पते = रोबोट के 498 पाठ-ID (generator/data/dca_vqr_md, build_dca_vqr_md.js --check) · loader/player का
+        DCA-नियम एक, सिर्फ़ 498 पाठों पर (परिचय/यह-कोर्स-क्यों पर नहीं) · ऊपर के 3 · सूची न हो/ग़लत हो तो पन्ना वैसा ही ·
+        वीडियो पाठ के बीच और वीडियो-हिस्सा छोटे टेस्ट (msh-quiz) से पहले · फ़ोन पर आड़ा scroll नहीं · हर DCA पाठ में
+        डिजिटल मित्र जैसी 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ) और पुराना अलग "इस खंड के सब पाठ" डिब्बा नहीं ·
+        पाठ-फ़ोटो की फ़ाइल नहीं, तो फ़ोटो का टैग भी नहीं। (14 की DCA-पंक्ति अब "player उतरा"।)
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -43,7 +49,9 @@ const WLD = pick("courses/hi/welding", /^wld-001-.*\.html$/);
 const TWV = pick("courses/hi/two-wheeler", /^twv-01-01-.*\.html$/);
 const PL131 = pick("courses/hi/first-code", /^pl0-131-.*\.html$/);   /* v2.1: पायथन का एक पाठ (print) */
 const PL001 = pick("courses/hi/first-code", /^pl0-001-.*\.html$/);
-const KTH = pick("courses/hi/kaithi-lipi", /^kth-005-.*\.html$/);   /* v2.3: जिस कोर्स में पाठ-सूची नहीं */
+const KTH = pick("courses/hi/kaithi-lipi", /^kth-005-.*\.html$/);
+const DC250 = pick("courses/hi/digital/dca", /^dca-250-.*\.html$/);   /* v2.4: DCA */
+const DC001 = pick("courses/hi/digital/dca", /^dca-001-.*\.html$/);   /* v2.3: जिस कोर्स में पाठ-सूची नहीं */
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
 
@@ -110,10 +118,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/SE02[56]\//.test(u)) {
+      if (/\/assets\/vqr\/(SE02[56]|PJ016)\//.test(u)) {
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -637,6 +645,66 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("डिजिटल मित्र में अब भी ऊपर के 3 ही", s.cards.length === 3 && s.cards.join() === [G(1), G(2), G(3)].join(), s.cards.join());
     await o.ctx.close();
 
+
+    /* ---- 15. (v2.4) DCA (PJ016): player v1.3, ऊपर के 3; 3-बटन पंक्ति; फ़ोटो की जगह ---- */
+    const dcDir = path.join(ROOT, "courses/hi/digital/dca");
+    const dcPages = fs.readdirSync(dcDir).filter(f => /^dca-\d{3}-[a-z0-9-]+\.html$/.test(f));
+    const dcIds = dcPages.map(f => "dca-" + f.slice(4, 7));
+    const dcMdDir = path.join(ROOT, "generator/data/dca_vqr_md");
+    const dcMd = fs.existsSync(dcMdDir) ? fs.readdirSync(dcMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(dcMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    const dcChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_dca_vqr_md.js"), "--check"], { encoding: "utf8" });
+    t("DCA: 498 पाठ-पन्ने, हर पते से बना पाठ-ID रोबोट के 498 पाठ-ID से मिलता है; खोज-फ़ाइलें बिलकुल वैसी जैसी बनीं",
+      dcPages.length === 498 && new Set(dcIds).size === 498 && dcMd.length === 498 && dcIds.every(x => dcMd.indexOf(x) >= 0) && dcChk.status === 0, dcPages.length + "/" + dcMd.length + " " + (dcChk.stdout || "").trim());
+    const dcH = dcPages.map(f => fs.readFileSync(path.join(dcDir, f), "utf8"));
+    t("DCA: हर पाठ में वीडियो-हिस्सा, course-lesson.js और course-progress.js (छोटा टेस्ट वहीं से)",
+      dcH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf('<script src="/assets/course-progress.js" defer></script>') >= 0));
+    t("DCA: हर पाठ में 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), पुराना अलग डिब्बा कहीं नहीं",
+      dcH.every(h => /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\.\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        h.indexOf("इस खंड के सब पाठ") < 0 && (h.match(/class="lsn-jump"/g) || []).length === 1 && (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1));
+    const dcImg = fs.existsSync(path.join(dcDir, "img")) ? fs.readdirSync(path.join(dcDir, "img")).filter(f => /^dca-\d{3}\.webp$/.test(f)) : [];
+    t("DCA: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + dcImg.length + "); टूटी तस्वीर कहीं नहीं",
+      dcPages.every((f, i) => { const want = dcImg.indexOf("dca-" + f.slice(4, 7) + ".webp") >= 0; return want === (dcH[i].indexOf('<img class="lsn-photo" src="img/dca-' + f.slice(4, 7) + '.webp"') >= 0) && (dcH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), dcImg.length + "");
+    let dre = /^$NAHIN/;
+    try { dre = new RegExp((cl.match(/var dca=\/(\^\\\/courses\\\/hi\\\/digital\\\/dca[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { dre = /^$NAHIN/; }
+    const allH = [];
+    (function walk(d, rel) { fs.readdirSync(d, { withFileTypes: true }).forEach(e => { if (e.name[0] === "." || e.name === "node_modules") return;
+      const r = rel + "/" + e.name; if (e.isDirectory()) walk(path.join(d, e.name), r); else if (/\.html$/.test(e.name)) allH.push(r); }); })(ROOT, "");
+    const dhit = allH.filter(u => dre.test(u));
+    t("loader का DCA-नियम सिर्फ़ इन 498 पाठ-पतों पर (परिचय और यह-कोर्स-क्यों पर नहीं); दूसरे कोर्सों से कोई साझा नहीं",
+      dhit.length === 498 && dhit.every(u => /^\/courses\/hi\/digital\/dca\/dca-\d{3}-/.test(u)) && !dhit.some(u => /digital-mitra-basic|first-code/.test(u)), dhit.length + "");
+    t("loader और player का पता-नियम एक (DCA; ऊपर के 3)", pl.indexOf("{ re: /^\\/courses\\/hi\\/digital\\/dca\\/dca-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"PJ016\", show: 3,") >= 0 && String(dre) === "/^\\/courses\\/hi\\/digital\\/dca\\/dca-\\d{3}-[a-z0-9-]+\\.html$/");
+    const DCL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "PJ016" }, over || {}));
+    const DC_ORIG = (fs.readFileSync(path.join(ROOT, DC250), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    const dcState = page => page.evaluate(() => { const sec = document.querySelector("section.lsn-video"), q = document.querySelector("section.msh-quiz");
+      return { quiz: !!q, nq: q ? q.querySelectorAll(".msh-qq").length : 0, vidFirst: !!(sec && q && (sec.compareDocumentPosition(q) & 4)) }; });
+    o = await open(browser, base, DC250, { json: null }); await settle(o.page, 900); s = await state(o.page); let dq = await dcState(o.page);
+    t("DCA, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === DC_ORIG && !!DC_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
+    t("DCA: सूची का पता /assets/vqr/PJ016/dca-250.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/PJ016\/dca-250\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, DC250, { json: DCL("dca-250", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 900); s = await state(o.page); dq = await dcState(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("DCA, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "),
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), s.cards.join() + " " + labs(s));
+      t("DCA, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच, आख़िरी वीडियो-हिस्से में; वीडियो-हिस्सा छोटे टेस्ट (5 प्रश्न) से पहले; कोई JS-त्रुटि नहीं",
+        sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next)) && sl[sl.length - 1].inSec && dq.quiz && dq.nq === 5 && dq.vidFirst && o.seen.errors.length === 0 && s.react,
+        JSON.stringify(dq) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["डिजिटल मित्र (SE026) की सूची", list("dca-250", FIVE)], ["पायथन (SE025) की सूची", list("dca-250", FIVE, { course_id: "SE025" })], ["दूसरे पाठ की सूची", DCL("dca-251", FIVE)], ["पुरानी सूची", DCL("dca-250", FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, DC250, { json: json }); await settle(o.page); s = await state(o.page);
+      t("DCA, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === DC_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, DC001, { json: DCL("dca-001", FIVE) }, PHONE); await settle(o.page, 900); s = await state(o.page);
+    const dcT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? { one: Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6, l: b[0].left, r: innerWidth - b[2].right } : null; });
+    t("DCA पाठ-1, फ़ोन: 3 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && !!dcT3 && dcT3.one && o.seen.errors.length === 0, s.cards.length + " " + JSON.stringify(dcT3));
+    await o.page.click(".lsn-tools3 .lsn-jump summary"); await settle(o.page, 300);
+    const dj = await o.page.evaluate(() => { const l = document.querySelector(".lsn-tools3 .lsn-jumplist"), b = l && l.getBoundingClientRect(); return l ? { vis: b.width > 0 && b.height > 0, inside: b.left >= 0 && b.right <= innerWidth + 1, cur: (l.querySelector(".lsn-jumpcur") || {}).textContent, n: l.querySelectorAll("a").length } : null; });
+    t("DCA फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, खंड-1 के पाठ + पूरी सूची की कड़ी", !!dj && dj.vis && dj.inside && dj.cur === "पाठ-1 (यही)" && dj.n === 25, JSON.stringify(dj));
+    await o.ctx.close();
+
     /* ---- 14. (v2.3) छह और हुनर-कोर्स: बाईं पाठ-सूची (course-toc v1.2) + वेल्डिंग के दो होल ---- */
     const chk6 = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
     const SIX = [
@@ -663,8 +731,8 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      t(c.nm + " laptop: वीडियो-player नहीं उतरा, data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
-        o7.seen.vqrJs === 0 && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
+      t(c.nm + " laptop: " + (c.id === "PJ016" ? "वीडियो-player उतरा (v2.4), अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
+        (c.id === "PJ016" ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf("/assets/vqr/PJ016/dca-250.json?d=") === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
       await o7.ctx.close();
       o7 = await open(browser, base, P, { json: null }, PHONE); await settle(o7.page, 700);
@@ -684,6 +752,6 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.3 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();
