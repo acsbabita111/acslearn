@@ -1,0 +1,43 @@
+{
+ "course_id": "SE026",
+ "lesson_id": "dmt-9.08",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tPq3cMr11P8",
+   "title": "गांव में ये धंधे मत खोलना, और ये 4 काम आज ही पकड़ो! Village Business Ideas",
+   "channel": "FiNP- Wealth Starts here",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "GMacmnI9cAc",
+   "title": "गाँव में शुरू करें ये 10 बिजनेस I कम लागत में बड़ी कमाई I Top 10 Village Business Ideas in India ",
+   "channel": "AKS Explainer",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "FRBvt4x7PYE",
+   "title": "गांव में शुरू करें 30 बेस्ट बिज़नस, Village Business Ideas 2025,  Top 10 Small Business for Village",
+   "channel": "Computervidya",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZJ1ldCzu4uw",
+   "title": "गांव में शुरू करें 15 बेस्ट बिज़नस, 15 Best Village Business Idea,  Top 10 Small Business for Village",
+   "channel": "Computervidya",
+   "duration_sec": 562,
+   "made_for_kids": false
+  }
+ ]
+}

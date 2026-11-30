@@ -1,0 +1,64 @@
+{
+ "course_id": "SE026",
+ "lesson_id": "dmt-9.01",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "C9VCmK-iG5s",
+   "title": "Class 9,10  Employability Skills | Communication Skills Chapter 1 in Hindi | संचार का परिचय",
+   "channel": "Vocational IT Hub",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "M7vNRFMxSEU",
+   "title": "रोजगार कौशल का परिचय ( Introduction to Employability Skill)   ",
+   "channel": "MM ITI COLLEGE ",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "CfguobDoo4Y",
+   "title": "Class 10 Employability Skills Unit 2 | आत्म-प्रबंधन कौशल | Self Management Skills Explained",
+   "channel": "Classwinner by Shree shyam books",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "L6-insRm1pU",
+   "title": "Employability Skills क्या है, महत्व, Self Learner, Fixed vs Growth Mindset & Life time Learning ",
+   "channel": "Updesh study center",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "uHBw5mA1iRY",
+   "title": "Employability skills क्या है? D.ED SPECIAL EDUCATION ",
+   "channel": "Digital Academy",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "g3QFgvr0rAk",
+   "title": "Employability Skills क्या है? | ITI Employability Skills Full Course | ES Syllabus + Job Tips",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "PfWkadPcvnA",
+   "title": "Employability Skills क्या है ? | रोज़गार कौशल",
+   "channel": "Jitendra Singh",
+   "duration_sec": 273,
+   "made_for_kids": false
+  }
+ ]
+}

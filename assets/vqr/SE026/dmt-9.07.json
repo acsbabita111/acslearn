@@ -1,0 +1,57 @@
+{
+ "course_id": "SE026",
+ "lesson_id": "dmt-9.07",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J_ydBuaDB3k",
+   "title": "पैसे बचाने के 6 तरीके जो हर आम आदमी को पता होने चाहिए | Money Saving Tips",
+   "channel": "Ali Wealth ",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "KcWoq992d5g",
+   "title": "Housewife पैसे कैसे बचाएं? | गृहिणियों के लिए 15 स्मार्ट Saving Tips | Money Saving Guide Hindi",
+   "channel": "AKS Explainer",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "_aI_bvemR3g",
+   "title": "Housewife की 5 बचत आदतें जो आपको कोई नहीं बताएगा! 🤫 | Money Saving Tips in Hindi",
+   "channel": "Ali Wealth ",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "o03rdC_UsQE",
+   "title": "पैसे बचत करने का बेस्ट तरीका | How Much Minimum Amount You Must Save Every Month",
+   "channel": "Hindi Financial Education",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "oitfpDUim70",
+   "title": "घर बैठे बिना कमाई के पैसे बचाने के 7 तरीके | महिलाओं के लिए खास|saving tips|how to save money",
+   "channel": "Paisa ki Pathshala",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "x3-K40gzDDw",
+   "title": "पैसे बचाने के बहुत आसान तरीके घर के ख़र्च कम होंगे थोड़ी सी समझदारी से|10 Clever Ways To Save Money",
+   "channel": "Jasmine Choudhari",
+   "duration_sec": 439,
+   "made_for_kids": false
+  }
+ ]
+}

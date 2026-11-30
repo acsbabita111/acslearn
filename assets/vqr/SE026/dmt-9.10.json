@@ -1,0 +1,64 @@
+{
+ "course_id": "SE026",
+ "lesson_id": "dmt-9.10",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "j1XjHk6GEyI",
+   "title": "Resume Kaise Banaye | Resume Kaise Banaye Mobile Se | How to Create Resume in Mobile",
+   "channel": "STP Computer Education",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "cqnV_jA89vU",
+   "title": "Ms word me resume kaise banaye | How to make Bio-data on ms word in hindi 2007/2013",
+   "channel": "Techmyway",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "mOTwkXy2BGU",
+   "title": "resume kaise banaye - how to make resume",
+   "channel": "P K C VLOGS",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "If4as-kG-c8",
+   "title": "Resume कैसे बनाएं? 99% लोग करते हैं ये ग़लती, जानिए क्या है सही तरीका @RangrootLT",
+   "channel": "The Lallantop",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDHg2SLJrRo",
+   "title": "Resume kaise banaye mobile se 2026 | Resume kaise banaye | How to make resume | #resumemaker",
+   "channel": "GULAB GURU",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZwP7kv0zHiY",
+   "title": "How to make a resume for freshers! 🔥🔥 Make Online Free Resume | Resume kaise banaye | Canva Resume",
+   "channel": "Utkarsh Kushwaha",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "x7OSb4lKQbM",
+   "title": "3 Resume Mistakes you must avoid | Why is your resume getting Rejected?",
+   "channel": "Apna College",
+   "duration_sec": 408,
+   "made_for_kids": false
+  }
+ ]
+}

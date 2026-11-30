@@ -1,0 +1,57 @@
+{
+ "course_id": "SE026",
+ "lesson_id": "dmt-9.05",
+ "language": "hi",
+ "checked_on": "2026-11-30",
+ "expires_on": "2026-12-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "K6BjuXSVt-0",
+   "title": "Communication Skill Improve करने का रामबाण उपाय | How to talk to anyone in just 24 Hours | CoachBSR",
+   "channel": "CoachBSR",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "J9t0yQsVJk0",
+   "title": "5 Communication Skills to Win Any Conversation",
+   "channel": "Nihal Sachdeva",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "ltby47EfEEQ",
+   "title": "अपनी Communication Skills 10X बेहतर करो | 5 Advanced Communication Tips to Win Any Conversation",
+   "channel": "Mr Creative 66",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "-_KvKjhtfQI",
+   "title": "How to Improve Communication Skills? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "gOc_n6XjpPc",
+   "title": "Speak Like a Leader | 8 Tips for Powerful Communication Skills",
+   "channel": "Mr Creative 66",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "1zd2paLkobs",
+   "title": "The Science of Effective Communication | Boring से Magnetic कैसे बने? 🔥",
+   "channel": "Jeet’s Aura",
+   "duration_sec": 397,
+   "made_for_kids": false
+  }
+ ]
+}
