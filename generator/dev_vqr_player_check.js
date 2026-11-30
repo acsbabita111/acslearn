@@ -15,6 +15,10 @@
    v2.1 (Founder, 30-Nov): दूसरा कोर्स "पहला कोड: पायथन" (SE025, first-code): player v1.2 वहाँ भी, ऊपर के 4;
         218 पाठ-पते = रोबोट के 218 पाठ-ID (generator/data/pl0_vqr_md); वहाँ बाईं पाठ-सूची नहीं;
         डिजिटल मित्र में अब भी ऊपर के 3 (पुरानी सब जाँचें वैसी ही)।
+   v2.2 (Founder, 30-Nov): पायथन में भी laptop पर बाईं पाठ-सूची (course-toc.js v1.1, assets/toc/SE025.json):
+        data ताज़ा (दोनों कोर्स) · 24 हिस्से, 218 पाठ, हर पाठ-पन्ना · पट्टी "24 हिस्से · 218 पाठ" · सिर्फ़ अभी के पाठ
+        का हिस्सा खुला · पढ़े पाठ पर ✓ · पाठ छूकर दूसरे पाठ पर · 4 वीडियो पट्टी के साथ, आड़ा scroll नहीं ·
+        फ़ोन पर पट्टी और उसका data नहीं · डिजिटल मित्र की पट्टी अब भी "9 खंड · 109 पाठ"।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -43,7 +47,7 @@ const TYPES = { ".html": "text/html; charset=utf-8", ".js": "application/javascr
   ".json": "application/json; charset=utf-8", ".png": "image/png", ".webp": "image/webp", ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".ico": "image/x-icon" };
 const OVR = { "/assets/vqr-player.js": process.env.VQR_PLAYER_FILE, "/assets/course-lesson.js": process.env.VQR_LOADER_FILE,
   "/assets/vqr-player.css": process.env.VQR_CSS_FILE, "/assets/course-toc.js": process.env.CTOC_JS_FILE, "/assets/course-toc.css": process.env.CTOC_CSS_FILE,
-  "/assets/toc/SE026.json": process.env.CTOC_JSON_FILE };
+  "/assets/toc/SE026.json": process.env.CTOC_JSON_FILE, "/assets/toc/SE025.json": process.env.CTOC_JSON25_FILE };
 function serve() {
   return new Promise(res => {
     const srv = http.createServer((req, rsp) => {
@@ -106,7 +110,7 @@ async function open(browser, base, url, sc, dev) {
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
       }
-      if (/\/assets\/toc\/SE026\.json/.test(u)) {
+      if (/\/assets\/toc\/SE02[56]\.json/.test(u)) {
         seen.toc++;
         if (sc.toc === undefined) return route.continue();
         if (sc.toc === null) return route.fulfill({ status: 404, body: "404" });
@@ -470,7 +474,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     /* ---- 12. laptop पर बाईं पाठ-सूची (course-toc) ---- */
     const tocFile = path.join(ROOT, "assets/toc/SE026.json");
     const chk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
-    t("पाठ-सूची का data ताज़ा (build_course_toc.js --check)", chk.status === 0 && /✅ ताज़ा/.test(chk.stdout), (chk.stdout + chk.stderr).trim());
+    t("पाठ-सूची का data ताज़ा, दोनों कोर्स (build_course_toc.js --check)", chk.status === 0 && /✅ ताज़ा · SE026: /.test(chk.stdout) && /✅ ताज़ा · SE025: /.test(chk.stdout) && !/❌/.test(chk.stdout), (chk.stdout + chk.stderr).trim());
     const toc = JSON.parse(fs.readFileSync(process.env.CTOC_JSON_FILE || tocFile, "utf8"));
     const tocU = [].concat.apply([], toc.chapters.map(c => c.lessons.map(l => l.u)));
     t("पाठ-सूची: 9 खंड, 109 पाठ, हर पता असली पाठ-पन्ना, कोई पन्ना छूटा नहीं", toc.chapters.length === 9 && tocU.length === 109 && new Set(tocU).size === 109 &&
@@ -489,7 +493,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const chOf = u => toc.chapters.findIndex(c => c.lessons.some(l => l.u === u));
     o = await open(browser, base, L611, { json: null, init: { acs_learn_progress: JSON.stringify({ read: { [L101]: 1, [L210]: 1 } }) } }); await settle(o.page, 900);
     let ts = await tocState(o.page);
-    t("laptop: बाईं पट्टी दिखी, 9 खंड, हर खंड में सही गिनती", ts.shown && ts.n === 9 && ts.lens.join() === toc.chapters.map(c => c.lessons.length).join(), JSON.stringify(ts.lens));
+    t("laptop: बाईं पट्टी दिखी, 9 खंड, हर खंड में सही गिनती; ऊपर \"9 खंड · 109 पाठ\"", ts.shown && ts.n === 9 && ts.lens.join() === toc.chapters.map(c => c.lessons.length).join() && /^9 खंड · 109 पाठ · पढ़े: \d+$/.test(ts.sum), JSON.stringify(ts.lens) + " " + ts.sum);
     t("अभी का पाठ (6.11) रंग से चिह्नित (aria-current), पट्टी में दिखता हुआ", ts.cur === L611 && ts.aria === "page" && ts.curVis, ts.cur + " " + ts.curVis);
     t("सिर्फ़ अभी के पाठ का खंड (6) खुला, बाक़ी 8 बंद", ts.open.join() === toc.chapters.map((c, i) => i === chOf(L611)).join() && ts.exp.join() === toc.chapters.map((c, i) => String(i === chOf(L611))).join(), ts.open.join());
     t("पढ़े पाठों पर ✓ और ऊपर 'पढ़े: 2' (इसी computer की प्रगति)", ts.ok.sort().join() === [L101, L210].sort().join() && /9 खंड · 109 पाठ · पढ़े: 2/.test(ts.sum), ts.ok.join() + " | " + ts.sum);
@@ -565,14 +569,14 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const r = await x.page.evaluate(() => document.querySelector("article").textContent.replace(/\s+/g, " ").trim()); await x.ctx.close(); return r; };
     t("पट्टी आने से पाठ का एक भी अक्षर नहीं बदला", (await artTxt(null, true)) === (await artTxt(null, false)), "");
 
-    /* ---- 8. (v2.1) पहला कोड: पायथन (SE025): ऊपर के 4, पाठ के बीच; बाईं पाठ-सूची नहीं ---- */
+    /* ---- 8. (v2.1) पहला कोड: पायथन (SE025): ऊपर के 4, पाठ के बीच; (v2.2) laptop पर बाईं पाठ-सूची भी ---- */
     const PLL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE025" }, over || {}));
     /* पायथन के पाठों की अपनी पुरानी पंक्ति (वहाँ ":" की जगह "—"); player उसे छूता नहीं */
     const PL_ORIG = (fs.readFileSync(path.join(ROOT, PL131), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
     o = await open(browser, base, PL131, { json: null }); await settle(o.page); s = await state(o.page);
     t("पायथन, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === PL_ORIG && !!PL_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
     t("पायथन: सूची का पता /assets/vqr/SE025/pl0-131.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/SE025\/pl0-131\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
-    t("पायथन: बाईं पाठ-सूची की फ़ाइलें उतरी ही नहीं", o.seen.tocJs === 0 && o.seen.toc === 0 && !(await o.page.$("#ctoc")), "tocJs=" + o.seen.tocJs);
+    t("पायथन laptop: बाईं पाठ-सूची की फ़ाइलें एक-एक बार उतरीं, पट्टी बनी", o.seen.tocJs === 1 && o.seen.toc === 1 && !!(await o.page.$("#ctoc")), "tocJs=" + o.seen.tocJs + " toc=" + o.seen.toc);
     await o.ctx.close();
     for (const n of [1, 3, 4, 5]) {
       o = await open(browser, base, PL131, { json: PLL("pl0-131", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page); s = await state(o.page);
@@ -591,11 +595,39 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     o = await open(browser, base, PL001, { json: PLL("pl0-001", FIVE) }, PHONE); await settle(o.page, 900); s = await state(o.page);
     t("पायथन पाठ-1, फ़ोन: 4 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं", s.cards.length === 4 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && o.seen.errors.length === 0, s.cards.length + "");
     await o.ctx.close();
+
+    /* ---- 13. (v2.2) पायथन की बाईं पाठ-सूची ---- */
+    const toc25 = JSON.parse(fs.readFileSync(process.env.CTOC_JSON25_FILE || path.join(ROOT, "assets/toc/SE025.json"), "utf8"));
+    const u25 = [].concat.apply([], toc25.chapters.map(c => c.lessons.map(l => l.u)));
+    const parts25 = JSON.parse(fs.readFileSync(path.join(ROOT, "generator/data/pl0_parts.json"), "utf8"));
+    t("पायथन की पाठ-सूची: 24 हिस्से, 218 पाठ (1 से 218 क्रम से), हर पाठ-पन्ना उसमें, हर पता असली; हिस्सों की सीमा pl0_parts.json जैसी",
+      toc25.chapters.length === 24 && u25.length === 218 && new Set(u25).size === 218 && plPages.every(f => u25.indexOf("/courses/hi/first-code/" + f) >= 0) &&
+      u25.every(u => fs.existsSync(path.join(ROOT, u))) && [].concat.apply([], toc25.chapters.map(c => c.lessons.map(l => l.n))).join() === Array.from({ length: 218 }, (_, i) => String(i + 1)).join() &&
+      toc25.unit === "हिस्सा" && toc25.units === "हिस्से" && parts25.length === 24 && toc25.chapters.every((c, i) => c.name === "हिस्सा-" + parts25[i].n + ": " + parts25[i].name && +c.lessons[0].n === parts25[i].from && +c.lessons[c.lessons.length - 1].n === parts25[i].to),
+      toc25.chapters.length + " " + u25.length);
+    const ch25 = u => toc25.chapters.findIndex(c => c.lessons.some(l => l.u === u));
+    o = await open(browser, base, PL131, { json: PLL("pl0-131", FIVE), init: { acs_learn_progress: JSON.stringify({ read: { [PL001]: 1 } }) } }); await settle(o.page, 900);
+    ts = await tocState(o.page); s = await state(o.page);
+    t("पायथन laptop: पट्टी दिखी, 24 हिस्से, हर हिस्से में सही गिनती; ऊपर \"24 हिस्से · 218 पाठ · पढ़े: 1\"", ts.shown && ts.n === 24 && ts.lens.join() === toc25.chapters.map(c => c.lessons.length).join() && ts.sum === "24 हिस्से · 218 पाठ · पढ़े: 1", ts.sum + " " + ts.n);
+    t("पायथन laptop: अभी का पाठ (131) रंग से, उसी का हिस्सा (16) खुला, बाक़ी 23 बंद, पट्टी में दिखा", ts.cur === PL131 && ts.aria === "page" && ts.curVis && ch25(PL131) === 15 &&
+      ts.open.join() === toc25.chapters.map((c, i) => i === 15).join() && ts.exp.join() === toc25.chapters.map((c, i) => String(i === 15)).join(), ts.cur + " " + ts.open.indexOf(true));
+    t("पायथन laptop: पढ़े पाठ (1) पर ✓, बस उसी पर", ts.ok.join() === PL001, ts.ok.join());
+    const lay25 = await o.page.evaluate(() => { const A = document.getElementById("ctoc"), a = A ? A.getBoundingClientRect() : { right: 1e9 }, cs = [].slice.call(document.querySelectorAll(".vqr-card"));
+      return { over: document.documentElement.scrollWidth - innerWidth, n: cs.length, right: cs.every(c => c.getBoundingClientRect().left >= a.right - 1) }; });
+    t("पायथन laptop: 4 वीडियो पट्टी के साथ, सब पट्टी के दाएँ, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", s.cards.length === 4 && lay25.n === 4 && lay25.right && lay25.over <= 0 && o.seen.errors.length === 0, JSON.stringify(lay25) + o.seen.errors.join());
+    await o.page.click(".ctoc-ch:nth-child(1) .ctoc-chbtn"); await settle(o.page, 150); ts = await tocState(o.page);
+    t("पायथन: हिस्सा-1 छुआ तो खुला (9 पाठ), हिस्सा-16 भी खुला रहा", ts.open[0] === true && ts.open[15] === true && ts.lens[0] === 9, ts.open.slice(0, 1) + "/" + ts.open[15]);
+    await Promise.all([o.page.waitForNavigation({ waitUntil: "load" }), o.page.click(".ctoc-ls[href='" + PL001 + "']")]); await settle(o.page, 900); ts = await tocState(o.page);
+    t("पायथन: पट्टी से पाठ 1 छुआ तो पाठ 1 खुला; अब हिस्सा-1 खुला, बाक़ी बंद, पाठ 1 रंग से", ts.path === PL001 && ts.cur === PL001 && ts.open.join() === toc25.chapters.map((c, i) => i === 0).join(), ts.path);
+    await o.ctx.close();
+    o = await open(browser, base, PL131, { json: null }, { viewport: { width: 1024, height: 700 } }); await settle(o.page, 900); ts = await tocState(o.page);
+    t("पायथन, laptop 1024: पट्टी दिखी, आड़ा scroll नहीं", ts.shown && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, "");
+    await o.ctx.close();
     o = await open(browser, base, L611, { json: list("dmt-6.11", FIVE) }); await settle(o.page); s = await state(o.page);
     t("डिजिटल मित्र में अब भी ऊपर के 3 ही", s.cards.length === 3 && s.cards.join() === [G(1), G(2), G(3)].join(), s.cards.join());
     await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.0");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.1");
   process.exit(fail ? 1 : 0);
 })();

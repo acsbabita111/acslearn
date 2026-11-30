@@ -1,5 +1,5 @@
 /* ============================================================
-   ACS course-toc.js v1.0 · 25-Nov-2026
+   ACS course-toc.js v1.1 · 30-Nov-2026 (v1.0 · 25-Nov-2026)
    laptop पर कोर्स के पाठ-पन्ने में बाईं ओर पूरी पाठ-सूची (Claude-पैनल जैसी)।
    Founder (25-Nov): "बाईं ओर सब खंड (chapter) दिखें; खंड छुएँ तो उसके सब पाठ;
    पाठ दाईं ओर।"
@@ -13,10 +13,13 @@
    - पट्टी के ऊपर का हिस्सा (कोर्स-नाम, गिनती, छिपाएँ) हमेशा दिखे; नीचे-बाएँ के
      तैरते बटन (⬆, ↩ मेरा पैनल) पट्टी के दाएँ खिसकें, ताकि पाठ-नाम न ढकें।
    - पाठ का HTML नहीं बदलता। ES5 (पुराने browser के लिए)।
+   v1.1 · 30-Nov-2026 (Founder: "पायथन में भी डिजिटल मित्र जैसी"): दूसरा कोर्स "पहला कोड: पायथन"
+   (/courses/hi/first-code/ → assets/toc/SE025.json)। data में unit/units ("हिस्सा"/"हिस्से") हों तो
+   पट्टी वही शब्द लिखे ("24 हिस्से · 218 पाठ"); न हों तो पहले जैसा "खंड"। बाक़ी व्यवहार वही।
    ============================================================ */
 (function () {
   "use strict";
-  var MAP = { "/courses/hi/digital-mitra-basic/": "/assets/toc/SE026.json" };
+  var MAP = { "/courses/hi/digital-mitra-basic/": "/assets/toc/SE026.json", "/courses/hi/first-code/": "/assets/toc/SE025.json" };
   var MIN = "(min-width: 1024px)";
   var K_HIDE = "acsTocHide", K_PROG = "acs_learn_progress";
   var path = location.pathname, home = path.slice(0, path.lastIndexOf("/") + 1), src = MAP[home];
@@ -68,8 +71,9 @@
       out.push({ name: c.name.slice(0, 80), lessons: ls });
     }
     if (!found || total > 2000) return null;
+    function word(w, d) { return typeof w === "string" && w.length > 0 && w.length <= 12 ? w : d; }
     return { title: typeof o.title === "string" ? o.title.slice(0, 120) : "", intro: typeof o.intro === "string" && o.intro.indexOf(home) === 0 ? o.intro : home,
-             chapters: out, total: total };
+             chapters: out, total: total, units: word(o.units, "खंड") };
   }
 
   function readSet() {
@@ -104,7 +108,7 @@
     aside.appendChild(top);
 
     var nav = el("nav", "ctoc-nav");
-    nav.setAttribute("aria-label", "खंड और पाठ");
+    nav.setAttribute("aria-label", d.units + " और पाठ");
     for (var i = 0; i < d.chapters.length; i++) (function (c, i) {
       var box = el("div", "ctoc-ch"), lid = "ctoc-l" + (i + 1), done = 0, here = false;
       var list = el("ol", "ctoc-list");
@@ -139,7 +143,7 @@
       nav.appendChild(box);
     })(d.chapters[i], i);
     aside.appendChild(nav);
-    sum.textContent = d.chapters.length + " खंड · " + d.total + " पाठ · पढ़े: " + nRead;
+    sum.textContent = d.chapters.length + " " + d.units + " · " + d.total + " पाठ · पढ़े: " + nRead;
 
     var show = el("button", "ctoc-show", "📚 पाठ-सूची ▶");
     show.type = "button";

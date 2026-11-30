@@ -1,0 +1,1221 @@
+{
+ "course_id": "SE025",
+ "made_by": "build_course_toc.js v1.1",
+ "title": "पहला कोड: पायथन (First Code: Python)",
+ "intro": "/courses/hi/first-code/",
+ "unit": "हिस्सा",
+ "units": "हिस्से",
+ "total": 218,
+ "chapters": [
+  {
+   "name": "हिस्सा-1: कंप्यूटर अंदर से क्या है",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "कंप्यूटर कहाँ-कहाँ छिपा है — फ़ोन, टीवी, ट्रैक्टर, ए॰टी॰एम॰",
+     "u": "/courses/hi/first-code/pl0-001-computer-kahan-chhipa-hai.html"
+    },
+    {
+     "n": "2",
+     "t": "कंप्यूटर के 4 काम — लो, रखो, सोचो, दिखाओ",
+     "u": "/courses/hi/first-code/pl0-002-computer-ke-4-kaam.html"
+    },
+    {
+     "n": "3",
+     "t": "कंप्यूटर की अपनी बोली — सिर्फ़ 0 और 1",
+     "u": "/courses/hi/first-code/pl0-003-computer-ki-boli-0-aur-1.html"
+    },
+    {
+     "n": "4",
+     "t": "0-1 से अक्षर कैसे बनते — अपना नाम 0-1 में लिखो",
+     "u": "/courses/hi/first-code/pl0-004-apna-naam-0-1-mein.html"
+    },
+    {
+     "n": "5",
+     "t": "हार्डवेयर और सॉफ़्टवेयर — शरीर और सोच",
+     "u": "/courses/hi/first-code/pl0-005-hardware-software-sharir-soch.html"
+    },
+    {
+     "n": "6",
+     "t": "कंप्यूटर बनाम इंसान — कौन किसमें तेज़",
+     "u": "/courses/hi/first-code/pl0-006-computer-banam-insaan.html"
+    },
+    {
+     "n": "7",
+     "t": "कंप्यूटर, ए॰आई॰ और तुम — ए॰आई॰ क्या है, क्या नहीं",
+     "u": "/courses/hi/first-code/pl0-007-computer-ai-aur-tum.html"
+    },
+    {
+     "n": "8",
+     "t": "कंप्यूटर बेवकूफ़ क्यों है — ठीक-ठीक निर्देश की भूख",
+     "u": "/courses/hi/first-code/pl0-008-computer-bewakoof-kyon.html"
+    },
+    {
+     "n": "9",
+     "t": "इस कोर्स का पूरा नक़्शा — सोच से कमाई-राहों तक",
+     "u": "/courses/hi/first-code/pl0-009-course-ka-poora-naksha.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-2: निर्देश-खेल — काम की विधि (एल्गोरिथ्म / Algorithm)",
+   "lessons": [
+    {
+     "n": "10",
+     "t": "विधि यानी एल्गोरिथ्म — चाय बनाने के कदम",
+     "u": "/courses/hi/first-code/pl0-010-vidhi-yani-algorithm.html"
+    },
+    {
+     "n": "11",
+     "t": "निर्देश-खेल: दोस्त को रोबोट बनाओ",
+     "u": "/courses/hi/first-code/pl0-011-nirdesh-khel-dost-robot.html"
+    },
+    {
+     "n": "12",
+     "t": "अधूरा निर्देश = गड़बड़ नतीजा — \"रोटी बेलो\" में छिपे 10 कदम",
+     "u": "/courses/hi/first-code/pl0-012-adhoora-nirdesh-gadbad-natija.html"
+    },
+    {
+     "n": "13",
+     "t": "कदम छोटे कैसे करें — एक कदम = एक काम",
+     "u": "/courses/hi/first-code/pl0-013-kadam-chhote-kaise-karen.html"
+    },
+    {
+     "n": "14",
+     "t": "रास्ता बताने का खेल — घर से स्कूल, तीर-चित्र से",
+     "u": "/courses/hi/first-code/pl0-014-rasta-batane-ka-khel.html"
+    },
+    {
+     "n": "15",
+     "t": "एल्गोरिथ्म लिखने का ACS तरीक़ा — क्रम-सूची + तीर-चित्र",
+     "u": "/courses/hi/first-code/pl0-015-algorithm-likhne-ka-acs-tarika.html"
+    },
+    {
+     "n": "16",
+     "t": "दो विधियों की तुलना — छोटा रास्ता कौन-सा?",
+     "u": "/courses/hi/first-code/pl0-016-do-vidhiyon-ki-tulna.html"
+    },
+    {
+     "n": "17",
+     "t": "अभ्यास-मेला: 5 घरेलू कामों की विधि लिखो",
+     "u": "/courses/hi/first-code/pl0-017-abhyas-mela-5-vidhiyan.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-3: क्रम (सीक्वेंस / Sequence)",
+   "lessons": [
+    {
+     "n": "18",
+     "t": "क्रम क्यों ज़रूरी — पहले मोज़ा या पहले जूता?",
+     "u": "/courses/hi/first-code/pl0-018-kram-kyon-zaroori-moza-joota.html"
+    },
+    {
+     "n": "19",
+     "t": "उलट-पलट का खेल — कदम आगे-पीछे करो, नतीजा देखो",
+     "u": "/courses/hi/first-code/pl0-019-ulat-palat-ka-khel.html"
+    },
+    {
+     "n": "20",
+     "t": "प्रवाह-चित्र (फ़्लोचार्ट) की पहली पहचान — डिब्बा और तीर",
+     "u": "/courses/hi/first-code/pl0-020-pravah-chitra-pehli-pehchan.html"
+    },
+    {
+     "n": "21",
+     "t": "कहानी से प्रवाह-चित्र — सुबह उठने से स्कूल तक",
+     "u": "/courses/hi/first-code/pl0-021-kahani-se-pravah-chitra.html"
+    },
+    {
+     "n": "22",
+     "t": "ग़लत क्रम पकड़ो — बिखरी विधि जमाओ (जमाओ-खेल)",
+     "u": "/courses/hi/first-code/pl0-022-galat-kram-pakdo-jamao-khel.html"
+    },
+    {
+     "n": "23",
+     "t": "कंप्यूटर में क्रम — ऊपर से नीचे, लाइन-दर-लाइन",
+     "u": "/courses/hi/first-code/pl0-023-computer-mein-kram-line-dar-line.html"
+    },
+    {
+     "n": "24",
+     "t": "अभ्यास-मेला: क्रम-पहेलियाँ",
+     "u": "/courses/hi/first-code/pl0-024-abhyas-mela-kram-paheliyan.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-4: दोहराव (लूप / Loop)",
+   "lessons": [
+    {
+     "n": "25",
+     "t": "दोहराव की ताक़त — \"10 बार ताली\" बनाम 10 बार लिखना",
+     "u": "/courses/hi/first-code/pl0-025-dohrav-ki-taqat-10-taali.html"
+    },
+    {
+     "n": "26",
+     "t": "गिनती वाला दोहराव — \"ठीक 5 बार करो\"",
+     "u": "/courses/hi/first-code/pl0-026-ginti-wala-dohrav-theek-5-baar.html"
+    },
+    {
+     "n": "27",
+     "t": "शर्त वाला दोहराव — \"जब तक बाल्टी न भरे\"",
+     "u": "/courses/hi/first-code/pl0-027-shart-wala-dohrav-balti-bhare-tak.html"
+    },
+    {
+     "n": "28",
+     "t": "दोहराव के भीतर दोहराव — चटाई की बुनाई (पंक्ति × धागा)",
+     "u": "/courses/hi/first-code/pl0-028-dohrav-ke-bheetar-dohrav-chatai.html"
+    },
+    {
+     "n": "29",
+     "t": "दोहराव पकड़ो — गीत, माला, रंगोली में छिपा लूप",
+     "u": "/courses/hi/first-code/pl0-029-dohrav-pakdo-geet-mala-rangoli.html"
+    },
+    {
+     "n": "30",
+     "t": "कभी न रुकने वाला दोहराव — अनंत-लूप का मज़ेदार ख़तरा (कथा)",
+     "u": "/courses/hi/first-code/pl0-030-kabhi-na-rukne-wala-dohrav-katha.html"
+    },
+    {
+     "n": "31",
+     "t": "अभ्यास-मेला: लूप-खेल",
+     "u": "/courses/hi/first-code/pl0-031-abhyas-mela-loop-khel.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-5: अगर-तो (कंडीशन / Condition)",
+   "lessons": [
+    {
+     "n": "32",
+     "t": "ज़िंदगी के अगर-तो — बारिश हो तो छाता",
+     "u": "/courses/hi/first-code/pl0-032-zindagi-ke-agar-to-barish-chhata.html"
+    },
+    {
+     "n": "33",
+     "t": "हाँ/नहीं सवाल — कंप्यूटर सिर्फ़ ऐसे ही पूछता है",
+     "u": "/courses/hi/first-code/pl0-033-haan-nahi-sawal-computer-ki-poochh.html"
+    },
+    {
+     "n": "34",
+     "t": "अगर-तो-नहीं तो — दो रास्ते, हर दिन ठीक एक",
+     "u": "/courses/hi/first-code/pl0-034-agar-to-nahi-to-do-raste.html"
+    },
+    {
+     "n": "35",
+     "t": "कई शर्तें साथ — \"और\" तथा \"या\" की गुँथाई",
+     "u": "/courses/hi/first-code/pl0-035-kai-sharten-saath-aur-ya.html"
+    },
+    {
+     "n": "36",
+     "t": "प्रवाह-चित्र में हीरा — फ़ैसले का निशान",
+     "u": "/courses/hi/first-code/pl0-036-pravah-chitra-mein-heera-faisla.html"
+    },
+    {
+     "n": "37",
+     "t": "\"सरदार कहे\" — खेल से शर्त की परख",
+     "u": "/courses/hi/first-code/pl0-037-sardar-kahe-khel-se-shart.html"
+    },
+    {
+     "n": "38",
+     "t": "अभ्यास-मेला: अगर-तो पहेलियाँ",
+     "u": "/courses/hi/first-code/pl0-038-abhyas-mela-agar-to-paheliyan.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-6: टुकड़े, पैटर्न (Pattern) व ग़लती-खोज",
+   "lessons": [
+    {
+     "n": "39",
+     "t": "बड़ी समस्या के छोटे टुकड़े — शादी की तैयारी का गणित",
+     "u": "/courses/hi/first-code/pl0-039-badi-samasya-chhote-tukde-shaadi.html"
+    },
+    {
+     "n": "40",
+     "t": "पैटर्न-पहचान — रंगोली, पहाड़ा, मौसम में दोहराव",
+     "u": "/courses/hi/first-code/pl0-040-pattern-pehchan-rangoli-pahada-mausam.html"
+    },
+    {
+     "n": "41",
+     "t": "ज़रूरी बनाम फ़ालतू — नक़्शे में सब कुछ क्यों नहीं होता",
+     "u": "/courses/hi/first-code/pl0-041-zaroori-banam-faltu-naksha.html"
+    },
+    {
+     "n": "42",
+     "t": "ग़लती-खोज की सोच — ढूँढना शर्म नहीं, हुनर है",
+     "u": "/courses/hi/first-code/pl0-042-galti-khoj-ki-soch-debugging.html"
+    },
+    {
+     "n": "43",
+     "t": "खेल: 20 सवालों में चीज़ पकड़ो — आधा-आधा काटने की ताक़त",
+     "u": "/courses/hi/first-code/pl0-043-khel-20-sawal-aadha-aadha.html"
+    },
+    {
+     "n": "44",
+     "t": "चित्र-ईंटों की झलक — स्क्रैच जैसी block-भाषाएँ",
+     "u": "/courses/hi/first-code/pl0-044-chitra-inton-ki-jhalak-block-bhasha.html"
+    },
+    {
+     "n": "45",
+     "t": "भाग-अ की दोहराई — 6 हथियार एक नज़र में",
+     "u": "/courses/hi/first-code/pl0-045-bhag-a-ki-dohrai-6-hathiyar.html"
+    },
+    {
+     "n": "46",
+     "t": "आगे क्या — अब फ़ोन उठाने का समय",
+     "u": "/courses/hi/first-code/pl0-046-aage-kya-phone-uthane-ka-samay.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-7: फ़ोन = प्रयोगशाला",
+   "lessons": [
+    {
+     "n": "47",
+     "t": "कोड लिखने के लिए क्या चाहिए — सिर्फ़ फ़ोन",
+     "u": "/courses/hi/first-code/pl0-047-code-ke-liye-kya-chahiye-sirf-phone.html"
+    },
+    {
+     "n": "48",
+     "t": "फ़ाइल (File) क्या, फ़ोल्डर (Folder) क्या — फ़ोन के अंदर की अलमारी",
+     "u": "/courses/hi/first-code/pl0-048-file-kya-folder-kya-phone-ki-almari.html"
+    },
+    {
+     "n": "49",
+     "t": "लिखने का औज़ार — टेक्स्ट-एडिटर (Text-Editor) पहचानो (बिना-इंटरनेट)",
+     "u": "/courses/hi/first-code/pl0-049-likhne-ka-auzar-text-editor-pehchano.html"
+    },
+    {
+     "n": "50",
+     "t": "फ़ाइल का नाम और पूँछ — .html पूँछ बदलो, पहचान बदले",
+     "u": "/courses/hi/first-code/pl0-050-file-ka-naam-aur-poonchh-html.html"
+    },
+    {
+     "n": "51",
+     "t": "ब्राउज़र (Browser) क्या है — कोड पढ़ने वाला जादूगर",
+     "u": "/courses/hi/first-code/pl0-051-browser-kya-hai-code-padhne-wala-jadugar.html"
+    },
+    {
+     "n": "52",
+     "t": "पहली फ़ाइल बनाओ और खोलो — पूरा रास्ता कदम-दर-कदम",
+     "u": "/courses/hi/first-code/pl0-052-pehli-file-banao-aur-kholo.html"
+    },
+    {
+     "n": "53",
+     "t": "बचत (सेव / Save) की आदत — लिखा हुआ खोने से बचो",
+     "u": "/courses/hi/first-code/pl0-053-bachat-save-ki-aadat.html"
+    },
+    {
+     "n": "54",
+     "t": "अभ्यास-मेला: फ़ाइल-फ़ोल्डर के 5 काम",
+     "u": "/courses/hi/first-code/pl0-054-abhyas-mela-file-folder-ke-5-kaam.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-8: इंटरनेट (Internet) व डिजिटल-सुरक्षा",
+   "lessons": [
+    {
+     "n": "55",
+     "t": "इंटरनेट कैसे काम करता है — डाकिया-कथा (संदेश का सफ़र)",
+     "u": "/courses/hi/first-code/pl0-055-internet-kaise-kaam-karta-hai-dakiya-katha.html"
+    },
+    {
+     "n": "56",
+     "t": "वेबसाइट (Website) कहाँ रहती है — सर्वर (Server) यानी दुनिया का गोदाम-घर",
+     "u": "/courses/hi/first-code/pl0-056-website-kahan-rehti-hai-server-godam-ghar.html"
+    },
+    {
+     "n": "57",
+     "t": "पासवर्ड (Password) — मज़बूत ताला बनाना, किसी से साझा नहीं",
+     "u": "/courses/hi/first-code/pl0-057-password-mazboot-tala-banana.html"
+    },
+    {
+     "n": "58",
+     "t": "ओ॰टी॰पी॰ (OTP) किसी को कभी नहीं — फ़ोन-ठगी की असली कहानियाँ व पहचान",
+     "u": "/courses/hi/first-code/pl0-058-otp-kisi-ko-kabhi-nahi-phone-thagi-pehchan.html"
+    },
+    {
+     "n": "59",
+     "t": "निजी बात ऑनलाइन (Online) नहीं — फ़ोटो/पता/गोपनीयता की लक्ष्मण-रेखा (बड़ों को कब बताएँ)",
+     "u": "/courses/hi/first-code/pl0-059-niji-baat-online-nahi-lakshman-rekha.html"
+    },
+    {
+     "n": "60",
+     "t": "सच-झूठ की पहचान — नक़ली संदेश, लालच-जाल (\"इनाम जीता!\") से बचाव",
+     "u": "/courses/hi/first-code/pl0-060-sach-jhooth-ki-pehchan-nakli-sandesh-lalach-jaal.html"
+    },
+    {
+     "n": "61",
+     "t": "अभ्यास-मेला: सुरक्षा की 7 कसमें — अपना सुरक्षा-पत्र बनाओ",
+     "u": "/courses/hi/first-code/pl0-061-abhyas-mela-suraksha-ki-7-kasmein-suraksha-patra.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-9: पहला पेज — नमस्ते दुनिया",
+   "lessons": [
+    {
+     "n": "62",
+     "t": "🔮 अंदाज़ा लगाओ — यह 3-लाइन कोड (Code) क्या दिखाएगा? (प्रिम की शुरुआत)",
+     "u": "/courses/hi/first-code/pl0-062-andaza-lagao-3-line-code-kya-dikhayega.html"
+    },
+    {
+     "n": "63",
+     "t": "▶ चलाओ — \"नमस्ते दुनिया\" अपनी आँखों से",
+     "u": "/courses/hi/first-code/pl0-063-chalao-namaste-duniya-apni-aankhon-se.html"
+    },
+    {
+     "n": "64",
+     "t": "🔍 जाँचो — तीनों लाइन का एक-एक मतलब",
+     "u": "/courses/hi/first-code/pl0-064-jaancho-teeno-line-ka-ek-ek-matlab.html"
+    },
+    {
+     "n": "65",
+     "t": "✏ बदलो — अपना नाम लिखो, फिर गाँव का",
+     "u": "/courses/hi/first-code/pl0-065-badlo-apna-naam-likho-phir-gaon-ka.html"
+    },
+    {
+     "n": "66",
+     "t": "html टैग (Tag) — पेज की चारदीवारी",
+     "u": "/courses/hi/first-code/pl0-066-html-tag-page-ki-chardiwari.html"
+    },
+    {
+     "n": "67",
+     "t": "body — जो दिखता है, वह यहीं रहता है",
+     "u": "/courses/hi/first-code/pl0-067-body-jo-dikhta-hai-wah-yahin-rehta-hai.html"
+    },
+    {
+     "n": "68",
+     "t": "टूटा कोड (Code) ठीक करो-1 — भूला हुआ टैग (Tag)",
+     "u": "/courses/hi/first-code/pl0-068-toota-code-theek-karo-1-bhoola-hua-tag.html"
+    },
+    {
+     "n": "69",
+     "t": "🛠 बनाओ — \"मेरा पहला पन्ना\" (नाम + गाँव + सपना)",
+     "u": "/courses/hi/first-code/pl0-069-banao-mera-pehla-panna-naam-gaon-sapna.html"
+    },
+    {
+     "n": "70",
+     "t": "अभ्यास-मेला + अध्याय-जाँच (अध्याय-9)",
+     "u": "/courses/hi/first-code/pl0-070-abhyas-mela-adhyay-9-jaanch.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-10: टैग की जोड़ी",
+   "lessons": [
+    {
+     "n": "71",
+     "t": "टैग (Tag) = खोलो-बंद करो — दरवाज़े की जोड़ी",
+     "u": "/courses/hi/first-code/pl0-071-tag-kholo-band-karo-darwaze-ki-jodi.html"
+    },
+    {
+     "n": "72",
+     "t": "h1 से h6 — बड़ा शीर्षक, छोटा शीर्षक",
+     "u": "/courses/hi/first-code/pl0-072-h1-se-h6-bada-shirshak-chhota-shirshak.html"
+    },
+    {
+     "n": "73",
+     "t": "p — बात कहने का डिब्बा (पैराग्राफ़ / Paragraph)",
+     "u": "/courses/hi/first-code/pl0-073-p-baat-kehne-ka-dibba-paragraph.html"
+    },
+    {
+     "n": "74",
+     "t": "br और hr — नई लाइन, बीच की लकीर",
+     "u": "/courses/hi/first-code/pl0-074-br-aur-hr-nai-line-beech-ki-lakeer.html"
+    },
+    {
+     "n": "75",
+     "t": "b, i, u — मोटा, तिरछा, रेखा वाला",
+     "u": "/courses/hi/first-code/pl0-075-b-i-u-mota-tircha-rekha-wala.html"
+    },
+    {
+     "n": "76",
+     "t": "टैग के भीतर टैग — डिब्बे में डिब्बा (नेस्टिंग / Nesting)",
+     "u": "/courses/hi/first-code/pl0-076-tag-ke-bheetar-tag-dibbe-me-dibba-nesting.html"
+    },
+    {
+     "n": "77",
+     "t": "कोड में अपनी पर्ची — टिप्पणी (कमेंट / Comment)",
+     "u": "/courses/hi/first-code/pl0-077-code-me-apni-parchi-tippani-comment.html"
+    },
+    {
+     "n": "78",
+     "t": "टूटा कोड ठीक करो-2 — उलझी जोड़ियाँ",
+     "u": "/courses/hi/first-code/pl0-078-toota-code-theek-karo-2-uljhi-jodiyan.html"
+    },
+    {
+     "n": "79",
+     "t": "🛠 बनाओ — एक-पन्ना कहानी (शीर्षक + 3 पैरा)",
+     "u": "/courses/hi/first-code/pl0-079-banao-ek-panna-kahani-shirshak-teen-paira.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-11: चित्र, कड़ी व टैग की जेबें",
+   "lessons": [
+    {
+     "n": "80",
+     "t": "img — पेज पर चित्र लाओ",
+     "u": "/courses/hi/first-code/pl0-080-img-page-par-chitra-lao.html"
+    },
+    {
+     "n": "81",
+     "t": "चित्र का पता — src यानी फ़ाइल कहाँ रखी है",
+     "u": "/courses/hi/first-code/pl0-081-chitra-ka-pata-src-file-kahan-rakhi-hai.html"
+    },
+    {
+     "n": "82",
+     "t": "alt — चित्र न खुले तो शब्द बोलें (गूँगा-fallback निषेध की पहली सीख)",
+     "u": "/courses/hi/first-code/pl0-082-alt-chitra-na-khule-to-shabd-bolen.html"
+    },
+    {
+     "n": "83",
+     "t": "a — कड़ी (लिंक / Link), एक पन्ने से दूसरे तक",
+     "u": "/courses/hi/first-code/pl0-083-a-kadi-link-ek-panne-se-doosre-tak.html"
+    },
+    {
+     "n": "84",
+     "t": "अपने दो पन्नों को जोड़ो — छोटी वेबसाइट (Website) का जन्म",
+     "u": "/courses/hi/first-code/pl0-084-do-panne-jodo-chhoti-website-ka-janm.html"
+    },
+    {
+     "n": "85",
+     "t": "बाहरी कड़ी — दुनिया के किसी पन्ने तक (नई खिड़की का सलीक़ा)",
+     "u": "/courses/hi/first-code/pl0-085-bahri-kadi-duniya-ke-panne-tak-nai-khidki.html"
+    },
+    {
+     "n": "86",
+     "t": "चित्र पर कड़ी — दबाने लायक़ तस्वीर",
+     "u": "/courses/hi/first-code/pl0-086-chitra-par-kadi-dabane-layak-tasveer.html"
+    },
+    {
+     "n": "87",
+     "t": "टैग की जेबें — ऐट्रिब्यूट (Attribute): src, href, alt",
+     "u": "/courses/hi/first-code/pl0-087-tag-ki-jeben-attribute-src-href-alt.html"
+    },
+    {
+     "n": "88",
+     "t": "टूटा कोड ठीक करो-3 — मरी कड़ी, ग़ायब चित्र",
+     "u": "/courses/hi/first-code/pl0-088-toota-code-theek-karo-3-mari-kadi-gayab-chitra.html"
+    },
+    {
+     "n": "89",
+     "t": "🛠 बनाओ — \"मेरा गाँव\" 2-पन्ना एल्बम (Album)",
+     "u": "/courses/hi/first-code/pl0-089-banao-mera-gaon-do-panna-album.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-12: सूची व तालिका",
+   "lessons": [
+    {
+     "n": "90",
+     "t": "ul-li — बिंदु-सूची (ख़रीदारी की पर्ची)",
+     "u": "/courses/hi/first-code/pl0-090-ul-li-bindu-suchi-kharidari-ki-parchi.html"
+    },
+    {
+     "n": "91",
+     "t": "ol-li — गिनती-सूची (विधि के कदम — भाग-अ का एल्गोरिथ्म याद करो!)",
+     "u": "/courses/hi/first-code/pl0-091-ol-li-ginti-suchi-vidhi-ke-kadam.html"
+    },
+    {
+     "n": "92",
+     "t": "सूची में सूची — डिब्बे में डिब्बा फिर से",
+     "u": "/courses/hi/first-code/pl0-092-suchi-me-suchi-dibbe-me-dibba-phir-se.html"
+    },
+    {
+     "n": "93",
+     "t": "तालिका (टेबल / Table) की पहली पहचान — पंक्ति और खाना",
+     "u": "/courses/hi/first-code/pl0-093-talika-table-ki-pehli-pehchaan-pankti-aur-khana.html"
+    },
+    {
+     "n": "94",
+     "t": "tr, td, th — तालिका के तीन औज़ार",
+     "u": "/courses/hi/first-code/pl0-094-tr-td-th-talika-ke-teen-auzaar.html"
+    },
+    {
+     "n": "95",
+     "t": "अपनी समय-सारणी बनाओ",
+     "u": "/courses/hi/first-code/pl0-095-apni-samay-sarni-banao.html"
+    },
+    {
+     "n": "96",
+     "t": "दुकान का भाव-पत्र बनाओ — तालिका + सूची मिलाकर",
+     "u": "/courses/hi/first-code/pl0-096-dukaan-ka-bhav-patra-talika-suchi-milakar.html"
+    },
+    {
+     "n": "97",
+     "t": "टूटा कोड ठीक करो-4 — बिखरी तालिका",
+     "u": "/courses/hi/first-code/pl0-097-toota-code-theek-karo-4-bikhri-talika.html"
+    },
+    {
+     "n": "98",
+     "t": "अभ्यास-मेला + अध्याय-जाँच (अध्याय-12)",
+     "u": "/courses/hi/first-code/pl0-098-abhyas-mela-adhyay-12-jaanch.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-13: सी॰एस॰एस॰ (CSS) — रंग-रूप की भाषा",
+   "lessons": [
+    {
+     "n": "99",
+     "t": "CSS क्या है — HTML शरीर, CSS कपड़े",
+     "u": "/courses/hi/first-code/pl0-099-css-kya-hai-html-shareer-css-kapde.html"
+    },
+    {
+     "n": "100",
+     "t": "style लगाने का पहला तरीक़ा — टैग के भीतर",
+     "u": "/courses/hi/first-code/pl0-100-style-lagane-ka-pehla-tarika-tag-ke-bheetar.html"
+    },
+    {
+     "n": "101",
+     "t": "color — अक्षरों का रंग (नाम से)",
+     "u": "/courses/hi/first-code/pl0-101-color-aksharon-ka-rang-naam-se.html"
+    },
+    {
+     "n": "102",
+     "t": "background-color — पीछे का रंग",
+     "u": "/courses/hi/first-code/pl0-102-background-color-peeche-ka-rang.html"
+    },
+    {
+     "n": "103",
+     "t": "रंग के कोड (#…) — ACS के अपने 5 रंग पहचानो",
+     "u": "/courses/hi/first-code/pl0-103-rang-ke-code-acs-ke-apne-5-rang.html"
+    },
+    {
+     "n": "104",
+     "t": "font-size — अक्षर छोटा-बड़ा (px; \"16 से छोटा क्यों नहीं\" — बुज़ुर्ग-आँख की ACS-कहानी)",
+     "u": "/courses/hi/first-code/pl0-104-font-size-akshar-chhota-bada-16-se-chhota-kyon-nahi.html"
+    },
+    {
+     "n": "105",
+     "t": "style टैग — सब नियम एक जगह (\"एक चीज़ = एक जगह\" की पहली झलक)",
+     "u": "/courses/hi/first-code/pl0-105-style-tag-sab-niyam-ek-jagah.html"
+    },
+    {
+     "n": "106",
+     "t": "class — एक नियम, कई जगह",
+     "u": "/courses/hi/first-code/pl0-106-class-ek-niyam-kai-jagah.html"
+    },
+    {
+     "n": "107",
+     "t": "टूटा कोड ठीक करो-5 — बिगड़े रंग",
+     "u": "/courses/hi/first-code/pl0-107-toota-code-theek-karo-5-bigde-rang.html"
+    },
+    {
+     "n": "108",
+     "t": "🛠 बनाओ — अपने कहानी-पन्ने को रंगो",
+     "u": "/courses/hi/first-code/pl0-108-banao-apne-kahani-panne-ko-rango.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-14: सजावट व जमावट",
+   "lessons": [
+    {
+     "n": "109",
+     "t": "डिब्बे की सोच — पेज की हर चीज़ एक डिब्बा (बॉक्स / Box)",
+     "u": "/courses/hi/first-code/pl0-109-dibbe-ki-soch-page-ki-har-cheez-ek-dibba-box.html"
+    },
+    {
+     "n": "110",
+     "t": "border — डिब्बे का किनारा",
+     "u": "/courses/hi/first-code/pl0-110-border-dibbe-ka-kinara.html"
+    },
+    {
+     "n": "111",
+     "t": "padding — डिब्बे के अंदर की साँस",
+     "u": "/courses/hi/first-code/pl0-111-padding-dibbe-ke-andar-ki-saans.html"
+    },
+    {
+     "n": "112",
+     "t": "margin — डिब्बों के बीच की दूरी",
+     "u": "/courses/hi/first-code/pl0-112-margin-dibbon-ke-beech-ki-doori.html"
+    },
+    {
+     "n": "113",
+     "t": "text-align — बाएँ, बीच, दाएँ",
+     "u": "/courses/hi/first-code/pl0-113-text-align-baayen-beech-daayen.html"
+    },
+    {
+     "n": "114",
+     "t": "width व height — डिब्बे का नाप",
+     "u": "/courses/hi/first-code/pl0-114-width-va-height-dibbe-ka-naap.html"
+    },
+    {
+     "n": "115",
+     "t": "गोल कोने — border-radius, पहली शोभा",
+     "u": "/courses/hi/first-code/pl0-115-gol-kone-border-radius-pehli-shobha.html"
+    },
+    {
+     "n": "116",
+     "t": "div — बिना-नाम का डिब्बा, सबका साथी",
+     "u": "/courses/hi/first-code/pl0-116-div-bina-naam-ka-dibba-sabka-saathi.html"
+    },
+    {
+     "n": "117",
+     "t": "टूटा कोड ठीक करो-6 — चिपके डिब्बे",
+     "u": "/courses/hi/first-code/pl0-117-toota-code-theek-karo-6-chipke-dibbe.html"
+    },
+    {
+     "n": "118",
+     "t": "🛠 बनाओ — रंगीन पोस्टर (Poster)-पन्ना (गाँव के मेले का विज्ञापन)",
+     "u": "/courses/hi/first-code/pl0-118-banao-rangeen-poster-panna-gaon-ke-mele-ka-vigyapan.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-15: 🛠 बड़ा प्रोजेक्ट (Project) — अपना परिचय-पेज",
+   "lessons": [
+    {
+     "n": "119",
+     "t": "प्रोजेक्ट (Project) का नक़्शा — पहले काग़ज़ पर खाका (टुकड़े-सोच की वापसी)",
+     "u": "/courses/hi/first-code/pl0-119-project-ka-naksha-pehle-kagaz-par-khaka.html"
+    },
+    {
+     "n": "120",
+     "t": "ढाँचा खड़ा करो — शीर्षक, फ़ोटो-जगह, 3 हिस्से",
+     "u": "/courses/hi/first-code/pl0-120-dhancha-khada-karo-shirshak-photo-jagah-teen-hisse.html"
+    },
+    {
+     "n": "121",
+     "t": "\"मेरे बारे में\" हिस्सा",
+     "u": "/courses/hi/first-code/pl0-121-mere-baare-me-hissa.html"
+    },
+    {
+     "n": "122",
+     "t": "\"मेरा हुनर\" सूची",
+     "u": "/courses/hi/first-code/pl0-122-mera-hunar-suchi.html"
+    },
+    {
+     "n": "123",
+     "t": "\"मेरा सपना\" + संपर्क-कड़ी",
+     "u": "/courses/hi/first-code/pl0-123-mera-sapna-aur-sampark-kadi.html"
+    },
+    {
+     "n": "124",
+     "t": "रंग-रूप — ACS 5-रंग से सजाओ",
+     "u": "/courses/hi/first-code/pl0-124-rang-roop-acs-5-rang-se-sajao.html"
+    },
+    {
+     "n": "125",
+     "t": "मोबाइल पर जँचाओ — छोटा परदा, बड़ा परदा",
+     "u": "/courses/hi/first-code/pl0-125-mobile-par-janchao-chhota-parda-bada-parda.html"
+    },
+    {
+     "n": "126",
+     "t": "दोस्त से जँचवाओ — दो आँखें बेहतर (जोड़ी-जाँच की आदत)",
+     "u": "/courses/hi/first-code/pl0-126-dost-se-janchwao-do-aankhen-behtar.html"
+    },
+    {
+     "n": "127",
+     "t": "आख़िरी ग़लती-खोज — अपनी जाँच-सूची से सफ़ाई",
+     "u": "/courses/hi/first-code/pl0-127-aakhri-galti-khoj-apni-jaanch-suchi-se-safai.html"
+    },
+    {
+     "n": "128",
+     "t": "शाबाशी-पाठ: पहला असली काम तैयार — आगे रिज़्यूमे (Resume)/करियर-किट कड़ी",
+     "u": "/courses/hi/first-code/pl0-128-shabashi-pehla-asli-kaam-resume-career-kit.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-16: print — कंप्यूटर से बुलवाओ",
+   "lessons": [
+    {
+     "n": "129",
+     "t": "प्रोग्रामिंग भाषा बनाम HTML — दिखाना बनाम सोचना-करना",
+     "u": "/courses/hi/first-code/pl0-129-programming-bhasha-banam-html-dikhana-banam-sochna.html"
+    },
+    {
+     "n": "130",
+     "t": "पाइथन कहाँ चलाएँ — फ़ोन के मुफ़्त रास्ते (बाहरी site कड़ी-मात्र — \"ख़ुद verify करें\"; बिना चलाए भी पाठ पूरा समझ आएगा)",
+     "u": "/courses/hi/first-code/pl0-130-python-kahan-chalayen-phone-ke-muft-raste.html"
+    },
+    {
+     "n": "131",
+     "t": "🔮 अंदाज़ा → ▶ चलाओ — print(\"नमस्ते\")",
+     "u": "/courses/hi/first-code/pl0-131-andaza-chalao-print-namaste.html"
+    },
+    {
+     "n": "132",
+     "t": "🔍 जाँचो — कोष्ठक और उल्टे-कॉमा का राज़",
+     "u": "/courses/hi/first-code/pl0-132-jaancho-koshthak-aur-ulte-comma-ka-raaz.html"
+    },
+    {
+     "n": "133",
+     "t": "✏ बदलो — तीन लाइन की कविता छपवाओ",
+     "u": "/courses/hi/first-code/pl0-133-badlo-teen-line-ki-kavita-chhapwao.html"
+    },
+    {
+     "n": "134",
+     "t": "ग़लती-संदेश से दोस्ती — एरर (Error) पढ़ना सीखो, लाल रंग से डरो मत",
+     "u": "/courses/hi/first-code/pl0-134-galti-sandesh-se-dosti-error-padhna-seekho.html"
+    },
+    {
+     "n": "135",
+     "t": "जोड़-घटाव छपवाओ — print(2+3) — कंप्यूटर = बिजली-तेज़ गिनतीबाज़",
+     "u": "/courses/hi/first-code/pl0-135-jod-ghatav-chhapwao-print-2-plus-3-ginti-baaz.html"
+    },
+    {
+     "n": "136",
+     "t": "टूटा कोड ठीक करो-7 — खोया कोष्ठक",
+     "u": "/courses/hi/first-code/pl0-136-toota-code-theek-karo-7-khoya-koshthak.html"
+    },
+    {
+     "n": "137",
+     "t": "🛠 बनाओ — नाम-पता-सपना छापने वाला पहला प्रोग्राम (Program)",
+     "u": "/courses/hi/first-code/pl0-137-banao-naam-pata-sapna-pehla-program.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-17: डिब्बा (वेरिएबल / Variable)",
+   "lessons": [
+    {
+     "n": "138",
+     "t": "वेरिएबल (Variable) = नाम वाला डिब्बा — naam = \"सीता\"",
+     "u": "/courses/hi/first-code/pl0-138-variable-naam-wala-dibba.html"
+    },
+    {
+     "n": "139",
+     "t": "डिब्बे में संख्या — umar = 14",
+     "u": "/courses/hi/first-code/pl0-139-dibbe-me-sankhya-umar-14.html"
+    },
+    {
+     "n": "140",
+     "t": "डिब्बा बदलो — पुराना निकालो, नया रखो",
+     "u": "/courses/hi/first-code/pl0-140-dibba-badlo-purana-nikalo-naya-rakho.html"
+    },
+    {
+     "n": "141",
+     "t": "दो डिब्बे साथ छापो — naam और umar की जोड़ी",
+     "u": "/courses/hi/first-code/pl0-141-do-dibbe-saath-chhapo-naam-aur-umar.html"
+    },
+    {
+     "n": "142",
+     "t": "शब्द-डिब्बा बनाम संख्या-डिब्बा — \"5\" और 5 का फ़र्क़",
+     "u": "/courses/hi/first-code/pl0-142-shabd-dibba-banam-sankhya-dibba-5-aur-5.html"
+    },
+    {
+     "n": "143",
+     "t": "अच्छे नाम रखो — डिब्बे पर साफ़ पर्ची",
+     "u": "/courses/hi/first-code/pl0-143-achhe-naam-rakho-dibbe-par-saaf-parchi.html"
+    },
+    {
+     "n": "144",
+     "t": "मशहूर ग़लतफ़हमी: डिब्बा इतिहास \"याद\" नहीं रखता — सिर्फ़ ताज़ा चीज़",
+     "u": "/courses/hi/first-code/pl0-144-mashhoor-galatfahmi-dibba-itihas-yaad-nahi-rakhta.html"
+    },
+    {
+     "n": "145",
+     "t": "टूटा कोड ठीक करो-8 — ग़लत नाम की पुकार",
+     "u": "/courses/hi/first-code/pl0-145-toota-code-theek-karo-8-galat-naam-ki-pukaar.html"
+    },
+    {
+     "n": "146",
+     "t": "🛠 बनाओ — अपनी दुकान की 3 चीज़ों का भाव-हिसाब",
+     "u": "/courses/hi/first-code/pl0-146-banao-dukaan-ki-3-cheezon-ka-bhav-hisab.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-18: input — कंप्यूटर पूछे, तुम बताओ",
+   "lessons": [
+    {
+     "n": "147",
+     "t": "input() — सवाल पूछने का जादू",
+     "u": "/courses/hi/first-code/pl0-147-input-sawal-poochhne-ka-jaadu.html"
+    },
+    {
+     "n": "148",
+     "t": "जवाब को डिब्बे में रखो — naam = input(\"नाम?\")",
+     "u": "/courses/hi/first-code/pl0-148-jawab-ko-dibbe-me-rakho-naam-input.html"
+    },
+    {
+     "n": "149",
+     "t": "पूछो और जवाब में बुनो — \"नमस्ते, सीता!\"",
+     "u": "/courses/hi/first-code/pl0-149-poochho-aur-jawab-me-buno-namaste-sita.html"
+    },
+    {
+     "n": "150",
+     "t": "संख्या पूछना — int() क्यों चाहिए (मशहूर उलझन की जड़)",
+     "u": "/courses/hi/first-code/pl0-150-sankhya-poochhna-int-kyon-chahiye.html"
+    },
+    {
+     "n": "151",
+     "t": "दो संख्याएँ पूछकर जोड़ो — पहला कैलकुलेटर (Calculator)",
+     "u": "/courses/hi/first-code/pl0-151-do-sankhyaen-poochhkar-jodo-pehla-calculator.html"
+    },
+    {
+     "n": "152",
+     "t": "उम्र से जन्म-साल निकालो",
+     "u": "/courses/hi/first-code/pl0-152-umar-se-janm-saal-nikalo.html"
+    },
+    {
+     "n": "153",
+     "t": "टूटा कोड ठीक करो-9 — \"5\"+\"3\"=53 वाली उलझन",
+     "u": "/courses/hi/first-code/pl0-153-toota-code-theek-karo-9-5-plus-3-53-ulajhan.html"
+    },
+    {
+     "n": "154",
+     "t": "🛠 बनाओ — \"मुझसे मिलो\" सवाल-जवाब प्रोग्राम",
+     "u": "/courses/hi/first-code/pl0-154-banao-mujhse-milo-sawal-jawab-program.html"
+    },
+    {
+     "n": "155",
+     "t": "अभ्यास-मेला + अध्याय-जाँच",
+     "u": "/courses/hi/first-code/pl0-155-abhyas-mela-aur-adhyay-jaanch-input.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-19: अगर-तो कोड में (if)",
+   "lessons": [
+    {
+     "n": "156",
+     "t": "if की वापसी — भाग-अ की छतरी अब कोड में",
+     "u": "/courses/hi/first-code/pl0-156-if-ki-wapsi-bhaag-a-ki-chhatri-ab-code-me.html"
+    },
+    {
+     "n": "157",
+     "t": "== का मतलब — बराबरी जाँचना (= से फ़र्क़ — दुनिया की सबसे मशहूर ग़लतफ़हमी)",
+     "u": "/courses/hi/first-code/pl0-157-do-barabar-ka-matlab-barabari-jaanchna.html"
+    },
+    {
+     "n": "158",
+     "t": "if-else — पास, या फिर मेहनत",
+     "u": "/courses/hi/first-code/pl0-158-if-else-paas-ya-phir-mehnat.html"
+    },
+    {
+     "n": "159",
+     "t": ">, <, >= — छोटा-बड़ा जाँचो",
+     "u": "/courses/hi/first-code/pl0-159-chhota-bada-jaancho-tulna-chinh.html"
+    },
+    {
+     "n": "160",
+     "t": "elif — कई रास्ते (ठंडा-गरम-बरसात)",
+     "u": "/courses/hi/first-code/pl0-160-elif-kai-raaste-thanda-garam-barsaat.html"
+    },
+    {
+     "n": "161",
+     "t": "हाशिया (इंडेंट / Indent) — पाइथन की लक्ष्मण-रेखा",
+     "u": "/courses/hi/first-code/pl0-161-hashiya-indent-python-ki-lakshman-rekha.html"
+    },
+    {
+     "n": "162",
+     "t": "and, or — दो शर्तें साथ",
+     "u": "/courses/hi/first-code/pl0-162-and-or-do-sharten-saath.html"
+    },
+    {
+     "n": "163",
+     "t": "टूटा कोड ठीक करो-10 — भटका हाशिया",
+     "u": "/courses/hi/first-code/pl0-163-toota-code-theek-karo-10-bhatka-hashiya.html"
+    },
+    {
+     "n": "164",
+     "t": "🛠 बनाओ — \"पास-फ़ेल बताने वाला\" प्रोग्राम",
+     "u": "/courses/hi/first-code/pl0-164-banao-paas-fail-batane-wala-program.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-20: दोहराव कोड में (for, while)",
+   "lessons": [
+    {
+     "n": "165",
+     "t": "for की पहली दौड़ — 1 से 10 गिनती",
+     "u": "/courses/hi/first-code/pl0-165-for-ki-pehli-daud-1-se-10-ginti.html"
+    },
+    {
+     "n": "166",
+     "t": "range() — कहाँ से कहाँ तक",
+     "u": "/courses/hi/first-code/pl0-166-range-kahan-se-kahan-tak.html"
+    },
+    {
+     "n": "167",
+     "t": "लूप के भीतर print — 2 का पहाड़ा सिर्फ़ 3 लाइन में!",
+     "u": "/courses/hi/first-code/pl0-167-loop-ke-bhitar-print-2-ka-pahada-3-line-me.html"
+    },
+    {
+     "n": "168",
+     "t": "लूप + if — सिर्फ़ सम संख्याएँ छापो",
+     "u": "/courses/hi/first-code/pl0-168-loop-plus-if-sirf-sam-sankhyaen-chhapo.html"
+    },
+    {
+     "n": "169",
+     "t": "while — जब तक शर्त सच",
+     "u": "/courses/hi/first-code/pl0-169-while-jab-tak-shart-sach.html"
+    },
+    {
+     "n": "170",
+     "t": "जोड़ जमा करो — 1 से 100 का जोड़ (गणितज्ञ गाउस/Gauss की बाल-कथा)",
+     "u": "/courses/hi/first-code/pl0-170-jod-jama-karo-1-se-100-gauss-ki-baal-katha.html"
+    },
+    {
+     "n": "171",
+     "t": "अनंत-लूप फिर मिला — अब कोड में, और उससे निकलना",
+     "u": "/courses/hi/first-code/pl0-171-anant-loop-phir-mila-ab-code-me-aur-nikalna.html"
+    },
+    {
+     "n": "172",
+     "t": "लूप के भीतर लूप — तारों (*) का त्रिकोण",
+     "u": "/courses/hi/first-code/pl0-172-loop-ke-bhitar-loop-taaron-ka-trikon.html"
+    },
+    {
+     "n": "173",
+     "t": "टूटा कोड ठीक करो-11 — कभी न रुकने वाला while",
+     "u": "/courses/hi/first-code/pl0-173-toota-code-theek-karo-11-kabhi-na-rukne-wala-while.html"
+    },
+    {
+     "n": "174",
+     "t": "🛠 बनाओ — पहाड़ा-छापू प्रोग्राम (पूछो कौन-सा, छापो पूरा)",
+     "u": "/courses/hi/first-code/pl0-174-banao-pahada-chhapu-program.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-21: सूची (लिस्ट / List) व अक्षर-माला",
+   "lessons": [
+    {
+     "n": "175",
+     "t": "लिस्ट (List) = एक डिब्बे में कई चीज़ें — आलू, प्याज़ एक साथ",
+     "u": "/courses/hi/first-code/pl0-175-list-ek-dibbe-me-kai-cheezen.html"
+    },
+    {
+     "n": "176",
+     "t": "गिनती 0 से — पहली चीज़ 0 नंबर पर (मशहूर ग़लतफ़हमी #2)",
+     "u": "/courses/hi/first-code/pl0-176-ginti-0-se-pehli-cheez-0-number-par.html"
+    },
+    {
+     "n": "177",
+     "t": "चीज़ जोड़ो-हटाओ — append, remove",
+     "u": "/courses/hi/first-code/pl0-177-cheez-jodo-hatao-append-remove.html"
+    },
+    {
+     "n": "178",
+     "t": "लिस्ट पर लूप — हर चीज़ एक-एक कर",
+     "u": "/courses/hi/first-code/pl0-178-list-par-loop-har-cheez-ek-ek-kar.html"
+    },
+    {
+     "n": "179",
+     "t": "len() — कितनी चीज़ें हैं",
+     "u": "/courses/hi/first-code/pl0-179-len-kitni-cheezen-hain.html"
+    },
+    {
+     "n": "180",
+     "t": "अक्षर-माला (स्ट्रिंग / String) भी माला जैसी — len(), पता, जोड़ना (शब्दों पर वही जादू)",
+     "u": "/courses/hi/first-code/pl0-180-akshar-mala-string-bhi-mala-jaisi.html"
+    },
+    {
+     "n": "181",
+     "t": "लिस्ट + if — \"क्या आलू सूची में है?\"",
+     "u": "/courses/hi/first-code/pl0-181-list-plus-if-kya-aalu-suchi-me-hai.html"
+    },
+    {
+     "n": "182",
+     "t": "छोटे-से-बड़ा क्रम — sort की झलक",
+     "u": "/courses/hi/first-code/pl0-182-chhote-se-bada-kram-sort-ki-jhalak.html"
+    },
+    {
+     "n": "183",
+     "t": "टूटा कोड ठीक करो-12 — सीमा के बाहर की पुकार (5वीं पुकार, जब चीज़ें 3 ही)",
+     "u": "/courses/hi/first-code/pl0-183-toota-code-theek-karo-12-seema-ke-bahar-ki-pukaar.html"
+    },
+    {
+     "n": "184",
+     "t": "🛠 बनाओ — ख़रीदारी-सूची प्रोग्राम (जोड़ो, देखो, गिनो)",
+     "u": "/courses/hi/first-code/pl0-184-banao-kharidari-suchi-program.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-22: काम का पुर्ज़ा — फ़ंक्शन (Function)",
+   "lessons": [
+    {
+     "n": "185",
+     "t": "पुर्ज़ा क्या है — एक बार बनाओ, सौ बार चलाओ (def की पहली पहचान)",
+     "u": "/courses/hi/first-code/pl0-185-purza-kya-hai-ek-baar-banao-sau-baar-chalao-def.html"
+    },
+    {
+     "n": "186",
+     "t": "पुर्ज़ा बुलाना — बनाने और चलाने का फ़र्क़ (मशहूर ग़लतफ़हमी: बुलाओगे नहीं तो चलेगा नहीं)",
+     "u": "/courses/hi/first-code/pl0-186-purza-bulana-banane-aur-chalane-ka-fark.html"
+    },
+    {
+     "n": "187",
+     "t": "पुर्ज़े को सामान दो — पैरामीटर (Parameter) की खिड़की",
+     "u": "/courses/hi/first-code/pl0-187-purze-ko-saman-do-parameter-ki-khidki.html"
+    },
+    {
+     "n": "188",
+     "t": "पुर्ज़ा लौटाए — return का तोहफ़ा",
+     "u": "/courses/hi/first-code/pl0-188-purza-lautaye-return-ka-tohfa.html"
+    },
+    {
+     "n": "189",
+     "t": "print बनाम return — दिखाना बनाम थमाना (मशहूर ग़लतफ़हमी #2)",
+     "u": "/courses/hi/first-code/pl0-189-print-banam-return-dikhana-banam-thamana.html"
+    },
+    {
+     "n": "190",
+     "t": "\"एक चीज़ = एक जगह\" — दोहराया कोड पुर्ज़े में समेटो (ACS का अपना नियम, कोड में!)",
+     "u": "/courses/hi/first-code/pl0-190-ek-cheez-ek-jagah-dohraya-code-purze-me-sameto.html"
+    },
+    {
+     "n": "191",
+     "t": "पुर्ज़ों से साफ़ प्रोग्राम — बड़ा काम, छोटे हिस्से (भाग-अ की टुकड़े-सोच की वापसी)",
+     "u": "/courses/hi/first-code/pl0-191-purzon-se-saaf-program-bada-kaam-chhote-hisse.html"
+    },
+    {
+     "n": "192",
+     "t": "टूटा कोड ठीक करो-13 — बिन बुलाया पुर्ज़ा, भटका return",
+     "u": "/courses/hi/first-code/pl0-192-toota-code-theek-karo-13-bin-bulaya-bhatka-return.html"
+    },
+    {
+     "n": "193",
+     "t": "🛠 बनाओ — हिसाब-पुर्ज़े (जोड़, पहाड़ा, नमस्ते — तीन पुर्ज़ों की अपनी पेटी)",
+     "u": "/courses/hi/first-code/pl0-193-banao-hisab-purze-teen-purzon-ki-apni-peti.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-23: 🛠 बड़ा प्रोजेक्ट — \"अंदाज़ा लगाओ\" खेल",
+   "lessons": [
+    {
+     "n": "194",
+     "t": "खेल का नक़्शा — काग़ज़ पर नियम व प्रवाह-चित्र",
+     "u": "/courses/hi/first-code/pl0-194-khel-ka-naksha-kagaz-par-niyam-pravah-chitra.html"
+    },
+    {
+     "n": "195",
+     "t": "random — कंप्यूटर मन में संख्या रखे",
+     "u": "/courses/hi/first-code/pl0-195-random-computer-man-me-sankhya-rakhe.html"
+    },
+    {
+     "n": "196",
+     "t": "खिलाड़ी से पूछो — input की वापसी",
+     "u": "/courses/hi/first-code/pl0-196-khiladi-se-poochho-input-ki-wapsi.html"
+    },
+    {
+     "n": "197",
+     "t": "ऊपर-नीचे का इशारा — if-elif-else",
+     "u": "/courses/hi/first-code/pl0-197-upar-neeche-ka-ishara-if-elif-else.html"
+    },
+    {
+     "n": "198",
+     "t": "बार-बार मौक़ा — while से खेल-चक्र",
+     "u": "/courses/hi/first-code/pl0-198-baar-baar-mauka-while-se-khel-chakra.html"
+    },
+    {
+     "n": "199",
+     "t": "कोशिशें गिनो — डिब्बे (variable) का हिसाब",
+     "u": "/courses/hi/first-code/pl0-199-koshishen-gino-dibbe-ka-hisab.html"
+    },
+    {
+     "n": "200",
+     "t": "खेल को पुर्ज़ों में बाँटो — function से सुथरा कोड",
+     "u": "/courses/hi/first-code/pl0-200-khel-ko-purzon-me-banto-function-se-suthra-code.html"
+    },
+    {
+     "n": "201",
+     "t": "जीत का जश्न + \"फिर खेलें?\" — और दोस्त से खिलवाओ (जोड़ी-जाँच)",
+     "u": "/courses/hi/first-code/pl0-201-jeet-ka-jashn-phir-khelein-jodi-jaanch.html"
+    },
+    {
+     "n": "202",
+     "t": "आख़िरी सफ़ाई — अपने कोड में टिप्पणी लिखो",
+     "u": "/courses/hi/first-code/pl0-202-aakhiri-safai-code-me-tippani-likho.html"
+    },
+    {
+     "n": "203",
+     "t": "शाबाशी-पाठ: तुम प्रोग्रामर (Programmer) बन गए — प्रमाणपत्र-द्वार की जानकारी",
+     "u": "/courses/hi/first-code/pl0-203-shabashi-tum-programmer-ban-gaye-pramanpatra-dwar.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-24: 12 भाषाओं का परिवार व कमाई-द्वार",
+   "lessons": [
+    {
+     "n": "204",
+     "t": "पीछे मुड़कर देखो — 23 अध्यायों का एक-पन्ना नक़्शा",
+     "u": "/courses/hi/first-code/pl0-204-peeche-mudkar-dekho-23-adhyayon-ka-naksha.html"
+    },
+    {
+     "n": "205",
+     "t": "12 कंप्यूटर-भाषाओं का परिवार — कौन किस काम की",
+     "u": "/courses/hi/first-code/pl0-205-12-computer-bhashaon-ka-parivar-kaun-kis-kaam-ki.html"
+    },
+    {
+     "n": "206",
+     "t": "पाइथन आगे — ए॰आई॰ (AI), डेटा (Data), स्वचालन की राह",
+     "u": "/courses/hi/first-code/pl0-206-python-aage-ai-data-swachalan-ki-raah.html"
+    },
+    {
+     "n": "207",
+     "t": "जावास्क्रिप्ट (JavaScript) — पन्नों में जान डालना (HTML का अगला कदम)",
+     "u": "/courses/hi/first-code/pl0-207-javascript-pannon-me-jaan-dalna.html"
+    },
+    {
+     "n": "208",
+     "t": "स्क्रैच (Scratch) — छोटे भाई-बहन को सिखाओ (ऐप-रास्ता)",
+     "u": "/courses/hi/first-code/pl0-208-scratch-chhote-bhai-behan-ko-sikhao.html"
+    },
+    {
+     "n": "209",
+     "t": "एसक्यूएल (SQL) — दुकानों-बैंकों का हिसाब-घर",
+     "u": "/courses/hi/first-code/pl0-209-sql-dukanon-bankon-ka-hisab-ghar.html"
+    },
+    {
+     "n": "210",
+     "t": "एक्सेल (Excel)-सूत्र — दफ़्तर की रोज़ी",
+     "u": "/courses/hi/first-code/pl0-210-excel-sutra-daftar-ki-rozi.html"
+    },
+    {
+     "n": "211",
+     "t": "सी (C) — मशीन के अंदर की दुनिया (आई॰ओ॰टी॰/IoT, ड्रोन/Drone)",
+     "u": "/courses/hi/first-code/pl0-211-c-machine-ke-andar-ki-duniya-iot-drone.html"
+    },
+    {
+     "n": "212",
+     "t": "कोटलिन (Kotlin)/जावा (Java) — ऐप बनाने वाले",
+     "u": "/courses/hi/first-code/pl0-212-kotlin-java-app-banane-wale.html"
+    },
+    {
+     "n": "213",
+     "t": "ए॰आई॰ से काम लेना — प्रॉम्प्ट (Prompt) लिखने का हुनर (भाषा नहीं, हुनर)",
+     "u": "/courses/hi/first-code/pl0-213-ai-se-kaam-lena-prompt-likhne-ka-hunar.html"
+    },
+    {
+     "n": "214",
+     "t": "मुफ़्त सीखने के विश्व-घाट — आधिकारिक कड़ियाँ",
+     "u": "/courses/hi/first-code/pl0-214-muft-seekhne-ke-vishwa-ghat-adhikarik-kadiyan.html"
+    },
+    {
+     "n": "215",
+     "t": "कमाई के 5 द्वार — नौकरी-पेड़ पर कोड-हुनर कहाँ बैठता है",
+     "u": "/courses/hi/first-code/pl0-215-kamai-ke-5-dwar-naukri-ped-par-code-hunar.html"
+    },
+    {
+     "n": "216",
+     "t": "अपने गाँव में पहला काम — पड़ोसी दुकान का पन्ना बनाओ (पहली-कमाई की सोच)",
+     "u": "/courses/hi/first-code/pl0-216-gaon-me-pehla-kaam-padosi-dukan-ka-panna.html"
+    },
+    {
+     "n": "217",
+     "t": "आगे का ACS-रास्ता — डी॰सी॰ए॰ (DCA) · AI डिजिटल मास्टर · प्रमाणपत्र-सीढ़ी",
+     "u": "/courses/hi/first-code/pl0-217-aage-ka-acs-rasta-dca-ai-digital-master.html"
+    },
+    {
+     "n": "218",
+     "t": "विदाई-पाठ: अपना लूर पहचानो — खगड़िया से विश्व तक",
+     "u": "/courses/hi/first-code/pl0-218-vidaai-apna-lur-pehchano-khagaria-se-vishva-tak.html"
+    }
+   ]
+  }
+ ]
+}

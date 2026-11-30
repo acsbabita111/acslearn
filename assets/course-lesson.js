@@ -4,6 +4,8 @@
    /assets/vqr-player.js + .css load (रोबोट के चुने ऊपर के 3 वीडियो)। बाक़ी कोर्सों पर शून्य असर।
    v1.8 · 25-Nov-2026 (Founder): उन्हीं पाठों पर /assets/course-toc.js + .css भी (laptop पर बाईं पाठ-सूची)।
    v1.9 · 30-Nov-2026 (Founder): "पहला कोड: पायथन" (first-code) के पाठों पर भी वीडियो-player (ऊपर के 4)।
+   v2.0 · 30-Nov-2026 (Founder, शाम): पायथन के पाठों पर laptop की बाईं पाठ-सूची भी, डिजिटल मित्र जैसी
+          (assets/course-toc.js v1.1 + assets/toc/SE025.json)।
    वहाँ बाईं पाठ-सूची नहीं (वह माँगी नहीं गई)। बाक़ी कोर्सों पर शून्य असर।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
@@ -433,7 +435,7 @@
     sc.src="/assets/vqr-player.js"; sc.defer=true;
     document.head.appendChild(sc);
     /* v1.8 (Founder, 25-Nov): laptop पर बाईं पाठ-सूची (course-toc.js; फ़ोन पर वह ख़ुद कुछ नहीं उतारती) */
-    if(!dmt) return;   /* v1.9: पाठ-सूची सिर्फ़ डिजिटल मित्र पर */
+    /* v2.0 (Founder, 30-Nov): पाठ-सूची पायथन (first-code) के पाठों पर भी (course-toc.js v1.1) */
     if(document.getElementById("ctocCss")) return;
     var l2=document.createElement("link");
     l2.id="ctocCss"; l2.rel="stylesheet"; l2.href="/assets/course-toc.css";
