@@ -1,5 +1,5 @@
 /* ============================================================
-   ACS course-toc.js v1.1 · 30-Nov-2026 (v1.0 · 25-Nov-2026)
+   ACS course-toc.js v1.2 · 30-Nov-2026 (v1.0 · 25-Nov-2026)
    laptop पर कोर्स के पाठ-पन्ने में बाईं ओर पूरी पाठ-सूची (Claude-पैनल जैसी)।
    Founder (25-Nov): "बाईं ओर सब खंड (chapter) दिखें; खंड छुएँ तो उसके सब पाठ;
    पाठ दाईं ओर।"
@@ -16,10 +16,16 @@
    v1.1 · 30-Nov-2026 (Founder: "पायथन में भी डिजिटल मित्र जैसी"): दूसरा कोर्स "पहला कोड: पायथन"
    (/courses/hi/first-code/ → assets/toc/SE025.json)। data में unit/units ("हिस्सा"/"हिस्से") हों तो
    पट्टी वही शब्द लिखे ("24 हिस्से · 218 पाठ"); न हों तो पहले जैसा "खंड"। बाक़ी व्यवहार वही।
+   v1.2 · 30-Nov-2026 (Founder: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"): छह और कोर्स — ई-कॉमर्स, वेल्डिंग,
+   टू-व्हीलर, मशरूम, चार-पहिया चालक, DCA (assets/toc/SE009, SE021, SE022, SE023, SE024, PJ016)।
+   लंबा नाम अब शब्द के बीच से नहीं कटता: आख़िरी पूरे शब्द तक, फिर "…"। बाक़ी व्यवहार वही।
    ============================================================ */
 (function () {
   "use strict";
-  var MAP = { "/courses/hi/digital-mitra-basic/": "/assets/toc/SE026.json", "/courses/hi/first-code/": "/assets/toc/SE025.json" };
+  var MAP = { "/courses/hi/digital-mitra-basic/": "/assets/toc/SE026.json", "/courses/hi/first-code/": "/assets/toc/SE025.json",
+              "/courses/hi/digital/ecom/": "/assets/toc/SE009.json", "/courses/hi/welding/": "/assets/toc/SE021.json",
+              "/courses/hi/two-wheeler/": "/assets/toc/SE022.json", "/courses/hi/mushroom-cultivation-marketing/": "/assets/toc/SE023.json",
+              "/courses/hi/four-wheeler-driver/": "/assets/toc/SE024.json", "/courses/hi/digital/dca/": "/assets/toc/PJ016.json" };
   var MIN = "(min-width: 1024px)";
   var K_HIDE = "acsTocHide", K_PROG = "acs_learn_progress";
   var path = location.pathname, home = path.slice(0, path.lastIndexOf("/") + 1), src = MAP[home];
@@ -29,6 +35,13 @@
   if (!main || !main.parentNode) return;
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  /* v1.2: लंबा नाम आख़िरी पूरे शब्द तक, फिर "…" (शब्द के बीच से कभी नहीं) */
+  function cut(s, max) {
+    if (s.length <= max) return s;
+    var t = s.slice(0, max - 1), sp = t.lastIndexOf(" ");
+    if (sp > max / 2) t = t.slice(0, sp);
+    return t.replace(/[\s·:,;—-]+$/, "") + "…";
+  }
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } return null; }
 
   var mq = window.matchMedia(MIN), state = 0;     /* 0 नहीं, 1 उतर रहा, 2 बना, 3 छोड़ा */
@@ -65,10 +78,10 @@
         if (!l || typeof l.n !== "string" || typeof l.t !== "string" || typeof l.u !== "string") return null;
         if (l.u.indexOf(home) !== 0 || !/^[\/a-z0-9.-]+\.html$/.test(l.u)) return null;
         if (l.u === path) found = true;
-        ls.push({ n: l.n.slice(0, 8), t: l.t.slice(0, 140), u: l.u });
+        ls.push({ n: l.n.slice(0, 8), t: cut(l.t, 140), u: l.u });
       }
       total += ls.length;
-      out.push({ name: c.name.slice(0, 80), lessons: ls });
+      out.push({ name: cut(c.name, 80), lessons: ls });
     }
     if (!found || total > 2000) return null;
     function word(w, d) { return typeof w === "string" && w.length > 0 && w.length <= 12 ? w : d; }

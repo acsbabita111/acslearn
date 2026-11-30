@@ -1,0 +1,1761 @@
+{
+ "course_id": "SE009",
+ "made_by": "build_course_toc.js v1.2",
+ "title": "ACS ई-कॉमर्स मास्टरी",
+ "intro": "/courses/hi/digital/ecom/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 326,
+ "chapters": [
+  {
+   "name": "खंड-1: Commerce की नींव — कौन बेचे, कहाँ बेचे, किस मॉडल से",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "ऑनलाइन बिक्री क्या है — गाँव की दुकान से देश के ग्राहक तक",
+     "u": "/courses/hi/digital/ecom/ecm-001-nalain-bikri-kya-hai-ganv-ki-dukan-se-desh-ke-grahak.html"
+    },
+    {
+     "n": "2",
+     "t": "ख़रीदार अब AI से कैसे ढूँढता है — खोज बनाम बातचीत-खोज",
+     "u": "/courses/hi/digital/ecom/ecm-002-khaaridar-ab-ai-se-kaise-dhundhata-hai-khoj-banam-ba.html"
+    },
+    {
+     "n": "3",
+     "t": "बारह द्वार — कौन-सा मंच किस सामान और किस जगह के लिए",
+     "u": "/courses/hi/digital/ecom/ecm-003-barah-dvar-kaun-sa-mnch-kis-saman-aur-kis-jagah-ke-l.html"
+    },
+    {
+     "n": "4",
+     "t": "तीन व्यापार-मॉडल — अपना माल · ग्राहक का माल · बिना-माल सेवा",
+     "u": "/courses/hi/digital/ecom/ecm-004-tin-vyapar-m-dal-apana-mal-grahak-ka-mal-bina-mal-se.html"
+    },
+    {
+     "n": "5",
+     "t": "ख़ुद-सेलर बनाम सेवा-सहायक — दो रास्ते, एक किताब; अपना रास्ता चुनो",
+     "u": "/courses/hi/digital/ecom/ecm-005-khaud-selar-banam-seva-sahayak-do-raste-ek-kitab-apa.html"
+    },
+    {
+     "n": "6",
+     "t": "कमाई-सीढ़ी r1-r6 व 5 योग्यता-स्तर — मुझे पहले कितने पाठ चाहिए",
+     "u": "/courses/hi/digital/ecom/ecm-006-kamaee-sidhai-r1-r6-v-5-yogyata-star-mujhe-pahale-ki.html"
+    },
+    {
+     "n": "7",
+     "t": "ढाँचा वही, नाम बदले — कोई भी नया मंच 9 कदम में",
+     "u": "/courses/hi/digital/ecom/ecm-007-dhancha-vahi-nam-badale-koee-bhi-naya-mnch-9-kadam-m.html"
+    },
+    {
+     "n": "8",
+     "t": "यह कोर्स मैनुअल की तरह — काम-कार्ड, मूल-कोर्स-कड़ी, जाँच-तारीख़, स्थिति-टैग",
+     "u": "/courses/hi/digital/ecom/ecm-008-yah-kors-mainual-ki-tarah-kam-kard-mul-kors-kadai-ja.html"
+    },
+    {
+     "n": "9",
+     "t": "दस्तावेज़-तैयारी — PAN, GST या छूट, बैंक, FSSAI, पता-प्रमाण",
+     "u": "/courses/hi/digital/ecom/ecm-009-dastaveja-taiyari-pan-gst-ya-chhut-baink-fssai-pata.html"
+    },
+    {
+     "n": "10",
+     "t": "नाबालिग, अभिभावक और सुरक्षा के पक्के नियम",
+     "u": "/courses/hi/digital/ecom/ecm-010-nabalig-abhibhavak-aur-suraksha-ke-pakke-niyam.html"
+    },
+    {
+     "n": "11",
+     "t": "अपने इलाके का उत्पाद-सर्वे — 20 उत्पाद, कौन ऑनलाइन-योग्य",
+     "u": "/courses/hi/digital/ecom/ecm-011-apane-ilake-ka-utpad-sarve-20-utpad-kaun-nalain-yogy.html"
+    },
+    {
+     "n": "12",
+     "t": "खंड-1 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-012-khnd-1-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: उत्पाद, फ़ोटो, सामग्री व Product-Data — AI-कारख़ाना",
+   "lessons": [
+    {
+     "n": "13",
+     "t": "ऑनलाइन-योग्य उत्पाद — हरा, पीला, लाल श्रेणी",
+     "u": "/courses/hi/digital/ecom/ecm-013-nalain-yogy-utpad-hara-pila-lal-shreni.html"
+    },
+    {
+     "n": "14",
+     "t": "प्रतिबंधित व जोखिम वाले उत्पाद — जो कभी नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-014-pratibndhit-v-jokhim-vale-utpad-jo-kabhi-nahin.html"
+    },
+    {
+     "n": "15",
+     "t": "दुकानदार से सहमति व उत्पाद-जानकारी फ़ॉर्म",
+     "u": "/courses/hi/digital/ecom/ecm-015-dukanadar-se-sahamati-v-utpad-janakari-pha-rm.html"
+    },
+    {
+     "n": "16",
+     "t": "मोबाइल से उत्पाद-फ़ोटो — पाँच कोण, सफ़ेद पृष्ठभूमि, रोशनी",
+     "u": "/courses/hi/digital/ecom/ecm-016-mobail-se-utpad-phaoto-panch-kon-saphaed-prishthabhu.html"
+    },
+    {
+     "n": "17",
+     "t": "AI से पृष्ठभूमि हटाना व फ़ोटो साफ़ करना",
+     "u": "/courses/hi/digital/ecom/ecm-017-ai-se-prishthabhumi-hatana-v-phaoto-sapha-karana.html"
+    },
+    {
+     "n": "18",
+     "t": "AI से lifestyle व infographic चित्र — मर्यादा व disclosure",
+     "u": "/courses/hi/digital/ecom/ecm-018-ai-se-lifestyle-v-infographic-chitr-maryada-v-disclo.html"
+    },
+    {
+     "n": "19",
+     "t": "मंच-वार फ़ोटो-मानक — आकार, अनुपात, वज़न (KB)",
+     "u": "/courses/hi/digital/ecom/ecm-019-mnch-var-phaoto-manak-aakar-anupat-vajaan-kb.html"
+    },
+    {
+     "n": "20",
+     "t": "एक फ़ोटो से पूरी लिस्टिंग — AI से शीर्षक, बुलेट, विवरण",
+     "u": "/courses/hi/digital/ecom/ecm-020-ek-phaoto-se-puri-listing-ai-se-shirshak-bulet-vivar.html"
+    },
+    {
+     "n": "21",
+     "t": "एक सामग्री, तीन ढंग — Amazon/Flipkart/Meesho-रूप (Skill→Platform अमल)",
+     "u": "/courses/hi/digital/ecom/ecm-021-ek-samagri-tin-dhng-amazon-flipkart-meesho-rup-skill.html"
+    },
+    {
+     "n": "22",
+     "t": "AI-ख़रीदार के लिए लिखना — प्राकृतिक भाषा, प्रश्न-उत्तर शैली",
+     "u": "/courses/hi/digital/ecom/ecm-022-ai-khaaridar-ke-lie-likhana-prakritik-bhasha-prashn.html"
+    },
+    {
+     "n": "23",
+     "t": "कीवर्ड बनाम बोली — \"बच्चों की ड्रेस\" कैसे खोजा जाता है",
+     "u": "/courses/hi/digital/ecom/ecm-023-kivard-banam-boli-bachchon-ki-dres-kaise-khoja-jata.html"
+    },
+    {
+     "n": "24",
+     "t": "HSN और GST-दर — AI-सुझाव लो, आधिकारिक सूची से मिलाओ",
+     "u": "/courses/hi/digital/ecom/ecm-024-hsn-aur-gst-dar-ai-sujhav-lo-aadhikarik-suchi-se-mil.html"
+    },
+    {
+     "n": "25",
+     "t": "Product Data Feed — मशीन-पठनीय कैटलॉग (agentic-commerce की नींव)",
+     "u": "/courses/hi/digital/ecom/ecm-025-product-data-feed-mashin-pathaniy-kaital-g-agentic-c.html"
+    },
+    {
+     "n": "26",
+     "t": "मास्टर उत्पाद-शीट (Excel) — एक स्रोत, हर मंच का रूप",
+     "u": "/courses/hi/digital/ecom/ecm-026-mastar-utpad-shit-excel-ek-srot-har-mnch-ka-rup.html"
+    },
+    {
+     "n": "27",
+     "t": "bulk-लिस्टिंग की तैयारी — 50 उत्पाद एक शीट से",
+     "u": "/courses/hi/digital/ecom/ecm-027-bulk-listing-ki-taiyari-50-utpad-ek-shit-se.html"
+    },
+    {
+     "n": "28",
+     "t": "AI reality-check — गढ़ा दाम, झूठा गुण, ग़लत आकार पकड़ना",
+     "u": "/courses/hi/digital/ecom/ecm-028-ai-reality-check-gadhaa-dam-jhutha-gun-gaalat-aakar.html"
+    },
+    {
+     "n": "29",
+     "t": "★ Decision Lab — यह उत्पाद ऑनलाइन-योग्य है या नहीं, 10 उत्पादों पर फ़ैसला",
+     "u": "/courses/hi/digital/ecom/ecm-029-decision-lab-yah-utpad-nalain-yogy-hai-ya-nahin-10-u.html"
+    },
+    {
+     "n": "30",
+     "t": "खंड-2 दोहराव — औज़ार-सूची (छह-सवाल छलनी) व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-030-khnd-2-doharav-aujaar-suchi-chhah-saval-chhalani-v-a.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: WhatsApp Business ऐप — दुकान की नींव",
+   "lessons": [
+    {
+     "n": "31",
+     "t": "WhatsApp, Business ऐप, Platform/API — तीन रूप, कौन किसके लिए",
+     "u": "/courses/hi/digital/ecom/ecm-031-whatsapp-business-aip-platform-api-tin-rup-kaun-kisa.html"
+    },
+    {
+     "n": "32",
+     "t": "Business प्रोफ़ाइल — नाम, पता, समय, वर्ग, विवरण",
+     "u": "/courses/hi/digital/ecom/ecm-032-business-prophaail-nam-pata-samay-varg-vivaran.html"
+    },
+    {
+     "n": "33",
+     "t": "कैटलॉग बनाना — फ़ोटो, दाम, विवरण, कोड",
+     "u": "/courses/hi/digital/ecom/ecm-033-kaital-g-banana-phaoto-dam-vivaran-kod.html"
+    },
+    {
+     "n": "34",
+     "t": "Collections — कैटलॉग को समूहों में सजाना",
+     "u": "/courses/hi/digital/ecom/ecm-034-collections-kaital-g-ko-samuhon-men-sajana.html"
+    },
+    {
+     "n": "35",
+     "t": "कैटलॉग-कड़ी और QR — दुकान, पोस्टर, Status पर",
+     "u": "/courses/hi/digital/ecom/ecm-035-kaital-g-kadai-aur-qr-dukan-postar-status-par.html"
+    },
+    {
+     "n": "36",
+     "t": "Quick-reply, Greeting, Away-message",
+     "u": "/courses/hi/digital/ecom/ecm-036-quick-reply-greeting-away-message.html"
+    },
+    {
+     "n": "37",
+     "t": "Labels से ग्राहक-सूची व ऑर्डर-क्रम",
+     "u": "/courses/hi/digital/ecom/ecm-037-labels-se-grahak-suchi-v-rdar-kram.html"
+    },
+    {
+     "n": "38",
+     "t": "Broadcast व Community — सहमति और सीमा",
+     "u": "/courses/hi/digital/ecom/ecm-038-broadcast-v-community-sahamati-aur-sima.html"
+    },
+    {
+     "n": "39",
+     "t": "WhatsApp Channels — दुकान की सार्वजनिक सूचना-पट्टी",
+     "u": "/courses/hi/digital/ecom/ecm-039-whatsapp-channels-dukan-ki-sarvajanik-suchana-patti.html"
+    },
+    {
+     "n": "40",
+     "t": "Cart व ऑर्डर-संदेश — ग्राहक कैसे मँगाए",
+     "u": "/courses/hi/digital/ecom/ecm-040-cart-v-rdar-sndesh-grahak-kaise-mngae.html"
+    },
+    {
+     "n": "41",
+     "t": "चैट में पैसा — WhatsApp Pay बनाम UPI-कड़ी",
+     "u": "/courses/hi/digital/ecom/ecm-041-chait-men-paisa-whatsapp-pay-banam-upi-kadai.html"
+    },
+    {
+     "n": "42",
+     "t": "Meta Verified — क्या मिलता, कब लेना, कब नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-042-meta-verified-kya-milata-kab-lena-kab-nahin.html"
+    },
+    {
+     "n": "43",
+     "t": "दस उपकरण/सहायक — दुकान की टीम एक नंबर पर",
+     "u": "/courses/hi/digital/ecom/ecm-043-das-upakaran-sahayak-dukan-ki-tim-ek-nnbar-par.html"
+    },
+    {
+     "n": "44",
+     "t": "बिज़नेस-नंबर से voice-call और call-permission",
+     "u": "/courses/hi/digital/ecom/ecm-044-bijaanes-nnbar-se-voice-call-aur-call-permission.html"
+    },
+    {
+     "n": "45",
+     "t": "WhatsApp-Web पर दुकान-काम, नीति व खाता-बचाव (spam/ban)",
+     "u": "/courses/hi/digital/ecom/ecm-045-whatsapp-web-par-dukan-kam-niti-v-khata-bachav-spam.html"
+    },
+    {
+     "n": "46",
+     "t": "★ Decision Lab — कौन-सा उत्पाद WhatsApp पर बेहतर बिकेगा, कौन-सा मार्केटप्लेस पर",
+     "u": "/courses/hi/digital/ecom/ecm-046-decision-lab-kaun-sa-utpad-whatsapp-par-behatar-bike.html"
+    },
+    {
+     "n": "47",
+     "t": "खंड-3 दोहराव — दुकान का WhatsApp काम-कार्ड व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-047-khnd-3-doharav-dukan-ka-whatsapp-kam-kard-v-abhyas-p.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: WhatsApp Business AI व Meta Business Agent — 24×7 दुकानदार",
+   "lessons": [
+    {
+     "n": "48",
+     "t": "Business AI क्या है — भारत में, सब भाषाओं में, बिना कोड",
+     "u": "/courses/hi/digital/ecom/ecm-048-business-ai-kya-hai-bharat-men-sab-bhashaon-men-bina.html"
+    },
+    {
+     "n": "49",
+     "t": "पात्रता व चालू करना — कदम-दर-कदम",
+     "u": "/courses/hi/digital/ecom/ecm-049-patrata-v-chalu-karana-kadam-dar-kadam.html"
+    },
+    {
+     "n": "50",
+     "t": "AI को सिखाना — कैटलॉग, दस्तावेज़, प्रोफ़ाइल, FAQ",
+     "u": "/courses/hi/digital/ecom/ecm-050-ai-ko-sikhana-kaital-g-dastaveja-prophaail-faq.html"
+    },
+    {
+     "n": "51",
+     "t": "सुर और सीमा — AI क्या बोले, क्या कभी न बोले",
+     "u": "/courses/hi/digital/ecom/ecm-051-sur-aur-sima-ai-kya-bole-kya-kabhi-n-bole.html"
+    },
+    {
+     "n": "52",
+     "t": "लीड पकड़ना व अपॉइंटमेंट",
+     "u": "/courses/hi/digital/ecom/ecm-052-lid-pakadaana-v-ap-intament.html"
+    },
+    {
+     "n": "53",
+     "t": "चैट-भीतर UPI-भुगतान — जैसे-जैसे आए, कैसे बरतें",
+     "u": "/courses/hi/digital/ecom/ecm-053-chait-bhitar-upi-bhugatan-jaise-jaise-aae-kaise-bara.html"
+    },
+    {
+     "n": "54",
+     "t": "मानव-हस्तक्षेप — कब बीच में आना, कैसे बंद करना",
+     "u": "/courses/hi/digital/ecom/ecm-054-manav-hastakshep-kab-bich-men-aana-kaise-bnd-karana.html"
+    },
+    {
+     "n": "55",
+     "t": "सुबह-सार व insights — रात की चैट सुबह पढ़ना",
+     "u": "/courses/hi/digital/ecom/ecm-055-subah-sar-v-insights-rat-ki-chait-subah-padhaana.html"
+    },
+    {
+     "n": "56",
+     "t": "AI-जवाबों की जाँच-आदत — गढ़ा दाम, झूठा वादा रोकना",
+     "u": "/courses/hi/digital/ecom/ecm-056-ai-javabon-ki-janch-aadat-gadhaa-dam-jhutha-vada-rok.html"
+    },
+    {
+     "n": "57",
+     "t": "Instagram DM में Business Agent",
+     "u": "/courses/hi/digital/ecom/ecm-057-instagram-dm-men-business-agent.html"
+    },
+    {
+     "n": "58",
+     "t": "मुफ़्त बनाम Premium — दाम बदले तो फ़ैसला; ग्राहक-निजता (DPDP)",
+     "u": "/courses/hi/digital/ecom/ecm-058-muphat-banam-premium-dam-badale-to-phaaisala-grahak.html"
+    },
+    {
+     "n": "59",
+     "t": "AI-सहायक का मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-059-ai-sahayak-ka-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "60",
+     "t": "खंड-4 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-060-khnd-4-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-5: पैसा, कर व Unit-economics — सेलर का गणित",
+   "lessons": [
+    {
+     "n": "61",
+     "t": "UPI, QR, भुगतान-कड़ी — दुकान का पैसा कैसे आए",
+     "u": "/courses/hi/digital/ecom/ecm-061-upi-qr-bhugatan-kadai-dukan-ka-paisa-kaise-aae.html"
+    },
+    {
+     "n": "62",
+     "t": "Business-भुगतान ऐप — Razorpay/PhonePe/Paytm business, soundbox, payment-link का फ़र्क़",
+     "u": "/courses/hi/digital/ecom/ecm-062-business-bhugatan-aip-razorpay-phonepe-paytm-busines.html"
+    },
+    {
+     "n": "63",
+     "t": "GST पंजीकरण बनाम छूट-श्रेणी — किसे चाहिए, किसे नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-063-gst-pnjikaran-banam-chhut-shreni-kise-chahie-kise-na.html"
+    },
+    {
+     "n": "64",
+     "t": "MRP, Legal Metrology व लेबल-नियम",
+     "u": "/courses/hi/digital/ecom/ecm-064-mrp-legal-metrology-v-lebal-niyam.html"
+    },
+    {
+     "n": "65",
+     "t": "बिल-साँचा व e-invoice की समझ",
+     "u": "/courses/hi/digital/ecom/ecm-065-bil-sancha-v-e-invoice-ki-samajh.html"
+    },
+    {
+     "n": "66",
+     "t": "मंच का भुगतान-चक्र व settlement पढ़ना",
+     "u": "/courses/hi/digital/ecom/ecm-066-mnch-ka-bhugatan-chakr-v-settlement-padhaana.html"
+    },
+    {
+     "n": "67",
+     "t": "Unit-economics सूत्र — बिक्री-मूल्य से Contribution Margin तक",
+     "u": "/courses/hi/digital/ecom/ecm-067-unit-economics-sutr-bikri-muly-se-contribution-margi.html"
+    },
+    {
+     "n": "68",
+     "t": "हर मंच का calculator — कमीशन, शुल्क, भुगतान-शुल्क, विज्ञापन",
+     "u": "/courses/hi/digital/ecom/ecm-068-har-mnch-ka-calculator-kamishan-shulk-bhugatan-shulk.html"
+    },
+    {
+     "n": "69",
+     "t": "रिटर्न व RTO का हिसाब — कहाँ पैसा डूबता है",
+     "u": "/courses/hi/digital/ecom/ecm-069-ritarn-v-rto-ka-hisab-kahan-paisa-dubata-hai.html"
+    },
+    {
+     "n": "70",
+     "t": "COD-धोखा व नक़ली-ऑर्डर — पहचान व बचाव",
+     "u": "/courses/hi/digital/ecom/ecm-070-cod-dhokha-v-nakaali-rdar-pahachan-v-bachav.html"
+    },
+    {
+     "n": "71",
+     "t": "सेलर-योजनाएँ — Udyam-लाभ, PM-Vishwakarma, MSME-सहारे",
+     "u": "/courses/hi/digital/ecom/ecm-071-selar-yojanaen-udyam-labh-pm-vishwakarma-msme-sahare.html"
+    },
+    {
+     "n": "72",
+     "t": "★ Decision Lab — ₹500 का उत्पाद: Amazon, Meesho, WhatsApp या अपनी दुकान?",
+     "u": "/courses/hi/digital/ecom/ecm-072-decision-lab-500-ka-utpad-amazon-meesho-whatsapp-ya.html"
+    },
+    {
+     "n": "73",
+     "t": "खंड-5 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-073-khnd-5-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-6: WhatsApp Platform/API, Flows व स्वचालन — बढ़ती दुकान",
+   "lessons": [
+    {
+     "n": "74",
+     "t": "ऐप से Platform/API कब जाएँ — 8 फ़ैसला-कारक",
+     "u": "/courses/hi/digital/ecom/ecm-074-aip-se-platform-api-kab-jaen-8-phaaisala-karak.html"
+    },
+    {
+     "n": "75",
+     "t": "BSP चुनना — छह सवाल, दाम, भारतीय विकल्प",
+     "u": "/courses/hi/digital/ecom/ecm-075-bsp-chunana-chhah-saval-dam-bharatiy-vikalp.html"
+    },
+    {
+     "n": "76",
+     "t": "Cloud API व coexistence — ऐप और API साथ-साथ",
+     "u": "/courses/hi/digital/ecom/ecm-076-cloud-api-v-coexistence-aip-aur-api-sath-sath.html"
+    },
+    {
+     "n": "77",
+     "t": "template-संदेश — marketing/utility/authentication; 24-घंटे खिड़की",
+     "u": "/courses/hi/digital/ecom/ecm-077-template-sndesh-marketing-utility-authentication-24.html"
+    },
+    {
+     "n": "78",
+     "t": "प्रति-संदेश दाम व महीने का हिसाब",
+     "u": "/courses/hi/digital/ecom/ecm-078-prati-sndesh-dam-v-mahine-ka-hisab.html"
+    },
+    {
+     "n": "79",
+     "t": "chatbot-flow — FAQ, order-track, cart-recovery बिना कोड",
+     "u": "/courses/hi/digital/ecom/ecm-079-chatbot-flow-faq-order-track-cart-recovery-bina-kod.html"
+    },
+    {
+     "n": "80",
+     "t": "WhatsApp Flows — चैट-भीतर फ़ॉर्म, बुकिंग, पता-संग्रह",
+     "u": "/courses/hi/digital/ecom/ecm-080-whatsapp-flows-chait-bhitar-pha-rm-buking-pata-sngra.html"
+    },
+    {
+     "n": "81",
+     "t": "carousel, webview व चैट-भीतर भुगतान",
+     "u": "/courses/hi/digital/ecom/ecm-081-carousel-webview-v-chait-bhitar-bhugatan.html"
+    },
+    {
+     "n": "82",
+     "t": "Click-to-WhatsApp विज्ञापन से लीड और attribution",
+     "u": "/courses/hi/digital/ecom/ecm-082-click-to-whatsapp-vijnapan-se-lid-aur-attribution.html"
+    },
+    {
+     "n": "83",
+     "t": "opt-in नियम, spam-रोक व ban-बचाव",
+     "u": "/courses/hi/digital/ecom/ecm-083-opt-in-niyam-spam-rok-v-ban-bachav.html"
+    },
+    {
+     "n": "84",
+     "t": "API का मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-084-api-ka-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "85",
+     "t": "खंड-6 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-085-khnd-6-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-7: Meta Shops, Instagram व Facebook — कैटलॉग से बिक्री",
+   "lessons": [
+    {
+     "n": "86",
+     "t": "Business Suite, Page, Instagram Pro — एक घर",
+     "u": "/courses/hi/digital/ecom/ecm-086-business-suite-page-instagram-pro-ek-ghar.html"
+    },
+    {
+     "n": "87",
+     "t": "Commerce Manager कैटलॉग — एक कैटलॉग, तीन जगह",
+     "u": "/courses/hi/digital/ecom/ecm-087-commerce-manager-kaital-g-ek-kaital-g-tin-jagah.html"
+    },
+    {
+     "n": "88",
+     "t": "Shop बनाना व checkout-विकल्प — भारत में क्या चलता",
+     "u": "/courses/hi/digital/ecom/ecm-088-shop-banana-v-checkout-vikalp-bharat-men-kya-chalata.html"
+    },
+    {
+     "n": "89",
+     "t": "Facebook Marketplace — मुफ़्त स्थानीय बिक्री",
+     "u": "/courses/hi/digital/ecom/ecm-089-facebook-marketplace-muphat-sthaniy-bikri.html"
+    },
+    {
+     "n": "90",
+     "t": "Reels-पहले बिक्री — 30-सेकंड उत्पाद-वीडियो",
+     "u": "/courses/hi/digital/ecom/ecm-090-reels-pahale-bikri-30-seknd-utpad-vidiyo.html"
+    },
+    {
+     "n": "91",
+     "t": "Product-tag व Instagram DM बिक्री",
+     "u": "/courses/hi/digital/ecom/ecm-091-product-tag-v-instagram-dm-bikri.html"
+    },
+    {
+     "n": "92",
+     "t": "Instagram Broadcast Channel व Stories-offer",
+     "u": "/courses/hi/digital/ecom/ecm-092-instagram-broadcast-channel-v-stories-offer.html"
+    },
+    {
+     "n": "93",
+     "t": "Meta Ads मूल — उद्देश्य, बजट, दर्शक",
+     "u": "/courses/hi/digital/ecom/ecm-093-meta-ads-mul-uddeshy-bajat-darshak.html"
+    },
+    {
+     "n": "94",
+     "t": "Pixel और CAPI — नतीजा नापने की तैयारी",
+     "u": "/courses/hi/digital/ecom/ecm-094-pixel-aur-capi-natija-napane-ki-taiyari.html"
+    },
+    {
+     "n": "95",
+     "t": "Advantage+ — कब असरदार, कब पैसा बर्बाद",
+     "u": "/courses/hi/digital/ecom/ecm-095-advantage-kab-asaradar-kab-paisa-barbad.html"
+    },
+    {
+     "n": "96",
+     "t": "Click-to-WhatsApp व Catalog-ads",
+     "u": "/courses/hi/digital/ecom/ecm-096-click-to-whatsapp-v-catalog-ads.html"
+    },
+    {
+     "n": "97",
+     "t": "त्योहार-मूल्य-चक्र, COD/UPI-वर्ग, रचना-ताज़गी",
+     "u": "/courses/hi/digital/ecom/ecm-097-tyohar-muly-chakr-cod-upi-varg-rachana-tajaagi.html"
+    },
+    {
+     "n": "98",
+     "t": "AI से विज्ञापन-रचना — मसौदा AI, सच अपना, disclosure",
+     "u": "/courses/hi/digital/ecom/ecm-098-ai-se-vijnapan-rachana-masauda-ai-sach-apana-disclos.html"
+    },
+    {
+     "n": "99",
+     "t": "नतीजा पढ़ना — CPM, CPC, ROAS, लौटा ग्राहक",
+     "u": "/courses/hi/digital/ecom/ecm-099-natija-padhaana-cpm-cpc-roas-lauta-grahak.html"
+    },
+    {
+     "n": "100",
+     "t": "Meta नीति — अस्वीकृत विज्ञापन, नक़ली दावा, खाता-सुरक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-100-meta-niti-asvikrit-vijnapan-nakaali-dava-khata-surak.html"
+    },
+    {
+     "n": "101",
+     "t": "Meta का unit-economics — विज्ञापन-ख़र्च बनाम मार्जिन",
+     "u": "/courses/hi/digital/ecom/ecm-101-meta-ka-unit-economics-vijnapan-khaarch-banam-marjin.html"
+    },
+    {
+     "n": "102",
+     "t": "Meta मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-102-meta-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "103",
+     "t": "खंड-7 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-103-khnd-7-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-8: Google — Business Profile, Gemini, Merchant Center व Ads",
+   "lessons": [
+    {
+     "n": "104",
+     "t": "Business Profile पूरी करना — श्रेणी, गुण, सेवा, फ़ोटो",
+     "u": "/courses/hi/digital/ecom/ecm-104-business-profile-puri-karana-shreni-gun-seva-phaoto.html"
+    },
+    {
+     "n": "105",
+     "t": "Ask Maps — AI-खोज में दुकान कैसे आए",
+     "u": "/courses/hi/digital/ecom/ecm-105-ask-maps-ai-khoj-men-dukan-kaise-aae.html"
+    },
+    {
+     "n": "106",
+     "t": "Gemini से जुड़ाव — \"इस महीने धंधा कैसा रहा\"",
+     "u": "/courses/hi/digital/ecom/ecm-106-gemini-se-judaav-is-mahine-dhndha-kaisa-raha.html"
+    },
+    {
+     "n": "107",
+     "t": "Gemini से रिव्यू-जवाब मसौदा व समय-अपडेट",
+     "u": "/courses/hi/digital/ecom/ecm-107-gemini-se-rivyu-javab-masauda-v-samay-apadet.html"
+    },
+    {
+     "n": "108",
+     "t": "Merchant Center — मुफ़्त सूची व Product Data Feed यहाँ",
+     "u": "/courses/hi/digital/ecom/ecm-108-merchant-center-muphat-suchi-v-product-data-feed-yah.html"
+    },
+    {
+     "n": "109",
+     "t": "Conversational Attributes व structured-data — AI-agent के लिए",
+     "u": "/courses/hi/digital/ecom/ecm-109-conversational-attributes-v-structured-data-ai-agent.html"
+    },
+    {
+     "n": "110",
+     "t": "Google Ads मूल — Search व Shopping का पहला अभियान",
+     "u": "/courses/hi/digital/ecom/ecm-110-google-ads-mul-search-v-shopping-ka-pahala-abhiyan.html"
+    },
+    {
+     "n": "111",
+     "t": "Business Agent for Leads व Performance Max झलक",
+     "u": "/courses/hi/digital/ecom/ecm-111-business-agent-for-leads-v-performance-max-jhalak.html"
+    },
+    {
+     "n": "112",
+     "t": "YouTube Shorts व YouTube Shopping — वीडियो से खोज",
+     "u": "/courses/hi/digital/ecom/ecm-112-youtube-shorts-v-youtube-shopping-vidiyo-se-khoj.html"
+    },
+    {
+     "n": "113",
+     "t": "Local SEO 2026 व Universal Cart की तैयारी",
+     "u": "/courses/hi/digital/ecom/ecm-113-local-seo-2026-v-universal-cart-ki-taiyari.html"
+    },
+    {
+     "n": "114",
+     "t": "Google का unit-economics — Shopping-ads बनाम मुफ़्त सूची",
+     "u": "/courses/hi/digital/ecom/ecm-114-google-ka-unit-economics-shopping-ads-banam-muphat-s.html"
+    },
+    {
+     "n": "115",
+     "t": "★ Decision Lab — मुफ़्त खोज पहले या विज्ञापन, बजट ₹2,000 कहाँ लगे",
+     "u": "/courses/hi/digital/ecom/ecm-115-decision-lab-muphat-khoj-pahale-ya-vijnapan-bajat-2.html"
+    },
+    {
+     "n": "116",
+     "t": "Google मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-116-google-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "117",
+     "t": "खंड-8 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-117-khnd-8-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-9: Amazon.in — Seller Central मास्टरी",
+   "lessons": [
+    {
+     "n": "118",
+     "t": "Amazon पर बेचना — सेलर-प्रकार, शुल्क, कौन-सा सामान",
+     "u": "/courses/hi/digital/ecom/ecm-118-amazon-par-bechana-selar-prakar-shulk-kaun-sa-saman.html"
+    },
+    {
+     "n": "119",
+     "t": "खाता बनाना — दस्तावेज़, बैंक, GST, सत्यापन",
+     "u": "/courses/hi/digital/ecom/ecm-119-khata-banana-dastaveja-baink-gst-satyapan.html"
+    },
+    {
+     "n": "120",
+     "t": "बिना GST बेचना — छूट-श्रेणी व नियम",
+     "u": "/courses/hi/digital/ecom/ecm-120-bina-gst-bechana-chhut-shreni-v-niyam.html"
+    },
+    {
+     "n": "121",
+     "t": "Seller-app व Seller Central का नक़्शा",
+     "u": "/courses/hi/digital/ecom/ecm-121-seller-app-v-seller-central-ka-nakasha.html"
+    },
+    {
+     "n": "122",
+     "t": "लिस्टिंग-फ़ील्ड — शीर्षक, बुलेट, विवरण, वेरिएशन",
+     "u": "/courses/hi/digital/ecom/ecm-122-listing-phaild-shirshak-bulet-vivaran-verieshan.html"
+    },
+    {
+     "n": "123",
+     "t": "AI-लिस्टिंग-जनरेटर व Enhance My Listing",
+     "u": "/courses/hi/digital/ecom/ecm-123-ai-listing-janaretar-v-enhance-my-listing.html"
+    },
+    {
+     "n": "124",
+     "t": "Amazon का AI-ख़रीद-सहायक (Rufus/Alexa for Shopping) — AI-ख़रीदार आपका उत्पाद अलग देखता है",
+     "u": "/courses/hi/digital/ecom/ecm-124-amazon-ka-ai-khaarid-sahayak-rufus-alexa-for-shoppin.html"
+    },
+    {
+     "n": "125",
+     "t": "AI-ख़रीदार के लिए 8-12 प्रश्न-उत्तर व FAQ-शैली",
+     "u": "/courses/hi/digital/ecom/ecm-125-ai-khaaridar-ke-lie-8-12-prashn-uttar-v-faq-shaili.html"
+    },
+    {
+     "n": "126",
+     "t": "चित्र-OCR — फ़ोटो में लिखा AI पढ़ता है",
+     "u": "/courses/hi/digital/ecom/ecm-126-chitr-ocr-phaoto-men-likha-ai-padhaata-hai.html"
+    },
+    {
+     "n": "127",
+     "t": "A+ Content — कब, कैसे, क्या नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-127-a-content-kab-kaise-kya-nahin.html"
+    },
+    {
+     "n": "128",
+     "t": "मूल्य, Buy Box व repricing की समझ",
+     "u": "/courses/hi/digital/ecom/ecm-128-muly-buy-box-v-repricing-ki-samajh.html"
+    },
+    {
+     "n": "129",
+     "t": "कूपन, Lightning Deal, Prime Day — offer-औज़ार",
+     "u": "/courses/hi/digital/ecom/ecm-129-kupan-lightning-deal-prime-day-offer-aujaar.html"
+    },
+    {
+     "n": "130",
+     "t": "FBA, Easy-Ship, self-ship — तीन रास्ते, लागत",
+     "u": "/courses/hi/digital/ecom/ecm-130-fba-easy-ship-self-ship-tin-raste-lagat.html"
+    },
+    {
+     "n": "131",
+     "t": "Amazon तेज़-डिलीवरी (Now/Fresh) — पात्रता व स्थानीय उपलब्धता जाँच",
+     "u": "/courses/hi/digital/ecom/ecm-131-amazon-teja-dilivari-now-fresh-patrata-v-sthaniy-upa.html"
+    },
+    {
+     "n": "132",
+     "t": "Sponsored Products — पहला विज्ञापन, ACoS",
+     "u": "/courses/hi/digital/ecom/ecm-132-sponsored-products-pahala-vijnapan-acos.html"
+    },
+    {
+     "n": "133",
+     "t": "Sponsored Brands/Display झलक",
+     "u": "/courses/hi/digital/ecom/ecm-133-sponsored-brands-display-jhalak.html"
+    },
+    {
+     "n": "134",
+     "t": "Vine — पात्रता, उपलब्धता (भारत में सीमित), नीति-जागरूकता; रिव्यू की गारंटी नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-134-vine-patrata-upalabdhata-bharat-men-simit-niti-jagar.html"
+    },
+    {
+     "n": "135",
+     "t": "Seller Assistant व Dynamic Canvas — AI-पूर्वानुमान",
+     "u": "/courses/hi/digital/ecom/ecm-135-seller-assistant-v-dynamic-canvas-ai-purvanuman.html"
+    },
+    {
+     "n": "136",
+     "t": "खाता-स्वास्थ्य — ODR, देर-भेजना, रद्द-दर",
+     "u": "/courses/hi/digital/ecom/ecm-136-khata-svasthy-odr-der-bhejana-radd-dar.html"
+    },
+    {
+     "n": "137",
+     "t": "रिव्यू-नीति व Q&A प्रबंधन",
+     "u": "/courses/hi/digital/ecom/ecm-137-rivyu-niti-v-q-a-prabndhan.html"
+    },
+    {
+     "n": "138",
+     "t": "रिटर्न, A-to-Z दावा, नकारात्मक feedback",
+     "u": "/courses/hi/digital/ecom/ecm-138-ritarn-a-to-z-dava-nakaratmak-feedback.html"
+    },
+    {
+     "n": "139",
+     "t": "रिपोर्ट, settlement, GST/TCS मिलान",
+     "u": "/courses/hi/digital/ecom/ecm-139-riport-settlement-gst-tcs-milan.html"
+    },
+    {
+     "n": "140",
+     "t": "ब्रांड-रजिस्ट्री व Brand Analytics झलक",
+     "u": "/courses/hi/digital/ecom/ecm-140-brand-rajistri-v-brand-analytics-jhalak.html"
+    },
+    {
+     "n": "141",
+     "t": "आम अस्वीकृति व सुधार — लिस्टिंग-त्रुटि सूची",
+     "u": "/courses/hi/digital/ecom/ecm-141-aam-asvikriti-v-sudhar-listing-truti-suchi.html"
+    },
+    {
+     "n": "142",
+     "t": "सेवा-सहायक की सीमा — खाता ग्राहक का, OTP कभी नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-142-seva-sahayak-ki-sima-khata-grahak-ka-otp-kabhi-nahin.html"
+    },
+    {
+     "n": "143",
+     "t": "Amazon मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-143-amazon-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "144",
+     "t": "खंड-9 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-144-khnd-9-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-10: Flipkart व Shopsy — Seller Hub मास्टरी",
+   "lessons": [
+    {
+     "n": "145",
+     "t": "Flipkart पर बेचना — खाता, शुल्क, श्रेणी-पात्रता",
+     "u": "/courses/hi/digital/ecom/ecm-145-flipkart-par-bechana-khata-shulk-shreni-patrata.html"
+    },
+    {
+     "n": "146",
+     "t": "Seller Hub ऐप व हिंदी-dashboard",
+     "u": "/courses/hi/digital/ecom/ecm-146-seller-hub-aip-v-hindi-dashboard.html"
+    },
+    {
+     "n": "147",
+     "t": "लिस्टिंग-फ़ील्ड व कैटलॉग-गुणवत्ता स्कोर",
+     "u": "/courses/hi/digital/ecom/ecm-147-listing-phaild-v-kaital-g-gunavatta-skor.html"
+    },
+    {
+     "n": "148",
+     "t": "AI कैटलॉग-शूट व फ़ोटो-नियम",
+     "u": "/courses/hi/digital/ecom/ecm-148-ai-kaital-g-shut-v-phaoto-niyam.html"
+    },
+    {
+     "n": "149",
+     "t": "Flipkart की बातचीत-खोज (SLAP/बोली) के लिए शीर्षक-विवरण",
+     "u": "/courses/hi/digital/ecom/ecm-149-flipkart-ki-batachit-khoj-slap-boli-ke-lie-shirshak.html"
+    },
+    {
+     "n": "150",
+     "t": "मूल्य, offers व Big Billion Days-चक्र",
+     "u": "/courses/hi/digital/ecom/ecm-150-muly-offers-v-big-billion-days-chakr.html"
+    },
+    {
+     "n": "151",
+     "t": "Ekart, Smart-Fulfilment व fulfilment-विकल्प",
+     "u": "/courses/hi/digital/ecom/ecm-151-ekart-smart-fulfilment-v-fulfilment-vikalp.html"
+    },
+    {
+     "n": "152",
+     "t": "Flipkart Ads — प्रकार व पहला अभियान",
+     "u": "/courses/hi/digital/ecom/ecm-152-flipkart-ads-prakar-v-pahala-abhiyan.html"
+    },
+    {
+     "n": "153",
+     "t": "Shopsy — Flipkart का बजट-मंच, 0%-कमीशन का रास्ता",
+     "u": "/courses/hi/digital/ecom/ecm-153-shopsy-flipkart-ka-bajat-mnch-0-kamishan-ka-rasta.html"
+    },
+    {
+     "n": "154",
+     "t": "Flipkart Minutes — तेज़-डिलीवरी",
+     "u": "/courses/hi/digital/ecom/ecm-154-flipkart-minutes-teja-dilivari.html"
+    },
+    {
+     "n": "155",
+     "t": "रिटर्न, SPF व खाता-स्वास्थ्य",
+     "u": "/courses/hi/digital/ecom/ecm-155-ritarn-spf-v-khata-svasthy.html"
+    },
+    {
+     "n": "156",
+     "t": "Settlement व रिपोर्ट",
+     "u": "/courses/hi/digital/ecom/ecm-156-settlement-v-riport.html"
+    },
+    {
+     "n": "157",
+     "t": "Myntra/Ajio (fashion) — पात्रता व ब्रांड-मानक झलक",
+     "u": "/courses/hi/digital/ecom/ecm-157-myntra-ajio-fashion-patrata-v-brand-manak-jhalak.html"
+    },
+    {
+     "n": "158",
+     "t": "आम अस्वीकृति व सुधार",
+     "u": "/courses/hi/digital/ecom/ecm-158-aam-asvikriti-v-sudhar.html"
+    },
+    {
+     "n": "159",
+     "t": "Flipkart का unit-economics व सेवा-सहायक की भूमिका",
+     "u": "/courses/hi/digital/ecom/ecm-159-flipkart-ka-unit-economics-v-seva-sahayak-ki-bhumika.html"
+    },
+    {
+     "n": "160",
+     "t": "Flipkart मासिक रख-रखाव काम-कार्ड + पहला उत्पाद पूरा अभ्यास",
+     "u": "/courses/hi/digital/ecom/ecm-160-flipkart-masik-rakh-rakhav-kam-kard-pahala-utpad-pur.html"
+    },
+    {
+     "n": "161",
+     "t": "★ Decision Lab — Amazon बनाम Flipkart बनाम Shopsy, एक ही उत्पाद, तीन गणित",
+     "u": "/courses/hi/digital/ecom/ecm-161-decision-lab-amazon-banam-flipkart-banam-shopsy-ek-h.html"
+    },
+    {
+     "n": "162",
+     "t": "खंड-10 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-162-khnd-10-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-11: Meesho — बजट-मंच मास्टरी",
+   "lessons": [
+    {
+     "n": "163",
+     "t": "Meesho क्या — 0 कमीशन, 7-दिन भुगतान, अपनी logistics",
+     "u": "/courses/hi/digital/ecom/ecm-163-meesho-kya-0-kamishan-7-din-bhugatan-apani-logistics.html"
+    },
+    {
+     "n": "164",
+     "t": "Supplier-panel व खाता (GST/छूट-श्रेणी)",
+     "u": "/courses/hi/digital/ecom/ecm-164-supplier-panel-v-khata-gst-chhut-shreni.html"
+    },
+    {
+     "n": "165",
+     "t": "कैटलॉग व 1080×1080 फ़ोटो",
+     "u": "/courses/hi/digital/ecom/ecm-165-kaital-g-v-1080-1080-phaoto.html"
+    },
+    {
+     "n": "166",
+     "t": "AI-लिस्टिंग व इमेज-ऑप्टिमाइज़र",
+     "u": "/courses/hi/digital/ecom/ecm-166-ai-listing-v-imej-ptimaijaar.html"
+    },
+    {
+     "n": "167",
+     "t": "मूल्य-निर्धारण व शिपिंग-लागत बचत",
+     "u": "/courses/hi/digital/ecom/ecm-167-muly-nirdharan-v-shiping-lagat-bachat.html"
+    },
+    {
+     "n": "168",
+     "t": "Meesho Ads/Boost",
+     "u": "/courses/hi/digital/ecom/ecm-168-meesho-ads-boost.html"
+    },
+    {
+     "n": "169",
+     "t": "Meesho Mall व ब्रांड-रास्ता; reseller-मॉडल की समझ",
+     "u": "/courses/hi/digital/ecom/ecm-169-meesho-mall-v-brand-rasta-reseller-m-dal-ki-samajh.html"
+    },
+    {
+     "n": "170",
+     "t": "रिटर्न व RTO प्रबंधन (Valmo-logistics समेत)",
+     "u": "/courses/hi/digital/ecom/ecm-170-ritarn-v-rto-prabndhan-valmo-logistics-samet.html"
+    },
+    {
+     "n": "171",
+     "t": "गुणवत्ता-रेटिंग व खाता-बचाव",
+     "u": "/courses/hi/digital/ecom/ecm-171-gunavatta-reting-v-khata-bachav.html"
+    },
+    {
+     "n": "172",
+     "t": "Settlement व रिपोर्ट",
+     "u": "/courses/hi/digital/ecom/ecm-172-settlement-v-riport.html"
+    },
+    {
+     "n": "173",
+     "t": "fashion-श्रेणियों की चाल — साड़ी, कुर्ती, आभूषण",
+     "u": "/courses/hi/digital/ecom/ecm-173-fashion-shreniyon-ki-chal-sadai-kurti-aabhushan.html"
+    },
+    {
+     "n": "174",
+     "t": "आम अस्वीकृति व सुधार",
+     "u": "/courses/hi/digital/ecom/ecm-174-aam-asvikriti-v-sudhar.html"
+    },
+    {
+     "n": "175",
+     "t": "Meesho का unit-economics — 0-कमीशन का असली मतलब",
+     "u": "/courses/hi/digital/ecom/ecm-175-meesho-ka-unit-economics-0-kamishan-ka-asali-matalab.html"
+    },
+    {
+     "n": "176",
+     "t": "Meesho मासिक रख-रखाव काम-कार्ड + पहला उत्पाद पूरा अभ्यास",
+     "u": "/courses/hi/digital/ecom/ecm-176-meesho-masik-rakh-rakhav-kam-kard-pahala-utpad-pura.html"
+    },
+    {
+     "n": "177",
+     "t": "खंड-11 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-177-khnd-11-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-12: Quick-commerce — Blinkit, Zepto, Instamart, Amazon/Flipkart तेज़-डिलीवरी",
+   "lessons": [
+    {
+     "n": "178",
+     "t": "Quick-commerce क्या — 10-मिनट, dark-store, किसके लिए",
+     "u": "/courses/hi/digital/ecom/ecm-178-quick-commerce-kya-10-minat-dark-store-kisake-lie.html"
+    },
+    {
+     "n": "179",
+     "t": "कौन-सा सामान चलता — FMCG, खाद्य, स्थानीय निर्माता",
+     "u": "/courses/hi/digital/ecom/ecm-179-kaun-sa-saman-chalata-fmcg-khady-sthaniy-nirmata.html"
+    },
+    {
+     "n": "180",
+     "t": "onboarding-रास्ता — partnerships, 5-10 SKU, GST-FSSAI",
+     "u": "/courses/hi/digital/ecom/ecm-180-onboarding-rasta-partnerships-5-10-sku-gst-fssai.html"
+    },
+    {
+     "n": "181",
+     "t": "seller-led बनाम PO-model",
+     "u": "/courses/hi/digital/ecom/ecm-181-seller-led-banam-po-model.html"
+    },
+    {
+     "n": "182",
+     "t": "packaging व FSSAI-प्लेसमेंट — 200px पर पढ़ने योग्य",
+     "u": "/courses/hi/digital/ecom/ecm-182-packaging-v-fssai-plesament-200px-par-padhaane-yogy.html"
+    },
+    {
+     "n": "183",
+     "t": "टाइटल-ढाँचा — Brand | Product | Variant | Pack",
+     "u": "/courses/hi/digital/ecom/ecm-183-taital-dhancha-brand-product-variant-pack.html"
+    },
+    {
+     "n": "184",
+     "t": "fill-rate, DRR व dark-store आवंटन",
+     "u": "/courses/hi/digital/ecom/ecm-184-fill-rate-drr-v-dark-store-aavntan.html"
+    },
+    {
+     "n": "185",
+     "t": "कमीशन-गणित व unit-economics",
+     "u": "/courses/hi/digital/ecom/ecm-185-kamishan-ganit-v-unit-economics.html"
+    },
+    {
+     "n": "186",
+     "t": "in-app ads (Blinkit Ads) — पहला अभियान",
+     "u": "/courses/hi/digital/ecom/ecm-186-in-app-ads-blinkit-ads-pahala-abhiyan.html"
+    },
+    {
+     "n": "187",
+     "t": "एक मंच पहले, फिर अगला — बढ़त-नियम",
+     "u": "/courses/hi/digital/ecom/ecm-187-ek-mnch-pahale-phir-agala-badhaat-niyam.html"
+    },
+    {
+     "n": "188",
+     "t": "सेवा-सहायक की भूमिका — कैटलॉग व दस्तावेज़-तैयारी",
+     "u": "/courses/hi/digital/ecom/ecm-188-seva-sahayak-ki-bhumika-kaital-g-v-dastaveja-taiyari.html"
+    },
+    {
+     "n": "189",
+     "t": "आम अस्वीकृति व सुधार",
+     "u": "/courses/hi/digital/ecom/ecm-189-aam-asvikriti-v-sudhar.html"
+    },
+    {
+     "n": "190",
+     "t": "Q-commerce मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-190-q-commerce-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "191",
+     "t": "खंड-12 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-191-khnd-12-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-13: JioMart, fashion-beauty मंच व GeM — सरकारी ख़रीद",
+   "lessons": [
+    {
+     "n": "192",
+     "t": "JioMart partner-portal — खाता व कैटलॉग",
+     "u": "/courses/hi/digital/ecom/ecm-192-jiomart-partner-portal-khata-v-kaital-g.html"
+    },
+    {
+     "n": "193",
+     "t": "JioMart किराना-जोड़ व Express झलक",
+     "u": "/courses/hi/digital/ecom/ecm-193-jiomart-kirana-joda-v-express-jhalak.html"
+    },
+    {
+     "n": "194",
+     "t": "Nykaa (beauty) — पात्रता, ब्रांड-मानक",
+     "u": "/courses/hi/digital/ecom/ecm-194-nykaa-beauty-patrata-brand-manak.html"
+    },
+    {
+     "n": "195",
+     "t": "Myntra/Ajio (fashion) — कैटलॉग-मानक व शूट",
+     "u": "/courses/hi/digital/ecom/ecm-195-myntra-ajio-fashion-kaital-g-manak-v-shut.html"
+    },
+    {
+     "n": "196",
+     "t": "Etsy/हस्तशिल्प-मंच झलक — गाँव का हुनर विदेश तक",
+     "u": "/courses/hi/digital/ecom/ecm-196-etsy-hastashilp-mnch-jhalak-ganv-ka-hunar-videsh-tak.html"
+    },
+    {
+     "n": "197",
+     "t": "GeM क्या — सरकार ख़रीदार, MSME विक्रेता",
+     "u": "/courses/hi/digital/ecom/ecm-197-gem-kya-sarakar-khaaridar-msme-vikreta.html"
+    },
+    {
+     "n": "198",
+     "t": "GeM सेलर-खाता — Udyam, PAN, बैंक, सत्यापन",
+     "u": "/courses/hi/digital/ecom/ecm-198-gem-selar-khata-udyam-pan-baink-satyapan.html"
+    },
+    {
+     "n": "199",
+     "t": "GeM कैटलॉग व उत्पाद-श्रेणी",
+     "u": "/courses/hi/digital/ecom/ecm-199-gem-kaital-g-v-utpad-shreni.html"
+    },
+    {
+     "n": "200",
+     "t": "GeM bid व सीधी ख़रीद — कैसे मिलता ऑर्डर",
+     "u": "/courses/hi/digital/ecom/ecm-200-gem-bid-v-sidhi-khaarid-kaise-milata-rdar.html"
+    },
+    {
+     "n": "201",
+     "t": "GeM ऑर्डर-पूर्ति, चालान व भुगतान",
+     "u": "/courses/hi/digital/ecom/ecm-201-gem-rdar-purti-chalan-v-bhugatan.html"
+    },
+    {
+     "n": "202",
+     "t": "GeM की सावधानियाँ — गलत दावा, समय-सीमा",
+     "u": "/courses/hi/digital/ecom/ecm-202-gem-ki-savadhaniyan-galat-dava-samay-sima.html"
+    },
+    {
+     "n": "203",
+     "t": "दुकानदार के लिए GeM सेवा — सहायक-मॉडल",
+     "u": "/courses/hi/digital/ecom/ecm-203-dukanadar-ke-lie-gem-seva-sahayak-m-dal.html"
+    },
+    {
+     "n": "204",
+     "t": "कब कौन-सा मंच — फ़ैसला-तालिका",
+     "u": "/courses/hi/digital/ecom/ecm-204-kab-kaun-sa-mnch-phaaisala-talika.html"
+    },
+    {
+     "n": "205",
+     "t": "आम अस्वीकृति व सुधार (JioMart/GeM)",
+     "u": "/courses/hi/digital/ecom/ecm-205-aam-asvikriti-v-sudhar-jiomart-gem.html"
+    },
+    {
+     "n": "206",
+     "t": "मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-206-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "207",
+     "t": "खंड-13 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-207-khnd-13-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-14: ONDC — खुला नेटवर्क",
+   "lessons": [
+    {
+     "n": "208",
+     "t": "ONDC क्या — UPI जैसा खुला जाल",
+     "u": "/courses/hi/digital/ecom/ecm-208-ondc-kya-upi-jaisa-khula-jal.html"
+    },
+    {
+     "n": "209",
+     "t": "seller-app चुनना — विकल्प, दाम, भाषा",
+     "u": "/courses/hi/digital/ecom/ecm-209-seller-app-chunana-vikalp-dam-bhasha.html"
+    },
+    {
+     "n": "210",
+     "t": "onboarding — दस्तावेज़ व कदम",
+     "u": "/courses/hi/digital/ecom/ecm-210-onboarding-dastaveja-v-kadam.html"
+    },
+    {
+     "n": "211",
+     "t": "कैटलॉग व logistics-network",
+     "u": "/courses/hi/digital/ecom/ecm-211-kaital-g-v-logistics-network.html"
+    },
+    {
+     "n": "212",
+     "t": "buyer-app में दिखना — AI-सुझाव के लिए तैयारी",
+     "u": "/courses/hi/digital/ecom/ecm-212-buyer-app-men-dikhana-ai-sujhav-ke-lie-taiyari.html"
+    },
+    {
+     "n": "213",
+     "t": "भुगतान-चक्र व settlement",
+     "u": "/courses/hi/digital/ecom/ecm-213-bhugatan-chakr-v-settlement.html"
+    },
+    {
+     "n": "214",
+     "t": "शिकायत व ग्रिवांस-रास्ता",
+     "u": "/courses/hi/digital/ecom/ecm-214-shikayat-v-grivans-rasta.html"
+    },
+    {
+     "n": "215",
+     "t": "गाँव-किराना ONDC पर — छोटी दुकान का उदाहरण",
+     "u": "/courses/hi/digital/ecom/ecm-215-ganv-kirana-ondc-par-chhoti-dukan-ka-udaharan.html"
+    },
+    {
+     "n": "216",
+     "t": "सेवा-सहायक की भूमिका",
+     "u": "/courses/hi/digital/ecom/ecm-216-seva-sahayak-ki-bhumika.html"
+    },
+    {
+     "n": "217",
+     "t": "आम अड़चनें व सुधार",
+     "u": "/courses/hi/digital/ecom/ecm-217-aam-adaachanen-v-sudhar.html"
+    },
+    {
+     "n": "218",
+     "t": "ONDC मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-218-ondc-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "219",
+     "t": "खंड-14 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-219-khnd-14-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-15: IndiaMART व B2B",
+   "lessons": [
+    {
+     "n": "220",
+     "t": "IndiaMART क्या — B2B थोक-बाज़ार",
+     "u": "/courses/hi/digital/ecom/ecm-220-indiamart-kya-b2b-thok-bajaar.html"
+    },
+    {
+     "n": "221",
+     "t": "सेलर-प्रोफ़ाइल व उत्पाद-सूची",
+     "u": "/courses/hi/digital/ecom/ecm-221-selar-prophaail-v-utpad-suchi.html"
+    },
+    {
+     "n": "222",
+     "t": "inquiry (पूछताछ) कैसे मिलती है, कैसे जवाब दें",
+     "u": "/courses/hi/digital/ecom/ecm-222-inquiry-puchhatachh-kaise-milati-hai-kaise-javab-den.html"
+    },
+    {
+     "n": "223",
+     "t": "bulk-मूल्य व MOQ (न्यूनतम-ऑर्डर-मात्रा)",
+     "u": "/courses/hi/digital/ecom/ecm-223-bulk-muly-v-moq-nyunatam-rdar-matra.html"
+    },
+    {
+     "n": "224",
+     "t": "TrustSEAL/भुगतान-सुरक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-224-trustseal-bhugatan-suraksha.html"
+    },
+    {
+     "n": "225",
+     "t": "B2B बनाम B2C — बिक्री-भाषा का फ़र्क़",
+     "u": "/courses/hi/digital/ecom/ecm-225-b2b-banam-b2c-bikri-bhasha-ka-phaarka.html"
+    },
+    {
+     "n": "226",
+     "t": "सेवा-सहायक की भूमिका",
+     "u": "/courses/hi/digital/ecom/ecm-226-seva-sahayak-ki-bhumika.html"
+    },
+    {
+     "n": "227",
+     "t": "आम अस्वीकृति व सुधार",
+     "u": "/courses/hi/digital/ecom/ecm-227-aam-asvikriti-v-sudhar.html"
+    },
+    {
+     "n": "228",
+     "t": "IndiaMART मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-228-indiamart-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "229",
+     "t": "खंड-15 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-229-khnd-15-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-16: अपनी दुकान — website/store-builder",
+   "lessons": [
+    {
+     "n": "230",
+     "t": "कब अपनी दुकान चाहिए — और कब नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-230-kab-apani-dukan-chahie-aur-kab-nahin.html"
+    },
+    {
+     "n": "231",
+     "t": "store-builder विकल्प — मुफ़्त/सस्ते, छह-सवाल छलनी",
+     "u": "/courses/hi/digital/ecom/ecm-231-store-builder-vikalp-muphat-saste-chhah-saval-chhala.html"
+    },
+    {
+     "n": "232",
+     "t": "डोमेन व नाम",
+     "u": "/courses/hi/digital/ecom/ecm-232-domen-v-nam.html"
+    },
+    {
+     "n": "233",
+     "t": "कैटलॉग-आयात व उत्पाद-पेज (Product Data Feed का अमल)",
+     "u": "/courses/hi/digital/ecom/ecm-233-kaital-g-aayat-v-utpad-pej-product-data-feed-ka-amal.html"
+    },
+    {
+     "n": "234",
+     "t": "भुगतान-गेटवे व UPI-कड़ी",
+     "u": "/courses/hi/digital/ecom/ecm-234-bhugatan-getave-v-upi-kadai.html"
+    },
+    {
+     "n": "235",
+     "t": "shipping-aggregator से जुड़ना",
+     "u": "/courses/hi/digital/ecom/ecm-235-shipping-aggregator-se-judaana.html"
+    },
+    {
+     "n": "236",
+     "t": "रिटर्न-नीति, privacy, terms पेज",
+     "u": "/courses/hi/digital/ecom/ecm-236-ritarn-niti-privacy-terms-pej.html"
+    },
+    {
+     "n": "237",
+     "t": "दुकान को WhatsApp, Meta, Google से जोड़ना",
+     "u": "/courses/hi/digital/ecom/ecm-237-dukan-ko-whatsapp-meta-google-se-jodaana.html"
+    },
+    {
+     "n": "238",
+     "t": "dropship-मॉडल — क्या है, जोखिम क्या",
+     "u": "/courses/hi/digital/ecom/ecm-238-dropship-m-dal-kya-hai-jokhim-kya.html"
+    },
+    {
+     "n": "239",
+     "t": "★ Decision Lab — अपनी दुकान बनाम मार्केटप्लेस, 12 महीने का गणित",
+     "u": "/courses/hi/digital/ecom/ecm-239-decision-lab-apani-dukan-banam-marketaples-12-mahine.html"
+    },
+    {
+     "n": "240",
+     "t": "दुकान का मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-240-dukan-ka-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "241",
+     "t": "अपनी दुकान — पूरा अभ्यास (डेमो)",
+     "u": "/courses/hi/digital/ecom/ecm-241-apani-dukan-pura-abhyas-demo.html"
+    },
+    {
+     "n": "242",
+     "t": "खंड-16 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-242-khnd-16-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-17: Logistics, packaging व रिटर्न",
+   "lessons": [
+    {
+     "n": "243",
+     "t": "courier-चयन — दर, पहुँच, COD",
+     "u": "/courses/hi/digital/ecom/ecm-243-courier-chayan-dar-pahunch-cod.html"
+    },
+    {
+     "n": "244",
+     "t": "Delhivery, India Post, aggregator — तुलना",
+     "u": "/courses/hi/digital/ecom/ecm-244-delhivery-india-post-aggregator-tulana.html"
+    },
+    {
+     "n": "245",
+     "t": "वज़न-आयतन-दर — शिपिंग का गणित",
+     "u": "/courses/hi/digital/ecom/ecm-245-vajaan-aayatan-dar-shiping-ka-ganit.html"
+    },
+    {
+     "n": "246",
+     "t": "लेबल छापना व pickup",
+     "u": "/courses/hi/digital/ecom/ecm-246-lebal-chhapana-v-pickup.html"
+    },
+    {
+     "n": "247",
+     "t": "packaging-मानक — मंच-वार, टूट-फूट रोक",
+     "u": "/courses/hi/digital/ecom/ecm-247-packaging-manak-mnch-var-tut-phut-rok.html"
+    },
+    {
+     "n": "248",
+     "t": "tracking-सूचना — WhatsApp utility से",
+     "u": "/courses/hi/digital/ecom/ecm-248-tracking-suchana-whatsapp-utility-se.html"
+    },
+    {
+     "n": "249",
+     "t": "RTO घटाना — पता-सत्यापन, COD-पुष्टि",
+     "u": "/courses/hi/digital/ecom/ecm-249-rto-ghatana-pata-satyapan-cod-pushti.html"
+    },
+    {
+     "n": "250",
+     "t": "रिटर्न-निपटान व दोबारा-बिक्री",
+     "u": "/courses/hi/digital/ecom/ecm-250-ritarn-nipatan-v-dobara-bikri.html"
+    },
+    {
+     "n": "251",
+     "t": "त्योहार-सीज़न की तैयारी",
+     "u": "/courses/hi/digital/ecom/ecm-251-tyohar-sijaan-ki-taiyari.html"
+    },
+    {
+     "n": "252",
+     "t": "सेवा-सहायक की भूमिका — दुकानदार का shipping सँभालना",
+     "u": "/courses/hi/digital/ecom/ecm-252-seva-sahayak-ki-bhumika-dukanadar-ka-shipping-snbhal.html"
+    },
+    {
+     "n": "253",
+     "t": "logistics मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-253-logistics-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "254",
+     "t": "खंड-17 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-254-khnd-17-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-18: ग्राहक-सेवा, रिव्यू व निष्ठा",
+   "lessons": [
+    {
+     "n": "255",
+     "t": "जवाब-गति व सुर — पहला संदेश",
+     "u": "/courses/hi/digital/ecom/ecm-255-javab-gati-v-sur-pahala-sndesh.html"
+    },
+    {
+     "n": "256",
+     "t": "शिकायत-निपटान — सुनो, मानो, सुधारो",
+     "u": "/courses/hi/digital/ecom/ecm-256-shikayat-nipatan-suno-mano-sudharo.html"
+    },
+    {
+     "n": "257",
+     "t": "रिव्यू माँगना — नीति के भीतर",
+     "u": "/courses/hi/digital/ecom/ecm-257-rivyu-mangana-niti-ke-bhitar.html"
+    },
+    {
+     "n": "258",
+     "t": "बुरे रिव्यू का जवाब — AI-मसौदा, अपनी बोली",
+     "u": "/courses/hi/digital/ecom/ecm-258-bure-rivyu-ka-javab-ai-masauda-apani-boli.html"
+    },
+    {
+     "n": "259",
+     "t": "नक़ली रिव्यू का ख़तरा — खाता-बंद",
+     "u": "/courses/hi/digital/ecom/ecm-259-nakaali-rivyu-ka-khaatara-khata-bnd.html"
+    },
+    {
+     "n": "260",
+     "t": "दोबारा-ग्राहक — याद रखना, याद दिलाना",
+     "u": "/courses/hi/digital/ecom/ecm-260-dobara-grahak-yad-rakhana-yad-dilana.html"
+    },
+    {
+     "n": "261",
+     "t": "निष्ठा-योजना — छोटे धंधे का तरीक़ा",
+     "u": "/courses/hi/digital/ecom/ecm-261-nishtha-yojana-chhote-dhndhe-ka-tarikaa.html"
+    },
+    {
+     "n": "262",
+     "t": "WhatsApp से पुनः-जुड़ाव — सहमति से",
+     "u": "/courses/hi/digital/ecom/ecm-262-whatsapp-se-pun-judaav-sahamati-se.html"
+    },
+    {
+     "n": "263",
+     "t": "ग्राहक-रजिस्टर व निजता",
+     "u": "/courses/hi/digital/ecom/ecm-263-grahak-rajistar-v-nijata.html"
+    },
+    {
+     "n": "264",
+     "t": "AI से ग्राहक-सेवा — सीमा और जाँच",
+     "u": "/courses/hi/digital/ecom/ecm-264-ai-se-grahak-seva-sima-aur-janch.html"
+    },
+    {
+     "n": "265",
+     "t": "ग्राहक-सेवा मासिक रख-रखाव काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-265-grahak-seva-masik-rakh-rakhav-kam-kard.html"
+    },
+    {
+     "n": "266",
+     "t": "खंड-18 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-266-khnd-18-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-19: डेटा, रिपोर्ट व AI-निर्णय",
+   "lessons": [
+    {
+     "n": "267",
+     "t": "हर मंच की रिपोर्ट — कहाँ, कौन-सी",
+     "u": "/courses/hi/digital/ecom/ecm-267-har-mnch-ki-riport-kahan-kaun-si.html"
+    },
+    {
+     "n": "268",
+     "t": "Excel मास्टर-रिपोर्ट — बिक्री, रिटर्न, विज्ञापन",
+     "u": "/courses/hi/digital/ecom/ecm-268-excel-mastar-riport-bikri-ritarn-vijnapan.html"
+    },
+    {
+     "n": "269",
+     "t": "ROAS, ACoS, RTO-दर, Contribution Margin — चार संख्याएँ जो चलाती हैं",
+     "u": "/courses/hi/digital/ecom/ecm-269-roas-acos-rto-dar-contribution-margin-char-snkhyaen.html"
+    },
+    {
+     "n": "270",
+     "t": "AI से \"इस महीने क्या हुआ\" — बेनाम आँकड़े",
+     "u": "/courses/hi/digital/ecom/ecm-270-ai-se-is-mahine-kya-huaa-benam-aankadae.html"
+    },
+    {
+     "n": "271",
+     "t": "मूल्य-नज़र औज़ार व प्रतिस्पर्धी",
+     "u": "/courses/hi/digital/ecom/ecm-271-muly-najaar-aujaar-v-pratispardhi.html"
+    },
+    {
+     "n": "272",
+     "t": "मौसम-त्योहार का पूर्वानुमान",
+     "u": "/courses/hi/digital/ecom/ecm-272-mausam-tyohar-ka-purvanuman.html"
+    },
+    {
+     "n": "273",
+     "t": "निर्णय-नियम — AI सलाह, फ़ैसला आपका",
+     "u": "/courses/hi/digital/ecom/ecm-273-nirnay-niyam-ai-salah-phaaisala-aapaka.html"
+    },
+    {
+     "n": "274",
+     "t": "Google Analytics/Insights की झलक",
+     "u": "/courses/hi/digital/ecom/ecm-274-google-analytics-insights-ki-jhalak.html"
+    },
+    {
+     "n": "275",
+     "t": "रिपोर्ट मालिक/ग्राहक को — एक पन्ना",
+     "u": "/courses/hi/digital/ecom/ecm-275-riport-malik-grahak-ko-ek-panna.html"
+    },
+    {
+     "n": "276",
+     "t": "A/B जाँच — दो शीर्षक, दो फ़ोटो",
+     "u": "/courses/hi/digital/ecom/ecm-276-a-b-janch-do-shirshak-do-phaoto.html"
+    },
+    {
+     "n": "277",
+     "t": "★ Decision Lab: कब मार्केटप्लेस छोड़ें/बदलें — आँकड़ों से फ़ैसला",
+     "u": "/courses/hi/digital/ecom/ecm-277-decision-lab-kab-marketaples-chhodaen-badalen-aankad.html"
+    },
+    {
+     "n": "278",
+     "t": "रिपोर्ट मासिक काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-278-riport-masik-kam-kard.html"
+    },
+    {
+     "n": "279",
+     "t": "खंड-19 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-279-khnd-19-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-20: भरोसा, कानून, सुरक्षा व AI-Commerce-Safety",
+   "lessons": [
+    {
+     "n": "280",
+     "t": "मंच-नीति — खाता-बंद के दस कारण",
+     "u": "/courses/hi/digital/ecom/ecm-280-mnch-niti-khata-bnd-ke-das-karan.html"
+    },
+    {
+     "n": "281",
+     "t": "नक़ली-सेलर, नक़ली-ऑर्डर, नक़ली-buyer धोखे",
+     "u": "/courses/hi/digital/ecom/ecm-281-nakaali-selar-nakaali-rdar-nakaali-buyer-dhokhe.html"
+    },
+    {
+     "n": "282",
+     "t": "खाता-सुरक्षा — 2-Step, OTP कभी नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-282-khata-suraksha-2-step-otp-kabhi-nahin.html"
+    },
+    {
+     "n": "283",
+     "t": "DPDP — ग्राहक-डेटा की हिफ़ाज़त",
+     "u": "/courses/hi/digital/ecom/ecm-283-dpdp-grahak-deta-ki-hiphaajaat.html"
+    },
+    {
+     "n": "284",
+     "t": "उपभोक्ता-कानून व रिटर्न-हक़",
+     "u": "/courses/hi/digital/ecom/ecm-284-upabhokta-kanun-v-ritarn-haka.html"
+    },
+    {
+     "n": "285",
+     "t": "Legal Metrology, FSSAI, BIS — लेबल-नियम",
+     "u": "/courses/hi/digital/ecom/ecm-285-legal-metrology-fssai-bis-lebal-niyam.html"
+    },
+    {
+     "n": "286",
+     "t": "नाबालिग-सीमा व POCSO",
+     "u": "/courses/hi/digital/ecom/ecm-286-nabalig-sima-v-pocso.html"
+    },
+    {
+     "n": "287",
+     "t": "AI-Commerce-Safety-1 — hallucination, गढ़ा गुण, झूठा दावा, दाम-छेड़छाड़ पकड़ना",
+     "u": "/courses/hi/digital/ecom/ecm-287-ai-commerce-safety-1-hallucination-gadhaa-gun-jhutha.html"
+    },
+    {
+     "n": "288",
+     "t": "AI-Commerce-Safety-2 — AI-चित्र disclosure, नक़ली रिव्यू, prompt-injection, गोपनीय दस्तावेज़ AI में नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-288-ai-commerce-safety-2-ai-chitr-disclosure-nakaali-riv.html"
+    },
+    {
+     "n": "289",
+     "t": "AI-Commerce-Safety-3 — मानव-मंज़ूरी नियम व AI-उपयोग-नीति-पत्र (दुकान के लिए)",
+     "u": "/courses/hi/digital/ecom/ecm-289-ai-commerce-safety-3-manav-mnjauri-niyam-v-ai-upayog.html"
+    },
+    {
+     "n": "290",
+     "t": "1930 व शिकायत-रास्ते",
+     "u": "/courses/hi/digital/ecom/ecm-290-1930-v-shikayat-raste.html"
+    },
+    {
+     "n": "291",
+     "t": "सुरक्षा मासिक जाँच-सूची",
+     "u": "/courses/hi/digital/ecom/ecm-291-suraksha-masik-janch-suchi.html"
+    },
+    {
+     "n": "292",
+     "t": "खंड-20 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-292-khnd-20-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-21: ई-कॉमर्स सेवा-व्यवसाय — दुकानदारों का काम करना",
+   "lessons": [
+    {
+     "n": "293",
+     "t": "तीन सेवा-मॉडल — ग्राहक का माल / बिना-माल सेवा / अपना माल-साथ",
+     "u": "/courses/hi/digital/ecom/ecm-293-tin-seva-m-dal-grahak-ka-mal-bina-mal-seva-apana-mal.html"
+    },
+    {
+     "n": "294",
+     "t": "सेवा-पैकेज — कैटलॉग-सेटअप, मासिक रख-रखाव, विज्ञापन",
+     "u": "/courses/hi/digital/ecom/ecm-294-seva-paikej-kaital-g-setaap-masik-rakh-rakhav-vijnap.html"
+    },
+    {
+     "n": "295",
+     "t": "दाम-सूची — समय-लागत-दर",
+     "u": "/courses/hi/digital/ecom/ecm-295-dam-suchi-samay-lagat-dar.html"
+    },
+    {
+     "n": "296",
+     "t": "प्रस्ताव व सहमति-पत्र",
+     "u": "/courses/hi/digital/ecom/ecm-296-prastav-v-sahamati-patr.html"
+    },
+    {
+     "n": "297",
+     "t": "पहला ग्राहक — जान-पहचान, नमूना",
+     "u": "/courses/hi/digital/ecom/ecm-297-pahala-grahak-jan-pahachan-namuna.html"
+    },
+    {
+     "n": "298",
+     "t": "ग्राहक-रजिस्टर व रसीद",
+     "u": "/courses/hi/digital/ecom/ecm-298-grahak-rajistar-v-rasid.html"
+    },
+    {
+     "n": "299",
+     "t": "सीमा — खाता ग्राहक का, PIN/OTP कभी नहीं",
+     "u": "/courses/hi/digital/ecom/ecm-299-sima-khata-grahak-ka-pin-otp-kabhi-nahin.html"
+    },
+    {
+     "n": "300",
+     "t": "मासिक रिपोर्ट व दोबारा-ग्राहक",
+     "u": "/courses/hi/digital/ecom/ecm-300-masik-riport-v-dobara-grahak.html"
+    },
+    {
+     "n": "301",
+     "t": "VA-सेवा — देश-बाहर के सेलर के लिए घर से काम",
+     "u": "/courses/hi/digital/ecom/ecm-301-va-seva-desh-bahar-ke-selar-ke-lie-ghar-se-kam.html"
+    },
+    {
+     "n": "302",
+     "t": "Freelance-मंच व भुगतान — सावधानी-सहित",
+     "u": "/courses/hi/digital/ecom/ecm-302-freelance-mnch-v-bhugatan-savadhani-sahit.html"
+    },
+    {
+     "n": "303",
+     "t": "सेवा-व्यवसाय का हिसाब — Break-even",
+     "u": "/courses/hi/digital/ecom/ecm-303-seva-vyavasay-ka-hisab-break-even.html"
+    },
+    {
+     "n": "304",
+     "t": "सेवा-व्यवसाय मासिक काम-कार्ड",
+     "u": "/courses/hi/digital/ecom/ecm-304-seva-vyavasay-masik-kam-kard.html"
+    },
+    {
+     "n": "305",
+     "t": "खंड-21 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-305-khnd-21-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-22: Global — निर्यात, Country-Adapter, agentic-commerce, ताज़गी",
+   "lessons": [
+    {
+     "n": "306",
+     "t": "Amazon Global Selling — गाँव का सामान विदेश",
+     "u": "/courses/hi/digital/ecom/ecm-306-amazon-global-selling-ganv-ka-saman-videsh.html"
+    },
+    {
+     "n": "307",
+     "t": "निर्यात-दस्तावेज़ — IEC, GST-LUT, courier",
+     "u": "/courses/hi/digital/ecom/ecm-307-niryat-dastaveja-iec-gst-lut-courier.html"
+    },
+    {
+     "n": "308",
+     "t": "Etsy/eBay झलक — हस्तशिल्प",
+     "u": "/courses/hi/digital/ecom/ecm-308-etsy-ebay-jhalak-hastashilp.html"
+    },
+    {
+     "n": "309",
+     "t": "Country Adapter Framework — 10 खाने; core वही, adapter बदले",
+     "u": "/courses/hi/digital/ecom/ecm-309-country-adapter-framework-10-khane-core-vahi-adapter.html"
+    },
+    {
+     "n": "310",
+     "t": "Adapter-1 दक्षिण-एशिया — Daraz, bKash/JazzCash",
+     "u": "/courses/hi/digital/ecom/ecm-310-adapter-1-dakshin-eshiya-daraz-bkash-jazzcash.html"
+    },
+    {
+     "n": "311",
+     "t": "Adapter-2 अफ़्रीका — Jumia/Kilimall/Konga, M-Pesa",
+     "u": "/courses/hi/digital/ecom/ecm-311-adapter-2-apharika-jumia-kilimall-konga-m-pesa.html"
+    },
+    {
+     "n": "312",
+     "t": "Adapter-3 दक्षिण-पूर्व एशिया — Shopee/Tokopedia/Lazada",
+     "u": "/courses/hi/digital/ecom/ecm-312-adapter-3-dakshin-purv-eshiya-shopee-tokopedia-lazad.html"
+    },
+    {
+     "n": "313",
+     "t": "Adapter-4 लातिन अमेरिका व B2B-चीन — Mercado Libre, Alibaba",
+     "u": "/courses/hi/digital/ecom/ecm-313-adapter-4-latin-amerika-v-b2b-chin-mercado-libre-ali.html"
+    },
+    {
+     "n": "314",
+     "t": "ढाँचा वही, नाम बदले — 9 कदम (उन्नत: किसी भी नए मंच का 1-दिन ऑडिट)",
+     "u": "/courses/hi/digital/ecom/ecm-314-dhancha-vahi-nam-badale-9-kadam-unnat-kisi-bhi-nae-m.html"
+    },
+    {
+     "n": "315",
+     "t": "AI-agent ख़रीदारी — Universal Cart, auto-buy क्या बदलेगा",
+     "u": "/courses/hi/digital/ecom/ecm-315-ai-agent-khaaridari-universal-cart-auto-buy-kya-bada.html"
+    },
+    {
+     "n": "316",
+     "t": "structured-data व attributes — agent के लिए तैयारी (उन्नत)",
+     "u": "/courses/hi/digital/ecom/ecm-316-structured-data-v-attributes-agent-ke-lie-taiyari-un.html"
+    },
+    {
+     "n": "317",
+     "t": "बहुभाषी लिस्टिंग — AI-अनुवाद, जाँच",
+     "u": "/courses/hi/digital/ecom/ecm-317-bahubhashi-listing-ai-anuvad-janch.html"
+    },
+    {
+     "n": "318",
+     "t": "वीडियो-commerce व Live-commerce — Reels, Shorts, लाइव-बिक्री",
+     "u": "/courses/hi/digital/ecom/ecm-318-vidiyo-commerce-v-live-commerce-reels-shorts-laiv-bi.html"
+    },
+    {
+     "n": "319",
+     "t": "तिमाही ताज़गी-जाँच — अपने पाठ/मंच की जाँच-सूची (learner-रूप)",
+     "u": "/courses/hi/digital/ecom/ecm-319-timahi-tajaagi-janch-apane-path-mnch-ki-janch-suchi.html"
+    },
+    {
+     "n": "320",
+     "t": "★ Decision Lab — नया मंच आया, जुड़ूँ या नहीं? 9-कदम ऑडिट से फ़ैसला",
+     "u": "/courses/hi/digital/ecom/ecm-320-decision-lab-naya-mnch-aaya-judaun-ya-nahin-9-kadam.html"
+    },
+    {
+     "n": "321",
+     "t": "खंड-22 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-321-khnd-22-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-23: Capstone — एक दुकान 6 द्वारों पर, न्यूनतम पोर्टफ़ोलियो 10",
+   "lessons": [
+    {
+     "n": "322",
+     "t": "Capstone-नक़्शा — 10 deliverable, समय-सारणी, डेमो/अनुमति-सहित दुकान",
+     "u": "/courses/hi/digital/ecom/ecm-322-capstone-nakasha-10-deliverable-samay-sarani-demo-an.html"
+    },
+    {
+     "n": "323",
+     "t": "निर्माण-1 — मास्टर-शीट 20 · फ़ोटो 20 · लिस्टिंग 20 · Product-Data-Feed",
+     "u": "/courses/hi/digital/ecom/ecm-323-nirman-1-mastar-shit-20-phaoto-20-listing-20-product.html"
+    },
+    {
+     "n": "324",
+     "t": "निर्माण-2 — WhatsApp-कैटलॉग + Business AI · Meta/Google · मार्केटप्लेस-कैटलॉग · ग्राहक-स्क्रिप्ट",
+     "u": "/courses/hi/digital/ecom/ecm-324-nirman-2-whatsapp-kaital-g-business-ai-meta-google-m.html"
+    },
+    {
+     "n": "325",
+     "t": "निर्माण-3 — लागत-शीट · settlement-गणना · मासिक रिपोर्ट · ग्राहक-प्रस्ताव · 10-स्लाइड प्रस्तुति व समीक्षा",
+     "u": "/courses/hi/digital/ecom/ecm-325-nirman-3-lagat-shit-settlement-ganana-masik-riport-g.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-24: परख व प्रमाण",
+   "lessons": [
+    {
+     "n": "326",
+     "t": "परख-सूत्र — 120-प्रश्न नमूना · Live-practical · पोर्टफ़ोलियो-10 · दोहरा-ताला · योग्यता-प्रमाणपत्र (स्तर-वार) · पहली-कमाई मील-पत्थर अलग · कमज़ोर-कड़ी मरम्मत · समापन",
+     "u": "/courses/hi/digital/ecom/ecm-326-parakh-sutr-120-prashn-namuna-live-practical-portaph.html"
+    }
+   ]
+  }
+ ]
+}

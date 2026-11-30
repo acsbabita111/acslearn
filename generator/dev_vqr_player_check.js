@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.0 · 25-Nov-2026 · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.3 · 30-Nov-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -19,6 +19,13 @@
         data ताज़ा (दोनों कोर्स) · 24 हिस्से, 218 पाठ, हर पाठ-पन्ना · पट्टी "24 हिस्से · 218 पाठ" · सिर्फ़ अभी के पाठ
         का हिस्सा खुला · पढ़े पाठ पर ✓ · पाठ छूकर दूसरे पाठ पर · 4 वीडियो पट्टी के साथ, आड़ा scroll नहीं ·
         फ़ोन पर पट्टी और उसका data नहीं · डिजिटल मित्र की पट्टी अब भी "9 खंड · 109 पाठ"।
+   v2.3 (Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"): छह और कोर्स में बाईं पाठ-सूची (course-toc v1.2):
+        ई-कॉमर्स, वेल्डिंग, टू-व्हीलर, मशरूम, चार-पहिया चालक, DCA — हर एक: data ताज़ा · हर असली पाठ-पन्ना सूची में,
+        पुराने पते की पर्ची नहीं · laptop पर पट्टी, सही गिनती, अभी का पाठ और उसका अध्याय/खंड · वहाँ वीडियो-player नहीं
+        उतरता · फ़ोन पर पट्टी और data नहीं · टू-व्हीलर अध्याय-13 के 30 पाठ अपनी जगह · वेल्डिंग में "हिस्सा-undefined"
+        कहीं नहीं और आख़िरी पाठ पर "कोर्स-सूची पर लौटें" · DCA का "यह कोर्स क्यों" पन्ना और कैथी-पाठ: पट्टी नहीं ·
+        (css v1.1) लंबे पाठ-नंबर और शीर्षक के बीच जगह, डिजिटल मित्र का नंबर-खाना पहले जितना (42px)।
+        (पहले की जाँच "वेल्डिंग/टू-व्हीलर पर पट्टी नहीं" अब उलटी: वहाँ पट्टी चाहिए।)
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -36,6 +43,7 @@ const WLD = pick("courses/hi/welding", /^wld-001-.*\.html$/);
 const TWV = pick("courses/hi/two-wheeler", /^twv-01-01-.*\.html$/);
 const PL131 = pick("courses/hi/first-code", /^pl0-131-.*\.html$/);   /* v2.1: पायथन का एक पाठ (print) */
 const PL001 = pick("courses/hi/first-code", /^pl0-001-.*\.html$/);
+const KTH = pick("courses/hi/kaithi-lipi", /^kth-005-.*\.html$/);   /* v2.3: जिस कोर्स में पाठ-सूची नहीं */
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
 
@@ -110,7 +118,7 @@ async function open(browser, base, url, sc, dev) {
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
       }
-      if (/\/assets\/toc\/SE02[56]\.json/.test(u)) {
+      if (/\/assets\/toc\/[A-Z]{2}\d{3}\.json/.test(u)) {                 /* v2.3: सब कोर्स */
         seen.toc++;
         if (sc.toc === undefined) return route.continue();
         if (sc.toc === null) return route.fulfill({ status: 404, body: "404" });
@@ -497,6 +505,8 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("अभी का पाठ (6.11) रंग से चिह्नित (aria-current), पट्टी में दिखता हुआ", ts.cur === L611 && ts.aria === "page" && ts.curVis, ts.cur + " " + ts.curVis);
     t("सिर्फ़ अभी के पाठ का खंड (6) खुला, बाक़ी 8 बंद", ts.open.join() === toc.chapters.map((c, i) => i === chOf(L611)).join() && ts.exp.join() === toc.chapters.map((c, i) => String(i === chOf(L611))).join(), ts.open.join());
     t("पढ़े पाठों पर ✓ और ऊपर 'पढ़े: 2' (इसी computer की प्रगति)", ts.ok.sort().join() === [L101, L210].sort().join() && /9 खंड · 109 पाठ · पढ़े: 2/.test(ts.sum), ts.ok.join() + " | " + ts.sum);
+    t("डिजिटल मित्र: पाठ-नंबर का खाना पहले जितना (42px; css v1.1 से नहीं बदला)", await o.page.evaluate(() => [].every.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => {
+      if (a.closest("ol").hidden) return true; const n = a.querySelector(".ctoc-n"), x = a.querySelector(".ctoc-t"); return Math.abs(x.getBoundingClientRect().left - n.getBoundingClientRect().left - 42) < 0.6; })), "");
     t("पन्ने में कोई JS-त्रुटि नहीं; पाठ-सूची का data एक बार उतरा", o.seen.errors.length === 0 && o.seen.toc === 1, o.seen.errors.join() + " toc=" + o.seen.toc);
     await o.page.click(".ctoc-ch:nth-child(1) .ctoc-chbtn"); await settle(o.page, 150); ts = await tocState(o.page);
     t("खंड-1 छुआ: उसके 8 पाठ खुले (aria-expanded true), खंड-6 भी खुला रहा", ts.open[0] && ts.exp[0] === "true" && ts.open[chOf(L611)], ts.open.join());
@@ -560,7 +570,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     o = await open(browser, base, L611, { json: null, toc: { title: "<img src=x onerror=window.__t=1>", intro: DMT, chapters: [{ name: "<b>खंड</b>", lessons: [{ n: "6.11", t: "<img src=x onerror=window.__t=2>", u: L611 }] }] } }); await settle(o.page, 900);
     t("data में HTML: सिर्फ़ अक्षर बने, कोड नहीं चला", (await o.page.evaluate(() => !!document.getElementById("ctoc") && !document.querySelector("#ctoc img,#ctoc b") && window.__t === undefined)), "");
     await o.ctx.close();
-    for (const [u, nm] of [[INTRO, "डिजिटल मित्र परिचय-पन्ना"], [WLD, "वेल्डिंग पाठ"], [TWV, "टू-व्हीलर पाठ"]]) {
+    for (const [u, nm] of [[INTRO, "डिजिटल मित्र परिचय-पन्ना"], [KTH, "कैथी लिपि पाठ"]]) {   /* v2.3: वेल्डिंग/टू-व्हीलर अब पट्टी वाले */
       o = await open(browser, base, u, { json: null }); await settle(o.page, 700);
       t(nm + " (laptop): पट्टी नहीं, पाठ-सूची की फ़ाइल उतरी ही नहीं", !(await o.page.$("#ctoc")) && o.seen.toc === 0 && (nm === "डिजिटल मित्र परिचय-पन्ना" ? true : o.seen.tocJs === 0) && o.seen.errors.length === 0, "tocJs=" + o.seen.tocJs);
       await o.ctx.close();
@@ -626,8 +636,54 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     o = await open(browser, base, L611, { json: list("dmt-6.11", FIVE) }); await settle(o.page); s = await state(o.page);
     t("डिजिटल मित्र में अब भी ऊपर के 3 ही", s.cards.length === 3 && s.cards.join() === [G(1), G(2), G(3)].join(), s.cards.join());
     await o.ctx.close();
+
+    /* ---- 14. (v2.3) छह और हुनर-कोर्स: बाईं पाठ-सूची (course-toc v1.2) + वेल्डिंग के दो होल ---- */
+    const chk6 = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
+    const SIX = [
+      { id: "SE009", nm: "ई-कॉमर्स", dir: "courses/hi/digital/ecom", re: /^ecm-\d{3}-[a-z0-9-]+\.html$/, ch: 24, total: 326, units: "खंड", page: /^ecm-150-/ },
+      { id: "SE021", nm: "वेल्डिंग", dir: "courses/hi/welding", re: /^wld-\d{3}-[a-z0-9-]+\.html$/, ch: 12, total: 630, units: "हिस्से", page: /^wld-300-/ },
+      { id: "SE022", nm: "टू-व्हीलर", dir: "courses/hi/two-wheeler", re: /^twv-[0-9a-z-]+\.html$/, ch: 30, total: 466, units: "अध्याय", page: /^twv-13-28-/ },
+      { id: "SE023", nm: "मशरूम", dir: "courses/hi/mushroom-cultivation-marketing", re: /^msh-\d{3}-[a-z0-9-]+\.html$/, ch: 12, total: 627, units: "खंड", page: /^msh-300-/ },
+      { id: "SE024", nm: "चार-पहिया चालक", dir: "courses/hi/four-wheeler-driver", re: /^fwd-[0-9a-z-]+\.html$/, ch: 28, total: 440, units: "अध्याय", page: /^fwd-10-05-/ },
+      { id: "PJ016", nm: "DCA", dir: "courses/hi/digital/dca", re: /^dca-\d{3}-[a-z0-9-]+\.html$/, ch: 22, total: 498, units: "खंड", page: /^dca-250-/ } ];
+    t("छहों नए कोर्स की पाठ-सूची का data ताज़ा (build_course_toc.js --check)", chk6.status === 0 && SIX.every(c => chk6.stdout.indexOf("✅ ताज़ा · " + c.id + ": ") >= 0) && !/❌/.test(chk6.stdout), (chk6.stdout + chk6.stderr).trim().slice(-300));
+    for (const c of SIX) {
+      const o6 = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/toc/" + c.id + ".json"), "utf8"));
+      const us = [].concat.apply([], o6.chapters.map(x => x.lessons.map(l => l.u)));
+      const real = fs.readdirSync(path.join(ROOT, c.dir)).filter(f => c.re.test(f) && fs.readFileSync(path.join(ROOT, c.dir, f), "utf8").indexOf("redirect-पर्ची") < 0);
+      t(c.nm + ": " + c.ch + " " + c.units + ", " + c.total + " पाठ; हर असली पाठ-पन्ना सूची में, हर पता असली, कोई पुरानी पर्ची नहीं",
+        o6.course_id === c.id && o6.chapters.length === c.ch && us.length === c.total && new Set(us).size === c.total && real.length === c.total &&
+        real.every(f => us.indexOf("/" + c.dir + "/" + f) >= 0) && us.every(u => fs.existsSync(path.join(ROOT, u))) && o6.units === c.units,
+        o6.chapters.length + " " + us.length + " real=" + real.length);
+      const P = "/" + c.dir + "/" + real.filter(f => c.page.test(f)).sort()[0], chi = o6.chapters.findIndex(x => x.lessons.some(l => l.u === P));
+      let o7 = await open(browser, base, P, { json: null }); await settle(o7.page, 900); let st = await tocState(o7.page);
+      t(c.nm + " laptop: पट्टी दिखी, \"" + c.ch + " " + c.units + " · " + c.total + " पाठ\", अभी का पाठ रंग से, बस उसी का हिस्सा खुला",
+        chi >= 0 && st.shown && st.n === c.ch && st.sum === c.ch + " " + c.units + " · " + c.total + " पाठ · पढ़े: 0" && st.cur === P && st.aria === "page" && st.curVis &&
+        st.open.join() === o6.chapters.map((x, i) => i === chi).join() && st.lens.join() === o6.chapters.map(x => x.lessons.length).join(), st.sum + " cur=" + st.cur + " open=" + st.open.indexOf(true));
+      const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
+        const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
+      t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
+      t(c.nm + " laptop: वीडियो-player नहीं उतरा, data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
+        o7.seen.vqrJs === 0 && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
+        "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
+      await o7.ctx.close();
+      o7 = await open(browser, base, P, { json: null }, PHONE); await settle(o7.page, 700);
+      t(c.nm + " फ़ोन: पट्टी नहीं, पाठ-सूची का data उतरा ही नहीं", !(await tocState(o7.page)).shown && o7.seen.toc === 0 && o7.seen.errors.length === 0, "toc=" + o7.seen.toc);
+      await o7.ctx.close();
+    }
+    const t22 = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/toc/SE022.json"), "utf8")), c13 = t22.chapters.filter(x => /^अध्याय-13: /.test(x.name))[0];
+    t("टू-व्हीलर: अध्याय-13 में 30 पाठ, 13.1 से 13.30 क्रम से (13.26-13.30 अपनी जगह, कोर्स के अंत में नहीं)",
+      !!c13 && c13.lessons.map(l => l.n).join() === Array.from({ length: 30 }, (_, i) => "13." + (i + 1)).join() &&
+      t22.chapters[t22.chapters.length - 1].lessons.every(l => !/^13\./.test(l.n)), c13 ? c13.lessons.length + "" : "अध्याय-13 नहीं");
+    const wDir = path.join(ROOT, "courses/hi/welding"), wAll = fs.readdirSync(wDir).filter(f => /\.html$/.test(f));
+    t("वेल्डिंग: 631 पन्नों में कहीं \"हिस्सा-undefined\" नहीं", wAll.length === 631 && wAll.every(f => fs.readFileSync(path.join(wDir, f), "utf8").indexOf("हिस्सा-undefined") < 0), wAll.length + "");
+    const w630 = fs.readFileSync(path.join(ROOT, pick("courses/hi/welding", /^wld-630-.*\.html$/)), "utf8");
+    t("वेल्डिंग का आख़िरी पाठ: \"🎉 कोर्स-सूची पर लौटें\", \"अगला पाठ: जल्द\" नहीं", /<a class="lsn-navbtn lsn-next" href="\.\/">🎉 कोर्स-सूची पर लौटें<\/a><\/nav>/.test(w630) && w630.indexOf("lsn-soon") < 0, "");
+    o = await open(browser, base, "/courses/hi/digital/dca/kyon.html", { json: null }); await settle(o.page, 900);
+    t("DCA \"यह कोर्स क्यों\" (laptop): पट्टी नहीं, कोई JS-त्रुटि नहीं", !(await o.page.$("#ctoc")) && o.seen.errors.length === 0, o.seen.errors.join());
+    await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.1");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.2 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();

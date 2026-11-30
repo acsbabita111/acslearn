@@ -1,5 +1,8 @@
 /* ============================================================
    build_course_pages.js — कोर्स-पाठ पेजों का generator (परत-4)
+   v1.4 · 30-Nov-2026 (दो होल-बंदी): (1) data में हिस्से का नंबर `n` नाम से है, generator `no` पढ़ता था —
+               631 पन्नों पर "हिस्सा-undefined" छपता था; अब `n`। (2) आख़िरी पाठ पर "अगला पाठ: जल्द"
+               की जगह बाक़ी कोर्सों जैसा "🎉 कोर्स-सूची पर लौटें" (कोर्स 630/630 पूरा)। बाक़ी हर byte वही। पहले का:
    v1.3 · 19-Aug-2026 (वेल्डिंग-पूर्ति: article पर data-lsn-num/data-course, index पर data-course-index + a.crs-lsn[data-num],
                course.progressJs हो तो <script> जुड़े — प्रगति-रंग व अभ्यास-प्रश्न के लिए; अछूते कोर्स byte-अछूते)। पहले का:
    v1.2 · 16-Jul-2026 (काम-कोर्स-2: + videoUrl/videoNote-खाना — प्रति-पाठ सत्यापित वीडियो;
@@ -131,12 +134,12 @@ function lessonBody(course, l, prevFile, nextFile){
     : '<a class="lsn-navbtn" href="/courses/' + course.lang + '/' + course.slug + '/">← कोर्स-परिचय</a>';
   const next = nextFile
     ? '<a class="lsn-navbtn lsn-next" href="' + nextFile + '">अगला पाठ →</a>'
-    : '<span class="lsn-navbtn lsn-soon">अगला पाठ — जल्द</span>';
+    : '<a class="lsn-navbtn lsn-next" href="./">🎉 कोर्स-सूची पर लौटें</a>';   /* v1.4 */
 
   return '\n<article class="lsn-wrap" data-lsn-num="' + l.num + '" data-course="' + course.slug + '">\n' +
     '<header class="lsn-head">\n' +
     '<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › ' + course.title + " › " +
-      "हिस्सा-" + PART(l.num).no + ": " + PART(l.num).name + "</p>\n" +
+      "हिस्सा-" + PART(l.num).n + ": " + PART(l.num).name + "</p>\n" +
     "<h1>पाठ-" + l.num + ": " + l.title + "</h1>\n" +
     '<p class="lsn-meta">पढ़ाई का समय: ' + l.minutes + " मिनट · पाठ " + l.num + " / " +
       course.totalLessons + " · पढ़ाई पूरी तरह मुफ़्त</p>\n" +
@@ -256,8 +259,8 @@ function buildCourseIndex(course, lessons){
     const last = inPart[inPart.length - 1].num;
     const soon = (last < pt.to)
       ? '<p class="ci-soon">पाठ ' + (last + 1) + "-" + pt.to + " — जल्द जुड़ेंगे।</p>"
-      : '<p class="ci-soon">हिस्सा-' + pt.no + " (पाठ " + pt.from + "-" + pt.to + ") पूरा ✅</p>";
-    return '<section class="lsn-sec">\n<h2>हिस्सा-' + pt.no + ": " + pt.name +
+      : '<p class="ci-soon">हिस्सा-' + pt.n + " (पाठ " + pt.from + "-" + pt.to + ") पूरा ✅</p>";
+    return '<section class="lsn-sec">\n<h2>हिस्सा-' + pt.n + ": " + pt.name +
       " (पाठ " + pt.from + "-" + pt.to + ")</h2>\n" +
       '<ul class="ci-list">\n' + items + "\n</ul>\n" + soon + "\n</section>\n\n";
   }

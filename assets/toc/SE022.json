@@ -1,0 +1,2491 @@
+{
+ "course_id": "SE022",
+ "made_by": "build_course_toc.js v1.2",
+ "title": "टू-व्हीलर सर्विसिंग, EV एवं उद्यमिता कोर्स",
+ "intro": "/courses/hi/two-wheeler/",
+ "unit": "अध्याय",
+ "units": "अध्याय",
+ "total": 466,
+ "chapters": [
+  {
+   "name": "अध्याय-1: परिचय",
+   "lessons": [
+    {
+     "n": "1.1",
+     "t": "दोपहिया गाड़ी क्या है — मोटरसाइकिल व स्कूटर दोनों",
+     "u": "/courses/hi/two-wheeler/twv-01-01-dopahiya-gaadi-kya-hai.html"
+    },
+    {
+     "n": "1.2",
+     "t": "इस कोर्स में क्या-क्या सीखेंगे — पूरा नक़्शा",
+     "u": "/courses/hi/two-wheeler/twv-01-02-kya-sikhenge-poora-naksha.html"
+    },
+    {
+     "n": "1.3",
+     "t": "\"क्या आपको पहले से आता है?\" — अपना हुनर जाँचो (RPL)",
+     "u": "/courses/hi/two-wheeler/twv-01-03-pehle-se-aata-hai-apna-hunar-jaancho.html"
+    },
+    {
+     "n": "1.4",
+     "t": "दोपहिया-उद्योग का इतिहास (संक्षेप में)",
+     "u": "/courses/hi/two-wheeler/twv-01-04-dopahiya-udyog-ka-itihaas.html"
+    },
+    {
+     "n": "1.5",
+     "t": "भारत का दोपहिया-बाज़ार — आज की तस्वीर (2026)",
+     "u": "/courses/hi/two-wheeler/twv-01-05-bharat-ka-dopahiya-bazar-2026.html"
+    },
+    {
+     "n": "1.6",
+     "t": "बड़े नाम — Hero, Honda, TVS, Bajaj, Royal Enfield, Ola, Ather का परिचय",
+     "u": "/courses/hi/two-wheeler/twv-01-06-bade-naam-hero-honda-tvs-bajaj.html"
+    },
+    {
+     "n": "1.7",
+     "t": "दोपहिया के 4 बड़े हिस्से — एक नज़र में (Chassis, Engine, Transmission, Electrical)",
+     "u": "/courses/hi/two-wheeler/twv-01-07-dopahiya-ke-4-bade-hisse.html"
+    },
+    {
+     "n": "1.8",
+     "t": "यह सीखकर आप क्या-क्या कर सकते हैं (मरम्मत से लेकर अपना उद्यम तक)",
+     "u": "/courses/hi/two-wheeler/twv-01-08-yah-sikhkar-aap-kya-kya-kar-sakte-hain.html"
+    },
+    {
+     "n": "1.9",
+     "t": "कोर्स कैसे पढ़ें — पाठ-क्रम व अभ्यास का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-01-09-course-kaise-padhen-path-kram.html"
+    },
+    {
+     "n": "1.9.5",
+     "t": "कमाई-पहले रास्ता — जल्दी कमाना है तो इस क्रम में पढ़ो",
+     "u": "/courses/hi/two-wheeler/twv-01-09-5-kamai-pehle-rasta.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-2: सुरक्षा",
+   "lessons": [
+    {
+     "n": "2.1",
+     "t": "सुरक्षा क्यों सबसे पहले — असली दुर्घटना-आँकड़े",
+     "u": "/courses/hi/two-wheeler/twv-02-01-safety-first-accident-statistics.html"
+    },
+    {
+     "n": "2.2",
+     "t": "सुरक्षा-चश्मा व दस्ताने — कब-कैसे पहनें",
+     "u": "/courses/hi/two-wheeler/twv-02-02-chashma-dastane-kab-kaise-pahnen.html"
+    },
+    {
+     "n": "2.3",
+     "t": "हेलमेट व सुरक्षा-जूते — कार्यशाला में",
+     "u": "/courses/hi/two-wheeler/twv-02-03-helmet-suraksha-joote-karyshala-mein.html"
+    },
+    {
+     "n": "2.4",
+     "t": "आग व जलने से बचाव — बुनियादी नियम",
+     "u": "/courses/hi/two-wheeler/twv-02-04-aag-jalne-se-bachav-buniyaadi-niyam.html"
+    },
+    {
+     "n": "2.5",
+     "t": "बिजली के झटके से बचाव",
+     "u": "/courses/hi/two-wheeler/twv-02-05-bijli-ke-jhatke-se-bachav.html"
+    },
+    {
+     "n": "2.6",
+     "t": "भारी पुर्ज़े उठाने का सही तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-02-06-bhaari-purje-uthane-ka-sahi-tarika.html"
+    },
+    {
+     "n": "2.7",
+     "t": "औज़ार सुरक्षित तरीक़े से पकड़ना व इस्तेमाल करना",
+     "u": "/courses/hi/two-wheeler/twv-02-07-auzaar-surakshit-tarike-se-pakadna.html"
+    },
+    {
+     "n": "2.8",
+     "t": "चेन/बेल्ट के पास काम करते समय सावधानी",
+     "u": "/courses/hi/two-wheeler/twv-02-08-chain-belt-ke-paas-savdhani.html"
+    },
+    {
+     "n": "2.9",
+     "t": "पेट्रोल/ईंधन के पास आग से बचाव",
+     "u": "/courses/hi/two-wheeler/twv-02-09-petrol-indhan-ke-paas-aag-se-bachav.html"
+    },
+    {
+     "n": "2.10",
+     "t": "कार्यशाला की सफ़ाई व फिसलन से बचाव",
+     "u": "/courses/hi/two-wheeler/twv-02-10-karyshala-safai-phislan-se-bachav.html"
+    },
+    {
+     "n": "2.11",
+     "t": "आपातकाल में क्या करें — पहला क़दम",
+     "u": "/courses/hi/two-wheeler/twv-02-11-aapatkaal-mein-kya-karen-pehla-kadam.html"
+    },
+    {
+     "n": "2.12",
+     "t": "प्राथमिक-उपचार बॉक्स — क्या होना चाहिए",
+     "u": "/courses/hi/two-wheeler/twv-02-12-prathmik-upchar-box-kya-hona-chahiye.html"
+    },
+    {
+     "n": "2.13",
+     "t": "दूसरों की सुरक्षा का ध्यान — टीम में काम करते समय",
+     "u": "/courses/hi/two-wheeler/twv-02-13-doosron-ki-suraksha-ka-dhyan-team-mein.html"
+    },
+    {
+     "n": "2.14",
+     "t": "सुरक्षा-चेकलिस्ट — हर दिन काम शुरू करने से पहले",
+     "u": "/courses/hi/two-wheeler/twv-02-14-suraksha-checklist-har-din-kaam-shuru-se-pehle.html"
+    },
+    {
+     "n": "2.15",
+     "t": "सामान्य सड़क-दुर्घटना के कारण — असली आँकड़ों से",
+     "u": "/courses/hi/two-wheeler/twv-02-15-samanya-sadak-durghatna-ke-karan-asli-aankdon-se.html"
+    },
+    {
+     "n": "2.16",
+     "t": "दुर्घटना से बचाव — ग्राहक को कौन-सी 5 सलाह हमेशा दें",
+     "u": "/courses/hi/two-wheeler/twv-02-16-grahak-ko-5-salah-hamesha-dein.html"
+    },
+    {
+     "n": "2.17",
+     "t": "सुरक्षा-अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-02-17-suraksha-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-3: शिष्टाचार, एथिक्स व मानसिक स्वास्थ्य",
+   "lessons": [
+    {
+     "n": "3.1",
+     "t": "ग्राहक से बात करने का सही तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-03-01-grahak-se-baat-karne-ka-sahi-tarika.html"
+    },
+    {
+     "n": "3.2",
+     "t": "वादा किया समय — समय की पाबंदी क्यों ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-03-02-vaada-kiya-samay-samay-ki-pabandi.html"
+    },
+    {
+     "n": "3.3",
+     "t": "ईमानदारी — ग़लत पुर्ज़ा बेचना/छिपाना क्यों नुक़सानदेह",
+     "u": "/courses/hi/two-wheeler/twv-03-03-imandari-galat-purja-bechna-chupana.html"
+    },
+    {
+     "n": "3.4",
+     "t": "साथी-कारीगरों से व्यवहार — टीम-भावना",
+     "u": "/courses/hi/two-wheeler/twv-03-04-saathi-kaarigaron-se-vyavhar-team-bhavna.html"
+    },
+    {
+     "n": "3.5",
+     "t": "ग्राहक की शिकायत सुनना व सम्मान से जवाब देना",
+     "u": "/courses/hi/two-wheeler/twv-03-05-grahak-ki-shikayat-sunna-samman-se-javab.html"
+    },
+    {
+     "n": "3.6",
+     "t": "भारतीय उपभोक्ता संरक्षण क़ानून, 2019 — मैकेनिक की क़ानूनी ज़िम्मेदारी",
+     "u": "/courses/hi/two-wheeler/twv-03-06-upbhokta-sanrakshan-kanoon-2019-kanooni-jimmedari.html"
+    },
+    {
+     "n": "3.7",
+     "t": "क़ीमत में पारदर्शिता — कभी न छिपाएँ",
+     "u": "/courses/hi/two-wheeler/twv-03-07-kimat-mein-pardarshita-kabhi-na-chhupaen.html"
+    },
+    {
+     "n": "3.8",
+     "t": "महिला ग्राहकों व वरिष्ठ नागरिकों से विशेष सम्मान",
+     "u": "/courses/hi/two-wheeler/twv-03-08-mahila-grahakon-varishtha-nagrikon-se-samman.html"
+    },
+    {
+     "n": "3.9",
+     "t": "अपने काम पर गर्व — पेशेवर पहचान बनाना",
+     "u": "/courses/hi/two-wheeler/twv-03-09-apne-kaam-par-garv-peshewar-pehchaan.html"
+    },
+    {
+     "n": "3.10",
+     "t": "कार्यशाला में तनाव कैसे प्रबंधित करें",
+     "u": "/courses/hi/two-wheeler/twv-03-10-karyshala-mein-tanav-kaise-prabandhit-karen.html"
+    },
+    {
+     "n": "3.11",
+     "t": "ग्राहक-तनाव से निपटना — शांत रहने के तरीक़े",
+     "u": "/courses/hi/two-wheeler/twv-03-11-grahak-tanav-se-nipatna-shant-rehne-ke-tarike.html"
+    },
+    {
+     "n": "3.12",
+     "t": "Work-Life Balance — क्यों ज़रूरी और कैसे बनाएँ",
+     "u": "/courses/hi/two-wheeler/twv-03-12-work-life-balance-kyon-zaroori-kaise-banaen.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-4: धंधा डूबने के कारण",
+   "lessons": [
+    {
+     "n": "4.1",
+     "t": "सबसे आम कारण — ख़राब गुणवत्ता का काम",
+     "u": "/courses/hi/two-wheeler/twv-04-01-khraab-gunwatta-ka-kaam-sabse-aam-karan.html"
+    },
+    {
+     "n": "4.2",
+     "t": "दूसरा कारण — ग्राहक से बेईमानी",
+     "u": "/courses/hi/two-wheeler/twv-04-02-grahak-se-beimani-doosra-karan.html"
+    },
+    {
+     "n": "4.3",
+     "t": "तीसरा कारण — पैसे का हिसाब न रखना",
+     "u": "/courses/hi/two-wheeler/twv-04-03-paise-ka-hisaab-na-rakhna-teesra-karan.html"
+    },
+    {
+     "n": "4.4",
+     "t": "चौथा कारण — नए ज्ञान से दूर रहना (पुराना तरीक़ा ही सही मानना)",
+     "u": "/courses/hi/two-wheeler/twv-04-04-naye-gyan-se-door-rehna-chautha-karan.html"
+    },
+    {
+     "n": "4.5",
+     "t": "पाँचवाँ कारण — बहुत जल्दी बहुत बड़ा क़र्ज़ लेना",
+     "u": "/courses/hi/two-wheeler/twv-04-05-jaldi-bada-karz-lena-panchwan-karan.html"
+    },
+    {
+     "n": "4.6",
+     "t": "छठा कारण — प्रतिस्पर्धा को नज़रअंदाज़ करना",
+     "u": "/courses/hi/two-wheeler/twv-04-06-pratispardha-najarandaz-karna-chhata-karan.html"
+    },
+    {
+     "n": "4.7",
+     "t": "सफल बनाम असफल दुकान — असली तुलना",
+     "u": "/courses/hi/two-wheeler/twv-04-07-safal-bnaam-asafal-dukaan-asli-tulna.html"
+    },
+    {
+     "n": "4.8",
+     "t": "अपनी ग़लती से सीखना — फिर से खड़े होने का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-04-08-apni-galti-se-seekhna-fir-se-khada-hona.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-5: औज़ार-संसार",
+   "lessons": [
+    {
+     "n": "5.1",
+     "t": "बुनियादी हाथ-औज़ार — सूची व पहचान (Spanner, Screwdriver, Plier)",
+     "u": "/courses/hi/two-wheeler/twv-05-01-buniyaadi-haath-auzaar-suchi-pehchaan.html"
+    },
+    {
+     "n": "5.2",
+     "t": "मापने के औज़ार — Vernier, Feeler-Gauge, Torque-Wrench",
+     "u": "/courses/hi/two-wheeler/twv-05-02-maapne-ke-auzaar-vernier-feeler-gauge-torque-wrench.html"
+    },
+    {
+     "n": "5.3",
+     "t": "नट-बोल्ट व चूड़ी (Thread) — प्रकार, नाप व सही पहचान",
+     "u": "/courses/hi/two-wheeler/twv-05-03-nat-bolt-thread-prakar-naap-pehchaan.html"
+    },
+    {
+     "n": "5.4",
+     "t": "Torque से कसना — कितना कसाव सही, Torque-Wrench का व्यावहारिक इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-05-04-torque-se-kasna-torque-wrench-ka-vyavharik-istemal.html"
+    },
+    {
+     "n": "5.5",
+     "t": "जाम/जंग लगा बोल्ट खोलना — गर्मी, तेल व सही औज़ार",
+     "u": "/courses/hi/two-wheeler/twv-05-05-jaam-jung-bolt-kholna-garmi-tel-sahi-auzaar.html"
+    },
+    {
+     "n": "5.6",
+     "t": "टूटा बोल्ट निकालना — Extractor का इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-05-06-tuta-bolt-nikalna-extractor-ka-istemal.html"
+    },
+    {
+     "n": "5.7",
+     "t": "बिगड़ी चूड़ी सुधारना — Tap-Die व Helicoil",
+     "u": "/courses/hi/two-wheeler/twv-05-07-bigdi-chudi-sudharna-tap-die-helicoil.html"
+    },
+    {
+     "n": "5.8",
+     "t": "Gasket, Oil-Seal व O-Ring — पहचान व सही चुनाव",
+     "u": "/courses/hi/two-wheeler/twv-05-08-gasket-oil-seal-o-ring-pehchan-sahi-chunav.html"
+    },
+    {
+     "n": "5.9",
+     "t": "Workshop-Manual व Exploded-Parts-Diagram पढ़ना — हर मरम्मत की असली किताब",
+     "u": "/courses/hi/two-wheeler/twv-05-09-workshop-manual-exploded-parts-diagram-padhna.html"
+    },
+    {
+     "n": "5.10",
+     "t": "Multimeter — बिजली-जाँच का बुनियादी औज़ार",
+     "u": "/courses/hi/two-wheeler/twv-05-10-multimeter-bijli-jaanch-ka-buniyadi-auzaar.html"
+    },
+    {
+     "n": "5.11",
+     "t": "OBD-2 Scanner — आधुनिक डिजिटल जाँच-यंत्र",
+     "u": "/courses/hi/two-wheeler/twv-05-11-obd2-scanner-aadhunik-digital-jaanch-yantra.html"
+    },
+    {
+     "n": "5.12",
+     "t": "Battery-Tester व Tyre-Pressure-Gauge",
+     "u": "/courses/hi/two-wheeler/twv-05-12-battery-tester-tyre-pressure-gauge.html"
+    },
+    {
+     "n": "5.13",
+     "t": "Compression-Tester — इंजन-सेहत जाँचने का यंत्र",
+     "u": "/courses/hi/two-wheeler/twv-05-13-compression-tester-engine-sehat-jaanchna.html"
+    },
+    {
+     "n": "5.14",
+     "t": "भारी यंत्र — Hydraulic Jack, Compressor",
+     "u": "/courses/hi/two-wheeler/twv-05-14-bhaari-upkaran-hydraulic-jack-compressor.html"
+    },
+    {
+     "n": "5.15",
+     "t": "ब्रांड-विशेष Special-Tools — कब ज़रूरी होते हैं",
+     "u": "/courses/hi/two-wheeler/twv-05-15-brand-vishesh-special-tools-kab-zaroori.html"
+    },
+    {
+     "n": "5.16",
+     "t": "औज़ारों की सफ़ाई व रख-रखाव — उम्र कैसे बढ़ाएँ",
+     "u": "/courses/hi/two-wheeler/twv-05-16-auzaron-ki-safai-rakhrakhav-umra-kaise-badhaen.html"
+    },
+    {
+     "n": "5.17",
+     "t": "औज़ार कहाँ से ख़रीदें — भरोसेमंद Supplier",
+     "u": "/courses/hi/two-wheeler/twv-05-17-auzaar-kahan-se-kharidein-bharosemand-supplier.html"
+    },
+    {
+     "n": "5.18",
+     "t": "औज़ार-भंडार का हिसाब — कौन-सा कहाँ रखें",
+     "u": "/courses/hi/two-wheeler/twv-05-18-auzaar-bhandaar-ka-hisaab-kaun-sa-kahan-rakhen.html"
+    },
+    {
+     "n": "5.19",
+     "t": "सस्ते बनाम महँगे औज़ार — कब कौन सही",
+     "u": "/courses/hi/two-wheeler/twv-05-19-saste-bnaam-mehnge-auzaar-kab-kaun-sahi.html"
+    },
+    {
+     "n": "5.20",
+     "t": "औज़ार-सुरक्षा — अभ्यास",
+     "u": "/courses/hi/two-wheeler/twv-05-20-auzaar-suraksha-abhyas.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-6: Chassis — भाग-1",
+   "lessons": [
+    {
+     "n": "6.1",
+     "t": "Frame क्या है — दोपहिया की रीढ़",
+     "u": "/courses/hi/two-wheeler/twv-06-01-frame-kya-hai-dopahiya-ki-reedh.html"
+    },
+    {
+     "n": "6.2",
+     "t": "Frame किस धातु से बनता है — स्टील बनाम एल्युमिनियम",
+     "u": "/courses/hi/two-wheeler/twv-06-02-frame-kis-dhatu-se-banta-hai-steel-bnaam-aluminium.html"
+    },
+    {
+     "n": "6.3",
+     "t": "Frame की वेल्डिंग व जोड़ — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-06-03-frame-ki-welding-jod-buniyaadi-samajh.html"
+    },
+    {
+     "n": "6.4",
+     "t": "Frame में सुरक्षा-जाँच — कब बदलना ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-06-04-frame-mein-suraksha-jaanch-kab-badalna-zaroori.html"
+    },
+    {
+     "n": "6.5",
+     "t": "Head Tube — Steering का आधार",
+     "u": "/courses/hi/two-wheeler/twv-06-05-head-tube-steering-ka-aadhar.html"
+    },
+    {
+     "n": "6.5.5",
+     "t": "Steering-Bearing (Cone-Set) — ढीला/जाम handle की जड़; जाँच व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-06-05-5-steering-bearing-cone-set-dheela-jaam-handle.html"
+    },
+    {
+     "n": "6.6",
+     "t": "Front Fork — काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-06-06-front-fork-kaam-kaise-karta-hai.html"
+    },
+    {
+     "n": "6.7",
+     "t": "Fork के अंदर के पुर्ज़े — Triple Tree, Sliders",
+     "u": "/courses/hi/two-wheeler/twv-06-07-fork-ke-andar-ke-purje-triple-tree-sliders.html"
+    },
+    {
+     "n": "6.8",
+     "t": "Handlebar — फ्रेम से जुड़ाव व समायोजन",
+     "u": "/courses/hi/two-wheeler/twv-06-08-handlebar-frame-se-judav-samayojan.html"
+    },
+    {
+     "n": "6.9",
+     "t": "Front Suspension — telescopic-tube की समझ",
+     "u": "/courses/hi/two-wheeler/twv-06-09-front-suspension-telescopic-tube-samajh.html"
+    },
+    {
+     "n": "6.10",
+     "t": "Front Suspension का रख-रखाव",
+     "u": "/courses/hi/two-wheeler/twv-06-10-front-suspension-ka-rakhrakhav.html"
+    },
+    {
+     "n": "6.11",
+     "t": "Rear Suspension — Dual-Shock बनाम Mono-Shock",
+     "u": "/courses/hi/two-wheeler/twv-06-11-rear-suspension-dual-shock-bnaam-mono-shock.html"
+    },
+    {
+     "n": "6.12",
+     "t": "Swingarm व Pivot-Bolt — जाँच व कसना",
+     "u": "/courses/hi/two-wheeler/twv-06-12-swingarm-pivot-bolt-jaanch-kasna.html"
+    },
+    {
+     "n": "6.13",
+     "t": "Suspension की आम ख़राबी — पहचान",
+     "u": "/courses/hi/two-wheeler/twv-06-13-suspension-ki-aam-kharabi-pehchan.html"
+    },
+    {
+     "n": "6.14",
+     "t": "Suspension की मरम्मत — व्यावहारिक तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-06-14-suspension-ki-marmat-vyavharik-tarika.html"
+    },
+    {
+     "n": "6.15",
+     "t": "पूरी Chassis-असेंबली — क़दम-दर-क़दम",
+     "u": "/courses/hi/two-wheeler/twv-06-15-poori-chassis-asembly-kadam-dar-kadam.html"
+    },
+    {
+     "n": "6.16",
+     "t": "Chassis-अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-06-16-chassis-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-7: Chassis — भाग-2",
+   "lessons": [
+    {
+     "n": "7.1",
+     "t": "Chassis भाग-2 की शुरुआत",
+     "u": "/courses/hi/two-wheeler/twv-07-01-chassis-bhaag2-parichay.html"
+    },
+    {
+     "n": "7.2",
+     "t": "Fuel Tank — बनावट व सुरक्षा",
+     "u": "/courses/hi/two-wheeler/twv-07-02-fuel-tank-banawat-suraksha.html"
+    },
+    {
+     "n": "7.3",
+     "t": "Fuel Tank की जाँच — रिसाव पहचानना",
+     "u": "/courses/hi/two-wheeler/twv-07-03-fuel-tank-ki-jaanch-risav-pehchanna.html"
+    },
+    {
+     "n": "7.4",
+     "t": "Wheel Rim — स्टील बनाम एल्युमिनियम मैग",
+     "u": "/courses/hi/two-wheeler/twv-07-04-wheel-rim-steel-bnaam-aluminium-mag.html"
+    },
+    {
+     "n": "7.5",
+     "t": "Spoke-Wheel — बुनाई व कसाव",
+     "u": "/courses/hi/two-wheeler/twv-07-05-spoke-wheel-bunai-kasav.html"
+    },
+    {
+     "n": "7.6",
+     "t": "Tyre — दुनिया-भर के प्रकार (dirt, sport, touring)",
+     "u": "/courses/hi/two-wheeler/twv-07-06-tyre-duniya-bhar-ke-prakar.html"
+    },
+    {
+     "n": "7.7",
+     "t": "Tyre का सही चुनाव — मौसम व सड़क अनुसार",
+     "u": "/courses/hi/two-wheeler/twv-07-07-tyre-ka-sahi-chunav-mausam-sadak-anusar.html"
+    },
+    {
+     "n": "7.8",
+     "t": "Tyre-Pressure — जाँच व सही रखना",
+     "u": "/courses/hi/two-wheeler/twv-07-08-tyre-pressure-jaanch-sahi-rakhna.html"
+    },
+    {
+     "n": "7.9",
+     "t": "TPMS (Tyre Pressure Monitoring System) — काम, जाँच व सेंसर-बैटरी बदलना",
+     "u": "/courses/hi/two-wheeler/twv-07-09-tpms-kaam-jaanch-sensor-battery-badalna.html"
+    },
+    {
+     "n": "7.10",
+     "t": "Brake — Disc बनाम Drum",
+     "u": "/courses/hi/two-wheeler/twv-07-10-brake-disc-bnaam-drum.html"
+    },
+    {
+     "n": "7.11",
+     "t": "Front-Brake व Rear-Brake — फ़र्क़ व काम",
+     "u": "/courses/hi/two-wheeler/twv-07-11-front-brake-rear-brake-fark-kaam.html"
+    },
+    {
+     "n": "7.12",
+     "t": "ABS (Anti-lock Braking System) — 2026 का नया अनिवार्य नियम",
+     "u": "/courses/hi/two-wheeler/twv-07-12-abs-anti-lock-braking-system-2026-naya-niyam.html"
+    },
+    {
+     "n": "7.13",
+     "t": "Brake-Pad बदलना — व्यावहारिक तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-07-13-brake-pad-badalna-vyavharik-tarika.html"
+    },
+    {
+     "n": "7.14",
+     "t": "Brake-Fluid की जाँच व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-07-14-brake-fluid-ki-jaanch-badalna.html"
+    },
+    {
+     "n": "7.15",
+     "t": "Euro-7 (2026) की नई खोज — Brake-Dust भी प्रदूषण है",
+     "u": "/courses/hi/two-wheeler/twv-07-15-euro7-2026-nayi-khoj-brake-dust-bhi-pradushan.html"
+    },
+    {
+     "n": "7.16",
+     "t": "Chassis-सुरक्षा — पूरी जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-07-16-chassis-suraksha-poori-jaanch-suchi.html"
+    },
+    {
+     "n": "7.17",
+     "t": "सामान्य Chassis-दोष — पहचान-सारणी",
+     "u": "/courses/hi/two-wheeler/twv-07-17-samanya-chassis-dosh-pehchan-sarni.html"
+    },
+    {
+     "n": "7.18",
+     "t": "ग्राहक को Chassis समझाना — आसान भाषा में",
+     "u": "/courses/hi/two-wheeler/twv-07-18-grahak-ko-chassis-samjhana-aasan-bhasha-mein.html"
+    },
+    {
+     "n": "7.19",
+     "t": "भाग-2 अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-07-19-bhaag2-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-8: Engine — भाग-1",
+   "lessons": [
+    {
+     "n": "8.1",
+     "t": "इंजन क्या है — मूल सिद्धांत",
+     "u": "/courses/hi/two-wheeler/twv-08-01-engine-kya-hai-mool-sidhant.html"
+    },
+    {
+     "n": "8.2",
+     "t": "Internal Combustion — 4 चरण",
+     "u": "/courses/hi/two-wheeler/twv-08-02-internal-combustion-4-charan.html"
+    },
+    {
+     "n": "8.3",
+     "t": "Cylinder व Piston — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-08-03-cylinder-piston-buniyaadi-samajh.html"
+    },
+    {
+     "n": "8.4",
+     "t": "इंजन के प्रकार — Single, Twin व V-Twin",
+     "u": "/courses/hi/two-wheeler/twv-08-04-engine-ke-prakar-single-twin-v-twin.html"
+    },
+    {
+     "n": "8.5",
+     "t": "2-Stroke बनाम 4-Stroke — फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-08-05-2-stroke-bnaam-4-stroke-fark.html"
+    },
+    {
+     "n": "8.6",
+     "t": "Petrol इंजन — पारंपरिक तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-08-06-petrol-engine-paramparik-takneek.html"
+    },
+    {
+     "n": "8.7",
+     "t": "EV (बैटरी-चालित) — बुनियादी परिचय",
+     "u": "/courses/hi/two-wheeler/twv-08-07-ev-battery-chalit-buniyaadi-parichay.html"
+    },
+    {
+     "n": "8.8",
+     "t": "EV की Battery — प्रकार व काम (Lithium-ion मुख्य)",
+     "u": "/courses/hi/two-wheeler/twv-08-08-ev-battery-prakar-kaam-lithium-ion.html"
+    },
+    {
+     "n": "8.9",
+     "t": "EV का Motor व Controller — पारंपरिक इंजन से फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-08-09-ev-motor-controller-parampragat-injan-se-fark.html"
+    },
+    {
+     "n": "8.10",
+     "t": "EV Charging — घर पर व स्टेशन पर",
+     "u": "/courses/hi/two-wheeler/twv-08-10-ev-charging-ghar-par-station-par.html"
+    },
+    {
+     "n": "8.11",
+     "t": "EV की Battery-Swapping — नई व्यवस्था",
+     "u": "/courses/hi/two-wheeler/twv-08-11-ev-battery-swapping-nayi-vyavastha.html"
+    },
+    {
+     "n": "8.12",
+     "t": "CNG दोपहिया — परिचय (भारत की पहली)",
+     "u": "/courses/hi/two-wheeler/twv-08-12-cng-dopahiya-parichay-bharat-ki-pehli.html"
+    },
+    {
+     "n": "8.13",
+     "t": "CNG-Tank व Dual-Fuel System — काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-08-13-cng-tank-dual-fuel-system-kaam-kaise-karta-hai.html"
+    },
+    {
+     "n": "8.14",
+     "t": "CNG बनाम Petrol — ख़र्च व सुरक्षा की तुलना",
+     "u": "/courses/hi/two-wheeler/twv-08-14-cng-bnaam-petrol-kharch-suraksha-tulna.html"
+    },
+    {
+     "n": "8.15",
+     "t": "Mild-Hybrid स्कूटर — नई तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-08-15-mild-hybrid-scooter-nayi-takneek.html"
+    },
+    {
+     "n": "8.16",
+     "t": "CNG-Tank की समय-जाँच (Hydro-Test) व रिसाव-जाँच (साबुन-विधि)",
+     "u": "/courses/hi/two-wheeler/twv-08-16-cng-tank-samay-jaanch-hydro-test-risav-jaanch.html"
+    },
+    {
+     "n": "8.17",
+     "t": "Air-Cooled इंजन — काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-08-17-air-cooled-engine-kaam-kaise-karta-hai.html"
+    },
+    {
+     "n": "8.18",
+     "t": "Liquid-Cooled इंजन — Radiator की भूमिका",
+     "u": "/courses/hi/two-wheeler/twv-08-18-liquid-cooled-engine-radiator-ki-bhoomika.html"
+    },
+    {
+     "n": "8.19",
+     "t": "Cooling-System की जाँच व रख-रखाव",
+     "u": "/courses/hi/two-wheeler/twv-08-19-cooling-system-ki-jaanch-rakhrakhav.html"
+    },
+    {
+     "n": "8.20",
+     "t": "Lubrication-System — Oil-Pump, Oil-रास्ता व छन्नी/Filter की सफ़ाई",
+     "u": "/courses/hi/two-wheeler/twv-08-20-lubrication-system-oil-pump-oil-rasta-filter-safai.html"
+    },
+    {
+     "n": "8.21",
+     "t": "Engine-Oil — प्रकार व चुनाव (EV में लागू नहीं)",
+     "u": "/courses/hi/two-wheeler/twv-08-21-engine-oil-prakar-chunav.html"
+    },
+    {
+     "n": "8.22",
+     "t": "Engine-Oil बदलना — व्यावहारिक तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-08-22-engine-oil-badalna-vyavharik-tarika.html"
+    },
+    {
+     "n": "8.23",
+     "t": "भाग-1 अभ्यास — व्यावहारिक परीक्षण (Petrol+EV+CNG तीनों)",
+     "u": "/courses/hi/two-wheeler/twv-08-23-bhaag1-abhyas-vyavharik-parikshan-petrol-ev-cng.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-9: Engine — भाग-2",
+   "lessons": [
+    {
+     "n": "9.1",
+     "t": "Spark Plug — काम व जाँच (Petrol/CNG)",
+     "u": "/courses/hi/two-wheeler/twv-09-01-spark-plug-kaam-jaanch-petrol-cng.html"
+    },
+    {
+     "n": "9.2",
+     "t": "Spark Plug बदलना",
+     "u": "/courses/hi/two-wheeler/twv-09-02-spark-plug-badalna.html"
+    },
+    {
+     "n": "9.3",
+     "t": "Air-Filter — सफ़ाई व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-09-03-air-filter-safai-badalna.html"
+    },
+    {
+     "n": "9.4",
+     "t": "इंजन स्टार्ट न होने की आम वजहें",
+     "u": "/courses/hi/two-wheeler/twv-09-04-engine-start-na-hone-ki-aam-wajahen.html"
+    },
+    {
+     "n": "9.5",
+     "t": "बहुत दिनों तक खड़ी बाइक — पहली बार स्टार्ट करने से पहले पूरी जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-09-05-khadi-baike-start-jaanch-suchi.html"
+    },
+    {
+     "n": "9.6",
+     "t": "इंजन-आवाज़ से ख़राबी पहचानना",
+     "u": "/courses/hi/two-wheeler/twv-09-06-engine-aawaz-se-kharabi-pehchanna.html"
+    },
+    {
+     "n": "9.7",
+     "t": "Compression-Test करना — व्यावहारिक तरीक़ा व नतीजे की समझ",
+     "u": "/courses/hi/two-wheeler/twv-09-07-compression-test-vyavharik-tarika-natije-ki-samajh.html"
+    },
+    {
+     "n": "9.8",
+     "t": "Leak-down Test — दबाव कहाँ से निकल रहा है, पता लगाना",
+     "u": "/courses/hi/two-wheeler/twv-09-08-leak-down-test-dabav-kahan-se-nikal-raha-hai.html"
+    },
+    {
+     "n": "9.9",
+     "t": "Valve-Clearance (Tappet) समायोजन — हर बड़ी सर्विस का अनिवार्य काम",
+     "u": "/courses/hi/two-wheeler/twv-09-09-valve-clearance-tappet-samayojan.html"
+    },
+    {
+     "n": "9.10",
+     "t": "Timing-Chain (Cam-Chain) — आवाज़ पहचानना, Tensioner व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-09-10-timing-chain-cam-chain-aawaz-tensioner-badalna.html"
+    },
+    {
+     "n": "9.11",
+     "t": "Engine Overhaul भाग-1 — Top-End खोलना: Head, Valve, Piston-Ring निरीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-09-11-engine-overhaul-bhaag1-top-end-kholna.html"
+    },
+    {
+     "n": "9.12",
+     "t": "Engine Overhaul भाग-2 — जोड़ना: सही क्रम, Torque व नई Gasket (Manual से)",
+     "u": "/courses/hi/two-wheeler/twv-09-12-engine-overhaul-bhaag2-jodna-sahi-kram-torque-gasket.html"
+    },
+    {
+     "n": "9.13",
+     "t": "Fuel-Injection System — आधुनिक तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-09-13-fuel-injection-system-aadhunik-tarika.html"
+    },
+    {
+     "n": "9.14",
+     "t": "Carburetor — पुराना तरीक़ा (अब भी कुछ में)",
+     "u": "/courses/hi/two-wheeler/twv-09-14-carburetor-purana-tarika-ab-bhi-kuch-mein.html"
+    },
+    {
+     "n": "9.15",
+     "t": "Exhaust System — काम व सुरक्षा",
+     "u": "/courses/hi/two-wheeler/twv-09-15-exhaust-system-kaam-suraksha.html"
+    },
+    {
+     "n": "9.16",
+     "t": "Emission — BS-VI मानक की समझ",
+     "u": "/courses/hi/two-wheeler/twv-09-16-emission-bs-vi-manak-ki-samajh.html"
+    },
+    {
+     "n": "9.17",
+     "t": "E20 (एथेनॉल-मिश्रित पेट्रोल) — क्या है, पुराने इंजन के rubber-पुर्ज़ों पर असर",
+     "u": "/courses/hi/two-wheeler/twv-09-17-e20-ethanol-mishrit-petrol-rubber-purjon-par-asar.html"
+    },
+    {
+     "n": "9.18",
+     "t": "E20 से जुड़ी ग्राहक-शिकायतें (mileage/स्टार्टिंग) — सच, समाधान व flex-fuel भविष्य",
+     "u": "/courses/hi/two-wheeler/twv-09-18-e20-shikayaten-mileage-starting-samadhan.html"
+    },
+    {
+     "n": "9.19",
+     "t": "EV में \"Emission\" की जगह Battery-Health की समझ",
+     "u": "/courses/hi/two-wheeler/twv-09-19-ev-mein-emission-jagah-battery-health.html"
+    },
+    {
+     "n": "9.20",
+     "t": "इंजन की समय-समय पर सर्विस — schedule",
+     "u": "/courses/hi/two-wheeler/twv-09-20-engine-samay-samay-par-service-schedule.html"
+    },
+    {
+     "n": "9.21",
+     "t": "Engine Overheating — कारण व उपाय",
+     "u": "/courses/hi/two-wheeler/twv-09-21-engine-overheating-karan-upay.html"
+    },
+    {
+     "n": "9.22",
+     "t": "इंजन-शक्ति (Horsepower) व Torque — सरल समझ",
+     "u": "/courses/hi/two-wheeler/twv-09-22-engine-shakti-horsepower-torque-saral-samajh.html"
+    },
+    {
+     "n": "9.23",
+     "t": "Engine-Mounting व Vibration",
+     "u": "/courses/hi/two-wheeler/twv-09-23-engine-mounting-vibration.html"
+    },
+    {
+     "n": "9.24",
+     "t": "Second-Hand इंजन/EV-Battery ख़रीदते समय जाँच",
+     "u": "/courses/hi/two-wheeler/twv-09-24-second-hand-engine-battery-kharidte-jaanch.html"
+    },
+    {
+     "n": "9.25",
+     "t": "कौन-सा चुनें — Petrol, CNG या EV? ग्राहक को सलाह",
+     "u": "/courses/hi/two-wheeler/twv-09-25-kaun-sa-chunen-petrol-cng-ev-salah.html"
+    },
+    {
+     "n": "9.26",
+     "t": "Engine-सुरक्षा — पूरी जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-09-26-engine-suraksha-poori-jaanch-suchi.html"
+    },
+    {
+     "n": "9.27",
+     "t": "भाग-2 अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-09-27-bhaag2-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-10: EV Battery — विशेष सुरक्षा",
+   "lessons": [
+    {
+     "n": "10.1",
+     "t": "Li-ion Battery के अंदर क्या होता है — सरल समझ",
+     "u": "/courses/hi/two-wheeler/twv-10-01-li-ion-battery-ke-andar-kya-hota-hai-saral-samajh.html"
+    },
+    {
+     "n": "10.2",
+     "t": "Battery में आग/धमाका क्यों होता है — असली कारण",
+     "u": "/courses/hi/two-wheeler/twv-10-02-battery-mein-aag-dhamaka-kyon-hota-hai-asli-karan.html"
+    },
+    {
+     "n": "10.3",
+     "t": "आग से बचाव — सही चार्जिंग-आदतें",
+     "u": "/courses/hi/two-wheeler/twv-10-03-aag-se-bachav-sahi-charging-aadaten.html"
+    },
+    {
+     "n": "10.4",
+     "t": "Battery में सूजन/गर्मी दिखे तो क्या करें — तुरंत क़दम",
+     "u": "/courses/hi/two-wheeler/twv-10-04-battery-mein-soojan-garmi-dikhe-turant-kadam.html"
+    },
+    {
+     "n": "10.5",
+     "t": "Battery-आग लगने पर आपातकालीन कार्रवाई",
+     "u": "/courses/hi/two-wheeler/twv-10-05-battery-aag-lagne-par-aapatkalin-karyavahi.html"
+    },
+    {
+     "n": "10.6",
+     "t": "Battery का सुरक्षित Disposal/Recycling — क़ानूनी दायित्व",
+     "u": "/courses/hi/two-wheeler/twv-10-06-battery-surakshit-disposal-recycling-kanuni-dayitva.html"
+    },
+    {
+     "n": "10.7",
+     "t": "BMS (Battery Management System) क्या है — काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-10-07-bms-battery-management-system-kaam.html"
+    },
+    {
+     "n": "10.8",
+     "t": "ख़राब Cell की पहचान — व्यावहारिक तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-10-08-kharab-cell-ki-pehchan-vyavharik-tarika.html"
+    },
+    {
+     "n": "10.9",
+     "t": "Cell-Balancing — क्या व क्यों",
+     "u": "/courses/hi/two-wheeler/twv-10-09-cell-balancing-kya-kyon.html"
+    },
+    {
+     "n": "10.10",
+     "t": "High-Voltage सुरक्षा — Class-0 Insulated Tools व 1000V-दस्ताने",
+     "u": "/courses/hi/two-wheeler/twv-10-10-high-voltage-suraksha-class0-tools-1000v-dastane.html"
+    },
+    {
+     "n": "10.11",
+     "t": "LOTO (Lockout/Tagout) प्रक्रिया — EV खोलने से पहले अनिवार्य",
+     "u": "/courses/hi/two-wheeler/twv-10-11-loto-lockout-tagout-ev-kholne-se-pehle.html"
+    },
+    {
+     "n": "10.12",
+     "t": "अभ्यास — Battery-सुरक्षा व BMS जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-10-12-abhyas-battery-suraksha-bms-jaanch-suchi.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-11: Transmission-Wheel-Brake — भाग-1",
+   "lessons": [
+    {
+     "n": "11.1",
+     "t": "Transmission क्या है — शक्ति कैसे पहुँचती है",
+     "u": "/courses/hi/two-wheeler/twv-11-01-transmission-kya-hai-shakti-kaise-pahunchti-hai.html"
+    },
+    {
+     "n": "11.2",
+     "t": "Clutch — काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-11-02-clutch-kaam-kaise-karta-hai.html"
+    },
+    {
+     "n": "11.3",
+     "t": "Clutch-Plate — जाँच व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-11-03-clutch-plate-jaanch-badalna.html"
+    },
+    {
+     "n": "11.4",
+     "t": "Manual Gearbox — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-11-04-manual-gearbox-buniyaadi-samajh.html"
+    },
+    {
+     "n": "11.5",
+     "t": "Gear बदलने का सही तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-11-05-gear-badalne-ka-sahi-tarika.html"
+    },
+    {
+     "n": "11.6",
+     "t": "CVT (Continuously Variable Transmission) — स्कूटर में",
+     "u": "/courses/hi/two-wheeler/twv-11-06-cvt-continuously-variable-scooter-mein.html"
+    },
+    {
+     "n": "11.7",
+     "t": "Automatic Transmission — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-11-07-automatic-transmission-buniyaadi-samajh.html"
+    },
+    {
+     "n": "11.8",
+     "t": "Chain-Drive — काम व रख-रखाव",
+     "u": "/courses/hi/two-wheeler/twv-11-08-chain-drive-kaam-rakhrakhav.html"
+    },
+    {
+     "n": "11.9",
+     "t": "Chain में तेल डालना — कब-कैसे",
+     "u": "/courses/hi/two-wheeler/twv-11-09-chain-mein-tel-dalna-kab-kaise.html"
+    },
+    {
+     "n": "11.10",
+     "t": "Chain-Sprocket — जाँच व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-11-10-chain-sprocket-jaanch-badalna.html"
+    },
+    {
+     "n": "11.11",
+     "t": "Chain का तनाव — सही समायोजन",
+     "u": "/courses/hi/two-wheeler/twv-11-11-chain-ka-tanav-sahi-samayojan.html"
+    },
+    {
+     "n": "11.12",
+     "t": "Belt-Drive — Chain से फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-11-12-belt-drive-chain-se-fark.html"
+    },
+    {
+     "n": "11.13",
+     "t": "Shaft-Drive — काम व रख-रखाव",
+     "u": "/courses/hi/two-wheeler/twv-11-13-shaft-drive-kaam-rakhrakhav.html"
+    },
+    {
+     "n": "11.14",
+     "t": "कौन-सा Drive किसके लिए सही — तुलना",
+     "u": "/courses/hi/two-wheeler/twv-11-14-kaun-sa-drive-kiske-liye-sahi-tulna.html"
+    },
+    {
+     "n": "11.15",
+     "t": "Gearbox की आम ख़राबी — पहचान",
+     "u": "/courses/hi/two-wheeler/twv-11-15-gearbox-ki-aam-kharabi-pehchan.html"
+    },
+    {
+     "n": "11.16",
+     "t": "Clutch स्लिप होना — कारण व मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-11-16-clutch-slip-hona-karan-marammat.html"
+    },
+    {
+     "n": "11.17",
+     "t": "Transmission-सुरक्षा — जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-11-17-transmission-suraksha-jaanch-suchi.html"
+    },
+    {
+     "n": "11.18",
+     "t": "Transmission-आवाज़ से ख़राबी पहचानना",
+     "u": "/courses/hi/two-wheeler/twv-11-18-transmission-aawaz-se-kharabi-pehchanna.html"
+    },
+    {
+     "n": "11.19",
+     "t": "Transmission-Oil — बदलना",
+     "u": "/courses/hi/two-wheeler/twv-11-19-transmission-oil-badalna.html"
+    },
+    {
+     "n": "11.20",
+     "t": "ग्राहक को Gear-समस्या समझाना",
+     "u": "/courses/hi/two-wheeler/twv-11-20-grahak-ko-gear-samasya-samjhana.html"
+    },
+    {
+     "n": "11.21",
+     "t": "Transmission का पूरा निरीक्षण — क़दम-दर-क़दम",
+     "u": "/courses/hi/two-wheeler/twv-11-21-transmission-ka-poora-nirikshan-kadam-dar-kadam.html"
+    },
+    {
+     "n": "11.22",
+     "t": "आम ग़लतियाँ — नए मैकेनिक जो करते हैं",
+     "u": "/courses/hi/two-wheeler/twv-11-22-aam-galtiyan-naye-mechanic-jo-karte-hain.html"
+    },
+    {
+     "n": "11.23",
+     "t": "उन्नत Transmission — भविष्य के रुझान",
+     "u": "/courses/hi/two-wheeler/twv-11-23-unnat-transmission-bhavishya-ke-rujhan.html"
+    },
+    {
+     "n": "11.24",
+     "t": "भाग-1 अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-11-24-bhaag1-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-12: Transmission-Wheel-Brake — भाग-2",
+   "lessons": [
+    {
+     "n": "12.1",
+     "t": "Wheel-Bearing — काम व जाँच",
+     "u": "/courses/hi/two-wheeler/twv-12-01-wheel-bearing-kaam-jaanch.html"
+    },
+    {
+     "n": "12.2",
+     "t": "Wheel-Bearing बदलना",
+     "u": "/courses/hi/two-wheeler/twv-12-02-wheel-bearing-badalna.html"
+    },
+    {
+     "n": "12.3",
+     "t": "Wheel-Alignment — सही सीध",
+     "u": "/courses/hi/two-wheeler/twv-12-03-wheel-alignment-sahi-seedh.html"
+    },
+    {
+     "n": "12.4",
+     "t": "Wheel का Balancing — क्यों ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-12-04-wheel-ka-balancing-kyon-zaroori.html"
+    },
+    {
+     "n": "12.5",
+     "t": "Tyre बदलना — पूरा तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-12-05-tyre-badalna-poora-tarika.html"
+    },
+    {
+     "n": "12.6",
+     "t": "Tubeless बनाम Tube-Tyre",
+     "u": "/courses/hi/two-wheeler/twv-12-06-tubeless-bnaam-tube-tyre.html"
+    },
+    {
+     "n": "12.7",
+     "t": "Puncture ठीक करना — व्यावहारिक अभ्यास",
+     "u": "/courses/hi/two-wheeler/twv-12-07-puncture-theek-karna-vyavharik-abhyas.html"
+    },
+    {
+     "n": "12.8",
+     "t": "Euro-7 (2026) — Tyre-Wear से निकलने वाले सूक्ष्म-कण भी प्रदूषण",
+     "u": "/courses/hi/two-wheeler/twv-12-08-euro7-tyre-wear-sookshm-kan-pradushan.html"
+    },
+    {
+     "n": "12.9",
+     "t": "Brake-Caliper — काम व जाँच",
+     "u": "/courses/hi/two-wheeler/twv-12-09-brake-caliper-kaam-jaanch.html"
+    },
+    {
+     "n": "12.10",
+     "t": "Brake-Caliper की सफ़ाई व मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-12-10-brake-caliper-ki-safai-marammat.html"
+    },
+    {
+     "n": "12.11",
+     "t": "Drum-Brake — अंदर के पुर्ज़े",
+     "u": "/courses/hi/two-wheeler/twv-12-11-drum-brake-andar-ke-purje.html"
+    },
+    {
+     "n": "12.12",
+     "t": "Brake-Shoe बदलना",
+     "u": "/courses/hi/two-wheeler/twv-12-12-brake-shoe-badalna.html"
+    },
+    {
+     "n": "12.13",
+     "t": "Brake-Line — जाँच व रिसाव पहचानना",
+     "u": "/courses/hi/two-wheeler/twv-12-13-brake-line-jaanch-risav-pehchanna.html"
+    },
+    {
+     "n": "12.14",
+     "t": "Brake-Bleeding — हवा निकालने का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-12-14-brake-bleeding-hawa-nikalne-ka-tarika.html"
+    },
+    {
+     "n": "12.15",
+     "t": "आगे-पीछे Brake का संतुलन",
+     "u": "/courses/hi/two-wheeler/twv-12-15-aage-peeche-brake-ka-santulan.html"
+    },
+    {
+     "n": "12.16",
+     "t": "Emergency-Braking — सुरक्षित तरीक़ा सिखाना",
+     "u": "/courses/hi/two-wheeler/twv-12-16-emergency-braking-surakshit-tarika-sikhana.html"
+    },
+    {
+     "n": "12.17",
+     "t": "Wheel-Brake की पूरी जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-12-17-wheel-brake-ki-poori-jaanch-suchi.html"
+    },
+    {
+     "n": "12.18",
+     "t": "आम शिकायतें — \"ब्रेक कड़कड़ाता है\" जैसी समस्याएँ",
+     "u": "/courses/hi/two-wheeler/twv-12-18-aam-shikayaten-brake-kadkadata-hai-jaisi-samasyaen.html"
+    },
+    {
+     "n": "12.19",
+     "t": "सर्दी/गर्मी में Tyre-Brake का ध्यान",
+     "u": "/courses/hi/two-wheeler/twv-12-19-sardi-garmi-mein-tyre-brake-ka-dhyan.html"
+    },
+    {
+     "n": "12.20",
+     "t": "भारी सामान ले जाने पर Wheel-Brake पर असर",
+     "u": "/courses/hi/two-wheeler/twv-12-20-bhari-samaan-le-jane-par-wheel-brake-par-asar.html"
+    },
+    {
+     "n": "12.21",
+     "t": "उन्नत Braking — Combined Braking System (CBS)",
+     "u": "/courses/hi/two-wheeler/twv-12-21-unnat-braking-combined-braking-system-cbs.html"
+    },
+    {
+     "n": "12.22",
+     "t": "ग्राहक को सुरक्षित सवारी की सलाह",
+     "u": "/courses/hi/two-wheeler/twv-12-22-grahak-ko-surakshit-sawari-ki-salah.html"
+    },
+    {
+     "n": "12.23",
+     "t": "Wheel-Brake दस्तावेज़ीकरण — रिकॉर्ड रखना",
+     "u": "/courses/hi/two-wheeler/twv-12-23-wheel-brake-dastavezikaran-record-rakhna.html"
+    },
+    {
+     "n": "12.24",
+     "t": "गुणवत्ता-जाँच — काम पूरा होने पर",
+     "u": "/courses/hi/two-wheeler/twv-12-24-gunvatta-jaanch-kaam-poora-hone-par.html"
+    },
+    {
+     "n": "12.25",
+     "t": "भाग-2 अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-12-25-bhaag2-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-13: बिजली-व्यवस्था एवं यंत्र-पट्ट",
+   "lessons": [
+    {
+     "n": "13.1",
+     "t": "दोपहिया की बिजली-व्यवस्था — मूल समझ",
+     "u": "/courses/hi/two-wheeler/twv-13-01-dopahiya-ki-bijli-vyavastha-mool-samajh.html"
+    },
+    {
+     "n": "13.2",
+     "t": "Battery — काम व प्रकार",
+     "u": "/courses/hi/two-wheeler/twv-13-02-battery-kaam-prakar.html"
+    },
+    {
+     "n": "13.3",
+     "t": "Battery की जाँच व चार्जिंग",
+     "u": "/courses/hi/two-wheeler/twv-13-03-battery-ki-jaanch-charging.html"
+    },
+    {
+     "n": "13.4",
+     "t": "Battery बदलना",
+     "u": "/courses/hi/two-wheeler/twv-13-04-battery-badalna.html"
+    },
+    {
+     "n": "13.5",
+     "t": "Ignition-Switch — काम व जाँच",
+     "u": "/courses/hi/two-wheeler/twv-13-05-ignition-switch-kaam-jaanch.html"
+    },
+    {
+     "n": "13.6",
+     "t": "Wiring-Harness — तार-व्यवस्था की समझ",
+     "u": "/courses/hi/two-wheeler/twv-13-06-wiring-harness-taar-vyavastha-ki-samajh.html"
+    },
+    {
+     "n": "13.7",
+     "t": "Fuse-Box — काम व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-13-07-fuse-box-kaam-badalna.html"
+    },
+    {
+     "n": "13.8",
+     "t": "Headlight — प्रकार (Halogen, LED)",
+     "u": "/courses/hi/two-wheeler/twv-13-08-headlight-prakar-halogen-led.html"
+    },
+    {
+     "n": "13.9",
+     "t": "Headlight बदलना/जाँचना",
+     "u": "/courses/hi/two-wheeler/twv-13-09-headlight-badalna-jaanchna.html"
+    },
+    {
+     "n": "13.10",
+     "t": "Tail-Light व Indicator — काम व मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-13-10-tail-light-indicator-kaam-marammat.html"
+    },
+    {
+     "n": "13.11",
+     "t": "Horn — जाँच व बदलना",
+     "u": "/courses/hi/two-wheeler/twv-13-11-horn-jaanch-badalna.html"
+    },
+    {
+     "n": "13.12",
+     "t": "Speedometer व Odometer — काम",
+     "u": "/courses/hi/two-wheeler/twv-13-12-speedometer-odometer-kaam.html"
+    },
+    {
+     "n": "13.13",
+     "t": "Fuel-Gauge — काम व जाँच",
+     "u": "/courses/hi/two-wheeler/twv-13-13-fuel-gauge-kaam-jaanch.html"
+    },
+    {
+     "n": "13.14",
+     "t": "Tachometer — काम व समझ",
+     "u": "/courses/hi/two-wheeler/twv-13-14-tachometer-kaam-samajh.html"
+    },
+    {
+     "n": "13.15",
+     "t": "Ignition-System — CDI/Coil/Pickup की जाँच व Ignition-Timing",
+     "u": "/courses/hi/two-wheeler/twv-13-15-ignition-system-cdi-coil-pickup-timing.html"
+    },
+    {
+     "n": "13.16",
+     "t": "Starter-Motor व Kick-प्रणाली — जाँच व मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-13-16-starter-motor-kick-pranali-jaanch-marammat.html"
+    },
+    {
+     "n": "13.17",
+     "t": "तार-जोड़ की सही विधि — Soldering, Crimping व सुरक्षित Taping",
+     "u": "/courses/hi/two-wheeler/twv-13-17-taar-jod-soldering-crimping-taping.html"
+    },
+    {
+     "n": "13.18",
+     "t": "Charging-System — Alternator/Generator",
+     "u": "/courses/hi/two-wheeler/twv-13-18-charging-system-alternator-generator.html"
+    },
+    {
+     "n": "13.19",
+     "t": "बिजली की आम ख़राबी — पहचान-सारणी",
+     "u": "/courses/hi/two-wheeler/twv-13-19-bijli-ki-aam-kharabi-pehchan-saarni.html"
+    },
+    {
+     "n": "13.20",
+     "t": "Short-Circuit — पहचान व सुरक्षित मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-13-20-short-circuit-pehchan-suraksit-marammat.html"
+    },
+    {
+     "n": "13.21",
+     "t": "Electric-दोपहिया की विशेष बिजली-व्यवस्था",
+     "u": "/courses/hi/two-wheeler/twv-13-21-electric-dopahiya-ki-vishesh-bijli-vyavastha.html"
+    },
+    {
+     "n": "13.22",
+     "t": "Smart/Digital Dashboard — नई तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-13-22-smart-digital-dashboard-nayi-takneek.html"
+    },
+    {
+     "n": "13.23",
+     "t": "Traction-Control (TCS) व Riding-Modes — भारतीय bikes में आ चुकी तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-13-23-traction-control-tcs-riding-modes.html"
+    },
+    {
+     "n": "13.24",
+     "t": "Ride-by-Wire Throttle व Quickshifter — काम व बुनियादी जाँच",
+     "u": "/courses/hi/two-wheeler/twv-13-24-ride-by-wire-quickshifter-kaam-jaanch.html"
+    },
+    {
+     "n": "13.25",
+     "t": "ECU (Electronic Control Unit) — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-13-25-ecu-electronic-control-unit-buniyadi-samajh.html"
+    },
+    {
+     "n": "13.26",
+     "t": "MAP-Sensor, O2-Sensor, TPS — जाँच व समझ",
+     "u": "/courses/hi/two-wheeler/twv-13-26-map-sensor-o2-sensor-tps-jaanch-samajh.html"
+    },
+    {
+     "n": "13.27",
+     "t": "ECU को रीसेट व Reflash करना — सुरक्षित तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-13-27-ecu-ko-reset-reflash-karna-surakshit-tarika.html"
+    },
+    {
+     "n": "13.28",
+     "t": "CAN-Bus नेटवर्क — आधुनिक दोपहिया की 'नस-प्रणाली'",
+     "u": "/courses/hi/two-wheeler/twv-13-28-can-bus-network-aadhunik-dopahiya-ki-nas-pranali.html"
+    },
+    {
+     "n": "13.29",
+     "t": "EV का Software-Update — लैपटॉप/टैब से कैसे करें",
+     "u": "/courses/hi/two-wheeler/twv-13-29-ev-ka-software-update-laptop-tab-se-kaise-karen.html"
+    },
+    {
+     "n": "13.30",
+     "t": "भाग अभ्यास — व्यावहारिक परीक्षण",
+     "u": "/courses/hi/two-wheeler/twv-13-30-bhaag-abhyas-vyavharik-parikshan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-14: स्कूटर — विशेष तकनीक",
+   "lessons": [
+    {
+     "n": "14.1",
+     "t": "स्कूटर बनाम मोटरसाइकिल — बुनियादी फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-14-01-scooter-bnaam-motorcycle-buniyadi-fark.html"
+    },
+    {
+     "n": "14.2",
+     "t": "स्कूटर का CVT — गहराई से समझ",
+     "u": "/courses/hi/two-wheeler/twv-14-02-scooter-ka-cvt-gehrai-se-samajh.html"
+    },
+    {
+     "n": "14.3",
+     "t": "CVT की आम ख़राबी व मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-14-03-cvt-ki-aam-kharabi-marammat.html"
+    },
+    {
+     "n": "14.4",
+     "t": "स्कूटर का Starting-System — विशेष बनावट",
+     "u": "/courses/hi/two-wheeler/twv-14-04-scooter-ka-starting-system-vishesh-banawat.html"
+    },
+    {
+     "n": "14.5",
+     "t": "स्कूटर की Battery व Electrical — फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-14-05-scooter-ki-battery-electrical-fark.html"
+    },
+    {
+     "n": "14.6",
+     "t": "स्कूटर का Under-Seat Storage व Body-Panel",
+     "u": "/courses/hi/two-wheeler/twv-14-06-scooter-ka-under-seat-storage-body-panel.html"
+    },
+    {
+     "n": "14.7",
+     "t": "Electric-स्कूटर (Activa Electric, Ather, Ola) — विशेष बातें",
+     "u": "/courses/hi/two-wheeler/twv-14-07-electric-scooter-activa-ather-ola-baaten.html"
+    },
+    {
+     "n": "14.8",
+     "t": "स्कूटर की सर्विस — schedule व अंतर",
+     "u": "/courses/hi/two-wheeler/twv-14-08-scooter-ki-service-schedule-antar.html"
+    },
+    {
+     "n": "14.9",
+     "t": "स्कूटर की आम ग्राहक-शिकायतें",
+     "u": "/courses/hi/two-wheeler/twv-14-09-scooter-ki-aam-grahak-shikayaten.html"
+    },
+    {
+     "n": "14.9.5",
+     "t": "E-Cycle (बिजली-साइकिल) — गाँव-क़स्बे का बढ़ता बाज़ार, बुनियादी मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-14-09-5-e-cycle-bijli-cycle-gaanv-kasbe-bazaar.html"
+    },
+    {
+     "n": "14.10",
+     "t": "अभ्यास — स्कूटर पूर्ण जाँच",
+     "u": "/courses/hi/two-wheeler/twv-14-10-abhyas-scooter-poorn-jaanch.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-14क: मानसून व जलवायु-विशेष देखभाल",
+   "lessons": [
+    {
+     "n": "14क.1",
+     "t": "मानसून बाइक के लिए सबसे कठिन मौसम क्यों है — नमी का असली नुक़सान",
+     "u": "/courses/hi/two-wheeler/twv-14a-01-monsoon-sabse-kathin-mausam-nami-nuksan.html"
+    },
+    {
+     "n": "14क.2",
+     "t": "20 मिनट की पहले-से-तैयारी — 70% मानसून-ख़राबी रोकना",
+     "u": "/courses/hi/two-wheeler/twv-14a-02-20-min-tayari-70-percent-monsoon-kharabi.html"
+    },
+    {
+     "n": "14क.3",
+     "t": "Chain-Rust — मानसून में सबसे पहला निशाना, बचाव",
+     "u": "/courses/hi/two-wheeler/twv-14a-03-chain-rust-monsoon-mein-sabse-pehla-nishana-bachav.html"
+    },
+    {
+     "n": "14क.4",
+     "t": "Battery-Terminal व Wiring — नमी से जंग रोकना",
+     "u": "/courses/hi/two-wheeler/twv-14a-04-battery-terminal-wiring-nami-se-jang-rokna.html"
+    },
+    {
+     "n": "14क.5",
+     "t": "Air-Filter व Spark-Plug — मानसून में नमी की जाँच",
+     "u": "/courses/hi/two-wheeler/twv-14a-05-air-filter-spark-plug-monsoon-mein-nami-ki-jaanch.html"
+    },
+    {
+     "n": "14क.6",
+     "t": "तटीय-इलाक़े (Mumbai, Chennai, Kochi, Goa) — नमक-हवा से ज़्यादा सुरक्षा",
+     "u": "/courses/hi/two-wheeler/twv-14a-06-taatiya-ilaqe-namak-hawa-zyada-suraksha.html"
+    },
+    {
+     "n": "14क.7",
+     "t": "Anti-Rust Coating — पहले से (अप्रैल-मई में) क्यों कराना ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-14a-07-anti-rust-coating-april-mai-kyon-zaroori.html"
+    },
+    {
+     "n": "14क.8",
+     "t": "\"Run It Dry\" नियम — गीली सवारी के बाद 5-10 मिनट इंजन चलाना",
+     "u": "/courses/hi/two-wheeler/twv-14a-08-run-it-dry-niyam-geeli-sawari-baad.html"
+    },
+    {
+     "n": "14क.9",
+     "t": "व्यवसाय-अवसर — मानसून में बुकिंग 3-गुना बढ़ती है, तैयार रहें",
+     "u": "/courses/hi/two-wheeler/twv-14a-09-vyavsaya-avsar-monsoon-booking-3-guna.html"
+    },
+    {
+     "n": "14क.10",
+     "t": "अभ्यास — मानसून-पूर्व पूरी जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-14a-10-abhyas-monsoon-poorv-poori-jaanch-suchi.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-14ख: डेंटिंग-पेंटिंग व बॉडी-वर्क",
+   "lessons": [
+    {
+     "n": "14ख.1",
+     "t": "डेंटिंग-पेंटिंग — वर्कशॉप की तीसरी बड़ी कमाई (बाज़ार-समझ)",
+     "u": "/courses/hi/two-wheeler/twv-14b-01-denting-painting-teesri-badi-kamai.html"
+    },
+    {
+     "n": "14ख.2",
+     "t": "Dent के प्रकार — पहचान; कौन-सा ठीक होगा, कौन-सा पैनल बदलेगा",
+     "u": "/courses/hi/two-wheeler/twv-14b-02-dent-ke-prakar-pehchan-panel-badlega.html"
+    },
+    {
+     "n": "14ख.3",
+     "t": "धातु-पैनल का dent निकालना — बुनियादी तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-14b-03-dhaatu-panel-ka-dent-nikalna-buniyadi-tarika.html"
+    },
+    {
+     "n": "14ख.4",
+     "t": "Plastic-पैनल की मरम्मत — Plastic-Welding व जोड़",
+     "u": "/courses/hi/two-wheeler/twv-14b-04-plastic-panel-marammat-welding-jod.html"
+    },
+    {
+     "n": "14ख.5",
+     "t": "रगड़ाई (Rubbing) व पॉलिश — पुरानी गाड़ी की चमक लौटाना",
+     "u": "/courses/hi/two-wheeler/twv-14b-05-rubbing-polish-purani-gaadi-chamak.html"
+    },
+    {
+     "n": "14ख.6",
+     "t": "टच-अप व स्प्रे-पेंट — रंग मिलाना; मास्क व हवादार जगह अनिवार्य",
+     "u": "/courses/hi/two-wheeler/twv-14b-06-touch-up-spray-paint-mask-hawadar-jagah.html"
+    },
+    {
+     "n": "14ख.7",
+     "t": "Sticker/Wrap का काम — लगाना, हटाना व निशान-रहित सफ़ाई",
+     "u": "/courses/hi/two-wheeler/twv-14b-07-sticker-wrap-lagana-hatana-safai.html"
+    },
+    {
+     "n": "14ख.8",
+     "t": "अभ्यास — एक पैनल की पूरी बॉडी-मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-14b-08-abhyas-panel-poori-body-marammat.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-15: Roadside Emergency Repair",
+   "lessons": [
+    {
+     "n": "15.1",
+     "t": "Roadside Repair क्या है — कब ज़रूरी होती है",
+     "u": "/courses/hi/two-wheeler/twv-15-01-roadside-repair-kya-kab-zaroori.html"
+    },
+    {
+     "n": "15.2",
+     "t": "आपातकालीन Tool-Kit — क्या साथ रखें",
+     "u": "/courses/hi/two-wheeler/twv-15-02-aapatkaleen-tool-kit-saath-rakhen.html"
+    },
+    {
+     "n": "15.3",
+     "t": "Puncture — सड़क किनारे ठीक करना",
+     "u": "/courses/hi/two-wheeler/twv-15-03-roadside-puncture-theek-karna.html"
+    },
+    {
+     "n": "15.4",
+     "t": "Dead-Battery — Jump-Start व Push-Start तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-15-04-dead-battery-jump-push-start-tarika.html"
+    },
+    {
+     "n": "15.5",
+     "t": "Chain-टूटना — सड़क पर अस्थायी मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-15-05-chain-tootna-sadak-asthayi-marammat.html"
+    },
+    {
+     "n": "15.6",
+     "t": "Fuel ख़त्म होना — ग्राहक की मदद कैसे करें",
+     "u": "/courses/hi/two-wheeler/twv-15-06-fuel-khatam-grahak-ki-madad-kaise.html"
+    },
+    {
+     "n": "15.7",
+     "t": "Brake-फ़ेल होना — आपातकालीन जाँच",
+     "u": "/courses/hi/two-wheeler/twv-15-07-brake-fail-aapatkaleen-jaanch.html"
+    },
+    {
+     "n": "15.8",
+     "t": "Towing/Recovery — कब बुलाएँ, क्या सावधानी",
+     "u": "/courses/hi/two-wheeler/twv-15-08-towing-recovery-kab-bulayen-savdhani.html"
+    },
+    {
+     "n": "15.9",
+     "t": "Roadside-सुरक्षा — ख़ुद को व ग्राहक को कैसे बचाएँ",
+     "u": "/courses/hi/two-wheeler/twv-15-09-roadside-suraksha-khud-ko-va-grahak-ko-kaise-bachayen.html"
+    },
+    {
+     "n": "15.10",
+     "t": "अभ्यास — आपातकालीन-किट से मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-15-10-abhyas-aapatkaleen-kit-se-marammat.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-16: प्राथमिक-चिकित्सा (First-Aid व CPR)",
+   "lessons": [
+    {
+     "n": "16.1",
+     "t": "दुर्घटना-स्थल पर पहला क़दम — घबराएँ नहीं",
+     "u": "/courses/hi/two-wheeler/twv-16-01-durghatna-sthal-par-pehla-kadam-ghabraye-nahin.html"
+    },
+    {
+     "n": "16.2",
+     "t": "क्या करें, क्या न करें — Accident-Scene प्रबंधन",
+     "u": "/courses/hi/two-wheeler/twv-16-02-kya-karen-kya-na-karen-accident-scene-prabandhan.html"
+    },
+    {
+     "n": "16.3",
+     "t": "ख़ून बहना रोकना — बुनियादी तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-16-03-khoon-bahna-rokna-buniyadi-tarika.html"
+    },
+    {
+     "n": "16.4",
+     "t": "CPR (Cardiopulmonary Resuscitation) — बुनियादी परिचय",
+     "u": "/courses/hi/two-wheeler/twv-16-04-cpr-cardiopulmonary-resuscitation-buniyadi-parichay.html"
+    },
+    {
+     "n": "16.5",
+     "t": "हड्डी-टूटना/मोच — प्राथमिक सावधानी",
+     "u": "/courses/hi/two-wheeler/twv-16-05-haddi-tootna-moch-prathmik-savdhani.html"
+    },
+    {
+     "n": "16.6",
+     "t": "सिर की चोट — विशेष सावधानी",
+     "u": "/courses/hi/two-wheeler/twv-16-06-sir-ki-chot-vishesh-savdhani.html"
+    },
+    {
+     "n": "16.7",
+     "t": "एम्बुलेंस आने तक क्या करें",
+     "u": "/courses/hi/two-wheeler/twv-16-07-ambulance-aane-tak-kya-karen.html"
+    },
+    {
+     "n": "16.8",
+     "t": "अभ्यास — प्राथमिक-चिकित्सा किट का इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-16-08-abhyas-prathmik-chikitsa-kit-ka-istemaal.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-17: ब्रांड-विशेष त्वरित-संदर्भ",
+   "lessons": [
+    {
+     "n": "17.1",
+     "t": "ब्रांड-दर-ब्रांड फ़र्क़ कैसे समझें — सामान्य तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-17-01-brand-dar-brand-fark-kaise-samjhen-samanya-tarika.html"
+    },
+    {
+     "n": "17.2",
+     "t": "Hero — सामान्य मॉडल व आम समस्याएँ (संक्षेप)",
+     "u": "/courses/hi/two-wheeler/twv-17-02-hero-samanya-model-aam-samasyaen-sankshep.html"
+    },
+    {
+     "n": "17.3",
+     "t": "Honda — सामान्य मॉडल व आम समस्याएँ (संक्षेप)",
+     "u": "/courses/hi/two-wheeler/twv-17-03-honda-samanya-model-aam-samasyaen-sankshep.html"
+    },
+    {
+     "n": "17.4",
+     "t": "Bajaj — सामान्य मॉडल व आम समस्याएँ (संक्षेप, CNG-Freedom सहित)",
+     "u": "/courses/hi/two-wheeler/twv-17-04-bajaj-samanya-model-aam-samasyaen-cng-freedom-sahit.html"
+    },
+    {
+     "n": "17.5",
+     "t": "TVS — सामान्य मॉडल व आम समस्याएँ (संक्षेप)",
+     "u": "/courses/hi/two-wheeler/twv-17-05-tvs-samanya-model-aam-samasyaen-sankshep.html"
+    },
+    {
+     "n": "17.6",
+     "t": "Royal Enfield — सामान्य मॉडल व आम समस्याएँ (संक्षेप)",
+     "u": "/courses/hi/two-wheeler/twv-17-06-royal-enfield-samanya-model-aam-samasyaen-sankshep.html"
+    },
+    {
+     "n": "17.7",
+     "t": "नए EV-ब्रांड — Ola, Ather, Simple Energy, TVS-iQube",
+     "u": "/courses/hi/two-wheeler/twv-17-07-naye-ev-brand-ola-ather-simple-iqube.html"
+    },
+    {
+     "n": "17.8",
+     "t": "अधिकृत सर्विस-सेंटर के मानक — CSI (Customer Satisfaction Index) क्या है",
+     "u": "/courses/hi/two-wheeler/twv-17-08-service-center-maanak-csi-kya-hai.html"
+    },
+    {
+     "n": "17.9",
+     "t": "कंपनी-निर्धारित Service-Schedule — ब्रांड-दर-ब्रांड फ़र्क़",
+     "u": "/courses/hi/two-wheeler/twv-17-09-company-service-schedule-brand-fark.html"
+    },
+    {
+     "n": "17.10",
+     "t": "अभ्यास — किसी भी नए ब्रांड को ख़ुद समझने का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-17-10-abhyas-naya-brand-khud-samajhna.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-17क: Accessories-Fitting व वैध/अवैध Modification",
+   "lessons": [
+    {
+     "n": "17क.1",
+     "t": "Accessories का धंधा — क्या-क्या बिकता व लगता है (guard, seat-cover, holder आदि)",
+     "u": "/courses/hi/two-wheeler/twv-17a-01-accessories-ka-dhandha-guard-seat-holder.html"
+    },
+    {
+     "n": "17क.2",
+     "t": "आम fitting का सही तरीक़ा — बिना पैनल तोड़े, बिना जंग की जगह बनाए",
+     "u": "/courses/hi/two-wheeler/twv-17a-02-aam-fitting-sahi-tarika-panel-jang.html"
+    },
+    {
+     "n": "17क.3",
+     "t": "बिजली वाली fitting — aux-light, USB-charger, GPS-tracker (सही wiring, fuse से)",
+     "u": "/courses/hi/two-wheeler/twv-17a-03-bijli-fitting-aux-light-usb-gps.html"
+    },
+    {
+     "n": "17क.4",
+     "t": "वैध बनाम अवैध modification — MV Act की सीमा",
+     "u": "/courses/hi/two-wheeler/twv-17a-04-vaidh-avaidh-modification-mv-act-seema.html"
+    },
+    {
+     "n": "17क.5",
+     "t": "अभ्यास — एक accessory की सही-सुरक्षित fitting",
+     "u": "/courses/hi/two-wheeler/twv-17a-05-abhyas-accessory-sahi-suraksit-fitting.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-18: पुरानी/Vintage दोपहिया की मरम्मत",
+   "lessons": [
+    {
+     "n": "18.1",
+     "t": "Vintage/Classic दोपहिया — भारत में शौक़ व माँग",
+     "u": "/courses/hi/two-wheeler/twv-18-01-vintage-classic-dopahiya-shauk-maang.html"
+    },
+    {
+     "n": "18.2",
+     "t": "पुराने पुर्ज़े कहाँ मिलें — Supplier व बाज़ार",
+     "u": "/courses/hi/two-wheeler/twv-18-02-purane-purje-kahan-milen-bazaar.html"
+    },
+    {
+     "n": "18.3",
+     "t": "Carburetor व Points-Ignition — पुरानी तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-18-03-carburetor-points-ignition-takneek.html"
+    },
+    {
+     "n": "18.4",
+     "t": "पुराने Drum-Brake की विशेष मरम्मत",
+     "u": "/courses/hi/two-wheeler/twv-18-04-purane-drum-brake-vishesh-marammat.html"
+    },
+    {
+     "n": "18.5",
+     "t": "पुरानी बाइक को Retro-Mod करना",
+     "u": "/courses/hi/two-wheeler/twv-18-05-purani-bike-ko-retro-mod-karna.html"
+    },
+    {
+     "n": "18.6",
+     "t": "अभ्यास — एक पुरानी बाइक का आकलन",
+     "u": "/courses/hi/two-wheeler/twv-18-06-abhyas-ek-purani-bike-ka-aakalan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-19: गुणवत्ता, क़ानूनी-अनुपालन एवं मानक",
+   "lessons": [
+    {
+     "n": "19.1",
+     "t": "गुणवत्ता क्यों — ग्राहक का भरोसा",
+     "u": "/courses/hi/two-wheeler/twv-19-01-gunvatta-kyon-grahak-ka-bharosa.html"
+    },
+    {
+     "n": "19.2",
+     "t": "असली बनाम नक़ली पुर्ज़ा — कैसे पहचानें",
+     "u": "/courses/hi/two-wheeler/twv-19-02-asli-nakli-purja-kaise-pehchanen.html"
+    },
+    {
+     "n": "19.3",
+     "t": "अच्छे Supplier का चुनाव",
+     "u": "/courses/hi/two-wheeler/twv-19-03-achhe-supplier-ka-chunav.html"
+    },
+    {
+     "n": "19.4",
+     "t": "पुर्ज़ों का भंडार (Inventory) — कैसे रखें",
+     "u": "/courses/hi/two-wheeler/twv-19-04-purjon-ka-bhandar-inventory-rakhen.html"
+    },
+    {
+     "n": "19.5",
+     "t": "गुणवत्ता-जाँच की चेकलिस्ट",
+     "u": "/courses/hi/two-wheeler/twv-19-05-gunvatta-jaanch-checklist.html"
+    },
+    {
+     "n": "19.5.5",
+     "t": "मरम्मत के बाद Test-Ride — सुरक्षित सड़क-परीक्षण की जाँच-सूची",
+     "u": "/courses/hi/two-wheeler/twv-19-05-5-marammat-baad-test-ride-jaanch-suchi.html"
+    },
+    {
+     "n": "19.6",
+     "t": "BS-VI Phase-II मानक — क्या है, क्यों ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-19-06-bs-vi-phase-ii-maanak-kyon-zaroori.html"
+    },
+    {
+     "n": "19.7",
+     "t": "ABS-अनिवार्यता 2026 — पूरी जानकारी",
+     "u": "/courses/hi/two-wheeler/twv-19-07-abs-anivaryata-2026-jaankari.html"
+    },
+    {
+     "n": "19.8",
+     "t": "OBD-2 (On-Board Diagnostics) — नई तकनीक",
+     "u": "/courses/hi/two-wheeler/twv-19-08-obd-2-on-board-diagnostics-takneek.html"
+    },
+    {
+     "n": "19.9",
+     "t": "आवाज़ (Noise) भी एक मानक है — China GB 4569-2026 का उदाहरण",
+     "u": "/courses/hi/two-wheeler/twv-19-09-aawaz-noise-maanak-china-gb-4569.html"
+    },
+    {
+     "n": "19.10",
+     "t": "Motor Insurance — Third-Party बीमा क़ानूनन अनिवार्य",
+     "u": "/courses/hi/two-wheeler/twv-19-10-motor-insurance-third-party-anivarya.html"
+    },
+    {
+     "n": "19.11",
+     "t": "Insurance-Claim — पूरी प्रक्रिया (Cashless बनाम Reimbursement)",
+     "u": "/courses/hi/two-wheeler/twv-19-11-insurance-claim-cashless-reimbursement.html"
+    },
+    {
+     "n": "19.12",
+     "t": "Insurance-Surveyor क्या जाँचता है — मैकेनिक की भूमिका (Estimate, Bill, Photo)",
+     "u": "/courses/hi/two-wheeler/twv-19-12-insurance-surveyor-mechanic-bhoomika.html"
+    },
+    {
+     "n": "19.13",
+     "t": "RTO — Registration (RC), मालिकाना-हस्तांतरण, Road-Tax",
+     "u": "/courses/hi/two-wheeler/twv-19-13-rto-registration-rc-hastantaran-tax.html"
+    },
+    {
+     "n": "19.14",
+     "t": "Vehicle Scrappage नीति — पुरानी गाड़ी का क़ानूनी अंत (RVSF) व मैकेनिक की भूमिका",
+     "u": "/courses/hi/two-wheeler/twv-19-14-vehicle-scrappage-niti-rvsf-mechanic.html"
+    },
+    {
+     "n": "19.15",
+     "t": "PUC (Pollution Under Control) प्रमाण पत्र — क़ानूनन अनिवार्य",
+     "u": "/courses/hi/two-wheeler/twv-19-15-puc-pollution-under-control-anivarya.html"
+    },
+    {
+     "n": "19.16",
+     "t": "सरकारी सुरक्षा-मानक — Road Transport नियम",
+     "u": "/courses/hi/two-wheeler/twv-19-16-sarkari-suraksha-maanak-road-transport.html"
+    },
+    {
+     "n": "19.17",
+     "t": "वारंटी — ग्राहक को सही जानकारी देना",
+     "u": "/courses/hi/two-wheeler/twv-19-17-waranty-grahak-sahi-jaankari-dena.html"
+    },
+    {
+     "n": "19.18",
+     "t": "NSDC/Skill India प्रमाणन से इस कोर्स का संबंध — ईमानदार समझ",
+     "u": "/courses/hi/two-wheeler/twv-19-18-nsdc-skill-india-praman-sambandh-samajh.html"
+    },
+    {
+     "n": "19.19",
+     "t": "गुणवत्ता में लापरवाही के नुक़सान",
+     "u": "/courses/hi/two-wheeler/twv-19-19-gunvatta-laparvahi-ke-nuksan.html"
+    },
+    {
+     "n": "19.20",
+     "t": "अभ्यास — गुणवत्ता-जाँच व्यावहारिक रूप से",
+     "u": "/courses/hi/two-wheeler/twv-19-20-abhyas-gunvatta-jaanch-vyavharik.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-20: आधुनिक डिजिटल-वर्कशॉप एवं AI-सहायता",
+   "lessons": [
+    {
+     "n": "20.1",
+     "t": "AI Fault-Diagnosis — मैकेनिक कैसे मदद ले",
+     "u": "/courses/hi/two-wheeler/twv-20-01-ai-fault-diagnosis-mechanic-madad.html"
+    },
+    {
+     "n": "20.1.5",
+     "t": "Fault-Tree/Decision-Tree — व्यवस्थित निदान का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-20-01-5-fault-tree-decision-tree-nidan.html"
+    },
+    {
+     "n": "20.2",
+     "t": "ChatGPT/Claude से ख़राबी का विश्लेषण पूछना — सही तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-20-02-chatgpt-claude-se-kharabi-poochna.html"
+    },
+    {
+     "n": "20.3",
+     "t": "Error-Code को AI से समझना",
+     "u": "/courses/hi/two-wheeler/twv-20-03-error-code-ko-ai-se-samajhna.html"
+    },
+    {
+     "n": "20.4",
+     "t": "फ़ोटो से पुर्ज़ा पहचानना — AI-टूल का इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-20-04-photo-se-purja-pehchanna-ai-tool.html"
+    },
+    {
+     "n": "20.5",
+     "t": "Mobile-App आधारित सर्विसिंग — Bluetooth-Pairing",
+     "u": "/courses/hi/two-wheeler/twv-20-05-mobile-app-servicing-bluetooth-pairing.html"
+    },
+    {
+     "n": "20.6",
+     "t": "Firmware-Update — मोबाइल से कैसे करें",
+     "u": "/courses/hi/two-wheeler/twv-20-06-firmware-update-mobile-se-karen.html"
+    },
+    {
+     "n": "20.7",
+     "t": "Customer-App — ग्राहक को कैसे इस्तेमाल सिखाएँ",
+     "u": "/courses/hi/two-wheeler/twv-20-07-customer-app-grahak-istemaal-sikhayen.html"
+    },
+    {
+     "n": "20.8",
+     "t": "ECU-Programming व Key-Programming — बुनियादी परिचय",
+     "u": "/courses/hi/two-wheeler/twv-20-08-ecu-key-programming-buniyadi-parichay.html"
+    },
+    {
+     "n": "20.9",
+     "t": "Immobilizer-System — काम व समझ",
+     "u": "/courses/hi/two-wheeler/twv-20-09-immobilizer-system-kaam-samajh.html"
+    },
+    {
+     "n": "20.10",
+     "t": "CAN-Packet व Communication-Failure — पहचान",
+     "u": "/courses/hi/two-wheeler/twv-20-10-can-packet-communication-failure.html"
+    },
+    {
+     "n": "20.11",
+     "t": "Digital-Documentation — QR-Code, Digital-Signature, Cloud-Record",
+     "u": "/courses/hi/two-wheeler/twv-20-11-digital-documentation-qr-cloud-record.html"
+    },
+    {
+     "n": "20.12",
+     "t": "Online Spare-Parts — OEM-Portal, Parts-Catalogue, VIN-Search",
+     "u": "/courses/hi/two-wheeler/twv-20-12-online-spare-parts-oem-vin-search.html"
+    },
+    {
+     "n": "20.13",
+     "t": "Cyber-सुरक्षा — Hacking, Fake-Firmware से बचाव",
+     "u": "/courses/hi/two-wheeler/twv-20-13-cyber-suraksha-hacking-fake-firmware.html"
+    },
+    {
+     "n": "20.14",
+     "t": "अभ्यास — डिजिटल-टूल का व्यावहारिक इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-20-14-abhyas-digital-tool-vyavharik-istemaal.html"
+    },
+    {
+     "n": "20.14.5",
+     "t": "Virtual-Simulation — जहाँ असली बाइक उपलब्ध न हो, वहाँ अभ्यास का विकल्प",
+     "u": "/courses/hi/two-wheeler/twv-20-14-5-virtual-simulation-asli-bike-na-ho-vahan.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-21: Battery-Advanced व Fast-Charging",
+   "lessons": [
+    {
+     "n": "21.1",
+     "t": "Oscilloscope — आधुनिक वर्कशॉप का ज़रूरी यंत्र",
+     "u": "/courses/hi/two-wheeler/twv-21-01-oscilloscope-workshop-ka-zaroori-yantra.html"
+    },
+    {
+     "n": "21.2",
+     "t": "Thermal-Camera — Battery-निरीक्षण में इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-21-02-thermal-camera-battery-nirikshan-istemaal.html"
+    },
+    {
+     "n": "21.3",
+     "t": "Battery-Capacity — SOH (State of Health) की समझ",
+     "u": "/courses/hi/two-wheeler/twv-21-03-battery-capacity-soh-state-of-health.html"
+    },
+    {
+     "n": "21.4",
+     "t": "Battery-Capacity — SOC (State of Charge) की समझ",
+     "u": "/courses/hi/two-wheeler/twv-21-04-battery-capacity-soc-state-of-charge.html"
+    },
+    {
+     "n": "21.5",
+     "t": "Internal-Resistance-Test — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-21-05-internal-resistance-test-buniyadi-samajh.html"
+    },
+    {
+     "n": "21.6",
+     "t": "Fast-Charging — DC Fast-Charging का परिचय",
+     "u": "/courses/hi/two-wheeler/twv-21-06-fast-charging-dc-parichay.html"
+    },
+    {
+     "n": "21.7",
+     "t": "Fast-Charging Standards — CCS, GB/T, NACS का परिचय",
+     "u": "/courses/hi/two-wheeler/twv-21-07-fast-charging-standards-ccs-gbt-nacs.html"
+    },
+    {
+     "n": "21.8",
+     "t": "Battery-Refurbishment — पुरानी Battery को दोबारा इस्तेमाल-योग्य बनाना",
+     "u": "/courses/hi/two-wheeler/twv-21-08-battery-refurbishment-purani-battery-dobara.html"
+    },
+    {
+     "n": "21.9",
+     "t": "EV Charging-Station — बुनियादी रख-रखाव",
+     "u": "/courses/hi/two-wheeler/twv-21-09-ev-charging-station-rakh-rakhav.html"
+    },
+    {
+     "n": "21.10",
+     "t": "अभ्यास — Advanced Battery-यंत्रों का इस्तेमाल",
+     "u": "/courses/hi/two-wheeler/twv-21-10-abhyas-advanced-battery-yantron-istemaal.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-22: Green Workshop एवं Fleet",
+   "lessons": [
+    {
+     "n": "22.1",
+     "t": "Green Workshop — Carbon-Neutral वर्कशॉप की अवधारणा",
+     "u": "/courses/hi/two-wheeler/twv-22-01-green-workshop-carbon-neutral-avdharna.html"
+    },
+    {
+     "n": "22.2",
+     "t": "Waste-Management — तेल, बैटरी, टायर का सुरक्षित निपटान",
+     "u": "/courses/hi/two-wheeler/twv-22-02-waste-management-tel-battery-tyre-nipatan.html"
+    },
+    {
+     "n": "22.3",
+     "t": "Solar-Workshop — सौर-ऊर्जा से वर्कशॉप चलाना",
+     "u": "/courses/hi/two-wheeler/twv-22-03-solar-workshop-saur-urja-se-workshop-chalana.html"
+    },
+    {
+     "n": "22.4",
+     "t": "Battery-Recycling — एक अलग व्यवसाय-अवसर",
+     "u": "/courses/hi/two-wheeler/twv-22-04-battery-recycling-ek-alag-vyavsaya-avsar.html"
+    },
+    {
+     "n": "22.5",
+     "t": "Fleet-Maintenance — कई गाड़ियों का एक साथ रख-रखाव (Delivery-कंपनी जैसे ग्राहक)",
+     "u": "/courses/hi/two-wheeler/twv-22-05-fleet-maintenance-kai-gaadiyon-ek-saath.html"
+    },
+    {
+     "n": "22.6",
+     "t": "Delivery-गाड़ी का विशेष रख-रखाव — ज़्यादा इस्तेमाल का असर",
+     "u": "/courses/hi/two-wheeler/twv-22-06-delivery-vahan-vishesh-rakh-rakhav-asar.html"
+    },
+    {
+     "n": "22.7",
+     "t": "Riding-School को सहयोग — मैकेनिक की भूमिका",
+     "u": "/courses/hi/two-wheeler/twv-22-07-riding-school-sahyog-mechanic-bhoomika.html"
+    },
+    {
+     "n": "22.8",
+     "t": "Workshop-Automation — बुनियादी परिचय",
+     "u": "/courses/hi/two-wheeler/twv-22-08-workshop-automation-buniyadi-parichay.html"
+    },
+    {
+     "n": "22.9",
+     "t": "अंतरराष्ट्रीय-मानक — एक नज़र में (ECE, ARAI का दोहराव-मुक्त इशारा)",
+     "u": "/courses/hi/two-wheeler/twv-22-09-antarrashtriya-maanak-ek-nazar-ece-arai.html"
+    },
+    {
+     "n": "22.10",
+     "t": "अभ्यास — Green-Workshop योजना बनाना",
+     "u": "/courses/hi/two-wheeler/twv-22-10-abhyas-green-workshop-yojana-banana.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-23: भविष्य की तकनीक — 2036 तक",
+   "lessons": [
+    {
+     "n": "23.1",
+     "t": "ADAS क्या है — Radar, Cruise-Control, Collision-Warning का पूरा सिद्धांत",
+     "u": "/courses/hi/two-wheeler/twv-23-01-adas-kya-hai-radar-cruise-collision.html"
+    },
+    {
+     "n": "23.2",
+     "t": "Radar-सेंसर कैसे दूरी नापता है — भौतिकी सरल भाषा में",
+     "u": "/courses/hi/two-wheeler/twv-23-02-radar-sensor-doori-naapta-bhautiki.html"
+    },
+    {
+     "n": "23.3",
+     "t": "Autonomous/Self-Driving की सीढ़ी — Level 0 से Level 5 तक",
+     "u": "/courses/hi/two-wheeler/twv-23-03-autonomous-self-driving-seedhi-level.html"
+    },
+    {
+     "n": "23.4",
+     "t": "IoT क्या है — हर चीज़ इंटरनेट से जुड़ना",
+     "u": "/courses/hi/two-wheeler/twv-23-04-iot-kya-hai-har-cheez-internet-se-judna.html"
+    },
+    {
+     "n": "23.5",
+     "t": "GPS कैसे काम करता है — उपग्रह से स्थान बताना",
+     "u": "/courses/hi/two-wheeler/twv-23-05-gps-kaise-kaam-karta-hai-upgrah-se-sthaan-batana.html"
+    },
+    {
+     "n": "23.6",
+     "t": "Telematics — गाड़ी का डेटा दूर बैठे कैसे मिलता है",
+     "u": "/courses/hi/two-wheeler/twv-23-06-telematics-gaadi-data-door-baithe.html"
+    },
+    {
+     "n": "23.7",
+     "t": "Remote-Lock व Remote-Diagnostics — तकनीक व उपयोग",
+     "u": "/courses/hi/two-wheeler/twv-23-07-remote-lock-diagnostics-takneek-upyog.html"
+    },
+    {
+     "n": "23.8",
+     "t": "Drone-Inspection — बड़े कारख़ानों में इस्तेमाल, काम कैसे करता है",
+     "u": "/courses/hi/two-wheeler/twv-23-08-drone-inspection-bade-karkhanon-istemaal.html"
+    },
+    {
+     "n": "23.9",
+     "t": "Digital-Twin — असली वस्तु की डिजिटल प्रतिलिपि, सिद्धांत",
+     "u": "/courses/hi/two-wheeler/twv-23-09-digital-twin-asli-vastu-pratilipi.html"
+    },
+    {
+     "n": "23.10",
+     "t": "Predictive-Maintenance — सेंसर-डेटा से पहले से ख़राबी भाँपना",
+     "u": "/courses/hi/two-wheeler/twv-23-10-predictive-maintenance-sensor-kharabi-bhaapna.html"
+    },
+    {
+     "n": "23.11",
+     "t": "AI Service-Advisor — कैसे काम करता है, मैकेनिक की भूमिका कैसे बदलेगी",
+     "u": "/courses/hi/two-wheeler/twv-23-11-ai-service-advisor-mechanic-bhoomika-badlegi.html"
+    },
+    {
+     "n": "23.12",
+     "t": "Voice-Guided Repair — बोलकर मरम्मत-निर्देश पाना",
+     "u": "/courses/hi/two-wheeler/twv-23-12-voice-guided-repair-bolkar-nirdesh-pana.html"
+    },
+    {
+     "n": "23.13",
+     "t": "AR (Augmented Reality) चश्मे से मरम्मत — तकनीक कैसे काम करती है",
+     "u": "/courses/hi/two-wheeler/twv-23-13-ar-augmented-reality-chashme-marammat.html"
+    },
+    {
+     "n": "23.14",
+     "t": "Robotics — फ़ैक्ट्री में रोबोट कैसे काम करते हैं",
+     "u": "/courses/hi/two-wheeler/twv-23-14-robotics-factory-robot-kaam-karte-hain.html"
+    },
+    {
+     "n": "23.15",
+     "t": "Humanoid Robots — मरम्मत-क्षेत्र में भविष्य की भूमिका",
+     "u": "/courses/hi/two-wheeler/twv-23-15-humanoid-robots-marammat-bhavishya-bhoomika.html"
+    },
+    {
+     "n": "23.16",
+     "t": "3D Printing — पुर्ज़ा कैसे 'छापा' जाता है, सिद्धांत",
+     "u": "/courses/hi/two-wheeler/twv-23-16-3d-printing-purja-kaise-chapa-siddhant.html"
+    },
+    {
+     "n": "23.17",
+     "t": "3D-Printed Spare-Parts — कब असली मरम्मत में इस्तेमाल शुरू होगा",
+     "u": "/courses/hi/two-wheeler/twv-23-17-3d-printed-spare-parts-kab-istemaal-shuru.html"
+    },
+    {
+     "n": "23.18",
+     "t": "Blockchain क्या है — बुनियादी सिद्धांत (सरल भाषा में)",
+     "u": "/courses/hi/two-wheeler/twv-23-18-blockchain-kya-hai-buniyadi-siddhant.html"
+    },
+    {
+     "n": "23.19",
+     "t": "Blockchain-Warranty — गाड़ी का इतिहास कभी न मिट सकने वाला रिकॉर्ड",
+     "u": "/courses/hi/two-wheeler/twv-23-19-blockchain-warranty-gaadi-itihaas-record.html"
+    },
+    {
+     "n": "23.20",
+     "t": "रॉकेट कैसे उड़ता है — Newton का तीसरा नियम, सरल भाषा में",
+     "u": "/courses/hi/two-wheeler/twv-23-20-rocket-kaise-udta-hai-newton-teesra-niyam.html"
+    },
+    {
+     "n": "23.21",
+     "t": "रॉकेट-इंजन व मोटरसाइकिल-इंजन — बुनियादी समानता (दोनों 'controlled explosion')",
+     "u": "/courses/hi/two-wheeler/twv-23-21-rocket-motorcycle-engine-samanata.html"
+    },
+    {
+     "n": "23.22",
+     "t": "अंतरिक्ष-तकनीक ने दोपहिया-उद्योग को क्या दिया — Telemetry, हल्के-पदार्थ (Alloy), GPS",
+     "u": "/courses/hi/two-wheeler/twv-23-22-antariksh-takneek-dopahiya-udyog-diya.html"
+    },
+    {
+     "n": "23.22.1",
+     "t": "Hydrogen-ICE इंजन — पेट्रोल-इंजन से समानता; Yamaha/Kawasaki/भारत के प्रयोग",
+     "u": "/courses/hi/two-wheeler/twv-23-22-1-hydrogen-ice-injan-petrol-samanata.html"
+    },
+    {
+     "n": "23.22.2",
+     "t": "Hydrogen Fuel-Cell — बिजली बनाकर चलने वाली गाड़ी, सरल सिद्धांत",
+     "u": "/courses/hi/two-wheeler/twv-23-22-2-hydrogen-fuel-cell-bijli-gaadi-siddhant.html"
+    },
+    {
+     "n": "23.22.3",
+     "t": "Sodium-ion व Solid-State — बैटरी की अगली पीढ़ी (सस्ती, सुरक्षित)",
+     "u": "/courses/hi/two-wheeler/twv-23-22-3-sodium-ion-solid-state-battery-agli-peedhi.html"
+    },
+    {
+     "n": "23.22.4",
+     "t": "V2G/V2H व Wireless-Charging — गाड़ी जो घर को बिजली दे",
+     "u": "/courses/hi/two-wheeler/twv-23-22-4-v2g-v2h-wireless-charging-ghar-bijli.html"
+    },
+    {
+     "n": "23.22.5",
+     "t": "Battery-Swapping के राष्ट्रीय मानक व Battery-Passport — बैटरी का जन्म-कुंडली रिकॉर्ड",
+     "u": "/courses/hi/two-wheeler/twv-23-22-5-battery-swapping-passport-janma-kundli.html"
+    },
+    {
+     "n": "23.23",
+     "t": "यह सब जानना क्यों ज़रूरी — दुनिया कहाँ जा रही है, यह समझना ही असली साक्षरता है",
+     "u": "/courses/hi/two-wheeler/twv-23-23-yeh-jaanna-kyon-zaroori-asli-saksharta.html"
+    },
+    {
+     "n": "23.24",
+     "t": "ACS का वादा — जैसे ये तकनीक गाँव तक पहुँचेगी, कोर्स भी उतनी ही तेज़ी से गहरा होगा",
+     "u": "/courses/hi/two-wheeler/twv-23-24-acs-ka-vaada-gaanv-tak-course-gehra-hoga.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-24: लागत, व्यवसाय-पंजीकरण एवं ग्राहक-सेवा",
+   "lessons": [
+    {
+     "n": "24.1",
+     "t": "अपना उद्यम शुरू करने का पहला क़दम",
+     "u": "/courses/hi/two-wheeler/twv-24-01-apna-udyam-shuru-karne-pehla-kadam.html"
+    },
+    {
+     "n": "24.2",
+     "t": "दोपहिया के 300+ पुर्ज़ों की पूरी सूची — कहाँ से मिले",
+     "u": "/courses/hi/two-wheeler/twv-24-02-dopahiya-300-purjon-suchi-kahan-milen.html"
+    },
+    {
+     "n": "24.3",
+     "t": "हर पुर्ज़ा ख़ुद एक उद्यम बन सकता है",
+     "u": "/courses/hi/two-wheeler/twv-24-03-har-purja-khud-udyam-bn-sakta-udaharan.html"
+    },
+    {
+     "n": "24.4",
+     "t": "L1-L15 निवेश-सीढ़ी — कहाँ से शुरू करें",
+     "u": "/courses/hi/two-wheeler/twv-24-04-l1-l15-nivesh-seedhi-kahan-shuru-karen.html"
+    },
+    {
+     "n": "24.5",
+     "t": "L1-L5: घर से शुरू करना (मरम्मत-सेवा)",
+     "u": "/courses/hi/two-wheeler/twv-24-05-l1-l5-ghar-se-shuru-karna-marammat.html"
+    },
+    {
+     "n": "24.5.1",
+     "t": "धुलाई-Detailing सेवा — सबसे कम पूँजी का प्रवेश-धंधा (L1-L2)",
+     "u": "/courses/hi/two-wheeler/twv-24-05-1-dhulai-detailing-seva-kam-poonji-dhandha.html"
+    },
+    {
+     "n": "24.5.2",
+     "t": "Teflon/Ceramic-Coating — सामान, तरीक़ा व क़ीमत",
+     "u": "/courses/hi/two-wheeler/twv-24-05-2-teflon-ceramic-coating-samaan-tarika.html"
+    },
+    {
+     "n": "24.5.3",
+     "t": "धुलाई-स्टेशन का सेटअप — पानी, बिजली, जगह व पानी-बचत",
+     "u": "/courses/hi/two-wheeler/twv-24-05-3-dhulai-station-setup-paani-bijli-jagah.html"
+    },
+    {
+     "n": "24.6",
+     "t": "L6-L10: छोटी दुकान/वर्कशॉप",
+     "u": "/courses/hi/two-wheeler/twv-24-06-l6-l10-choti-dukaan-workshop.html"
+    },
+    {
+     "n": "24.7",
+     "t": "L11-L15: बड़ा कारख़ाना — लंबी दौड़ का लक्ष्य",
+     "u": "/courses/hi/two-wheeler/twv-24-07-l11-l15-bada-karkhana-lambi-daud.html"
+    },
+    {
+     "n": "24.8",
+     "t": "लागत-योजना — शुरुआती ख़र्च का हिसाब",
+     "u": "/courses/hi/two-wheeler/twv-24-08-laagat-yojana-shuruaati-kharch-hisaab.html"
+    },
+    {
+     "n": "24.9",
+     "t": "जगह/दुकान का चुनाव",
+     "u": "/courses/hi/two-wheeler/twv-24-09-jagah-dukaan-ka-chunav.html"
+    },
+    {
+     "n": "24.10",
+     "t": "Job Card क्या है — हर वर्कशॉप में ग्राहक-गाड़ी का रिकॉर्ड",
+     "u": "/courses/hi/two-wheeler/twv-24-10-job-card-kya-hai-grahak-gaadi-record.html"
+    },
+    {
+     "n": "24.11",
+     "t": "कंपनी का अपना Software (DMS) — अधिकृत सेंटर कैसे काम करते हैं",
+     "u": "/courses/hi/two-wheeler/twv-24-11-company-apna-software-dms-adhikrit-center.html"
+    },
+    {
+     "n": "24.12",
+     "t": "असली Job Card कैसे भरें — व्यावहारिक अभ्यास",
+     "u": "/courses/hi/two-wheeler/twv-24-12-asli-job-card-kaise-bharen-abhyas.html"
+    },
+    {
+     "n": "24.13",
+     "t": "Inventory-Management — कब-क्या ऑर्डर करें",
+     "u": "/courses/hi/two-wheeler/twv-24-13-inventory-management-kab-kya-order.html"
+    },
+    {
+     "n": "24.14",
+     "t": "पुर्ज़े कहाँ से ख़रीदें — Genuine बनाम OEM बनाम Aftermarket",
+     "u": "/courses/hi/two-wheeler/twv-24-14-purje-kahan-khareeden-genuine-oem-aftermarket.html"
+    },
+    {
+     "n": "24.15",
+     "t": "B2B Sourcing — IndiaMART/TradeIndia जैसे platform",
+     "u": "/courses/hi/two-wheeler/twv-24-15-b2b-sourcing-indiamart-tradeindia-platform.html"
+    },
+    {
+     "n": "24.16",
+     "t": "Shop & Establishment Act — पंजीकरण कैसे करें",
+     "u": "/courses/hi/two-wheeler/twv-24-16-shop-establishment-act-panjikaran-karen.html"
+    },
+    {
+     "n": "24.17",
+     "t": "MSME/Udyam Registration — सब्सिडी व सरकारी-लाभ",
+     "u": "/courses/hi/two-wheeler/twv-24-17-msme-udyam-registration-subsidy-labh.html"
+    },
+    {
+     "n": "24.18",
+     "t": "PF/ESI — कब लागू होता है",
+     "u": "/courses/hi/two-wheeler/twv-24-18-pf-esi-kab-lagu-hota-hai.html"
+    },
+    {
+     "n": "24.19",
+     "t": "अपना ब्रांड-नाम पंजीकृत करना (Trademark) — बुनियादी समझ",
+     "u": "/courses/hi/two-wheeler/twv-24-19-apna-brand-naam-trademark-buniyadi-samajh.html"
+    },
+    {
+     "n": "24.20",
+     "t": "क़ीमत कैसे तय करें",
+     "u": "/courses/hi/two-wheeler/twv-24-20-keemat-kaise-tay-karen.html"
+    },
+    {
+     "n": "24.21",
+     "t": "GST-बिलिंग की बुनियादी समझ व UPI/Digital-Payment",
+     "u": "/courses/hi/two-wheeler/twv-24-21-gst-billing-buniyadi-samajh-upi-payment.html"
+    },
+    {
+     "n": "24.21.5",
+     "t": "UPI/QR-ठगी से बचाव — नक़ली payment-screenshot व बदला हुआ QR पहचानना",
+     "u": "/courses/hi/two-wheeler/twv-24-21-5-upi-qr-thagi-se-bachav-nakli-payment.html"
+    },
+    {
+     "n": "24.22",
+     "t": "GST-Invoice कैसे बनाएँ — नमूना",
+     "u": "/courses/hi/two-wheeler/twv-24-22-gst-invoice-kaise-banayen-namuna.html"
+    },
+    {
+     "n": "24.23",
+     "t": "ग्राहक कैसे लाएँ — शुरुआती तरीक़े",
+     "u": "/courses/hi/two-wheeler/twv-24-23-grahak-kaise-laayen-shuruaati-tarike.html"
+    },
+    {
+     "n": "24.24",
+     "t": "YouTube/WhatsApp-Business/Instagram से ग्राहक बढ़ाना",
+     "u": "/courses/hi/two-wheeler/twv-24-24-youtube-whatsapp-instagram-grahak-badhana.html"
+    },
+    {
+     "n": "24.25",
+     "t": "Google My Business — रैंक कैसे करें",
+     "u": "/courses/hi/two-wheeler/twv-24-25-google-my-business-rank-kaise-karen.html"
+    },
+    {
+     "n": "24.25.5",
+     "t": "AMC (Annual Maintenance Contract) — पक्की सालाना आमदनी कैसे बेचें",
+     "u": "/courses/hi/two-wheeler/twv-24-25-5-amc-annual-maintenance-pakki-aamdani.html"
+    },
+    {
+     "n": "24.25.6",
+     "t": "AI-Tools से वर्कशॉप-ब्रांडिंग — लोगो/पोस्टर ख़ुद बनाना",
+     "u": "/courses/hi/two-wheeler/twv-24-25-6-ai-tools-workshop-branding-logo-poster.html"
+    },
+    {
+     "n": "24.25.7",
+     "t": "मुफ़्त 1-पेज ऑनलाइन पोर्टफोलियो — दुकान की डिजिटल पहचान",
+     "u": "/courses/hi/two-wheeler/twv-24-25-7-mufeed-1-page-online-portfolio-digital.html"
+    },
+    {
+     "n": "24.26",
+     "t": "डिजिटल उपस्थिति — Google Maps पर दर्ज होना",
+     "u": "/courses/hi/two-wheeler/twv-24-26-digital-upasthiti-google-maps-darj-hona.html"
+    },
+    {
+     "n": "24.27",
+     "t": "आमदनी-ख़र्च का हिसाब रखना — वार्षिक रिकॉर्ड",
+     "u": "/courses/hi/two-wheeler/twv-24-27-aamdani-kharch-hisaab-rakhna-varshik.html"
+    },
+    {
+     "n": "24.28",
+     "t": "अपने ज़िले से जुड़ो — नज़दीकी बैंक/CA/DIC खोजने के बटन",
+     "u": "/courses/hi/two-wheeler/twv-24-28-apne-zile-se-judo-bank-ca-dic-button.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-25: Project Report (बैंक-योग्य)",
+   "lessons": [
+    {
+     "n": "25.1",
+     "t": "Project Report क्या है व क्यों ज़रूरी",
+     "u": "/courses/hi/two-wheeler/twv-25-01-project-report-kya-hai-kyon-zaroori.html"
+    },
+    {
+     "n": "25.2",
+     "t": "Section-1: व्यवसाय का परिचय",
+     "u": "/courses/hi/two-wheeler/twv-25-02-section-1-vyavsaya-ka-parichay.html"
+    },
+    {
+     "n": "25.3",
+     "t": "Section-2: बाज़ार-विश्लेषण",
+     "u": "/courses/hi/two-wheeler/twv-25-03-section-2-bazaar-vishleshan.html"
+    },
+    {
+     "n": "25.4",
+     "t": "Section-3: तकनीकी योजना",
+     "u": "/courses/hi/two-wheeler/twv-25-04-section-3-takniki-yojana.html"
+    },
+    {
+     "n": "25.5",
+     "t": "Section-4: लागत का पूरा हिसाब",
+     "u": "/courses/hi/two-wheeler/twv-25-05-section-4-laagat-poora-hisaab.html"
+    },
+    {
+     "n": "25.6",
+     "t": "Section-5: आमदनी का अनुमान",
+     "u": "/courses/hi/two-wheeler/twv-25-06-section-5-aamdani-ka-anuman.html"
+    },
+    {
+     "n": "25.7",
+     "t": "Section-6: वित्तीय-योजना (क़र्ज़/निवेश)",
+     "u": "/courses/hi/two-wheeler/twv-25-07-section-6-vittiya-yojana-karz-nivesh.html"
+    },
+    {
+     "n": "25.8",
+     "t": "Section-7: जोखिम व समाधान",
+     "u": "/courses/hi/two-wheeler/twv-25-08-section-7-jokhim-va-samadhan.html"
+    },
+    {
+     "n": "25.9",
+     "t": "Section-8: कर्मचारी-योजना",
+     "u": "/courses/hi/two-wheeler/twv-25-09-section-8-karmchari-yojana.html"
+    },
+    {
+     "n": "25.10",
+     "t": "Section-9: निष्कर्ष व समय-सीमा",
+     "u": "/courses/hi/two-wheeler/twv-25-10-section-9-nishkarsh-samay-seema.html"
+    },
+    {
+     "n": "25.11",
+     "t": "बैंक/CA/ज़िला-उद्योग-केंद्र से जुड़ने के तैयार खोज-बटन",
+     "u": "/courses/hi/two-wheeler/twv-25-11-bank-ca-zila-udyog-kendra-khoj-button.html"
+    },
+    {
+     "n": "25.12",
+     "t": "Project Report — पूरा अभ्यास व जाँच",
+     "u": "/courses/hi/two-wheeler/twv-25-12-project-report-poora-abhyas-jaanch.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-26: आगे की राह — संस्थान, समुदाय व निर्यात",
+   "lessons": [
+    {
+     "n": "26.1",
+     "t": "आपने क्या सीखा — पूरी यात्रा का सार",
+     "u": "/courses/hi/two-wheeler/twv-26-01-aapne-kya-seekha-poori-yatra-ka-saar.html"
+    },
+    {
+     "n": "26.2",
+     "t": "आगे कहाँ जाएँ — भारत के 10 संस्थान",
+     "u": "/courses/hi/two-wheeler/twv-26-02-aage-kahan-jaayen-bharat-ke-10-sansthan.html"
+    },
+    {
+     "n": "26.3",
+     "t": "आगे कहाँ जाएँ — Global South के 10 संस्थान",
+     "u": "/courses/hi/two-wheeler/twv-26-03-aage-kahan-jaayen-global-south-ke-10-sansthan.html"
+    },
+    {
+     "n": "26.4",
+     "t": "आगे कहाँ जाएँ — दुनिया के 10 संस्थान",
+     "u": "/courses/hi/two-wheeler/twv-26-04-aage-kahan-jaayen-duniya-ke-10-sansthan.html"
+    },
+    {
+     "n": "26.5",
+     "t": "अपने इलाक़े का बड़ा नाम खोजो — अधिकृत सर्विस-सेंटर व नौकरी खोज-बटन",
+     "u": "/courses/hi/two-wheeler/twv-26-05-apne-ilake-bada-naam-service-center-khoj.html"
+    },
+    {
+     "n": "26.6",
+     "t": "साथी-मैकेनिकों का समुदाय — WhatsApp/Facebook-समूह से जुड़ें",
+     "u": "/courses/hi/two-wheeler/twv-26-06-saathi-mechanicon-samudaay-whatsapp-facebook.html"
+    },
+    {
+     "n": "26.7",
+     "t": "स्थानीय Supplier-Dealer नेटवर्क कैसे बनाएँ",
+     "u": "/courses/hi/two-wheeler/twv-26-07-sthaniy-supplier-dealer-network-kaise-banayen.html"
+    },
+    {
+     "n": "26.8",
+     "t": "भारत का दोपहिया-निर्यात — कौन-से देश, कौन-सी बाइक (सामान्य जानकारी)",
+     "u": "/courses/hi/two-wheeler/twv-26-08-bharat-dopahiya-niryat-kaun-desh-bike.html"
+    },
+    {
+     "n": "26.9",
+     "t": "निर्यात-प्रमाणीकरण की झलक — ARAI, ECE (आगे बढ़ने के लिए दिशा-मात्र)",
+     "u": "/courses/hi/two-wheeler/twv-26-09-niryat-pramanikaran-jhalak-arai-ece.html"
+    },
+    {
+     "n": "26.10",
+     "t": "Mentorship — अनुभवी उस्ताद/उद्यमी से जुड़ने का तरीक़ा",
+     "u": "/courses/hi/two-wheeler/twv-26-10-mentorship-anubhavi-ustad-udyami-tarika.html"
+    },
+    {
+     "n": "26.10.5",
+     "t": "महिला मैकेनिक व उद्यमी — असली भारतीय उदाहरण; ACS की महिला-उद्यमिता राह",
+     "u": "/courses/hi/two-wheeler/twv-26-10-5-mahila-mechanic-udyami-acs-udyamita-raah.html"
+    },
+    {
+     "n": "26.11",
+     "t": "Job-Camp/Interview की तैयारी — क्या पूछा जाता है",
+     "u": "/courses/hi/two-wheeler/twv-26-11-job-camp-interview-taiyaari-kya-poocha-jata.html"
+    },
+    {
+     "n": "26.12",
+     "t": "ख़ुद Recruiter बनने पर — दूसरे मैकेनिक को कैसे परखें (Evaluation-Checklist)",
+     "u": "/courses/hi/two-wheeler/twv-26-12-khud-recruiter-banne-mechanic-parkhen-checklist.html"
+    },
+    {
+     "n": "26.13",
+     "t": "आगे आप ख़ुद गुरु बनें — किसी और को यह ज्ञान सिखाना (DIEM-सिद्धांत)",
+     "u": "/courses/hi/two-wheeler/twv-26-13-aage-aap-khud-guru-banen-diem-siddhant.html"
+    },
+    {
+     "n": "26.14",
+     "t": "एक-से-तीन, तीन-से-दस — अपनी टोली कैसे बनाएँ (referral-चेन)",
+     "u": "/courses/hi/two-wheeler/twv-26-14-ek-se-teen-teen-se-das-toli-referral-chain.html"
+    }
+   ]
+  },
+  {
+   "name": "अध्याय-27: ACS विज़न 2036",
+   "lessons": [
+    {
+     "n": "27.1",
+     "t": "आज (2026) की तस्वीर — पूरा दोहराव एक जगह",
+     "u": "/courses/hi/two-wheeler/twv-27-01-aaj-2026-ki-tasveer-poora-dohraav-ek-jagah.html"
+    },
+    {
+     "n": "27.2",
+     "t": "2036 तक बाज़ार कितना बढ़ेगा — असली अनुमान",
+     "u": "/courses/hi/two-wheeler/twv-27-02-2036-tak-bazaar-kitna-badhega-asli-anuman.html"
+    },
+    {
+     "n": "27.3",
+     "t": "सरकार का लक्ष्य — 2030 तक 80% two-wheeler EV",
+     "u": "/courses/hi/two-wheeler/twv-27-03-sarkar-lakshya-2030-80-percent-two-wheeler.html"
+    },
+    {
+     "n": "27.4",
+     "t": "Petrol बनाम EV बनाम CNG बनाम Hydrogen — 2036 तक कौन आगे रहेगा",
+     "u": "/courses/hi/two-wheeler/twv-27-04-petrol-ev-cng-hydrogen-2036-kaun-aage.html"
+    },
+    {
+     "n": "27.5",
+     "t": "नई नौकरियाँ कहाँ बनेंगी — Battery-service, Charging-infra, CNG-tech",
+     "u": "/courses/hi/two-wheeler/twv-27-05-nai-naukriyan-battery-charging-cng-tech.html"
+    },
+    {
+     "n": "27.6",
+     "t": "ACS का वादा — जैसे-जैसे तकनीक बदलेगी, यह कोर्स भी अपडेट होगा",
+     "u": "/courses/hi/two-wheeler/twv-27-06-acs-ka-vaada-takneek-badlegi-course-apdate.html"
+    }
+   ]
+  }
+ ]
+}

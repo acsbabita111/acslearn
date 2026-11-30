@@ -1,0 +1,3206 @@
+{
+ "course_id": "SE023",
+ "made_by": "build_course_toc.js v1.2",
+ "title": "मशरूम: खेती, व्यापार और उद्यमिता",
+ "intro": "/courses/hi/mushroom-cultivation-marketing/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 627,
+ "chapters": [
+  {
+   "name": "खंड-1: नींव और फ़ैसला",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "मशरूम पौधा नहीं, कवक (Fungus) है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-001-masharum-paudha-nahin-kavak-fungus-hai.html"
+    },
+    {
+     "n": "2",
+     "t": "जीवन-चक्र का पहिया — बीजाणु से बीजाणु तक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-002-jivan-chakr-ka-pahiya-bijanu-se-bijanu-tak.html"
+    },
+    {
+     "n": "3",
+     "t": "बीजाणु (Spore) और जाल (Mycelium) क्या हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-003-bijanu-spore-aur-jal-mycelium-kya-hain.html"
+    },
+    {
+     "n": "4",
+     "t": "जाल का फैलना (Colonization) — भीतर क्या हो रहा है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-004-jal-ka-phailana-colonization-bhitar-kya-ho-raha-hai.html"
+    },
+    {
+     "n": "5",
+     "t": "नन्ही कली (Primordia) कैसे बनती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-005-nanhi-kali-primordia-kaise-banati-hai.html"
+    },
+    {
+     "n": "6",
+     "t": "फल-शरीर यानी जो हम खाते हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-006-phal-sharir-yani-jo-ham-khate-hain.html"
+    },
+    {
+     "n": "7",
+     "t": "यह चक्र समझने से हर फ़ैसला आसान क्यों हो जाता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-007-yah-chakr-samajhane-se-har-phaaisala-aasan-kyon-ho-j.html"
+    },
+    {
+     "n": "8",
+     "t": "दुनिया में हर साल कितना मशरूम पैदा होता है — स्रोत-वर्ष सहित",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-008-duniya-men-har-sal-kitana-masharum-paida-hota-hai-sr.html"
+    },
+    {
+     "n": "9",
+     "t": "बटन, ऑयस्टर और शिटाके का वैश्विक बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-009-batan-yastar-aur-shitake-ka-vaishvik-bajaar.html"
+    },
+    {
+     "n": "10",
+     "t": "ताज़ा, सूखा, पाउडर और विशेष — चार अलग बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-010-tajaa-sukha-paudar-aur-vishesh-char-alag-bajaar.html"
+    },
+    {
+     "n": "11",
+     "t": "मशरूम की सबसे बड़ी अड़चन — जल्दी ख़राब होना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-011-masharum-ki-sabase-badai-adaachan-jaldi-khaarab-hona.html"
+    },
+    {
+     "n": "12",
+     "t": "आज का काम — अपने ज़िले के बाज़ार-भाव की तालिका बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-012-aaj-ka-kam-apane-jaile-ke-bajaar-bhav-ki-talika-bana.html"
+    },
+    {
+     "n": "13",
+     "t": "एक ही मशरूम सबके लिए ठीक नहीं होता — फिर बटन ही क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-013-ek-hi-masharum-sabake-lie-thik-nahin-hota-phir-batan.html"
+    },
+    {
+     "n": "14",
+     "t": "बाज़ार की कसौटी — मेरे इलाक़े में कौन बिकता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-014-bajaar-ki-kasauti-mere-ilakae-men-kaun-bikata-hai.html"
+    },
+    {
+     "n": "15",
+     "t": "मौसम की कसौटी — बटन को ठंडक चाहिए",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-015-mausam-ki-kasauti-batan-ko-thndak-chahie.html"
+    },
+    {
+     "n": "16",
+     "t": "कच्चा माल और कम्पोस्ट — क्या, कहाँ से मिलेगा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-016-kachcha-mal-aur-kampost-kya-kahan-se-milega.html"
+    },
+    {
+     "n": "17",
+     "t": "Spawn (मशरूम बीज) कहाँ से मिलेगा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-017-spawn-masharum-bij-kahan-se-milega.html"
+    },
+    {
+     "n": "18",
+     "t": "मेरी जेब, जगह और समय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-018-meri-jeb-jagah-aur-samay.html"
+    },
+    {
+     "n": "19",
+     "t": "आज का काम — AI से मौसम-आँकड़ा लेकर अपना तैयारी-पत्र भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-019-aaj-ka-kam-ai-se-mausam-aankadaa-lekar-apana-taiyari.html"
+    },
+    {
+     "n": "20",
+     "t": "फ़सल पहले नहीं, ग्राहक पहले — क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-020-phaasal-pahale-nahin-grahak-pahale-kyon.html"
+    },
+    {
+     "n": "21",
+     "t": "ग्राहक के चार वर्ग — घर, दुकान, संस्था, प्रसंस्करण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-021-grahak-ke-char-varg-ghar-dukan-snstha-prasnskaran.html"
+    },
+    {
+     "n": "22",
+     "t": "हर वर्ग की माँग, दाम और भुगतान अलग होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-022-har-varg-ki-mang-dam-aur-bhugatan-alag-hota-hai.html"
+    },
+    {
+     "n": "23",
+     "t": "घरेलू ग्राहक की आदत समझना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-023-gharelu-grahak-ki-aadat-samajhana.html"
+    },
+    {
+     "n": "24",
+     "t": "सब्ज़ी दुकानदार से पहली बात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-024-sabjai-dukanadar-se-pahali-bat.html"
+    },
+    {
+     "n": "25",
+     "t": "होटल, ढाबा और शादी की रसोई से बात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-025-hotal-dhaba-aur-shadi-ki-rasoee-se-bat.html"
+    },
+    {
+     "n": "26",
+     "t": "रोज़ की माँग का अंदाज़ा लगाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-026-roja-ki-mang-ka-andajaa-lagana.html"
+    },
+    {
+     "n": "27",
+     "t": "दाम की जाँच — मंडी, दुकान और ऐप",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-027-dam-ki-janch-mndi-dukan-aur-aip.html"
+    },
+    {
+     "n": "28",
+     "t": "दस ग्राहकों की अपनी सूची बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-028-das-grahakon-ki-apani-suchi-banana.html"
+    },
+    {
+     "n": "29",
+     "t": "पहला संदेश और पहला वादा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-029-pahala-sndesh-aur-pahala-vada.html"
+    },
+    {
+     "n": "30",
+     "t": "आज का काम — पाँच दुकानों से बात करके माँग-पत्रक भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-030-aaj-ka-kam-panch-dukanon-se-bat-karake-mang-patrak-b.html"
+    },
+    {
+     "n": "31",
+     "t": "यह कोर्स किसके लिए है — चार वर्ग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-031-yah-kors-kisake-lie-hai-char-varg.html"
+    },
+    {
+     "n": "32",
+     "t": "सात रास्ते — कौन-सी क्या सिखाती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-032-sat-raste-kaun-si-kya-sikhati-hai.html"
+    },
+    {
+     "n": "33",
+     "t": "पूर्व-शर्त नक़्शा कैसे पढ़ें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-033-purv-shart-nakasha-kaise-padhaen.html"
+    },
+    {
+     "n": "34",
+     "t": "काम की छह सीढ़ियाँ — प्रशिक्षु से मालिक तक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-034-kam-ki-chhah-sidhaiyan-prashikshu-se-malik-tak.html"
+    },
+    {
+     "n": "35",
+     "t": "पैमाने के उदाहरण — यह वादा नहीं है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-035-paimane-ke-udaharan-yah-vada-nahin-hai.html"
+    },
+    {
+     "n": "36",
+     "t": "हर पाठ के दस खाने",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-036-har-path-ke-das-khane.html"
+    },
+    {
+     "n": "37",
+     "t": "सुरक्षा-वर्ग — हरा, पीला, लाल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-037-suraksha-varg-hara-pila-lal.html"
+    },
+    {
+     "n": "38",
+     "t": "सबूत के दस रूप और योग्यता-जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-038-sabut-ke-das-rup-aur-yogyata-janch.html"
+    },
+    {
+     "n": "39",
+     "t": "आज का काम — अपनी रास्ता चुनकर 90 दिन की योजना लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-039-aaj-ka-kam-apani-rasta-chunakar-90-din-ki-yojana-lik.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: AI आपका साथी",
+   "lessons": [
+    {
+     "n": "40",
+     "t": "AI यानी सोचने में मदद करने वाला औज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-040-ai-yani-sochane-men-madad-karane-vala-aujaar.html"
+    },
+    {
+     "n": "41",
+     "t": "मोबाइल पर AI कैसे खोलें — मुफ़्त रास्ते बदलते रहते हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-041-mobail-par-ai-kaise-kholen-muphat-raste-badalate-rah.html"
+    },
+    {
+     "n": "42",
+     "t": "आवाज़ और फ़ोटो से सवाल पूछना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-042-aavaja-aur-phaoto-se-saval-puchhana.html"
+    },
+    {
+     "n": "43",
+     "t": "AI कहाँ सचमुच मदद करता है — पाँच जगहें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-043-ai-kahan-sachamuch-madad-karata-hai-panch-jagahen.html"
+    },
+    {
+     "n": "44",
+     "t": "AI कहाँ ज़रूरत नहीं — हाथ का काम हाथ से",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-044-ai-kahan-jaarurat-nahin-hath-ka-kam-hath-se.html"
+    },
+    {
+     "n": "45",
+     "t": "AI के बिना भी मशरूम उगाना पूरी तरह संभव है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-045-ai-ke-bina-bhi-masharum-ugana-puri-tarah-snbhav-hai.html"
+    },
+    {
+     "n": "46",
+     "t": "AI से पहले अपना आँकड़ा — पहले रिकॉर्ड, फिर सवाल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-046-ai-se-pahale-apana-aankadaa-pahale-rik-rd-phir-saval.html"
+    },
+    {
+     "n": "47",
+     "t": "आज का काम — AI से अपनी चुनी प्रजाति की जानकारी निकालो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-047-aaj-ka-kam-ai-se-apani-chuni-prajati-ki-janakari-nik.html"
+    },
+    {
+     "n": "48",
+     "t": "अच्छा सवाल ही अच्छा जवाब लाता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-048-achchha-saval-hi-achchha-javab-lata-hai.html"
+    },
+    {
+     "n": "49",
+     "t": "सवाल में जगह, मौसम, प्रजाति और चरण ज़रूर बताओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-049-saval-men-jagah-mausam-prajati-aur-charan-jaarur-bat.html"
+    },
+    {
+     "n": "50",
+     "t": "अपनी हालत का पूरा ब्योरा देना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-050-apani-halat-ka-pura-byora-dena.html"
+    },
+    {
+     "n": "51",
+     "t": "एक बार में एक ही समस्या पूछना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-051-ek-bar-men-ek-hi-samasya-puchhana.html"
+    },
+    {
+     "n": "52",
+     "t": "जवाब मिलने पर आगे का सवाल कैसे पूछें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-052-javab-milane-par-aage-ka-saval-kaise-puchhen.html"
+    },
+    {
+     "n": "53",
+     "t": "AI से तालिका और जाँच-सूची बनवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-053-ai-se-talika-aur-janch-suchi-banavana.html"
+    },
+    {
+     "n": "54",
+     "t": "AI से हिसाब कराना और ख़ुद जोड़कर जाँचना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-054-ai-se-hisab-karana-aur-khaud-jodaakar-janchana.html"
+    },
+    {
+     "n": "55",
+     "t": "दस तैयार सवाल जो हर उगाने वाले के काम आते हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-055-das-taiyar-saval-jo-har-ugane-vale-ke-kam-aate-hain.html"
+    },
+    {
+     "n": "56",
+     "t": "आज का काम — अपनी असली समस्या पर पाँच सवाल पूछो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-056-aaj-ka-kam-apani-asali-samasya-par-panch-saval-puchh.html"
+    },
+    {
+     "n": "57",
+     "t": "AI सुझाव-साथी है, आख़िरी फ़ैसला आपका",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-057-ai-sujhav-sathi-hai-aakhairi-phaaisala-aapaka.html"
+    },
+    {
+     "n": "58",
+     "t": "AI कभी-कभी ग़लत बात पूरे यक़ीन से कहता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-058-ai-kabhi-kabhi-gaalat-bat-pure-yakain-se-kahata-hai.html"
+    },
+    {
+     "n": "59",
+     "t": "तीन क़दम की जाँच — AI, अपनी आँख, उस्ताद",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-059-tin-kaadam-ki-janch-ai-apani-aankh-ustad.html"
+    },
+    {
+     "n": "60",
+     "t": "फ़ोटो से पहचान सिर्फ़ पहली छानबीन है, फ़ैसला नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-060-phaoto-se-pahachan-sirpha-pahali-chhanabin-hai-phaai.html"
+    },
+    {
+     "n": "61",
+     "t": "ग़लत पहचान से पूरा बैच जा सकता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-061-gaalat-pahachan-se-pura-baich-ja-sakata-hai.html"
+    },
+    {
+     "n": "62",
+     "t": "दवा, रसायन और क़ानून पर AI का जवाब हमेशा जाँचो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-062-dava-rasayan-aur-kaanun-par-ai-ka-javab-hamesha-janc.html"
+    },
+    {
+     "n": "63",
+     "t": "आधिकारिक स्रोत से मिलान करना सीखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-063-aadhikarik-srot-se-milan-karana-sikho.html"
+    },
+    {
+     "n": "64",
+     "t": "AI को बैंक, आधार, पासवर्ड या ग्राहक की जानकारी कभी न दो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-064-ai-ko-baink-aadhar-pasavard-ya-grahak-ki-janakari-ka.html"
+    },
+    {
+     "n": "65",
+     "t": "AI की बनाई तस्वीर को असली फ़सल बताकर मत बेचो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-065-ai-ki-banaee-tasvir-ko-asali-phaasal-batakar-mat-bec.html"
+    },
+    {
+     "n": "66",
+     "t": "आज का काम — AI का एक ग़लत जवाब खोजकर कारण लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-066-aaj-ka-kam-ai-ka-ek-gaalat-javab-khojakar-karan-likh.html"
+    },
+    {
+     "n": "67",
+     "t": "अपने फ़ार्म का पूरा ब्योरा एक जगह लिखकर रखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-067-apane-phaarm-ka-pura-byora-ek-jagah-likhakar-rakhana.html"
+    },
+    {
+     "n": "68",
+     "t": "वही ब्योरा हर बार AI को देना — जवाब बेहतर होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-068-vahi-byora-har-bar-ai-ko-dena-javab-behatar-hota-hai.html"
+    },
+    {
+     "n": "69",
+     "t": "रोज़ का AI-रजिस्टर — क्या पूछा, क्या किया, क्या हुआ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-069-roja-ka-ai-rajistar-kya-puchha-kya-kiya-kya-huaa.html"
+    },
+    {
+     "n": "70",
+     "t": "फ़ोटो का संग्रह — हर हफ़्ते की तस्वीर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-070-phaoto-ka-sngrah-har-haphate-ki-tasvir.html"
+    },
+    {
+     "n": "71",
+     "t": "AI से हफ़्ते की काम-सूची बनवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-071-ai-se-haphate-ki-kam-suchi-banavana.html"
+    },
+    {
+     "n": "72",
+     "t": "AI से अपनी ग़लतियों की जड़ खोजना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-072-ai-se-apani-gaalatiyon-ki-jada-khojana.html"
+    },
+    {
+     "n": "73",
+     "t": "आज का काम — अपना फ़ार्म-ब्योरा पत्रक बनाकर AI को दो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-073-aaj-ka-kam-apana-phaarm-byora-patrak-banakar-ai-ko-d.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: पहला चक्र",
+   "lessons": [
+    {
+     "n": "74",
+     "t": "पहले चक्र का लक्ष्य — सीखना, कमाना नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-074-pahale-chakr-ka-lakshy-sikhana-kamana-nahin.html"
+    },
+    {
+     "n": "75",
+     "t": "पाँच बैग में क्या-क्या लगेगा — पूरी सूची «अभ्यास»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-075-panch-baig-men-kya-kya-lagega-puri-suchi-abhyas.html"
+    },
+    {
+     "n": "76",
+     "t": "तैयार चरण-3 कम्पोस्ट कहाँ से ख़रीदें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-076-taiyar-charan-3-kampost-kahan-se-khaariden.html"
+    },
+    {
+     "n": "77",
+     "t": "अच्छा कम्पोस्ट कैसे पहचानें — महक, रंग, जाल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-077-achchha-kampost-kaise-pahachanen-mahak-rng-jal.html"
+    },
+    {
+     "n": "78",
+     "t": "बैग या ट्रे — रखने का ढंग और मोटाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-078-baig-ya-tre-rakhane-ka-dhng-aur-motaee.html"
+    },
+    {
+     "n": "79",
+     "t": "केसिंग-मिट्टी चढ़ाना — पहली बार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-079-kesing-mitti-chadhaana-pahali-bar.html"
+    },
+    {
+     "n": "80",
+     "t": "ठंडक और नमी का पहला इंतज़ाम — बिना मशीन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-080-thndak-aur-nami-ka-pahala-intajaam-bina-mashin.html"
+    },
+    {
+     "n": "81",
+     "t": "रोज़ की नज़र — क्या देखना, क्या छूना नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-081-roja-ki-najaar-kya-dekhana-kya-chhuna-nahin.html"
+    },
+    {
+     "n": "82",
+     "t": "मौसम-खिड़की — शुरुआत कब करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-082-mausam-khidaaki-shuruaat-kab-karen.html"
+    },
+    {
+     "n": "83",
+     "t": "आज का काम — पाँच बैग बिछाकर तौल और फ़ोटो दर्ज करो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-083-aaj-ka-kam-panch-baig-bichhakar-taul-aur-phaoto-darj.html"
+    },
+    {
+     "n": "84",
+     "t": "मशरूम के कमरे की चार माँगें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-084-masharum-ke-kamare-ki-char-mangen.html"
+    },
+    {
+     "n": "85",
+     "t": "घर की कौन-सी जगह चुनें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-085-ghar-ki-kaun-si-jagah-chunen.html"
+    },
+    {
+     "n": "86",
+     "t": "सफ़ाई — पहला और सबसे बड़ा काम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-086-saphaaee-pahala-aur-sabase-badaa-kam.html"
+    },
+    {
+     "n": "87",
+     "t": "फ़र्श, दीवार और छत की तैयारी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-087-phaarsh-divar-aur-chhat-ki-taiyari.html"
+    },
+    {
+     "n": "88",
+     "t": "बैग टाँगने या रखने का ढाँचा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-088-baig-tangane-ya-rakhane-ka-dhancha.html"
+    },
+    {
+     "n": "89",
+     "t": "तापमान और नमी मापने के यंत्र लगाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-089-tapaman-aur-nami-mapane-ke-yntr-lagana.html"
+    },
+    {
+     "n": "90",
+     "t": "हवा का आना-जाना — रोशनदान और जाली",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-090-hava-ka-aana-jana-roshanadan-aur-jali.html"
+    },
+    {
+     "n": "91",
+     "t": "चूहा, कीड़ा और मक्खी रोकना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-091-chuha-kidaa-aur-makkhi-rokana.html"
+    },
+    {
+     "n": "92",
+     "t": "कमरे में घुसने का अपना नियम बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-092-kamare-men-ghusane-ka-apana-niyam-banao.html"
+    },
+    {
+     "n": "93",
+     "t": "आज का काम — कमरा तैयार करके सात दिन का नाप-रजिस्टर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-093-aaj-ka-kam-kamara-taiyar-karake-sat-din-ka-nap-rajis.html"
+    },
+    {
+     "n": "94",
+     "t": "पहला हफ़्ता — छुओ मत, सिर्फ़ देखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-094-pahala-haphata-chhuo-mat-sirpha-dekho.html"
+    },
+    {
+     "n": "95",
+     "t": "जाल फैलना — पहला निशान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-095-jal-phailana-pahala-nishan.html"
+    },
+    {
+     "n": "96",
+     "t": "रंग-बिरंगे धब्बे दिखें तो तुरंत क्या करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-096-rng-birnge-dhabbe-dikhen-to-turnt-kya-karen.html"
+    },
+    {
+     "n": "97",
+     "t": "बदबू आना — बैग तुरंत बाहर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-097-badabu-aana-baig-turnt-bahar.html"
+    },
+    {
+     "n": "98",
+     "t": "केसिंग के बाद के दिन — नमी की परत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-098-kesing-ke-bad-ke-din-nami-ki-parat.html"
+    },
+    {
+     "n": "99",
+     "t": "हवा देकर कली निकालना — पिन दिखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-099-hava-dekar-kali-nikalana-pin-dikhana.html"
+    },
+    {
+     "n": "100",
+     "t": "पानी और हवा का सही संतुलन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-100-pani-aur-hava-ka-sahi-sntulan.html"
+    },
+    {
+     "n": "101",
+     "t": "रोज़ का रजिस्टर — तापमान, नमी, हालत, फ़ोटो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-101-roja-ka-rajistar-tapaman-nami-halat-phaoto.html"
+    },
+    {
+     "n": "102",
+     "t": "आम ग़लतियाँ और उनके संकेत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-102-aam-gaalatiyan-aur-unake-snket.html"
+    },
+    {
+     "n": "103",
+     "t": "रजिस्टर से पैटर्न पढ़ना — AI की मदद से",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-103-rajistar-se-paitarn-padhaana-ai-ki-madad-se.html"
+    },
+    {
+     "n": "104",
+     "t": "आज का काम — AI की सलाह लेकर उस्ताद से मिलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-104-aaj-ka-kam-ai-ki-salah-lekar-ustad-se-milao.html"
+    },
+    {
+     "n": "105",
+     "t": "तोड़ने का सही समय पहचानना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-105-todaane-ka-sahi-samay-pahachanana.html"
+    },
+    {
+     "n": "106",
+     "t": "तोड़ने का सही तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-106-todaane-ka-sahi-tarikaa.html"
+    },
+    {
+     "n": "107",
+     "t": "तोड़ने से पहले हाथ और औज़ार की सफ़ाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-107-todaane-se-pahale-hath-aur-aujaar-ki-saphaaee.html"
+    },
+    {
+     "n": "108",
+     "t": "तोड़ते ही ठंडक — घड़ी शुरू",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-108-todaate-hi-thndak-ghadai-shuru.html"
+    },
+    {
+     "n": "109",
+     "t": "छँटाई और तौल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-109-chhntaee-aur-taul.html"
+    },
+    {
+     "n": "110",
+     "t": "पहला पैकेट बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-110-pahala-paiket-banana.html"
+    },
+    {
+     "n": "111",
+     "t": "ग्राहक तक पहुँचाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-111-grahak-tak-pahunchana.html"
+    },
+    {
+     "n": "112",
+     "t": "पैसा लेना और रसीद देना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-112-paisa-lena-aur-rasid-dena.html"
+    },
+    {
+     "n": "113",
+     "t": "दूसरी और तीसरी फ़सल (Flush)",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-113-dusari-aur-tisari-phaasal-flush.html"
+    },
+    {
+     "n": "114",
+     "t": "आज का काम — पहली बिक्री की रसीद सबूत में लगाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-114-aaj-ka-kam-pahali-bikri-ki-rasid-sabut-men-lagao.html"
+    },
+    {
+     "n": "115",
+     "t": "पूरा ख़र्च जोड़ना — कुछ न छोड़ना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-115-pura-khaarch-jodaana-kuchh-n-chhodaana.html"
+    },
+    {
+     "n": "116",
+     "t": "अपनी मेहनत की क़ीमत भी जोड़ो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-116-apani-mehanat-ki-kaimat-bhi-jodao.html"
+    },
+    {
+     "n": "117",
+     "t": "उपज का हिसाब — प्रति बैग कितने किलो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-117-upaj-ka-hisab-prati-baig-kitane-kilo.html"
+    },
+    {
+     "n": "118",
+     "t": "जैविक दक्षता (Biological Efficiency) — सूत्र और उदाहरण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-118-jaivik-dakshata-biological-efficiency-sutr-aur-udaha.html"
+    },
+    {
+     "n": "119",
+     "t": "अपने बैग पर यही सूत्र लगाकर देखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-119-apane-baig-par-yahi-sutr-lagakar-dekho.html"
+    },
+    {
+     "n": "120",
+     "t": "संदूषण का प्रतिशत निकालना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-120-sndushan-ka-pratishat-nikalana.html"
+    },
+    {
+     "n": "121",
+     "t": "क्या-क्या ग़लत हुआ — ईमानदार सूची",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-121-kya-kya-gaalat-huaa-eemanadar-suchi.html"
+    },
+    {
+     "n": "122",
+     "t": "अगली बार क्या बदलेंगे",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-122-agali-bar-kya-badalenge.html"
+    },
+    {
+     "n": "123",
+     "t": "आज का काम — पहला चक्र-कार्ड भरकर उस्ताद को भेजो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-123-aaj-ka-kam-pahala-chakr-kard-bharakar-ustad-ko-bhejo.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: रास्ता-ब: बेड यानी सब्सट्रेट",
+   "lessons": [
+    {
+     "n": "124",
+     "t": "सब्सट्रेट यानी मशरूम का खाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-124-sabsatret-yani-masharum-ka-khana.html"
+    },
+    {
+     "n": "125",
+     "t": "हर प्रजाति का खाना अलग होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-125-har-prajati-ka-khana-alag-hota-hai.html"
+    },
+    {
+     "n": "126",
+     "t": "कच्चे माल का पोषण-रूप कैसे पढ़ें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-126-kachche-mal-ka-poshan-rup-kaise-padhaen.html"
+    },
+    {
+     "n": "127",
+     "t": "ढाँचा (Structure) क्यों मायने रखता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-127-dhancha-structure-kyon-mayane-rakhata-hai.html"
+    },
+    {
+     "n": "128",
+     "t": "कार्बन और नाइट्रोजन का सादा हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-128-karban-aur-naitrojan-ka-sada-hisab.html"
+    },
+    {
+     "n": "129",
+     "t": "नमी का सही स्तर और उसकी जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-129-nami-ka-sahi-star-aur-usaki-janch.html"
+    },
+    {
+     "n": "130",
+     "t": "pH यानी खट्टा-क्षारी — सादे शब्दों में",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-130-ph-yani-khatta-kshari-sade-shabdon-men.html"
+    },
+    {
+     "n": "131",
+     "t": "संदूषण का ख़तरा किस माल में ज़्यादा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-131-sndushan-ka-khaatara-kis-mal-men-jayada.html"
+    },
+    {
+     "n": "132",
+     "t": "मिश्रण-तर्क — नुस्ख़ा रटना नहीं, सोचकर बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-132-mishran-tark-nuskhaa-ratana-nahin-sochakar-banana.html"
+    },
+    {
+     "n": "133",
+     "t": "साफ़ करने की सीढ़ी — सफ़ाई, गर्म पानी, भाप, पूरा बाँझ 🟡",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-133-sapha-karane-ki-sidhai-saphaaee-garm-pani-bhap-pura.html"
+    },
+    {
+     "n": "134",
+     "t": "पाश्चुरीकरण और बाँझ करने (Sterilization) का फ़र्क़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-134-pashchurikaran-aur-banjh-karane-sterilization-ka-pha.html"
+    },
+    {
+     "n": "135",
+     "t": "आज का काम — अपने माल का मिश्रण बनाकर तर्क लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-135-aaj-ka-kam-apane-mal-ka-mishran-banakar-tark-likho.html"
+    },
+    {
+     "n": "136",
+     "t": "ऑयस्टर के लिए पुआल क्यों चलता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-136-yastar-ke-lie-puaal-kyon-chalata-hai.html"
+    },
+    {
+     "n": "137",
+     "t": "पुआल की गुणवत्ता, कटाई और मशीन-सुरक्षा 🔴",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-137-puaal-ki-gunavatta-kataee-aur-mashin-suraksha.html"
+    },
+    {
+     "n": "138",
+     "t": "भिगोना और गर्म पानी से साफ़ करना 🟡",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-138-bhigona-aur-garm-pani-se-sapha-karana.html"
+    },
+    {
+     "n": "139",
+     "t": "भाप और रसायन — नियम, अनुमति और सुरक्षा 🔴",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-139-bhap-aur-rasayan-niyam-anumati-aur-suraksha.html"
+    },
+    {
+     "n": "140",
+     "t": "पानी निथारना और Spawn मिलाने का अनुपात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-140-pani-nitharana-aur-spawn-milane-ka-anupat.html"
+    },
+    {
+     "n": "141",
+     "t": "आज का काम — छोटे बैच का लागत-कार्ड बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-141-aaj-ka-kam-chhote-baich-ka-lagat-kard-banao.html"
+    },
+    {
+     "n": "142",
+     "t": "लकड़ी वाले मशरूम का खाना — चूरा और मिश्रण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-142-lakadai-vale-masharum-ka-khana-chura-aur-mishran.html"
+    },
+    {
+     "n": "143",
+     "t": "भरने के बाद पूरा बाँझ करना क्यों ज़रूरी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-143-bharane-ke-bad-pura-banjh-karana-kyon-jaaruri.html"
+    },
+    {
+     "n": "144",
+     "t": "प्रेशर कुकर और बड़े ड्रम — दबाव की सुरक्षा 🔴",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-144-preshar-kukar-aur-badae-dram-dabav-ki-suraksha.html"
+    },
+    {
+     "n": "145",
+     "t": "साफ़ कमरे में टीका लगाने का तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-145-sapha-kamare-men-tika-lagane-ka-tarikaa.html"
+    },
+    {
+     "n": "146",
+     "t": "आज का काम — विधि-नक़्शा बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-146-aaj-ka-kam-vidhi-nakasha-banao.html"
+    },
+    {
+     "n": "147",
+     "t": "बटन का खाना सबसे कठिन क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-147-batan-ka-khana-sabase-kathin-kyon.html"
+    },
+    {
+     "n": "148",
+     "t": "कम्पोस्ट का सामान और अनुपात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-148-kampost-ka-saman-aur-anupat.html"
+    },
+    {
+     "n": "149",
+     "t": "ढेर बनाना — जगह, आकार, ढाँचा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-149-dher-banana-jagah-aakar-dhancha.html"
+    },
+    {
+     "n": "150",
+     "t": "ढेर का तापमान चढ़ना — भीतर क्या हो रहा है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-150-dher-ka-tapaman-chadhaana-bhitar-kya-ho-raha-hai.html"
+    },
+    {
+     "n": "151",
+     "t": "ढेर पलटना — कब और क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-151-dher-palatana-kab-aur-kyon.html"
+    },
+    {
+     "n": "152",
+     "t": "पानी और हवा का संतुलन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-152-pani-aur-hava-ka-sntulan.html"
+    },
+    {
+     "n": "153",
+     "t": "महक, रंग और छुअन से पहचान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-153-mahak-rng-aur-chhuan-se-pahachan.html"
+    },
+    {
+     "n": "154",
+     "t": "छोटा ढेर बनाम बड़ी यूनिट — अपना पैमाना चुनना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-154-chhota-dher-banam-badai-yunit-apana-paimana-chunana.html"
+    },
+    {
+     "n": "155",
+     "t": "सर्दी का कैलेंडर — ढेर कब शुरू करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-155-sardi-ka-kailendar-dher-kab-shuru-karen.html"
+    },
+    {
+     "n": "156",
+     "t": "चरण-1 में आम ग़लतियाँ और उनका संकेत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-156-charan-1-men-aam-gaalatiyan-aur-unaka-snket.html"
+    },
+    {
+     "n": "157",
+     "t": "आज का काम — छोटा ढेर बनाकर तापमान-वक्र बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-157-aaj-ka-kam-chhota-dher-banakar-tapaman-vakr-banao.html"
+    },
+    {
+     "n": "158",
+     "t": "चरण-2 यानी भाप से सफ़ाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-158-charan-2-yani-bhap-se-saphaaee.html"
+    },
+    {
+     "n": "159",
+     "t": "तापमान और समय की सारणी — स्रोत के साथ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-159-tapaman-aur-samay-ki-sarani-srot-ke-sath.html"
+    },
+    {
+     "n": "160",
+     "t": "अमोनिया की गंध ख़त्म होना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-160-amoniya-ki-gndh-khaatm-hona.html"
+    },
+    {
+     "n": "161",
+     "t": "चरण-3 यानी Spawn मिलाकर जाल फैलाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-161-charan-3-yani-spawn-milakar-jal-phailana.html"
+    },
+    {
+     "n": "162",
+     "t": "तैयार चरण-3 कम्पोस्ट ख़रीदना — छोटे किसान का रास्ता",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-162-taiyar-charan-3-kampost-khaaridana-chhote-kisan-ka-r.html"
+    },
+    {
+     "n": "163",
+     "t": "केसिंग परत — सामग्री और मोटाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-163-kesing-parat-samagri-aur-motaee.html"
+    },
+    {
+     "n": "164",
+     "t": "केसिंग-मिट्टी ख़ुद बनाना और बाँझ करना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-164-kesing-mitti-khaud-banana-aur-banjh-karana.html"
+    },
+    {
+     "n": "165",
+     "t": "केसिंग के बाद की देखभाल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-165-kesing-ke-bad-ki-dekhabhal.html"
+    },
+    {
+     "n": "166",
+     "t": "केसिंग की आम ग़लतियाँ — ज़्यादा गीली, ज़्यादा सूखी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-166-kesing-ki-aam-gaalatiyan-jayada-gili-jayada-sukhi.html"
+    },
+    {
+     "n": "167",
+     "t": "दुनिया की दो बड़ी पद्धतियाँ और उनका फ़र्क़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-167-duniya-ki-do-badai-paddhatiyan-aur-unaka-phaarka.html"
+    },
+    {
+     "n": "168",
+     "t": "उपज का मानक — प्रति वर्ग मीटर, स्रोत के साथ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-168-upaj-ka-manak-prati-varg-mitar-srot-ke-sath.html"
+    },
+    {
+     "n": "169",
+     "t": "आज का काम — पास की कम्पोस्ट यूनिट देखकर रिपोर्ट लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-169-aaj-ka-kam-pas-ki-kampost-yunit-dekhakar-riport-likh.html"
+    },
+    {
+     "n": "170",
+     "t": "कम्पोस्ट बनाना अपने आप में एक पूरा उद्यम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-170-kampost-banana-apane-aap-men-ek-pura-udyam.html"
+    },
+    {
+     "n": "171",
+     "t": "रोज़ कितने बैग — क्षमता का हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-171-roja-kitane-baig-kshamata-ka-hisab.html"
+    },
+    {
+     "n": "172",
+     "t": "जगह, मशीन और मज़दूर की ज़रूरत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-172-jagah-mashin-aur-majaadur-ki-jaarurat.html"
+    },
+    {
+     "n": "173",
+     "t": "लागत, दाम और गुणवत्ता की गारंटी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-173-lagat-dam-aur-gunavatta-ki-garnti.html"
+    },
+    {
+     "n": "174",
+     "t": "हर बैच का नमूना और रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-174-har-baich-ka-namuna-aur-rik-rd.html"
+    },
+    {
+     "n": "175",
+     "t": "ख़राब बैग की शिकायत का निपटारा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-175-khaarab-baig-ki-shikayat-ka-nipatara.html"
+    },
+    {
+     "n": "176",
+     "t": "कम्पोस्ट-ग्राहक ही आपके भावी हब-सदस्य",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-176-kampost-grahak-hi-aapake-bhavi-hab-sadasy.html"
+    },
+    {
+     "n": "177",
+     "t": "आज का काम — कम्पोस्ट का दाम-पत्रक और शर्त-पत्र बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-177-aaj-ka-kam-kampost-ka-dam-patrak-aur-shart-patr-bana.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-5: रास्ता-स: Spawn (मशरूम बीज)",
+   "lessons": [
+    {
+     "n": "178",
+     "t": "बीज (Spawn) क्या है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-178-bij-spawn-kya-hai.html"
+    },
+    {
+     "n": "179",
+     "t": "व्यावसायिक उत्पादन में Spawn की भूमिका",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-179-vyavasayik-utpadan-men-spawn-ki-bhumika.html"
+    },
+    {
+     "n": "180",
+     "t": "एक किलो बीज से कितने बैग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-180-ek-kilo-bij-se-kitane-baig.html"
+    },
+    {
+     "n": "181",
+     "t": "ख़राब बीज पूरी फ़सल कैसे मारता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-181-khaarab-bij-puri-phaasal-kaise-marata-hai.html"
+    },
+    {
+     "n": "182",
+     "t": "चार रास्ते — ख़रीदना, बनाना, कल्चर, व्यावसायिक लैब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-182-char-raste-khaaridana-banana-kalchar-vyavasayik-laib.html"
+    },
+    {
+     "n": "183",
+     "t": "कौन कहाँ रुक सकता है — छोड़ने का नक़्शा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-183-kaun-kahan-ruk-sakata-hai-chhodaane-ka-nakasha.html"
+    },
+    {
+     "n": "184",
+     "t": "एक ही शब्दावली — भ्रम से बचो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-184-ek-hi-shabdavali-bhram-se-bacho.html"
+    },
+    {
+     "n": "185",
+     "t": "आज का काम — अपनी बीज-रास्ता चुनकर कारण लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-185-aaj-ka-kam-apani-bij-rasta-chunakar-karan-likho.html"
+    },
+    {
+     "n": "186",
+     "t": "भरोसेमंद बीज-विक्रेता कैसे पहचानें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-186-bharosemnd-bij-vikreta-kaise-pahachanen.html"
+    },
+    {
+     "n": "187",
+     "t": "बीज की उम्र और तारीख़ देखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-187-bij-ki-umr-aur-tarikha-dekhana.html"
+    },
+    {
+     "n": "188",
+     "t": "रंग, महक और जाल की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-188-rng-mahak-aur-jal-ki-janch.html"
+    },
+    {
+     "n": "189",
+     "t": "लाते समय और रखते समय गर्मी से बचाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-189-late-samay-aur-rakhate-samay-garmi-se-bachana.html"
+    },
+    {
+     "n": "190",
+     "t": "उपयोग से पहले की जाँच-सूची",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-190-upayog-se-pahale-ki-janch-suchi.html"
+    },
+    {
+     "n": "191",
+     "t": "मिलाने का अनुपात और तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-191-milane-ka-anupat-aur-tarikaa.html"
+    },
+    {
+     "n": "192",
+     "t": "बचे बीज का क्या करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-192-bache-bij-ka-kya-karen.html"
+    },
+    {
+     "n": "193",
+     "t": "शिकायत करने का सही तरीक़ा और सबूत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-193-shikayat-karane-ka-sahi-tarikaa-aur-sabut.html"
+    },
+    {
+     "n": "194",
+     "t": "आज का काम — बीज-जाँच पत्रक भरकर फ़ोटो लगाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-194-aaj-ka-kam-bij-janch-patrak-bharakar-phaoto-lagao.html"
+    },
+    {
+     "n": "195",
+     "t": "अनाज चुनना — ज्वार, गेहूँ, बाजरा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-195-anaj-chunana-jvar-gehun-bajara.html"
+    },
+    {
+     "n": "196",
+     "t": "अनाज उबालना — समय और पानी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-196-anaj-ubalana-samay-aur-pani.html"
+    },
+    {
+     "n": "197",
+     "t": "चूना और जिप्सम मिलाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-197-chuna-aur-jipsam-milana.html"
+    },
+    {
+     "n": "198",
+     "t": "शीशी या बैग में भरना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-198-shishi-ya-baig-men-bharana.html"
+    },
+    {
+     "n": "199",
+     "t": "दबाव में बाँझ करना — दबाव, तापमान, समय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-199-dabav-men-banjh-karana-dabav-tapaman-samay.html"
+    },
+    {
+     "n": "200",
+     "t": "दबाव वाले यंत्र की सुरक्षा — कभी शॉर्टकट नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-200-dabav-vale-yntr-ki-suraksha-kabhi-sh-rtakat-nahin.html"
+    },
+    {
+     "n": "201",
+     "t": "ठंडा करना — जल्दबाज़ी सबसे बड़ी ग़लती",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-201-thnda-karana-jaldabajai-sabase-badai-gaalati.html"
+    },
+    {
+     "n": "202",
+     "t": "साफ़ जगह में टीका लगाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-202-sapha-jagah-men-tika-lagana.html"
+    },
+    {
+     "n": "203",
+     "t": "इनक्यूबेशन, हिलाना और संदूषण की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-203-inakyubeshan-hilana-aur-sndushan-ki-janch.html"
+    },
+    {
+     "n": "204",
+     "t": "आज का काम — दस शीशी बनाकर सफलता-दर निकालो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-204-aaj-ka-kam-das-shishi-banakar-saphalata-dar-nikalo.html"
+    },
+    {
+     "n": "205",
+     "t": "कल्चर क्या है और क्यों चाहिए",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-205-kalchar-kya-hai-aur-kyon-chahie.html"
+    },
+    {
+     "n": "206",
+     "t": "साफ़ कमरे का असली मतलब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-206-sapha-kamare-ka-asali-matalab.html"
+    },
+    {
+     "n": "207",
+     "t": "स्टिल एयर बॉक्स ख़ुद बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-207-stil-eyar-b-ks-khaud-banana.html"
+    },
+    {
+     "n": "208",
+     "t": "लेमिनार एयर फ़्लो — काम और सीमा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-208-leminar-eyar-phalo-kam-aur-sima.html"
+    },
+    {
+     "n": "209",
+     "t": "यूवी लैंप — गंभीर ख़तरा, सही उपयोग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-209-yuvi-lainp-gnbhir-khaatara-sahi-upayog.html"
+    },
+    {
+     "n": "210",
+     "t": "यूवी बाँझपन का विकल्प नहीं है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-210-yuvi-banjhapan-ka-vikalp-nahin-hai.html"
+    },
+    {
+     "n": "211",
+     "t": "स्पिरिट लैंप और आग की सावधानी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-211-spirit-lainp-aur-aag-ki-savadhani.html"
+    },
+    {
+     "n": "212",
+     "t": "आगर (Agar) प्लेट बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-212-aagar-agar-plet-banana.html"
+    },
+    {
+     "n": "213",
+     "t": "मशरूम से ऊतक (Tissue) निकालना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-213-masharum-se-ootak-tissue-nikalana.html"
+    },
+    {
+     "n": "214",
+     "t": "साफ़ और गंदे जाल की पहचान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-214-sapha-aur-gnde-jal-ki-pahachan.html"
+    },
+    {
+     "n": "215",
+     "t": "आज का काम — दो प्लेट बनाकर दस दिन का रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-215-aaj-ka-kam-do-plet-banakar-das-din-ka-rik-rd.html"
+    },
+    {
+     "n": "216",
+     "t": "व्यावसायिक लैब के तीन कमरे",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-216-vyavasayik-laib-ke-tin-kamare.html"
+    },
+    {
+     "n": "217",
+     "t": "यंत्रों की सूची और ख़र्च के तीन नमूने",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-217-yntron-ki-suchi-aur-khaarch-ke-tin-namune.html"
+    },
+    {
+     "n": "218",
+     "t": "बिजली, पानी और बैकअप की व्यवस्था",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-218-bijali-pani-aur-baikaap-ki-vyavastha.html"
+    },
+    {
+     "n": "219",
+     "t": "लैब का काम-क्रम और सफ़ाई नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-219-laib-ka-kam-kram-aur-saphaaee-niyam.html"
+    },
+    {
+     "n": "220",
+     "t": "रोज़ की क्षमता और मज़दूर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-220-roja-ki-kshamata-aur-majaadur.html"
+    },
+    {
+     "n": "221",
+     "t": "हर बैच का नंबर और रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-221-har-baich-ka-nnbar-aur-rik-rd.html"
+    },
+    {
+     "n": "222",
+     "t": "गुणवत्ता जाँच का अपना तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-222-gunavatta-janch-ka-apana-tarikaa.html"
+    },
+    {
+     "n": "223",
+     "t": "पैकिंग, लेबल, भेजना और लाइसेंस की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-223-paiking-lebal-bhejana-aur-laisens-ki-janch.html"
+    },
+    {
+     "n": "224",
+     "t": "आज का काम — अपनी लैब का नक़्शा और बजट बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-224-aaj-ka-kam-apani-laib-ka-nakasha-aur-bajat-banao.html"
+    },
+    {
+     "n": "225",
+     "t": "माँ-कल्चर, कल्चर-पीढ़ी और अनाज-बीज — साफ़ शब्दावली",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-225-man-kalchar-kalchar-pidhai-aur-anaj-bij-sapha-shabda.html"
+    },
+    {
+     "n": "226",
+     "t": "नस्ल (Strain) क्या है और क्यों मायने रखती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-226-nasl-strain-kya-hai-aur-kyon-mayane-rakhati-hai.html"
+    },
+    {
+     "n": "227",
+     "t": "अच्छी नस्ल चुनने की कसौटी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-227-achchhi-nasl-chunane-ki-kasauti.html"
+    },
+    {
+     "n": "228",
+     "t": "बार-बार दोहराने से कल्चर की गुणवत्ता क्यों बदल सकती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-228-bar-bar-doharane-se-kalchar-ki-gunavatta-kyon-badal.html"
+    },
+    {
+     "n": "229",
+     "t": "उम्र, भंडारण, चुनाव और संदूषण का असर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-229-umr-bhndaran-chunav-aur-sndushan-ka-asar.html"
+    },
+    {
+     "n": "230",
+     "t": "नस्ल को सालों तक ज़िंदा रखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-230-nasl-ko-salon-tak-jainda-rakhana.html"
+    },
+    {
+     "n": "231",
+     "t": "नस्ल की जाँच का छोटा परीक्षण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-231-nasl-ki-janch-ka-chhota-parikshan.html"
+    },
+    {
+     "n": "232",
+     "t": "बाहर से नस्ल लेना — स्रोत और काग़ज़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-232-bahar-se-nasl-lena-srot-aur-kagaaja.html"
+    },
+    {
+     "n": "233",
+     "t": "आज का काम — तीन नस्लों की तुलना-तालिका बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-233-aaj-ka-kam-tin-naslon-ki-tulana-talika-banao.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-6: रास्ता-अ: उत्पादन",
+   "lessons": [
+    {
+     "n": "234",
+     "t": "चार बातें — तापमान, नमी, ताज़ी हवा, रोशनी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-234-char-baten-tapaman-nami-tajai-hava-roshani.html"
+    },
+    {
+     "n": "235",
+     "t": "कार्ड के चार खाने — प्रजाति, चरण, श्रेणी, स्रोत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-235-kard-ke-char-khane-prajati-charan-shreni-srot.html"
+    },
+    {
+     "n": "236",
+     "t": "जाल फैलने के चरण की माँग — बटन का कार्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-236-jal-phailane-ke-charan-ki-mang-batan-ka-kard.html"
+    },
+    {
+     "n": "237",
+     "t": "कली निकलने के चरण की माँग — बटन का कार्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-237-kali-nikalane-ke-charan-ki-mang-batan-ka-kard.html"
+    },
+    {
+     "n": "238",
+     "t": "फ़सल आने के चरण की माँग — बटन का कार्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-238-phaasal-aane-ke-charan-ki-mang-batan-ka-kard.html"
+    },
+    {
+     "n": "239",
+     "t": "कार्बन डाइऑक्साइड — दिखता नहीं, सब बिगाड़ता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-239-karban-dai-ksaid-dikhata-nahin-sab-bigadaata-hai.html"
+    },
+    {
+     "n": "240",
+     "t": "हवा का बहाव, नली की जगह और नाप-यंत्र",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-240-hava-ka-bahav-nali-ki-jagah-aur-nap-yntr.html"
+    },
+    {
+     "n": "241",
+     "t": "आज का काम — बटन का पूरा कार्ड स्रोत सहित भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-241-aaj-ka-kam-batan-ka-pura-kard-srot-sahit-bharo.html"
+    },
+    {
+     "n": "242",
+     "t": "बटन का वैश्विक बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-242-batan-ka-vaishvik-bajaar.html"
+    },
+    {
+     "n": "243",
+     "t": "बटन को ठंडक चाहिए — मौसम या मशीन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-243-batan-ko-thndak-chahie-mausam-ya-mashin.html"
+    },
+    {
+     "n": "244",
+     "t": "पूरे चक्र का नक़्शा — कम्पोस्ट से तुड़ाई तक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-244-pure-chakr-ka-nakasha-kampost-se-tudaaee-tak.html"
+    },
+    {
+     "n": "245",
+     "t": "कम्पोस्ट भरना — मोटाई, वज़न और दबाव",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-245-kampost-bharana-motaee-vajaan-aur-dabav.html"
+    },
+    {
+     "n": "246",
+     "t": "बीज मिलाने का सही तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-246-bij-milane-ka-sahi-tarikaa.html"
+    },
+    {
+     "n": "247",
+     "t": "जाल फैलने की अवधि और उसके नाप",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-247-jal-phailane-ki-avadhi-aur-usake-nap.html"
+    },
+    {
+     "n": "248",
+     "t": "केसिंग के बाद की नाज़ुक देखभाल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-248-kesing-ke-bad-ki-najauk-dekhabhal.html"
+    },
+    {
+     "n": "249",
+     "t": "हवा देकर कली निकालना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-249-hava-dekar-kali-nikalana.html"
+    },
+    {
+     "n": "250",
+     "t": "फ़सल की लहरें — पहली, दूसरी, तीसरी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-250-phaasal-ki-laharen-pahali-dusari-tisari.html"
+    },
+    {
+     "n": "251",
+     "t": "लहरों के बीच पानी और हवा का प्रबंधन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-251-laharon-ke-bich-pani-aur-hava-ka-prabndhan.html"
+    },
+    {
+     "n": "252",
+     "t": "बटन में आम गड़बड़ियाँ और उनकी जड़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-252-batan-men-aam-gadaabadaiyan-aur-unaki-jada.html"
+    },
+    {
+     "n": "253",
+     "t": "तोड़ने का सही आकार और दर्जा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-253-todaane-ka-sahi-aakar-aur-darja.html"
+    },
+    {
+     "n": "254",
+     "t": "भूरा बटन और पोर्टोबेलो — अलग बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-254-bhura-batan-aur-portobelo-alag-bajaar.html"
+    },
+    {
+     "n": "255",
+     "t": "आज का काम — एक ट्रे का पूरा उपज-हिसाब बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-255-aaj-ka-kam-ek-tre-ka-pura-upaj-hisab-banao.html"
+    },
+    {
+     "n": "256",
+     "t": "बटन का मौसम-गणित — बिहार की सर्दी ही क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-256-batan-ka-mausam-ganit-bihar-ki-sardi-hi-kyon.html"
+    },
+    {
+     "n": "257",
+     "t": "सर्दी की खिड़की — कैलेंडर से कम्पोस्ट तक उल्टा हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-257-sardi-ki-khidaaki-kailendar-se-kampost-tak-ulta-hisa.html"
+    },
+    {
+     "n": "258",
+     "t": "बिना मशीन ठंडा कमरा — देसी उपाय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-258-bina-mashin-thnda-kamara-desi-upay.html"
+    },
+    {
+     "n": "259",
+     "t": "स्थानीय सामग्री से ठंडा ढाँचा — उपलब्ध योजनाओं की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-259-sthaniy-samagri-se-thnda-dhancha-upalabdh-yojanaon-k.html"
+    },
+    {
+     "n": "260",
+     "t": "गर्मी में बटन — ठंडक-मशीन का असली ख़र्च",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-260-garmi-men-batan-thndak-mashin-ka-asali-khaarch.html"
+    },
+    {
+     "n": "261",
+     "t": "ठंडक-यंत्र की सुरक्षा — बिजली और गैस",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-261-thndak-yntr-ki-suraksha-bijali-aur-gais.html"
+    },
+    {
+     "n": "262",
+     "t": "सालभर उत्पादन का फ़ैसला — कब हाँ, कब ना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-262-salabhar-utpadan-ka-phaaisala-kab-han-kab-na.html"
+    },
+    {
+     "n": "263",
+     "t": "मौसम-जोखिम और बीमा की झलक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-263-mausam-jokhim-aur-bima-ki-jhalak.html"
+    },
+    {
+     "n": "264",
+     "t": "आज का काम — अपना मौसम-कैलेंडर और ढाँचा-योजना बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-264-aaj-ka-kam-apana-mausam-kailendar-aur-dhancha-yojana.html"
+    },
+    {
+     "n": "265",
+     "t": "खड़ी खेती (Vertical Farming) में जगह का उपयोग कैसे बढ़ाएँ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-265-khadai-kheti-vertical-farming-men-jagah-ka-upayog-ka.html"
+    },
+    {
+     "n": "266",
+     "t": "रैक का नाप और बीच की दूरी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-266-raik-ka-nap-aur-bich-ki-duri.html"
+    },
+    {
+     "n": "267",
+     "t": "सेंसर क्या-क्या नापते हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-267-sensar-kya-kya-napate-hain.html"
+    },
+    {
+     "n": "268",
+     "t": "सस्ता सेंसर बनाम पूरा स्वचालित सिस्टम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-268-sasta-sensar-banam-pura-svachalit-sistam.html"
+    },
+    {
+     "n": "269",
+     "t": "मोबाइल पर आँकड़े देखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-269-mobail-par-aankadae-dekhana.html"
+    },
+    {
+     "n": "270",
+     "t": "अपने-आप चलने वाला पानी और पंखा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-270-apane-aap-chalane-vala-pani-aur-pnkha.html"
+    },
+    {
+     "n": "271",
+     "t": "AI से आँकड़ों का विश्लेषण और अगली सेटिंग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-271-ai-se-aankadaon-ka-vishleshan-aur-agali-seting.html"
+    },
+    {
+     "n": "272",
+     "t": "बिजली जाने पर क्या होगा — बचाव योजना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-272-bijali-jane-par-kya-hoga-bachav-yojana.html"
+    },
+    {
+     "n": "273",
+     "t": "आज का काम — सात दिन का आँकड़ा पढ़वाकर फ़ैसला लो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-273-aaj-ka-kam-sat-din-ka-aankadaa-padhaavakar-phaaisala.html"
+    },
+    {
+     "n": "274",
+     "t": "बिना योजना नुक़सान पक्का",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-274-bina-yojana-nukaasan-pakka.html"
+    },
+    {
+     "n": "275",
+     "t": "पहले अपना आँकड़ा — पिछली बिक्री का रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-275-pahale-apana-aankadaa-pichhali-bikri-ka-rik-rd.html"
+    },
+    {
+     "n": "276",
+     "t": "हफ़्ते का दिन, मौसम और त्योहार का असर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-276-haphate-ka-din-mausam-aur-tyohar-ka-asar.html"
+    },
+    {
+     "n": "277",
+     "t": "दाम के उतार-चढ़ाव का चक्र",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-277-dam-ke-utar-chadhaav-ka-chakr.html"
+    },
+    {
+     "n": "278",
+     "t": "अब AI — आँकड़े देकर अनुमान लगवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-278-ab-ai-aankadae-dekar-anuman-lagavana.html"
+    },
+    {
+     "n": "279",
+     "t": "महीना, तापमान और किस्म का मेल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-279-mahina-tapaman-aur-kism-ka-mel.html"
+    },
+    {
+     "n": "280",
+     "t": "बैच-दर-बैच लगातार उत्पादन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-280-baich-dar-baich-lagatar-utpadan.html"
+    },
+    {
+     "n": "281",
+     "t": "आज का काम — बारह महीने की योजना-तालिका बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-281-aaj-ka-kam-barah-mahine-ki-yojana-talika-banao.html"
+    },
+    {
+     "n": "282",
+     "t": "बटन के बाहर की दुनिया — यह जानकारी क्यों ज़रूरी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-282-batan-ke-bahar-ki-duniya-yah-janakari-kyon-jaaruri.html"
+    },
+    {
+     "n": "283",
+     "t": "ऑयस्टर यानी ढींगरी — पहचान, मौसम और तरीक़ा «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-283-yastar-yani-dhingari-pahachan-mausam-aur-tarikaa-dek.html"
+    },
+    {
+     "n": "284",
+     "t": "ऑयस्टर के बीजाणु (Spore) और साँस की सुरक्षा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-284-yastar-ke-bijanu-spore-aur-sans-ki-suraksha.html"
+    },
+    {
+     "n": "285",
+     "t": "मिल्की — भारत की गर्मी का मशरूम «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-285-milki-bharat-ki-garmi-ka-masharum-dekho.html"
+    },
+    {
+     "n": "286",
+     "t": "पैडी स्ट्रॉ — बरसात का तेज़ मशरूम «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-286-paidi-str-barasat-ka-teja-masharum-dekho.html"
+    },
+    {
+     "n": "287",
+     "t": "शिटाके — लकड़ी वाला मशरूम, अक्सर ऊँचे दाम «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-287-shitake-lakadai-vala-masharum-aksar-oonche-dam-dekho.html"
+    },
+    {
+     "n": "288",
+     "t": "किंग ऑयस्टर, वुड ईयर और दूसरी किस्में «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-288-king-yastar-vud-eeyar-aur-dusari-kismen-dekho.html"
+    },
+    {
+     "n": "289",
+     "t": "सुखाकर बेचना — शिटाके-परिवार का बड़ा बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-289-sukhakar-bechana-shitake-parivar-ka-badaa-bajaar.html"
+    },
+    {
+     "n": "290",
+     "t": "विशेष मशरूम (रीशी, लायंस मेन) — अलग बाज़ार «देखो»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-290-vishesh-masharum-rishi-layns-men-alag-bajaar-dekho.html"
+    },
+    {
+     "n": "291",
+     "t": "स्वास्थ्य-दावों पर क़ानूनी सावधानी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-291-svasthy-davon-par-kaanuni-savadhani.html"
+    },
+    {
+     "n": "292",
+     "t": "दूसरी प्रजाति कब चुनें — बटन से आगे का फ़ैसला «अभ्यास»",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-292-dusari-prajati-kab-chunen-batan-se-aage-ka-phaaisala.html"
+    },
+    {
+     "n": "293",
+     "t": "आज का काम — तीन प्रजातियों का तुलना-पत्र बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-293-aaj-ka-kam-tin-prajatiyon-ka-tulana-patr-banao.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-7: सुरक्षा, गुणवत्ता और समस्या-समाधान",
+   "lessons": [
+    {
+     "n": "294",
+     "t": "जैव-सुरक्षा (Biosecurity) का मतलब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-294-jaiv-suraksha-biosecurity-ka-matalab.html"
+    },
+    {
+     "n": "295",
+     "t": "सबसे बड़ा दुश्मन — गंदगी और लापरवाही",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-295-sabase-badaa-dushman-gndagi-aur-laparavahi.html"
+    },
+    {
+     "n": "296",
+     "t": "साफ़ और गंदे इलाक़े का बँटवारा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-296-sapha-aur-gnde-ilakae-ka-bntavara.html"
+    },
+    {
+     "n": "297",
+     "t": "आने-जाने का एक ही रास्ता",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-297-aane-jane-ka-ek-hi-rasta.html"
+    },
+    {
+     "n": "298",
+     "t": "कपड़े, जूते और हाथ का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-298-kapadae-jute-aur-hath-ka-niyam.html"
+    },
+    {
+     "n": "299",
+     "t": "औज़ार और डिब्बों की सफ़ाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-299-aujaar-aur-dibbon-ki-saphaaee.html"
+    },
+    {
+     "n": "300",
+     "t": "सफ़ाई और कीटाणुनाशन का फ़र्क़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-300-saphaaee-aur-kitanunashan-ka-phaarka.html"
+    },
+    {
+     "n": "301",
+     "t": "बाहर से आने वाले लोगों का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-301-bahar-se-aane-vale-logon-ka-niyam.html"
+    },
+    {
+     "n": "302",
+     "t": "आज का काम — अपना जैव-सुरक्षा पत्रक बनाकर दीवार पर टाँगो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-302-aaj-ka-kam-apana-jaiv-suraksha-patrak-banakar-divar.html"
+    },
+    {
+     "n": "303",
+     "t": "संदूषण और रोग — फ़र्क़ समझो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-303-sndushan-aur-rog-phaarka-samajho.html"
+    },
+    {
+     "n": "304",
+     "t": "हरी फफूँद की पहचान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-304-hari-phaphund-ki-pahachan.html"
+    },
+    {
+     "n": "305",
+     "t": "काली, पीली और दूसरी फफूँद",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-305-kali-pili-aur-dusari-phaphund.html"
+    },
+    {
+     "n": "306",
+     "t": "गीला और सूखा बुलबुला रोग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-306-gila-aur-sukha-bulabula-rog.html"
+    },
+    {
+     "n": "307",
+     "t": "जीवाणु वाला धब्बा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-307-jivanu-vala-dhabba.html"
+    },
+    {
+     "n": "308",
+     "t": "मक्खी, घुन और चूहा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-308-makkhi-ghun-aur-chuha.html"
+    },
+    {
+     "n": "309",
+     "t": "छह क़दम — पहचानो, अलग करो, हटाओ, साफ़ करो, लिखो, रोको",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-309-chhah-kaadam-pahachano-alag-karo-hatao-sapha-karo-li.html"
+    },
+    {
+     "n": "310",
+     "t": "पहले बिना रसायन वाले उपाय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-310-pahale-bina-rasayan-vale-upay.html"
+    },
+    {
+     "n": "311",
+     "t": "रसायन का सवाल — अनुमति, मात्रा, अवशेष और सुरक्षा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-311-rasayan-ka-saval-anumati-matra-avashesh-aur-suraksha.html"
+    },
+    {
+     "n": "312",
+     "t": "AI से पहचान, फिर अपनी आँख, फिर उस्ताद का फ़ैसला",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-312-ai-se-pahachan-phir-apani-aankh-phir-ustad-ka-phaais.html"
+    },
+    {
+     "n": "313",
+     "t": "आज का काम — एक असली धब्बे पर तीनों क़दम चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-313-aaj-ka-kam-ek-asali-dhabbe-par-tinon-kaadam-chalao.html"
+    },
+    {
+     "n": "314",
+     "t": "लक्षण से जड़ तक पहुँचना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-314-lakshan-se-jada-tak-pahunchana.html"
+    },
+    {
+     "n": "315",
+     "t": "जाल नहीं फैला — दस संभावित कारण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-315-jal-nahin-phaila-das-snbhavit-karan.html"
+    },
+    {
+     "n": "316",
+     "t": "कली नहीं निकली — कारण खोजो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-316-kali-nahin-nikali-karan-khojo.html"
+    },
+    {
+     "n": "317",
+     "t": "मशरूम छोटा रह गया",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-317-masharum-chhota-rah-gaya.html"
+    },
+    {
+     "n": "318",
+     "t": "डंठल लंबा और टोपी छोटी — गैस की कहानी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-318-dnthal-lnba-aur-topi-chhoti-gais-ki-kahani.html"
+    },
+    {
+     "n": "319",
+     "t": "मशरूम पीला या पानीदार हो गया",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-319-masharum-pila-ya-panidar-ho-gaya.html"
+    },
+    {
+     "n": "320",
+     "t": "उपज अचानक गिर गई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-320-upaj-achanak-gir-gaee.html"
+    },
+    {
+     "n": "321",
+     "t": "एक ही कमरे में बार-बार वही समस्या",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-321-ek-hi-kamare-men-bar-bar-vahi-samasya.html"
+    },
+    {
+     "n": "322",
+     "t": "निदान-तालिका — लक्षण, कारण, उपाय, रोकथाम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-322-nidan-talika-lakshan-karan-upay-rokatham.html"
+    },
+    {
+     "n": "323",
+     "t": "AI-निदान की सीमा — यह पहली छानबीन है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-323-ai-nidan-ki-sima-yah-pahali-chhanabin-hai.html"
+    },
+    {
+     "n": "324",
+     "t": "आज का काम — अपनी असली समस्या पर पूरा निदान चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-324-aaj-ka-kam-apani-asali-samasya-par-pura-nidan-chalao.html"
+    },
+    {
+     "n": "325",
+     "t": "असफलता सीखने का हिस्सा है, अंत नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-325-asaphalata-sikhane-ka-hissa-hai-ant-nahin.html"
+    },
+    {
+     "n": "326",
+     "t": "एक बैग ख़राब — बाक़ी कैसे बचाएँ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-326-ek-baig-khaarab-bakai-kaise-bachaen.html"
+    },
+    {
+     "n": "327",
+     "t": "पूरा बैच ख़राब — तुरंत क्या करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-327-pura-baich-khaarab-turnt-kya-karen.html"
+    },
+    {
+     "n": "328",
+     "t": "ख़राब माल का सुरक्षित निपटान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-328-khaarab-mal-ka-surakshit-nipatan.html"
+    },
+    {
+     "n": "329",
+     "t": "नुक़सान का ईमानदार हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-329-nukaasan-ka-eemanadar-hisab.html"
+    },
+    {
+     "n": "330",
+     "t": "ग्राहक को सच बताना — भरोसा बचाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-330-grahak-ko-sach-batana-bharosa-bachana.html"
+    },
+    {
+     "n": "331",
+     "t": "दोबारा शुरू करने की छोटी योजना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-331-dobara-shuru-karane-ki-chhoti-yojana.html"
+    },
+    {
+     "n": "332",
+     "t": "आज का काम — अपनी एक असफलता का पूरा विश्लेषण लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-332-aaj-ka-kam-apani-ek-asaphalata-ka-pura-vishleshan-li.html"
+    },
+    {
+     "n": "333",
+     "t": "गुणवत्ता एक जगह नहीं, हर जगह",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-333-gunavatta-ek-jagah-nahin-har-jagah.html"
+    },
+    {
+     "n": "334",
+     "t": "कच्चे माल की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-334-kachche-mal-ki-janch.html"
+    },
+    {
+     "n": "335",
+     "t": "बीज की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-335-bij-ki-janch.html"
+    },
+    {
+     "n": "336",
+     "t": "बेड की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-336-bed-ki-janch.html"
+    },
+    {
+     "n": "337",
+     "t": "कमरे की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-337-kamare-ki-janch.html"
+    },
+    {
+     "n": "338",
+     "t": "फ़सल की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-338-phaasal-ki-janch.html"
+    },
+    {
+     "n": "339",
+     "t": "पैकिंग की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-339-paiking-ki-janch.html"
+    },
+    {
+     "n": "340",
+     "t": "ग्राहक की राय भी एक जाँच है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-340-grahak-ki-ray-bhi-ek-janch-hai.html"
+    },
+    {
+     "n": "341",
+     "t": "आज का काम — सातों जाँच-पत्रक एक बैच पर चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-341-aaj-ka-kam-saton-janch-patrak-ek-baich-par-chalao.html"
+    },
+    {
+     "n": "342",
+     "t": "सुरक्षा पहले — काम बाद में",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-342-suraksha-pahale-kam-bad-men.html"
+    },
+    {
+     "n": "343",
+     "t": "गर्म पानी, भाप और दबाव वाले यंत्र",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-343-garm-pani-bhap-aur-dabav-vale-yntr.html"
+    },
+    {
+     "n": "344",
+     "t": "बिजली के यंत्र और गीला फ़र्श",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-344-bijali-ke-yntr-aur-gila-phaarsh.html"
+    },
+    {
+     "n": "345",
+     "t": "काटने की मशीन और धारदार औज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-345-katane-ki-mashin-aur-dharadar-aujaar.html"
+    },
+    {
+     "n": "346",
+     "t": "रसायन रखने और उपयोग का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-346-rasayan-rakhane-aur-upayog-ka-niyam.html"
+    },
+    {
+     "n": "347",
+     "t": "यूवी और तेज़ रोशनी से बचाव",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-347-yuvi-aur-teja-roshani-se-bachav.html"
+    },
+    {
+     "n": "348",
+     "t": "बीजाणु और फफूँद से साँस की तकलीफ़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-348-bijanu-aur-phaphund-se-sans-ki-takalipha.html"
+    },
+    {
+     "n": "349",
+     "t": "भारी बोझ उठाने का सही तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-349-bhari-bojh-uthane-ka-sahi-tarikaa.html"
+    },
+    {
+     "n": "350",
+     "t": "आग, चोट और आपात स्थिति की तैयारी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-350-aag-chot-aur-aapat-sthiti-ki-taiyari.html"
+    },
+    {
+     "n": "351",
+     "t": "आज का काम — अपनी सुरक्षा-सूची बनाकर दीवार पर लगाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-351-aaj-ka-kam-apani-suraksha-suchi-banakar-divar-par-la.html"
+    },
+    {
+     "n": "352",
+     "t": "पानी का स्रोत और उसकी गुणवत्ता",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-352-pani-ka-srot-aur-usaki-gunavatta.html"
+    },
+    {
+     "n": "353",
+     "t": "पीने योग्य पानी क्यों ज़रूरी है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-353-pine-yogy-pani-kyon-jaaruri-hai.html"
+    },
+    {
+     "n": "354",
+     "t": "पानी का भंडारण, सफ़ाई और निकास",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-354-pani-ka-bhndaran-saphaaee-aur-nikas.html"
+    },
+    {
+     "n": "355",
+     "t": "बिजली का ख़र्च — कहाँ सबसे ज़्यादा जाता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-355-bijali-ka-khaarch-kahan-sabase-jayada-jata-hai.html"
+    },
+    {
+     "n": "356",
+     "t": "ठंडक, नमी और पंखे में बचत के उपाय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-356-thndak-nami-aur-pnkhe-men-bachat-ke-upay.html"
+    },
+    {
+     "n": "357",
+     "t": "सोलर और दूसरे सस्ते रास्ते",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-357-solar-aur-dusare-saste-raste.html"
+    },
+    {
+     "n": "358",
+     "t": "बचा सब्सट्रेट, प्लास्टिक और पैकिंग का कचरा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-358-bacha-sabsatret-plastik-aur-paiking-ka-kachara.html"
+    },
+    {
+     "n": "359",
+     "t": "आज का काम — महीने का पानी, बिजली और कचरा हिसाब बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-359-aaj-ka-kam-mahine-ka-pani-bijali-aur-kachara-hisab-b.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-8: रास्ता-द: तुड़ाई के बाद",
+   "lessons": [
+    {
+     "n": "360",
+     "t": "मशरूम तोड़ते ही बूढ़ा होने लगता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-360-masharum-todaate-hi-budhaa-hone-lagata-hai.html"
+    },
+    {
+     "n": "361",
+     "t": "देर से ठंडा करने का नुक़सान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-361-der-se-thnda-karane-ka-nukaasan.html"
+    },
+    {
+     "n": "362",
+     "t": "तुड़ाई का समय — दिन का कौन-सा पहर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-362-tudaaee-ka-samay-din-ka-kaun-sa-pahar.html"
+    },
+    {
+     "n": "363",
+     "t": "साफ़ हाथ, साफ़ डिब्बा, साफ़ जगह",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-363-sapha-hath-sapha-dibba-sapha-jagah.html"
+    },
+    {
+     "n": "364",
+     "t": "ठंडक की सीढ़ी-1 — छाया और हवा (सबसे सस्ता)",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-364-thndak-ki-sidhai-1-chhaya-aur-hava-sabase-sasta.html"
+    },
+    {
+     "n": "365",
+     "t": "सीढ़ी-2 — पंखे से ज़ोरदार ठंडक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-365-sidhai-2-pnkhe-se-jaoradar-thndak.html"
+    },
+    {
+     "n": "366",
+     "t": "सीढ़ी-3 — बर्फ़ की मदद",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-366-sidhai-3-barpha-ki-madad.html"
+    },
+    {
+     "n": "367",
+     "t": "सीढ़ी-4 और 5 — ठंडा कमरा और बड़े सिस्टम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-367-sidhai-4-aur-5-thnda-kamara-aur-badae-sistam.html"
+    },
+    {
+     "n": "368",
+     "t": "ठंडी कड़ी (Cold Chain) की पूरी ज़ंजीर और तापमान-रजिस्टर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-368-thndi-kadai-ki-puri-janjir-aur-tapaman-rajistar.html"
+    },
+    {
+     "n": "369",
+     "t": "आज का काम — तुड़ाई से ठंडक तक का समय नापकर घटाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-369-aaj-ka-kam-tudaaee-se-thndak-tak-ka-samay-napakar-gh.html"
+    },
+    {
+     "n": "370",
+     "t": "छँटाई क्यों — सब पर एक दाम नहीं मिलता",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-370-chhntaee-kyon-sab-par-ek-dam-nahin-milata.html"
+    },
+    {
+     "n": "371",
+     "t": "आकार, रंग और ताज़गी के दर्जे",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-371-aakar-rng-aur-tajaagi-ke-darje.html"
+    },
+    {
+     "n": "372",
+     "t": "टूटा और छोटा माल — अलग बाज़ार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-372-tuta-aur-chhota-mal-alag-bajaar.html"
+    },
+    {
+     "n": "373",
+     "t": "तौल और गिनती का सही तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-373-taul-aur-ginati-ka-sahi-tarikaa.html"
+    },
+    {
+     "n": "374",
+     "t": "बैच नंबर देना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-374-baich-nnbar-dena.html"
+    },
+    {
+     "n": "375",
+     "t": "बैच से ग्राहक तक का रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-375-baich-se-grahak-tak-ka-rik-rd.html"
+    },
+    {
+     "n": "376",
+     "t": "ट्रेसिंग क्यों — शिकायत आने पर जड़ मिलती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-376-tresing-kyon-shikayat-aane-par-jada-milati-hai.html"
+    },
+    {
+     "n": "377",
+     "t": "माल वापस मँगाने की सादी व्यवस्था",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-377-mal-vapas-mngane-ki-sadi-vyavastha.html"
+    },
+    {
+     "n": "378",
+     "t": "कौन-सा रिकॉर्ड कितने दिन रखना है और क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-378-kaun-sa-rik-rd-kitane-din-rakhana-hai-aur-kyon.html"
+    },
+    {
+     "n": "379",
+     "t": "आज का काम — एक बैच का पूरा ट्रेसिंग-कार्ड बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-379-aaj-ka-kam-ek-baich-ka-pura-tresing-kard-banao.html"
+    },
+    {
+     "n": "380",
+     "t": "पैकिंग सिर्फ़ सुंदरता नहीं, उम्र बढ़ाती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-380-paiking-sirpha-sundarata-nahin-umr-badhaati-hai.html"
+    },
+    {
+     "n": "381",
+     "t": "मशरूम काला क्यों पड़ता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-381-masharum-kala-kyon-padaata-hai.html"
+    },
+    {
+     "n": "382",
+     "t": "तापमान, नमी और पैकिंग — तीनों मिलकर उम्र तय करते हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-382-tapaman-nami-aur-paiking-tinon-milakar-umr-tay-karat.html"
+    },
+    {
+     "n": "383",
+     "t": "साँस लेने वाली फ़िल्म और छेद",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-383-sans-lene-vali-phailm-aur-chhed.html"
+    },
+    {
+     "n": "384",
+     "t": "बदली हवा वाली पैकिंग (MAP) क्या है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-384-badali-hava-vali-paiking-map-kya-hai.html"
+    },
+    {
+     "n": "385",
+     "t": "नमी सोखने वाला पैड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-385-nami-sokhane-vala-paid.html"
+    },
+    {
+     "n": "386",
+     "t": "खाने के संपर्क में आने योग्य सामग्री",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-386-khane-ke-snpark-men-aane-yogy-samagri.html"
+    },
+    {
+     "n": "387",
+     "t": "डिब्बे का नाप और लेबल पर क्या लिखना होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-387-dibbe-ka-nap-aur-lebal-par-kya-likhana-hota-hai.html"
+    },
+    {
+     "n": "388",
+     "t": "उम्र-परीक्षण का सही तरीक़ा — एक जैसा माल, एक जैसा तापमान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-388-umr-parikshan-ka-sahi-tarikaa-ek-jaisa-mal-ek-jaisa.html"
+    },
+    {
+     "n": "389",
+     "t": "रोज़ की जाँच — वज़न घटना, रंग, महक, ख़राबी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-389-roja-ki-janch-vajaan-ghatana-rng-mahak-khaarabi.html"
+    },
+    {
+     "n": "390",
+     "t": "आज का काम — तीन पैकिंग का 7 दिन का उम्र-परीक्षण चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-390-aaj-ka-kam-tin-paiking-ka-7-din-ka-umr-parikshan-cha.html"
+    },
+    {
+     "n": "391",
+     "t": "आप खाना बना रहे हैं — यह कभी न भूलें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-391-aap-khana-bana-rahe-hain-yah-kabhi-n-bhulen.html"
+    },
+    {
+     "n": "392",
+     "t": "काम करने वालों की सफ़ाई और सेहत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-392-kam-karane-valon-ki-saphaaee-aur-sehat.html"
+    },
+    {
+     "n": "393",
+     "t": "हाथ धोने का सही तरीक़ा और समय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-393-hath-dhone-ka-sahi-tarikaa-aur-samay.html"
+    },
+    {
+     "n": "394",
+     "t": "औज़ार और सतह की सफ़ाई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-394-aujaar-aur-satah-ki-saphaaee.html"
+    },
+    {
+     "n": "395",
+     "t": "एक-दूसरे से गंदगी लगना (Cross-contamination)",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-395-ek-dusare-se-gndagi-lagana-cross-contamination.html"
+    },
+    {
+     "n": "396",
+     "t": "ख़तरे कहाँ-कहाँ हैं — पूरी सूची बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-396-khaatare-kahan-kahan-hain-puri-suchi-banana.html"
+    },
+    {
+     "n": "397",
+     "t": "कौन-सा ख़तरा जानलेवा हो सकता है — क़ाबू का बिंदु",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-397-kaun-sa-khaatara-janaleva-ho-sakata-hai-kaabu-ka-bin.html"
+    },
+    {
+     "n": "398",
+     "t": "हर क़ाबू-बिंदु की सीमा तय करना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-398-har-kaabu-bindu-ki-sima-tay-karana.html"
+    },
+    {
+     "n": "399",
+     "t": "रोज़ की निगरानी — कौन, कब, कैसे",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-399-roja-ki-nigarani-kaun-kab-kaise.html"
+    },
+    {
+     "n": "400",
+     "t": "सीमा टूटे तो क्या करना है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-400-sima-tute-to-kya-karana-hai.html"
+    },
+    {
+     "n": "401",
+     "t": "जाँच और रिकॉर्ड — सबूत के बिना कुछ नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-401-janch-aur-rik-rd-sabut-ke-bina-kuchh-nahin.html"
+    },
+    {
+     "n": "402",
+     "t": "आज का काम — अपने फ़ार्म के लिए ख़तरा-बिंदु पत्रक बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-402-aaj-ka-kam-apane-phaarm-ke-lie-khaatara-bindu-patrak.html"
+    },
+    {
+     "n": "403",
+     "t": "प्रसंस्करण जोखिम घटाने का सबसे बड़ा हथियार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-403-prasnskaran-jokhim-ghatane-ka-sabase-badaa-hathiyar.html"
+    },
+    {
+     "n": "404",
+     "t": "धूप में सुखाना — फ़ायदा और सीमा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-404-dhup-men-sukhana-phaayada-aur-sima.html"
+    },
+    {
+     "n": "405",
+     "t": "ड्रायर और सोलर ड्रायर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-405-drayar-aur-solar-drayar.html"
+    },
+    {
+     "n": "406",
+     "t": "सुखाने का तापमान और समय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-406-sukhane-ka-tapaman-aur-samay.html"
+    },
+    {
+     "n": "407",
+     "t": "सूखे माल में बची नमी की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-407-sukhe-mal-men-bachi-nami-ki-janch.html"
+    },
+    {
+     "n": "408",
+     "t": "भंडारण — थैली, डिब्बा, जगह",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-408-bhndaran-thaili-dibba-jagah.html"
+    },
+    {
+     "n": "409",
+     "t": "पाउडर बनाना और छानना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-409-paudar-banana-aur-chhanana.html"
+    },
+    {
+     "n": "410",
+     "t": "मशरूम से मूल्य-वर्धित उत्पादों के उदाहरण — अचार, सूप, नगेट्स",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-410-masharum-se-muly-vardhit-utpadon-ke-udaharan-achar-s.html"
+    },
+    {
+     "n": "411",
+     "t": "हर उत्पाद की लागत और दाम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-411-har-utpad-ki-lagat-aur-dam.html"
+    },
+    {
+     "n": "412",
+     "t": "प्रसंस्कृत माल के लिए अलग काग़ज़ की ज़रूरत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-412-prasnskrit-mal-ke-lie-alag-kagaaja-ki-jaarurat.html"
+    },
+    {
+     "n": "413",
+     "t": "आज का काम — एक मूल्य-वर्धित उत्पाद बनाकर लागत निकालो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-413-aaj-ka-kam-ek-muly-vardhit-utpad-banakar-lagat-nikal.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-9: उद्यम-संचालन",
+   "lessons": [
+    {
+     "n": "414",
+     "t": "ख़रीद एक हुनर है, आदत नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-414-khaarid-ek-hunar-hai-aadat-nahin.html"
+    },
+    {
+     "n": "415",
+     "t": "क्या-क्या ख़रीदना है — पूरी सूची",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-415-kya-kya-khaaridana-hai-puri-suchi.html"
+    },
+    {
+     "n": "416",
+     "t": "आपूर्तिकर्ता कैसे खोजें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-416-aapurtikarta-kaise-khojen.html"
+    },
+    {
+     "n": "417",
+     "t": "तीन जगह से भाव लेना — तुलना-पत्रक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-417-tin-jagah-se-bhav-lena-tulana-patrak.html"
+    },
+    {
+     "n": "418",
+     "t": "सिर्फ़ दाम नहीं — गुणवत्ता, समय, उधार भी देखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-418-sirpha-dam-nahin-gunavatta-samay-udhar-bhi-dekho.html"
+    },
+    {
+     "n": "419",
+     "t": "नमूना माँगना और जाँचना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-419-namuna-mangana-aur-janchana.html"
+    },
+    {
+     "n": "420",
+     "t": "एक ही आपूर्तिकर्ता पर निर्भरता का ख़तरा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-420-ek-hi-aapurtikarta-par-nirbharata-ka-khaatara.html"
+    },
+    {
+     "n": "421",
+     "t": "दूसरा आपूर्तिकर्ता भी तैयार रखो — जोखिम घटाने का तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-421-dusara-aapurtikarta-bhi-taiyar-rakho-jokhim-ghatane.html"
+    },
+    {
+     "n": "422",
+     "t": "ख़रीद का रजिस्टर और भुगतान की शर्त",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-422-khaarid-ka-rajistar-aur-bhugatan-ki-shart.html"
+    },
+    {
+     "n": "423",
+     "t": "आज का काम — तीन आपूर्तिकर्ता की तुलना-तालिका बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-423-aaj-ka-kam-tin-aapurtikarta-ki-tulana-talika-banao.html"
+    },
+    {
+     "n": "424",
+     "t": "भंडार यानी जो रखा है — पैसा उसी में फँसा है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-424-bhndar-yani-jo-rakha-hai-paisa-usi-men-phnsa-hai.html"
+    },
+    {
+     "n": "425",
+     "t": "बीज का भंडार और उसकी उम्र",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-425-bij-ka-bhndar-aur-usaki-umr.html"
+    },
+    {
+     "n": "426",
+     "t": "कच्चे माल का भंडार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-426-kachche-mal-ka-bhndar.html"
+    },
+    {
+     "n": "427",
+     "t": "पैकिंग सामग्री का भंडार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-427-paiking-samagri-ka-bhndar.html"
+    },
+    {
+     "n": "428",
+     "t": "तैयार माल का भंडार — यह सबसे नाज़ुक है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-428-taiyar-mal-ka-bhndar-yah-sabase-najauk-hai.html"
+    },
+    {
+     "n": "429",
+     "t": "दोबारा मँगाने का बिंदु कैसे तय करें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-429-dobara-mngane-ka-bindu-kaise-tay-karen.html"
+    },
+    {
+     "n": "430",
+     "t": "ज़्यादा रखने और कम रखने — दोनों का नुक़सान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-430-jayada-rakhane-aur-kam-rakhane-donon-ka-nukaasan.html"
+    },
+    {
+     "n": "431",
+     "t": "बर्बादी का हिसाब रखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-431-barbadi-ka-hisab-rakhana.html"
+    },
+    {
+     "n": "432",
+     "t": "आज का काम — अपना भंडार-रजिस्टर बनाकर चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-432-aaj-ka-kam-apana-bhndar-rajistar-banakar-chalao.html"
+    },
+    {
+     "n": "433",
+     "t": "SOP क्या है — काम करने का लिखा हुआ तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-433-sop-kya-hai-kam-karane-ka-likha-huaa-tarikaa.html"
+    },
+    {
+     "n": "434",
+     "t": "SOP से क्या बदलता है — हर बार एक जैसा काम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-434-sop-se-kya-badalata-hai-har-bar-ek-jaisa-kam.html"
+    },
+    {
+     "n": "435",
+     "t": "अच्छा SOP कैसे लिखें — क़दम, नाप, ज़िम्मेदार, रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-435-achchha-sop-kaise-likhen-kaadam-nap-jaimmedar-rik-rd.html"
+    },
+    {
+     "n": "436",
+     "t": "सफ़ाई का SOP",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-436-saphaaee-ka-sop.html"
+    },
+    {
+     "n": "437",
+     "t": "बीज मिलाने का SOP",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-437-bij-milane-ka-sop.html"
+    },
+    {
+     "n": "438",
+     "t": "तुड़ाई और पैकिंग का SOP",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-438-tudaaee-aur-paiking-ka-sop.html"
+    },
+    {
+     "n": "439",
+     "t": "डिलीवरी और शिकायत का SOP",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-439-dilivari-aur-shikayat-ka-sop.html"
+    },
+    {
+     "n": "440",
+     "t": "संदूषण मिलने पर क्या करना — SOP",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-440-sndushan-milane-par-kya-karana-sop.html"
+    },
+    {
+     "n": "441",
+     "t": "रिकॉर्ड की सूची — कौन-सा, किसके पास, कितने दिन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-441-rik-rd-ki-suchi-kaun-sa-kisake-pas-kitane-din.html"
+    },
+    {
+     "n": "442",
+     "t": "आज का काम — अपने तीन सबसे ज़रूरी SOP लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-442-aaj-ka-kam-apane-tin-sabase-jaaruri-sop-likho.html"
+    },
+    {
+     "n": "443",
+     "t": "ज़ुबानी बात भूल जाती है, लिखी बात नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-443-jaubani-bat-bhul-jati-hai-likhi-bat-nahin.html"
+    },
+    {
+     "n": "444",
+     "t": "सादा आपूर्ति-समझौता — क्या-क्या लिखें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-444-sada-aapurti-samajhauta-kya-kya-likhen.html"
+    },
+    {
+     "n": "445",
+     "t": "मात्रा, गुणवत्ता और दर्जा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-445-matra-gunavatta-aur-darja.html"
+    },
+    {
+     "n": "446",
+     "t": "दाम और दाम बदलने का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-446-dam-aur-dam-badalane-ka-niyam.html"
+    },
+    {
+     "n": "447",
+     "t": "डिलीवरी का समय और जगह",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-447-dilivari-ka-samay-aur-jagah.html"
+    },
+    {
+     "n": "448",
+     "t": "भुगतान की शर्त और देरी पर क्या",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-448-bhugatan-ki-shart-aur-deri-par-kya.html"
+    },
+    {
+     "n": "449",
+     "t": "माल अस्वीकार होने का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-449-mal-asvikar-hone-ka-niyam.html"
+    },
+    {
+     "n": "450",
+     "t": "मजबूरी की हालत — बाढ़, बिजली, बंदी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-450-majaburi-ki-halat-badha-bijali-bndi.html"
+    },
+    {
+     "n": "451",
+     "t": "झगड़ा सुलझाने का रास्ता और समझौता ख़त्म करने का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-451-jhagadaa-sulajhane-ka-rasta-aur-samajhauta-khaatm-ka.html"
+    },
+    {
+     "n": "452",
+     "t": "आज का काम — एक ग्राहक के लिए समझौता-मसौदा बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-452-aaj-ka-kam-ek-grahak-ke-lie-samajhauta-masauda-banao.html"
+    },
+    {
+     "n": "453",
+     "t": "जोखिम की सूची बनाना — क्या-क्या ग़लत हो सकता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-453-jokhim-ki-suchi-banana-kya-kya-gaalat-ho-sakata-hai.html"
+    },
+    {
+     "n": "454",
+     "t": "हर जोखिम का असर और उसकी संभावना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-454-har-jokhim-ka-asar-aur-usaki-snbhavana.html"
+    },
+    {
+     "n": "455",
+     "t": "जोखिम घटाने के चार रास्ते",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-455-jokhim-ghatane-ke-char-raste.html"
+    },
+    {
+     "n": "456",
+     "t": "आग और बिजली गिरने का जोखिम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-456-aag-aur-bijali-girane-ka-jokhim.html"
+    },
+    {
+     "n": "457",
+     "t": "यंत्र ख़राब होने और माल ख़राब होने का जोखिम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-457-yntr-khaarab-hone-aur-mal-khaarab-hone-ka-jokhim.html"
+    },
+    {
+     "n": "458",
+     "t": "ढुलाई में नुक़सान का जोखिम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-458-dhulaee-men-nukaasan-ka-jokhim.html"
+    },
+    {
+     "n": "459",
+     "t": "बीमा क्या है और क्या-क्या बीमित हो सकता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-459-bima-kya-hai-aur-kya-kya-bimit-ho-sakata-hai.html"
+    },
+    {
+     "n": "460",
+     "t": "बीमा लेने से पहले क्या पूछें — आधिकारिक स्रोत से जाँचें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-460-bima-lene-se-pahale-kya-puchhen-aadhikarik-srot-se-j.html"
+    },
+    {
+     "n": "461",
+     "t": "आज का काम — अपनी जोखिम-तालिका बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-461-aaj-ka-kam-apani-jokhim-talika-banao.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-10: हब",
+   "lessons": [
+    {
+     "n": "462",
+     "t": "हब क्या है — एक तस्वीर में पूरी बात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-462-hab-kya-hai-ek-tasvir-men-puri-bat.html"
+    },
+    {
+     "n": "463",
+     "t": "तीन स्तंभ एक हाथ में — बीज बेड उत्पादन",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-463-tin-stnbh-ek-hath-men-bij-bed-utpadan.html"
+    },
+    {
+     "n": "464",
+     "t": "20 घर जुड़ने से क्या बदलता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-464-20-ghar-judaane-se-kya-badalata-hai.html"
+    },
+    {
+     "n": "465",
+     "t": "किसका क्या फ़ायदा — साफ़ हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-465-kisaka-kya-phaayada-sapha-hisab.html"
+    },
+    {
+     "n": "466",
+     "t": "मशरूम में हब क्यों चलता है — दो दिन की उम्र वाला कारण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-466-masharum-men-hab-kyon-chalata-hai-do-din-ki-umr-vala.html"
+    },
+    {
+     "n": "467",
+     "t": "हब का आकार तय करना — 5, 10 या 20 घर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-467-hab-ka-aakar-tay-karana-5-10-ya-20-ghar.html"
+    },
+    {
+     "n": "468",
+     "t": "लागत का उदाहरण — यह नियम नहीं, नमूना है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-468-lagat-ka-udaharan-yah-niyam-nahin-namuna-hai.html"
+    },
+    {
+     "n": "469",
+     "t": "पहले पाँच घर कैसे चुनें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-469-pahale-panch-ghar-kaise-chunen.html"
+    },
+    {
+     "n": "470",
+     "t": "पहली बैठक — क्या बोलें, क्या न बोलें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-470-pahali-baithak-kya-bolen-kya-n-bolen.html"
+    },
+    {
+     "n": "471",
+     "t": "महिलाओं और समूहों के लिए अवसर और असली अड़चनें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-471-mahilaon-aur-samuhon-ke-lie-avasar-aur-asali-adaacha.html"
+    },
+    {
+     "n": "472",
+     "t": "आज का काम — संभावित घरों की सूची बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-472-aaj-ka-kam-snbhavit-gharon-ki-suchi-banao.html"
+    },
+    {
+     "n": "473",
+     "t": "लिखित समझौता — हब का आधार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-473-likhit-samajhauta-hab-ka-aadhar.html"
+    },
+    {
+     "n": "474",
+     "t": "सदस्य जोड़ने की शर्तें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-474-sadasy-jodaane-ki-sharten.html"
+    },
+    {
+     "n": "475",
+     "t": "बीज-बेड का दाम और उधार की शर्त",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-475-bij-bed-ka-dam-aur-udhar-ki-shart.html"
+    },
+    {
+     "n": "476",
+     "t": "वापस ख़रीदने का दाम पहले से तय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-476-vapas-khaaridane-ka-dam-pahale-se-tay.html"
+    },
+    {
+     "n": "477",
+     "t": "गुणवत्ता का पैमाना और दर्जा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-477-gunavatta-ka-paimana-aur-darja.html"
+    },
+    {
+     "n": "478",
+     "t": "अस्वीकार किए माल का क्या होगा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-478-asvikar-kie-mal-ka-kya-hoga.html"
+    },
+    {
+     "n": "479",
+     "t": "तौल-रजिस्टर और दोनों के हस्ताक्षर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-479-taul-rajistar-aur-donon-ke-hastakshar.html"
+    },
+    {
+     "n": "480",
+     "t": "भुगतान का दिन और तरीक़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-480-bhugatan-ka-din-aur-tarikaa.html"
+    },
+    {
+     "n": "481",
+     "t": "सदस्य का काम-मूल्यांकन और सदस्यता ख़त्म करने का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-481-sadasy-ka-kam-mulyankan-aur-sadasyata-khaatm-karane.html"
+    },
+    {
+     "n": "482",
+     "t": "आज का काम — अपना हब संचालन-पत्रक बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-482-aaj-ka-kam-apana-hab-snchalan-patrak-banao.html"
+    },
+    {
+     "n": "483",
+     "t": "हब कमाता कैसे है — पाँच रास्ते",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-483-hab-kamata-kaise-hai-panch-raste.html"
+    },
+    {
+     "n": "484",
+     "t": "रास्ता-1 और 2 — बीज-बेड पर मुनाफ़ा और सेवा-शुल्क",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-484-rasta-1-aur-2-bij-bed-par-munaphaa-aur-seva-shulk.html"
+    },
+    {
+     "n": "485",
+     "t": "रास्ता-3 और 4 — छँटाई-पैकिंग और ढुलाई का मूल्य",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-485-rasta-3-aur-4-chhntaee-paiking-aur-dhulaee-ka-muly.html"
+    },
+    {
+     "n": "486",
+     "t": "रास्ता-5 — प्रसंस्करण का मुनाफ़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-486-rasta-5-prasnskaran-ka-munaphaa.html"
+    },
+    {
+     "n": "487",
+     "t": "सदस्य का हिसाब और हब का हिसाब — दोनों अलग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-487-sadasy-ka-hisab-aur-hab-ka-hisab-donon-alag.html"
+    },
+    {
+     "n": "488",
+     "t": "दोनों तरफ़ फ़ायदा न हो तो हब टिकता नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-488-donon-tarapha-phaayada-n-ho-to-hab-tikata-nahin.html"
+    },
+    {
+     "n": "489",
+     "t": "हब का एक ही रजिस्टर — सबका हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-489-hab-ka-ek-hi-rajistar-sabaka-hisab.html"
+    },
+    {
+     "n": "490",
+     "t": "आँकड़ों से माँग का अनुमान — पहले रिकॉर्ड, फिर AI",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-490-aankadaon-se-mang-ka-anuman-pahale-rik-rd-phir-ai.html"
+    },
+    {
+     "n": "491",
+     "t": "धोखाधड़ी रोकने के उपाय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-491-dhokhadhadai-rokane-ke-upay.html"
+    },
+    {
+     "n": "492",
+     "t": "झगड़ा सुलझाने की सीढ़ी और साझा मोल-भाव",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-492-jhagadaa-sulajhane-ki-sidhai-aur-sajha-mol-bhav.html"
+    },
+    {
+     "n": "493",
+     "t": "आज का काम — हब का पूरा हिसाब-नक़्शा बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-493-aaj-ka-kam-hab-ka-pura-hisab-nakasha-banao.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-11: डिजिटल दुकान और आधुनिक विपणन",
+   "lessons": [
+    {
+     "n": "494",
+     "t": "ब्रांड यानी भरोसा, सिर्फ़ नाम नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-494-brand-yani-bharosa-sirpha-nam-nahin.html"
+    },
+    {
+     "n": "495",
+     "t": "अपना नाम कैसे चुनें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-495-apana-nam-kaise-chunen.html"
+    },
+    {
+     "n": "496",
+     "t": "नाम की जाँच — कोई और तो नहीं चला रहा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-496-nam-ki-janch-koee-aur-to-nahin-chala-raha.html"
+    },
+    {
+     "n": "497",
+     "t": "AI से नाम और लोगो के विचार लेना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-497-ai-se-nam-aur-logo-ke-vichar-lena.html"
+    },
+    {
+     "n": "498",
+     "t": "रंग और अक्षर चुनना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-498-rng-aur-akshar-chunana.html"
+    },
+    {
+     "n": "499",
+     "t": "एक लाइन का वादा लिखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-499-ek-lain-ka-vada-likhana.html"
+    },
+    {
+     "n": "500",
+     "t": "अपनी कहानी लिखना — सच्ची और अपनी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-500-apani-kahani-likhana-sachchi-aur-apani.html"
+    },
+    {
+     "n": "501",
+     "t": "ट्रेडमार्क क्या है — कब सोचना चाहिए",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-501-tredamark-kya-hai-kab-sochana-chahie.html"
+    },
+    {
+     "n": "502",
+     "t": "आज का काम — अपना नाम, लोगो और कहानी बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-502-aaj-ka-kam-apana-nam-logo-aur-kahani-banao.html"
+    },
+    {
+     "n": "503",
+     "t": "ग्राहक पहले खोजता है, फिर ख़रीदता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-503-grahak-pahale-khojata-hai-phir-khaaridata-hai.html"
+    },
+    {
+     "n": "504",
+     "t": "डोमेन नाम ख़रीदना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-504-domen-nam-khaaridana.html"
+    },
+    {
+     "n": "505",
+     "t": "मुफ़्त और सस्ते तरीक़े से वेबसाइट बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-505-muphat-aur-saste-tarikae-se-vebasait-banana.html"
+    },
+    {
+     "n": "506",
+     "t": "एक पन्ने में क्या-क्या हो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-506-ek-panne-men-kya-kya-ho.html"
+    },
+    {
+     "n": "507",
+     "t": "AI से लेख लिखवाना और ख़ुद सुधारना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-507-ai-se-lekh-likhavana-aur-khaud-sudharana.html"
+    },
+    {
+     "n": "508",
+     "t": "फ़ोटो — अपनी, असली, साफ़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-508-phaoto-apani-asali-sapha.html"
+    },
+    {
+     "n": "509",
+     "t": "मोबाइल पर ठीक दिखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-509-mobail-par-thik-dikhana.html"
+    },
+    {
+     "n": "510",
+     "t": "खोज-नक़्शे में अपनी दुकान दर्ज करना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-510-khoj-nakashe-men-apani-dukan-darj-karana.html"
+    },
+    {
+     "n": "511",
+     "t": "आज का काम — अपनी वेबसाइट की कड़ी उस्ताद को भेजो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-511-aaj-ka-kam-apani-vebasait-ki-kadai-ustad-ko-bhejo.html"
+    },
+    {
+     "n": "512",
+     "t": "मंच बदलते रहते हैं, रास्ते नहीं — पाँच रास्ते समझो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-512-mnch-badalate-rahate-hain-raste-nahin-panch-raste-sa.html"
+    },
+    {
+     "n": "513",
+     "t": "रास्ता-1: संदेश — सीधे ग्राहक से बात",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-513-rasta-1-sndesh-sidhe-grahak-se-bat.html"
+    },
+    {
+     "n": "514",
+     "t": "संदेश पर सामान की सूची और दोबारा ऑर्डर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-514-sndesh-par-saman-ki-suchi-aur-dobara-rdar.html"
+    },
+    {
+     "n": "515",
+     "t": "रास्ता-2: छोटा वीडियो — उगते मशरूम की ताक़त",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-515-rasta-2-chhota-vidiyo-ugate-masharum-ki-takaat.html"
+    },
+    {
+     "n": "516",
+     "t": "मोबाइल से अच्छा वीडियो बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-516-mobail-se-achchha-vidiyo-banana.html"
+    },
+    {
+     "n": "517",
+     "t": "रास्ता-3: खोज — जब ग्राहक ख़ुद ढूँढे",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-517-rasta-3-khoj-jab-grahak-khaud-dhundhe.html"
+    },
+    {
+     "n": "518",
+     "t": "रास्ता-4: समुदाय — इलाक़े के समूह",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-518-rasta-4-samuday-ilakae-ke-samuh.html"
+    },
+    {
+     "n": "519",
+     "t": "रास्ता-5: बाज़ार-मंच — जहाँ बहुत ग्राहक हों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-519-rasta-5-bajaar-mnch-jahan-bahut-grahak-hon.html"
+    },
+    {
+     "n": "520",
+     "t": "आज का काम — अपने ग्राहक के हिसाब से दो रास्ते चुनकर शुरू करो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-520-aaj-ka-kam-apane-grahak-ke-hisab-se-do-raste-chunaka.html"
+    },
+    {
+     "n": "521",
+     "t": "AI से महीने की content योजना बनवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-521-ai-se-mahine-ki-content-yojana-banavana.html"
+    },
+    {
+     "n": "522",
+     "t": "AI से हिंदी और अंग्रेज़ी दोनों में लिखवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-522-ai-se-hindi-aur-angrejai-donon-men-likhavana.html"
+    },
+    {
+     "n": "523",
+     "t": "AI से फ़ोटो सुधारना — पर झूठ कभी नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-523-ai-se-phaoto-sudharana-par-jhuth-kabhi-nahin.html"
+    },
+    {
+     "n": "524",
+     "t": "AI से वीडियो की पटकथा बनवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-524-ai-se-vidiyo-ki-patakatha-banavana.html"
+    },
+    {
+     "n": "525",
+     "t": "AI से आम सवालों के जवाब तैयार करना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-525-ai-se-aam-savalon-ke-javab-taiyar-karana.html"
+    },
+    {
+     "n": "526",
+     "t": "AI से शिकायत का शांत और सही जवाब लिखवाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-526-ai-se-shikayat-ka-shant-aur-sahi-javab-likhavana.html"
+    },
+    {
+     "n": "527",
+     "t": "AI से ग्राहक-सूची का विश्लेषण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-527-ai-se-grahak-suchi-ka-vishleshan.html"
+    },
+    {
+     "n": "528",
+     "t": "AI का लिखा हमेशा ख़ुद पढ़कर सुधारो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-528-ai-ka-likha-hamesha-khaud-padhaakar-sudharo.html"
+    },
+    {
+     "n": "529",
+     "t": "आज का काम — 30 दिन की content योजना बनवाकर चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-529-aaj-ka-kam-30-din-ki-content-yojana-banavakar-chalao.html"
+    },
+    {
+     "n": "530",
+     "t": "सब ग्राहक एक जैसे नहीं होते",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-530-sab-grahak-ek-jaise-nahin-hote.html"
+    },
+    {
+     "n": "531",
+     "t": "वर्ग-1: घरेलू ग्राहक — छोटी मात्रा, सीधा नाता, अक्सर बेहतर प्रति-इकाई दाम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-531-varg-1-gharelu-grahak-chhoti-matra-sidha-nata-aksar.html"
+    },
+    {
+     "n": "532",
+     "t": "वर्ग-2: दुकान और मंडी — बड़ी मात्रा, कम दाम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-532-varg-2-dukan-aur-mndi-badai-matra-kam-dam.html"
+    },
+    {
+     "n": "533",
+     "t": "वर्ग-3: संस्था — होटल, छात्रावास, रसोई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-533-varg-3-snstha-hotal-chhatravas-rasoee.html"
+    },
+    {
+     "n": "534",
+     "t": "वर्ग-4: प्रसंस्करण करने वाले — सबसे बड़ी मात्रा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-534-varg-4-prasnskaran-karane-vale-sabase-badai-matra.html"
+    },
+    {
+     "n": "535",
+     "t": "हर वर्ग की गुणवत्ता की माँग अलग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-535-har-varg-ki-gunavatta-ki-mang-alag.html"
+    },
+    {
+     "n": "536",
+     "t": "हर वर्ग का भुगतान-समय अलग",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-536-har-varg-ka-bhugatan-samay-alag.html"
+    },
+    {
+     "n": "537",
+     "t": "लागत से दाम तक — पूरा हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-537-lagat-se-dam-tak-pura-hisab.html"
+    },
+    {
+     "n": "538",
+     "t": "मंडी भाव और मौसम का असर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-538-mndi-bhav-aur-mausam-ka-asar.html"
+    },
+    {
+     "n": "539",
+     "t": "आज का काम — अपने ग्राहकों को चार वर्गों में बाँटो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-539-aaj-ka-kam-apane-grahakon-ko-char-vargon-men-banto.html"
+    },
+    {
+     "n": "540",
+     "t": "सात दरवाज़े — एक नज़र में",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-540-sat-daravajae-ek-najaar-men.html"
+    },
+    {
+     "n": "541",
+     "t": "दरवाज़ा-1 और 2: मंडी और सब्ज़ी दुकान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-541-daravajaa-1-aur-2-mndi-aur-sabjai-dukan.html"
+    },
+    {
+     "n": "542",
+     "t": "दरवाज़ा-3: होटल, ढाबा और शादी की रसोई",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-542-daravajaa-3-hotal-dhaba-aur-shadi-ki-rasoee.html"
+    },
+    {
+     "n": "543",
+     "t": "दरवाज़ा-4: घर-घर हफ़्तावार डिब्बा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-543-daravajaa-4-ghar-ghar-haphatavar-dibba.html"
+    },
+    {
+     "n": "544",
+     "t": "दरवाज़ा-5: तेज़ डिलीवरी वाले ऐप",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-544-daravajaa-5-teja-dilivari-vale-aip.html"
+    },
+    {
+     "n": "545",
+     "t": "दरवाज़ा-6: तैयार बैग सीधे घरों को",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-545-daravajaa-6-taiyar-baig-sidhe-gharon-ko.html"
+    },
+    {
+     "n": "546",
+     "t": "दरवाज़ा-7: प्रसंस्करण करने वाली कंपनियाँ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-546-daravajaa-7-prasnskaran-karane-vali-knpaniyan.html"
+    },
+    {
+     "n": "547",
+     "t": "तुलना के छह खाने — दाम, मात्रा, भुगतान-समय, ख़राबी का ख़तरा, पहुँचाने का ख़र्च, ग्राहक जोड़ने का ख़र्च",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-547-tulana-ke-chhah-khane-dam-matra-bhugatan-samay-khaar.html"
+    },
+    {
+     "n": "548",
+     "t": "\"कहाँ बेचें\" नहीं — \"कहाँ बेचने में बचत है\"",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-548-kahan-bechen-nahin-kahan-bechane-men-bachat-hai.html"
+    },
+    {
+     "n": "549",
+     "t": "एक ही दरवाज़े पर निर्भरता का ख़तरा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-549-ek-hi-daravajae-par-nirbharata-ka-khaatara.html"
+    },
+    {
+     "n": "550",
+     "t": "आज का काम — सातों दरवाज़ों की तुलना-तालिका भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-550-aaj-ka-kam-saton-daravajaon-ki-tulana-talika-bharo.html"
+    },
+    {
+     "n": "551",
+     "t": "ऑनलाइन बिक्री — ताज़ा बनाम सूखा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-551-nalain-bikri-tajaa-banam-sukha.html"
+    },
+    {
+     "n": "552",
+     "t": "विक्रेता बनने की शर्तें और काग़ज़",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-552-vikreta-banane-ki-sharten-aur-kagaaja.html"
+    },
+    {
+     "n": "553",
+     "t": "सूची (Catalogue) बनाना और दाम डालना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-553-suchi-catalogue-banana-aur-dam-dalana.html"
+    },
+    {
+     "n": "554",
+     "t": "ऑर्डर, भुगतान और भेजने का क्रम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-554-rdar-bhugatan-aur-bhejane-ka-kram.html"
+    },
+    {
+     "n": "555",
+     "t": "खुले डिजिटल नेटवर्क का मतलब — उदाहरण: ONDC",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-555-khule-dijital-netavark-ka-matalab-udaharan-ondc.html"
+    },
+    {
+     "n": "556",
+     "t": "ताज़ा माल की वापसी सामान्य सामान जैसी नहीं होती",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-556-tajaa-mal-ki-vapasi-samany-saman-jaisi-nahin-hoti.html"
+    },
+    {
+     "n": "557",
+     "t": "डिलीवरी फ़ेल, अस्वीकार, बदली या पैसा वापस — चारों का नियम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-557-dilivari-phael-asvikar-badali-ya-paisa-vapas-charon.html"
+    },
+    {
+     "n": "558",
+     "t": "ख़राब माल का सुरक्षित निपटान और उसका रिकॉर्ड",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-558-khaarab-mal-ka-surakshit-nipatan-aur-usaka-rik-rd.html"
+    },
+    {
+     "n": "559",
+     "t": "आज का काम — अपना ताज़ा-माल वापसी नियम लिखो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-559-aaj-ka-kam-apana-tajaa-mal-vapasi-niyam-likho.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-12: पैसा, क़ानून, निर्यात और योजना",
+   "lessons": [
+    {
+     "n": "560",
+     "t": "एक किलो मशरूम का पूरा हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-560-ek-kilo-masharum-ka-pura-hisab.html"
+    },
+    {
+     "n": "561",
+     "t": "बीज, सब्सट्रेट और पैकिंग की लागत प्रति किलो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-561-bij-sabsatret-aur-paiking-ki-lagat-prati-kilo.html"
+    },
+    {
+     "n": "562",
+     "t": "मज़दूरी और बिजली प्रति किलो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-562-majaaduri-aur-bijali-prati-kilo.html"
+    },
+    {
+     "n": "563",
+     "t": "उपज प्रति बैग निकालना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-563-upaj-prati-baig-nikalana.html"
+    },
+    {
+     "n": "564",
+     "t": "जैविक दक्षता — सूत्र, उदाहरण और अपना हिसाब",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-564-jaivik-dakshata-sutr-udaharan-aur-apana-hisab.html"
+    },
+    {
+     "n": "565",
+     "t": "संदूषण और बर्बादी का प्रतिशत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-565-sndushan-aur-barbadi-ka-pratishat.html"
+    },
+    {
+     "n": "566",
+     "t": "बिक्री दाम और सकल मुनाफ़ा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-566-bikri-dam-aur-sakal-munaphaa.html"
+    },
+    {
+     "n": "567",
+     "t": "शुद्ध मुनाफ़ा — सब घटाने के बाद",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-567-shuddh-munaphaa-sab-ghatane-ke-bad.html"
+    },
+    {
+     "n": "568",
+     "t": "हिसाब बराबर होने का बिंदु — मात्रा और समय दोनों में",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-568-hisab-barabar-hone-ka-bindu-matra-aur-samay-donon-me.html"
+    },
+    {
+     "n": "569",
+     "t": "आमदनी, निवेश, मुनाफ़ा और उद्यम-मूल्य — चार अलग बातें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-569-aamadani-nivesh-munaphaa-aur-udyam-muly-char-alag-ba.html"
+    },
+    {
+     "n": "570",
+     "t": "आज का काम — अपना इकाई-हिसाब पत्रक भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-570-aaj-ka-kam-apana-ikaee-hisab-patrak-bharo.html"
+    },
+    {
+     "n": "571",
+     "t": "एक ही जगह पूरा हिसाब क्यों",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-571-ek-hi-jagah-pura-hisab-kyon.html"
+    },
+    {
+     "n": "572",
+     "t": "डैशबोर्ड के अठारह खाने — बैच से मुनाफ़े तक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-572-daishabord-ke-atharah-khane-baich-se-munaphae-tak.html"
+    },
+    {
+     "n": "573",
+     "t": "बैच नंबर से शुरुआत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-573-baich-nnbar-se-shuruaat.html"
+    },
+    {
+     "n": "574",
+     "t": "उत्पादन के खाने — बीज, सब्सट्रेट, कमरा, बैग, संदूषण, उपज",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-574-utpadan-ke-khane-bij-sabsatret-kamara-baig-sndushan.html"
+    },
+    {
+     "n": "575",
+     "t": "बिक्री के खाने — दर्जा, ग्राहक, दाम, आमदनी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-575-bikri-ke-khane-darja-grahak-dam-aamadani.html"
+    },
+    {
+     "n": "576",
+     "t": "समस्या और सुधार का खाना — यही सबसे क़ीमती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-576-samasya-aur-sudhar-ka-khana-yahi-sabase-kaimati-hai.html"
+    },
+    {
+     "n": "577",
+     "t": "मोबाइल या कॉपी — दोनों से हो सकता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-577-mobail-ya-k-pi-donon-se-ho-sakata-hai.html"
+    },
+    {
+     "n": "578",
+     "t": "रोज़, हफ़्ते और महीने का सार",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-578-roja-haphate-aur-mahine-ka-sar.html"
+    },
+    {
+     "n": "579",
+     "t": "AI से डैशबोर्ड पढ़वाकर कमज़ोर कड़ी पहचानना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-579-ai-se-daishabord-padhaavakar-kamajaor-kadai-pahachan.html"
+    },
+    {
+     "n": "580",
+     "t": "आज का काम — अपना डैशबोर्ड बनाकर एक महीना चलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-580-aaj-ka-kam-apana-daishabord-banakar-ek-mahina-chalao.html"
+    },
+    {
+     "n": "581",
+     "t": "आमदनी और ख़र्च अलग-अलग लिखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-581-aamadani-aur-khaarch-alag-alag-likhana.html"
+    },
+    {
+     "n": "582",
+     "t": "एक बार का ख़र्च और हर बार का ख़र्च",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-582-ek-bar-ka-khaarch-aur-har-bar-ka-khaarch.html"
+    },
+    {
+     "n": "583",
+     "t": "नक़दी का बहाव — पैसा कब आता, कब जाता",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-583-nakaadi-ka-bahav-paisa-kab-aata-kab-jata.html"
+    },
+    {
+     "n": "584",
+     "t": "उधार का अलग रजिस्टर",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-584-udhar-ka-alag-rajistar.html"
+    },
+    {
+     "n": "585",
+     "t": "मौसम में कमाई गिरे तो कैसे चलाएँ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-585-mausam-men-kamaee-gire-to-kaise-chalaen.html"
+    },
+    {
+     "n": "586",
+     "t": "मुनाफ़े को दोबारा धंधे में लगाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-586-munaphae-ko-dobara-dhndhe-men-lagana.html"
+    },
+    {
+     "n": "587",
+     "t": "घर का ख़र्च और धंधे का ख़र्च अलग रखना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-587-ghar-ka-khaarch-aur-dhndhe-ka-khaarch-alag-rakhana.html"
+    },
+    {
+     "n": "588",
+     "t": "बैंक खाता और डिजिटल भुगतान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-588-baink-khata-aur-dijital-bhugatan.html"
+    },
+    {
+     "n": "589",
+     "t": "आज का काम — तीन महीने का हिसाब बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-589-aaj-ka-kam-tin-mahine-ka-hisab-banao.html"
+    },
+    {
+     "n": "590",
+     "t": "क़ानून जगह, धंधे और उत्पाद के हिसाब से बदलता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-590-kaanun-jagah-dhndhe-aur-utpad-ke-hisab-se-badalata-h.html"
+    },
+    {
+     "n": "591",
+     "t": "आधिकारिक जानकारी कहाँ से जाँचें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-591-aadhikarik-janakari-kahan-se-janchen.html"
+    },
+    {
+     "n": "592",
+     "t": "उद्यम पंजीकरण — क्या है और कब उपयोगी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-592-udyam-pnjikaran-kya-hai-aur-kab-upayogi.html"
+    },
+    {
+     "n": "593",
+     "t": "खाद्य लाइसेंस — कब और कौन-सा दर्जा लागू होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-593-khady-laisens-kab-aur-kaun-sa-darja-lagu-hota-hai.html"
+    },
+    {
+     "n": "594",
+     "t": "कर (GST) — कब लागू होता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-594-kar-gst-kab-lagu-hota-hai.html"
+    },
+    {
+     "n": "595",
+     "t": "दुकान और स्थापना का पंजीकरण",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-595-dukan-aur-sthapana-ka-pnjikaran.html"
+    },
+    {
+     "n": "596",
+     "t": "जैविक प्रमाण पत्र — फ़ायदा और ख़र्च",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-596-jaivik-praman-patr-phaayada-aur-khaarch.html"
+    },
+    {
+     "n": "597",
+     "t": "AI से क़ानून पूछना — जवाब हमेशा आधिकारिक स्रोत से मिलाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-597-ai-se-kaanun-puchhana-javab-hamesha-aadhikarik-srot.html"
+    },
+    {
+     "n": "598",
+     "t": "आज का काम — अपने धंधे पर लागू काग़ज़ों की सूची बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-598-aaj-ka-kam-apane-dhndhe-par-lagu-kagaajaon-ki-suchi.html"
+    },
+    {
+     "n": "599",
+     "t": "पूँजी का स्रोत चुनने से पहले — लागत, क़र्ज़ और जोखिम की तुलना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-599-punji-ka-srot-chunane-se-pahale-lagat-kaarja-aur-jok.html"
+    },
+    {
+     "n": "600",
+     "t": "योजनाएँ समय और राज्य के हिसाब से बदलती हैं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-600-yojanaen-samay-aur-rajy-ke-hisab-se-badalati-hain.html"
+    },
+    {
+     "n": "601",
+     "t": "आधिकारिक पोर्टल पर योजना खोजना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-601-aadhikarik-portal-par-yojana-khojana.html"
+    },
+    {
+     "n": "602",
+     "t": "पात्रता पढ़ना — मैं इसमें आता हूँ या नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-602-patrata-padhaana-main-isamen-aata-hun-ya-nahin.html"
+    },
+    {
+     "n": "603",
+     "t": "काग़ज़ों की सूची और आवेदन का क्रम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-603-kagaajaon-ki-suchi-aur-aavedan-ka-kram.html"
+    },
+    {
+     "n": "604",
+     "t": "दफ़्तर जाकर पुष्टि करना — आख़िरी क़दम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-604-daphatar-jakar-pushti-karana-aakhairi-kaadam.html"
+    },
+    {
+     "n": "605",
+     "t": "बैंक क़र्ज़ — क्या-क्या चाहिए",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-605-baink-kaarja-kya-kya-chahie.html"
+    },
+    {
+     "n": "606",
+     "t": "ACS सिर्फ़ पुल है — बैंक, निवेशक या वित्तीय सलाहकार नहीं",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-606-acs-sirpha-pul-hai-baink-niveshak-ya-vittiy-salahaka.html"
+    },
+    {
+     "n": "607",
+     "t": "आज का काम — एक योजना की पात्रता-तालिका भरो",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-607-aaj-ka-kam-ek-yojana-ki-patrata-talika-bharo.html"
+    },
+    {
+     "n": "608",
+     "t": "निर्यात किसका होता है — ताज़ा, सूखा या प्रसंस्कृत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-608-niryat-kisaka-hota-hai-tajaa-sukha-ya-prasnskrit.html"
+    },
+    {
+     "n": "609",
+     "t": "उत्पाद का पक्का विवरण बनाना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-609-utpad-ka-pakka-vivaran-banana.html"
+    },
+    {
+     "n": "610",
+     "t": "ख़रीदार की माँग — वह क्या-क्या माँगता है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-610-khaaridar-ki-mang-vah-kya-kya-mangata-hai.html"
+    },
+    {
+     "n": "611",
+     "t": "गुणवत्ता, उम्र और नमी के मानक",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-611-gunavatta-umr-aur-nami-ke-manak.html"
+    },
+    {
+     "n": "612",
+     "t": "निर्यात की पैकिंग और लेबल",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-612-niryat-ki-paiking-aur-lebal.html"
+    },
+    {
+     "n": "613",
+     "t": "माल की अंतरराष्ट्रीय श्रेणी (HS) क्या है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-613-mal-ki-antararashtriy-shreni-hs-kya-hai.html"
+    },
+    {
+     "n": "614",
+     "t": "ज़रूरी काग़ज़ात — आधिकारिक स्रोत से जाँचें",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-614-jaaruri-kagaajaat-aadhikarik-srot-se-janchen.html"
+    },
+    {
+     "n": "615",
+     "t": "ढुलाई, भाड़ा और बीमा",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-615-dhulaee-bhadaa-aur-bima.html"
+    },
+    {
+     "n": "616",
+     "t": "भुगतान की शर्तें और उनका जोखिम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-616-bhugatan-ki-sharten-aur-unaka-jokhim.html"
+    },
+    {
+     "n": "617",
+     "t": "माल अस्वीकार होने पर क्या — और ट्रेसिंग की भूमिका",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-617-mal-asvikar-hone-par-kya-aur-tresing-ki-bhumika.html"
+    },
+    {
+     "n": "618",
+     "t": "आज का काम — अपना निर्यात-योग्य उत्पाद विवरण बनाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-618-aaj-ka-kam-apana-niryat-yogy-utpad-vivaran-banao.html"
+    },
+    {
+     "n": "619",
+     "t": "Project Report क्या है और कहाँ-कहाँ काम आती है",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-619-project-report-kya-hai-aur-kahan-kahan-kam-aati-hai.html"
+    },
+    {
+     "n": "620",
+     "t": "हिस्सा-1: धंधे का परिचय",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-620-hissa-1-dhndhe-ka-parichay.html"
+    },
+    {
+     "n": "621",
+     "t": "हिस्सा-2: बाज़ार की जाँच",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-621-hissa-2-bajaar-ki-janch.html"
+    },
+    {
+     "n": "622",
+     "t": "हिस्सा-3: तकनीकी योजना",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-622-hissa-3-takaniki-yojana.html"
+    },
+    {
+     "n": "623",
+     "t": "हिस्सा-4: पूरी लागत",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-623-hissa-4-puri-lagat.html"
+    },
+    {
+     "n": "624",
+     "t": "हिस्सा-5: आमदनी का अनुमान",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-624-hissa-5-aamadani-ka-anuman.html"
+    },
+    {
+     "n": "625",
+     "t": "हिस्सा-6: क़र्ज़, वापसी और जोखिम",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-625-hissa-6-kaarja-vapasi-aur-jokhim.html"
+    },
+    {
+     "n": "626",
+     "t": "हिस्सा-7: लोग और समय-सारणी",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-626-hissa-7-log-aur-samay-sarani.html"
+    },
+    {
+     "n": "627",
+     "t": "आज का काम — पूरी Project Report बनाकर उस्ताद को दिखाओ",
+     "u": "/courses/hi/mushroom-cultivation-marketing/msh-627-aaj-ka-kam-puri-project-report-banakar-ustad-ko-dikh.html"
+    }
+   ]
+  }
+ ]
+}

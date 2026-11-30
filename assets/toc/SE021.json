@@ -1,0 +1,3221 @@
+{
+ "course_id": "SE021",
+ "made_by": "build_course_toc.js v1.2",
+ "title": "वेल्डिंग (Welding) कोर्स",
+ "intro": "/courses/hi/welding/",
+ "unit": "हिस्सा",
+ "units": "हिस्से",
+ "total": 630,
+ "chapters": [
+  {
+   "name": "हिस्सा-1: सुरक्षा पहले",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "वेल्डिंग की रोशनी — आँख की सबसे बड़ी दुश्मन",
+     "u": "/courses/hi/welding/wld-001-aankh-ki-suraksha.html"
+    },
+    {
+     "n": "2",
+     "t": "हेलमेट — आपकी ढाल",
+     "u": "/courses/hi/welding/wld-002-helmet-aapki-dhaal.html"
+    },
+    {
+     "n": "3",
+     "t": "त्वचा भी जलती है — कपड़ों का नियम",
+     "u": "/courses/hi/welding/wld-003-tvacha-bhi-jalti-hai.html"
+    },
+    {
+     "n": "4",
+     "t": "दस्ताने और जूते — हाथ-पैर की ढाल",
+     "u": "/courses/hi/welding/wld-004-dastane-aur-jute.html"
+    },
+    {
+     "n": "5",
+     "t": "चिंगारी और आग से बचाव — 10 मीटर का घेरा",
+     "u": "/courses/hi/welding/wld-005-chingari-aur-aag.html"
+    },
+    {
+     "n": "6",
+     "t": "बिजली का झटका — गीले से दूरी",
+     "u": "/courses/hi/welding/wld-006-bijli-ka-jhatka.html"
+    },
+    {
+     "n": "7",
+     "t": "धुआँ और साँस — फेफड़ों की हिफ़ाज़त",
+     "u": "/courses/hi/welding/wld-007-dhuan-aur-saans.html"
+    },
+    {
+     "n": "8",
+     "t": "साफ़ जगह = सुरक्षित जगह",
+     "u": "/courses/hi/welding/wld-008-saaf-jagah-surakshit-jagah.html"
+    },
+    {
+     "n": "9",
+     "t": "गैस सिलेंडर की सावधानी",
+     "u": "/courses/hi/welding/wld-009-gas-cylinder-ki-savdhani.html"
+    },
+    {
+     "n": "10",
+     "t": "आपात स्थिति — जब ग़लती हो ही जाए",
+     "u": "/courses/hi/welding/wld-010-aapat-sthiti-pahla-ilaj.html"
+    },
+    {
+     "n": "11",
+     "t": "अर्थिंग — ज़मीन का तार, चुपचाप पहरेदार",
+     "u": "/courses/hi/welding/wld-011-earthing-zameen-ka-taar.html"
+    },
+    {
+     "n": "12",
+     "t": "शोर से कान की रक्षा",
+     "u": "/courses/hi/welding/wld-012-shor-se-kaan-ki-raksha.html"
+    },
+    {
+     "n": "13",
+     "t": "भारी सामान उठाने का सही तरीक़ा",
+     "u": "/courses/hi/welding/wld-013-bhari-saman-uthane-ka-tarika.html"
+    },
+    {
+     "n": "14",
+     "t": "थकान का नियम — थका हाथ ग़लती करता है",
+     "u": "/courses/hi/welding/wld-014-thakan-ka-niyam.html"
+    },
+    {
+     "n": "15",
+     "t": "रोशनी और हवा — काम की जगह की दो साँसें",
+     "u": "/courses/hi/welding/wld-015-roshni-aur-hawa.html"
+    },
+    {
+     "n": "16",
+     "t": "बंद और तंग जगह — दोगुना नियम",
+     "u": "/courses/hi/welding/wld-016-band-tang-jagah-ka-niyam.html"
+    },
+    {
+     "n": "17",
+     "t": "ऊँचाई पर वेल्डिंग",
+     "u": "/courses/hi/welding/wld-017-unchai-par-welding.html"
+    },
+    {
+     "n": "18",
+     "t": "रोज़ की जाँच — काम से पहले 5 मिनट",
+     "u": "/courses/hi/welding/wld-018-roz-ki-5-minute-janch.html"
+    },
+    {
+     "n": "19",
+     "t": "सुरक्षा-चिह्न पहचानो — दीवारों की भाषा",
+     "u": "/courses/hi/welding/wld-019-suraksha-chihn-ki-bhasha.html"
+    },
+    {
+     "n": "20",
+     "t": "सुरक्षा की आदत — हिस्सा-1 की गाँठ",
+     "u": "/courses/hi/welding/wld-020-suraksha-ki-aadat-ganth.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-2: यंत्रों की पहचान",
+   "lessons": [
+    {
+     "n": "21",
+     "t": "मशीन के दो परिवार — ट्रांसफार्मर और इन्वर्टर",
+     "u": "/courses/hi/welding/wld-021-machine-ke-do-parivar.html"
+    },
+    {
+     "n": "22",
+     "t": "मशीन की नाम-पट्टी पढ़ना — मशीन का आधार कार्ड",
+     "u": "/courses/hi/welding/wld-022-naam-patti-padhna.html"
+    },
+    {
+     "n": "23",
+     "t": "होल्डर — कारीगर का हाथ-मिलाप",
+     "u": "/courses/hi/welding/wld-023-holder-haath-milap.html"
+    },
+    {
+     "n": "24",
+     "t": "अर्थ-क्लैंप — भूला हुआ भाई",
+     "u": "/courses/hi/welding/wld-024-earth-clamp-bhula-bhai.html"
+    },
+    {
+     "n": "25",
+     "t": "केबल — मशीन की नसें",
+     "u": "/courses/hi/welding/wld-025-cable-machine-ki-nasein.html"
+    },
+    {
+     "n": "26",
+     "t": "इलेक्ट्रोड (छड़) — नंबर बोलते हैं",
+     "u": "/courses/hi/welding/wld-026-electrode-number-bolte-hain.html"
+    },
+    {
+     "n": "27",
+     "t": "चिपिंग हथौड़ा और तार-ब्रश — टाँके का हज़ामत-सामान",
+     "u": "/courses/hi/welding/wld-027-chipping-hathauda-tar-brush.html"
+    },
+    {
+     "n": "28",
+     "t": "ग्राइंडर — तेज़ दोस्त, तेज़ ख़तरा",
+     "u": "/courses/hi/welding/wld-028-grinder-tez-dost-tez-khatra.html"
+    },
+    {
+     "n": "29",
+     "t": "नापने-निशान के औज़ार — आधा काम नाप का, आधा टाँके का",
+     "u": "/courses/hi/welding/wld-029-napne-nishan-ke-auzar.html"
+    },
+    {
+     "n": "30",
+     "t": "ख़रीदारी की समझ — पहली मशीन कैसे चुनें",
+     "u": "/courses/hi/welding/wld-030-kharidari-ki-samajh.html"
+    },
+    {
+     "n": "31",
+     "t": "ऑटो-डार्कनिंग हेलमेट की परख",
+     "u": "/courses/hi/welding/wld-031-auto-darkening-helmet-parakh.html"
+    },
+    {
+     "n": "32",
+     "t": "मशीन के बटन-घुंडी — करंट घटाना-बढ़ाना",
+     "u": "/courses/hi/welding/wld-032-machine-button-ghundi-current.html"
+    },
+    {
+     "n": "33",
+     "t": "AC और DC — बिजली के दो मिज़ाज",
+     "u": "/courses/hi/welding/wld-033-ac-dc-bijli-do-mizaj.html"
+    },
+    {
+     "n": "34",
+     "t": "गैस-वेल्डिंग सेट की पहचान — टॉर्च, रेगुलेटर, पाइप",
+     "u": "/courses/hi/welding/wld-034-gas-welding-set-pehchan.html"
+    },
+    {
+     "n": "35",
+     "t": "रेगुलेटर और गेज पढ़ना",
+     "u": "/courses/hi/welding/wld-035-regulator-gauge-padhna.html"
+    },
+    {
+     "n": "36",
+     "t": "लौ की पहचान — तीन तरह की लौ",
+     "u": "/courses/hi/welding/wld-036-lau-ki-pehchan-teen-tarah.html"
+    },
+    {
+     "n": "37",
+     "t": "कटाई-टॉर्च (गैस कटिंग) का परिचय",
+     "u": "/courses/hi/welding/wld-037-gas-cutting-torch-parichay.html"
+    },
+    {
+     "n": "38",
+     "t": "MIG मशीन का पहला परिचय",
+     "u": "/courses/hi/welding/wld-038-mig-machine-pehla-parichay.html"
+    },
+    {
+     "n": "39",
+     "t": "TIG मशीन का पहला परिचय",
+     "u": "/courses/hi/welding/wld-039-tig-machine-pehla-parichay.html"
+    },
+    {
+     "n": "40",
+     "t": "कौन-सी वेल्डिंग कहाँ — चारों की तुलना",
+     "u": "/courses/hi/welding/wld-040-kaun-si-welding-kahan-tulna.html"
+    },
+    {
+     "n": "41",
+     "t": "मशीन की छोटी देखभाल — सफ़ाई और कसाव",
+     "u": "/courses/hi/welding/wld-041-machine-chhoti-dekhbhal.html"
+    },
+    {
+     "n": "42",
+     "t": "केबल-होल्डर की घरेलू मरम्मत",
+     "u": "/courses/hi/welding/wld-042-cable-holder-gharelu-marammat.html"
+    },
+    {
+     "n": "43",
+     "t": "मशीन के आम रोग — पहचान और घरेलू इलाज",
+     "u": "/courses/hi/welding/wld-043-machine-aam-rog-ilaj.html"
+    },
+    {
+     "n": "44",
+     "t": "कब मिस्त्री बुलाएँ — मरम्मत की सीमा-रेखा",
+     "u": "/courses/hi/welding/wld-044-kab-mistri-bulayen.html"
+    },
+    {
+     "n": "45",
+     "t": "औज़ार-पेटी सजाना — वेल्डर का पूरा थैला",
+     "u": "/courses/hi/welding/wld-045-auzar-peti-sajana.html"
+    },
+    {
+     "n": "46",
+     "t": "बिजली का हिसाब — मीटर, लोड और ख़र्च",
+     "u": "/courses/hi/welding/wld-046-bijli-ka-hisab-meter-load.html"
+    },
+    {
+     "n": "47",
+     "t": "जनरेटर पर वेल्डिंग — गाँव की असलियत",
+     "u": "/courses/hi/welding/wld-047-generator-par-welding.html"
+    },
+    {
+     "n": "48",
+     "t": "किराए के औज़ार — कब लेना, क्या देखना",
+     "u": "/courses/hi/welding/wld-048-kiraye-ke-auzar.html"
+    },
+    {
+     "n": "49",
+     "t": "नक़ली बनाम असली सामान की पहचान",
+     "u": "/courses/hi/welding/wld-049-nakli-asli-saman-pehchan.html"
+    },
+    {
+     "n": "50",
+     "t": "यंत्र-ज्ञान की गाँठ — हिस्सा-2 का दोहराव",
+     "u": "/courses/hi/welding/wld-050-yantra-gyan-ki-ganth.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-3: धातु की पहचान",
+   "lessons": [
+    {
+     "n": "51",
+     "t": "लोहा — हमारा मुख्य साथी",
+     "u": "/courses/hi/welding/wld-051-loha-hamara-mukhya-sathi.html"
+    },
+    {
+     "n": "52",
+     "t": "माइल्ड स्टील — वेल्डर की रोज़ी",
+     "u": "/courses/hi/welding/wld-052-mild-steel-welder-ki-rozi.html"
+    },
+    {
+     "n": "53",
+     "t": "लोहे की मोटाई — गेज और मिलीमीटर",
+     "u": "/courses/hi/welding/wld-053-lohe-ki-motai-gauge-mm.html"
+    },
+    {
+     "n": "54",
+     "t": "ज़ंग — लोहे का रोग",
+     "u": "/courses/hi/welding/wld-054-zang-lohe-ka-rog.html"
+    },
+    {
+     "n": "55",
+     "t": "स्टेनलेस स्टील की पहचान",
+     "u": "/courses/hi/welding/wld-055-stainless-steel-ki-pehchan.html"
+    },
+    {
+     "n": "56",
+     "t": "एल्युमिनियम — हल्का पर ज़िद्दी",
+     "u": "/courses/hi/welding/wld-056-aluminium-halka-par-ziddi.html"
+    },
+    {
+     "n": "57",
+     "t": "कच्चा लोहा (कास्ट आयरन) — टूटने वाला भाई",
+     "u": "/courses/hi/welding/wld-057-cast-iron-tutne-wala-bhai.html"
+    },
+    {
+     "n": "58",
+     "t": "जस्ता चढ़ी चादर (GI) — चमक के पीछे ज़हर",
+     "u": "/courses/hi/welding/wld-058-gi-chadar-jasta-zahar.html"
+    },
+    {
+     "n": "59",
+     "t": "तांबा-पीतल का परिचय",
+     "u": "/courses/hi/welding/wld-059-tanba-pital-ka-parichay.html"
+    },
+    {
+     "n": "60",
+     "t": "धातु पहचानने के देसी तरीक़े — चिंगारी-जाँच",
+     "u": "/courses/hi/welding/wld-060-dhatu-pehchan-chingari-janch.html"
+    },
+    {
+     "n": "61",
+     "t": "कौन-सी छड़ किस धातु पर — जोड़ी-तालिका",
+     "u": "/courses/hi/welding/wld-061-kaun-si-chhad-kis-dhatu-par.html"
+    },
+    {
+     "n": "62",
+     "t": "गरमी और धातु — फैलना, सिकुड़ना, टेढ़ा होना",
+     "u": "/courses/hi/welding/wld-062-garmi-aur-dhatu-failna-tedha.html"
+    },
+    {
+     "n": "63",
+     "t": "धातु की तैयारी — सफ़ाई, रेती, ग्राइंडर",
+     "u": "/courses/hi/welding/wld-063-dhatu-ki-taiyari-safai.html"
+    },
+    {
+     "n": "64",
+     "t": "किनारे की तैयारी — V-नाली क्यों बनती है",
+     "u": "/courses/hi/welding/wld-064-kinare-ki-taiyari-v-nali.html"
+    },
+    {
+     "n": "65",
+     "t": "पुराने-जंग लगे लोहे पर काम",
+     "u": "/courses/hi/welding/wld-065-purane-zang-lage-lohe-par-kaam.html"
+    },
+    {
+     "n": "66",
+     "t": "रंगे (पेंटेड) लोहे पर काम",
+     "u": "/courses/hi/welding/wld-066-range-lohe-par-kaam.html"
+    },
+    {
+     "n": "67",
+     "t": "बाज़ार से लोहा ख़रीदना — नाप, भाव, मोल-भाव",
+     "u": "/courses/hi/welding/wld-067-bazar-se-loha-kharidna.html"
+    },
+    {
+     "n": "68",
+     "t": "लोहे के रूप — पत्ती, पाइप, एंगल, चादर, सरिया",
+     "u": "/courses/hi/welding/wld-068-lohe-ke-roop-patti-pipe-angle.html"
+    },
+    {
+     "n": "69",
+     "t": "एंगल और चैनल — ढाँचे की हड्डियाँ",
+     "u": "/courses/hi/welding/wld-069-angle-aur-channel-dhanche-ki-haddi.html"
+    },
+    {
+     "n": "70",
+     "t": "पाइप — गोल और चौकोर",
+     "u": "/courses/hi/welding/wld-070-pipe-gol-aur-chaukor.html"
+    },
+    {
+     "n": "71",
+     "t": "चादर के काम — पतले की चुनौती",
+     "u": "/courses/hi/welding/wld-071-chadar-ke-kaam-patle-ki-chunauti.html"
+    },
+    {
+     "n": "72",
+     "t": "सरिया के काम — ग्रिल की जान",
+     "u": "/courses/hi/welding/wld-072-sariya-ke-kaam-grill-ki-jaan.html"
+    },
+    {
+     "n": "73",
+     "t": "बचे-कटे टुकड़ों की क़ीमत — कबाड़ नहीं, कमाई",
+     "u": "/courses/hi/welding/wld-073-bache-kate-tukdon-ki-keemat.html"
+    },
+    {
+     "n": "74",
+     "t": "धातु का हिसाब — वज़न से दाम निकालना",
+     "u": "/courses/hi/welding/wld-074-dhatu-ka-hisab-wazan-se-daam.html"
+    },
+    {
+     "n": "75",
+     "t": "धातु रखने का ढंग — गोदाम की समझ",
+     "u": "/courses/hi/welding/wld-075-dhatu-rakhne-ka-dhang-godam.html"
+    },
+    {
+     "n": "76",
+     "t": "मौसम और धातु — बरसात-गर्मी की मार",
+     "u": "/courses/hi/welding/wld-076-mausam-aur-dhatu-barsat-garmi.html"
+    },
+    {
+     "n": "77",
+     "t": "नक़ली/घटिया लोहे की पहचान",
+     "u": "/courses/hi/welding/wld-077-nakli-ghatiya-lohe-ki-pehchan.html"
+    },
+    {
+     "n": "78",
+     "t": "धातु और मज़बूती — कौन कितना भार सहे",
+     "u": "/courses/hi/welding/wld-078-dhatu-aur-mazbooti-bhar.html"
+    },
+    {
+     "n": "79",
+     "t": "काम के लिए सही धातु चुनना — तीन सवाल",
+     "u": "/courses/hi/welding/wld-079-kaam-ke-liye-sahi-dhatu-teen-sawal.html"
+    },
+    {
+     "n": "80",
+     "t": "धातु-ज्ञान की गाँठ — हिस्सा-3 का दोहराव",
+     "u": "/courses/hi/welding/wld-080-dhatu-gyan-ki-ganth-doharav.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-4: SMAW (छड़-वेल्डिंग) — पहला टाँका से महारत तक",
+   "lessons": [
+    {
+     "n": "81",
+     "t": "पहला आर्क जलाना — छड़ छुआना और उठाना",
+     "u": "/courses/hi/welding/wld-081-pehla-arc-jalana.html"
+    },
+    {
+     "n": "82",
+     "t": "आर्क टूटना-चिपकना — नए का पहला संघर्ष",
+     "u": "/courses/hi/welding/wld-082-arc-tutna-chipakna.html"
+    },
+    {
+     "n": "83",
+     "t": "सीधी लकीर का टाँका — पहला अभ्यास",
+     "u": "/courses/hi/welding/wld-083-seedhi-lakeer-ka-tanka.html"
+    },
+    {
+     "n": "84",
+     "t": "टाँके की चाल — गति का खेल",
+     "u": "/courses/hi/welding/wld-084-tanke-ki-chaal-gati.html"
+    },
+    {
+     "n": "85",
+     "t": "छड़ का झुकाव — कोण की समझ",
+     "u": "/courses/hi/welding/wld-085-chhad-ka-jhukav-kon.html"
+    },
+    {
+     "n": "86",
+     "t": "करंट का सही अंक — ज़्यादा-कम की पहचान",
+     "u": "/courses/hi/welding/wld-086-current-ka-sahi-ank.html"
+    },
+    {
+     "n": "87",
+     "t": "टाँके की आवाज़ — कान से जाँच",
+     "u": "/courses/hi/welding/wld-087-tanke-ki-awaz-kaan-se-janch.html"
+    },
+    {
+     "n": "88",
+     "t": "बट जोड़ — आमने-सामने का जोड़",
+     "u": "/courses/hi/welding/wld-088-butt-jod-aamne-samne.html"
+    },
+    {
+     "n": "89",
+     "t": "लैप जोड़ — चढ़ा हुआ जोड़",
+     "u": "/courses/hi/welding/wld-089-lap-jod-chadha-hua.html"
+    },
+    {
+     "n": "90",
+     "t": "टी-जोड़ — खड़ा मिलन",
+     "u": "/courses/hi/welding/wld-090-t-jod-khada-milan.html"
+    },
+    {
+     "n": "91",
+     "t": "कोने का जोड़",
+     "u": "/courses/hi/welding/wld-091-kone-ka-jod.html"
+    },
+    {
+     "n": "92",
+     "t": "किनारे का जोड़",
+     "u": "/courses/hi/welding/wld-092-kinare-ka-jod.html"
+    },
+    {
+     "n": "93",
+     "t": "टैक वेल्डिंग — पकड़ के छोटे टाँके",
+     "u": "/courses/hi/welding/wld-093-tack-welding-pakad-tanke.html"
+    },
+    {
+     "n": "94",
+     "t": "पूरी लाइन भरना — टैक से पक्के तक",
+     "u": "/courses/hi/welding/wld-094-puri-line-bharna.html"
+    },
+    {
+     "n": "95",
+     "t": "समतल स्थिति (फ्लैट) — सबसे आसान दिशा",
+     "u": "/courses/hi/welding/wld-095-flat-samtal-sthiti.html"
+    },
+    {
+     "n": "96",
+     "t": "आड़ी स्थिति (हॉरिज़ॉन्टल)",
+     "u": "/courses/hi/welding/wld-096-horizontal-aadi-sthiti.html"
+    },
+    {
+     "n": "97",
+     "t": "खड़ी स्थिति — ऊपर से नीचे",
+     "u": "/courses/hi/welding/wld-097-khadi-sthiti-upar-se-neeche.html"
+    },
+    {
+     "n": "98",
+     "t": "खड़ी स्थिति — नीचे से ऊपर",
+     "u": "/courses/hi/welding/wld-098-khadi-sthiti-neeche-se-upar.html"
+    },
+    {
+     "n": "99",
+     "t": "सिर के ऊपर (ओवरहेड) — सबसे कठिन दिशा",
+     "u": "/courses/hi/welding/wld-099-overhead-sir-ke-upar.html"
+    },
+    {
+     "n": "100",
+     "t": "पतली चादर का टाँका — छेद से बचना",
+     "u": "/courses/hi/welding/wld-100-patli-chadar-ka-tanka-chhed.html"
+    },
+    {
+     "n": "101",
+     "t": "मोटे लोहे का टाँका — कई परतों का खेल",
+     "u": "/courses/hi/welding/wld-101-mote-lohe-ka-tanka-parat.html"
+    },
+    {
+     "n": "102",
+     "t": "मल्टीपास की विधि — परत-पर-परत",
+     "u": "/courses/hi/welding/wld-102-multipass-ki-vidhi-parat-par-parat.html"
+    },
+    {
+     "n": "103",
+     "t": "रूट-पास — पहली परत की जान",
+     "u": "/courses/hi/welding/wld-103-root-pass-pehli-parat-ki-jaan.html"
+    },
+    {
+     "n": "104",
+     "t": "फ़िल-पास और कैप-पास — भरना और ढँकना",
+     "u": "/courses/hi/welding/wld-104-fill-pass-cap-pass-bharna-dhankna.html"
+    },
+    {
+     "n": "105",
+     "t": "वीविंग (झूलती चाल) — कब, कितनी",
+     "u": "/courses/hi/welding/wld-105-weaving-jhoolti-chaal-kab-kitni.html"
+    },
+    {
+     "n": "106",
+     "t": "स्ट्रिंगर बनाम वीव — दो चालों की तुलना",
+     "u": "/courses/hi/welding/wld-106-stringer-banam-weave-do-chalon-ki-tulna.html"
+    },
+    {
+     "n": "107",
+     "t": "आर्क-लंबाई — छोटी, लंबी, सही",
+     "u": "/courses/hi/welding/wld-107-arc-lambai-choti-lambi-sahi.html"
+    },
+    {
+     "n": "108",
+     "t": "इलेक्ट्रोड 6013 — नए की पहली छड़",
+     "u": "/courses/hi/welding/wld-108-electrode-6013-naye-ki-pehli-chhad.html"
+    },
+    {
+     "n": "109",
+     "t": "इलेक्ट्रोड 7018 — मज़बूती की छड़, पहला अभ्यास",
+     "u": "/courses/hi/welding/wld-109-electrode-7018-mazbooti-ki-chhad-pehla-abhyas.html"
+    },
+    {
+     "n": "110",
+     "t": "इलेक्ट्रोड 6010/6011 — गहरी पैठ, खुरदुरी सतह",
+     "u": "/courses/hi/welding/wld-110-electrode-6010-6011-gehri-paith-khurduri-satah.html"
+    },
+    {
+     "n": "111",
+     "t": "इलेक्ट्रोड 7024 — तेज़ भराई की छड़",
+     "u": "/courses/hi/welding/wld-111-electrode-7024-tez-bharai-ki-chhad.html"
+    },
+    {
+     "n": "112",
+     "t": "छड़-चुनाव की तालिका — काम देखो, छड़ चुनो",
+     "u": "/courses/hi/welding/wld-112-chhad-chunav-ki-talika-kaam-dekho-chhad-chuno.html"
+    },
+    {
+     "n": "113",
+     "t": "DCEN/DCEP/AC — polarity बदलो, टाँका बदले",
+     "u": "/courses/hi/welding/wld-113-dcen-dcep-ac-polarity-badlo-tanka-badle.html"
+    },
+    {
+     "n": "114",
+     "t": "करंट के लक्षण — ज़्यादा-कम टाँका बोलता है",
+     "u": "/courses/hi/welding/wld-114-current-ke-lakshan-zyada-kam-tanka-bolta-hai.html"
+    },
+    {
+     "n": "115",
+     "t": "फ़िलेट-जोड़ 1F — समतल फ़िलेट",
+     "u": "/courses/hi/welding/wld-115-fillet-jod-1f-samtal-fillet.html"
+    },
+    {
+     "n": "116",
+     "t": "फ़िलेट 2F — आड़ा फ़िलेट",
+     "u": "/courses/hi/welding/wld-116-fillet-2f-aada-fillet.html"
+    },
+    {
+     "n": "117",
+     "t": "फ़िलेट 3F — खड़ा फ़िलेट (ऊपर की ओर)",
+     "u": "/courses/hi/welding/wld-117-fillet-3f-khada-fillet-upar-ki-or.html"
+    },
+    {
+     "n": "118",
+     "t": "फ़िलेट 4F — सिर के ऊपर फ़िलेट",
+     "u": "/courses/hi/welding/wld-118-fillet-4f-sir-ke-upar-fillet.html"
+    },
+    {
+     "n": "119",
+     "t": "ग्रूव-जोड़ 1G — समतल नाली भराई",
+     "u": "/courses/hi/welding/wld-119-groove-jod-1g-samtal-nali-bharai.html"
+    },
+    {
+     "n": "120",
+     "t": "ग्रूव 2G — आड़ी नाली",
+     "u": "/courses/hi/welding/wld-120-groove-2g-aadi-nali.html"
+    },
+    {
+     "n": "121",
+     "t": "ग्रूव 3G — खड़ी नाली (ऊपर की ओर)",
+     "u": "/courses/hi/welding/wld-121-groove-3g-khadi-nali-upar-ki-or.html"
+    },
+    {
+     "n": "122",
+     "t": "ग्रूव 3G — खड़ी नाली (नीचे की ओर, पतली चादर)",
+     "u": "/courses/hi/welding/wld-122-groove-3g-khadi-nali-neeche-ki-or-patli-chadar.html"
+    },
+    {
+     "n": "123",
+     "t": "ग्रूव 4G — सिर के ऊपर नाली",
+     "u": "/courses/hi/welding/wld-123-groove-4g-sir-ke-upar-nali.html"
+    },
+    {
+     "n": "124",
+     "t": "फ़िलेट की नाप — लेग और थ्रोट",
+     "u": "/courses/hi/welding/wld-124-fillet-ki-naap-leg-aur-throat.html"
+    },
+    {
+     "n": "125",
+     "t": "ग्रूव की नाप — पैठ (penetration) और रिइनफ़ोर्समेंट",
+     "u": "/courses/hi/welding/wld-125-groove-ki-naap-paith-reinforcement.html"
+    },
+    {
+     "n": "126",
+     "t": "खुली-जड़ (open-root) बट जोड़ — अंतराल रखकर जोड़ना",
+     "u": "/courses/hi/welding/wld-126-khuli-jad-open-root-butt-jod-antaral-rakhkar-jodna.html"
+    },
+    {
+     "n": "127",
+     "t": "बैकिंग-पट्टी के साथ जोड़ — आसान रास्ता",
+     "u": "/courses/hi/welding/wld-127-backing-patti-ke-saath-jod-aasan-rasta.html"
+    },
+    {
+     "n": "128",
+     "t": "पाइप का जोड़ 1G — पाइप घूमे, वेल्डर खड़ा",
+     "u": "/courses/hi/welding/wld-128-pipe-ka-jod-1g-pipe-ghume-welder-khada.html"
+    },
+    {
+     "n": "129",
+     "t": "पाइप 2G — खड़ा पाइप, आड़ा टाँका",
+     "u": "/courses/hi/welding/wld-129-pipe-2g-khada-pipe-aadi-tanka.html"
+    },
+    {
+     "n": "130",
+     "t": "चौकोर पाइप का जोड़ — चार कोने, चार टाँके",
+     "u": "/courses/hi/welding/wld-130-chaukon-pipe-ka-jod-char-kone-char-tanke.html"
+    },
+    {
+     "n": "131",
+     "t": "सरिया जोड़ना — ग्रिल की बुनाई",
+     "u": "/courses/hi/welding/wld-131-sariya-jodna-grill-ki-bunai.html"
+    },
+    {
+     "n": "132",
+     "t": "सरिया का लैप-जोड़ और क्रॉस-जोड़",
+     "u": "/courses/hi/welding/wld-132-sariya-ka-lap-jod-aur-cross-jod.html"
+    },
+    {
+     "n": "133",
+     "t": "एंगल का 90° जोड़ — चौखट की नींव",
+     "u": "/courses/hi/welding/wld-133-angle-ka-90-degree-jod-chaukhat-ki-neenv.html"
+    },
+    {
+     "n": "134",
+     "t": "एंगल का 45° मीटर-जोड़ — फ्रेम के कोने",
+     "u": "/courses/hi/welding/wld-134-angle-ka-45-degree-miter-jod-frame-ke-kone.html"
+    },
+    {
+     "n": "135",
+     "t": "विकर्ण-जाँच — चौकोर पक्का करना",
+     "u": "/courses/hi/welding/wld-135-vikarn-jaanch-chaukor-pakka-karna.html"
+    },
+    {
+     "n": "136",
+     "t": "रुक-रुककर टाँका (इंटरमिटेंट) — टेढ़ेपन से बचाव",
+     "u": "/courses/hi/welding/wld-136-ruk-rukkar-tanka-intermittent-tedhepan-se-bachav.html"
+    },
+    {
+     "n": "137",
+     "t": "जोड़ का ठंडा होना — जल्दबाज़ी का नुक़सान",
+     "u": "/courses/hi/welding/wld-137-jod-ka-thanda-hona-jaldbaazi-ka-nuksan.html"
+    },
+    {
+     "n": "138",
+     "t": "पतली चादर पर SMAW — छोटी छड़, कम करंट",
+     "u": "/courses/hi/welding/wld-138-patli-chadar-par-smaw-choti-chhad-kam-current.html"
+    },
+    {
+     "n": "139",
+     "t": "मोटी प्लेट पर SMAW — बेवल, कई परतें, गरमी-नियंत्रण",
+     "u": "/courses/hi/welding/wld-139-moti-plate-par-smaw-bevel-kai-parten-garmi-niyantran.html"
+    },
+    {
+     "n": "140",
+     "t": "पुराने जोड़ के ऊपर नया जोड़",
+     "u": "/courses/hi/welding/wld-140-purane-jod-ke-upar-naya-jod.html"
+    },
+    {
+     "n": "141",
+     "t": "टूटे को जोड़ना — मरम्मत-वेल्डिंग की सोच",
+     "u": "/courses/hi/welding/wld-141-toote-ko-jodna-marammat-welding-ki-soch.html"
+    },
+    {
+     "n": "142",
+     "t": "घिसे हिस्से पर परत चढ़ाना — हार्डफेसिंग परिचय",
+     "u": "/courses/hi/welding/wld-142-ghise-hisse-par-parat-chadhana-hardfacing-parichay.html"
+    },
+    {
+     "n": "143",
+     "t": "जोड़ की सुंदरता — मछली-शल्क वाली लहर",
+     "u": "/courses/hi/welding/wld-143-jod-ki-sundarta-machhli-shalka-wali-lahar.html"
+    },
+    {
+     "n": "144",
+     "t": "टाँके की मोटाई — कितना काफ़ी है",
+     "u": "/courses/hi/welding/wld-144-tanke-ki-motai-kitna-kafi-hai.html"
+    },
+    {
+     "n": "145",
+     "t": "स्लैग हटाना और सफ़ाई — परतों के बीच की सफ़ाई",
+     "u": "/courses/hi/welding/wld-145-slag-hatana-aur-safai-parton-ke-beech-ki-safai.html"
+    },
+    {
+     "n": "146",
+     "t": "जोड़ की जाँच — आँख से (VT की नींव)",
+     "u": "/courses/hi/welding/wld-146-jod-ki-jaanch-aankh-se-vt-ki-neenv.html"
+    },
+    {
+     "n": "147",
+     "t": "अपना SMAW टेस्ट-कूपन बनाना — 3G प्लेट",
+     "u": "/courses/hi/welding/wld-147-apna-smaw-test-coupon-banana-3g-plate.html"
+    },
+    {
+     "n": "148",
+     "t": "कूपन की सुरक्षित जाँच — VT + बेंड-टेस्ट की झलक",
+     "u": "/courses/hi/welding/wld-148-coupon-ki-surakshit-jaanch-vt-bend-test-ki-jhalak.html"
+    },
+    {
+     "n": "149",
+     "t": "SMAW अभ्यास-परियोजना: लोहे का स्टूल",
+     "u": "/courses/hi/welding/wld-149-smaw-abhyas-pariyojana-lohe-ka-stool.html"
+    },
+    {
+     "n": "150",
+     "t": "अभ्यास-परियोजना: खिड़की की ग्रिल",
+     "u": "/courses/hi/welding/wld-150-abhyas-pariyojana-khidki-ki-grill.html"
+    },
+    {
+     "n": "151",
+     "t": "अभ्यास-परियोजना: गेट का चौखटा",
+     "u": "/courses/hi/welding/wld-151-abhyas-pariyojana-gate-ka-chaukhata.html"
+    },
+    {
+     "n": "152",
+     "t": "अभ्यास-परियोजना: सीढ़ी",
+     "u": "/courses/hi/welding/wld-152-abhyas-pariyojana-seedhi.html"
+    },
+    {
+     "n": "153",
+     "t": "अभ्यास-परियोजना: टंकी का स्टैंड",
+     "u": "/courses/hi/welding/wld-153-abhyas-pariyojana-tanki-ka-stand.html"
+    },
+    {
+     "n": "154",
+     "t": "अभ्यास-परियोजना: कब्ज़ा-पल्ला बैठाना",
+     "u": "/courses/hi/welding/wld-154-abhyas-pariyojana-kabza-palla-baithana.html"
+    },
+    {
+     "n": "155",
+     "t": "अभ्यास-परियोजना: बाड़-रेलिंग",
+     "u": "/courses/hi/welding/wld-155-abhyas-pariyojana-baad-railing.html"
+    },
+    {
+     "n": "156",
+     "t": "अभ्यास-परियोजना: ठेला/हाथगाड़ी की मरम्मत",
+     "u": "/courses/hi/welding/wld-156-abhyas-pariyojana-thela-hathgadi-ki-marammat.html"
+    },
+    {
+     "n": "157",
+     "t": "अभ्यास-परियोजना: खेती-औज़ार की मरम्मत",
+     "u": "/courses/hi/welding/wld-157-abhyas-pariyojana-kheti-auzar-ki-marammat.html"
+    },
+    {
+     "n": "158",
+     "t": "SMAW के 10 आम दोष — पहचान की झलक (पूरा हिस्सा-10 में)",
+     "u": "/courses/hi/welding/wld-158-smaw-ke-10-aam-dosh-pehchan-ki-jhalak.html"
+    },
+    {
+     "n": "159",
+     "t": "SMAW कौशल-कार्ड — क्या-क्या आना चाहिए",
+     "u": "/courses/hi/welding/wld-159-smaw-kaushal-card-kya-kya-aana-chahiye.html"
+    },
+    {
+     "n": "160",
+     "t": "SMAW की गाँठ — हिस्सा-4 का दोहराव",
+     "u": "/courses/hi/welding/wld-160-smaw-ki-ganth-hissa-4-ka-dohrav.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-5: वेल्डिंग की भाषा — नाम, कोड, नक़्शा, चिह्न, फ़िट-अप",
+   "lessons": [
+    {
+     "n": "161",
+     "t": "वेल्डिंग की अंतरराष्ट्रीय भाषा — SMAW · GMAW · FCAW · GTAW · SAW · OAW",
+     "u": "/courses/hi/welding/wld-161-welding-antararashtriya-bhasha-smaw-gmaw-fcaw-gtaw.html"
+    },
+    {
+     "n": "162",
+     "t": "ISO प्रक्रिया-संख्या — 111, 135, 136, 141 का मतलब",
+     "u": "/courses/hi/welding/wld-162-iso-prakriya-sankhya-111-135-136-141-ka-matlab.html"
+    },
+    {
+     "n": "163",
+     "t": "स्थिति-कोड 1G-4G प्लेट और 1F-4F फ़िलेट",
+     "u": "/courses/hi/welding/wld-163-sthiti-code-1g-4g-plate-aur-1f-4f-fillet.html"
+    },
+    {
+     "n": "164",
+     "t": "स्थिति-कोड 5G, 6G, 6GR — पाइप की दुनिया",
+     "u": "/courses/hi/welding/wld-164-sthiti-code-5g-6g-6gr-pipe-ki-duniya.html"
+    },
+    {
+     "n": "165",
+     "t": "ISO स्थिति-कोड PA से PE — यूरोप की गिनती",
+     "u": "/courses/hi/welding/wld-165-iso-sthiti-code-pa-se-pe-europe-ki-ginti.html"
+    },
+    {
+     "n": "166",
+     "t": "नक़्शा पढ़ना-1 — तीन दृश्य (सामने, ऊपर, बग़ल)",
+     "u": "/courses/hi/welding/wld-166-naksha-padhna-1-teen-drishya-samne-upar-baghal.html"
+    },
+    {
+     "n": "167",
+     "t": "नक़्शा पढ़ना-2 — नाप, सहनसीमा (tolerance), स्केल",
+     "u": "/courses/hi/welding/wld-167-naksha-padhna-2-naap-sahansima-tolerance-scale.html"
+    },
+    {
+     "n": "168",
+     "t": "नक़्शा पढ़ना-3 — सामग्री-सूची (BOM) और कट-सूची",
+     "u": "/courses/hi/welding/wld-168-naksha-padhna-3-samagri-suchi-bom-aur-cut-suchi.html"
+    },
+    {
+     "n": "169",
+     "t": "वेल्डिंग-चिह्न-1 — तीर, संदर्भ-रेखा, तीर-पक्ष बनाम दूसरा-पक्ष",
+     "u": "/courses/hi/welding/wld-169-welding-chinh-1-teer-sandarbh-rekha-paksh.html"
+    },
+    {
+     "n": "170",
+     "t": "वेल्डिंग-चिह्न-2 — फ़िलेट-चिह्न और उसकी नाप",
+     "u": "/courses/hi/welding/wld-170-welding-chinh-2-fillet-chinh-aur-uski-naap.html"
+    },
+    {
+     "n": "171",
+     "t": "वेल्डिंग-चिह्न-3 — ग्रूव-चिह्न (V, बेवल, U, J, चौकोर)",
+     "u": "/courses/hi/welding/wld-171-welding-chinh-3-groove-chinh-v-bevel-u-j-chaukor.html"
+    },
+    {
+     "n": "172",
+     "t": "वेल्डिंग-चिह्न-4 — लंबाई, पिच, इंटरमिटेंट, स्टैगर्ड",
+     "u": "/courses/hi/welding/wld-172-welding-chinh-4-lambai-pitch-intermittent-staggered.html"
+    },
+    {
+     "n": "173",
+     "t": "वेल्डिंग-चिह्न-5 — चारों-ओर, फ़ील्ड-वेल्ड, कंटूर, फ़िनिश",
+     "u": "/courses/hi/welding/wld-173-welding-chinh-5-charon-or-field-weld-contour-finish.html"
+    },
+    {
+     "n": "174",
+     "t": "वेल्डिंग-चिह्न-6 — पूँछ में टिप्पणी, प्रक्रिया, WPS-संदर्भ",
+     "u": "/courses/hi/welding/wld-174-welding-chinh-6-poonchh-tippani-wps.html"
+    },
+    {
+     "n": "175",
+     "t": "समेकित अभ्यास-1: 10 नमूना-चिह्न पढ़कर छोटे टुकड़े बनाना",
+     "u": "/courses/hi/welding/wld-175-samekit-abhyas-1-namoona-chinh-tukde.html"
+    },
+    {
+     "n": "176",
+     "t": "अपना नक़्शा बनाना — ग्राहक की बात से ड्राइंग तक",
+     "u": "/courses/hi/welding/wld-176-apna-naksha-banana-grahak-ki-baat-se-drawing-tak.html"
+    },
+    {
+     "n": "177",
+     "t": "मोबाइल पर नक़्शा — मुफ़्त ऐप से सरल ड्राइंग",
+     "u": "/courses/hi/welding/wld-177-mobile-par-naksha-muft-app-se-saral-drawing.html"
+    },
+    {
+     "n": "178",
+     "t": "नाप-जोख की पक्की समझ — इंच, मिमी, गेज",
+     "u": "/courses/hi/welding/wld-178-naap-jokh-ki-pakki-samajh-inch-mimi-gauge.html"
+    },
+    {
+     "n": "179",
+     "t": "बारीक़ नाप के औज़ार — वर्नियर, माइक्रोमीटर, फ़िलेट-गेज",
+     "u": "/courses/hi/welding/wld-179-barik-naap-ke-auzar-vernier-micrometer-fillet-gauge.html"
+    },
+    {
+     "n": "180",
+     "t": "स्क्वायर, लेवल, प्लम्ब — सीधा, समतल, खड़ा",
+     "u": "/courses/hi/welding/wld-180-square-level-plumb-sidha-samtal-khada.html"
+    },
+    {
+     "n": "181",
+     "t": "सामान का हिसाब — कितना लोहा लगेगा",
+     "u": "/courses/hi/welding/wld-181-saman-ka-hisab-kitna-loha-lagega.html"
+    },
+    {
+     "n": "182",
+     "t": "कट-सूची बनाना — कम कटाई, कम कबाड़",
+     "u": "/courses/hi/welding/wld-182-cut-suchi-banana-kam-kataai-kam-kabaad.html"
+    },
+    {
+     "n": "183",
+     "t": "फ़िट-अप की सीढ़ी — नापो → निशान → काटो → बैठाओ → टैक → सीधा करो → वेल्ड → जाँचो",
+     "u": "/courses/hi/welding/wld-183-fit-up-ki-seedhi-naapo-nishan-kato-baithao-tack.html"
+    },
+    {
+     "n": "184",
+     "t": "निशान लगाना — चॉक, स्क्राइबर, सेंटर-पंच",
+     "u": "/courses/hi/welding/wld-184-nishan-lagana-chalk-scriber-center-punch.html"
+    },
+    {
+     "n": "185",
+     "t": "रूट-गैप और रूट-फ़ेस — फ़िट-अप की दो नापें",
+     "u": "/courses/hi/welding/wld-185-root-gap-root-face-fit-up-ki-do-naapein.html"
+    },
+    {
+     "n": "186",
+     "t": "क्लैंप, जिग, मैग्नेट — पकड़ने के औज़ार",
+     "u": "/courses/hi/welding/wld-186-clamp-jig-magnet-pakadne-ke-auzar.html"
+    },
+    {
+     "n": "187",
+     "t": "टैक-वेल्ड का नक़्शा — कहाँ, कितने, कितने बड़े",
+     "u": "/courses/hi/welding/wld-187-tack-weld-ka-naksha-kahan-kitne-kitne-bade.html"
+    },
+    {
+     "n": "188",
+     "t": "संरेखण (alignment) जाँच — टैक के बाद, वेल्ड से पहले",
+     "u": "/courses/hi/welding/wld-188-sanrekhan-jaanch-tack-ke-baad-weld-se-pehle.html"
+    },
+    {
+     "n": "189",
+     "t": "फ़िट-अप के दोष — मिसअलाइनमेंट, ग़लत गैप, ग़लत बेवल",
+     "u": "/courses/hi/welding/wld-189-fit-up-ke-dosh-misalignment-galat-gap-galat-bevel.html"
+    },
+    {
+     "n": "190",
+     "t": "वेल्डिंग-भाषा की गाँठ — हिस्सा-5 का दोहराव",
+     "u": "/courses/hi/welding/wld-190-welding-bhasha-ki-ganth-hissa-5-ka-dohrav.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-6: गैस-वेल्डिंग, ब्रेज़िंग, गैस/प्लाज़्मा-कटाई",
+   "lessons": [
+    {
+     "n": "191",
+     "t": "ऑक्सी-एसिटिलीन (OAW) सेट लगाना — क्रम से, सुरक्षित",
+     "u": "/courses/hi/welding/wld-191-oxy-acetylene-oaw-set-lagana-kram-se-surakshit.html"
+    },
+    {
+     "n": "192",
+     "t": "रिसाव-जाँच की दिनचर्या — साबुन-पानी हर दिन",
+     "u": "/courses/hi/welding/wld-192-risaav-jaanch-ki-dincharya-saabun-pani-har-din.html"
+    },
+    {
+     "n": "193",
+     "t": "फ्लैशबैक और बैकफ़ायर — क्या, क्यों, बचाव",
+     "u": "/courses/hi/welding/wld-193-flashback-aur-backfire-kya-kyon-bachav.html"
+    },
+    {
+     "n": "194",
+     "t": "लौ जलाना-बुझाना — सही क्रम",
+     "u": "/courses/hi/welding/wld-194-lau-jalana-bujhana-sahi-kram.html"
+    },
+    {
+     "n": "195",
+     "t": "लौ सेट करना — बराबर लौ की पहचान अभ्यास से",
+     "u": "/courses/hi/welding/wld-195-lau-set-karna-barabar-lau-ki-pehchan-abhyas-se.html"
+    },
+    {
+     "n": "196",
+     "t": "टिप-चुनाव — मोटाई के हिसाब से नोज़ल",
+     "u": "/courses/hi/welding/wld-196-tip-chunav-motai-ke-hisab-se-nozzle.html"
+    },
+    {
+     "n": "197",
+     "t": "गैस-वेल्डिंग की पहली पूँड़ — बिना फ़िलर",
+     "u": "/courses/hi/welding/wld-197-gas-welding-ki-pehli-pund-bina-filler.html"
+    },
+    {
+     "n": "198",
+     "t": "फ़िलर-रॉड के साथ — पतली चादर का जोड़",
+     "u": "/courses/hi/welding/wld-198-filler-rod-ke-saath-patli-chadar-ka-jod.html"
+    },
+    {
+     "n": "199",
+     "t": "फ़ॉरहैंड और बैकहैंड — दो चालें",
+     "u": "/courses/hi/welding/wld-199-forehand-backhand-do-chaalen.html"
+    },
+    {
+     "n": "200",
+     "t": "गैस से बट, लैप और कोने का जोड़",
+     "u": "/courses/hi/welding/wld-200-gas-se-butt-lap-aur-kone-ka-jod.html"
+    },
+    {
+     "n": "201",
+     "t": "गैस से पाइप का जोड़ — पतले पाइप",
+     "u": "/courses/hi/welding/wld-201-gas-se-pipe-ka-jod-patle-pipe.html"
+    },
+    {
+     "n": "202",
+     "t": "ब्रेज़िंग-1 — पीतल से जोड़ना, फ्लक्स की भूमिका",
+     "u": "/courses/hi/welding/wld-202-brazing-1-peetal-se-jodna-flux-ki-bhoomika.html"
+    },
+    {
+     "n": "203",
+     "t": "ब्रेज़िंग-2 — तांबा-पीतल के पाइप, फ्रिज-AC की दुनिया",
+     "u": "/courses/hi/welding/wld-203-brazing-2-tamba-peetal-ke-pipe-fridge-ac-ki-duniya.html"
+    },
+    {
+     "n": "204",
+     "t": "सिल्वर-ब्रेज़िंग का परिचय",
+     "u": "/courses/hi/welding/wld-204-silver-brazing-ka-parichay.html"
+    },
+    {
+     "n": "205",
+     "t": "सोल्डरिंग बनाम ब्रेज़िंग बनाम वेल्डिंग",
+     "u": "/courses/hi/welding/wld-205-soldering-banam-brazing-banam-welding.html"
+    },
+    {
+     "n": "206",
+     "t": "गैस-कटाई (OFC) का विज्ञान — लोहा जलता है",
+     "u": "/courses/hi/welding/wld-206-gas-kataai-ofc-ka-vigyan-loha-jalta-hai.html"
+    },
+    {
+     "n": "207",
+     "t": "कटाई-टॉर्च सेट करना — प्रीहीट और ऑक्सीजन-धार",
+     "u": "/courses/hi/welding/wld-207-kataai-torch-set-karna-preheat-aur-oxygen-dhaar.html"
+    },
+    {
+     "n": "208",
+     "t": "कटाई का पहला अभ्यास — सीधी लकीर",
+     "u": "/courses/hi/welding/wld-208-kataai-ka-pehla-abhyas-sidhi-lakir.html"
+    },
+    {
+     "n": "209",
+     "t": "गोल और घुमावदार कटाई",
+     "u": "/courses/hi/welding/wld-209-gol-aur-ghumavdar-kataai.html"
+    },
+    {
+     "n": "210",
+     "t": "बेवल-कटाई — जोड़ की तैयारी के लिए",
+     "u": "/courses/hi/welding/wld-210-bevel-kataai-jod-ki-taiyari-ke-liye.html"
+    },
+    {
+     "n": "211",
+     "t": "मोटी प्लेट की कटाई — गति और दबाव",
+     "u": "/courses/hi/welding/wld-211-moti-pleta-ki-kataee-gati-aura-dabava.html"
+    },
+    {
+     "n": "212",
+     "t": "छेद करना (piercing) गैस से",
+     "u": "/courses/hi/welding/wld-212-chheda-karana-piercing-gaisa-se.html"
+    },
+    {
+     "n": "213",
+     "t": "गैस-कटाई के दोष — खुरदुरी धार, स्लैग, टेढ़ी कटाई",
+     "u": "/courses/hi/welding/wld-213-gaisa-kataee-ke-dosha-khuraduri-dhara-slaiga.html"
+    },
+    {
+     "n": "214",
+     "t": "मैग्नेटिक/ट्रैक-कटाई मशीन — सीधी कटाई आसान",
+     "u": "/courses/hi/welding/wld-214-maignetika-traika-kataee-mashina-sidhi-kataee.html"
+    },
+    {
+     "n": "215",
+     "t": "गैस-कटाई की महारत — कट-सूची से तैयार टुकड़े",
+     "u": "/courses/hi/welding/wld-215-gaisa-kataee-ki-maharata-kata-suchi-se-taiyara.html"
+    },
+    {
+     "n": "216",
+     "t": "प्लाज़्मा-कटाई का परिचय — कैसे काटती है",
+     "u": "/courses/hi/welding/wld-216-plaja-ma-kataee-ka-parichaya-kaise-katati-hai.html"
+    },
+    {
+     "n": "217",
+     "t": "प्लाज़्मा से स्टेनलेस-एल्युमिनियम काटना",
+     "u": "/courses/hi/welding/wld-217-plaja-ma-se-stenalesa-elyuminiyama-katana.html"
+    },
+    {
+     "n": "218",
+     "t": "प्लाज़्मा-कटाई की सुरक्षा और रखरखाव",
+     "u": "/courses/hi/welding/wld-218-plaja-ma-kataee-ki-suraksha-aura-rakharakhava.html"
+    },
+    {
+     "n": "219",
+     "t": "CNC-प्लाज़्मा/गैस-कटाई की झलक — नक़्शे से सीधी कटाई",
+     "u": "/courses/hi/welding/wld-219-cnc-plaja-ma-gaisa-kataee-ki-jhalaka-naka-she-se.html"
+    },
+    {
+     "n": "220",
+     "t": "ग्राइंडर बनाम गैस बनाम प्लाज़्मा — कौन-सी कटाई कब",
+     "u": "/courses/hi/welding/wld-220-graindara-banama-gaisa-banama-plaja-ma-kauna-si.html"
+    },
+    {
+     "n": "221",
+     "t": "गैस-सेट की देखभाल — रेगुलेटर, पाइप, टिप",
+     "u": "/courses/hi/welding/wld-221-gaisa-seta-ki-dekhabhala-reguletara-paipa-tipa.html"
+    },
+    {
+     "n": "222",
+     "t": "सिलेंडर-बदली और ढुलाई का तरीक़ा",
+     "u": "/courses/hi/welding/wld-222-silendara-badali-aura-dhulaee-ka-tarika-a.html"
+    },
+    {
+     "n": "223",
+     "t": "गैस का हिसाब — खपत और ख़र्च",
+     "u": "/courses/hi/welding/wld-223-gaisa-ka-hisaba-khapata-aura-kha-rcha.html"
+    },
+    {
+     "n": "224",
+     "t": "गैस-कार्य का कौशल-कार्ड",
+     "u": "/courses/hi/welding/wld-224-gaisa-karya-ka-kaushala-karda.html"
+    },
+    {
+     "n": "225",
+     "t": "गैस-कार्य की गाँठ — हिस्सा-6 का दोहराव (स्तर-1 पूरा)",
+     "u": "/courses/hi/welding/wld-225-gaisa-karya-ki-gantha-hissa-6-ka-doharava-stara.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-7: GMAW (MIG/MAG) + FCAW — पूरा परिवार",
+   "lessons": [
+    {
+     "n": "226",
+     "t": "GMAW मशीन के हिस्से — वायर-फ़ीडर, गन, गैस",
+     "u": "/courses/hi/welding/wld-226-gmaw-mashina-ke-hisse-vayara-pha-idara-gana.html"
+    },
+    {
+     "n": "227",
+     "t": "MIG बनाम MAG — नाम का फ़र्क़, गैस का फ़र्क़",
+     "u": "/courses/hi/welding/wld-227-mig-banama-mag-nama-ka-pha-rka-gaisa-ka-pha-rka.html"
+    },
+    {
+     "n": "228",
+     "t": "शील्डिंग-गैस-1 — CO₂",
+     "u": "/courses/hi/welding/wld-228-shildinga-gaisa-1-co.html"
+    },
+    {
+     "n": "229",
+     "t": "शील्डिंग-गैस-2 — आर्गन और Ar/CO₂ मिश्रण",
+     "u": "/courses/hi/welding/wld-229-shildinga-gaisa-2-aargana-aura-ar-co-mishrana.html"
+    },
+    {
+     "n": "230",
+     "t": "गैस-बहाव, नोज़ल, कॉन्टैक्ट-टिप — तीन छोटे, तीन ज़रूरी",
+     "u": "/courses/hi/welding/wld-230-gaisa-bahava-noja-la-ka-ntaikta-tipa-tina-chhote.html"
+    },
+    {
+     "n": "231",
+     "t": "तार (wire) की पहचान — ER70S-6, मोटाई 0.8/1.0/1.2",
+     "u": "/courses/hi/welding/wld-231-tara-wire-ki-pahachana-er70s-6-motaee-0-8-1-0-1.html"
+    },
+    {
+     "n": "232",
+     "t": "वायर-फ़ीडर सेट करना — रोलर, टेंशन, लाइनर",
+     "u": "/courses/hi/welding/wld-232-vayara-pha-idara-seta-karana-rolara-tenshana.html"
+    },
+    {
+     "n": "233",
+     "t": "वोल्टेज और वायर-स्पीड — GMAW की दो घुंडियाँ",
+     "u": "/courses/hi/welding/wld-233-volteja-aura-vayara-spida-gmaw-ki-do-ghundiyan.html"
+    },
+    {
+     "n": "234",
+     "t": "धातु-स्थानांतरण-1 — शॉर्ट-सर्किट",
+     "u": "/courses/hi/welding/wld-234-dhatu-sthanantarana-1-sha-rta-sarkita.html"
+    },
+    {
+     "n": "235",
+     "t": "धातु-स्थानांतरण-2 — ग्लोब्युलर और स्प्रे",
+     "u": "/courses/hi/welding/wld-235-dhatu-sthanantarana-2-globyulara-aura-spre.html"
+    },
+    {
+     "n": "236",
+     "t": "धातु-स्थानांतरण-3 — पल्स",
+     "u": "/courses/hi/welding/wld-236-dhatu-sthanantarana-3-palsa.html"
+    },
+    {
+     "n": "237",
+     "t": "GMAW का पहला टाँका — पुश बनाम पुल",
+     "u": "/courses/hi/welding/wld-237-gmaw-ka-pahala-tanka-pusha-banama-pula.html"
+    },
+    {
+     "n": "238",
+     "t": "स्टिक-आउट और गन-कोण",
+     "u": "/courses/hi/welding/wld-238-stika-aauta-aura-gana-kona.html"
+    },
+    {
+     "n": "239",
+     "t": "GMAW फ़िलेट 1F/2F",
+     "u": "/courses/hi/welding/wld-239-gmaw-pha-ileta-1f-2f.html"
+    },
+    {
+     "n": "240",
+     "t": "GMAW फ़िलेट 3F/4F",
+     "u": "/courses/hi/welding/wld-240-gmaw-pha-ileta-3f-4f.html"
+    },
+    {
+     "n": "241",
+     "t": "GMAW ग्रूव 1G/2G",
+     "u": "/courses/hi/welding/wld-241-gmaw-gruva-1g-2g.html"
+    },
+    {
+     "n": "242",
+     "t": "GMAW ग्रूव 3G/4G",
+     "u": "/courses/hi/welding/wld-242-gmaw-gruva-3g-4g.html"
+    },
+    {
+     "n": "243",
+     "t": "पतली चादर GMAW — गाड़ी-बॉडी का काम",
+     "u": "/courses/hi/welding/wld-243-patali-chadara-gmaw-gada-i-ba-di-ka-kama.html"
+    },
+    {
+     "n": "244",
+     "t": "मोटी प्लेट GMAW — स्प्रे-मोड भराई",
+     "u": "/courses/hi/welding/wld-244-moti-pleta-gmaw-spre-moda-bharaee.html"
+    },
+    {
+     "n": "245",
+     "t": "GMAW से एल्युमिनियम — स्पूल-गन, पुश-पुल",
+     "u": "/courses/hi/welding/wld-245-gmaw-se-elyuminiyama-spula-gana-pusha-pula.html"
+    },
+    {
+     "n": "246",
+     "t": "GMAW से स्टेनलेस — ट्राई-मिक्स गैस",
+     "u": "/courses/hi/welding/wld-246-gmaw-se-stenalesa-traee-miksa-gaisa.html"
+    },
+    {
+     "n": "247",
+     "t": "GMAW के दोष — पोरसिटी, बर्न-थ्रू, तार-चिपकना, छींटे",
+     "u": "/courses/hi/welding/wld-247-gmaw-ke-dosha-porasiti-barna-thru-tara-chipakana.html"
+    },
+    {
+     "n": "248",
+     "t": "GMAW मशीन की देखभाल — लाइनर, टिप, नोज़ल-सफ़ाई",
+     "u": "/courses/hi/welding/wld-248-gmaw-mashina-ki-dekhabhala-lainara-tipa-noja-la.html"
+    },
+    {
+     "n": "249",
+     "t": "गैसलेस MIG (स्व-शील्ड तार) — गाँव की दुकान का रास्ता",
+     "u": "/courses/hi/welding/wld-249-gaisalesa-mig-sva-shilda-tara-ganva-ki-dukana-ka.html"
+    },
+    {
+     "n": "250",
+     "t": "FCAW का परिचय — फ्लक्स-कोर तार क्या है",
+     "u": "/courses/hi/welding/wld-250-fcaw-ka-parichaya-phlaksa-kora-tara-kya-hai.html"
+    },
+    {
+     "n": "251",
+     "t": "FCAW-S (स्व-शील्ड) बनाम FCAW-G (गैस-शील्ड)",
+     "u": "/courses/hi/welding/wld-251-fcaw-s-sva-shilda-banama-fcaw-g-gaisa-shilda.html"
+    },
+    {
+     "n": "252",
+     "t": "FCAW तार-चुनाव — E71T-11, E71T-1",
+     "u": "/courses/hi/welding/wld-252-fcaw-tara-chunava-e71t-11-e71t-1.html"
+    },
+    {
+     "n": "253",
+     "t": "FCAW polarity और पैरामीटर",
+     "u": "/courses/hi/welding/wld-253-fcaw-polarity-aura-pairamitara.html"
+    },
+    {
+     "n": "254",
+     "t": "FCAW का पहला टाँका — स्लैग हटाना याद रखो",
+     "u": "/courses/hi/welding/wld-254-fcaw-ka-pahala-tanka-slaiga-hatana-yada-rakho.html"
+    },
+    {
+     "n": "255",
+     "t": "FCAW फ़िलेट सब स्थितियों में",
+     "u": "/courses/hi/welding/wld-255-fcaw-pha-ileta-saba-sthitiyon-men.html"
+    },
+    {
+     "n": "256",
+     "t": "FCAW ग्रूव 3G/4G — ढाँचा-निर्माण का असली काम",
+     "u": "/courses/hi/welding/wld-256-fcaw-gruva-3g-4g-dhancha-nirmana-ka-asali-kama.html"
+    },
+    {
+     "n": "257",
+     "t": "FCAW खुले में — हवा में भी टाँका (स्व-शील्ड का गुण)",
+     "u": "/courses/hi/welding/wld-257-fcaw-khule-men-hava-men-bhi-tanka-sva-shilda-ka.html"
+    },
+    {
+     "n": "258",
+     "t": "FCAW के दोष — वर्म-ट्रैक, स्लैग-क़ैद",
+     "u": "/courses/hi/welding/wld-258-fcaw-ke-dosha-varma-traika-slaiga-ka-aida.html"
+    },
+    {
+     "n": "259",
+     "t": "FCAW बनाम GMAW बनाम SMAW — कौन कब",
+     "u": "/courses/hi/welding/wld-259-fcaw-banama-gmaw-banama-smaw-kauna-kaba.html"
+    },
+    {
+     "n": "260",
+     "t": "FCAW कारख़ाने में — उत्पादन की गति",
+     "u": "/courses/hi/welding/wld-260-fcaw-karakha-ane-men-utpadana-ki-gati.html"
+    },
+    {
+     "n": "261",
+     "t": "GMAW/FCAW अभ्यास-परियोजना: फ़र्नीचर-फ़्रेम",
+     "u": "/courses/hi/welding/wld-261-gmaw-fcaw-abhyasa-pariyojana-pha-rnichara-pha.html"
+    },
+    {
+     "n": "262",
+     "t": "अभ्यास-परियोजना: शेड-पर्लिन (छत की पट्टियाँ)",
+     "u": "/courses/hi/welding/wld-262-abhyasa-pariyojana-sheda-parlina-chhata-ki.html"
+    },
+    {
+     "n": "263",
+     "t": "अभ्यास-परियोजना: ट्रॉली-बॉडी",
+     "u": "/courses/hi/welding/wld-263-abhyasa-pariyojana-tra-li-ba-di.html"
+    },
+    {
+     "n": "264",
+     "t": "अभ्यास-परियोजना: स्टील-रैक",
+     "u": "/courses/hi/welding/wld-264-abhyasa-pariyojana-stila-raika.html"
+    },
+    {
+     "n": "265",
+     "t": "अभ्यास-परियोजना: गाड़ी की बॉडी-पैच",
+     "u": "/courses/hi/welding/wld-265-abhyasa-pariyojana-gada-i-ki-ba-di-paicha.html"
+    },
+    {
+     "n": "266",
+     "t": "GMAW टेस्ट-कूपन 3G बनाना",
+     "u": "/courses/hi/welding/wld-266-gmaw-testa-kupana-3g-banana.html"
+    },
+    {
+     "n": "267",
+     "t": "FCAW टेस्ट-कूपन 3G बनाना",
+     "u": "/courses/hi/welding/wld-267-fcaw-testa-kupana-3g-banana.html"
+    },
+    {
+     "n": "268",
+     "t": "कूपन की VT और बेंड-झलक",
+     "u": "/courses/hi/welding/wld-268-kupana-ki-vt-aura-benda-jhalaka.html"
+    },
+    {
+     "n": "269",
+     "t": "तार-इलेक्ट्रोड का भंडारण — नमी और जंग से रक्षा",
+     "u": "/courses/hi/welding/wld-269-tara-ilektroda-ka-bhndarana-nami-aura-jnga-se.html"
+    },
+    {
+     "n": "270",
+     "t": "GMAW/FCAW की बिजली-माँग — मशीन और लोड",
+     "u": "/courses/hi/welding/wld-270-gmaw-fcaw-ki-bijali-manga-mashina-aura-loda.html"
+    },
+    {
+     "n": "271",
+     "t": "GMAW/FCAW ख़रीदने की समझ — दुकान के लिए कौन-सी",
+     "u": "/courses/hi/welding/wld-271-gmaw-fcaw-kha-ridane-ki-samajha-dukana-ke-lie.html"
+    },
+    {
+     "n": "272",
+     "t": "GMAW/FCAW का हिसाब — तार, गैस, बिजली प्रति मीटर",
+     "u": "/courses/hi/welding/wld-272-gmaw-fcaw-ka-hisaba-tara-gaisa-bijali-prati.html"
+    },
+    {
+     "n": "273",
+     "t": "GMAW/FCAW कौशल-कार्ड",
+     "u": "/courses/hi/welding/wld-273-gmaw-fcaw-kaushala-karda.html"
+    },
+    {
+     "n": "274",
+     "t": "GMAW/FCAW के 10 आम दोष — झलक",
+     "u": "/courses/hi/welding/wld-274-gmaw-fcaw-ke-10-aama-dosha-jhalaka.html"
+    },
+    {
+     "n": "275",
+     "t": "GMAW/FCAW की गाँठ — हिस्सा-7 का दोहराव",
+     "u": "/courses/hi/welding/wld-275-gmaw-fcaw-ki-gantha-hissa-7-ka-doharava.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-8: GTAW (TIG) + SAW, स्पॉट व अन्य प्रक्रियाएँ",
+   "lessons": [
+    {
+     "n": "276",
+     "t": "GTAW (TIG) मशीन और टॉर्च के हिस्से",
+     "u": "/courses/hi/welding/wld-276-gtaw-tig-mashina-aura-ta-rcha-ke-hisse.html"
+    },
+    {
+     "n": "277",
+     "t": "टंगस्टन के प्रकार — शुद्ध, थोरिएटेड, लैंथेनेटेड, सेरिएटेड",
+     "u": "/courses/hi/welding/wld-277-tngastana-ke-prakara-shuddha-thorieteda.html"
+    },
+    {
+     "n": "278",
+     "t": "टंगस्टन की घिसाई — नोक का आकार, सही दिशा",
+     "u": "/courses/hi/welding/wld-278-tngastana-ki-ghisaee-noka-ka-aakara-sahi-disha.html"
+    },
+    {
+     "n": "279",
+     "t": "AC बनाम DC TIG — कौन धातु, कौन मिज़ाज",
+     "u": "/courses/hi/welding/wld-279-ac-banama-dc-tig-kauna-dhatu-kauna-mija-aja.html"
+    },
+    {
+     "n": "280",
+     "t": "गैस-लेंस, कप-आकार, पोस्ट-फ्लो",
+     "u": "/courses/hi/welding/wld-280-gaisa-lensa-kapa-aakara-posta-phlo.html"
+    },
+    {
+     "n": "281",
+     "t": "आर्क-लंबाई और टॉर्च-कोण — TIG की नज़ाकत",
+     "u": "/courses/hi/welding/wld-281-aarka-lnbaee-aura-ta-rcha-kona-tig-ki-naja-akata.html"
+    },
+    {
+     "n": "282",
+     "t": "पैर-पैडल/हाथ-नियंत्रण — करंट बीच में बदलना",
+     "u": "/courses/hi/welding/wld-282-paira-paidala-hatha-niyntrana-karnta-bicha-men.html"
+    },
+    {
+     "n": "283",
+     "t": "HF-स्टार्ट बनाम स्क्रैच-स्टार्ट बनाम लिफ़्ट-आर्क",
+     "u": "/courses/hi/welding/wld-283-hf-starta-banama-skraicha-starta-banama-lipha-ta.html"
+    },
+    {
+     "n": "284",
+     "t": "TIG का पहला अभ्यास — बिना फ़िलर पूँड़",
+     "u": "/courses/hi/welding/wld-284-tig-ka-pahala-abhyasa-bina-pha-ilara-punda.html"
+    },
+    {
+     "n": "285",
+     "t": "फ़िलर-रॉड का हाथ — डुबाना-निकालना की लय",
+     "u": "/courses/hi/welding/wld-285-pha-ilara-ra-da-ka-hatha-dubana-nikalana-ki-laya.html"
+    },
+    {
+     "n": "286",
+     "t": "फ़िलर-रॉड चुनाव — ER70S-2, ER308L, ER4043/5356",
+     "u": "/courses/hi/welding/wld-286-pha-ilara-ra-da-chunava-er70s-2-er308l-er4043.html"
+    },
+    {
+     "n": "287",
+     "t": "TIG फ़िलेट और लैप — माइल्ड स्टील",
+     "u": "/courses/hi/welding/wld-287-tig-pha-ileta-aura-laipa-mailda-stila.html"
+    },
+    {
+     "n": "288",
+     "t": "TIG बट-जोड़ — पतली चादर, बिना छेद",
+     "u": "/courses/hi/welding/wld-288-tig-bata-joda-patali-chadara-bina-chheda.html"
+    },
+    {
+     "n": "289",
+     "t": "TIG से स्टेनलेस-1 — रंग पढ़ना (सुनहरा अच्छा, नीला-काला बुरा)",
+     "u": "/courses/hi/welding/wld-289-tig-se-stenalesa-1-rnga-padha-na-sunahara.html"
+    },
+    {
+     "n": "290",
+     "t": "TIG से स्टेनलेस-2 — बैक-पर्ज, शुगरिंग से बचाव",
+     "u": "/courses/hi/welding/wld-290-tig-se-stenalesa-2-baika-parja-shugaringa-se.html"
+    },
+    {
+     "n": "291",
+     "t": "TIG से स्टेनलेस पाइप — खाद्य/डेयरी/फ़ार्मा की माँग",
+     "u": "/courses/hi/welding/wld-291-tig-se-stenalesa-paipa-khadya-deyari-pha-arma-ki.html"
+    },
+    {
+     "n": "292",
+     "t": "स्टेनलेस की चमकती फिनिशिंग — पिकलिंग, पॉलिश",
+     "u": "/courses/hi/welding/wld-292-stenalesa-ki-chamakati-phinishinga-pikalinga-pa.html"
+    },
+    {
+     "n": "293",
+     "t": "एल्युमिनियम-1 — ऑक्साइड-परत और सफ़ाई (स्टेनलेस-ब्रश, एसीटोन)",
+     "u": "/courses/hi/welding/wld-293-elyuminiyama-1-ksaida-parata-aura-sapha-aee.html"
+    },
+    {
+     "n": "294",
+     "t": "एल्युमिनियम-2 — AC TIG, बैलेंस, फ़्रीक्वेंसी",
+     "u": "/courses/hi/welding/wld-294-elyuminiyama-2-ac-tig-bailensa-pha-rikvensi.html"
+    },
+    {
+     "n": "295",
+     "t": "एल्युमिनियम-3 — गरमी की रफ़्तार, प्रीहीट की सीमा",
+     "u": "/courses/hi/welding/wld-295-elyuminiyama-3-garami-ki-rapha-tara-prihita-ki.html"
+    },
+    {
+     "n": "296",
+     "t": "एल्युमिनियम-4 — हाइड्रोजन-पोरसिटी और टेढ़ापन",
+     "u": "/courses/hi/welding/wld-296-elyuminiyama-4-haidrojana-porasiti-aura-tedha.html"
+    },
+    {
+     "n": "297",
+     "t": "एल्युमिनियम फ़िलेट और बट — अभ्यास",
+     "u": "/courses/hi/welding/wld-297-elyuminiyama-pha-ileta-aura-bata-abhyasa.html"
+    },
+    {
+     "n": "298",
+     "t": "पल्स-TIG — पतले काम का हथियार",
+     "u": "/courses/hi/welding/wld-298-palsa-tig-patale-kama-ka-hathiyara.html"
+    },
+    {
+     "n": "299",
+     "t": "TIG से तांबा-पीतल की झलक",
+     "u": "/courses/hi/welding/wld-299-tig-se-tanba-pitala-ki-jhalaka.html"
+    },
+    {
+     "n": "300",
+     "t": "TIG वॉक-द-कप — पाइप का पेशेवर तरीक़ा",
+     "u": "/courses/hi/welding/wld-300-tig-va-ka-da-kapa-paipa-ka-peshevara-tarika-a.html"
+    },
+    {
+     "n": "301",
+     "t": "TIG रूट-पास पाइप — प्रेशर-पाइप का पहला कदम",
+     "u": "/courses/hi/welding/wld-301-tig-ruta-pasa-paipa-preshara-paipa-ka-pahala.html"
+    },
+    {
+     "n": "302",
+     "t": "TIG के दोष — टंगस्टन-इनक्लूज़न, पोरसिटी, ऑक्सीकरण",
+     "u": "/courses/hi/welding/wld-302-tig-ke-dosha-tngastana-inakluja-na-porasiti.html"
+    },
+    {
+     "n": "303",
+     "t": "TIG मशीन की देखभाल — टॉर्च, केबल, गैस",
+     "u": "/courses/hi/welding/wld-303-tig-mashina-ki-dekhabhala-ta-rcha-kebala-gaisa.html"
+    },
+    {
+     "n": "304",
+     "t": "TIG टेस्ट-कूपन — स्टेनलेस 2G/3G",
+     "u": "/courses/hi/welding/wld-304-tig-testa-kupana-stenalesa-2g-3g.html"
+    },
+    {
+     "n": "305",
+     "t": "TIG अभ्यास-परियोजना: स्टेनलेस रेलिंग",
+     "u": "/courses/hi/welding/wld-305-tig-abhyasa-pariyojana-stenalesa-relinga.html"
+    },
+    {
+     "n": "306",
+     "t": "अभ्यास-परियोजना: स्टेनलेस रसोई-टेबल/सिंक-फ़्रेम",
+     "u": "/courses/hi/welding/wld-306-abhyasa-pariyojana-stenalesa-rasoee-tebala-sinka.html"
+    },
+    {
+     "n": "307",
+     "t": "अभ्यास-परियोजना: एल्युमिनियम गेट/फ़्रेम",
+     "u": "/courses/hi/welding/wld-307-abhyasa-pariyojana-elyuminiyama-geta-pha-rema.html"
+    },
+    {
+     "n": "308",
+     "t": "अभ्यास-परियोजना: स्टेनलेस पाइप-जोड़ (डेयरी)",
+     "u": "/courses/hi/welding/wld-308-abhyasa-pariyojana-stenalesa-paipa-joda-deyari.html"
+    },
+    {
+     "n": "309",
+     "t": "TIG कौशल-कार्ड",
+     "u": "/courses/hi/welding/wld-309-tig-kaushala-karda.html"
+    },
+    {
+     "n": "310",
+     "t": "SAW (सबमर्ज्ड आर्क) — कैसे काम करती है",
+     "u": "/courses/hi/welding/wld-310-saw-sabamarjda-aarka-kaise-kama-karati-hai.html"
+    },
+    {
+     "n": "311",
+     "t": "SAW कहाँ — मोटी प्लेट, पाइप-मिल, जहाज़, प्रेशर-वेसल",
+     "u": "/courses/hi/welding/wld-311-saw-kahan-moti-pleta-paipa-mila-jahaja-preshara.html"
+    },
+    {
+     "n": "312",
+     "t": "SAW फ्लक्स और तार — भंडारण की सावधानी",
+     "u": "/courses/hi/welding/wld-312-saw-phlaksa-aura-tara-bhndarana-ki-savadhani.html"
+    },
+    {
+     "n": "313",
+     "t": "SAW ऑपरेटर का काम — सेटअप, निगरानी, फ्लक्स-रिकवरी",
+     "u": "/courses/hi/welding/wld-313-saw-paretara-ka-kama-setaapa-nigarani-phlaksa.html"
+    },
+    {
+     "n": "314",
+     "t": "प्रतिरोध स्पॉट-वेल्डिंग — कैसे, कहाँ (गाड़ी-बॉडी, अलमारी)",
+     "u": "/courses/hi/welding/wld-314-pratirodha-spa-ta-veldinga-kaise-kahan-gada-i-ba.html"
+    },
+    {
+     "n": "315",
+     "t": "सीम-वेल्डिंग और प्रोजेक्शन-वेल्डिंग की झलक",
+     "u": "/courses/hi/welding/wld-315-sima-veldinga-aura-projekshana-veldinga-ki.html"
+    },
+    {
+     "n": "316",
+     "t": "स्टड-वेल्डिंग का परिचय",
+     "u": "/courses/hi/welding/wld-316-stada-veldinga-ka-parichaya.html"
+    },
+    {
+     "n": "317",
+     "t": "थर्माइट-वेल्डिंग — रेल की पटरी का जोड़",
+     "u": "/courses/hi/welding/wld-317-tharmaita-veldinga-rela-ki-patari-ka-joda.html"
+    },
+    {
+     "n": "318",
+     "t": "छह प्रक्रियाओं की तुलना-तालिका — काम, धातु, लागत, गति",
+     "u": "/courses/hi/welding/wld-318-chhaha-prakriyaon-ki-tulana-talika-kama-dhatu.html"
+    },
+    {
+     "n": "319",
+     "t": "प्रक्रिया-चुनाव के पाँच सवाल",
+     "u": "/courses/hi/welding/wld-319-prakriya-chunava-ke-pancha-savala.html"
+    },
+    {
+     "n": "320",
+     "t": "TIG व अन्य प्रक्रियाओं की गाँठ — हिस्सा-8 का दोहराव",
+     "u": "/courses/hi/welding/wld-320-tig-va-anya-prakriyaon-ki-gantha-hissa-8-ka.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-9: धातुविज्ञान · पाइप-महारत · फ़ैब्रिकेशन-कारीगरी",
+   "lessons": [
+    {
+     "n": "321",
+     "t": "धातुविज्ञान-1 — लोहे के भीतर दाने (grain) होते हैं",
+     "u": "/courses/hi/welding/wld-321-dhatuvijnana-1-lohe-ke-bhitara-dane-grain-hote.html"
+    },
+    {
+     "n": "322",
+     "t": "धातुविज्ञान-2 — कार्बन की मात्रा और स्टील के प्रकार",
+     "u": "/courses/hi/welding/wld-322-dhatuvijnana-2-karbana-ki-matra-aura-stila-ke.html"
+    },
+    {
+     "n": "323",
+     "t": "धातुविज्ञान-3 — गलाव-क्षेत्र और गरमी-प्रभावित क्षेत्र (HAZ)",
+     "u": "/courses/hi/welding/wld-323-dhatuvijnana-3-galava-kshetra-aura-garami.html"
+    },
+    {
+     "n": "324",
+     "t": "धातुविज्ञान-4 — ठंडा होने की गति और कठोरता",
+     "u": "/courses/hi/welding/wld-324-dhatuvijnana-4-thnda-hone-ki-gati-aura-kathorata.html"
+    },
+    {
+     "n": "325",
+     "t": "धातुविज्ञान-5 — कार्बन-तुल्यांक (CE) — क्या लोहा वेल्ड होगा",
+     "u": "/courses/hi/welding/wld-325-dhatuvijnana-5-karbana-tulyanka-ce-kya-loha.html"
+    },
+    {
+     "n": "326",
+     "t": "धातुविज्ञान-6 — प्रीहीट — कब, कितना, कैसे नापें",
+     "u": "/courses/hi/welding/wld-326-dhatuvijnana-6-prihita-kaba-kitana-kaise-napen.html"
+    },
+    {
+     "n": "327",
+     "t": "धातुविज्ञान-7 — इंटरपास तापमान — चॉक-पेंसिल/थर्मामीटर",
+     "u": "/courses/hi/welding/wld-327-dhatuvijnana-7-intarapasa-tapamana-cha-ka.html"
+    },
+    {
+     "n": "328",
+     "t": "धातुविज्ञान-8 — पोस्ट-हीट और PWHT — कब, किस काम में (पाइप/प्रेशर/मोटी प्लेट)",
+     "u": "/courses/hi/welding/wld-328-dhatuvijnana-8-posta-hita-aura-pwht-kaba-kisa.html"
+    },
+    {
+     "n": "329",
+     "t": "दरार-1 — हाइड्रोजन (ठंडी) दरार — 7018 और सुखाई की जड़",
+     "u": "/courses/hi/welding/wld-329-darara-1-haidrojana-thndi-darara-7018-aura.html"
+    },
+    {
+     "n": "330",
+     "t": "दरार-2 — गरम दरार — सल्फ़र, क्रेटर",
+     "u": "/courses/hi/welding/wld-330-darara-2-garama-darara-salpha-ra-kretara.html"
+    },
+    {
+     "n": "331",
+     "t": "दरार-3 — लैमेलर-टियरिंग और रीहीट-क्रैक की झलक",
+     "u": "/courses/hi/welding/wld-331-darara-3-laimelara-tiyaringa-aura-rihita-kraika.html"
+    },
+    {
+     "n": "332",
+     "t": "अवशिष्ट तनाव — जोड़ के भीतर खिंचाव",
+     "u": "/courses/hi/welding/wld-332-avashishta-tanava-joda-ke-bhitara-khinchava.html"
+    },
+    {
+     "n": "333",
+     "t": "गरमी का प्रबंधन — टेढ़ेपन की जड़",
+     "u": "/courses/hi/welding/wld-333-garami-ka-prabndhana-tedha-epana-ki-jada.html"
+    },
+    {
+     "n": "334",
+     "t": "टेढ़ापन रोकने की चालें — क्रम, क्लैंप, प्री-सेट",
+     "u": "/courses/hi/welding/wld-334-tedha-apana-rokane-ki-chalen-krama-klainpa-pri.html"
+    },
+    {
+     "n": "335",
+     "t": "टेढ़े को सीधा करना — लौ से सुधार",
+     "u": "/courses/hi/welding/wld-335-tedha-e-ko-sidha-karana-lau-se-sudhara.html"
+    },
+    {
+     "n": "336",
+     "t": "जोड़ने का क्रम — बड़े ढाँचे की योजना",
+     "u": "/courses/hi/welding/wld-336-joda-ne-ka-krama-bada-e-dhanche-ki-yojana.html"
+    },
+    {
+     "n": "337",
+     "t": "स्टेनलेस का धातुविज्ञान — कार्बाइड, सेंसिटाइज़ेशन, L-ग्रेड",
+     "u": "/courses/hi/welding/wld-337-stenalesa-ka-dhatuvijnana-karbaida-sensitaija.html"
+    },
+    {
+     "n": "338",
+     "t": "एल्युमिनियम का धातुविज्ञान — ग्रेड 1xxx-7xxx, हीट-ट्रीट",
+     "u": "/courses/hi/welding/wld-338-elyuminiyama-ka-dhatuvijnana-greda-1xxx-7xxx.html"
+    },
+    {
+     "n": "339",
+     "t": "कास्ट आयरन का धातुविज्ञान — निकल-छड़, धीमी ठंडक",
+     "u": "/courses/hi/welding/wld-339-kasta-aayarana-ka-dhatuvijnana-nikala-chhada.html"
+    },
+    {
+     "n": "340",
+     "t": "मिश्र-धातु (alloy) स्टील की झलक — क्रोम-मोली",
+     "u": "/courses/hi/welding/wld-340-mishra-dhatu-alloy-stila-ki-jhalaka-kroma-moli.html"
+    },
+    {
+     "n": "341",
+     "t": "धातु-संगतता — कौन-सी धातु किससे जुड़े",
+     "u": "/courses/hi/welding/wld-341-dhatu-sngatata-kauna-si-dhatu-kisase-juda-e.html"
+    },
+    {
+     "n": "342",
+     "t": "धातु-प्रमाणपत्र (MTC) पढ़ना",
+     "u": "/courses/hi/welding/wld-342-dhatu-pramanapatra-mtc-padha-na.html"
+    },
+    {
+     "n": "343",
+     "t": "पाइप-1 — पाइप की नाप: NB, OD, शेड्यूल",
+     "u": "/courses/hi/welding/wld-343-paipa-1-paipa-ki-napa-nb-od-shedyula.html"
+    },
+    {
+     "n": "344",
+     "t": "पाइप-2 — बेवल, रूट-फ़ेस, रूट-गैप",
+     "u": "/courses/hi/welding/wld-344-paipa-2-bevala-ruta-pha-esa-ruta-gaipa.html"
+    },
+    {
+     "n": "345",
+     "t": "पाइप-3 — फ़िट-अप और हाई-लो जाँच",
+     "u": "/courses/hi/welding/wld-345-paipa-3-pha-ita-apa-aura-haee-lo-jancha.html"
+    },
+    {
+     "n": "346",
+     "t": "पाइप-4 — रूट-पास SMAW (6010)",
+     "u": "/courses/hi/welding/wld-346-paipa-4-ruta-pasa-smaw-6010.html"
+    },
+    {
+     "n": "347",
+     "t": "पाइप-5 — रूट-पास TIG",
+     "u": "/courses/hi/welding/wld-347-paipa-5-ruta-pasa-tig.html"
+    },
+    {
+     "n": "348",
+     "t": "पाइप-6 — हॉट-पास",
+     "u": "/courses/hi/welding/wld-348-paipa-6-ha-ta-pasa.html"
+    },
+    {
+     "n": "349",
+     "t": "पाइप-7 — फ़िल और कैप",
+     "u": "/courses/hi/welding/wld-349-paipa-7-pha-ila-aura-kaipa.html"
+    },
+    {
+     "n": "350",
+     "t": "पाइप-8 — 5G: पाइप स्थिर, वेल्डर घूमे",
+     "u": "/courses/hi/welding/wld-350-paipa-8-5g-paipa-sthira-veldara-ghume.html"
+    },
+    {
+     "n": "351",
+     "t": "पाइप-9 — 6G: 45° झुका पाइप, सबसे कठिन स्थिति; अंतरराष्ट्रीय ट्रेड-टेस्ट में इसका महत्व",
+     "u": "/courses/hi/welding/wld-351-paipa-9-6g-45-jhuka-paipa-sabase-kathina-sthiti.html"
+    },
+    {
+     "n": "352",
+     "t": "पाइप-10 — 6GR (रिंग वाला) की झलक",
+     "u": "/courses/hi/welding/wld-352-paipa-10-6gr-ringa-vala-ki-jhalaka.html"
+    },
+    {
+     "n": "353",
+     "t": "पाइप-11 — पाइप के दोष और VT",
+     "u": "/courses/hi/welding/wld-353-paipa-11-paipa-ke-dosha-aura-vt.html"
+    },
+    {
+     "n": "354",
+     "t": "पाइप-12 — पाइप-कूपन बनाना और कटाई-जाँच",
+     "u": "/courses/hi/welding/wld-354-paipa-12-paipa-kupana-banana-aura-kataee-jancha.html"
+    },
+    {
+     "n": "355",
+     "t": "स्ट्रक्चरल फ़ैब्रिकेशन — कॉलम, बीम, ब्रेसिंग की भाषा; सीमा-रेखा: बनाना/मरम्मत ≠ इंजीनियरिंग-स्वीकृति",
+     "u": "/courses/hi/welding/wld-355-strakcharala-pha-aibrikeshana-ka-lama-bima.html"
+    },
+    {
+     "n": "356",
+     "t": "ग्रिल-डिज़ाइन — सुंदरता + मज़बूती",
+     "u": "/courses/hi/welding/wld-356-grila-dija-aina-sundarata-maja-buti.html"
+    },
+    {
+     "n": "357",
+     "t": "गेट-डिज़ाइन — वज़न और कब्ज़े का हिसाब",
+     "u": "/courses/hi/welding/wld-357-geta-dija-aina-vaja-na-aura-kabja-e-ka-hisaba.html"
+    },
+    {
+     "n": "358",
+     "t": "दरवाज़े-खिड़की की फिटिंग — दीवार से मिलन",
+     "u": "/courses/hi/welding/wld-358-daravaja-e-khida-ki-ki-phitinga-divara-se-milana.html"
+    },
+    {
+     "n": "359",
+     "t": "शटर-चैनल का काम",
+     "u": "/courses/hi/welding/wld-359-shatara-chainala-ka-kama.html"
+    },
+    {
+     "n": "360",
+     "t": "शेड का ढाँचा — पाइप-एंगल की छत",
+     "u": "/courses/hi/welding/wld-360-sheda-ka-dhancha-paipa-engala-ki-chhata.html"
+    },
+    {
+     "n": "361",
+     "t": "ट्रस की समझ — त्रिकोण क्यों मज़बूत; भार-वाहक ढाँचे में डिज़ाइन-स्वीकृति की सीमा",
+     "u": "/courses/hi/welding/wld-361-trasa-ki-samajha-trikona-kyon-maja-buta-bhara.html"
+    },
+    {
+     "n": "362",
+     "t": "सीढ़ी-रेलिंग की कारीगरी",
+     "u": "/courses/hi/welding/wld-362-sidha-i-relinga-ki-karigari.html"
+    },
+    {
+     "n": "363",
+     "t": "झूला, कुर्सी, टेबल — फ़र्नीचर वेल्डिंग",
+     "u": "/courses/hi/welding/wld-363-jhula-kursi-tebala-pha-rnichara-veldinga.html"
+    },
+    {
+     "n": "364",
+     "t": "वाहन-मरम्मत — ठेला से ट्रैक्टर-ट्रॉली (जोखिम-पुर्ज़ों की सीमा-रेखा)",
+     "u": "/courses/hi/welding/wld-364-vahana-marammata-thela-se-traiktara-tra-li.html"
+    },
+    {
+     "n": "365",
+     "t": "कृषि-यंत्रों की मरम्मत",
+     "u": "/courses/hi/welding/wld-365-krishi-yntron-ki-marammata.html"
+    },
+    {
+     "n": "366",
+     "t": "टंकी, ड्रम, बंद बर्तन — कब बिल्कुल नहीं; ख़ाली-धोना-हवा (vent/purge) की शर्तें",
+     "u": "/courses/hi/welding/wld-366-tnki-drama-bnda-bartana-kaba-bilkula-nahin-kha.html"
+    },
+    {
+     "n": "367",
+     "t": "सजावटी वेल्डिंग — फूल-पत्ती, स्क्रॉल",
+     "u": "/courses/hi/welding/wld-367-sajavati-veldinga-phula-patti-skra-la.html"
+    },
+    {
+     "n": "368",
+     "t": "आधुनिक ग्रिल-डिज़ाइन का बाज़ार",
+     "u": "/courses/hi/welding/wld-368-aadhunika-grila-dija-aina-ka-baja-ara.html"
+    },
+    {
+     "n": "369",
+     "t": "जिग और साँचा — बार-बार के काम का ढाँचा",
+     "u": "/courses/hi/welding/wld-369-jiga-aura-sancha-bara-bara-ke-kama-ka-dhancha.html"
+    },
+    {
+     "n": "370",
+     "t": "एक जैसे कई टुकड़े — छोटा उत्पादन",
+     "u": "/courses/hi/welding/wld-370-eka-jaise-kaee-tukada-e-chhota-utpadana.html"
+    },
+    {
+     "n": "371",
+     "t": "अकेले बड़े काम की चालें — जुगत और टिकान",
+     "u": "/courses/hi/welding/wld-371-akele-bada-e-kama-ki-chalen-jugata-aura-tikana.html"
+    },
+    {
+     "n": "372",
+     "t": "काम की रफ़्तार — घंटे का हिसाब",
+     "u": "/courses/hi/welding/wld-372-kama-ki-rapha-tara-ghnte-ka-hisaba.html"
+    },
+    {
+     "n": "373",
+     "t": "सतह-तैयारी — ग्राइंडिंग, सैंडिंग, डीग्रीज़िंग",
+     "u": "/courses/hi/welding/wld-373-sataha-taiyari-graindinga-saindinga-digrija-inga.html"
+    },
+    {
+     "n": "374",
+     "t": "प्राइमर की समझ",
+     "u": "/courses/hi/welding/wld-374-praimara-ki-samajha.html"
+    },
+    {
+     "n": "375",
+     "t": "रेड-ऑक्साइड, एपॉक्सी, पाउडर-कोट — जंग से लंबी लड़ाई",
+     "u": "/courses/hi/welding/wld-375-reda-ksaida-epa-ksi-paudara-kota-jnga-se-lnbi.html"
+    },
+    {
+     "n": "376",
+     "t": "गैल्वनाइज़िंग की झलक — हॉट-डिप और कोल्ड",
+     "u": "/courses/hi/welding/wld-376-gailvanaija-inga-ki-jhalaka-ha-ta-dipa-aura.html"
+    },
+    {
+     "n": "377",
+     "t": "उपभोग्य-वर्गीकरण — इलेक्ट्रोड/फ़िलर का classification (E7018, ER70S-6…), धातु से मिलान, बैच-लॉट ट्रेसेबिलिटी",
+     "u": "/courses/hi/welding/wld-377-upabhogya-vargikarana-ilektroda-pha-ilara-ka.html"
+    },
+    {
+     "n": "378",
+     "t": "7018 की देखभाल — नमी, ओवन, री-बेक, खुला-समय, हाइड्रोजन-नियंत्रण",
+     "u": "/courses/hi/welding/wld-378-7018-ki-dekhabhala-nami-ovana-ri-beka-khula.html"
+    },
+    {
+     "n": "379",
+     "t": "करंट-चार्ट अपनी जेब में — छड़-मोटाई-एम्पियर",
+     "u": "/courses/hi/welding/wld-379-karnta-charta-apani-jeba-men-chhada-motaee.html"
+    },
+    {
+     "n": "380",
+     "t": "बिजली के मूल-1 — वोल्ट, एम्पियर, ओम, वॉट",
+     "u": "/courses/hi/welding/wld-380-bijali-ke-mula-1-volta-empiyara-oma-va-ta.html"
+    },
+    {
+     "n": "381",
+     "t": "बिजली के मूल-2 — OCV, आर्क-वोल्टेज, ड्यूटी-साइकिल",
+     "u": "/courses/hi/welding/wld-381-bijali-ke-mula-2-ocv-aarka-volteja-dyuti-saikila.html"
+    },
+    {
+     "n": "382",
+     "t": "बिजली के मूल-3 — इन्वर्टर के भीतर की झलक, इंडक्टेंस",
+     "u": "/courses/hi/welding/wld-382-bijali-ke-mula-3-invartara-ke-bhitara-ki-jhalaka.html"
+    },
+    {
+     "n": "383",
+     "t": "आयामी जाँच (dimensional inspection) — नक़्शे की सहनसीमा बनाम बना ढाँचा; अपनी जाँच-सूची",
+     "u": "/courses/hi/welding/wld-383-aayami-jancha-dimensional-inspection-naka-she-ki.html"
+    },
+    {
+     "n": "384",
+     "t": "अभ्यास की दिनचर्या — रोज़ का रियाज़",
+     "u": "/courses/hi/welding/wld-384-abhyasa-ki-dinacharya-roja-ka-riyaja.html"
+    },
+    {
+     "n": "385",
+     "t": "काम की फ़ोटो-डायरी — पोर्टफ़ोलियो की नींव",
+     "u": "/courses/hi/welding/wld-385-kama-ki-pha-oto-dayari-portapha-oliyo-ki-ninva.html"
+    },
+    {
+     "n": "386",
+     "t": "दूसरों के काम से सीखना — बाज़ार-भ्रमण",
+     "u": "/courses/hi/welding/wld-386-dusaron-ke-kama-se-sikhana-baja-ara-bhramana.html"
+    },
+    {
+     "n": "387",
+     "t": "उस्ताद से सीखने का सलीक़ा",
+     "u": "/courses/hi/welding/wld-387-ustada-se-sikhane-ka-salika-a.html"
+    },
+    {
+     "n": "388",
+     "t": "समेकित अभ्यास-2: असली फ़ैब्रिकेशन-नक़्शा पढ़ो → BOM + कट-सूची + वेल्ड-क्रम + WPS-संदर्भ निकालो",
+     "u": "/courses/hi/welding/wld-388-samekita-abhyasa-2-asali-pha-aibrikeshana-naka.html"
+    },
+    {
+     "n": "389",
+     "t": "वर्कशॉप-टेस्ट की तैयारी — क्या पूछा-कराया जाएगा",
+     "u": "/courses/hi/welding/wld-389-varkasha-pa-testa-ki-taiyari-kya-puchha-karaya.html"
+    },
+    {
+     "n": "390",
+     "t": "धातुविज्ञान-पाइप-कारीगरी की गाँठ — हिस्सा-9 का दोहराव",
+     "u": "/courses/hi/welding/wld-390-dhatuvijnana-paipa-karigari-ki-gantha-hissa-9-ka.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-10: दोष · VT/NDT · WPS-PQR-WPQ · कोड-मानक · गुणवत्ता · मरम्मत",
+   "lessons": [
+    {
+     "n": "391",
+     "t": "दोष-जड़-तालिका — दोष → लक्षण → कारण → पैरामीटर → सुधार → रोकथाम",
+     "u": "/courses/hi/welding/wld-391-dosha-jada-talika-dosha-lakshana-karana.html"
+    },
+    {
+     "n": "392",
+     "t": "दोष: पोरसिटी — भाप की शरारत",
+     "u": "/courses/hi/welding/wld-392-dosha-porasiti-bhapa-ki-shararata.html"
+    },
+    {
+     "n": "393",
+     "t": "दोष: अधूरा गलाव (lack of fusion)",
+     "u": "/courses/hi/welding/wld-393-dosha-adhura-galava-lack-of-fusion.html"
+    },
+    {
+     "n": "394",
+     "t": "दोष: अधूरी पैठ (incomplete penetration)",
+     "u": "/courses/hi/welding/wld-394-dosha-adhuri-paitha-incomplete-penetration.html"
+    },
+    {
+     "n": "395",
+     "t": "दोष: अंडरकट — किनारे की खाई",
+     "u": "/courses/hi/welding/wld-395-dosha-andarakata-kinare-ki-khaee.html"
+    },
+    {
+     "n": "396",
+     "t": "दोष: ओवरलैप",
+     "u": "/courses/hi/welding/wld-396-dosha-ovaralaipa.html"
+    },
+    {
+     "n": "397",
+     "t": "दोष: स्लैग-क़ैद",
+     "u": "/courses/hi/welding/wld-397-dosha-slaiga-ka-aida.html"
+    },
+    {
+     "n": "398",
+     "t": "दोष: छींटे — बिखरे मोती",
+     "u": "/courses/hi/welding/wld-398-dosha-chhinte-bikhare-moti.html"
+    },
+    {
+     "n": "399",
+     "t": "दोष: दरार — प्रकार और जगह (क्रेटर, टो, रूट)",
+     "u": "/courses/hi/welding/wld-399-dosha-darara-prakara-aura-jagaha-kretara-to-ruta.html"
+    },
+    {
+     "n": "400",
+     "t": "दोष: बर्न-थ्रू और अति-पैठ",
+     "u": "/courses/hi/welding/wld-400-dosha-barna-thru-aura-ati-paitha.html"
+    },
+    {
+     "n": "401",
+     "t": "दोष: अंडरफ़िल और ज़्यादा रिइनफ़ोर्समेंट",
+     "u": "/courses/hi/welding/wld-401-dosha-andarapha-ila-aura-ja-yada-riinapha.html"
+    },
+    {
+     "n": "402",
+     "t": "दोष: टेढ़ापन और मिसअलाइनमेंट",
+     "u": "/courses/hi/welding/wld-402-dosha-tedha-apana-aura-misaalainamenta.html"
+    },
+    {
+     "n": "403",
+     "t": "दोष: आर्क-स्ट्राइक और क्रेटर-पाइप",
+     "u": "/courses/hi/welding/wld-403-dosha-aarka-straika-aura-kretara-paipa.html"
+    },
+    {
+     "n": "404",
+     "t": "दोष: टंगस्टन/तांबा इनक्लूज़न",
+     "u": "/courses/hi/welding/wld-404-dosha-tngastana-tanba-inakluja-na.html"
+    },
+    {
+     "n": "405",
+     "t": "आवाज़-रंग-चिंगारी से दोष पकड़ना",
+     "u": "/courses/hi/welding/wld-405-aavaja-rnga-chingari-se-dosha-pakada-na.html"
+    },
+    {
+     "n": "406",
+     "t": "स्वीकार्य बनाम अस्वीकार्य — हर दिखा दोष reject नहीं; सीमा कोड/specification/ग्राहक-शर्त से तय",
+     "u": "/courses/hi/welding/wld-406-svikarya-banama-asvikarya-hara-dikha-dosha.html"
+    },
+    {
+     "n": "407",
+     "t": "VT-1 — दृश्य-जाँच की शर्तें: रोशनी, दूरी, कोण",
+     "u": "/courses/hi/welding/wld-407-vt-1-drishya-jancha-ki-sharten-roshani-duri-kona.html"
+    },
+    {
+     "n": "408",
+     "t": "VT-2 — वेल्ड-गेज: फ़िलेट, कैम्ब्रिज, हाई-लो",
+     "u": "/courses/hi/welding/wld-408-vt-2-velda-geja-pha-ileta-kaimbrija-haee-lo.html"
+    },
+    {
+     "n": "409",
+     "t": "VT-3 — वेल्ड से पहले, बीच में, बाद में",
+     "u": "/courses/hi/welding/wld-409-vt-3-velda-se-pahale-bicha-men-bada-men.html"
+    },
+    {
+     "n": "410",
+     "t": "VT-4 — VT रिपोर्ट लिखना",
+     "u": "/courses/hi/welding/wld-410-vt-4-vt-riporta-likhana.html"
+    },
+    {
+     "n": "411",
+     "t": "PT-1 — लिक्विड-पेनेट्रेंट का सिद्धांत (परिचय)",
+     "u": "/courses/hi/welding/wld-411-pt-1-likvida-penetrenta-ka-siddhanta-parichaya.html"
+    },
+    {
+     "n": "412",
+     "t": "PT-2 — PT करके देखना (स्प्रे, सफ़ाई, डेवलपर) — प्रारंभिक अभ्यास, NDT-प्रमाणन नहीं",
+     "u": "/courses/hi/welding/wld-412-pt-2-pt-karake-dekhana-spre-sapha-aee-devalapara.html"
+    },
+    {
+     "n": "413",
+     "t": "MT-1 — मैग्नेटिक-पार्टिकल का सिद्धांत (परिचय)",
+     "u": "/courses/hi/welding/wld-413-mt-1-maignetika-partikala-ka-siddhanta-parichaya.html"
+    },
+    {
+     "n": "414",
+     "t": "MT-2 — योक से MT करके देखना — प्रारंभिक अभ्यास, NDT-प्रमाणन नहीं",
+     "u": "/courses/hi/welding/wld-414-mt-2-yoka-se-mt-karake-dekhana-prarnbhika.html"
+    },
+    {
+     "n": "415",
+     "t": "UT-1 — अल्ट्रासोनिक का सिद्धांत (परिचय)",
+     "u": "/courses/hi/welding/wld-415-ut-1-altrasonika-ka-siddhanta-parichaya.html"
+    },
+    {
+     "n": "416",
+     "t": "UT-2 — UT रिपोर्ट पढ़ना (वेल्डर के लिए) + PAUT/TOFD की झलक",
+     "u": "/courses/hi/welding/wld-416-ut-2-ut-riporta-padha-na-veldara-ke-lie-paut.html"
+    },
+    {
+     "n": "417",
+     "t": "RT-1 — रेडियोग्राफ़ी का सिद्धांत और विकिरण-सुरक्षा (परिचय — उपकरण-संचालन नहीं)",
+     "u": "/courses/hi/welding/wld-417-rt-1-rediyographa-i-ka-siddhanta-aura-vikirana.html"
+    },
+    {
+     "n": "418",
+     "t": "RT-2 — RT फ़िल्म/चित्र पर दोष पहचानना — सिर्फ़ चित्र-समझ; exposure/उपकरण कभी नहीं",
+     "u": "/courses/hi/welding/wld-418-rt-2-rt-pha-ilma-chitra-para-dosha-pahachanana.html"
+    },
+    {
+     "n": "419",
+     "t": "नमूना WPS बनाना — धातु + प्रक्रिया + जोड़ + स्थिति + पैरामीटर (शैक्षिक अभ्यास, कोड-योग्यता नहीं)",
+     "u": "/courses/hi/welding/wld-419-namuna-wps-banana-dhatu-prakriya-joda-sthiti.html"
+    },
+    {
+     "n": "420",
+     "t": "विनाशी-1 — बेंड-टेस्ट (फ़ेस, रूट, साइड)",
+     "u": "/courses/hi/welding/wld-420-vinashi-1-benda-testa-pha-esa-ruta-saida.html"
+    },
+    {
+     "n": "421",
+     "t": "विनाशी-2 — टेंसाइल-टेस्ट",
+     "u": "/courses/hi/welding/wld-421-vinashi-2-tensaila-testa.html"
+    },
+    {
+     "n": "422",
+     "t": "विनाशी-3 — मैक्रो और कठोरता",
+     "u": "/courses/hi/welding/wld-422-vinashi-3-maikro-aura-kathorata.html"
+    },
+    {
+     "n": "423",
+     "t": "विनाशी-4 — निक-ब्रेक (फ़िलेट)",
+     "u": "/courses/hi/welding/wld-423-vinashi-4-nika-breka-pha-ileta.html"
+    },
+    {
+     "n": "424",
+     "t": "दोष मिला तो — काटो, साफ़ करो, दोबारा, फिर जाँचो",
+     "u": "/courses/hi/welding/wld-424-dosha-mila-to-kato-sapha-karo-dobara-phira.html"
+    },
+    {
+     "n": "425",
+     "t": "WPS-1 — WPS क्या है, क्यों",
+     "u": "/courses/hi/welding/wld-425-wps-1-wps-kya-hai-kyon.html"
+    },
+    {
+     "n": "426",
+     "t": "WPS-2 — WPS पढ़ना: आवश्यक चर (essential variables)",
+     "u": "/courses/hi/welding/wld-426-wps-2-wps-padha-na-aavashyaka-chara-essential.html"
+    },
+    {
+     "n": "427",
+     "t": "PQR — नुस्ख़े का सबूत",
+     "u": "/courses/hi/welding/wld-427-pqr-nuskha-e-ka-sabuta.html"
+    },
+    {
+     "n": "428",
+     "t": "WPQ-1 — वेल्डर-योग्यता क्या है",
+     "u": "/courses/hi/welding/wld-428-wpq-1-veldara-yogyata-kya-hai.html"
+    },
+    {
+     "n": "429",
+     "t": "WPQ-2 — टेस्ट-कूपन, स्थिति, मोटाई, व्यास का दायरा",
+     "u": "/courses/hi/welding/wld-429-wpq-2-testa-kupana-sthiti-motaee-vyasa-ka-dayara.html"
+    },
+    {
+     "n": "430",
+     "t": "WPQ-3 — योग्यता-प्रमाणपत्र पढ़ना और उसकी मियाद",
+     "u": "/courses/hi/welding/wld-430-wpq-3-yogyata-pramanapatra-padha-na-aura-usaki.html"
+    },
+    {
+     "n": "431",
+     "t": "ISO 9606-1 — क्या, कहाँ",
+     "u": "/courses/hi/welding/wld-431-iso-9606-1-kya-kahan.html"
+    },
+    {
+     "n": "432",
+     "t": "ASME Section IX — क्या, कहाँ",
+     "u": "/courses/hi/welding/wld-432-asme-section-ix-kya-kahan.html"
+    },
+    {
+     "n": "433",
+     "t": "AWS D1.1 — स्ट्रक्चरल कोड की झलक",
+     "u": "/courses/hi/welding/wld-433-aws-d1-1-strakcharala-koda-ki-jhalaka.html"
+    },
+    {
+     "n": "434",
+     "t": "भारतीय मानक — IS 817, IS 7307, IS 7310, NSQF-स्तर",
+     "u": "/courses/hi/welding/wld-434-bharatiya-manaka-is-817-is-7307-is-7310-nsqf.html"
+    },
+    {
+     "n": "435",
+     "t": "ISO 3834 — वेल्डिंग गुणवत्ता-प्रणाली",
+     "u": "/courses/hi/welding/wld-435-iso-3834-veldinga-gunavatta-pranali.html"
+    },
+    {
+     "n": "436",
+     "t": "प्रमाणपत्र बनाम योग्यता — ACS प्रमाणपत्र ≠ ISO 9606 — ईमानदार नियम",
+     "u": "/courses/hi/welding/wld-436-pramanapatra-banama-yogyata-acs-pramanapatra-iso.html"
+    },
+    {
+     "n": "437",
+     "t": "गुणवत्ता-1 — QC बनाम QA",
+     "u": "/courses/hi/welding/wld-437-gunavatta-1-qc-banama-qa.html"
+    },
+    {
+     "n": "438",
+     "t": "गुणवत्ता-2 — ट्रेसेबिलिटी: हीट-नंबर, MTC, वेल्डर-स्टैम्प",
+     "u": "/courses/hi/welding/wld-438-gunavatta-2-tresebiliti-hita-nnbara-mtc-veldara.html"
+    },
+    {
+     "n": "439",
+     "t": "गुणवत्ता-3 — इलेक्ट्रोड/तार/गैस का नियंत्रण",
+     "u": "/courses/hi/welding/wld-439-gunavatta-3-ilektroda-tara-gaisa-ka-niyntrana.html"
+    },
+    {
+     "n": "440",
+     "t": "गुणवत्ता-4 — जाँच-रिकॉर्ड, ITP",
+     "u": "/courses/hi/welding/wld-440-gunavatta-4-jancha-rika-rda-itp.html"
+    },
+    {
+     "n": "441",
+     "t": "गुणवत्ता-5 — NCR और सुधार-कार्रवाई",
+     "u": "/courses/hi/welding/wld-441-gunavatta-5-ncr-aura-sudhara-karravaee.html"
+    },
+    {
+     "n": "442",
+     "t": "हॉट-वर्क परमिट — अनुमति, फ़ायर-वॉच, गैस-टेस्ट, बाद की निगरानी",
+     "u": "/courses/hi/welding/wld-442-ha-ta-varka-paramita-anumati-pha-ayara-va-cha.html"
+    },
+    {
+     "n": "443",
+     "t": "साइट-सुरक्षा दस्तावेज़ — JSA/टूलबॉक्स-टॉक की झलक",
+     "u": "/courses/hi/welding/wld-443-saita-suraksha-dastaveja-jsa-tulaba-ksa-ta-ka-ki.html"
+    },
+    {
+     "n": "444",
+     "t": "मरम्मत-1: टूटी कुर्सी-टेबल",
+     "u": "/courses/hi/welding/wld-444-marammata-1-tuti-kursi-tebala.html"
+    },
+    {
+     "n": "445",
+     "t": "मरम्मत-2: गेट-ग्रिल — पुराने का नया",
+     "u": "/courses/hi/welding/wld-445-marammata-2-geta-grila-purane-ka-naya.html"
+    },
+    {
+     "n": "446",
+     "t": "मरम्मत-3: कृषि-औज़ार — फाल, कुदाल, हैरो",
+     "u": "/courses/hi/welding/wld-446-marammata-3-krishi-auja-ara-phala-kudala-hairo.html"
+    },
+    {
+     "n": "447",
+     "t": "मरम्मत-4: पंप-बोरिंग का ढाँचा",
+     "u": "/courses/hi/welding/wld-447-marammata-4-pnpa-boringa-ka-dhancha.html"
+    },
+    {
+     "n": "448",
+     "t": "मरम्मत-5: साइकिल-रिक्शा",
+     "u": "/courses/hi/welding/wld-448-marammata-5-saikila-riksha.html"
+    },
+    {
+     "n": "449",
+     "t": "मरम्मत-6: ठेला-ट्रॉली",
+     "u": "/courses/hi/welding/wld-449-marammata-6-thela-tra-li.html"
+    },
+    {
+     "n": "450",
+     "t": "मरम्मत-7: बंद बर्तन/पाइप — ख़तरा पहचानो, शर्तें मानो, वरना मना करो",
+     "u": "/courses/hi/welding/wld-450-marammata-7-bnda-bartana-paipa-kha-tara.html"
+    },
+    {
+     "n": "451",
+     "t": "मरम्मत-8: घरेलू सामान — क्या जोड़ो, क्या कभी नहीं",
+     "u": "/courses/hi/welding/wld-451-marammata-8-gharelu-samana-kya-joda-o-kya-kabhi.html"
+    },
+    {
+     "n": "452",
+     "t": "मरम्मत-9: गाड़ी के पुर्ज़े — कौन-से कभी नहीं (चेसिस/स्टीयरिंग/ब्रेक)",
+     "u": "/courses/hi/welding/wld-452-marammata-9-gada-i-ke-purja-e-kauna-se-kabhi.html"
+    },
+    {
+     "n": "453",
+     "t": "मरम्मत का दाम तय करना",
+     "u": "/courses/hi/welding/wld-453-marammata-ka-dama-taya-karana.html"
+    },
+    {
+     "n": "454",
+     "t": "मरम्मत बनाम नया — ग्राहक को सही सलाह",
+     "u": "/courses/hi/welding/wld-454-marammata-banama-naya-grahaka-ko-sahi-salaha.html"
+    },
+    {
+     "n": "455",
+     "t": "दूसरे की ग़लती सुधारना — बिगड़ा जोड़",
+     "u": "/courses/hi/welding/wld-455-dusare-ki-ga-lati-sudharana-bigada-a-joda.html"
+    },
+    {
+     "n": "456",
+     "t": "पुराने ढाँचे की जाँच — कितनी जान बाक़ी",
+     "u": "/courses/hi/welding/wld-456-purane-dhanche-ki-jancha-kitani-jana-baka-i.html"
+    },
+    {
+     "n": "457",
+     "t": "जंग खाए ढाँचे की मरम्मत की सीमा",
+     "u": "/courses/hi/welding/wld-457-jnga-khae-dhanche-ki-marammata-ki-sima.html"
+    },
+    {
+     "n": "458",
+     "t": "मना करना भी हुनर है — ख़तरनाक काम",
+     "u": "/courses/hi/welding/wld-458-mana-karana-bhi-hunara-hai-kha-taranaka-kama.html"
+    },
+    {
+     "n": "459",
+     "t": "मरम्मत-डायरी — हर काम का हिसाब",
+     "u": "/courses/hi/welding/wld-459-marammata-dayari-hara-kama-ka-hisaba.html"
+    },
+    {
+     "n": "460",
+     "t": "अपने औज़ारों की देखभाल — जाँचो → पहचानो → अलग करो → बताओ",
+     "u": "/courses/hi/welding/wld-460-apane-auja-aron-ki-dekhabhala-jancho-pahachano.html"
+    },
+    {
+     "n": "461",
+     "t": "ग्राइंडर की देखभाल",
+     "u": "/courses/hi/welding/wld-461-graindara-ki-dekhabhala.html"
+    },
+    {
+     "n": "462",
+     "t": "गैस-सेट की देखभाल — रिसाव-जाँच",
+     "u": "/courses/hi/welding/wld-462-gaisa-seta-ki-dekhabhala-risava-jancha.html"
+    },
+    {
+     "n": "463",
+     "t": "मौसम की मार से औज़ार बचाना",
+     "u": "/courses/hi/welding/wld-463-mausama-ki-mara-se-auja-ara-bachana.html"
+    },
+    {
+     "n": "464",
+     "t": "औज़ार का जीवन बढ़ाने के 10 नियम",
+     "u": "/courses/hi/welding/wld-464-auja-ara-ka-jivana-badha-ane-ke-10-niyama.html"
+    },
+    {
+     "n": "465",
+     "t": "काम बिगड़ जाए तो — ग्राहक से बात",
+     "u": "/courses/hi/welding/wld-465-kama-bigada-jae-to-grahaka-se-bata.html"
+    },
+    {
+     "n": "466",
+     "t": "लिखा-पढ़ी की आदत — झगड़े से बचाव",
+     "u": "/courses/hi/welding/wld-466-likha-padha-i-ki-aadata-jhagada-e-se-bachava.html"
+    },
+    {
+     "n": "467",
+     "t": "गारंटी देना — कितनी, कैसी, कब",
+     "u": "/courses/hi/welding/wld-467-garnti-dena-kitani-kaisi-kaba.html"
+    },
+    {
+     "n": "468",
+     "t": "बीमा की समझ — दुकान, औज़ार, ख़ुद",
+     "u": "/courses/hi/welding/wld-468-bima-ki-samajha-dukana-auja-ara-kha-uda.html"
+    },
+    {
+     "n": "469",
+     "t": "दुर्घटना हो जाए तो — क़ानूनी-सामाजिक क़दम",
+     "u": "/courses/hi/welding/wld-469-durghatana-ho-jae-to-ka-anuni-samajika-ka-dama.html"
+    },
+    {
+     "n": "470",
+     "t": "दोष-जाँच-मानक-मरम्मत की गाँठ — हिस्सा-10 का दोहराव (स्तर-2 पूरा)",
+     "u": "/courses/hi/welding/wld-470-dosha-jancha-manaka-marammata-ki-gantha-hissa-10.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-11: आधुनिक वेल्डिंग — स्वचालन · लेज़र/EB/FSW/WAAM · AI · पर्यावरण · सेहत",
+   "lessons": [
+    {
+     "n": "471",
+     "t": "स्वचालन का नक़्शा — हाथ → मशीनी → स्वचालित → रोबोट",
+     "u": "/courses/hi/welding/wld-471-svachalana-ka-naka-sha-hatha-mashini-svachalita.html"
+    },
+    {
+     "n": "472",
+     "t": "पोज़िशनर और रोटेटर — काम घुमाओ, वेल्डर स्थिर",
+     "u": "/courses/hi/welding/wld-472-poja-ishanara-aura-rotetara-kama-ghumao-veldara.html"
+    },
+    {
+     "n": "473",
+     "t": "ट्रैक्टर/कैरिज वेल्डिंग — सीधी लंबी सीम",
+     "u": "/courses/hi/welding/wld-473-traiktara-kairija-veldinga-sidhi-lnbi-sima.html"
+    },
+    {
+     "n": "474",
+     "t": "ऑर्बिटल TIG — पाइप का स्वचालित घुमाव",
+     "u": "/courses/hi/welding/wld-474-rbitala-tig-paipa-ka-svachalita-ghumava.html"
+    },
+    {
+     "n": "475",
+     "t": "रोबोट-वेल्डिंग-1 — रोबोट क्या है, 6 अक्ष",
+     "u": "/courses/hi/welding/wld-475-robota-veldinga-1-robota-kya-hai-6-aksha.html"
+    },
+    {
+     "n": "476",
+     "t": "रोबोट-वेल्डिंग-2 — टीच-पेंडेंट, प्रोग्राम की झलक",
+     "u": "/courses/hi/welding/wld-476-robota-veldinga-2-ticha-pendenta-programa-ki.html"
+    },
+    {
+     "n": "477",
+     "t": "रोबोट-वेल्डिंग-3 — ऑफ़लाइन प्रोग्रामिंग",
+     "u": "/courses/hi/welding/wld-477-robota-veldinga-3-pha-laina-programinga.html"
+    },
+    {
+     "n": "478",
+     "t": "कोबोट — इंसान और रोबोट साथ-साथ",
+     "u": "/courses/hi/welding/wld-478-kobota-insana-aura-robota-satha-satha.html"
+    },
+    {
+     "n": "479",
+     "t": "सीम-ट्रैकिंग और टच-सेंसिंग",
+     "u": "/courses/hi/welding/wld-479-sima-traikinga-aura-tacha-sensinga.html"
+    },
+    {
+     "n": "480",
+     "t": "मशीन-विज़न — रोबोट की आँख",
+     "u": "/courses/hi/welding/wld-480-mashina-vija-na-robota-ki-aankha.html"
+    },
+    {
+     "n": "481",
+     "t": "वेल्ड-मॉनिटरिंग — करंट-वोल्टेज का लाइव ग्राफ़",
+     "u": "/courses/hi/welding/wld-481-velda-ma-nitaringa-karnta-volteja-ka-laiva.html"
+    },
+    {
+     "n": "482",
+     "t": "रोबोट-सुरक्षा — बाड़, लाइट-कर्टन, आपात-बटन",
+     "u": "/courses/hi/welding/wld-482-robota-suraksha-bada-laita-kartana-aapata-batana.html"
+    },
+    {
+     "n": "483",
+     "t": "रोबोट-सेल का ऑपरेटर — नया काम, नई कमाई",
+     "u": "/courses/hi/welding/wld-483-robota-sela-ka-paretara-naya-kama-naee-kamaee.html"
+    },
+    {
+     "n": "484",
+     "t": "रोबोट युग में वेल्डर — कौन-सा काम बचेगा, कौन बदलेगा",
+     "u": "/courses/hi/welding/wld-484-robota-yuga-men-veldara-kauna-sa-kama-bachega.html"
+    },
+    {
+     "n": "485",
+     "t": "लेज़र-बीम वेल्डिंग-1 — सिद्धांत, गहराई, छोटा HAZ",
+     "u": "/courses/hi/welding/wld-485-leja-ra-bima-veldinga-1-siddhanta-gaharaee.html"
+    },
+    {
+     "n": "486",
+     "t": "लेज़र-2 — हैंडहेल्ड लेज़र वेल्डर — नया औज़ार (परिचय; संचालन = प्रमाणित प्रशिक्षण के बाद)",
+     "u": "/courses/hi/welding/wld-486-leja-ra-2-haindahelda-leja-ra-veldara-naya-auja.html"
+    },
+    {
+     "n": "487",
+     "t": "लेज़र-3 — लेज़र-सुरक्षा (आँख, परावर्तन, वर्ग)",
+     "u": "/courses/hi/welding/wld-487-leja-ra-3-leja-ra-suraksha-aankha-paravartana.html"
+    },
+    {
+     "n": "488",
+     "t": "लेज़र-कटाई की झलक",
+     "u": "/courses/hi/welding/wld-488-leja-ra-kataee-ki-jhalaka.html"
+    },
+    {
+     "n": "489",
+     "t": "इलेक्ट्रॉन-बीम वेल्डिंग — निर्वात में अति-सटीक",
+     "u": "/courses/hi/welding/wld-489-ilektra-na-bima-veldinga-nirvata-men-ati-satika.html"
+    },
+    {
+     "n": "490",
+     "t": "फ्रिक्शन-वेल्डिंग — घिसकर जोड़ना",
+     "u": "/courses/hi/welding/wld-490-phrikshana-veldinga-ghisakara-joda-na.html"
+    },
+    {
+     "n": "491",
+     "t": "फ्रिक्शन-स्टिर वेल्डिंग (FSW) — बिना पिघलाए, एल्युमिनियम का भविष्य",
+     "u": "/courses/hi/welding/wld-491-phrikshana-stira-veldinga-fsw-bina-pighalae.html"
+    },
+    {
+     "n": "492",
+     "t": "अल्ट्रासोनिक और विस्फोट-वेल्डिंग की झलक",
+     "u": "/courses/hi/welding/wld-492-altrasonika-aura-visphota-veldinga-ki-jhalaka.html"
+    },
+    {
+     "n": "493",
+     "t": "हाइब्रिड लेज़र-आर्क",
+     "u": "/courses/hi/welding/wld-493-haibrida-leja-ra-aarka.html"
+    },
+    {
+     "n": "494",
+     "t": "WAAM-1 — वेल्डिंग से 3D धातु-निर्माण",
+     "u": "/courses/hi/welding/wld-494-waam-1-veldinga-se-3d-dhatu-nirmana.html"
+    },
+    {
+     "n": "495",
+     "t": "WAAM-2 — कहाँ काम आएगा, क्या सीखना होगा",
+     "u": "/courses/hi/welding/wld-495-waam-2-kahan-kama-aaega-kya-sikhana-hoga.html"
+    },
+    {
+     "n": "496",
+     "t": "AI-1 — फ़ोटो से दोष-पहचान (कंप्यूटर-विज़न)",
+     "u": "/courses/hi/welding/wld-496-ai-1-pha-oto-se-dosha-pahachana-knpyutara-vija.html"
+    },
+    {
+     "n": "497",
+     "t": "AI-2 — पैरामीटर-सुझाव और अनुकूलन",
+     "u": "/courses/hi/welding/wld-497-ai-2-pairamitara-sujhava-aura-anukulana.html"
+    },
+    {
+     "n": "498",
+     "t": "AI-3 — मशीन की पहले से देखभाल (predictive maintenance)",
+     "u": "/courses/hi/welding/wld-498-ai-3-mashina-ki-pahale-se-dekhabhala-predictive.html"
+    },
+    {
+     "n": "499",
+     "t": "AI-4 — AI से नक़्शा/चिह्न/WPS समझना",
+     "u": "/courses/hi/welding/wld-499-ai-4-ai-se-naka-sha-chihna-wps-samajhana.html"
+    },
+    {
+     "n": "500",
+     "t": "AI-5 — AI सीखने-साथी — सवाल पूछना, अभ्यास-प्रश्न बनवाना",
+     "u": "/courses/hi/welding/wld-500-ai-5-ai-sikhane-sathi-savala-puchhana-abhyasa.html"
+    },
+    {
+     "n": "501",
+     "t": "AI-6 — AI से पोर्टफ़ोलियो, रिज़्यूमे, नौकरी-खोज",
+     "u": "/courses/hi/welding/wld-501-ai-6-ai-se-portapha-oliyo-rija-yume-naukari.html"
+    },
+    {
+     "n": "502",
+     "t": "AI-7 — AI की सीमा — भरोसा कब, जाँच हमेशा (सलाह है, फ़ैसला नहीं)",
+     "u": "/courses/hi/welding/wld-502-ai-7-ai-ki-sima-bharosa-kaba-jancha-hamesha.html"
+    },
+    {
+     "n": "503",
+     "t": "डिजिटल दस्तावेज़ — WPS, रिपोर्ट, फ़ोटो-रिकॉर्ड फ़ोन में",
+     "u": "/courses/hi/welding/wld-503-dijitala-dastaveja-wps-riporta-pha-oto-rika-rda.html"
+    },
+    {
+     "n": "504",
+     "t": "डिजिटल ट्विन और IoT-वेल्डर की झलक",
+     "u": "/courses/hi/welding/wld-504-dijitala-tvina-aura-iot-veldara-ki-jhalaka.html"
+    },
+    {
+     "n": "505",
+     "t": "बिजली और गैस की बचत — ऊर्जा-कुशल वेल्डिंग",
+     "u": "/courses/hi/welding/wld-505-bijali-aura-gaisa-ki-bachata-oorja-kushala.html"
+    },
+    {
+     "n": "506",
+     "t": "धुआँ-निकासी और पर्यावरण की ज़िम्मेदारी",
+     "u": "/courses/hi/welding/wld-506-dhuaan-nikasi-aura-paryavarana-ki-ja-immedari.html"
+    },
+    {
+     "n": "507",
+     "t": "कबाड़-रीसाइक्लिंग, इलेक्ट्रोड-कचरा, उपभोग्य-हिसाब",
+     "u": "/courses/hi/welding/wld-507-kabada-risaiklinga-ilektroda-kachara-upabhogya.html"
+    },
+    {
+     "n": "508",
+     "t": "एर्गोनॉमिक्स — मुद्रा, कलाई-कंधा, कार्यस्थल-ऊँचाई",
+     "u": "/courses/hi/welding/wld-508-ergona-miksa-mudra-kalaee-kndha-karyasthala.html"
+    },
+    {
+     "n": "509",
+     "t": "सेहत की लंबी रक्षा — 30 साल काम करने वाला शरीर (आँख, फेफड़े, कान, त्वचा)",
+     "u": "/courses/hi/welding/wld-509-sehata-ki-lnbi-raksha-30-sala-kama-karane-vala.html"
+    },
+    {
+     "n": "510",
+     "t": "2036 का वेल्डर — आधुनिक-वेल्डिंग की गाँठ — हिस्सा-11 का दोहराव (स्तर-3 पूरा)",
+     "u": "/courses/hi/welding/wld-510-2036-ka-veldara-aadhunika-veldinga-ki-gantha.html"
+    }
+   ]
+  },
+  {
+   "name": "हिस्सा-12: कमाई-पटरी — अपनी दुकान की पूरी सीढ़ी · पाँच दरवाज़े · पाँच प्रोजेक्ट · आगे की राह",
+   "lessons": [
+    {
+     "n": "511",
+     "t": "वेल्डर की दुनिया का नक़्शा — पाँच दरवाज़े",
+     "u": "/courses/hi/welding/wld-511-veldara-ki-duniya-ka-naka-sha-pancha-daravaja-e.html"
+    },
+    {
+     "n": "512",
+     "t": "दरवाज़ा-1: अपनी दुकान — स्वरोजगार की सोच",
+     "u": "/courses/hi/welding/wld-512-daravaja-a-1-apani-dukana-svarojagara-ki-socha.html"
+    },
+    {
+     "n": "513",
+     "t": "दुकान खोलने से पहले — अपने इलाक़े का सर्वे",
+     "u": "/courses/hi/welding/wld-513-dukana-kholane-se-pahale-apane-ilaka-e-ka-sarve.html"
+    },
+    {
+     "n": "514",
+     "t": "माँग-नक़्शा — किस काम की कितनी माँग",
+     "u": "/courses/hi/welding/wld-514-manga-naka-sha-kisa-kama-ki-kitani-manga.html"
+    },
+    {
+     "n": "515",
+     "t": "प्रतियोगी-नक़्शा — पास की दुकानें क्या, कितने में",
+     "u": "/courses/hi/welding/wld-515-pratiyogi-naka-sha-pasa-ki-dukanen-kya-kitane.html"
+    },
+    {
+     "n": "516",
+     "t": "दुकान की जगह-1 — सड़क, दिखना, ग्राहक की पहुँच",
+     "u": "/courses/hi/welding/wld-516-dukana-ki-jagaha-1-sada-ka-dikhana-grahaka-ki.html"
+    },
+    {
+     "n": "517",
+     "t": "दुकान की जगह-2 — बिजली, शोर, धुआँ, पड़ोसी, पानी",
+     "u": "/courses/hi/welding/wld-517-dukana-ki-jagaha-2-bijali-shora-dhuaan-pada-osi.html"
+    },
+    {
+     "n": "518",
+     "t": "दुकान की जगह-3 — नाप: कितनी ज़मीन, कितना शेड, आने-जाने की जगह",
+     "u": "/courses/hi/welding/wld-518-dukana-ki-jagaha-3-napa-kitani-ja-mina-kitana.html"
+    },
+    {
+     "n": "519",
+     "t": "किराया-एग्रीमेंट-1 — क्या लिखवाएँ (अवधि, जमा, बढ़ोतरी, मरम्मत की ज़िम्मेदारी)",
+     "u": "/courses/hi/welding/wld-519-kiraya-egrimenta-1-kya-likhavaen-avadhi-jama.html"
+    },
+    {
+     "n": "520",
+     "t": "किराया-एग्रीमेंट-2 — नोटरी/रजिस्ट्री, गवाह, नमूना-ढाँचा",
+     "u": "/courses/hi/welding/wld-520-kiraya-egrimenta-2-notari-rajistri-gavaha-namuna.html"
+    },
+    {
+     "n": "521",
+     "t": "किराया-एग्रीमेंट-3 — झगड़े से बचाव, निकलने की शर्तें",
+     "u": "/courses/hi/welding/wld-521-kiraya-egrimenta-3-jhagada-e-se-bachava-nikalane.html"
+    },
+    {
+     "n": "522",
+     "t": "बिजली-कनेक्शन-1 — घरेलू बनाम व्यावसायिक, लोड का हिसाब",
+     "u": "/courses/hi/welding/wld-522-bijali-kanekshana-1-gharelu-banama-vyavasayika.html"
+    },
+    {
+     "n": "523",
+     "t": "बिजली-कनेक्शन-2 — सिंगल बनाम 3-फ़ेज़ — कब क्या",
+     "u": "/courses/hi/welding/wld-523-bijali-kanekshana-2-singala-banama-3-pha-eja.html"
+    },
+    {
+     "n": "524",
+     "t": "बिजली-कनेक्शन-3 — आवेदन, काग़ज़, मीटर, बिल पढ़ना",
+     "u": "/courses/hi/welding/wld-524-bijali-kanekshana-3-aavedana-kaga-ja-mitara-bila.html"
+    },
+    {
+     "n": "525",
+     "t": "बिजली-कनेक्शन-4 — दुकान की वायरिंग, MCB, अर्थिंग",
+     "u": "/courses/hi/welding/wld-525-bijali-kanekshana-4-dukana-ki-vayaringa-mcb.html"
+    },
+    {
+     "n": "526",
+     "t": "वैकल्पिक बिजली-1 — जनरेटर: आकार, ईंधन, ख़र्च",
+     "u": "/courses/hi/welding/wld-526-vaikalpika-bijali-1-janaretara-akara-indhana-khrcha.html"
+    },
+    {
+     "n": "527",
+     "t": "वैकल्पिक बिजली-2 — सोलर + बैटरी: क्या चल सकता है, क्या नहीं",
+     "u": "/courses/hi/welding/wld-527-vaikalpika-bijali-2-solara-baitari-kya-chala-sakata.html"
+    },
+    {
+     "n": "528",
+     "t": "वैकल्पिक बिजली-3 — ग्रिड + जनरेटर + सोलर का मेल और हिसाब",
+     "u": "/courses/hi/welding/wld-528-vaikalpika-bijali-3-grida-janaretara-solara-ka-mela.html"
+    },
+    {
+     "n": "529",
+     "t": "रजिस्ट्रेशन-1 — उद्यम-पंजीकरण (MSME) — क्यों, कैसे (वर्तमान सरकारी पोर्टल से पुष्टि)",
+     "u": "/courses/hi/welding/wld-529-rajistreshana-1-udyama-pnjikarana-msme-kyon-kaise.html"
+    },
+    {
+     "n": "530",
+     "t": "रजिस्ट्रेशन-2 — दुकान-अधिनियम/नगर-पंचायत लाइसेंस",
+     "u": "/courses/hi/welding/wld-530-rajistreshana-2-dukana-adhiniyama-nagara-pnchayata.html"
+    },
+    {
+     "n": "531",
+     "t": "रजिस्ट्रेशन-3 — GST — कब ज़रूरी, कब नहीं (नियम बदलते हैं — सरकारी पोर्टल से पुष्टि)",
+     "u": "/courses/hi/welding/wld-531-rajistreshana-3-gst-kaba-jruri-kaba-nahin-niyama.html"
+    },
+    {
+     "n": "532",
+     "t": "रजिस्ट्रेशन-4 — PAN, आधार-जोड़, प्रदूषण/अग्नि-NOC की झलक",
+     "u": "/courses/hi/welding/wld-532-rajistreshana-4-pan-adhara-jod-pradushana-agni-noc.html"
+    },
+    {
+     "n": "533",
+     "t": "बैंक-खाता-1 — बचत बनाम चालू खाता",
+     "u": "/courses/hi/welding/wld-533-bainka-khata-1-bachata-banama-chalu-khata.html"
+    },
+    {
+     "n": "534",
+     "t": "बैंक-खाता-2 — UPI-QR, ऑनलाइन भुगतान, रसीद",
+     "u": "/courses/hi/welding/wld-534-bainka-khata-2-upi-qr-nalaina-bhugatana-rasida.html"
+    },
+    {
+     "n": "535",
+     "t": "बैंक-खाता-3 — लेन-देन का रिकॉर्ड, क्रेडिट-स्कोर",
+     "u": "/courses/hi/welding/wld-535-bainka-khata-3-lena-dena-ka-rika-rda-kredita-skora.html"
+    },
+    {
+     "n": "536",
+     "t": "दुकान का ख़र्च-हिसाब — पहले महीने की तैयारी",
+     "u": "/courses/hi/welding/wld-536-dukana-ka-khrcha-hisaba-pahale-mahine-ki-taiyari.html"
+    },
+    {
+     "n": "537",
+     "t": "पूँजी का हिसाब — कितना चाहिए, कहाँ से (ACS पुल-मात्र)",
+     "u": "/courses/hi/welding/wld-537-punji-ka-hisaba-kitana-chahie-kahan-se-acs-pula.html"
+    },
+    {
+     "n": "538",
+     "t": "औज़ार-सूची — पहली दुकान के लिए न्यूनतम",
+     "u": "/courses/hi/welding/wld-538-aujara-suchi-pahali-dukana-ke-lie-nyunatama.html"
+    },
+    {
+     "n": "539",
+     "t": "माल-भंडार — लोहा, छड़, गैस कितना रखें",
+     "u": "/courses/hi/welding/wld-539-mala-bhndara-loha-chhad-gaisa-kitana-rakhen.html"
+    },
+    {
+     "n": "540",
+     "t": "दाम तय करना — मज़दूरी + माल + मुनाफ़ा",
+     "u": "/courses/hi/welding/wld-540-dama-taya-karana-majduri-mala-munapha.html"
+    },
+    {
+     "n": "541",
+     "t": "बोली-भाव (quotation) के 5 नमूने — ग्रिल, गेट, शेड, मरम्मत, पाइप",
+     "u": "/courses/hi/welding/wld-541-boli-bhava-quotation-ke-5-namune-grila-geta-sheda.html"
+    },
+    {
+     "n": "542",
+     "t": "ग्राहक से बात — पहली मुलाक़ात से पक्के नाते तक",
+     "u": "/courses/hi/welding/wld-542-grahaka-se-bata-pahali-mulakata-se-pakke-nate-taka.html"
+    },
+    {
+     "n": "543",
+     "t": "उधार का काँटा — देना, वसूलना, बचना",
+     "u": "/courses/hi/welding/wld-543-udhara-ka-kanta-dena-vasulana-bachana.html"
+    },
+    {
+     "n": "544",
+     "t": "हिसाब-किताब की कॉपी — रोज़ का लेखा",
+     "u": "/courses/hi/welding/wld-544-hisaba-kitaba-ki-ka-pi-roj-ka-lekha.html"
+    },
+    {
+     "n": "545",
+     "t": "मोबाइल से धंधा — फ़ोटो, WhatsApp, UPI",
+     "u": "/courses/hi/welding/wld-545-mobaila-se-dhndha-photo-whatsapp-upi.html"
+    },
+    {
+     "n": "546",
+     "t": "बाज़ार बनाना-1 — ठेकेदार, बिल्डर, राजमिस्त्री से नाता",
+     "u": "/courses/hi/welding/wld-546-bajara-banana-1-thekedara-bildara-rajamistri-se-nata.html"
+    },
+    {
+     "n": "547",
+     "t": "बाज़ार बनाना-2 — किसान, पंचायत, स्कूल, धर्मस्थल के काम",
+     "u": "/courses/hi/welding/wld-547-bajara-banana-2-kisana-pnchayata-skula-dharmasthala.html"
+    },
+    {
+     "n": "548",
+     "t": "बाज़ार बनाना-3 — सरकारी टेंडर/GeM की झलक",
+     "u": "/courses/hi/welding/wld-548-bajara-banana-3-sarakari-tendara-gem-ki-jhalaka.html"
+    },
+    {
+     "n": "549",
+     "t": "बाज़ार बनाना-4 — दोहराव-ग्राहक और सिफ़ारिश",
+     "u": "/courses/hi/welding/wld-549-bajara-banana-4-doharava-grahaka-aura-sipharisha.html"
+    },
+    {
+     "n": "550",
+     "t": "सोशल-मीडिया-1 — Google-बिज़नेस-प्रोफ़ाइल — नक़्शे पर दुकान",
+     "u": "/courses/hi/welding/wld-550-soshala-midiya-1-google-bijnesa-prophaila-nakshe.html"
+    },
+    {
+     "n": "551",
+     "t": "सोशल-मीडिया-2 — WhatsApp-बिज़नेस, कैटलॉग, ब्रॉडकास्ट",
+     "u": "/courses/hi/welding/wld-551-soshala-midiya-2-whatsapp-bijnesa-kaitala-ga-bra.html"
+    },
+    {
+     "n": "552",
+     "t": "सोशल-मीडिया-3 — Facebook पेज और स्थानीय ग्रुप",
+     "u": "/courses/hi/welding/wld-552-soshala-midiya-3-facebook-peja-aura-sthaniya-grupa.html"
+    },
+    {
+     "n": "553",
+     "t": "सोशल-मीडिया-4 — Instagram/YouTube-शॉर्ट्स — काम का वीडियो",
+     "u": "/courses/hi/welding/wld-553-soshala-midiya-4-instagram-youtube-sha-rtsa-kama-ka.html"
+    },
+    {
+     "n": "554",
+     "t": "सोशल-मीडिया-5 — ग्राहक-समीक्षा और भरोसा",
+     "u": "/courses/hi/welding/wld-554-soshala-midiya-5-grahaka-samiksha-aura-bharosa.html"
+    },
+    {
+     "n": "555",
+     "t": "सोशल-मीडिया-6 — क्या न करें — झूठा दावा, दूसरे की फ़ोटो",
+     "u": "/courses/hi/welding/wld-555-soshala-midiya-6-kya-na-karen-jhutha-dava-dusare-ki.html"
+    },
+    {
+     "n": "556",
+     "t": "दुकान में AI-1 — बोली-भाव और हिसाब AI से",
+     "u": "/courses/hi/welding/wld-556-dukana-men-ai-1-boli-bhava-aura-hisaba-ai-se.html"
+    },
+    {
+     "n": "557",
+     "t": "दुकान में AI-2 — डिज़ाइन-सुझाव और ग्राहक को दिखाना",
+     "u": "/courses/hi/welding/wld-557-dukana-men-ai-2-dijaina-sujhava-aura-grahaka-ko.html"
+    },
+    {
+     "n": "558",
+     "t": "दुकान में AI-3 — ग्राहक-संदेश, प्रचार-पाठ, अनुवाद",
+     "u": "/courses/hi/welding/wld-558-dukana-men-ai-3-grahaka-sndesha-prachara-patha.html"
+    },
+    {
+     "n": "559",
+     "t": "दुकान में AI-4 — सीखने और समस्या सुलझाने का साथी",
+     "u": "/courses/hi/welding/wld-559-dukana-men-ai-4-sikhane-aura-samasya-sulajhane-ka.html"
+    },
+    {
+     "n": "560",
+     "t": "अपनी दुकान की गाँठ — 90-दिन की शुरुआती योजना",
+     "u": "/courses/hi/welding/wld-560-apani-dukana-ki-gantha-90-dina-ki-shuruati-yojana.html"
+    },
+    {
+     "n": "561",
+     "t": "दरवाज़ा-2: पास के उद्यम में नौकरी",
+     "u": "/courses/hi/welding/wld-561-daravaja-2-pasa-ke-udyama-men-naukari.html"
+    },
+    {
+     "n": "562",
+     "t": "काम माँगने जाना — बात करने का ढंग",
+     "u": "/courses/hi/welding/wld-562-kama-mangane-jana-bata-karane-ka-dhnga.html"
+    },
+    {
+     "n": "563",
+     "t": "दिहाड़ी, महीना, ठेका — तीन तरह की कमाई",
+     "u": "/courses/hi/welding/wld-563-dihadi-mahina-theka-tina-taraha-ki-kamai.html"
+    },
+    {
+     "n": "564",
+     "t": "मज़दूरी के भाव — अपने इलाक़े की जानकारी",
+     "u": "/courses/hi/welding/wld-564-majduri-ke-bhava-apane-ilake-ki-janakari.html"
+    },
+    {
+     "n": "565",
+     "t": "काम पर अपनी सुरक्षा के हक़",
+     "u": "/courses/hi/welding/wld-565-kama-para-apani-suraksha-ke-hak.html"
+    },
+    {
+     "n": "566",
+     "t": "अनुभव-पत्र और सिफ़ारिश",
+     "u": "/courses/hi/welding/wld-566-anubhava-patra-aura-sipharisha.html"
+    },
+    {
+     "n": "567",
+     "t": "दरवाज़ा-3: बड़ी कंपनी/कारख़ाना",
+     "u": "/courses/hi/welding/wld-567-daravaja-3-badi-knpani-karakhana.html"
+    },
+    {
+     "n": "568",
+     "t": "कंपनी क्या माँगती है — काग़ज़, हुनर, अनुशासन",
+     "u": "/courses/hi/welding/wld-568-knpani-kya-mangati-hai-kagj-hunara-anushasana.html"
+    },
+    {
+     "n": "569",
+     "t": "ITI/NSQF/प्रमाणपत्र की दुनिया — आगे की पढ़ाई",
+     "u": "/courses/hi/welding/wld-569-iti-nsqf-pramanapatra-ki-duniya-age-ki-padhai.html"
+    },
+    {
+     "n": "570",
+     "t": "रिज़्यूमे और पोर्टफ़ोलियो — वेल्डर का",
+     "u": "/courses/hi/welding/wld-570-rijyume-aura-portapholiyo-veldara-ka.html"
+    },
+    {
+     "n": "571",
+     "t": "साक्षात्कार — क्या पूछा जाता है",
+     "u": "/courses/hi/welding/wld-571-sakshatkara-kya-puchha-jata-hai.html"
+    },
+    {
+     "n": "572",
+     "t": "कंपनी का वेल्ड-टेस्ट — 3G/4G/6G कूपन, क्या देखा जाता है",
+     "u": "/courses/hi/welding/wld-572-knpani-ka-velda-testa-3g-4g-6g-kupana-kya-dekha.html"
+    },
+    {
+     "n": "573",
+     "t": "कारख़ाने का जीवन — पाली, नियम, तरक़्क़ी",
+     "u": "/courses/hi/welding/wld-573-karakhane-ka-jivana-pali-niyama-tarakki.html"
+    },
+    {
+     "n": "574",
+     "t": "कारख़ाने की सुरक्षा-संस्कृति — PPE, परमिट, रिपोर्टिंग",
+     "u": "/courses/hi/welding/wld-574-karakhane-ki-suraksha-snskriti-ppe-paramita.html"
+    },
+    {
+     "n": "575",
+     "t": "कारख़ाने में वेल्डर की सीढ़ी — हेल्पर से सुपरवाइज़र",
+     "u": "/courses/hi/welding/wld-575-karakhane-men-veldara-ki-sidhi-helpara-se.html"
+    },
+    {
+     "n": "576",
+     "t": "शिपयार्ड, रिफ़ाइनरी, निर्माण-साइट — तीन अलग दुनिया",
+     "u": "/courses/hi/welding/wld-576-shipayarda-riphainari-nirmana-saita-tina-alaga.html"
+    },
+    {
+     "n": "577",
+     "t": "दरवाज़ा-4: विदेश में काम",
+     "u": "/courses/hi/welding/wld-577-daravaja-4-videsha-men-kama.html"
+    },
+    {
+     "n": "578",
+     "t": "विदेश का वेल्डर-बाज़ार कैसे जाँचें — माँग बदलती है",
+     "u": "/courses/hi/welding/wld-578-videsha-ka-veldara-bajara-kaise-janchen-manga.html"
+    },
+    {
+     "n": "579",
+     "t": "खाड़ी, यूरोप, पूर्वी-एशिया — रास्ते अलग, शर्तें अलग",
+     "u": "/courses/hi/welding/wld-579-khadi-yuropa-purvi-eshiya-raste-alaga-sharten-alaga.html"
+    },
+    {
+     "n": "580",
+     "t": "विदेश के लिए योग्यता — 6G, ISO 9606, ट्रेड-टेस्ट",
+     "u": "/courses/hi/welding/wld-580-videsha-ke-lie-yogyata-6g-iso-9606-treda-testa.html"
+    },
+    {
+     "n": "581",
+     "t": "एजेंट की पहचान — असली-नक़ली की कसौटी",
+     "u": "/courses/hi/welding/wld-581-ejenta-ki-pahachana-asali-nakli-ki-kasauti.html"
+    },
+    {
+     "n": "582",
+     "t": "विदेश के काग़ज़ — पासपोर्ट, eMigrate, वीज़ा",
+     "u": "/courses/hi/welding/wld-582-videsha-ke-kagj-pasaporta-emigrate-vija.html"
+    },
+    {
+     "n": "583",
+     "t": "अनुबंध (contract) पढ़ना — वेतन, रहना, छुट्टी, वापसी",
+     "u": "/courses/hi/welding/wld-583-anubndha-contract-padhna-vetana-rahana-chhutti.html"
+    },
+    {
+     "n": "584",
+     "t": "विदेश की कमाई — भेजना, बचाना",
+     "u": "/courses/hi/welding/wld-584-videsha-ki-kamai-bhejana-bachana.html"
+    },
+    {
+     "n": "585",
+     "t": "विदेश में हक़ और मदद — दूतावास, हेल्पलाइन",
+     "u": "/courses/hi/welding/wld-585-videsha-men-hak-aura-madada-dutavasa-helpalaina.html"
+    },
+    {
+     "n": "586",
+     "t": "विदेश से लौटकर — अनुभव को दुकान/कंपनी में बदलना",
+     "u": "/courses/hi/welding/wld-586-videsha-se-lautakara-anubhava-ko-dukana-knpani-men.html"
+    },
+    {
+     "n": "587",
+     "t": "दरवाज़ा-5: सरकारी रास्ता",
+     "u": "/courses/hi/welding/wld-587-daravaja-5-sarakari-rasta.html"
+    },
+    {
+     "n": "588",
+     "t": "रेलवे-सेना-ISRO-कारख़ानों में वेल्डर — कौन-सी भर्ती",
+     "u": "/courses/hi/welding/wld-588-relave-sena-isro-karakhanon-men-veldara-kauna-si.html"
+    },
+    {
+     "n": "589",
+     "t": "सरकारी परीक्षा की तैयारी — कहाँ से शुरू",
+     "u": "/courses/hi/welding/wld-589-sarakari-pariksha-ki-taiyari-kahan-se-shuru.html"
+    },
+    {
+     "n": "590",
+     "t": "सरकारी ट्रेड-टेस्ट — क्या होता है",
+     "u": "/courses/hi/welding/wld-590-sarakari-treda-testa-kya-hota-hai.html"
+    },
+    {
+     "n": "591",
+     "t": "सरकारी योजनाएँ — औज़ार से क़र्ज़ तक",
+     "u": "/courses/hi/welding/wld-591-sarakari-yojanaen-aujara-se-krj-taka.html"
+    },
+    {
+     "n": "592",
+     "t": "क़र्ज़ का सही रास्ता — बैंक-योजना तक पुल (ACS पुल-मात्र)",
+     "u": "/courses/hi/welding/wld-592-krj-ka-sahi-rasta-bainka-yojana-taka-pula-acs-pula.html"
+    },
+    {
+     "n": "593",
+     "t": "प्रशिक्षु से मालिक तक — r1-r6 की कहानी",
+     "u": "/courses/hi/welding/wld-593-prashikshu-se-malika-taka-r1-r6-ki-kahani.html"
+    },
+    {
+     "n": "594",
+     "t": "कारीगर से उस्ताद — सिखाकर कमाना",
+     "u": "/courses/hi/welding/wld-594-karigara-se-ustada-sikhakara-kamana.html"
+    },
+    {
+     "n": "595",
+     "t": "औरतें और वेल्डिंग — PPE-नाप, कार्यस्थल, बराबर मानक, सुरक्षित-सम्मानित जगह",
+     "u": "/courses/hi/welding/wld-595-auraten-aura-veldinga-ppe-napa-karyasthala-barabara.html"
+    },
+    {
+     "n": "596",
+     "t": "वेल्डर-समुदाय — संघ, मेले, प्रतियोगिताएँ (WorldSkills)",
+     "u": "/courses/hi/welding/wld-596-veldara-samudaya-sngha-mele-pratiyogitaen.html"
+    },
+    {
+     "n": "597",
+     "t": "इज़्ज़त की कमाई — कारीगर का समाज में क़द",
+     "u": "/courses/hi/welding/wld-597-ijjta-ki-kamai-karigara-ka-samaja-men-kda.html"
+    },
+    {
+     "n": "598",
+     "t": "पहली कमाई का सबूत — उद्यम-उपलब्धि (Enterprise Achievement) का रिकॉर्ड; ACS दोहरा-ताला मोड-अ की कड़ी",
+     "u": "/courses/hi/welding/wld-598-pahali-kamai-ka-sabuta-udyama-upalabdhi-enterprise.html"
+    },
+    {
+     "n": "599",
+     "t": "कमाई-पटरी का कौशल-कार्ड",
+     "u": "/courses/hi/welding/wld-599-kamai-patari-ka-kaushala-karda.html"
+    },
+    {
+     "n": "600",
+     "t": "कमाई-पटरी की गाँठ",
+     "u": "/courses/hi/welding/wld-600-kamai-patari-ki-gantha.html"
+    },
+    {
+     "n": "601",
+     "t": "कैपस्टोन: नक़्शा → नमूना-WPS → फ़िट-अप → वेल्ड → VT → रिपोर्ट — एक कूपन-जॉब सिरे से सिरे तक",
+     "u": "/courses/hi/welding/wld-601-kaipastona-naksha-namuna-wps-phita-apa-velda-vt.html"
+    },
+    {
+     "n": "602",
+     "t": "प्रोजेक्ट-1 (स्टूल/टेबल): नक़्शा और सामान",
+     "u": "/courses/hi/welding/wld-602-projekta-1-stula-tebala-naksha-aura-samana.html"
+    },
+    {
+     "n": "603",
+     "t": "प्रोजेक्ट-1: कटाई-फ़िट-अप-वेल्ड",
+     "u": "/courses/hi/welding/wld-603-projekta-1-katai-phita-apa-velda.html"
+    },
+    {
+     "n": "604",
+     "t": "प्रोजेक्ट-1: फिनिश, जाँच, दाम",
+     "u": "/courses/hi/welding/wld-604-projekta-1-phinisha-jancha-dama.html"
+    },
+    {
+     "n": "605",
+     "t": "प्रोजेक्ट-2 (खिड़की-ग्रिल): नक़्शा और सामान",
+     "u": "/courses/hi/welding/wld-605-projekta-2-khidki-grila-naksha-aura-samana.html"
+    },
+    {
+     "n": "606",
+     "t": "प्रोजेक्ट-2: निर्माण",
+     "u": "/courses/hi/welding/wld-606-projekta-2-nirmana.html"
+    },
+    {
+     "n": "607",
+     "t": "प्रोजेक्ट-2: फिनिश, जाँच, दाम",
+     "u": "/courses/hi/welding/wld-607-projekta-2-phinisha-jancha-dama.html"
+    },
+    {
+     "n": "608",
+     "t": "प्रोजेक्ट-3 (गेट): नक़्शा, कब्ज़े, वज़न",
+     "u": "/courses/hi/welding/wld-608-projekta-3-geta-naksha-kabje-vajna.html"
+    },
+    {
+     "n": "609",
+     "t": "प्रोजेक्ट-3: निर्माण (दो दिन)",
+     "u": "/courses/hi/welding/wld-609-projekta-3-nirmana-do-dina.html"
+    },
+    {
+     "n": "610",
+     "t": "प्रोजेक्ट-3: फिटिंग, फिनिश, जाँच, दाम",
+     "u": "/courses/hi/welding/wld-610-projekta-3-phitinga-phinisha-jancha-dama.html"
+    },
+    {
+     "n": "611",
+     "t": "प्रोजेक्ट-4 (छोटा शेड-ढाँचा): नक़्शा, ट्रस, सामान",
+     "u": "/courses/hi/welding/wld-611-projekta-4-chhota-sheda-dhancha-naksha-trasa-samana.html"
+    },
+    {
+     "n": "612",
+     "t": "प्रोजेक्ट-4: निर्माण",
+     "u": "/courses/hi/welding/wld-612-projekta-4-nirmana.html"
+    },
+    {
+     "n": "613",
+     "t": "प्रोजेक्ट-4: खड़ा करना, जाँच, दाम",
+     "u": "/courses/hi/welding/wld-613-projekta-4-khada-karana-jancha-dama.html"
+    },
+    {
+     "n": "614",
+     "t": "प्रोजेक्ट-5 (असली ग्राहक-ऑर्डर): बात, बोली-भाव, एग्रीमेंट",
+     "u": "/courses/hi/welding/wld-614-projekta-5-asali-grahaka-rdara-bata-boli-bhava.html"
+    },
+    {
+     "n": "615",
+     "t": "प्रोजेक्ट-5: निर्माण और सौंपना",
+     "u": "/courses/hi/welding/wld-615-projekta-5-nirmana-aura-saunpana.html"
+    },
+    {
+     "n": "616",
+     "t": "प्रोजेक्ट-5: भुगतान, रसीद, समीक्षा — पहली कमाई",
+     "u": "/courses/hi/welding/wld-616-projekta-5-bhugatana-rasida-samiksha-pahali-kamai.html"
+    },
+    {
+     "n": "617",
+     "t": "प्रोजेक्ट-रूब्रिक से आत्म-मूल्यांकन + पाँचों प्रोजेक्ट की फ़ोटो-कहानी (पोर्टफ़ोलियो)",
+     "u": "/courses/hi/welding/wld-617-projekta-rubrika-se-atma-mulyankana-panchon.html"
+    },
+    {
+     "n": "618",
+     "t": "महा-दोहराव-1: सुरक्षा + यंत्र + धातु",
+     "u": "/courses/hi/welding/wld-618-maha-doharava-1-suraksha-yntra-dhatu.html"
+    },
+    {
+     "n": "619",
+     "t": "महा-दोहराव-2: SMAW + वेल्डिंग-भाषा + गैस",
+     "u": "/courses/hi/welding/wld-619-maha-doharava-2-smaw-veldinga-bhasha-gaisa.html"
+    },
+    {
+     "n": "620",
+     "t": "महा-दोहराव-3: GMAW/FCAW + TIG + अन्य प्रक्रियाएँ",
+     "u": "/courses/hi/welding/wld-620-maha-doharava-3-gmaw-fcaw-tig-anya-prakriyaen.html"
+    },
+    {
+     "n": "621",
+     "t": "महा-दोहराव-4: धातुविज्ञान + पाइप + कारीगरी",
+     "u": "/courses/hi/welding/wld-621-maha-doharava-4-dhatuvijnana-paipa-karigari.html"
+    },
+    {
+     "n": "622",
+     "t": "महा-दोहराव-5: दोष + जाँच + मानक + मरम्मत",
+     "u": "/courses/hi/welding/wld-622-maha-doharava-5-dosha-jancha-manaka-marammata.html"
+    },
+    {
+     "n": "623",
+     "t": "महा-दोहराव-6: आधुनिक वेल्डिंग + कमाई-पटरी",
+     "u": "/courses/hi/welding/wld-623-maha-doharava-6-adhunika-veldinga-kamai-patari.html"
+    },
+    {
+     "n": "624",
+     "t": "प्रवेश-टेस्ट की तैयारी — कैसा होगा, कैसे बैठें",
+     "u": "/courses/hi/welding/wld-624-pravesha-testa-ki-taiyari-kaisa-hoga-kaise-baithen.html"
+    },
+    {
+     "n": "625",
+     "t": "वर्कशॉप में क्या होगा — आगे की झलक",
+     "u": "/courses/hi/welding/wld-625-varkasha-pa-men-kya-hoga-age-ki-jhalaka.html"
+    },
+    {
+     "n": "626",
+     "t": "वर्कशॉप के बाद — परीक्षा की राह (दोहरा-ताला प्रमाणपत्र)",
+     "u": "/courses/hi/welding/wld-626-varkasha-pa-ke-bada-pariksha-ki-raha-dohara-tala.html"
+    },
+    {
+     "n": "627",
+     "t": "अपनी सीढ़ी चुनना — पाँच दरवाज़ों में से",
+     "u": "/courses/hi/welding/wld-627-apani-sidhi-chunana-pancha-daravajon-men-se.html"
+    },
+    {
+     "n": "628",
+     "t": "आगे की पढ़ाई — IWI/CSWIP/NDT-लेवल की दिशा",
+     "u": "/courses/hi/welding/wld-628-age-ki-padhai-iwi-cswip-ndt-levala-ki-disha.html"
+    },
+    {
+     "n": "629",
+     "t": "ACS-परिवार से जुड़े रहना — आगे की मदद",
+     "u": "/courses/hi/welding/wld-629-acs-parivara-se-jude-rahana-age-ki-madada.html"
+    },
+    {
+     "n": "630",
+     "t": "विदाई-पाठ: खगड़िया से विश्व तक — अपना लूर पहचानो",
+     "u": "/courses/hi/welding/wld-630-vidai-patha-khagadiya-se-vishva-taka-apana-lura.html"
+    }
+   ]
+  }
+ ]
+}

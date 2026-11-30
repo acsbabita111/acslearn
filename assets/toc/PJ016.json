@@ -1,0 +1,2611 @@
+{
+ "course_id": "PJ016",
+ "made_by": "build_course_toc.js v1.2",
+ "title": "डीसीए — डिप्लोमा इन कंप्यूटर एप्लिकेशन (DCA)",
+ "intro": "/courses/hi/digital/dca/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 498,
+ "chapters": [
+  {
+   "name": "खंड-1: कंप्यूटर की दुनिया में प्रवेश",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "कंप्यूटर क्या है — गाँव के काम की मशीन",
+     "u": "/courses/hi/digital/dca/dca-001-kanpyutar-kya-hai-ganv-ke-kam-ki-mashin.html"
+    },
+    {
+     "n": "2",
+     "t": "कंप्यूटर हमारी ज़िंदगी में कहाँ-कहाँ है",
+     "u": "/courses/hi/digital/dca/dca-002-kanpyutar-hamari-jaindagi-men-kahan-kahan-hai.html"
+    },
+    {
+     "n": "3",
+     "t": "मोबाइल बनाम कंप्यूटर — कौन किस काम का",
+     "u": "/courses/hi/digital/dca/dca-003-mobail-banam-kanpyutar-kaun-kis-kam-ka.html"
+    },
+    {
+     "n": "4",
+     "t": "कंप्यूटर से कमाई के दस रास्ते — कोर्स का नक़्शा",
+     "u": "/courses/hi/digital/dca/dca-004-kanpyutar-se-kamaee-ke-das-raste-kors-ka-nakasha.html"
+    },
+    {
+     "n": "5",
+     "t": "कंप्यूटर के प्रकार — डेस्कटॉप, लैपटॉप, टैबलेट",
+     "u": "/courses/hi/digital/dca/dca-005-kanpyutar-ke-prakar-deskat-p-laipat-p-taibalet.html"
+    },
+    {
+     "n": "6",
+     "t": "पुराना/सेकंड-हैंड कंप्यूटर — समझदारी से ख़रीदना",
+     "u": "/courses/hi/digital/dca/dca-006-purana-sekand-haind-kanpyutar-samajhadari-se-khaarid.html"
+    },
+    {
+     "n": "7",
+     "t": "नया कंप्यूटर ख़रीदते समय क्या देखें",
+     "u": "/courses/hi/digital/dca/dca-007-naya-kanpyutar-khaaridate-samay-kya-dekhen.html"
+    },
+    {
+     "n": "8",
+     "t": "कम बजट में पूरा सेटअप — असली हिसाब",
+     "u": "/courses/hi/digital/dca/dca-008-kam-bajat-men-pura-setaap-asali-hisab.html"
+    },
+    {
+     "n": "9",
+     "t": "बिजली की समस्या और UPS/इन्वर्टर की समझ",
+     "u": "/courses/hi/digital/dca/dca-009-bijali-ki-samasya-aur-ups-invartar-ki-samajh.html"
+    },
+    {
+     "n": "10",
+     "t": "कंप्यूटर रखने की सही जगह — धूल, नमी, गर्मी से बचाव",
+     "u": "/courses/hi/digital/dca/dca-010-kanpyutar-rakhane-ki-sahi-jagah-dhul-nami-garmi-se-b.html"
+    },
+    {
+     "n": "11",
+     "t": "कंप्यूटर जोड़ना — तार-दर-तार पहला सेटअप",
+     "u": "/courses/hi/digital/dca/dca-011-kanpyutar-jodaana-tar-dar-tar-pahala-setaap.html"
+    },
+    {
+     "n": "12",
+     "t": "पहली बार चालू करना — डर हटाओ, दोस्ती करो",
+     "u": "/courses/hi/digital/dca/dca-012-pahali-bar-chalu-karana-dar-hatao-dosti-karo.html"
+    },
+    {
+     "n": "13",
+     "t": "सही तरीक़े से बंद करना और क्यों",
+     "u": "/courses/hi/digital/dca/dca-013-sahi-tarikae-se-band-karana-aur-kyon.html"
+    },
+    {
+     "n": "14",
+     "t": "माउस की पूरी पकड़ — क्लिक, डबल-क्लिक, ड्रैग",
+     "u": "/courses/hi/digital/dca/dca-014-maus-ki-puri-pakada-klik-dabal-klik-draig.html"
+    },
+    {
+     "n": "15",
+     "t": "कीबोर्ड से पहली पहचान — कुंजियों का नक़्शा",
+     "u": "/courses/hi/digital/dca/dca-015-kibord-se-pahali-pahachan-kunjiyon-ka-nakasha.html"
+    },
+    {
+     "n": "16",
+     "t": "स्क्रीन की भाषा — आइकन, विंडो, बटन",
+     "u": "/courses/hi/digital/dca/dca-016-skrin-ki-bhasha-aaikan-vindo-batan.html"
+    },
+    {
+     "n": "17",
+     "t": "कंप्यूटर की देखभाल — रोज़, हफ़्ता, महीना",
+     "u": "/courses/hi/digital/dca/dca-017-kanpyutar-ki-dekhabhal-roja-haphata-mahina.html"
+    },
+    {
+     "n": "18",
+     "t": "कंप्यूटर ख़राब लगे तो पहले ये पाँच जाँच",
+     "u": "/courses/hi/digital/dca/dca-018-kanpyutar-khaarab-lage-to-pahale-ye-panch-janch.html"
+    },
+    {
+     "n": "19",
+     "t": "दुनिया में कंप्यूटर का सफ़र — छोटा इतिहास, बड़ी सीख",
+     "u": "/courses/hi/digital/dca/dca-019-duniya-men-kanpyutar-ka-saphaar-chhota-itihas-badai.html"
+    },
+    {
+     "n": "20",
+     "t": "आज का ट्रेंड — AI-युग में कंप्यूटर-ज्ञान क्यों दुगना क़ीमती",
+     "u": "/courses/hi/digital/dca/dca-020-aaj-ka-trend-ai-yug-men-kanpyutar-jnan-kyon-dugana-k.html"
+    },
+    {
+     "n": "21",
+     "t": "Global South में कंप्यूटर — हमारे जैसे देशों की असली तस्वीर",
+     "u": "/courses/hi/digital/dca/dca-021-global-south-men-kanpyutar-hamare-jaise-deshon-ki-as.html"
+    },
+    {
+     "n": "22",
+     "t": "कंप्यूटर-सेंटर/साइबर-कैफ़े — पहली कमाई की झलक",
+     "u": "/courses/hi/digital/dca/dca-022-kanpyutar-sentar-saibar-kaiphae-pahali-kamaee-ki-jha.html"
+    },
+    {
+     "n": "23",
+     "t": "सीखने का तरीक़ा — रोज़ 1 घंटा, अभ्यास-खाता, सबूत-खाता",
+     "u": "/courses/hi/digital/dca/dca-023-sikhane-ka-tarikaa-roja-1-ghanta-abhyas-khata-sabut.html"
+    },
+    {
+     "n": "24",
+     "t": "अपना सीखने-का-कोना बनाना (आज का बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-024-apana-sikhane-ka-kona-banana-aaj-ka-badaa-kam.html"
+    },
+    {
+     "n": "25",
+     "t": "खंड-1 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-025-khand-1-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: मशीन को जानो — हार्डवेयर",
+   "lessons": [
+    {
+     "n": "26",
+     "t": "कंप्यूटर के अंग — शरीर की तरह समझो",
+     "u": "/courses/hi/digital/dca/dca-026-kanpyutar-ke-ang-sharir-ki-tarah-samajho.html"
+    },
+    {
+     "n": "27",
+     "t": "CPU — कंप्यूटर का दिमाग़",
+     "u": "/courses/hi/digital/dca/dca-027-cpu-kanpyutar-ka-dimaga.html"
+    },
+    {
+     "n": "28",
+     "t": "RAM — काम करने की मेज़",
+     "u": "/courses/hi/digital/dca/dca-028-ram-kam-karane-ki-meja.html"
+    },
+    {
+     "n": "29",
+     "t": "हार्ड-डिस्क व SSD — सामान रखने की अलमारी",
+     "u": "/courses/hi/digital/dca/dca-029-hard-disk-v-ssd-saman-rakhane-ki-alamari.html"
+    },
+    {
+     "n": "30",
+     "t": "मदरबोर्ड — सबको जोड़ने वाला आधार",
+     "u": "/courses/hi/digital/dca/dca-030-madarabord-sabako-jodaane-vala-aadhar.html"
+    },
+    {
+     "n": "31",
+     "t": "मॉनिटर/स्क्रीन — प्रकार और देखभाल",
+     "u": "/courses/hi/digital/dca/dca-031-m-nitar-skrin-prakar-aur-dekhabhal.html"
+    },
+    {
+     "n": "32",
+     "t": "कीबोर्ड-माउस के प्रकार और चुनाव",
+     "u": "/courses/hi/digital/dca/dca-032-kibord-maus-ke-prakar-aur-chunav.html"
+    },
+    {
+     "n": "33",
+     "t": "SMPS व बिजली-आपूर्ति की समझ",
+     "u": "/courses/hi/digital/dca/dca-033-smps-v-bijali-aapurti-ki-samajh.html"
+    },
+    {
+     "n": "34",
+     "t": "USB, पोर्ट व तारों की पहचान",
+     "u": "/courses/hi/digital/dca/dca-034-usb-port-v-taron-ki-pahachan.html"
+    },
+    {
+     "n": "35",
+     "t": "पेन-ड्राइव व मेमोरी-कार्ड का सही उपयोग",
+     "u": "/courses/hi/digital/dca/dca-035-pen-draiv-v-memori-kard-ka-sahi-upayog.html"
+    },
+    {
+     "n": "36",
+     "t": "प्रिंटर के प्रकार — इंकजेट, लेज़र, डॉट-मैट्रिक्स",
+     "u": "/courses/hi/digital/dca/dca-036-printar-ke-prakar-inkajet-lejaar-d-t-maitriks.html"
+    },
+    {
+     "n": "37",
+     "t": "स्कैनर व वेबकैम की पहचान",
+     "u": "/courses/hi/digital/dca/dca-037-skainar-v-vebakaim-ki-pahachan.html"
+    },
+    {
+     "n": "38",
+     "t": "स्पीकर, माइक व हेडफ़ोन",
+     "u": "/courses/hi/digital/dca/dca-038-spikar-maik-v-hedaphaon.html"
+    },
+    {
+     "n": "39",
+     "t": "लैपटॉप के ख़ास अंग — बैटरी, चार्जर, टचपैड",
+     "u": "/courses/hi/digital/dca/dca-039-laipat-p-ke-khaas-ang-baitari-charjar-tachapaid.html"
+    },
+    {
+     "n": "40",
+     "t": "मोबाइल के भीतर भी कंप्यूटर — साझा अंग",
+     "u": "/courses/hi/digital/dca/dca-040-mobail-ke-bhitar-bhi-kanpyutar-sajha-ang.html"
+    },
+    {
+     "n": "41",
+     "t": "कौन-सा अंग कमज़ोर हो तो क्या लक्षण दिखता है",
+     "u": "/courses/hi/digital/dca/dca-041-kaun-sa-ang-kamajaor-ho-to-kya-lakshan-dikhata-hai.html"
+    },
+    {
+     "n": "42",
+     "t": "RAM/स्टोरेज बढ़वाना — कब ज़रूरी, कब फ़िज़ूल",
+     "u": "/courses/hi/digital/dca/dca-042-ram-storej-badhaavana-kab-jaaruri-kab-phaijaul.html"
+    },
+    {
+     "n": "43",
+     "t": "धूल-सफ़ाई — भीतर-बाहर, सुरक्षित तरीक़े से",
+     "u": "/courses/hi/digital/dca/dca-043-dhul-saphaaee-bhitar-bahar-surakshit-tarikae-se.html"
+    },
+    {
+     "n": "44",
+     "t": "हार्डवेयर की छोटी मरम्मत — क्या ख़ुद, क्या मिस्त्री से",
+     "u": "/courses/hi/digital/dca/dca-044-hardaveyar-ki-chhoti-marammat-kya-khaud-kya-mistri-s.html"
+    },
+    {
+     "n": "45",
+     "t": "सेकंड-हैंड पुर्ज़े परखना — बाज़ार की समझ",
+     "u": "/courses/hi/digital/dca/dca-045-sekand-haind-purjae-parakhana-bajaar-ki-samajh.html"
+    },
+    {
+     "n": "46",
+     "t": "e-कचरा (e-Waste) — पुराने कंप्यूटर का सही ठिकाना",
+     "u": "/courses/hi/digital/dca/dca-046-e-kachara-e-waste-purane-kanpyutar-ka-sahi-thikana.html"
+    },
+    {
+     "n": "47",
+     "t": "बिजली-बचत वाला कंप्यूटर-उपयोग",
+     "u": "/courses/hi/digital/dca/dca-047-bijali-bachat-vala-kanpyutar-upayog.html"
+    },
+    {
+     "n": "48",
+     "t": "हार्डवेयर-ज्ञान से कमाई — सलाह व छोटी सेवा",
+     "u": "/courses/hi/digital/dca/dca-048-hardaveyar-jnan-se-kamaee-salah-v-chhoti-seva.html"
+    },
+    {
+     "n": "49",
+     "t": "अपने कंप्यूटर का पूरा हार्डवेयर-पत्रक बनाना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-049-apane-kanpyutar-ka-pura-hardaveyar-patrak-banana-bad.html"
+    },
+    {
+     "n": "50",
+     "t": "खंड-2 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-050-khand-2-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: ऑपरेटिंग सिस्टम व फ़ाइल-काम",
+   "lessons": [
+    {
+     "n": "51",
+     "t": "ऑपरेटिंग सिस्टम (Operating System) क्या है — मशीन का प्रबंधक",
+     "u": "/courses/hi/digital/dca/dca-051-pareting-sistam-operating-system-kya-hai-mashin-ka-p.html"
+    },
+    {
+     "n": "52",
+     "t": "Windows से पहचान — डेस्कटॉप, टास्कबार, स्टार्ट",
+     "u": "/courses/hi/digital/dca/dca-052-windows-se-pahachan-deskat-p-taskabar-start.html"
+    },
+    {
+     "n": "53",
+     "t": "विंडो का खेल — खोलना, छोटा-बड़ा, बंद",
+     "u": "/courses/hi/digital/dca/dca-053-vindo-ka-khel-kholana-chhota-badaa-band.html"
+    },
+    {
+     "n": "54",
+     "t": "फ़ाइल और फ़ोल्डर — काग़ज़ और फ़ाइल-कवर की तरह",
+     "u": "/courses/hi/digital/dca/dca-054-phaail-aur-phaoldar-kagaaja-aur-phaail-kavar-ki-tara.html"
+    },
+    {
+     "n": "55",
+     "t": "नया फ़ोल्डर बनाना व नाम रखने की समझदारी",
+     "u": "/courses/hi/digital/dca/dca-055-naya-phaoldar-banana-v-nam-rakhane-ki-samajhadari.html"
+    },
+    {
+     "n": "56",
+     "t": "कॉपी-पेस्ट व कट-पेस्ट — रोज़ का हुनर",
+     "u": "/courses/hi/digital/dca/dca-056-k-pi-pest-v-kat-pest-roja-ka-hunar.html"
+    },
+    {
+     "n": "57",
+     "t": "डिलीट व रीसाइकल बिन — मिटाना और लौटाना",
+     "u": "/courses/hi/digital/dca/dca-057-dilit-v-risaikal-bin-mitana-aur-lautana.html"
+    },
+    {
+     "n": "58",
+     "t": "खोई फ़ाइल ढूँढना — Search की ताक़त",
+     "u": "/courses/hi/digital/dca/dca-058-khoee-phaail-dhundhana-search-ki-takaat.html"
+    },
+    {
+     "n": "59",
+     "t": "फ़ाइल के प्रकार — नाम की पूँछ (Extension) पढ़ना",
+     "u": "/courses/hi/digital/dca/dca-059-phaail-ke-prakar-nam-ki-punchh-extension-padhaana.html"
+    },
+    {
+     "n": "60",
+     "t": "पेन-ड्राइव में लेना-देना — सुरक्षित तरीक़ा",
+     "u": "/courses/hi/digital/dca/dca-060-pen-draiv-men-lena-dena-surakshit-tarikaa.html"
+    },
+    {
+     "n": "61",
+     "t": "फ़ाइलों का घर-नक़्शा — अपना Filing-System बनाना",
+     "u": "/courses/hi/digital/dca/dca-061-phaailon-ka-ghar-nakasha-apana-filing-system-banana.html"
+    },
+    {
+     "n": "62",
+     "t": "Shortcut कुंजियाँ — काम दुगना तेज़",
+     "u": "/courses/hi/digital/dca/dca-062-shortcut-kunjiyan-kam-dugana-teja.html"
+    },
+    {
+     "n": "63",
+     "t": "सेटिंग्स की सैर — भाषा, समय, आवाज़",
+     "u": "/courses/hi/digital/dca/dca-063-setings-ki-sair-bhasha-samay-aavaja.html"
+    },
+    {
+     "n": "64",
+     "t": "वॉलपेपर, यूज़र-खाता व पासवर्ड",
+     "u": "/courses/hi/digital/dca/dca-064-v-lapepar-yujaar-khata-v-pasavard.html"
+    },
+    {
+     "n": "65",
+     "t": "सॉफ़्टवेयर install करना — सही स्रोत से ही",
+     "u": "/courses/hi/digital/dca/dca-065-s-phataveyar-install-karana-sahi-srot-se-hi.html"
+    },
+    {
+     "n": "66",
+     "t": "सॉफ़्टवेयर हटाना (Uninstall) — सफ़ाई का हुनर",
+     "u": "/courses/hi/digital/dca/dca-066-s-phataveyar-hatana-uninstall-saphaaee-ka-hunar.html"
+    },
+    {
+     "n": "67",
+     "t": "मुफ़्त सॉफ़्टवेयर की दुनिया — LibreOffice व साथी",
+     "u": "/courses/hi/digital/dca/dca-067-muphat-s-phataveyar-ki-duniya-libreoffice-v-sathi.html"
+    },
+    {
+     "n": "68",
+     "t": "Linux की झलक — मुफ़्त ऑपरेटिंग सिस्टम क्यों जानें",
+     "u": "/courses/hi/digital/dca/dca-068-linux-ki-jhalak-muphat-pareting-sistam-kyon-janen.html"
+    },
+    {
+     "n": "69",
+     "t": "कंप्यूटर धीमा हो तो — दस असली इलाज",
+     "u": "/courses/hi/digital/dca/dca-069-kanpyutar-dhima-ho-to-das-asali-ilaj.html"
+    },
+    {
+     "n": "70",
+     "t": "अपडेट (Update) — क्यों, कब, कैसे",
+     "u": "/courses/hi/digital/dca/dca-070-apadet-update-kyon-kab-kaise.html"
+    },
+    {
+     "n": "71",
+     "t": "Backup — अपनी मेहनत का बीमा",
+     "u": "/courses/hi/digital/dca/dca-071-backup-apani-mehanat-ka-bima.html"
+    },
+    {
+     "n": "72",
+     "t": "एक कंप्यूटर, कई लोग — यूज़र-खातों से बँटवारा",
+     "u": "/courses/hi/digital/dca/dca-072-ek-kanpyutar-kaee-log-yujaar-khaton-se-bantavara.html"
+    },
+    {
+     "n": "73",
+     "t": "हिंदी भाषा-सेटिंग — पूरा कंप्यूटर अपनी भाषा में",
+     "u": "/courses/hi/digital/dca/dca-073-hindi-bhasha-seting-pura-kanpyutar-apani-bhasha-men.html"
+    },
+    {
+     "n": "74",
+     "t": "अपना पूरा फ़ाइल-घर बनाकर दिखाना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-074-apana-pura-phaail-ghar-banakar-dikhana-badaa-kam.html"
+    },
+    {
+     "n": "75",
+     "t": "खंड-3 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-075-khand-3-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: टाइपिंग का हुनर — English व हिंदी",
+   "lessons": [
+    {
+     "n": "76",
+     "t": "टाइपिंग — कमाई का पहला सीधा हुनर",
+     "u": "/courses/hi/digital/dca/dca-076-taiping-kamaee-ka-pahala-sidha-hunar.html"
+    },
+    {
+     "n": "77",
+     "t": "सही बैठक व उँगली-नियम — शुरुआत से सही आदत",
+     "u": "/courses/hi/digital/dca/dca-077-sahi-baithak-v-ungali-niyam-shuruaat-se-sahi-aadat.html"
+    },
+    {
+     "n": "78",
+     "t": "होम-रो (Home Row) — उँगलियों का घर",
+     "u": "/courses/hi/digital/dca/dca-078-hom-ro-home-row-ungaliyon-ka-ghar.html"
+    },
+    {
+     "n": "79",
+     "t": "ऊपर की पंक्ति का अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-079-oopar-ki-pankti-ka-abhyas.html"
+    },
+    {
+     "n": "80",
+     "t": "नीचे की पंक्ति का अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-080-niche-ki-pankti-ka-abhyas.html"
+    },
+    {
+     "n": "81",
+     "t": "अंक-पंक्ति व चिह्न",
+     "u": "/courses/hi/digital/dca/dca-081-ank-pankti-v-chihn.html"
+    },
+    {
+     "n": "82",
+     "t": "Shift, Caps व बड़े अक्षर",
+     "u": "/courses/hi/digital/dca/dca-082-shift-caps-v-badae-akshar.html"
+    },
+    {
+     "n": "83",
+     "t": "बिना देखे टाइपिंग — पहला पड़ाव",
+     "u": "/courses/hi/digital/dca/dca-083-bina-dekhe-taiping-pahala-padaav.html"
+    },
+    {
+     "n": "84",
+     "t": "गति नापना — WPM और शुद्धता की जोड़ी",
+     "u": "/courses/hi/digital/dca/dca-084-gati-napana-wpm-aur-shuddhata-ki-jodai.html"
+    },
+    {
+     "n": "85",
+     "t": "रोज़ का 20-मिनट अभ्यास-नक़्शा",
+     "u": "/courses/hi/digital/dca/dca-085-roja-ka-20-minat-abhyas-nakasha.html"
+    },
+    {
+     "n": "86",
+     "t": "English टाइपिंग — 25 WPM की सीढ़ी",
+     "u": "/courses/hi/digital/dca/dca-086-english-taiping-25-wpm-ki-sidhai.html"
+    },
+    {
+     "n": "87",
+     "t": "English टाइपिंग — 30+ WPM की ओर",
+     "u": "/courses/hi/digital/dca/dca-087-english-taiping-30-wpm-ki-or.html"
+    },
+    {
+     "n": "88",
+     "t": "हिंदी टाइपिंग के रास्ते — Inscript, Remington, फ़ोनेटिक",
+     "u": "/courses/hi/digital/dca/dca-088-hindi-taiping-ke-raste-inscript-remington-phaonetik.html"
+    },
+    {
+     "n": "89",
+     "t": "फ़ोनेटिक हिंदी — बोलचाल से देवनागरी",
+     "u": "/courses/hi/digital/dca/dca-089-phaonetik-hindi-bolachal-se-devanagari.html"
+    },
+    {
+     "n": "90",
+     "t": "Inscript का पहला अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-090-inscript-ka-pahala-abhyas.html"
+    },
+    {
+     "n": "91",
+     "t": "हिंदी मात्राओं की टाइपिंग — आधा अक्षर, संयुक्ताक्षर",
+     "u": "/courses/hi/digital/dca/dca-091-hindi-matraon-ki-taiping-aadha-akshar-sanyuktakshar.html"
+    },
+    {
+     "n": "92",
+     "t": "हिंदी टाइपिंग-गति बढ़ाना",
+     "u": "/courses/hi/digital/dca/dca-092-hindi-taiping-gati-badhaana.html"
+    },
+    {
+     "n": "93",
+     "t": "हिंदी-English मिली-जुली टाइपिंग — असली दफ़्तर-काम",
+     "u": "/courses/hi/digital/dca/dca-093-hindi-english-mili-juli-taiping-asali-daphatar-kam.html"
+    },
+    {
+     "n": "94",
+     "t": "आवाज़ से टाइपिंग (Voice Typing) — नया ज़माना, सही उपयोग",
+     "u": "/courses/hi/digital/dca/dca-094-aavaja-se-taiping-voice-typing-naya-jaamana-sahi-upa.html"
+    },
+    {
+     "n": "95",
+     "t": "AI से टाइपिंग-सुधार — ग़लती पकड़वाना",
+     "u": "/courses/hi/digital/dca/dca-095-ai-se-taiping-sudhar-gaalati-pakadaavana.html"
+    },
+    {
+     "n": "96",
+     "t": "सरकारी टाइपिंग-परीक्षा की समझ — कहाँ कितना WPM चाहिए",
+     "u": "/courses/hi/digital/dca/dca-096-sarakari-taiping-pariksha-ki-samajh-kahan-kitana-wpm.html"
+    },
+    {
+     "n": "97",
+     "t": "टाइपिंग-टेस्ट का अभ्यास — परीक्षा जैसा माहौल",
+     "u": "/courses/hi/digital/dca/dca-097-taiping-test-ka-abhyas-pariksha-jaisa-mahaul.html"
+    },
+    {
+     "n": "98",
+     "t": "लंबे टाइपिंग-काम में थकान-बचाव — आँख, कलाई, गर्दन",
+     "u": "/courses/hi/digital/dca/dca-098-lanbe-taiping-kam-men-thakan-bachav-aankh-kalaee-gar.html"
+    },
+    {
+     "n": "99",
+     "t": "टाइपिंग से कमाई — काम कहाँ मिलता है",
+     "u": "/courses/hi/digital/dca/dca-099-taiping-se-kamaee-kam-kahan-milata-hai.html"
+    },
+    {
+     "n": "100",
+     "t": "अपनी टाइपिंग-गति का प्रमाण बनाना",
+     "u": "/courses/hi/digital/dca/dca-100-apani-taiping-gati-ka-praman-banana.html"
+    },
+    {
+     "n": "101",
+     "t": "गति-अभ्यास सप्ताह — दिन 1-2 (English)",
+     "u": "/courses/hi/digital/dca/dca-101-gati-abhyas-saptah-din-1-2-english.html"
+    },
+    {
+     "n": "102",
+     "t": "गति-अभ्यास सप्ताह — दिन 3-4 (हिंदी)",
+     "u": "/courses/hi/digital/dca/dca-102-gati-abhyas-saptah-din-3-4-hindi.html"
+    },
+    {
+     "n": "103",
+     "t": "गति-अभ्यास सप्ताह — दिन 5-6 (मिश्रित)",
+     "u": "/courses/hi/digital/dca/dca-103-gati-abhyas-saptah-din-5-6-mishrit.html"
+    },
+    {
+     "n": "104",
+     "t": "अंतिम गति-नाप व सबूत-दर्ज (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-104-antim-gati-nap-v-sabut-darj-badaa-kam.html"
+    },
+    {
+     "n": "105",
+     "t": "खंड-4 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-105-khand-4-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-5: इंटरनेट की दुनिया",
+   "lessons": [
+    {
+     "n": "106",
+     "t": "इंटरनेट क्या है — दुनिया से जुड़ा तार",
+     "u": "/courses/hi/digital/dca/dca-106-intaranet-kya-hai-duniya-se-judaa-tar.html"
+    },
+    {
+     "n": "107",
+     "t": "कंप्यूटर को इंटरनेट से जोड़ना — WiFi, हॉटस्पॉट, डोंगल",
+     "u": "/courses/hi/digital/dca/dca-107-kanpyutar-ko-intaranet-se-jodaana-wifi-h-tasp-t-dong.html"
+    },
+    {
+     "n": "108",
+     "t": "ब्राउज़र (Browser) — इंटरनेट की खिड़की",
+     "u": "/courses/hi/digital/dca/dca-108-braujaar-browser-intaranet-ki-khidaaki.html"
+    },
+    {
+     "n": "109",
+     "t": "वेबसाइट का पता (URL) पढ़ना — असली-नक़ली की पहली पहचान",
+     "u": "/courses/hi/digital/dca/dca-109-vebasait-ka-pata-url-padhaana-asali-nakaali-ki-pahal.html"
+    },
+    {
+     "n": "110",
+     "t": "खोज (Search) का हुनर — सही शब्दों से सही जवाब",
+     "u": "/courses/hi/digital/dca/dca-110-khoj-search-ka-hunar-sahi-shabdon-se-sahi-javab.html"
+    },
+    {
+     "n": "111",
+     "t": "खोज-नतीजों को परखना — विज्ञापन बनाम असली",
+     "u": "/courses/hi/digital/dca/dca-111-khoj-natijon-ko-parakhana-vijnapan-banam-asali.html"
+    },
+    {
+     "n": "112",
+     "t": "हिंदी में इंटरनेट — अपनी भाषा में पूरी दुनिया",
+     "u": "/courses/hi/digital/dca/dca-112-hindi-men-intaranet-apani-bhasha-men-puri-duniya.html"
+    },
+    {
+     "n": "113",
+     "t": "डाउनलोड — सुरक्षित तरीक़ा और सही ठिकाना",
+     "u": "/courses/hi/digital/dca/dca-113-daunalod-surakshit-tarikaa-aur-sahi-thikana.html"
+    },
+    {
+     "n": "114",
+     "t": "ईमेल-खाता बनाना — अपना डिजिटल पता",
+     "u": "/courses/hi/digital/dca/dca-114-eemel-khata-banana-apana-dijital-pata.html"
+    },
+    {
+     "n": "115",
+     "t": "ईमेल लिखना — विषय, अभिवादन, साफ़ बात",
+     "u": "/courses/hi/digital/dca/dca-115-eemel-likhana-vishay-abhivadan-sapha-bat.html"
+    },
+    {
+     "n": "116",
+     "t": "ईमेल में फ़ाइल जोड़ना (Attachment)",
+     "u": "/courses/hi/digital/dca/dca-116-eemel-men-phaail-jodaana-attachment.html"
+    },
+    {
+     "n": "117",
+     "t": "ईमेल-डिब्बे की सफ़ाई — Inbox, Spam, Folder",
+     "u": "/courses/hi/digital/dca/dca-117-eemel-dibbe-ki-saphaaee-inbox-spam-folder.html"
+    },
+    {
+     "n": "118",
+     "t": "दफ़्तरी ईमेल का शिष्टाचार — नौकरी की भाषा",
+     "u": "/courses/hi/digital/dca/dca-118-daphatari-eemel-ka-shishtachar-naukari-ki-bhasha.html"
+    },
+    {
+     "n": "119",
+     "t": "वीडियो से सीखना — सही चैनल, सही तरीक़ा",
+     "u": "/courses/hi/digital/dca/dca-119-vidiyo-se-sikhana-sahi-chainal-sahi-tarikaa.html"
+    },
+    {
+     "n": "120",
+     "t": "नक़्शा (Maps) — रास्ता, दुकान, दूरी",
+     "u": "/courses/hi/digital/dca/dca-120-nakasha-maps-rasta-dukan-duri.html"
+    },
+    {
+     "n": "121",
+     "t": "ऑनलाइन form भरना — पहला अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-121-nalain-form-bharana-pahala-abhyas.html"
+    },
+    {
+     "n": "122",
+     "t": "Cloud की समझ — फ़ाइल आसमान में कैसे रहती है",
+     "u": "/courses/hi/digital/dca/dca-122-cloud-ki-samajh-phaail-aasaman-men-kaise-rahati-hai.html"
+    },
+    {
+     "n": "123",
+     "t": "Google Drive — फ़ाइल रखना व बाँटना",
+     "u": "/courses/hi/digital/dca/dca-123-google-drive-phaail-rakhana-v-bantana.html"
+    },
+    {
+     "n": "124",
+     "t": "इंटरनेट की भाषा — link, tab, refresh, login",
+     "u": "/courses/hi/digital/dca/dca-124-intaranet-ki-bhasha-link-tab-refresh-login.html"
+    },
+    {
+     "n": "125",
+     "t": "डेटा-खर्च की समझ — MB/GB का हिसाब",
+     "u": "/courses/hi/digital/dca/dca-125-deta-kharch-ki-samajh-mb-gb-ka-hisab.html"
+    },
+    {
+     "n": "126",
+     "t": "धीमे इंटरनेट में काम के नुस्ख़े — Global South की असलियत",
+     "u": "/courses/hi/digital/dca/dca-126-dhime-intaranet-men-kam-ke-nuskhae-global-south-ki-a.html"
+    },
+    {
+     "n": "127",
+     "t": "इंटरनेट पर झूठ — अफ़वाह पहचानने की पाँच जाँच",
+     "u": "/courses/hi/digital/dca/dca-127-intaranet-par-jhuth-aphaavah-pahachanane-ki-panch-ja.html"
+    },
+    {
+     "n": "128",
+     "t": "अपना पहला ऑनलाइन काम — ईमेल से आवेदन भेजना",
+     "u": "/courses/hi/digital/dca/dca-128-apana-pahala-nalain-kam-eemel-se-aavedan-bhejana.html"
+    },
+    {
+     "n": "129",
+     "t": "इंटरनेट-हुनर का सबूत-पत्रक (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-129-intaranet-hunar-ka-sabut-patrak-badaa-kam.html"
+    },
+    {
+     "n": "130",
+     "t": "खंड-5 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-130-khand-5-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-6: दस्तावेज़-काम — Word",
+   "lessons": [
+    {
+     "n": "131",
+     "t": "Word — दस्तावेज़ बनाने की मशीन",
+     "u": "/courses/hi/digital/dca/dca-131-word-dastaveja-banane-ki-mashin.html"
+    },
+    {
+     "n": "132",
+     "t": "नया दस्तावेज़, सेव, खोलना — पक्की आदत",
+     "u": "/courses/hi/digital/dca/dca-132-naya-dastaveja-sev-kholana-pakki-aadat.html"
+    },
+    {
+     "n": "133",
+     "t": "लिखना, मिटाना, सुधारना — Undo-Redo के साथ",
+     "u": "/courses/hi/digital/dca/dca-133-likhana-mitana-sudharana-undo-redo-ke-sath.html"
+    },
+    {
+     "n": "134",
+     "t": "अक्षर सजाना — Bold, Italic, Underline",
+     "u": "/courses/hi/digital/dca/dca-134-akshar-sajana-bold-italic-underline.html"
+    },
+    {
+     "n": "135",
+     "t": "फ़ॉन्ट व आकार — पढ़ने लायक़ सुंदरता",
+     "u": "/courses/hi/digital/dca/dca-135-pha-nt-v-aakar-padhaane-layaka-sundarata.html"
+    },
+    {
+     "n": "136",
+     "t": "पंक्ति-सजावट — Left, Center, Right, Justify",
+     "u": "/courses/hi/digital/dca/dca-136-pankti-sajavat-left-center-right-justify.html"
+    },
+    {
+     "n": "137",
+     "t": "हिंदी दस्तावेज़ — फ़ॉन्ट व टाइपिंग जोड़",
+     "u": "/courses/hi/digital/dca/dca-137-hindi-dastaveja-pha-nt-v-taiping-joda.html"
+    },
+    {
+     "n": "138",
+     "t": "पेज की तैयारी — Margin, आकार, Portrait-Landscape",
+     "u": "/courses/hi/digital/dca/dca-138-pej-ki-taiyari-margin-aakar-portrait-landscape.html"
+    },
+    {
+     "n": "139",
+     "t": "सूची बनाना — बिंदु व क्रमांक",
+     "u": "/courses/hi/digital/dca/dca-139-suchi-banana-bindu-v-kramank.html"
+    },
+    {
+     "n": "140",
+     "t": "तालिका (Table) — पंक्ति-स्तंभ का खेल",
+     "u": "/courses/hi/digital/dca/dca-140-talika-table-pankti-stanbh-ka-khel.html"
+    },
+    {
+     "n": "141",
+     "t": "तालिका सजाना — जोड़ना, तोड़ना, रंगना",
+     "u": "/courses/hi/digital/dca/dca-141-talika-sajana-jodaana-todaana-rangana.html"
+    },
+    {
+     "n": "142",
+     "t": "चित्र जोड़ना व जमाना",
+     "u": "/courses/hi/digital/dca/dca-142-chitr-jodaana-v-jamana.html"
+    },
+    {
+     "n": "143",
+     "t": "Header-Footer व पेज-नंबर",
+     "u": "/courses/hi/digital/dca/dca-143-header-footer-v-pej-nanbar.html"
+    },
+    {
+     "n": "144",
+     "t": "Find-Replace — बड़े दस्तावेज़ में जादू",
+     "u": "/courses/hi/digital/dca/dca-144-find-replace-badae-dastaveja-men-jadu.html"
+    },
+    {
+     "n": "145",
+     "t": "वर्तनी-जाँच (Spell-Check) व AI-सुधार",
+     "u": "/courses/hi/digital/dca/dca-145-vartani-janch-spell-check-v-ai-sudhar.html"
+    },
+    {
+     "n": "146",
+     "t": "चिट्ठी लिखना — अर्ज़ी का सही ढाँचा",
+     "u": "/courses/hi/digital/dca/dca-146-chitthi-likhana-arjai-ka-sahi-dhancha.html"
+    },
+    {
+     "n": "147",
+     "t": "सरकारी आवेदन-पत्र — असली नमूनों से",
+     "u": "/courses/hi/digital/dca/dca-147-sarakari-aavedan-patr-asali-namunon-se.html"
+    },
+    {
+     "n": "148",
+     "t": "Mail Merge — एक चिट्ठी, सौ नाम-पते अपने-आप",
+     "u": "/courses/hi/digital/dca/dca-148-mail-merge-ek-chitthi-sau-nam-pate-apane-aap.html"
+    },
+    {
+     "n": "149",
+     "t": "Resume/बायोडाटा बनाना — नौकरी का पहला काग़ज़",
+     "u": "/courses/hi/digital/dca/dca-149-resume-bayodata-banana-naukari-ka-pahala-kagaaja.html"
+    },
+    {
+     "n": "150",
+     "t": "दुकान का बिल-पत्र बनाना",
+     "u": "/courses/hi/digital/dca/dca-150-dukan-ka-bil-patr-banana.html"
+    },
+    {
+     "n": "151",
+     "t": "स्कूल/कोचिंग का प्रश्न-पत्र बनाना",
+     "u": "/courses/hi/digital/dca/dca-151-skul-koching-ka-prashn-patr-banana.html"
+    },
+    {
+     "n": "152",
+     "t": "शादी-कार्ड/निमंत्रण का मसौदा",
+     "u": "/courses/hi/digital/dca/dca-152-shadi-kard-nimantran-ka-masauda.html"
+    },
+    {
+     "n": "153",
+     "t": "सूचना/नोटिस व पोस्टर-दस्तावेज़",
+     "u": "/courses/hi/digital/dca/dca-153-suchana-notis-v-postar-dastaveja.html"
+    },
+    {
+     "n": "154",
+     "t": "लंबा दस्तावेज़ — शीर्षक-शैली व अनुक्रम",
+     "u": "/courses/hi/digital/dca/dca-154-lanba-dastaveja-shirshak-shaili-v-anukram.html"
+    },
+    {
+     "n": "155",
+     "t": "PDF बनाना — दस्तावेज़ को पक्का रूप देना",
+     "u": "/courses/hi/digital/dca/dca-155-pdf-banana-dastaveja-ko-pakka-rup-dena.html"
+    },
+    {
+     "n": "156",
+     "t": "छापने की तैयारी — Print Preview व सेटिंग",
+     "u": "/courses/hi/digital/dca/dca-156-chhapane-ki-taiyari-print-preview-v-seting.html"
+    },
+    {
+     "n": "157",
+     "t": "दो दस्तावेज़ मिलाना व तुलना",
+     "u": "/courses/hi/digital/dca/dca-157-do-dastaveja-milana-v-tulana.html"
+    },
+    {
+     "n": "158",
+     "t": "नमूना-ख़ज़ाना — अपने 10 तैयार साँचे (Template)",
+     "u": "/courses/hi/digital/dca/dca-158-namuna-khaajaana-apane-10-taiyar-sanche-template.html"
+    },
+    {
+     "n": "159",
+     "t": "Word से कमाई — टाइपिंग-दुकान के असली काम",
+     "u": "/courses/hi/digital/dca/dca-159-word-se-kamaee-taiping-dukan-ke-asali-kam.html"
+    },
+    {
+     "n": "160",
+     "t": "ग्राहक-काम अभ्यास: तीन असली दस्तावेज़ (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-160-grahak-kam-abhyas-tin-asali-dastaveja-badaa-kam.html"
+    },
+    {
+     "n": "161",
+     "t": "खंड-6 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-161-khand-6-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-7: हिसाब-काम — Excel",
+   "lessons": [
+    {
+     "n": "162",
+     "t": "Excel — हिसाब की कॉपी से हज़ार गुना आगे",
+     "u": "/courses/hi/digital/dca/dca-162-excel-hisab-ki-k-pi-se-hajaar-guna-aage.html"
+    },
+    {
+     "n": "163",
+     "t": "Cell, Row, Column — जाली की भाषा",
+     "u": "/courses/hi/digital/dca/dca-163-cell-row-column-jali-ki-bhasha.html"
+    },
+    {
+     "n": "164",
+     "t": "लिखना, सुधारना, भरना — पहला अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-164-likhana-sudharana-bharana-pahala-abhyas.html"
+    },
+    {
+     "n": "165",
+     "t": "जोड़-घटाव के सूत्र — = से शुरुआत",
+     "u": "/courses/hi/digital/dca/dca-165-joda-ghatav-ke-sutr-se-shuruaat.html"
+    },
+    {
+     "n": "166",
+     "t": "गुणा-भाग व प्रतिशत",
+     "u": "/courses/hi/digital/dca/dca-166-guna-bhag-v-pratishat.html"
+    },
+    {
+     "n": "167",
+     "t": "SUM — पूरी पंक्ति का जोड़ एक झटके में",
+     "u": "/courses/hi/digital/dca/dca-167-sum-puri-pankti-ka-joda-ek-jhatake-men.html"
+    },
+    {
+     "n": "168",
+     "t": "AVERAGE, MAX, MIN — औसत और छोर",
+     "u": "/courses/hi/digital/dca/dca-168-average-max-min-ausat-aur-chhor.html"
+    },
+    {
+     "n": "169",
+     "t": "COUNT परिवार — गिनती के सूत्र",
+     "u": "/courses/hi/digital/dca/dca-169-count-parivar-ginati-ke-sutr.html"
+    },
+    {
+     "n": "170",
+     "t": "Cell-पता खींचना — Fill का जादू",
+     "u": "/courses/hi/digital/dca/dca-170-cell-pata-khinchana-fill-ka-jadu.html"
+    },
+    {
+     "n": "171",
+     "t": "तालिका सजाना — border, रंग, चौड़ाई",
+     "u": "/courses/hi/digital/dca/dca-171-talika-sajana-border-rang-chaudaaee.html"
+    },
+    {
+     "n": "172",
+     "t": "आँकड़े छाँटना (Sort) — छोटे-बड़े का क्रम",
+     "u": "/courses/hi/digital/dca/dca-172-aankadae-chhantana-sort-chhote-badae-ka-kram.html"
+    },
+    {
+     "n": "173",
+     "t": "आँकड़े छानना (Filter) — भीड़ में से अपना",
+     "u": "/courses/hi/digital/dca/dca-173-aankadae-chhanana-filter-bhida-men-se-apana.html"
+    },
+    {
+     "n": "174",
+     "t": "Pivot Table — बड़े आँकड़ों का झट-सार",
+     "u": "/courses/hi/digital/dca/dca-174-pivot-table-badae-aankadaon-ka-jhat-sar.html"
+    },
+    {
+     "n": "175",
+     "t": "Pivot-अभ्यास — महीने की बिक्री का विश्लेषण",
+     "u": "/courses/hi/digital/dca/dca-175-pivot-abhyas-mahine-ki-bikri-ka-vishleshan.html"
+    },
+    {
+     "n": "176",
+     "t": "दुकान का रोज़-बही खाता बनाना",
+     "u": "/courses/hi/digital/dca/dca-176-dukan-ka-roja-bahi-khata-banana.html"
+    },
+    {
+     "n": "177",
+     "t": "ख़रीद-बिक्री व मुनाफ़ा-पत्रक",
+     "u": "/courses/hi/digital/dca/dca-177-khaarid-bikri-v-munaphaa-patrak.html"
+    },
+    {
+     "n": "178",
+     "t": "उधार-खाता — नाम, रक़म, तारीख़",
+     "u": "/courses/hi/digital/dca/dca-178-udhar-khata-nam-rakaam-tarikha.html"
+    },
+    {
+     "n": "179",
+     "t": "विद्यार्थी-अंक-तालिका व नतीजा",
+     "u": "/courses/hi/digital/dca/dca-179-vidyarthi-ank-talika-v-natija.html"
+    },
+    {
+     "n": "180",
+     "t": "हाज़िरी-पत्रक (Attendance)",
+     "u": "/courses/hi/digital/dca/dca-180-hajairi-patrak-attendance.html"
+    },
+    {
+     "n": "181",
+     "t": "वेतन-पत्रक की समझ",
+     "u": "/courses/hi/digital/dca/dca-181-vetan-patrak-ki-samajh.html"
+    },
+    {
+     "n": "182",
+     "t": "IF — शर्त वाला सूत्र (पास/फेल)",
+     "u": "/courses/hi/digital/dca/dca-182-if-shart-vala-sutr-pas-phel.html"
+    },
+    {
+     "n": "183",
+     "t": "चार्ट बनाना — आँकड़ों की तस्वीर",
+     "u": "/courses/hi/digital/dca/dca-183-chart-banana-aankadaon-ki-tasvir.html"
+    },
+    {
+     "n": "184",
+     "t": "तारीख़-समय के सूत्र",
+     "u": "/courses/hi/digital/dca/dca-184-tarikha-samay-ke-sutr.html"
+    },
+    {
+     "n": "185",
+     "t": "दो पन्नों (Sheet) का जोड़-काम",
+     "u": "/courses/hi/digital/dca/dca-185-do-pannon-sheet-ka-joda-kam.html"
+    },
+    {
+     "n": "186",
+     "t": "छपाई-योग्य Excel — पेज-सेटिंग",
+     "u": "/courses/hi/digital/dca/dca-186-chhapaee-yogy-excel-pej-seting.html"
+    },
+    {
+     "n": "187",
+     "t": "ग़लती-संदेश पढ़ना — #VALUE जैसे इशारे",
+     "u": "/courses/hi/digital/dca/dca-187-gaalati-sandesh-padhaana-value-jaise-ishare.html"
+    },
+    {
+     "n": "188",
+     "t": "Excel में हिंदी-काम",
+     "u": "/courses/hi/digital/dca/dca-188-excel-men-hindi-kam.html"
+    },
+    {
+     "n": "189",
+     "t": "AI से सूत्र-मदद — पूछो और परखो",
+     "u": "/courses/hi/digital/dca/dca-189-ai-se-sutr-madad-puchho-aur-parakho.html"
+    },
+    {
+     "n": "190",
+     "t": "data-entry का असली रूप — तेज़ी + शुद्धता",
+     "u": "/courses/hi/digital/dca/dca-190-data-entry-ka-asali-rup-tejai-shuddhata.html"
+    },
+    {
+     "n": "191",
+     "t": "Excel से कमाई — हिसाब-सेवा के ग्राहक",
+     "u": "/courses/hi/digital/dca/dca-191-excel-se-kamaee-hisab-seva-ke-grahak.html"
+    },
+    {
+     "n": "192",
+     "t": "ग्राहक-काम अभ्यास: दुकान का पूरा महीना-खाता (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-192-grahak-kam-abhyas-dukan-ka-pura-mahina-khata-badaa-k.html"
+    },
+    {
+     "n": "193",
+     "t": "खंड-7 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-193-khand-7-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-8: बात रखने का हुनर — Presentation",
+   "lessons": [
+    {
+     "n": "194",
+     "t": "Presentation — बात को आँखों से समझाना",
+     "u": "/courses/hi/digital/dca/dca-194-presentation-bat-ko-aankhon-se-samajhana.html"
+    },
+    {
+     "n": "195",
+     "t": "पहली स्लाइड — शीर्षक व नाम",
+     "u": "/courses/hi/digital/dca/dca-195-pahali-slaid-shirshak-v-nam.html"
+    },
+    {
+     "n": "196",
+     "t": "नई स्लाइड, ढाँचा-चुनाव, क्रम",
+     "u": "/courses/hi/digital/dca/dca-196-naee-slaid-dhancha-chunav-kram.html"
+    },
+    {
+     "n": "197",
+     "t": "लिखावट-नियम — कम शब्द, बड़ा अक्षर",
+     "u": "/courses/hi/digital/dca/dca-197-likhavat-niyam-kam-shabd-badaa-akshar.html"
+    },
+    {
+     "n": "198",
+     "t": "चित्र व आइकन जोड़ना",
+     "u": "/courses/hi/digital/dca/dca-198-chitr-v-aaikan-jodaana.html"
+    },
+    {
+     "n": "199",
+     "t": "रंग-संयम — 3-4 रंग की मर्यादा",
+     "u": "/courses/hi/digital/dca/dca-199-rang-sanyam-3-4-rang-ki-maryada.html"
+    },
+    {
+     "n": "200",
+     "t": "Slide-Show चलाना — बटन व तरीक़ा",
+     "u": "/courses/hi/digital/dca/dca-200-slide-show-chalana-batan-v-tarikaa.html"
+    },
+    {
+     "n": "201",
+     "t": "Transition व Animation — नमक जितना ही",
+     "u": "/courses/hi/digital/dca/dca-201-transition-v-animation-namak-jitana-hi.html"
+    },
+    {
+     "n": "202",
+     "t": "स्कूल-project की स्लाइड बनाना",
+     "u": "/courses/hi/digital/dca/dca-202-skul-project-ki-slaid-banana.html"
+    },
+    {
+     "n": "203",
+     "t": "दुकान/धंधे का परिचय-Presentation",
+     "u": "/courses/hi/digital/dca/dca-203-dukan-dhandhe-ka-parichay-presentation.html"
+    },
+    {
+     "n": "204",
+     "t": "स्वयं-सहायता-समूह/पंचायत के लिए स्लाइड",
+     "u": "/courses/hi/digital/dca/dca-204-svayan-sahayata-samuh-panchayat-ke-lie-slaid.html"
+    },
+    {
+     "n": "205",
+     "t": "आँकड़ों वाली स्लाइड — Excel-चार्ट जोड़ना",
+     "u": "/courses/hi/digital/dca/dca-205-aankadaon-vali-slaid-excel-chart-jodaana.html"
+    },
+    {
+     "n": "206",
+     "t": "बोलने की तैयारी — स्लाइड नहीं, आप मुख्य",
+     "u": "/courses/hi/digital/dca/dca-206-bolane-ki-taiyari-slaid-nahin-aap-mukhy.html"
+    },
+    {
+     "n": "207",
+     "t": "AI से स्लाइड-ढाँचा — मसौदा लो, अपना बनाओ",
+     "u": "/courses/hi/digital/dca/dca-207-ai-se-slaid-dhancha-masauda-lo-apana-banao.html"
+    },
+    {
+     "n": "208",
+     "t": "स्लाइड को PDF/चित्र बनाना",
+     "u": "/courses/hi/digital/dca/dca-208-slaid-ko-pdf-chitr-banana.html"
+    },
+    {
+     "n": "209",
+     "t": "प्रोजेक्टर/TV से जोड़कर दिखाना",
+     "u": "/courses/hi/digital/dca/dca-209-projektar-tv-se-jodaakar-dikhana.html"
+    },
+    {
+     "n": "210",
+     "t": "मोबाइल पर Presentation — हल्का रास्ता",
+     "u": "/courses/hi/digital/dca/dca-210-mobail-par-presentation-halka-rasta.html"
+    },
+    {
+     "n": "211",
+     "t": "Presentation से कमाई — कोचिंग, दुकान, आयोजन",
+     "u": "/courses/hi/digital/dca/dca-211-presentation-se-kamaee-koching-dukan-aayojan.html"
+    },
+    {
+     "n": "212",
+     "t": "अपना 10-स्लाइड परिचय बनाना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-212-apana-10-slaid-parichay-banana-badaa-kam.html"
+    },
+    {
+     "n": "213",
+     "t": "खंड-8 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-213-khand-8-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-9: AI का रोज़ का उपयोग",
+   "lessons": [
+    {
+     "n": "214",
+     "t": "AI क्या है — नया साथी, सरल भाषा में",
+     "u": "/courses/hi/digital/dca/dca-214-ai-kya-hai-naya-sathi-saral-bhasha-men.html"
+    },
+    {
+     "n": "215",
+     "t": "AI से पहली बातचीत — पूछने का तरीक़ा",
+     "u": "/courses/hi/digital/dca/dca-215-ai-se-pahali-batachit-puchhane-ka-tarikaa.html"
+    },
+    {
+     "n": "216",
+     "t": "अच्छा सवाल = अच्छा जवाब — Prompt की कला",
+     "u": "/courses/hi/digital/dca/dca-216-achchha-saval-achchha-javab-prompt-ki-kala.html"
+    },
+    {
+     "n": "217",
+     "t": "AI से चिट्ठी-आवेदन का मसौदा",
+     "u": "/courses/hi/digital/dca/dca-217-ai-se-chitthi-aavedan-ka-masauda.html"
+    },
+    {
+     "n": "218",
+     "t": "AI से अनुवाद — हिंदी ↔ English ↔ कोई भी भाषा",
+     "u": "/courses/hi/digital/dca/dca-218-ai-se-anuvad-hindi-english-koee-bhi-bhasha.html"
+    },
+    {
+     "n": "219",
+     "t": "AI से सार निकालना — लंबा पढ़ा, छोटा समझा",
+     "u": "/courses/hi/digital/dca/dca-219-ai-se-sar-nikalana-lanba-padhaa-chhota-samajha.html"
+    },
+    {
+     "n": "220",
+     "t": "AI से सीखना — कठिन बात आसान करवाना",
+     "u": "/courses/hi/digital/dca/dca-220-ai-se-sikhana-kathin-bat-aasan-karavana.html"
+    },
+    {
+     "n": "221",
+     "t": "AI से Resume-सुधार",
+     "u": "/courses/hi/digital/dca/dca-221-ai-se-resume-sudhar.html"
+    },
+    {
+     "n": "222",
+     "t": "AI से Excel-सूत्र व Word-मदद",
+     "u": "/courses/hi/digital/dca/dca-222-ai-se-excel-sutr-v-word-madad.html"
+    },
+    {
+     "n": "223",
+     "t": "AI से ईमेल-मसौदा — दफ़्तरी भाषा",
+     "u": "/courses/hi/digital/dca/dca-223-ai-se-eemel-masauda-daphatari-bhasha.html"
+    },
+    {
+     "n": "224",
+     "t": "AI से विज्ञापन/पोस्टर की लिखावट",
+     "u": "/courses/hi/digital/dca/dca-224-ai-se-vijnapan-postar-ki-likhavat.html"
+    },
+    {
+     "n": "225",
+     "t": "AI से चित्र बनवाना — उपयोग व मर्यादा",
+     "u": "/courses/hi/digital/dca/dca-225-ai-se-chitr-banavana-upayog-v-maryada.html"
+    },
+    {
+     "n": "226",
+     "t": "आवाज़ वाला AI — बोलकर काम",
+     "u": "/courses/hi/digital/dca/dca-226-aavaja-vala-ai-bolakar-kam.html"
+    },
+    {
+     "n": "227",
+     "t": "मोबाइल में AI — जेब का सहायक",
+     "u": "/courses/hi/digital/dca/dca-227-mobail-men-ai-jeb-ka-sahayak.html"
+    },
+    {
+     "n": "228",
+     "t": "AI की ग़लतियाँ — झूठे जवाब पहचानना",
+     "u": "/courses/hi/digital/dca/dca-228-ai-ki-gaalatiyan-jhuthe-javab-pahachanana.html"
+    },
+    {
+     "n": "229",
+     "t": "AI-जवाब की जाँच — दो-स्रोत नियम",
+     "u": "/courses/hi/digital/dca/dca-229-ai-javab-ki-janch-do-srot-niyam.html"
+    },
+    {
+     "n": "230",
+     "t": "निजी जानकारी और AI — क्या कभी न बताएँ",
+     "u": "/courses/hi/digital/dca/dca-230-niji-janakari-aur-ai-kya-kabhi-n-bataen.html"
+    },
+    {
+     "n": "231",
+     "t": "AI से नक़ल बनाम AI से सीख — ईमानदारी-रेखा",
+     "u": "/courses/hi/digital/dca/dca-231-ai-se-nakaal-banam-ai-se-sikh-eemanadari-rekha.html"
+    },
+    {
+     "n": "232",
+     "t": "AI और नौकरी — डर नहीं, तैयारी",
+     "u": "/courses/hi/digital/dca/dca-232-ai-aur-naukari-dar-nahin-taiyari.html"
+    },
+    {
+     "n": "233",
+     "t": "AI-हुनर वाला ऑपरेटर — दुगनी क़ीमत क्यों",
+     "u": "/courses/hi/digital/dca/dca-233-ai-hunar-vala-paretar-dugani-kaimat-kyon.html"
+    },
+    {
+     "n": "234",
+     "t": "ग्राहक-काम में AI — पाँच-कड़ी नियम: पूछो → जाँचो → सुधारो → सौंपो → ज़िम्मेदारी लो",
+     "u": "/courses/hi/digital/dca/dca-234-grahak-kam-men-ai-panch-kadai-niyam-puchho-jancho-su.html"
+    },
+    {
+     "n": "235",
+     "t": "AI से सरकारी-form की भाषा समझना",
+     "u": "/courses/hi/digital/dca/dca-235-ai-se-sarakari-form-ki-bhasha-samajhana.html"
+    },
+    {
+     "n": "236",
+     "t": "AI से धंधे का हिसाब-सुझाव — सलाह है, फ़ैसला नहीं",
+     "u": "/courses/hi/digital/dca/dca-236-ai-se-dhandhe-ka-hisab-sujhav-salah-hai-phaaisala-na.html"
+    },
+    {
+     "n": "237",
+     "t": "मुफ़्त AI-औज़ारों की सूची व चुनाव",
+     "u": "/courses/hi/digital/dca/dca-237-muphat-ai-aujaaron-ki-suchi-v-chunav.html"
+    },
+    {
+     "n": "238",
+     "t": "AI-काम का सबूत-खाता बनाना",
+     "u": "/courses/hi/digital/dca/dca-238-ai-kam-ka-sabut-khata-banana.html"
+    },
+    {
+     "n": "239",
+     "t": "AI से पढ़ाई-योजना — अपना शिक्षक ख़ुद",
+     "u": "/courses/hi/digital/dca/dca-239-ai-se-padhaaee-yojana-apana-shikshak-khaud.html"
+    },
+    {
+     "n": "240",
+     "t": "गाँव के दस काम, AI के साथ — असली अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-240-ganv-ke-das-kam-ai-ke-sath-asali-abhyas.html"
+    },
+    {
+     "n": "241",
+     "t": "AI-सुरक्षा नियम-पत्रक — दस पक्के नियम",
+     "u": "/courses/hi/digital/dca/dca-241-ai-suraksha-niyam-patrak-das-pakke-niyam.html"
+    },
+    {
+     "n": "242",
+     "t": "ग्राहक-काम अभ्यास: AI-सहायता से तीन असली काम (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-242-grahak-kam-abhyas-ai-sahayata-se-tin-asali-kam-badaa.html"
+    },
+    {
+     "n": "243",
+     "t": "खंड-9 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-243-khand-9-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-10: डिजिटल पैसा — UPI व बैंक-काम",
+   "lessons": [
+    {
+     "n": "244",
+     "t": "डिजिटल पैसा क्या है — जेब से फ़ोन तक",
+     "u": "/courses/hi/digital/dca/dca-244-dijital-paisa-kya-hai-jeb-se-phaon-tak.html"
+    },
+    {
+     "n": "245",
+     "t": "बैंक-खाता व ATM की बुनियादी समझ",
+     "u": "/courses/hi/digital/dca/dca-245-baink-khata-v-atm-ki-buniyadi-samajh.html"
+    },
+    {
+     "n": "246",
+     "t": "UPI क्या है — भारत का कमाल, दुनिया का ट्रेंड",
+     "u": "/courses/hi/digital/dca/dca-246-upi-kya-hai-bharat-ka-kamal-duniya-ka-trend.html"
+    },
+    {
+     "n": "247",
+     "t": "UPI-app चालू करना — सुरक्षित तरीक़े से",
+     "u": "/courses/hi/digital/dca/dca-247-upi-app-chalu-karana-surakshit-tarikae-se.html"
+    },
+    {
+     "n": "248",
+     "t": "QR-कोड से लेन-देन — दुकान का रोज़ का काम",
+     "u": "/courses/hi/digital/dca/dca-248-qr-kod-se-len-den-dukan-ka-roja-ka-kam.html"
+    },
+    {
+     "n": "249",
+     "t": "पैसा भेजना — नंबर, नाम-जाँच, पुष्टि",
+     "u": "/courses/hi/digital/dca/dca-249-paisa-bhejana-nanbar-nam-janch-pushti.html"
+    },
+    {
+     "n": "250",
+     "t": "UPI-PIN की हिफ़ाज़त — पक्के नियम",
+     "u": "/courses/hi/digital/dca/dca-250-upi-pin-ki-hiphaajaat-pakke-niyam.html"
+    },
+    {
+     "n": "251",
+     "t": "लेन-देन का रिकॉर्ड — statement पढ़ना",
+     "u": "/courses/hi/digital/dca/dca-251-len-den-ka-rik-rd-statement-padhaana.html"
+    },
+    {
+     "n": "252",
+     "t": "ग़लत खाते में पैसा चला जाए तो क्या करें",
+     "u": "/courses/hi/digital/dca/dca-252-gaalat-khate-men-paisa-chala-jae-to-kya-karen.html"
+    },
+    {
+     "n": "253",
+     "t": "मोबाइल-रिचार्ज व बिल-भुगतान",
+     "u": "/courses/hi/digital/dca/dca-253-mobail-richarj-v-bil-bhugatan.html"
+    },
+    {
+     "n": "254",
+     "t": "ऑनलाइन धोखे के दस रूप — पहचान",
+     "u": "/courses/hi/digital/dca/dca-254-nalain-dhokhe-ke-das-rup-pahachan.html"
+    },
+    {
+     "n": "255",
+     "t": "\"इनाम निकला है\" वाले झाँसे — कभी OTP नहीं",
+     "u": "/courses/hi/digital/dca/dca-255-inam-nikala-hai-vale-jhanse-kabhi-otp-nahin.html"
+    },
+    {
+     "n": "256",
+     "t": "शिकायत कहाँ करें — बैंक, 1930, साइबर-सेल",
+     "u": "/courses/hi/digital/dca/dca-256-shikayat-kahan-karen-baink-1930-saibar-sel.html"
+    },
+    {
+     "n": "257",
+     "t": "दुकान में डिजिटल-पैसा अपनाना — ग्राहक बढ़ाओ",
+     "u": "/courses/hi/digital/dca/dca-257-dukan-men-dijital-paisa-apanana-grahak-badhaao.html"
+    },
+    {
+     "n": "258",
+     "t": "Excel में लेन-देन का हिसाब-खाता",
+     "u": "/courses/hi/digital/dca/dca-258-excel-men-len-den-ka-hisab-khata.html"
+    },
+    {
+     "n": "259",
+     "t": "नेट-बैंकिंग की झलक — कब ज़रूरी",
+     "u": "/courses/hi/digital/dca/dca-259-net-bainking-ki-jhalak-kab-jaaruri.html"
+    },
+    {
+     "n": "260",
+     "t": "बुज़ुर्गों/परिवार को सिखाना — डिजिटल-साथी बनो",
+     "u": "/courses/hi/digital/dca/dca-260-bujaurgon-parivar-ko-sikhana-dijital-sathi-bano.html"
+    },
+    {
+     "n": "261",
+     "t": "डिजिटल-पैसा सेवा से कमाई — सहायता-केंद्र का काम",
+     "u": "/courses/hi/digital/dca/dca-261-dijital-paisa-seva-se-kamaee-sahayata-kendr-ka-kam.html"
+    },
+    {
+     "n": "262",
+     "t": "अभ्यास: अपना पूरा डिजिटल-लेन-देन पत्रक (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-262-abhyas-apana-pura-dijital-len-den-patrak-badaa-kam.html"
+    },
+    {
+     "n": "263",
+     "t": "खंड-10 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-263-khand-10-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-11: सरकारी डिजिटल सेवाएँ — e-Governance",
+   "lessons": [
+    {
+     "n": "264",
+     "t": "सरकार अब ऑनलाइन — नागरिक की नई ताक़त",
+     "u": "/courses/hi/digital/dca/dca-264-sarakar-ab-nalain-nagarik-ki-naee-takaat.html"
+    },
+    {
+     "n": "265",
+     "t": "आधार की समझ — काम, सुधार, सावधानी",
+     "u": "/courses/hi/digital/dca/dca-265-aadhar-ki-samajh-kam-sudhar-savadhani.html"
+    },
+    {
+     "n": "266",
+     "t": "DigiLocker — जेब में सरकारी काग़ज़",
+     "u": "/courses/hi/digital/dca/dca-266-digilocker-jeb-men-sarakari-kagaaja.html"
+    },
+    {
+     "n": "267",
+     "t": "सरकारी portal की पहचान — gov.in की जाँच",
+     "u": "/courses/hi/digital/dca/dca-267-sarakari-portal-ki-pahachan-gov-in-ki-janch.html"
+    },
+    {
+     "n": "268",
+     "t": "ऑनलाइन form भरने का पक्का तरीक़ा",
+     "u": "/courses/hi/digital/dca/dca-268-nalain-form-bharane-ka-pakka-tarikaa.html"
+    },
+    {
+     "n": "269",
+     "t": "फ़ोटो-हस्ताक्षर की scanning व आकार-सुधार",
+     "u": "/courses/hi/digital/dca/dca-269-phaoto-hastakshar-ki-scanning-v-aakar-sudhar.html"
+    },
+    {
+     "n": "270",
+     "t": "दस्तावेज़ upload — PDF/JPG, KB का हिसाब",
+     "u": "/courses/hi/digital/dca/dca-270-dastaveja-upload-pdf-jpg-kb-ka-hisab.html"
+    },
+    {
+     "n": "271",
+     "t": "जाति/आय/निवास प्रमाण-पत्र का आवेदन",
+     "u": "/courses/hi/digital/dca/dca-271-jati-aay-nivas-praman-patr-ka-aavedan.html"
+    },
+    {
+     "n": "272",
+     "t": "राशन-कार्ड सेवाओं की समझ",
+     "u": "/courses/hi/digital/dca/dca-272-rashan-kard-sevaon-ki-samajh.html"
+    },
+    {
+     "n": "273",
+     "t": "पेंशन-योजनाओं के आवेदन",
+     "u": "/courses/hi/digital/dca/dca-273-penshan-yojanaon-ke-aavedan.html"
+    },
+    {
+     "n": "274",
+     "t": "छात्रवृत्ति-portal — विद्यार्थियों का हक़",
+     "u": "/courses/hi/digital/dca/dca-274-chhatravritti-portal-vidyarthiyon-ka-haka.html"
+    },
+    {
+     "n": "275",
+     "t": "रोज़गार-portal व नौकरी-आवेदन",
+     "u": "/courses/hi/digital/dca/dca-275-rojaagar-portal-v-naukari-aavedan.html"
+    },
+    {
+     "n": "276",
+     "t": "सरकारी नौकरी का ऑनलाइन form — पूरा अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-276-sarakari-naukari-ka-nalain-form-pura-abhyas.html"
+    },
+    {
+     "n": "277",
+     "t": "परीक्षा-प्रवेश-पत्र निकालना व नतीजा देखना",
+     "u": "/courses/hi/digital/dca/dca-277-pariksha-pravesh-patr-nikalana-v-natija-dekhana.html"
+    },
+    {
+     "n": "278",
+     "t": "बिजली-पानी शिकायत व भुगतान",
+     "u": "/courses/hi/digital/dca/dca-278-bijali-pani-shikayat-v-bhugatan.html"
+    },
+    {
+     "n": "279",
+     "t": "किसान-सेवाएँ — PM-Kisan जैसी योजनाओं के काम",
+     "u": "/courses/hi/digital/dca/dca-279-kisan-sevaen-pm-kisan-jaisi-yojanaon-ke-kam.html"
+    },
+    {
+     "n": "280",
+     "t": "आयुष्मान/स्वास्थ्य-कार्ड सेवाएँ",
+     "u": "/courses/hi/digital/dca/dca-280-aayushman-svasthy-kard-sevaen.html"
+    },
+    {
+     "n": "281",
+     "t": "CSC (जन-सेवा-केंद्र) क्या है — सेवा भी, रोज़गार भी",
+     "u": "/courses/hi/digital/dca/dca-281-csc-jan-seva-kendr-kya-hai-seva-bhi-rojaagar-bhi.html"
+    },
+    {
+     "n": "282",
+     "t": "आवेदन की रसीद-संख्या व स्थिति-जाँच",
+     "u": "/courses/hi/digital/dca/dca-282-aavedan-ki-rasid-sankhya-v-sthiti-janch.html"
+    },
+    {
+     "n": "283",
+     "t": "आवेदन अटक जाए तो — शिकायत का सही रास्ता",
+     "u": "/courses/hi/digital/dca/dca-283-aavedan-atak-jae-to-shikayat-ka-sahi-rasta.html"
+    },
+    {
+     "n": "284",
+     "t": "सेवा-पात्रता व अधिकृति-जाँच — किस सेवा के लिए क्या इजाज़त चाहिए",
+     "u": "/courses/hi/digital/dca/dca-284-seva-patrata-v-adhikriti-janch-kis-seva-ke-lie-kya-i.html"
+    },
+    {
+     "n": "285",
+     "t": "सेवा-शुल्क की ईमानदारी — रसीद-सहित काम",
+     "u": "/courses/hi/digital/dca/dca-285-seva-shulk-ki-eemanadari-rasid-sahit-kam.html"
+    },
+    {
+     "n": "286",
+     "t": "e-सेवा से कमाई — गाँव का डिजिटल-सहायक",
+     "u": "/courses/hi/digital/dca/dca-286-e-seva-se-kamaee-ganv-ka-dijital-sahayak.html"
+    },
+    {
+     "n": "287",
+     "t": "अभ्यास: पाँच असली आवेदन, सबूत-सहित (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-287-abhyas-panch-asali-aavedan-sabut-sahit-badaa-kam.html"
+    },
+    {
+     "n": "288",
+     "t": "खंड-11 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-288-khand-11-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-12: साइबर-सुरक्षा व निजता",
+   "lessons": [
+    {
+     "n": "289",
+     "t": "डिजिटल दुनिया के ख़तरे — डर नहीं, समझ",
+     "u": "/courses/hi/digital/dca/dca-289-dijital-duniya-ke-khaatare-dar-nahin-samajh.html"
+    },
+    {
+     "n": "290",
+     "t": "मज़बूत password बनाना — याद भी रहे",
+     "u": "/courses/hi/digital/dca/dca-290-majaabut-password-banana-yad-bhi-rahe.html"
+    },
+    {
+     "n": "291",
+     "t": "एक password सब जगह — सबसे बड़ी ग़लती",
+     "u": "/courses/hi/digital/dca/dca-291-ek-password-sab-jagah-sabase-badai-gaalati.html"
+    },
+    {
+     "n": "292",
+     "t": "OTP — किसी को नहीं, कभी नहीं",
+     "u": "/courses/hi/digital/dca/dca-292-otp-kisi-ko-nahin-kabhi-nahin.html"
+    },
+    {
+     "n": "293",
+     "t": "दो-ताला सुरक्षा (2-Step) चालू करना",
+     "u": "/courses/hi/digital/dca/dca-293-do-tala-suraksha-2-step-chalu-karana.html"
+    },
+    {
+     "n": "294",
+     "t": "वायरस क्या है — कैसे आता, क्या करता",
+     "u": "/courses/hi/digital/dca/dca-294-vayaras-kya-hai-kaise-aata-kya-karata.html"
+    },
+    {
+     "n": "295",
+     "t": "Antivirus व Windows-सुरक्षा की समझ",
+     "u": "/courses/hi/digital/dca/dca-295-antivirus-v-windows-suraksha-ki-samajh.html"
+    },
+    {
+     "n": "296",
+     "t": "नक़ली वेबसाइट पहचानना — पाँच निशान",
+     "u": "/courses/hi/digital/dca/dca-296-nakaali-vebasait-pahachanana-panch-nishan.html"
+    },
+    {
+     "n": "297",
+     "t": "नक़ली ईमेल/संदेश (Phishing) — जाल की पहचान",
+     "u": "/courses/hi/digital/dca/dca-297-nakaali-eemel-sandesh-phishing-jal-ki-pahachan.html"
+    },
+    {
+     "n": "298",
+     "t": "लिंक दबाने से पहले — तीन-सेकंड नियम",
+     "u": "/courses/hi/digital/dca/dca-298-link-dabane-se-pahale-tin-sekand-niyam.html"
+    },
+    {
+     "n": "299",
+     "t": "मुफ़्त-WiFi के ख़तरे व बचाव",
+     "u": "/courses/hi/digital/dca/dca-299-muphat-wifi-ke-khaatare-v-bachav.html"
+    },
+    {
+     "n": "300",
+     "t": "मोबाइल-app की अनुमतियाँ — क्या देना, क्या नहीं",
+     "u": "/courses/hi/digital/dca/dca-300-mobail-app-ki-anumatiyan-kya-dena-kya-nahin.html"
+    },
+    {
+     "n": "301",
+     "t": "सोशल-मीडिया पर निजता — कितना दिखाना",
+     "u": "/courses/hi/digital/dca/dca-301-soshal-midiya-par-nijata-kitana-dikhana.html"
+    },
+    {
+     "n": "302",
+     "t": "फ़ोटो/जानकारी का दुरुपयोग — बचाव पहले",
+     "u": "/courses/hi/digital/dca/dca-302-phaoto-janakari-ka-durupayog-bachav-pahale.html"
+    },
+    {
+     "n": "303",
+     "t": "बच्चों की ऑनलाइन सुरक्षा — घर का पहरेदार बनो",
+     "u": "/courses/hi/digital/dca/dca-303-bachchon-ki-nalain-suraksha-ghar-ka-paharedar-bano.html"
+    },
+    {
+     "n": "304",
+     "t": "महिलाओं की डिजिटल सुरक्षा — हक़ और उपाय",
+     "u": "/courses/hi/digital/dca/dca-304-mahilaon-ki-dijital-suraksha-haka-aur-upay.html"
+    },
+    {
+     "n": "305",
+     "t": "ब्लैकमेल/धमकी आए तो — घबराओ नहीं, ये करो",
+     "u": "/courses/hi/digital/dca/dca-305-blaikamel-dhamaki-aae-to-ghabarao-nahin-ye-karo.html"
+    },
+    {
+     "n": "306",
+     "t": "साइबर-शिकायत — 1930 व cybercrime.gov.in",
+     "u": "/courses/hi/digital/dca/dca-306-saibar-shikayat-1930-v-cybercrime-gov-in.html"
+    },
+    {
+     "n": "307",
+     "t": "डेटा-चोरी की समझ — आपकी जानकारी की क़ीमत",
+     "u": "/courses/hi/digital/dca/dca-307-deta-chori-ki-samajh-aapaki-janakari-ki-kaimat.html"
+    },
+    {
+     "n": "308",
+     "t": "दुकान/केंद्र के ग्राहक-डेटा की हिफ़ाज़त — भरोसे का धंधा",
+     "u": "/courses/hi/digital/dca/dca-308-dukan-kendr-ke-grahak-deta-ki-hiphaajaat-bharose-ka.html"
+    },
+    {
+     "n": "309",
+     "t": "Backup — सुरक्षा का आख़िरी क़िला (दोहराव-गहराई)",
+     "u": "/courses/hi/digital/dca/dca-309-backup-suraksha-ka-aakhairi-kaila-doharav-gaharaee.html"
+    },
+    {
+     "n": "310",
+     "t": "ठगी हो जाए तो पहले 30 मिनट — क़दम-दर-क़दम",
+     "u": "/courses/hi/digital/dca/dca-310-thagi-ho-jae-to-pahale-30-minat-kaadam-dar-kaadam.html"
+    },
+    {
+     "n": "311",
+     "t": "सुरक्षा-जाँच सूची — अपना कंप्यूटर-मोबाइल परखो",
+     "u": "/courses/hi/digital/dca/dca-311-suraksha-janch-suchi-apana-kanpyutar-mobail-parakho.html"
+    },
+    {
+     "n": "312",
+     "t": "परिवार-सुरक्षा अभियान चलाना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-312-parivar-suraksha-abhiyan-chalana-badaa-kam.html"
+    },
+    {
+     "n": "313",
+     "t": "खंड-12 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-313-khand-12-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-13: मोबाइल ↔ कंप्यूटर पुल व मोबाइल-दफ़्तर",
+   "lessons": [
+    {
+     "n": "314",
+     "t": "मोबाइल भी कंप्यूटर है — दोनों की जोड़ी",
+     "u": "/courses/hi/digital/dca/dca-314-mobail-bhi-kanpyutar-hai-donon-ki-jodai.html"
+    },
+    {
+     "n": "315",
+     "t": "फ़ोन से कंप्यूटर में फ़ोटो-फ़ाइल लाना",
+     "u": "/courses/hi/digital/dca/dca-315-phaon-se-kanpyutar-men-phaoto-phaail-lana.html"
+    },
+    {
+     "n": "316",
+     "t": "WhatsApp कंप्यूटर पर — दुकान-काम का औज़ार",
+     "u": "/courses/hi/digital/dca/dca-316-whatsapp-kanpyutar-par-dukan-kam-ka-aujaar.html"
+    },
+    {
+     "n": "317",
+     "t": "फ़ोन से scan — काग़ज़ को PDF बनाना",
+     "u": "/courses/hi/digital/dca/dca-317-phaon-se-scan-kagaaja-ko-pdf-banana.html"
+    },
+    {
+     "n": "318",
+     "t": "फ़ोन का इंटरनेट कंप्यूटर को देना (Hotspot)",
+     "u": "/courses/hi/digital/dca/dca-318-phaon-ka-intaranet-kanpyutar-ko-dena-hotspot.html"
+    },
+    {
+     "n": "319",
+     "t": "फ़ोन-कंप्यूटर साझा-खाता — एक जगह सब फ़ाइल",
+     "u": "/courses/hi/digital/dca/dca-319-phaon-kanpyutar-sajha-khata-ek-jagah-sab-phaail.html"
+    },
+    {
+     "n": "320",
+     "t": "फ़ोन से छपाई भेजना",
+     "u": "/courses/hi/digital/dca/dca-320-phaon-se-chhapaee-bhejana.html"
+    },
+    {
+     "n": "321",
+     "t": "मोबाइल पर दफ़्तर-काम — फ़ोन ही पहला कंप्यूटर",
+     "u": "/courses/hi/digital/dca/dca-321-mobail-par-daphatar-kam-phaon-hi-pahala-kanpyutar.html"
+    },
+    {
+     "n": "322",
+     "t": "Google Docs — मोबाइल से चिट्ठी-दस्तावेज़ बनाना व सुधारना",
+     "u": "/courses/hi/digital/dca/dca-322-google-docs-mobail-se-chitthi-dastaveja-banana-v-sud.html"
+    },
+    {
+     "n": "323",
+     "t": "Google Sheets — मोबाइल से हिसाब-तालिका बनाना व सुधारना",
+     "u": "/courses/hi/digital/dca/dca-323-google-sheets-mobail-se-hisab-talika-banana-v-sudhar.html"
+    },
+    {
+     "n": "324",
+     "t": "MS Office मोबाइल-app — install, login, Word-Excel फ़ोन पर",
+     "u": "/courses/hi/digital/dca/dca-324-ms-office-mobail-app-install-login-word-excel-phaon.html"
+    },
+    {
+     "n": "325",
+     "t": "मोबाइल से बनाओ-भेजो — PDF बनाना, WhatsApp/ईमेल से साझा, कंप्यूटर पर वही फ़ाइल आगे",
+     "u": "/courses/hi/digital/dca/dca-325-mobail-se-banao-bhejo-pdf-banana-whatsapp-eemel-se-s.html"
+    },
+    {
+     "n": "326",
+     "t": "मोबाइल-लेखन का हुनर — हिंदी कीबोर्ड (Gboard) व आवाज़ से पूरा दस्तावेज़",
+     "u": "/courses/hi/digital/dca/dca-326-mobail-lekhan-ka-hunar-hindi-kibord-gboard-v-aavaja.html"
+    },
+    {
+     "n": "327",
+     "t": "फ़ोन की सफ़ाई — जगह ख़ाली, गति तेज़",
+     "u": "/courses/hi/digital/dca/dca-327-phaon-ki-saphaaee-jagah-khaali-gati-teja.html"
+    },
+    {
+     "n": "328",
+     "t": "फ़ोन का backup — नंबर, फ़ोटो, बातचीत",
+     "u": "/courses/hi/digital/dca/dca-328-phaon-ka-backup-nanbar-phaoto-batachit.html"
+    },
+    {
+     "n": "329",
+     "t": "पुराना फ़ोन बेचने/देने से पहले — पूरा साफ़ करना",
+     "u": "/courses/hi/digital/dca/dca-329-purana-phaon-bechane-dene-se-pahale-pura-sapha-karan.html"
+    },
+    {
+     "n": "330",
+     "t": "ग्राहक के फ़ोन का काम — अनुमति व मर्यादा",
+     "u": "/courses/hi/digital/dca/dca-330-grahak-ke-phaon-ka-kam-anumati-v-maryada.html"
+    },
+    {
+     "n": "331",
+     "t": "मोबाइल-सेवा से कमाई — छोटे काम, रोज़ की आमदनी",
+     "u": "/courses/hi/digital/dca/dca-331-mobail-seva-se-kamaee-chhote-kam-roja-ki-aamadani.html"
+    },
+    {
+     "n": "332",
+     "t": "अभ्यास: फ़ोन-कंप्यूटर पुल के दस काम (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-332-abhyas-phaon-kanpyutar-pul-ke-das-kam-badaa-kam.html"
+    },
+    {
+     "n": "333",
+     "t": "खंड-13 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-333-khand-13-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-14: कंप्यूटर की अगली सीढ़ी — Database, वेब व कोड-सोच",
+   "lessons": [
+    {
+     "n": "334",
+     "t": "Database (डेटाबेस) क्या है — रजिस्टर से आगे; Excel से कब आगे",
+     "u": "/courses/hi/digital/dca/dca-334-database-detabes-kya-hai-rajistar-se-aage-excel-se-k.html"
+    },
+    {
+     "n": "335",
+     "t": "तालिका-सोच — Field, Record व Unique पहचान",
+     "u": "/courses/hi/digital/dca/dca-335-talika-soch-field-record-v-unique-pahachan.html"
+    },
+    {
+     "n": "336",
+     "t": "पहला डेटाबेस बनाना — Form सहित (Access/Base झलक)",
+     "u": "/courses/hi/digital/dca/dca-336-pahala-detabes-banana-form-sahit-access-base-jhalak.html"
+    },
+    {
+     "n": "337",
+     "t": "Query — डेटा से सवाल पूछना",
+     "u": "/courses/hi/digital/dca/dca-337-query-deta-se-saval-puchhana.html"
+    },
+    {
+     "n": "338",
+     "t": "Report — डेटा से छपने लायक़ नतीजा",
+     "u": "/courses/hi/digital/dca/dca-338-report-deta-se-chhapane-layaka-natija.html"
+    },
+    {
+     "n": "339",
+     "t": "डेटाबेस-अभ्यास: अपनी ग्राहक-सूची का छोटा डेटाबेस (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-339-detabes-abhyas-apani-grahak-suchi-ka-chhota-detabes.html"
+    },
+    {
+     "n": "340",
+     "t": "कोड-सोच (Computational Thinking) — काम को क़दमों में तोड़ना",
+     "u": "/courses/hi/digital/dca/dca-340-kod-soch-computational-thinking-kam-ko-kaadamon-men.html"
+    },
+    {
+     "n": "341",
+     "t": "Algorithm — रोज़ की ज़िंदगी के उदाहरणों से",
+     "u": "/courses/hi/digital/dca/dca-341-algorithm-roja-ki-jaindagi-ke-udaharanon-se.html"
+    },
+    {
+     "n": "342",
+     "t": "Block-कोडिंग की झलक — पहला छोटा प्रोग्राम",
+     "u": "/courses/hi/digital/dca/dca-342-block-koding-ki-jhalak-pahala-chhota-program.html"
+    },
+    {
+     "n": "343",
+     "t": "कोड-सोच × AI — बेहतर Prompt का रिश्ता",
+     "u": "/courses/hi/digital/dca/dca-343-kod-soch-ai-behatar-prompt-ka-rishta.html"
+    },
+    {
+     "n": "344",
+     "t": "वेब-पेज कैसे बनता है — HTML की पहली झलक",
+     "u": "/courses/hi/digital/dca/dca-344-veb-pej-kaise-banata-hai-html-ki-pahali-jhalak.html"
+    },
+    {
+     "n": "345",
+     "t": "अपना एक-पेज परिचय HTML में",
+     "u": "/courses/hi/digital/dca/dca-345-apana-ek-pej-parichay-html-men.html"
+    },
+    {
+     "n": "346",
+     "t": "Network की झलक — LAN, WiFi, IP की सरल समझ",
+     "u": "/courses/hi/digital/dca/dca-346-network-ki-jhalak-lan-wifi-ip-ki-saral-samajh.html"
+    },
+    {
+     "n": "347",
+     "t": "Command की झलक — DOS/Linux के बुनियादी आदेश",
+     "u": "/courses/hi/digital/dca/dca-347-command-ki-jhalak-dos-linux-ke-buniyadi-aadesh.html"
+    },
+    {
+     "n": "348",
+     "t": "खंड-14 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-348-khand-14-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-15: छपाई-स्कैन-फ़ोटो — दुकान-काम",
+   "lessons": [
+    {
+     "n": "349",
+     "t": "छपाई-सेवा — गाँव-क़स्बे की पक्की माँग",
+     "u": "/courses/hi/digital/dca/dca-349-chhapaee-seva-ganv-kaasbe-ki-pakki-mang.html"
+    },
+    {
+     "n": "350",
+     "t": "प्रिंटर जोड़ना व पहली छपाई",
+     "u": "/courses/hi/digital/dca/dca-350-printar-jodaana-v-pahali-chhapaee.html"
+    },
+    {
+     "n": "351",
+     "t": "छपाई-सेटिंग — आकार, दोनों-तरफ़, रंगीन/सादा",
+     "u": "/courses/hi/digital/dca/dca-351-chhapaee-seting-aakar-donon-tarapha-rangin-sada.html"
+    },
+    {
+     "n": "352",
+     "t": "स्याही/टोनर की समझ — ख़र्च का हिसाब",
+     "u": "/courses/hi/digital/dca/dca-352-syahi-tonar-ki-samajh-khaarch-ka-hisab.html"
+    },
+    {
+     "n": "353",
+     "t": "छपाई की आम अड़चनें — काग़ज़ फँसना, धारियाँ",
+     "u": "/courses/hi/digital/dca/dca-353-chhapaee-ki-aam-adaachanen-kagaaja-phansana-dhariyan.html"
+    },
+    {
+     "n": "354",
+     "t": "स्कैन करना — साफ़, सीधा, सही आकार",
+     "u": "/courses/hi/digital/dca/dca-354-skain-karana-sapha-sidha-sahi-aakar.html"
+    },
+    {
+     "n": "355",
+     "t": "फ़ोटो-आकार बदलना — पासपोर्ट-फ़ोटो का काम",
+     "u": "/courses/hi/digital/dca/dca-355-phaoto-aakar-badalana-pasaport-phaoto-ka-kam.html"
+    },
+    {
+     "n": "356",
+     "t": "पासपोर्ट-फ़ोटो की चादर बनाना — 8/16/32 प्रति",
+     "u": "/courses/hi/digital/dca/dca-356-pasaport-phaoto-ki-chadar-banana-8-16-32-prati.html"
+    },
+    {
+     "n": "357",
+     "t": "PDF का पूरा खेल — जोड़ना, तोड़ना, घटाना",
+     "u": "/courses/hi/digital/dca/dca-357-pdf-ka-pura-khel-jodaana-todaana-ghatana.html"
+    },
+    {
+     "n": "358",
+     "t": "PDF में हस्ताक्षर/मुहर जोड़ना",
+     "u": "/courses/hi/digital/dca/dca-358-pdf-men-hastakshar-muhar-jodaana.html"
+    },
+    {
+     "n": "359",
+     "t": "लेमिनेशन व बाँधने के काम की झलक",
+     "u": "/courses/hi/digital/dca/dca-359-lemineshan-v-bandhane-ke-kam-ki-jhalak.html"
+    },
+    {
+     "n": "360",
+     "t": "फ़ोटो-कॉपी मशीन की बुनियादी समझ",
+     "u": "/courses/hi/digital/dca/dca-360-phaoto-k-pi-mashin-ki-buniyadi-samajh.html"
+    },
+    {
+     "n": "361",
+     "t": "form-भराई + छपाई — जोड़ी-सेवा का पैकेज",
+     "u": "/courses/hi/digital/dca/dca-361-form-bharaee-chhapaee-jodai-seva-ka-paikej.html"
+    },
+    {
+     "n": "362",
+     "t": "दर-सूची बनाना — सेवा का सही दाम",
+     "u": "/courses/hi/digital/dca/dca-362-dar-suchi-banana-seva-ka-sahi-dam.html"
+    },
+    {
+     "n": "363",
+     "t": "रोज़ की कमाई-खर्च का दुकान-खाता (Excel-जोड़)",
+     "u": "/courses/hi/digital/dca/dca-363-roja-ki-kamaee-kharch-ka-dukan-khata-excel-joda.html"
+    },
+    {
+     "n": "364",
+     "t": "ग्राहक-व्यवहार — भीड़ में भी सधा काम",
+     "u": "/courses/hi/digital/dca/dca-364-grahak-vyavahar-bhida-men-bhi-sadha-kam.html"
+    },
+    {
+     "n": "365",
+     "t": "काग़ज़-बचत व दोबारा-उपयोग",
+     "u": "/courses/hi/digital/dca/dca-365-kagaaja-bachat-v-dobara-upayog.html"
+    },
+    {
+     "n": "366",
+     "t": "दुकान-सेवा की ग़लतियाँ — ग्राहक का काग़ज़ अनमोल",
+     "u": "/courses/hi/digital/dca/dca-366-dukan-seva-ki-gaalatiyan-grahak-ka-kagaaja-anamol.html"
+    },
+    {
+     "n": "367",
+     "t": "अभ्यास: एक दिन की पूरी दुकान-सेवा (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-367-abhyas-ek-din-ki-puri-dukan-seva-badaa-kam.html"
+    },
+    {
+     "n": "368",
+     "t": "खंड-15 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-368-khand-15-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-16: डेटा-एंट्री व दफ़्तर-हुनर",
+   "lessons": [
+    {
+     "n": "369",
+     "t": "डेटा-एंट्री क्या है — काग़ज़ से कंप्यूटर तक",
+     "u": "/courses/hi/digital/dca/dca-369-deta-entri-kya-hai-kagaaja-se-kanpyutar-tak.html"
+    },
+    {
+     "n": "370",
+     "t": "तेज़ी + शुद्धता — डेटा-एंट्री की दो टाँगें",
+     "u": "/courses/hi/digital/dca/dca-370-tejai-shuddhata-deta-entri-ki-do-tangen.html"
+    },
+    {
+     "n": "371",
+     "t": "काग़ज़ से Excel — असली प्रपत्रों का अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-371-kagaaja-se-excel-asali-prapatron-ka-abhyas.html"
+    },
+    {
+     "n": "372",
+     "t": "लिखावट पढ़ने का हुनर — कठिन अक्षरों से दोस्ती",
+     "u": "/courses/hi/digital/dca/dca-372-likhavat-padhaane-ka-hunar-kathin-aksharon-se-dosti.html"
+    },
+    {
+     "n": "373",
+     "t": "नाम-पते की एंट्री — मात्रा की शुद्धता",
+     "u": "/courses/hi/digital/dca/dca-373-nam-pate-ki-entri-matra-ki-shuddhata.html"
+    },
+    {
+     "n": "374",
+     "t": "अंकों की एंट्री — शून्य की ग़लती सबसे महँगी",
+     "u": "/courses/hi/digital/dca/dca-374-ankon-ki-entri-shuny-ki-gaalati-sabase-mahangi.html"
+    },
+    {
+     "n": "375",
+     "t": "जाँच-दोहराव (Verification) — दो बार देखो",
+     "u": "/courses/hi/digital/dca/dca-375-janch-doharav-verification-do-bar-dekho.html"
+    },
+    {
+     "n": "376",
+     "t": "बड़ी सूची की एंट्री — थकान-प्रबंधन",
+     "u": "/courses/hi/digital/dca/dca-376-badai-suchi-ki-entri-thakan-prabandhan.html"
+    },
+    {
+     "n": "377",
+     "t": "सर्वे/गणना-डेटा की एंट्री",
+     "u": "/courses/hi/digital/dca/dca-377-sarve-ganana-deta-ki-entri.html"
+    },
+    {
+     "n": "378",
+     "t": "दफ़्तर-फ़ाइलिंग — डिजिटल व काग़ज़ी दोनों",
+     "u": "/courses/hi/digital/dca/dca-378-daphatar-phaailing-dijital-v-kagaajai-donon.html"
+    },
+    {
+     "n": "379",
+     "t": "पत्र-व्यवहार सँभालना — आया-गया रजिस्टर",
+     "u": "/courses/hi/digital/dca/dca-379-patr-vyavahar-sanbhalana-aaya-gaya-rajistar.html"
+    },
+    {
+     "n": "380",
+     "t": "दफ़्तरी शिष्टाचार — समय, भाषा, पहनावा",
+     "u": "/courses/hi/digital/dca/dca-380-daphatari-shishtachar-samay-bhasha-pahanava.html"
+    },
+    {
+     "n": "381",
+     "t": "ऑनलाइन डेटा-एंट्री काम — असली बनाम झाँसा",
+     "u": "/courses/hi/digital/dca/dca-381-nalain-deta-entri-kam-asali-banam-jhansa.html"
+    },
+    {
+     "n": "382",
+     "t": "काम माँगने का तरीक़ा — नमूना-काम दिखाओ",
+     "u": "/courses/hi/digital/dca/dca-382-kam-mangane-ka-tarikaa-namuna-kam-dikhao.html"
+    },
+    {
+     "n": "383",
+     "t": "गोपनीयता — दफ़्तर/ग्राहक का डेटा बाहर नहीं",
+     "u": "/courses/hi/digital/dca/dca-383-gopaniyata-daphatar-grahak-ka-deta-bahar-nahin.html"
+    },
+    {
+     "n": "384",
+     "t": "अपनी गति-शुद्धता का प्रमाण-पत्रक",
+     "u": "/courses/hi/digital/dca/dca-384-apani-gati-shuddhata-ka-praman-patrak.html"
+    },
+    {
+     "n": "385",
+     "t": "डेटा-एंट्री से पहली नौकरी — आवेदन-तैयारी",
+     "u": "/courses/hi/digital/dca/dca-385-deta-entri-se-pahali-naukari-aavedan-taiyari.html"
+    },
+    {
+     "n": "386",
+     "t": "काम-परीक्षा अभ्यास — समय-बद्ध एंट्री-टेस्ट",
+     "u": "/courses/hi/digital/dca/dca-386-kam-pariksha-abhyas-samay-baddh-entri-test.html"
+    },
+    {
+     "n": "387",
+     "t": "अभ्यास: 200-पंक्ति की शुद्ध एंट्री (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-387-abhyas-200-pankti-ki-shuddh-entri-badaa-kam.html"
+    },
+    {
+     "n": "388",
+     "t": "खंड-16 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-388-khand-16-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-17: व्यवहार, नैतिकता व भविष्य-सुरक्षा",
+   "lessons": [
+    {
+     "n": "389",
+     "t": "ग्राहक ही धंधा है — पब्लिक-व्यवहार की नींव",
+     "u": "/courses/hi/digital/dca/dca-389-grahak-hi-dhandha-hai-pablik-vyavahar-ki-ninv.html"
+    },
+    {
+     "n": "390",
+     "t": "बोलचाल का सलीका — नमस्ते से विदाई तक",
+     "u": "/courses/hi/digital/dca/dca-390-bolachal-ka-salika-namaste-se-vidaee-tak.html"
+    },
+    {
+     "n": "391",
+     "t": "कठिन ग्राहक से निपटना — शांत आवाज़, सधा जवाब",
+     "u": "/courses/hi/digital/dca/dca-391-kathin-grahak-se-nipatana-shant-aavaja-sadha-javab.html"
+    },
+    {
+     "n": "392",
+     "t": "भीड़ व दबाव में व्यवहार — क्रम से, बिना चिढ़े",
+     "u": "/courses/hi/digital/dca/dca-392-bhida-v-dabav-men-vyavahar-kram-se-bina-chidhae.html"
+    },
+    {
+     "n": "393",
+     "t": "महिला, बुज़ुर्ग व दिव्यांग ग्राहक — सम्मान-सेवा के नियम",
+     "u": "/courses/hi/digital/dca/dca-393-mahila-bujaurg-v-divyang-grahak-samman-seva-ke-niyam.html"
+    },
+    {
+     "n": "394",
+     "t": "धंधे की नैतिकता — साफ़ दाम, पक्की रसीद, निभाया वादा",
+     "u": "/courses/hi/digital/dca/dca-394-dhandhe-ki-naitikata-sapha-dam-pakki-rasid-nibhaya-v.html"
+    },
+    {
+     "n": "395",
+     "t": "ग्राहक की गोपनीयता — काग़ज़ और डेटा अमानत हैं",
+     "u": "/courses/hi/digital/dca/dca-395-grahak-ki-gopaniyata-kagaaja-aur-deta-amanat-hain.html"
+    },
+    {
+     "n": "396",
+     "t": "ग़लती हो जाए तो — मानना, सुधारना, भरोसा लौटाना",
+     "u": "/courses/hi/digital/dca/dca-396-gaalati-ho-jae-to-manana-sudharana-bharosa-lautana.html"
+    },
+    {
+     "n": "397",
+     "t": "समाज में साख — मोहल्ले-बाज़ार का सामाजिक व्यवहार",
+     "u": "/courses/hi/digital/dca/dca-397-samaj-men-sakh-mohalle-bajaar-ka-samajik-vyavahar.html"
+    },
+    {
+     "n": "398",
+     "t": "दुकान और घर — समय का ईमानदार बँटवारा",
+     "u": "/courses/hi/digital/dca/dca-398-dukan-aur-ghar-samay-ka-eemanadar-bantavara.html"
+    },
+    {
+     "n": "399",
+     "t": "बैठे-काम की सेहत — शरीर की रोज़ की देखभाल",
+     "u": "/courses/hi/digital/dca/dca-399-baithe-kam-ki-sehat-sharir-ki-roja-ki-dekhabhal.html"
+    },
+    {
+     "n": "400",
+     "t": "आँख, नींद और तनाव — डिजिटल-काम में संतुलन",
+     "u": "/courses/hi/digital/dca/dca-400-aankh-nind-aur-tanav-dijital-kam-men-santulan.html"
+    },
+    {
+     "n": "401",
+     "t": "बचत की आदत — कमाई से पहले नियम बना लो",
+     "u": "/courses/hi/digital/dca/dca-401-bachat-ki-aadat-kamaee-se-pahale-niyam-bana-lo.html"
+    },
+    {
+     "n": "402",
+     "t": "बीमा (Insurance) की समझ — जीवन व दुर्घटना सुरक्षा",
+     "u": "/courses/hi/digital/dca/dca-402-bima-insurance-ki-samajh-jivan-v-durghatana-suraksha.html"
+    },
+    {
+     "n": "403",
+     "t": "सस्ती सरकारी बीमा-योजनाएँ — कुछ रुपये में बड़ी ढाल",
+     "u": "/courses/hi/digital/dca/dca-403-sasti-sarakari-bima-yojanaen-kuchh-rupaye-men-badai.html"
+    },
+    {
+     "n": "404",
+     "t": "स्वास्थ्य-सुरक्षा — आयुष्मान व मेडिकल तैयारी",
+     "u": "/courses/hi/digital/dca/dca-404-svasthy-suraksha-aayushman-v-medikal-taiyari.html"
+    },
+    {
+     "n": "405",
+     "t": "बुढ़ापे की तैयारी — पेंशन-योजनाओं की समझ",
+     "u": "/courses/hi/digital/dca/dca-405-budhaape-ki-taiyari-penshan-yojanaon-ki-samajh.html"
+    },
+    {
+     "n": "406",
+     "t": "परिवार की तैयारी — काग़ज़, नामांकित (Nominee), साझा जानकारी",
+     "u": "/courses/hi/digital/dca/dca-406-parivar-ki-taiyari-kagaaja-namankit-nominee-sajha-ja.html"
+    },
+    {
+     "n": "407",
+     "t": "अपना भविष्य-सुरक्षा पत्रक बनाना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-407-apana-bhavishy-suraksha-patrak-banana-badaa-kam.html"
+    },
+    {
+     "n": "408",
+     "t": "खंड-17 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-408-khand-17-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-18: रोज़गार, कमाई-सीढ़ी व अपना काम",
+   "lessons": [
+    {
+     "n": "409",
+     "t": "DCA के बाद के दस रास्ते — पूरा नक़्शा",
+     "u": "/courses/hi/digital/dca/dca-409-dca-ke-bad-ke-das-raste-pura-nakasha.html"
+    },
+    {
+     "n": "410",
+     "t": "कमाई-सीढ़ी r1-r6 — प्रशिक्षु से मालिक तक",
+     "u": "/courses/hi/digital/dca/dca-410-kamaee-sidhai-r1-r6-prashikshu-se-malik-tak.html"
+    },
+    {
+     "n": "411",
+     "t": "सरकारी नौकरी की राह — कहाँ-कहाँ कंप्यूटर-योग्यता माँगी जाती है",
+     "u": "/courses/hi/digital/dca/dca-411-sarakari-naukari-ki-rah-kahan-kahan-kanpyutar-yogyat.html"
+    },
+    {
+     "n": "412",
+     "t": "360-घंटा कोर्स की क़ीमत — योग्यता-नियमों की समझ",
+     "u": "/courses/hi/digital/dca/dca-412-360-ghanta-kors-ki-kaimat-yogyata-niyamon-ki-samajh.html"
+    },
+    {
+     "n": "413",
+     "t": "निजी नौकरी — ऑपरेटर, एंट्री, सहायक पद",
+     "u": "/courses/hi/digital/dca/dca-413-niji-naukari-paretar-entri-sahayak-pad.html"
+    },
+    {
+     "n": "414",
+     "t": "नौकरी ढूँढने के सही ठिकाने — portal, अख़बार, जान-पहचान",
+     "u": "/courses/hi/digital/dca/dca-414-naukari-dhundhane-ke-sahi-thikane-portal-akhaabar-ja.html"
+    },
+    {
+     "n": "415",
+     "t": "आवेदन भेजना — Resume + ईमेल + follow-up",
+     "u": "/courses/hi/digital/dca/dca-415-aavedan-bhejana-resume-eemel-follow-up.html"
+    },
+    {
+     "n": "416",
+     "t": "Interview की तैयारी — पूछे जाने वाले असली सवाल",
+     "u": "/courses/hi/digital/dca/dca-416-interview-ki-taiyari-puchhe-jane-vale-asali-saval.html"
+    },
+    {
+     "n": "417",
+     "t": "कंप्यूटर-परीक्षा वाले interview — अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-417-kanpyutar-pariksha-vale-interview-abhyas.html"
+    },
+    {
+     "n": "418",
+     "t": "Freelance की झलक — घर बैठे काम की सच्चाई",
+     "u": "/courses/hi/digital/dca/dca-418-freelance-ki-jhalak-ghar-baithe-kam-ki-sachchaee.html"
+    },
+    {
+     "n": "419",
+     "t": "अपना केंद्र/दुकान खोलना — जगह, सामान, पूँजी",
+     "u": "/courses/hi/digital/dca/dca-419-apana-kendr-dukan-kholana-jagah-saman-punji.html"
+    },
+    {
+     "n": "420",
+     "t": "CSC व सेवा-केंद्र की दुनिया — पात्रता/अधिकृति की असली जाँच (गारंटी-दावा नहीं)",
+     "u": "/courses/hi/digital/dca/dca-420-csc-v-seva-kendr-ki-duniya-patrata-adhikriti-ki-asal.html"
+    },
+    {
+     "n": "421",
+     "t": "पहला ग्राहक — कैसे मिले, कैसे टिके",
+     "u": "/courses/hi/digital/dca/dca-421-pahala-grahak-kaise-mile-kaise-tike.html"
+    },
+    {
+     "n": "422",
+     "t": "दाम तय करना — मेहनत की सही क़ीमत",
+     "u": "/courses/hi/digital/dca/dca-422-dam-tay-karana-mehanat-ki-sahi-kaimat.html"
+    },
+    {
+     "n": "423",
+     "t": "हिसाब-किताब व बचत — कमाई सँभालना",
+     "u": "/courses/hi/digital/dca/dca-423-hisab-kitab-v-bachat-kamaee-sanbhalana.html"
+    },
+    {
+     "n": "424",
+     "t": "भरोसे की दुकान — ईमानदारी ही विज्ञापन",
+     "u": "/courses/hi/digital/dca/dca-424-bharose-ki-dukan-eemanadari-hi-vijnapan.html"
+    },
+    {
+     "n": "425",
+     "t": "धीरे-धीरे बढ़ना — एक सेवा से पाँच सेवा तक",
+     "u": "/courses/hi/digital/dca/dca-425-dhire-dhire-badhaana-ek-seva-se-panch-seva-tak.html"
+    },
+    {
+     "n": "426",
+     "t": "अपने गाँव के लिए योजना — डिजिटल-सहायक का सपना",
+     "u": "/courses/hi/digital/dca/dca-426-apane-ganv-ke-lie-yojana-dijital-sahayak-ka-sapana.html"
+    },
+    {
+     "n": "427",
+     "t": "अपना 90-दिन कमाई-नक़्शा लिखना (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-427-apana-90-din-kamaee-nakasha-likhana-badaa-kam.html"
+    },
+    {
+     "n": "428",
+     "t": "खंड-18 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-428-khand-18-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-19: CSC व सेवा-केंद्र की दुनिया",
+   "lessons": [
+    {
+     "n": "429",
+     "t": "CSC क्या है — गाँव की डिजिटल दुकान का सरकारी मॉडल",
+     "u": "/courses/hi/digital/dca/dca-429-csc-kya-hai-ganv-ki-dijital-dukan-ka-sarakari-m-dal.html"
+    },
+    {
+     "n": "430",
+     "t": "VLE कौन — काम, कमाई का ढंग (सेवा-कमीशन), दिनचर्या",
+     "u": "/courses/hi/digital/dca/dca-430-vle-kaun-kam-kamaee-ka-dhang-seva-kamishan-dinachary.html"
+    },
+    {
+     "n": "431",
+     "t": "CSC की सेवाओं का संसार — सरकारी, बैंकिंग, बीमा, शिक्षा",
+     "u": "/courses/hi/digital/dca/dca-431-csc-ki-sevaon-ka-sansar-sarakari-bainking-bima-shiks.html"
+    },
+    {
+     "n": "432",
+     "t": "VLE बनने की राह — पात्रता, आवेदन, चयन (गारंटी नहीं — असली प्रक्रिया आधिकारिक portal से जाँचें)",
+     "u": "/courses/hi/digital/dca/dca-432-vle-banane-ki-rah-patrata-aavedan-chayan-garanti-nah.html"
+    },
+    {
+     "n": "433",
+     "t": "डिजिटल-बैंकिंग सेवा की झलक — BC/AEPS की समझ व अधिकृति-नियम",
+     "u": "/courses/hi/digital/dca/dca-433-dijital-bainking-seva-ki-jhalak-bc-aeps-ki-samajh-v.html"
+    },
+    {
+     "n": "434",
+     "t": "CSC बनाम अपनी निजी डिजिटल-दुकान — तुलना, दोनों के फ़ायदे-सीमाएँ",
+     "u": "/courses/hi/digital/dca/dca-434-csc-banam-apani-niji-dijital-dukan-tulana-donon-ke-p.html"
+    },
+    {
+     "n": "435",
+     "t": "सफल VLE की कहानियाँ — प्रमाणित स्रोतों से, क्या सीखें",
+     "u": "/courses/hi/digital/dca/dca-435-saphal-vle-ki-kahaniyan-pramanit-sroton-se-kya-sikhe.html"
+    },
+    {
+     "n": "436",
+     "t": "CSC-जैसा सेवा-मेनू अपनी दुकान पर — बिना Franchise भी वही मॉडल",
+     "u": "/courses/hi/digital/dca/dca-436-csc-jaisa-seva-menu-apani-dukan-par-bina-franchise-b.html"
+    },
+    {
+     "n": "437",
+     "t": "सेवा-केंद्र की नैतिकता — शुल्क-ईमानदारी व जवाबदेही (बड़ा काम: अपने ब्लॉक के CSC का भ्रमण-सर्वे)",
+     "u": "/courses/hi/digital/dca/dca-437-seva-kendr-ki-naitikata-shulk-eemanadari-v-javabadeh.html"
+    },
+    {
+     "n": "438",
+     "t": "खंड-19 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-438-khand-19-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-20: स्थानीय धंधे की डिजिटल मार्केटिंग",
+   "lessons": [
+    {
+     "n": "439",
+     "t": "डिजिटल मार्केटिंग क्या है — दुकान की नई आवाज़",
+     "u": "/courses/hi/digital/dca/dca-439-dijital-marketing-kya-hai-dukan-ki-naee-aavaja.html"
+    },
+    {
+     "n": "440",
+     "t": "Google Business Profile — नक़्शे पर अपनी दुकान",
+     "u": "/courses/hi/digital/dca/dca-440-google-business-profile-nakashe-par-apani-dukan.html"
+    },
+    {
+     "n": "441",
+     "t": "WhatsApp Business — catalogue, सूची, जल्दी-जवाब",
+     "u": "/courses/hi/digital/dca/dca-441-whatsapp-business-catalogue-suchi-jaldi-javab.html"
+    },
+    {
+     "n": "442",
+     "t": "Facebook page की बुनियाद — धंधे का चेहरा",
+     "u": "/courses/hi/digital/dca/dca-442-facebook-page-ki-buniyad-dhandhe-ka-chehara.html"
+    },
+    {
+     "n": "443",
+     "t": "Instagram की झलक — कब और कितना काम का",
+     "u": "/courses/hi/digital/dca/dca-443-instagram-ki-jhalak-kab-aur-kitana-kam-ka.html"
+    },
+    {
+     "n": "444",
+     "t": "स्थानीय खोज (Local SEO) — \"मेरे पास\" में दिखना",
+     "u": "/courses/hi/digital/dca/dca-444-sthaniy-khoj-local-seo-mere-pas-men-dikhana.html"
+    },
+    {
+     "n": "445",
+     "t": "धंधे की फ़ोटो — फ़ोन से पेशेवर तस्वीर",
+     "u": "/courses/hi/digital/dca/dca-445-dhandhe-ki-phaoto-phaon-se-peshevar-tasvir.html"
+    },
+    {
+     "n": "446",
+     "t": "छोटा वीडियो — अपनी सेवा दिखाओ",
+     "u": "/courses/hi/digital/dca/dca-446-chhota-vidiyo-apani-seva-dikhao.html"
+    },
+    {
+     "n": "447",
+     "t": "सादा पोस्टर व offer-लेखन (AI-मदद से)",
+     "u": "/courses/hi/digital/dca/dca-447-sada-postar-v-offer-lekhan-ai-madad-se.html"
+    },
+    {
+     "n": "448",
+     "t": "ग्राहक-समीक्षा (Review) — माँगना, सँभालना, जवाब देना",
+     "u": "/courses/hi/digital/dca/dca-448-grahak-samiksha-review-mangana-sanbhalana-javab-dena.html"
+    },
+    {
+     "n": "449",
+     "t": "Referral — ग्राहक से ग्राहक बनाना",
+     "u": "/courses/hi/digital/dca/dca-449-referral-grahak-se-grahak-banana.html"
+    },
+    {
+     "n": "450",
+     "t": "दोबारा-ग्राहक — याद रखना, याद दिलाना",
+     "u": "/courses/hi/digital/dca/dca-450-dobara-grahak-yad-rakhana-yad-dilana.html"
+    },
+    {
+     "n": "451",
+     "t": "डिजिटल Catalogue — सेवा-सूची online",
+     "u": "/courses/hi/digital/dca/dca-451-dijital-catalogue-seva-suchi-online.html"
+    },
+    {
+     "n": "452",
+     "t": "सरल Analytics — कितनों ने देखा, कितने आए",
+     "u": "/courses/hi/digital/dca/dca-452-saral-analytics-kitanon-ne-dekha-kitane-aae.html"
+    },
+    {
+     "n": "453",
+     "t": "झूठे-विज्ञापन के जाल — ख़ुद बचो, ग्राहक बचाओ",
+     "u": "/courses/hi/digital/dca/dca-453-jhuthe-vijnapan-ke-jal-khaud-bacho-grahak-bachao.html"
+    },
+    {
+     "n": "454",
+     "t": "नैतिक marketing — सच बोलो, वही बेचो",
+     "u": "/courses/hi/digital/dca/dca-454-naitik-marketing-sach-bolo-vahi-becho.html"
+    },
+    {
+     "n": "455",
+     "t": "त्योहार/मौसम-offer की योजना",
+     "u": "/courses/hi/digital/dca/dca-455-tyohar-mausam-offer-ki-yojana.html"
+    },
+    {
+     "n": "456",
+     "t": "Marketing-ख़र्च का हिसाब — मुफ़्त बनाम paid",
+     "u": "/courses/hi/digital/dca/dca-456-marketing-khaarch-ka-hisab-muphat-banam-paid.html"
+    },
+    {
+     "n": "457",
+     "t": "अपना 30-दिन marketing-नक़्शा (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-457-apana-30-din-marketing-nakasha-badaa-kam.html"
+    },
+    {
+     "n": "458",
+     "t": "खंड-20 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-458-khand-20-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-21: छोटे डिजिटल व्यवसाय का हिसाब",
+   "lessons": [
+    {
+     "n": "459",
+     "t": "धंधे का हिसाब — आमदनी, ख़र्च, मुनाफ़ा साफ़-साफ़",
+     "u": "/courses/hi/digital/dca/dca-459-dhandhe-ka-hisab-aamadani-khaarch-munaphaa-sapha-sap.html"
+    },
+    {
+     "n": "460",
+     "t": "पक्का-ख़र्च बनाम बदलता-ख़र्च",
+     "u": "/courses/hi/digital/dca/dca-460-pakka-khaarch-banam-badalata-khaarch.html"
+    },
+    {
+     "n": "461",
+     "t": "एक सेवा की असली लागत निकालना",
+     "u": "/courses/hi/digital/dca/dca-461-ek-seva-ki-asali-lagat-nikalana.html"
+    },
+    {
+     "n": "462",
+     "t": "Break-even — कितने काम के बाद मुनाफ़ा शुरू",
+     "u": "/courses/hi/digital/dca/dca-462-break-even-kitane-kam-ke-bad-munaphaa-shuru.html"
+    },
+    {
+     "n": "463",
+     "t": "नक़द-प्रवाह (Cash Flow) — पैसा कब आया, कब गया",
+     "u": "/courses/hi/digital/dca/dca-463-nakaad-pravah-cash-flow-paisa-kab-aaya-kab-gaya.html"
+    },
+    {
+     "n": "464",
+     "t": "उधारी का हिसाब — लेना (Receivable) व देना (Payable)",
+     "u": "/courses/hi/digital/dca/dca-464-udhari-ka-hisab-lena-receivable-v-dena-payable.html"
+    },
+    {
+     "n": "465",
+     "t": "रोज़-हफ़्ता-महीना हिसाब-चक्र (Excel-जोड़)",
+     "u": "/courses/hi/digital/dca/dca-465-roja-haphata-mahina-hisab-chakr-excel-joda.html"
+    },
+    {
+     "n": "466",
+     "t": "दाम बढ़ाना-घटाना — हिसाब से फ़ैसला",
+     "u": "/courses/hi/digital/dca/dca-466-dam-badhaana-ghatana-hisab-se-phaaisala.html"
+    },
+    {
+     "n": "467",
+     "t": "अपने केंद्र का पूरा लागत-मुनाफ़ा पत्रक (बड़ा काम)",
+     "u": "/courses/hi/digital/dca/dca-467-apane-kendr-ka-pura-lagat-munaphaa-patrak-badaa-kam.html"
+    },
+    {
+     "n": "468",
+     "t": "खंड-21 दोहराव व अभ्यास-परीक्षा",
+     "u": "/courses/hi/digital/dca/dca-468-khand-21-doharav-v-abhyas-pariksha.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-22: महा-परियोजना — \"अपना डिजिटल सेवा-केंद्र\" + पोर्टफ़ोलियो व 4-स्तर परख",
+   "lessons": [
+    {
+     "n": "469",
+     "t": "Capstone परिचय — पूरा कोर्स एक असली धंधे में",
+     "u": "/courses/hi/digital/dca/dca-469-capstone-parichay-pura-kors-ek-asali-dhandhe-men.html"
+    },
+    {
+     "n": "470",
+     "t": "अपना setup चुनना — कंप्यूटर, प्रिंटर, बजट",
+     "u": "/courses/hi/digital/dca/dca-470-apana-setup-chunana-kanpyutar-printar-bajat.html"
+    },
+    {
+     "n": "471",
+     "t": "जगह-चयन का सिद्धांत — भीड़-रास्ता, स्कूल-बैंक-ब्लॉक की नज़दीकी, आस-पास की दुकानों का सर्वे",
+     "u": "/courses/hi/digital/dca/dca-471-jagah-chayan-ka-siddhant-bhida-rasta-skul-baink-bl-k.html"
+    },
+    {
+     "n": "472",
+     "t": "अपनी जगह बनाम किराए की — दोनों की जाँच-सूची (किराया, अग्रिम, Agreement, मीटर किसके नाम)",
+     "u": "/courses/hi/digital/dca/dca-472-apani-jagah-banam-kirae-ki-donon-ki-janch-suchi-kira.html"
+    },
+    {
+     "n": "473",
+     "t": "दुकान की बिजली-व्यवस्था — सरकारी कनेक्शन, सोलर, छोटा जनरेटर (Generator) + इनवर्टर/UPS की जोड़ी: लागत-तुलना व सही मिश्रण",
+     "u": "/courses/hi/digital/dca/dca-473-dukan-ki-bijali-vyavastha-sarakari-kanekshan-solar-c.html"
+    },
+    {
+     "n": "474",
+     "t": "दुकान का काग़ज़ी जन्म — उद्यम (Udyam) पोर्टल पर मुफ़्त पंजीकरण, क़दम-दर-क़दम",
+     "u": "/courses/hi/digital/dca/dca-474-dukan-ka-kagaajai-janm-udyam-udyam-portal-par-muphat.html"
+    },
+    {
+     "n": "475",
+     "t": "बैंक में चालू-खाता (Current Account) खुलवाना — काग़ज़, तरीक़ा, धंधे-का-पैसा अलग रखने का नियम",
+     "u": "/courses/hi/digital/dca/dca-475-baink-men-chalu-khata-current-account-khulavana-kaga.html"
+    },
+    {
+     "n": "476",
+     "t": "सेवा-सूची (Service Menu) बनाना",
+     "u": "/courses/hi/digital/dca/dca-476-seva-suchi-service-menu-banana.html"
+    },
+    {
+     "n": "477",
+     "t": "दर-सूची — हर सेवा का ईमानदार दाम",
+     "u": "/courses/hi/digital/dca/dca-477-dar-suchi-har-seva-ka-eemanadar-dam.html"
+    },
+    {
+     "n": "478",
+     "t": "ग्राहक-रजिस्टर बनाना",
+     "u": "/courses/hi/digital/dca/dca-478-grahak-rajistar-banana.html"
+    },
+    {
+     "n": "479",
+     "t": "Invoice/रसीद का साँचा",
+     "u": "/courses/hi/digital/dca/dca-479-invoice-rasid-ka-sancha.html"
+    },
+    {
+     "n": "480",
+     "t": "Excel खाता-बही — केंद्र का पूरा हिसाब-ढाँचा",
+     "u": "/courses/hi/digital/dca/dca-480-excel-khata-bahi-kendr-ka-pura-hisab-dhancha.html"
+    },
+    {
+     "n": "481",
+     "t": "WhatsApp Business setup — केंद्र का डिजिटल द्वार",
+     "u": "/courses/hi/digital/dca/dca-481-whatsapp-business-setup-kendr-ka-dijital-dvar.html"
+    },
+    {
+     "n": "482",
+     "t": "पाँच सरकारी-सेवा workflow (अभ्यास-मोड, अधिकृति-जाँच सहित)",
+     "u": "/courses/hi/digital/dca/dca-482-panch-sarakari-seva-workflow-abhyas-mod-adhikriti-ja.html"
+    },
+    {
+     "n": "483",
+     "t": "पाँच दस्तावेज़-सेवाएँ — Resume से PDF तक",
+     "u": "/courses/hi/digital/dca/dca-483-panch-dastaveja-sevaen-resume-se-pdf-tak.html"
+    },
+    {
+     "n": "484",
+     "t": "केंद्र की साइबर-सुरक्षा नीति-पत्र",
+     "u": "/courses/hi/digital/dca/dca-484-kendr-ki-saibar-suraksha-niti-patr.html"
+    },
+    {
+     "n": "485",
+     "t": "रोज़ का नक़द/UPI मिलान",
+     "u": "/courses/hi/digital/dca/dca-485-roja-ka-nakaad-upi-milan.html"
+    },
+    {
+     "n": "486",
+     "t": "महीने का मुनाफ़ा-हिसाब (खंड-19 जोड़)",
+     "u": "/courses/hi/digital/dca/dca-486-mahine-ka-munaphaa-hisab-khand-19-joda.html"
+    },
+    {
+     "n": "487",
+     "t": "ग्राहक-शिकायत निपटान — असली स्थिति-अभ्यास",
+     "u": "/courses/hi/digital/dca/dca-487-grahak-shikayat-nipatan-asali-sthiti-abhyas.html"
+    },
+    {
+     "n": "488",
+     "t": "90-दिन Business Plan",
+     "u": "/courses/hi/digital/dca/dca-488-90-din-business-plan.html"
+    },
+    {
+     "n": "489",
+     "t": "डिजिटल पोर्टफ़ोलियो — परिचय व ढाँचा (\"मैं क्या कर सकता हूँ\" का प्रमाण)",
+     "u": "/courses/hi/digital/dca/dca-489-dijital-portaphaoliyo-parichay-v-dhancha-main-kya-ka.html"
+    },
+    {
+     "n": "490",
+     "t": "पोर्टफ़ोलियो भराई-1 — Typing/Word/Excel/Presentation प्रमाण",
+     "u": "/courses/hi/digital/dca/dca-490-portaphaoliyo-bharaee-1-typing-word-excel-presentati.html"
+    },
+    {
+     "n": "491",
+     "t": "पोर्टफ़ोलियो भराई-2 — AI/e-सेवा/सुरक्षा/डेटा-एंट्री/सेवा-नमूने",
+     "u": "/courses/hi/digital/dca/dca-491-portaphaoliyo-bharaee-2-ai-e-seva-suraksha-deta-entr.html"
+    },
+    {
+     "n": "492",
+     "t": "4-स्तर परख की समझ — जानो → करो → साबित करो → सौंपो",
+     "u": "/courses/hi/digital/dca/dca-492-4-star-parakh-ki-samajh-jano-karo-sabit-karo-saunpo.html"
+    },
+    {
+     "n": "493",
+     "t": "स्तर-1 अभ्यास — 120-प्रश्न शैली नमूना-दौर",
+     "u": "/courses/hi/digital/dca/dca-493-star-1-abhyas-120-prashn-shaili-namuna-daur.html"
+    },
+    {
+     "n": "494",
+     "t": "स्तर-2 अभ्यास — Live Practical परख",
+     "u": "/courses/hi/digital/dca/dca-494-star-2-abhyas-live-practical-parakh.html"
+    },
+    {
+     "n": "495",
+     "t": "स्तर-3 — पोर्टफ़ोलियो स्व-जाँच (नाप-पत्रक से)",
+     "u": "/courses/hi/digital/dca/dca-495-star-3-portaphaoliyo-sv-janch-nap-patrak-se.html"
+    },
+    {
+     "n": "496",
+     "t": "स्तर-4 — Capstone ग्राहक-काम प्रस्तुति",
+     "u": "/courses/hi/digital/dca/dca-496-star-4-capstone-grahak-kam-prastuti.html"
+    },
+    {
+     "n": "497",
+     "t": "कमज़ोर-कड़ी मरम्मत + पहली-कमाई वचन-पत्र",
+     "u": "/courses/hi/digital/dca/dca-497-kamajaor-kadai-marammat-pahali-kamaee-vachan-patr.html"
+    },
+    {
+     "n": "498",
+     "t": "समापन — ऑपरेटर से डिजिटल सेवा-प्रदाता तक",
+     "u": "/courses/hi/digital/dca/dca-498-samapan-paretar-se-dijital-seva-pradata-tak.html"
+    }
+   ]
+  }
+ ]
+}

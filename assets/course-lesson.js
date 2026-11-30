@@ -6,7 +6,9 @@
    v1.9 · 30-Nov-2026 (Founder): "पहला कोड: पायथन" (first-code) के पाठों पर भी वीडियो-player (ऊपर के 4)।
    v2.0 · 30-Nov-2026 (Founder, शाम): पायथन के पाठों पर laptop की बाईं पाठ-सूची भी, डिजिटल मित्र जैसी
           (assets/course-toc.js v1.1 + assets/toc/SE025.json)।
-   वहाँ बाईं पाठ-सूची नहीं (वह माँगी नहीं गई)। बाक़ी कोर्सों पर शून्य असर।
+   v2.1 · 30-Nov-2026 (Founder: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"): बाईं पाठ-सूची का अपना loader;
+          छह और कोर्स (ई-कॉमर्स, वेल्डिंग, टू-व्हीलर, मशरूम, चार-पहिया चालक, DCA)। वीडियो-player अब भी
+          सिर्फ़ डिजिटल मित्र और पायथन पर (बाक़ी कोर्सों की वीडियो-सूची अभी नहीं बनी)।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -434,8 +436,18 @@
     var sc=document.createElement("script");
     sc.src="/assets/vqr-player.js"; sc.defer=true;
     document.head.appendChild(sc);
-    /* v1.8 (Founder, 25-Nov): laptop पर बाईं पाठ-सूची (course-toc.js; फ़ोन पर वह ख़ुद कुछ नहीं उतारती) */
-    /* v2.0 (Founder, 30-Nov): पाठ-सूची पायथन (first-code) के पाठों पर भी (course-toc.js v1.1) */
+  }catch(e){}
+})();
+
+/* ═══ v1.8 (Founder, 25-Nov): laptop पर बाईं पाठ-सूची (course-toc.js; फ़ोन पर वह ख़ुद कुछ नहीं उतारती)।
+   v2.0 (30-Nov): पायथन (first-code) पर भी। v2.1 (30-Nov, "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"):
+   अब अपना अलग loader — वीडियो-player से अलग, ताकि बिना वीडियो-सूची वाले कोर्सों पर सिर्फ़ पाठ-सूची उतरे।
+   छह और कोर्स: ई-कॉमर्स, वेल्डिंग, टू-व्हीलर, मशरूम, चार-पहिया चालक, DCA। कौन-सा पन्ना सूची में है,
+   यह course-toc.js ख़ुद data से जाँचता है (पुराने पते की पर्ची/परिचय-पन्ने पर कुछ नहीं उतरता)। ═══ */
+(function(){
+  try{
+    var TOC=/^\/courses\/hi\/(digital-mitra-basic|first-code|digital\/ecom|welding|two-wheeler|mushroom-cultivation-marketing|four-wheeler-driver|digital\/dca)\/[a-z0-9-]+\.html$/;
+    if(!TOC.test(location.pathname) || /\/index\.html$/.test(location.pathname)) return;
     if(document.getElementById("ctocCss")) return;
     var l2=document.createElement("link");
     l2.id="ctocCss"; l2.rel="stylesheet"; l2.href="/assets/course-toc.css";
