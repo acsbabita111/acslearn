@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- ⚙️ यह पन्ना generator से बना है (generator/build_silai_pages.js v1.4 · 02-Dec-2026),
+     हाथ से न बदलें। बदलाव: data/टेम्पलेट में करके generator दोबारा चलाएँ (परत-4 नियम)। -->
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>डिजाइन विचार बनाम तकनीकी पैटर्न | सिलाई व्यवसाय कोर्स | ACS</title>
+<meta name="description" content="आजकल मोबाइल पर एआई (AI) से कपड़ों के सुंदर चित्र बन जाते हैं। कई ग्राहक ऐसा चित्र दिखाकर कहते हैं: बिल्कुल ऐसा ही सिल दो। मुफ़्त पाठ, सरल हिंदी में।">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-205-design-vichar-vs-takniki-pattern.html">
+<meta name="theme-color" content="#0B1F3A" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- परत 1: CONFIG + LINKS -->
+<script src="/assets/acs-config.js"></script>
+<script src="/assets/links.js"></script>
+<script src="/assets/acs-translate.js" defer></script>
+<!-- universal (header/menu/footer) + design -->
+<link rel="stylesheet" href="/acs-universal.css">
+<link rel="stylesheet" href="/acs-style.css">
+<meta property="og:title" content="डिजाइन विचार बनाम तकनीकी पैटर्न | सिलाई व्यवसाय कोर्स | ACS">
+<meta property="og:description" content="आजकल मोबाइल पर एआई (AI) से कपड़ों के सुंदर चित्र बन जाते हैं। कई ग्राहक ऐसा चित्र दिखाकर कहते हैं: बिल्कुल ऐसा ही सिल दो। मुफ़्त पाठ, सरल हिंदी में।">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-205-design-vichar-vs-takniki-pattern.html">
+<meta property="og:site_name" content="Applied Computer School (ACS)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"पाठ 13: डिजाइन विचार बनाम तकनीकी पैटर्न","description":"आजकल मोबाइल पर एआई (AI) से कपड़ों के सुंदर चित्र बन जाते हैं। कई ग्राहक ऐसा चित्र दिखाकर कहते हैं: बिल्कुल ऐसा ही सिल दो। मुफ़्त पाठ, सरल हिंदी में।","inLanguage":"hi","isAccessibleForFree":true,"learningResourceType":"Lesson","url":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-205-design-vichar-vs-takniki-pattern.html","isPartOf":{"@type":"Course","name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","description":"आधुनिक मशीन, डिजिटल पैटर्न, बाज़ार, हिसाब-किताब और बैंक के लिए प्रोजेक्ट रिपोर्ट तक: अपना बुटीक चलाने की पूरी तैयारी।","provider":{"@type":"Organization","name":"Applied Computer School (ACS)","url":"https://acslearn.com"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://acslearn.com/"},{"@type":"ListItem","position":2,"name":"कोर्स","item":"https://acslearn.com/courses/hi/"},{"@type":"ListItem","position":3,"name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/"},{"@type":"ListItem","position":4,"name":"पाठ 13: डिजाइन विचार बनाम तकनीकी पैटर्न","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-205-design-vichar-vs-takniki-pattern.html"}]}</script>
+<link rel="stylesheet" href="/assets/course-lesson.css">
+<style>.lsn-head h1{text-align:center}.lsn-sec h2{text-align:center;border-left:0;padding-left:0}.lsn-sec h2::after{content:"";display:block;width:84px;height:4px;background:#F9A825;border-radius:2px;margin:10px auto 0}.tg-qhead{text-align:center}.ci-unit{text-align:center}.tg-safe h3{text-align:center}.tg-box{border-radius:12px;padding:14px 16px;margin:18px 0;font-size:18px}.tg-box p{margin:0 0 8px}.tg-box p:last-child{margin-bottom:0}.tg-pr{background:#FFF8E1;border:2px solid #F9A825}.tg-safe{background:#FDECEA;border:2px solid #B71C1C}.tg-safe h3{color:#B71C1C;margin:0 0 8px;font-size:20px}.tg-safe ul{margin:0 0 8px;padding-left:22px}.tg-src{font-size:16px;line-height:1.7;background:#F5F7FA;border-left:4px solid #1565C0;border-radius:8px;padding:10px 14px;margin:14px 0 6px}.tg-src ol{margin:4px 0 0;padding-left:22px}.tg-src a{color:#1565C0;word-break:break-word}.tg-qhead{font-size:17px;color:#1565C0;font-weight:700;margin:0 0 4px}.tg-vid{display:inline-block;margin:8px 0 0;font-size:17px;font-weight:700;padding:9px 14px;border-radius:10px;background:#1565C0;color:#fff;text-decoration:none}.tg-sub{margin-top:18px}.lsn-sec ol,.lsn-sec ul{padding-left:30px;margin:0 0 14px}.lsn-sec li{margin:0 0 6px}.tg-check li{margin:0 0 8px}.tg-reg{text-align:center;background:#E8F5E9;border:2px solid #2E7D32}.tg-reg a{display:inline-block;margin-top:8px;background:#2E7D32;color:#fff;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}.lsn-fig.tg-map svg{max-width:560px}@media(max-width:640px){.lsn-fig.tg-map{margin:10px -16px;padding:8px 0;border-radius:0;border-left:0;border-right:0}.lsn-fig.tg-map svg{max-width:none}}</style>
+</head>
+<body>
+
+<div class="tiranga-bar"></div>
+<header class="acs-nav">
+  <div class="acs-nav-in">
+    <a class="acs-brand" href="/">
+      <span class="mark"><img id="acsLogo" src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"></span>
+      <span class="name" id="acsName">अप्लाइड कंप्यूटर स्कूल™</span>
+    </a>
+    <div class="acs-navbtns">
+      <button class="acs-navbtn" type="button" onclick="acsLangToggle()"><span class="e globe">🌐</span><span id="acsBtnLang">भाषा</span></button>
+      <button class="acs-navbtn" type="button" onclick="acsOpenMenu()"><span class="e">☰</span><span id="acsBtnMenu">मेन्यू</span></button>
+    </div>
+  </div>
+</header>
+<div class="acs-freebar">
+  <b id="acsTagline">अपनी भाषा में, गाँव से ग्लोबल साउथ तक!</b>
+  <small id="acsOrigLang">मूल भाषा: हिंदी</small>
+</div>
+<div class="acs-translate-panel" id="acsTranslatePanel">
+  <div id="google_translate_element"></div>
+</div>
+
+<main id="acs-content">
+  <!-- PAGE-CONTENT-START -->
+
+<article class="lsn-wrap" data-lsn-num="13" data-course="silai-vyavsay-boutique">
+<header class="lsn-head">
+<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › <a href="./">सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स</a> › रोजगार कौशल, आधुनिक मशीन और एआई (AI)</p>
+<h1>पाठ 13: डिजाइन विचार बनाम तकनीकी पैटर्न</h1>
+<p class="lsn-meta">पढ़ने का समय: लगभग 13 मिनट · पाठ 13 / 84 · पढ़ाई पूरी तरह मुफ़्त</p>
+<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button><a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a><details class="lsn-jump"><summary>📚 सभी पाठ</summary>
+<div class="lsn-jumplist">
+<p style="margin:0 0 6px;font-weight:700">इस खंड के पाठ: रोजगार कौशल, आधुनिक मशीन और एआई (AI)</p>
+<a href="tg-187-automatic-buttonhole-kadhai.html">पाठ 1</a> <a href="tg-188-cutting-upkaran-jokhim.html">पाठ 2</a> <a href="tg-189-computerised-kadhai-pradarshan.html">पाठ 3</a> <a href="tg-190-buttonhole-vaikalpik-machine-pradarshan.html">पाठ 4</a> <a href="tg-191-electric-cutting-surakshit-nirikshan.html">पाठ 5</a> <a href="tg-192-machine-kshamta-lagat-tulna.html">पाठ 6</a> <a href="tg-193-cad-aakar-grading.html">पाठ 7</a> <a href="tg-194-digital-pattern-seemayen.html">पाठ 8</a> <a href="tg-195-digital-pattern-banana.html">पाठ 9</a> <a href="tg-196-maap-scale-satyapan.html">पाठ 10</a> <a href="tg-197-marker-nesting-khapat-tulna.html">पाठ 11</a> <a href="tg-198-print-pattern-kagaz-kapda-jaanch.html">पाठ 12</a> <span class="lsn-jumpcur">पाठ 13 (यही)</span> <a href="tg-206-ai-utpadan-anuman-seemayen.html">पाठ 14</a> <a href="tg-207-teen-design-avdharnayen-banana.html">पाठ 15</a> <a href="tg-208-ustad-takniki-satyapan.html">पाठ 16</a> <a href="tg-209-samagri-samay-yojana-tulna.html">पाठ 17</a> <a href="tg-210-ai-sujhav-galtiyan-sudharna.html">पाठ 18</a> <a href="tg-211-ai-grahak-bikri-sahayata.html">पाठ 19</a> <a href="tg-212-automation-manav-anumodan.html">पाठ 20</a> <a href="tg-213-grahak-sandesh-draft.html">पाठ 21</a> <a href="tg-214-catalogue-vivran-anuvad.html">पाठ 22</a> <a href="tg-215-anam-bikri-data-vishleshan.html">पाठ 23</a> <a href="tg-216-order-sheet-surakshit-automation-mockup.html">पाठ 24</a>
+<p style="margin:10px 0 0"><a href="./#tg-suchi">📚 पूरी सूची (84 पाठ): कोर्स-परिचय पर</a></p>
+</div>
+</details></div>
+</header>
+
+<figure class="lsn-fig lsn-hero tg-map">
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="पाठ का नक़्शा: डिजाइन विचार बनाम तकनीकी पैटर्न। इस पाठ के पाँच प्रश्न और इस इकाई का निशान।"><rect x="4" y="4" width="792" height="792" rx="26" fill="#F5F7FA" stroke="#0B1F3A" stroke-width="4"/><text x="36" y="62" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="700" fill="#1565C0">इकाई: एआई डिजाइन और उत्पादन</text><text x="588" y="62" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#0B1F3A">पाठ 1/6</text><circle cx="610" cy="52" r="12" fill="#F9A825" stroke="#0B1F3A" stroke-width="3"/><circle cx="640" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="670" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="700" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="730" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="760" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><line x1="24" y1="92" x2="776" y2="92" stroke="#F9A825" stroke-width="4"/><rect x="24" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="146" r="22" fill="#0B1F3A"/><text x="62" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">1</text><text x="96" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">ज़रूरत</text><text x="206" y="209" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">एआई डिजाइन और</text><text x="206" y="255" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">सिलाई पैटर्न में</text><text x="206" y="301" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">अंतर</text><rect x="412" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="146" r="22" fill="#0B1F3A"/><text x="450" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">2</text><text x="484" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">मूल समझ</text><text x="594" y="232" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">सीम अलाउंस और</text><text x="594" y="278" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">ग्रेनलाइन क्या है</text><rect x="24" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="374" r="22" fill="#0B1F3A"/><text x="62" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">3</text><text x="96" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विज्ञान और कारण</text><text x="206" y="460" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">ईज क्या है कपड़े की</text><text x="206" y="506" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">सिलाई में</text><rect x="412" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="374" r="22" fill="#0B1F3A"/><text x="450" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">4</text><text x="484" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विधि</text><text x="594" y="437" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">चित्र देखकर ड्रेस</text><text x="594" y="483" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">का पैटर्न कैसे</text><text x="594" y="529" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बनाएं</text><rect x="24" y="568" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="602" r="22" fill="#0B1F3A"/><text x="62" y="612" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">5</text><text x="96" y="611" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">जाँच और ग़लती</text><text x="206" y="688" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">पैटर्न कटिंग की</text><text x="206" y="734" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">आम गलतियाँ</text><rect x="412" y="568" width="364" height="216" rx="18" fill="#FFF8E1" stroke="#F9A825" stroke-width="5"/><g transform="translate(504 676) scale(1.05)"><rect stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x="-42" y="-42" width="84" height="84" rx="10"/><path stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-24 -42 L-24 -60 M0 -42 L0 -60 M24 -42 L24 -60 M-24 42 L-24 60 M0 42 L0 60 M24 42 L24 60 M-42 -24 L-60 -24 M-42 0 L-60 0 M-42 24 L-60 24 M42 -24 L60 -24 M42 0 L60 0 M42 24 L60 24"/><text x="0" y="12" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#F9A825">AI</text></g><text x="684" y="618" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">थ्योरी</text><text x="684" y="662" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">60 मिनट</text><text x="684" y="706" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">प्रैक्टिकल</text><text x="684" y="750" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">0 मिनट</text></svg>
+<figcaption>पाठ का नक़्शा: बीच में इस इकाई का निशान, चारों ओर इस पाठ के पाँच प्रश्न।</figcaption>
+</figure>
+
+<section class="lsn-sec lsn-lead">
+<h2>पाठ की शुरुआत</h2>
+<p>आजकल मोबाइल पर एआई (AI) से कपड़ों के सुंदर चित्र बन जाते हैं। कई ग्राहक ऐसा चित्र दिखाकर कहते हैं: बिल्कुल ऐसा ही सिल दो। पर एआई का चित्र केवल एक डिजाइन-विचार (design idea) होता है। कपड़ा काटने और सिलने के लिए तकनीकी पैटर्न (technical pattern) चाहिए।</p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-1">
+<p class="tg-qhead">प्रश्न 1 / 5 · ज़रूरत</p>
+<h2>AI से बना डिजाइन-विचार और असली तकनीकी पैटर्न अलग चीजें क्यों हैं?</h2>
+<p>एक कस्बे की दर्जी दुकान की बात सोचिए। एक ग्राहक मोबाइल पर एआई से बना ब्लाउज का चित्र लाती है। चित्र में बाँह फूली हुई है, गला गहरा है और कमर बहुत पतली है। नया दर्जी चित्र देखकर अंदाजे से कपड़ा काट देता है। वह ग्राहक के असली नाप ठीक से नहीं लेता। ब्लाउज तंग बनता है और बाँह ढीली लटकती है।</p>
+<p>इस गलती से तीन नुकसान होते हैं। पहला: महँगा कपड़ा बर्बाद होता है और दर्जी को भरपाई करनी पड़ सकती है। दूसरा: शादी जैसे मौके से पहले कपड़ा समय पर तैयार नहीं होता। तीसरा: ग्राहक का भरोसा टूटता है और वह दूसरी दुकान पर चली जाती है।</p>
+<p>ऐसा क्यों हुआ? एआई का चित्र केवल रंगीन बिंदुओं से बनता है। इन बिंदुओं को पिक्सेल (pixel) कहते हैं। एक शोध-लेख के अनुसार ऐसे चित्रों में पैटर्न की जानकारी और कपड़ा बनाने के नियम नहीं होते। फैशन पढ़ाने वाले शिक्षकों पर हुए एक शोध में भी यही बात आई। एआई उपकरण केवल चित्र देते हैं, कपड़ा बनाने में मदद नहीं करते। कपड़ा-सॉफ्टवेयर बनाने वाली कंपनी ब्राउजवेयर (Browzwear) भी लिखती है कि एआई का चित्र पैटर्न नहीं है।</p>
+<p><b>इसलिए दर्जी याद रखे:</b> एआई का चित्र बताता है कि ब्लाउज कैसा दिखे। तकनीकी पैटर्न बताता है कि ब्लाउज कैसे कटे और कैसे सिले।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://link.springer.com/article/10.1186/s40691-025-00452-9" target="_blank" rel="noopener">AI tools and fashion design education: instructor perspectives (Springer)</a></li><li><a href="https://arxiv.org/pdf/2601.02792" target="_blank" rel="noopener">Textile IR: A Bidirectional Intermediate Representation for Physics-Aware Fashion CAD (arXiv)</a></li><li><a href="https://browzwear.com/blog/your-ai-generated-mood-board-is-not-a-pattern-what-fashion-designers-need-before-a-concept-becomes-a-sample" target="_blank" rel="noopener">Your AI Mood Board Isn't a Pattern (Browzwear)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%8F%E0%A4%86%E0%A4%88%20%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%88%20%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%B0" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-2">
+<p class="tg-qhead">प्रश्न 2 / 5 · मूल समझ</p>
+<h2>डिजाइन-विचार (चित्र, रंग, शैली) और तकनीकी पैटर्न (नाप, सीम अलाउंस, ग्रेनलाइन, सिलाई-क्रम) में क्या अंतर है?</h2>
+<p><b>डिजाइन-विचार का मतलब है:</b> कपड़ा कैसा दिखेगा। इसमें चित्र, रंग और शैली आते हैं। जैसे गले का आकार, छोटी या लंबी बाँह, कम या ज्यादा घेर। एआई का चित्र, पत्रिका का फोटो और हाथ का स्केच, सब डिजाइन-विचार हैं।</p>
+<p><b>तकनीकी पैटर्न का मतलब है:</b> कागज पर कपड़े के हर हिस्से का सही आकार और निर्देश। इसी पैटर्न से कपड़ा काटा जाता है। कपड़ा-उद्योग में बनाने के पूरे निर्देश वाले कागज को टेक पैक (tech pack) कहते हैं। एक लेख के अनुसार स्केच दिखाता है कि कपड़ा कैसा दिखे, और टेक पैक बताता है कि उसे कैसे बनाएँ।</p>
+<p class="tg-sub"><b>तकनीकी पैटर्न के मुख्य भाग:</b></p>
+<p><b>नाप (measurement):</b> ग्राहक के शरीर के असली नाप, जैसे छाती, कमर, कंधा और लंबाई। चलने और बैठने के लिए इसमें थोड़ी खुली जगह जोड़ते हैं। इस खुली जगह को ईज (ease) कहते हैं।</p>
+<p><b>सीम अलाउंस (seam allowance):</b> कपड़े के किनारे और सिलाई-रेखा के बीच की जगह। घर पर सिलने वालों के बाजारू पैटर्न में यह लगभग 6.4 से 15.9 मिलीमीटर होता है। गोल सीम पर यह आम तौर पर सीधी सीम से कम रखते हैं।</p>
+<p><b>ग्रेनलाइन (grainline):</b> हर पैटर्न-टुकड़े पर खींची गई रेखा। यह बताती है कि कपड़ा किस दिशा में काटना है। भारत सरकार की भारत स्किल्स (Bharat Skills) पुस्तिका के अनुसार ग्रेनलाइन कपड़े के किनारे के समानांतर रखी जाती है। इस किनारे को सेल्वेज (selvage) कहते हैं।</p>
+<p><b>नॉच (notch):</b> पैटर्न के किनारे पर छोटा कटाव। भारत स्किल्स पुस्तिका के अनुसार यह सीम अलाउंस, बीच की रेखा और आगे-पीछे की पहचान बताता है।</p>
+<p><b>सिलाई-क्रम (sewing order):</b> कौन-सा हिस्सा पहले जुड़ेगा और कौन-सा बाद में।</p>
+<p>चित्र भी दो तरह के होते हैं। फैशन चित्र सुंदर होता है और कपड़े को शरीर पर दिखाता है। फ्लैट स्केच (flat sketch) सादा रेखा-चित्र होता है। फ्लैट स्केच में सीम, हिस्से, जेब और बंद करने की जगह साफ दिखती है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.bharatskills.gov.in/pdf/E_Books/CITS/432/English/Dress%20Making%20(Trade%20Theory).pdf" target="_blank" rel="noopener">Dress Making Trade Theory, NSQF Level 5, Handbook for Crafts Instructor (Bharat Skills)</a></li><li><a href="https://en.wikipedia.org/wiki/Seam_allowance" target="_blank" rel="noopener">Seam allowance (Wikipedia)</a></li><li><a href="https://streamoid.com/resources/blog/what-is-a-tech-pack" target="_blank" rel="noopener">What Is a Tech Pack? A Fashion Designer's Guide (Streamoid)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%B8%E0%A5%80%E0%A4%AE%20%E0%A4%85%E0%A4%B2%E0%A4%BE%E0%A4%89%E0%A4%82%E0%A4%B8%20%E0%A4%94%E0%A4%B0%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%88" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-3">
+<p class="tg-qhead">प्रश्न 3 / 5 · विज्ञान और कारण</p>
+<h2>AI का डिजाइन-चित्र सुंदर दिखते हुए भी शरीर के नाप और कपड़े के व्यवहार से मेल क्यों नहीं खाता, और उसे सिलने योग्य पैटर्न कैसे बनाते हैं?</h2>
+<p>एआई का डिजाइन-चित्र सुंदर दिखता है, फिर भी सिलाई में अटक जाता है। इसके कारण और असर समझें।</p>
+<p><b>कारण 1:</b> एआई चित्र बनाता है, नाप नहीं लेता। शिक्षकों पर हुए शोध में एआई चित्रों में अवास्तविक शरीर-आकार बताए गए। असर: चित्र की कमर या कंधा किसी असली इंसान से मेल नहीं खाता।</p>
+<p><b>कारण 2:</b> एक शोध-लेख के अनुसार कुछ एआई नतीजे सही लगते हैं, पर उनके आकार असल में बन नहीं सकते। असर: चित्र में सीम कहाँ है, यह पता नहीं चलता।</p>
+<p><b>कारण 3:</b> कपड़े का अपना व्यवहार होता है। बुने कपड़े में लंबाई की दिशा में खिंचाव आम तौर पर कम होता है। चौड़ाई की दिशा में खिंचाव थोड़ा ज्यादा होता है। तिरछी दिशा को बायस (bias) कहते हैं। बायस में कपड़ा ज्यादा खिंचता है और ज्यादा लहराता है। असर: एक ही टुकड़ा अलग दिशा में कटे तो अलग तरह लटकता है और फिटिंग (fitting) बदल जाती है।</p>
+<p>एआई चित्र को सिलने योग्य पैटर्न ऐसे बनता है:</p>
+<p>पहले असली नाप लें। फिर ईज जोड़ें। फिर सीम अलाउंस जोड़ें। हर टुकड़े पर ग्रेनलाइन बनाएँ। अंत में नमूना सिलकर फिटिंग जाँचें।</p>
+<p><b>हल किया हुआ उदाहरण:</b> न्यू मैक्सिको स्टेट यूनिवर्सिटी (New Mexico State University) की पुस्तिका में यह उदाहरण है।</p>
+<p><b>शरीर की छाती:</b> 36 इंच।</p>
+<p><b>जोड़ी गई ईज:</b> 2.5 इंच।</p>
+<p><b>पैटर्न की छाती:</b> 36 + 2.5 = 38.5 इंच।</p>
+<p><b>ध्यान दें:</b> 2.5 इंच हर कपड़े का नियम नहीं है। यही पुस्तिका कहती है कि ईज की मात्रा पैटर्न के निर्देश, कपड़े और पहनने वाले की पसंद पर बदलती है। एआई चित्र में ऐसी कोई गिनती नहीं होती। यह गिनती दर्जी को खुद करनी पड़ती है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://pubs.nmsu.edu/_c/C228.pdf" target="_blank" rel="noopener">C-228: Pattern Alteration (New Mexico State University)</a></li><li><a href="https://en.wikipedia.org/wiki/Grain_(textile)" target="_blank" rel="noopener">Grain (textile) (Wikipedia)</a></li><li><a href="https://link.springer.com/article/10.1186/s40691-025-00452-9" target="_blank" rel="noopener">AI tools and fashion design education: instructor perspectives (Springer)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%88%E0%A4%9C%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%88%20%E0%A4%95%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A5%87%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%88%20%E0%A4%AE%E0%A5%87%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-4">
+<p class="tg-qhead">प्रश्न 4 / 5 · विधि</p>
+<h2>AI के एक डिजाइन-चित्र को देखकर उसकी तकनीकी पैटर्न-योजना (नाप, सीम, कपड़ा, सिलाई-क्रम) कदम-दर-कदम कैसे बनाएँ?</h2>
+<p>यह पढ़ाई का पाठ है। इसमें एआई चित्र से कागज पर तकनीकी पैटर्न की योजना बनती है, कपड़ा नहीं कटता।</p>
+<p><b>सामान:</b> एक एआई चित्र (छपा हुआ या मोबाइल पर), सादा कागज, पेंसिल, रबर, स्केल, इंच-टेप और कॉपी।</p>
+<ol><li>चित्र को ध्यान से देखें। कपड़े का नाम लिखें, जैसे ब्लाउज या कुर्ता।</li><li>चित्र में आगे और पीछे के हिस्से देखें। पीछे का हिस्सा न दिखे, तो ग्राहक से पूछकर लिखें।</li><li>कागज पर सादा फ्लैट स्केच बनाएँ। उसमें सीम, गला, बाँह और हुक या बटन की जगह दिखाएँ।</li><li>सभी हिस्सों की सूची बनाएँ: आगे, पीछे, बाँह, गले की पट्टी। हर हिस्सा कितनी बार कटेगा, यह भी लिखें।</li><li>नाप की तालिका बनाएँ। अभ्यास में अपना या नकली नाप लिखें, किसी असली ग्राहक का नहीं।</li><li>हर नाप के आगे ईज लिखें। ईज की मात्रा कपड़े और पसंद के अनुसार बदलती है।</li><li>कपड़ा चुनें। मोटा कपड़ा बायस पर कटकर भी शायद ज्यादा न लहराए। चित्र जैसा लहराव चाहिए तो हल्के कपड़े पर सोचें।</li><li>हर हिस्से पर ग्रेनलाइन का तीर बनाएँ। लिखें कि तीर सेल्वेज के समानांतर रहेगा या तिरछा।</li><li>सीम अलाउंस लिखें। एक पुरानी सिलाई-पुस्तक कहती है: पहले पैटर्न बिना सीम अलाउंस बनाएँ, फिर जोड़ें। इससे तैयार हिस्से का आकार साफ दिखता है। बायस पर कटे हिस्सों के लिए थ्रेड्स (Threads) पत्रिका ज्यादा सीम अलाउंस रखने की सलाह देती है।</li><li>हर हिस्से पर नॉच और टुकड़े का नाम लिखें।</li><li>सिलाई-क्रम लिखें: कौन-सा जोड़ पहले और कौन-सा बाद में। यह क्रम उस्ताद से मिलाकर पक्का करें।</li><li>पूरी योजना उस्ताद से जँचवाएँ। आगे के प्रैक्टिकल पाठों में पहले पुराने या सस्ते कपड़े पर नमूना बनाते हैं।</li></ol>
+<p><b>सुरक्षा और रुकने की जगह:</b> इस पाठ में कैंची, प्रेस और मशीन का काम नहीं है। नाप अधूरे हों या पीछे का हिस्सा साफ न हो, तो वहीं रुकें और कपड़ा न काटें। ग्राहक की फोटो या नाप उसकी अनुमति के बिना किसी एआई ऐप में न डालें।</p>
+<p><b>उस्ताद क्या दिखाएँगे:</b> एक एआई चित्र से पूरी योजना कागज पर बनाकर।</p>
+<p><b>सीखने वाला क्या अभ्यास करेगा:</b> एक नए चित्र की योजना खुद बनाना और उस्ताद से जँचवाना।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.bharatskills.gov.in/pdf/E_Books/CITS/432/English/Dress%20Making%20(Trade%20Theory).pdf" target="_blank" rel="noopener">Dress Making Trade Theory, NSQF Level 5 (Bharat Skills)</a></li><li><a href="https://en.wikisource.org/wiki/A_Complete_Course_in_Dressmaking/Lesson_2/Patterns" target="_blank" rel="noopener">A Complete Course in Dressmaking, Lesson 2, Patterns (Wikisource)</a></li><li><a href="https://www.threadsmagazine.com/2008/11/23/go-against-the-grain" target="_blank" rel="noopener">Creatively Align Pattern Pieces Along the Fabric Grain (Threads)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%96%E0%A4%95%E0%A4%B0%20%E0%A4%A1%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-5">
+<p class="tg-qhead">प्रश्न 5 / 5 · जाँच और ग़लती</p>
+<h2>AI डिजाइन-विचार को पैटर्न मान लेने की आम गलतियाँ क्या हैं, और ग्राहक को AI-चित्र दिखाते समय क्या सावधानी बताएँ?</h2>
+<p>एआई डिजाइन-विचार को सीधे पैटर्न मान लेने की आम गलतियाँ और उनके सुधार:</p>
+<p><b>गलती 1:</b> चित्र को ही नाप मान लेना। सुधार: ग्राहक के असली नाप लें और ईज जोड़ें।</p>
+<p><b>गलती 2:</b> सीम अलाउंस भूल जाना। सुधार: हर टुकड़े पर सीम अलाउंस लिखें और काटने से पहले फिर जाँचें।</p>
+<p><b>गलती 3:</b> ग्रेनलाइन पर ध्यान न देना। सुधार: हर टुकड़े पर तीर बनाएँ, क्योंकि दिशा से कपड़े का लटकना बदलता है।</p>
+<p><b>गलती 4:</b> चित्र जैसे लहराव के लिए सब हिस्से बायस पर काटना। सुधार: एक सिलाई-गाइड के अनुसार इसमें कपड़ा काफी ज्यादा लगता है। ऐसे हिस्से आकार से बाहर खिंच भी सकते हैं। ज्यादातर कपड़ों में पैटर्न में लिखी दिशा ही मानें।</p>
+<p><b>अच्छे काम की जाँच:</b> योजना में सब हिस्से, नाप, ईज, सीम अलाउंस, ग्रेनलाइन, नॉच और सिलाई-क्रम लिखा हो। नमूना पहनने पर फिटिंग ठीक हो।</p>
+<p>ग्राहक को एआई चित्र दिखाते समय ये बातें बताएँ:</p>
+<p><b>पहली:</b> यह चित्र एक विचार है, वादा नहीं।</p>
+<p><b>दूसरी:</b> असली ब्लाउज शरीर और कपड़े के हिसाब से थोड़ा अलग दिखेगा।</p>
+<p><b>तीसरी:</b> रंग स्क्रीन देखकर नहीं, कपड़े का टुकड़ा देखकर पक्का करें।</p>
+<p><b>चौथी:</b> जो बनावट सिलकर नहीं बन सकती, वह पहले ही साफ बता दें।</p>
+<p><b>कमाई और ग्राहक का लाभ:</b> साफ योजना से कपड़ा कम बर्बाद होता है। ग्राहक को सही नाप का कपड़ा मिलता है। भरोसा बढ़ने पर वही ग्राहक दोबारा आता है और दूसरों को भी भेजता है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://sewways.com/guides/understanding-fabric-grainlines/" target="_blank" rel="noopener">Understanding Fabric Grainlines: Straight, Crosswise, and Bias (Sew Ways)</a></li><li><a href="https://en.wikipedia.org/wiki/Grain_(textile)" target="_blank" rel="noopener">Grain (textile) (Wikipedia)</a></li><li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13534048/" target="_blank" rel="noopener">Automating the creation of fashion patterns using deep learning algorithms (PMC)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8%20%E0%A4%95%E0%A4%9F%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A5%80%20%E0%A4%86%E0%A4%AE%20%E0%A4%97%E0%A4%B2%E0%A4%A4%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%81" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-check">
+<h2>📝 अपने-आप जाँचो</h2>
+<p>इन 5 प्रश्नों के उत्तर बिना देखे, अपने शब्दों में बोलकर या लिखकर दीजिए। उस्ताद की ऑफ़लाइन परीक्षा में यही 5 प्रश्न लिखकर देने होते हैं।</p>
+<ol><li><a href="#prashn-1">AI से बना डिजाइन-विचार और असली तकनीकी पैटर्न अलग चीजें क्यों हैं?</a></li><li><a href="#prashn-2">डिजाइन-विचार (चित्र, रंग, शैली) और तकनीकी पैटर्न (नाप, सीम अलाउंस, ग्रेनलाइन, सिलाई-क्रम) में क्या अंतर है?</a></li><li><a href="#prashn-3">AI का डिजाइन-चित्र सुंदर दिखते हुए भी शरीर के नाप और कपड़े के व्यवहार से मेल क्यों नहीं खाता, और उसे सिलने योग्य पैटर्न कैसे बनाते हैं?</a></li><li><a href="#prashn-4">AI के एक डिजाइन-चित्र को देखकर उसकी तकनीकी पैटर्न-योजना (नाप, सीम, कपड़ा, सिलाई-क्रम) कदम-दर-कदम कैसे बनाएँ?</a></li><li><a href="#prashn-5">AI डिजाइन-विचार को पैटर्न मान लेने की आम गलतियाँ क्या हैं, और ग्राहक को AI-चित्र दिखाते समय क्या सावधानी बताएँ?</a></li></ol>
+</section>
+
+<div class="tg-box tg-reg">
+<p><b>📝 रजिस्ट्रेशन</b></p>
+<p>पढ़ाई मुफ़्त है, बिना login भी। परीक्षा, प्रमाणपत्र और उस्ताद की वर्कशॉप से जुड़ने के लिए ACS पर रजिस्ट्रेशन कीजिए।</p>
+<a href="/join.html">📝 यहाँ क्लिक / टच करें</a>
+</div>
+
+<nav class="lsn-nav"><a class="lsn-navbtn" href="tg-198-print-pattern-kagaz-kapda-jaanch.html">← पिछला पाठ</a><a class="lsn-navbtn lsn-next" href="tg-206-ai-utpadan-anuman-seemayen.html" data-nextlsn>अगला पाठ →</a></nav>
+</article>
+
+<!-- PAGE-CONTENT-END -->
+</main>
+
+<footer class="acs-footer" id="contact">
+  <div class="wrap">
+    <h5 id="acsFootName">अप्लाइड कंप्यूटर स्कूल™</h5>
+    <p id="acsFootTag">अपनी भाषा में गाँव से ग्लोबल साउथ तक — मोबाइल फ्रेंडली कोर्स कंटेंट!</p>
+    <nav class="acs-fmenu" id="acsFooterMenu" aria-label="फुटर मेन्यू"></nav>
+    <div class="acs-fblock">
+      <b id="acsFbCertTitle">📜 प्रमाण पत्र देने वाली संस्था</b>
+      <p id="acsTrust">फ्रीडम फाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट (FFGPMTrust)</p>
+      <p id="acsCert">प्रमाणन: ISO 9001:2015 · वेबसाइट: ffgpmt.org</p>
+    </div>
+    <div class="acs-fblock">
+      <b id="acsFbContactTitle">📞 संपर्क</b>
+      <p><a id="acsPhone" href="tel:+919431210092">+91-9431210092</a> · <a id="acsEmail" href="mailto:info@ffgpmt.org">info@ffgpmt.org</a></p>
+      <p id="acsAddr">📍 एसीएस भवन, विद्यार्थी नगर, चौथम, खगड़िया, बिहार — 851201</p>
+    </div>
+    <p class="acs-warn" id="acsWarn">⚠️ भुगतान केवल आधिकारिक Razorpay लिंक से।</p>
+    <div class="acs-fbottom">© 2026 <span id="acsCopy">अप्लाइड कंप्यूटर स्कूल™</span> • acslearn.com</div>
+  </div>
+</footer>
+<div class="acs-scrim" id="acsScrim" onclick="acsCloseMenu()"></div>
+<nav class="acs-drawer" id="acsDrawer" aria-label="मेन्यू">
+  <button class="close" type="button" onclick="acsCloseMenu()" aria-label="बंद करें">✕</button>
+  <h4 id="acsDrawerTitle">मेन्यू</h4>
+  <div id="acsMenuList">
+<a class="acs-mitem" href="/"><span class="e">🏠</span> होम</a>
+<a class="acs-mitem" href="/hi/mission.html"><span class="e">🎯</span> मिशन</a>
+<a class="acs-mitem" href="/hi/salah.html"><span class="e">🧭</span> सलाह</a>
+<a class="acs-mitem" href="/udyam/"><span class="e">🌍</span> उद्यम</a>
+<a class="acs-mitem" href="/courses/hi/"><span class="e">📚</span> कोर्स</a>
+<a class="acs-mitem" href="/registration-guide.html"><span class="e">📝</span> रजिस्ट्रेशन</a>
+<a class="acs-mitem" href="/verify/"><span class="e">🏆</span> प्रमाण पत्र</a>
+<a class="acs-mitem" href="/hi/network.html"><span class="e">🤝</span> नेटवर्क</a>
+<a class="acs-mitem" href="/vani/"><span class="e">📱</span> वाणी</a>
+<a class="acs-mitem" href="/contact/hi/"><span class="e">📞</span> संपर्क</a>
+</div>
+  <a class="login" id="acsLogin" href="/dashboard/"><span class="e">🔑</span> लॉगिन / डैशबोर्ड</a>
+</nav>
+<a class="acs-wa" id="acsWa" href="https://wa.me/919431210092" aria-label="व्हाट्सएप पर संपर्क करें">
+  <svg viewBox="0 0 32 32" width="32" height="32" fill="#fff" aria-hidden="true"><path d="M16.04 4C9.9 4 4.92 8.98 4.92 15.12c0 2.02.54 3.98 1.56 5.72L4 28l7.34-2.42a11.1 11.1 0 0 0 4.7 1.04h.01c6.14 0 11.12-4.98 11.12-11.12S22.18 4 16.04 4zm0 20.34h-.01a9.2 9.2 0 0 1-4.68-1.28l-.34-.2-4.36 1.44 1.46-4.25-.22-.35a9.18 9.18 0 0 1-1.4-4.9c0-5.08 4.14-9.22 9.24-9.22 2.46 0 4.78.96 6.52 2.7a9.16 9.16 0 0 1 2.7 6.53c0 5.09-4.14 9.22-9.24 9.22zm5.06-6.9c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.23-1.38-.82-.73-1.38-1.64-1.54-1.92-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.5-.85-2.06-.22-.54-.45-.46-.62-.47-.16-.01-.35-.01-.53-.01-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.3 0 1.36.98 2.67 1.12 2.85.14.18 1.94 2.96 4.7 4.15.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.19-.53-.33z"/></svg>
+</a>
+<script src="/assets/acs-universal.js"></script>
+
+<script>if(typeof acsOpenMenu!=="function"){window.acsOpenMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.add("open");if(s)s.classList.add("open");};window.acsCloseMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.remove("open");if(s)s.classList.remove("open");};window.acsLangToggle=window.acsLangToggle||function(){};}</script>
+<script src="/assets/course-lesson.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<!-- ⚙️ यह पन्ना generator से बना है (generator/build_silai_pages.js v1.4 · 02-Dec-2026),
+     हाथ से न बदलें। बदलाव: data/टेम्पलेट में करके generator दोबारा चलाएँ (परत-4 नियम)। -->
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>अनाम बिक्री डेटा का विश्लेषण | सिलाई व्यवसाय कोर्स | ACS</title>
+<meta name="description" content="दर्जी की छोटी दुकान में रोज़ कई कपड़े सिलते हैं। हर सिलाई का एक छोटा हिसाब बनता है। इसी हिसाब को बिक्री-डेटा (sales data) कहते हैं। मुफ़्त पाठ, सरल हिंदी में।">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-215-anam-bikri-data-vishleshan.html">
+<meta name="theme-color" content="#0B1F3A" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- परत 1: CONFIG + LINKS -->
+<script src="/assets/acs-config.js"></script>
+<script src="/assets/links.js"></script>
+<script src="/assets/acs-translate.js" defer></script>
+<!-- universal (header/menu/footer) + design -->
+<link rel="stylesheet" href="/acs-universal.css">
+<link rel="stylesheet" href="/acs-style.css">
+<meta property="og:title" content="अनाम बिक्री डेटा का विश्लेषण | सिलाई व्यवसाय कोर्स | ACS">
+<meta property="og:description" content="दर्जी की छोटी दुकान में रोज़ कई कपड़े सिलते हैं। हर सिलाई का एक छोटा हिसाब बनता है। इसी हिसाब को बिक्री-डेटा (sales data) कहते हैं। मुफ़्त पाठ, सरल हिंदी में।">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-215-anam-bikri-data-vishleshan.html">
+<meta property="og:site_name" content="Applied Computer School (ACS)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"पाठ 23: अनाम बिक्री डेटा का विश्लेषण","description":"दर्जी की छोटी दुकान में रोज़ कई कपड़े सिलते हैं। हर सिलाई का एक छोटा हिसाब बनता है। इसी हिसाब को बिक्री-डेटा (sales data) कहते हैं। मुफ़्त पाठ, सरल हिंदी में।","inLanguage":"hi","isAccessibleForFree":true,"learningResourceType":"Lesson","url":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-215-anam-bikri-data-vishleshan.html","isPartOf":{"@type":"Course","name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","description":"आधुनिक मशीन, डिजिटल पैटर्न, बाज़ार, हिसाब-किताब और बैंक के लिए प्रोजेक्ट रिपोर्ट तक: अपना बुटीक चलाने की पूरी तैयारी।","provider":{"@type":"Organization","name":"Applied Computer School (ACS)","url":"https://acslearn.com"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://acslearn.com/"},{"@type":"ListItem","position":2,"name":"कोर्स","item":"https://acslearn.com/courses/hi/"},{"@type":"ListItem","position":3,"name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/"},{"@type":"ListItem","position":4,"name":"पाठ 23: अनाम बिक्री डेटा का विश्लेषण","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-215-anam-bikri-data-vishleshan.html"}]}</script>
+<link rel="stylesheet" href="/assets/course-lesson.css">
+<style>.lsn-head h1{text-align:center}.lsn-sec h2{text-align:center;border-left:0;padding-left:0}.lsn-sec h2::after{content:"";display:block;width:84px;height:4px;background:#F9A825;border-radius:2px;margin:10px auto 0}.tg-qhead{text-align:center}.ci-unit{text-align:center}.tg-safe h3{text-align:center}.tg-box{border-radius:12px;padding:14px 16px;margin:18px 0;font-size:18px}.tg-box p{margin:0 0 8px}.tg-box p:last-child{margin-bottom:0}.tg-pr{background:#FFF8E1;border:2px solid #F9A825}.tg-safe{background:#FDECEA;border:2px solid #B71C1C}.tg-safe h3{color:#B71C1C;margin:0 0 8px;font-size:20px}.tg-safe ul{margin:0 0 8px;padding-left:22px}.tg-src{font-size:16px;line-height:1.7;background:#F5F7FA;border-left:4px solid #1565C0;border-radius:8px;padding:10px 14px;margin:14px 0 6px}.tg-src ol{margin:4px 0 0;padding-left:22px}.tg-src a{color:#1565C0;word-break:break-word}.tg-qhead{font-size:17px;color:#1565C0;font-weight:700;margin:0 0 4px}.tg-vid{display:inline-block;margin:8px 0 0;font-size:17px;font-weight:700;padding:9px 14px;border-radius:10px;background:#1565C0;color:#fff;text-decoration:none}.tg-sub{margin-top:18px}.lsn-sec ol,.lsn-sec ul{padding-left:30px;margin:0 0 14px}.lsn-sec li{margin:0 0 6px}.tg-check li{margin:0 0 8px}.tg-reg{text-align:center;background:#E8F5E9;border:2px solid #2E7D32}.tg-reg a{display:inline-block;margin-top:8px;background:#2E7D32;color:#fff;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}.lsn-fig.tg-map svg{max-width:560px}@media(max-width:640px){.lsn-fig.tg-map{margin:10px -16px;padding:8px 0;border-radius:0;border-left:0;border-right:0}.lsn-fig.tg-map svg{max-width:none}}</style>
+</head>
+<body>
+
+<div class="tiranga-bar"></div>
+<header class="acs-nav">
+  <div class="acs-nav-in">
+    <a class="acs-brand" href="/">
+      <span class="mark"><img id="acsLogo" src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"></span>
+      <span class="name" id="acsName">अप्लाइड कंप्यूटर स्कूल™</span>
+    </a>
+    <div class="acs-navbtns">
+      <button class="acs-navbtn" type="button" onclick="acsLangToggle()"><span class="e globe">🌐</span><span id="acsBtnLang">भाषा</span></button>
+      <button class="acs-navbtn" type="button" onclick="acsOpenMenu()"><span class="e">☰</span><span id="acsBtnMenu">मेन्यू</span></button>
+    </div>
+  </div>
+</header>
+<div class="acs-freebar">
+  <b id="acsTagline">अपनी भाषा में, गाँव से ग्लोबल साउथ तक!</b>
+  <small id="acsOrigLang">मूल भाषा: हिंदी</small>
+</div>
+<div class="acs-translate-panel" id="acsTranslatePanel">
+  <div id="google_translate_element"></div>
+</div>
+
+<main id="acs-content">
+  <!-- PAGE-CONTENT-START -->
+
+<article class="lsn-wrap" data-lsn-num="23" data-course="silai-vyavsay-boutique">
+<header class="lsn-head">
+<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › <a href="./">सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स</a> › रोजगार कौशल, आधुनिक मशीन और एआई (AI)</p>
+<h1>पाठ 23: अनाम बिक्री डेटा का विश्लेषण</h1>
+<p class="lsn-meta">पढ़ने का समय: लगभग 13 मिनट · पाठ 23 / 84 · पढ़ाई पूरी तरह मुफ़्त</p>
+<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button><a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a><details class="lsn-jump"><summary>📚 सभी पाठ</summary>
+<div class="lsn-jumplist">
+<p style="margin:0 0 6px;font-weight:700">इस खंड के पाठ: रोजगार कौशल, आधुनिक मशीन और एआई (AI)</p>
+<a href="tg-187-automatic-buttonhole-kadhai.html">पाठ 1</a> <a href="tg-188-cutting-upkaran-jokhim.html">पाठ 2</a> <a href="tg-189-computerised-kadhai-pradarshan.html">पाठ 3</a> <a href="tg-190-buttonhole-vaikalpik-machine-pradarshan.html">पाठ 4</a> <a href="tg-191-electric-cutting-surakshit-nirikshan.html">पाठ 5</a> <a href="tg-192-machine-kshamta-lagat-tulna.html">पाठ 6</a> <a href="tg-193-cad-aakar-grading.html">पाठ 7</a> <a href="tg-194-digital-pattern-seemayen.html">पाठ 8</a> <a href="tg-195-digital-pattern-banana.html">पाठ 9</a> <a href="tg-196-maap-scale-satyapan.html">पाठ 10</a> <a href="tg-197-marker-nesting-khapat-tulna.html">पाठ 11</a> <a href="tg-198-print-pattern-kagaz-kapda-jaanch.html">पाठ 12</a> <a href="tg-205-design-vichar-vs-takniki-pattern.html">पाठ 13</a> <a href="tg-206-ai-utpadan-anuman-seemayen.html">पाठ 14</a> <a href="tg-207-teen-design-avdharnayen-banana.html">पाठ 15</a> <a href="tg-208-ustad-takniki-satyapan.html">पाठ 16</a> <a href="tg-209-samagri-samay-yojana-tulna.html">पाठ 17</a> <a href="tg-210-ai-sujhav-galtiyan-sudharna.html">पाठ 18</a> <a href="tg-211-ai-grahak-bikri-sahayata.html">पाठ 19</a> <a href="tg-212-automation-manav-anumodan.html">पाठ 20</a> <a href="tg-213-grahak-sandesh-draft.html">पाठ 21</a> <a href="tg-214-catalogue-vivran-anuvad.html">पाठ 22</a> <span class="lsn-jumpcur">पाठ 23 (यही)</span> <a href="tg-216-order-sheet-surakshit-automation-mockup.html">पाठ 24</a>
+<p style="margin:10px 0 0"><a href="./#tg-suchi">📚 पूरी सूची (84 पाठ): कोर्स-परिचय पर</a></p>
+</div>
+</details></div>
+</header>
+
+<figure class="lsn-fig lsn-hero tg-map">
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="पाठ का नक़्शा: अनाम बिक्री डेटा का विश्लेषण। इस पाठ के पाँच प्रश्न और इस इकाई का निशान।"><rect x="4" y="4" width="792" height="792" rx="26" fill="#F5F7FA" stroke="#0B1F3A" stroke-width="4"/><text x="36" y="62" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="700" fill="#1565C0">इकाई: एआई डिजिटल संचालन</text><text x="588" y="62" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#0B1F3A">पाठ 5/6</text><circle cx="610" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="640" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="670" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="700" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="730" cy="52" r="12" fill="#F9A825" stroke="#0B1F3A" stroke-width="3"/><circle cx="760" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><line x1="24" y1="92" x2="776" y2="92" stroke="#F9A825" stroke-width="4"/><rect x="24" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="146" r="22" fill="#0B1F3A"/><text x="62" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">1</text><text x="96" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">ज़रूरत</text><text x="206" y="209" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">छोटी दुकान बिक्री</text><text x="206" y="255" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">हिसाब से फैसले कैसे</text><text x="206" y="301" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">लें</text><rect x="412" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="146" r="22" fill="#0B1F3A"/><text x="450" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">2</text><text x="484" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">मूल समझ</text><text x="594" y="232" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">डेटा को अनाम कैसे</text><text x="594" y="278" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बनाएं आसान भाषा</text><rect x="24" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="374" r="22" fill="#0B1F3A"/><text x="62" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">3</text><text x="96" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विज्ञान और कारण</text><text x="206" y="437" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">महीने के हिसाब से</text><text x="206" y="483" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बिक्री की तुलना</text><text x="206" y="529" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">कैसे करें</text><rect x="412" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="374" r="22" fill="#0B1F3A"/><text x="450" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">4</text><text x="484" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विधि</text><text x="594" y="460" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">गूगल शीट पिवट</text><text x="594" y="506" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">टेबल</text><rect x="24" y="568" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="602" r="22" fill="#0B1F3A"/><text x="62" y="612" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">5</text><text x="96" y="611" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">जाँच और ग़लती</text><text x="206" y="665" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बिक्री डेटा से</text><text x="206" y="711" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">स्टॉक योजना कैसे</text><text x="206" y="757" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बनाएं</text><rect x="412" y="568" width="364" height="216" rx="18" fill="#FFF8E1" stroke="#F9A825" stroke-width="5"/><g transform="translate(504 676) scale(1.05)"><rect stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x="-42" y="-42" width="84" height="84" rx="10"/><path stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-24 -42 L-24 -60 M0 -42 L0 -60 M24 -42 L24 -60 M-24 42 L-24 60 M0 42 L0 60 M24 42 L24 60 M-42 -24 L-60 -24 M-42 0 L-60 0 M-42 24 L-60 24 M42 -24 L60 -24 M42 0 L60 0 M42 24 L60 24"/><text x="0" y="12" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#F9A825">AI</text></g><text x="684" y="618" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">थ्योरी</text><text x="684" y="662" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">0 मिनट</text><text x="684" y="706" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">प्रैक्टिकल</text><text x="684" y="750" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">120 मिनट</text></svg>
+<figcaption>पाठ का नक़्शा: बीच में इस इकाई का निशान, चारों ओर इस पाठ के पाँच प्रश्न।</figcaption>
+</figure>
+
+<div class="tg-box tg-pr">
+<p><b>🛠️ यह प्रैक्टिकल पाठ है।</b> इसका असली काम उस्ताद की वर्कशॉप में होता है। प्रैक्टिकल समय: 120 मिनट।</p>
+<p>यह पन्ना काम की तैयारी के लिए है। इसे पढ़कर वर्कशॉप जाइए। इस पन्ने की पढ़ाई के 15 मिनट प्रैक्टिकल समय में ही गिने जाते हैं।</p>
+<p>पाठ के अंत में उस्ताद आपका काम जाँचेंगे। वे 0 से 4 अंक देंगे, और सुरक्षा में पास होना ज़रूरी है। उस्ताद उसी दिन अंक और काम का सबूत ACS डैशबोर्ड पर दर्ज करेंगे।</p>
+</div>
+<section class="lsn-sec lsn-lead">
+<h2>पाठ की शुरुआत</h2>
+<p>दर्जी की छोटी दुकान में रोज़ कई कपड़े सिलते हैं। हर सिलाई का एक छोटा हिसाब बनता है। इसी हिसाब को बिक्री-डेटा (sales data) कहते हैं। इस डेटा को बिना ग्राहक का नाम लिखे पढ़ना अनाम विश्लेषण (anonymous analysis) है। इससे दुकान के फैसले अंदाज़े से नहीं, गिनती से होते हैं।</p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-1">
+<p class="tg-qhead">प्रश्न 1 / 5 · ज़रूरत</p>
+<h2>अनाम बिक्री-डेटा का विश्लेषण छोटी दुकान के फैसलों को कैसे सुधारता है?</h2>
+<p>अनाम बिक्री-डेटा का विश्लेषण छोटी दुकान को कैसे बचाता है, इसे एक उदाहरण से समझें। यह उदाहरण काल्पनिक है।</p>
+<p>एक गाँव में एक दीदी की दर्जी दुकान है। वे हर साल अंदाज़े से धागा, बटन और अस्तर (lining) खरीदती थीं। एक साल शादी के मौसम में ब्लाउज के ऑर्डर अचानक बढ़ गए। अस्तर कम पड़ गया। कई ग्राहक लौट गए। कुछ कपड़े देर से दिए गए। इससे कमाई घटी। ग्राहकों का भरोसा भी टूटा।</p>
+<p>दूसरी ओर, दुकान में मँगाया गया कुछ कपड़ा महीनों तक पड़ा रहा। दुकान का पैसा उसमें फँस गया।</p>
+<p>अगर दीदी के पास पिछले महीनों का सादा हिसाब होता, तो वे पहले से तैयारी कर सकती थीं। साल के तय समय पर माँग का बढ़ना या घटना मौसमी बदलाव (seasonality) कहलाता है। पुरानी बिक्री देखकर दुकान अंदाज़ा लगा सकती है कि माँग कब बढ़ेगी। फिर वह खरीद, स्टॉक (stock) और कारीगरों की योजना बदल सकती है।</p>
+<p>बिक्री-डेटा के विश्लेषण से दुकान को तीन फायदे होते हैं:</p>
+<ol><li>सही समय पर सही सामान खरीदना।</li><li>व्यस्त दिनों के लिए कारीगर पहले से बुलाना।</li><li>समय पर डिलीवरी (delivery) देकर ग्राहक का भरोसा बचाना।</li></ol>
+<p>जब डेटा में ग्राहक का नाम नहीं होता, तो किसी की निजी बात भी बाहर नहीं जाती।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.speedcommerce.com/what-is/seasonality/" target="_blank" rel="noopener">What Is Seasonality? Seasonality Definition &amp; Meaning</a></li><li><a href="https://www.sydle.com/blog/sales-seasonality-6744a6ed3988a36c2e58be8d" target="_blank" rel="noopener">Sales Seasonality: What It Is and How to Handle It</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%9B%E0%A5%8B%E0%A4%9F%E0%A5%80%20%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8%20%E0%A4%AC%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%AC%20%E0%A4%B8%E0%A5%87%20%E0%A4%AB%E0%A5%88%E0%A4%B8%E0%A4%B2%E0%A5%87%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%B2%E0%A5%87%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-2">
+<p class="tg-qhead">प्रश्न 2 / 5 · मूल समझ</p>
+<h2>बिक्री-डेटा में क्या दर्ज होता है (तारीख, परिधान, दाम, समय), और अनाम विश्लेषण का अर्थ क्या है?</h2>
+<p>दर्जी की दुकान का बिक्री-डेटा एक सादी तालिका होती है। इसमें हर सिला हुआ या ठीक किया हुआ कपड़ा एक पंक्ति (row) बनता है। हर तरह की जानकारी एक अलग कॉलम (column) में जाती है।</p>
+<p class="tg-sub"><b>बिक्री-डेटा के मुख्य कॉलम ये हैं:</b></p>
+<ol><li>तारीख: किस दिन ऑर्डर आया।</li><li>दिन: सोमवार, मंगलवार आदि।</li><li>समय: सुबह, दोपहर या शाम।</li><li>परिधान: ब्लाउज, सलवार-सूट, कुर्ता, स्कूल ड्रेस आदि।</li><li>सेवा: नई सिलाई या पुराने कपड़े की मरम्मत।</li><li>दाम: कितने रुपये लिए गए।</li></ol>
+<p>बिक्री-डेटा में क्या नहीं लिखना है, यह भी ज़रूरी है। ग्राहक का नाम, फ़ोन नंबर, पता, फोटो और नाप इस तालिका में नहीं आते। ये सब निजी डेटा (personal data) हैं। नाप की किताब अलग और सुरक्षित रहती है।</p>
+<p><b>अनाम विश्लेषण का अर्थ है:</b> ऐसा हिसाब पढ़ना जिससे कोई व्यक्ति पहचाना न जा सके। ब्रिटेन की डेटा-सुरक्षा संस्था आईसीओ (ICO) अनाम करने (anonymisation) का अर्थ बताती है। निजी डेटा को ऐसी जानकारी में बदलना, जिससे व्यक्ति पहचाना न जाए।</p>
+<p>एक सावधानी याद रखें। मान लीजिए आप नाम की जगह कोड लिखते हैं, जैसे "ग्राहक-17"। और किसी दूसरी कॉपी में उस कोड के आगे नाम लिखा है। तब आईसीओ ऐसे डेटा को छद्म नाम वाला डेटा (pseudonymous data) मानता है। आईसीओ के अनुसार ऐसा डेटा अब भी निजी डेटा है। इसलिए विश्लेषण के लिए कोड भी न लिखें।</p>
+<p>भारत में डिजिटल निजी डेटा के लिए डीपीडीपी अधिनियम (Digital Personal Data Protection Act, 2023) बना है। यह कानून 11 अगस्त 2023 का है। डीपीडीपी अधिनियम कहता है कि निजी डेटा रखने वाला उसे बचाने के लिए उचित सुरक्षा उपाय करे। इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय, मेइटी (MeitY), ने इसके नियम नवंबर 2025 में जारी किए। दिसंबर 2026 तक की यह जानकारी आगे बदल सकती है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/anonymisation/introduction-to-anonymisation" target="_blank" rel="noopener">ICO: Introduction to anonymisation</a></li><li><a href="https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf" target="_blank" rel="noopener">MeitY: The Digital Personal Data Protection Act, 2023</a></li><li><a href="https://www.hlc.com/en/publications/indias-digital-personal-data-protection-act-2023-brought-into-force-" target="_blank" rel="noopener">India's Digital Personal Data Protection Act 2023 brought into force</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%95%E0%A5%8B%20%E0%A4%85%E0%A4%A8%E0%A4%BE%E0%A4%AE%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82%20%E0%A4%86%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-3">
+<p class="tg-qhead">प्रश्न 3 / 5 · विज्ञान और कारण</p>
+<h2>दर्जी की दुकान के बिक्री-डेटा की महीने-वार और परिधान-वार गिनती से मौसम और माँग का पैटर्न कैसे दिखता है?</h2>
+<p>दर्जी की दुकान में माँग हर महीने एक जैसी नहीं रहती। शादी, त्योहार या स्कूल खुलने जैसे मौके माँग बदलते हैं। जानकारों के अनुसार यह बदलाव सामान, ग्राहक, जगह, मौसम और बार-बार आने वाले मौकों पर निर्भर करता है।</p>
+<p class="tg-sub"><b>कारण और असर:</b></p>
+<ol><li>कारण: किसी महीने में कोई बड़ा मौका आता है। असर: उस महीने कुछ परिधानों की गिनती बढ़ जाती है।</li><li>कारण: हफ्ते में छुट्टी या बाज़ार का दिन होता है। असर: उस दिन दुकान ज़्यादा व्यस्त रहती है। रोज़ का डेटा जोड़ने पर हफ्ते का पैटर्न (pattern) भी दिख सकता है।</li></ol>
+<p>महीने-वार गिनती से पता चलता है कि कौन-सा महीना व्यस्त है। परिधान-वार गिनती से पता चलता है कि कौन-सी चीज़ ज़्यादा बिकती है। दोनों को एक तालिका में रखने पर माँग का पैटर्न साफ़ दिखता है।</p>
+<p>हल किया हुआ उदाहरण (अंक काल्पनिक हैं, किसी असली दुकान के नहीं):</p>
+<p><b>महीना 1:</b> ब्लाउज 20, सलवार-सूट 15, स्कूल ड्रेस 5।</p>
+<p><b>महीना 2:</b> ब्लाउज 35, सलवार-सूट 18, स्कूल ड्रेस 4।</p>
+<p><b>महीना 3:</b> ब्लाउज 22, सलवार-सूट 14, स्कूल ड्रेस 30।</p>
+<p><b>महीने का कुल:</b> महीना 1 में 20 + 15 + 5 = 40। महीना 2 में 35 + 18 + 4 = 57। महीना 3 में 22 + 14 + 30 = 66।</p>
+<p><b>परिधान का कुल:</b> ब्लाउज 20 + 35 + 22 = 77। सलवार-सूट 15 + 18 + 14 = 47। स्कूल ड्रेस 5 + 4 + 30 = 39।</p>
+<p><b>ब्लाउज की बढ़त:</b> महीना 1 से महीना 2 में 35 − 20 = 15 ज़्यादा। 15 ÷ 20 × 100 = 75 प्रतिशत की बढ़त।</p>
+<p><b>नतीजा:</b> तीन महीनों में ब्लाउज सबसे ज़्यादा बिका। महीना 2 में ब्लाउज की माँग सबसे ऊँची थी। महीना 3 में स्कूल ड्रेस अचानक बढ़ी।</p>
+<p><b>सावधानी:</b> पुरानी बिक्री से हफ्ते, महीने या साल का पैटर्न दिख सकता है। पर ऑफ़र, माल खत्म होना, दाम बदलना और मौसम इस पैटर्न को बिगाड़ सकते हैं। एक अच्छा मौसम अकेले पक्का पैटर्न नहीं बनाता।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.speedcommerce.com/what-is/seasonality/" target="_blank" rel="noopener">What Is Seasonality? Seasonality Definition &amp; Meaning</a></li><li><a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6745150" target="_blank" rel="noopener">USPTO: Time series analysis and forecasting program</a></li><li><a href="https://www.flieber.com/blog/seasonality-forecasting-know-exactly-when-to-push-sales-and-when-not-to" target="_blank" rel="noopener">Seasonality Forecasting: When to Push (and Not Push) Sales</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%AE%E0%A4%B9%E0%A5%80%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A5%87%20%E0%A4%B9%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%AC%20%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%95%E0%A5%80%20%E0%A4%A4%E0%A5%81%E0%A4%B2%E0%A4%A8%E0%A4%BE%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-4">
+<p class="tg-qhead">प्रश्न 4 / 5 · विधि</p>
+<h2>तीन महीने के अनाम बिक्री-डेटा से सबसे ज्यादा बिकने वाली सेवा और व्यस्त समय कदम-दर-कदम कैसे निकालें?</h2>
+<p>तीन महीने के अनाम बिक्री-डेटा से सबसे ज़्यादा बिकने वाली सेवा और व्यस्त समय निकालने का तरीका नीचे है।</p>
+<p><b>सामान:</b> दुकान का तीन महीने का बिक्री रजिस्टर, पेन, कॉपी, कैलकुलेटर, और फ़ोन या कंप्यूटर पर गूगल शीट्स (Google Sheets)।</p>
+<ol><li>उस्ताद से रजिस्टर लें। केवल तारीख, दिन, समय, परिधान, सेवा और दाम उतारें।</li><li>सुरक्षा जाँच करें। किसी पंक्ति में नाम, फ़ोन नंबर, पता, नाप या फोटो दिखे, तो काम यहीं रोकें। पहले वह जानकारी हटाएँ। फिर आगे बढ़ें।</li><li>नई स्प्रेडशीट (spreadsheet) खोलें। पहली पंक्ति में हर कॉलम का शीर्षक, यानी हेडिंग (heading), लिखें। पिवट टेबल (pivot table) बनाने के लिए हर कॉलम का अपना शीर्षक ज़रूरी है।</li><li>एक चीज़ का एक ही नाम लिखें। जैसे हर जगह "ब्लाउज" लिखें। बीच में खाली पंक्ति न छोड़ें। सेल न मिलाएँ। एक कॉलम में अक्षर और अंक न मिलाएँ।</li><li>समय को तीन हिस्सों में लिखें: सुबह, दोपहर, शाम।</li><li>गिनती करें। काउंटइफ (COUNTIF) फ़ॉर्मूला शर्त पूरी करने वाले सेल गिनता है। उदाहरण: =COUNTIF(E2:E300,"ब्लाउज")। अपने कॉलम और पंक्तियों के हिसाब से दायरा बदलें।</li><li>दूसरा तरीका: इन्सर्ट (Insert) मेनू में पिवट टेबल चुनें। नई शीट चुनें और बनाएँ। एडिटर में पंक्तियों (Rows) में "सेवा" जोड़ें। मानों (Values) में गिनती चुनें।</li><li>सबसे बड़ी गिनती वाली सेवा ही सबसे ज़्यादा बिकने वाली सेवा है।</li><li>व्यस्त समय के लिए पंक्तियों में "दिन" और कॉलमों (Columns) में "समय" रखें। सबसे बड़ा अंक सबसे व्यस्त समय बताता है।</li><li>जाँचें कि सारी गिनतियों का जोड़ कुल पंक्तियों के बराबर है।</li><li>नतीजा तीन छोटी पंक्तियों में मालिक को लिखकर दें।</li></ol>
+<p><b>काम कहाँ रुकेगा:</b> निजी जानकारी मिलने पर। या मालिक की अनुमति के बिना डेटा किसी को भेजने की बात आए, तब भी।</p>
+<p><b>उस्ताद दिखाते हैं:</b> रजिस्टर से निजी जानकारी कैसे छाँटें, और पिवट टेबल कैसे बनाएँ।</p>
+<p><b>सीखने वाला अभ्यास करता है:</b> बीस काल्पनिक पंक्तियाँ भरना, काउंटइफ से गिनना, और जोड़ मिलाना।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.ionos.com/digitalguide/online-marketing/online-sales/create-google-sheets-pivot-tables/" target="_blank" rel="noopener">IONOS: How to create and edit pivot tables in Google Sheets</a></li><li><a href="https://www.coursera.org/articles/google-sheets-pivot-table" target="_blank" rel="noopener">Coursera: How to Create a Google Sheets Pivot Table</a></li><li><a href="https://rows.com/blog/post/countif-formula-in-google-sheets" target="_blank" rel="noopener">How to Use the COUNTIF Google Sheets Function</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%97%E0%A5%82%E0%A4%97%E0%A4%B2%20%E0%A4%B6%E0%A5%80%E0%A4%9F%20%E0%A4%AA%E0%A4%BF%E0%A4%B5%E0%A4%9F%20%E0%A4%9F%E0%A5%87%E0%A4%AC%E0%A4%B2%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%AE%E0%A5%87%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+<div class="tg-box tg-safe">
+<h3>⚠️ उम्र का नियम (ACS)</h3>
+<ul><li>10 से 13 साल: हाथ या पैर वाली मशीन घर के बड़े या उस्ताद की निगरानी में। बिजली की मशीन सिर्फ़ उस्ताद के सामने। नाप सिर्फ़ डमी या घर के सदस्य पर। रोज़ अधिकतम 3 घंटे अभ्यास, स्कूल के समय में नहीं।</li><li>14 से 17 साल: हाथ या पैर वाली घरेलू मशीन ख़ुद। बिजली की मशीन सिर्फ़ उस्ताद के सामने। इंडस्ट्रियल लॉकस्टिच, ओवरलॉक और बिजली की कैंची सिर्फ़ देखें और समझें। ग्राहक का नाप घर के बड़े या उस्ताद के पास रहते ही।</li><li>18 साल से कम किसी के लिए रंगाई के रसायन नहीं। गर्म इस्त्री के पास बच्चे अकेले न रहें।</li><li>18 साल और ऊपर: नीचे लिखे मशीन-स्तर के अनुसार।</li></ul>
+<p><b>इस पाठ का मशीन-स्तर: घरेलू मशीन हो तो: 18+ C · 14-17 हाथ/पैर C, बिजली B · 10-13 B</b></p>
+<p>(A = सिर्फ़ परिचय, B = निगरानी में, C = अकेले।)</p>
+</div>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-5">
+<p class="tg-qhead">प्रश्न 5 / 5 · जाँच और ग़लती</p>
+<h2>विश्लेषण की आम गलतियाँ क्या हैं, और नतीजे से स्टॉक, दाम और प्रचार की योजना कैसे बदलें?</h2>
+<p>बिक्री-डेटा के विश्लेषण में कुछ गलतियाँ बार-बार होती हैं। उनके सुधार ये हैं:</p>
+<ol><li>गलती: एक ही परिधान के कई नाम, जैसे "ब्लाउज" और "blouse"। सुधार: नामों की एक पक्की सूची बनाएँ।</li><li>गलती: लिखने में भूल से बहुत अजीब अंक आ जाना। ऐसे अंक को आउटलायर (outlier) कहते हैं। सुधार: अजीब अंक को रजिस्टर से मिलाएँ।</li><li>गलती: जिन दिनों माल खत्म था, उन दिनों की कम बिक्री को कम माँग समझना। उस समय डेटा माँग नहीं, माल की कमी दिखाता है। सुधार: ऐसे दिनों पर निशान लगाएँ।</li><li>गलती: केवल एक मौसम देखकर पक्का नियम बना लेना। सुधार: अगले साल के उसी महीनों से मिलाएँ।</li><li>गलती: ऑफ़र या दाम बदलने का असर भूल जाना। सुधार: ऐसे बदलाव की तारीख अलग कॉलम में लिखें।</li></ol>
+<p><b>अच्छे काम की जाँच:</b> सारी गिनतियों का जोड़ कुल पंक्तियों के बराबर हो। कोई दूसरा व्यक्ति भी गिने, तो वही नतीजा आए। तालिका में कोई निजी जानकारी न हो।</p>
+<p class="tg-sub"><b>नतीजे से योजना बदलना:</b></p>
+<p><b>स्टॉक:</b> व्यस्त महीने से पहले अस्तर, धागा और बटन खरीदें। धीमे महीनों में कम खरीदें।</p>
+<p><b>दाम:</b> दाम बदलने का फैसला मालिक करें। पहले देखें कि पिछले बदलाव के बाद गिनती पर क्या असर पड़ा।</p>
+<p><b>प्रचार:</b> व्यस्त मौसम से पहले दुकान पर सूचना लगाएँ। प्रचार में किसी ग्राहक का नाम या फोटो न डालें।</p>
+<p><b>कमाई और ग्राहक का फायदा:</b> सही तैयारी से ऑर्डर लौटते नहीं। ग्राहक को समय पर कपड़ा मिलता है। यह हुनर सीखकर आप दूसरी छोटी दुकानों का हिसाब भी सँभाल सकते हैं।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://www.flieber.com/blog/seasonality-forecasting-know-exactly-when-to-push-sales-and-when-not-to" target="_blank" rel="noopener">Seasonality Forecasting: When to Push (and Not Push) Sales</a></li><li><a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6745150" target="_blank" rel="noopener">USPTO: Time series analysis and forecasting program</a></li><li><a href="https://www.speedcommerce.com/what-is/seasonality/" target="_blank" rel="noopener">What Is Seasonality? Seasonality Definition &amp; Meaning</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%AC%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%A1%E0%A5%87%E0%A4%9F%E0%A4%BE%20%E0%A4%B8%E0%A5%87%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%89%E0%A4%95%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-check">
+<h2>📝 अपने-आप जाँचो</h2>
+<p>इन 5 प्रश्नों के उत्तर बिना देखे, अपने शब्दों में बोलकर या लिखकर दीजिए। उस्ताद की ऑफ़लाइन परीक्षा में यही 5 प्रश्न लिखकर देने होते हैं।</p>
+<ol><li><a href="#prashn-1">अनाम बिक्री-डेटा का विश्लेषण छोटी दुकान के फैसलों को कैसे सुधारता है?</a></li><li><a href="#prashn-2">बिक्री-डेटा में क्या दर्ज होता है (तारीख, परिधान, दाम, समय), और अनाम विश्लेषण का अर्थ क्या है?</a></li><li><a href="#prashn-3">दर्जी की दुकान के बिक्री-डेटा की महीने-वार और परिधान-वार गिनती से मौसम और माँग का पैटर्न कैसे दिखता है?</a></li><li><a href="#prashn-4">तीन महीने के अनाम बिक्री-डेटा से सबसे ज्यादा बिकने वाली सेवा और व्यस्त समय कदम-दर-कदम कैसे निकालें?</a></li><li><a href="#prashn-5">विश्लेषण की आम गलतियाँ क्या हैं, और नतीजे से स्टॉक, दाम और प्रचार की योजना कैसे बदलें?</a></li></ol>
+</section>
+
+<div class="tg-box tg-reg">
+<p><b>📝 रजिस्ट्रेशन</b></p>
+<p>पढ़ाई मुफ़्त है, बिना login भी। परीक्षा, प्रमाणपत्र और उस्ताद की वर्कशॉप से जुड़ने के लिए ACS पर रजिस्ट्रेशन कीजिए।</p>
+<a href="/join.html">📝 यहाँ क्लिक / टच करें</a>
+</div>
+
+<nav class="lsn-nav"><a class="lsn-navbtn" href="tg-214-catalogue-vivran-anuvad.html">← पिछला पाठ</a><a class="lsn-navbtn lsn-next" href="tg-216-order-sheet-surakshit-automation-mockup.html" data-nextlsn>अगला पाठ →</a></nav>
+</article>
+
+<!-- PAGE-CONTENT-END -->
+</main>
+
+<footer class="acs-footer" id="contact">
+  <div class="wrap">
+    <h5 id="acsFootName">अप्लाइड कंप्यूटर स्कूल™</h5>
+    <p id="acsFootTag">अपनी भाषा में गाँव से ग्लोबल साउथ तक — मोबाइल फ्रेंडली कोर्स कंटेंट!</p>
+    <nav class="acs-fmenu" id="acsFooterMenu" aria-label="फुटर मेन्यू"></nav>
+    <div class="acs-fblock">
+      <b id="acsFbCertTitle">📜 प्रमाण पत्र देने वाली संस्था</b>
+      <p id="acsTrust">फ्रीडम फाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट (FFGPMTrust)</p>
+      <p id="acsCert">प्रमाणन: ISO 9001:2015 · वेबसाइट: ffgpmt.org</p>
+    </div>
+    <div class="acs-fblock">
+      <b id="acsFbContactTitle">📞 संपर्क</b>
+      <p><a id="acsPhone" href="tel:+919431210092">+91-9431210092</a> · <a id="acsEmail" href="mailto:info@ffgpmt.org">info@ffgpmt.org</a></p>
+      <p id="acsAddr">📍 एसीएस भवन, विद्यार्थी नगर, चौथम, खगड़िया, बिहार — 851201</p>
+    </div>
+    <p class="acs-warn" id="acsWarn">⚠️ भुगतान केवल आधिकारिक Razorpay लिंक से।</p>
+    <div class="acs-fbottom">© 2026 <span id="acsCopy">अप्लाइड कंप्यूटर स्कूल™</span> • acslearn.com</div>
+  </div>
+</footer>
+<div class="acs-scrim" id="acsScrim" onclick="acsCloseMenu()"></div>
+<nav class="acs-drawer" id="acsDrawer" aria-label="मेन्यू">
+  <button class="close" type="button" onclick="acsCloseMenu()" aria-label="बंद करें">✕</button>
+  <h4 id="acsDrawerTitle">मेन्यू</h4>
+  <div id="acsMenuList">
+<a class="acs-mitem" href="/"><span class="e">🏠</span> होम</a>
+<a class="acs-mitem" href="/hi/mission.html"><span class="e">🎯</span> मिशन</a>
+<a class="acs-mitem" href="/hi/salah.html"><span class="e">🧭</span> सलाह</a>
+<a class="acs-mitem" href="/udyam/"><span class="e">🌍</span> उद्यम</a>
+<a class="acs-mitem" href="/courses/hi/"><span class="e">📚</span> कोर्स</a>
+<a class="acs-mitem" href="/registration-guide.html"><span class="e">📝</span> रजिस्ट्रेशन</a>
+<a class="acs-mitem" href="/verify/"><span class="e">🏆</span> प्रमाण पत्र</a>
+<a class="acs-mitem" href="/hi/network.html"><span class="e">🤝</span> नेटवर्क</a>
+<a class="acs-mitem" href="/vani/"><span class="e">📱</span> वाणी</a>
+<a class="acs-mitem" href="/contact/hi/"><span class="e">📞</span> संपर्क</a>
+</div>
+  <a class="login" id="acsLogin" href="/dashboard/"><span class="e">🔑</span> लॉगिन / डैशबोर्ड</a>
+</nav>
+<a class="acs-wa" id="acsWa" href="https://wa.me/919431210092" aria-label="व्हाट्सएप पर संपर्क करें">
+  <svg viewBox="0 0 32 32" width="32" height="32" fill="#fff" aria-hidden="true"><path d="M16.04 4C9.9 4 4.92 8.98 4.92 15.12c0 2.02.54 3.98 1.56 5.72L4 28l7.34-2.42a11.1 11.1 0 0 0 4.7 1.04h.01c6.14 0 11.12-4.98 11.12-11.12S22.18 4 16.04 4zm0 20.34h-.01a9.2 9.2 0 0 1-4.68-1.28l-.34-.2-4.36 1.44 1.46-4.25-.22-.35a9.18 9.18 0 0 1-1.4-4.9c0-5.08 4.14-9.22 9.24-9.22 2.46 0 4.78.96 6.52 2.7a9.16 9.16 0 0 1 2.7 6.53c0 5.09-4.14 9.22-9.24 9.22zm5.06-6.9c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.23-1.38-.82-.73-1.38-1.64-1.54-1.92-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.5-.85-2.06-.22-.54-.45-.46-.62-.47-.16-.01-.35-.01-.53-.01-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.3 0 1.36.98 2.67 1.12 2.85.14.18 1.94 2.96 4.7 4.15.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.19-.53-.33z"/></svg>
+</a>
+<script src="/assets/acs-universal.js"></script>
+
+<script>if(typeof acsOpenMenu!=="function"){window.acsOpenMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.add("open");if(s)s.classList.add("open");};window.acsCloseMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.remove("open");if(s)s.classList.remove("open");};window.acsLangToggle=window.acsLangToggle||function(){};}</script>
+<script src="/assets/course-lesson.js" defer></script>
+</body>
+</html>

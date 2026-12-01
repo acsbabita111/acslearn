@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!-- ⚙️ यह पन्ना generator से बना है (generator/build_silai_pages.js v1.4 · 02-Dec-2026),
+     हाथ से न बदलें। बदलाव: data/टेम्पलेट में करके generator दोबारा चलाएँ (परत-4 नियम)। -->
+<html lang="hi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>न्यूनतम स्टॉक और रीऑर्डर | सिलाई व्यवसाय कोर्स | ACS</title>
+<meta name="description" content="दर्जी की दुकान में धागा (thread), हुक (hook) या अस्तर (lining) अचानक खत्म हो जाए, तो सिलाई रुक जाती है। मुफ़्त पाठ, सरल हिंदी में।">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-266-nyuntam-stock-reorder.html">
+<meta name="theme-color" content="#0B1F3A" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+Devanagari:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- परत 1: CONFIG + LINKS -->
+<script src="/assets/acs-config.js"></script>
+<script src="/assets/links.js"></script>
+<script src="/assets/acs-translate.js" defer></script>
+<!-- universal (header/menu/footer) + design -->
+<link rel="stylesheet" href="/acs-universal.css">
+<link rel="stylesheet" href="/acs-style.css">
+<meta property="og:title" content="न्यूनतम स्टॉक और रीऑर्डर | सिलाई व्यवसाय कोर्स | ACS">
+<meta property="og:description" content="दर्जी की दुकान में धागा (thread), हुक (hook) या अस्तर (lining) अचानक खत्म हो जाए, तो सिलाई रुक जाती है। मुफ़्त पाठ, सरल हिंदी में।">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-266-nyuntam-stock-reorder.html">
+<meta property="og:site_name" content="Applied Computer School (ACS)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"पाठ 50: न्यूनतम स्टॉक और रीऑर्डर","description":"दर्जी की दुकान में धागा (thread), हुक (hook) या अस्तर (lining) अचानक खत्म हो जाए, तो सिलाई रुक जाती है। मुफ़्त पाठ, सरल हिंदी में।","inLanguage":"hi","isAccessibleForFree":true,"learningResourceType":"Lesson","url":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-266-nyuntam-stock-reorder.html","isPartOf":{"@type":"Course","name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","description":"आधुनिक मशीन, डिजिटल पैटर्न, बाज़ार, हिसाब-किताब और बैंक के लिए प्रोजेक्ट रिपोर्ट तक: अपना बुटीक चलाने की पूरी तैयारी।","provider":{"@type":"Organization","name":"Applied Computer School (ACS)","url":"https://acslearn.com"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"होम","item":"https://acslearn.com/"},{"@type":"ListItem","position":2,"name":"कोर्स","item":"https://acslearn.com/courses/hi/"},{"@type":"ListItem","position":3,"name":"सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/"},{"@type":"ListItem","position":4,"name":"पाठ 50: न्यूनतम स्टॉक और रीऑर्डर","item":"https://acslearn.com/courses/hi/silai-vyavsay-boutique/tg-266-nyuntam-stock-reorder.html"}]}</script>
+<link rel="stylesheet" href="/assets/course-lesson.css">
+<style>.lsn-head h1{text-align:center}.lsn-sec h2{text-align:center;border-left:0;padding-left:0}.lsn-sec h2::after{content:"";display:block;width:84px;height:4px;background:#F9A825;border-radius:2px;margin:10px auto 0}.tg-qhead{text-align:center}.ci-unit{text-align:center}.tg-safe h3{text-align:center}.tg-box{border-radius:12px;padding:14px 16px;margin:18px 0;font-size:18px}.tg-box p{margin:0 0 8px}.tg-box p:last-child{margin-bottom:0}.tg-pr{background:#FFF8E1;border:2px solid #F9A825}.tg-safe{background:#FDECEA;border:2px solid #B71C1C}.tg-safe h3{color:#B71C1C;margin:0 0 8px;font-size:20px}.tg-safe ul{margin:0 0 8px;padding-left:22px}.tg-src{font-size:16px;line-height:1.7;background:#F5F7FA;border-left:4px solid #1565C0;border-radius:8px;padding:10px 14px;margin:14px 0 6px}.tg-src ol{margin:4px 0 0;padding-left:22px}.tg-src a{color:#1565C0;word-break:break-word}.tg-qhead{font-size:17px;color:#1565C0;font-weight:700;margin:0 0 4px}.tg-vid{display:inline-block;margin:8px 0 0;font-size:17px;font-weight:700;padding:9px 14px;border-radius:10px;background:#1565C0;color:#fff;text-decoration:none}.tg-sub{margin-top:18px}.lsn-sec ol,.lsn-sec ul{padding-left:30px;margin:0 0 14px}.lsn-sec li{margin:0 0 6px}.tg-check li{margin:0 0 8px}.tg-reg{text-align:center;background:#E8F5E9;border:2px solid #2E7D32}.tg-reg a{display:inline-block;margin-top:8px;background:#2E7D32;color:#fff;font-weight:700;border-radius:10px;padding:10px 18px;text-decoration:none}.lsn-fig.tg-map svg{max-width:560px}@media(max-width:640px){.lsn-fig.tg-map{margin:10px -16px;padding:8px 0;border-radius:0;border-left:0;border-right:0}.lsn-fig.tg-map svg{max-width:none}}</style>
+</head>
+<body>
+
+<div class="tiranga-bar"></div>
+<header class="acs-nav">
+  <div class="acs-nav-in">
+    <a class="acs-brand" href="/">
+      <span class="mark"><img id="acsLogo" src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"></span>
+      <span class="name" id="acsName">अप्लाइड कंप्यूटर स्कूल™</span>
+    </a>
+    <div class="acs-navbtns">
+      <button class="acs-navbtn" type="button" onclick="acsLangToggle()"><span class="e globe">🌐</span><span id="acsBtnLang">भाषा</span></button>
+      <button class="acs-navbtn" type="button" onclick="acsOpenMenu()"><span class="e">☰</span><span id="acsBtnMenu">मेन्यू</span></button>
+    </div>
+  </div>
+</header>
+<div class="acs-freebar">
+  <b id="acsTagline">अपनी भाषा में, गाँव से ग्लोबल साउथ तक!</b>
+  <small id="acsOrigLang">मूल भाषा: हिंदी</small>
+</div>
+<div class="acs-translate-panel" id="acsTranslatePanel">
+  <div id="google_translate_element"></div>
+</div>
+
+<main id="acs-content">
+  <!-- PAGE-CONTENT-START -->
+
+<article class="lsn-wrap" data-lsn-num="50" data-course="silai-vyavsay-boutique">
+<header class="lsn-head">
+<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › <a href="./">सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स</a> › वित्त, संचालन और वृद्धि</p>
+<h1>पाठ 50: न्यूनतम स्टॉक और रीऑर्डर</h1>
+<p class="lsn-meta">पढ़ने का समय: लगभग 13 मिनट · पाठ 50 / 84 · पढ़ाई पूरी तरह मुफ़्त</p>
+<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button><a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a><details class="lsn-jump"><summary>📚 सभी पाठ</summary>
+<div class="lsn-jumplist">
+<p style="margin:0 0 6px;font-weight:700">इस खंड के पाठ: वित्त, संचालन और वृद्धि</p>
+<a href="tg-259-bikri-labh-nakdi-antar.html">पाठ 43</a> <a href="tg-260-advance-udhaar-bhugtan-chakra.html">पाठ 44</a> <a href="tg-261-rasid-kharch-register.html">पाठ 45</a> <a href="tg-262-masik-nakdi-pravah.html">पाठ 46</a> <a href="tg-263-kam-maang-sthiti-parikshan.html">पाठ 47</a> <a href="tg-264-bank-sulah-vitt-yojana.html">पाठ 48</a> <a href="tg-265-supplier-chayan-gunvatta.html">पाठ 49</a> <span class="lsn-jumpcur">पाठ 50 (यही)</span> <a href="tg-267-teen-apurtikarta-tulna.html">पाठ 51</a> <a href="tg-268-kachcha-maal-stock-register.html">पाठ 52</a> <a href="tg-269-kharid-prapti-nirikshan.html">पाठ 53</a> <a href="tg-270-scrap-stock-sulah.html">पाठ 54</a> <a href="tg-271-samay-kshamta-batch-utpadan.html">पाठ 55</a> <a href="tg-272-panjikaran-kar-yojana-lagu-sharten.html">पाठ 56</a> <a href="tg-273-order-schedule-kshamta-ganana.html">पाठ 57</a> <a href="tg-274-gunvatta-punarkarya-lagat.html">पाठ 58</a> <a href="tg-275-jokhim-register-vaikalpik-yojana.html">पाठ 59</a> <a href="tg-276-gharelu-seva-team-udyam-tak-vistar-yojana.html">पाठ 60</a>
+<p style="margin:10px 0 0"><a href="./#tg-suchi">📚 पूरी सूची (84 पाठ): कोर्स-परिचय पर</a></p>
+</div>
+</details></div>
+</header>
+
+<figure class="lsn-fig lsn-hero tg-map">
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="पाठ का नक़्शा: न्यूनतम स्टॉक और रीऑर्डर। इस पाठ के पाँच प्रश्न और इस इकाई का निशान।"><rect x="4" y="4" width="792" height="792" rx="26" fill="#F5F7FA" stroke="#0B1F3A" stroke-width="4"/><text x="36" y="62" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="700" fill="#1565C0">इकाई: खरीद और स्टॉक नियंत्रण</text><text x="588" y="62" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#0B1F3A">पाठ 2/6</text><circle cx="610" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="640" cy="52" r="12" fill="#F9A825" stroke="#0B1F3A" stroke-width="3"/><circle cx="670" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="700" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="730" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><circle cx="760" cy="52" r="9" fill="none" stroke="#0B1F3A" stroke-width="3"/><line x1="24" y1="92" x2="776" y2="92" stroke="#F9A825" stroke-width="4"/><rect x="24" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="146" r="22" fill="#0B1F3A"/><text x="62" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">1</text><text x="96" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">ज़रूरत</text><text x="206" y="209" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">दुकान में स्टॉक</text><text x="206" y="255" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">खत्म होने से</text><text x="206" y="301" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">नुकसान</text><rect x="412" y="112" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="146" r="22" fill="#0B1F3A"/><text x="450" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">2</text><text x="484" y="155" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">मूल समझ</text><text x="594" y="209" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">रीऑर्डर लेवल और</text><text x="594" y="255" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">न्यूनतम स्टॉक</text><text x="594" y="301" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">लेवल क्या है</text><rect x="24" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="374" r="22" fill="#0B1F3A"/><text x="62" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">3</text><text x="96" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विज्ञान और कारण</text><text x="206" y="460" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">कैरिंग कॉस्ट और</text><text x="206" y="506" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">स्टॉक आउट कॉस्ट</text><rect x="412" y="340" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="450" cy="374" r="22" fill="#0B1F3A"/><text x="450" y="384" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">4</text><text x="484" y="383" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">विधि</text><text x="594" y="437" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">रीऑर्डर लेवल कैसे</text><text x="594" y="483" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">निकालें उदाहरण</text><text x="594" y="529" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">सहित</text><rect x="24" y="568" width="364" height="216" rx="18" fill="#fff" stroke="#0B1F3A" stroke-width="3"/><circle cx="62" cy="602" r="22" fill="#0B1F3A"/><text x="62" y="612" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="800" fill="#fff">5</text><text x="96" y="611" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" font-weight="700" fill="#1565C0">जाँच और ग़लती</text><text x="206" y="665" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">त्योहार सीजन के</text><text x="206" y="711" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">लिए स्टॉक कैसे</text><text x="206" y="757" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#0B1F3A">बढ़ाएँ</text><rect x="412" y="568" width="364" height="216" rx="18" fill="#FFF8E1" stroke="#F9A825" stroke-width="5"/><g transform="translate(504 676) scale(1.05)"><path stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-58 -50 L-58 54 M58 -50 L58 54 M-58 -8 L58 -8 M-58 50 L58 50"/><rect stroke="#F9A825" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" x="-46" y="-42" width="30" height="30"/><rect stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x="-8" y="-38" width="26" height="26"/><rect stroke="#0B1F3A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" x="-46" y="14" width="40" height="32"/><rect stroke="#F9A825" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" x="8" y="18" width="32" height="28"/></g><text x="684" y="618" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">थ्योरी</text><text x="684" y="662" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">60 मिनट</text><text x="684" y="706" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="22" font-weight="600" fill="#0B1F3A">प्रैक्टिकल</text><text x="684" y="750" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="800" fill="#0B1F3A">0 मिनट</text></svg>
+<figcaption>पाठ का नक़्शा: बीच में इस इकाई का निशान, चारों ओर इस पाठ के पाँच प्रश्न।</figcaption>
+</figure>
+
+<section class="lsn-sec lsn-lead">
+<h2>पाठ की शुरुआत</h2>
+<p>दर्जी की दुकान में धागा (thread), हुक (hook) या अस्तर (lining) अचानक खत्म हो जाए, तो सिलाई रुक जाती है। इस पाठ में आप न्यूनतम स्टॉक (minimum stock) और रीऑर्डर बिंदु (reorder point) सीखेंगे। इनसे पता चलता है कि कितना सामान हमेशा बचा रहे। यह भी पता चलता है कि नया सामान कब मँगाना है, ताकि काम, पैसा और ग्राहक का भरोसा बचा रहे।</p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-1">
+<p class="tg-qhead">प्रश्न 1 / 5 · ज़रूरत</p>
+<h2>न्यूनतम स्टॉक और दोबारा मँगाने का बिंदु (reorder) तय करना काम रुकने से कैसे बचाता है?</h2>
+<p>न्यूनतम स्टॉक और रीऑर्डर बिंदु काम रुकने से कैसे बचाते हैं, यह एक उदाहरण से समझिए। यह उदाहरण काल्पनिक है। खगड़िया के पास एक गाँव में एक छोटी सिलाई दुकान है। छठ से पहले दुकान पर ब्लाउज के बहुत ऑर्डर हैं। एक शाम दर्जी देखता है कि ब्लाउज के हुक खत्म हो गए हैं। शहर का सप्लायर (supplier) तीन दिन बाद माल भेज सकता है। तीन दिन तक कई ब्लाउज अधूरे पड़े रहते हैं।</p>
+<p>इसमें तीन तरह का नुकसान है। पहला नुकसान पैसे का है। काम रुका, तो कमाई भी रुकी। दूसरा, जल्दी में पास की दुकान से महँगा या घटिया हुक खरीदना पड़ता है। तीसरा नुकसान भरोसे का है। नाराज ग्राहक अगली बार दूसरी दुकान जा सकता है।</p>
+<p>विकिपीडिया (Wikipedia) के सुरक्षा स्टॉक वाले लेख में यह बात लिखी है। बहुत कम सुरक्षा स्टॉक से बिक्री घट सकती है और ग्राहक छूट सकते हैं।</p>
+<p>इग्नू (IGNOU) की ई-ज्ञानकोश (eGyanKosh) पढ़ाई-सामग्री इसे स्टॉक-आउट (stock-out) का खर्च कहती है। मतलब, सामान खत्म होने से होने वाला दंड जैसा नुकसान। उसमें एक उदाहरण है: छत ढालते समय सीमेंट या रेत खत्म हो जाना।</p>
+<p>अगर दर्जी पहले से न्यूनतम स्टॉक और रीऑर्डर बिंदु तय रखता, तो हुक खत्म होने से पहले नया माल आ जाता। सिलाई नहीं रुकती। ग्राहक को ब्लाउज समय पर मिलता।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://en.wikipedia.org/wiki/Safety_stock" target="_blank" rel="noopener">Safety stock, Wikipedia</a></li><li><a href="https://egyankosh.ac.in/bitstream/123456789/30797/1/Unit-5.pdf" target="_blank" rel="noopener">Unit 5 Inventory Management and Control, eGyanKosh (IGNOU)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%A6%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%A8%20%E0%A4%AE%E0%A5%87%E0%A4%82%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%89%E0%A4%95%20%E0%A4%96%E0%A4%A4%E0%A5%8D%E0%A4%AE%20%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%B8%E0%A5%87%20%E0%A4%A8%E0%A5%81%E0%A4%95%E0%A4%B8%E0%A4%BE%E0%A4%A8" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-2">
+<p class="tg-qhead">प्रश्न 2 / 5 · मूल समझ</p>
+<h2>न्यूनतम स्टॉक (minimum stock) और रीऑर्डर बिंदु क्या हैं, और यह रोज की खपत और आपूर्ति-समय से कैसे निकलता है?</h2>
+<p><b>न्यूनतम स्टॉक का मतलब है:</b> किसी सामान की वह सबसे कम मात्रा, जो दुकान में हर समय रहनी चाहिए। इग्नू की ई-ज्ञानकोश सामग्री भी न्यूनतम स्तर को ऐसी ही मात्रा बताती है। यह मात्रा अचानक ज्यादा काम या सप्लायर की देरी के लिए बचाकर रखी जाती है। विकिपीडिया इसे सुरक्षा स्टॉक (safety stock) या बफर स्टॉक (buffer stock) भी कहता है।</p>
+<p><b>रीऑर्डर बिंदु का मतलब है:</b> स्टॉक की वह गिनती, जिस पर पहुँचते ही नया ऑर्डर देना है। यह घड़ी के अलार्म जैसा है। यह गिनती आपको याद दिलाती है कि अब मँगाने का समय है।</p>
+<p>इस हिसाब के मुख्य शब्द ये हैं।</p>
+<p><b>रोज की खपत (daily consumption):</b> एक दिन में औसतन कितना सामान लगता है।</p>
+<p>आपूर्ति-समय या लीड टाइम (lead time): ऑर्डर देने से सामान दुकान पहुँचने तक कितने दिन लगते हैं।</p>
+<p><b>अधिकतम स्टॉक (maximum stock):</b> वह ऊपरी मात्रा, जिससे ज्यादा माल नहीं रखना चाहिए। इग्नू की सामग्री में न्यूनतम, अधिकतम, रीऑर्डर और खतरे का स्तर, ये चार स्तर बताए गए हैं।</p>
+<p class="tg-sub"><b>सूत्र (formula) यह है:</b></p>
+<p>रीऑर्डर बिंदु = रोज की खपत × आपूर्ति-समय के दिन + न्यूनतम स्टॉक</p>
+<p>विकिपीडिया के अनुसार रीऑर्डर बिंदु आपूर्ति-समय की सामान्य खपत और सुरक्षा स्टॉक का जोड़ है। इग्नू की सामग्री इसी को उल्टा लिखती है। न्यूनतम स्टॉक = रीऑर्डर स्तर घटा (सामान्य खपत × सामान्य आपूर्ति-समय)। दोनों का अर्थ एक ही है।</p>
+<p>विकिपीडिया में एक उदाहरण है। रोज की खपत 50 इकाई (unit) है और आपूर्ति-समय 7 दिन। तब 50 × 7 = 350 इकाई। उस उदाहरण में सुरक्षा स्टॉक नहीं जोड़ा गया।</p>
+<p>यह सूत्र क्यों काम करता है? रीऑर्डर बिंदु पर ऑर्डर देने के बाद, माल आने तक दुकान में रोज खपत होती रहती है। आपूर्ति-समय की खपत पहले से गिनी हुई है। इसलिए नया माल आते समय लगभग न्यूनतम स्टॉक बचा रहता है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://en.wikipedia.org/wiki/Reorder_point" target="_blank" rel="noopener">Reorder point, Wikipedia</a></li><li><a href="https://egyankosh.ac.in/bitstream/123456789/13662/1/Unit-4.pdf" target="_blank" rel="noopener">Inventory Control, Unit 4, eGyanKosh (IGNOU)</a></li><li><a href="https://en.wikipedia.org/wiki/Inventory" target="_blank" rel="noopener">Inventory, Wikipedia</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%B0%E0%A5%80%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B0%20%E0%A4%B2%E0%A5%87%E0%A4%B5%E0%A4%B2%20%E0%A4%94%E0%A4%B0%20%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%A8%E0%A4%A4%E0%A4%AE%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%89%E0%A4%95%20%E0%A4%B2%E0%A5%87%E0%A4%B5%E0%A4%B2%20%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%88" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-3">
+<p class="tg-qhead">प्रश्न 3 / 5 · विज्ञान और कारण</p>
+<h2>सामान खत्म होने पर ऑर्डर रुकता है और ज्यादा स्टॉक में पैसा फँसता है, इस संतुलन का हिसाब क्या है?</h2>
+<p>सिलाई दुकान के स्टॉक का संतुलन दो खतरों के बीच होता है। एक तरफ सामान खत्म होने का खतरा है। दूसरी तरफ ज्यादा माल में पैसा फँसने का खतरा है।</p>
+<p><b>कारण 1:</b> स्टॉक बहुत कम है।</p>
+<p><b>असर:</b> सामान खत्म होता है और सिलाई रुकती है। ऑर्डर देर से पूरे होते हैं। यह स्टॉक-आउट का खर्च है।</p>
+<p><b>कारण 2:</b> स्टॉक बहुत ज्यादा है।</p>
+<p><b>असर:</b> पैसा अलमारी में बंद रहता है। इस खर्च को रखने का खर्च या कैरिंग कॉस्ट (carrying cost) कहते हैं। इग्नू की सामग्री के अनुसार इसमें जगह, ब्याज का नुकसान और साफ-सफाई जैसे खर्च आते हैं। विकिपीडिया बताता है कि पुराना या कम माँगा जाने वाला माल डेड स्टॉक (dead stock) बन जाता है।</p>
+<p><b>कारण 3:</b> बार-बार बहुत छोटा ऑर्डर।</p>
+<p><b>असर:</b> इग्नू की सामग्री कहती है कि थोड़ा-थोड़ा बार-बार खरीदने से ऑर्डर का खर्च बढ़ता है। कम स्टॉक से उत्पादन रुकने का खतरा भी रहता है। दुकान के लिए यह खर्च बाजार जाने का किराया और समय है।</p>
+<p>इसलिए सही रास्ता बीच का है।</p>
+<p class="tg-sub"><b>हल किया हुआ उदाहरण (सभी संख्याएँ काल्पनिक हैं):</b></p>
+<p>मान लीजिए अस्तर की रोज की खपत 3 मीटर है। आपूर्ति-समय 5 दिन है। न्यूनतम स्टॉक 6 मीटर रखा गया।</p>
+<p>रीऑर्डर बिंदु = 3 × 5 + 6 = 15 + 6 = 21 मीटर।</p>
+<p>मान लीजिए हर बार 30 मीटर मँगाना काफी है। पर दर्जी ने डर से 90 मीटर मँगा लिया। 90 घटा 30 = 60 मीटर ज्यादा आया। अगर अस्तर 40 रुपये प्रति मीटर मानें, तो 60 × 40 = 2400 रुपये फँस गए। यह दाम केवल उदाहरण है। असली दाम बाजार में बदलते रहते हैं।</p>
+<p>अब उल्टी गलती देखिए। अगर न्यूनतम स्टॉक शून्य हो और सप्लायर 2 दिन देर करे, तो 3 × 2 = 6 मीटर अस्तर कम पड़ेगा। उतने अस्तर वाले ब्लाउज रुक जाएँगे।</p>
+<p><b>सीख:</b> न्यूनतम स्टॉक देरी वाले दिनों की खपत को ढँकता है। उससे बहुत ज्यादा माल रखना पैसा फँसाना है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://egyankosh.ac.in/bitstream/123456789/124259/1/Unit-5.pdf" target="_blank" rel="noopener">Unit 5 Inventory Management and Control, eGyanKosh (IGNOU)</a></li><li><a href="https://egyankosh.ac.in/bitstream/123456789/13662/1/Unit-4.pdf" target="_blank" rel="noopener">Inventory Control, Unit 4, eGyanKosh (IGNOU)</a></li><li><a href="https://en.wikipedia.org/wiki/Carrying_cost" target="_blank" rel="noopener">Carrying cost, Wikipedia</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%95%E0%A5%88%E0%A4%B0%E0%A4%BF%E0%A4%82%E0%A4%97%20%E0%A4%95%E0%A5%89%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%89%E0%A4%95%20%E0%A4%86%E0%A4%89%E0%A4%9F%20%E0%A4%95%E0%A5%89%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%AE%E0%A5%87%E0%A4%82" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-4">
+<p class="tg-qhead">प्रश्न 4 / 5 · विधि</p>
+<h2>धागा, हुक और अस्तर के लिए न्यूनतम स्टॉक और रीऑर्डर बिंदु कदम-दर-कदम कैसे निकालें?</h2>
+<p>धागा, हुक और अस्तर का न्यूनतम स्टॉक और रीऑर्डर बिंदु नीचे के कदमों से निकालें। ये कदम विकिपीडिया और इग्नू के सूत्र पर आधारित आसान रूप हैं। सभी संख्याएँ काल्पनिक उदाहरण हैं।</p>
+<p><b>सामान:</b> एक कॉपी या स्टॉक रजिस्टर (stock register), पेन, फोन का कैलकुलेटर, छोटी पर्चियाँ और टेप।</p>
+<ol><li>तीनों सामानों की सूची बनाएँ। हर सामान की एक इकाई तय करें। धागा रील में, हुक जोड़ी में, अस्तर मीटर में।</li><li>लगभग एक महीने तक रोज शाम लिखें कि कितना सामान लगा।</li><li>औसत रोज की खपत निकालें। कुल खपत को दिनों से भाग दें। जैसे 30 दिन में 60 रील धागा लगा, तो 60 ÷ 30 = 2 रील रोज।</li><li>आपूर्ति-समय लिखें। पिछले ऑर्डरों में देखें कि माल आने में कितने दिन लगे। सबसे लंबी देरी भी अलग लिखें।</li><li>न्यूनतम स्टॉक तय करें। आसान तरीका: सप्लायर जितने दिन देर कर सकता है, उतने दिनों की खपत।</li><li>धागे का हिसाब: रोज 2 रील, आपूर्ति-समय 3 दिन, न्यूनतम 4 रील। रीऑर्डर बिंदु = 2 × 3 + 4 = 10 रील।</li><li>हुक का हिसाब: रोज 12 जोड़ी, आपूर्ति-समय 2 दिन, न्यूनतम 12 जोड़ी। रीऑर्डर बिंदु = 12 × 2 + 12 = 36 जोड़ी।</li><li>अस्तर का हिसाब: रोज 3 मीटर, आपूर्ति-समय 5 दिन, न्यूनतम 6 मीटर। रीऑर्डर बिंदु = 3 × 5 + 6 = 21 मीटर।</li><li>हर डिब्बे या रैक पर पर्ची लगाएँ। जैसे: धागा, 10 रील पर ऑर्डर।</li><li>रोज शाम स्टॉक गिनें। गिनती रीऑर्डर बिंदु तक पहुँचे, तो उसी दिन ऑर्डर दें।</li><li>हर महीने खपत फिर देखें। खपत बदली हो, तो हिसाब फिर करें।</li></ol>
+<p><b>सुरक्षा, जहाँ काम रुकेगा:</b> इस पाठ में मशीन का काम नहीं है। फिर भी गिनती में सावधानी रखें। ऊँचे रैक के लिए हिलता स्टूल या कुर्सी हो, तो काम वहीं रोकें। हुक और सुइयाँ खुले में न गिनें, ट्रे में गिनें। अस्तर के भारी थान अकेले न उठाएँ, मदद लें।</p>
+<p><b>उस्ताद क्या दिखाएँगे:</b> स्टॉक रजिस्टर का एक भरा हुआ पन्ना, औसत निकालने का तरीका और पर्ची लगाने की जगह।</p>
+<p><b>सीखने वाला क्या अभ्यास करेगा:</b> उस्ताद की दी गई काल्पनिक संख्याएँ लेगा। उनसे धागा, हुक और अस्तर का पूरा हिसाब अपनी कॉपी में करेगा।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://en.wikipedia.org/wiki/Reorder_point" target="_blank" rel="noopener">Reorder point, Wikipedia</a></li><li><a href="https://egyankosh.ac.in/bitstream/123456789/13662/1/Unit-4.pdf" target="_blank" rel="noopener">Inventory Control, Unit 4, eGyanKosh (IGNOU)</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%B0%E0%A5%80%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B0%20%E0%A4%B2%E0%A5%87%E0%A4%B5%E0%A4%B2%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%A8%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2%E0%A5%87%E0%A4%82%20%E0%A4%89%E0%A4%A6%E0%A4%BE%E0%A4%B9%E0%A4%B0%E0%A4%A3%20%E0%A4%B8%E0%A4%B9%E0%A4%BF%E0%A4%A4" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-ans" id="prashn-5">
+<p class="tg-qhead">प्रश्न 5 / 5 · जाँच और ग़लती</p>
+<h2>न्यूनतम स्टॉक और रीऑर्डर तय करने की आम गलतियाँ क्या हैं, और त्योहार से पहले स्टॉक कैसे बढ़ाएँ?</h2>
+<p>न्यूनतम स्टॉक और रीऑर्डर बिंदु तय करने में ये आम गलतियाँ होती हैं।</p>
+<ol><li>इकाई मिला देना। गलती: हफ्ते की खपत को दिनों वाले आपूर्ति-समय से गुणा करना। एक गाइड के अनुसार इससे जवाब सात गुना गलत हो जाता है। सुधार: खपत और समय दोनों दिनों में लिखें।</li><li>न्यूनतम स्टॉक को ही रीऑर्डर बिंदु मान लेना। गलती: इससे ऑर्डर बहुत देर से जाता है। सुधार: न्यूनतम स्टॉक में आपूर्ति-समय की खपत भी जोड़ें।</li><li>एक बार हिसाब करके भूल जाना। विकिपीडिया के अनुसार माँग समय-समय पर बदलती रहती है। सुधार: हर महीने खपत दोबारा देखें।</li><li>आँख से अंदाजा लगाना। सुधार: असली गिनती करें और रजिस्टर से मिलाएँ।</li></ol>
+<p class="tg-sub"><b>त्योहार से पहले स्टॉक कैसे बढ़ाएँ:</b></p>
+<p>छठ, दिवाली या शादी के मौसम में सिलाई का काम बढ़ जाता है। पिछले साल के रजिस्टर से उस मौसम की रोज की खपत देखें। उसी बढ़ी खपत से रीऑर्डर बिंदु फिर से निकालें। उस समय सप्लायर भी व्यस्त हो सकता है, इसलिए आपूर्ति-समय के दिन थोड़े ज्यादा मानें। फैशन वाले माल को सीमित रखें, ताकि त्योहार के बाद वह डेड स्टॉक न बने। त्योहार खत्म होते ही सामान्य हिसाब पर लौट आएँ।</p>
+<p><b>अच्छे काम की जाँच:</b> पूरे महीने कोई जरूरी सामान शून्य नहीं हुआ। नया माल आते समय न्यूनतम स्टॉक के आसपास सामान बचा था। अलमारी में महीनों पुराना ढेर नहीं पड़ा।</p>
+<p><b>कमाई और ग्राहक का फायदा:</b> सिलाई की दुकान में समय पर डिलीवरी से ग्राहक का भरोसा बनता है। भरोसेमंद दर्जी को बार-बार काम मिलता है। कम पैसा फँसने से दुकान के पास नकद बचता है।</p>
+<div class="tg-src"><b>स्रोत (बाहरी कड़ियाँ, नई खिड़की में):</b><ol><li><a href="https://stockperfect.ai/blog/posts/reorder-point-formula" target="_blank" rel="noopener">Reorder Point Formula: How to Calculate It, With Example, StockPerfect</a></li><li><a href="https://www.ebrands.com/glossary/safety-stock" target="_blank" rel="noopener">Safety Stock: Formula and How Much to Hold, eBrands</a></li><li><a href="https://en.wikipedia.org/wiki/Inventory" target="_blank" rel="noopener">Inventory, Wikipedia</a></li></ol></div>
+<p><a class="tg-vid" href="https://www.youtube.com/results?search_query=%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B9%E0%A4%BE%E0%A4%B0%20%E0%A4%B8%E0%A5%80%E0%A4%9C%E0%A4%A8%20%E0%A4%95%E0%A5%87%20%E0%A4%B2%E0%A4%BF%E0%A4%8F%20%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%89%E0%A4%95%20%E0%A4%95%E0%A5%88%E0%A4%B8%E0%A5%87%20%E0%A4%AC%E0%A4%A2%E0%A4%BC%E0%A4%BE%E0%A4%8F%E0%A4%81" target="_blank" rel="noopener">🎬 इस प्रश्न के वीडियो YouTube पर खोजें</a></p>
+</section>
+
+<section class="lsn-sec tg-check">
+<h2>📝 अपने-आप जाँचो</h2>
+<p>इन 5 प्रश्नों के उत्तर बिना देखे, अपने शब्दों में बोलकर या लिखकर दीजिए। उस्ताद की ऑफ़लाइन परीक्षा में यही 5 प्रश्न लिखकर देने होते हैं।</p>
+<ol><li><a href="#prashn-1">न्यूनतम स्टॉक और दोबारा मँगाने का बिंदु (reorder) तय करना काम रुकने से कैसे बचाता है?</a></li><li><a href="#prashn-2">न्यूनतम स्टॉक (minimum stock) और रीऑर्डर बिंदु क्या हैं, और यह रोज की खपत और आपूर्ति-समय से कैसे निकलता है?</a></li><li><a href="#prashn-3">सामान खत्म होने पर ऑर्डर रुकता है और ज्यादा स्टॉक में पैसा फँसता है, इस संतुलन का हिसाब क्या है?</a></li><li><a href="#prashn-4">धागा, हुक और अस्तर के लिए न्यूनतम स्टॉक और रीऑर्डर बिंदु कदम-दर-कदम कैसे निकालें?</a></li><li><a href="#prashn-5">न्यूनतम स्टॉक और रीऑर्डर तय करने की आम गलतियाँ क्या हैं, और त्योहार से पहले स्टॉक कैसे बढ़ाएँ?</a></li></ol>
+</section>
+
+<div class="tg-box tg-reg">
+<p><b>📝 रजिस्ट्रेशन</b></p>
+<p>पढ़ाई मुफ़्त है, बिना login भी। परीक्षा, प्रमाणपत्र और उस्ताद की वर्कशॉप से जुड़ने के लिए ACS पर रजिस्ट्रेशन कीजिए।</p>
+<a href="/join.html">📝 यहाँ क्लिक / टच करें</a>
+</div>
+
+<nav class="lsn-nav"><a class="lsn-navbtn" href="tg-265-supplier-chayan-gunvatta.html">← पिछला पाठ</a><a class="lsn-navbtn lsn-next" href="tg-267-teen-apurtikarta-tulna.html" data-nextlsn>अगला पाठ →</a></nav>
+</article>
+
+<!-- PAGE-CONTENT-END -->
+</main>
+
+<footer class="acs-footer" id="contact">
+  <div class="wrap">
+    <h5 id="acsFootName">अप्लाइड कंप्यूटर स्कूल™</h5>
+    <p id="acsFootTag">अपनी भाषा में गाँव से ग्लोबल साउथ तक — मोबाइल फ्रेंडली कोर्स कंटेंट!</p>
+    <nav class="acs-fmenu" id="acsFooterMenu" aria-label="फुटर मेन्यू"></nav>
+    <div class="acs-fblock">
+      <b id="acsFbCertTitle">📜 प्रमाण पत्र देने वाली संस्था</b>
+      <p id="acsTrust">फ्रीडम फाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट (FFGPMTrust)</p>
+      <p id="acsCert">प्रमाणन: ISO 9001:2015 · वेबसाइट: ffgpmt.org</p>
+    </div>
+    <div class="acs-fblock">
+      <b id="acsFbContactTitle">📞 संपर्क</b>
+      <p><a id="acsPhone" href="tel:+919431210092">+91-9431210092</a> · <a id="acsEmail" href="mailto:info@ffgpmt.org">info@ffgpmt.org</a></p>
+      <p id="acsAddr">📍 एसीएस भवन, विद्यार्थी नगर, चौथम, खगड़िया, बिहार — 851201</p>
+    </div>
+    <p class="acs-warn" id="acsWarn">⚠️ भुगतान केवल आधिकारिक Razorpay लिंक से।</p>
+    <div class="acs-fbottom">© 2026 <span id="acsCopy">अप्लाइड कंप्यूटर स्कूल™</span> • acslearn.com</div>
+  </div>
+</footer>
+<div class="acs-scrim" id="acsScrim" onclick="acsCloseMenu()"></div>
+<nav class="acs-drawer" id="acsDrawer" aria-label="मेन्यू">
+  <button class="close" type="button" onclick="acsCloseMenu()" aria-label="बंद करें">✕</button>
+  <h4 id="acsDrawerTitle">मेन्यू</h4>
+  <div id="acsMenuList">
+<a class="acs-mitem" href="/"><span class="e">🏠</span> होम</a>
+<a class="acs-mitem" href="/hi/mission.html"><span class="e">🎯</span> मिशन</a>
+<a class="acs-mitem" href="/hi/salah.html"><span class="e">🧭</span> सलाह</a>
+<a class="acs-mitem" href="/udyam/"><span class="e">🌍</span> उद्यम</a>
+<a class="acs-mitem" href="/courses/hi/"><span class="e">📚</span> कोर्स</a>
+<a class="acs-mitem" href="/registration-guide.html"><span class="e">📝</span> रजिस्ट्रेशन</a>
+<a class="acs-mitem" href="/verify/"><span class="e">🏆</span> प्रमाण पत्र</a>
+<a class="acs-mitem" href="/hi/network.html"><span class="e">🤝</span> नेटवर्क</a>
+<a class="acs-mitem" href="/vani/"><span class="e">📱</span> वाणी</a>
+<a class="acs-mitem" href="/contact/hi/"><span class="e">📞</span> संपर्क</a>
+</div>
+  <a class="login" id="acsLogin" href="/dashboard/"><span class="e">🔑</span> लॉगिन / डैशबोर्ड</a>
+</nav>
+<a class="acs-wa" id="acsWa" href="https://wa.me/919431210092" aria-label="व्हाट्सएप पर संपर्क करें">
+  <svg viewBox="0 0 32 32" width="32" height="32" fill="#fff" aria-hidden="true"><path d="M16.04 4C9.9 4 4.92 8.98 4.92 15.12c0 2.02.54 3.98 1.56 5.72L4 28l7.34-2.42a11.1 11.1 0 0 0 4.7 1.04h.01c6.14 0 11.12-4.98 11.12-11.12S22.18 4 16.04 4zm0 20.34h-.01a9.2 9.2 0 0 1-4.68-1.28l-.34-.2-4.36 1.44 1.46-4.25-.22-.35a9.18 9.18 0 0 1-1.4-4.9c0-5.08 4.14-9.22 9.24-9.22 2.46 0 4.78.96 6.52 2.7a9.16 9.16 0 0 1 2.7 6.53c0 5.09-4.14 9.22-9.24 9.22zm5.06-6.9c-.28-.14-1.64-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.23-1.38-.82-.73-1.38-1.64-1.54-1.92-.16-.28-.02-.43.12-.57.13-.13.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.5-.85-2.06-.22-.54-.45-.46-.62-.47-.16-.01-.35-.01-.53-.01-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.3 0 1.36.98 2.67 1.12 2.85.14.18 1.94 2.96 4.7 4.15.66.28 1.17.45 1.57.58.66.21 1.26.18 1.73.11.53-.08 1.64-.67 1.87-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.19-.53-.33z"/></svg>
+</a>
+<script src="/assets/acs-universal.js"></script>
+
+<script>if(typeof acsOpenMenu!=="function"){window.acsOpenMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.add("open");if(s)s.classList.add("open");};window.acsCloseMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.remove("open");if(s)s.classList.remove("open");};window.acsLangToggle=window.acsLangToggle||function(){};}</script>
+<script src="/assets/course-lesson.js" defer></script>
+</body>
+</html>
