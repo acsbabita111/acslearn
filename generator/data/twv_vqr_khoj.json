@@ -1,0 +1,4666 @@
+{
+ "version": "twv_vqr_khoj v1.0 (01-Dec-2026)",
+ "note": "Search words for the video robot (VQR), Two-Wheeler course SE022, 466 lessons in course order. id = lesson page file name without .html (the page address is the truth). q = main search phrase, s = 3 supporting phrases (English, Hindi, another Hinglish). Only for the office robot; no page is made from this file.",
+ "lessons": [
+  {
+   "n": 1,
+   "id": "twv-01-01-dopahiya-gaadi-kya-hai",
+   "q": "two wheeler kya hai motorcycle scooter parts hindi",
+   "s": [
+    "motorcycle vs scooter basics",
+    "दोपहिया गाड़ी क्या है",
+    "bike scooter difference hindi"
+   ]
+  },
+  {
+   "n": 2,
+   "id": "twv-01-02-kya-sikhenge-poora-naksha",
+   "q": "two wheeler mechanic course kya sikhenge hindi",
+   "s": [
+    "bike mechanic course syllabus",
+    "बाइक मैकेनिक कोर्स",
+    "two wheeler mechanic training hindi"
+   ]
+  },
+  {
+   "n": 3,
+   "id": "twv-01-03-pehle-se-aata-hai-apna-hunar-jaancho",
+   "q": "bike mechanic skill test hindi",
+   "s": [
+    "two wheeler mechanic skill check",
+    "बाइक मैकेनिक हुनर जाँच",
+    "RPL skill india mechanic hindi"
+   ]
+  },
+  {
+   "n": 4,
+   "id": "twv-01-04-dopahiya-udyog-ka-itihaas",
+   "q": "motorcycle history hindi",
+   "s": [
+    "history of motorcycle",
+    "मोटरसाइकिल का इतिहास",
+    "two wheeler industry history india hindi"
+   ]
+  },
+  {
+   "n": 5,
+   "id": "twv-01-05-bharat-ka-dopahiya-bazar-2026",
+   "q": "india two wheeler market 2026 hindi",
+   "s": [
+    "india two wheeler sales",
+    "भारत दोपहिया बाज़ार",
+    "two wheeler industry india hindi"
+   ]
+  },
+  {
+   "n": 6,
+   "id": "twv-01-06-bade-naam-hero-honda-tvs-bajaj",
+   "q": "hero honda tvs bajaj royal enfield company hindi",
+   "s": [
+    "top two wheeler companies india",
+    "भारत की बाइक कंपनियाँ",
+    "ola ather electric scooter company hindi"
+   ]
+  },
+  {
+   "n": 7,
+   "id": "twv-01-07-dopahiya-ke-4-bade-hisse",
+   "q": "bike ke main parts chassis engine transmission electrical hindi",
+   "s": [
+    "motorcycle main parts explained",
+    "बाइक के मुख्य हिस्से",
+    "motorcycle parts name hindi"
+   ]
+  },
+  {
+   "n": 8,
+   "id": "twv-01-08-yah-sikhkar-aap-kya-kya-kar-sakte-hain",
+   "q": "bike mechanic career earning hindi",
+   "s": [
+    "two wheeler mechanic job and business",
+    "बाइक मैकेनिक कमाई",
+    "bike repair shop business hindi"
+   ]
+  },
+  {
+   "n": 9,
+   "id": "twv-01-09-course-kaise-padhen-path-kram",
+   "q": "bike mechanic kaise bane step by step hindi",
+   "s": [
+    "how to learn bike mechanic",
+    "बाइक मैकेनिक कैसे बनें",
+    "bike repairing seekhe hindi"
+   ]
+  },
+  {
+   "n": 10,
+   "id": "twv-01-09-5-kamai-pehle-rasta",
+   "q": "bike repair se jaldi kamai kaise kare hindi",
+   "s": [
+    "start earning as bike mechanic",
+    "बाइक रिपेयर से कमाई",
+    "bike service business start hindi"
+   ]
+  },
+  {
+   "n": 11,
+   "id": "twv-02-01-safety-first-accident-statistics",
+   "q": "workshop safety rules hindi",
+   "s": [
+    "mechanic workshop safety",
+    "वर्कशॉप सुरक्षा नियम",
+    "garage safety accident hindi"
+   ]
+  },
+  {
+   "n": 12,
+   "id": "twv-02-02-chashma-dastane-kab-kaise-pahnen",
+   "q": "safety goggles gloves mechanic hindi",
+   "s": [
+    "workshop PPE goggles gloves",
+    "सुरक्षा चश्मा दस्ताने",
+    "PPE kit mechanic hindi"
+   ]
+  },
+  {
+   "n": 13,
+   "id": "twv-02-03-helmet-suraksha-joote-karyshala-mein",
+   "q": "safety shoes helmet workshop hindi",
+   "s": [
+    "workshop safety shoes",
+    "सुरक्षा जूते हेलमेट",
+    "mechanic safety helmet hindi"
+   ]
+  },
+  {
+   "n": 14,
+   "id": "twv-02-04-aag-jalne-se-bachav-buniyaadi-niyam",
+   "q": "workshop fire safety hindi",
+   "s": [
+    "fire safety in garage",
+    "आग से बचाव",
+    "fire extinguisher kaise use kare hindi"
+   ]
+  },
+  {
+   "n": 15,
+   "id": "twv-02-05-bijli-ke-jhatke-se-bachav",
+   "q": "electric shock se bachav hindi",
+   "s": [
+    "electrical safety at work",
+    "बिजली के झटके से बचाव",
+    "electric shock first aid hindi"
+   ]
+  },
+  {
+   "n": 16,
+   "id": "twv-02-06-bhaari-purje-uthane-ka-sahi-tarika",
+   "q": "bhari saman uthane ka sahi tarika hindi",
+   "s": [
+    "safe lifting technique",
+    "भारी सामान उठाने का तरीका",
+    "manual handling safety hindi"
+   ]
+  },
+  {
+   "n": 17,
+   "id": "twv-02-07-auzaar-surakshit-tarike-se-pakadna",
+   "q": "hand tools safety hindi",
+   "s": [
+    "safe use of hand tools",
+    "औज़ार सुरक्षा",
+    "spanner screwdriver safe use hindi"
+   ]
+  },
+  {
+   "n": 18,
+   "id": "twv-02-08-chain-belt-ke-paas-savdhani",
+   "q": "bike chain safety mechanic hindi",
+   "s": [
+    "chain sprocket safety",
+    "चेन के पास सावधानी",
+    "moving parts safety hindi"
+   ]
+  },
+  {
+   "n": 19,
+   "id": "twv-02-09-petrol-indhan-ke-paas-aag-se-bachav",
+   "q": "petrol fire safety hindi",
+   "s": [
+    "fuel handling safety",
+    "पेट्रोल से आग का खतरा",
+    "petrol leak safety bike hindi"
+   ]
+  },
+  {
+   "n": 20,
+   "id": "twv-02-10-karyshala-safai-phislan-se-bachav",
+   "q": "workshop safai 5S hindi",
+   "s": [
+    "workshop housekeeping 5S",
+    "वर्कशॉप की सफ़ाई",
+    "garage cleaning oil spill hindi"
+   ]
+  },
+  {
+   "n": 21,
+   "id": "twv-02-11-aapatkaal-mein-kya-karen-pehla-kadam",
+   "q": "emergency me kya kare workplace hindi",
+   "s": [
+    "workplace emergency response",
+    "आपातकाल में क्या करें",
+    "emergency first step hindi"
+   ]
+  },
+  {
+   "n": 22,
+   "id": "twv-02-12-prathmik-upchar-box-kya-hona-chahiye",
+   "q": "first aid box me kya hona chahiye hindi",
+   "s": [
+    "first aid kit contents",
+    "प्राथमिक उपचार बॉक्स",
+    "first aid kit list hindi"
+   ]
+  },
+  {
+   "n": 23,
+   "id": "twv-02-13-doosron-ki-suraksha-ka-dhyan-team-mein",
+   "q": "team safety workplace hindi",
+   "s": [
+    "team work safety",
+    "टीम में सुरक्षा",
+    "workshop teamwork safety hindi"
+   ]
+  },
+  {
+   "n": 24,
+   "id": "twv-02-14-suraksha-checklist-har-din-kaam-shuru-se-pehle",
+   "q": "daily safety checklist workshop hindi",
+   "s": [
+    "workshop safety checklist",
+    "सुरक्षा चेकलिस्ट",
+    "safety inspection checklist hindi"
+   ]
+  },
+  {
+   "n": 25,
+   "id": "twv-02-15-samanya-sadak-durghatna-ke-karan-asli-aankdon-se",
+   "q": "road accident ke karan hindi",
+   "s": [
+    "causes of road accidents india",
+    "सड़क दुर्घटना के कारण",
+    "bike accident causes hindi"
+   ]
+  },
+  {
+   "n": 26,
+   "id": "twv-02-16-grahak-ko-5-salah-hamesha-dein",
+   "q": "bike safety tips hindi",
+   "s": [
+    "two wheeler safe riding tips",
+    "बाइक सुरक्षा टिप्स",
+    "safe bike riding tips hindi"
+   ]
+  },
+  {
+   "n": 27,
+   "id": "twv-02-17-suraksha-abhyas-vyavharik-parikshan",
+   "q": "workshop safety training hindi",
+   "s": [
+    "safety drill practice",
+    "सुरक्षा अभ्यास",
+    "safety training video hindi"
+   ]
+  },
+  {
+   "n": 28,
+   "id": "twv-03-01-grahak-se-baat-karne-ka-sahi-tarika",
+   "q": "customer se baat kaise kare hindi",
+   "s": [
+    "customer service skills",
+    "ग्राहक से बात करने का तरीका",
+    "customer handling tips hindi"
+   ]
+  },
+  {
+   "n": 29,
+   "id": "twv-03-02-vaada-kiya-samay-samay-ki-pabandi",
+   "q": "samay ki pabandi kyon jaruri hindi",
+   "s": [
+    "punctuality at work",
+    "समय की पाबंदी",
+    "time management hindi"
+   ]
+  },
+  {
+   "n": 30,
+   "id": "twv-03-03-imandari-galat-purja-bechna-chupana",
+   "q": "bike mechanic fraud galat part hindi",
+   "s": [
+    "honest mechanic",
+    "मैकेनिक की ईमानदारी",
+    "bike service scam awareness hindi"
+   ]
+  },
+  {
+   "n": 31,
+   "id": "twv-03-04-saathi-kaarigaron-se-vyavhar-team-bhavna",
+   "q": "team work kaise kare hindi",
+   "s": [
+    "teamwork at workplace",
+    "टीम भावना",
+    "co worker behaviour hindi"
+   ]
+  },
+  {
+   "n": 32,
+   "id": "twv-03-05-grahak-ki-shikayat-sunna-samman-se-javab",
+   "q": "customer complaint handling hindi",
+   "s": [
+    "how to handle customer complaints",
+    "ग्राहक की शिकायत",
+    "complaint kaise sune hindi"
+   ]
+  },
+  {
+   "n": 33,
+   "id": "twv-03-06-upbhokta-sanrakshan-kanoon-2019-kanooni-jimmedari",
+   "q": "consumer protection act 2019 hindi",
+   "s": [
+    "consumer rights india",
+    "उपभोक्ता संरक्षण कानून 2019",
+    "consumer protection act explained hindi"
+   ]
+  },
+  {
+   "n": 34,
+   "id": "twv-03-07-kimat-mein-pardarshita-kabhi-na-chhupaen",
+   "q": "price transparency customer hindi",
+   "s": [
+    "transparent pricing service",
+    "कीमत में पारदर्शिता",
+    "bill estimate customer hindi"
+   ]
+  },
+  {
+   "n": 35,
+   "id": "twv-03-08-mahila-grahakon-varishtha-nagrikon-se-samman",
+   "q": "customer ko samman kaise de hindi",
+   "s": [
+    "respectful customer service",
+    "ग्राहक का सम्मान",
+    "senior citizen customer service hindi"
+   ]
+  },
+  {
+   "n": 36,
+   "id": "twv-03-09-apne-kaam-par-garv-peshewar-pehchaan",
+   "q": "professional mechanic kaise bane hindi",
+   "s": [
+    "pride in work professional",
+    "अपने काम पर गर्व",
+    "professional pehchan hindi"
+   ]
+  },
+  {
+   "n": 37,
+   "id": "twv-03-10-karyshala-mein-tanav-kaise-prabandhit-karen",
+   "q": "kaam ka tanav kaise kam kare hindi",
+   "s": [
+    "stress management at work",
+    "तनाव कैसे कम करें",
+    "work stress tips hindi"
+   ]
+  },
+  {
+   "n": 38,
+   "id": "twv-03-11-grahak-tanav-se-nipatna-shant-rehne-ke-tarike",
+   "q": "gusse wale customer ko kaise sambhale hindi",
+   "s": [
+    "handle angry customer",
+    "शांत कैसे रहें",
+    "angry customer handling hindi"
+   ]
+  },
+  {
+   "n": 39,
+   "id": "twv-03-12-work-life-balance-kyon-zaroori-kaise-banaen",
+   "q": "work life balance hindi",
+   "s": [
+    "work life balance tips",
+    "काम और जीवन का संतुलन",
+    "work life balance kaise banaye hindi"
+   ]
+  },
+  {
+   "n": 40,
+   "id": "twv-04-01-khraab-gunwatta-ka-kaam-sabse-aam-karan",
+   "q": "business fail hone ke karan hindi",
+   "s": [
+    "why small business fails",
+    "धंधा डूबने के कारण",
+    "bad quality work business loss hindi"
+   ]
+  },
+  {
+   "n": 41,
+   "id": "twv-04-02-grahak-se-beimani-doosra-karan",
+   "q": "business me imandari kyon jaruri hindi",
+   "s": [
+    "honesty in business",
+    "धंधे में बेईमानी",
+    "customer trust business hindi"
+   ]
+  },
+  {
+   "n": 42,
+   "id": "twv-04-03-paise-ka-hisaab-na-rakhna-teesra-karan",
+   "q": "dukan ka hisab kitab kaise rakhe hindi",
+   "s": [
+    "small business accounting",
+    "पैसे का हिसाब रखना",
+    "hisab kitab book keeping hindi"
+   ]
+  },
+  {
+   "n": 43,
+   "id": "twv-04-04-naye-gyan-se-door-rehna-chautha-karan",
+   "q": "naya seekhna business hindi",
+   "s": [
+    "upskilling for business",
+    "नया ज्ञान सीखना",
+    "technology change mechanic hindi"
+   ]
+  },
+  {
+   "n": 44,
+   "id": "twv-04-05-jaldi-bada-karz-lena-panchwan-karan",
+   "q": "business loan risk hindi",
+   "s": [
+    "debt trap small business",
+    "ज़्यादा क़र्ज़ का खतरा",
+    "business loan galti hindi"
+   ]
+  },
+  {
+   "n": 45,
+   "id": "twv-04-06-pratispardha-najarandaz-karna-chhata-karan",
+   "q": "competition business strategy hindi",
+   "s": [
+    "competitor analysis small business",
+    "प्रतिस्पर्धा",
+    "competition me kaise tike hindi"
+   ]
+  },
+  {
+   "n": 46,
+   "id": "twv-04-07-safal-bnaam-asafal-dukaan-asli-tulna",
+   "q": "successful vs unsuccessful shop hindi",
+   "s": [
+    "successful small business habits",
+    "सफल दुकान बनाम असफल",
+    "successful garage tips hindi"
+   ]
+  },
+  {
+   "n": 47,
+   "id": "twv-04-08-apni-galti-se-seekhna-fir-se-khada-hona",
+   "q": "business failure se kaise uthe hindi",
+   "s": [
+    "learning from failure",
+    "ग़लती से सीखना",
+    "business restart motivation hindi"
+   ]
+  },
+  {
+   "n": 48,
+   "id": "twv-05-01-buniyaadi-haath-auzaar-suchi-pehchaan",
+   "q": "bike repair tools name hindi",
+   "s": [
+    "basic hand tools mechanic",
+    "बाइक मैकेनिक औज़ार",
+    "spanner screwdriver plier hindi"
+   ]
+  },
+  {
+   "n": 49,
+   "id": "twv-05-02-maapne-ke-auzaar-vernier-feeler-gauge-torque-wrench",
+   "q": "vernier caliper feeler gauge torque wrench hindi",
+   "s": [
+    "measuring tools mechanic",
+    "मापने के औज़ार",
+    "vernier caliper kaise padhe hindi"
+   ]
+  },
+  {
+   "n": 50,
+   "id": "twv-05-03-nat-bolt-thread-prakar-naap-pehchaan",
+   "q": "nut bolt thread types hindi",
+   "s": [
+    "bolt thread pitch size",
+    "नट बोल्ट चूड़ी",
+    "thread size kaise naape hindi"
+   ]
+  },
+  {
+   "n": 51,
+   "id": "twv-05-04-torque-se-kasna-torque-wrench-ka-vyavharik-istemal",
+   "q": "torque wrench kaise use kare hindi",
+   "s": [
+    "torque wrench how to use",
+    "टॉर्क से कसना",
+    "bolt torque setting hindi"
+   ]
+  },
+  {
+   "n": 52,
+   "id": "twv-05-05-jaam-jung-bolt-kholna-garmi-tel-sahi-auzaar",
+   "q": "jam bolt kaise khole hindi",
+   "s": [
+    "remove rusted bolt",
+    "जाम बोल्ट खोलना",
+    "rusty nut kaise khole hindi"
+   ]
+  },
+  {
+   "n": 53,
+   "id": "twv-05-06-tuta-bolt-nikalna-extractor-ka-istemal",
+   "q": "tuta bolt kaise nikale extractor hindi",
+   "s": [
+    "broken bolt extractor",
+    "टूटा बोल्ट निकालना",
+    "screw extractor use hindi"
+   ]
+  },
+  {
+   "n": 54,
+   "id": "twv-05-07-bigdi-chudi-sudharna-tap-die-helicoil",
+   "q": "tap die helicoil thread repair hindi",
+   "s": [
+    "thread repair helicoil",
+    "चूड़ी सुधारना",
+    "damaged thread repair hindi"
+   ]
+  },
+  {
+   "n": 55,
+   "id": "twv-05-08-gasket-oil-seal-o-ring-pehchan-sahi-chunav",
+   "q": "gasket oil seal o ring hindi",
+   "s": [
+    "gasket oil seal difference",
+    "गैस्केट ऑयल सील",
+    "oil seal kaise badle hindi"
+   ]
+  },
+  {
+   "n": 56,
+   "id": "twv-05-09-workshop-manual-exploded-parts-diagram-padhna",
+   "q": "bike parts catalogue exploded diagram hindi",
+   "s": [
+    "service manual how to read",
+    "पार्ट्स डायग्राम पढ़ना",
+    "workshop manual bike hindi"
+   ]
+  },
+  {
+   "n": 57,
+   "id": "twv-05-10-multimeter-bijli-jaanch-ka-buniyadi-auzaar",
+   "q": "multimeter kaise use kare hindi",
+   "s": [
+    "multimeter basics",
+    "मल्टीमीटर का इस्तेमाल",
+    "multimeter se bike wiring check hindi"
+   ]
+  },
+  {
+   "n": 58,
+   "id": "twv-05-11-obd2-scanner-aadhunik-digital-jaanch-yantra",
+   "q": "bike obd scanner hindi",
+   "s": [
+    "OBD2 scanner motorcycle",
+    "ओबीडी स्कैनर",
+    "bike error code scanner hindi"
+   ]
+  },
+  {
+   "n": 59,
+   "id": "twv-05-12-battery-tester-tyre-pressure-gauge",
+   "q": "battery tester tyre pressure gauge hindi",
+   "s": [
+    "battery tester how to use",
+    "बैटरी टेस्टर",
+    "tyre pressure gauge kaise use kare hindi"
+   ]
+  },
+  {
+   "n": 60,
+   "id": "twv-05-13-compression-tester-engine-sehat-jaanchna",
+   "q": "bike engine compression test hindi",
+   "s": [
+    "compression tester motorcycle",
+    "कम्प्रेशन टेस्ट",
+    "compression gauge kaise use kare hindi"
+   ]
+  },
+  {
+   "n": 61,
+   "id": "twv-05-14-bhaari-upkaran-hydraulic-jack-compressor",
+   "q": "hydraulic jack air compressor workshop hindi",
+   "s": [
+    "garage equipment jack compressor",
+    "हाइड्रोलिक जैक",
+    "air compressor garage hindi"
+   ]
+  },
+  {
+   "n": 62,
+   "id": "twv-05-15-brand-vishesh-special-tools-kab-zaroori",
+   "q": "bike special tools hindi",
+   "s": [
+    "motorcycle special service tools",
+    "स्पेशल टूल्स",
+    "bike service special tool hindi"
+   ]
+  },
+  {
+   "n": 63,
+   "id": "twv-05-16-auzaron-ki-safai-rakhrakhav-umra-kaise-badhaen",
+   "q": "tools maintenance hindi",
+   "s": [
+    "how to maintain hand tools",
+    "औज़ारों का रख-रखाव",
+    "tools jang se bachaye hindi"
+   ]
+  },
+  {
+   "n": 64,
+   "id": "twv-05-17-auzaar-kahan-se-kharidein-bharosemand-supplier",
+   "q": "mechanic tools kaha se kharide hindi",
+   "s": [
+    "buy mechanic tools wholesale",
+    "औज़ार कहाँ से ख़रीदें",
+    "tools wholesale market hindi"
+   ]
+  },
+  {
+   "n": 65,
+   "id": "twv-05-18-auzaar-bhandaar-ka-hisaab-kaun-sa-kahan-rakhen",
+   "q": "workshop tool storage hindi",
+   "s": [
+    "tool organization garage",
+    "औज़ार-भंडार",
+    "tool board setup hindi"
+   ]
+  },
+  {
+   "n": 66,
+   "id": "twv-05-19-saste-bnaam-mehnge-auzaar-kab-kaun-sahi",
+   "q": "saste vs mehange tools hindi",
+   "s": [
+    "cheap vs branded tools",
+    "सस्ते बनाम महँगे औज़ार",
+    "best tools brand mechanic hindi"
+   ]
+  },
+  {
+   "n": 67,
+   "id": "twv-05-20-auzaar-suraksha-abhyas",
+   "q": "tools safety practice hindi",
+   "s": [
+    "hand tool safety training",
+    "औज़ार सुरक्षा अभ्यास",
+    "tools safe use practice hindi"
+   ]
+  },
+  {
+   "n": 68,
+   "id": "twv-06-01-frame-kya-hai-dopahiya-ki-reedh",
+   "q": "bike frame kya hai hindi",
+   "s": [
+    "motorcycle frame types",
+    "बाइक का फ्रेम",
+    "chassis frame bike hindi"
+   ]
+  },
+  {
+   "n": 69,
+   "id": "twv-06-02-frame-kis-dhatu-se-banta-hai-steel-bnaam-aluminium",
+   "q": "bike frame steel aluminium hindi",
+   "s": [
+    "steel vs aluminium frame",
+    "स्टील बनाम एल्युमिनियम फ्रेम",
+    "frame material motorcycle hindi"
+   ]
+  },
+  {
+   "n": 70,
+   "id": "twv-06-03-frame-ki-welding-jod-buniyaadi-samajh",
+   "q": "bike frame welding hindi",
+   "s": [
+    "motorcycle frame welding repair",
+    "फ्रेम वेल्डिंग",
+    "chassis welding bike hindi"
+   ]
+  },
+  {
+   "n": 71,
+   "id": "twv-06-04-frame-mein-suraksha-jaanch-kab-badalna-zaroori",
+   "q": "bike frame bend check hindi",
+   "s": [
+    "frame damage inspection",
+    "फ्रेम जाँच",
+    "accident bike frame check hindi"
+   ]
+  },
+  {
+   "n": 72,
+   "id": "twv-06-05-head-tube-steering-ka-aadhar",
+   "q": "bike head tube steering hindi",
+   "s": [
+    "head tube steering head",
+    "हेड ट्यूब",
+    "steering stem bike hindi"
+   ]
+  },
+  {
+   "n": 73,
+   "id": "twv-06-05-5-steering-bearing-cone-set-dheela-jaam-handle",
+   "q": "steering bearing cone set kaise badle hindi",
+   "s": [
+    "steering bearing replacement",
+    "स्टीयरिंग बेयरिंग कोन सेट",
+    "handle jam steering cone hindi"
+   ]
+  },
+  {
+   "n": 74,
+   "id": "twv-06-06-front-fork-kaam-kaise-karta-hai",
+   "q": "front fork kaise kaam karta hai hindi",
+   "s": [
+    "telescopic fork working",
+    "फ्रंट फोर्क",
+    "front shocker working hindi"
+   ]
+  },
+  {
+   "n": 75,
+   "id": "twv-06-07-fork-ke-andar-ke-purje-triple-tree-sliders",
+   "q": "front fork parts triple tree hindi",
+   "s": [
+    "fork internals explained",
+    "फोर्क के पुर्ज़े",
+    "fork slider bike hindi"
+   ]
+  },
+  {
+   "n": 76,
+   "id": "twv-06-08-handlebar-frame-se-judav-samayojan",
+   "q": "bike handlebar adjustment hindi",
+   "s": [
+    "handlebar fitting",
+    "हैंडल समायोजन",
+    "handle tight kaise kare hindi"
+   ]
+  },
+  {
+   "n": 77,
+   "id": "twv-06-09-front-suspension-telescopic-tube-samajh",
+   "q": "telescopic suspension hindi",
+   "s": [
+    "front suspension how it works",
+    "फ्रंट सस्पेंशन",
+    "front shocker hindi"
+   ]
+  },
+  {
+   "n": 78,
+   "id": "twv-06-10-front-suspension-ka-rakhrakhav",
+   "q": "front fork oil change hindi",
+   "s": [
+    "fork oil seal service",
+    "फ्रंट सस्पेंशन रख-रखाव",
+    "shocker oil seal change hindi"
+   ]
+  },
+  {
+   "n": 79,
+   "id": "twv-06-11-rear-suspension-dual-shock-bnaam-mono-shock",
+   "q": "dual shock vs mono shock hindi",
+   "s": [
+    "monoshock vs dual shock",
+    "पीछे का सस्पेंशन",
+    "rear shocker types hindi"
+   ]
+  },
+  {
+   "n": 80,
+   "id": "twv-06-12-swingarm-pivot-bolt-jaanch-kasna",
+   "q": "swingarm pivot bolt hindi",
+   "s": [
+    "swing arm bushing check",
+    "स्विंगआर्म",
+    "swing arm bush change hindi"
+   ]
+  },
+  {
+   "n": 81,
+   "id": "twv-06-13-suspension-ki-aam-kharabi-pehchan",
+   "q": "bike suspension problem hindi",
+   "s": [
+    "suspension fault symptoms",
+    "सस्पेंशन की ख़राबी",
+    "shocker leak problem hindi"
+   ]
+  },
+  {
+   "n": 82,
+   "id": "twv-06-14-suspension-ki-marmat-vyavharik-tarika",
+   "q": "bike shocker repair hindi",
+   "s": [
+    "suspension repair",
+    "सस्पेंशन मरम्मत",
+    "shocker repair kaise kare hindi"
+   ]
+  },
+  {
+   "n": 83,
+   "id": "twv-06-15-poori-chassis-asembly-kadam-dar-kadam",
+   "q": "bike chassis assembly hindi",
+   "s": [
+    "motorcycle assembly step by step",
+    "चेसिस असेंबली",
+    "bike fitting full assembly hindi"
+   ]
+  },
+  {
+   "n": 84,
+   "id": "twv-06-16-chassis-abhyas-vyavharik-parikshan",
+   "q": "bike chassis practical hindi",
+   "s": [
+    "chassis inspection practice",
+    "चेसिस अभ्यास",
+    "bike chassis check practical hindi"
+   ]
+  },
+  {
+   "n": 85,
+   "id": "twv-07-01-chassis-bhaag2-parichay",
+   "q": "bike chassis parts hindi",
+   "s": [
+    "motorcycle chassis components",
+    "चेसिस भाग-2",
+    "bike body parts name hindi"
+   ]
+  },
+  {
+   "n": 86,
+   "id": "twv-07-02-fuel-tank-banawat-suraksha",
+   "q": "bike petrol tank hindi",
+   "s": [
+    "fuel tank motorcycle",
+    "फ्यूल टैंक",
+    "petrol tank safety bike hindi"
+   ]
+  },
+  {
+   "n": 87,
+   "id": "twv-07-03-fuel-tank-ki-jaanch-risav-pehchanna",
+   "q": "petrol tank leak repair hindi",
+   "s": [
+    "fuel tank leak check",
+    "टंकी का रिसाव",
+    "tank leakage kaise pata kare hindi"
+   ]
+  },
+  {
+   "n": 88,
+   "id": "twv-07-04-wheel-rim-steel-bnaam-aluminium-mag",
+   "q": "alloy wheel vs spoke wheel hindi",
+   "s": [
+    "steel rim vs alloy",
+    "रिम स्टील बनाम मैग",
+    "alloy wheel bike hindi"
+   ]
+  },
+  {
+   "n": 89,
+   "id": "twv-07-05-spoke-wheel-bunai-kasav",
+   "q": "spoke wheel kaise kase hindi",
+   "s": [
+    "spoke wheel truing",
+    "स्पोक व्हील कसाव",
+    "rim truing spoke hindi"
+   ]
+  },
+  {
+   "n": 90,
+   "id": "twv-07-06-tyre-duniya-bhar-ke-prakar",
+   "q": "bike tyre types hindi",
+   "s": [
+    "motorcycle tyre types",
+    "टायर के प्रकार",
+    "tyre types explained hindi"
+   ]
+  },
+  {
+   "n": 91,
+   "id": "twv-07-07-tyre-ka-sahi-chunav-mausam-sadak-anusar",
+   "q": "bike tyre kaise chune hindi",
+   "s": [
+    "how to choose bike tyre",
+    "सही टायर का चुनाव",
+    "best tyre for bike hindi"
+   ]
+  },
+  {
+   "n": 92,
+   "id": "twv-07-08-tyre-pressure-jaanch-sahi-rakhna",
+   "q": "bike tyre pressure kitna hona chahiye hindi",
+   "s": [
+    "correct tyre pressure",
+    "टायर प्रेशर",
+    "tyre air pressure check hindi"
+   ]
+  },
+  {
+   "n": 93,
+   "id": "twv-07-09-tpms-kaam-jaanch-sensor-battery-badalna",
+   "q": "TPMS kya hai hindi",
+   "s": [
+    "tyre pressure monitoring system",
+    "टीपीएमएस",
+    "TPMS sensor battery hindi"
+   ]
+  },
+  {
+   "n": 94,
+   "id": "twv-07-10-brake-disc-bnaam-drum",
+   "q": "disc brake vs drum brake hindi",
+   "s": [
+    "disc vs drum brakes",
+    "डिस्क बनाम ड्रम ब्रेक",
+    "disc brake drum brake difference hindi"
+   ]
+  },
+  {
+   "n": 95,
+   "id": "twv-07-11-front-brake-rear-brake-fark-kaam",
+   "q": "front brake rear brake difference hindi",
+   "s": [
+    "front and rear brake use",
+    "आगे पीछे ब्रेक",
+    "front brake kab lagaye hindi"
+   ]
+  },
+  {
+   "n": 96,
+   "id": "twv-07-12-abs-anti-lock-braking-system-2026-naya-niyam",
+   "q": "ABS kya hai bike hindi",
+   "s": [
+    "anti lock braking system motorcycle",
+    "एबीएस ब्रेक",
+    "ABS mandatory 2026 two wheeler hindi"
+   ]
+  },
+  {
+   "n": 97,
+   "id": "twv-07-13-brake-pad-badalna-vyavharik-tarika",
+   "q": "brake pad kaise badle hindi",
+   "s": [
+    "brake pad replacement",
+    "ब्रेक पैड बदलना",
+    "disc brake pad change hindi"
+   ]
+  },
+  {
+   "n": 98,
+   "id": "twv-07-14-brake-fluid-ki-jaanch-badalna",
+   "q": "brake fluid change hindi",
+   "s": [
+    "brake fluid replacement",
+    "ब्रेक फ्लूइड",
+    "brake oil change bike hindi"
+   ]
+  },
+  {
+   "n": 99,
+   "id": "twv-07-15-euro7-2026-nayi-khoj-brake-dust-bhi-pradushan",
+   "q": "euro 7 brake dust pollution hindi",
+   "s": [
+    "euro 7 brake particle emission",
+    "ब्रेक धूल प्रदूषण",
+    "euro 7 explained hindi"
+   ]
+  },
+  {
+   "n": 100,
+   "id": "twv-07-16-chassis-suraksha-poori-jaanch-suchi",
+   "q": "bike chassis safety check hindi",
+   "s": [
+    "motorcycle safety inspection",
+    "चेसिस जाँच-सूची",
+    "bike inspection checklist hindi"
+   ]
+  },
+  {
+   "n": 101,
+   "id": "twv-07-17-samanya-chassis-dosh-pehchan-sarni",
+   "q": "bike chassis problem hindi",
+   "s": [
+    "chassis fault diagnosis",
+    "चेसिस दोष",
+    "bike vibration problem hindi"
+   ]
+  },
+  {
+   "n": 102,
+   "id": "twv-07-18-grahak-ko-chassis-samjhana-aasan-bhasha-mein",
+   "q": "customer ko bike problem kaise samjhaye hindi",
+   "s": [
+    "explain repair to customer",
+    "ग्राहक को समझाना",
+    "mechanic customer explain hindi"
+   ]
+  },
+  {
+   "n": 103,
+   "id": "twv-07-19-bhaag2-abhyas-vyavharik-parikshan",
+   "q": "bike chassis practical test hindi",
+   "s": [
+    "chassis practical exercise",
+    "चेसिस परीक्षण",
+    "bike chassis service practical hindi"
+   ]
+  },
+  {
+   "n": 104,
+   "id": "twv-08-01-engine-kya-hai-mool-sidhant",
+   "q": "engine kaise kaam karta hai hindi",
+   "s": [
+    "how engine works",
+    "इंजन क्या है",
+    "bike engine working hindi"
+   ]
+  },
+  {
+   "n": 105,
+   "id": "twv-08-02-internal-combustion-4-charan",
+   "q": "4 stroke engine working hindi",
+   "s": [
+    "four stroke cycle",
+    "इंजन के 4 चरण",
+    "suction compression power exhaust hindi"
+   ]
+  },
+  {
+   "n": 106,
+   "id": "twv-08-03-cylinder-piston-buniyaadi-samajh",
+   "q": "cylinder piston kya hai hindi",
+   "s": [
+    "piston cylinder working",
+    "सिलेंडर पिस्टन",
+    "piston ring bike hindi"
+   ]
+  },
+  {
+   "n": 107,
+   "id": "twv-08-04-engine-ke-prakar-single-twin-v-twin",
+   "q": "single cylinder twin cylinder v twin hindi",
+   "s": [
+    "engine types motorcycle",
+    "इंजन के प्रकार",
+    "twin cylinder bike engine hindi"
+   ]
+  },
+  {
+   "n": 108,
+   "id": "twv-08-05-2-stroke-bnaam-4-stroke-fark",
+   "q": "2 stroke vs 4 stroke hindi",
+   "s": [
+    "two stroke vs four stroke",
+    "2 स्ट्रोक बनाम 4 स्ट्रोक",
+    "2 stroke 4 stroke difference hindi"
+   ]
+  },
+  {
+   "n": 109,
+   "id": "twv-08-06-petrol-engine-paramparik-takneek",
+   "q": "petrol engine kaise kaam karta hai hindi",
+   "s": [
+    "petrol engine basics",
+    "पेट्रोल इंजन",
+    "SI engine working hindi"
+   ]
+  },
+  {
+   "n": 110,
+   "id": "twv-08-07-ev-battery-chalit-buniyaadi-parichay",
+   "q": "electric scooter kaise kaam karta hai hindi",
+   "s": [
+    "electric two wheeler basics",
+    "इलेक्ट्रिक स्कूटर",
+    "EV bike basics hindi"
+   ]
+  },
+  {
+   "n": 111,
+   "id": "twv-08-08-ev-battery-prakar-kaam-lithium-ion",
+   "q": "electric scooter battery lithium ion hindi",
+   "s": [
+    "EV battery types",
+    "ईवी बैटरी",
+    "lithium battery kaise kaam karti hai hindi"
+   ]
+  },
+  {
+   "n": 112,
+   "id": "twv-08-09-ev-motor-controller-parampragat-injan-se-fark",
+   "q": "bldc hub motor controller hindi",
+   "s": [
+    "EV motor and controller",
+    "ईवी मोटर कंट्रोलर",
+    "electric scooter controller hindi"
+   ]
+  },
+  {
+   "n": 113,
+   "id": "twv-08-10-ev-charging-ghar-par-station-par",
+   "q": "electric scooter charging hindi",
+   "s": [
+    "EV charging at home",
+    "ईवी चार्जिंग",
+    "EV charging station hindi"
+   ]
+  },
+  {
+   "n": 114,
+   "id": "twv-08-11-ev-battery-swapping-nayi-vyavastha",
+   "q": "battery swapping kya hai hindi",
+   "s": [
+    "battery swapping EV",
+    "बैटरी स्वैपिंग",
+    "battery swap station hindi"
+   ]
+  },
+  {
+   "n": 115,
+   "id": "twv-08-12-cng-dopahiya-parichay-bharat-ki-pehli",
+   "q": "cng bike hindi",
+   "s": [
+    "CNG motorcycle india",
+    "सीएनजी बाइक",
+    "bajaj freedom cng hindi"
+   ]
+  },
+  {
+   "n": 116,
+   "id": "twv-08-13-cng-tank-dual-fuel-system-kaam-kaise-karta-hai",
+   "q": "cng bike dual fuel system hindi",
+   "s": [
+    "CNG kit working",
+    "सीएनजी टैंक",
+    "cng bike kaise kaam karti hai hindi"
+   ]
+  },
+  {
+   "n": 117,
+   "id": "twv-08-14-cng-bnaam-petrol-kharch-suraksha-tulna",
+   "q": "cng vs petrol bike hindi",
+   "s": [
+    "cng vs petrol cost",
+    "सीएनजी बनाम पेट्रोल",
+    "cng bike mileage cost hindi"
+   ]
+  },
+  {
+   "n": 118,
+   "id": "twv-08-15-mild-hybrid-scooter-nayi-takneek",
+   "q": "mild hybrid scooter hindi",
+   "s": [
+    "hybrid scooter technology",
+    "माइल्ड हाइब्रिड स्कूटर",
+    "hybrid scooter kaise kaam karta hai hindi"
+   ]
+  },
+  {
+   "n": 119,
+   "id": "twv-08-16-cng-tank-samay-jaanch-hydro-test-risav-jaanch",
+   "q": "cng cylinder hydro test hindi",
+   "s": [
+    "CNG cylinder testing",
+    "सीएनजी सिलेंडर जाँच",
+    "cng leak test soap hindi"
+   ]
+  },
+  {
+   "n": 120,
+   "id": "twv-08-17-air-cooled-engine-kaam-kaise-karta-hai",
+   "q": "air cooled engine hindi",
+   "s": [
+    "air cooled engine working",
+    "एयर कूल्ड इंजन",
+    "air cooled vs liquid cooled hindi"
+   ]
+  },
+  {
+   "n": 121,
+   "id": "twv-08-18-liquid-cooled-engine-radiator-ki-bhoomika",
+   "q": "liquid cooled engine radiator bike hindi",
+   "s": [
+    "liquid cooling motorcycle",
+    "लिक्विड कूल्ड इंजन",
+    "bike radiator coolant hindi"
+   ]
+  },
+  {
+   "n": 122,
+   "id": "twv-08-19-cooling-system-ki-jaanch-rakhrakhav",
+   "q": "bike coolant change hindi",
+   "s": [
+    "cooling system service",
+    "कूलिंग सिस्टम जाँच",
+    "radiator coolant check hindi"
+   ]
+  },
+  {
+   "n": 123,
+   "id": "twv-08-20-lubrication-system-oil-pump-oil-rasta-filter-safai",
+   "q": "engine oil pump lubrication system hindi",
+   "s": [
+    "motorcycle lubrication system",
+    "ल्यूब्रिकेशन सिस्टम",
+    "oil filter strainer cleaning bike hindi"
+   ]
+  },
+  {
+   "n": 124,
+   "id": "twv-08-21-engine-oil-prakar-chunav",
+   "q": "bike engine oil konsa dale hindi",
+   "s": [
+    "engine oil grade 10w30",
+    "इंजन ऑयल के प्रकार",
+    "best engine oil bike hindi"
+   ]
+  },
+  {
+   "n": 125,
+   "id": "twv-08-22-engine-oil-badalna-vyavharik-tarika",
+   "q": "bike engine oil kaise badle hindi",
+   "s": [
+    "engine oil change motorcycle",
+    "इंजन ऑयल बदलना",
+    "engine oil change at home hindi"
+   ]
+  },
+  {
+   "n": 126,
+   "id": "twv-08-23-bhaag1-abhyas-vyavharik-parikshan-petrol-ev-cng",
+   "q": "bike engine practical hindi",
+   "s": [
+    "engine practical training",
+    "इंजन अभ्यास",
+    "petrol ev cng engine practical hindi"
+   ]
+  },
+  {
+   "n": 127,
+   "id": "twv-09-01-spark-plug-kaam-jaanch-petrol-cng",
+   "q": "spark plug kaise check kare hindi",
+   "s": [
+    "spark plug working",
+    "स्पार्क प्लग जाँच",
+    "spark plug problem hindi"
+   ]
+  },
+  {
+   "n": 128,
+   "id": "twv-09-02-spark-plug-badalna",
+   "q": "spark plug kaise badle hindi",
+   "s": [
+    "spark plug replacement",
+    "स्पार्क प्लग बदलना",
+    "spark plug gap hindi"
+   ]
+  },
+  {
+   "n": 129,
+   "id": "twv-09-03-air-filter-safai-badalna",
+   "q": "air filter kaise saaf kare bike hindi",
+   "s": [
+    "air filter cleaning",
+    "एयर फिल्टर सफ़ाई",
+    "air filter change bike hindi"
+   ]
+  },
+  {
+   "n": 130,
+   "id": "twv-09-04-engine-start-na-hone-ki-aam-wajahen",
+   "q": "bike start nahi ho rahi hindi",
+   "s": [
+    "motorcycle not starting reasons",
+    "इंजन स्टार्ट न होना",
+    "bike start problem solution hindi"
+   ]
+  },
+  {
+   "n": 131,
+   "id": "twv-09-05-khadi-baike-start-jaanch-suchi",
+   "q": "bahut din khadi bike start kaise kare hindi",
+   "s": [
+    "start bike after long time",
+    "लंबे समय खड़ी बाइक",
+    "bike long time parked start hindi"
+   ]
+  },
+  {
+   "n": 132,
+   "id": "twv-09-06-engine-aawaz-se-kharabi-pehchanna",
+   "q": "engine noise problem bike hindi",
+   "s": [
+    "engine noise diagnosis",
+    "इंजन की आवाज़",
+    "bike engine sound problem hindi"
+   ]
+  },
+  {
+   "n": 133,
+   "id": "twv-09-07-compression-test-vyavharik-tarika-natije-ki-samajh",
+   "q": "compression test kaise kare hindi",
+   "s": [
+    "engine compression test",
+    "कम्प्रेशन टेस्ट",
+    "low compression bike hindi"
+   ]
+  },
+  {
+   "n": 134,
+   "id": "twv-09-08-leak-down-test-dabav-kahan-se-nikal-raha-hai",
+   "q": "leak down test hindi",
+   "s": [
+    "leak down test engine",
+    "लीक डाउन टेस्ट",
+    "engine pressure leak test hindi"
+   ]
+  },
+  {
+   "n": 135,
+   "id": "twv-09-09-valve-clearance-tappet-samayojan",
+   "q": "tappet setting bike hindi",
+   "s": [
+    "valve clearance adjustment",
+    "टैपेट सेटिंग",
+    "valve clearance kaise set kare hindi"
+   ]
+  },
+  {
+   "n": 136,
+   "id": "twv-09-10-timing-chain-cam-chain-aawaz-tensioner-badalna",
+   "q": "timing chain tensioner bike hindi",
+   "s": [
+    "cam chain replacement",
+    "टाइमिंग चेन",
+    "cam chain noise bike hindi"
+   ]
+  },
+  {
+   "n": 137,
+   "id": "twv-09-11-engine-overhaul-bhaag1-top-end-kholna",
+   "q": "bike engine overhaul top end hindi",
+   "s": [
+    "cylinder head piston ring inspection",
+    "इंजन ओवरहॉल",
+    "engine head khole bike hindi"
+   ]
+  },
+  {
+   "n": 138,
+   "id": "twv-09-12-engine-overhaul-bhaag2-jodna-sahi-kram-torque-gasket",
+   "q": "bike engine assembly torque gasket hindi",
+   "s": [
+    "engine reassembly",
+    "इंजन जोड़ना",
+    "engine fitting step by step hindi"
+   ]
+  },
+  {
+   "n": 139,
+   "id": "twv-09-13-fuel-injection-system-aadhunik-tarika",
+   "q": "fuel injection bike hindi",
+   "s": [
+    "fuel injection system motorcycle",
+    "फ्यूल इंजेक्शन",
+    "FI bike kaise kaam karta hai hindi"
+   ]
+  },
+  {
+   "n": 140,
+   "id": "twv-09-14-carburetor-purana-tarika-ab-bhi-kuch-mein",
+   "q": "carburetor cleaning bike hindi",
+   "s": [
+    "carburettor working",
+    "कार्बोरेटर",
+    "carburetor setting hindi"
+   ]
+  },
+  {
+   "n": 141,
+   "id": "twv-09-15-exhaust-system-kaam-suraksha",
+   "q": "bike silencer exhaust hindi",
+   "s": [
+    "exhaust system motorcycle",
+    "एग्ज़ॉस्ट सिस्टम",
+    "silencer cleaning bike hindi"
+   ]
+  },
+  {
+   "n": 142,
+   "id": "twv-09-16-emission-bs-vi-manak-ki-samajh",
+   "q": "BS6 kya hai hindi",
+   "s": [
+    "BS6 emission norms",
+    "बीएस-VI मानक",
+    "BS6 bike explained hindi"
+   ]
+  },
+  {
+   "n": 143,
+   "id": "twv-09-17-e20-ethanol-mishrit-petrol-rubber-purjon-par-asar",
+   "q": "E20 petrol kya hai hindi",
+   "s": [
+    "E20 ethanol petrol",
+    "ई20 पेट्रोल",
+    "E20 petrol old bike effect hindi"
+   ]
+  },
+  {
+   "n": 144,
+   "id": "twv-09-18-e20-shikayaten-mileage-starting-samadhan",
+   "q": "E20 petrol mileage problem hindi",
+   "s": [
+    "E20 fuel mileage issue",
+    "ई20 शिकायत",
+    "flex fuel bike hindi"
+   ]
+  },
+  {
+   "n": 145,
+   "id": "twv-09-19-ev-mein-emission-jagah-battery-health",
+   "q": "electric scooter battery health hindi",
+   "s": [
+    "EV battery health check",
+    "बैटरी हेल्थ",
+    "battery SOH electric scooter hindi"
+   ]
+  },
+  {
+   "n": 146,
+   "id": "twv-09-20-engine-samay-samay-par-service-schedule",
+   "q": "bike service kitne km par hindi",
+   "s": [
+    "motorcycle service schedule",
+    "सर्विस शेड्यूल",
+    "bike service interval hindi"
+   ]
+  },
+  {
+   "n": 147,
+   "id": "twv-09-21-engine-overheating-karan-upay",
+   "q": "bike engine garam hona hindi",
+   "s": [
+    "engine overheating reasons",
+    "इंजन ओवरहीटिंग",
+    "engine heat problem bike hindi"
+   ]
+  },
+  {
+   "n": 148,
+   "id": "twv-09-22-engine-shakti-horsepower-torque-saral-samajh",
+   "q": "horsepower torque kya hai hindi",
+   "s": [
+    "horsepower vs torque",
+    "हॉर्सपावर टॉर्क",
+    "bhp torque explained hindi"
+   ]
+  },
+  {
+   "n": 149,
+   "id": "twv-09-23-engine-mounting-vibration",
+   "q": "bike engine vibration problem hindi",
+   "s": [
+    "engine mounting vibration",
+    "इंजन वाइब्रेशन",
+    "engine mounting rubber bike hindi"
+   ]
+  },
+  {
+   "n": 150,
+   "id": "twv-09-24-second-hand-engine-battery-kharidte-jaanch",
+   "q": "second hand bike kaise check kare hindi",
+   "s": [
+    "used bike inspection",
+    "पुरानी बाइक ख़रीदते समय जाँच",
+    "second hand electric scooter battery check hindi"
+   ]
+  },
+  {
+   "n": 151,
+   "id": "twv-09-25-kaun-sa-chunen-petrol-cng-ev-salah",
+   "q": "petrol cng ya electric bike kaunsi le hindi",
+   "s": [
+    "petrol vs electric vs cng",
+    "कौन सी बाइक लें",
+    "ev vs petrol bike comparison hindi"
+   ]
+  },
+  {
+   "n": 152,
+   "id": "twv-09-26-engine-suraksha-poori-jaanch-suchi",
+   "q": "engine checklist bike hindi",
+   "s": [
+    "engine inspection checklist",
+    "इंजन जाँच-सूची",
+    "engine safety check hindi"
+   ]
+  },
+  {
+   "n": 153,
+   "id": "twv-09-27-bhaag2-abhyas-vyavharik-parikshan",
+   "q": "bike engine repair practical hindi",
+   "s": [
+    "engine repair practical",
+    "इंजन अभ्यास भाग-2",
+    "engine overhaul practical hindi"
+   ]
+  },
+  {
+   "n": 154,
+   "id": "twv-10-01-li-ion-battery-ke-andar-kya-hota-hai-saral-samajh",
+   "q": "lithium ion battery kaise kaam karti hai hindi",
+   "s": [
+    "how lithium ion battery works",
+    "लिथियम आयन बैटरी",
+    "li ion cell inside hindi"
+   ]
+  },
+  {
+   "n": 155,
+   "id": "twv-10-02-battery-mein-aag-dhamaka-kyon-hota-hai-asli-karan",
+   "q": "electric scooter battery fire reason hindi",
+   "s": [
+    "EV battery fire causes",
+    "बैटरी में आग क्यों",
+    "thermal runaway hindi"
+   ]
+  },
+  {
+   "n": 156,
+   "id": "twv-10-03-aag-se-bachav-sahi-charging-aadaten",
+   "q": "electric scooter charging tips hindi",
+   "s": [
+    "safe EV charging habits",
+    "सही चार्जिंग आदतें",
+    "battery charging galti hindi"
+   ]
+  },
+  {
+   "n": 157,
+   "id": "twv-10-04-battery-mein-soojan-garmi-dikhe-turant-kadam",
+   "q": "battery swelling kya kare hindi",
+   "s": [
+    "swollen battery what to do",
+    "बैटरी सूजन",
+    "battery garam ho rahi hindi"
+   ]
+  },
+  {
+   "n": 158,
+   "id": "twv-10-05-battery-aag-lagne-par-aapatkalin-karyavahi",
+   "q": "battery fire kaise bujhaye hindi",
+   "s": [
+    "lithium battery fire emergency",
+    "बैटरी आग आपातकाल",
+    "EV fire safety hindi"
+   ]
+  },
+  {
+   "n": 159,
+   "id": "twv-10-06-battery-surakshit-disposal-recycling-kanuni-dayitva",
+   "q": "lithium battery recycling hindi",
+   "s": [
+    "battery waste management rules",
+    "बैटरी रीसाइक्लिंग",
+    "battery disposal hindi"
+   ]
+  },
+  {
+   "n": 160,
+   "id": "twv-10-07-bms-battery-management-system-kaam",
+   "q": "BMS kya hai hindi",
+   "s": [
+    "battery management system",
+    "बीएमएस",
+    "BMS kaise kaam karta hai hindi"
+   ]
+  },
+  {
+   "n": 161,
+   "id": "twv-10-08-kharab-cell-ki-pehchan-vyavharik-tarika",
+   "q": "kharab cell kaise pehchane hindi",
+   "s": [
+    "find bad cell in battery pack",
+    "ख़राब सेल की पहचान",
+    "lithium cell testing hindi"
+   ]
+  },
+  {
+   "n": 162,
+   "id": "twv-10-09-cell-balancing-kya-kyon",
+   "q": "cell balancing kya hai hindi",
+   "s": [
+    "cell balancing BMS",
+    "सेल बैलेंसिंग",
+    "active passive balancing hindi"
+   ]
+  },
+  {
+   "n": 163,
+   "id": "twv-10-10-high-voltage-suraksha-class0-tools-1000v-dastane",
+   "q": "high voltage safety EV hindi",
+   "s": [
+    "insulated tools EV repair",
+    "हाई वोल्टेज सुरक्षा",
+    "EV safety gloves hindi"
+   ]
+  },
+  {
+   "n": 164,
+   "id": "twv-10-11-loto-lockout-tagout-ev-kholne-se-pehle",
+   "q": "LOTO lockout tagout hindi",
+   "s": [
+    "lockout tagout procedure",
+    "लॉकआउट टैगआउट",
+    "LOTO safety hindi"
+   ]
+  },
+  {
+   "n": 165,
+   "id": "twv-10-12-abhyas-battery-suraksha-bms-jaanch-suchi",
+   "q": "EV battery safety checklist hindi",
+   "s": [
+    "battery safety training",
+    "बैटरी सुरक्षा अभ्यास",
+    "BMS check practical hindi"
+   ]
+  },
+  {
+   "n": 166,
+   "id": "twv-11-01-transmission-kya-hai-shakti-kaise-pahunchti-hai",
+   "q": "bike transmission kya hai hindi",
+   "s": [
+    "motorcycle transmission basics",
+    "ट्रांसमिशन",
+    "power transmission bike hindi"
+   ]
+  },
+  {
+   "n": 167,
+   "id": "twv-11-02-clutch-kaam-kaise-karta-hai",
+   "q": "bike clutch kaise kaam karta hai hindi",
+   "s": [
+    "how clutch works motorcycle",
+    "क्लच",
+    "clutch working hindi"
+   ]
+  },
+  {
+   "n": 168,
+   "id": "twv-11-03-clutch-plate-jaanch-badalna",
+   "q": "bike clutch plate kaise badle hindi",
+   "s": [
+    "clutch plate replacement",
+    "क्लच प्लेट",
+    "clutch plate change hindi"
+   ]
+  },
+  {
+   "n": 169,
+   "id": "twv-11-04-manual-gearbox-buniyaadi-samajh",
+   "q": "bike gearbox kaise kaam karta hai hindi",
+   "s": [
+    "manual gearbox working",
+    "गियरबॉक्स",
+    "gear box bike hindi"
+   ]
+  },
+  {
+   "n": 170,
+   "id": "twv-11-05-gear-badalne-ka-sahi-tarika",
+   "q": "bike gear kaise badle hindi",
+   "s": [
+    "how to shift gears motorcycle",
+    "गियर बदलना",
+    "gear change tips hindi"
+   ]
+  },
+  {
+   "n": 171,
+   "id": "twv-11-06-cvt-continuously-variable-scooter-mein",
+   "q": "scooter CVT kaise kaam karta hai hindi",
+   "s": [
+    "CVT working scooter",
+    "सीवीटी",
+    "variator belt scooter hindi"
+   ]
+  },
+  {
+   "n": 172,
+   "id": "twv-11-07-automatic-transmission-buniyaadi-samajh",
+   "q": "automatic transmission bike hindi",
+   "s": [
+    "automatic motorcycle transmission",
+    "ऑटोमैटिक ट्रांसमिशन",
+    "automatic gear bike hindi"
+   ]
+  },
+  {
+   "n": 173,
+   "id": "twv-11-08-chain-drive-kaam-rakhrakhav",
+   "q": "bike chain maintenance hindi",
+   "s": [
+    "chain drive maintenance",
+    "चेन ड्राइव",
+    "chain cleaning bike hindi"
+   ]
+  },
+  {
+   "n": 174,
+   "id": "twv-11-09-chain-mein-tel-dalna-kab-kaise",
+   "q": "bike chain lube kaise kare hindi",
+   "s": [
+    "chain lubrication",
+    "चेन में तेल",
+    "chain lube kab lagaye hindi"
+   ]
+  },
+  {
+   "n": 175,
+   "id": "twv-11-10-chain-sprocket-jaanch-badalna",
+   "q": "chain sprocket kab badle hindi",
+   "s": [
+    "chain sprocket replacement",
+    "चेन स्प्रोकेट",
+    "chain sprocket change hindi"
+   ]
+  },
+  {
+   "n": 176,
+   "id": "twv-11-11-chain-ka-tanav-sahi-samayojan",
+   "q": "bike chain adjustment hindi",
+   "s": [
+    "chain slack adjustment",
+    "चेन का तनाव",
+    "chain tight kaise kare hindi"
+   ]
+  },
+  {
+   "n": 177,
+   "id": "twv-11-12-belt-drive-chain-se-fark",
+   "q": "belt drive vs chain drive hindi",
+   "s": [
+    "belt drive motorcycle",
+    "बेल्ट ड्राइव",
+    "belt drive bike hindi"
+   ]
+  },
+  {
+   "n": 178,
+   "id": "twv-11-13-shaft-drive-kaam-rakhrakhav",
+   "q": "shaft drive motorcycle hindi",
+   "s": [
+    "shaft drive working",
+    "शाफ़्ट ड्राइव",
+    "shaft drive vs chain hindi"
+   ]
+  },
+  {
+   "n": 179,
+   "id": "twv-11-14-kaun-sa-drive-kiske-liye-sahi-tulna",
+   "q": "chain belt shaft drive comparison hindi",
+   "s": [
+    "final drive comparison",
+    "ड्राइव तुलना",
+    "best drive system bike hindi"
+   ]
+  },
+  {
+   "n": 180,
+   "id": "twv-11-15-gearbox-ki-aam-kharabi-pehchan",
+   "q": "bike gear problem hindi",
+   "s": [
+    "gearbox problems diagnosis",
+    "गियरबॉक्स ख़राबी",
+    "gear slip problem hindi"
+   ]
+  },
+  {
+   "n": 181,
+   "id": "twv-11-16-clutch-slip-hona-karan-marammat",
+   "q": "clutch slip problem bike hindi",
+   "s": [
+    "clutch slipping fix",
+    "क्लच स्लिप",
+    "clutch slip repair hindi"
+   ]
+  },
+  {
+   "n": 182,
+   "id": "twv-11-17-transmission-suraksha-jaanch-suchi",
+   "q": "transmission check bike hindi",
+   "s": [
+    "transmission inspection checklist",
+    "ट्रांसमिशन जाँच-सूची",
+    "gearbox safety check hindi"
+   ]
+  },
+  {
+   "n": 183,
+   "id": "twv-11-18-transmission-aawaz-se-kharabi-pehchanna",
+   "q": "gearbox noise bike hindi",
+   "s": [
+    "transmission noise diagnosis",
+    "ट्रांसमिशन आवाज़",
+    "gear box sound problem hindi"
+   ]
+  },
+  {
+   "n": 184,
+   "id": "twv-11-19-transmission-oil-badalna",
+   "q": "gear oil change bike hindi",
+   "s": [
+    "transmission oil change",
+    "ट्रांसमिशन ऑयल",
+    "scooter gear oil change hindi"
+   ]
+  },
+  {
+   "n": 185,
+   "id": "twv-11-20-grahak-ko-gear-samasya-samjhana",
+   "q": "customer ko gear problem samjhana hindi",
+   "s": [
+    "explain gearbox issue",
+    "गियर-समस्या समझाना",
+    "gear problem customer hindi"
+   ]
+  },
+  {
+   "n": 186,
+   "id": "twv-11-21-transmission-ka-poora-nirikshan-kadam-dar-kadam",
+   "q": "transmission inspection step by step hindi",
+   "s": [
+    "full transmission check",
+    "ट्रांसमिशन निरीक्षण",
+    "gearbox open check hindi"
+   ]
+  },
+  {
+   "n": 187,
+   "id": "twv-11-22-aam-galtiyan-naye-mechanic-jo-karte-hain",
+   "q": "new mechanic mistakes hindi",
+   "s": [
+    "common mechanic mistakes",
+    "नए मैकेनिक की ग़लतियाँ",
+    "mechanic galti hindi"
+   ]
+  },
+  {
+   "n": 188,
+   "id": "twv-11-23-unnat-transmission-bhavishya-ke-rujhan",
+   "q": "future motorcycle transmission hindi",
+   "s": [
+    "DCT motorcycle transmission",
+    "उन्नत ट्रांसमिशन",
+    "dual clutch bike hindi"
+   ]
+  },
+  {
+   "n": 189,
+   "id": "twv-11-24-bhaag1-abhyas-vyavharik-parikshan",
+   "q": "transmission practical hindi",
+   "s": [
+    "transmission practical exercise",
+    "ट्रांसमिशन अभ्यास",
+    "clutch gear practical hindi"
+   ]
+  },
+  {
+   "n": 190,
+   "id": "twv-12-01-wheel-bearing-kaam-jaanch",
+   "q": "wheel bearing check bike hindi",
+   "s": [
+    "wheel bearing inspection",
+    "व्हील बेयरिंग",
+    "wheel bearing noise hindi"
+   ]
+  },
+  {
+   "n": 191,
+   "id": "twv-12-02-wheel-bearing-badalna",
+   "q": "wheel bearing kaise badle hindi",
+   "s": [
+    "wheel bearing replacement",
+    "व्हील बेयरिंग बदलना",
+    "bearing change bike hindi"
+   ]
+  },
+  {
+   "n": 192,
+   "id": "twv-12-03-wheel-alignment-sahi-seedh",
+   "q": "bike wheel alignment hindi",
+   "s": [
+    "wheel alignment motorcycle",
+    "व्हील एलाइनमेंट",
+    "wheel alignment check hindi"
+   ]
+  },
+  {
+   "n": 193,
+   "id": "twv-12-04-wheel-ka-balancing-kyon-zaroori",
+   "q": "bike wheel balancing hindi",
+   "s": [
+    "wheel balancing motorcycle",
+    "व्हील बैलेंसिंग",
+    "wheel balancing kyon jaruri hindi"
+   ]
+  },
+  {
+   "n": 194,
+   "id": "twv-12-05-tyre-badalna-poora-tarika",
+   "q": "bike tyre kaise badle hindi",
+   "s": [
+    "tyre change motorcycle",
+    "टायर बदलना",
+    "tyre fitting bike hindi"
+   ]
+  },
+  {
+   "n": 195,
+   "id": "twv-12-06-tubeless-bnaam-tube-tyre",
+   "q": "tubeless vs tube tyre hindi",
+   "s": [
+    "tubeless vs tube type",
+    "ट्यूबलेस बनाम ट्यूब",
+    "tubeless tyre bike hindi"
+   ]
+  },
+  {
+   "n": 196,
+   "id": "twv-12-07-puncture-theek-karna-vyavharik-abhyas",
+   "q": "bike puncture kaise banaye hindi",
+   "s": [
+    "puncture repair",
+    "पंक्चर ठीक करना",
+    "tubeless puncture repair hindi"
+   ]
+  },
+  {
+   "n": 197,
+   "id": "twv-12-08-euro7-tyre-wear-sookshm-kan-pradushan",
+   "q": "euro 7 tyre wear pollution hindi",
+   "s": [
+    "tyre wear particles",
+    "टायर घिसाव प्रदूषण",
+    "euro 7 tyre emission hindi"
+   ]
+  },
+  {
+   "n": 198,
+   "id": "twv-12-09-brake-caliper-kaam-jaanch",
+   "q": "brake caliper kaise check kare hindi",
+   "s": [
+    "brake caliper working",
+    "ब्रेक कैलिपर",
+    "disc caliper bike hindi"
+   ]
+  },
+  {
+   "n": 199,
+   "id": "twv-12-10-brake-caliper-ki-safai-marammat",
+   "q": "brake caliper service hindi",
+   "s": [
+    "caliper cleaning repair",
+    "कैलिपर सफ़ाई",
+    "caliper piston jam hindi"
+   ]
+  },
+  {
+   "n": 200,
+   "id": "twv-12-11-drum-brake-andar-ke-purje",
+   "q": "drum brake parts hindi",
+   "s": [
+    "drum brake components",
+    "ड्रम ब्रेक",
+    "drum brake working hindi"
+   ]
+  },
+  {
+   "n": 201,
+   "id": "twv-12-12-brake-shoe-badalna",
+   "q": "brake shoe kaise badle hindi",
+   "s": [
+    "brake shoe replacement",
+    "ब्रेक शू बदलना",
+    "drum brake shoe change hindi"
+   ]
+  },
+  {
+   "n": 202,
+   "id": "twv-12-13-brake-line-jaanch-risav-pehchanna",
+   "q": "brake line leak hindi",
+   "s": [
+    "brake hose inspection",
+    "ब्रेक लाइन",
+    "brake pipe leak bike hindi"
+   ]
+  },
+  {
+   "n": 203,
+   "id": "twv-12-14-brake-bleeding-hawa-nikalne-ka-tarika",
+   "q": "brake bleeding kaise kare hindi",
+   "s": [
+    "brake bleeding motorcycle",
+    "ब्रेक ब्लीडिंग",
+    "disc brake air nikale hindi"
+   ]
+  },
+  {
+   "n": 204,
+   "id": "twv-12-15-aage-peeche-brake-ka-santulan",
+   "q": "front rear brake balance hindi",
+   "s": [
+    "brake balance riding",
+    "आगे-पीछे ब्रेक संतुलन",
+    "both brakes use hindi"
+   ]
+  },
+  {
+   "n": 205,
+   "id": "twv-12-16-emergency-braking-surakshit-tarika-sikhana",
+   "q": "emergency braking kaise kare hindi",
+   "s": [
+    "emergency braking technique",
+    "इमरजेंसी ब्रेकिंग",
+    "sudden brake bike hindi"
+   ]
+  },
+  {
+   "n": 206,
+   "id": "twv-12-17-wheel-brake-ki-poori-jaanch-suchi",
+   "q": "brake checklist bike hindi",
+   "s": [
+    "wheel brake inspection checklist",
+    "व्हील ब्रेक जाँच-सूची",
+    "brake safety check hindi"
+   ]
+  },
+  {
+   "n": 207,
+   "id": "twv-12-18-aam-shikayaten-brake-kadkadata-hai-jaisi-samasyaen",
+   "q": "brake noise problem bike hindi",
+   "s": [
+    "squeaky brake fix",
+    "ब्रेक की आवाज़",
+    "brake awaz problem hindi"
+   ]
+  },
+  {
+   "n": 208,
+   "id": "twv-12-19-sardi-garmi-mein-tyre-brake-ka-dhyan",
+   "q": "winter summer tyre care hindi",
+   "s": [
+    "tyre care in seasons",
+    "मौसम में टायर का ध्यान",
+    "summer tyre pressure hindi"
+   ]
+  },
+  {
+   "n": 209,
+   "id": "twv-12-20-bhari-samaan-le-jane-par-wheel-brake-par-asar",
+   "q": "overloading bike effect hindi",
+   "s": [
+    "overloading effect on brakes",
+    "भारी सामान का असर",
+    "bike overload problem hindi"
+   ]
+  },
+  {
+   "n": 210,
+   "id": "twv-12-21-unnat-braking-combined-braking-system-cbs",
+   "q": "CBS combined braking system hindi",
+   "s": [
+    "combined braking system",
+    "सीबीएस ब्रेक",
+    "CBS vs ABS hindi"
+   ]
+  },
+  {
+   "n": 211,
+   "id": "twv-12-22-grahak-ko-surakshit-sawari-ki-salah",
+   "q": "safe riding tips customer hindi",
+   "s": [
+    "safe riding advice",
+    "सुरक्षित सवारी की सलाह",
+    "bike riding safety tips hindi"
+   ]
+  },
+  {
+   "n": 212,
+   "id": "twv-12-23-wheel-brake-dastavezikaran-record-rakhna",
+   "q": "job card service record hindi",
+   "s": [
+    "service record keeping",
+    "रिकॉर्ड रखना",
+    "service history record hindi"
+   ]
+  },
+  {
+   "n": 213,
+   "id": "twv-12-24-gunvatta-jaanch-kaam-poora-hone-par",
+   "q": "bike service quality check hindi",
+   "s": [
+    "final quality inspection",
+    "गुणवत्ता जाँच",
+    "service delivery check hindi"
+   ]
+  },
+  {
+   "n": 214,
+   "id": "twv-12-25-bhaag2-abhyas-vyavharik-parikshan",
+   "q": "wheel brake practical hindi",
+   "s": [
+    "brake practical exercise",
+    "व्हील ब्रेक अभ्यास",
+    "brake service practical hindi"
+   ]
+  },
+  {
+   "n": 215,
+   "id": "twv-13-01-dopahiya-ki-bijli-vyavastha-mool-samajh",
+   "q": "bike electrical system hindi",
+   "s": [
+    "motorcycle electrical basics",
+    "बिजली-व्यवस्था",
+    "bike wiring basics hindi"
+   ]
+  },
+  {
+   "n": 216,
+   "id": "twv-13-02-battery-kaam-prakar",
+   "q": "bike battery types hindi",
+   "s": [
+    "motorcycle battery types",
+    "बाइक बैटरी",
+    "MF battery bike hindi"
+   ]
+  },
+  {
+   "n": 217,
+   "id": "twv-13-03-battery-ki-jaanch-charging",
+   "q": "bike battery check charging hindi",
+   "s": [
+    "battery testing and charging",
+    "बैटरी जाँच चार्जिंग",
+    "battery voltage check hindi"
+   ]
+  },
+  {
+   "n": 218,
+   "id": "twv-13-04-battery-badalna",
+   "q": "bike battery kaise badle hindi",
+   "s": [
+    "battery replacement motorcycle",
+    "बैटरी बदलना",
+    "battery terminal remove order hindi"
+   ]
+  },
+  {
+   "n": 219,
+   "id": "twv-13-05-ignition-switch-kaam-jaanch",
+   "q": "ignition switch check bike hindi",
+   "s": [
+    "ignition switch testing",
+    "इग्निशन स्विच",
+    "key switch problem bike hindi"
+   ]
+  },
+  {
+   "n": 220,
+   "id": "twv-13-06-wiring-harness-taar-vyavastha-ki-samajh",
+   "q": "bike wiring harness hindi",
+   "s": [
+    "wiring harness motorcycle",
+    "वायरिंग हार्नेस",
+    "bike wiring diagram hindi"
+   ]
+  },
+  {
+   "n": 221,
+   "id": "twv-13-07-fuse-box-kaam-badalna",
+   "q": "bike fuse kaise badle hindi",
+   "s": [
+    "fuse box motorcycle",
+    "फ्यूज़ बॉक्स",
+    "fuse blown bike hindi"
+   ]
+  },
+  {
+   "n": 222,
+   "id": "twv-13-08-headlight-prakar-halogen-led",
+   "q": "halogen vs led headlight bike hindi",
+   "s": [
+    "LED vs halogen headlight",
+    "हेडलाइट के प्रकार",
+    "led headlight bike hindi"
+   ]
+  },
+  {
+   "n": 223,
+   "id": "twv-13-09-headlight-badalna-jaanchna",
+   "q": "bike headlight not working hindi",
+   "s": [
+    "headlight replacement",
+    "हेडलाइट बदलना",
+    "headlight bulb change hindi"
+   ]
+  },
+  {
+   "n": 224,
+   "id": "twv-13-10-tail-light-indicator-kaam-marammat",
+   "q": "bike indicator not working hindi",
+   "s": [
+    "tail light indicator repair",
+    "टेल लाइट इंडिकेटर",
+    "indicator flasher relay hindi"
+   ]
+  },
+  {
+   "n": 225,
+   "id": "twv-13-11-horn-jaanch-badalna",
+   "q": "bike horn not working hindi",
+   "s": [
+    "horn repair",
+    "हॉर्न जाँच",
+    "horn change bike hindi"
+   ]
+  },
+  {
+   "n": 226,
+   "id": "twv-13-12-speedometer-odometer-kaam",
+   "q": "speedometer odometer kaise kaam karta hai hindi",
+   "s": [
+    "speedometer working",
+    "स्पीडोमीटर",
+    "speedometer not working hindi"
+   ]
+  },
+  {
+   "n": 227,
+   "id": "twv-13-13-fuel-gauge-kaam-jaanch",
+   "q": "fuel gauge not working bike hindi",
+   "s": [
+    "fuel gauge sender check",
+    "फ्यूल गेज",
+    "fuel meter problem hindi"
+   ]
+  },
+  {
+   "n": 228,
+   "id": "twv-13-14-tachometer-kaam-samajh",
+   "q": "tachometer kya hai hindi",
+   "s": [
+    "tachometer rpm meter",
+    "टैकोमीटर",
+    "rpm meter bike hindi"
+   ]
+  },
+  {
+   "n": 229,
+   "id": "twv-13-15-ignition-system-cdi-coil-pickup-timing",
+   "q": "CDI coil pickup check bike hindi",
+   "s": [
+    "ignition system testing",
+    "इग्निशन सिस्टम",
+    "no spark bike hindi"
+   ]
+  },
+  {
+   "n": 230,
+   "id": "twv-13-16-starter-motor-kick-pranali-jaanch-marammat",
+   "q": "self start not working bike hindi",
+   "s": [
+    "starter motor repair",
+    "स्टार्टर मोटर",
+    "kick start problem hindi"
+   ]
+  },
+  {
+   "n": 231,
+   "id": "twv-13-17-taar-jod-soldering-crimping-taping",
+   "q": "wire jointing soldering crimping hindi",
+   "s": [
+    "wire splicing soldering",
+    "तार जोड़ने की विधि",
+    "soldering kaise kare hindi"
+   ]
+  },
+  {
+   "n": 232,
+   "id": "twv-13-18-charging-system-alternator-generator",
+   "q": "bike charging system hindi",
+   "s": [
+    "motorcycle charging system",
+    "चार्जिंग सिस्टम",
+    "regulator rectifier check hindi"
+   ]
+  },
+  {
+   "n": 233,
+   "id": "twv-13-19-bijli-ki-aam-kharabi-pehchan-saarni",
+   "q": "bike electrical problem hindi",
+   "s": [
+    "electrical fault finding",
+    "बिजली की आम ख़राबी",
+    "wiring problem bike hindi"
+   ]
+  },
+  {
+   "n": 234,
+   "id": "twv-13-20-short-circuit-pehchan-suraksit-marammat",
+   "q": "bike short circuit problem hindi",
+   "s": [
+    "short circuit diagnosis",
+    "शॉर्ट सर्किट",
+    "wiring short circuit repair hindi"
+   ]
+  },
+  {
+   "n": 235,
+   "id": "twv-13-21-electric-dopahiya-ki-vishesh-bijli-vyavastha",
+   "q": "electric scooter wiring hindi",
+   "s": [
+    "EV electrical system",
+    "इलेक्ट्रिक दोपहिया बिजली-व्यवस्था",
+    "ev scooter wiring diagram hindi"
+   ]
+  },
+  {
+   "n": 236,
+   "id": "twv-13-22-smart-digital-dashboard-nayi-takneek",
+   "q": "digital meter bike hindi",
+   "s": [
+    "smart digital dashboard motorcycle",
+    "डिजिटल डैशबोर्ड",
+    "bluetooth console bike hindi"
+   ]
+  },
+  {
+   "n": 237,
+   "id": "twv-13-23-traction-control-tcs-riding-modes",
+   "q": "traction control riding modes hindi",
+   "s": [
+    "traction control motorcycle",
+    "ट्रैक्शन कंट्रोल",
+    "riding modes bike hindi"
+   ]
+  },
+  {
+   "n": 238,
+   "id": "twv-13-24-ride-by-wire-quickshifter-kaam-jaanch",
+   "q": "ride by wire throttle hindi",
+   "s": [
+    "quickshifter explained",
+    "राइड बाय वायर",
+    "quickshifter kya hai hindi"
+   ]
+  },
+  {
+   "n": 239,
+   "id": "twv-13-25-ecu-electronic-control-unit-buniyadi-samajh",
+   "q": "ECU kya hai bike hindi",
+   "s": [
+    "engine control unit basics",
+    "ईसीयू",
+    "ECU kaise kaam karta hai hindi"
+   ]
+  },
+  {
+   "n": 240,
+   "id": "twv-14-01-scooter-bnaam-motorcycle-buniyadi-fark",
+   "q": "scooter vs motorcycle difference hindi",
+   "s": [
+    "scooter vs motorcycle",
+    "स्कूटर बनाम मोटरसाइकिल",
+    "scooter ya bike hindi"
+   ]
+  },
+  {
+   "n": 241,
+   "id": "twv-14-02-scooter-ka-cvt-gehrai-se-samajh",
+   "q": "scooter CVT belt roller hindi",
+   "s": [
+    "scooter CVT explained",
+    "स्कूटर का सीवीटी",
+    "variator roller weight hindi"
+   ]
+  },
+  {
+   "n": 242,
+   "id": "twv-14-03-cvt-ki-aam-kharabi-marammat",
+   "q": "scooter CVT problem repair hindi",
+   "s": [
+    "CVT belt replacement",
+    "सीवीटी मरम्मत",
+    "scooter pickup problem belt hindi"
+   ]
+  },
+  {
+   "n": 243,
+   "id": "twv-14-04-scooter-ka-starting-system-vishesh-banawat",
+   "q": "scooter self start problem hindi",
+   "s": [
+    "scooter starting system",
+    "स्कूटर स्टार्टिंग",
+    "scooter kick start hindi"
+   ]
+  },
+  {
+   "n": 244,
+   "id": "twv-14-05-scooter-ki-battery-electrical-fark",
+   "q": "scooter battery electrical hindi",
+   "s": [
+    "scooter electrical system",
+    "स्कूटर बैटरी",
+    "scooter wiring problem hindi"
+   ]
+  },
+  {
+   "n": 245,
+   "id": "twv-14-06-scooter-ka-under-seat-storage-body-panel",
+   "q": "scooter body panel open hindi",
+   "s": [
+    "scooter panel removal",
+    "स्कूटर बॉडी पैनल",
+    "activa panel kaise khole hindi"
+   ]
+  },
+  {
+   "n": 246,
+   "id": "twv-14-07-electric-scooter-activa-ather-ola-baaten",
+   "q": "electric scooter repair hindi",
+   "s": [
+    "electric scooter service",
+    "इलेक्ट्रिक स्कूटर",
+    "ather ola scooter service hindi"
+   ]
+  },
+  {
+   "n": 247,
+   "id": "twv-14-08-scooter-ki-service-schedule-antar",
+   "q": "scooter service at home hindi",
+   "s": [
+    "scooter service schedule",
+    "स्कूटर की सर्विस",
+    "activa service hindi"
+   ]
+  },
+  {
+   "n": 248,
+   "id": "twv-14-09-scooter-ki-aam-grahak-shikayaten",
+   "q": "scooter common problems hindi",
+   "s": [
+    "scooter problems and solutions",
+    "स्कूटर की शिकायतें",
+    "scooter mileage problem hindi"
+   ]
+  },
+  {
+   "n": 249,
+   "id": "twv-14-09-5-e-cycle-bijli-cycle-gaanv-kasbe-bazaar",
+   "q": "electric cycle repair hindi",
+   "s": [
+    "e cycle repair",
+    "बिजली साइकिल",
+    "e bike repair hindi"
+   ]
+  },
+  {
+   "n": 250,
+   "id": "twv-14-10-abhyas-scooter-poorn-jaanch",
+   "q": "scooter full inspection hindi",
+   "s": [
+    "scooter checkup practical",
+    "स्कूटर पूर्ण जाँच",
+    "scooter service practical hindi"
+   ]
+  },
+  {
+   "n": 251,
+   "id": "twv-14a-01-monsoon-sabse-kathin-mausam-nami-nuksan",
+   "q": "monsoon bike care hindi",
+   "s": [
+    "motorcycle care rainy season",
+    "मानसून बाइक देखभाल",
+    "barish me bike ki dekhbhal hindi"
+   ]
+  },
+  {
+   "n": 252,
+   "id": "twv-14a-02-20-min-tayari-70-percent-monsoon-kharabi",
+   "q": "monsoon bike service tips hindi",
+   "s": [
+    "pre monsoon bike check",
+    "मानसून से पहले तैयारी",
+    "rainy season bike tips hindi"
+   ]
+  },
+  {
+   "n": 253,
+   "id": "twv-14a-03-chain-rust-monsoon-mein-sabse-pehla-nishana-bachav",
+   "q": "bike chain rust remove hindi",
+   "s": [
+    "chain rust protection",
+    "चेन में जंग",
+    "chain rust barish hindi"
+   ]
+  },
+  {
+   "n": 254,
+   "id": "twv-14a-04-battery-terminal-wiring-nami-se-jang-rokna",
+   "q": "battery terminal corrosion clean hindi",
+   "s": [
+    "battery terminal corrosion",
+    "बैटरी टर्मिनल जंग",
+    "wiring moisture protection hindi"
+   ]
+  },
+  {
+   "n": 255,
+   "id": "twv-14a-05-air-filter-spark-plug-monsoon-mein-nami-ki-jaanch",
+   "q": "rainy season spark plug air filter hindi",
+   "s": [
+    "monsoon air filter check",
+    "नमी की जाँच",
+    "barish me bike start problem hindi"
+   ]
+  },
+  {
+   "n": 256,
+   "id": "twv-14a-06-taatiya-ilaqe-namak-hawa-zyada-suraksha",
+   "q": "coastal area bike rust protection hindi",
+   "s": [
+    "salt air corrosion motorcycle",
+    "तटीय इलाक़े में जंग",
+    "bike rust protection hindi"
+   ]
+  },
+  {
+   "n": 257,
+   "id": "twv-14a-07-anti-rust-coating-april-mai-kyon-zaroori",
+   "q": "anti rust coating bike hindi",
+   "s": [
+    "anti rust coating",
+    "एंटी रस्ट कोटिंग",
+    "rust proof coating bike hindi"
+   ]
+  },
+  {
+   "n": 258,
+   "id": "twv-14a-08-run-it-dry-niyam-geeli-sawari-baad",
+   "q": "bike after rain ride kya kare hindi",
+   "s": [
+    "after rain motorcycle care",
+    "गीली सवारी के बाद",
+    "barish ke baad bike hindi"
+   ]
+  },
+  {
+   "n": 259,
+   "id": "twv-14a-09-vyavsaya-avsar-monsoon-booking-3-guna",
+   "q": "monsoon bike service business hindi",
+   "s": [
+    "monsoon business opportunity garage",
+    "मानसून में कमाई",
+    "rainy season garage business hindi"
+   ]
+  },
+  {
+   "n": 260,
+   "id": "twv-14a-10-abhyas-monsoon-poorv-poori-jaanch-suchi",
+   "q": "monsoon checklist bike hindi",
+   "s": [
+    "pre monsoon checklist",
+    "मानसून जाँच-सूची",
+    "monsoon bike service practical hindi"
+   ]
+  },
+  {
+   "n": 261,
+   "id": "twv-14b-01-denting-painting-teesri-badi-kamai",
+   "q": "denting painting business hindi",
+   "s": [
+    "bike denting painting",
+    "डेंटिंग पेंटिंग",
+    "denting painting kamai hindi"
+   ]
+  },
+  {
+   "n": 262,
+   "id": "twv-14b-02-dent-ke-prakar-pehchan-panel-badlega",
+   "q": "bike dent repair hindi",
+   "s": [
+    "types of dents",
+    "डेंट के प्रकार",
+    "dent repair or replace panel hindi"
+   ]
+  },
+  {
+   "n": 263,
+   "id": "twv-14b-03-dhaatu-panel-ka-dent-nikalna-buniyadi-tarika",
+   "q": "metal panel dent removal hindi",
+   "s": [
+    "dent removal technique",
+    "डेंट निकालना",
+    "paintless dent repair hindi"
+   ]
+  },
+  {
+   "n": 264,
+   "id": "twv-14b-04-plastic-panel-marammat-welding-jod",
+   "q": "plastic welding bike panel hindi",
+   "s": [
+    "plastic panel repair",
+    "प्लास्टिक वेल्डिंग",
+    "scooter panel toota hua repair hindi"
+   ]
+  },
+  {
+   "n": 265,
+   "id": "twv-14b-05-rubbing-polish-purani-gaadi-chamak",
+   "q": "bike rubbing polish hindi",
+   "s": [
+    "rubbing and polishing",
+    "रगड़ाई पॉलिश",
+    "bike polish shine hindi"
+   ]
+  },
+  {
+   "n": 266,
+   "id": "twv-14b-06-touch-up-spray-paint-mask-hawadar-jagah",
+   "q": "spray paint bike hindi",
+   "s": [
+    "touch up paint color matching",
+    "स्प्रे पेंट",
+    "bike paint kaise kare hindi"
+   ]
+  },
+  {
+   "n": 267,
+   "id": "twv-14b-07-sticker-wrap-lagana-hatana-safai",
+   "q": "bike sticker wrap kaise lagaye hindi",
+   "s": [
+    "vinyl wrap motorcycle",
+    "स्टिकर रैप",
+    "bike sticker remove hindi"
+   ]
+  },
+  {
+   "n": 268,
+   "id": "twv-14b-08-abhyas-panel-poori-body-marammat",
+   "q": "bike body repair practical hindi",
+   "s": [
+    "body panel repair practice",
+    "बॉडी मरम्मत अभ्यास",
+    "denting painting practical hindi"
+   ]
+  },
+  {
+   "n": 269,
+   "id": "twv-15-01-roadside-repair-kya-kab-zaroori",
+   "q": "roadside bike repair hindi",
+   "s": [
+    "roadside assistance motorcycle",
+    "सड़क किनारे मरम्मत",
+    "roadside mechanic hindi"
+   ]
+  },
+  {
+   "n": 270,
+   "id": "twv-15-02-aapatkaleen-tool-kit-saath-rakhen",
+   "q": "bike emergency tool kit hindi",
+   "s": [
+    "motorcycle emergency tool kit",
+    "आपातकालीन टूल किट",
+    "bike tool kit list hindi"
+   ]
+  },
+  {
+   "n": 271,
+   "id": "twv-15-03-roadside-puncture-theek-karna",
+   "q": "tubeless puncture road side hindi",
+   "s": [
+    "roadside puncture repair",
+    "सड़क पर पंक्चर",
+    "puncture kit use hindi"
+   ]
+  },
+  {
+   "n": 272,
+   "id": "twv-15-04-dead-battery-jump-push-start-tarika",
+   "q": "bike battery dead jump start hindi",
+   "s": [
+    "jump start motorcycle",
+    "डेड बैटरी",
+    "push start bike hindi"
+   ]
+  },
+  {
+   "n": 273,
+   "id": "twv-15-05-chain-tootna-sadak-asthayi-marammat",
+   "q": "bike chain tut gayi kya kare hindi",
+   "s": [
+    "broken chain roadside fix",
+    "चेन टूटना",
+    "chain lock fix hindi"
+   ]
+  },
+  {
+   "n": 274,
+   "id": "twv-15-06-fuel-khatam-grahak-ki-madad-kaise",
+   "q": "bike petrol khatam kya kare hindi",
+   "s": [
+    "out of fuel help",
+    "पेट्रोल ख़त्म",
+    "reserve petrol bike hindi"
+   ]
+  },
+  {
+   "n": 275,
+   "id": "twv-15-07-brake-fail-aapatkaleen-jaanch",
+   "q": "bike brake fail kya kare hindi",
+   "s": [
+    "brake failure emergency",
+    "ब्रेक फ़ेल",
+    "brake fail check hindi"
+   ]
+  },
+  {
+   "n": 276,
+   "id": "twv-15-08-towing-recovery-kab-bulayen-savdhani",
+   "q": "bike towing kaise kare hindi",
+   "s": [
+    "motorcycle towing recovery",
+    "टोइंग",
+    "bike tow safety hindi"
+   ]
+  },
+  {
+   "n": 277,
+   "id": "twv-15-09-roadside-suraksha-khud-ko-va-grahak-ko-kaise-bachayen",
+   "q": "roadside safety mechanic hindi",
+   "s": [
+    "roadside safety tips",
+    "सड़क पर सुरक्षा",
+    "highway breakdown safety hindi"
+   ]
+  },
+  {
+   "n": 278,
+   "id": "twv-15-10-abhyas-aapatkaleen-kit-se-marammat",
+   "q": "roadside repair practical hindi",
+   "s": [
+    "emergency repair practice",
+    "आपातकालीन मरम्मत अभ्यास",
+    "tool kit repair practical hindi"
+   ]
+  },
+  {
+   "n": 279,
+   "id": "twv-16-01-durghatna-sthal-par-pehla-kadam-ghabraye-nahin",
+   "q": "accident hone par kya kare hindi",
+   "s": [
+    "first steps at accident scene",
+    "दुर्घटना-स्थल पर पहला क़दम",
+    "road accident help hindi"
+   ]
+  },
+  {
+   "n": 280,
+   "id": "twv-16-02-kya-karen-kya-na-karen-accident-scene-prabandhan",
+   "q": "accident scene management hindi",
+   "s": [
+    "accident scene do and dont",
+    "क्या करें क्या न करें",
+    "good samaritan law hindi"
+   ]
+  },
+  {
+   "n": 281,
+   "id": "twv-16-03-khoon-bahna-rokna-buniyadi-tarika",
+   "q": "khoon behna kaise roke hindi",
+   "s": [
+    "how to stop bleeding",
+    "ख़ून बहना रोकना",
+    "bleeding first aid hindi"
+   ]
+  },
+  {
+   "n": 282,
+   "id": "twv-16-04-cpr-cardiopulmonary-resuscitation-buniyadi-parichay",
+   "q": "CPR kaise de hindi",
+   "s": [
+    "CPR basics",
+    "सीपीआर",
+    "CPR training hindi"
+   ]
+  },
+  {
+   "n": 283,
+   "id": "twv-16-05-haddi-tootna-moch-prathmik-savdhani",
+   "q": "haddi tootna first aid hindi",
+   "s": [
+    "fracture first aid",
+    "हड्डी टूटना",
+    "moch first aid hindi"
+   ]
+  },
+  {
+   "n": 284,
+   "id": "twv-16-06-sir-ki-chot-vishesh-savdhani",
+   "q": "sir ki chot first aid hindi",
+   "s": [
+    "head injury first aid",
+    "सिर की चोट",
+    "head injury accident hindi"
+   ]
+  },
+  {
+   "n": 285,
+   "id": "twv-16-07-ambulance-aane-tak-kya-karen",
+   "q": "ambulance aane tak kya kare hindi",
+   "s": [
+    "first aid until ambulance",
+    "एम्बुलेंस आने तक",
+    "108 ambulance hindi"
+   ]
+  },
+  {
+   "n": 286,
+   "id": "twv-16-08-abhyas-prathmik-chikitsa-kit-ka-istemaal",
+   "q": "first aid kit kaise use kare hindi",
+   "s": [
+    "first aid kit use",
+    "प्राथमिक चिकित्सा किट",
+    "first aid practical hindi"
+   ]
+  },
+  {
+   "n": 287,
+   "id": "twv-17-01-brand-dar-brand-fark-kaise-samjhen-samanya-tarika",
+   "q": "bike brand difference hindi",
+   "s": [
+    "compare motorcycle brands",
+    "ब्रांड-दर-ब्रांड फ़र्क़",
+    "bike company comparison hindi"
+   ]
+  },
+  {
+   "n": 288,
+   "id": "twv-17-02-hero-samanya-model-aam-samasyaen-sankshep",
+   "q": "hero splendor common problems hindi",
+   "s": [
+    "hero bike problems",
+    "हीरो बाइक",
+    "hero bike service hindi"
+   ]
+  },
+  {
+   "n": 289,
+   "id": "twv-17-03-honda-samanya-model-aam-samasyaen-sankshep",
+   "q": "honda shine activa problems hindi",
+   "s": [
+    "honda two wheeler problems",
+    "होंडा बाइक",
+    "honda bike service hindi"
+   ]
+  },
+  {
+   "n": 290,
+   "id": "twv-17-04-bajaj-samanya-model-aam-samasyaen-cng-freedom-sahit",
+   "q": "bajaj freedom cng problems hindi",
+   "s": [
+    "bajaj bike problems",
+    "बजाज बाइक",
+    "bajaj pulsar service hindi"
+   ]
+  },
+  {
+   "n": 291,
+   "id": "twv-17-05-tvs-samanya-model-aam-samasyaen-sankshep",
+   "q": "tvs apache jupiter problems hindi",
+   "s": [
+    "tvs two wheeler problems",
+    "टीवीएस बाइक",
+    "tvs bike service hindi"
+   ]
+  },
+  {
+   "n": 292,
+   "id": "twv-17-06-royal-enfield-samanya-model-aam-samasyaen-sankshep",
+   "q": "royal enfield common problems hindi",
+   "s": [
+    "royal enfield service",
+    "रॉयल एनफील्ड",
+    "bullet service hindi"
+   ]
+  },
+  {
+   "n": 293,
+   "id": "twv-17-07-naye-ev-brand-ola-ather-simple-iqube",
+   "q": "ola ather iqube simple one comparison hindi",
+   "s": [
+    "electric scooter brands india",
+    "नए ईवी ब्रांड",
+    "best electric scooter india hindi"
+   ]
+  },
+  {
+   "n": 294,
+   "id": "twv-17-08-service-center-maanak-csi-kya-hai",
+   "q": "authorised service center CSI hindi",
+   "s": [
+    "customer satisfaction index service",
+    "सीएसआई",
+    "service center standards hindi"
+   ]
+  },
+  {
+   "n": 295,
+   "id": "twv-17-09-company-service-schedule-brand-fark",
+   "q": "bike company service schedule hindi",
+   "s": [
+    "manufacturer service schedule",
+    "कंपनी सर्विस शेड्यूल",
+    "free service schedule bike hindi"
+   ]
+  },
+  {
+   "n": 296,
+   "id": "twv-17-10-abhyas-naya-brand-khud-samajhna",
+   "q": "new bike model kaise samjhe mechanic hindi",
+   "s": [
+    "learn new motorcycle model",
+    "नया ब्रांड समझना",
+    "new bike service manual hindi"
+   ]
+  },
+  {
+   "n": 297,
+   "id": "twv-17a-01-accessories-ka-dhandha-guard-seat-holder",
+   "q": "bike accessories business hindi",
+   "s": [
+    "motorcycle accessories shop",
+    "एक्सेसरीज़ का धंधा",
+    "bike accessories fitting hindi"
+   ]
+  },
+  {
+   "n": 298,
+   "id": "twv-17a-02-aam-fitting-sahi-tarika-panel-jang",
+   "q": "bike accessories fitting hindi",
+   "s": [
+    "accessory fitting tips",
+    "फिटिंग का सही तरीका",
+    "crash guard fitting hindi"
+   ]
+  },
+  {
+   "n": 299,
+   "id": "twv-17a-03-bijli-fitting-aux-light-usb-gps",
+   "q": "bike fog light usb charger fitting hindi",
+   "s": [
+    "aux light wiring with fuse",
+    "बिजली वाली फिटिंग",
+    "gps tracker bike fitting hindi"
+   ]
+  },
+  {
+   "n": 300,
+   "id": "twv-17a-04-vaidh-avaidh-modification-mv-act-seema",
+   "q": "bike modification legal or illegal hindi",
+   "s": [
+    "illegal modification MV act",
+    "वैध अवैध मॉडिफिकेशन",
+    "modified silencer challan hindi"
+   ]
+  },
+  {
+   "n": 301,
+   "id": "twv-17a-05-abhyas-accessory-sahi-suraksit-fitting",
+   "q": "bike accessory fitting practical hindi",
+   "s": [
+    "accessory installation practice",
+    "एक्सेसरी फिटिंग अभ्यास",
+    "mobile holder fitting bike hindi"
+   ]
+  },
+  {
+   "n": 302,
+   "id": "twv-18-01-vintage-classic-dopahiya-shauk-maang",
+   "q": "vintage bike restoration india hindi",
+   "s": [
+    "classic motorcycle restoration",
+    "विंटेज बाइक",
+    "old bike restoration hindi"
+   ]
+  },
+  {
+   "n": 303,
+   "id": "twv-18-02-purane-purje-kahan-milen-bazaar",
+   "q": "vintage bike parts kaha milte hai hindi",
+   "s": [
+    "old bike spare parts",
+    "पुराने पुर्ज़े",
+    "yezdi jawa parts hindi"
+   ]
+  },
+  {
+   "n": 304,
+   "id": "twv-18-03-carburetor-points-ignition-takneek",
+   "q": "points ignition carburetor old bike hindi",
+   "s": [
+    "contact breaker points ignition",
+    "पुरानी तकनीक",
+    "old bike carburetor hindi"
+   ]
+  },
+  {
+   "n": 305,
+   "id": "twv-18-04-purane-drum-brake-vishesh-marammat",
+   "q": "old drum brake repair hindi",
+   "s": [
+    "vintage drum brake service",
+    "पुराना ड्रम ब्रेक",
+    "drum brake liner hindi"
+   ]
+  },
+  {
+   "n": 306,
+   "id": "twv-18-05-purani-bike-ko-retro-mod-karna",
+   "q": "retro mod bike hindi",
+   "s": [
+    "retro modification motorcycle",
+    "रेट्रो मॉड",
+    "cafe racer modification hindi"
+   ]
+  },
+  {
+   "n": 307,
+   "id": "twv-18-06-abhyas-ek-purani-bike-ka-aakalan",
+   "q": "old bike inspection hindi",
+   "s": [
+    "vintage bike assessment",
+    "पुरानी बाइक का आकलन",
+    "old bike check before buy hindi"
+   ]
+  },
+  {
+   "n": 308,
+   "id": "twv-19-01-gunvatta-kyon-grahak-ka-bharosa",
+   "q": "service quality customer trust hindi",
+   "s": [
+    "quality in service business",
+    "गुणवत्ता क्यों",
+    "quality work garage hindi"
+   ]
+  },
+  {
+   "n": 309,
+   "id": "twv-19-02-asli-nakli-purja-kaise-pehchanen",
+   "q": "original vs duplicate bike parts hindi",
+   "s": [
+    "genuine vs fake spare parts",
+    "असली बनाम नक़ली पुर्ज़ा",
+    "nakli spare parts pehchan hindi"
+   ]
+  },
+  {
+   "n": 310,
+   "id": "twv-19-03-achhe-supplier-ka-chunav",
+   "q": "spare parts supplier kaise chune hindi",
+   "s": [
+    "choose spare parts supplier",
+    "अच्छे सप्लायर का चुनाव",
+    "spare parts wholesale hindi"
+   ]
+  },
+  {
+   "n": 311,
+   "id": "twv-19-04-purjon-ka-bhandar-inventory-rakhen",
+   "q": "spare parts inventory kaise rakhe hindi",
+   "s": [
+    "spare parts inventory",
+    "पुर्ज़ों का भंडार",
+    "stock management shop hindi"
+   ]
+  },
+  {
+   "n": 312,
+   "id": "twv-19-05-gunvatta-jaanch-checklist",
+   "q": "bike service quality checklist hindi",
+   "s": [
+    "quality checklist workshop",
+    "गुणवत्ता चेकलिस्ट",
+    "pdi checklist bike hindi"
+   ]
+  },
+  {
+   "n": 313,
+   "id": "twv-19-05-5-marammat-baad-test-ride-jaanch-suchi",
+   "q": "test ride after repair hindi",
+   "s": [
+    "road test after service",
+    "टेस्ट राइड",
+    "bike test ride checklist hindi"
+   ]
+  },
+  {
+   "n": 314,
+   "id": "twv-19-06-bs-vi-phase-ii-maanak-kyon-zaroori",
+   "q": "BS6 phase 2 OBD2 hindi",
+   "s": [
+    "BS6 phase 2 explained",
+    "बीएस-VI फेज़-II",
+    "BS6 stage 2 bike hindi"
+   ]
+  },
+  {
+   "n": 315,
+   "id": "twv-19-07-abs-anivaryata-2026-jaankari",
+   "q": "ABS mandatory 2026 two wheeler hindi",
+   "s": [
+    "ABS rule india 2026",
+    "एबीएस अनिवार्य",
+    "ABS new rule bike hindi"
+   ]
+  },
+  {
+   "n": 316,
+   "id": "twv-19-08-obd-2-on-board-diagnostics-takneek",
+   "q": "OBD2 bike kya hai hindi",
+   "s": [
+    "on board diagnostics motorcycle",
+    "ओबीडी-2",
+    "OBD2 scanner bike hindi"
+   ]
+  },
+  {
+   "n": 317,
+   "id": "twv-19-09-aawaz-noise-maanak-china-gb-4569",
+   "q": "vehicle noise limit hindi",
+   "s": [
+    "motorcycle noise standard",
+    "आवाज़ का मानक",
+    "loud silencer rule hindi"
+   ]
+  },
+  {
+   "n": 318,
+   "id": "twv-19-10-motor-insurance-third-party-anivarya",
+   "q": "third party insurance bike hindi",
+   "s": [
+    "two wheeler insurance mandatory",
+    "मोटर बीमा",
+    "bike insurance types hindi"
+   ]
+  },
+  {
+   "n": 319,
+   "id": "twv-19-11-insurance-claim-cashless-reimbursement",
+   "q": "bike insurance claim process hindi",
+   "s": [
+    "cashless vs reimbursement claim",
+    "बीमा क्लेम",
+    "insurance claim kaise kare hindi"
+   ]
+  },
+  {
+   "n": 320,
+   "id": "twv-19-12-insurance-surveyor-mechanic-bhoomika",
+   "q": "insurance surveyor kya check karta hai hindi",
+   "s": [
+    "insurance surveyor inspection",
+    "इंश्योरेंस सर्वेयर",
+    "accident claim estimate garage hindi"
+   ]
+  },
+  {
+   "n": 321,
+   "id": "twv-19-13-rto-registration-rc-hastantaran-tax",
+   "q": "RC transfer kaise kare hindi",
+   "s": [
+    "vehicle ownership transfer RTO",
+    "आरटीओ आरसी",
+    "road tax bike hindi"
+   ]
+  },
+  {
+   "n": 322,
+   "id": "twv-19-14-vehicle-scrappage-niti-rvsf-mechanic",
+   "q": "vehicle scrappage policy hindi",
+   "s": [
+    "RVSF scrapping centre",
+    "वाहन स्क्रैपेज नीति",
+    "old vehicle scrap policy hindi"
+   ]
+  },
+  {
+   "n": 323,
+   "id": "twv-19-15-puc-pollution-under-control-anivarya",
+   "q": "PUC certificate kaise banaye hindi",
+   "s": [
+    "pollution under control certificate",
+    "पीयूसी प्रमाण पत्र",
+    "PUC rules bike hindi"
+   ]
+  },
+  {
+   "n": 324,
+   "id": "twv-19-16-sarkari-suraksha-maanak-road-transport",
+   "q": "motor vehicle act rules hindi",
+   "s": [
+    "road safety rules india",
+    "सरकारी सुरक्षा मानक",
+    "traffic rules hindi"
+   ]
+  },
+  {
+   "n": 325,
+   "id": "twv-19-17-waranty-grahak-sahi-jaankari-dena",
+   "q": "bike warranty rules hindi",
+   "s": [
+    "vehicle warranty explained",
+    "वारंटी",
+    "warranty claim bike hindi"
+   ]
+  },
+  {
+   "n": 326,
+   "id": "twv-19-18-nsdc-skill-india-praman-sambandh-samajh",
+   "q": "skill india certificate two wheeler mechanic hindi",
+   "s": [
+    "NSDC certification automotive",
+    "स्किल इंडिया प्रमाणन",
+    "automotive skill council hindi"
+   ]
+  },
+  {
+   "n": 327,
+   "id": "twv-19-19-gunvatta-laparvahi-ke-nuksan",
+   "q": "bad quality repair loss hindi",
+   "s": [
+    "cost of poor quality",
+    "लापरवाही के नुक़सान",
+    "quality problem business hindi"
+   ]
+  },
+  {
+   "n": 328,
+   "id": "twv-19-20-abhyas-gunvatta-jaanch-vyavharik",
+   "q": "quality inspection practical hindi",
+   "s": [
+    "quality check practice",
+    "गुणवत्ता-जाँच अभ्यास",
+    "final inspection bike hindi"
+   ]
+  },
+  {
+   "n": 329,
+   "id": "twv-20-01-ai-fault-diagnosis-mechanic-madad",
+   "q": "AI fault diagnosis vehicle hindi",
+   "s": [
+    "AI diagnosis mechanic",
+    "एआई फ़ॉल्ट निदान",
+    "AI se bike problem kaise pata kare hindi"
+   ]
+  },
+  {
+   "n": 330,
+   "id": "twv-20-01-5-fault-tree-decision-tree-nidan",
+   "q": "fault tree diagnosis hindi",
+   "s": [
+    "fault tree decision tree",
+    "फ़ॉल्ट ट्री",
+    "troubleshooting method hindi"
+   ]
+  },
+  {
+   "n": 331,
+   "id": "twv-20-02-chatgpt-claude-se-kharabi-poochna",
+   "q": "chatgpt se bike repair kaise puche hindi",
+   "s": [
+    "use chatgpt for repair",
+    "एआई से विश्लेषण",
+    "chatgpt mechanic hindi"
+   ]
+  },
+  {
+   "n": 332,
+   "id": "twv-20-03-error-code-ko-ai-se-samajhna",
+   "q": "bike error code meaning hindi",
+   "s": [
+    "OBD error codes",
+    "एरर कोड",
+    "check engine light bike hindi"
+   ]
+  },
+  {
+   "n": 333,
+   "id": "twv-20-04-photo-se-purja-pehchanna-ai-tool",
+   "q": "google lens se part pehchane hindi",
+   "s": [
+    "identify part using photo",
+    "फ़ोटो से पुर्ज़ा पहचान",
+    "google lens use hindi"
+   ]
+  },
+  {
+   "n": 334,
+   "id": "twv-20-05-mobile-app-servicing-bluetooth-pairing",
+   "q": "bike bluetooth app connect hindi",
+   "s": [
+    "motorcycle app connectivity",
+    "मोबाइल ऐप सर्विसिंग",
+    "bluetooth pairing bike hindi"
+   ]
+  },
+  {
+   "n": 335,
+   "id": "twv-20-06-firmware-update-mobile-se-karen",
+   "q": "electric scooter firmware update hindi",
+   "s": [
+    "OTA firmware update",
+    "फर्मवेयर अपडेट",
+    "ota update scooter hindi"
+   ]
+  },
+  {
+   "n": 336,
+   "id": "twv-20-07-customer-app-grahak-istemaal-sikhayen",
+   "q": "bike company app kaise use kare hindi",
+   "s": [
+    "customer app vehicle",
+    "कस्टमर ऐप",
+    "connected vehicle app hindi"
+   ]
+  },
+  {
+   "n": 337,
+   "id": "twv-20-08-ecu-key-programming-buniyadi-parichay",
+   "q": "ECU programming key programming hindi",
+   "s": [
+    "key programming motorcycle",
+    "ईसीयू प्रोग्रामिंग",
+    "smart key bike hindi"
+   ]
+  },
+  {
+   "n": 338,
+   "id": "twv-20-09-immobilizer-system-kaam-samajh",
+   "q": "immobilizer kya hai hindi",
+   "s": [
+    "immobilizer system",
+    "इमोबिलाइज़र",
+    "immobilizer bike hindi"
+   ]
+  },
+  {
+   "n": 339,
+   "id": "twv-20-10-can-packet-communication-failure",
+   "q": "CAN bus communication error hindi",
+   "s": [
+    "CAN bus fault diagnosis",
+    "कैन बस",
+    "communication failure ECU hindi"
+   ]
+  },
+  {
+   "n": 340,
+   "id": "twv-20-11-digital-documentation-qr-cloud-record",
+   "q": "digital job card QR hindi",
+   "s": [
+    "digital documentation garage",
+    "डिजिटल दस्तावेज़",
+    "cloud record workshop hindi"
+   ]
+  },
+  {
+   "n": 341,
+   "id": "twv-20-12-online-spare-parts-oem-vin-search",
+   "q": "bike parts online kaise kharide hindi",
+   "s": [
+    "OEM parts catalogue",
+    "ऑनलाइन स्पेयर पार्ट्स",
+    "spare parts online order hindi"
+   ]
+  },
+  {
+   "n": 342,
+   "id": "twv-20-13-cyber-suraksha-hacking-fake-firmware",
+   "q": "vehicle cyber security hindi",
+   "s": [
+    "vehicle hacking risk",
+    "साइबर सुरक्षा",
+    "fake firmware danger hindi"
+   ]
+  },
+  {
+   "n": 343,
+   "id": "twv-20-14-abhyas-digital-tool-vyavharik-istemaal",
+   "q": "digital tools mechanic practical hindi",
+   "s": [
+    "digital workshop tools",
+    "डिजिटल टूल अभ्यास",
+    "mobile app diagnosis practical hindi"
+   ]
+  },
+  {
+   "n": 344,
+   "id": "twv-20-14-5-virtual-simulation-asli-bike-na-ho-vahan",
+   "q": "motorcycle repair simulator hindi",
+   "s": [
+    "virtual mechanic simulation",
+    "वर्चुअल सिमुलेशन",
+    "bike mechanic simulator game hindi"
+   ]
+  },
+  {
+   "n": 345,
+   "id": "twv-21-01-oscilloscope-workshop-ka-zaroori-yantra",
+   "q": "oscilloscope basics hindi",
+   "s": [
+    "oscilloscope for automotive",
+    "ऑसिलोस्कोप",
+    "oscilloscope kaise use kare hindi"
+   ]
+  },
+  {
+   "n": 346,
+   "id": "twv-21-02-thermal-camera-battery-nirikshan-istemaal",
+   "q": "thermal camera battery inspection hindi",
+   "s": [
+    "thermal imaging EV battery",
+    "थर्मल कैमरा",
+    "thermal camera use hindi"
+   ]
+  },
+  {
+   "n": 347,
+   "id": "twv-21-03-battery-capacity-soh-state-of-health",
+   "q": "battery SOH kya hai hindi",
+   "s": [
+    "state of health battery",
+    "एसओएच",
+    "battery health percentage hindi"
+   ]
+  },
+  {
+   "n": 348,
+   "id": "twv-21-04-battery-capacity-soc-state-of-charge",
+   "q": "battery SOC kya hai hindi",
+   "s": [
+    "state of charge battery",
+    "एसओसी",
+    "battery percentage SOC hindi"
+   ]
+  },
+  {
+   "n": 349,
+   "id": "twv-21-05-internal-resistance-test-buniyadi-samajh",
+   "q": "battery internal resistance test hindi",
+   "s": [
+    "internal resistance testing",
+    "आंतरिक प्रतिरोध",
+    "IR test lithium cell hindi"
+   ]
+  },
+  {
+   "n": 350,
+   "id": "twv-21-06-fast-charging-dc-parichay",
+   "q": "DC fast charging kya hai hindi",
+   "s": [
+    "DC fast charging EV",
+    "फ़ास्ट चार्जिंग",
+    "fast charger EV hindi"
+   ]
+  },
+  {
+   "n": 351,
+   "id": "twv-21-07-fast-charging-standards-ccs-gbt-nacs",
+   "q": "CCS GB/T NACS charging standard hindi",
+   "s": [
+    "EV charging standards",
+    "चार्जिंग मानक",
+    "type 2 ccs charger hindi"
+   ]
+  },
+  {
+   "n": 352,
+   "id": "twv-21-08-battery-refurbishment-purani-battery-dobara",
+   "q": "lithium battery refurbish hindi",
+   "s": [
+    "battery refurbishment",
+    "बैटरी रिफर्बिशमेंट",
+    "old battery repair hindi"
+   ]
+  },
+  {
+   "n": 353,
+   "id": "twv-21-09-ev-charging-station-rakh-rakhav",
+   "q": "EV charging station maintenance hindi",
+   "s": [
+    "charging station maintenance",
+    "चार्जिंग स्टेशन रख-रखाव",
+    "ev charging station business hindi"
+   ]
+  },
+  {
+   "n": 354,
+   "id": "twv-21-10-abhyas-advanced-battery-yantron-istemaal",
+   "q": "EV battery diagnostic tools hindi",
+   "s": [
+    "advanced battery testing",
+    "उन्नत बैटरी यंत्र",
+    "battery analyzer hindi"
+   ]
+  },
+  {
+   "n": 355,
+   "id": "twv-22-01-green-workshop-carbon-neutral-avdharna",
+   "q": "green workshop concept hindi",
+   "s": [
+    "eco friendly garage",
+    "ग्रीन वर्कशॉप",
+    "carbon neutral workshop hindi"
+   ]
+  },
+  {
+   "n": 356,
+   "id": "twv-22-02-waste-management-tel-battery-tyre-nipatan",
+   "q": "used oil battery tyre disposal hindi",
+   "s": [
+    "workshop waste management",
+    "कचरा प्रबंधन",
+    "waste oil disposal hindi"
+   ]
+  },
+  {
+   "n": 357,
+   "id": "twv-22-03-solar-workshop-saur-urja-se-workshop-chalana",
+   "q": "solar power workshop hindi",
+   "s": [
+    "solar for small business",
+    "सोलर वर्कशॉप",
+    "solar panel shop hindi"
+   ]
+  },
+  {
+   "n": 358,
+   "id": "twv-22-04-battery-recycling-ek-alag-vyavsaya-avsar",
+   "q": "battery recycling business hindi",
+   "s": [
+    "battery recycling business",
+    "बैटरी रीसाइक्लिंग धंधा",
+    "lithium recycling business india hindi"
+   ]
+  },
+  {
+   "n": 359,
+   "id": "twv-22-05-fleet-maintenance-kai-gaadiyon-ek-saath",
+   "q": "fleet maintenance hindi",
+   "s": [
+    "fleet maintenance delivery bikes",
+    "फ़्लीट मेंटेनेंस",
+    "delivery bike service contract hindi"
+   ]
+  },
+  {
+   "n": 360,
+   "id": "twv-22-06-delivery-vahan-vishesh-rakh-rakhav-asar",
+   "q": "delivery bike maintenance hindi",
+   "s": [
+    "high usage motorcycle maintenance",
+    "डिलीवरी गाड़ी रख-रखाव",
+    "zomato swiggy bike service hindi"
+   ]
+  },
+  {
+   "n": 361,
+   "id": "twv-22-07-riding-school-sahyog-mechanic-bhoomika",
+   "q": "driving school bike mechanic hindi",
+   "s": [
+    "riding school support",
+    "राइडिंग स्कूल",
+    "driving school business hindi"
+   ]
+  },
+  {
+   "n": 362,
+   "id": "twv-22-08-workshop-automation-buniyadi-parichay",
+   "q": "workshop automation hindi",
+   "s": [
+    "garage automation tools",
+    "वर्कशॉप ऑटोमेशन",
+    "automatic service equipment hindi"
+   ]
+  },
+  {
+   "n": 363,
+   "id": "twv-22-09-antarrashtriya-maanak-ek-nazar-ece-arai",
+   "q": "ARAI ECE certification hindi",
+   "s": [
+    "vehicle homologation standards",
+    "अंतरराष्ट्रीय मानक",
+    "ARAI kya hai hindi"
+   ]
+  },
+  {
+   "n": 364,
+   "id": "twv-22-10-abhyas-green-workshop-yojana-banana",
+   "q": "green workshop plan hindi",
+   "s": [
+    "eco friendly business plan",
+    "ग्रीन वर्कशॉप योजना",
+    "green business ideas hindi"
+   ]
+  },
+  {
+   "n": 365,
+   "id": "twv-23-01-adas-kya-hai-radar-cruise-collision",
+   "q": "ADAS kya hai hindi",
+   "s": [
+    "ADAS explained",
+    "एडीएएस",
+    "radar cruise control collision warning hindi"
+   ]
+  },
+  {
+   "n": 366,
+   "id": "twv-23-02-radar-sensor-doori-naapta-bhautiki",
+   "q": "radar sensor kaise kaam karta hai hindi",
+   "s": [
+    "how radar works",
+    "रडार सेंसर",
+    "radar distance measure hindi"
+   ]
+  },
+  {
+   "n": 367,
+   "id": "twv-23-03-autonomous-self-driving-seedhi-level",
+   "q": "self driving levels 0 to 5 hindi",
+   "s": [
+    "autonomous driving levels",
+    "स्व-चालित स्तर",
+    "self driving car levels hindi"
+   ]
+  },
+  {
+   "n": 368,
+   "id": "twv-23-04-iot-kya-hai-har-cheez-internet-se-judna",
+   "q": "IoT kya hai hindi",
+   "s": [
+    "internet of things explained",
+    "आईओटी",
+    "IoT examples hindi"
+   ]
+  },
+  {
+   "n": 369,
+   "id": "twv-23-05-gps-kaise-kaam-karta-hai-upgrah-se-sthaan-batana",
+   "q": "GPS kaise kaam karta hai hindi",
+   "s": [
+    "how GPS works",
+    "जीपीएस",
+    "GPS satellite working hindi"
+   ]
+  },
+  {
+   "n": 370,
+   "id": "twv-23-06-telematics-gaadi-data-door-baithe",
+   "q": "telematics kya hai hindi",
+   "s": [
+    "vehicle telematics",
+    "टेलीमैटिक्स",
+    "vehicle tracking system hindi"
+   ]
+  },
+  {
+   "n": 371,
+   "id": "twv-23-07-remote-lock-diagnostics-takneek-upyog",
+   "q": "remote lock remote diagnostics vehicle hindi",
+   "s": [
+    "remote diagnostics",
+    "रिमोट लॉक",
+    "connected bike features hindi"
+   ]
+  },
+  {
+   "n": 372,
+   "id": "twv-23-08-drone-inspection-bade-karkhanon-istemaal",
+   "q": "drone inspection kya hai hindi",
+   "s": [
+    "drone inspection industry",
+    "ड्रोन निरीक्षण",
+    "drone technology hindi"
+   ]
+  },
+  {
+   "n": 373,
+   "id": "twv-23-09-digital-twin-asli-vastu-pratilipi",
+   "q": "digital twin kya hai hindi",
+   "s": [
+    "digital twin explained",
+    "डिजिटल ट्विन",
+    "digital twin technology hindi"
+   ]
+  },
+  {
+   "n": 374,
+   "id": "twv-23-10-predictive-maintenance-sensor-kharabi-bhaapna",
+   "q": "predictive maintenance kya hai hindi",
+   "s": [
+    "predictive maintenance",
+    "प्रेडिक्टिव मेंटेनेंस",
+    "predictive maintenance sensors hindi"
+   ]
+  },
+  {
+   "n": 375,
+   "id": "twv-23-11-ai-service-advisor-mechanic-bhoomika-badlegi",
+   "q": "AI service advisor hindi",
+   "s": [
+    "AI in automotive service",
+    "एआई सर्विस एडवाइज़र",
+    "AI future mechanic job hindi"
+   ]
+  },
+  {
+   "n": 376,
+   "id": "twv-23-12-voice-guided-repair-bolkar-nirdesh-pana",
+   "q": "voice guided repair hindi",
+   "s": [
+    "voice assistant repair",
+    "बोलकर मरम्मत",
+    "voice ai repair instructions hindi"
+   ]
+  },
+  {
+   "n": 377,
+   "id": "twv-23-13-ar-augmented-reality-chashme-marammat",
+   "q": "AR glasses repair hindi",
+   "s": [
+    "augmented reality maintenance",
+    "एआर चश्मा",
+    "augmented reality kya hai hindi"
+   ]
+  },
+  {
+   "n": 378,
+   "id": "twv-23-14-robotics-factory-robot-kaam-karte-hain",
+   "q": "robot factory kaise kaam karta hai hindi",
+   "s": [
+    "industrial robots factory",
+    "रोबोटिक्स",
+    "robotics in automobile hindi"
+   ]
+  },
+  {
+   "n": 379,
+   "id": "twv-23-15-humanoid-robots-marammat-bhavishya-bhoomika",
+   "q": "humanoid robot kya hai hindi",
+   "s": [
+    "humanoid robots future",
+    "ह्यूमनॉइड रोबोट",
+    "humanoid robot jobs hindi"
+   ]
+  },
+  {
+   "n": 380,
+   "id": "twv-23-16-3d-printing-purja-kaise-chapa-siddhant",
+   "q": "3D printing kaise hoti hai hindi",
+   "s": [
+    "how 3D printing works",
+    "3डी प्रिंटिंग",
+    "3D printer explained hindi"
+   ]
+  },
+  {
+   "n": 381,
+   "id": "twv-23-17-3d-printed-spare-parts-kab-istemaal-shuru",
+   "q": "3D printed spare parts hindi",
+   "s": [
+    "3D printing spare parts",
+    "3डी प्रिंटेड पुर्ज़े",
+    "3D printing automobile parts hindi"
+   ]
+  },
+  {
+   "n": 382,
+   "id": "twv-23-18-blockchain-kya-hai-buniyadi-siddhant",
+   "q": "blockchain kya hai hindi",
+   "s": [
+    "blockchain explained simply",
+    "ब्लॉकचेन",
+    "blockchain basics hindi"
+   ]
+  },
+  {
+   "n": 383,
+   "id": "twv-23-19-blockchain-warranty-gaadi-itihaas-record",
+   "q": "blockchain vehicle history hindi",
+   "s": [
+    "blockchain warranty",
+    "ब्लॉकचेन वारंटी",
+    "vehicle history record blockchain hindi"
+   ]
+  },
+  {
+   "n": 384,
+   "id": "twv-23-20-rocket-kaise-udta-hai-newton-teesra-niyam",
+   "q": "rocket kaise udta hai hindi",
+   "s": [
+    "newton third law rocket",
+    "रॉकेट कैसे उड़ता है",
+    "rocket science hindi"
+   ]
+  },
+  {
+   "n": 385,
+   "id": "twv-23-21-rocket-motorcycle-engine-samanata",
+   "q": "rocket engine vs bike engine hindi",
+   "s": [
+    "rocket engine working",
+    "रॉकेट इंजन",
+    "combustion engine explained hindi"
+   ]
+  },
+  {
+   "n": 386,
+   "id": "twv-23-22-antariksh-takneek-dopahiya-udyog-diya",
+   "q": "space technology in daily life hindi",
+   "s": [
+    "space tech spin offs",
+    "अंतरिक्ष-तकनीक",
+    "GPS telemetry space hindi"
+   ]
+  },
+  {
+   "n": 387,
+   "id": "twv-23-22-1-hydrogen-ice-injan-petrol-samanata",
+   "q": "hydrogen engine bike hindi",
+   "s": [
+    "hydrogen internal combustion engine",
+    "हाइड्रोजन इंजन",
+    "yamaha kawasaki hydrogen engine hindi"
+   ]
+  },
+  {
+   "n": 388,
+   "id": "twv-23-22-2-hydrogen-fuel-cell-bijli-gaadi-siddhant",
+   "q": "hydrogen fuel cell kaise kaam karta hai hindi",
+   "s": [
+    "hydrogen fuel cell",
+    "हाइड्रोजन फ्यूल सेल",
+    "fuel cell vehicle hindi"
+   ]
+  },
+  {
+   "n": 389,
+   "id": "twv-23-22-3-sodium-ion-solid-state-battery-agli-peedhi",
+   "q": "sodium ion solid state battery hindi",
+   "s": [
+    "next generation batteries",
+    "सोडियम आयन बैटरी",
+    "solid state battery hindi"
+   ]
+  },
+  {
+   "n": 390,
+   "id": "twv-23-22-4-v2g-v2h-wireless-charging-ghar-bijli",
+   "q": "V2G V2H wireless charging hindi",
+   "s": [
+    "vehicle to grid",
+    "वी2जी",
+    "wireless EV charging hindi"
+   ]
+  },
+  {
+   "n": 391,
+   "id": "twv-23-22-5-battery-swapping-passport-janma-kundli",
+   "q": "battery passport battery swapping policy hindi",
+   "s": [
+    "battery swapping policy india",
+    "बैटरी पासपोर्ट",
+    "battery swapping standard hindi"
+   ]
+  },
+  {
+   "n": 392,
+   "id": "twv-23-23-yeh-jaanna-kyon-zaroori-asli-saksharta",
+   "q": "future technology hindi",
+   "s": [
+    "future of automobile",
+    "भविष्य की तकनीक",
+    "technology trends hindi"
+   ]
+  },
+  {
+   "n": 393,
+   "id": "twv-23-24-acs-ka-vaada-gaanv-tak-course-gehra-hoga",
+   "q": "future of two wheeler mechanic hindi",
+   "s": [
+    "future skills mechanic",
+    "आगे की तकनीक",
+    "EV mechanic future hindi"
+   ]
+  },
+  {
+   "n": 394,
+   "id": "twv-24-01-apna-udyam-shuru-karne-pehla-kadam",
+   "q": "bike repair shop kaise khole hindi",
+   "s": [
+    "start bike repair business",
+    "अपना उद्यम शुरू करना",
+    "garage business plan hindi"
+   ]
+  },
+  {
+   "n": 395,
+   "id": "twv-24-02-dopahiya-300-purjon-suchi-kahan-milen",
+   "q": "bike spare parts list hindi",
+   "s": [
+    "motorcycle spare parts names",
+    "पुर्ज़ों की सूची",
+    "spare parts name with photo hindi"
+   ]
+  },
+  {
+   "n": 396,
+   "id": "twv-24-03-har-purja-khud-udyam-bn-sakta-udaharan",
+   "q": "bike spare parts manufacturing business hindi",
+   "s": [
+    "spare parts business ideas",
+    "पुर्ज़ा उद्यम",
+    "auto parts business hindi"
+   ]
+  },
+  {
+   "n": 397,
+   "id": "twv-24-04-l1-l15-nivesh-seedhi-kahan-shuru-karen",
+   "q": "small business investment plan hindi",
+   "s": [
+    "start business with low investment",
+    "निवेश-सीढ़ी",
+    "business levels small to big hindi"
+   ]
+  },
+  {
+   "n": 398,
+   "id": "twv-24-05-l1-l5-ghar-se-shuru-karna-marammat",
+   "q": "ghar se bike repair business hindi",
+   "s": [
+    "home based repair business",
+    "घर से शुरू करना",
+    "doorstep bike service hindi"
+   ]
+  },
+  {
+   "n": 399,
+   "id": "twv-24-05-1-dhulai-detailing-seva-kam-poonji-dhandha",
+   "q": "bike washing business hindi",
+   "s": [
+    "bike detailing business",
+    "धुलाई डिटेलिंग",
+    "bike wash center hindi"
+   ]
+  },
+  {
+   "n": 400,
+   "id": "twv-24-05-2-teflon-ceramic-coating-samaan-tarika",
+   "q": "ceramic coating bike hindi",
+   "s": [
+    "teflon coating vs ceramic coating",
+    "सिरेमिक कोटिंग",
+    "teflon coating kaise kare hindi"
+   ]
+  },
+  {
+   "n": 401,
+   "id": "twv-24-05-3-dhulai-station-setup-paani-bijli-jagah",
+   "q": "bike washing center setup hindi",
+   "s": [
+    "bike wash station setup",
+    "धुलाई स्टेशन सेटअप",
+    "washing machine pressure washer hindi"
+   ]
+  },
+  {
+   "n": 402,
+   "id": "twv-24-06-l6-l10-choti-dukaan-workshop",
+   "q": "bike repair shop setup hindi",
+   "s": [
+    "small workshop setup",
+    "छोटी दुकान",
+    "garage setup cost hindi"
+   ]
+  },
+  {
+   "n": 403,
+   "id": "twv-24-07-l11-l15-bada-karkhana-lambi-daud",
+   "q": "two wheeler factory business hindi",
+   "s": [
+    "automobile manufacturing business",
+    "बड़ा कारख़ाना",
+    "manufacturing business plan hindi"
+   ]
+  },
+  {
+   "n": 404,
+   "id": "twv-24-08-laagat-yojana-shuruaati-kharch-hisaab",
+   "q": "garage start cost hindi",
+   "s": [
+    "startup cost calculation",
+    "लागत योजना",
+    "bike shop investment hindi"
+   ]
+  },
+  {
+   "n": 405,
+   "id": "twv-24-09-jagah-dukaan-ka-chunav",
+   "q": "dukan ke liye jagah kaise chune hindi",
+   "s": [
+    "choose shop location",
+    "जगह का चुनाव",
+    "best location shop hindi"
+   ]
+  },
+  {
+   "n": 406,
+   "id": "twv-24-10-job-card-kya-hai-grahak-gaadi-record",
+   "q": "job card kya hai hindi",
+   "s": [
+    "workshop job card",
+    "जॉब कार्ड",
+    "job card garage hindi"
+   ]
+  },
+  {
+   "n": 407,
+   "id": "twv-24-11-company-apna-software-dms-adhikrit-center",
+   "q": "dealer management system hindi",
+   "s": [
+    "DMS software dealership",
+    "डीएमएस सॉफ्टवेयर",
+    "service center software hindi"
+   ]
+  },
+  {
+   "n": 408,
+   "id": "twv-24-12-asli-job-card-kaise-bharen-abhyas",
+   "q": "job card kaise bhare hindi",
+   "s": [
+    "fill job card",
+    "जॉब कार्ड भरना",
+    "job card format hindi"
+   ]
+  },
+  {
+   "n": 409,
+   "id": "twv-24-13-inventory-management-kab-kya-order",
+   "q": "inventory management hindi",
+   "s": [
+    "inventory management small shop",
+    "इन्वेंटरी मैनेजमेंट",
+    "stock order kab kare hindi"
+   ]
+  },
+  {
+   "n": 410,
+   "id": "twv-24-14-purje-kahan-khareeden-genuine-oem-aftermarket",
+   "q": "genuine vs OEM vs aftermarket parts hindi",
+   "s": [
+    "OEM vs aftermarket parts",
+    "जेनुइन बनाम ओईएम",
+    "spare parts kaha se kharide hindi"
+   ]
+  },
+  {
+   "n": 411,
+   "id": "twv-24-15-b2b-sourcing-indiamart-tradeindia-platform",
+   "q": "indiamart se saman kaise kharide hindi",
+   "s": [
+    "B2B sourcing indiamart",
+    "बी2बी सोर्सिंग",
+    "indiamart tradeindia hindi"
+   ]
+  },
+  {
+   "n": 412,
+   "id": "twv-24-16-shop-establishment-act-panjikaran-karen",
+   "q": "shop establishment registration hindi",
+   "s": [
+    "shop and establishment act",
+    "दुकान पंजीकरण",
+    "shop license kaise banaye hindi"
+   ]
+  },
+  {
+   "n": 413,
+   "id": "twv-24-17-msme-udyam-registration-subsidy-labh",
+   "q": "udyam registration kaise kare hindi",
+   "s": [
+    "MSME udyam registration",
+    "उद्यम पंजीकरण",
+    "msme benefits hindi"
+   ]
+  },
+  {
+   "n": 414,
+   "id": "twv-24-18-pf-esi-kab-lagu-hota-hai",
+   "q": "PF ESI kab lagta hai hindi",
+   "s": [
+    "PF ESI applicability",
+    "पीएफ ईएसआई",
+    "PF ESI rules small business hindi"
+   ]
+  },
+  {
+   "n": 415,
+   "id": "twv-24-19-apna-brand-naam-trademark-buniyadi-samajh",
+   "q": "trademark registration kaise kare hindi",
+   "s": [
+    "trademark basics",
+    "ट्रेडमार्क",
+    "brand name registration hindi"
+   ]
+  },
+  {
+   "n": 416,
+   "id": "twv-24-20-keemat-kaise-tay-karen",
+   "q": "service charge price kaise tay kare hindi",
+   "s": [
+    "pricing strategy service business",
+    "क़ीमत तय करना",
+    "labour charge rate hindi"
+   ]
+  },
+  {
+   "n": 417,
+   "id": "twv-24-21-gst-billing-buniyadi-samajh-upi-payment",
+   "q": "GST billing basics hindi",
+   "s": [
+    "GST billing and UPI payment",
+    "जीएसटी बिलिंग",
+    "UPI business account hindi"
+   ]
+  },
+  {
+   "n": 418,
+   "id": "twv-24-21-5-upi-qr-thagi-se-bachav-nakli-payment",
+   "q": "fake payment screenshot fraud hindi",
+   "s": [
+    "UPI QR code scam",
+    "यूपीआई ठगी",
+    "QR code fraud se bachav hindi"
+   ]
+  },
+  {
+   "n": 419,
+   "id": "twv-24-22-gst-invoice-kaise-banayen-namuna",
+   "q": "GST invoice kaise banaye hindi",
+   "s": [
+    "GST invoice format",
+    "जीएसटी इनवॉइस",
+    "tax invoice kaise banaye hindi"
+   ]
+  },
+  {
+   "n": 420,
+   "id": "twv-24-23-grahak-kaise-laayen-shuruaati-tarike",
+   "q": "customer kaise laye shop hindi",
+   "s": [
+    "get customers small shop",
+    "ग्राहक कैसे लाएँ",
+    "dukan me grahak badhaye hindi"
+   ]
+  },
+  {
+   "n": 421,
+   "id": "twv-24-24-youtube-whatsapp-instagram-grahak-badhana",
+   "q": "whatsapp business se customer badhaye hindi",
+   "s": [
+    "local business marketing social media",
+    "व्हाट्सऐप बिज़नेस",
+    "instagram youtube business promotion hindi"
+   ]
+  },
+  {
+   "n": 422,
+   "id": "twv-24-25-google-my-business-rank-kaise-karen",
+   "q": "google my business rank kaise kare hindi",
+   "s": [
+    "google business profile ranking",
+    "गूगल माई बिज़नेस",
+    "google business profile kaise banaye hindi"
+   ]
+  },
+  {
+   "n": 423,
+   "id": "twv-24-25-5-amc-annual-maintenance-pakki-aamdani",
+   "q": "AMC annual maintenance contract hindi",
+   "s": [
+    "AMC service contract",
+    "एएमसी",
+    "annual maintenance contract business hindi"
+   ]
+  },
+  {
+   "n": 424,
+   "id": "twv-24-25-6-ai-tools-workshop-branding-logo-poster",
+   "q": "AI se logo kaise banaye hindi",
+   "s": [
+    "AI logo poster maker",
+    "एआई ब्रांडिंग",
+    "canva AI poster hindi"
+   ]
+  },
+  {
+   "n": 425,
+   "id": "twv-24-25-7-mufeed-1-page-online-portfolio-digital",
+   "q": "free website kaise banaye business hindi",
+   "s": [
+    "one page portfolio website",
+    "ऑनलाइन पोर्टफोलियो",
+    "free business website hindi"
+   ]
+  },
+  {
+   "n": 426,
+   "id": "twv-24-26-digital-upasthiti-google-maps-darj-hona",
+   "q": "google map par dukan kaise dale hindi",
+   "s": [
+    "add business google maps",
+    "गूगल मैप्स पर दुकान",
+    "google maps listing hindi"
+   ]
+  },
+  {
+   "n": 427,
+   "id": "twv-24-27-aamdani-kharch-hisaab-rakhna-varshik",
+   "q": "dukan ka income expense hisab hindi",
+   "s": [
+    "income expense record",
+    "आमदनी-ख़र्च का हिसाब",
+    "yearly account small business hindi"
+   ]
+  },
+  {
+   "n": 428,
+   "id": "twv-24-28-apne-zile-se-judo-bank-ca-dic-button",
+   "q": "DIC district industries centre hindi",
+   "s": [
+    "district industries centre help",
+    "ज़िला उद्योग केंद्र",
+    "bank loan CA help business hindi"
+   ]
+  },
+  {
+   "n": 429,
+   "id": "twv-25-01-project-report-kya-hai-kyon-zaroori",
+   "q": "project report kya hai hindi",
+   "s": [
+    "project report for bank loan",
+    "प्रोजेक्ट रिपोर्ट",
+    "project report kaise banaye hindi"
+   ]
+  },
+  {
+   "n": 430,
+   "id": "twv-25-02-section-1-vyavsaya-ka-parichay",
+   "q": "project report introduction section hindi",
+   "s": [
+    "business introduction project report",
+    "व्यवसाय का परिचय",
+    "project report format hindi"
+   ]
+  },
+  {
+   "n": 431,
+   "id": "twv-25-03-section-2-bazaar-vishleshan",
+   "q": "market analysis kaise kare hindi",
+   "s": [
+    "market analysis project report",
+    "बाज़ार विश्लेषण",
+    "market survey business hindi"
+   ]
+  },
+  {
+   "n": 432,
+   "id": "twv-25-04-section-3-takniki-yojana",
+   "q": "project report technical plan hindi",
+   "s": [
+    "technical feasibility project report",
+    "तकनीकी योजना",
+    "machinery list project report hindi"
+   ]
+  },
+  {
+   "n": 433,
+   "id": "twv-25-05-section-4-laagat-poora-hisaab",
+   "q": "project cost calculation hindi",
+   "s": [
+    "project cost estimate",
+    "लागत का हिसाब",
+    "project cost project report hindi"
+   ]
+  },
+  {
+   "n": 434,
+   "id": "twv-25-06-section-5-aamdani-ka-anuman",
+   "q": "income projection project report hindi",
+   "s": [
+    "revenue projection",
+    "आमदनी का अनुमान",
+    "profit calculation business hindi"
+   ]
+  },
+  {
+   "n": 435,
+   "id": "twv-25-07-section-6-vittiya-yojana-karz-nivesh",
+   "q": "means of finance project report hindi",
+   "s": [
+    "financial plan loan",
+    "वित्तीय योजना",
+    "business loan plan hindi"
+   ]
+  },
+  {
+   "n": 436,
+   "id": "twv-25-08-section-7-jokhim-va-samadhan",
+   "q": "business risk analysis hindi",
+   "s": [
+    "risk and mitigation",
+    "जोखिम व समाधान",
+    "SWOT analysis hindi"
+   ]
+  },
+  {
+   "n": 437,
+   "id": "twv-25-09-section-8-karmchari-yojana",
+   "q": "manpower plan project report hindi",
+   "s": [
+    "staffing plan",
+    "कर्मचारी योजना",
+    "employee plan business hindi"
+   ]
+  },
+  {
+   "n": 438,
+   "id": "twv-25-10-section-9-nishkarsh-samay-seema",
+   "q": "project report conclusion timeline hindi",
+   "s": [
+    "implementation schedule",
+    "निष्कर्ष व समय-सीमा",
+    "project timeline hindi"
+   ]
+  },
+  {
+   "n": 439,
+   "id": "twv-25-11-bank-ca-zila-udyog-kendra-khoj-button",
+   "q": "mudra loan kaise le hindi",
+   "s": [
+    "PMEGP loan apply",
+    "बैंक से जुड़ना",
+    "business loan apply hindi"
+   ]
+  },
+  {
+   "n": 440,
+   "id": "twv-25-12-project-report-poora-abhyas-jaanch",
+   "q": "project report practical hindi",
+   "s": [
+    "project report sample",
+    "प्रोजेक्ट रिपोर्ट अभ्यास",
+    "project report example hindi"
+   ]
+  },
+  {
+   "n": 441,
+   "id": "twv-26-01-aapne-kya-seekha-poori-yatra-ka-saar",
+   "q": "bike mechanic course summary hindi",
+   "s": [
+    "two wheeler mechanic course review",
+    "पूरी यात्रा का सार",
+    "bike mechanic training summary hindi"
+   ]
+  },
+  {
+   "n": 442,
+   "id": "twv-26-02-aage-kahan-jaayen-bharat-ke-10-sansthan",
+   "q": "automobile institute india hindi",
+   "s": [
+    "best automobile training institutes india",
+    "भारत के संस्थान",
+    "ITI two wheeler mechanic hindi"
+   ]
+  },
+  {
+   "n": 443,
+   "id": "twv-26-03-aage-kahan-jaayen-global-south-ke-10-sansthan",
+   "q": "automobile training abroad hindi",
+   "s": [
+    "vocational training developing countries",
+    "ग्लोबल साउथ संस्थान",
+    "automotive skill training africa asia"
+   ]
+  },
+  {
+   "n": 444,
+   "id": "twv-26-04-aage-kahan-jaayen-duniya-ke-10-sansthan",
+   "q": "best automobile training world hindi",
+   "s": [
+    "world automotive training institutes",
+    "दुनिया के संस्थान",
+    "automotive engineering institutes world"
+   ]
+  },
+  {
+   "n": 445,
+   "id": "twv-26-05-apne-ilake-bada-naam-service-center-khoj",
+   "q": "bike service center job kaise paye hindi",
+   "s": [
+    "two wheeler service center jobs",
+    "सर्विस सेंटर नौकरी",
+    "mechanic job search hindi"
+   ]
+  },
+  {
+   "n": 446,
+   "id": "twv-26-06-saathi-mechanicon-samudaay-whatsapp-facebook",
+   "q": "mechanic community group hindi",
+   "s": [
+    "mechanic network community",
+    "साथी मैकेनिकों का समुदाय",
+    "mechanic whatsapp group hindi"
+   ]
+  },
+  {
+   "n": 447,
+   "id": "twv-26-07-sthaniy-supplier-dealer-network-kaise-banayen",
+   "q": "spare parts dealer network hindi",
+   "s": [
+    "build supplier network",
+    "सप्लायर डीलर नेटवर्क",
+    "dealer kaise bane hindi"
+   ]
+  },
+  {
+   "n": 448,
+   "id": "twv-26-08-bharat-dopahiya-niryat-kaun-desh-bike",
+   "q": "india two wheeler export hindi",
+   "s": [
+    "india motorcycle exports",
+    "दोपहिया निर्यात",
+    "bajaj tvs export countries hindi"
+   ]
+  },
+  {
+   "n": 449,
+   "id": "twv-26-09-niryat-pramanikaran-jhalak-arai-ece",
+   "q": "ARAI ECE certification export hindi",
+   "s": [
+    "export certification vehicles",
+    "निर्यात प्रमाणीकरण",
+    "vehicle homologation hindi"
+   ]
+  },
+  {
+   "n": 450,
+   "id": "twv-26-10-mentorship-anubhavi-ustad-udyami-tarika",
+   "q": "mentor kaise dhunde hindi",
+   "s": [
+    "find mentor business",
+    "मेंटरशिप",
+    "mentor importance hindi"
+   ]
+  },
+  {
+   "n": 451,
+   "id": "twv-26-10-5-mahila-mechanic-udyami-acs-udyamita-raah",
+   "q": "mahila mechanic india hindi",
+   "s": [
+    "women mechanic success story",
+    "महिला मैकेनिक",
+    "women entrepreneur garage hindi"
+   ]
+  },
+  {
+   "n": 452,
+   "id": "twv-26-11-job-camp-interview-taiyaari-kya-poocha-jata",
+   "q": "mechanic interview questions hindi",
+   "s": [
+    "two wheeler mechanic interview",
+    "इंटरव्यू की तैयारी",
+    "job interview tips hindi"
+   ]
+  },
+  {
+   "n": 453,
+   "id": "twv-26-12-khud-recruiter-banne-mechanic-parkhen-checklist",
+   "q": "mechanic skill test kaise le hindi",
+   "s": [
+    "how to evaluate mechanic",
+    "मैकेनिक को परखना",
+    "hiring mechanic checklist hindi"
+   ]
+  },
+  {
+   "n": 454,
+   "id": "twv-26-13-aage-aap-khud-guru-banen-diem-siddhant",
+   "q": "dusro ko kaise sikhaye hindi",
+   "s": [
+    "how to teach skills",
+    "ख़ुद गुरु बनें",
+    "trainer kaise bane hindi"
+   ]
+  },
+  {
+   "n": 455,
+   "id": "twv-26-14-ek-se-teen-teen-se-das-toli-referral-chain",
+   "q": "team kaise banaye business hindi",
+   "s": [
+    "build team small business",
+    "अपनी टोली",
+    "referral business growth hindi"
+   ]
+  },
+  {
+   "n": 456,
+   "id": "twv-27-01-aaj-2026-ki-tasveer-poora-dohraav-ek-jagah",
+   "q": "two wheeler industry 2026 hindi",
+   "s": [
+    "two wheeler industry overview",
+    "आज की तस्वीर",
+    "india bike market today hindi"
+   ]
+  },
+  {
+   "n": 457,
+   "id": "twv-27-02-2036-tak-bazaar-kitna-badhega-asli-anuman",
+   "q": "two wheeler market future 2036 hindi",
+   "s": [
+    "two wheeler market forecast",
+    "बाज़ार कितना बढ़ेगा",
+    "EV market growth india hindi"
+   ]
+  },
+  {
+   "n": 458,
+   "id": "twv-27-03-sarkar-lakshya-2030-80-percent-two-wheeler",
+   "q": "EV target india 2030 hindi",
+   "s": [
+    "india EV policy 2030",
+    "सरकार का ईवी लक्ष्य",
+    "electric vehicle policy india hindi"
+   ]
+  },
+  {
+   "n": 459,
+   "id": "twv-27-04-petrol-ev-cng-hydrogen-2036-kaun-aage",
+   "q": "petrol vs EV vs CNG vs hydrogen future hindi",
+   "s": [
+    "future of fuel vehicles",
+    "कौन आगे रहेगा",
+    "EV vs hydrogen hindi"
+   ]
+  },
+  {
+   "n": 460,
+   "id": "twv-27-05-nai-naukriyan-battery-charging-cng-tech",
+   "q": "EV mechanic jobs future hindi",
+   "s": [
+    "EV jobs india",
+    "नई नौकरियाँ",
+    "battery technician job hindi"
+   ]
+  },
+  {
+   "n": 461,
+   "id": "twv-27-06-acs-ka-vaada-takneek-badlegi-course-apdate",
+   "q": "two wheeler technology update hindi",
+   "s": [
+    "automobile technology updates",
+    "कोर्स अपडेट",
+    "new bike technology hindi"
+   ]
+  },
+  {
+   "n": 462,
+   "id": "twv-13-26-map-sensor-o2-sensor-tps-jaanch-samajh",
+   "q": "MAP sensor O2 sensor TPS check bike hindi",
+   "s": [
+    "TPS sensor testing",
+    "एमएपी सेंसर",
+    "o2 sensor bike hindi"
+   ]
+  },
+  {
+   "n": 463,
+   "id": "twv-13-27-ecu-ko-reset-reflash-karna-surakshit-tarika",
+   "q": "ECU reset reflash bike hindi",
+   "s": [
+    "ECU reflash",
+    "ईसीयू रीसेट",
+    "TPS reset bike hindi"
+   ]
+  },
+  {
+   "n": 464,
+   "id": "twv-13-28-can-bus-network-aadhunik-dopahiya-ki-nas-pranali",
+   "q": "CAN bus kya hai hindi",
+   "s": [
+    "CAN bus explained",
+    "कैन बस नेटवर्क",
+    "can bus vehicle hindi"
+   ]
+  },
+  {
+   "n": 465,
+   "id": "twv-13-29-ev-ka-software-update-laptop-tab-se-kaise-karen",
+   "q": "electric scooter software update hindi",
+   "s": [
+    "EV software update laptop",
+    "ईवी सॉफ्टवेयर अपडेट",
+    "electric scooter firmware hindi"
+   ]
+  },
+  {
+   "n": 466,
+   "id": "twv-13-30-bhaag-abhyas-vyavharik-parikshan",
+   "q": "bike electrical practical hindi",
+   "s": [
+    "electrical system practical test",
+    "बिजली-व्यवस्था अभ्यास",
+    "wiring practical bike hindi"
+   ]
+  }
+ ]
+}

@@ -17,6 +17,16 @@
    ============================================================ */
 
 "use strict";
+/* 01-Dec-2026 रोक (sudhar_twv_mitra.js v1.0 के साथ): इस generator का data (data/twv_course_data.js) पुराना है।
+   4-Aug की भराव-सफ़ाई (laptop-औज़ार twv_safai.js) सीधे पन्नों पर हुई थी, data में नहीं लौटी। यह generator चलाने पर
+   448 पन्नों में भराव ("धन्यवाद", "शुभकामनाएँ" जैसे ख़ाली हिस्से) लौट आता है, और 01-Dec के सुधार (3-बटन पंक्ति, वीडियो-हिस्सा,
+   सही क्रम, कोर्स-घर का hero/प्रमाणपत्र/फ़ीस) मिट जाते हैं। इसलिए यह अब बिना ख़ास निशान के नहीं चलता।
+   टू-व्हीलर के पन्नों में सुधार: node generator/sudhar_twv_mitra.js । data को पन्नों से दोबारा मिलाने का काम दर्ज होल है। */
+if (process.argv.indexOf("--purana-data-jaanta-hoon") < 0) {
+  console.error("[STOP] build_twv_pages.js: इसका data पुराना है; चलाने पर पन्नों की सुधरी सामग्री मिट जाएगी।");
+  console.error("       टू-व्हीलर के पन्नों में सुधार के लिए: node generator/sudhar_twv_mitra.js");
+  process.exit(1);
+}
 const fs = require("fs");
 const path = require("path");
 

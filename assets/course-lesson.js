@@ -13,6 +13,8 @@
           के पाठों पर भी वीडियो-player (vqr-player.js v1.3; ऊपर के 3)। सूची न हो तो पन्ना पहले जैसा।
    v2.3 · 01-Dec-2026 (उसी योजना में दूसरा कोर्स): ई-कॉमर्स (digital/ecom) के पाठों पर भी वीडियो-player
           (vqr-player.js v1.4; ऊपर के 3)। सूची न हो तो पन्ना पहले जैसा।
+   v2.4 · 01-Dec-2026 (उसी योजना में तीसरा कोर्स): टू-व्हीलर (two-wheeler) के 466 पाठों पर भी वीडियो-player
+          (vqr-player.js v1.5; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -434,7 +436,8 @@
     var pl0=/^\/courses\/hi\/first-code\/pl0-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v1.9 */
     var dca=/^\/courses\/hi\/digital\/dca\/dca-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.2 */
     var ecm=/^\/courses\/hi\/digital\/ecom\/ecm-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.3 */
-    if(!dmt && !pl0 && !dca && !ecm) return;
+    var twv=/^\/courses\/hi\/two-wheeler\/twv-\d{2}[a-z]?-\d{2}(?:-\d)?-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.4 */
+    if(!dmt && !pl0 && !dca && !ecm && !twv) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";
