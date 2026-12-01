@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.6 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.8 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -50,6 +50,8 @@
         (13.25 → 13.26 … 13.30 → 14.1; आख़िरी 27.6 पर "कोर्स-सूची पर लौटें") · sudhar_twv_mitra.js --check साफ़ ·
         पुराना build_twv_pages.js बिना निशान के नहीं चलता · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से।
         (8 की "टू-व्हीलर पर player नहीं" अब मशरूम पर; 14 की टू-व्हीलर-पंक्ति अब "player उतरा"।)
+   v2.8 (01-Dec, Founder ने टू-व्हीलर का hero-चित्र भेजा): टू-व्हीलर कोर्स-घर का hero-चित्र भी ई-कॉमर्स वाली जाँच से:
+        असली WEBP, 1200×675, 200 KB से कम, पन्ने में ठीक एक बार, नाप और alt लिखा, न खुले तो हटे।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -847,6 +849,12 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       (twHero ? (twIdx.match(/src="img\/twv-hero\.webp"/g) || []).length === 1 : twIdx.indexOf("twv-hero.webp") < 0) && twCert.length === 2 && twIdx.indexOf(twCert[0]) >= 0 && twIdx.indexOf(twCert[1].replace(/&/g, "&amp;")) >= 0 &&
       twIdx.indexOf('id="twv-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(twIdx) && twIdx.indexOf("इन्होंने अभी तक प्रैक्टिकल") < 0 && (twIdx.match(/<h1[ >]/g) || []).length === 1 &&
       (twIdx.match(/<section class="lsn-sec">\n<h2>अध्याय-/g) || []).length === 30, twCert.join(" | "));
+    const twHB = twHero ? fs.readFileSync(path.join(twDir, "img", "twv-hero.webp")) : null;
+    const twWH = twHB && twHB.slice(12, 16).toString() === "VP8 " ? [twHB.readUInt16LE(26) & 0x3fff, twHB.readUInt16LE(28) & 0x3fff] : [0, 0];
+    t("टू-व्हीलर कोर्स-घर (v2.8): hero-चित्र img/twv-hero.webp असली WEBP, 1200×675, 200 KB से कम; पन्ने में ठीक एक बार, नाप लिखा (पन्ना न कूदे), alt में वर्णन, न खुले तो हटे",
+      !!twHB && twHB.length < 200 * 1024 && twHB.slice(0, 4).toString() === "RIFF" && twHB.slice(8, 12).toString() === "WEBP" && twWH.join("x") === "1200x675" &&
+      (twIdx.match(/src="img\/twv-hero\.webp"/g) || []).length === 1 && /<img src="img\/twv-hero\.webp" width="1200" height="675" alt="[^"]{10,}" onerror="this\.remove\(\)"/.test(twIdx),
+      twHB ? twHB.length + " bytes, " + twWH.join("x") : "फ़ाइल नहीं");
     let twre = /^$NAHIN/;
     try { twre = new RegExp((cl.match(/var twv=\/(\^\\\/courses\\\/hi\\\/two-wheeler[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { twre = /^$NAHIN/; }
     const twhit = allH.filter(u => twre.test(u));

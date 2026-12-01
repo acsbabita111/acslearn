@@ -137,7 +137,7 @@ function heroBlock() {
   const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + '</span>';
   /* hero-चित्र: img/twv-hero.webp हो तभी (नाप लिखा ताकि पन्ना नीचे न कूदे; न खुले तो हटे) */
   const img = fs.existsSync(path.join(IMG, "twv-hero.webp"))
-    ? '<img src="img/twv-hero.webp" width="1200" height="675" alt="' + N("वर्कशॉप में मोटरसाइकिल की मरम्मत करते मैकेनिक: मोटरसाइकिल व टू-व्हीलर रिपेयरिंग कोर्स") + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+    ? '<img src="img/twv-hero.webp" width="1200" height="675" alt="' + N("वर्कशॉप में मोटरसाइकिल की मरम्मत और इलेक्ट्रिक स्कूटर की बैटरी जाँचते युवा मैकेनिक: मोटरसाइकिल व टू-व्हीलर रिपेयरिंग कोर्स") + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
   return '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff">\n' +
     '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + esc(HERO_TITLE) + '</p>\n' + img +
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(HERO_TITLE) + '</h1>\n' +
