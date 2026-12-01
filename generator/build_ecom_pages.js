@@ -8,6 +8,8 @@
      3. वीडियो-खंड का पाठ अब लंबी रेखा के बिना (Founder का विराम-नियम: दिखने वाले नए पाठ में ":")।
      4. कोर्स-परिचय (index) डिजिटल मित्र जैसा: ऊपर hero (नीली पट्टी, नाम, 3 छोटे संदेश, 2 बटन, 4 गिनती-खाने;
         img/ecom-hero.webp हो तो उसकी तस्वीर भी), फिर प्रमाणपत्र का नमूना और फ़ीस-चार्ट।
+        hero-चित्र (Founder ने 01-Dec को भेजा, 1200×675, 97 KB): नाप लिखा (width/height, पन्ना नीचे न कूदे),
+        alt में चित्र का वर्णन, न खुले तो अपने-आप हटे। (DCA जैसा।)
         प्रमाणपत्र का नाम = courses_data.js का SE009 cert_hi/cert_en («ई-कॉमर्स में प्रमाणपत्र», पहले से t2 में यही)।
         फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (DCA जैसी): पढ़ाई ₹0 · परीक्षा बैज हो तो ₹0, नहीं तो ₹100
         (दिन में 2 तक) · प्रमाणपत्र-PDF ₹125 (मर्ज़ी से) · केंद्र की सेवा केंद्र की सूचना से। नमूने पर practical वाली पंक्ति नहीं।
@@ -331,9 +333,9 @@ const CERT_HI = CERT.cert_hi, CERT_EN = CERT.cert_en;
 const HERO_TITLE = C.title.replace(/\s*\u2014\s*/g, ": ");
 function heroBlock(firstFile){
   const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + '</span>';
-  /* hero-चित्र: img/ecom-hero.webp हो तभी (अभी नहीं है; DCA की तरह Founder का चित्र आने पर उसकी नाप यहाँ लिखी जाएगी) */
+  /* hero-चित्र: img/ecom-hero.webp हो तभी (Founder का भेजा, 01-Dec: 1200×675, नाप लिखा ताकि पन्ना नीचे न कूदे) */
   const img = fs.existsSync(path.join(PHOTO_DIR, "ecom-hero.webp"))
-    ? '<img src="img/ecom-hero.webp" alt="' + esc(HERO_TITLE) + ': ऑनलाइन बिक्री सीखने का कोर्स" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+    ? '<img src="img/ecom-hero.webp" width="1200" height="675" alt="लैपटॉप और फ़ोन पर ऑनलाइन दुकान सँभालती एक युवती, पास में पार्सल, पीछे काम करते साथी: ई-कॉमर्स कोर्स" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
   return '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff">\n' +
     '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + esc(HERO_TITLE) + '</p>\n' + img +
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(HERO_TITLE) + '</h1>\n' +

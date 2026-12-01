@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.5 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.6 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -39,6 +39,8 @@
         वीडियो पाठ के बीच और वीडियो-हिस्सा अभ्यास-प्रश्न (ecm-quiz) से पहले · फ़ोन पर आड़ा scroll नहीं · 3-बटन पंक्ति ·
         पाठ-फ़ोटो की फ़ाइल नहीं, तो टैग नहीं · कोर्स-घर: hero-चित्र की फ़ाइल नहीं तो टैग नहीं, प्रमाणपत्र-नमूना और
         फ़ीस-सारणी, प्रमाणपत्र का नाम courses_data से। (14 की ई-कॉमर्स-पंक्ति अब "player उतरा"।)
+   v2.6 (01-Dec, Founder ने ई-कॉमर्स का hero-चित्र भेजा): ई-कॉमर्स कोर्स-घर का hero-चित्र भी DCA वाली जाँच से:
+        असली WEBP, 1200×675, 200 KB से कम, पन्ने में ठीक एक बार, नाप और alt लिखा, न खुले तो हटे।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -746,6 +748,12 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("ई-कॉमर्स कोर्स-घर: hero-चित्र " + (ecHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; प्रमाणपत्र-नमूना, फ़ीस-सारणी; प्रमाणपत्र का नाम courses_data से («" + ecCert + "»); नए हिस्से में लंबा डैश नहीं",
       (ecHero ? (ecIdx.match(/src="img\/ecom-hero\.webp"/g) || []).length === 1 : ecIdx.indexOf("ecom-hero.webp") < 0) && !!ecCert && ecIdx.indexOf(ecCert) >= 0 &&
       ecIdx.indexOf('id="ecom-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(ecIdx) && ecIdx.indexOf("डिप्लोमा कब") < 0 && ecIdx.indexOf("kyon.html") < 0, ecCert + "");
+    const ecHB = ecHero ? fs.readFileSync(path.join(ecDir, "img", "ecom-hero.webp")) : null;
+    const ecWH = ecHB && ecHB.slice(12, 16).toString() === "VP8 " ? [ecHB.readUInt16LE(26) & 0x3fff, ecHB.readUInt16LE(28) & 0x3fff] : [0, 0];
+    t("ई-कॉमर्स कोर्स-घर (v2.6): hero-चित्र img/ecom-hero.webp असली WEBP, 1200×675, 200 KB से कम; पन्ने में ठीक एक बार, नाप लिखा (पन्ना न कूदे), alt में वर्णन, न खुले तो हटे",
+      !!ecHB && ecHB.length < 200 * 1024 && ecHB.slice(0, 4).toString() === "RIFF" && ecHB.slice(8, 12).toString() === "WEBP" && ecWH.join("x") === "1200x675" &&
+      (ecIdx.match(/src="img\/ecom-hero\.webp"/g) || []).length === 1 && /<img src="img\/ecom-hero\.webp" width="1200" height="675" alt="[^"]{10,}" onerror="this\.remove\(\)"/.test(ecIdx),
+      ecHB ? ecHB.length + " bytes, " + ecWH.join("x") : "फ़ाइल नहीं");
     let ere = /^$NAHIN/;
     try { ere = new RegExp((cl.match(/var ecm=\/(\^\\\/courses\\\/hi\\\/digital\\\/ecom[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { ere = /^$NAHIN/; }
     const ehit = allH.filter(u => ere.test(u));
