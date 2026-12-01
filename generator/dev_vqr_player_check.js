@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.8 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.9 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -52,6 +52,13 @@
         (8 की "टू-व्हीलर पर player नहीं" अब मशरूम पर; 14 की टू-व्हीलर-पंक्ति अब "player उतरा"।)
    v2.8 (01-Dec, Founder ने टू-व्हीलर का hero-चित्र भेजा): टू-व्हीलर कोर्स-घर का hero-चित्र भी ई-कॉमर्स वाली जाँच से:
         असली WEBP, 1200×675, 200 KB से कम, पन्ने में ठीक एक बार, नाप और alt लिखा, न खुले तो हटे।
+   v2.9 (01-Dec, क्रम में चौथा कोर्स वेल्डिंग): player v1.6 + loader v2.5 में वेल्डिंग (SE021), नया हिस्सा 18:
+        630 पाठ = रोबोट के 630 पाठ-ID wld-001 से wld-630 (generator/data/wld_vqr_md, build_wld_vqr_md.js --check; खोज-शब्दों में
+        रोबोट का मना शब्द "crack" नहीं) · loader/player का वेल्डिंग-नियम एक, सिर्फ़ 630 पाठों पर (कोर्स-घर पर नहीं) · ऊपर के 3 ·
+        सूची न हो/ग़लत हो तो पन्ना वैसा ही · वीडियो पाठ के बीच और वीडियो-हिस्सा अभ्यास-प्रश्न (wld-quiz) से पहले · फ़ोन पर आड़ा
+        scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
+        दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
+        12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -76,6 +83,8 @@ const EC150 = pick("courses/hi/digital/ecom", /^ecm-150-.*\.html$/);   /* v2.5: 
 const EC001 = pick("courses/hi/digital/ecom", /^ecm-001-.*\.html$/);
 const TW134 = pick("courses/hi/two-wheeler", /^twv-13-04-.*\.html$/);   /* v2.7: टू-व्हीलर */
 const MSH = pick("courses/hi/mushroom-cultivation-marketing", /^msh-001-.*\.html$/);   /* v2.7: जिस कोर्स में अभी player नहीं */
+const FWD = pick("courses/hi/four-wheeler-driver", /^fwd-01-01-.*\.html$/);   /* v2.9: जिस कोर्स में अभी player नहीं (वेल्डिंग पर अब है) */
+const WL300 = pick("courses/hi/welding", /^wld-300-.*\.html$/);   /* v2.9: वेल्डिंग */
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
 
@@ -142,10 +151,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[256]|PJ016|SE009)\//.test(u)) {
+      if (/\/assets\/vqr\/(SE02[1256]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021 */
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+)\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -400,7 +409,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       t(id + " पाठ: सूची का सही पता", o.seen.json.length === 1 && o.seen.json[0].indexOf("/assets/vqr/SE026/" + id + ".json?d=") === 0, o.seen.json.join());
       await o.ctx.close();
     }
-    for (const [u, nm] of [[WLD, "वेल्डिंग पाठ"], [MSH, "मशरूम पाठ"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v2.7: टू-व्हीलर पर अब player है (17 में) */
+    for (const [u, nm] of [[FWD, "चालक पाठ"], [MSH, "मशरूम पाठ"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v2.7: टू-व्हीलर पर अब player है (17 में); v2.9: वेल्डिंग पर भी (18 में) */
       o = await open(browser, base, u, { json: list("dmt-6.11", FIVE) }); await settle(o.page);
       const r = await o.page.evaluate(() => ({ box: !!document.querySelector(".vqr-box"), mark: !!document.querySelector("[data-vqr]"), react: !!document.getElementById("lsnReact") }));
       t(nm + ": player उतरा ही नहीं, सूची माँगी ही नहीं" + (nm === "डिजिटल मित्र परिचय-पन्ना" ? "" : ", पुरानी 👍👎 पट्टी चलती"),
@@ -900,6 +909,97 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "twv-ghar-fon.png"), fullPage: false });
     await o.ctx.close();
 
+    /* ---- 18. (v2.9) वेल्डिंग (SE021): player v1.6, ऊपर के 3; 3-बटन पंक्ति; फ़ोटो की जगह; कोर्स-घर ---- */
+    const wlDir = path.join(ROOT, "courses/hi/welding");
+    const wlPages = fs.readdirSync(wlDir).filter(f => /^wld-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const wlIds = wlPages.map(f => f.slice(0, 7));
+    const wlMdDir = path.join(ROOT, "generator/data/wld_vqr_md");
+    const wlMd = fs.existsSync(wlMdDir) ? fs.readdirSync(wlMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(wlMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    const wlChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_wld_vqr_md.js"), "--check"], { encoding: "utf8" });
+    const wlKh = JSON.parse(fs.readFileSync(path.join(ROOT, "generator/data/wld_vqr_khoj.json"), "utf8"));
+    t("वेल्डिंग: 630 पाठ-पन्ने wld-001 से wld-630, हर पाठ = रोबोट का एक पाठ-ID; खोज-फ़ाइलें बिलकुल वैसी जैसी बनीं; खोज-शब्दों में मना शब्द \"crack\" नहीं",
+      wlPages.length === 630 && wlIds.join() === Array.from({ length: 630 }, (_, i) => "wld-" + String(i + 1).padStart(3, "0")).join() && wlMd.length === 630 && wlIds.every(x => wlMd.indexOf(x) >= 0) &&
+      wlChk.status === 0 && wlKh.lessons.length === 630 && !wlKh.lessons.some(r => /crack|क्रैक/i.test([r.q].concat(r.s).join(" "))), wlPages.length + "/" + wlMd.length + " " + (wlChk.stdout || "").trim());
+    const wlH = wlPages.map(f => fs.readFileSync(path.join(wlDir, f), "utf8"));
+    t("वेल्डिंग: हर पाठ में वीडियो-हिस्सा, course-lesson.js और wld-progress.js (अभ्यास-प्रश्न)",
+      wlH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf('<script src="/assets/wld-progress.js" defer></script>') >= 0));
+    t("वेल्डिंग: हर पाठ में 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), एक ही सूची में वही 630 कड़ियाँ, अभी का पाठ एक बार; पुराना अलग डिब्बा नहीं",
+      wlH.every(h => /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\/courses\/hi\/welding\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        (h.match(/class="lsn-jump"/g) || []).length === 1 && (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1 &&
+        ((h.match(/<div class="lsn-jumplist">([\s\S]*?)<\/div>/) || [])[1] || "").split('<a href="wld-').length - 1 === 629 &&
+        h.indexOf('<p class="lsn-tools">') < 0 && h.indexOf("सब पाठ — किसी भी पाठ पर सीधे जाओ") < 0));
+    t("वेल्डिंग: वीडियो-हिस्से में लंबी रेखा नहीं; दो जीवित रास्ते (YouTube-खोज + सरकारी BharatSkills); खोज में \"वेल्डिंग\" दो बार नहीं",
+      wlH.every(h => { const m = h.match(/<section class="lsn-sec lsn-video">[\s\S]*?<\/section>/); if (!m) return false; const q = decodeURIComponent((m[0].match(/search_query=([^"]+)"/) || [])[1] || "");
+        return m[0].replace(/href="[^"]*"/g, "").indexOf("—") < 0 && m[0].indexOf("तब तक दो जीवित रास्ते:") >= 0 && !!q && q.split("वेल्डिंग").length - 1 >= 1 && !/वेल्डिंग वेल्डिंग/.test(q) &&
+          m[0].indexOf('<a class="lsn-vidbtn lsn-vidgov" href="https://bskillforum.bharatskills.gov.in/Home/video?flag=1&amp;pkTrade_ID=Welder&amp;pkCourse_ID=CTS" target="_blank" rel="noopener">') >= 0; }));
+    const wlImg = fs.existsSync(path.join(wlDir, "img")) ? fs.readdirSync(path.join(wlDir, "img")).filter(f => /^wld-\d{3}\.webp$/.test(f)) : [];
+    t("वेल्डिंग: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + wlImg.length + "); टूटी तस्वीर कहीं नहीं",
+      wlPages.every((f, i) => { const want = wlImg.indexOf(f.slice(0, 7) + ".webp") >= 0; return want === (wlH[i].indexOf('<img class="lsn-photo" src="img/' + f.slice(0, 7) + '.webp"') >= 0) && (wlH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), wlImg.length + "");
+    const wlNav = h => { const n = (h.match(/<nav class="lsn-nav">([\s\S]*?)<\/nav>/) || [])[1] || "";
+      return { prev: (n.match(/<a class="lsn-navbtn" href="([^"]+)">/) || [])[1], next: (n.match(/<a class="lsn-navbtn lsn-next" href="([^"]+)">([^<]*)</) || []).slice(1) }; };
+    const wlBad = wlPages.filter((f, i) => { const v = wlNav(wlH[i]); return v.prev !== (wlPages[i - 1] || "/courses/hi/welding/") ||
+      (i < 629 ? v.next[0] !== wlPages[i + 1] || v.next[1] !== "अगला पाठ →" : v.next[0] !== "./" || v.next[1] !== "🎉 कोर्स-सूची पर लौटें"); });
+    t("वेल्डिंग: पिछला/अगला 1 से 630 क्रम से (पाठ-1 पर \"कोर्स-परिचय\", पाठ-630 पर \"🎉 कोर्स-सूची पर लौटें\")", wlBad.length === 0, wlBad.slice(0, 3).join(" "));
+    const wlIdx = fs.readFileSync(path.join(wlDir, "index.html"), "utf8"), wlHero = fs.existsSync(path.join(wlDir, "img", "wld-hero.webp"));
+    const wlCert = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "SE021"[\s\S]*?"cert_hi": "([^"]+)", "cert_en": "([^"]+)"/) || []).slice(1);
+    const wlDrops = (wlIdx.match(/<details class="ci-drop" data-from="(\d+)" data-to="(\d+)">/g) || []).map(x => x.match(/\d+/g).join("-"));
+    t("वेल्डिंग कोर्स-घर: hero-चित्र " + (wlHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; प्रमाणपत्र-नमूना, फ़ीस-सारणी; प्रमाणपत्र का नाम courses_data से (" + wlCert[0] + "); 12 हिस्से dropdown में, 630 पाठ-कड़ियाँ; h1 एक",
+      (wlHero ? (wlIdx.match(/src="img\/wld-hero\.webp"/g) || []).length === 1 : wlIdx.indexOf("wld-hero.webp") < 0) && wlCert.length === 2 && wlIdx.indexOf(wlCert[0]) >= 0 && wlIdx.indexOf(wlCert[1]) >= 0 &&
+      wlIdx.indexOf('id="wld-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(wlIdx) && wlIdx.indexOf("इन्होंने अभी तक प्रैक्टिकल") < 0 && (wlIdx.match(/<h1[ >]/g) || []).length === 1 &&
+      wlDrops.join() === "1-20,21-50,51-80,81-160,161-190,191-225,226-275,276-320,321-390,391-470,471-510,511-630" && (wlIdx.match(/<a class="crs-lsn" data-num="\d+" href="wld-/g) || []).length === 630 &&
+      wlIdx.indexOf('<script src="/assets/wld-progress.js" defer></script>') >= 0 && wlIdx.indexOf("/assets/course-lesson.js") < 0 &&
+      (wlIdx.match(/<span class="ci-rng">पाठ \d+-\d+ <span class="ci-arrow">▼<\/span><\/span>/g) || []).length === 12 && wlIdx.indexOf('<span class="ci-arrow">▼ ') < 0, wlCert.join(" | ") + " drops=" + wlDrops.length);
+    let wlre = /^$NAHIN/;
+    try { wlre = new RegExp((cl.match(/var wld=\/(\^\\\/courses\\\/hi\\\/welding[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { wlre = /^$NAHIN/; }
+    const wlhit = allH.filter(u => wlre.test(u));
+    t("loader का वेल्डिंग-नियम सिर्फ़ इन 630 पाठ-पतों पर (कोर्स-घर पर नहीं); दूसरे कोर्सों से कोई साझा नहीं",
+      wlhit.length === 630 && wlhit.every(u => /^\/courses\/hi\/welding\/wld-\d{3}-/.test(u)) && !allH.some(u => wlre.test(u) && (dre.test(u) || ere.test(u) || lre.test(u) || pre.test(u) || twre.test(u))), wlhit.length + "");
+    t("loader और player का पता-नियम एक (वेल्डिंग; ऊपर के 3; पाठ-ID = wld-NNN)",
+      pl.indexOf("{ re: /^\\/courses\\/hi\\/welding\\/wld-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"SE021\", show: 3,   /* v1.6 */\n      lesson: function (m) { return \"wld-\" + m[1]; } }") >= 0 &&
+      String(wlre) === "/^\\/courses\\/hi\\/welding\\/wld-\\d{3}-[a-z0-9-]+\\.html$/");
+    const WLID = WL300.split("/").pop().slice(0, 7);
+    const WLL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE021" }, over || {}));
+    const WL_ORIG = (fs.readFileSync(path.join(ROOT, WL300), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    const wlState = page => page.evaluate(() => { const sec = document.querySelector("section.lsn-video"), q = document.querySelector("section.wld-quiz");
+      return { quiz: !!q, nq: q ? q.querySelectorAll(".wld-qq").length : 0, vidFirst: !!(sec && q && (sec.compareDocumentPosition(q) & 4)) }; });
+    o = await open(browser, base, WL300, { json: null }); await settle(o.page, 900); s = await state(o.page);
+    t("वेल्डिंग, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === WL_ORIG && !!WL_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
+    t("वेल्डिंग: सूची का पता /assets/vqr/SE021/" + WLID + ".json?d=आज", o.seen.json.length === 1 && new RegExp("^/assets/vqr/SE021/" + WLID + "\\.json\\?d=\\d{4}-\\d{2}-\\d{2}$").test(o.seen.json[0]), o.seen.json.join());
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, WL300, { json: WLL(WLID, FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 1200); s = await state(o.page); const wq = await wlState(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("वेल्डिंग, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "),
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), s.cards.join() + " " + labs(s));
+      t("वेल्डिंग, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच, आख़िरी वीडियो-हिस्से में; वीडियो-हिस्सा अभ्यास-प्रश्न (5) से पहले; कोई JS-त्रुटि नहीं",
+        sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next)) && sl[sl.length - 1].inSec && wq.quiz && wq.nq === 5 && wq.vidFirst && o.seen.errors.length === 0,
+        JSON.stringify(wq) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["टू-व्हीलर (SE022) की सूची", list(WLID, FIVE, { course_id: "SE022" })], ["डिजिटल मित्र (SE026) की सूची", list(WLID, FIVE)], ["दूसरे पाठ की सूची", WLL("wld-301", FIVE)], ["पुरानी सूची", WLL(WLID, FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, WL300, { json: json }); await settle(o.page); s = await state(o.page);
+      t("वेल्डिंग, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === WL_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, WLD, { json: j => WLL(j, FIVE) }, PHONE); await settle(o.page, 1200); s = await state(o.page);
+    const wlT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? { one: Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6 } : null; });
+    t("वेल्डिंग पाठ-1, फ़ोन: 3 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && !!wlT3 && wlT3.one && o.seen.errors.length === 0, s.cards.length + " " + JSON.stringify(wlT3));
+    await o.page.click(".lsn-tools3 .lsn-jump summary"); await settle(o.page, 300);
+    const wlj = await o.page.evaluate(() => { const l = document.querySelector(".lsn-tools3 .lsn-jumplist"), b = l && l.getBoundingClientRect(); return l ? { vis: b.width > 0 && b.height > 0, inside: b.left >= 0 && b.right <= innerWidth + 1, cur: (l.querySelector(".lsn-jumpcur") || {}).textContent, n: l.querySelectorAll("a").length } : null; });
+    t("वेल्डिंग फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, बाक़ी 629 पाठ", !!wlj && wlj.vis && wlj.inside && wlj.cur === "पाठ-1 (यही)" && wlj.n === 629, JSON.stringify(wlj));
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "wld-path-fon.png"), fullPage: false });
+    await o.ctx.close();
+    o = await open(browser, base, "/courses/hi/welding/", { json: null }, PHONE); await settle(o.page, 900);
+    const wlOpen = await o.page.evaluate(() => [].map.call(document.querySelectorAll("details.ci-drop"), d => d.open));
+    const wlRot = await o.page.evaluate(() => { const d = document.querySelector("details.ci-drop[open]"); if (!d) return null;
+      const r = d.querySelector(".ci-rng"), a = d.querySelector(".ci-arrow"); return { rng: getComputedStyle(r).transform, arrow: getComputedStyle(a).transform, txt: r.textContent }; });
+    t("वेल्डिंग कोर्स-घर, फ़ोन: player नहीं उतरा, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं; नए पढ़ने वाले के लिए बस हिस्सा-1 खुला; खुले हिस्से में बस ▼ घूमा, \"पाठ 1-20\" सीधा",
+      o.seen.vqrJs === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && o.seen.errors.length === 0 && wlOpen.length === 12 && wlOpen.join() === [true].concat(Array(11).fill(false)).join() &&
+      !!wlRot && wlRot.rng === "none" && wlRot.arrow !== "none" && wlRot.txt === "पाठ 1-20 ▼", o.seen.errors.join() + " " + wlOpen.join() + " " + JSON.stringify(wlRot));
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "wld-ghar-fon.png"), fullPage: false });
+    await o.ctx.close();
+
     /* ---- 14. (v2.3) छह और हुनर-कोर्स: बाईं पाठ-सूची (course-toc v1.2) + वेल्डिंग के दो होल ---- */
     const chk6 = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
     const SIX = [
@@ -926,7 +1026,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर */
+      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग */
       t(c.nm + " laptop: " + (vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
         (vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
@@ -948,6 +1048,6 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.5 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.6 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();

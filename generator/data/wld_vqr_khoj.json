@@ -1,0 +1,5676 @@
+{
+ "version": "wld-vqr-khoj v1.0 (01-Dec-2026)",
+ "note": "YouTube search words for the video robot (VQR), one row per lesson of SE021 (Welding, 630 lessons): q = main search, s = 3 supporting phrases (English, Hindi, another Hinglish). The word 'crack' is in the robot's banned list, so these phrases use 'darar' or 'defect' instead. Only for the office robot; no page is made from this file.",
+ "lessons": [
+  {
+   "n": 1,
+   "q": "welding arc eye safety hindi",
+   "s": [
+    "welding arc flash eye protection",
+    "वेल्डिंग की रोशनी से आँख की सुरक्षा",
+    "arc eye kya hai welding"
+   ]
+  },
+  {
+   "n": 2,
+   "q": "welding helmet kaise chune hindi",
+   "s": [
+    "welding helmet types and use",
+    "वेल्डिंग हेलमेट का उपयोग",
+    "welding helmet shade number"
+   ]
+  },
+  {
+   "n": 3,
+   "q": "welding safety kapde hindi",
+   "s": [
+    "welding protective clothing",
+    "वेल्डिंग में सुरक्षा के कपड़े",
+    "welding jacket apron safety"
+   ]
+  },
+  {
+   "n": 4,
+   "q": "welding gloves safety shoes hindi",
+   "s": [
+    "welding gloves and safety boots",
+    "वेल्डिंग दस्ताने और सुरक्षा जूते",
+    "welder gloves kaise chune"
+   ]
+  },
+  {
+   "n": 5,
+   "q": "welding fire safety spark hindi",
+   "s": [
+    "welding fire prevention sparks",
+    "वेल्डिंग चिंगारी से आग से बचाव",
+    "welding fire watch rules"
+   ]
+  },
+  {
+   "n": 6,
+   "q": "welding electric shock safety hindi",
+   "s": [
+    "welding electric shock prevention",
+    "वेल्डिंग में बिजली के झटके से बचाव",
+    "welding wet area shock danger"
+   ]
+  },
+  {
+   "n": 7,
+   "q": "welding fumes safety ventilation hindi",
+   "s": [
+    "welding fumes health protection",
+    "वेल्डिंग धुआँ और साँस की सुरक्षा",
+    "welding smoke mask hindi"
+   ]
+  },
+  {
+   "n": 8,
+   "q": "welding workshop housekeeping safety hindi",
+   "s": [
+    "welding work area housekeeping",
+    "वेल्डिंग वर्कशॉप की साफ़-सफ़ाई",
+    "workshop safety rules welding"
+   ]
+  },
+  {
+   "n": 9,
+   "q": "gas cylinder safety welding hindi",
+   "s": [
+    "oxygen acetylene cylinder safety",
+    "गैस सिलेंडर की सावधानी",
+    "cylinder handling safety hindi"
+   ]
+  },
+  {
+   "n": 10,
+   "q": "welding accident first aid hindi",
+   "s": [
+    "welding burn first aid",
+    "वेल्डिंग दुर्घटना में प्राथमिक उपचार",
+    "burn first aid welding workshop"
+   ]
+  },
+  {
+   "n": 11,
+   "q": "welding machine earthing hindi",
+   "s": [
+    "welding machine grounding safety",
+    "वेल्डिंग मशीन की अर्थिंग",
+    "earthing kaise kare welding"
+   ]
+  },
+  {
+   "n": 12,
+   "q": "noise ear protection workshop hindi",
+   "s": [
+    "hearing protection grinding welding",
+    "शोर से कान की सुरक्षा",
+    "ear plug kaise use kare"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "safe lifting technique hindi",
+   "s": [
+    "manual handling safe lifting",
+    "भारी सामान उठाने का सही तरीका",
+    "weight uthane ka sahi tarika"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "work fatigue safety tips hindi",
+   "s": [
+    "worker fatigue and safety",
+    "थकान और काम की सुरक्षा",
+    "thakan se accident kaise bache"
+   ]
+  },
+  {
+   "n": 15,
+   "q": "workshop lighting ventilation hindi",
+   "s": [
+    "workshop ventilation and lighting",
+    "वर्कशॉप में रोशनी और हवा",
+    "exhaust fan welding shop"
+   ]
+  },
+  {
+   "n": 16,
+   "q": "confined space welding safety hindi",
+   "s": [
+    "confined space welding hazards",
+    "तंग जगह में वेल्डिंग सुरक्षा",
+    "tank ke andar welding safety"
+   ]
+  },
+  {
+   "n": 17,
+   "q": "height par welding safety harness hindi",
+   "s": [
+    "welding at height fall protection",
+    "ऊँचाई पर वेल्डिंग की सुरक्षा",
+    "safety belt height work hindi"
+   ]
+  },
+  {
+   "n": 18,
+   "q": "welding machine daily check hindi",
+   "s": [
+    "pre use inspection welding equipment",
+    "काम से पहले वेल्डिंग मशीन की जाँच",
+    "daily checklist welding shop"
+   ]
+  },
+  {
+   "n": 19,
+   "q": "safety signs meaning hindi",
+   "s": [
+    "industrial safety signs and symbols",
+    "सुरक्षा चिह्न पहचानें",
+    "safety board signs kya batate hai"
+   ]
+  },
+  {
+   "n": 20,
+   "q": "welding safety rules revision hindi",
+   "s": [
+    "welding safety basics summary",
+    "वेल्डिंग सुरक्षा के नियम",
+    "welding safety tips beginners"
+   ]
+  },
+  {
+   "n": 21,
+   "q": "transformer vs inverter welding machine hindi",
+   "s": [
+    "transformer and inverter welding machine",
+    "ट्रांसफार्मर और इन्वर्टर वेल्डिंग मशीन",
+    "inverter welding machine kaise kaam karti"
+   ]
+  },
+  {
+   "n": 22,
+   "q": "welding machine rating plate duty cycle hindi",
+   "s": [
+    "welding machine nameplate duty cycle",
+    "वेल्डिंग मशीन की नाम पट्टी पढ़ना",
+    "duty cycle kya hota hai"
+   ]
+  },
+  {
+   "n": 23,
+   "q": "electrode holder welding hindi",
+   "s": [
+    "welding electrode holder types",
+    "इलेक्ट्रोड होल्डर",
+    "holder kaise pakde welding"
+   ]
+  },
+  {
+   "n": 24,
+   "q": "earth clamp welding hindi",
+   "s": [
+    "welding ground clamp connection",
+    "वेल्डिंग अर्थ क्लैंप",
+    "earth clamp sahi kaise lagaye"
+   ]
+  },
+  {
+   "n": 25,
+   "q": "welding cable size hindi",
+   "s": [
+    "welding cable selection",
+    "वेल्डिंग केबल का चुनाव",
+    "welding cable joint kaise kare"
+   ]
+  },
+  {
+   "n": 26,
+   "q": "welding electrode number meaning hindi",
+   "s": [
+    "welding rod classification numbers",
+    "वेल्डिंग इलेक्ट्रोड के नंबर का मतलब",
+    "6013 7018 rod meaning"
+   ]
+  },
+  {
+   "n": 27,
+   "q": "chipping hammer wire brush welding hindi",
+   "s": [
+    "chipping hammer and wire brush use",
+    "चिपिंग हथौड़ा और तार ब्रश",
+    "slag kaise hataye"
+   ]
+  },
+  {
+   "n": 28,
+   "q": "angle grinder safety hindi",
+   "s": [
+    "angle grinder safe use",
+    "एंगल ग्राइंडर की सुरक्षा",
+    "grinder disc kaise lagaye"
+   ]
+  },
+  {
+   "n": 29,
+   "q": "measuring marking tools fabrication hindi",
+   "s": [
+    "measuring and marking tools metalwork",
+    "नापने और निशान के औज़ार",
+    "try square scriber use hindi"
+   ]
+  },
+  {
+   "n": 30,
+   "q": "best welding machine kaise kharide hindi",
+   "s": [
+    "how to choose first welding machine",
+    "पहली वेल्डिंग मशीन कैसे चुनें",
+    "welding machine buying guide hindi"
+   ]
+  },
+  {
+   "n": 31,
+   "q": "auto darkening helmet hindi",
+   "s": [
+    "auto darkening welding helmet test",
+    "ऑटो डार्कनिंग हेलमेट",
+    "auto darkening helmet kaise check kare"
+   ]
+  },
+  {
+   "n": 32,
+   "q": "welding machine current setting hindi",
+   "s": [
+    "welding current adjustment",
+    "वेल्डिंग मशीन में करंट कैसे सेट करें",
+    "ampere setting welding hindi"
+   ]
+  },
+  {
+   "n": 33,
+   "q": "ac vs dc welding hindi",
+   "s": [
+    "AC and DC arc welding difference",
+    "AC और DC वेल्डिंग का अंतर",
+    "ac dc welding machine fark"
+   ]
+  },
+  {
+   "n": 34,
+   "q": "gas welding set parts hindi",
+   "s": [
+    "oxy acetylene gas welding equipment",
+    "गैस वेल्डिंग सेट की पहचान",
+    "gas welding torch regulator"
+   ]
+  },
+  {
+   "n": 35,
+   "q": "gas regulator pressure gauge hindi",
+   "s": [
+    "oxygen acetylene regulator gauge reading",
+    "रेगुलेटर और गेज पढ़ना",
+    "regulator pressure set kaise kare"
+   ]
+  },
+  {
+   "n": 36,
+   "q": "gas welding flame types hindi",
+   "s": [
+    "neutral carburizing oxidizing flame",
+    "गैस वेल्डिंग की लौ के प्रकार",
+    "neutral flame kaise banaye"
+   ]
+  },
+  {
+   "n": 37,
+   "q": "gas cutting torch hindi",
+   "s": [
+    "oxy fuel cutting torch basics",
+    "गैस कटिंग टॉर्च",
+    "gas cutting kaise kare hindi"
+   ]
+  },
+  {
+   "n": 38,
+   "q": "mig welding machine basics hindi",
+   "s": [
+    "MIG welding machine introduction",
+    "MIG वेल्डिंग मशीन",
+    "mig welding kya hai"
+   ]
+  },
+  {
+   "n": 39,
+   "q": "tig welding machine basics hindi",
+   "s": [
+    "TIG welding machine introduction",
+    "TIG वेल्डिंग मशीन",
+    "tig welding kya hai"
+   ]
+  },
+  {
+   "n": 40,
+   "q": "arc mig tig gas welding difference hindi",
+   "s": [
+    "types of welding process comparison",
+    "वेल्डिंग के प्रकार और तुलना",
+    "kaun si welding kab use kare"
+   ]
+  },
+  {
+   "n": 41,
+   "q": "welding machine maintenance hindi",
+   "s": [
+    "welding machine cleaning and maintenance",
+    "वेल्डिंग मशीन की देखभाल",
+    "machine ki safai kaise kare"
+   ]
+  },
+  {
+   "n": 42,
+   "q": "welding cable holder repair hindi",
+   "s": [
+    "repair welding cable and holder",
+    "केबल और होल्डर की मरम्मत",
+    "welding cable lug lagana"
+   ]
+  },
+  {
+   "n": 43,
+   "q": "welding machine problem repair hindi",
+   "s": [
+    "welding machine troubleshooting",
+    "वेल्डिंग मशीन की आम खराबी",
+    "welding machine not working hindi"
+   ]
+  },
+  {
+   "n": 44,
+   "q": "welding machine repair kab karaye hindi",
+   "s": [
+    "when to call welding machine technician",
+    "मशीन मरम्मत कब करवाएँ",
+    "inverter welding machine repair"
+   ]
+  },
+  {
+   "n": 45,
+   "q": "welder tool kit list hindi",
+   "s": [
+    "welder tool kit essentials",
+    "वेल्डर की औज़ार पेटी",
+    "welding tools list hindi"
+   ]
+  },
+  {
+   "n": 46,
+   "q": "welding machine bijli khapat hindi",
+   "s": [
+    "welding machine power consumption",
+    "वेल्डिंग में बिजली का खर्च",
+    "welding machine kitna load leti"
+   ]
+  },
+  {
+   "n": 47,
+   "q": "generator par welding machine hindi",
+   "s": [
+    "running welding machine on generator",
+    "जनरेटर पर वेल्डिंग",
+    "generator size for welding"
+   ]
+  },
+  {
+   "n": 48,
+   "q": "welding tools rent hindi",
+   "s": [
+    "renting welding equipment tips",
+    "किराए के वेल्डिंग औज़ार",
+    "welding machine kiraye par"
+   ]
+  },
+  {
+   "n": 49,
+   "q": "fake welding rod pehchan hindi",
+   "s": [
+    "identify fake welding electrodes",
+    "नकली और असली सामान की पहचान",
+    "original electrode kaise pehchane"
+   ]
+  },
+  {
+   "n": 50,
+   "q": "welding tools revision hindi",
+   "s": [
+    "welding equipment basics review",
+    "वेल्डिंग यंत्रों का दोहराव",
+    "welding equipment names hindi"
+   ]
+  },
+  {
+   "n": 51,
+   "q": "iron and steel basics hindi",
+   "s": [
+    "types of iron and steel",
+    "लोहा और स्टील की पहचान",
+    "loha aur steel me fark"
+   ]
+  },
+  {
+   "n": 52,
+   "q": "mild steel welding hindi",
+   "s": [
+    "mild steel properties for welding",
+    "माइल्ड स्टील",
+    "ms welding kaise kare"
+   ]
+  },
+  {
+   "n": 53,
+   "q": "sheet gauge thickness mm hindi",
+   "s": [
+    "metal gauge and thickness",
+    "लोहे की मोटाई गेज और मिलीमीटर",
+    "gauge to mm chart hindi"
+   ]
+  },
+  {
+   "n": 54,
+   "q": "rust kaise hataye hindi",
+   "s": [
+    "rust removal from steel",
+    "जंग हटाना",
+    "loha jung kyu lagta hai"
+   ]
+  },
+  {
+   "n": 55,
+   "q": "stainless steel pehchan hindi",
+   "s": [
+    "identify stainless steel grades",
+    "स्टेनलेस स्टील की पहचान",
+    "ss 304 ss 202 difference"
+   ]
+  },
+  {
+   "n": 56,
+   "q": "aluminium welding basics hindi",
+   "s": [
+    "aluminium welding challenges",
+    "एल्युमिनियम वेल्डिंग",
+    "aluminium welding kaise kare"
+   ]
+  },
+  {
+   "n": 57,
+   "q": "cast iron welding hindi",
+   "s": [
+    "cast iron welding repair",
+    "कास्ट आयरन वेल्डिंग",
+    "cast iron rod welding"
+   ]
+  },
+  {
+   "n": 58,
+   "q": "galvanized sheet welding fumes hindi",
+   "s": [
+    "welding galvanized steel safely",
+    "जस्ता चढ़ी चादर की वेल्डिंग",
+    "gi pipe welding safety"
+   ]
+  },
+  {
+   "n": 59,
+   "q": "copper brass basics hindi",
+   "s": [
+    "copper and brass metals",
+    "तांबा और पीतल",
+    "copper brass joining"
+   ]
+  },
+  {
+   "n": 60,
+   "q": "spark test metal identification hindi",
+   "s": [
+    "spark test for metal identification",
+    "चिंगारी से धातु की पहचान",
+    "spark test kaise kare"
+   ]
+  },
+  {
+   "n": 61,
+   "q": "electrode selection for metals hindi",
+   "s": [
+    "electrode selection chart metals",
+    "धातु के हिसाब से छड़ का चुनाव",
+    "kaun si rod kis metal par"
+   ]
+  },
+  {
+   "n": 62,
+   "q": "welding distortion expansion hindi",
+   "s": [
+    "heat expansion and distortion in welding",
+    "गरमी से धातु का टेढ़ा होना",
+    "welding distortion kaise roke"
+   ]
+  },
+  {
+   "n": 63,
+   "q": "metal surface cleaning before welding hindi",
+   "s": [
+    "weld joint surface preparation",
+    "वेल्डिंग से पहले सफ़ाई",
+    "grinding before welding"
+   ]
+  },
+  {
+   "n": 64,
+   "q": "v groove edge preparation hindi",
+   "s": [
+    "edge preparation bevel V groove",
+    "किनारे की तैयारी V नाली",
+    "bevel kaise banaye welding"
+   ]
+  },
+  {
+   "n": 65,
+   "q": "rusty metal welding hindi",
+   "s": [
+    "welding rusty steel",
+    "जंग लगे लोहे पर वेल्डिंग",
+    "purane lohe par welding"
+   ]
+  },
+  {
+   "n": 66,
+   "q": "painted metal welding hindi",
+   "s": [
+    "welding on painted steel",
+    "रंगे लोहे पर वेल्डिंग",
+    "paint hata kar welding"
+   ]
+  },
+  {
+   "n": 67,
+   "q": "steel buying price weight hindi",
+   "s": [
+    "buying steel sections market",
+    "बाज़ार से लोहा खरीदना",
+    "loha bhav kaise pata kare"
+   ]
+  },
+  {
+   "n": 68,
+   "q": "steel sections angle channel flat hindi",
+   "s": [
+    "structural steel shapes",
+    "लोहे के रूप पत्ती पाइप एंगल",
+    "angle channel flat bar hindi"
+   ]
+  },
+  {
+   "n": 69,
+   "q": "angle channel fabrication hindi",
+   "s": [
+    "angle iron and channel uses",
+    "एंगल और चैनल",
+    "angle frame kaise banaye"
+   ]
+  },
+  {
+   "n": 70,
+   "q": "square pipe round pipe welding hindi",
+   "s": [
+    "square and round tube welding",
+    "गोल और चौकोर पाइप",
+    "pipe welding basics hindi"
+   ]
+  },
+  {
+   "n": 71,
+   "q": "thin sheet welding tips hindi",
+   "s": [
+    "welding thin sheet metal",
+    "पतली चादर की वेल्डिंग",
+    "patli sheet welding bina chhed"
+   ]
+  },
+  {
+   "n": 72,
+   "q": "grill welding sariya hindi",
+   "s": [
+    "welding steel rods for grill",
+    "सरिया से ग्रिल",
+    "window grill design welding"
+   ]
+  },
+  {
+   "n": 73,
+   "q": "scrap metal value hindi",
+   "s": [
+    "scrap metal recycling income",
+    "कबाड़ लोहे की कीमत",
+    "scrap loha bechna"
+   ]
+  },
+  {
+   "n": 74,
+   "q": "steel weight calculation hindi",
+   "s": [
+    "steel weight calculation formula",
+    "लोहे का वज़न निकालना",
+    "weight calculation angle pipe"
+   ]
+  },
+  {
+   "n": 75,
+   "q": "steel storage workshop hindi",
+   "s": [
+    "metal storage in workshop",
+    "धातु रखने का तरीका",
+    "workshop me loha kaise rakhe"
+   ]
+  },
+  {
+   "n": 76,
+   "q": "steel corrosion monsoon protection hindi",
+   "s": [
+    "protect steel from rain corrosion",
+    "बरसात में लोहे की सुरक्षा",
+    "jung se bachav paint primer"
+   ]
+  },
+  {
+   "n": 77,
+   "q": "low quality steel pehchan hindi",
+   "s": [
+    "identify poor quality steel",
+    "घटिया लोहे की पहचान",
+    "duplicate saria kaise pehchane"
+   ]
+  },
+  {
+   "n": 78,
+   "q": "steel strength load hindi",
+   "s": [
+    "steel strength and load capacity",
+    "धातु की मज़बूती",
+    "kaun sa loha kitna load"
+   ]
+  },
+  {
+   "n": 79,
+   "q": "right metal selection fabrication hindi",
+   "s": [
+    "choosing metal for fabrication job",
+    "काम के लिए सही धातु",
+    "metal selection tips hindi"
+   ]
+  },
+  {
+   "n": 80,
+   "q": "metals for welding revision hindi",
+   "s": [
+    "welding metals basics review",
+    "धातु ज्ञान का दोहराव",
+    "metal identification welding hindi"
+   ]
+  },
+  {
+   "n": 81,
+   "q": "arc strike kaise kare welding hindi",
+   "s": [
+    "how to strike an arc",
+    "पहली बार आर्क जलाना",
+    "arc start karna sikhe"
+   ]
+  },
+  {
+   "n": 82,
+   "q": "electrode sticking problem hindi",
+   "s": [
+    "electrode sticking and arc going out beginner",
+    "छड़ चिपकना और आर्क टूटना",
+    "rod chipak jati hai kya kare"
+   ]
+  },
+  {
+   "n": 83,
+   "q": "straight bead welding practice hindi",
+   "s": [
+    "running a straight weld bead",
+    "सीधी लाइन का टाँका",
+    "welding line kaise banaye"
+   ]
+  },
+  {
+   "n": 84,
+   "q": "travel speed welding hindi",
+   "s": [
+    "welding travel speed control",
+    "वेल्डिंग की गति",
+    "welding speed sahi kaise rakhe"
+   ]
+  },
+  {
+   "n": 85,
+   "q": "electrode angle welding hindi",
+   "s": [
+    "electrode angle work angle travel angle",
+    "छड़ का झुकाव",
+    "rod angle kitna rakhe"
+   ]
+  },
+  {
+   "n": 86,
+   "q": "correct welding amperage hindi",
+   "s": [
+    "setting correct amperage stick welding",
+    "सही करंट कितना रखें",
+    "3.15 rod kitna ampere"
+   ]
+  },
+  {
+   "n": 87,
+   "q": "welding sound check hindi",
+   "s": [
+    "welding arc sound",
+    "टाँके की आवाज़ से जाँच",
+    "welding ki awaz sahi kaisi"
+   ]
+  },
+  {
+   "n": 88,
+   "q": "butt joint welding hindi",
+   "s": [
+    "butt joint stick welding",
+    "बट जोड़",
+    "butt weld kaise kare"
+   ]
+  },
+  {
+   "n": 89,
+   "q": "lap joint welding hindi",
+   "s": [
+    "lap joint welding technique",
+    "लैप जोड़",
+    "lap joint kaise banaye"
+   ]
+  },
+  {
+   "n": 90,
+   "q": "t joint welding hindi",
+   "s": [
+    "T joint fillet weld",
+    "टी जोड़",
+    "t joint welding tips"
+   ]
+  },
+  {
+   "n": 91,
+   "q": "corner joint welding hindi",
+   "s": [
+    "corner joint welding",
+    "कोने का जोड़",
+    "corner weld kaise kare"
+   ]
+  },
+  {
+   "n": 92,
+   "q": "edge joint welding hindi",
+   "s": [
+    "edge joint welding",
+    "किनारे का जोड़",
+    "edge joint kya hota hai"
+   ]
+  },
+  {
+   "n": 93,
+   "q": "tack welding hindi",
+   "s": [
+    "tack welding technique",
+    "टैक वेल्डिंग",
+    "tack kaise lagaye"
+   ]
+  },
+  {
+   "n": 94,
+   "q": "full weld after tack hindi",
+   "s": [
+    "completing a weld after tacking",
+    "टैक से पूरी लाइन भरना",
+    "welding line complete kaise kare"
+   ]
+  },
+  {
+   "n": 95,
+   "q": "flat position welding hindi",
+   "s": [
+    "flat position 1G welding",
+    "समतल स्थिति में वेल्डिंग",
+    "flat welding practice"
+   ]
+  },
+  {
+   "n": 96,
+   "q": "horizontal welding hindi",
+   "s": [
+    "horizontal position welding technique",
+    "आड़ी स्थिति में वेल्डिंग",
+    "horizontal weld tips"
+   ]
+  },
+  {
+   "n": 97,
+   "q": "vertical down welding hindi",
+   "s": [
+    "vertical down welding technique",
+    "खड़ी स्थिति ऊपर से नीचे",
+    "vertical down kaise kare"
+   ]
+  },
+  {
+   "n": 98,
+   "q": "vertical up welding hindi",
+   "s": [
+    "vertical up stick welding",
+    "खड़ी स्थिति नीचे से ऊपर",
+    "vertical up welding tips"
+   ]
+  },
+  {
+   "n": 99,
+   "q": "overhead welding hindi",
+   "s": [
+    "overhead position welding",
+    "सिर के ऊपर वेल्डिंग",
+    "overhead weld kaise kare"
+   ]
+  },
+  {
+   "n": 100,
+   "q": "thin sheet arc welding without burn through hindi",
+   "s": [
+    "stick welding thin sheet",
+    "पतली चादर पर टाँका",
+    "sheet me chhed se kaise bache"
+   ]
+  },
+  {
+   "n": 101,
+   "q": "thick plate welding multi pass hindi",
+   "s": [
+    "welding thick plate",
+    "मोटे लोहे का टाँका",
+    "moti plate welding"
+   ]
+  },
+  {
+   "n": 102,
+   "q": "multi pass welding hindi",
+   "s": [
+    "multipass weld layers",
+    "परत पर परत वेल्डिंग",
+    "multipass welding technique"
+   ]
+  },
+  {
+   "n": 103,
+   "q": "root pass welding hindi",
+   "s": [
+    "root pass technique",
+    "रूट पास",
+    "root run kaise kare"
+   ]
+  },
+  {
+   "n": 104,
+   "q": "fill pass cap pass hindi",
+   "s": [
+    "fill and cap pass welding",
+    "फ़िल पास और कैप पास",
+    "capping welding kaise kare"
+   ]
+  },
+  {
+   "n": 105,
+   "q": "weaving technique welding hindi",
+   "s": [
+    "welding weave patterns",
+    "झूलती चाल वेल्डिंग",
+    "weaving kaise kare"
+   ]
+  },
+  {
+   "n": 106,
+   "q": "stringer vs weave bead hindi",
+   "s": [
+    "stringer bead and weave bead",
+    "स्ट्रिंगर और वीव",
+    "stringer bead kya hai"
+   ]
+  },
+  {
+   "n": 107,
+   "q": "arc length welding hindi",
+   "s": [
+    "arc length control stick welding",
+    "आर्क की लंबाई",
+    "short arc long arc welding"
+   ]
+  },
+  {
+   "n": 108,
+   "q": "6013 electrode welding hindi",
+   "s": [
+    "6013 rod welding tips",
+    "6013 इलेक्ट्रोड",
+    "6013 rod kaise chalaye"
+   ]
+  },
+  {
+   "n": 109,
+   "q": "7018 electrode welding hindi",
+   "s": [
+    "7018 rod welding technique",
+    "7018 इलेक्ट्रोड",
+    "7018 rod tips hindi"
+   ]
+  },
+  {
+   "n": 110,
+   "q": "6010 6011 electrode welding",
+   "s": [
+    "6010 6011 rod penetration",
+    "6010 और 6011 इलेक्ट्रोड",
+    "6011 rod kaise chalaye"
+   ]
+  },
+  {
+   "n": 111,
+   "q": "7024 electrode welding",
+   "s": [
+    "7024 rod flat fillet",
+    "7024 इलेक्ट्रोड",
+    "7024 rod kya hai"
+   ]
+  },
+  {
+   "n": 112,
+   "q": "welding rod selection chart hindi",
+   "s": [
+    "electrode selection guide",
+    "काम के हिसाब से छड़ चुनना",
+    "kaun si rod kab use kare"
+   ]
+  },
+  {
+   "n": 113,
+   "q": "welding polarity dcen dcep hindi",
+   "s": [
+    "DCEN DCEP polarity stick welding",
+    "पोलैरिटी का असर",
+    "polarity kaise badle"
+   ]
+  },
+  {
+   "n": 114,
+   "q": "welding current too high low signs hindi",
+   "s": [
+    "signs of wrong amperage weld bead",
+    "करंट ज़्यादा या कम के लक्षण",
+    "welding current problem hindi"
+   ]
+  },
+  {
+   "n": 115,
+   "q": "1f fillet welding hindi",
+   "s": [
+    "1F flat fillet weld",
+    "1F फ़िलेट",
+    "1f welding position"
+   ]
+  },
+  {
+   "n": 116,
+   "q": "2f fillet welding hindi",
+   "s": [
+    "2F horizontal fillet weld",
+    "2F फ़िलेट",
+    "2f welding kaise kare"
+   ]
+  },
+  {
+   "n": 117,
+   "q": "3f fillet welding hindi",
+   "s": [
+    "3F vertical fillet weld",
+    "3F फ़िलेट",
+    "3f vertical up fillet"
+   ]
+  },
+  {
+   "n": 118,
+   "q": "4f fillet welding hindi",
+   "s": [
+    "4F overhead fillet weld",
+    "4F फ़िलेट",
+    "4f overhead fillet tips"
+   ]
+  },
+  {
+   "n": 119,
+   "q": "1g groove welding hindi",
+   "s": [
+    "1G flat groove weld plate",
+    "1G ग्रूव वेल्डिंग",
+    "1g plate welding"
+   ]
+  },
+  {
+   "n": 120,
+   "q": "2g groove welding hindi",
+   "s": [
+    "2G horizontal groove weld",
+    "2G ग्रूव",
+    "2g plate welding kaise kare"
+   ]
+  },
+  {
+   "n": 121,
+   "q": "3g uphill welding hindi",
+   "s": [
+    "3G vertical up groove weld",
+    "3G ग्रूव ऊपर की ओर",
+    "3g plate welding test"
+   ]
+  },
+  {
+   "n": 122,
+   "q": "3g downhill welding thin plate",
+   "s": [
+    "3G vertical down groove",
+    "3G नीचे की ओर",
+    "vertical down sheet welding"
+   ]
+  },
+  {
+   "n": 123,
+   "q": "4g overhead groove welding hindi",
+   "s": [
+    "4G overhead groove weld",
+    "4G ग्रूव",
+    "4g plate welding tips"
+   ]
+  },
+  {
+   "n": 124,
+   "q": "fillet weld size leg throat hindi",
+   "s": [
+    "fillet weld leg and throat size",
+    "फ़िलेट की नाप",
+    "fillet gauge use kaise kare"
+   ]
+  },
+  {
+   "n": 125,
+   "q": "weld penetration reinforcement hindi",
+   "s": [
+    "groove weld penetration and reinforcement",
+    "पैठ और रिइनफ़ोर्समेंट",
+    "penetration kaise check kare"
+   ]
+  },
+  {
+   "n": 126,
+   "q": "open root butt joint welding hindi",
+   "s": [
+    "open root welding technique",
+    "खुली जड़ बट जोड़",
+    "root gap kitna rakhe"
+   ]
+  },
+  {
+   "n": 127,
+   "q": "backing strip welding hindi",
+   "s": [
+    "welding with backing bar",
+    "बैकिंग पट्टी के साथ जोड़",
+    "backing plate welding"
+   ]
+  },
+  {
+   "n": 128,
+   "q": "pipe welding 1g rolled hindi",
+   "s": [
+    "1G rolled pipe welding",
+    "पाइप वेल्डिंग 1G",
+    "pipe ghuma kar welding"
+   ]
+  },
+  {
+   "n": 129,
+   "q": "2g pipe welding hindi",
+   "s": [
+    "2G pipe welding horizontal",
+    "पाइप 2G",
+    "2g pipe welding tips"
+   ]
+  },
+  {
+   "n": 130,
+   "q": "square pipe welding hindi",
+   "s": [
+    "square tube joint welding",
+    "चौकोर पाइप का जोड़",
+    "square pipe frame welding"
+   ]
+  },
+  {
+   "n": 131,
+   "q": "rebar welding grill hindi",
+   "s": [
+    "welding steel rebar",
+    "सरिया जोड़ना",
+    "sariya welding kaise kare"
+   ]
+  },
+  {
+   "n": 132,
+   "q": "rebar lap cross joint welding",
+   "s": [
+    "rebar lap and cross welding",
+    "सरिया लैप और क्रॉस जोड़",
+    "sariya cross welding"
+   ]
+  },
+  {
+   "n": 133,
+   "q": "angle 90 degree joint welding hindi",
+   "s": [
+    "angle iron 90 degree frame",
+    "एंगल का 90 डिग्री जोड़",
+    "angle frame corner welding"
+   ]
+  },
+  {
+   "n": 134,
+   "q": "45 degree miter joint angle hindi",
+   "s": [
+    "miter joint angle frame",
+    "45 डिग्री मीटर जोड़",
+    "angle 45 cut kaise kare"
+   ]
+  },
+  {
+   "n": 135,
+   "q": "frame square diagonal check hindi",
+   "s": [
+    "diagonal measurement square frame",
+    "विकर्ण से फ्रेम जाँच",
+    "frame square kaise kare"
+   ]
+  },
+  {
+   "n": 136,
+   "q": "stitch welding intermittent hindi",
+   "s": [
+    "intermittent stitch welding distortion",
+    "रुक रुककर टाँका",
+    "stitch welding kya hai"
+   ]
+  },
+  {
+   "n": 137,
+   "q": "weld cooling quench mistake hindi",
+   "s": [
+    "weld cooling rate effects",
+    "जोड़ का ठंडा होना",
+    "weld par pani dalna galat"
+   ]
+  },
+  {
+   "n": 138,
+   "q": "thin sheet stick welding small rod hindi",
+   "s": [
+    "stick welding sheet metal tips",
+    "पतली चादर पर SMAW",
+    "2.5 rod sheet welding"
+   ]
+  },
+  {
+   "n": 139,
+   "q": "thick plate bevel multipass hindi",
+   "s": [
+    "thick plate bevel welding",
+    "मोटी प्लेट पर SMAW",
+    "moti plate bevel welding"
+   ]
+  },
+  {
+   "n": 140,
+   "q": "weld over old weld hindi",
+   "s": [
+    "welding over existing weld",
+    "पुराने जोड़ पर नया जोड़",
+    "purani welding par welding"
+   ]
+  },
+  {
+   "n": 141,
+   "q": "repair welding broken part hindi",
+   "s": [
+    "repair welding techniques",
+    "टूटे को जोड़ना",
+    "toota part welding se jode"
+   ]
+  },
+  {
+   "n": 142,
+   "q": "hardfacing welding hindi",
+   "s": [
+    "hardfacing worn parts",
+    "हार्डफेसिंग",
+    "hardfacing rod kya hai"
+   ]
+  },
+  {
+   "n": 143,
+   "q": "neat weld bead appearance hindi",
+   "s": [
+    "good weld bead appearance",
+    "सुंदर टाँका",
+    "welding ripple kaise banaye"
+   ]
+  },
+  {
+   "n": 144,
+   "q": "weld size how much enough hindi",
+   "s": [
+    "correct weld size",
+    "टाँके की मोटाई",
+    "weld kitna mota ho"
+   ]
+  },
+  {
+   "n": 145,
+   "q": "slag removal between passes hindi",
+   "s": [
+    "interpass slag cleaning",
+    "परतों के बीच सफ़ाई",
+    "slag clean kaise kare"
+   ]
+  },
+  {
+   "n": 146,
+   "q": "visual inspection of welds hindi",
+   "s": [
+    "weld visual inspection",
+    "आँख से जोड़ की जाँच",
+    "weld check kaise kare"
+   ]
+  },
+  {
+   "n": 147,
+   "q": "3g plate test coupon hindi",
+   "s": [
+    "3G welding test coupon",
+    "टेस्ट कूपन बनाना",
+    "welder test plate"
+   ]
+  },
+  {
+   "n": 148,
+   "q": "weld bend test hindi",
+   "s": [
+    "weld bend test basics",
+    "बेंड टेस्ट",
+    "bend test kaise hota hai"
+   ]
+  },
+  {
+   "n": 149,
+   "q": "welding stool project hindi",
+   "s": [
+    "make a metal stool welding",
+    "लोहे का स्टूल बनाना",
+    "stool banane ka tarika"
+   ]
+  },
+  {
+   "n": 150,
+   "q": "window grill making welding hindi",
+   "s": [
+    "window grill fabrication",
+    "खिड़की की ग्रिल बनाना",
+    "grill kaise banaye"
+   ]
+  },
+  {
+   "n": 151,
+   "q": "gate frame fabrication hindi",
+   "s": [
+    "steel gate frame making",
+    "गेट का चौखटा",
+    "gate banane ka tarika"
+   ]
+  },
+  {
+   "n": 152,
+   "q": "steel ladder fabrication hindi",
+   "s": [
+    "making steel ladder",
+    "लोहे की सीढ़ी बनाना",
+    "sidhi kaise banaye welding"
+   ]
+  },
+  {
+   "n": 153,
+   "q": "water tank stand fabrication hindi",
+   "s": [
+    "water tank stand making",
+    "टंकी का स्टैंड बनाना",
+    "tank stand design welding"
+   ]
+  },
+  {
+   "n": 154,
+   "q": "hinge welding gate door hindi",
+   "s": [
+    "welding hinges on gate",
+    "कब्ज़ा लगाना",
+    "gate hinge kaise lagaye"
+   ]
+  },
+  {
+   "n": 155,
+   "q": "railing fabrication welding hindi",
+   "s": [
+    "steel railing fabrication",
+    "रेलिंग बनाना",
+    "railing design welding"
+   ]
+  },
+  {
+   "n": 156,
+   "q": "handcart repair welding hindi",
+   "s": [
+    "repair cart welding",
+    "ठेला मरम्मत",
+    "thela repair welding"
+   ]
+  },
+  {
+   "n": 157,
+   "q": "agriculture tools repair welding hindi",
+   "s": [
+    "welding farm tools repair",
+    "खेती के औज़ार की मरम्मत",
+    "hal repair welding"
+   ]
+  },
+  {
+   "n": 158,
+   "q": "common stick welding defects hindi",
+   "s": [
+    "stick welding defects porosity undercut",
+    "SMAW के आम दोष",
+    "welding defects kaise pehchane"
+   ]
+  },
+  {
+   "n": 159,
+   "q": "stick welding skills checklist hindi",
+   "s": [
+    "SMAW skills welder must know",
+    "SMAW कौशल",
+    "welder ko kya aana chahiye"
+   ]
+  },
+  {
+   "n": 160,
+   "q": "stick welding revision hindi",
+   "s": [
+    "SMAW stick welding basics review",
+    "SMAW का दोहराव",
+    "arc welding sikhe hindi"
+   ]
+  },
+  {
+   "n": 161,
+   "q": "welding process names smaw gmaw gtaw hindi",
+   "s": [
+    "welding process abbreviations SMAW GMAW FCAW GTAW",
+    "वेल्डिंग प्रक्रियाओं के नाम",
+    "welding types full form hindi"
+   ]
+  },
+  {
+   "n": 162,
+   "q": "iso welding process number 111 135 141",
+   "s": [
+    "ISO 4063 welding process numbers",
+    "वेल्डिंग प्रक्रिया संख्या",
+    "process number 111 135 kya hai"
+   ]
+  },
+  {
+   "n": 163,
+   "q": "welding positions 1g 2g 3g 4g 1f 2f hindi",
+   "s": [
+    "plate welding positions 1G to 4G",
+    "वेल्डिंग की स्थिति कोड",
+    "welding position code samjhe"
+   ]
+  },
+  {
+   "n": 164,
+   "q": "pipe welding positions 5g 6g hindi",
+   "s": [
+    "pipe welding positions 5G 6G 6GR",
+    "पाइप वेल्डिंग स्थिति",
+    "6g pipe welding kya hai"
+   ]
+  },
+  {
+   "n": 165,
+   "q": "iso welding positions pa pb pc pd pe",
+   "s": [
+    "ISO 6947 welding positions",
+    "यूरोप के स्थिति कोड",
+    "pa pb pc position meaning"
+   ]
+  },
+  {
+   "n": 166,
+   "q": "engineering drawing three views hindi",
+   "s": [
+    "orthographic views drawing reading",
+    "नक़्शा पढ़ना तीन दृश्य",
+    "front view top view side view"
+   ]
+  },
+  {
+   "n": 167,
+   "q": "drawing dimension tolerance scale hindi",
+   "s": [
+    "reading dimensions tolerance scale",
+    "नाप और सहनसीमा",
+    "tolerance kya hota hai drawing"
+   ]
+  },
+  {
+   "n": 168,
+   "q": "bill of materials cut list fabrication hindi",
+   "s": [
+    "fabrication drawing bill of materials",
+    "सामग्री सूची और कट सूची",
+    "bom kya hota hai"
+   ]
+  },
+  {
+   "n": 169,
+   "q": "welding symbol arrow side other side hindi",
+   "s": [
+    "welding symbol arrow and reference line",
+    "वेल्डिंग चिह्न पढ़ना",
+    "welding symbol samjhe hindi"
+   ]
+  },
+  {
+   "n": 170,
+   "q": "fillet weld symbol size hindi",
+   "s": [
+    "fillet weld symbol reading",
+    "फ़िलेट वेल्ड चिह्न",
+    "fillet symbol size meaning"
+   ]
+  },
+  {
+   "n": 171,
+   "q": "groove weld symbols v bevel u j hindi",
+   "s": [
+    "groove weld symbols",
+    "ग्रूव वेल्ड चिह्न",
+    "v groove symbol drawing"
+   ]
+  },
+  {
+   "n": 172,
+   "q": "intermittent staggered weld symbol",
+   "s": [
+    "intermittent and staggered weld symbol pitch",
+    "इंटरमिटेंट वेल्ड चिह्न",
+    "weld length pitch symbol"
+   ]
+  },
+  {
+   "n": 173,
+   "q": "weld all around field weld symbol",
+   "s": [
+    "weld all around field weld contour symbol",
+    "चारों ओर वेल्ड चिह्न",
+    "field weld symbol meaning"
+   ]
+  },
+  {
+   "n": 174,
+   "q": "welding symbol tail note wps",
+   "s": [
+    "welding symbol tail reference",
+    "वेल्डिंग चिह्न की पूँछ",
+    "tail me kya likha hota hai"
+   ]
+  },
+  {
+   "n": 175,
+   "q": "welding symbols practice hindi",
+   "s": [
+    "welding symbols practice exercises",
+    "वेल्डिंग चिह्न अभ्यास",
+    "weld symbol examples"
+   ]
+  },
+  {
+   "n": 176,
+   "q": "customer requirement to fabrication drawing hindi",
+   "s": [
+    "making a simple fabrication sketch",
+    "अपना नक़्शा बनाना",
+    "drawing kaise banaye fabrication"
+   ]
+  },
+  {
+   "n": 177,
+   "q": "mobile app drawing fabrication hindi",
+   "s": [
+    "free mobile drawing app for fabrication",
+    "मोबाइल पर नक़्शा बनाना",
+    "mobile se drawing kaise banaye"
+   ]
+  },
+  {
+   "n": 178,
+   "q": "inch mm conversion measurement hindi",
+   "s": [
+    "inch to mm measurement basics",
+    "इंच और मिलीमीटर",
+    "inch se mm kaise badle"
+   ]
+  },
+  {
+   "n": 179,
+   "q": "vernier caliper micrometer use hindi",
+   "s": [
+    "vernier caliper and fillet gauge",
+    "वर्नियर कैलिपर का उपयोग",
+    "vernier reading kaise le"
+   ]
+  },
+  {
+   "n": 180,
+   "q": "try square spirit level plumb hindi",
+   "s": [
+    "using square level and plumb",
+    "स्क्वायर लेवल और प्लम्ब",
+    "spirit level kaise use kare"
+   ]
+  },
+  {
+   "n": 181,
+   "q": "steel quantity estimate fabrication hindi",
+   "s": [
+    "estimating steel material for job",
+    "कितना लोहा लगेगा",
+    "material estimate kaise kare"
+   ]
+  },
+  {
+   "n": 182,
+   "q": "cut list optimization less scrap hindi",
+   "s": [
+    "cutting list to reduce waste",
+    "कट सूची बनाना",
+    "kam scrap me cutting"
+   ]
+  },
+  {
+   "n": 183,
+   "q": "fit up process welding hindi",
+   "s": [
+    "fit-up before welding steps",
+    "फ़िट-अप के कदम",
+    "fitup kaise kare"
+   ]
+  },
+  {
+   "n": 184,
+   "q": "marking scriber centre punch hindi",
+   "s": [
+    "marking out with scriber and punch",
+    "निशान लगाना",
+    "centre punch use kaise kare"
+   ]
+  },
+  {
+   "n": 185,
+   "q": "root gap root face welding hindi",
+   "s": [
+    "root gap and root face",
+    "रूट गैप और रूट फेस",
+    "root face kitna rakhe"
+   ]
+  },
+  {
+   "n": 186,
+   "q": "welding clamps jigs magnets hindi",
+   "s": [
+    "welding clamps and magnetic holders",
+    "क्लैंप जिग और मैग्नेट",
+    "welding magnet kaise use kare"
+   ]
+  },
+  {
+   "n": 187,
+   "q": "tack weld placement sequence hindi",
+   "s": [
+    "tack weld size and spacing",
+    "टैक वेल्ड का नक़्शा",
+    "tack kitni duri par lagaye"
+   ]
+  },
+  {
+   "n": 188,
+   "q": "alignment check before welding hindi",
+   "s": [
+    "checking alignment after tacking",
+    "संरेखण की जाँच",
+    "alignment kaise check kare"
+   ]
+  },
+  {
+   "n": 189,
+   "q": "fit up defects misalignment hindi",
+   "s": [
+    "fit-up problems misalignment gap",
+    "फ़िट-अप के दोष",
+    "misalignment se kaise bache"
+   ]
+  },
+  {
+   "n": 190,
+   "q": "welding drawing symbols revision hindi",
+   "s": [
+    "welding symbols and fit-up review",
+    "वेल्डिंग भाषा का दोहराव",
+    "welding drawing basics hindi"
+   ]
+  },
+  {
+   "n": 191,
+   "q": "oxy acetylene set up hindi",
+   "s": [
+    "setting up oxy acetylene equipment",
+    "गैस वेल्डिंग सेट लगाना",
+    "gas welding setup kaise kare"
+   ]
+  },
+  {
+   "n": 192,
+   "q": "gas leak test soap water hindi",
+   "s": [
+    "leak testing gas welding hoses",
+    "रिसाव की जाँच",
+    "gas leakage check kaise kare"
+   ]
+  },
+  {
+   "n": 193,
+   "q": "flashback backfire gas welding hindi",
+   "s": [
+    "flashback arrestor and backfire",
+    "फ्लैशबैक और बैकफ़ायर",
+    "flashback arrestor kya hai"
+   ]
+  },
+  {
+   "n": 194,
+   "q": "gas torch lighting shutting sequence hindi",
+   "s": [
+    "lighting and shutting off oxy acetylene torch",
+    "लौ जलाना और बुझाना",
+    "torch jalane ka sahi tarika"
+   ]
+  },
+  {
+   "n": 195,
+   "q": "neutral flame adjust gas welding hindi",
+   "s": [
+    "adjusting a neutral flame",
+    "बराबर लौ सेट करना",
+    "neutral flame pehchane"
+   ]
+  },
+  {
+   "n": 196,
+   "q": "gas welding nozzle tip size hindi",
+   "s": [
+    "gas welding tip size selection",
+    "नोज़ल का चुनाव",
+    "tip size kaise chune"
+   ]
+  },
+  {
+   "n": 197,
+   "q": "gas welding puddle without filler hindi",
+   "s": [
+    "running a puddle oxy acetylene",
+    "बिना फ़िलर गैस वेल्डिंग",
+    "gas welding practice beginner"
+   ]
+  },
+  {
+   "n": 198,
+   "q": "gas welding filler rod thin sheet hindi",
+   "s": [
+    "gas welding with filler rod",
+    "फ़िलर रॉड से गैस वेल्डिंग",
+    "patli sheet gas welding"
+   ]
+  },
+  {
+   "n": 199,
+   "q": "forehand backhand gas welding hindi",
+   "s": [
+    "forehand and backhand technique",
+    "फ़ॉरहैंड और बैकहैंड",
+    "gas welding technique hindi"
+   ]
+  },
+  {
+   "n": 200,
+   "q": "gas welding butt lap corner joint",
+   "s": [
+    "oxy acetylene joint types",
+    "गैस से बट लैप जोड़",
+    "gas welding joints"
+   ]
+  },
+  {
+   "n": 201,
+   "q": "gas welding thin pipe hindi",
+   "s": [
+    "gas welding small pipe",
+    "गैस से पाइप जोड़ना",
+    "pipe gas welding kaise kare"
+   ]
+  },
+  {
+   "n": 202,
+   "q": "brazing with brass flux hindi",
+   "s": [
+    "brazing basics flux",
+    "पीतल से ब्रेज़िंग",
+    "brazing kya hai"
+   ]
+  },
+  {
+   "n": 203,
+   "q": "copper pipe brazing ac fridge hindi",
+   "s": [
+    "copper pipe brazing AC refrigeration",
+    "तांबे के पाइप की ब्रेज़िंग",
+    "ac pipe brazing kaise kare"
+   ]
+  },
+  {
+   "n": 204,
+   "q": "silver brazing hindi",
+   "s": [
+    "silver brazing basics",
+    "सिल्वर ब्रेज़िंग",
+    "silver brazing rod"
+   ]
+  },
+  {
+   "n": 205,
+   "q": "soldering vs brazing vs welding hindi",
+   "s": [
+    "soldering brazing welding difference",
+    "सोल्डरिंग ब्रेज़िंग वेल्डिंग का अंतर",
+    "soldering brazing me fark"
+   ]
+  },
+  {
+   "n": 206,
+   "q": "oxy fuel cutting science hindi",
+   "s": [
+    "how oxy fuel cutting works",
+    "गैस कटाई का विज्ञान",
+    "gas cutting kaise hoti hai"
+   ]
+  },
+  {
+   "n": 207,
+   "q": "cutting torch preheat oxygen jet hindi",
+   "s": [
+    "setting cutting torch preheat flame",
+    "कटाई टॉर्च सेट करना",
+    "cutting torch setting"
+   ]
+  },
+  {
+   "n": 208,
+   "q": "gas cutting straight line practice hindi",
+   "s": [
+    "straight line gas cutting practice",
+    "सीधी कटाई",
+    "gas cutting practice beginner"
+   ]
+  },
+  {
+   "n": 209,
+   "q": "gas cutting circle curve hindi",
+   "s": [
+    "circle cutting with gas torch",
+    "गोल कटाई",
+    "circle cutting gas torch"
+   ]
+  },
+  {
+   "n": 210,
+   "q": "bevel cutting gas torch hindi",
+   "s": [
+    "bevel cutting for weld prep",
+    "बेवल कटाई",
+    "bevel cutting kaise kare"
+   ]
+  },
+  {
+   "n": 211,
+   "q": "thick plate gas cutting hindi",
+   "s": [
+    "cutting thick steel plate oxy fuel",
+    "मोटी प्लेट की कटाई",
+    "moti plate gas cutting"
+   ]
+  },
+  {
+   "n": 212,
+   "q": "gas cutting piercing hole hindi",
+   "s": [
+    "piercing with cutting torch",
+    "गैस से छेद करना",
+    "gas se hole kaise kare"
+   ]
+  },
+  {
+   "n": 213,
+   "q": "gas cutting defects hindi",
+   "s": [
+    "oxy fuel cutting quality problems",
+    "गैस कटाई के दोष",
+    "cutting rough edge kyu"
+   ]
+  },
+  {
+   "n": 214,
+   "q": "track cutting machine gas hindi",
+   "s": [
+    "magnetic track gas cutting machine",
+    "ट्रैक कटिंग मशीन",
+    "gas cutting machine kaise chalaye"
+   ]
+  },
+  {
+   "n": 215,
+   "q": "gas cutting parts from cut list hindi",
+   "s": [
+    "accurate gas cutting of parts",
+    "गैस कटाई की महारत",
+    "gas cutting expert tips"
+   ]
+  },
+  {
+   "n": 216,
+   "q": "plasma cutting basics hindi",
+   "s": [
+    "how plasma cutting works",
+    "प्लाज़्मा कटिंग",
+    "plasma cutting kya hai"
+   ]
+  },
+  {
+   "n": 217,
+   "q": "plasma cutting stainless aluminium",
+   "s": [
+    "plasma cutting stainless and aluminium",
+    "प्लाज़्मा से स्टेनलेस काटना",
+    "plasma cutting ss sheet"
+   ]
+  },
+  {
+   "n": 218,
+   "q": "plasma cutter safety maintenance",
+   "s": [
+    "plasma cutter consumables maintenance",
+    "प्लाज़्मा कटिंग सुरक्षा",
+    "plasma torch nozzle electrode"
+   ]
+  },
+  {
+   "n": 219,
+   "q": "cnc plasma cutting machine hindi",
+   "s": [
+    "CNC plasma cutting basics",
+    "CNC प्लाज़्मा कटिंग",
+    "cnc cutting machine kaise kaam kare"
+   ]
+  },
+  {
+   "n": 220,
+   "q": "grinder vs gas vs plasma cutting hindi",
+   "s": [
+    "choosing a metal cutting method",
+    "कौन सी कटाई कब",
+    "cutting methods comparison"
+   ]
+  },
+  {
+   "n": 221,
+   "q": "gas welding equipment maintenance",
+   "s": [
+    "oxy acetylene equipment care",
+    "गैस सेट की देखभाल",
+    "regulator hose maintenance"
+   ]
+  },
+  {
+   "n": 222,
+   "q": "gas cylinder change transport safety hindi",
+   "s": [
+    "changing and moving gas cylinders",
+    "सिलेंडर बदलना और ढुलाई",
+    "cylinder kaise badle"
+   ]
+  },
+  {
+   "n": 223,
+   "q": "oxygen acetylene gas consumption cost",
+   "s": [
+    "gas consumption cost welding",
+    "गैस की खपत और खर्च",
+    "gas kharcha kaise nikale"
+   ]
+  },
+  {
+   "n": 224,
+   "q": "gas welding cutting skills checklist",
+   "s": [
+    "oxy fuel skills welder",
+    "गैस कार्य कौशल",
+    "gas welding kya kya aana chahiye"
+   ]
+  },
+  {
+   "n": 225,
+   "q": "gas welding cutting revision hindi",
+   "s": [
+    "gas welding and cutting basics review",
+    "गैस कार्य का दोहराव",
+    "gas welding sikhe hindi"
+   ]
+  },
+  {
+   "n": 226,
+   "q": "mig welding machine parts hindi",
+   "s": [
+    "MIG welder parts wire feeder gun",
+    "MIG मशीन के हिस्से",
+    "mig torch parts name"
+   ]
+  },
+  {
+   "n": 227,
+   "q": "mig vs mag welding hindi",
+   "s": [
+    "MIG and MAG difference shielding gas",
+    "MIG और MAG का अंतर",
+    "mag welding kya hai"
+   ]
+  },
+  {
+   "n": 228,
+   "q": "co2 welding gas hindi",
+   "s": [
+    "CO2 shielding gas MIG",
+    "CO2 वेल्डिंग गैस",
+    "co2 welding kaise kare"
+   ]
+  },
+  {
+   "n": 229,
+   "q": "argon co2 mix gas mig hindi",
+   "s": [
+    "argon CO2 mixed shielding gas",
+    "आर्गन और मिश्रण गैस",
+    "mix gas welding fayde"
+   ]
+  },
+  {
+   "n": 230,
+   "q": "mig nozzle contact tip gas flow hindi",
+   "s": [
+    "MIG contact tip nozzle gas flow rate",
+    "नोज़ल और कॉन्टैक्ट टिप",
+    "gas flow kitna rakhe mig"
+   ]
+  },
+  {
+   "n": 231,
+   "q": "mig wire er70s-6 size hindi",
+   "s": [
+    "MIG wire types sizes ER70S-6",
+    "MIG तार की पहचान",
+    "0.8 1.0 1.2 wire kab use kare"
+   ]
+  },
+  {
+   "n": 232,
+   "q": "mig wire feeder roller tension hindi",
+   "s": [
+    "setting wire feed roller tension liner",
+    "वायर फ़ीडर सेट करना",
+    "wire feed problem mig"
+   ]
+  },
+  {
+   "n": 233,
+   "q": "mig voltage wire speed setting hindi",
+   "s": [
+    "MIG voltage and wire feed speed",
+    "वोल्टेज और वायर स्पीड",
+    "mig setting kaise kare"
+   ]
+  },
+  {
+   "n": 234,
+   "q": "short circuit transfer mig hindi",
+   "s": [
+    "short circuit metal transfer",
+    "शॉर्ट सर्किट ट्रांसफर",
+    "mig transfer mode hindi"
+   ]
+  },
+  {
+   "n": 235,
+   "q": "globular spray transfer mig",
+   "s": [
+    "globular and spray transfer MIG",
+    "ग्लोब्युलर और स्प्रे ट्रांसफर",
+    "spray transfer kya hai"
+   ]
+  },
+  {
+   "n": 236,
+   "q": "pulse mig welding hindi",
+   "s": [
+    "pulsed MIG welding",
+    "पल्स MIG",
+    "pulse mig fayde"
+   ]
+  },
+  {
+   "n": 237,
+   "q": "mig welding push vs pull hindi",
+   "s": [
+    "MIG push and pull technique",
+    "MIG का पहला टाँका",
+    "mig welding beginner"
+   ]
+  },
+  {
+   "n": 238,
+   "q": "mig stick out gun angle hindi",
+   "s": [
+    "MIG stickout and gun angle",
+    "स्टिक आउट और गन कोण",
+    "mig torch angle kitna"
+   ]
+  },
+  {
+   "n": 239,
+   "q": "mig fillet weld 1f 2f hindi",
+   "s": [
+    "MIG fillet weld flat horizontal",
+    "MIG फ़िलेट 1F 2F",
+    "mig fillet welding tips"
+   ]
+  },
+  {
+   "n": 240,
+   "q": "mig vertical overhead fillet 3f 4f",
+   "s": [
+    "MIG vertical and overhead fillet",
+    "MIG फ़िलेट 3F 4F",
+    "mig vertical up welding"
+   ]
+  },
+  {
+   "n": 241,
+   "q": "mig groove weld 1g 2g",
+   "s": [
+    "MIG groove weld flat horizontal",
+    "MIG ग्रूव 1G 2G",
+    "mig butt weld plate"
+   ]
+  },
+  {
+   "n": 242,
+   "q": "mig groove weld 3g 4g",
+   "s": [
+    "MIG vertical and overhead groove",
+    "MIG ग्रूव 3G 4G",
+    "mig 3g plate welding"
+   ]
+  },
+  {
+   "n": 243,
+   "q": "mig welding car body sheet hindi",
+   "s": [
+    "MIG welding thin auto body sheet",
+    "पतली चादर MIG",
+    "car body welding mig"
+   ]
+  },
+  {
+   "n": 244,
+   "q": "mig spray transfer thick plate",
+   "s": [
+    "MIG welding thick plate spray mode",
+    "मोटी प्लेट MIG",
+    "thick plate mig welding"
+   ]
+  },
+  {
+   "n": 245,
+   "q": "mig aluminium welding spool gun",
+   "s": [
+    "MIG aluminium welding spool gun",
+    "MIG से एल्युमिनियम",
+    "aluminium mig welding kaise kare"
+   ]
+  },
+  {
+   "n": 246,
+   "q": "mig stainless steel welding tri mix",
+   "s": [
+    "MIG stainless steel welding gas",
+    "MIG से स्टेनलेस",
+    "ss mig welding"
+   ]
+  },
+  {
+   "n": 247,
+   "q": "mig welding defects porosity spatter hindi",
+   "s": [
+    "MIG welding defects and fixes",
+    "MIG के दोष",
+    "mig porosity kyu hoti hai"
+   ]
+  },
+  {
+   "n": 248,
+   "q": "mig torch liner tip nozzle cleaning",
+   "s": [
+    "MIG gun maintenance",
+    "MIG मशीन की देखभाल",
+    "mig torch maintenance"
+   ]
+  },
+  {
+   "n": 249,
+   "q": "gasless mig welding hindi",
+   "s": [
+    "gasless flux core MIG",
+    "गैसलेस MIG",
+    "bina gas mig welding"
+   ]
+  },
+  {
+   "n": 250,
+   "q": "flux core welding fcaw hindi",
+   "s": [
+    "flux cored arc welding basics",
+    "फ्लक्स कोर वेल्डिंग",
+    "fcaw kya hai"
+   ]
+  },
+  {
+   "n": 251,
+   "q": "fcaw self shielded vs gas shielded",
+   "s": [
+    "self shielded and gas shielded flux core",
+    "FCAW दो प्रकार",
+    "fcaw s vs fcaw g"
+   ]
+  },
+  {
+   "n": 252,
+   "q": "flux core wire e71t-11 e71t-1",
+   "s": [
+    "flux core wire selection",
+    "FCAW तार का चुनाव",
+    "e71t wire meaning"
+   ]
+  },
+  {
+   "n": 253,
+   "q": "flux core polarity settings",
+   "s": [
+    "flux core welding polarity and settings",
+    "FCAW पैरामीटर",
+    "flux core polarity kya rakhe"
+   ]
+  },
+  {
+   "n": 254,
+   "q": "flux core first weld slag removal",
+   "s": [
+    "flux core welding technique beginner",
+    "FCAW का पहला टाँका",
+    "flux core welding tips"
+   ]
+  },
+  {
+   "n": 255,
+   "q": "flux core fillet all positions",
+   "s": [
+    "FCAW fillet weld positions",
+    "FCAW फ़िलेट",
+    "flux core vertical welding"
+   ]
+  },
+  {
+   "n": 256,
+   "q": "flux core 3g 4g structural welding",
+   "s": [
+    "FCAW structural groove weld",
+    "FCAW ग्रूव 3G 4G",
+    "structural welding fcaw"
+   ]
+  },
+  {
+   "n": 257,
+   "q": "flux core welding outdoor wind",
+   "s": [
+    "self shielded flux core outdoor",
+    "खुले में FCAW",
+    "hawa me welding kaise kare"
+   ]
+  },
+  {
+   "n": 258,
+   "q": "flux core welding defects wormtracking slag",
+   "s": [
+    "FCAW defects slag inclusion",
+    "FCAW के दोष",
+    "flux core porosity problem"
+   ]
+  },
+  {
+   "n": 259,
+   "q": "fcaw vs mig vs stick welding",
+   "s": [
+    "flux core vs MIG vs stick comparison",
+    "FCAW बनाम MIG बनाम छड़",
+    "kaun si welding best"
+   ]
+  },
+  {
+   "n": 260,
+   "q": "fcaw production welding factory",
+   "s": [
+    "flux core in production fabrication",
+    "कारखाने में FCAW",
+    "fabrication shop welding speed"
+   ]
+  },
+  {
+   "n": 261,
+   "q": "furniture frame mig welding hindi",
+   "s": [
+    "MIG welding furniture frame",
+    "फ़र्नीचर फ़्रेम",
+    "steel furniture welding"
+   ]
+  },
+  {
+   "n": 262,
+   "q": "shed purlin fabrication hindi",
+   "s": [
+    "roof shed purlin fabrication",
+    "शेड पर्लिन",
+    "shed banane ka tarika"
+   ]
+  },
+  {
+   "n": 263,
+   "q": "trolley fabrication welding hindi",
+   "s": [
+    "welding a steel trolley",
+    "ट्रॉली बॉडी बनाना",
+    "trolley banane ka tarika"
+   ]
+  },
+  {
+   "n": 264,
+   "q": "steel rack fabrication hindi",
+   "s": [
+    "making steel storage rack",
+    "स्टील रैक बनाना",
+    "rack welding kaise kare"
+   ]
+  },
+  {
+   "n": 265,
+   "q": "car body patch welding hindi",
+   "s": [
+    "auto body rust patch welding",
+    "गाड़ी की बॉडी पैच",
+    "body patch welding kaise kare"
+   ]
+  },
+  {
+   "n": 266,
+   "q": "mig welding test 3g plate",
+   "s": [
+    "MIG 3G test coupon",
+    "MIG टेस्ट कूपन",
+    "mig welding test"
+   ]
+  },
+  {
+   "n": 267,
+   "q": "flux core 3g test plate",
+   "s": [
+    "FCAW 3G test coupon",
+    "FCAW टेस्ट कूपन",
+    "fcaw welder test"
+   ]
+  },
+  {
+   "n": 268,
+   "q": "weld coupon visual bend test",
+   "s": [
+    "weld coupon visual and bend test",
+    "कूपन की जाँच",
+    "bend test result kaise dekhe"
+   ]
+  },
+  {
+   "n": 269,
+   "q": "welding wire electrode storage moisture",
+   "s": [
+    "storing welding wire and electrodes",
+    "तार और इलेक्ट्रोड का भंडारण",
+    "electrode oven kyu"
+   ]
+  },
+  {
+   "n": 270,
+   "q": "mig machine power requirement hindi",
+   "s": [
+    "MIG welder power and load",
+    "MIG की बिजली की माँग",
+    "mig machine kitna load"
+   ]
+  },
+  {
+   "n": 271,
+   "q": "mig welding machine kaun si kharide hindi",
+   "s": [
+    "buying a MIG welder for shop",
+    "MIG मशीन कौन सी खरीदें",
+    "best mig machine india"
+   ]
+  },
+  {
+   "n": 272,
+   "q": "mig welding cost per meter",
+   "s": [
+    "MIG welding cost calculation",
+    "MIG का खर्च हिसाब",
+    "welding cost kaise nikale"
+   ]
+  },
+  {
+   "n": 273,
+   "q": "mig flux core skills checklist",
+   "s": [
+    "MIG FCAW welder skills",
+    "MIG कौशल",
+    "mig welder ko kya aana chahiye"
+   ]
+  },
+  {
+   "n": 274,
+   "q": "mig flux core common defects",
+   "s": [
+    "MIG and flux core defects overview",
+    "MIG के आम दोष",
+    "mig welding problems"
+   ]
+  },
+  {
+   "n": 275,
+   "q": "mig welding revision hindi",
+   "s": [
+    "MIG and flux core basics review",
+    "MIG का दोहराव",
+    "mig welding sikhe hindi"
+   ]
+  },
+  {
+   "n": 276,
+   "q": "tig welding machine torch parts hindi",
+   "s": [
+    "TIG torch parts",
+    "TIG मशीन और टॉर्च",
+    "tig torch parts name"
+   ]
+  },
+  {
+   "n": 277,
+   "q": "tungsten electrode types tig",
+   "s": [
+    "tungsten electrode colour types",
+    "टंगस्टन के प्रकार",
+    "tungsten colour code"
+   ]
+  },
+  {
+   "n": 278,
+   "q": "tungsten grinding tig hindi",
+   "s": [
+    "grinding tungsten electrode",
+    "टंगस्टन की घिसाई",
+    "tungsten point kaise banaye"
+   ]
+  },
+  {
+   "n": 279,
+   "q": "ac vs dc tig welding hindi",
+   "s": [
+    "AC and DC TIG welding",
+    "AC और DC TIG",
+    "ac tig kab use kare"
+   ]
+  },
+  {
+   "n": 280,
+   "q": "tig gas lens cup size post flow",
+   "s": [
+    "TIG gas lens and cup size",
+    "गैस लेंस और कप",
+    "post flow kya hai"
+   ]
+  },
+  {
+   "n": 281,
+   "q": "tig arc length torch angle hindi",
+   "s": [
+    "TIG arc length and torch angle",
+    "TIG आर्क लंबाई",
+    "tig torch angle"
+   ]
+  },
+  {
+   "n": 282,
+   "q": "tig foot pedal amperage control",
+   "s": [
+    "TIG foot pedal control",
+    "पैर पैडल TIG",
+    "foot pedal tig kaise use kare"
+   ]
+  },
+  {
+   "n": 283,
+   "q": "hf start scratch start lift arc tig",
+   "s": [
+    "TIG arc starting methods",
+    "TIG आर्क शुरू करने के तरीके",
+    "lift arc tig kya hai"
+   ]
+  },
+  {
+   "n": 284,
+   "q": "tig welding practice without filler",
+   "s": [
+    "TIG fusion puddle practice",
+    "बिना फ़िलर TIG",
+    "tig welding beginner practice"
+   ]
+  },
+  {
+   "n": 285,
+   "q": "tig filler rod dabbing technique",
+   "s": [
+    "TIG filler rod dipping technique",
+    "फ़िलर रॉड का हाथ",
+    "tig filler kaise dale"
+   ]
+  },
+  {
+   "n": 286,
+   "q": "tig filler rod selection er308l er4043",
+   "s": [
+    "TIG filler rod selection",
+    "फ़िलर रॉड चुनाव",
+    "tig rod kaun si use kare"
+   ]
+  },
+  {
+   "n": 287,
+   "q": "tig fillet lap weld mild steel",
+   "s": [
+    "TIG fillet and lap weld",
+    "TIG फ़िलेट",
+    "tig fillet welding"
+   ]
+  },
+  {
+   "n": 288,
+   "q": "tig butt weld thin sheet",
+   "s": [
+    "TIG butt weld thin sheet",
+    "TIG बट जोड़",
+    "thin sheet tig welding"
+   ]
+  },
+  {
+   "n": 289,
+   "q": "stainless steel tig welding colour",
+   "s": [
+    "stainless TIG weld colour meaning",
+    "स्टेनलेस TIG रंग",
+    "ss tig welding colour"
+   ]
+  },
+  {
+   "n": 290,
+   "q": "tig back purge stainless sugaring",
+   "s": [
+    "back purging stainless steel",
+    "बैक पर्ज",
+    "back purge kyu jaruri"
+   ]
+  },
+  {
+   "n": 291,
+   "q": "stainless steel pipe tig welding dairy",
+   "s": [
+    "sanitary stainless pipe TIG",
+    "स्टेनलेस पाइप TIG",
+    "ss pipe tig welding"
+   ]
+  },
+  {
+   "n": 292,
+   "q": "stainless steel weld pickling polishing",
+   "s": [
+    "stainless weld finishing pickling",
+    "स्टेनलेस फिनिशिंग",
+    "ss weld polish kaise kare"
+   ]
+  },
+  {
+   "n": 293,
+   "q": "aluminium oxide cleaning before tig",
+   "s": [
+    "cleaning aluminium before TIG",
+    "एल्युमिनियम की सफ़ाई",
+    "aluminium cleaning welding"
+   ]
+  },
+  {
+   "n": 294,
+   "q": "ac tig aluminium balance frequency",
+   "s": [
+    "AC TIG balance and frequency aluminium",
+    "AC TIG एल्युमिनियम",
+    "aluminium tig setting"
+   ]
+  },
+  {
+   "n": 295,
+   "q": "aluminium heat preheat tig",
+   "s": [
+    "aluminium heat control TIG",
+    "एल्युमिनियम की गरमी",
+    "aluminium preheat kitna"
+   ]
+  },
+  {
+   "n": 296,
+   "q": "aluminium welding porosity distortion",
+   "s": [
+    "aluminium weld porosity and distortion",
+    "एल्युमिनियम के दोष",
+    "aluminium welding problem"
+   ]
+  },
+  {
+   "n": 297,
+   "q": "aluminium tig fillet butt practice",
+   "s": [
+    "aluminium TIG practice joints",
+    "एल्युमिनियम TIG अभ्यास",
+    "aluminium tig welding hindi"
+   ]
+  },
+  {
+   "n": 298,
+   "q": "pulse tig welding thin metal",
+   "s": [
+    "pulsed TIG welding",
+    "पल्स TIG",
+    "pulse tig kya hai"
+   ]
+  },
+  {
+   "n": 299,
+   "q": "tig welding copper brass",
+   "s": [
+    "TIG welding copper and brass",
+    "TIG से तांबा पीतल",
+    "copper tig welding"
+   ]
+  },
+  {
+   "n": 300,
+   "q": "walking the cup tig pipe",
+   "s": [
+    "walking the cup TIG technique",
+    "वॉक द कप",
+    "walk the cup kaise kare"
+   ]
+  },
+  {
+   "n": 301,
+   "q": "tig root pass pipe",
+   "s": [
+    "TIG root pass on pipe",
+    "TIG रूट पास पाइप",
+    "pipe root tig welding"
+   ]
+  },
+  {
+   "n": 302,
+   "q": "tig welding defects tungsten inclusion",
+   "s": [
+    "TIG defects tungsten inclusion porosity",
+    "TIG के दोष",
+    "tig welding problems"
+   ]
+  },
+  {
+   "n": 303,
+   "q": "tig torch maintenance",
+   "s": [
+    "TIG equipment maintenance",
+    "TIG मशीन की देखभाल",
+    "tig torch care"
+   ]
+  },
+  {
+   "n": 304,
+   "q": "tig welding test stainless 2g 3g",
+   "s": [
+    "TIG stainless test coupon",
+    "TIG टेस्ट कूपन",
+    "tig welder test"
+   ]
+  },
+  {
+   "n": 305,
+   "q": "stainless steel railing tig welding",
+   "s": [
+    "stainless steel railing fabrication",
+    "स्टेनलेस रेलिंग",
+    "ss railing kaise banaye"
+   ]
+  },
+  {
+   "n": 306,
+   "q": "stainless kitchen table fabrication",
+   "s": [
+    "stainless steel kitchen table making",
+    "स्टेनलेस रसोई टेबल",
+    "ss table fabrication"
+   ]
+  },
+  {
+   "n": 307,
+   "q": "aluminium gate fabrication welding",
+   "s": [
+    "aluminium frame welding",
+    "एल्युमिनियम गेट",
+    "aluminium fabrication hindi"
+   ]
+  },
+  {
+   "n": 308,
+   "q": "dairy stainless pipe welding",
+   "s": [
+    "dairy stainless pipe joint",
+    "डेयरी स्टेनलेस पाइप",
+    "dairy pipe welding"
+   ]
+  },
+  {
+   "n": 309,
+   "q": "tig welding skills checklist",
+   "s": [
+    "TIG welder skills",
+    "TIG कौशल",
+    "tig welder kya aana chahiye"
+   ]
+  },
+  {
+   "n": 310,
+   "q": "submerged arc welding saw hindi",
+   "s": [
+    "how submerged arc welding works",
+    "सबमर्ज्ड आर्क वेल्डिंग",
+    "saw welding kya hai"
+   ]
+  },
+  {
+   "n": 311,
+   "q": "submerged arc welding applications",
+   "s": [
+    "SAW for thick plate pipe mill",
+    "SAW कहाँ होती है",
+    "saw welding pipe mill"
+   ]
+  },
+  {
+   "n": 312,
+   "q": "saw flux wire storage",
+   "s": [
+    "submerged arc flux and wire",
+    "SAW फ्लक्स और तार",
+    "saw flux kya hai"
+   ]
+  },
+  {
+   "n": 313,
+   "q": "saw welding operator setup",
+   "s": [
+    "submerged arc operator job",
+    "SAW ऑपरेटर का काम",
+    "saw machine operator"
+   ]
+  },
+  {
+   "n": 314,
+   "q": "spot welding machine hindi",
+   "s": [
+    "resistance spot welding basics",
+    "स्पॉट वेल्डिंग",
+    "spot welding kaise hoti hai"
+   ]
+  },
+  {
+   "n": 315,
+   "q": "seam welding projection welding",
+   "s": [
+    "seam and projection welding",
+    "सीम और प्रोजेक्शन वेल्डिंग",
+    "seam welding kya hai"
+   ]
+  },
+  {
+   "n": 316,
+   "q": "stud welding basics",
+   "s": [
+    "stud welding process",
+    "स्टड वेल्डिंग",
+    "stud welding kaise hoti"
+   ]
+  },
+  {
+   "n": 317,
+   "q": "thermite welding rail hindi",
+   "s": [
+    "thermite welding rail track",
+    "थर्माइट वेल्डिंग",
+    "rail welding kaise hoti hai"
+   ]
+  },
+  {
+   "n": 318,
+   "q": "welding processes comparison chart hindi",
+   "s": [
+    "comparison of welding processes",
+    "वेल्डिंग प्रक्रियाओं की तुलना",
+    "welding process comparison"
+   ]
+  },
+  {
+   "n": 319,
+   "q": "how to choose welding process",
+   "s": [
+    "selecting the right welding process",
+    "प्रक्रिया चुनने के सवाल",
+    "kaun si welding process chune"
+   ]
+  },
+  {
+   "n": 320,
+   "q": "tig saw spot welding revision",
+   "s": [
+    "TIG and other welding processes review",
+    "TIG का दोहराव",
+    "tig welding sikhe hindi"
+   ]
+  },
+  {
+   "n": 321,
+   "q": "metal grain structure welding hindi",
+   "s": [
+    "grain structure of steel",
+    "लोहे के दाने",
+    "metallurgy basics welding hindi"
+   ]
+  },
+  {
+   "n": 322,
+   "q": "carbon steel types low medium high carbon hindi",
+   "s": [
+    "carbon content and types of steel",
+    "कार्बन की मात्रा और स्टील के प्रकार",
+    "mild steel carbon steel fark"
+   ]
+  },
+  {
+   "n": 323,
+   "q": "heat affected zone haz welding hindi",
+   "s": [
+    "fusion zone and heat affected zone",
+    "गरमी प्रभावित क्षेत्र HAZ",
+    "haz kya hota hai"
+   ]
+  },
+  {
+   "n": 324,
+   "q": "cooling rate hardness welding",
+   "s": [
+    "cooling rate and weld hardness",
+    "ठंडा होने की गति और कठोरता",
+    "weld hard kyu ho jata hai"
+   ]
+  },
+  {
+   "n": 325,
+   "q": "carbon equivalent weldability",
+   "s": [
+    "carbon equivalent CE weldability",
+    "कार्बन तुल्यांक",
+    "carbon equivalent kya hai"
+   ]
+  },
+  {
+   "n": 326,
+   "q": "preheat welding temperature hindi",
+   "s": [
+    "preheating before welding",
+    "प्रीहीट कब और कितना",
+    "preheat kaise kare welding"
+   ]
+  },
+  {
+   "n": 327,
+   "q": "interpass temperature temperature crayon",
+   "s": [
+    "interpass temperature measurement",
+    "इंटरपास तापमान",
+    "tempil stick kya hai"
+   ]
+  },
+  {
+   "n": 328,
+   "q": "post weld heat treatment pwht",
+   "s": [
+    "PWHT post weld heat treatment",
+    "पोस्ट हीट और PWHT",
+    "pwht kyu kiya jata hai"
+   ]
+  },
+  {
+   "n": 329,
+   "q": "hydrogen weld defect 7018 rod baking hindi",
+   "s": [
+    "low hydrogen electrode baking and storage",
+    "हाइड्रोजन से ठंडी दरार",
+    "7018 rod oven kyu jaruri"
+   ]
+  },
+  {
+   "n": 330,
+   "q": "hot tearing crater weld defect hindi",
+   "s": [
+    "hot tearing and crater defects",
+    "गरम दरार और क्रेटर",
+    "crater fill kaise kare"
+   ]
+  },
+  {
+   "n": 331,
+   "q": "lamellar tearing reheat weld",
+   "s": [
+    "lamellar tearing in welds",
+    "लैमेलर टियरिंग",
+    "lamellar tearing kya hai"
+   ]
+  },
+  {
+   "n": 332,
+   "q": "residual stress welding",
+   "s": [
+    "residual stress in welded joints",
+    "अवशिष्ट तनाव",
+    "welding stress kya hai"
+   ]
+  },
+  {
+   "n": 333,
+   "q": "heat input control distortion welding",
+   "s": [
+    "heat input and distortion",
+    "गरमी का प्रबंधन",
+    "heat input kaise kam kare"
+   ]
+  },
+  {
+   "n": 334,
+   "q": "prevent welding distortion techniques",
+   "s": [
+    "welding distortion control methods",
+    "टेढ़ापन रोकने की चालें",
+    "distortion kaise roke welding"
+   ]
+  },
+  {
+   "n": 335,
+   "q": "flame straightening distortion",
+   "s": [
+    "flame straightening steel",
+    "लौ से टेढ़ा सीधा करना",
+    "heat se loha seedha kaise kare"
+   ]
+  },
+  {
+   "n": 336,
+   "q": "welding sequence large structure",
+   "s": [
+    "weld sequence planning",
+    "जोड़ने का क्रम",
+    "welding sequence kya hai"
+   ]
+  },
+  {
+   "n": 337,
+   "q": "stainless steel metallurgy sensitization l grade",
+   "s": [
+    "stainless sensitization carbide 304L",
+    "स्टेनलेस का धातुविज्ञान",
+    "304 vs 304l"
+   ]
+  },
+  {
+   "n": 338,
+   "q": "aluminium alloy series welding",
+   "s": [
+    "aluminium alloy grades weldability",
+    "एल्युमिनियम के ग्रेड",
+    "aluminium 6061 5083 welding"
+   ]
+  },
+  {
+   "n": 339,
+   "q": "cast iron welding nickel rod",
+   "s": [
+    "cast iron welding with nickel electrode",
+    "कास्ट आयरन निकल छड़",
+    "cast iron repair welding"
+   ]
+  },
+  {
+   "n": 340,
+   "q": "chrome moly steel welding",
+   "s": [
+    "alloy steel chrome moly welding",
+    "मिश्र धातु स्टील",
+    "alloy steel welding basics"
+   ]
+  },
+  {
+   "n": 341,
+   "q": "dissimilar metal welding",
+   "s": [
+    "joining dissimilar metals",
+    "धातु संगतता",
+    "alag metal kaise jode"
+   ]
+  },
+  {
+   "n": 342,
+   "q": "mill test certificate mtc reading",
+   "s": [
+    "how to read mill test certificate",
+    "धातु प्रमाणपत्र MTC",
+    "mtc kaise padhe"
+   ]
+  },
+  {
+   "n": 343,
+   "q": "pipe size nb od schedule hindi",
+   "s": [
+    "pipe NB OD schedule",
+    "पाइप की नाप",
+    "pipe schedule kya hota hai"
+   ]
+  },
+  {
+   "n": 344,
+   "q": "pipe bevel root face gap",
+   "s": [
+    "pipe joint preparation bevel",
+    "पाइप बेवल और रूट गैप",
+    "pipe bevel angle kitna"
+   ]
+  },
+  {
+   "n": 345,
+   "q": "pipe fit up hi lo check",
+   "s": [
+    "pipe fit-up and hi-lo gauge",
+    "पाइप फ़िट-अप",
+    "pipe alignment kaise kare"
+   ]
+  },
+  {
+   "n": 346,
+   "q": "pipe root pass 6010 stick",
+   "s": [
+    "pipe root pass with 6010",
+    "पाइप रूट पास SMAW",
+    "6010 root pass pipe"
+   ]
+  },
+  {
+   "n": 347,
+   "q": "tig root pass pipe welding",
+   "s": [
+    "TIG root on pipe",
+    "पाइप रूट पास TIG",
+    "pipe tig root"
+   ]
+  },
+  {
+   "n": 348,
+   "q": "hot pass pipe welding",
+   "s": [
+    "pipe hot pass technique",
+    "हॉट पास",
+    "hot pass kya hai"
+   ]
+  },
+  {
+   "n": 349,
+   "q": "pipe fill and cap welding",
+   "s": [
+    "pipe fill and cap passes",
+    "पाइप फ़िल और कैप",
+    "pipe capping welding"
+   ]
+  },
+  {
+   "n": 350,
+   "q": "5g pipe welding hindi",
+   "s": [
+    "5G pipe welding technique",
+    "5G पाइप वेल्डिंग",
+    "5g pipe welding tips"
+   ]
+  },
+  {
+   "n": 351,
+   "q": "6g pipe welding hindi",
+   "s": [
+    "6G pipe welding test",
+    "6G पाइप वेल्डिंग",
+    "6g pipe welding kaise kare"
+   ]
+  },
+  {
+   "n": 352,
+   "q": "6gr pipe welding restriction ring",
+   "s": [
+    "6GR pipe welding test",
+    "6GR पाइप",
+    "6gr test kya hai"
+   ]
+  },
+  {
+   "n": 353,
+   "q": "pipe weld defects visual inspection",
+   "s": [
+    "pipe weld visual inspection",
+    "पाइप के दोष",
+    "pipe welding defects"
+   ]
+  },
+  {
+   "n": 354,
+   "q": "pipe weld coupon cut test",
+   "s": [
+    "pipe test coupon cut and inspect",
+    "पाइप कूपन",
+    "pipe welding test coupon"
+   ]
+  },
+  {
+   "n": 355,
+   "q": "structural steel fabrication column beam hindi",
+   "s": [
+    "structural steel column beam bracing",
+    "स्ट्रक्चरल फ़ैब्रिकेशन",
+    "steel structure fabrication hindi"
+   ]
+  },
+  {
+   "n": 356,
+   "q": "grill design welding strong hindi",
+   "s": [
+    "window grill design ideas",
+    "ग्रिल डिज़ाइन",
+    "grill design kaise banaye"
+   ]
+  },
+  {
+   "n": 357,
+   "q": "gate design hinge weight hindi",
+   "s": [
+    "steel gate design and hinges",
+    "गेट डिज़ाइन",
+    "main gate design welding"
+   ]
+  },
+  {
+   "n": 358,
+   "q": "door window frame fitting wall",
+   "s": [
+    "steel door frame installation",
+    "दरवाज़े खिड़की की फिटिंग",
+    "chaukhat fitting kaise kare"
+   ]
+  },
+  {
+   "n": 359,
+   "q": "rolling shutter channel welding",
+   "s": [
+    "rolling shutter channel fitting",
+    "शटर चैनल",
+    "shutter channel kaise lagaye"
+   ]
+  },
+  {
+   "n": 360,
+   "q": "pipe shed structure fabrication hindi",
+   "s": [
+    "steel shed frame fabrication",
+    "शेड का ढाँचा",
+    "tin shed kaise banaye"
+   ]
+  },
+  {
+   "n": 361,
+   "q": "roof truss fabrication hindi",
+   "s": [
+    "steel roof truss basics",
+    "ट्रस की समझ",
+    "truss kaise banaye"
+   ]
+  },
+  {
+   "n": 362,
+   "q": "stair railing fabrication hindi",
+   "s": [
+    "staircase railing fabrication",
+    "सीढ़ी रेलिंग",
+    "sidhi railing design"
+   ]
+  },
+  {
+   "n": 363,
+   "q": "steel furniture welding chair table",
+   "s": [
+    "welding steel furniture",
+    "फ़र्नीचर वेल्डिंग",
+    "lohe ki kursi kaise banaye"
+   ]
+  },
+  {
+   "n": 364,
+   "q": "tractor trolley repair welding hindi",
+   "s": [
+    "trailer and cart repair welding",
+    "वाहन मरम्मत",
+    "tractor trolley welding"
+   ]
+  },
+  {
+   "n": 365,
+   "q": "agriculture machinery repair welding hindi",
+   "s": [
+    "farm machinery welding repair",
+    "कृषि यंत्रों की मरम्मत",
+    "cultivator repair welding"
+   ]
+  },
+  {
+   "n": 366,
+   "q": "welding on tank drum safety",
+   "s": [
+    "hot work on drums and tanks danger",
+    "टंकी ड्रम पर वेल्डिंग का ख़तरा",
+    "drum welding safety"
+   ]
+  },
+  {
+   "n": 367,
+   "q": "decorative scroll metal art welding",
+   "s": [
+    "decorative metal scroll work",
+    "सजावटी वेल्डिंग",
+    "welding art design"
+   ]
+  },
+  {
+   "n": 368,
+   "q": "modern grill design market",
+   "s": [
+    "modern gate grill designs",
+    "आधुनिक ग्रिल डिज़ाइन",
+    "latest grill design"
+   ]
+  },
+  {
+   "n": 369,
+   "q": "welding jig fixture making",
+   "s": [
+    "making a welding jig",
+    "जिग और साँचा",
+    "jig kaise banaye welding"
+   ]
+  },
+  {
+   "n": 370,
+   "q": "batch production fabrication jig",
+   "s": [
+    "repeat fabrication small production",
+    "छोटा उत्पादन",
+    "same part bar bar kaise banaye"
+   ]
+  },
+  {
+   "n": 371,
+   "q": "one man fabrication tips",
+   "s": [
+    "working alone large fabrication",
+    "अकेले बड़े काम की चालें",
+    "akele bada kaam kaise kare"
+   ]
+  },
+  {
+   "n": 372,
+   "q": "fabrication time estimate hindi",
+   "s": [
+    "fabrication work time estimate",
+    "काम की रफ़्तार",
+    "welding kaam ka time kaise nikale"
+   ]
+  },
+  {
+   "n": 373,
+   "q": "surface preparation grinding degreasing",
+   "s": [
+    "surface prep before painting steel",
+    "सतह की तैयारी",
+    "paint se pehle safai"
+   ]
+  },
+  {
+   "n": 374,
+   "q": "primer for steel hindi",
+   "s": [
+    "steel primer types",
+    "प्राइमर की समझ",
+    "primer kyu lagaye"
+   ]
+  },
+  {
+   "n": 375,
+   "q": "red oxide epoxy powder coating steel",
+   "s": [
+    "anti rust coatings steel",
+    "रेड ऑक्साइड और पाउडर कोटिंग",
+    "jung se bachav paint"
+   ]
+  },
+  {
+   "n": 376,
+   "q": "galvanizing hot dip cold",
+   "s": [
+    "hot dip and cold galvanizing",
+    "गैल्वनाइज़िंग",
+    "galvanizing kya hai"
+   ]
+  },
+  {
+   "n": 377,
+   "q": "welding electrode classification e7018 er70s-6",
+   "s": [
+    "electrode and filler classification",
+    "इलेक्ट्रोड वर्गीकरण",
+    "e7018 ka matlab"
+   ]
+  },
+  {
+   "n": 378,
+   "q": "7018 electrode storage rod oven",
+   "s": [
+    "low hydrogen electrode storage rebake",
+    "7018 की देखभाल",
+    "rod oven kaise use kare"
+   ]
+  },
+  {
+   "n": 379,
+   "q": "welding amperage chart electrode size",
+   "s": [
+    "electrode size amperage chart",
+    "करंट चार्ट",
+    "rod size ampere chart hindi"
+   ]
+  },
+  {
+   "n": 380,
+   "q": "volt ampere ohm watt basics hindi",
+   "s": [
+    "basic electricity volt ampere ohm",
+    "बिजली के मूल",
+    "volt ampere kya hai"
+   ]
+  },
+  {
+   "n": 381,
+   "q": "open circuit voltage arc voltage duty cycle",
+   "s": [
+    "OCV and arc voltage welding",
+    "OCV और आर्क वोल्टेज",
+    "ocv kya hota hai"
+   ]
+  },
+  {
+   "n": 382,
+   "q": "inverter welding machine inside inductance",
+   "s": [
+    "how inverter welder works inside",
+    "इन्वर्टर के भीतर",
+    "inverter welding machine circuit"
+   ]
+  },
+  {
+   "n": 383,
+   "q": "dimensional inspection fabrication tolerance",
+   "s": [
+    "dimensional inspection of fabrication",
+    "आयामी जाँच",
+    "fabrication measurement check"
+   ]
+  },
+  {
+   "n": 384,
+   "q": "welding practice routine daily",
+   "s": [
+    "daily welding practice routine",
+    "रोज़ का रियाज़",
+    "welding practice kaise kare"
+   ]
+  },
+  {
+   "n": 385,
+   "q": "welding portfolio photo",
+   "s": [
+    "welder portfolio photos",
+    "काम की फ़ोटो डायरी",
+    "apne kaam ki photo kaise le"
+   ]
+  },
+  {
+   "n": 386,
+   "q": "learn from fabrication market visit",
+   "s": [
+    "learning from other fabricators work",
+    "बाज़ार भ्रमण",
+    "dusron ke kaam se sikhe"
+   ]
+  },
+  {
+   "n": 387,
+   "q": "learning from ustad workshop",
+   "s": [
+    "learning from a master welder",
+    "उस्ताद से सीखना",
+    "ustad se kaise sikhe"
+   ]
+  },
+  {
+   "n": 388,
+   "q": "read fabrication drawing bom weld sequence",
+   "s": [
+    "fabrication drawing to cut list and weld plan",
+    "फ़ैब्रिकेशन नक़्शा पढ़ना",
+    "drawing se cutting list"
+   ]
+  },
+  {
+   "n": 389,
+   "q": "welder trade test preparation hindi",
+   "s": [
+    "welder workshop test preparation",
+    "वर्कशॉप टेस्ट की तैयारी",
+    "welder test me kya puchte"
+   ]
+  },
+  {
+   "n": 390,
+   "q": "welding metallurgy pipe revision hindi",
+   "s": [
+    "metallurgy and pipe welding review",
+    "हिस्सा 9 का दोहराव",
+    "pipe welding sikhe hindi"
+   ]
+  },
+  {
+   "n": 391,
+   "q": "welding defects causes remedies hindi",
+   "s": [
+    "weld defects causes and prevention",
+    "दोष कारण और सुधार",
+    "welding defect chart"
+   ]
+  },
+  {
+   "n": 392,
+   "q": "porosity in welding hindi",
+   "s": [
+    "weld porosity causes",
+    "पोरसिटी",
+    "welding me chhed kyu"
+   ]
+  },
+  {
+   "n": 393,
+   "q": "lack of fusion welding",
+   "s": [
+    "lack of fusion defect",
+    "अधूरा गलाव",
+    "lack of fusion kya hai"
+   ]
+  },
+  {
+   "n": 394,
+   "q": "incomplete penetration welding",
+   "s": [
+    "incomplete penetration defect",
+    "अधूरी पैठ",
+    "penetration kam kyu"
+   ]
+  },
+  {
+   "n": 395,
+   "q": "undercut welding defect hindi",
+   "s": [
+    "undercut defect causes",
+    "अंडरकट",
+    "undercut kaise roke"
+   ]
+  },
+  {
+   "n": 396,
+   "q": "overlap welding defect",
+   "s": [
+    "weld overlap defect",
+    "ओवरलैप",
+    "overlap kyu hota hai"
+   ]
+  },
+  {
+   "n": 397,
+   "q": "slag inclusion welding",
+   "s": [
+    "slag inclusion defect",
+    "स्लैग क़ैद",
+    "slag inclusion kaise roke"
+   ]
+  },
+  {
+   "n": 398,
+   "q": "welding spatter reduce hindi",
+   "s": [
+    "weld spatter causes",
+    "छींटे",
+    "spatter kaise kam kare"
+   ]
+  },
+  {
+   "n": 399,
+   "q": "weld darar types crater toe root hindi",
+   "s": [
+    "weld defect types at crater toe and root",
+    "वेल्डिंग में दरार",
+    "weld me darar kyu aati"
+   ]
+  },
+  {
+   "n": 400,
+   "q": "burn through welding",
+   "s": [
+    "burn through and excess penetration",
+    "बर्न थ्रू",
+    "sheet me chhed kyu hota"
+   ]
+  },
+  {
+   "n": 401,
+   "q": "underfill excess reinforcement weld",
+   "s": [
+    "underfill and excess weld metal",
+    "अंडरफ़िल",
+    "weld kam ya jyada"
+   ]
+  },
+  {
+   "n": 402,
+   "q": "welding misalignment distortion defect",
+   "s": [
+    "misalignment and distortion",
+    "टेढ़ापन और मिसअलाइनमेंट",
+    "joint tedha kyu"
+   ]
+  },
+  {
+   "n": 403,
+   "q": "arc strike defect crater pipe",
+   "s": [
+    "arc strike and crater defects",
+    "आर्क स्ट्राइक",
+    "arc strike kya hai"
+   ]
+  },
+  {
+   "n": 404,
+   "q": "tungsten inclusion copper inclusion",
+   "s": [
+    "tungsten inclusion defect TIG",
+    "टंगस्टन इनक्लूज़न",
+    "tungsten inclusion kaise roke"
+   ]
+  },
+  {
+   "n": 405,
+   "q": "weld defect identify by sound colour spark",
+   "s": [
+    "detect weld problems by sound and colour",
+    "आवाज़ रंग से दोष",
+    "welding sound se problem"
+   ]
+  },
+  {
+   "n": 406,
+   "q": "weld acceptance criteria",
+   "s": [
+    "weld acceptance and rejection criteria",
+    "स्वीकार्य और अस्वीकार्य दोष",
+    "weld reject kab hota hai"
+   ]
+  },
+  {
+   "n": 407,
+   "q": "visual inspection welding conditions",
+   "s": [
+    "visual testing of welds",
+    "दृश्य जाँच की शर्तें",
+    "vt inspection kaise kare"
+   ]
+  },
+  {
+   "n": 408,
+   "q": "weld gauge fillet cambridge hi lo",
+   "s": [
+    "using weld inspection gauges",
+    "वेल्ड गेज",
+    "cambridge gauge use"
+   ]
+  },
+  {
+   "n": 409,
+   "q": "inspection before during after welding",
+   "s": [
+    "weld inspection stages",
+    "वेल्ड से पहले बीच में बाद में जाँच",
+    "welding inspection steps"
+   ]
+  },
+  {
+   "n": 410,
+   "q": "visual inspection report welding",
+   "s": [
+    "writing a VT report",
+    "VT रिपोर्ट",
+    "inspection report kaise likhe"
+   ]
+  },
+  {
+   "n": 411,
+   "q": "dye penetrant testing principle hindi",
+   "s": [
+    "liquid penetrant testing basics",
+    "PT का सिद्धांत",
+    "dye penetrant test kya hai"
+   ]
+  },
+  {
+   "n": 412,
+   "q": "dye penetrant test procedure",
+   "s": [
+    "penetrant testing procedure",
+    "PT करके देखना",
+    "dpt test kaise kare"
+   ]
+  },
+  {
+   "n": 413,
+   "q": "magnetic particle testing principle hindi",
+   "s": [
+    "magnetic particle testing basics",
+    "MT का सिद्धांत",
+    "mpt test kya hai"
+   ]
+  },
+  {
+   "n": 414,
+   "q": "magnetic particle yoke test",
+   "s": [
+    "MT yoke method",
+    "योक से MT",
+    "magnetic particle test kaise kare"
+   ]
+  },
+  {
+   "n": 415,
+   "q": "ultrasonic testing principle hindi",
+   "s": [
+    "ultrasonic testing basics welds",
+    "UT का सिद्धांत",
+    "ut test kya hai"
+   ]
+  },
+  {
+   "n": 416,
+   "q": "ultrasonic test report paut tofd",
+   "s": [
+    "UT report PAUT TOFD basics",
+    "UT रिपोर्ट",
+    "paut tofd kya hai"
+   ]
+  },
+  {
+   "n": 417,
+   "q": "radiography testing principle safety",
+   "s": [
+    "radiographic testing basics",
+    "रेडियोग्राफ़ी का सिद्धांत",
+    "rt test kya hai"
+   ]
+  },
+  {
+   "n": 418,
+   "q": "radiograph film weld defects",
+   "s": [
+    "reading weld radiographs",
+    "RT फ़िल्म पर दोष",
+    "x ray film welding defect"
+   ]
+  },
+  {
+   "n": 419,
+   "q": "how to make wps welding",
+   "s": [
+    "writing a sample WPS",
+    "नमूना WPS",
+    "wps kaise banaye"
+   ]
+  },
+  {
+   "n": 420,
+   "q": "bend test face root side",
+   "s": [
+    "guided bend test welding",
+    "बेंड टेस्ट",
+    "bend test kaise hota"
+   ]
+  },
+  {
+   "n": 421,
+   "q": "tensile test welding",
+   "s": [
+    "weld tensile test",
+    "टेंसाइल टेस्ट",
+    "tensile test kya hai"
+   ]
+  },
+  {
+   "n": 422,
+   "q": "macro etch hardness test weld",
+   "s": [
+    "macro and hardness test",
+    "मैक्रो और कठोरता जाँच",
+    "macro test welding"
+   ]
+  },
+  {
+   "n": 423,
+   "q": "fillet weld break test",
+   "s": [
+    "fillet weld nick break test",
+    "निक ब्रेक",
+    "fillet break test"
+   ]
+  },
+  {
+   "n": 424,
+   "q": "weld repair procedure grind reweld",
+   "s": [
+    "weld repair grind out and reweld",
+    "दोष मिलने पर मरम्मत",
+    "weld repair kaise kare"
+   ]
+  },
+  {
+   "n": 425,
+   "q": "what is wps welding hindi",
+   "s": [
+    "welding procedure specification",
+    "WPS क्या है",
+    "wps kyu jaruri"
+   ]
+  },
+  {
+   "n": 426,
+   "q": "wps essential variables",
+   "s": [
+    "WPS essential variables",
+    "WPS पढ़ना",
+    "essential variable kya hai"
+   ]
+  },
+  {
+   "n": 427,
+   "q": "pqr welding procedure qualification record",
+   "s": [
+    "PQR procedure qualification record",
+    "PQR नुस्ख़े का सबूत",
+    "pqr kya hai"
+   ]
+  },
+  {
+   "n": 428,
+   "q": "welder qualification wpq hindi",
+   "s": [
+    "welder performance qualification",
+    "वेल्डर योग्यता",
+    "wpq kya hai"
+   ]
+  },
+  {
+   "n": 429,
+   "q": "welder qualification range position thickness",
+   "s": [
+    "welder qualification ranges",
+    "WPQ का दायरा",
+    "welder test position range"
+   ]
+  },
+  {
+   "n": 430,
+   "q": "welder qualification certificate validity",
+   "s": [
+    "welder certificate continuity",
+    "योग्यता प्रमाणपत्र",
+    "welder certificate validity"
+   ]
+  },
+  {
+   "n": 431,
+   "q": "iso 9606-1 welder qualification",
+   "s": [
+    "ISO 9606-1 welder test",
+    "ISO 9606 वेल्डर योग्यता",
+    "iso welder certificate"
+   ]
+  },
+  {
+   "n": 432,
+   "q": "asme section ix welder",
+   "s": [
+    "ASME Section IX basics",
+    "ASME सेक्शन IX",
+    "asme welder test"
+   ]
+  },
+  {
+   "n": 433,
+   "q": "aws d1.1 structural welding code",
+   "s": [
+    "AWS D1.1 basics",
+    "AWS D1.1 स्ट्रक्चरल कोड",
+    "aws structural code"
+   ]
+  },
+  {
+   "n": 434,
+   "q": "indian standard welding is 817 nsqf",
+   "s": [
+    "Indian welding standards IS 817",
+    "भारतीय वेल्डिंग मानक",
+    "is 817 welding"
+   ]
+  },
+  {
+   "n": 435,
+   "q": "iso 3834 welding quality",
+   "s": [
+    "ISO 3834 welding quality requirements",
+    "ISO 3834 गुणवत्ता प्रणाली",
+    "welding quality system"
+   ]
+  },
+  {
+   "n": 436,
+   "q": "welder certificate vs qualification",
+   "s": [
+    "course certificate vs welder qualification",
+    "प्रमाणपत्र बनाम योग्यता",
+    "welder certificate kaun sa"
+   ]
+  },
+  {
+   "n": 437,
+   "q": "qc vs qa welding",
+   "s": [
+    "quality control vs quality assurance",
+    "QC और QA",
+    "qc qa me fark"
+   ]
+  },
+  {
+   "n": 438,
+   "q": "traceability heat number welder stamp",
+   "s": [
+    "material traceability welding",
+    "ट्रेसेबिलिटी",
+    "heat number kya hai"
+   ]
+  },
+  {
+   "n": 439,
+   "q": "welding consumable control",
+   "s": [
+    "controlling electrodes wire and gas",
+    "उपभोग्य सामान का नियंत्रण",
+    "consumable control welding"
+   ]
+  },
+  {
+   "n": 440,
+   "q": "inspection test plan itp welding",
+   "s": [
+    "inspection test plan ITP",
+    "जाँच रिकॉर्ड ITP",
+    "itp kya hai"
+   ]
+  },
+  {
+   "n": 441,
+   "q": "ncr non conformance report",
+   "s": [
+    "non conformance report corrective action",
+    "NCR और सुधार कार्रवाई",
+    "ncr kya hai"
+   ]
+  },
+  {
+   "n": 442,
+   "q": "hot work permit welding",
+   "s": [
+    "hot work permit and fire watch",
+    "हॉट वर्क परमिट",
+    "hot work permit kya hai"
+   ]
+  },
+  {
+   "n": 443,
+   "q": "job safety analysis toolbox talk",
+   "s": [
+    "JSA and toolbox talk",
+    "साइट सुरक्षा दस्तावेज़",
+    "toolbox talk kya hai"
+   ]
+  },
+  {
+   "n": 444,
+   "q": "broken chair table repair welding",
+   "s": [
+    "repair welding steel furniture",
+    "टूटी कुर्सी टेबल की मरम्मत",
+    "kursi repair welding"
+   ]
+  },
+  {
+   "n": 445,
+   "q": "old gate grill repair welding",
+   "s": [
+    "repairing old gate and grill",
+    "गेट ग्रिल की मरम्मत",
+    "purana gate repair"
+   ]
+  },
+  {
+   "n": 446,
+   "q": "plough harrow repair welding hindi",
+   "s": [
+    "farm implement repair welding",
+    "कृषि औज़ार की मरम्मत",
+    "hal kudal repair welding"
+   ]
+  },
+  {
+   "n": 447,
+   "q": "pump frame repair welding",
+   "s": [
+    "pump and boring frame welding",
+    "पंप ढाँचे की मरम्मत",
+    "pump stand welding"
+   ]
+  },
+  {
+   "n": 448,
+   "q": "rickshaw cycle repair welding",
+   "s": [
+    "rickshaw frame repair welding",
+    "साइकिल रिक्शा की मरम्मत",
+    "rickshaw welding"
+   ]
+  },
+  {
+   "n": 449,
+   "q": "cart trolley repair welding hindi",
+   "s": [
+    "handcart trolley repair",
+    "ठेला ट्रॉली की मरम्मत",
+    "thela trolley repair"
+   ]
+  },
+  {
+   "n": 450,
+   "q": "welding closed container danger",
+   "s": [
+    "welding on closed vessels and pipes danger",
+    "बंद बर्तन पर वेल्डिंग का ख़तरा",
+    "band drum welding mat karo"
+   ]
+  },
+  {
+   "n": 451,
+   "q": "household items repair welding",
+   "s": [
+    "home item metal repair",
+    "घरेलू सामान की मरम्मत",
+    "ghar ka saman welding"
+   ]
+  },
+  {
+   "n": 452,
+   "q": "vehicle parts never weld chassis steering",
+   "s": [
+    "safety critical vehicle parts welding",
+    "गाड़ी के कौन से पुर्ज़े न जोड़ें",
+    "chassis welding safe hai kya"
+   ]
+  },
+  {
+   "n": 453,
+   "q": "welding repair job pricing",
+   "s": [
+    "how to price repair work",
+    "मरम्मत का दाम",
+    "welding repair rate kaise tay kare"
+   ]
+  },
+  {
+   "n": 454,
+   "q": "repair or replace advice customer",
+   "s": [
+    "repair vs replace decision",
+    "मरम्मत या नया",
+    "customer ko sahi salah"
+   ]
+  },
+  {
+   "n": 455,
+   "q": "fixing bad weld rework",
+   "s": [
+    "reworking a bad weld",
+    "बिगड़ा जोड़ सुधारना",
+    "kharab welding kaise sudhare"
+   ]
+  },
+  {
+   "n": 456,
+   "q": "old steel structure inspection",
+   "s": [
+    "inspecting old steel structure",
+    "पुराने ढाँचे की जाँच",
+    "purana dhancha kitna majboot"
+   ]
+  },
+  {
+   "n": 457,
+   "q": "rusted structure repair limits",
+   "s": [
+    "repairing corroded steel structure",
+    "जंग खाए ढाँचे की मरम्मत",
+    "jung lage frame ki repair"
+   ]
+  },
+  {
+   "n": 458,
+   "q": "refuse dangerous welding work",
+   "s": [
+    "when to refuse unsafe work",
+    "ख़तरनाक काम को मना करना",
+    "risky kaam mana kaise kare"
+   ]
+  },
+  {
+   "n": 459,
+   "q": "job diary record welding shop",
+   "s": [
+    "keeping a work record diary",
+    "मरम्मत डायरी",
+    "kaam ka hisab kaise rakhe"
+   ]
+  },
+  {
+   "n": 460,
+   "q": "tool inspection maintenance routine",
+   "s": [
+    "tool inspection and tagging",
+    "औज़ारों की देखभाल",
+    "tools ki dekhbhal"
+   ]
+  },
+  {
+   "n": 461,
+   "q": "angle grinder maintenance hindi",
+   "s": [
+    "angle grinder care",
+    "ग्राइंडर की देखभाल",
+    "grinder carbon brush badalna"
+   ]
+  },
+  {
+   "n": 462,
+   "q": "gas equipment leak check maintenance",
+   "s": [
+    "gas welding equipment leak test",
+    "गैस सेट रिसाव जाँच",
+    "gas pipe leak check"
+   ]
+  },
+  {
+   "n": 463,
+   "q": "protect tools from rust moisture",
+   "s": [
+    "tool storage rust prevention",
+    "मौसम से औज़ार बचाना",
+    "tools ko jung se bachaye"
+   ]
+  },
+  {
+   "n": 464,
+   "q": "increase tool life tips",
+   "s": [
+    "tool life maintenance tips",
+    "औज़ार का जीवन बढ़ाना",
+    "tools lambe chale kaise"
+   ]
+  },
+  {
+   "n": 465,
+   "q": "handling customer complaint workshop",
+   "s": [
+    "talking to customer after a mistake",
+    "ग्राहक से बात",
+    "customer complaint kaise sambhale"
+   ]
+  },
+  {
+   "n": 466,
+   "q": "written quotation receipt small business",
+   "s": [
+    "written agreement with customer",
+    "लिखा पढ़ी की आदत",
+    "bill quotation kaise banaye"
+   ]
+  },
+  {
+   "n": 467,
+   "q": "work warranty for customers small shop hindi",
+   "s": [
+    "offering a work warranty",
+    "काम की वारंटी देना",
+    "kaam ki warranty kitni de"
+   ]
+  },
+  {
+   "n": 468,
+   "q": "shop insurance tools insurance hindi",
+   "s": [
+    "small business insurance basics",
+    "बीमा की समझ",
+    "dukan ka bima kaise kare"
+   ]
+  },
+  {
+   "n": 469,
+   "q": "workplace accident legal steps hindi",
+   "s": [
+    "what to do after a workplace accident",
+    "दुर्घटना के बाद क़दम",
+    "accident ho jaye to kya kare"
+   ]
+  },
+  {
+   "n": 470,
+   "q": "weld inspection standards repair revision",
+   "s": [
+    "weld defects inspection and repair review",
+    "हिस्सा 10 का दोहराव",
+    "welding quality sikhe hindi"
+   ]
+  },
+  {
+   "n": 471,
+   "q": "welding automation levels",
+   "s": [
+    "manual to robotic welding automation",
+    "स्वचालन का नक़्शा",
+    "welding automation kya hai"
+   ]
+  },
+  {
+   "n": 472,
+   "q": "welding positioner rotator",
+   "s": [
+    "welding positioner and turning rolls",
+    "पोज़िशनर और रोटेटर",
+    "positioner kya hai"
+   ]
+  },
+  {
+   "n": 473,
+   "q": "carriage welding tractor long seam",
+   "s": [
+    "welding carriage tractor",
+    "ट्रैक्टर कैरिज वेल्डिंग",
+    "carriage welding machine"
+   ]
+  },
+  {
+   "n": 474,
+   "q": "orbital tig pipe welding",
+   "s": [
+    "orbital TIG welding",
+    "ऑर्बिटल TIG",
+    "orbital welding kya hai"
+   ]
+  },
+  {
+   "n": 475,
+   "q": "robotic welding basics 6 axis hindi",
+   "s": [
+    "robot welding introduction",
+    "रोबोट वेल्डिंग",
+    "welding robot kaise kaam karta"
+   ]
+  },
+  {
+   "n": 476,
+   "q": "welding robot teach pendant programming",
+   "s": [
+    "robot welding teach pendant",
+    "रोबोट वेल्डिंग टीच पेंडेंट",
+    "robot program kaise likhe"
+   ]
+  },
+  {
+   "n": 477,
+   "q": "offline programming welding robot",
+   "s": [
+    "offline robot programming welding",
+    "ऑफ़लाइन प्रोग्रामिंग",
+    "offline programming kya hai"
+   ]
+  },
+  {
+   "n": 478,
+   "q": "cobot welding",
+   "s": [
+    "collaborative robot welding",
+    "कोबोट वेल्डिंग",
+    "cobot kya hai"
+   ]
+  },
+  {
+   "n": 479,
+   "q": "seam tracking touch sensing robot",
+   "s": [
+    "robot seam tracking and touch sensing",
+    "सीम ट्रैकिंग",
+    "touch sensing robot welding"
+   ]
+  },
+  {
+   "n": 480,
+   "q": "machine vision welding robot",
+   "s": [
+    "machine vision in robotic welding",
+    "मशीन विज़न",
+    "robot camera welding"
+   ]
+  },
+  {
+   "n": 481,
+   "q": "weld monitoring current voltage",
+   "s": [
+    "weld process monitoring data",
+    "वेल्ड मॉनिटरिंग",
+    "welding data monitoring"
+   ]
+  },
+  {
+   "n": 482,
+   "q": "robot welding cell safety",
+   "s": [
+    "robotic cell safety fence light curtain",
+    "रोबोट सुरक्षा",
+    "robot safety rules"
+   ]
+  },
+  {
+   "n": 483,
+   "q": "robot welding operator job",
+   "s": [
+    "robot welding operator career",
+    "रोबोट ऑपरेटर का काम",
+    "robot operator job hindi"
+   ]
+  },
+  {
+   "n": 484,
+   "q": "future of welders automation jobs",
+   "s": [
+    "welding jobs in robot age",
+    "रोबोट युग में वेल्डर",
+    "welder ka future"
+   ]
+  },
+  {
+   "n": 485,
+   "q": "laser beam welding principle",
+   "s": [
+    "laser welding basics",
+    "लेज़र वेल्डिंग",
+    "laser welding kya hai"
+   ]
+  },
+  {
+   "n": 486,
+   "q": "handheld laser welding machine",
+   "s": [
+    "handheld laser welder introduction",
+    "हैंडहेल्ड लेज़र वेल्डर",
+    "laser welding machine kaise kaam kare"
+   ]
+  },
+  {
+   "n": 487,
+   "q": "laser safety glasses class",
+   "s": [
+    "laser safety basics",
+    "लेज़र सुरक्षा",
+    "laser se aankh ki suraksha"
+   ]
+  },
+  {
+   "n": 488,
+   "q": "laser cutting machine basics",
+   "s": [
+    "laser cutting introduction",
+    "लेज़र कटिंग",
+    "laser cutting kaise hoti"
+   ]
+  },
+  {
+   "n": 489,
+   "q": "electron beam welding",
+   "s": [
+    "electron beam welding vacuum",
+    "इलेक्ट्रॉन बीम वेल्डिंग",
+    "electron beam welding kya hai"
+   ]
+  },
+  {
+   "n": 490,
+   "q": "friction welding process",
+   "s": [
+    "rotary friction welding",
+    "फ्रिक्शन वेल्डिंग",
+    "friction welding kaise hoti"
+   ]
+  },
+  {
+   "n": 491,
+   "q": "friction stir welding aluminium",
+   "s": [
+    "friction stir welding FSW",
+    "फ्रिक्शन स्टिर वेल्डिंग",
+    "fsw kya hai"
+   ]
+  },
+  {
+   "n": 492,
+   "q": "ultrasonic welding explosive welding",
+   "s": [
+    "ultrasonic and explosion welding",
+    "अल्ट्रासोनिक वेल्डिंग",
+    "ultrasonic welding kya hai"
+   ]
+  },
+  {
+   "n": 493,
+   "q": "hybrid laser arc welding",
+   "s": [
+    "hybrid laser arc welding",
+    "हाइब्रिड लेज़र आर्क",
+    "hybrid welding kya hai"
+   ]
+  },
+  {
+   "n": 494,
+   "q": "waam wire arc additive manufacturing",
+   "s": [
+    "WAAM metal 3D printing",
+    "WAAM धातु 3D",
+    "waam kya hai"
+   ]
+  },
+  {
+   "n": 495,
+   "q": "waam applications future",
+   "s": [
+    "WAAM uses and skills",
+    "WAAM कहाँ काम आएगा",
+    "metal 3d printing welding"
+   ]
+  },
+  {
+   "n": 496,
+   "q": "ai weld defect detection",
+   "s": [
+    "AI vision weld inspection",
+    "AI से दोष पहचान",
+    "ai welding inspection"
+   ]
+  },
+  {
+   "n": 497,
+   "q": "ai welding parameter optimization",
+   "s": [
+    "AI welding parameter suggestions",
+    "AI पैरामीटर सुझाव",
+    "ai se welding setting"
+   ]
+  },
+  {
+   "n": 498,
+   "q": "predictive maintenance welding machine",
+   "s": [
+    "predictive maintenance basics",
+    "मशीन की पहले से देखभाल",
+    "predictive maintenance kya hai"
+   ]
+  },
+  {
+   "n": 499,
+   "q": "ai to understand welding drawing wps",
+   "s": [
+    "using AI to read drawings and WPS",
+    "AI से नक़्शा समझना",
+    "chatgpt welding help"
+   ]
+  },
+  {
+   "n": 500,
+   "q": "ai study partner learning hindi",
+   "s": [
+    "using AI as study buddy",
+    "AI सीखने का साथी",
+    "ai se kaise padhe"
+   ]
+  },
+  {
+   "n": 501,
+   "q": "ai resume portfolio job search welder",
+   "s": [
+    "AI for resume and job search",
+    "AI से रिज़्यूमे",
+    "ai se resume kaise banaye"
+   ]
+  },
+  {
+   "n": 502,
+   "q": "ai limitations check facts",
+   "s": [
+    "limits of AI advice",
+    "AI की सीमा",
+    "ai par kitna bharosa"
+   ]
+  },
+  {
+   "n": 503,
+   "q": "digital records phone welding shop",
+   "s": [
+    "digital documents on phone",
+    "डिजिटल दस्तावेज़",
+    "mobile me record kaise rakhe"
+   ]
+  },
+  {
+   "n": 504,
+   "q": "digital twin iot welding",
+   "s": [
+    "IoT connected welding machines",
+    "डिजिटल ट्विन और IoT",
+    "iot welding kya hai"
+   ]
+  },
+  {
+   "n": 505,
+   "q": "energy saving welding",
+   "s": [
+    "energy efficient welding power saving",
+    "बिजली और गैस की बचत",
+    "welding me bijli bachat"
+   ]
+  },
+  {
+   "n": 506,
+   "q": "welding fume extraction environment",
+   "s": [
+    "fume extraction system welding",
+    "धुआँ निकासी",
+    "fume extractor welding"
+   ]
+  },
+  {
+   "n": 507,
+   "q": "scrap recycling welding consumable waste",
+   "s": [
+    "workshop waste and recycling",
+    "कबाड़ रीसाइक्लिंग",
+    "electrode stub kachra"
+   ]
+  },
+  {
+   "n": 508,
+   "q": "welder ergonomics posture",
+   "s": [
+    "welding ergonomics posture",
+    "एर्गोनॉमिक्स",
+    "welding karte samay posture"
+   ]
+  },
+  {
+   "n": 509,
+   "q": "welder health long term protection",
+   "s": [
+    "welder long term health",
+    "वेल्डर की सेहत",
+    "welder health tips"
+   ]
+  },
+  {
+   "n": 510,
+   "q": "future welder skills 2036",
+   "s": [
+    "modern welding technology review",
+    "आधुनिक वेल्डिंग का दोहराव",
+    "future welding technology hindi"
+   ]
+  },
+  {
+   "n": 511,
+   "q": "welder career options hindi",
+   "s": [
+    "career paths for welders",
+    "वेल्डर के पाँच रास्ते",
+    "welder kaise kamaye"
+   ]
+  },
+  {
+   "n": 512,
+   "q": "welding shop business hindi",
+   "s": [
+    "start a welding shop",
+    "अपनी वेल्डिंग दुकान",
+    "welding business kaise shuru kare"
+   ]
+  },
+  {
+   "n": 513,
+   "q": "local market survey small business hindi",
+   "s": [
+    "market survey before opening shop",
+    "इलाक़े का सर्वे",
+    "dukan kholne se pehle survey"
+   ]
+  },
+  {
+   "n": 514,
+   "q": "demand analysis small business hindi",
+   "s": [
+    "finding local demand for work",
+    "माँग का नक़्शा",
+    "kis kaam ki demand hai"
+   ]
+  },
+  {
+   "n": 515,
+   "q": "competitor analysis small shop hindi",
+   "s": [
+    "competitor survey local shops",
+    "प्रतियोगी नक़्शा",
+    "competition kaise samjhe"
+   ]
+  },
+  {
+   "n": 516,
+   "q": "shop location selection hindi",
+   "s": [
+    "choosing a shop location",
+    "दुकान की जगह",
+    "dukan kahan khole"
+   ]
+  },
+  {
+   "n": 517,
+   "q": "workshop location power noise neighbours",
+   "s": [
+    "workshop site requirements",
+    "दुकान की जगह बिजली शोर",
+    "welding shop jagah kaisi ho"
+   ]
+  },
+  {
+   "n": 518,
+   "q": "workshop size layout planning",
+   "s": [
+    "workshop space planning",
+    "दुकान का नाप",
+    "workshop layout kaise banaye"
+   ]
+  },
+  {
+   "n": 519,
+   "q": "shop rent agreement points hindi",
+   "s": [
+    "shop rental agreement clauses",
+    "किराया एग्रीमेंट",
+    "rent agreement me kya likhe"
+   ]
+  },
+  {
+   "n": 520,
+   "q": "rent agreement notary registry hindi",
+   "s": [
+    "rent agreement notary registration",
+    "किराया एग्रीमेंट नोटरी",
+    "rent agreement kaise banwaye"
+   ]
+  },
+  {
+   "n": 521,
+   "q": "rent agreement dispute exit clause",
+   "s": [
+    "rent agreement termination clause",
+    "किराया झगड़े से बचाव",
+    "rent agreement khatam kaise kare"
+   ]
+  },
+  {
+   "n": 522,
+   "q": "commercial electricity connection hindi",
+   "s": [
+    "commercial vs domestic power connection",
+    "बिजली कनेक्शन",
+    "commercial meter kaise le"
+   ]
+  },
+  {
+   "n": 523,
+   "q": "single phase vs three phase hindi",
+   "s": [
+    "single phase and three phase supply",
+    "सिंगल और थ्री फ़ेज़",
+    "3 phase connection kab chahiye"
+   ]
+  },
+  {
+   "n": 524,
+   "q": "new electricity connection apply bill reading hindi",
+   "s": [
+    "apply for electricity connection",
+    "बिजली बिल पढ़ना",
+    "bijli bill kaise padhe"
+   ]
+  },
+  {
+   "n": 525,
+   "q": "shop wiring mcb earthing hindi",
+   "s": [
+    "workshop wiring MCB and earthing",
+    "दुकान की वायरिंग",
+    "mcb kaise lagaye"
+   ]
+  },
+  {
+   "n": 526,
+   "q": "generator for workshop size fuel cost",
+   "s": [
+    "choosing a generator for workshop",
+    "जनरेटर का आकार और ख़र्च",
+    "generator kitne kva ka"
+   ]
+  },
+  {
+   "n": 527,
+   "q": "solar battery for workshop",
+   "s": [
+    "solar power for small workshop",
+    "सोलर और बैटरी",
+    "solar par welding machine"
+   ]
+  },
+  {
+   "n": 528,
+   "q": "grid generator solar combination cost",
+   "s": [
+    "combining grid generator solar",
+    "बिजली का मेल",
+    "solar generator combination"
+   ]
+  },
+  {
+   "n": 529,
+   "q": "udyam registration msme hindi",
+   "s": [
+    "Udyam MSME registration",
+    "उद्यम पंजीकरण",
+    "udyam registration kaise kare"
+   ]
+  },
+  {
+   "n": 530,
+   "q": "shop and establishment license hindi",
+   "s": [
+    "shop establishment registration",
+    "दुकान लाइसेंस",
+    "trade license kaise banaye"
+   ]
+  },
+  {
+   "n": 531,
+   "q": "gst registration small business hindi",
+   "s": [
+    "GST registration when needed",
+    "GST पंजीकरण",
+    "gst kab jaruri"
+   ]
+  },
+  {
+   "n": 532,
+   "q": "pan aadhaar link business fire noc",
+   "s": [
+    "PAN Aadhaar and business documents",
+    "PAN और आधार",
+    "fire noc kya hai"
+   ]
+  },
+  {
+   "n": 533,
+   "q": "savings vs current account business hindi",
+   "s": [
+    "savings and current bank account",
+    "बचत और चालू खाता",
+    "current account kaise khole"
+   ]
+  },
+  {
+   "n": 534,
+   "q": "upi qr code for shop hindi",
+   "s": [
+    "UPI QR payments for shop",
+    "दुकान के लिए UPI QR",
+    "dukan ke liye upi qr"
+   ]
+  },
+  {
+   "n": 535,
+   "q": "bank transaction record credit score hindi",
+   "s": [
+    "credit score basics",
+    "क्रेडिट स्कोर",
+    "cibil score kaise badhaye"
+   ]
+  },
+  {
+   "n": 536,
+   "q": "small shop monthly expenses hindi",
+   "s": [
+    "small business expense planning",
+    "दुकान का ख़र्च हिसाब",
+    "dukan ka kharcha kaise likhe"
+   ]
+  },
+  {
+   "n": 537,
+   "q": "capital required small business hindi",
+   "s": [
+    "startup capital planning",
+    "पूँजी का हिसाब",
+    "business ke liye paisa kahan se"
+   ]
+  },
+  {
+   "n": 538,
+   "q": "welding shop tools list hindi",
+   "s": [
+    "tools needed for welding shop",
+    "पहली दुकान के औज़ार",
+    "welding shop setup list"
+   ]
+  },
+  {
+   "n": 539,
+   "q": "inventory stock small workshop",
+   "s": [
+    "managing stock in workshop",
+    "माल भंडार",
+    "stock kitna rakhe"
+   ]
+  },
+  {
+   "n": 540,
+   "q": "pricing fabrication work labour material profit",
+   "s": [
+    "how to price fabrication work",
+    "दाम तय करना",
+    "welding rate kaise nikale"
+   ]
+  },
+  {
+   "n": 541,
+   "q": "fabrication quotation format hindi",
+   "s": [
+    "making a quotation",
+    "बोली भाव",
+    "quotation kaise banaye"
+   ]
+  },
+  {
+   "n": 542,
+   "q": "customer handling small business hindi",
+   "s": [
+    "talking to customers",
+    "ग्राहक से बात",
+    "customer se kaise baat kare"
+   ]
+  },
+  {
+   "n": 543,
+   "q": "credit udhar business problem hindi",
+   "s": [
+    "managing customer credit",
+    "उधार की समस्या",
+    "udhar kaise vasool kare"
+   ]
+  },
+  {
+   "n": 544,
+   "q": "daily accounts book small shop hindi",
+   "s": [
+    "daily bookkeeping small shop",
+    "हिसाब किताब",
+    "roz ka hisab kaise likhe"
+   ]
+  },
+  {
+   "n": 545,
+   "q": "mobile business whatsapp upi hindi",
+   "s": [
+    "run business with mobile",
+    "मोबाइल से धंधा",
+    "mobile se business kaise badhaye"
+   ]
+  },
+  {
+   "n": 546,
+   "q": "get work from contractors builders",
+   "s": [
+    "networking with contractors",
+    "ठेकेदार से नाता",
+    "contractor se kaam kaise le"
+   ]
+  },
+  {
+   "n": 547,
+   "q": "local work farmers panchayat school",
+   "s": [
+    "finding local customers",
+    "किसान पंचायत के काम",
+    "gaon me kaam kaise mile"
+   ]
+  },
+  {
+   "n": 548,
+   "q": "gem portal tender basics hindi",
+   "s": [
+    "GeM government tenders basics",
+    "सरकारी टेंडर GeM",
+    "gem par kaise beche"
+   ]
+  },
+  {
+   "n": 549,
+   "q": "repeat customers referral business",
+   "s": [
+    "getting repeat customers",
+    "दोहराव ग्राहक",
+    "referral se business"
+   ]
+  },
+  {
+   "n": 550,
+   "q": "google business profile hindi",
+   "s": [
+    "Google Business Profile setup",
+    "नक़्शे पर दुकान",
+    "google map par dukan kaise dale"
+   ]
+  },
+  {
+   "n": 551,
+   "q": "whatsapp business catalog hindi",
+   "s": [
+    "WhatsApp Business catalogue",
+    "व्हाट्सएप बिज़नेस",
+    "whatsapp business kaise chalaye"
+   ]
+  },
+  {
+   "n": 552,
+   "q": "facebook page local business hindi",
+   "s": [
+    "Facebook page for local shop",
+    "फेसबुक पेज",
+    "facebook se customer"
+   ]
+  },
+  {
+   "n": 553,
+   "q": "instagram reels youtube shorts business",
+   "s": [
+    "short videos for small business",
+    "काम का वीडियो",
+    "shorts se business badhaye"
+   ]
+  },
+  {
+   "n": 554,
+   "q": "customer reviews trust online",
+   "s": [
+    "customer reviews and trust",
+    "ग्राहक समीक्षा",
+    "google review kaise le"
+   ]
+  },
+  {
+   "n": 555,
+   "q": "social media mistakes business",
+   "s": [
+    "what not to do on social media",
+    "सोशल मीडिया में क्या न करें",
+    "fake claim mat karo"
+   ]
+  },
+  {
+   "n": 556,
+   "q": "ai quotation accounts small business",
+   "s": [
+    "using AI for quotes and accounts",
+    "AI से बोली भाव",
+    "ai se hisab kitab"
+   ]
+  },
+  {
+   "n": 557,
+   "q": "ai design ideas fabrication",
+   "s": [
+    "AI design suggestions",
+    "AI से डिज़ाइन",
+    "ai se gate design"
+   ]
+  },
+  {
+   "n": 558,
+   "q": "ai customer messages marketing text",
+   "s": [
+    "AI for customer messages",
+    "AI से प्रचार पाठ",
+    "ai se message likhe"
+   ]
+  },
+  {
+   "n": 559,
+   "q": "ai problem solving learning",
+   "s": [
+    "AI as problem solving partner",
+    "AI साथी",
+    "ai se samasya hal"
+   ]
+  },
+  {
+   "n": 560,
+   "q": "90 day business plan small shop",
+   "s": [
+    "first 90 days business plan",
+    "90 दिन की योजना",
+    "business plan kaise banaye"
+   ]
+  },
+  {
+   "n": 561,
+   "q": "welder job local workshop",
+   "s": [
+    "getting a welder job locally",
+    "पास के उद्यम में नौकरी",
+    "welder job kaise mile"
+   ]
+  },
+  {
+   "n": 562,
+   "q": "how to ask for job talk hindi",
+   "s": [
+    "asking for work at a workshop",
+    "काम माँगने का ढंग",
+    "job kaise mange"
+   ]
+  },
+  {
+   "n": 563,
+   "q": "daily wage monthly contract work hindi",
+   "s": [
+    "daily wage vs salary vs contract",
+    "दिहाड़ी महीना ठेका",
+    "theka kaam kya hai"
+   ]
+  },
+  {
+   "n": 564,
+   "q": "welder salary india hindi",
+   "s": [
+    "welder wages in India",
+    "वेल्डर की मज़दूरी",
+    "welder ki salary kitni"
+   ]
+  },
+  {
+   "n": 565,
+   "q": "worker safety rights hindi",
+   "s": [
+    "worker safety rights at work",
+    "सुरक्षा के हक़",
+    "mazdoor ke adhikar"
+   ]
+  },
+  {
+   "n": 566,
+   "q": "experience certificate recommendation hindi",
+   "s": [
+    "experience letter",
+    "अनुभव पत्र",
+    "experience certificate kaise le"
+   ]
+  },
+  {
+   "n": 567,
+   "q": "welder job in company factory",
+   "s": [
+    "welder jobs in companies",
+    "बड़ी कंपनी में नौकरी",
+    "company me welder job"
+   ]
+  },
+  {
+   "n": 568,
+   "q": "company requirements welder documents",
+   "s": [
+    "what companies expect from welders",
+    "कंपनी क्या माँगती है",
+    "company me job ke liye kya chahiye"
+   ]
+  },
+  {
+   "n": 569,
+   "q": "iti welder course nsqf hindi",
+   "s": [
+    "ITI welder trade NSQF",
+    "ITI वेल्डर",
+    "iti welder course kya hai"
+   ]
+  },
+  {
+   "n": 570,
+   "q": "welder resume portfolio",
+   "s": [
+    "welder resume format",
+    "वेल्डर का रिज़्यूमे",
+    "welder resume kaise banaye"
+   ]
+  },
+  {
+   "n": 571,
+   "q": "welder interview questions hindi",
+   "s": [
+    "welder interview questions",
+    "साक्षात्कार",
+    "welder interview me kya puchte"
+   ]
+  },
+  {
+   "n": 572,
+   "q": "welder test 3g 4g 6g company",
+   "s": [
+    "company welding test",
+    "कंपनी का वेल्ड टेस्ट",
+    "welder test kaise pass kare"
+   ]
+  },
+  {
+   "n": 573,
+   "q": "factory life shift rules hindi",
+   "s": [
+    "working in a factory shifts",
+    "कारख़ाने का जीवन",
+    "factory job kaisi hoti"
+   ]
+  },
+  {
+   "n": 574,
+   "q": "factory safety culture ppe permit",
+   "s": [
+    "factory safety culture",
+    "कारख़ाने की सुरक्षा",
+    "factory safety rules hindi"
+   ]
+  },
+  {
+   "n": 575,
+   "q": "welder career growth helper to supervisor",
+   "s": [
+    "welder career ladder",
+    "वेल्डर की सीढ़ी",
+    "welder se supervisor kaise bane"
+   ]
+  },
+  {
+   "n": 576,
+   "q": "shipyard refinery construction welder",
+   "s": [
+    "welder in shipyard refinery construction",
+    "शिपयार्ड रिफ़ाइनरी",
+    "shipyard welder job"
+   ]
+  },
+  {
+   "n": 577,
+   "q": "welder job abroad hindi",
+   "s": [
+    "welder jobs overseas",
+    "विदेश में वेल्डर",
+    "videsh me welder job"
+   ]
+  },
+  {
+   "n": 578,
+   "q": "overseas welder demand research",
+   "s": [
+    "checking foreign welder demand",
+    "विदेश का वेल्डर बाज़ार",
+    "kis desh me welder demand"
+   ]
+  },
+  {
+   "n": 579,
+   "q": "welder jobs gulf europe east asia",
+   "s": [
+    "welder jobs Gulf Europe Asia",
+    "खाड़ी यूरोप एशिया",
+    "gulf welder job kaise mile"
+   ]
+  },
+  {
+   "n": 580,
+   "q": "6g welder test for abroad",
+   "s": [
+    "qualifications for welder jobs abroad",
+    "विदेश के लिए योग्यता",
+    "6g certificate abroad"
+   ]
+  },
+  {
+   "n": 581,
+   "q": "fake overseas agent kaise pehchane",
+   "s": [
+    "identify genuine overseas job agent",
+    "एजेंट की पहचान",
+    "fraud agent se bache"
+   ]
+  },
+  {
+   "n": 582,
+   "q": "emigrate registration passport visa hindi",
+   "s": [
+    "eMigrate and work visa",
+    "विदेश के काग़ज़",
+    "emigrate registration kaise kare"
+   ]
+  },
+  {
+   "n": 583,
+   "q": "overseas job contract reading",
+   "s": [
+    "reading an overseas job contract",
+    "अनुबंध पढ़ना",
+    "job contract me kya dekhe"
+   ]
+  },
+  {
+   "n": 584,
+   "q": "send money home save abroad",
+   "s": [
+    "saving and remitting money abroad",
+    "विदेश की कमाई भेजना",
+    "paisa ghar kaise bheje"
+   ]
+  },
+  {
+   "n": 585,
+   "q": "indian embassy help workers abroad",
+   "s": [
+    "help for Indian workers abroad",
+    "दूतावास और हेल्पलाइन",
+    "madad portal kya hai"
+   ]
+  },
+  {
+   "n": 586,
+   "q": "return from abroad start business",
+   "s": [
+    "after returning from abroad",
+    "विदेश से लौटकर",
+    "videsh se aakar business"
+   ]
+  },
+  {
+   "n": 587,
+   "q": "government jobs welder hindi",
+   "s": [
+    "government welder jobs",
+    "सरकारी रास्ता",
+    "sarkari welder job"
+   ]
+  },
+  {
+   "n": 588,
+   "q": "railway army welder job kaise mile hindi",
+   "s": [
+    "welder posts in railway defence",
+    "रेलवे सेना में वेल्डर",
+    "railway welder naukri kaise mile"
+   ]
+  },
+  {
+   "n": 589,
+   "q": "government exam preparation iti hindi",
+   "s": [
+    "preparing for government exams",
+    "सरकारी परीक्षा की तैयारी",
+    "sarkari exam kaise shuru kare"
+   ]
+  },
+  {
+   "n": 590,
+   "q": "government trade test welder",
+   "s": [
+    "trade test for welder",
+    "सरकारी ट्रेड टेस्ट",
+    "trade test kya hota hai"
+   ]
+  },
+  {
+   "n": 591,
+   "q": "government schemes for artisans tools loan",
+   "s": [
+    "government schemes for workers",
+    "सरकारी योजनाएँ",
+    "pm vishwakarma yojana"
+   ]
+  },
+  {
+   "n": 592,
+   "q": "mudra loan small business hindi",
+   "s": [
+    "bank loans for small business",
+    "क़र्ज़ का सही रास्ता",
+    "mudra loan kaise milega"
+   ]
+  },
+  {
+   "n": 593,
+   "q": "apprentice to owner journey",
+   "s": [
+    "from apprentice to business owner",
+    "प्रशिक्षु से मालिक",
+    "helper se malik kaise bane"
+   ]
+  },
+  {
+   "n": 594,
+   "q": "become welding trainer teach",
+   "s": [
+    "becoming a welding trainer",
+    "कारीगर से उस्ताद",
+    "welding sikhakar kamaye"
+   ]
+  },
+  {
+   "n": 595,
+   "q": "women in welding",
+   "s": [
+    "women welders",
+    "औरतें और वेल्डिंग",
+    "mahila welder"
+   ]
+  },
+  {
+   "n": 596,
+   "q": "worldskills welding competition",
+   "s": [
+    "welding competitions WorldSkills",
+    "वेल्डर प्रतियोगिता",
+    "worldskills kya hai"
+   ]
+  },
+  {
+   "n": 597,
+   "q": "dignity of skilled work",
+   "s": [
+    "respect for skilled workers",
+    "कारीगर की इज़्ज़त",
+    "hunar ki izzat"
+   ]
+  },
+  {
+   "n": 598,
+   "q": "first income record small business",
+   "s": [
+    "recording your first earnings",
+    "पहली कमाई का सबूत",
+    "pehli kamai ka record"
+   ]
+  },
+  {
+   "n": 599,
+   "q": "business skills checklist welder",
+   "s": [
+    "welding business skills",
+    "कमाई पटरी कौशल",
+    "business skills welder"
+   ]
+  },
+  {
+   "n": 600,
+   "q": "welding business revision hindi",
+   "s": [
+    "welding business basics review",
+    "कमाई पटरी का दोहराव",
+    "welding se kamai"
+   ]
+  },
+  {
+   "n": 601,
+   "q": "welding capstone project drawing to report",
+   "s": [
+    "complete welding job from drawing to inspection",
+    "कैपस्टोन प्रोजेक्ट",
+    "welding project start to finish"
+   ]
+  },
+  {
+   "n": 602,
+   "q": "steel stool table project plan",
+   "s": [
+    "stool table project materials",
+    "स्टूल टेबल प्रोजेक्ट",
+    "stool banane ka saman"
+   ]
+  },
+  {
+   "n": 603,
+   "q": "stool cutting fitup welding",
+   "s": [
+    "building a steel stool",
+    "स्टूल बनाना",
+    "table welding kaise kare"
+   ]
+  },
+  {
+   "n": 604,
+   "q": "fabrication finishing painting pricing",
+   "s": [
+    "finishing and pricing a small project",
+    "फिनिश और दाम",
+    "table ka rate kaise nikale"
+   ]
+  },
+  {
+   "n": 605,
+   "q": "window grill drawing materials",
+   "s": [
+    "window grill project plan",
+    "खिड़की ग्रिल प्रोजेक्ट",
+    "grill ka saman kitna lagega"
+   ]
+  },
+  {
+   "n": 606,
+   "q": "window grill making process",
+   "s": [
+    "window grill fabrication steps",
+    "ग्रिल बनाना",
+    "grill banane ka tarika"
+   ]
+  },
+  {
+   "n": 607,
+   "q": "grill finishing paint price",
+   "s": [
+    "finishing and pricing grill",
+    "ग्रिल की फिनिश और दाम",
+    "grill ka rate"
+   ]
+  },
+  {
+   "n": 608,
+   "q": "gate design hinges weight project",
+   "s": [
+    "gate project plan",
+    "गेट प्रोजेक्ट",
+    "gate ka design kaise banaye"
+   ]
+  },
+  {
+   "n": 609,
+   "q": "gate fabrication process",
+   "s": [
+    "building a steel gate",
+    "गेट बनाना",
+    "gate banane ka tarika"
+   ]
+  },
+  {
+   "n": 610,
+   "q": "gate fitting finishing price",
+   "s": [
+    "installing and pricing a gate",
+    "गेट की फिटिंग",
+    "gate ka rate kaise nikale"
+   ]
+  },
+  {
+   "n": 611,
+   "q": "small shed truss project plan",
+   "s": [
+    "small shed project plan",
+    "छोटा शेड प्रोजेक्ट",
+    "shed ka saman kitna"
+   ]
+  },
+  {
+   "n": 612,
+   "q": "shed fabrication process",
+   "s": [
+    "building a small steel shed",
+    "शेड बनाना",
+    "shed banane ka tarika"
+   ]
+  },
+  {
+   "n": 613,
+   "q": "shed erection inspection price",
+   "s": [
+    "erecting and pricing a shed",
+    "शेड खड़ा करना",
+    "shed ka rate"
+   ]
+  },
+  {
+   "n": 614,
+   "q": "customer order quotation agreement",
+   "s": [
+    "taking a real customer order",
+    "असली ग्राहक ऑर्डर",
+    "order kaise le"
+   ]
+  },
+  {
+   "n": 615,
+   "q": "complete and hand over job",
+   "s": [
+    "finishing and delivering customer job",
+    "निर्माण और सौंपना",
+    "kaam deliver kaise kare"
+   ]
+  },
+  {
+   "n": 616,
+   "q": "payment receipt customer review first earning",
+   "s": [
+    "payment receipt and review",
+    "भुगतान और रसीद",
+    "payment receipt kaise de"
+   ]
+  },
+  {
+   "n": 617,
+   "q": "self assessment project portfolio",
+   "s": [
+    "project rubric and portfolio",
+    "आत्म मूल्यांकन",
+    "portfolio kaise banaye"
+   ]
+  },
+  {
+   "n": 618,
+   "q": "welding safety tools metals revision",
+   "s": [
+    "safety tools metals review",
+    "महा दोहराव 1",
+    "welding basics revision"
+   ]
+  },
+  {
+   "n": 619,
+   "q": "stick welding symbols gas welding revision",
+   "s": [
+    "SMAW symbols gas review",
+    "महा दोहराव 2",
+    "arc gas welding revision"
+   ]
+  },
+  {
+   "n": 620,
+   "q": "mig tig welding revision",
+   "s": [
+    "MIG FCAW TIG review",
+    "महा दोहराव 3",
+    "mig tig revision hindi"
+   ]
+  },
+  {
+   "n": 621,
+   "q": "metallurgy pipe welding revision",
+   "s": [
+    "metallurgy and pipe review",
+    "महा दोहराव 4",
+    "pipe welding revision"
+   ]
+  },
+  {
+   "n": 622,
+   "q": "weld defects inspection standards revision",
+   "s": [
+    "defects inspection standards review",
+    "महा दोहराव 5",
+    "welding defects revision"
+   ]
+  },
+  {
+   "n": 623,
+   "q": "modern welding business revision",
+   "s": [
+    "modern welding and business review",
+    "महा दोहराव 6",
+    "welding business revision"
+   ]
+  },
+  {
+   "n": 624,
+   "q": "welder entrance test preparation",
+   "s": [
+    "welding entry test preparation",
+    "प्रवेश टेस्ट की तैयारी",
+    "welding test ki taiyari"
+   ]
+  },
+  {
+   "n": 625,
+   "q": "welding workshop training what to expect",
+   "s": [
+    "practical welding training",
+    "वर्कशॉप में क्या होगा",
+    "welding practical training"
+   ]
+  },
+  {
+   "n": 626,
+   "q": "welding certification exam path",
+   "s": [
+    "certificate exam after training",
+    "परीक्षा की राह",
+    "welding certificate kaise mile"
+   ]
+  },
+  {
+   "n": 627,
+   "q": "choose welding career path",
+   "s": [
+    "choosing your welding career",
+    "अपनी सीढ़ी चुनना",
+    "welding me kaun sa career"
+   ]
+  },
+  {
+   "n": 628,
+   "q": "cswip iwi ndt level courses",
+   "s": [
+    "higher welding qualifications CSWIP IWI",
+    "आगे की पढ़ाई",
+    "cswip course kya hai"
+   ]
+  },
+  {
+   "n": 629,
+   "q": "skill learning community support",
+   "s": [
+    "staying connected for help",
+    "ACS परिवार से जुड़े रहना",
+    "seekhne ke baad madad"
+   ]
+  },
+  {
+   "n": 630,
+   "q": "welding career motivation hindi",
+   "s": [
+    "welder success motivation",
+    "अपना हुनर पहचानो",
+    "welding se safalta"
+   ]
+  }
+ ]
+}
