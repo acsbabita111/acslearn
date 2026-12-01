@@ -11,6 +11,8 @@
           सिर्फ़ डिजिटल मित्र और पायथन पर (बाक़ी कोर्सों की वीडियो-सूची अभी नहीं बनी)।
    v2.2 · 01-Dec-2026 (Founder: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स", पहला कोर्स DCA): DCA (digital/dca)
           के पाठों पर भी वीडियो-player (vqr-player.js v1.3; ऊपर के 3)। सूची न हो तो पन्ना पहले जैसा।
+   v2.3 · 01-Dec-2026 (उसी योजना में दूसरा कोर्स): ई-कॉमर्स (digital/ecom) के पाठों पर भी वीडियो-player
+          (vqr-player.js v1.4; ऊपर के 3)। सूची न हो तो पन्ना पहले जैसा।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -431,7 +433,8 @@
     var dmt=/^\/courses\/hi\/digital-mitra-basic\/dmt-\d{1,2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname);
     var pl0=/^\/courses\/hi\/first-code\/pl0-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v1.9 */
     var dca=/^\/courses\/hi\/digital\/dca\/dca-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.2 */
-    if(!dmt && !pl0 && !dca) return;
+    var ecm=/^\/courses\/hi\/digital\/ecom\/ecm-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.3 */
+    if(!dmt && !pl0 && !dca && !ecm) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";

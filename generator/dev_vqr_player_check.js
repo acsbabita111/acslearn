@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.4 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v2.5 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -33,6 +33,12 @@
         डिजिटल मित्र जैसी 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ) और पुराना अलग "इस खंड के सब पाठ" डिब्बा नहीं ·
         पाठ-फ़ोटो की फ़ाइल नहीं, तो फ़ोटो का टैग भी नहीं। (14 की DCA-पंक्ति अब "player उतरा"।)
         कोर्स-घर का hero-चित्र (Founder का भेजा): असली WEBP, 1200×675, 200 KB से कम, नाप और alt लिखा, न खुले तो हटे।
+   v2.5 (Founder, 01-Dec: क्रम में दूसरा कोर्स ई-कॉमर्स): player v1.4 + loader v2.3 में ई-कॉमर्स (SE009):
+        326 पाठ-पते = रोबोट के 326 पाठ-ID (generator/data/ecom_vqr_md, build_ecom_vqr_md.js --check) · loader/player का
+        ई-कॉमर्स-नियम एक, सिर्फ़ 326 पाठों पर (कोर्स-घर पर नहीं) · ऊपर के 3 · सूची न हो/ग़लत हो तो पन्ना वैसा ही ·
+        वीडियो पाठ के बीच और वीडियो-हिस्सा अभ्यास-प्रश्न (ecm-quiz) से पहले · फ़ोन पर आड़ा scroll नहीं · 3-बटन पंक्ति ·
+        पाठ-फ़ोटो की फ़ाइल नहीं, तो टैग नहीं · कोर्स-घर: hero-चित्र की फ़ाइल नहीं तो टैग नहीं, प्रमाणपत्र-नमूना और
+        फ़ीस-सारणी, प्रमाणपत्र का नाम courses_data से। (14 की ई-कॉमर्स-पंक्ति अब "player उतरा"।)
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -53,6 +59,8 @@ const PL001 = pick("courses/hi/first-code", /^pl0-001-.*\.html$/);
 const KTH = pick("courses/hi/kaithi-lipi", /^kth-005-.*\.html$/);
 const DC250 = pick("courses/hi/digital/dca", /^dca-250-.*\.html$/);   /* v2.4: DCA */
 const DC001 = pick("courses/hi/digital/dca", /^dca-001-.*\.html$/);   /* v2.3: जिस कोर्स में पाठ-सूची नहीं */
+const EC150 = pick("courses/hi/digital/ecom", /^ecm-150-.*\.html$/);   /* v2.5: ई-कॉमर्स */
+const EC001 = pick("courses/hi/digital/ecom", /^ecm-001-.*\.html$/);
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
 
@@ -119,10 +127,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[56]|PJ016)\//.test(u)) {
+      if (/\/assets\/vqr\/(SE02[56]|PJ016|SE009)\//.test(u)) {
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -713,6 +721,72 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("DCA फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, खंड-1 के पाठ + पूरी सूची की कड़ी", !!dj && dj.vis && dj.inside && dj.cur === "पाठ-1 (यही)" && dj.n === 25, JSON.stringify(dj));
     await o.ctx.close();
 
+    /* ---- 16. (v2.5) ई-कॉमर्स (SE009): player v1.4, ऊपर के 3; 3-बटन पंक्ति; फ़ोटो की जगह; कोर्स-घर ---- */
+    const ecDir = path.join(ROOT, "courses/hi/digital/ecom");
+    const ecPages = fs.readdirSync(ecDir).filter(f => /^ecm-\d{3}-[a-z0-9-]+\.html$/.test(f));
+    const ecIds = ecPages.map(f => "ecm-" + f.slice(4, 7));
+    const ecMdDir = path.join(ROOT, "generator/data/ecom_vqr_md");
+    const ecMd = fs.existsSync(ecMdDir) ? fs.readdirSync(ecMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(ecMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    const ecChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_ecom_vqr_md.js"), "--check"], { encoding: "utf8" });
+    t("ई-कॉमर्स: 326 पाठ-पन्ने, हर पते से बना पाठ-ID रोबोट के 326 पाठ-ID से मिलता है; खोज-फ़ाइलें बिलकुल वैसी जैसी बनीं",
+      ecPages.length === 326 && new Set(ecIds).size === 326 && ecMd.length === 326 && ecIds.every(x => ecMd.indexOf(x) >= 0) && ecChk.status === 0, ecPages.length + "/" + ecMd.length + " " + (ecChk.stdout || "").trim());
+    const ecH = ecPages.map(f => fs.readFileSync(path.join(ecDir, f), "utf8"));
+    t("ई-कॉमर्स: हर पाठ में वीडियो-हिस्सा, course-lesson.js और ecom-progress.js (अभ्यास-प्रश्न वहीं से)",
+      ecH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf('<script src="/assets/ecom-progress.js" defer></script>') >= 0));
+    t("ई-कॉमर्स: हर पाठ में 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), एक ही सूची, अभी का पाठ एक बार",
+      ecH.every(h => /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\.\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        (h.match(/class="lsn-jump"/g) || []).length === 1 && (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1));
+    t("ई-कॉमर्स: वीडियो-हिस्से के नए वाक्य में लंबा डैश नहीं",
+      ecH.every(h => { const m = h.match(/<section class="lsn-sec lsn-video">[\s\S]*?<\/section>/); return !!m && m[0].indexOf("—") < 0 && m[0].indexOf("तब तक दो जीवित रास्ते:") >= 0; }));
+    const ecImg = fs.existsSync(path.join(ecDir, "img")) ? fs.readdirSync(path.join(ecDir, "img")).filter(f => /^ecm-\d{3}\.webp$/.test(f)) : [];
+    t("ई-कॉमर्स: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + ecImg.length + "); टूटी तस्वीर कहीं नहीं",
+      ecPages.every((f, i) => { const want = ecImg.indexOf("ecm-" + f.slice(4, 7) + ".webp") >= 0; return want === (ecH[i].indexOf('<img class="lsn-photo" src="img/ecm-' + f.slice(4, 7) + '.webp"') >= 0) && (ecH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), ecImg.length + "");
+    const ecIdx = fs.readFileSync(path.join(ecDir, "index.html"), "utf8"), ecHero = fs.existsSync(path.join(ecDir, "img", "ecom-hero.webp"));
+    const ecCert = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "SE009"[\s\S]*?"cert_hi": "([^"]+)"/) || [])[1];
+    t("ई-कॉमर्स कोर्स-घर: hero-चित्र " + (ecHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; प्रमाणपत्र-नमूना, फ़ीस-सारणी; प्रमाणपत्र का नाम courses_data से («" + ecCert + "»); नए हिस्से में लंबा डैश नहीं",
+      (ecHero ? (ecIdx.match(/src="img\/ecom-hero\.webp"/g) || []).length === 1 : ecIdx.indexOf("ecom-hero.webp") < 0) && !!ecCert && ecIdx.indexOf(ecCert) >= 0 &&
+      ecIdx.indexOf('id="ecom-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(ecIdx) && ecIdx.indexOf("डिप्लोमा कब") < 0 && ecIdx.indexOf("kyon.html") < 0, ecCert + "");
+    let ere = /^$NAHIN/;
+    try { ere = new RegExp((cl.match(/var ecm=\/(\^\\\/courses\\\/hi\\\/digital\\\/ecom[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { ere = /^$NAHIN/; }
+    const ehit = allH.filter(u => ere.test(u));
+    t("loader का ई-कॉमर्स-नियम सिर्फ़ इन 326 पाठ-पतों पर (कोर्स-घर पर नहीं); दूसरे कोर्सों से कोई साझा नहीं",
+      ehit.length === 326 && ehit.every(u => /^\/courses\/hi\/digital\/ecom\/ecm-\d{3}-/.test(u)) && !ehit.some(u => /digital-mitra-basic|first-code|\/dca\//.test(u)) && !allH.some(u => dre.test(u) && ere.test(u)), ehit.length + "");
+    t("loader और player का पता-नियम एक (ई-कॉमर्स; ऊपर के 3)", pl.indexOf("{ re: /^\\/courses\\/hi\\/digital\\/ecom\\/ecm-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"SE009\", show: 3,") >= 0 && String(ere) === "/^\\/courses\\/hi\\/digital\\/ecom\\/ecm-\\d{3}-[a-z0-9-]+\\.html$/");
+    const ECL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE009" }, over || {}));
+    const EC_ORIG = (fs.readFileSync(path.join(ROOT, EC150), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    const ecState = page => page.evaluate(() => { const sec = document.querySelector("section.lsn-video"), q = document.querySelector("section.ecm-quiz");
+      return { quiz: !!q, nq: q ? q.querySelectorAll(".ecm-qq").length : 0, vidFirst: !!(sec && q && (sec.compareDocumentPosition(q) & 4)) }; });
+    o = await open(browser, base, EC150, { json: null }); await settle(o.page, 900); s = await state(o.page);
+    t("ई-कॉमर्स, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === EC_ORIG && !!EC_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
+    t("ई-कॉमर्स: सूची का पता /assets/vqr/SE009/ecm-150.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/SE009\/ecm-150\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, EC150, { json: ECL("ecm-150", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 900); s = await state(o.page); const eq = await ecState(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("ई-कॉमर्स, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "),
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), s.cards.join() + " " + labs(s));
+      t("ई-कॉमर्स, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच, आख़िरी वीडियो-हिस्से में; वीडियो-हिस्सा अभ्यास-प्रश्न (5) से पहले; कोई JS-त्रुटि नहीं",
+        sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next)) && sl[sl.length - 1].inSec && eq.quiz && eq.nq === 5 && eq.vidFirst && o.seen.errors.length === 0,
+        JSON.stringify(eq) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["DCA (PJ016) की सूची", list("ecm-150", FIVE, { course_id: "PJ016" })], ["डिजिटल मित्र (SE026) की सूची", list("ecm-150", FIVE)], ["दूसरे पाठ की सूची", ECL("ecm-151", FIVE)], ["पुरानी सूची", ECL("ecm-150", FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, EC150, { json: json }); await settle(o.page); s = await state(o.page);
+      t("ई-कॉमर्स, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === EC_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, EC001, { json: ECL("ecm-001", FIVE) }, PHONE); await settle(o.page, 900); s = await state(o.page);
+    const ecT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? { one: Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6 } : null; });
+    t("ई-कॉमर्स पाठ-1, फ़ोन: 3 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && !!ecT3 && ecT3.one && o.seen.errors.length === 0, s.cards.length + " " + JSON.stringify(ecT3));
+    await o.page.click(".lsn-tools3 .lsn-jump summary"); await settle(o.page, 300);
+    const ej = await o.page.evaluate(() => { const l = document.querySelector(".lsn-tools3 .lsn-jumplist"), b = l && l.getBoundingClientRect(); return l ? { vis: b.width > 0 && b.height > 0, inside: b.left >= 0 && b.right <= innerWidth + 1, cur: (l.querySelector(".lsn-jumpcur") || {}).textContent, n: l.querySelectorAll("a").length } : null; });
+    t("ई-कॉमर्स फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, खंड-1 के पाठ + पूरी सूची की कड़ी", !!ej && ej.vis && ej.inside && ej.cur === "पाठ-1 (यही)" && ej.n === 12, JSON.stringify(ej));
+    await o.ctx.close();
+    o = await open(browser, base, "/courses/hi/digital/ecom/", { json: null }, PHONE); await settle(o.page, 700);
+    t("ई-कॉमर्स कोर्स-घर, फ़ोन: player नहीं उतरा, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", o.seen.vqrJs === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && o.seen.errors.length === 0, o.seen.errors.join());
+    await o.ctx.close();
+
     /* ---- 14. (v2.3) छह और हुनर-कोर्स: बाईं पाठ-सूची (course-toc v1.2) + वेल्डिंग के दो होल ---- */
     const chk6 = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
     const SIX = [
@@ -739,8 +813,9 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      t(c.nm + " laptop: " + (c.id === "PJ016" ? "वीडियो-player उतरा (v2.4), अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
-        (c.id === "PJ016" ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf("/assets/vqr/PJ016/dca-250.json?d=") === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
+      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स */
+      t(c.nm + " laptop: " + (vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
+        (vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
       await o7.ctx.close();
       o7 = await open(browser, base, P, { json: null }, PHONE); await settle(o7.page, 700);
@@ -760,6 +835,6 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.3 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.4 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();
