@@ -1,0 +1,29 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-003",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3jcCCv4KDnA",
+   "title": "⚠️ Welding करने से पहले ये 5 बातें जरूर जान लो! वरना हो सकता है बड़ा ... 😱 | Welding Safety Tips",
+   "channel": "Aryan Speaks ",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "P_GmqqH9vTE",
+   "title": "वेल्डिंग करते समय वेल्डर को सेफ्टी में क्या क्या चाहिए/What do welders need to safety while welding",
+   "channel": "Vk yadav official",
+   "duration_sec": 421,
+   "made_for_kids": false
+  }
+ ]
+}
