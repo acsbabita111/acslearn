@@ -1,5 +1,7 @@
 /* ============================================================
    build_course_pages.js — कोर्स-पाठ पेजों का generator (परत-4)
+   v1.5-ब · 01-Dec-2026 शाम (Founder ने वेल्डिंग की hero-फ़ोटो भेजी): img/wld-hero.webp (1200×675) अब कोर्स-घर की
+               नीली पट्टी में; alt में उसी का वर्णन। सिर्फ़ कोर्स-घर बदला, पाठ-पन्ने byte-वैसे ही।
    v1.5 · 01-Dec-2026 (Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"; क्रम में चौथा कोर्स वेल्डिंग):
                DCA, ई-कॉमर्स और टू-व्हीलर वाले वही बदलाव, पाठ का एक भी शब्द नहीं बदला:
                1. पाठ के ऊपर डिजिटल मित्र जैसी 3-बटन पंक्ति: सुनो (बाएँ) | कोर्स-परिचय (बीच) | सभी पाठ (दाएँ, dropdown)।
@@ -275,9 +277,9 @@ const escH = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
 const PILL = t => '<h2 style="text-align:center;border-left:0;padding-left:0;margin:34px 0 14px"><span style="display:inline-block;background:#0B1F3A;color:#F9A825;border:2px solid #F9A825;border-radius:999px;padding:10px 26px;font-size:20px;box-shadow:0 3px 10px rgba(11,31,58,.25)">' + t + '</span></h2>\n';
 function heroBlock(course, firstFile){
   const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + '</span>';
-  /* hero-चित्र: img/wld-hero.webp हो तभी (अभी नहीं है; Founder का चित्र आने पर उसका वर्णन alt में लिखा जाएगा) */
+  /* hero-चित्र: img/wld-hero.webp हो तभी (v1.5-ब: Founder का चित्र 01-Dec-2026 को आया; alt में उसी का वर्णन) */
   const img = fs.existsSync(path.join(photoDir(course), course.code + "-hero.webp"))
-    ? '<img src="img/' + course.code + '-hero.webp" width="1200" height="675" alt="वर्कशॉप में वेल्डिंग सीखते युवा: ' + escH(course.title) + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+    ? '<img src="img/' + course.code + '-hero.webp" width="1200" height="675" alt="वर्कशॉप में हेलमेट और दस्ताने पहनकर वेल्डिंग करते और सीखते युवा: ' + escH(course.title) + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
   return '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff">\n' +
     '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + escH(course.title) + '</p>\n' + img +
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + escH(course.title) + '</h1>\n' +

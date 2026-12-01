@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v2.9 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.1 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,20 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.1 (01-Dec शाम, Founder: "सब बीमारी को खतम करना है"): भाग-21 — वेल्डिंग और चालक की hero-फ़ोटो (असली WEBP,
+        1200×675, 200 KB से कम, एक बार, नाप, alt, न खुले तो हटे) · चालक-घर पर पुराना SVG नहीं, कमाई की सीढ़ी HTML के
+        4 पायदान, फ़ोन पर हर अक्षर 16px या बड़ा, दिखने वाले पाठ में लंबी रेखा नहीं (पाठ-नाम और लाइसेंस-पंक्ति छोड़कर) ·
+        DCA, ई-कॉमर्स, मशरूम और वेल्डिंग के कोर्स-घर: गिनती अलग span में; असली browser में खंड खोलने पर गिनती सीधी, बस ▼
+        घूमे · courses के किसी पन्ने पर "इन्होंने अभी तक प्रैक्टिकल" नहीं (17-Nov नियम; डिजिटल मित्र का नमूना भी)।
+   v3.0 (01-Dec, क्रम में पाँचवाँ कोर्स चार पहिया पेशेवर चालक): player v1.7 + loader v2.6 में चालक (SE024), नया हिस्सा 19:
+        440 पाठ = पाठ-सूची का क्रम = रोबोट के 440 पाठ-ID fwd-CC-NN (generator/data/fwd_vqr_md, build_fwd_vqr_md.js --check; खोज-शब्दों
+        में रोबोट के मना, सावधानी और ख़बर वाले शब्द नहीं) · loader/player का चालक-नियम एक, सिर्फ़ 440 पाठों पर (कोर्स-घर पर नहीं) ·
+        ऊपर के 3 · सूची न हो/ग़लत हो तो पन्ना वैसा ही · वीडियो पाठ के बीच, आख़िरी वीडियो-हिस्से में, लाइसेंस-हिस्सा उसके बाद ·
+        फ़ोन पर आड़ा scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में अध्याय के बाक़ी पाठ + पूरी सूची · वीडियो-हिस्से, पाठ-नक़्शे की पंक्ति
+        और लाइसेंस-शीर्षक में लंबी रेखा नहीं, खोज में "ड्राइविंग" दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · पिछला/अगला
+        क्रम से · कोर्स-घर: hero, फ़ीस-सारणी, अंग्रेज़ी नाम courses_data से, परीक्षा अभी नहीं तो "जल्द" (प्रमाणपत्र-नमूना और फ़ीस का
+        वादा नहीं; परीक्षा जुड़ते ही यह जाँच याद दिलाएगी), 28 अध्याय dropdown में, fwd-progress.js से पढ़े पाठ हरे, छूटे लाल, चालू
+        अध्याय खुला, कोर्स-घर पर ⏱ नहीं। 8 में अब बस मशरूम-पाठ और डिजिटल मित्र-परिचय "player नहीं"; 14 की चालक-पंक्ति अब "player उतरा"।
    ============================================================================ */
 "use strict";
 const http = require("http"), fs = require("fs"), path = require("path");
@@ -83,7 +97,8 @@ const EC150 = pick("courses/hi/digital/ecom", /^ecm-150-.*\.html$/);   /* v2.5: 
 const EC001 = pick("courses/hi/digital/ecom", /^ecm-001-.*\.html$/);
 const TW134 = pick("courses/hi/two-wheeler", /^twv-13-04-.*\.html$/);   /* v2.7: टू-व्हीलर */
 const MSH = pick("courses/hi/mushroom-cultivation-marketing", /^msh-001-.*\.html$/);   /* v2.7: जिस कोर्स में अभी player नहीं */
-const FWD = pick("courses/hi/four-wheeler-driver", /^fwd-01-01-.*\.html$/);   /* v2.9: जिस कोर्स में अभी player नहीं (वेल्डिंग पर अब है) */
+const FWD = pick("courses/hi/four-wheeler-driver", /^fwd-01-01-.*\.html$/);   /* v3.0: चालक का पहला पाठ (अब player है) */
+const FW105 = pick("courses/hi/four-wheeler-driver", /^fwd-10-05-.*\.html$/);   /* v3.0: चालक */
 const WL300 = pick("courses/hi/welding", /^wld-300-.*\.html$/);   /* v2.9: वेल्डिंग */
 const INTRO = DMT;
 const ORIG_INTRO = "इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक एक जीवित रास्ता:";
@@ -151,10 +166,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[1256]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021 */
+      if (/\/assets\/vqr\/(SE02[12456]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024 */
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -409,7 +424,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       t(id + " पाठ: सूची का सही पता", o.seen.json.length === 1 && o.seen.json[0].indexOf("/assets/vqr/SE026/" + id + ".json?d=") === 0, o.seen.json.join());
       await o.ctx.close();
     }
-    for (const [u, nm] of [[FWD, "चालक पाठ"], [MSH, "मशरूम पाठ"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v2.7: टू-व्हीलर पर अब player है (17 में); v2.9: वेल्डिंग पर भी (18 में) */
+    for (const [u, nm] of [[MSH, "मशरूम पाठ"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v2.7: टू-व्हीलर पर अब player है (17 में); v2.9: वेल्डिंग पर भी (18 में); v3.0: चालक पर भी (19 में) */
       o = await open(browser, base, u, { json: list("dmt-6.11", FIVE) }); await settle(o.page);
       const r = await o.page.evaluate(() => ({ box: !!document.querySelector(".vqr-box"), mark: !!document.querySelector("[data-vqr]"), react: !!document.getElementById("lsnReact") }));
       t(nm + ": player उतरा ही नहीं, सूची माँगी ही नहीं" + (nm === "डिजिटल मित्र परिचय-पन्ना" ? "" : ", पुरानी 👍👎 पट्टी चलती"),
@@ -1000,6 +1015,125 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "wld-ghar-fon.png"), fullPage: false });
     await o.ctx.close();
 
+    /* ---- 19. (v3.0) चार पहिया पेशेवर चालक (SE024): player v1.7, ऊपर के 3; 3-बटन पंक्ति; फ़ोटो की जगह; कोर्स-घर (परीक्षा अभी नहीं) ---- */
+    const fwDir = path.join(ROOT, "courses/hi/four-wheeler-driver");
+    const fwPages = fs.readdirSync(fwDir).filter(f => /^fwd-\d{2}-\d{2}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const fwIds = fwPages.map(f => f.slice(0, 9));
+    const fwToc = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/toc/SE024.json"), "utf8"));
+    const fwOrder = [].concat.apply([], fwToc.chapters.map(x => x.lessons.map(l => l.u.split("/").pop())));
+    const fwMdDir = path.join(ROOT, "generator/data/fwd_vqr_md");
+    const fwMd = fs.existsSync(fwMdDir) ? fs.readdirSync(fwMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(fwMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    const fwChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_fwd_vqr_md.js"), "--check"], { encoding: "utf8" });
+    const fwKh = JSON.parse(fs.readFileSync(path.join(ROOT, "generator/data/fwd_vqr_khoj.json"), "utf8"));
+    const NOW = ["crack", "क्रैक", "betting", "सट्टा", "जुआ", "casino", "rummy", "adult", "sexy", "dating", "hack", "हैक", "trick", "ट्रिक", "jugaad", "जुगाड़", "guarantee", "गारंटी",
+      "news", "न्यूज", "समाचार", "खबर", "breaking", "vacancy", "vacancies", "वैकेंसी", "भर्ती", "bharti", "recruitment", "loan app", "admit card", "apply date"];
+    const nowHit = x => NOW.some(w => new RegExp("(^|[^a-z0-9\\u0900-\\u097f])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?($|[^a-z0-9\\u0900-\\u097f])", "i").test(x));
+    t("चालक: 440 पाठ-पन्ने, पाठ-सूची के क्रम में; हर पाठ = रोबोट का एक पाठ-ID (fwd-CC-NN); खोज-फ़ाइलें बिलकुल वैसी जैसी बनीं; खोज-शब्दों में रोबोट के मना/सावधानी/ख़बर वाले शब्द नहीं",
+      fwPages.length === 440 && new Set(fwIds).size === 440 && fwOrder.join() === fwPages.join() && fwMd.length === 440 && fwIds.every(x => fwMd.indexOf(x) >= 0) &&
+      fwChk.status === 0 && fwKh.lessons.length === 440 && !fwKh.lessons.some(r => [r.q].concat(r.s).some(nowHit)) && !nowHit("इलेक्ट्रिक") && nowHit("easy trick"), fwPages.length + "/" + fwMd.length + " " + (fwChk.stdout || "").trim());
+    const fwH = fwPages.map(f => fs.readFileSync(path.join(fwDir, f), "utf8"));
+    t("चालक: हर पाठ में वीडियो-हिस्सा और course-lesson.js; पाठ पर fwd-progress.js नहीं",
+      fwH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf("fwd-progress.js") < 0));
+    const fwCh = f => +f.slice(4, 6), fwSib = f => fwPages.filter(x => fwCh(x) === fwCh(f)).length;
+    t("चालक: हर पाठ में 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), सूची में अध्याय के बाक़ी पाठ + \"पूरी सूची\", अभी का पाठ एक बार; पुराना अलग डिब्बा नहीं",
+      fwH.every((h, i) => /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\/courses\/hi\/four-wheeler-driver\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        (h.match(/class="lsn-jump"/g) || []).length === 1 && (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1 &&
+        ((h.match(/<div class="lsn-jumplist">([\s\S]*?)<\/div>/) || [])[1] || "").split('<a href="fwd-').length - 1 === fwSib(fwPages[i]) - 1 &&
+        ((h.match(/<div class="lsn-jumplist">([\s\S]*?)<\/div>/) || [])[1] || "").indexOf('<a href="./">📖 पूरी सूची (440 पाठ)</a>') >= 0 &&
+        h.indexOf('<p class="lsn-tools">') < 0 && h.indexOf("इस अध्याय के सब पाठ") < 0));
+    const unq = x => x.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+    t("चालक: वीडियो-हिस्से, पाठ-नक़्शे की पंक्ति और लाइसेंस-शीर्षक में लंबी रेखा नहीं; दो जीवित रास्ते (YouTube-खोज + सरकारी परिवहन); खोज में \"ड्राइविंग\" दो बार नहीं; लाइसेंस-पंक्ति हर पाठ पर",
+      fwH.every(h => { const m = h.match(/<section class="lsn-sec lsn-video">[\s\S]*?<\/section>/); if (!m) return false;
+        const q = decodeURIComponent((m[0].match(/search_query=([^"]+)"/) || [])[1] || ""), ti = unq(((h.match(/<h1>पाठ-\d+\.\d+: ([^<]*)<\/h1>/) || [])[1]) || "");
+        return !!ti && m[0].replace(/href="[^"]*"/g, "").indexOf("—") < 0 && m[0].indexOf("तब तक दो जीवित रास्ते:") >= 0 &&
+          q === (ti.indexOf("ड्राइविंग") >= 0 ? "" : "ड्राइविंग ") + ti + " हिंदी" &&
+          m[0].indexOf('<a class="lsn-vidbtn lsn-vidgov" href="https://parivahan.gov.in" target="_blank" rel="noopener">🏛️ परिवहन विभाग (सरकारी): नियम और सेवाएँ</a>') >= 0 &&
+          /<figcaption>पाठ-नक़्शा \(एक नज़र में\): [^<]*<\/figcaption>/.test(h) && h.indexOf("<h2>ज़रूरी बात: लाइसेंस (Licence)</h2>") >= 0 &&
+          h.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") >= 0; }));
+    const fwImg = fs.existsSync(path.join(fwDir, "img")) ? fs.readdirSync(path.join(fwDir, "img")).filter(f => /^fwd-\d{2}-\d{2}\.webp$/.test(f)) : [];
+    t("चालक: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + fwImg.length + "); टूटी तस्वीर कहीं नहीं",
+      fwPages.every((f, i) => { const want = fwImg.indexOf(f.slice(0, 9) + ".webp") >= 0; return want === (fwH[i].indexOf('<img class="lsn-photo" src="img/' + f.slice(0, 9) + '.webp"') >= 0) && (fwH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), fwImg.length + "");
+    const fwNav = h => { const n = (h.match(/<nav class="lsn-nav">([\s\S]*?)<\/nav>/) || [])[1] || "";
+      return { prev: (n.match(/<a class="lsn-navbtn" href="([^"]+)">/) || [])[1], next: (n.match(/<a class="lsn-navbtn lsn-next" href="([^"]+)"[^>]*>([^<]*)</) || []).slice(1) }; };
+    const fwBad = fwPages.filter((f, i) => { const v = fwNav(fwH[i]); return v.prev !== (fwPages[i - 1] || "./") ||
+      (i < 439 ? v.next[0] !== fwPages[i + 1] || v.next[1] !== "अगला पाठ →" : v.next[0] !== "./" || v.next[1] !== "🎉 कोर्स-सूची पर लौटें"); });
+    t("चालक: पिछला/अगला 1.1 से 28.8 क्रम से (पहले पाठ पर \"कोर्स-परिचय\", आख़िरी पर \"🎉 कोर्स-सूची पर लौटें\")", fwBad.length === 0, fwBad.slice(0, 3).join(" "));
+    const fwIdx = fs.readFileSync(path.join(fwDir, "index.html"), "utf8"), fwHero = fs.existsSync(path.join(fwDir, "img", "fwd-hero.webp"));
+    const fwEn = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "SE024"[^}]*?"name_en": "([^"]+)"/) || [])[1];
+    const fwExam = /SE024/.test(fs.readFileSync(path.join(ROOT, "assets/exam_data.js"), "utf8")) || /\bSE024: true/.test(fs.readFileSync(path.join(ROOT, "assets/dashboard.js"), "utf8"));
+    const fwVis = fwIdx.slice(fwIdx.indexOf("<!-- PAGE-CONTENT-START -->"), fwIdx.indexOf("<!-- PAGE-CONTENT-END -->")).replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<[^>]+>/g, " ");
+    const fwDrops = (fwIdx.match(/<details class="ci-drop" data-ch="(\d+)">/g) || []).map(x => +x.match(/\d+/)[0]);
+    t("चालक कोर्स-घर: hero-चित्र " + (fwHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; h1 एक; अंग्रेज़ी नाम courses_data से (" + fwEn + "); फ़ीस-सारणी; परीक्षा अभी नहीं (exam_data और dashboard में SE024 नहीं) इसलिए \"जल्द\", प्रमाणपत्र-नमूना और ₹100/₹125 का वादा नहीं",
+      (fwHero ? (fwIdx.match(/src="img\/fwd-hero\.webp"/g) || []).length === 1 : fwIdx.indexOf("fwd-hero.webp") < 0) && !!fwEn && fwIdx.indexOf(fwEn) >= 0 && (fwIdx.match(/<h1[ >]/g) || []).length === 1 &&
+      fwIdx.indexOf('id="fwd-fees"') >= 0 && !fwExam && fwVis.indexOf("ऑनलाइन परीक्षा: जल्द") >= 0 && fwVis.indexOf("परीक्षा अभी नहीं जुड़ी है") >= 0 &&
+      !/नमूना|SAMPLE/.test(fwVis) && !/₹\s*(100|125)\b/.test(fwVis) && fwVis.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") >= 0 && fwVis.indexOf("रंग का मतलब") >= 0, "exam=" + fwExam);
+    t("चालक कोर्स-घर: 28 अध्याय dropdown में (1 से 28), 440 पाठ-कड़ियाँ; पाठ-गिनती तीर से बाहर; fwd-progress.js है, course-lesson.js नहीं; पुराना msh-निशान नहीं",
+      fwDrops.join() === Array.from({ length: 28 }, (_, i) => i + 1).join() && (fwIdx.match(/<a class="crs-lsn" data-num="\d+\.\d+" href="fwd-/g) || []).length === 440 &&
+      (fwIdx.match(/<span class="ci-rng">\d+ पाठ <span class="ci-arrow">▼<\/span><\/span>/g) || []).length === 28 && fwIdx.indexOf('<span class="ci-arrow">▼ ') < 0 &&
+      fwIdx.indexOf('<script src="/assets/fwd-progress.js" defer></script>') >= 0 && fwIdx.indexOf("/assets/course-lesson.js") < 0 && fwIdx.indexOf("data-msh-index") < 0 && fwIdx.indexOf("msh-lsn") < 0,
+      "drops=" + fwDrops.length);
+    let fwre = /^$NAHIN/;
+    try { fwre = new RegExp((cl.match(/var fwd=\/(\^\\\/courses\\\/hi\\\/four-wheeler-driver[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { fwre = /^$NAHIN/; }
+    const fwhit = allH.filter(u => fwre.test(u));
+    t("loader का चालक-नियम सिर्फ़ इन 440 पाठ-पतों पर (कोर्स-घर पर नहीं); दूसरे कोर्सों से कोई साझा नहीं",
+      fwhit.length === 440 && fwhit.every(u => /^\/courses\/hi\/four-wheeler-driver\/fwd-\d{2}-\d{2}-/.test(u)) && !allH.some(u => fwre.test(u) && (dre.test(u) || ere.test(u) || lre.test(u) || pre.test(u) || twre.test(u) || wlre.test(u))), fwhit.length + "");
+    t("loader और player का पता-नियम एक (चालक; ऊपर के 3; पाठ-ID = fwd-CC-NN)",
+      pl.indexOf("{ re: /^\\/courses\\/hi\\/four-wheeler-driver\\/fwd-(\\d{2})-(\\d{2})-[a-z0-9-]+\\.html$/, id: \"SE024\", show: 3,   /* v1.7 */\n      lesson: function (m) { return \"fwd-\" + m[1] + \"-\" + m[2]; } }") >= 0 &&
+      String(fwre) === "/^\\/courses\\/hi\\/four-wheeler-driver\\/fwd-\\d{2}-\\d{2}-[a-z0-9-]+\\.html$/");
+    const FWID = FW105.split("/").pop().slice(0, 9);
+    const FWL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE024" }, over || {}));
+    const FW_ORIG = (fs.readFileSync(path.join(ROOT, FW105), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    const fwState = page => page.evaluate(() => { const sec = document.querySelector("section.lsn-video"), lic = document.querySelector("section.lsn-lic");
+      return { lic: !!lic, vidFirst: !!(sec && lic && (sec.compareDocumentPosition(lic) & 4)), boxInLic: !!(lic && lic.querySelector(".vqr-box")) }; });
+    o = await open(browser, base, FW105, { json: null }); await settle(o.page, 900); s = await state(o.page);
+    t("चालक, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा", s.ran && !s.box && s.cards.length === 0 && s.intro === FW_ORIG && !!FW_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + o.seen.errors.join());
+    t("चालक: सूची का पता /assets/vqr/SE024/" + FWID + ".json?d=आज", o.seen.json.length === 1 && new RegExp("^/assets/vqr/SE024/" + FWID + "\\.json\\?d=\\d{4}-\\d{2}-\\d{2}$").test(o.seen.json[0]), o.seen.json.join());
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, FW105, { json: FWL(FWID, FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 1200); s = await state(o.page); const fq = await fwState(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("चालक, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "),
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), s.cards.join() + " " + labs(s));
+      t("चालक, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच, आख़िरी वीडियो-हिस्से में; लाइसेंस-हिस्सा वीडियो के बाद, उसमें कोई वीडियो नहीं; कोई JS-त्रुटि नहीं",
+        sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next) && !/lsn-lic|lsn-video/.test(x.prev + " " + x.next)) && sl[sl.length - 1].inSec &&
+        fq.lic && fq.vidFirst && !fq.boxInLic && o.seen.errors.length === 0, JSON.stringify(fq) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["वेल्डिंग (SE021) की सूची", list(FWID, FIVE, { course_id: "SE021" })], ["डिजिटल मित्र (SE026) की सूची", list(FWID, FIVE)], ["दूसरे पाठ की सूची", FWL("fwd-10-06", FIVE)], ["पुरानी सूची", FWL(FWID, FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, FW105, { json: json }); await settle(o.page); s = await state(o.page);
+      t("चालक, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === FW_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, FWD, { json: j => FWL(j, FIVE) }, PHONE); await settle(o.page, 1200); s = await state(o.page);
+    const fwT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? { one: Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6 } : null; });
+    t("चालक पाठ 1.1, फ़ोन: 3 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && !!fwT3 && fwT3.one && o.seen.errors.length === 0, s.cards.length + " " + JSON.stringify(fwT3));
+    await o.page.click(".lsn-tools3 .lsn-jump summary"); await settle(o.page, 300);
+    const fwj = await o.page.evaluate(() => { const l = document.querySelector(".lsn-tools3 .lsn-jumplist"), b = l && l.getBoundingClientRect(); return l ? { vis: b.width > 0 && b.height > 0, inside: b.left >= 0 && b.right <= innerWidth + 1, cur: (l.querySelector(".lsn-jumpcur") || {}).textContent, n: l.querySelectorAll("a").length } : null; });
+    t("चालक फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, अध्याय-1 के बाक़ी 9 पाठ + पूरी सूची", !!fwj && fwj.vis && fwj.inside && fwj.cur === "पाठ-1.1 (यही)" && fwj.n === 10, JSON.stringify(fwj));
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "fwd-path-fon.png"), fullPage: false });
+    await o.ctx.close();
+    o = await open(browser, base, "/courses/hi/four-wheeler-driver/", { json: null }, PHONE); await settle(o.page, 900);
+    const fwOpen = await o.page.evaluate(() => [].map.call(document.querySelectorAll("details.ci-drop"), d => d.open));
+    const fwRot = await o.page.evaluate(() => { const d = document.querySelector("details.ci-drop[open]"); if (!d) return null;
+      const r = d.querySelector(".ci-rng"), a = d.querySelector(".ci-arrow"); return { rng: getComputedStyle(r).transform, arrow: getComputedStyle(a).transform, txt: r.textContent }; });
+    const fwHome = await o.page.evaluate(() => ({ tick: !!document.getElementById("acsLsnProg"), g: document.querySelectorAll("a.crs-lsn.fwd-g").length, r: document.querySelectorAll("a.crs-lsn.fwd-r").length }));
+    t("चालक कोर्स-घर, फ़ोन: player नहीं उतरा, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं, ⏱ पढ़ाई-गिनती का डिब्बा नहीं; नए पढ़ने वाले के लिए बस अध्याय-1 खुला, कोई हरा/लाल नहीं; खुले अध्याय में बस ▼ घूमा, \"10 पाठ\" सीधा",
+      o.seen.vqrJs === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && o.seen.errors.length === 0 && !fwHome.tick && fwHome.g === 0 && fwHome.r === 0 &&
+      fwOpen.length === 28 && fwOpen.join() === [true].concat(Array(27).fill(false)).join() &&
+      !!fwRot && fwRot.rng === "none" && fwRot.arrow !== "none" && fwRot.txt === "10 पाठ ▼", o.seen.errors.join() + " " + JSON.stringify(fwHome) + " " + JSON.stringify(fwRot));
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "fwd-ghar-fon.png"), fullPage: false });
+    await o.ctx.close();
+    const fwRd = {}; [0, 1, 14].forEach(i => { fwRd["/courses/hi/four-wheeler-driver/" + fwPages[i]] = 1; });   /* 1.1, 1.2 और 2.5 पढ़े */
+    o = await open(browser, base, "/courses/hi/four-wheeler-driver/", { json: null, init: { acs_learn_progress: JSON.stringify({ read: fwRd, days: {} }) } }, PHONE); await settle(o.page, 900);
+    const fwPr = await o.page.evaluate(() => { const a = [].slice.call(document.querySelectorAll("a.crs-lsn"));
+      return { g: a.filter(x => /fwd-g/.test(x.className)).map(x => x.getAttribute("data-num")), r: a.filter(x => /fwd-r/.test(x.className)).map(x => x.getAttribute("data-num")),
+        open: [].map.call(document.querySelectorAll("details.ci-drop"), (d, i) => d.open ? i + 1 : 0).filter(Boolean), gc: a[0] ? getComputedStyle(a[0]).color : "" }; });
+    t("चालक कोर्स-घर, पढ़ने वाले के फ़ोन पर (1.1, 1.2, 2.5 पढ़े): वही तीन हरे, बीच के छूटे (1.3 से 2.4) लाल, आगे के काले; बस अध्याय-2 खुला",
+      fwPr.g.join() === "1.1,1.2,2.5" && fwPr.r.join() === ["1.3", "1.4", "1.5", "1.6", "1.7", "1.8", "1.9", "1.10", "2.1", "2.2", "2.3", "2.4"].join() && fwPr.open.join() === "2" && fwPr.gc === "rgb(46, 125, 50)" && o.seen.errors.length === 0,
+      JSON.stringify(fwPr));
+    await o.ctx.close();
+
     /* ---- 14. (v2.3) छह और हुनर-कोर्स: बाईं पाठ-सूची (course-toc v1.2) + वेल्डिंग के दो होल ---- */
     const chk6 = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
     const SIX = [
@@ -1026,7 +1160,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग */
+      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=", SE024: "/assets/vqr/SE024/fwd-10-05.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग, v3.0 चालक */
       t(c.nm + " laptop: " + (vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
         (vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
@@ -1046,8 +1180,77 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     o = await open(browser, base, "/courses/hi/digital/dca/kyon.html", { json: null }); await settle(o.page, 900);
     t("DCA \"यह कोर्स क्यों\" (laptop): पट्टी नहीं, कोई JS-त्रुटि नहीं", !(await o.page.$("#ctoc")) && o.seen.errors.length === 0, o.seen.errors.join());
     await o.ctx.close();
+
+    /* ---- भाग-21 (v3.1, Founder 01-Dec: "सब बीमारी को खतम करना है") ---- */
+    console.log("== भाग-21: hero-फ़ोटो (वेल्डिंग, चालक) · खंड की गिनती सीधी (DCA, ई-कॉमर्स, मशरूम) · चालक-घर की सीढ़ी · प्रमाणपत्र की पंक्ति ==");
+    const heroCk = (dir, file, nm) => {
+      const idx = fs.readFileSync(path.join(ROOT, dir, "index.html"), "utf8"), fp = path.join(ROOT, dir, "img", file);
+      const b = fs.existsSync(fp) ? fs.readFileSync(fp) : null, wh = b && b.slice(12, 16).toString() === "VP8 " ? [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff] : [0, 0];
+      const re = new RegExp('<img src="img/' + file.replace(/\./g, "\\.") + '" width="1200" height="675" alt="[^"]{20,}" onerror="this\\.remove\\(\\)"');
+      t(nm + " कोर्स-घर (v3.1): hero-चित्र img/" + file + " असली WEBP, 1200×675, 200 KB से कम; पन्ने में ठीक एक बार, नाप लिखा, alt में वर्णन, न खुले तो हटे",
+        !!b && b.length < 200 * 1024 && b.slice(0, 4).toString() === "RIFF" && b.slice(8, 12).toString() === "WEBP" && wh.join("x") === "1200x675" &&
+        (idx.match(new RegExp('src="img/' + file.replace(/\./g, "\\.") + '"', "g")) || []).length === 1 && re.test(idx), b ? b.length + " bytes, " + wh.join("x") : "फ़ाइल नहीं");
+    };
+    heroCk("courses/hi/welding", "wld-hero.webp", "वेल्डिंग");
+    heroCk("courses/hi/four-wheeler-driver", "fwd-hero.webp", "चालक");
+    const fwI = fs.readFileSync(path.join(ROOT, "courses/hi/four-wheeler-driver/index.html"), "utf8");
+    const fwC = fwI.slice(fwI.indexOf("<!-- PAGE-CONTENT-START -->"), fwI.indexOf("<!-- PAGE-CONTENT-END -->"));
+    const fwV = fwC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
+    const fwDash = fwV.filter(x => x.indexOf("—") >= 0 && x.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") < 0);
+    t("चालक कोर्स-घर (v3.1): पुराना SVG-चित्र नहीं (फ़ोन पर अक्षर बहुत छोटे थे); कमाई की सीढ़ी असली HTML के 4 पायदान, आख़िरी हरा",
+      !/<svg[^>]*viewBox="0 0 800/.test(fwC) && (fwC.match(/<li class="fw-step[^"]*"><span class="fw-step-n">पायदान \d<\/span>/g) || []).length === 4 &&
+      (fwC.match(/class="fw-step fw-step-top"/g) || []).length === 1 && fwC.indexOf("🪜 कमाई की सीढ़ी: एक-एक पायदान, साफ़ रास्ता") >= 0, "");
+    t("चालक कोर्स-घर (v3.1): पाठों के अपने नाम और लाइसेंस की पक्की पंक्ति छोड़कर, दिखने वाले पाठ में कहीं लंबी रेखा नहीं (अध्याय-नाम, अध्याय-पंक्ति, स्तर-पट्टी, रामदीन चाचा)",
+      fwDash.length === 0, fwDash.slice(0, 3).join(" | "));
+    const RNG = [["courses/hi/digital/dca", "DCA", 22], ["courses/hi/digital/ecom", "ई-कॉमर्स", 24], ["courses/hi/mushroom-cultivation-marketing", "मशरूम", 12],
+                 ["courses/hi/welding", "वेल्डिंग", 12]];
+    RNG.forEach(([dir, nm, n]) => {
+      const h = fs.readFileSync(path.join(ROOT, dir, "index.html"), "utf8");
+      t(nm + " कोर्स-घर: " + n + " खंड, हर एक में गिनती अलग (<span class=\"ci-rng\">पाठ a-b <span class=\"ci-arrow\">▼</span></span>), पुराना \"▼ पाठ\" वाला घूमने वाला रूप कहीं नहीं",
+        (h.match(/<details class="ci-drop" data-from="\d+" data-to="\d+">/g) || []).length === n &&
+        (h.match(/<span class="ci-rng">पाठ \d+-\d+ <span class="ci-arrow">▼<\/span><\/span><\/summary>/g) || []).length === n && h.indexOf('<span class="ci-arrow">▼ ') < 0 &&
+        /\.ci-drop>summary \.ci-rng[^{]*\{[^}]*white-space:nowrap/.test(h) && /\.ci-drop>summary \.ci-rng \.ci-arrow\{display:inline-block\}|\.ci-drop>summary \.ci-arrow\{display:inline-block/.test(h), "");
+    });
+    const prac = [];
+    (function walk(d) { fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).forEach(e => { const r = d + "/" + e.name;
+      if (e.isDirectory()) { if (!/^(\.git|node_modules|generator)$/.test(e.name)) walk(r); }
+      else if (/\.html$/.test(e.name) && fs.readFileSync(path.join(ROOT, r), "utf8").indexOf("अभी तक प्रैक्टिकल") >= 0) prac.push(r); }); })("courses");
+    t("17-Nov नियम: \"इन्होंने अभी तक प्रैक्टिकल नहीं किया\" वाली पंक्ति courses के किसी पन्ने पर नहीं (डिजिटल मित्र का प्रमाणपत्र-नमूना भी)", prac.length === 0, prac.slice(0, 3).join(" "));
+    const dmI = fs.readFileSync(path.join(ROOT, "courses/hi/digital-mitra-basic/index.html"), "utf8");
+    t("डिजिटल मित्र का प्रमाणपत्र-नमूना: नोट \"यह online पढ़ाई और ऑनलाइन परीक्षा का प्रमाणपत्र है।\" और \"नमूना SAMPLE\" वैसा ही",
+      dmI.indexOf(">नोट: यह online पढ़ाई और ऑनलाइन परीक्षा का प्रमाणपत्र है।</text>") >= 0 && dmI.indexOf("नमूना SAMPLE") >= 0, "");
+    /* असली browser, फ़ोन: खंड खोलो, बस ▼ घूमे, गिनती सीधी; hero-फ़ोटो सच में खुले; आड़ा scroll नहीं */
+    const homes = [["/courses/hi/digital/dca/", "DCA"], ["/courses/hi/digital/ecom/", "ई-कॉमर्स"], ["/courses/hi/mushroom-cultivation-marketing/", "मशरूम"],
+                   ["/courses/hi/welding/", "वेल्डिंग"], ["/courses/hi/four-wheeler-driver/", "चालक"]];
+    for (const [u, nm] of homes) {
+      o = await open(browser, base, u, { json: null }, PHONE); await settle(o.page, 700);
+      const d0 = await o.page.$("details.ci-drop:not([open]) > summary");
+      if (d0) { await d0.click(); await settle(o.page, 400); }
+      const r = await o.page.evaluate(() => { const d = [].slice.call(document.querySelectorAll("details.ci-drop[open]"))[0];
+        const rng = d && d.querySelector("summary .ci-rng"), ar = d && d.querySelector("summary .ci-arrow");
+        const hero = document.querySelector('img[src$="-hero.webp"]');
+        return { open: !!d, rngT: rng ? getComputedStyle(rng).transform : "?", arT: ar ? getComputedStyle(ar).transform : "?", arIn: !!(rng && ar && rng.contains(ar)),
+          rngTxt: rng ? rng.textContent.trim() : "", hero: hero ? hero.naturalWidth + "x" + hero.naturalHeight : "नहीं", scroll: document.documentElement.scrollWidth - innerWidth }; });
+      const wantHero = /welding|four-wheeler|dca|ecom/.test(u);
+      t(nm + " कोर्स-घर, फ़ोन: खंड खोला, गिनती (\"" + r.rngTxt + "\") सीधी (घूमी नहीं), बस ▼ घूमा" + (wantHero ? ", hero-फ़ोटो 1200×675 खुली" : "") + ", आड़ा scroll नहीं, कोई JS-त्रुटि नहीं",
+        r.open && r.rngT === "none" && /^matrix\(-1, /.test(r.arT) && r.arIn && /^(पाठ \d+-\d+|\d+ पाठ) ▼$/.test(r.rngTxt) && (!wantHero || r.hero === "1200x675") && r.scroll <= 0 && o.seen.errors.length === 0,
+        JSON.stringify(r) + o.seen.errors.join());
+      if (SHOTS && /four-wheeler/.test(u)) {
+        await o.page.evaluate(() => window.scrollTo(0, 0)); await settle(o.page, 200);
+        await o.page.screenshot({ path: path.join(SHOTS, "fwd-ghar-fon-upar.png"), fullPage: false });
+        const lad = await o.page.$(".fw-ladder"); if (lad) await lad.screenshot({ path: path.join(SHOTS, "fwd-ghar-fon-seedhi.png") });
+      }
+      if (SHOTS && /welding/.test(u)) { await o.page.evaluate(() => window.scrollTo(0, 0)); await settle(o.page, 200); await o.page.screenshot({ path: path.join(SHOTS, "wld-ghar-fon-upar.png"), fullPage: false }); }
+      if (SHOTS && /digital\/dca/.test(u)) { const sm = await o.page.$("details.ci-drop[open] > summary"); if (sm) await sm.screenshot({ path: path.join(SHOTS, "dca-khand-khula-fon.png") }); }
+      await o.ctx.close();
+    }
+    o = await open(browser, base, "/courses/hi/four-wheeler-driver/", { json: null }, PHONE); await settle(o.page, 600);
+    const fs16 = await o.page.evaluate(() => { let m = 99; [].forEach.call(document.querySelectorAll(".fw-ladder, .fw-ladder *"), e => {
+      if ([].some.call(e.childNodes, n => n.nodeType === 3 && n.textContent.trim())) m = Math.min(m, parseFloat(getComputedStyle(e).fontSize)); }); return m; });
+    t("चालक कोर्स-घर, फ़ोन: कमाई की सीढ़ी का हर अक्षर कम-से-कम 16px (पहले SVG में लगभग 7px)", fs16 >= 16 && fs16 < 99, fs16 + "px");
+    await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.6 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.7 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();

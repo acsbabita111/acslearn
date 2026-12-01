@@ -1,5 +1,8 @@
 /* ============================================================
    build_ecom_pages.js — ACS ई-कॉमर्स मास्टरी (SE009) पाठ-पेजों का generator (परत-4)
+   v1.1-ब · 01-Dec-2026 शाम (Founder: "सब बीमारी को खतम करना है"): कोर्स-घर के खंड-dropdown में "पाठ 1-12" खुलने पर
+               उल्टा घूम जाता था। अब गिनती अलग <span class="ci-rng"> में, सिर्फ़ ▼ घूमता है (वेल्डिंग जैसा)।
+               सिर्फ़ कोर्स-घर बदला; पाठ-पन्ने byte-वैसे ही (इसलिए पन्नों पर छपी मुहर नहीं बदली)।
    v1.1 · 01-Dec-2026 (Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"; DCA के बाद तय क्रम में दूसरा कोर्स):
      build_dca_pages.js v1.1 वाले वही चार बदलाव:
      1. पाठ के ऊपर डिजिटल मित्र जैसी 3-बटन पंक्ति: सुनो (बाएँ) | कोर्स-परिचय (बीच) | सभी पाठ (दाएँ, dropdown)।
@@ -305,12 +308,13 @@ function buildIndex(all){
       else items.push('<li class="ci-item"><span class="ecm-lsn ecm-soon">पाठ-' + n + '</span><span class="ci-min">जल्द जुड़ेगा</span></li>');
     }
     return '<details class="ci-drop" data-from="' + pt.from + '" data-to="' + pt.to + '">\n' +
-      '<summary><span>खंड-' + pt.no + ": " + esc(pt.name) + '</span><span class="ci-arrow">▼ पाठ ' + pt.from + "-" + pt.to + '</span></summary>\n' +
+      '<summary><span>खंड-' + pt.no + ": " + esc(pt.name) + '</span><span class="ci-rng">पाठ ' + pt.from + "-" + pt.to + ' <span class="ci-arrow">▼</span></span></summary>\n' +
       '<ul class="ci-list">\n' + items.join("\n") + '\n</ul>\n</details>\n\n';
   }
   const hero = heroBlock(fileName(all[0])), certFee = certFeeBlock();
   checkNewIndexParts(hero + certFee);
   const body = '\n<article class="lsn-wrap ci-wrap" data-ecm-index>\n' +
+    '<style>.ci-drop>summary .ci-rng{flex:0 0 auto;color:#F9A825;font-size:18px;white-space:nowrap}.ci-drop>summary .ci-rng .ci-arrow{display:inline-block}</style>\n' +   /* 01-Dec शाम: पाठ-गिनती सीधी, बस ▼ घूमे */
     hero +
     '<section class="lsn-sec">\n<h2>यह कोर्स किसके लिए है</h2>\n' +
     "<p>यह कोर्स उनके लिए है जो अपना सामान online बेचना चाहते हैं, या दुकानदारों का online-काम सँभालकर कमाना चाहते हैं — दुकानदार, कारीगर, युवा, घर से काम करने वाली महिलाएँ। पढ़ने के लिए कक्षा-6 तक की हिंदी काफ़ी है। सभी " + C.totalLessons + " पाठ पढ़ना ज़रूरी नहीं — पाँच योग्यता-स्तर हैं: Foundation (30) · Operator (60) · Specialist (120) · Professional (200) · Mastery (326)। और तीन रास्ते: रास्ता-A अपना व्यापार · रास्ता-B सेवा-सहायक · रास्ता-C पूरा।</p>\n" +

@@ -17,6 +17,8 @@
           (vqr-player.js v1.5; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
    v2.5 · 01-Dec-2026 (उसी योजना में चौथा कोर्स): वेल्डिंग (welding) के 630 पाठों पर भी वीडियो-player
           (vqr-player.js v1.6; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
+   v2.6 · 01-Dec-2026 (उसी योजना में पाँचवाँ कोर्स): चार पहिया पेशेवर चालक (four-wheeler-driver) के 440 पाठों पर भी
+          वीडियो-player (vqr-player.js v1.7; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -440,7 +442,8 @@
     var ecm=/^\/courses\/hi\/digital\/ecom\/ecm-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.3 */
     var twv=/^\/courses\/hi\/two-wheeler\/twv-\d{2}[a-z]?-\d{2}(?:-\d)?-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.4 */
     var wld=/^\/courses\/hi\/welding\/wld-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.5 */
-    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld) return;
+    var fwd=/^\/courses\/hi\/four-wheeler-driver\/fwd-\d{2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.6 */
+    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld && !fwd) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";

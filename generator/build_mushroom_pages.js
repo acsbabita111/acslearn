@@ -1,5 +1,8 @@
 /* ============================================================
    build_mushroom_pages.js — मशरूम-कोर्स पाठ-पेजों का generator (परत-4)
+   v1.0-ब · 01-Dec-2026 (Founder: "सब बीमारी को खतम करना है"): कोर्स-घर के खंड-dropdown में "पाठ 1-39" खुलने पर
+               उल्टा घूम जाता था। अब गिनती अलग <span class="ci-rng"> में, सिर्फ़ ▼ घूमता है (वेल्डिंग जैसा)।
+               सिर्फ़ कोर्स-घर बदला; पाठ-पन्ने byte-वैसे ही (इसलिए पन्नों पर छपी मुहर नहीं बदली)।
    v1.0 · 13-Aug-2026
    ------------------------------------------------------------
    लोहे का नियम: कोई पाठ-पेज हाथ से न बने — सिर्फ़ यह script।
@@ -537,10 +540,11 @@ function buildIndex(all){
     ).join("\n");
     return '<details class="ci-drop" data-from="' + pt.from + '" data-to="' + pt.to + '">\n' +
       '<summary><span>खंड-' + pt.no + ": " + esc(pt.name) +
-      '</span><span class="ci-arrow">▼ पाठ ' + pt.from + "-" + pt.to + '</span></summary>\n' +
+      '</span><span class="ci-rng">पाठ ' + pt.from + "-" + pt.to + ' <span class="ci-arrow">▼</span></span></summary>\n' +
       '<ul class="ci-list">\n' + items + '\n</ul>\n</details>\n\n';
   }
   const body = '\n<article class="lsn-wrap ci-wrap" data-msh-index>\n' +
+    '<style>.ci-drop>summary .ci-rng{flex:0 0 auto;color:#F9A825;font-size:18px;white-space:nowrap}.ci-drop>summary .ci-rng .ci-arrow{display:inline-block}</style>\n' +   /* 01-Dec शाम: पाठ-गिनती सीधी, बस ▼ घूमे */
     '<header class="lsn-head">\n' +
     '<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › ' + esc(C.title) + "</p>\n" +
     "<h1>" + esc(C.title) + "</h1>\n" +

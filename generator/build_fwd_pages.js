@@ -1,6 +1,25 @@
 /* ============================================================
    build_fwd_pages.js — SE024 चार-पहिया चालक कोर्स पाठ-पेजों का generator (परत-4)
    v1.0 · 07-Sep-2026 — build_mushroom_pages.js (v1.0) की नक़ल, SE024-रूप
+   v1.2 · 01-Dec-2026 (Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"; क्रम में पाँचवाँ कोर्स चालक):
+               DCA, ई-कॉमर्स, टू-व्हीलर और वेल्डिंग वाले वही बदलाव, पाठ का एक भी शब्द नहीं बदला:
+               1. पाठ के ऊपर डिजिटल मित्र जैसी 3-बटन पंक्ति: सुनो (बाएँ) | कोर्स-परिचय (बीच) | सभी पाठ (दाएँ, dropdown)।
+                  पहले का अलग "इस अध्याय के सब पाठ" डिब्बा इसी dropdown में गया (वही कड़ियाँ: अध्याय के पाठ + पूरी सूची)।
+               2. पाठ-फ़ोटो की जगह: img/fwd-CC-NN.webp मौजूद हो तभी पाठ में फ़ोटो लगती है। फ़ाइल न हो तो कुछ नहीं।
+               3. वीडियो-खंड, पाठ-नक़्शे की पंक्ति और लाइसेंस-खंड का शीर्षक अब लंबी रेखा के बिना;
+                  YouTube-खोज में "ड्राइविंग" दो बार नहीं। वीडियो-रोबोट की सूची /assets/vqr/SE024/ से vqr-player.js v1.7
+                  लगाता है (ऊपर के 3)।
+               4. कोर्स-परिचय (index) डिजिटल मित्र जैसा: ऊपर hero (नीली पट्टी, नाम, 3 छोटे संदेश, 3 बटन, 4 गिनती-खाने;
+                  img/fwd-hero.webp हो तो उसकी तस्वीर भी), फिर रामदीन चाचा की बात, कमाई की सीढ़ी, "किसके लिए", फ़ीस-चार्ट,
+                  फिर 28 अध्याय dropdown में (पाठ-गिनती सीधी, बस ▼ घूमता है)। पढ़े पाठ हरे, छूटे लाल: fwd-progress.js।
+                  इस कोर्स की ऑनलाइन परीक्षा अभी नहीं है: इसलिए प्रमाणपत्र का नमूना नहीं, फ़ीस-चार्ट में परीक्षा "जल्द"।
+                  कोर्स-घर पर course-lesson.js नहीं (वेल्डिंग जैसा)।
+                  नए हिस्सों पर अपनी जाँच: लंबी रेखा नहीं, square bracket नहीं, font 16px से छोटा नहीं; fail = index नहीं बनता।
+   v1.3 · 01-Dec-2026 (Founder, 01-Dec: चालक की hero-फ़ोटो भेजी, "सब बीमारी को खतम करना है"):
+               1. hero में Founder की फ़ोटो img/fwd-hero.webp (1200×675), alt में उसी का वर्णन।
+               2. पुराना heroBanner-SVG हटा (फ़ोन पर अक्षर बहुत छोटे); कमाई की सीढ़ी अब असली HTML-कार्ड।
+               3. कोर्स-परिचय पर अध्याय-नाम, अध्याय-पंक्ति और स्तर-पट्टियाँ लंबी रेखा के बिना (data नहीं बदला)।
+                  रामदीन चाचा की बात में भी लंबी रेखा नहीं। पाठों के अपने नाम अलग दौर में।
    ------------------------------------------------------------
    लोहे का नियम: कोई पाठ-पेज हाथ से न बने — सिर्फ़ यह script।
    स्रोत:  /_TEMPLATE.html (परत-2 — root मास्टर टेम्पलेट)
@@ -38,9 +57,9 @@ for (let k = 1; k <= 28; k++){
 }
 const TPL = fs.readFileSync(path.join(ROOT, "_TEMPLATE.html"), "utf8");
 
-const STAMP = "07-Sep-2026";
+const STAMP = "01-Dec-2026";
 const GEN_NOTE =
-  "<!-- ⚙️ यह पेज generator से बना है (generator/build_fwd_pages.js v1.1 · " + STAMP + ") —\n" +
+  "<!-- ⚙️ यह पेज generator से बना है (generator/build_fwd_pages.js v1.3 · " + STAMP + ") —\n" +
   "     हाथ से न बदलें। बदलाव: data/टेम्पलेट में करके generator दोबारा चलाएँ (परत-4 नियम)। -->";
 
 /* ---------- देवनागरी → Roman slug (mushroom v1.0 से हूबहू) ---------- */
@@ -90,6 +109,15 @@ function chapterOf(l){
 }
 function levelOf(ch){
   return C.levels.find(v => ch >= v.from && ch <= v.to) || C.levels[C.levels.length-1];
+}
+/* v1.2: पाठ-फ़ोटो (डिजिटल मित्र जैसी): img/fwd-CC-NN.webp हो तभी; न हो तो ख़ाली (टूटी तस्वीर कभी नहीं) */
+const PHOTO_DIR = path.join(ROOT, "courses", C.lang, C.slug, "img");
+function lessonId(l){ return C.code + "-" + pad2(l.ch) + "-" + pad2(l.n); }
+function photoHtml(l){
+  const f = lessonId(l) + ".webp";
+  if (!fs.existsSync(path.join(PHOTO_DIR, f))) return "";
+  return '<img class="lsn-photo" src="img/' + f + '" alt="' + xesc(l.title) + '" loading="lazy" ' +
+    'style="display:block;width:100%;height:auto;border-radius:12px;margin:0 0 16px">\n';
 }
 
 /* ---------- md पढ़ना व पार्स (mushroom-इंजन की नक़ल) ---------- */
@@ -357,24 +385,25 @@ function lessonBody(l, all, prevFile, nextFile){
     "<h1>पाठ-" + l.key + ": " + esc(l.title) + "</h1>\n" +
     '<p class="lsn-meta">पढ़ाई का समय: लगभग 12 मिनट · अध्याय-' + l.ch + " का पाठ " + l.n + " / " + c.count +
       " · स्तर-" + lv.no + ": " + esc(lv.name) + " · पढ़ाई पूरी तरह मुफ़्त</p>\n" +
-    '<p class="lsn-tools"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button> ' +
-      '<a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a></p>\n' +
+    '<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button>' +   /* v1.2 */
+      '<a class="lsn-toolbtn" href="/courses/' + C.lang + "/" + C.slug + '/">📖 कोर्स-परिचय</a>' +
+      '<details class="lsn-jump"><summary>📚 सभी पाठ</summary>\n<div class="lsn-jumplist">\n' +
+      jumpList(all, l) + "\n</div>\n</details></div>\n" +
     "</header>\n\n" +
-    '<details class="lsn-jump">\n<summary>📚 इस अध्याय के सब पाठ — किसी पर सीधे जाओ</summary>\n<div class="lsn-jumplist">\n' +
-    jumpList(all, l) + "\n</div>\n</details>\n\n" +
+    photoHtml(l) +
     '<figure class="lsn-fig lsn-hero">\n' + heroSVG(l) +
-    '\n<figcaption>पाठ-नक़्शा: ' + esc(l.title) + ' — एक नज़र में</figcaption>\n</figure>\n\n' +
+    '\n<figcaption>पाठ-नक़्शा (एक नज़र में): ' + esc(l.title) + '</figcaption>\n</figure>\n\n' +   /* v1.2: लंबी रेखा नहीं */
     secs + "\n\n" +
     '<section class="lsn-sec lsn-video">\n<h2>वीडियो (Video)</h2>\n' +
-    "<p>इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक दो जीवित रास्ते —</p>\n" +
+    "<p>इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक दो जीवित रास्ते:</p>\n" +   /* v1.2: लंबी रेखा नहीं */
     '<p class="lsn-vidrow">' +
       '<a class="lsn-vidbtn" href="https://www.youtube.com/results?search_query=' +
-        encodeURIComponent("ड्राइविंग " + l.title + " हिंदी") +
+        encodeURIComponent((l.title.indexOf("ड्राइविंग") >= 0 ? "" : "ड्राइविंग ") + l.title + " हिंदी") +   /* v1.2: "ड्राइविंग" दो बार नहीं */
         '" target="_blank" rel="noopener">🎬 YouTube पर इस पाठ के वीडियो खोजें</a> ' +
-      '<a class="lsn-vidbtn lsn-vidgov" href="https://parivahan.gov.in" target="_blank" rel="noopener">🏛️ परिवहन विभाग (सरकारी) — नियम व सेवाएँ</a></p>\n' +
-    '<p class="lsn-vidnote">(दोनों नई खिड़की में; वीडियो बिना भी पाठ पूरा — पढ़ाई कहीं नहीं रुकती।)</p>\n' +
+      '<a class="lsn-vidbtn lsn-vidgov" href="https://parivahan.gov.in" target="_blank" rel="noopener">🏛️ परिवहन विभाग (सरकारी): नियम और सेवाएँ</a></p>\n' +
+    '<p class="lsn-vidnote">(दोनों नई खिड़की में खुलते हैं। बाहरी site है, जानकारी ख़ुद जाँचें। वीडियो बिना भी पाठ पूरा है, पढ़ाई कहीं नहीं रुकती।)</p>\n' +
     "</section>\n\n" +
-    '<section class="lsn-sec lsn-lic">\n<h2>ज़रूरी बात — लाइसेंस (Licence)</h2>\n' +
+    '<section class="lsn-sec lsn-lic">\n<h2>ज़रूरी बात: लाइसेंस (Licence)</h2>\n' +
     "<p>" + esc(C.licenceLine) + "</p>\n</section>\n\n" +
     '<nav class="lsn-nav">' + prev + next + "</nav>\n" +
     "</article>\n";
@@ -400,11 +429,13 @@ function assemble(body, meta){
     (meta.ld ? '<script type="application/ld+json">' + JSON.stringify(meta.ld) + "</scr" + "ipt>\n" : "") +
     '<link rel="stylesheet" href="/assets/course-lesson.css">\n</head>');
   page = page.replace('<div id="acsMenuList"></div>', '<div id="acsMenuList">\n' + MENU_HTML + "\n</div>");
+  /* v1.2: कोर्स-घर पर course-lesson.js नहीं (वेल्डिंग जैसा: पढ़ाई-गिनती और ⏱ सिर्फ़ पाठ पर); वहाँ fwd-progress.js */
+  const pageJs = meta.index ? "/assets/fwd-progress.js" : "/assets/course-lesson.js";
   page = page.replace("</body>",
     MENU_FALLBACK_JS +
-    '\n<script src="/assets/course-lesson.js" defer></scr' + 'ipt>\n</body>');
-  if (page.indexOf('/assets/course-lesson.js') < 0 || page.indexOf('/assets/course-lesson.css') < 0)
-    throw new Error("स्थायी-नियम भंग: course-lesson कड़ी नहीं");
+    '\n<script src="' + pageJs + '" defer></scr' + 'ipt>\n</body>');
+  if (page.indexOf(pageJs) < 0 || page.indexOf('/assets/course-lesson.css') < 0)
+    throw new Error("स्थायी-नियम भंग: course-lesson/fwd-progress कड़ी नहीं");
   page = page.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + GEN_NOTE);
   return page;
 }
@@ -467,148 +498,182 @@ const CH_LINE = [
   "आगे की दुनिया — और उसमें आपकी जगह"
 ];
 
-function heroBanner(){
-  let s = '<svg viewBox="0 0 800 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="गाँव से विदेश तक — चालक का सफ़र">';
-  s += '<rect width="800" height="430" rx="20" fill="' + CLR.off + '"/>';
-  /* आसमान-पट्टी + सूरज */
-  s += '<rect x="14" y="14" width="772" height="250" rx="16" fill="#FFFFFF" stroke="' + CLR.blue + '" stroke-width="2"/>';
-  s += '<circle cx="700" cy="70" r="34" fill="' + CLR.gold + '"/>';
-  /* गाँव (बाएँ): झोपड़ी */
-  s += '<g stroke="' + CLR.navy + '" stroke-width="4" fill="none">';
-  s += '<path d="M60 190 L60 150 L100 120 L140 150 L140 190 Z"/><path d="M60 150 L140 150"/><rect x="88" y="158" width="24" height="32"/>';
-  /* शहर (बीच): इमारतें */
-  s += '<rect x="330" y="110" width="40" height="80"/><rect x="380" y="90" width="44" height="100"/><rect x="434" y="125" width="36" height="65"/>';
-  s += '<path d="M340 125 h20 M340 140 h20 M390 105 h24 M390 120 h24 M390 135 h24"/>';
-  /* हवाई जहाज़ (दाएँ) */
-  s += '<path d="M640 120 l60 -18 l-8 14 l30 4 l-34 10 l-4 16 l-10 -12 l-40 6 z" fill="' + CLR.blue + '" stroke="' + CLR.navy + '"/>';
-  s += '</g>';
-  /* नाम-पट्टियाँ */
-  s += '<text x="100" y="220" font-size="18" font-weight="700" fill="' + CLR.green + '" text-anchor="middle">गाँव</text>';
-  s += '<text x="400" y="220" font-size="18" font-weight="700" fill="' + CLR.blue + '" text-anchor="middle">शहर</text>';
-  s += '<text x="690" y="175" font-size="18" font-weight="700" fill="' + CLR.navy + '" text-anchor="middle">विदेश</text>';
-  /* सड़क */
-  s += '<rect x="14" y="270" width="772" height="86" rx="14" fill="' + CLR.navy + '"/>';
-  s += '<path d="M40 313 H760" stroke="' + CLR.gold + '" stroke-width="6" stroke-dasharray="34 26"/>';
-  /* गाड़ी */
-  s += '<g transform="translate(300 282)">';
-  s += '<path d="M10 44 q4 -22 30 -26 l18 -14 q6 -5 16 -5 h44 q10 0 16 6 l16 13 q28 3 32 26 l0 8 h-172 z" fill="' + CLR.gold + '" stroke="#FFFFFF" stroke-width="3"/>';
-  s += '<rect x="66" y="8" width="30" height="16" rx="3" fill="' + CLR.off + '"/><rect x="102" y="8" width="26" height="16" rx="3" fill="' + CLR.off + '"/>';
-  s += '<circle cx="48" cy="54" r="13" fill="' + CLR.off + '" stroke="' + CLR.navy + '" stroke-width="5"/><circle cx="148" cy="54" r="13" fill="' + CLR.off + '" stroke="' + CLR.navy + '" stroke-width="5"/>';
-  s += '</g>';
-  /* नारा-पट्टी */
-  s += '<rect x="14" y="368" width="772" height="48" rx="14" fill="#FFF8E1" stroke="' + CLR.gold + '" stroke-width="3"/>';
-  s += '<text x="400" y="399" font-size="21" font-weight="700" fill="' + CLR.navy + '" text-anchor="middle">गाड़ी चलाना हुनर है — और सच्चा हुनर सरहद नहीं देखता।</text>';
-  s += '</svg>';
-  return s;
-}
+/* v1.3: पुराना heroBanner-SVG हटा: फ़ोन पर उसके अक्षर बहुत छोटे दिखते थे; अब hero में असली फ़ोटो है */
 
-function ladderSVG(){
+/* v1.3: कमाई की सीढ़ी अब SVG नहीं, असली HTML-कार्ड (फ़ोन पर भी अक्षर 16px से छोटे नहीं) */
+function ladderHtml(){
   const steps = [
     ["📖","पहले मुफ़्त पढ़ो","यहीं, आज से"],
     ["🚗","स्थानीय काम","गाँव-शहर में कमाई"],
     ["🚕","टैक्सी व फ़्लीट","अपनी गाड़ी, अपना धंधा"],
     ["🌏","विदेश-नौकरी","देश से विदेश तक"]
   ];
-  let s = '<svg viewBox="0 0 800 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="कमाई की सीढ़ी">';
-  s += '<rect width="800" height="250" rx="18" fill="#FFFFFF" stroke="' + CLR.blue + '" stroke-width="2"/>';
-  s += '<defs><marker id="arL" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="24" refX="20" refY="12" orient="auto"><path d="M2,2 L24,12 L2,22 z" fill="' + CLR.gold + '" stroke="' + CLR.navy + '" stroke-width="2"/></marker></defs>';
-  const xs=[105,300,495,690];
-  steps.forEach((st,i)=>{
-    const y = 150 - i*22;
-    s += '<rect x="'+(xs[i]-88)+'" y="'+y+'" width="176" height="78" rx="14" fill="'+(i===3?CLR.green:CLR.off)+'" stroke="'+CLR.blue+'"/>';
-    s += '<text x="'+xs[i]+'" y="'+(y+30)+'" font-size="24" text-anchor="middle">'+st[0]+'</text>';
-    s += '<text x="'+xs[i]+'" y="'+(y+52)+'" font-size="17" font-weight="700" fill="'+(i===3?'#FFFFFF':CLR.navy)+'" text-anchor="middle">'+st[1]+'</text>';
-    s += '<text x="'+xs[i]+'" y="'+(y+70)+'" font-size="16" fill="'+(i===3?'#FFF8E1':CLR.blue)+'" text-anchor="middle">'+st[2]+'</text>';
-    if(i<3) s += '<line x1="'+(xs[i]+90)+'" y1="'+(y+18)+'" x2="'+(xs[i+1]-92)+'" y2="'+(y-6)+'" stroke="'+CLR.gold+'" stroke-width="6" marker-end="url(#arL)"/>';
-  });
-  s += '<text x="400" y="36" font-size="20" font-weight="700" fill="'+CLR.navy+'" text-anchor="middle">कमाई की सीढ़ी — एक-एक पायदान, साफ़ रास्ता</text>';
-  s += '</svg>';
-  return s;
+  return '<section class="fw-ladder" aria-label="कमाई की सीढ़ी">\n' +
+    '<h2 class="fw-ladder-h">🪜 कमाई की सीढ़ी: एक-एक पायदान, साफ़ रास्ता</h2>\n' +
+    '<ol class="fw-steps">\n' +
+    steps.map((st, i) => '<li class="fw-step' + (i === 3 ? ' fw-step-top' : '') + '"><span class="fw-step-n">पायदान ' + (i + 1) + '</span>' +
+      '<span class="fw-step-i" aria-hidden="true">' + st[0] + '</span><b>' + st[1] + '</b><span class="fw-step-s">' + st[2] + '</span></li>').join("\n") +
+    '\n</ol>\n</section>\n';
 }
 
 const IDX_CSS =
 '<style>' +
-'.fw-stats{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}' +
-'.fw-stat{flex:1 1 160px;background:#FFFFFF;border:2px solid #1565C0;border-radius:16px;padding:14px 10px;text-align:center}' +
-'.fw-stat b{display:block;font-size:26px;color:#0B1F3A}' +
-'.fw-stat span{font-size:16px;color:#1565C0}' +
 '.fw-cta{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}' +
 '.fw-btn{flex:1 1 200px;display:block;text-align:center;padding:16px 12px;border-radius:14px;font-size:19px;font-weight:700;text-decoration:none}' +
 '.fw-btn-go{background:#F9A825;color:#0B1F3A;border:2px solid #0B1F3A}' +
 '.fw-btn-alt{background:#FFFFFF;color:#1565C0;border:2px solid #1565C0}' +
 '.fw-heart{background:#FFF8E1;border:2px solid #F9A825;border-radius:16px;padding:16px 18px;margin:16px 0}' +
 '.fw-lvl{border-radius:14px;padding:10px 16px;margin:26px 0 10px;color:#F5F7FA;font-size:20px;font-weight:700}' +
-'.fw-chline{display:block;font-size:16px;color:#2E7D32;margin-top:2px}' +
+/* v1.2: अध्याय dropdown (पहले बिना रूप के थे); पाठ-गिनती घूमने वाले तीर से बाहर, बस ▼ घूमता है */
+'.ci-drop{border:1px solid #1565C0;border-radius:14px;margin:14px 0;background:#FFFFFF;overflow:hidden}' +
+'.ci-drop>summary{cursor:pointer;list-style:none;padding:14px 16px;font-size:19px;font-weight:700;color:#F5F7FA;background:#0B1F3A;' +
+'display:flex;justify-content:space-between;align-items:center;gap:10px}' +
+'.ci-drop>summary::-webkit-details-marker{display:none}' +
+'.ci-drop>summary .fw-chline{display:block;font-size:16px;font-weight:600;color:#cfe0f5;margin-top:4px}' +
+'.ci-drop>summary .ci-rng{flex:0 0 auto;white-space:nowrap;font-size:17px;color:#F9A825}' +
+'.ci-drop>summary .ci-arrow{display:inline-block;transition:transform .2s}' +
+'.ci-drop[open]>summary .ci-arrow{transform:rotate(180deg)}' +
+'.ci-list{list-style:none;padding:0;margin:12px 0}' +
+'.ci-drop .ci-list{padding:10px 16px}' +
+'.ci-item{display:flex;justify-content:space-between;gap:10px;padding:12px 4px;border-bottom:1px solid #E2E8F0;font-size:18px}' +
+'.ci-item a{color:#0B1F3A;text-decoration:none;font-weight:600}' +
+'.ci-min{color:#2E7D32;font-size:16px;white-space:nowrap}' +
+'.ci-item a.crs-lsn.fwd-g{color:#2E7D32;font-weight:700}.ci-item a.crs-lsn.fwd-r{color:#C62828;font-weight:700}' +
+'.crs-legend .lg{white-space:nowrap}.crs-legend .lg-done{color:#2E7D32;font-weight:700}.crs-legend .lg-miss{color:#C62828;font-weight:700}' +
+'@media (prefers-reduced-motion:reduce){.ci-drop>summary .ci-arrow{transition:none}}' +
+/* v1.3: कमाई की सीढ़ी के HTML-कार्ड */
+'.fw-ladder{background:#FFFFFF;border:2px solid #1565C0;border-radius:16px;padding:16px;margin:18px 0}' +
+'.fw-ladder-h{margin:0 0 12px;font-size:20px;color:#0B1F3A;border-left:0;padding-left:0}' +
+'.fw-steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}' +
+'.fw-step{flex:1 1 140px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;background:#F5F7FA;border:2px solid #1565C0;border-radius:14px;padding:12px 8px;font-size:18px;color:#0B1F3A}' +
+'.fw-step-n{font-size:16px;color:#1565C0;font-weight:700}.fw-step-i{font-size:28px;line-height:1.2}.fw-step-s{font-size:16px;color:#1565C0}' +
+'.fw-step-top{background:#2E7D32;border-color:#2E7D32;color:#FFFFFF}.fw-step-top .fw-step-n,.fw-step-top .fw-step-s{color:#FFF8E1}' +
 '</style>';
 
+/* ---------- v1.2: कोर्स-परिचय का hero, "किसके लिए", फ़ीस-चार्ट (डिजिटल मित्र जैसा) ---------- */
+/* अंग्रेज़ी नाम: courses_data.js का SE024 name_en (एक चीज़ = एक जगह) */
+const COURSE_ID = "SE024";
+const CD = (function(){ const w = {}; new Function("window", "self", fs.readFileSync(path.join(ROOT, "assets", "courses_data.js"), "utf8") + ";window.__S=SELF_EMP_COURSES;")(w, w);
+  const c = w.__S.find(x => x && x.id === COURSE_ID); if (!c || !c.name_en) throw new Error("courses_data.js में " + COURSE_ID + " का name_en नहीं"); return c; })();
+/* दिखने वाला नाम: data के नाम में लंबी रेखा है; hero में उसकी जगह ":" (data नहीं बदला) */
+const TITLE_SHOW = C.title.replace(/\s+—\s+/g, ": ");
+const escH = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+/* v1.3: कोर्स-परिचय पर दिखने वाले नाम/पंक्तियों में लंबी रेखा की जगह ":" (data नहीं बदला) */
+const nd = t => String(t).replace(/\s*—\s*/g, ": ");
+const PILL = t => '<h2 style="text-align:center;border-left:0;padding-left:0;margin:34px 0 14px"><span style="display:inline-block;background:#0B1F3A;color:#F9A825;border:2px solid #F9A825;border-radius:999px;padding:10px 26px;font-size:20px;box-shadow:0 3px 10px rgba(11,31,58,.25)">' + t + '</span></h2>\n';
+function heroBlock(firstFile){
+  const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + '</span>';
+  const btn = (href, t, go) => '<a href="' + href + '" style="display:inline-block;' + (go
+    ? 'background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px'
+    : 'background:transparent;color:#fff;border:2px solid #fff;font-size:18px;border-radius:10px;padding:11px 18px') + ';text-decoration:none;margin:0 10px 10px 0">' + t + '</a>\n';
+  /* hero-चित्र: img/fwd-hero.webp हो तभी (v1.3: Founder का चित्र 01-Dec-2026 को आया; alt में उसी का वर्णन) */
+  const heroF = C.code + "-hero.webp";
+  const img = fs.existsSync(path.join(PHOTO_DIR, heroF))
+    ? '<img src="img/' + heroF + '" width="1200" height="675" alt="हवाई अड्डे के पास सीट-बेल्ट बाँधकर गाड़ी चलाता वर्दी वाला पेशेवर चालक: ' + escH(TITLE_SHOW) + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+  return '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff">\n' +
+    '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + escH(TITLE_SHOW) + '</p>\n' + img +
+    '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + escH(TITLE_SHOW) + '</h1>\n' +
+    '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">' + escH(CD.name_en) + '</p>\n' +
+    '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">जो हाथ स्टीयरिंग थामना जानते हैं, उनके लिए दुनिया में कहीं भी काम है। सुरक्षित ड्राइविंग, सड़क के नियम, गाड़ी की समझ, यात्री-सेवा, कमाई के रास्ते और विदेश जाने की पूरी तैयारी: सब कक्षा-6 की हिंदी में।</p>\n' +
+    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("🪪 लाइसेंस: सिर्फ़ सरकारी विभाग से") + chip("📝 ऑनलाइन परीक्षा: जल्द") + "\n" +
+    '<p style="margin:18px 0 0">\n' +
+    btn(firstFile, "🚀 पाठ-1 से पढ़ना शुरू करो", true) + btn("#fwlist", "📖 पूरी पाठ-सूची", false) + btn("#fwd-fees", "💰 फ़ीस चार्ट देखो", false) +
+    '</p>\n' +
+    '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">\n' +
+    [C.levels.length + " स्तर", C.chapters.length + " अध्याय", C.totalLessons + " पाठ", "कक्षा-6 हिंदी · बिना login"].map(t =>
+      '<div style="flex:1 1 120px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px;text-align:center;font-size:17px;font-weight:bold">' + t + '</div>').join("\n") + '\n' +
+    '</div>\n</section>\n\n';
+}
+function introBlock(){
+  return '<section class="lsn-sec">\n<h2>यह कोर्स किसके लिए है</h2>\n' +
+    "<p><b>उस युवा के लिए</b> जो नया सीखकर पहली कमाई चाहता है। <b>उस चलते चालक के लिए</b> जो टैक्सी, फ़्लीट या विदेश तक आगे जाना चाहता है। <b>उस परिवार के लिए</b> जो अपने बेटे-बेटी को सुरक्षित और इज़्ज़तदार हुनर देना चाहता है। पढ़ने के लिए कक्षा-6 तक की हिंदी काफ़ी है।</p>\n" +
+    "<p>" + C.levels.length + " स्तरों और " + C.chapters.length + " अध्यायों में " + C.totalLessons + " पाठ हैं। पहला स्तर नींव है: सुरक्षा की सोच, अच्छा व्यवहार, सड़क के नियम और गाड़ी पर नियंत्रण। दूसरा स्तर असली ड्राइविंग है: ख़तरे की पहचान, गाड़ी की तकनीक, ईवी, रोज़ की जाँच, कठिन मौसम, सेहत और दुर्घटना में पहली मदद। तीसरा स्तर कमाई का है: यात्री, सामान, ईंधन की बचत, मोबाइल-ऐप, क़ानून और कमाई के रास्ते। चौथा स्तर देश से विदेश तक है: पासपोर्ट, वीज़ा, धोखे से बचाव, भाषा, पैसे की समझ और मालिक बनने की सीढ़ी।</p>\n" +
+    "<p>पढ़ाई का रास्ता सीधा है: <b>पहले यहाँ मुफ़्त पढ़ो</b>। गाड़ी का असली अभ्यास हमेशा किसी सिखाने वाले की देख-रेख में, खुली और सुरक्षित जगह पर करो। इस कोर्स की ऑनलाइन परीक्षा अभी नहीं जुड़ी है। जुड़ते ही यहीं लिखा जाएगा।</p>\n";
+}
+function feeBlock(){
+  const td = 'style="padding:10px;border:1px solid #c9d4e4"';
+  return '<section class="lsn-sec">\n' +
+    PILL("💰 फ़ीस चार्ट").replace("<h2 ", '<h2 id="fwd-fees" ') +
+    '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
+    '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">क्या</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">फ़ीस</th></tr>\n' +
+    "<tr><td " + td + ">सभी " + C.totalLessons + " पाठ online पढ़ना</td><td " + td + "><b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी</td></tr>\n" +
+    "<tr><td " + td + ">ऑनलाइन परीक्षा और प्रमाणपत्र</td><td " + td + "><b>⏳ जल्द</b>: इस कोर्स की ऑनलाइन परीक्षा अभी नहीं जुड़ी है। जुड़ते ही यहीं उसकी फ़ीस और नियम लिखे जाएँगे।</td></tr>\n" +
+    "<tr><td " + td + ">गाड़ी चलाने का असली अभ्यास (practical)</td><td " + td + ">Paid: यह पढ़ाई से अलग सेवा है। हमेशा किसी अनुभवी सिखाने वाले की देख-रेख में। राशि सिखाने वाली जगह (केंद्र या ड्राइविंग स्कूल) की सूचना से।</td></tr>\n" +
+    "<tr><td " + td + ">ड्राइविंग लाइसेंस (Driving Licence)</td><td " + td + ">सिर्फ़ सरकारी परिवहन विभाग से, उसकी अपनी सरकारी फ़ीस पर। ACS लाइसेंस नहीं बनाता।</td></tr>\n" +
+    "</table>\n" +
+    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा सिर्फ़ गाड़ी चलाने के असली अभ्यास और सरकारी लाइसेंस पर लगता है, और ये दोनों ACS की फ़ीस नहीं हैं।</p>\n' +
+    "</section>\n\n";
+}
+/* नए हिस्सों की अपनी जाँच (fail = index नहीं बनता) */
+function checkNewIndexParts(html){
+  const vis = html.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
+  const holes = [];
+  if (vis.indexOf("—") >= 0) holes.push("लंबी रेखा");
+  if (/[\[\]]/.test(vis)) holes.push("square bracket");
+  (html.match(/font(?:-size)?\s*[:=]\s*"?0*([0-9]{1,3})(?:\.[0-9]+)?(px|")/gi) || []).forEach(m => { const n = parseInt(m.match(/([0-9]{1,3})/)[1], 10); if (n < 16) holes.push("font " + n); });
+  if (/\bfwd\b|\bSE024\b/i.test(vis)) holes.push("कूट-नाम");
+  if (/₹\s*(100|125)\b/.test(vis)) holes.push("परीक्षा/प्रमाणपत्र की फ़ीस का वादा (इस कोर्स की परीक्षा अभी नहीं है)");
+  if (holes.length) throw new Error("कोर्स-परिचय के नए हिस्से: " + holes.join(" · "));
+}
+
 function buildIndex(all){
+  /* v1.2: हर अध्याय एक dropdown; data-ch से fwd-progress.js चालू अध्याय अपने-आप खोलता है, पढ़े पाठ हरे करता है */
   function chapterBlock(c){
     const items = all.filter(l => l.ch === c.no).map(l =>
-      '<li class="ci-item"><a class="msh-lsn" data-num="' + l.key + '" href="' + fileName(l) + '">पाठ-' + l.key + ": " + esc(l.title) +
+      '<li class="ci-item"><a class="crs-lsn" data-num="' + l.key + '" href="' + fileName(l) + '">पाठ-' + l.key + ": " + esc(l.title) +
       '</a><span class="ci-min">12 मिनट</span></li>'
     ).join("\n");
-    return '<details class="ci-drop">\n' +
-      '<summary><span>' + CH_ICONS[c.no-1] + ' अध्याय-' + c.no + ": " + esc(c.name) +
-      '<span class="fw-chline">' + CH_LINE[c.no-1] + '</span></span>' +
-      '<span class="ci-arrow">▼ ' + c.count + ' पाठ</span></summary>\n' +
+    return '<details class="ci-drop" data-ch="' + c.no + '">\n' +
+      '<summary><span>' + CH_ICONS[c.no-1] + ' अध्याय-' + c.no + ": " + esc(nd(c.name)) +
+      '<span class="fw-chline">' + nd(CH_LINE[c.no-1]) + '</span></span>' +
+      /* पाठ-गिनती घूमने वाले तीर से बाहर: अध्याय खुलने पर बस ▼ घूमता है, "10 पाठ" सीधा रहता है */
+      '<span class="ci-rng">' + c.count + ' पाठ <span class="ci-arrow">▼</span></span></summary>\n' +
       '<ul class="ci-list">\n' + items + '\n</ul>\n</details>\n';
   }
   const lvlColors = { 1:"#2E7D32", 2:"#1565C0", 3:"#0B1F3A", 4:"#F9A825" };
   const lvlText   = { 1:"#F5F7FA", 2:"#F5F7FA", 3:"#F5F7FA", 4:"#0B1F3A" };
   const lvlSub = {
-    1: "गाड़ी छूने से पहले — सोच, सुरक्षा और इरादा",
-    2: "स्टीयरिंग से सड़क तक — असली ड्राइविंग की पूरी विद्या",
-    3: "अब कमाई की बारी — यात्री, सामान, ऐप और क़ानून",
-    4: "देश से विदेश तक — पासपोर्ट, भाषा, पैसा और मालिक बनने की राह"
+    1: "गाड़ी छूने से पहले: सोच, सुरक्षा और इरादा",
+    2: "स्टीयरिंग से सड़क तक: असली ड्राइविंग की पूरी विद्या",
+    3: "अब कमाई की बारी: यात्री, सामान, ऐप और क़ानून",
+    4: "देश से विदेश तक: पासपोर्ट, भाषा, पैसा और मालिक बनने की राह"
   };
   const firstFile = fileName(all[0]);
   const levelsHtml = C.levels.map(lv =>
     '<div class="fw-lvl" style="background:' + lvlColors[lv.no] + ';color:' + lvlText[lv.no] + '">' +
-    '🎓 स्तर-' + lv.no + ": " + esc(lv.name) + ' — <span style="font-weight:600;font-size:17px">' + lvlSub[lv.no] + '</span></div>\n' +
+    '🎓 स्तर-' + lv.no + ": " + esc(nd(lv.name)) + '<span style="display:block;font-weight:600;font-size:17px;margin-top:4px">' + lvlSub[lv.no] + '</span></div>\n' +
     C.chapters.filter(c => c.no >= lv.from && c.no <= lv.to).map(chapterBlock).join("")
   ).join("\n");
+  const hero = heroBlock(firstFile), intro = introBlock(), fee = feeBlock(), ladder = ladderHtml();
+  /* v1.3: जाँच अब सीढ़ी, स्तर-पट्टियों और अध्याय-शीर्षकों पर भी (पाठों के अपने नाम अलग दौर में) */
+  const summaries = (levelsHtml.match(/<div class="fw-lvl"[\s\S]*?<\/div>|<summary>[\s\S]*?<\/summary>/g) || []).join("\n");
+  checkNewIndexParts(hero + intro + fee + ladder + summaries);
 
-  const body = '\n<article class="lsn-wrap ci-wrap" data-msh-index>\n' + IDX_CSS + '\n' +
-    '<header class="lsn-head">\n' +
-    '<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › ' + esc(C.title) + "</p>\n" +
-    "<h1>" + esc(C.title) + "</h1>\n" +
-    '<p class="lsn-meta">जो हाथ स्टीयरिंग थामना जानते हैं, उनके लिए दुनिया में कहीं भी काम है।</p>\n' +
-    "</header>\n\n" +
-    '<figure class="lsn-fig">' + heroBanner() + '</figure>\n\n' +
-    '<div class="fw-stats">' +
-    '<div class="fw-stat"><b>440</b><span>पाठ — सब मुफ़्त</span></div>' +
-    '<div class="fw-stat"><b>28</b><span>अध्याय · 4 स्तर</span></div>' +
-    '<div class="fw-stat"><b>0 रुपये</b><span>बिना login पढ़ो</span></div>' +
-    '<div class="fw-stat"><b>🌏</b><span>देश से विदेश तक</span></div>' +
-    '</div>\n' +
-    '<div class="fw-cta">' +
-    '<a class="fw-btn fw-btn-go" href="' + firstFile + '">🚀 पाठ-1 से अभी शुरू करें</a>' +
-    '<a class="fw-btn fw-btn-alt" href="#fwlist">📖 पूरी पाठ-सूची देखें</a>' +
-    '<a class="fw-btn fw-btn-alt" href="/aptitude-test.html">🧭 पहले अपनी रुचि जाँचें</a>' +
-    '</div>\n\n' +
+  const body = '\n<article class="lsn-wrap ci-wrap" data-course-index="' + C.slug + '">\n' + IDX_CSS + '\n' +
+    hero +
     '<div class="fw-heart">\n' +
     '<p><b>एक छोटी-सी बात, दिल से।</b> हमारे इलाक़े में रामदीन चाचा तीस साल से स्कूल की गाड़ी चलाते हैं। तीस साल में एक भी बच्चे को खरोंच नहीं आई। आज पूरा इलाक़ा उन्हें सलाम करता है, और उनके बेटे के पास तीन गाड़ियाँ हैं।</p>\n' +
-    '<p>यह इज़्ज़त और यह कमाई किसी जादू से नहीं आई — <b>सीखे हुए हुनर</b> से आई। वही हुनर, पूरा का पूरा, इन 440 पाठों में है। आपकी अपनी भाषा में। बिल्कुल मुफ़्त।</p>\n' +
-    '<p>कोई किताब नहीं ख़रीदनी। कोई फ़ीस नहीं। बस रोज़ थोड़ा पढ़िए — और अपने सपने की गाड़ी ख़ुद चलाइए।</p>\n' +
+    '<p>यह इज़्ज़त और यह कमाई किसी जादू से नहीं आई। यह <b>सीखे हुए हुनर</b> से आई। वही हुनर, पूरा का पूरा, इन 440 पाठों में है। आपकी अपनी भाषा में। बिल्कुल मुफ़्त।</p>\n' +
+    '<p>कोई किताब नहीं ख़रीदनी। कोई फ़ीस नहीं। बस रोज़ थोड़ा पढ़िए, और अपने सपने की गाड़ी ख़ुद चलाइए।</p>\n' +
     '</div>\n\n' +
-    '<figure class="lsn-fig">' + ladderSVG() + '</figure>\n\n' +
-    '<section class="lsn-sec">\n<h2>यह कोर्स किसके लिए है</h2>\n' +
-    "<p><b>उस युवा के लिए</b> जो नया सीखकर पहली कमाई चाहता है। <b>उस चलते चालक के लिए</b> जो और आगे — टैक्सी, फ़्लीट, विदेश — जाना चाहता है। <b>उस परिवार के लिए</b> जो अपने बेटे-बेटी को सुरक्षित, इज़्ज़तदार हुनर देना चाहता है। पढ़ने के लिए कक्षा-6 तक की हिंदी काफ़ी है।</p>\n" +
-    "<p>कोर्स पूरा करने पर ऑनलाइन परीक्षा से प्रमाणपत्र का रास्ता खुलता है। गाड़ी का असली अभ्यास हमेशा किसी सिखाने वाले की देख-रेख में, खुली-सुरक्षित जगह पर।</p>\n" +
-    "<p><b>" + esc(C.licenceLine) + "</b></p>\n" +
-    '<p class="msh-legend"><b>रंग का मतलब:</b> <span class="lg lg-done">हरा = पढ़ा</span> · <span class="lg lg-todo">काला = अभी बाक़ी</span> · <span class="lg lg-miss">लाल = छूट गया</span></p>\n' +
+    ladder + '\n' +
+    intro +
+    "<p><b>" + esc(C.licenceLine) + "</b></p>\n" +   /* v6.4 की स्थायी लाइसेंस-पंक्ति, हूबहू */
+    '<p class="crs-legend"><b>रंग का मतलब:</b> <span class="lg lg-done">हरा = पढ़ लिया</span> · <span class="lg">काला = अभी बाक़ी</span> · <span class="lg lg-miss">लाल = छूट गया</span></p>\n' +
     "</section>\n\n" +
-    '<h2 id="fwlist" style="color:#0B1F3A">📖 पूरी पाठ-सूची — अपनी गति से, अपने रास्ते</h2>\n' +
+    fee +
+    '<h2 id="fwlist" style="color:#0B1F3A">📖 पूरी पाठ-सूची: अपनी गति से, अपने रास्ते</h2>\n' +
     levelsHtml + '\n' +
     '<div class="fw-cta">' +
-    '<a class="fw-btn fw-btn-go" href="' + firstFile + '">🚀 अभी पाठ-1 से शुरू करें — पहला क़दम आज</a>' +
+    '<a class="fw-btn fw-btn-go" href="' + firstFile + '">🚀 अभी पाठ-1 से शुरू करें: पहला क़दम आज</a>' +
+    '<a class="fw-btn fw-btn-alt" href="/aptitude-test.html">🧭 पहले अपनी रुचि जाँचें</a>' +
     '</div>\n' +
     "</article>\n";
   const canonical = "https://acslearn.com/courses/" + C.lang + "/" + C.slug + "/";
   return assemble(body, {
     title: C.title + " — मुफ़्त हिंदी कोर्स (440 पाठ) | ACS",
     desc: C.tagline + " कुल 440 पाठ, 28 अध्याय — पूरी तरह मुफ़्त, हिंदी में।",
-    canonical,
+    canonical, index: true,
     ld: { "@context":"https://schema.org","@type":"Course","name":C.title,"description":C.tagline,
       "inLanguage":"hi","isAccessibleForFree":true,"url":canonical,
       "provider":{ "@type":"Organization","name":"Applied Computer School (ACS)","url":"https://acslearn.com" } }

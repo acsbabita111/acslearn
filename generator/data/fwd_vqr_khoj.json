@@ -1,0 +1,3966 @@
+{
+ "version": "fwd-vqr-khoj v1.0 (01-Dec-2026)",
+ "note": "YouTube search words for the video robot (VQR), one row per lesson of SE024 (Professional Four-Wheeler Driver, 440 lessons): k = lesson key (chapter.lesson), q = main search, s = 3 supporting phrases (English, Hindi, another Hinglish). No phrase uses the robot's banned, caution or news words (for example crack, trick, guarantee, vacancy, recruitment). Only for the office robot; no page is made from this file.",
+ "lessons": [
+  {
+   "k": "1.1",
+   "q": "professional driver job role hindi",
+   "s": [
+    "what does a professional driver do",
+    "पेशेवर चालक का काम और ज़िम्मेदारी",
+    "driver ki naukri kaisi hoti hai"
+   ]
+  },
+  {
+   "k": "1.2",
+   "q": "professional driver vs normal driver hindi",
+   "s": [
+    "professional driving skills explained",
+    "पेशेवर ड्राइवर और साधारण ड्राइवर में अंतर",
+    "achha driver kaise bane"
+   ]
+  },
+  {
+   "k": "1.3",
+   "q": "driver demand india abroad hindi",
+   "s": [
+    "driver shortage jobs worldwide",
+    "ड्राइवर की माँग भारत और विदेश में",
+    "driver ki demand kitni hai"
+   ]
+  },
+  {
+   "k": "1.4",
+   "q": "car driving course full syllabus hindi",
+   "s": [
+    "professional driving course overview",
+    "ड्राइविंग कोर्स में क्या सीखते हैं",
+    "driving sikhne ka pura tarika"
+   ]
+  },
+  {
+   "k": "1.5",
+   "q": "driving skill self test hindi",
+   "s": [
+    "check your driving skills",
+    "अपनी ड्राइविंग की जाँच कैसे करें",
+    "mujhe driving aati hai ya nahi"
+   ]
+  },
+  {
+   "k": "1.6",
+   "q": "driver se taxi malik kaise bane hindi",
+   "s": [
+    "driver to taxi owner success story",
+    "चालक से गाड़ी का मालिक बनने की कहानी",
+    "driver career growth india"
+   ]
+  },
+  {
+   "k": "1.7",
+   "q": "driving licence kaise banaye hindi",
+   "s": [
+    "driving licence process india",
+    "ड्राइविंग लाइसेंस बनवाने की पूरी प्रक्रिया",
+    "learner licence se permanent licence"
+   ]
+  },
+  {
+   "k": "1.8",
+   "q": "driving practice daily routine hindi",
+   "s": [
+    "how to learn driving step by step",
+    "ड्राइविंग रोज़ अभ्यास कैसे करें",
+    "car chalana sikhne ka sahi kram"
+   ]
+  },
+  {
+   "k": "1.9",
+   "q": "driver job first time tips hindi",
+   "s": [
+    "how to get first driver job",
+    "पहली ड्राइवर नौकरी की तैयारी",
+    "driver ki pehli naukri kaise mile"
+   ]
+  },
+  {
+   "k": "1.10",
+   "q": "good driver qualities hindi",
+   "s": [
+    "professional driver code of conduct",
+    "अच्छे ड्राइवर के गुण",
+    "driver ke achhe aadat"
+   ]
+  },
+  {
+   "k": "2.1",
+   "q": "road safety awareness hindi",
+   "s": [
+    "road accident causes india",
+    "सड़क सुरक्षा जागरूकता",
+    "road accident se kaise bache"
+   ]
+  },
+  {
+   "k": "2.2",
+   "q": "reaction time driving hindi",
+   "s": [
+    "driver reaction time explained",
+    "ड्राइविंग में प्रतिक्रिया समय",
+    "reaction time kya hota hai driving"
+   ]
+  },
+  {
+   "k": "2.3",
+   "q": "zero tolerance safety culture hindi",
+   "s": [
+    "zero accident safety mindset",
+    "सुरक्षा पहले की सोच",
+    "safety first driving soch"
+   ]
+  },
+  {
+   "k": "2.4",
+   "q": "road users rights duties hindi",
+   "s": [
+    "sharing the road with others",
+    "सड़क पर सबके अधिकार और कर्तव्य",
+    "road par sabka haq"
+   ]
+  },
+  {
+   "k": "2.5",
+   "q": "pedestrian cyclist safety driver hindi",
+   "s": [
+    "driving safely around pedestrians and cyclists",
+    "पैदल यात्री और साइकिल सवार की सुरक्षा",
+    "paidal yatri ka dhyan driving"
+   ]
+  },
+  {
+   "k": "2.6",
+   "q": "responsible driving vs rule following hindi",
+   "s": [
+    "safe driving beyond traffic rules",
+    "ज़िम्मेदार ड्राइविंग क्या है",
+    "niyam aur samajhdari driving"
+   ]
+  },
+  {
+   "k": "2.7",
+   "q": "over speeding danger hindi",
+   "s": [
+    "speeding and accidents explained",
+    "जल्दबाज़ी में ड्राइविंग का ख़तरा",
+    "tez gaadi chalane ka nuksan"
+   ]
+  },
+  {
+   "k": "2.8",
+   "q": "road rage anger control driving hindi",
+   "s": [
+    "how to avoid road rage",
+    "ड्राइविंग में ग़ुस्से पर काबू",
+    "gussa control kaise kare road par"
+   ]
+  },
+  {
+   "k": "2.9",
+   "q": "mobile phone while driving danger hindi",
+   "s": [
+    "distracted driving awareness",
+    "गाड़ी चलाते समय मोबाइल का ख़तरा",
+    "driving me phone mat chalao"
+   ]
+  },
+  {
+   "k": "2.10",
+   "q": "seat belt importance hindi",
+   "s": [
+    "seat belt and child car seat safety",
+    "सीट बेल्ट और बच्चों की सीट",
+    "seat belt kyon zaruri hai"
+   ]
+  },
+  {
+   "k": "2.11",
+   "q": "defensive driving forgive others mistakes hindi",
+   "s": [
+    "forgiving driving and avoiding conflict",
+    "दूसरों की ग़लती से बचकर चलना",
+    "dusron ki galti se kaise bache"
+   ]
+  },
+  {
+   "k": "2.12",
+   "q": "pre drive safety check hindi",
+   "s": [
+    "daily driver safety checklist",
+    "गाड़ी चलाने से पहले सुरक्षा जाँच",
+    "gaadi chalane se pehle kya check kare"
+   ]
+  },
+  {
+   "k": "3.1",
+   "q": "customer service for drivers hindi",
+   "s": [
+    "how drivers should talk to passengers",
+    "यात्री से अच्छी बातचीत",
+    "passenger se kaise baat kare"
+   ]
+  },
+  {
+   "k": "3.2",
+   "q": "time management for drivers hindi",
+   "s": [
+    "punctuality in professional driving",
+    "समय की पाबंदी",
+    "time par pahunchne ki aadat"
+   ]
+  },
+  {
+   "k": "3.3",
+   "q": "taxi driver honesty fare meter hindi",
+   "s": [
+    "honest taxi fare and route",
+    "ईमानदार किराया और मीटर",
+    "imandar driver ki pehchan"
+   ]
+  },
+  {
+   "k": "3.4",
+   "q": "respect women elderly passengers driver hindi",
+   "s": [
+    "passenger sensitivity for drivers",
+    "महिला बुज़ुर्ग और बच्चों का सम्मान",
+    "yatriyon se izzat se baat"
+   ]
+  },
+  {
+   "k": "3.5",
+   "q": "passenger privacy driver hindi",
+   "s": [
+    "respecting passenger privacy",
+    "यात्री की निजता का सम्मान",
+    "privacy kya hai simple hindi"
+   ]
+  },
+  {
+   "k": "3.6",
+   "q": "road courtesy between drivers hindi",
+   "s": [
+    "good behaviour with fellow drivers",
+    "साथी चालकों से अच्छा व्यवहार",
+    "road par dusre driver se vyavahar"
+   ]
+  },
+  {
+   "k": "3.7",
+   "q": "workplace communication driver employer hindi",
+   "s": [
+    "how to talk to your boss professionally",
+    "मालिक और कंपनी से पेशेवर बातचीत",
+    "malik se baat karne ka tarika"
+   ]
+  },
+  {
+   "k": "3.8",
+   "q": "stress management long driving hindi",
+   "s": [
+    "how drivers stay calm on long hours",
+    "लंबी ड्राइविंग में तनाव कम करना",
+    "tension kam kaise kare driving"
+   ]
+  },
+  {
+   "k": "3.9",
+   "q": "migrant worker mental health family away hindi",
+   "s": [
+    "coping with living away from family abroad",
+    "परिवार से दूर रहने की मानसिक तैयारी",
+    "videsh me ghar ki yaad kaise sambhale"
+   ]
+  },
+  {
+   "k": "3.10",
+   "q": "dignity of driver profession hindi",
+   "s": [
+    "pride in driving profession",
+    "ड्राइवर के पेशे की इज़्ज़त",
+    "driver hona garv ki baat"
+   ]
+  },
+  {
+   "k": "4.1",
+   "q": "careless driving accident record job hindi",
+   "s": [
+    "how accident history affects driving career",
+    "लापरवाह ड्राइविंग और दुर्घटना का असर",
+    "accident ke baad driver ki naukri"
+   ]
+  },
+  {
+   "k": "4.2",
+   "q": "drink and drive awareness hindi",
+   "s": [
+    "fit for duty driver alcohol free",
+    "नशा मुक्त ड्राइविंग",
+    "sharab pi kar gaadi mat chalao"
+   ]
+  },
+  {
+   "k": "4.3",
+   "q": "driver documents list india hindi",
+   "s": [
+    "important documents for drivers",
+    "ड्राइवर के ज़रूरी काग़ज़",
+    "gaadi ke kagaz kaun se rakhe"
+   ]
+  },
+  {
+   "k": "4.4",
+   "q": "personal budget for drivers hindi",
+   "s": [
+    "how drivers manage money",
+    "ड्राइवर का पैसों का हिसाब",
+    "kamai ka hisab kaise rakhe"
+   ]
+  },
+  {
+   "k": "4.5",
+   "q": "new car technology drivers should learn hindi",
+   "s": [
+    "drivers and new vehicle technology",
+    "नई गाड़ी तकनीक सीखना ज़रूरी",
+    "EV aur app driver ko seekhna chahiye"
+   ]
+  },
+  {
+   "k": "4.6",
+   "q": "videsh naukri fraud se bachav hindi",
+   "s": [
+    "overseas job fraud awareness",
+    "विदेश नौकरी ठगी से बचाव",
+    "fake agent se kaise bache"
+   ]
+  },
+  {
+   "k": "4.7",
+   "q": "successful driver habits hindi",
+   "s": [
+    "what makes a successful driver",
+    "सफल ड्राइवर की आदतें",
+    "safal aur asafal driver me fark"
+   ]
+  },
+  {
+   "k": "4.8",
+   "q": "learning from mistakes motivation hindi",
+   "s": [
+    "bounce back after failure",
+    "ग़लती से सीखकर आगे बढ़ना",
+    "galti ke baad phir se shuru kaise kare"
+   ]
+  },
+  {
+   "k": "5.1",
+   "q": "car types hatchback sedan suv hindi",
+   "s": [
+    "types of cars explained",
+    "गाड़ियों के प्रकार हैचबैक सिडैन एसयूवी",
+    "hatchback sedan suv me fark"
+   ]
+  },
+  {
+   "k": "5.2",
+   "q": "car parts basic hindi",
+   "s": [
+    "basic parts of a car explained",
+    "कार के मुख्य हिस्से",
+    "car ke parts ke naam"
+   ]
+  },
+  {
+   "k": "5.3",
+   "q": "car controls explained hindi",
+   "s": [
+    "car pedals gears and switches for beginners",
+    "कार के कंट्रोल की पहचान",
+    "car ke pedal gear switch"
+   ]
+  },
+  {
+   "k": "5.4",
+   "q": "car seat mirror adjustment hindi",
+   "s": [
+    "correct driving position and mirror setting",
+    "सीट और मिरर सही कैसे सेट करें",
+    "driving seat kaise set kare"
+   ]
+  },
+  {
+   "k": "5.5",
+   "q": "steering kaise pakde hindi",
+   "s": [
+    "how to hold and turn steering wheel",
+    "स्टीयरिंग पकड़ने और घुमाने का तरीका",
+    "steering ghumane ka sahi tarika"
+   ]
+  },
+  {
+   "k": "5.6",
+   "q": "accelerator use car driving hindi",
+   "s": [
+    "smooth accelerator control beginners",
+    "एक्सेलरेटर का सही उपयोग",
+    "race kaise de car me"
+   ]
+  },
+  {
+   "k": "5.7",
+   "q": "car brake kaise lagaye hindi",
+   "s": [
+    "correct braking technique",
+    "ब्रेक कब और कैसे लगाएँ",
+    "brake ka sahi use"
+   ]
+  },
+  {
+   "k": "5.8",
+   "q": "clutch kaise chalaye hindi",
+   "s": [
+    "how to use clutch half clutch explained",
+    "क्लच का सही उपयोग",
+    "half clutch kya hota hai"
+   ]
+  },
+  {
+   "k": "5.9",
+   "q": "gear kaise badle car hindi",
+   "s": [
+    "when to change gears in a car",
+    "गियर बदलने का सही समय",
+    "gear change karne ka tarika"
+   ]
+  },
+  {
+   "k": "5.10",
+   "q": "automatic vs manual car hindi",
+   "s": [
+    "how to drive automatic car",
+    "ऑटोमैटिक और मैनुअल कार में अंतर",
+    "automatic car kaise chalaye"
+   ]
+  },
+  {
+   "k": "5.11",
+   "q": "mirror check driving hindi",
+   "s": [
+    "how to use car mirrors while driving",
+    "मिरर देखने की आदत",
+    "side mirror kaise dekhe"
+   ]
+  },
+  {
+   "k": "5.12",
+   "q": "car start kaise kare hindi",
+   "s": [
+    "starting a car and moving off",
+    "गाड़ी चालू करके चलाना",
+    "car start karke kaise chalaye"
+   ]
+  },
+  {
+   "k": "5.13",
+   "q": "car smooth stop hindi",
+   "s": [
+    "how to stop a car smoothly",
+    "बिना झटके गाड़ी रोकना",
+    "gaadi bina jhatke kaise roke"
+   ]
+  },
+  {
+   "k": "5.14",
+   "q": "car turning indicator mirror hindi",
+   "s": [
+    "how to take turns safely in car",
+    "सही तरीके से मोड़ लेना",
+    "mod kaise le car me"
+   ]
+  },
+  {
+   "k": "5.15",
+   "q": "car road position kerb distance hindi",
+   "s": [
+    "lane position while driving",
+    "सड़क पर गाड़ी की सही जगह",
+    "gaadi road par kahan rakhe"
+   ]
+  },
+  {
+   "k": "5.16",
+   "q": "lane change mirror signal hindi",
+   "s": [
+    "mirror signal manoeuvre lane change",
+    "सुरक्षित लेन बदलना",
+    "lane kaise badle"
+   ]
+  },
+  {
+   "k": "5.17",
+   "q": "u turn three point turn hindi",
+   "s": [
+    "how to do u turn and three point turn",
+    "यू टर्न और तीन चाल मोड़",
+    "u turn kaise le car me"
+   ]
+  },
+  {
+   "k": "5.18",
+   "q": "car reverse kaise kare hindi",
+   "s": [
+    "how to reverse a car safely",
+    "गाड़ी पीछे करना",
+    "reverse karne ka tarika"
+   ]
+  },
+  {
+   "k": "5.19",
+   "q": "car parking kaise kare hindi",
+   "s": [
+    "parallel and perpendicular parking",
+    "पार्किंग के तीन तरीके",
+    "parallel parking kaise kare"
+   ]
+  },
+  {
+   "k": "5.20",
+   "q": "tight space car control hindi",
+   "s": [
+    "low speed car control in narrow places",
+    "तंग जगह में गाड़ी निकालना",
+    "patli gali me car kaise chalaye"
+   ]
+  },
+  {
+   "k": "5.21",
+   "q": "hill start car hindi",
+   "s": [
+    "hill start and hill hold",
+    "चढ़ाई पर गाड़ी रोकना और चलाना",
+    "chadhai par car kaise chalaye"
+   ]
+  },
+  {
+   "k": "5.22",
+   "q": "smooth braking technique hindi",
+   "s": [
+    "controlled braking in a car",
+    "धीरे और नियंत्रित ब्रेक",
+    "brake dheere kaise lagaye"
+   ]
+  },
+  {
+   "k": "5.23",
+   "q": "emergency braking car hindi",
+   "s": [
+    "emergency stop technique",
+    "आपात ब्रेक लगाना",
+    "achanak brake kaise lagaye"
+   ]
+  },
+  {
+   "k": "5.24",
+   "q": "smooth driving passenger comfort hindi",
+   "s": [
+    "smooth driving style for chauffeurs",
+    "झटका रहित ड्राइविंग",
+    "aaram se gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "6.1",
+   "q": "traffic signs meaning hindi",
+   "s": [
+    "types of road signs explained",
+    "ट्रैफ़िक संकेतों की पहचान",
+    "road sign ka matlab"
+   ]
+  },
+  {
+   "k": "6.2",
+   "q": "mandatory road signs hindi",
+   "s": [
+    "regulatory traffic signs list",
+    "आदेशात्मक सड़क संकेत",
+    "mandatory sign kya hote hai"
+   ]
+  },
+  {
+   "k": "6.3",
+   "q": "warning road signs hindi",
+   "s": [
+    "cautionary traffic signs list",
+    "चेतावनी वाले सड़क संकेत",
+    "warning sign ka matlab"
+   ]
+  },
+  {
+   "k": "6.4",
+   "q": "highway sign boards meaning hindi",
+   "s": [
+    "informatory and direction signs",
+    "हाईवे के दिशा संकेत",
+    "highway board kaise padhe"
+   ]
+  },
+  {
+   "k": "6.5",
+   "q": "road markings meaning hindi",
+   "s": [
+    "white and yellow lines on road",
+    "सड़क की सफ़ेद और पीली रेखाएँ",
+    "road par line ka matlab"
+   ]
+  },
+  {
+   "k": "6.6",
+   "q": "zebra crossing stop line rules hindi",
+   "s": [
+    "stop at zebra crossing",
+    "ज़ेब्रा क्रॉसिंग और स्टॉप लाइन",
+    "zebra crossing par kab ruke"
+   ]
+  },
+  {
+   "k": "6.7",
+   "q": "traffic signal rules hindi",
+   "s": [
+    "traffic lights and arrow signals",
+    "ट्रैफ़िक सिग्नल के नियम",
+    "red yellow green light ka matlab"
+   ]
+  },
+  {
+   "k": "6.8",
+   "q": "right of way rules hindi",
+   "s": [
+    "who goes first at junction",
+    "पहले कौन जाएगा का नियम",
+    "right of way kya hai"
+   ]
+  },
+  {
+   "k": "6.9",
+   "q": "junction driving rules hindi",
+   "s": [
+    "how to cross junctions safely",
+    "चौराहा सुरक्षित पार करना",
+    "chaurahe par car kaise chalaye"
+   ]
+  },
+  {
+   "k": "6.10",
+   "q": "roundabout rules hindi",
+   "s": [
+    "how to drive in a roundabout",
+    "गोल चक्कर के नियम",
+    "gol chakkar me kaise chale"
+   ]
+  },
+  {
+   "k": "6.11",
+   "q": "lane discipline india hindi",
+   "s": [
+    "lane driving rules",
+    "लेन अनुशासन",
+    "lane me gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "6.12",
+   "q": "lane change rules fine india hindi",
+   "s": [
+    "legal lane change and penalty",
+    "लेन बदलने के नियम और जुर्माना",
+    "galat lane change challan"
+   ]
+  },
+  {
+   "k": "6.13",
+   "q": "overtaking rules hindi",
+   "s": [
+    "when overtaking is allowed",
+    "ओवरटेक करने के नियम",
+    "overtake kab kare"
+   ]
+  },
+  {
+   "k": "6.14",
+   "q": "speed limit rules india hindi",
+   "s": [
+    "speed limits on different roads",
+    "गति सीमा के नियम",
+    "speed limit kitni hoti hai"
+   ]
+  },
+  {
+   "k": "6.15",
+   "q": "parking rules no parking fine hindi",
+   "s": [
+    "no parking rules india",
+    "पार्किंग के नियम और जुर्माना",
+    "no parking me gaadi kyon na lagaye"
+   ]
+  },
+  {
+   "k": "6.16",
+   "q": "horn and dipper use hindi",
+   "s": [
+    "correct use of horn and headlights",
+    "हॉर्न और डिपर का सही उपयोग",
+    "dipper kab de"
+   ]
+  },
+  {
+   "k": "6.17",
+   "q": "give way to ambulance hindi",
+   "s": [
+    "how to give way to emergency vehicles",
+    "एंबुलेंस को रास्ता देना",
+    "ambulance ko rasta kaise de"
+   ]
+  },
+  {
+   "k": "6.18",
+   "q": "school zone hospital zone driving hindi",
+   "s": [
+    "driving near schools and hospitals",
+    "स्कूल और अस्पताल के पास सावधानी",
+    "school ke paas gaadi dheere"
+   ]
+  },
+  {
+   "k": "6.19",
+   "q": "railway crossing safety hindi",
+   "s": [
+    "unmanned railway crossing safety",
+    "रेलवे क्रॉसिंग पर सावधानी",
+    "railway phatak par kya kare"
+   ]
+  },
+  {
+   "k": "6.20",
+   "q": "fastag toll plaza hindi",
+   "s": [
+    "how fastag works on highway",
+    "टोल प्लाज़ा और फ़ास्टैग",
+    "fastag kaise use kare"
+   ]
+  },
+  {
+   "k": "6.21",
+   "q": "traffic police hand signals hindi",
+   "s": [
+    "traffic police hand signals meaning",
+    "ट्रैफ़िक पुलिस के हाथ के इशारे",
+    "police ke ishare ka matlab"
+   ]
+  },
+  {
+   "k": "6.22",
+   "q": "traffic rules penalty india hindi",
+   "s": [
+    "traffic violation fines and licence suspension",
+    "नियम तोड़ने पर जुर्माना और सज़ा",
+    "challan aur licence suspend"
+   ]
+  },
+  {
+   "k": "7.1",
+   "q": "defensive driving kya hai hindi",
+   "s": [
+    "defensive driving basics",
+    "रक्षात्मक ड्राइविंग",
+    "defensive driving tips hindi"
+   ]
+  },
+  {
+   "k": "7.2",
+   "q": "hazard and risk difference hindi",
+   "s": [
+    "hazard vs risk explained",
+    "ख़तरा और जोखिम में अंतर",
+    "hazard kya hota hai"
+   ]
+  },
+  {
+   "k": "7.3",
+   "q": "hazard perception driving hindi",
+   "s": [
+    "hazard perception technique",
+    "ख़तरे को पहले पहचानना",
+    "road par khatra kaise pehchane"
+   ]
+  },
+  {
+   "k": "7.4",
+   "q": "look ahead driving scanning hindi",
+   "s": [
+    "look far ahead while driving",
+    "आगे दूर तक देखकर चलाना",
+    "aage dekh kar driving"
+   ]
+  },
+  {
+   "k": "7.5",
+   "q": "predict other drivers behaviour hindi",
+   "s": [
+    "anticipating other road users",
+    "दूसरे चालकों के व्यवहार का अंदाज़ा",
+    "dusre driver ki galti ka andaza"
+   ]
+  },
+  {
+   "k": "7.6",
+   "q": "three second rule safe distance hindi",
+   "s": [
+    "safe following distance",
+    "आगे की गाड़ी से सुरक्षित दूरी",
+    "kitni doori rakhe gaadi se"
+   ]
+  },
+  {
+   "k": "7.7",
+   "q": "braking distance explained hindi",
+   "s": [
+    "stopping distance and speed",
+    "रुकने की दूरी और गति",
+    "brake lagane par gaadi kitni door rukti"
+   ]
+  },
+  {
+   "k": "7.8",
+   "q": "blind spot car hindi",
+   "s": [
+    "how to check blind spots",
+    "अंधा कोण क्या है",
+    "blind spot kaise dekhe"
+   ]
+  },
+  {
+   "k": "7.9",
+   "q": "driving near trucks buses blind spot hindi",
+   "s": [
+    "truck blind spots safety",
+    "ट्रक और बस के पास सावधानी",
+    "truck ke peeche kyon na chale"
+   ]
+  },
+  {
+   "k": "7.10",
+   "q": "two wheeler cyclist safety car driver hindi",
+   "s": [
+    "sharing road with bikes",
+    "बाइक और साइकिल वालों का ध्यान",
+    "bike wale ke paas car kaise chalaye"
+   ]
+  },
+  {
+   "k": "7.11",
+   "q": "animals pedestrians on road driving hindi",
+   "s": [
+    "driving near children and animals",
+    "बच्चे बुज़ुर्ग और जानवर सड़क पर",
+    "road par janwar aaye to"
+   ]
+  },
+  {
+   "k": "7.12",
+   "q": "safe overtaking risk hindi",
+   "s": [
+    "when not to overtake",
+    "ओवरटेक का जोखिम",
+    "shak ho to overtake mat karo"
+   ]
+  },
+  {
+   "k": "7.13",
+   "q": "head on collision avoid hindi",
+   "s": [
+    "avoiding head on collision",
+    "आमने सामने टक्कर से बचाव",
+    "saamne se gaadi aaye to kya kare"
+   ]
+  },
+  {
+   "k": "7.14",
+   "q": "rear end collision avoid hindi",
+   "s": [
+    "how to avoid rear end crash",
+    "पीछे से टक्कर से बचाव",
+    "peeche se takkar kaise roke"
+   ]
+  },
+  {
+   "k": "7.15",
+   "q": "defensive driving at junction hindi",
+   "s": [
+    "check even on green light",
+    "चौराहे पर रक्षात्मक सोच",
+    "green light par bhi dekh kar chalo"
+   ]
+  },
+  {
+   "k": "7.16",
+   "q": "night driving hazards hindi",
+   "s": [
+    "spotting hazards at night",
+    "रात में ख़तरे पहचानना",
+    "raat me driving kaise kare"
+   ]
+  },
+  {
+   "k": "7.17",
+   "q": "escape route driving hindi",
+   "s": [
+    "always keep an escape route",
+    "बचाव का रास्ता सोचकर चलना",
+    "emergency me bachne ka rasta"
+   ]
+  },
+  {
+   "k": "7.18",
+   "q": "car skid control hindi",
+   "s": [
+    "how to control a skidding car",
+    "फिसलती गाड़ी पर काबू",
+    "gaadi fisle to kya kare"
+   ]
+  },
+  {
+   "k": "7.19",
+   "q": "tyre burst while driving hindi",
+   "s": [
+    "what to do in tyre blowout",
+    "चलती गाड़ी में टायर फटना",
+    "tyre phat jaye to kya kare"
+   ]
+  },
+  {
+   "k": "7.20",
+   "q": "brake fail kya kare hindi",
+   "s": [
+    "what to do if brakes fail",
+    "ब्रेक फ़ेल होने पर क्या करें",
+    "brake fail ho jaye to"
+   ]
+  },
+  {
+   "k": "7.21",
+   "q": "animal suddenly on road driving hindi",
+   "s": [
+    "animal crossing road what to do",
+    "जानवर अचानक सामने आए तो",
+    "gaay saamne aa jaye to kya kare"
+   ]
+  },
+  {
+   "k": "7.22",
+   "q": "defensive driving checklist hindi",
+   "s": [
+    "defensive driving self assessment",
+    "रक्षात्मक ड्राइविंग की जाँच सूची",
+    "safe driving checklist"
+   ]
+  },
+  {
+   "k": "8.1",
+   "q": "car systems overview hindi",
+   "s": [
+    "main systems of a car explained",
+    "गाड़ी के सभी तंत्र एक नज़र में",
+    "car kaise kaam karti hai"
+   ]
+  },
+  {
+   "k": "8.2",
+   "q": "four stroke engine working hindi",
+   "s": [
+    "how a car engine works",
+    "इंजन कैसे काम करता है",
+    "4 stroke engine kya hai"
+   ]
+  },
+  {
+   "k": "8.3",
+   "q": "petrol vs diesel engine hindi",
+   "s": [
+    "difference between petrol and diesel engine",
+    "पेट्रोल और डीज़ल इंजन में अंतर",
+    "petrol diesel car me fark"
+   ]
+  },
+  {
+   "k": "8.4",
+   "q": "car fuel system hindi",
+   "s": [
+    "how fuel system works in a car",
+    "कार का ईंधन तंत्र",
+    "fuel pump injector kaise kaam karta"
+   ]
+  },
+  {
+   "k": "8.5",
+   "q": "car air filter mileage hindi",
+   "s": [
+    "air filter and fuel economy",
+    "एयर फ़िल्टर और माइलेज",
+    "air filter kab badle"
+   ]
+  },
+  {
+   "k": "8.6",
+   "q": "gearbox kaise kaam karta hai hindi",
+   "s": [
+    "how a car transmission works",
+    "गियर बॉक्स के अंदर क्या होता है",
+    "transmission kya hota hai"
+   ]
+  },
+  {
+   "k": "8.7",
+   "q": "car brake system disc drum hindi",
+   "s": [
+    "disc brake drum brake and brake fluid",
+    "ब्रेक तंत्र डिस्क ड्रम और ब्रेक ऑयल",
+    "brake fluid kya hai"
+   ]
+  },
+  {
+   "k": "8.8",
+   "q": "power steering hydraulic electric hindi",
+   "s": [
+    "hydraulic vs electric power steering",
+    "पावर स्टीयरिंग कैसे काम करती है",
+    "power steering problem"
+   ]
+  },
+  {
+   "k": "8.9",
+   "q": "car suspension kaise kaam karta hai hindi",
+   "s": [
+    "how car suspension works",
+    "सस्पेंशन और आरामदायक सफ़र",
+    "shock absorber kya karta hai"
+   ]
+  },
+  {
+   "k": "8.10",
+   "q": "tyre size reading hindi",
+   "s": [
+    "how to read tyre size and wear",
+    "टायर का नाप और घिसाव पहचानना",
+    "tyre par likhe number ka matlab"
+   ]
+  },
+  {
+   "k": "8.11",
+   "q": "tyre pressure tpms hindi",
+   "s": [
+    "correct tyre pressure and TPMS light",
+    "टायर में सही हवा",
+    "tyre me kitni hawa bhare"
+   ]
+  },
+  {
+   "k": "8.12",
+   "q": "car battery basics hindi",
+   "s": [
+    "car battery and electrical system",
+    "कार की बैटरी की बुनियादी समझ",
+    "car battery kaise kaam karti"
+   ]
+  },
+  {
+   "k": "8.13",
+   "q": "car not starting alternator starter hindi",
+   "s": [
+    "alternator and starter motor problems",
+    "गाड़ी चालू न होने के कारण",
+    "car start nahi ho rahi kya kare"
+   ]
+  },
+  {
+   "k": "8.14",
+   "q": "obd2 scanner error code hindi",
+   "s": [
+    "what is OBD2 and fault codes",
+    "गाड़ी के ख़राबी कोड की समझ",
+    "obd scanner kya hai"
+   ]
+  },
+  {
+   "k": "8.15",
+   "q": "car engine overheating cooling system hindi",
+   "s": [
+    "how car cooling system works",
+    "इंजन गर्म होने का कारण",
+    "radiator coolant kya hai"
+   ]
+  },
+  {
+   "k": "8.16",
+   "q": "engine oil check kaise kare hindi",
+   "s": [
+    "when to change engine oil",
+    "इंजन ऑयल की जाँच और बदलाव",
+    "engine oil kab badle"
+   ]
+  },
+  {
+   "k": "8.17",
+   "q": "car ac system basics hindi",
+   "s": [
+    "car air conditioning basics",
+    "कार का एसी कैसे काम करता है",
+    "car ac thanda nahi kar raha"
+   ]
+  },
+  {
+   "k": "8.18",
+   "q": "dashboard warning lights meaning hindi",
+   "s": [
+    "car dashboard warning lights explained",
+    "डैशबोर्ड की चेतावनी बत्तियाँ",
+    "dashboard light ka matlab"
+   ]
+  },
+  {
+   "k": "8.19",
+   "q": "electronic parking brake hindi",
+   "s": [
+    "electric parking brake explained",
+    "इलेक्ट्रॉनिक पार्किंग ब्रेक",
+    "epb kya hota hai car me"
+   ]
+  },
+  {
+   "k": "8.20",
+   "q": "car noise problem diagnosis hindi",
+   "s": [
+    "common car noises and causes",
+    "आवाज़ से गाड़ी की ख़राबी पहचानना",
+    "car se awaz aa rahi hai"
+   ]
+  },
+  {
+   "k": "8.21",
+   "q": "burning smell from car hindi",
+   "s": [
+    "car smells and what they mean",
+    "गाड़ी से जलने की गंध",
+    "car se badbu aaye to"
+   ]
+  },
+  {
+   "k": "8.22",
+   "q": "airbag seat belt pretensioner hindi",
+   "s": [
+    "how airbags work",
+    "एयरबैग कैसे काम करता है",
+    "airbag kab khulta hai"
+   ]
+  },
+  {
+   "k": "8.23",
+   "q": "e20 petrol ethanol hindi",
+   "s": [
+    "E20 ethanol fuel explained",
+    "ई20 पेट्रोल क्या है",
+    "e20 petrol se gaadi par asar"
+   ]
+  },
+  {
+   "k": "8.24",
+   "q": "car technical knowledge for drivers hindi",
+   "s": [
+    "basic car knowledge every driver needs",
+    "ड्राइवर के लिए गाड़ी की तकनीकी समझ",
+    "mechanic se baat karne layak gyan"
+   ]
+  },
+  {
+   "k": "9.1",
+   "q": "electric car kya hai hindi",
+   "s": [
+    "what is an electric vehicle",
+    "इलेक्ट्रिक गाड़ी क्या है",
+    "ev car kaise chalti hai"
+   ]
+  },
+  {
+   "k": "9.2",
+   "q": "electric car parts battery motor controller hindi",
+   "s": [
+    "parts of an electric car",
+    "ईवी के मुख्य हिस्से",
+    "ev me motor aur battery"
+   ]
+  },
+  {
+   "k": "9.3",
+   "q": "ev battery range charging cycle hindi",
+   "s": [
+    "electric car battery life and range",
+    "ईवी बैटरी की रेंज और उम्र",
+    "ev battery kitne saal chalti"
+   ]
+  },
+  {
+   "k": "9.4",
+   "q": "electric car charging kaise kare hindi",
+   "s": [
+    "home and fast charging for EV",
+    "ईवी चार्जिंग घर और स्टेशन पर",
+    "ev charging station kaise use kare"
+   ]
+  },
+  {
+   "k": "9.5",
+   "q": "ev charging safety hindi",
+   "s": [
+    "electric car charging safety tips",
+    "ईवी चार्जिंग में सावधानी",
+    "barish me ev charge kare ya nahi"
+   ]
+  },
+  {
+   "k": "9.6",
+   "q": "ev fire thermal runaway hindi",
+   "s": [
+    "electric car fire and high voltage dangers",
+    "ईवी में आग और हाई वोल्टेज का ख़तरा",
+    "ev battery me aag kyon lagti"
+   ]
+  },
+  {
+   "k": "9.7",
+   "q": "regenerative braking hindi",
+   "s": [
+    "one pedal driving in EV",
+    "रीजनरेटिव ब्रेकिंग क्या है",
+    "ev me regen braking"
+   ]
+  },
+  {
+   "k": "9.8",
+   "q": "how to drive electric car hindi",
+   "s": [
+    "driving an EV for the first time",
+    "ईवी चलाने का अलग तरीका",
+    "ev car chalane ka tarika"
+   ]
+  },
+  {
+   "k": "9.9",
+   "q": "hybrid car kya hai hindi",
+   "s": [
+    "how hybrid cars work",
+    "हाइब्रिड गाड़ी कैसे काम करती है",
+    "hybrid car me petrol aur battery"
+   ]
+  },
+  {
+   "k": "9.10",
+   "q": "cng car safety hindi",
+   "s": [
+    "CNG car benefits and safety",
+    "सीएनजी गाड़ी के फ़ायदे और सावधानी",
+    "cng car chalane ke niyam"
+   ]
+  },
+  {
+   "k": "9.11",
+   "q": "cng filling safety rules hindi",
+   "s": [
+    "why passengers get out during CNG filling",
+    "सीएनजी भरवाते समय नियम",
+    "cng bharwate samay gaadi se utro"
+   ]
+  },
+  {
+   "k": "9.12",
+   "q": "abs ebd kya hai hindi",
+   "s": [
+    "ABS and EBD braking explained",
+    "एबीएस और ईबीडी ब्रेक",
+    "abs brake kaise kaam karta"
+   ]
+  },
+  {
+   "k": "9.13",
+   "q": "esc electronic stability control hindi",
+   "s": [
+    "what is electronic stability control",
+    "ईएससी क्या है",
+    "esp esc car me kya karta"
+   ]
+  },
+  {
+   "k": "9.14",
+   "q": "adas kya hai hindi",
+   "s": [
+    "ADAS explained for drivers",
+    "एडास चालक का सहायक",
+    "adas car features"
+   ]
+  },
+  {
+   "k": "9.15",
+   "q": "aeb lane assist adaptive cruise hindi",
+   "s": [
+    "how AEB and adaptive cruise control work",
+    "ऑटोमैटिक ब्रेक और लेन असिस्ट",
+    "adaptive cruise control kya hai"
+   ]
+  },
+  {
+   "k": "9.16",
+   "q": "parking sensor 360 camera use hindi",
+   "s": [
+    "using parking sensors and cameras",
+    "पार्किंग सेंसर और कैमरे का उपयोग",
+    "360 camera car me kaise dekhe"
+   ]
+  },
+  {
+   "k": "9.17",
+   "q": "driver responsibility in semi automatic car hindi",
+   "s": [
+    "driver must stay alert with driver assist",
+    "आधुनिक गाड़ी में चालक की ज़िम्मेदारी",
+    "technology par andha bharosa mat karo"
+   ]
+  },
+  {
+   "k": "9.18",
+   "q": "ev jobs future drivers hindi",
+   "s": [
+    "new jobs in electric vehicle era",
+    "ईवी के दौर में नए काम",
+    "ev aane se driver ki naukri"
+   ]
+  },
+  {
+   "k": "9.19",
+   "q": "new car features checklist hindi",
+   "s": [
+    "learn a new car before driving",
+    "नई गाड़ी मिलने पर क्या जानें",
+    "nayi car ke features kaise samjhe"
+   ]
+  },
+  {
+   "k": "10.1",
+   "q": "pre trip inspection car hindi",
+   "s": [
+    "vehicle check before driving",
+    "चलने से पहले गाड़ी की जाँच",
+    "gaadi chalane se pehle check"
+   ]
+  },
+  {
+   "k": "10.2",
+   "q": "blowbag car check hindi",
+   "s": [
+    "daily car checks brakes lights oil water",
+    "रोज़ की गाड़ी जाँच",
+    "car ki rozana jaanch"
+   ]
+  },
+  {
+   "k": "10.3",
+   "q": "post trip vehicle inspection hindi",
+   "s": [
+    "end of day vehicle check",
+    "दिन के अंत में गाड़ी की जाँच",
+    "kaam ke baad gaadi kaise check kare"
+   ]
+  },
+  {
+   "k": "10.4",
+   "q": "tyre check stepney hindi",
+   "s": [
+    "how to inspect car tyres",
+    "टायर की जाँच और स्टेपनी",
+    "tyre ghisa hai kaise pata kare"
+   ]
+  },
+  {
+   "k": "10.5",
+   "q": "car brake check hindi",
+   "s": [
+    "signs of brake problems",
+    "ब्रेक की जाँच",
+    "brake kharab hone ke sanket"
+   ]
+  },
+  {
+   "k": "10.6",
+   "q": "car lights indicator check hindi",
+   "s": [
+    "checking car lights daily",
+    "बत्तियों और इंडिकेटर की जाँच",
+    "car ki light kaise check kare"
+   ]
+  },
+  {
+   "k": "10.7",
+   "q": "car fluids check hindi",
+   "s": [
+    "check oil coolant brake fluid washer",
+    "गाड़ी के सब द्रवों की जाँच",
+    "coolant level kaise dekhe"
+   ]
+  },
+  {
+   "k": "10.8",
+   "q": "car battery terminal check hindi",
+   "s": [
+    "how to check a car battery",
+    "बैटरी की जाँच",
+    "battery terminal saaf kaise kare"
+   ]
+  },
+  {
+   "k": "10.9",
+   "q": "wiper washer check hindi",
+   "s": [
+    "wiper blade replacement and washer fluid",
+    "वाइपर और वॉशर की तैयारी",
+    "wiper kab badle"
+   ]
+  },
+  {
+   "k": "10.10",
+   "q": "car leak under car hindi",
+   "s": [
+    "identifying car fluid leaks",
+    "गाड़ी के नीचे रिसाव पहचानना",
+    "car ke neeche paani ya oil"
+   ]
+  },
+  {
+   "k": "10.11",
+   "q": "car service schedule hindi",
+   "s": [
+    "car maintenance schedule explained",
+    "गाड़ी की सर्विस कब कराएँ",
+    "car service kitne km par"
+   ]
+  },
+  {
+   "k": "10.12",
+   "q": "car maintenance record hindi",
+   "s": [
+    "keeping a vehicle maintenance log",
+    "रखरखाव की डायरी",
+    "gaadi ke kharch ka hisab"
+   ]
+  },
+  {
+   "k": "10.13",
+   "q": "mechanic se thagi se bachav hindi",
+   "s": [
+    "avoid being overcharged by mechanic",
+    "मैकेनिक से ठगी से बचाव",
+    "mechanic se kya puche"
+   ]
+  },
+  {
+   "k": "10.14",
+   "q": "car fuse bulb change hindi",
+   "s": [
+    "how to change car fuse and bulb",
+    "फ़्यूज़ बल्ब और स्टेपनी बदलना",
+    "car ka fuse kaise badle"
+   ]
+  },
+  {
+   "k": "10.15",
+   "q": "when not to drive car problem hindi",
+   "s": [
+    "warning signs to stop driving",
+    "कब गाड़ी नहीं चलानी चाहिए",
+    "gaadi kab rok deni chahiye"
+   ]
+  },
+  {
+   "k": "10.16",
+   "q": "vehicle inspection checklist practical hindi",
+   "s": [
+    "full vehicle inspection walkaround",
+    "पूरी जाँच सूची से गाड़ी जाँचना",
+    "car inspection checklist"
+   ]
+  },
+  {
+   "k": "11.1",
+   "q": "night driving tips hindi",
+   "s": [
+    "how to drive safely at night",
+    "रात में ड्राइविंग",
+    "raat me gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.2",
+   "q": "high beam low beam use hindi",
+   "s": [
+    "when to use high beam and dipper",
+    "हाई बीम और लो बीम",
+    "dipper ka sahi use"
+   ]
+  },
+  {
+   "k": "11.3",
+   "q": "rain driving tips hindi",
+   "s": [
+    "driving safely in rain",
+    "बारिश में ड्राइविंग",
+    "barish me gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.4",
+   "q": "aquaplaning kya hai hindi",
+   "s": [
+    "how to avoid aquaplaning",
+    "पानी पर गाड़ी फिसलने से बचाव",
+    "aquaplaning se kaise bache"
+   ]
+  },
+  {
+   "k": "11.5",
+   "q": "fog driving tips hindi",
+   "s": [
+    "how to drive in fog",
+    "कोहरे में ड्राइविंग",
+    "kohre me gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.6",
+   "q": "flooded road driving hindi",
+   "s": [
+    "driving through water safely",
+    "पानी भरी सड़क पर गाड़ी",
+    "paani me car kaise nikale"
+   ]
+  },
+  {
+   "k": "11.7",
+   "q": "summer car care driving hindi",
+   "s": [
+    "protect car and driver in extreme heat",
+    "भीषण गर्मी में गाड़ी और चालक",
+    "garmi me car ki dekhbhal"
+   ]
+  },
+  {
+   "k": "11.8",
+   "q": "strong wind driving hindi",
+   "s": [
+    "driving in strong crosswinds",
+    "तेज़ हवा में ड्राइविंग",
+    "aandhi me gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.9",
+   "q": "snow ice driving basics hindi",
+   "s": [
+    "driving on ice and snow basics",
+    "बर्फ़ और फिसलन में ड्राइविंग",
+    "barf par car kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.10",
+   "q": "hill driving tips hindi",
+   "s": [
+    "driving uphill and downhill",
+    "पहाड़ी रास्ते पर ड्राइविंग",
+    "pahad par car kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.11",
+   "q": "engine braking downhill hindi",
+   "s": [
+    "avoid brake fade on mountain roads",
+    "उतराई पर इंजन ब्रेकिंग",
+    "ghat me brake garam kyon hote"
+   ]
+  },
+  {
+   "k": "11.12",
+   "q": "highway driving tips hindi",
+   "s": [
+    "safe highway driving",
+    "हाईवे पर ड्राइविंग",
+    "highway par car kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.13",
+   "q": "city traffic driving tips hindi",
+   "s": [
+    "driving in stop and go traffic",
+    "शहर के जाम में ड्राइविंग",
+    "traffic jam me clutch kaise bachaye"
+   ]
+  },
+  {
+   "k": "11.14",
+   "q": "village road driving hindi",
+   "s": [
+    "driving on rural roads safely",
+    "गाँव की सड़क पर ड्राइविंग",
+    "gaon ki sadak par dhyan"
+   ]
+  },
+  {
+   "k": "11.15",
+   "q": "bad road potholes driving hindi",
+   "s": [
+    "driving on broken roads",
+    "गड्ढों वाली सड़क पर ड्राइविंग",
+    "gaddhe me car kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.16",
+   "q": "narrow road underpass driving hindi",
+   "s": [
+    "judging height and width of the car",
+    "संकरे रास्ते और अंडरपास",
+    "patle raste par car ka andaza"
+   ]
+  },
+  {
+   "k": "11.17",
+   "q": "bridge valley road driving hindi",
+   "s": [
+    "driving on bridges and valley roads",
+    "पुल और घाटी पर सावधानी",
+    "pul par gaadi kaise chalaye"
+   ]
+  },
+  {
+   "k": "11.18",
+   "q": "festival crowd driving hindi",
+   "s": [
+    "driving near crowds and processions",
+    "त्योहार की भीड़ में ड्राइविंग",
+    "bheed me gaadi kaise nikale"
+   ]
+  },
+  {
+   "k": "11.19",
+   "q": "driving in new city hindi",
+   "s": [
+    "driving in an unfamiliar city",
+    "अनजान शहर में ड्राइविंग",
+    "naye shahar me rasta kaise dhundhe"
+   ]
+  },
+  {
+   "k": "11.20",
+   "q": "difficult driving situations hindi",
+   "s": [
+    "driving decisions in tough conditions",
+    "कठिन हालात में ड्राइविंग के फ़ैसले",
+    "mushkil halat me driving"
+   ]
+  },
+  {
+   "k": "12.1",
+   "q": "driver fatigue hindi",
+   "s": [
+    "drowsy driving dangers",
+    "चालक की थकान",
+    "thakan me gaadi mat chalao"
+   ]
+  },
+  {
+   "k": "12.2",
+   "q": "sleep importance for drivers hindi",
+   "s": [
+    "circadian rhythm and driving",
+    "नींद और शरीर की घड़ी",
+    "driver ko kitni neend chahiye"
+   ]
+  },
+  {
+   "k": "12.3",
+   "q": "microsleep while driving hindi",
+   "s": [
+    "what is microsleep",
+    "गाड़ी चलाते झपकी का ख़तरा",
+    "driving me neend aaye to kya kare"
+   ]
+  },
+  {
+   "k": "12.4",
+   "q": "long drive tips fatigue hindi",
+   "s": [
+    "rest breaks on long journeys",
+    "लंबी यात्रा में आराम",
+    "lambi yatra me kab ruke"
+   ]
+  },
+  {
+   "k": "12.5",
+   "q": "healthy food for drivers hindi",
+   "s": [
+    "diet and water for drivers",
+    "चालक का सही खाना पानी",
+    "driver ko kya khana chahiye"
+   ]
+  },
+  {
+   "k": "12.6",
+   "q": "drink driving effects hindi",
+   "s": [
+    "how alcohol affects driving",
+    "शराब पीकर गाड़ी का ख़तरा",
+    "nashe me driving kyon na kare"
+   ]
+  },
+  {
+   "k": "12.7",
+   "q": "medicine and driving hindi",
+   "s": [
+    "medicines that cause drowsiness while driving",
+    "दवाई लेकर ड्राइविंग",
+    "dawa khakar gaadi chalaye ya nahi"
+   ]
+  },
+  {
+   "k": "12.8",
+   "q": "eye test for drivers hindi",
+   "s": [
+    "vision check for drivers",
+    "चालक की आँखों की जाँच",
+    "aankh kamzor ho to driving"
+   ]
+  },
+  {
+   "k": "12.9",
+   "q": "back neck pain exercise drivers hindi",
+   "s": [
+    "stretching exercises for drivers",
+    "चालक के लिए कमर गर्दन का व्यायाम",
+    "kamar dard driving me"
+   ]
+  },
+  {
+   "k": "12.10",
+   "q": "stress and focus while driving hindi",
+   "s": [
+    "staying alert and calm while driving",
+    "तनाव और ध्यान",
+    "driving me dhyan kaise rakhe"
+   ]
+  },
+  {
+   "k": "12.11",
+   "q": "health routine abroad workers hindi",
+   "s": [
+    "staying healthy while working abroad",
+    "विदेश में सेहत की दिनचर्या",
+    "videsh me sehat kaise rakhe"
+   ]
+  },
+  {
+   "k": "12.12",
+   "q": "driving when sick hindi",
+   "s": [
+    "should you drive when ill",
+    "बीमारी में ड्राइविंग",
+    "bukhar me gaadi chalaye ya nahi"
+   ]
+  },
+  {
+   "k": "12.13",
+   "q": "age and driving ability hindi",
+   "s": [
+    "older drivers safety",
+    "उम्र और ड्राइविंग",
+    "umar badhne par driving"
+   ]
+  },
+  {
+   "k": "12.14",
+   "q": "fit to drive self check hindi",
+   "s": [
+    "am I fit to drive today",
+    "चलाने से पहले अपनी सेहत जाँचें",
+    "aaj gaadi chalane layak hoon kya"
+   ]
+  },
+  {
+   "k": "13.1",
+   "q": "what to do after road accident hindi",
+   "s": [
+    "first steps after a car accident",
+    "दुर्घटना के बाद पहला क़दम",
+    "accident ho jaye to kya kare"
+   ]
+  },
+  {
+   "k": "13.2",
+   "q": "accident scene safety hindi",
+   "s": [
+    "making an accident scene safe",
+    "दुर्घटना स्थल पर सुरक्षा",
+    "accident jagah par pehle khud bacho"
+   ]
+  },
+  {
+   "k": "13.3",
+   "q": "golden hour accident hindi",
+   "s": [
+    "golden hour in trauma care",
+    "सुनहरा घंटा",
+    "golden hour kya hai"
+   ]
+  },
+  {
+   "k": "13.4",
+   "q": "emergency call 112 what to tell hindi",
+   "s": [
+    "how to call emergency services",
+    "आपात नंबर पर सही सूचना",
+    "112 par kya batana hai"
+   ]
+  },
+  {
+   "k": "13.5",
+   "q": "good samaritan law india hindi",
+   "s": [
+    "good samaritan law protection",
+    "मदद करने वाले की क़ानूनी रक्षा",
+    "good samaritan kanoon"
+   ]
+  },
+  {
+   "k": "13.6",
+   "q": "first aid primary survey hindi",
+   "s": [
+    "checking an injured person",
+    "घायल की जाँच होश साँस ख़ून",
+    "ghayal ki pehli jaanch"
+   ]
+  },
+  {
+   "k": "13.7",
+   "q": "recovery position first aid hindi",
+   "s": [
+    "how to put someone in recovery position",
+    "बेहोश व्यक्ति को करवट देना",
+    "behosh aadmi ko kaise litaye"
+   ]
+  },
+  {
+   "k": "13.8",
+   "q": "stop bleeding first aid hindi",
+   "s": [
+    "how to stop heavy bleeding",
+    "ख़ून बहना रोकना",
+    "khoon kaise roke"
+   ]
+  },
+  {
+   "k": "13.9",
+   "q": "shock first aid hindi",
+   "s": [
+    "recognising and treating shock",
+    "सदमे की पहचान और मदद",
+    "shock me kya kare"
+   ]
+  },
+  {
+   "k": "13.10",
+   "q": "fracture spinal injury first aid hindi",
+   "s": [
+    "when not to move an injured person",
+    "हड्डी और रीढ़ की चोट",
+    "reedh ki chot me hilana mana"
+   ]
+  },
+  {
+   "k": "13.11",
+   "q": "burn first aid hindi",
+   "s": [
+    "first aid for burns",
+    "जलने पर प्राथमिक उपचार",
+    "jalne par kya lagaye"
+   ]
+  },
+  {
+   "k": "13.12",
+   "q": "cpr kaise kare hindi",
+   "s": [
+    "how to do CPR",
+    "सीपीआर कैसे देते हैं",
+    "cpr training hindi"
+   ]
+  },
+  {
+   "k": "13.13",
+   "q": "removing injured from car safely hindi",
+   "s": [
+    "when to move a casualty from a vehicle",
+    "घायल को गाड़ी से निकालना",
+    "ghayal ko car se kab nikale"
+   ]
+  },
+  {
+   "k": "13.14",
+   "q": "car first aid box hindi",
+   "s": [
+    "what to keep in a car first aid kit",
+    "गाड़ी की प्राथमिक उपचार पेटी",
+    "first aid box me kya rakhe"
+   ]
+  },
+  {
+   "k": "13.15",
+   "q": "accident report evidence insurance hindi",
+   "s": [
+    "what to do for insurance after accident",
+    "दुर्घटना के बाद सबूत और बीमा",
+    "accident ki photo aur gawah"
+   ]
+  },
+  {
+   "k": "13.16",
+   "q": "first aid practice scenarios hindi",
+   "s": [
+    "first aid practice for drivers",
+    "प्राथमिक उपचार का अभ्यास",
+    "first aid seekho"
+   ]
+  },
+  {
+   "k": "14.1",
+   "q": "car breakdown what to do hindi",
+   "s": [
+    "what to do when car breaks down",
+    "गाड़ी ख़राब होने पर क्या करें",
+    "gaadi band ho jaye to"
+   ]
+  },
+  {
+   "k": "14.2",
+   "q": "highway breakdown stop safely hindi",
+   "s": [
+    "stopping safely on highway shoulder",
+    "हाईवे पर किनारे सुरक्षित रुकना",
+    "highway par gaadi kahan roke"
+   ]
+  },
+  {
+   "k": "14.3",
+   "q": "hazard lights use hindi",
+   "s": [
+    "when to use hazard warning lights",
+    "हैज़र्ड लाइट का सही उपयोग",
+    "parking light kab jalaye"
+   ]
+  },
+  {
+   "k": "14.4",
+   "q": "warning triangle use hindi",
+   "s": [
+    "how to place a warning triangle",
+    "चेतावनी त्रिकोण लगाना",
+    "warning triangle kitni door rakhe"
+   ]
+  },
+  {
+   "k": "14.5",
+   "q": "car breakdown at night safety hindi",
+   "s": [
+    "staying visible after night breakdown",
+    "रात में गाड़ी ख़राब हो तो",
+    "raat me gaadi kharab ho jaye"
+   ]
+  },
+  {
+   "k": "14.6",
+   "q": "where to stand after breakdown hindi",
+   "s": [
+    "stand behind the barrier after breakdown",
+    "गाड़ी से बाहर कहाँ खड़े हों",
+    "highway par kahan khade ho"
+   ]
+  },
+  {
+   "k": "14.7",
+   "q": "roadside assistance hindi",
+   "s": [
+    "how to call roadside assistance",
+    "सड़क सहायता कैसे लें",
+    "roadside assistance number"
+   ]
+  },
+  {
+   "k": "14.8",
+   "q": "towing fraud se bachav hindi",
+   "s": [
+    "agree tow truck price first",
+    "टो ट्रक ठगी से बचाव",
+    "tow truck ka rate pehle tay karo"
+   ]
+  },
+  {
+   "k": "14.9",
+   "q": "car fire extinguisher use hindi",
+   "s": [
+    "what to do if your car catches fire",
+    "गाड़ी में आग लगे तो",
+    "fire extinguisher kaise chalaye"
+   ]
+  },
+  {
+   "k": "14.10",
+   "q": "car sinking in water escape hindi",
+   "s": [
+    "how to escape a sinking car",
+    "पानी में डूबती गाड़ी से निकलना",
+    "car paani me gire to kaise nikle"
+   ]
+  },
+  {
+   "k": "14.11",
+   "q": "car emergency kit hindi",
+   "s": [
+    "emergency items to keep in car",
+    "गाड़ी में ज़रूरी सामान",
+    "car me kya kya rakhna chahiye"
+   ]
+  },
+  {
+   "k": "14.12",
+   "q": "mobile power bank torch emergency hindi",
+   "s": [
+    "staying connected in emergencies",
+    "मोबाइल पावर बैंक और टॉर्च",
+    "safar me power bank kyon"
+   ]
+  },
+  {
+   "k": "14.13",
+   "q": "roadside crime awareness drivers hindi",
+   "s": [
+    "staying safe from roadside crime",
+    "सड़क किनारे अपराध से सावधान",
+    "sunsaan jagah par savdhan"
+   ]
+  },
+  {
+   "k": "14.14",
+   "q": "staged accident fraud hindi",
+   "s": [
+    "staged car accident scam awareness",
+    "नक़ली दुर्घटना की ठगी",
+    "jaan boojh kar takkar wali thagi"
+   ]
+  },
+  {
+   "k": "14.15",
+   "q": "egg on windshield scam hindi",
+   "s": [
+    "scams used to stop cars on highway",
+    "गाड़ी रुकवाकर लूट से बचाव",
+    "raat me gaadi rukwane wale thag"
+   ]
+  },
+  {
+   "k": "14.16",
+   "q": "carjacking safety tips hindi",
+   "s": [
+    "how to prevent carjacking",
+    "गाड़ी लूट से बचाव",
+    "central lock aur khidki band rakho"
+   ]
+  },
+  {
+   "k": "14.17",
+   "q": "safe parking at night hindi",
+   "s": [
+    "choosing a safe parking spot at night",
+    "रात में सुरक्षित पार्किंग",
+    "raat me gaadi kahan park kare"
+   ]
+  },
+  {
+   "k": "14.18",
+   "q": "stranger on lonely road safety hindi",
+   "s": [
+    "helping strangers safely on the road",
+    "सुनसान रास्ते पर अजनबी",
+    "lift maangne wale se savdhan"
+   ]
+  },
+  {
+   "k": "14.19",
+   "q": "emergency contact list hindi",
+   "s": [
+    "make an emergency contact list",
+    "आपात संपर्क सूची",
+    "emergency number list kaise banaye"
+   ]
+  },
+  {
+   "k": "14.20",
+   "q": "emergency decision making driving hindi",
+   "s": [
+    "road emergency scenarios practice",
+    "आपातकाल में सही फ़ैसला",
+    "emergency me kya kare driving"
+   ]
+  },
+  {
+   "k": "15.1",
+   "q": "passenger safety taxi driver hindi",
+   "s": [
+    "passenger safety from pickup to drop",
+    "यात्री सुरक्षा की बुनियाद",
+    "sawari ki suraksha"
+   ]
+  },
+  {
+   "k": "15.2",
+   "q": "safe boarding alighting passengers hindi",
+   "s": [
+    "where to stop for passengers to get in and out",
+    "यात्री को सुरक्षित चढ़ाना उतारना",
+    "sawari kis taraf utare"
+   ]
+  },
+  {
+   "k": "15.3",
+   "q": "car luggage loading roof carrier hindi",
+   "s": [
+    "how to load luggage safely in a car",
+    "डिक्की और छत पर सामान रखना",
+    "car ki chhat par saman kaise bandhe"
+   ]
+  },
+  {
+   "k": "15.4",
+   "q": "driver greeting passengers hindi",
+   "s": [
+    "how a driver should greet passengers",
+    "यात्री से पहली बातचीत",
+    "sawari ko namaste kaise kare"
+   ]
+  },
+  {
+   "k": "15.5",
+   "q": "taxi fare route clear talk hindi",
+   "s": [
+    "agree route and fare before the trip",
+    "रास्ता और किराया पहले तय करें",
+    "kiraya pehle tay karo"
+   ]
+  },
+  {
+   "k": "15.6",
+   "q": "child lock child seat car hindi",
+   "s": [
+    "travelling safely with children in car",
+    "बच्चों के साथ यात्रा",
+    "child lock kaise lagaye"
+   ]
+  },
+  {
+   "k": "15.7",
+   "q": "elderly passengers care driver hindi",
+   "s": [
+    "helping elderly and sick passengers",
+    "बुज़ुर्ग और बीमार यात्री",
+    "buzurg sawari ka dhyan"
+   ]
+  },
+  {
+   "k": "15.8",
+   "q": "helping wheelchair passengers hindi",
+   "s": [
+    "assisting passengers with disability",
+    "दिव्यांग यात्री की सहायता",
+    "wheelchair wale yatri ki madad"
+   ]
+  },
+  {
+   "k": "15.9",
+   "q": "women passenger safety driver hindi",
+   "s": [
+    "making women passengers feel safe",
+    "महिला यात्री की सुरक्षा",
+    "mahila sawari ke saath vyavahar"
+   ]
+  },
+  {
+   "k": "15.10",
+   "q": "de escalation angry customer hindi",
+   "s": [
+    "calming down difficult passengers",
+    "बहस को शांत करना",
+    "gusse wale yatri ko kaise sambhale"
+   ]
+  },
+  {
+   "k": "15.11",
+   "q": "drunk passenger taxi hindi",
+   "s": [
+    "handling drunk passengers safely",
+    "नशे में यात्री",
+    "nashe wale sawari se kaise nipte"
+   ]
+  },
+  {
+   "k": "15.12",
+   "q": "passenger medical emergency in car hindi",
+   "s": [
+    "passenger falls ill during trip",
+    "यात्री की तबीयत बिगड़े तो",
+    "raste me sawari bimar ho jaye"
+   ]
+  },
+  {
+   "k": "15.13",
+   "q": "lost item in taxi honesty hindi",
+   "s": [
+    "returning items left by passengers",
+    "खोया सामान लौटाना",
+    "sawari ka saman reh jaye to"
+   ]
+  },
+  {
+   "k": "15.14",
+   "q": "chauffeur etiquette hindi",
+   "s": [
+    "professional chauffeur manners",
+    "शोफ़र का शिष्टाचार",
+    "company driver ka adab"
+   ]
+  },
+  {
+   "k": "15.15",
+   "q": "ola uber driver rating cancellation hindi",
+   "s": [
+    "ride hailing driver ratings and complaints",
+    "ऐप सवारी में रेटिंग और शिकायत",
+    "driver rating kaise badhaye"
+   ]
+  },
+  {
+   "k": "15.16",
+   "q": "customer service role play drivers hindi",
+   "s": [
+    "passenger service practice",
+    "यात्री सेवा का अभ्यास",
+    "customer se vyavahar abhyas"
+   ]
+  },
+  {
+   "k": "16.1",
+   "q": "cargo safety basics hindi",
+   "s": [
+    "load securing basics for drivers",
+    "माल की सुरक्षा की बुनियाद",
+    "saman gire to zimmedar kaun"
+   ]
+  },
+  {
+   "k": "16.2",
+   "q": "overloading danger vehicle hindi",
+   "s": [
+    "payload limit and overloading",
+    "ज़्यादा लदान का ख़तरा",
+    "overloading se kya nuksan"
+   ]
+  },
+  {
+   "k": "16.3",
+   "q": "load distribution vehicle hindi",
+   "s": [
+    "balancing load in a vehicle",
+    "वज़न का सही बँटवारा",
+    "saman kaise baante gaadi me"
+   ]
+  },
+  {
+   "k": "16.4",
+   "q": "centre of gravity vehicle rollover hindi",
+   "s": [
+    "high load and rollover risk",
+    "ऊँचा लदान क्यों पलटाता है",
+    "gaadi palatne ka karan"
+   ]
+  },
+  {
+   "k": "16.5",
+   "q": "axle load friction load securing hindi",
+   "s": [
+    "load securing calculation basics",
+    "लदान का सरल हिसाब",
+    "axle load kya hai"
+   ]
+  },
+  {
+   "k": "16.6",
+   "q": "how to tie load rope belt net hindi",
+   "s": [
+    "tying down cargo with straps",
+    "सामान बाँधने के तरीके",
+    "rassi se saman kaise bandhe"
+   ]
+  },
+  {
+   "k": "16.7",
+   "q": "loose objects in car danger hindi",
+   "s": [
+    "unsecured items inside the cabin",
+    "गाड़ी के अंदर ढीला सामान",
+    "dheela saman kyon khatarnak"
+   ]
+  },
+  {
+   "k": "16.8",
+   "q": "long load red flag rule hindi",
+   "s": [
+    "carrying long or wide loads safely",
+    "लंबा सामान और लाल कपड़ा",
+    "lamba saman le jane ka niyam"
+   ]
+  },
+  {
+   "k": "16.9",
+   "q": "safe loading unloading back care hindi",
+   "s": [
+    "safe lifting while loading",
+    "सामान चढ़ाते उतारते समय सुरक्षा",
+    "saman uthane ka sahi tarika"
+   ]
+  },
+  {
+   "k": "16.10",
+   "q": "hazardous goods identification hindi",
+   "s": [
+    "recognising dangerous goods symbols",
+    "ख़तरनाक सामान की पहचान",
+    "gas aur kemikal le jane me savdhan"
+   ]
+  },
+  {
+   "k": "16.11",
+   "q": "food transport hygiene temperature hindi",
+   "s": [
+    "transporting food safely",
+    "खाने के सामान की ढुलाई",
+    "khana le jane me safai"
+   ]
+  },
+  {
+   "k": "16.12",
+   "q": "valuable goods transport safety hindi",
+   "s": [
+    "protecting valuable cargo from theft",
+    "क़ीमती सामान की सुरक्षा",
+    "saman chori se kaise bachaye"
+   ]
+  },
+  {
+   "k": "16.13",
+   "q": "e way bill bilty invoice hindi",
+   "s": [
+    "transport documents e way bill",
+    "ई वे बिल और बिल्टी",
+    "e way bill kya hai"
+   ]
+  },
+  {
+   "k": "16.14",
+   "q": "delivery proof photo signature hindi",
+   "s": [
+    "proof of delivery process",
+    "डिलीवरी का सही तरीका",
+    "delivery ka saboot kaise le"
+   ]
+  },
+  {
+   "k": "16.15",
+   "q": "goods damage insurance claim transport hindi",
+   "s": [
+    "reporting cargo damage",
+    "रास्ते में माल ख़राब हो तो",
+    "saman toot jaye to kya kare"
+   ]
+  },
+  {
+   "k": "16.16",
+   "q": "pickup van business hindi",
+   "s": [
+    "start a small goods transport business",
+    "छोटी माल ढुलाई का धंधा",
+    "pickup gaadi se kamai"
+   ]
+  },
+  {
+   "k": "16.17",
+   "q": "cargo loading checklist hindi",
+   "s": [
+    "load safety checklist",
+    "लदान जाँच सूची",
+    "loading checklist"
+   ]
+  },
+  {
+   "k": "17.1",
+   "q": "eco driving kya hai hindi",
+   "s": [
+    "eco driving explained",
+    "ईंधन बचत ड्राइविंग",
+    "petrol kaise bachaye"
+   ]
+  },
+  {
+   "k": "17.2",
+   "q": "fuel cost calculation car hindi",
+   "s": [
+    "calculate fuel cost per km",
+    "ईंधन ख़र्च का हिसाब",
+    "mileage kaise nikale"
+   ]
+  },
+  {
+   "k": "17.3",
+   "q": "smooth acceleration fuel saving hindi",
+   "s": [
+    "gentle acceleration saves fuel",
+    "धीरे एक्सेलरेटर से बचत",
+    "race kam do mileage badhao"
+   ]
+  },
+  {
+   "k": "17.4",
+   "q": "engine braking fuel saving hindi",
+   "s": [
+    "anticipation and engine braking",
+    "इंजन ब्रेकिंग से बचत",
+    "brake kam lagao petrol bachao"
+   ]
+  },
+  {
+   "k": "17.5",
+   "q": "right gear right speed rpm hindi",
+   "s": [
+    "using correct gear for fuel economy",
+    "सही गति पर सही गियर",
+    "kis speed par kaun sa gear"
+   ]
+  },
+  {
+   "k": "17.6",
+   "q": "idling waste fuel hindi",
+   "s": [
+    "turn off engine when parked",
+    "खड़ी गाड़ी में इंजन बंद करें",
+    "idle par petrol kitna jalta"
+   ]
+  },
+  {
+   "k": "17.7",
+   "q": "tyre pressure mileage hindi",
+   "s": [
+    "tyre pressure and fuel economy",
+    "टायर की हवा और माइलेज",
+    "kam hawa se mileage kam"
+   ]
+  },
+  {
+   "k": "17.8",
+   "q": "car ac and mileage hindi",
+   "s": [
+    "AC versus open windows fuel use",
+    "एसी और माइलेज",
+    "ac chalane se mileage"
+   ]
+  },
+  {
+   "k": "17.9",
+   "q": "extra weight roof rack mileage hindi",
+   "s": [
+    "extra weight reduces mileage",
+    "फ़ालतू वज़न और माइलेज",
+    "roof carrier se mileage kam"
+   ]
+  },
+  {
+   "k": "17.10",
+   "q": "route planning save fuel hindi",
+   "s": [
+    "avoid traffic jams to save fuel",
+    "रास्ता योजना से बचत",
+    "jam se bach kar petrol bachao"
+   ]
+  },
+  {
+   "k": "17.11",
+   "q": "ev range increase tips hindi",
+   "s": [
+    "how to increase electric car range",
+    "ईवी की रेंज बढ़ाना",
+    "ev range kaise badhaye"
+   ]
+  },
+  {
+   "k": "17.12",
+   "q": "fuel log monthly mileage record hindi",
+   "s": [
+    "track monthly fuel use",
+    "महीने का ईंधन हिसाब",
+    "petrol ka hisab kaise rakhe"
+   ]
+  },
+  {
+   "k": "18.1",
+   "q": "gps navigation basics hindi",
+   "s": [
+    "how GPS navigation works",
+    "जीपीएस से रास्ता खोजना",
+    "map kaise padhe"
+   ]
+  },
+  {
+   "k": "18.2",
+   "q": "google maps live traffic use hindi",
+   "s": [
+    "using live traffic in map apps",
+    "नक़्शा ऐप में लाइव ट्रैफ़िक",
+    "map me traffic kaise dekhe"
+   ]
+  },
+  {
+   "k": "18.3",
+   "q": "route planning before trip hindi",
+   "s": [
+    "plan your route before driving",
+    "निकलने से पहले रास्ता योजना",
+    "safar se pehle rasta dekh lo"
+   ]
+  },
+  {
+   "k": "18.4",
+   "q": "offline maps download hindi",
+   "s": [
+    "download maps for offline use",
+    "ऑफ़लाइन नक़्शा",
+    "bina internet map kaise chalaye"
+   ]
+  },
+  {
+   "k": "18.5",
+   "q": "voice navigation driving hindi",
+   "s": [
+    "using voice directions while driving",
+    "आवाज़ से रास्ता बताने वाला नक़्शा",
+    "map ki awaz se rasta"
+   ]
+  },
+  {
+   "k": "18.6",
+   "q": "digilocker mparivahan driving licence hindi",
+   "s": [
+    "keep driving licence and RC in DigiLocker",
+    "डिजीलॉकर और एम परिवहन",
+    "mparivahan app kaise use kare"
+   ]
+  },
+  {
+   "k": "18.7",
+   "q": "upi fastag payment drivers hindi",
+   "s": [
+    "digital payments for drivers",
+    "यूपीआई और फ़ास्टैग से भुगतान",
+    "upi se kiraya kaise le"
+   ]
+  },
+  {
+   "k": "18.8",
+   "q": "upi fraud se bachav hindi",
+   "s": [
+    "UPI scams on drivers and how to stay safe",
+    "यूपीआई ठगी से बचाव",
+    "qr code fraud se kaise bache"
+   ]
+  },
+  {
+   "k": "18.9",
+   "q": "ola uber driver kaise bane hindi",
+   "s": [
+    "how ride hailing apps work for drivers",
+    "राइड ऐप पर काम का ढंग",
+    "cab app me driver ka kaam"
+   ]
+  },
+  {
+   "k": "18.10",
+   "q": "cab driver earning commission incentive hindi",
+   "s": [
+    "ride hailing driver earnings explained",
+    "ऐप की कमाई का गणित",
+    "cab driver kitna kamata hai"
+   ]
+  },
+  {
+   "k": "18.11",
+   "q": "phone use while driving rules hindi",
+   "s": [
+    "phone discipline in a moving car",
+    "चलती गाड़ी में फ़ोन का अनुशासन",
+    "driving me phone kab dekhe"
+   ]
+  },
+  {
+   "k": "18.12",
+   "q": "location privacy apps hindi",
+   "s": [
+    "location sharing and app privacy",
+    "लोकेशन और निजता",
+    "kaun sa app location dekhta hai"
+   ]
+  },
+  {
+   "k": "18.13",
+   "q": "dashcam benefits hindi",
+   "s": [
+    "why use a dashcam",
+    "डैशकैम क्यों लगाएँ",
+    "dashcam kaise kaam karta"
+   ]
+  },
+  {
+   "k": "18.14",
+   "q": "ai navigation future cars hindi",
+   "s": [
+    "AI navigation assistant not the boss",
+    "एआई दिशा और आगे की तकनीक",
+    "ai se rasta future"
+   ]
+  },
+  {
+   "k": "19.1",
+   "q": "learner licence to permanent licence hindi",
+   "s": [
+    "driving licence process india step by step",
+    "लर्नर से पक्के लाइसेंस तक",
+    "licence kaise banaye online"
+   ]
+  },
+  {
+   "k": "19.2",
+   "q": "driving licence categories lmv transport hindi",
+   "s": [
+    "types of driving licence in india",
+    "लाइसेंस की श्रेणियाँ",
+    "lmv aur transport licence me fark"
+   ]
+  },
+  {
+   "k": "19.3",
+   "q": "commercial driving licence requirements hindi",
+   "s": [
+    "what you need to drive commercially",
+    "व्यावसायिक ड्राइविंग के लिए क्या चाहिए",
+    "taxi chalane ke liye licence"
+   ]
+  },
+  {
+   "k": "19.4",
+   "q": "rc registration certificate hindi",
+   "s": [
+    "what is vehicle RC",
+    "आरसी क्या है",
+    "rc me kya likha hota hai"
+   ]
+  },
+  {
+   "k": "19.5",
+   "q": "third party vs comprehensive insurance hindi",
+   "s": [
+    "car insurance types explained",
+    "थर्ड पार्टी और पूर्ण बीमा",
+    "car insurance kaun sa le"
+   ]
+  },
+  {
+   "k": "19.6",
+   "q": "car insurance claim process hindi",
+   "s": [
+    "how to file a car insurance claim",
+    "बीमा दावा कैसे करें",
+    "accident claim kaise kare"
+   ]
+  },
+  {
+   "k": "19.7",
+   "q": "puc fitness certificate hindi",
+   "s": [
+    "pollution and fitness certificate for vehicles",
+    "पीयूसी और फ़िटनेस प्रमाणपत्र",
+    "puc kitne din ka hota"
+   ]
+  },
+  {
+   "k": "19.8",
+   "q": "vehicle permit commercial hindi",
+   "s": [
+    "commercial vehicle permit explained",
+    "परमिट क्या है",
+    "taxi permit kaise banaye"
+   ]
+  },
+  {
+   "k": "19.9",
+   "q": "motor vehicle act main rules hindi",
+   "s": [
+    "motor vehicles act simple explanation",
+    "मोटर वाहन अधिनियम सरल भाषा में",
+    "mv act ke niyam"
+   ]
+  },
+  {
+   "k": "19.10",
+   "q": "e challan check online hindi",
+   "s": [
+    "how to check and pay e challan",
+    "ई चालान जाँचना और भरना",
+    "challan online kaise bhare"
+   ]
+  },
+  {
+   "k": "19.11",
+   "q": "police checking rights driver hindi",
+   "s": [
+    "how to behave at police checking",
+    "पुलिस जाँच पर व्यवहार",
+    "police roke to kya kare"
+   ]
+  },
+  {
+   "k": "19.12",
+   "q": "accident fir process hindi",
+   "s": [
+    "FIR after road accident",
+    "दुर्घटना की एफ़आईआर",
+    "accident ke baad fir kaise kare"
+   ]
+  },
+  {
+   "k": "19.13",
+   "q": "hit and run law hindi",
+   "s": [
+    "hit and run law india",
+    "हिट एंड रन क़ानून",
+    "accident ke baad bhagna kyon galat"
+   ]
+  },
+  {
+   "k": "19.14",
+   "q": "drunk driving law fine hindi",
+   "s": [
+    "drunk driving penalty india",
+    "नशे में ड्राइविंग का क़ानून",
+    "sharab pi kar driving challan"
+   ]
+  },
+  {
+   "k": "19.15",
+   "q": "international driving permit india hindi",
+   "s": [
+    "how to get international driving permit",
+    "अंतरराष्ट्रीय ड्राइविंग परमिट",
+    "idp kaise banaye"
+   ]
+  },
+  {
+   "k": "19.16",
+   "q": "documents digital backup hindi",
+   "s": [
+    "keep copies of documents",
+    "दस्तावेज़ों की प्रति और बैकअप",
+    "kagaz ki copy kaise rakhe"
+   ]
+  },
+  {
+   "k": "19.17",
+   "q": "fake documents agent fraud se bachav hindi",
+   "s": [
+    "fake licence and agent fraud awareness",
+    "नक़ली दस्तावेज़ और एजेंट ठगी",
+    "nakli licence se bacho"
+   ]
+  },
+  {
+   "k": "19.18",
+   "q": "driver document checklist hindi",
+   "s": [
+    "documents every driver must carry",
+    "दस्तावेज़ जाँच सूची",
+    "gaadi me kaun se kagaz rakhe"
+   ]
+  },
+  {
+   "k": "20.1",
+   "q": "driver earning options hindi",
+   "s": [
+    "ways drivers can earn money",
+    "चालक की कमाई के रास्ते",
+    "driver kaise kamaye"
+   ]
+  },
+  {
+   "k": "20.2",
+   "q": "private chauffeur job hindi",
+   "s": [
+    "personal driver job duties",
+    "निजी शोफ़र की नौकरी",
+    "company driver ki naukri"
+   ]
+  },
+  {
+   "k": "20.3",
+   "q": "driver salary negotiation hindi",
+   "s": [
+    "how to negotiate driver salary",
+    "तनख़्वाह की बातचीत",
+    "driver salary kitni maange"
+   ]
+  },
+  {
+   "k": "20.4",
+   "q": "taxi rental vs own car hindi",
+   "s": [
+    "rent a taxi or buy your own",
+    "किराये की गाड़ी बनाम अपनी गाड़ी",
+    "apni taxi ya kiraye ki"
+   ]
+  },
+  {
+   "k": "20.5",
+   "q": "cab driver profit expense calculation hindi",
+   "s": [
+    "real earnings of ride hailing drivers",
+    "ऐप चालक की असली बचत",
+    "cab chalane me kitni bachat"
+   ]
+  },
+  {
+   "k": "20.6",
+   "q": "car loan emi break even taxi hindi",
+   "s": [
+    "buying a taxi on loan explained",
+    "अपनी गाड़ी ख़रीदना और ईएमआई",
+    "taxi ki emi kaise nikale"
+   ]
+  },
+  {
+   "k": "20.7",
+   "q": "tourist taxi business hindi",
+   "s": [
+    "tourist taxi seasonal earnings",
+    "पर्यटक टैक्सी की कमाई",
+    "tour package taxi business"
+   ]
+  },
+  {
+   "k": "20.8",
+   "q": "school van staff cab business hindi",
+   "s": [
+    "school and staff transport earnings",
+    "स्कूल और स्टाफ़ गाड़ी",
+    "school van chalane ki kamai"
+   ]
+  },
+  {
+   "k": "20.9",
+   "q": "mini truck pickup business hindi",
+   "s": [
+    "small goods transport income",
+    "माल ढुलाई से कमाई",
+    "pickup se kamai kaise kare"
+   ]
+  },
+  {
+   "k": "20.10",
+   "q": "ambulance driver job hindi",
+   "s": [
+    "ambulance driver duties",
+    "एंबुलेंस चालक की नौकरी",
+    "ambulance driver kaise bane"
+   ]
+  },
+  {
+   "k": "20.11",
+   "q": "driving instructor kaise bane hindi",
+   "s": [
+    "become a driving instructor",
+    "ड्राइविंग सिखाकर कमाई",
+    "driving school kaise khole"
+   ]
+  },
+  {
+   "k": "20.12",
+   "q": "repeat customers taxi business hindi",
+   "s": [
+    "how to keep regular customers",
+    "बंधे ग्राहक बनाना",
+    "pakke customer kaise banaye"
+   ]
+  },
+  {
+   "k": "20.13",
+   "q": "taxi daily income expense diary hindi",
+   "s": [
+    "track daily earnings and expenses",
+    "रोज़ की कमाई ख़र्च डायरी",
+    "gaadi ka hisab kitab"
+   ]
+  },
+  {
+   "k": "20.14",
+   "q": "start taxi fleet business hindi",
+   "s": [
+    "growing from one car to a fleet",
+    "एक से पाँच गाड़ी",
+    "gaadi kaise badhaye business"
+   ]
+  },
+  {
+   "k": "20.15",
+   "q": "fleet owner business hindi",
+   "s": [
+    "become a taxi fleet owner",
+    "फ़्लीट मालिक कैसे बनें",
+    "kiraye par gaadi chalwana"
+   ]
+  },
+  {
+   "k": "20.16",
+   "q": "choose right driving career path hindi",
+   "s": [
+    "pick the right driver career",
+    "सही कमाई रास्ता चुनना",
+    "kaun sa driver kaam chune"
+   ]
+  },
+  {
+   "k": "21.1",
+   "q": "driver job abroad reality hindi",
+   "s": [
+    "working as a driver overseas truth",
+    "विदेश में ड्राइवर नौकरी का सच",
+    "videsh me driver ki zindagi"
+   ]
+  },
+  {
+   "k": "21.2",
+   "q": "global driver shortage hindi",
+   "s": [
+    "worldwide shortage of drivers",
+    "दुनिया में ड्राइवरों की कमी",
+    "kis desh me driver chahiye"
+   ]
+  },
+  {
+   "k": "21.3",
+   "q": "gulf countries driver job overview hindi",
+   "s": [
+    "driver jobs in Saudi UAE Qatar Kuwait Oman",
+    "खाड़ी देशों की झलक",
+    "dubai saudi me driver"
+   ]
+  },
+  {
+   "k": "21.4",
+   "q": "house driver company driver gulf hindi",
+   "s": [
+    "types of driver jobs in gulf",
+    "खाड़ी में ड्राइवर के काम",
+    "gulf me heavy driver"
+   ]
+  },
+  {
+   "k": "21.5",
+   "q": "truck driver jobs europe hindi",
+   "s": [
+    "truck driving in Europe requirements",
+    "यूरोप में ट्रक ड्राइवर",
+    "europe me driver kaise jaye"
+   ]
+  },
+  {
+   "k": "21.6",
+   "q": "driver job malaysia singapore japan hindi",
+   "s": [
+    "driving work routes in Asia",
+    "एशिया में ड्राइवर का रास्ता",
+    "japan me driver job"
+   ]
+  },
+  {
+   "k": "21.7",
+   "q": "truck driver canada australia hindi",
+   "s": [
+    "becoming a driver in Canada or Australia",
+    "कनाडा ऑस्ट्रेलिया में ड्राइवर",
+    "canada truck driver kaise bane"
+   ]
+  },
+  {
+   "k": "21.8",
+   "q": "country research before going abroad hindi",
+   "s": [
+    "research a country before moving for work",
+    "देश का शोध कैसे करें",
+    "videsh jane se pehle kya jaane"
+   ]
+  },
+  {
+   "k": "21.9",
+   "q": "left hand vs right hand traffic hindi",
+   "s": [
+    "driving on the right side of the road",
+    "बाएँ और दाएँ हाथ का यातायात",
+    "ulti side driving kaise kare"
+   ]
+  },
+  {
+   "k": "21.10",
+   "q": "indian driving licence valid abroad hindi",
+   "s": [
+    "using indian licence in other countries",
+    "भारतीय लाइसेंस विदेश में",
+    "indian licence kahan chalta hai"
+   ]
+  },
+  {
+   "k": "21.11",
+   "q": "abroad salary vs expenses hindi",
+   "s": [
+    "real value of an overseas salary",
+    "विदेश की तनख़्वाह और ख़र्च",
+    "videsh me kitna bachta hai"
+   ]
+  },
+  {
+   "k": "21.12",
+   "q": "family abroad or alone cost hindi",
+   "s": [
+    "moving abroad with family or alone",
+    "परिवार साथ या अकेले",
+    "family ke saath videsh"
+   ]
+  },
+  {
+   "k": "21.13",
+   "q": "return plan after working abroad hindi",
+   "s": [
+    "plan your return from abroad",
+    "विदेश से वापसी की योजना",
+    "kitne saal videsh rahe"
+   ]
+  },
+  {
+   "k": "21.14",
+   "q": "how to choose country for job abroad hindi",
+   "s": [
+    "shortlist countries for work",
+    "अपने लिए देश चुनना",
+    "kaun sa desh chune"
+   ]
+  },
+  {
+   "k": "22.1",
+   "q": "passport kaise banaye hindi",
+   "s": [
+    "how to apply for passport in india",
+    "पहली बार पासपोर्ट बनवाना",
+    "passport online apply"
+   ]
+  },
+  {
+   "k": "22.2",
+   "q": "passport documents fee hindi",
+   "s": [
+    "documents needed for passport",
+    "पासपोर्ट के काग़ज़ और ख़र्च",
+    "passport me kaun se kagaz"
+   ]
+  },
+  {
+   "k": "22.3",
+   "q": "police clearance certificate pcc hindi",
+   "s": [
+    "how to get PCC for abroad",
+    "पीसीसी क्या है और कैसे बनता है",
+    "pcc kaise banaye"
+   ]
+  },
+  {
+   "k": "22.4",
+   "q": "tourist visa vs work visa hindi",
+   "s": [
+    "difference between visit visa and work visa",
+    "घूमने का वीज़ा और काम का वीज़ा",
+    "visit visa par kaam mat karo"
+   ]
+  },
+  {
+   "k": "22.5",
+   "q": "work visa sponsorship hindi",
+   "s": [
+    "how employer sponsorship works",
+    "काम के वीज़ा का रास्ता",
+    "sponsor kya hota hai visa me"
+   ]
+  },
+  {
+   "k": "22.6",
+   "q": "employment contract abroad hindi",
+   "s": [
+    "what to check in a job contract",
+    "रोजगार अनुबंध पढ़ना",
+    "contract me kya dekhe"
+   ]
+  },
+  {
+   "k": "22.7",
+   "q": "how to verify company abroad hindi",
+   "s": [
+    "check if an overseas employer is real",
+    "कंपनी असली है या नहीं",
+    "company ki jaanch kaise kare"
+   ]
+  },
+  {
+   "k": "22.8",
+   "q": "registered agent emigrate check hindi",
+   "s": [
+    "how to check a licensed overseas agent",
+    "लाइसेंस वाला एजेंट कैसे पहचानें",
+    "agent asli hai ya nakli"
+   ]
+  },
+  {
+   "k": "22.9",
+   "q": "emigrate portal hindi",
+   "s": [
+    "eMigrate system explained",
+    "ई माइग्रेट क्या है",
+    "emigrate registration kaise kare"
+   ]
+  },
+  {
+   "k": "22.10",
+   "q": "overseas job fees rules hindi",
+   "s": [
+    "workers should not pay illegal fees",
+    "नौकरी के नाम पर पैसा",
+    "agent ko kitna paisa dena sahi"
+   ]
+  },
+  {
+   "k": "22.11",
+   "q": "fake job offer abroad fraud hindi",
+   "s": [
+    "common overseas job scams",
+    "विदेश नौकरी ठगी के रूप",
+    "nakli job letter se bacho"
+   ]
+  },
+  {
+   "k": "22.12",
+   "q": "free visa fraud gulf hindi",
+   "s": [
+    "free visa scam in gulf explained",
+    "फ़्री वीज़ा का झूठ",
+    "free visa kya hota hai sach"
+   ]
+  },
+  {
+   "k": "22.13",
+   "q": "passport kisi ko mat do hindi",
+   "s": [
+    "never hand over your passport",
+    "पासपोर्ट किसी को न सौंपें",
+    "malik passport rakh le to"
+   ]
+  },
+  {
+   "k": "22.14",
+   "q": "medical test before going abroad hindi",
+   "s": [
+    "pre departure medical and formalities",
+    "विदेश जाने से पहले मेडिकल",
+    "gamca medical kya hai"
+   ]
+  },
+  {
+   "k": "22.15",
+   "q": "indian embassy help madad portal hindi",
+   "s": [
+    "how to get help from indian embassy",
+    "मुसीबत में दूतावास की मदद",
+    "madad portal par shikayat"
+   ]
+  },
+  {
+   "k": "22.16",
+   "q": "salary not paid abroad what to do hindi",
+   "s": [
+    "rights of workers abroad",
+    "विदेश में तनख़्वाह रुके तो",
+    "videsh me shikayat kaise kare"
+   ]
+  },
+  {
+   "k": "22.17",
+   "q": "donkey route sach hindi",
+   "s": [
+    "dangers of illegal migration",
+    "अवैध रास्ते का अंजाम",
+    "donkey route kya hai"
+   ]
+  },
+  {
+   "k": "22.18",
+   "q": "documents checklist before going abroad hindi",
+   "s": [
+    "complete file before leaving india",
+    "विदेश जाने से पहले काग़ज़ की सूची",
+    "videsh jane ke kagaz"
+   ]
+  },
+  {
+   "k": "23.1",
+   "q": "total cost of going abroad hindi",
+   "s": [
+    "cost of moving abroad for work",
+    "विदेश जाने का पूरा ख़र्च",
+    "videsh jane me kitna kharcha"
+   ]
+  },
+  {
+   "k": "23.2",
+   "q": "passport visa medical cost hindi",
+   "s": [
+    "visa and medical expenses breakdown",
+    "पासपोर्ट वीज़ा मेडिकल का ख़र्च",
+    "visa ka kharcha kitna"
+   ]
+  },
+  {
+   "k": "23.3",
+   "q": "cheap flight ticket kaise book kare hindi",
+   "s": [
+    "how to find cheap flights",
+    "सस्ता हवाई टिकट",
+    "flight ticket sasta kaise mile"
+   ]
+  },
+  {
+   "k": "23.4",
+   "q": "money needed first months abroad hindi",
+   "s": [
+    "how much money to carry abroad",
+    "पहले दो महीने का ख़र्च",
+    "videsh me shuru me kitna paisa"
+   ]
+  },
+  {
+   "k": "23.5",
+   "q": "break even cost vs salary abroad hindi",
+   "s": [
+    "when you recover the cost of going abroad",
+    "लागत कितने महीने में निकलेगी",
+    "kharcha kab tak wapas aayega"
+   ]
+  },
+  {
+   "k": "23.6",
+   "q": "loan lekar videsh jana hindi",
+   "s": [
+    "risks of borrowing to go abroad",
+    "क़र्ज़ लेकर विदेश जाना",
+    "karz lekar jana sahi ya galat"
+   ]
+  },
+  {
+   "k": "23.7",
+   "q": "cost of living abroad workers hindi",
+   "s": [
+    "living costs for workers abroad",
+    "विदेश में रहने का ख़र्च",
+    "dubai me rehne ka kharcha"
+   ]
+  },
+  {
+   "k": "23.8",
+   "q": "monthly budget abroad hindi",
+   "s": [
+    "making a monthly budget on salary",
+    "महीने का बजट",
+    "salary ka bantwara kaise kare"
+   ]
+  },
+  {
+   "k": "23.9",
+   "q": "send money to india safely hindi",
+   "s": [
+    "safe ways to send remittance home",
+    "घर पैसा भेजने के सुरक्षित रास्ते",
+    "videsh se paisa kaise bheje"
+   ]
+  },
+  {
+   "k": "23.10",
+   "q": "exchange rate riyal dirham rupee hindi",
+   "s": [
+    "currency exchange rate explained",
+    "विनिमय दर की समझ",
+    "riyal ko rupaye me kaise badle"
+   ]
+  },
+  {
+   "k": "23.11",
+   "q": "savings before returning from abroad hindi",
+   "s": [
+    "how much to save before coming back",
+    "लौटते समय कितना जोड़ें",
+    "wapas aane se pehle bachat"
+   ]
+  },
+  {
+   "k": "23.12",
+   "q": "plan your abroad budget hindi",
+   "s": [
+    "make your own overseas money plan",
+    "अपना विदेश हिसाब बनाना",
+    "videsh ka hisab khud banao"
+   ]
+  },
+  {
+   "k": "24.1",
+   "q": "driving rules different countries hindi",
+   "s": [
+    "every country has different road rules",
+    "हर देश के अलग नियम",
+    "videsh ke traffic niyam"
+   ]
+  },
+  {
+   "k": "24.2",
+   "q": "driving in gulf countries hindi",
+   "s": [
+    "driving in UAE and Saudi heat and rules",
+    "खाड़ी में ड्राइविंग का माहौल",
+    "dubai me car kaise chalaye"
+   ]
+  },
+  {
+   "k": "24.3",
+   "q": "kafala system explained hindi",
+   "s": [
+    "kafala sponsorship system explained",
+    "कफ़ाला व्यवस्था की समझ",
+    "kafala kya hai"
+   ]
+  },
+  {
+   "k": "24.4",
+   "q": "gulf traffic fines strict rules hindi",
+   "s": [
+    "traffic fines in UAE and Saudi",
+    "खाड़ी में यातायात जुर्माना",
+    "dubai traffic fine"
+   ]
+  },
+  {
+   "k": "24.5",
+   "q": "tachograph driver hours rules hindi",
+   "s": [
+    "EU driver hours and tachograph",
+    "चालक घड़ी और काम के घंटे",
+    "europe driver hours niyam"
+   ]
+  },
+  {
+   "k": "24.6",
+   "q": "winter snow driving europe hindi",
+   "s": [
+    "preparing for winter driving in Europe",
+    "सर्दी और बर्फ़ की तैयारी",
+    "snow tyre kya hai"
+   ]
+  },
+  {
+   "k": "24.7",
+   "q": "singapore malaysia traffic rules hindi",
+   "s": [
+    "road discipline in Singapore and Malaysia",
+    "मलेशिया सिंगापुर के नियम",
+    "singapore me driving"
+   ]
+  },
+  {
+   "k": "24.8",
+   "q": "japan ssw visa driver hindi",
+   "s": [
+    "Japan specified skilled worker visa",
+    "जापान का एसएसडब्ल्यू वीज़ा",
+    "japan me kaam ka visa"
+   ]
+  },
+  {
+   "k": "24.9",
+   "q": "canada australia driving licence conversion hindi",
+   "s": [
+    "converting licence in Canada and Australia",
+    "कनाडा ऑस्ट्रेलिया में लाइसेंस बदलना",
+    "canada me licence kaise banaye"
+   ]
+  },
+  {
+   "k": "24.10",
+   "q": "weather clothes food abroad preparation hindi",
+   "s": [
+    "prepare for weather abroad",
+    "विदेश के मौसम की तैयारी",
+    "videsh me kapde aur khana"
+   ]
+  },
+  {
+   "k": "24.11",
+   "q": "culture respect abroad workers hindi",
+   "s": [
+    "cultural etiquette for workers abroad",
+    "विदेश में संस्कृति का सम्मान",
+    "videsh me kya na kare"
+   ]
+  },
+  {
+   "k": "24.12",
+   "q": "emergency numbers abroad hindi",
+   "s": [
+    "emergency numbers in different countries",
+    "विदेश के आपात नंबर",
+    "dubai me emergency number"
+   ]
+  },
+  {
+   "k": "24.13",
+   "q": "indian community abroad help hindi",
+   "s": [
+    "connecting with indian community abroad",
+    "भारतीय समुदाय से जुड़ना",
+    "videsh me bharatiya log"
+   ]
+  },
+  {
+   "k": "24.14",
+   "q": "country information file prepare hindi",
+   "s": [
+    "make your own country file",
+    "अपना देश पैक बनाना",
+    "chune desh ki jankari"
+   ]
+  },
+  {
+   "k": "25.1",
+   "q": "language skill and jobs abroad hindi",
+   "s": [
+    "why a second language helps get work",
+    "भाषा और रोजगार का रिश्ता",
+    "nayi bhasha se naukri"
+   ]
+  },
+  {
+   "k": "25.2",
+   "q": "which language for driver abroad hindi",
+   "s": [
+    "language needed in each country",
+    "चालक के लिए कौन सी भाषा",
+    "kis desh me kaun si bhasha"
+   ]
+  },
+  {
+   "k": "25.3",
+   "q": "learn new language 90 days hindi",
+   "s": [
+    "learn a work language step by step",
+    "नई भाषा 90 दिन में",
+    "bhasha kaise seekhe"
+   ]
+  },
+  {
+   "k": "25.4",
+   "q": "arabic for drivers hindi",
+   "s": [
+    "basic arabic for gulf drivers",
+    "अरबी बोलचाल चालक के लिए",
+    "arabic seekho hindi me"
+   ]
+  },
+  {
+   "k": "25.5",
+   "q": "spoken english for drivers hindi",
+   "s": [
+    "basic english for drivers",
+    "चालक के लिए अंग्रेज़ी बोलचाल",
+    "english bolna seekho driver"
+   ]
+  },
+  {
+   "k": "25.6",
+   "q": "learn japanese korean german hindi",
+   "s": [
+    "learning japanese korean or german for work",
+    "जापानी कोरियाई जर्मन सीखना",
+    "japanese bhasha kaise seekhe"
+   ]
+  },
+  {
+   "k": "25.7",
+   "q": "driver daily phrases english arabic hindi",
+   "s": [
+    "useful phrases for drivers abroad",
+    "चालक की ज़रूरी बोलियाँ",
+    "rasta aur kiraya poochna english me"
+   ]
+  },
+  {
+   "k": "25.8",
+   "q": "talking to police in english driver hindi",
+   "s": [
+    "role play talking to police and passengers",
+    "विदेशी भाषा में बातचीत का अभ्यास",
+    "police se english me baat"
+   ]
+  },
+  {
+   "k": "25.9",
+   "q": "jft basic topik goethe exam hindi",
+   "s": [
+    "language exams for working abroad",
+    "भाषा की विश्व परीक्षाएँ",
+    "jft basic exam kya hai"
+   ]
+  },
+  {
+   "k": "25.10",
+   "q": "language learning plan daily hindi",
+   "s": [
+    "make a daily language study plan",
+    "अपनी भाषा योजना",
+    "roz bhasha kaise padhe"
+   ]
+  },
+  {
+   "k": "26.1",
+   "q": "gross salary vs net salary hindi",
+   "s": [
+    "gross and net pay explained",
+    "कुल कमाई और हाथ की कमाई",
+    "net salary kya hoti hai"
+   ]
+  },
+  {
+   "k": "26.2",
+   "q": "salary slip kaise padhe hindi",
+   "s": [
+    "understanding your salary slip",
+    "तनख़्वाह पर्ची पढ़ना",
+    "salary slip deductions"
+   ]
+  },
+  {
+   "k": "26.3",
+   "q": "variable income budget hindi",
+   "s": [
+    "budgeting with irregular income",
+    "बदलती कमाई का बजट",
+    "roz ki kamai ka average"
+   ]
+  },
+  {
+   "k": "26.4",
+   "q": "monthly budget kaise banaye hindi",
+   "s": [
+    "how to make a monthly budget",
+    "महीने का बजट बनाना",
+    "ghar ka budget kaise banaye"
+   ]
+  },
+  {
+   "k": "26.5",
+   "q": "emergency fund kya hai hindi",
+   "s": [
+    "why you need an emergency fund",
+    "आपात कोष",
+    "emergency fund kitna rakhe"
+   ]
+  },
+  {
+   "k": "26.6",
+   "q": "bank account use nri hindi",
+   "s": [
+    "using your bank account well",
+    "बैंक खाते का सही उपयोग",
+    "videsh se bank khata kaise chalaye"
+   ]
+  },
+  {
+   "k": "26.7",
+   "q": "rd fd savings hindi",
+   "s": [
+    "recurring and fixed deposit explained",
+    "आरडी और एफ़डी",
+    "rd fd me fark"
+   ]
+  },
+  {
+   "k": "26.8",
+   "q": "insurance basics life health hindi",
+   "s": [
+    "life and health insurance basics",
+    "बीमा की समझ",
+    "term insurance kya hai"
+   ]
+  },
+  {
+   "k": "26.9",
+   "q": "investment basics beginners hindi",
+   "s": [
+    "first steps in investing",
+    "निवेश की पहली सीढ़ी",
+    "paisa kahan lagaye shuru me"
+   ]
+  },
+  {
+   "k": "26.10",
+   "q": "good debt bad debt hindi",
+   "s": [
+    "understanding loans and debt traps",
+    "अच्छा क़र्ज़ और क़र्ज़ का जाल",
+    "karz ke jaal se kaise bache"
+   ]
+  },
+  {
+   "k": "26.11",
+   "q": "emi interest calculation hindi",
+   "s": [
+    "how EMI and interest work",
+    "ब्याज और ईएमआई का गणित",
+    "emi kaise calculate kare"
+   ]
+  },
+  {
+   "k": "26.12",
+   "q": "online fraud se paisa bachao hindi",
+   "s": [
+    "protect your money from online fraud",
+    "ऑनलाइन ठगी से पैसा बचाना",
+    "upi fraud se bachav"
+   ]
+  },
+  {
+   "k": "26.13",
+   "q": "cheap safe remittance india hindi",
+   "s": [
+    "compare ways to send money home",
+    "पैसा भेजने का सस्ता रास्ता",
+    "kam charge me paisa bhejo"
+   ]
+  },
+  {
+   "k": "26.14",
+   "q": "family money management abroad hindi",
+   "s": [
+    "managing family money from far away",
+    "दूर रहकर घर का पैसा",
+    "ghar ka kharch videsh se"
+   ]
+  },
+  {
+   "k": "26.15",
+   "q": "itr kyon bhare hindi",
+   "s": [
+    "why filing income tax return helps",
+    "आईटीआर क्यों काम आता है",
+    "itr file karne ke fayde"
+   ]
+  },
+  {
+   "k": "26.16",
+   "q": "transport business profit calculation hindi",
+   "s": [
+    "calculate profit in taxi business",
+    "गाड़ी धंधे का हिसाब",
+    "taxi business me munafa"
+   ]
+  },
+  {
+   "k": "26.17",
+   "q": "five year financial plan hindi",
+   "s": [
+    "set financial goals for five years",
+    "पाँच साल की धन योजना",
+    "paise ka lakshya kaise banaye"
+   ]
+  },
+  {
+   "k": "26.18",
+   "q": "make your own budget practice hindi",
+   "s": [
+    "practise budgeting with real numbers",
+    "अपना बजट बनाने का अभ्यास",
+    "apna budget khud banao"
+   ]
+  },
+  {
+   "k": "27.1",
+   "q": "driver career growth path hindi",
+   "s": [
+    "career ladder from driver to owner",
+    "प्रशिक्षु से मालिक तक",
+    "driver se malik kaise bane"
+   ]
+  },
+  {
+   "k": "27.2",
+   "q": "new driver first six months tips hindi",
+   "s": [
+    "tips for trainee drivers",
+    "नए चालक के पहले छह महीने",
+    "naya driver kya seekhe"
+   ]
+  },
+  {
+   "k": "27.3",
+   "q": "how to get first driver job hindi",
+   "s": [
+    "finding your first driving job",
+    "पहली नौकरी पाना",
+    "driver ki naukri kaise dhundhe"
+   ]
+  },
+  {
+   "k": "27.4",
+   "q": "driver interview test drive tips hindi",
+   "s": [
+    "driver interview and road test preparation",
+    "इंटरव्यू और टेस्ट ड्राइव की तैयारी",
+    "driver interview me kya poochte"
+   ]
+  },
+  {
+   "k": "27.5",
+   "q": "trusted skilled driver hindi",
+   "s": [
+    "how drivers earn trust and promotion",
+    "भरोसा ही तरक़्क़ी",
+    "malik ka bharosa kaise jeete"
+   ]
+  },
+  {
+   "k": "27.6",
+   "q": "driver reputation reference hindi",
+   "s": [
+    "build your record and references",
+    "अपनी पहचान बनाना",
+    "achhi rating aur sifarish"
+   ]
+  },
+  {
+   "k": "27.7",
+   "q": "senior driver supervisor role hindi",
+   "s": [
+    "supervising new drivers",
+    "वरिष्ठ चालक और पर्यवेक्षक",
+    "naye driver ko kaise sambhale"
+   ]
+  },
+  {
+   "k": "27.8",
+   "q": "fleet manager kya karta hai hindi",
+   "s": [
+    "fleet manager job explained",
+    "फ़्लीट प्रबंधक",
+    "fleet management kya hai"
+   ]
+  },
+  {
+   "k": "27.9",
+   "q": "transport business kaise shuru kare hindi",
+   "s": [
+    "start your own transport business",
+    "अपना परिवहन धंधा",
+    "travel agency kaise khole"
+   ]
+  },
+  {
+   "k": "27.10",
+   "q": "fleet business profit hindi",
+   "s": [
+    "fleet business accounts",
+    "फ़्लीट धंधे का हिसाब",
+    "gaadiyon se kitna munafa"
+   ]
+  },
+  {
+   "k": "27.11",
+   "q": "transport business registration hindi",
+   "s": [
+    "registrations needed for transport business",
+    "परिवहन धंधे के काग़ज़",
+    "transport company registration"
+   ]
+  },
+  {
+   "k": "27.12",
+   "q": "employer responsibilities hindi",
+   "s": [
+    "duties of an employer to workers",
+    "मालिक की ज़िम्मेदारी",
+    "naukri dene wale ki zimmedari"
+   ]
+  },
+  {
+   "k": "27.13",
+   "q": "women drivers india hindi",
+   "s": [
+    "women taxi and cab drivers",
+    "महिला चालक",
+    "mahila driver ki kahani"
+   ]
+  },
+  {
+   "k": "27.14",
+   "q": "how to teach driving to beginners hindi",
+   "s": [
+    "teaching a new driver",
+    "नए चालक को सिखाना",
+    "kisi ko driving kaise sikhaye"
+   ]
+  },
+  {
+   "k": "27.15",
+   "q": "build your own team business hindi",
+   "s": [
+    "growing a small team",
+    "अपनी टोली बनाना",
+    "team kaise banaye business me"
+   ]
+  },
+  {
+   "k": "27.16",
+   "q": "career plan for ten years hindi",
+   "s": [
+    "write a long term career plan",
+    "दस साल की करियर योजना",
+    "apna career plan kaise likhe"
+   ]
+  },
+  {
+   "k": "28.1",
+   "q": "professional driver skills summary hindi",
+   "s": [
+    "complete driver skills recap",
+    "पूरा कोर्स एक नज़र में",
+    "driver ke sab hunar"
+   ]
+  },
+  {
+   "k": "28.2",
+   "q": "future of cars 2036 hindi",
+   "s": [
+    "future of cars EV ADAS and apps",
+    "आने वाली गाड़ियों की दुनिया",
+    "aane wale samay ki car"
+   ]
+  },
+  {
+   "k": "28.3",
+   "q": "self driving car future driver jobs hindi",
+   "s": [
+    "self driving cars and driver jobs",
+    "ख़ुद चलने वाली गाड़ी का सच",
+    "driverless car kya hai"
+   ]
+  },
+  {
+   "k": "28.4",
+   "q": "last mile delivery ev fleet jobs hindi",
+   "s": [
+    "new jobs in EV fleet and delivery",
+    "नई नौकरियाँ ईवी और डिलीवरी",
+    "delivery driver ki kamai"
+   ]
+  },
+  {
+   "k": "28.5",
+   "q": "legal migration future jobs abroad hindi",
+   "s": [
+    "safe legal pathways to work abroad",
+    "विदेश रोजगार का भविष्य",
+    "kanuni tarike se videsh kaam"
+   ]
+  },
+  {
+   "k": "28.6",
+   "q": "lifelong learning new skills hindi",
+   "s": [
+    "keep learning new skills",
+    "सीखते रहने की आदत",
+    "naya hunar seekhte raho"
+   ]
+  },
+  {
+   "k": "28.7",
+   "q": "driver to mobility professional hindi",
+   "s": [
+    "from driver to mobility professional",
+    "चालक से गतिशीलता पेशेवर",
+    "driver ka bhavishya"
+   ]
+  },
+  {
+   "k": "28.8",
+   "q": "keep updating your skills drivers hindi",
+   "s": [
+    "technology changes keep learning",
+    "तकनीक बदलेगी सीखते रहो",
+    "driving me nayi technology seekho"
+   ]
+  }
+ ]
+}
