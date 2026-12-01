@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-138",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "61feERCSRrM",
+   "title": "Lecture 04 : Python Variables & Rules Explained | Python Tutorial in Hindi",
+   "channel": "Aviskar Computer Education",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "tjOOehESqsI",
+   "title": "Python Variables क्या होते हैं? 🤯 सिर्फ 8 मिनट में सीखो! | Python Tutorial for Beginners 🔥",
+   "channel": "Abhishek Rajore ",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "6XAtHuSlzc4",
+   "title": "Variables Kya Hote Hain? Aasan Bhasha Mein | Python Course in Hindi Lesson 9",
+   "channel": "student_smartindia",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "0yp-WMCsOWw",
+   "title": "Python Variables & Data Types Explained in Hindi | Beginner Python Tutorial #02",
+   "channel": "Padho with Akshay",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "OPvAfy70HXw",
+   "title": "Python में Variable और Constant क्या हैं? | Python Programming Basics in Hindi",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "TrW5Gp-kY_s",
+   "title": "Python Variables: इन 5 Rules को जान लो, वर्ना आएगा Syntax Error! 🚫 | Class 11/12 CS",
+   "channel": "Code With Ashish Hindi",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "wsgXJlr_5oI",
+   "title": "Python Variable kya hote Hain, python mein variable kya hote Hain, variable ka use kis liye hota Hai",
+   "channel": "SouravTech",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "A-8otxC6-3g",
+   "title": "Python में Variable क्या है? 🔥 आसान भाषा में समझें | Python Variables Explained in Hindi",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "2rGAGbIY_CY",
+   "title": "Variables in Python - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "gHF0rfU0iTY",
+   "title": "Python Full Course for Beginners in Hindi | Python Kya Hai? Python Kya Hota Have ",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 229,
+   "made_for_kids": false
+  }
+ ]
+}

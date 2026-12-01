@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-195",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6deN1ohgITQ",
+   "title": "random module in Python in Hindi | + math and datetime | L32",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "haSPx2rmRNA",
+   "title": "Python | Random Function | randrange() & randint() Explained in Hindi | O Level M3-R5",
+   "channel": "APT INSTITUTE",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "IFk8Jgq12kc",
+   "title": "modules in Python in Hindi | import, own module, pip install | L31",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "KooBHi0V_f0",
+   "title": "Python Program to Generate a Random Number (Hindi)",
+   "channel": "WsCube Tech",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "--K5rQzXN3Y",
+   "title": "How to Create a Random Number Guessing Game Using Random Module in Python",
+   "channel": "WsCube Tech",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "VWWCo0pxWiU",
+   "title": "Random Module in Python in Hindi  || Python tutorial for absolute beginners in Hindi || #29",
+   "channel": "Exam Aasaan Hai !!!",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "OvOF2L5Vi14",
+   "title": "Random Module in Numpy Explained in Hindi | Ultimate Data Science Series ",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "urWz2dh1Uzw",
+   "title": "Seed Function in Python Numpy - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 329,
+   "made_for_kids": false
+  }
+ ]
+}

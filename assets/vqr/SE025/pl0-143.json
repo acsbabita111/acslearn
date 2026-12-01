@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-143",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "THj79110u0Q",
+   "title": "Variable Naming Rules + Multiple Assignment | Python Course in Hindi Lesson 11",
+   "channel": "student_smartindia",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "TrW5Gp-kY_s",
+   "title": "Python Variables: इन 5 Rules को जान लो, वर्ना आएगा Syntax Error! 🚫 | Class 11/12 CS",
+   "channel": "Code With Ashish Hindi",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "t1OOJ9l6KKw",
+   "title": "Python Identifier क्या है? | सही और गलत नाम देने के नियम | Avoid These Mistakes! ✅❌",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "oSnro2NarWM",
+   "title": "Rules for Naming a Variable| How to Write Variable Name| Variable Naming Conventions In C Language",
+   "channel": "Tabinda Aitzaz",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "sY1USBfTS5M",
+   "title": "Rules for Creating Variable Name in Python | Python Tutorial in Hindi",
+   "channel": "Python Station",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "2bLgLIpIxSE",
+   "title": "Rules to Write a Variable Name in Python (Hindi) | The Learning Setu",
+   "channel": "Coding Chaska",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "JoqmdnKfs8I",
+   "title": "Python Hindi Tutorial 3 - Variables",
+   "channel": "codebasics Hindi",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "A-8otxC6-3g",
+   "title": "Python में Variable क्या है? 🔥 आसान भाषा में समझें | Python Variables Explained in Hindi",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "v8EcBbrhnlE",
+   "title": "What are Variables in Python | Python Tutorial for Beginners in Hindi",
+   "channel": "Coding Glitz",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  }
+ ]
+}

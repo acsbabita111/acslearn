@@ -1,0 +1,64 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-110",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GUqna-FxhHE",
+   "title": "CSS Border Properties in Hindi | Complete CSS Borders Tutorial with Examples",
+   "channel": "education hub",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "HwtXMaOE2R0",
+   "title": "13. Border collapse property in css for beginners in hindi by smart mind  #13",
+   "channel": "Smart Mind",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "nObSADx_fqs",
+   "title": "CSS Border Style-Hindi",
+   "channel": "Poori Padhai",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "X_5LBeVk17s",
+   "title": "CSS Border Tutorial in Hindi",
+   "channel": "StuGuru Programming",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "xv0MHxSfsww",
+   "title": "Border Style || CSS Border Tutorial in Hindi || Border CSS || CSS Border Design [HINDI]",
+   "channel": "IT in Hindi",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "ptxZZKb7NOw",
+   "title": "CSS Border Styling | CSS Tutorial for Beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "WtZAWI8O1KQ",
+   "title": "border radius in css in hindi || Fancy border radius in CSS || border radius #css",
+   "channel": "Heavy Coding",
+   "duration_sec": 436,
+   "made_for_kids": false
+  }
+ ]
+}

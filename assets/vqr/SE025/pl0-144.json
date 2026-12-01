@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-144",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rjzUiwqHg8M",
+   "title": "Python Variables: Assignment, Memory and Swapping",
+   "channel": "ramslearn",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q3gcAuqI6Vc",
+   "title": "Python from Zero · Episode 2: Variables Explained (Store and Change Values)",
+   "channel": "Programming With Dro",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "WHy7Pl8fO1I",
+   "title": "Python Variables Explained Simply | Python for Beginners #1 ",
+   "channel": "Ram Saloke",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "lag2VBruvLU",
+   "title": "Python Variables Explained | Assignment, Reassignment & Naming Rules #Python #PythonVariables",
+   "channel": "Tinitiate AI Solutions",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "XbAWWpEmsfU",
+   "title": "Why Your Python Variables Keep Changing 😳",
+   "channel": "LearnTechBySumit",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "bvr26kQXsgM",
+   "title": "2.Variables in Programming - Assignment & Reassignment. Coding For Kids. Learn to Code Using Python.",
+   "channel": "Arni Solutions",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "jMZVIUdBw9c",
+   "title": "Updating Variables || Python for BEGINNERS || The World of Code",
+   "channel": "The World of Code",
+   "duration_sec": 272,
+   "made_for_kids": true
+  },
+  {
+   "id": "uu4dSGDC6SA",
+   "title": "Reassignment and Updating Variables in Python Explained",
+   "channel": "Knowledge and Success",
+   "duration_sec": 246,
+   "made_for_kids": false
+  }
+ ]
+}

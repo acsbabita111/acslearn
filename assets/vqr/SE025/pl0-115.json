@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-115",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "P7CUyDJmuAs",
+   "title": "CSS Border Radius Property, Make Circle, Rounded Borders & much more | Techno Brainz",
+   "channel": "Techno Brainz",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "vd7an6N4aoc",
+   "title": "CSS Border Property in Hindi | Border Style, Width & Radius Explained with Examples | CSS Tutorial",
+   "channel": "education hub",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "5oy_tru0wSY",
+   "title": "CSS Border-Radius Explained | Full Guide in Hindi - Sigma Code Lab | #sigmaOP",
+   "channel": "Sigma Code Lab",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "zDTR-EbG3bI",
+   "title": "#14 CSS Tutorial In Hindi | CSS Border Radius In Hindi | CSS Full Course Tutorial | #csstutorial",
+   "channel": "CODE4EDUCATION",
+   "duration_sec": 494,
+   "made_for_kids": false
+  },
+  {
+   "id": "_aBs6Rr4S3o",
+   "title": "CSS Border Radius | CSS in Hindi - 13 #css3",
+   "channel": "Coder Dost",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "UIksNQm4BVg",
+   "title": "CSS Border Radius & Box Shadow Complete Tutorial in Hindi  | CSS Course",
+   "channel": "Ravi Tells Things",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "wkUHFB3jOPg",
+   "title": "CSS  Border Radius  Tutorial Urdu / Hindi | lecture 13",
+   "channel": "CodewithAnas",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "WtZAWI8O1KQ",
+   "title": "border radius in css in hindi || Fancy border radius in CSS || border radius #css",
+   "channel": "Heavy Coding",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "rKb-x1pgTMk",
+   "title": "CSS Border Radius Tutorial In Hindi | Advanced CSS3 Border Radius Tutorial | Easy Explanation",
+   "channel": "Web Coder Abhishek",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "k5ZJlAuRAgg",
+   "title": "CSS Border Radius | css3 advanced tutorial in hindi | css3 tutorial for beginners",
+   "channel": "csPoint",
+   "duration_sec": 267,
+   "made_for_kids": false
+  }
+ ]
+}

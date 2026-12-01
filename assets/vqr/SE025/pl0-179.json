@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-179",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Hzj0QEh5j0A",
+   "title": "Basic Built in Functions in Python Explained Beginners || Hindi || Lesson 127 || Python For B-Tech |",
+   "channel": "Basic Computer Scienece and Engineering Hindi",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q6n2H5M5EVc",
+   "title": "Finding Length of List|List in Python|len() Function|Python Tutorial for Beginners in Hindi",
+   "channel": "Code-yug",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "SmSbNlwBo4s",
+   "title": "len Function in Python (Hindi)",
+   "channel": "Geeky Shows",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "006t0C6abb8",
+   "title": "Python List Functions | LEN | MAX | MIN With Program - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "ffRYYVyKN1k",
+   "title": "List, Set, Tuple and Dictionary in Python Explained in Hindi | Ultimate Data Science Series ",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "6lqpybvN1e0",
+   "title": "Python String Functions - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "VcMWnyDQ3hM",
+   "title": "Python tutorial in Hindi 70:  str , len and del method for class , object",
+   "channel": "Harshit vashisth",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "L7uSYoLpfs8",
+   "title": "How to Find the Length of String in Python Program - [Hindi] #4",
+   "channel": "WsCube Tech",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "p04m7eOjznQ",
+   "title": "LeetCode 22 - Generate Parentheses | Backtracking Made Easy | Python Explained in Hindi",
+   "channel": "Byte Decode",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "3dy_PYF9xOI",
+   "title": "What is Python With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 536,
+   "made_for_kids": false
+  }
+ ]
+}

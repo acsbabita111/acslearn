@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-187",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3BUqbzAT2NY",
+   "title": "Python Functions in Hindi | def, Parameters & Arguments Explained",
+   "channel": "CodeByAnshu",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dnxv_75rG3c",
+   "title": "\"Python Functions with Parameters & Return | Easy Explanation in Hindi for Beginners\"",
+   "channel": "RNK - Institute Of Education",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "2peaqzCR-wA",
+   "title": "33. Function return statement in Python | Python for Beginners in Hindi (Full Course) #codeandfun",
+   "channel": "Code And Fun",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "EXup4usGpCA",
+   "title": "Python में Functions क्या होते हैं? | Built-in vs User-Defined Functions | Python Tutorial",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "PBnKt1Iz6E0",
+   "title": "Types of arguments in python|Lecture-22|Keyword Argument|Default Argument|Variable length argument",
+   "channel": "AVR EdTech Services",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "kTjTqjM5u_0",
+   "title": "Introduction to Functions in Python - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 553,
+   "made_for_kids": false
+  }
+ ]
+}

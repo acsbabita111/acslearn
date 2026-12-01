@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-132",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8233ZyXl2uA",
+   "title": "Escape Characters (\\n, \\t) + Errors se Dosti | Python Course in Hindi Lesson 8",
+   "channel": "student_smartindia",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "e8Apvdz4Q90",
+   "title": "Pehla Program, Hello World, Print Aur Comments | Python Lesson 4 | Computer Seekho",
+   "channel": "Computer Seekho",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ng4GN075hQ4",
+   "title": "Laptop Nahi Hai? Phone Se Python Sikho | Day 1 | Full Guide #Python #Hindi",
+   "channel": "Alex Morgan",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "SrCzDJSazR8",
+   "title": "CHAPTER 10 :5.Tuples Without Brackets|Python Complete tutorial course in hindi for beginners| #139",
+   "channel": "Coder Brains",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "zRYLcDIDIf4",
+   "title": "String In Python ll Python In Hindi || Hardik Agrahari",
+   "channel": "Toppers Firm",
+   "duration_sec": 488,
+   "made_for_kids": true
+  }
+ ]
+}

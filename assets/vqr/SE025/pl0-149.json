@@ -1,0 +1,43 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-149",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2oqRZLqTD4w",
+   "title": "Python Input and Output 🔥 | input() & print() Explained in Hindi | Python Tutorial 2026",
+   "channel": "Tech SK",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mj4JJXt86TM",
+   "title": "Python input() and print() for Beginners | User Input | Python #6 #python ",
+   "channel": "PythonWithPavan",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Cpzm37P_sQ",
+   "title": "Python Tutorial #5 | Input(), Print() and User Input in Python Explained for Beginners 🐍💻",
+   "channel": "CodewithDaisy",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "OUaWnAcu_VI",
+   "title": "Create a Simple Intro Program in Python | Understanding the Input Function in Google Colab",
+   "channel": "ByteBuddy Studio",
+   "duration_sec": 411,
+   "made_for_kids": false
+  }
+ ]
+}

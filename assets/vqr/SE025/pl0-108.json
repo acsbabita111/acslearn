@@ -1,0 +1,29 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-108",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gKYcKgctInI",
+   "title": "Multipage Website Design in Hindi | HTML, CSS और JavaScript से Complete Website बनाना सीखें",
+   "channel": "Brijesh Vishwakarma",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "AP3_V7KXHs4",
+   "title": "CSS in 7 Minutes 🔥",
+   "channel": "CodeWithHarry",
+   "duration_sec": 450,
+   "made_for_kids": false
+  }
+ ]
+}

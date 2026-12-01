@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-126",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "L6xxggd5kGI",
+   "title": "Code Review Best Practices in Software Engineering | Things To Do As Software Developer",
+   "channel": "IAjayMukhiya",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZyOxzPb-Bqg",
+   "title": "The Trauma Code Review : Omffo🙈..DIL LELO JI!! || The Trauma Code Heroes On Call Kdrama",
+   "channel": "चलो Review करें",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "_j5qVmAJGsQ",
+   "title": "Google Review NFC Card में QR Code की सबसे बड़ी Problem SOLVED! 😍 | New Trick 2026",
+   "channel": "Skill burner",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "FQjYMiDLbXs",
+   "title": "Code M: Web Series Review in Hindi | Zee5 | Alt Balaji | Jennifer Winget, Tanuj Virwani",
+   "channel": "The Lallantop",
+   "duration_sec": 388,
+   "made_for_kids": false
+  },
+  {
+   "id": "qaIhRt_VwW8",
+   "title": "What is Code Review in Software Testing? - Hindi Video Tutorial",
+   "channel": "LearnVern",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "OyNTc2OYRB8",
+   "title": "Google Review Dene Wala QR Code Kaise Banaye | Google Review QR Code Kaise Create Kare",
+   "channel": "Ravi Jangir",
+   "duration_sec": 446,
+   "made_for_kids": false
+  }
+ ]
+}

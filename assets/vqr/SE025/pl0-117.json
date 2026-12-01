@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-117",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9Cblzpz--fc",
+   "title": "CSS Box Model Explained: How to Fix Spacing & Layout Issues (2026 Guide) 🚀",
+   "channel": "freeplacementcourse ",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "d72imtbnNAs",
+   "title": "Box-Sizing in CSS | Fix Layout Issues Like a Pro!",
+   "channel": "CodeWithSherry",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "vZlByuRduog",
+   "title": "Why CSS Layouts Break: The Browser Is Following Rules You Don't See",
+   "channel": "Axiv Tech",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

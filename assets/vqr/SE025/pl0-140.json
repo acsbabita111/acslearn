@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-140",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CmI8JWU6FOk",
+   "title": "Change values of variables using temporary variable in Python? #python",
+   "channel": "Electra Flowz",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "T04AsgfZicY",
+   "title": "11. Updating Variables in Python | How to Change Variable Values | Python for Beginners",
+   "channel": "Into Another Sunrise",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZiKdSziTTGE",
+   "title": "Changing variable bindings in Python (in Hindi)",
+   "channel": "Kshitiz Verma ",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-168",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AZPnKztVY5c",
+   "title": "Python में Even ya Odd Check करने का Smart तरीका | Beginners के लिए",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "DdpjSNH27pA",
+   "title": "Python Program to find Sum of Even Numbers from 1 to N - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "pH7bcWfbnbg",
+   "title": "Python Program to Print Even Numbers from 1 to N - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "gpFJ0e8iWK0",
+   "title": "python program to check if a number is odd or even | Learn Coding",
+   "channel": "Learn Coding",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "n2FKI4uL_qo",
+   "title": "Python program to print Even numbers and its count in a given range | Odd numbers count in python",
+   "channel": "IK Tutorial Bangalore",
+   "duration_sec": 254,
+   "made_for_kids": false
+  }
+ ]
+}

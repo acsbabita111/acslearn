@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-127",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Nv3Dup4MePI",
+   "title": "API Testing Interview Questions 17: List Major API Status Code in API Testing in Hindi",
+   "channel": "Learn Testing By AD",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "8Pwt7uJzSKA",
+   "title": "mobile application testing checklist (+ development )  (7 tips you must consider)  | testingshala",
+   "channel": "Testing Shala",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "OZgOkjaHlmo",
+   "title": "Power Substation Site acceptance test list \"Hindi\"",
+   "channel": "Trade TV",
+   "duration_sec": 241,
+   "made_for_kids": false
+  }
+ ]
+}

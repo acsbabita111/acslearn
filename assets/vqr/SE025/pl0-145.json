@@ -1,0 +1,36 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-145",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Bu9srzSZrXE",
+   "title": "#35 Name Error And Key Error Exception In Python || Python Tutorial For Beginners In Hindi ||",
+   "channel": "Digital Features",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "x-BtaZDbQeo",
+   "title": "Python Module Import Error in VS Code Solved | Virtual Environment in Visual Studio Code",
+   "channel": "Techie Dude",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "PoVy-aOGIC4",
+   "title": "Setup failed problem in python solved | Python installation in windows",
+   "channel": "Abhishek Chaudhary",
+   "duration_sec": 351,
+   "made_for_kids": false
+  }
+ ]
+}

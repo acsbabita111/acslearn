@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-111",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hl8SI1TiOXo",
+   "title": "CSS Practical - What is Padding in CSS | Padding Property in CSS | CSS Padding Property [Hindi]",
+   "channel": "DataFlair",
+   "duration_sec": 600,
+   "made_for_kids": false
+  },
+  {
+   "id": "u1peNIKIQqY",
+   "title": "CSS  Padding Tutorial in Hindi / Urdu",
+   "channel": "YOOBABA",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "AuWBj_p9omo",
+   "title": "Padding in CSS3 tutorial in hindi - urdu - Class - 20",
+   "channel": "Husain Sir",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "VHoCuBOrA7M",
+   "title": "CSS Padding-Hindi",
+   "channel": "Poori Padhai",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "NZgKSfmuXWw",
+   "title": "CSS Background Property | CSS Tutorial for Beginners in [Hindi] | HTML & CSS",
+   "channel": "Programming GuruJi",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "CO9IfmK7yUU",
+   "title": "CSS Padding Property | Part -26 | CSS in hindi",
+   "channel": "Tutorial007",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "xA4i8cpkWo8",
+   "title": "CSS Tutorial for beginners in Hindi # 17 | Background Clip - Padding Box, Content Box, Border Box",
+   "channel": "Code Step By Step",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "hXLkDEgZYE8",
+   "title": "What Is Css Padding In Hindi | Right-Left | Top-Bottom| Web Development I Hindi | Lecture 66",
+   "channel": "Classic Technology",
+   "duration_sec": 476,
+   "made_for_kids": false
+  }
+ ]
+}

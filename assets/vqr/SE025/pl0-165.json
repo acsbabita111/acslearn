@@ -1,0 +1,43 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-165",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FLdsyaKY2xw",
+   "title": "Python For Loop in Hindi | For Python For Loop क्या है? | Python Course 2026 Episode 18",
+   "channel": "PythonBytes",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "2wBsQH-EnKM",
+   "title": "For Loop in Python | Python Tutorial for Beginners in Hindi",
+   "channel": "Coding Glitz",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "DjsCmmMua1Y",
+   "title": "Python Iterative Statements | for loop and while loop",
+   "channel": "Learn Coding",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  }
+ ]
+}

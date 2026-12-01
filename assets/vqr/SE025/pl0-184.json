@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-184",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rHrL7qnV1pY",
+   "title": "Python Tutorial in Hindi #6 | Lists, Index, append | Shopping List App | Live Code | LogicGrid",
+   "channel": "LogicGrid Systems",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "9wHccNIvRdM",
+   "title": "Python Tutorial in Hindi #5 | for and while loop, range | ATM PIN Project | Live VS Code | LogicGrid",
+   "channel": "LogicGrid Systems",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "9XdxowCIDaw",
+   "title": "Merge Sort in Python in Hindi | Divide, Merge & O(n log n) | L19",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "3dy_PYF9xOI",
+   "title": "What is Python With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 536,
+   "made_for_kids": false
+  }
+ ]
+}

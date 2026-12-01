@@ -1,0 +1,29 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-146",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G16LvnXpIe8",
+   "title": "Python Invoice Program in Hindi | Python से Invoice/Bill बनाना सीखें | Auto Bill & GST | Rahul Sir",
+   "channel": "Rtech Group of Education",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NI90wCyA9E",
+   "title": "Bill entry in MS Excel | Data entry in Excel | MS Excel [Hindi] #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

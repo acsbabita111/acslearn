@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-152",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7l_EWwtJCJM",
+   "title": "Build an Age Calculator in Python | Beginner Friendly",
+   "channel": "CodeNiche",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "V-2LOPVPfV8",
+   "title": "Build an AGE CALCULATOR in Python 🐍 | Beginner Project in 5 Minutes",
+   "channel": "Krish Gour",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "M035y5Z0hkM",
+   "title": "Python projects for beginners in Hindi | Age calculator using python",
+   "channel": "Bioinfo Byte",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "AAM7H1bWcCU",
+   "title": "How to Build Your Own Age Calculator Using Python in Hindi | Age Calculator  | By Code With Shani",
+   "channel": "CodeWithShani",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "J1VIMtFJDXA",
+   "title": "Python Age calculator | How To Make Age Calculator In Python Idle",
+   "channel": "Hacker Gyan",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "b1Suzdy7LyU",
+   "title": "Create Age Calculator in Python || Age Calculator for Python Beginners || Datacode with Sharad",
+   "channel": "Sharad Khare",
+   "duration_sec": 550,
+   "made_for_kids": false
+  }
+ ]
+}

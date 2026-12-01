@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-142",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "w9m7K8CMIfk",
+   "title": "Data Types: int, float, str, bool + type() | Python Course in Hindi Lesson 10",
+   "channel": "student_smartindia",
+   "duration_sec": 413,
+   "made_for_kids": false
+  },
+  {
+   "id": "04XktO54p1g",
+   "title": "Python String Data Type क्या होता है,Python Programming: String Data Type क्या है?",
+   "channel": "SouravTech",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "gRomWjXEiXs",
+   "title": "Type Casting in Python 🔥 | int(), float(), str(), bool() Explained in Hindi | Python 2026",
+   "channel": "Tech SK",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "njkwBhlQ9Rg",
+   "title": "Python Data Types Explained in Hindi | int, float, string & boolean",
+   "channel": "Kritika",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "zbvYDr4IR1c",
+   "title": "Python type() and id() Functions in Hindi 🔥 | Python Tutorial 2026 | Tech SK",
+   "channel": "Tech SK",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "ffRYYVyKN1k",
+   "title": "List, Set, Tuple and Dictionary in Python Explained in Hindi | Ultimate Data Science Series ",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "3dy_PYF9xOI",
+   "title": "What is Python With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 536,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-172",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2MkFToDHTTs",
+   "title": "Python Nested Loop क्या है? 🔥 | Outer & Inner Loop Explained | Python Hindi Tutorial | Episode 23",
+   "channel": "PythonBytes",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "GMMSX5_WFLo",
+   "title": "Pyramid Pattern programs in Python  | Python Tutorials for Beginners (Hindi)",
+   "channel": "easytuts4you",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "FaJOFVttF-Y",
+   "title": "Python Pattern Printing Programs in Hindi | Right Angle Triangle Star Pattern ( nested for loop )",
+   "channel": "LearningLad Hindi",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "hKXKjCzPlMs",
+   "title": "Generate the start \"*\" pattern using a nested loop in python Class XI/XII (HINDI) | Print Patterns",
+   "channel": "Computer Nerds",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "CfBZQ-cOCXs",
+   "title": "Python O level Full course in Hindi | Python for beginners in Hindi | m3r5 python #21 Nested loop",
+   "channel": "Computer G",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "zJF459npOpI",
+   "title": "number pattern program in python | pattern printing in python | star pattern | part 9 | Hindi",
+   "channel": "Education For Nation",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "VrSZSRqpYtk",
+   "title": "Star Pattern 8 | Python",
+   "channel": "MySirG.com",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "RgK39AWivGM",
+   "title": "Pattern printing in python| Lecture-19 |Python pattern programs in hindi",
+   "channel": "AVR EdTech Services",
+   "duration_sec": 586,
+   "made_for_kids": false
+  }
+ ]
+}

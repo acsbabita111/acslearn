@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-131",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Q-DegchNqmA",
+   "title": "Python Variables के साथ Output कैसे दिखाएं? | print() Function Explained | Python Tutorial Hindi",
+   "channel": "desi code",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "4WUXifbGY3M",
+   "title": "Python print() Function Explained in Hindi | Complete Beginner Guide",
+   "channel": "AI Digital Guru",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "EWkTo6wy7cs",
+   "title": "Python print() Function | Output कैसे दिखाएँ | Beginner Python हिंदी",
+   "channel": "Technical information",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "KxFJ4zQjU2U",
+   "title": "Python Print Function क्या है? | Python में कुछ भी Print करना सीखें | Python Basic Tutorial",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "iXzVoV9AUA8",
+   "title": "Python में print() कैसे काम करता है?🤔 | कहाँ गलती है और क्या Print करना है?|Python Tutorial in Hindi",
+   "channel": "Raja coding learning",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "EXup4usGpCA",
+   "title": "Python में Functions क्या होते हैं? | Built-in vs User-Defined Functions | Python Tutorial",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "MFKALKb4yFQ",
+   "title": "Python Print() Function - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "u1RKh1kQqaE",
+   "title": "Print Function in Python | 100 Days of Python Programming",
+   "channel": "CampusX",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "A-8otxC6-3g",
+   "title": "Python में Variable क्या है? 🔥 आसान भाषा में समझें | Python Variables Explained in Hindi",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 402,
+   "made_for_kids": false
+  }
+ ]
+}

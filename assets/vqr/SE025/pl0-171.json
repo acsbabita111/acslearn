@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-171",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ip6dsk4ID4E",
+   "title": "while loop in Python in Hindi | Infinite Loop & PIN Check | L13",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "StI9M6c7MyU",
+   "title": "Ek Line 100 Baar Print Kaise Karein? 🤯 Python Loops (for, while) Hindi Mein",
+   "channel": "Learn with Vivek",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rp4fzSkA5DU",
+   "title": "Python Loops Explained in Hindi | for loop & while loop Tutorial for Beginners",
+   "channel": "Programming and Project",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "Th67aqD3wIU",
+   "title": "What is an infinite loop, infinite loop in Python, Python Tutorial for beginners, cyber warriors",
+   "channel": "Cyber Warriors",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "XQEe9al54QE",
+   "title": "#52 Infinity loop Example in python // Complete Python tutorial(2020)💻",
+   "channel": "Tech Info in Hindi",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "wjz4DWwANhE",
+   "title": "python tutorials for beginners in hindi - 18 - while loop in python",
+   "channel": "websofttutorials",
+   "duration_sec": 202,
+   "made_for_kids": false
+  }
+ ]
+}

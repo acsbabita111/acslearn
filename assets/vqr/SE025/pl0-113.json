@@ -1,0 +1,85 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-113",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.3-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rn6ga2Jqd-I",
+   "title": "CSS Text Formatting Tutorial in Hindi | Text Align, Decoration,  Shadow & Text Indent | CSS Course",
+   "channel": "Ravi Tells Things",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "mHjuHvestaM",
+   "title": "CSS text color and text alignment | CSS tutorial in Hindi Urdu",
+   "channel": "Dosomecode",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "8F03d8_jh2g",
+   "title": "CSS Tutorial in Hindi - 16.0 - Text Align",
+   "channel": "Technical Sikh",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "KTLLQpTnLJQ",
+   "title": "CSS Text Alignment | CSS Tutorial for Beginners in [Hindi] | HTML & CSS",
+   "channel": "Programming GuruJi",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "BW-mz4RPXWY",
+   "title": "15. CSS Layout Tutorial | Horizontal & Vertical Align in CSS",
+   "channel": "Data is Good (Hindi)",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "aYaEYg0rBAg",
+   "title": "CSS Text Alignment-Hindi",
+   "channel": "Poori Padhai",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "cBgkY9bxm4Y",
+   "title": "CSS Tutorial for beginners in Hindi #25| Text Color & Alignment Properties.",
+   "channel": "Code Step By Step",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "4TRzOzppuZI",
+   "title": "Text Align CSS | Chap - 13 | Alignment in CSS | CSS Tutorial In Hindi",
+   "channel": "Code Ka Bhooka",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "1RWlDUJ9smo",
+   "title": "MY 9 Chapter css | Use of Text Align & Text Decoration  | Hindi",
+   "channel": "Renu Dhawan",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "jfQHSYNgUSE",
+   "title": "CSS Text property tutorial in Hindi || Text Formatting using CSS || Text Align, Text Shadow, indent",
+   "channel": "IT in Hindi",
+   "duration_sec": 478,
+   "made_for_kids": false
+  }
+ ]
+}
