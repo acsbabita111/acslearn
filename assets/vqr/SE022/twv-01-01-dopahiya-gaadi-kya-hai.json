@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-01-01-dopahiya-gaadi-kya-hai",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FfUYh2ActIU",
+   "title": "Bike chalana kaise sikhe? Sirf 5 minute mein || Two Wheeler Gyaan ",
+   "channel": "Two Wheeler Gyaan",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "glTeTqfEHls",
+   "title": "Two Wheeler Warrnty Explained नई बाइक के किस किस  पार्ट्स की वारंटी होती है 🤔🤔",
+   "channel": "AR2 UNBOXING",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "27wTraRzOyE",
+   "title": "बाइक रिपेयरिंग का बिजनेस कैसे करें? | Bike Repair Shop Business Plan | Bike Repairing Business Ideas",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "j5pk2mwnUO8",
+   "title": "Two wheeler Engine parts explained fully one by one",
+   "channel": "Technical Riu",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "gYVKUUUIfhg",
+   "title": "🔴 Hero BS6 गाड़ी के ये पार्ट्स वारंटी में आते हैं||Hero 2W वारंटी विवरण",
+   "channel": "gkbikewala",
+   "duration_sec": 202,
+   "made_for_kids": false
+  }
+ ]
+}

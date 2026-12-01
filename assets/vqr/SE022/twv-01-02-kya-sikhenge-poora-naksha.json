@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-01-02-kya-sikhenge-poora-naksha",
+ "language": "hi",
+ "checked_on": "2026-12-01",
+ "expires_on": "2026-12-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ikPaPRpLH3Q",
+   "title": "Bike ka kam sikhane Mein Kitna time lagta hai।। Bike ka kam jaldi Kaise sikhe। @enambikeer",
+   "channel": "Enam bike er ",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "27wTraRzOyE",
+   "title": "बाइक रिपेयरिंग का बिजनेस कैसे करें? | Bike Repair Shop Business Plan | Bike Repairing Business Ideas",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "f9azr-UH69Q",
+   "title": "ITI Mechanical Course Details in Hindi क्या है?  Fees, Job, Salary, Admission",
+   "channel": "STUDY POINT & CAREER-RAIPUR",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "rbaJvKfgiCI",
+   "title": "Bs4 और Bs6 बाइक को ठीक करने के लिये मल्टीमीटर में क्या क्या सीखना जरूरी है ? मल्टीमीटर की फुल क्लास",
+   "channel": "Vishwakarma Ev Zone",
+   "duration_sec": 599,
+   "made_for_kids": false
+  }
+ ]
+}
