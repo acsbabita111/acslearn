@@ -1,7 +1,7 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v937';  // 2026-12-01 सब बीमारी खतम (Founder): वेल्डिंग और चालक की hero-फ़ोटो, चालक-घर की सीढ़ी HTML में, DCA/ई-कॉमर्स/मशरूम के खंड-dropdown में गिनती सीधी, डिजिटल मित्र के प्रमाणपत्र-नमूने की पंक्ति (पन्ने बदले; असेट नहीं, ताज़ा cache के लिए)
+const CACHE_VERSION = 'v938';  // 2026-12-01 मशरूम (SE023) डिजिटल मित्र जैसा: vqr-player v1.8 + course-lesson v2.7 + courses_data v2.3 + msh-progress v1.3 (cache-first असेट बदले)
 // पिछला 'v929'  // 2026-11-30 206 नए उद्यम-कार्ड (953-1158) के परिचय-पन्ने (उद्यम-फ़ैक्टरी) : खोज, सूची, भाषा-नाम, नेटवर्क
 // पिछला 'v928'  // 2026-11-30 पायथन (first-code) में laptop की बाईं पाठ-सूची: assets/course-lesson.js v2.0 + assets/course-toc.js v1.1 + assets/toc/SE025.json (नई) + assets/toc/SE026.json (सिर्फ़ made_by) : cache-first असेट
 // पिछला 'v927';  // 2026-11-30 वीडियो-रोबोट (VQR) "पहला कोड: पायथन" पर: assets/vqr-player.js v1.2 (दो कोर्स; पायथन में ऊपर के 4) + assets/course-lesson.js v1.9 (first-code पाठों पर player) : cache-first असेट

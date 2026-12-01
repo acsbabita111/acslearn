@@ -1,5 +1,21 @@
 /* ============================================================
    build_mushroom_pages.js — मशरूम-कोर्स पाठ-पेजों का generator (परत-4)
+   v1.2 · 01-Dec-2026 रात (Founder: "इसमें अगर कुछ अपडेट करने लायक सूचना मिले तो उसको ऐड कर सकते हो" — मशरूम-
+               मूल्य-शृंखला सर्वे): कोर्स-परिचय पर "कमाई के सात रास्ते" (रास्ता · काम · किस खंड में) और दूसरी किस्मों की
+               कड़ियाँ (पाठ 283-290)। data = mushroom_course_data.js v1.1 (raste/saajha/kisme)। पाठ-पेजों में सिर्फ़ stamp बदला।
+   v1.1 · 01-Dec-2026 (Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"; 01-Dec: "क्रम में अगला कोर्स मशरूम ... : Yes"):
+               DCA, ई-कॉमर्स, टू-व्हीलर, वेल्डिंग और चालक वाले वही बदलाव, पाठ का एक भी शब्द नहीं बदला:
+               1. पाठ के ऊपर डिजिटल मित्र जैसी 3-बटन पंक्ति: सुनो (बाएँ) | कोर्स-परिचय (बीच) | सभी पाठ (दाएँ, dropdown)।
+                  पहले का अलग "इस खंड के सब पाठ" डिब्बा इसी dropdown में गया (वही कड़ियाँ: इस खंड के पाठ + पूरी सूची)।
+               2. पाठ-फ़ोटो की जगह: img/msh-NNN.webp मौजूद हो तभी पाठ में फ़ोटो लगती है। फ़ाइल न हो तो कुछ नहीं।
+               3. वीडियो-खंड का पाठ और पाठ-चित्र की पंक्ति अब लंबी रेखा के बिना; YouTube-खोज में "मशरूम" दो बार नहीं।
+                  वीडियो-रोबोट की सूची /assets/vqr/SE023/ से vqr-player.js v1.8 लगाता है (ऊपर के 3)।
+               4. कोर्स-परिचय (index) डिजिटल मित्र जैसा: ऊपर hero (नीली पट्टी, नाम, 3 छोटे संदेश, 2 बटन, 4 गिनती-खाने;
+                  img/msh-hero.webp हो तो उसकी तस्वीर भी), "किसके लिए" (लंबी रेखा के बिना), प्रमाणपत्र का नमूना और
+                  फ़ीस-चार्ट, फिर 12 खंड dropdown में। प्रमाणपत्र का नाम = courses_data.js का SE023 cert_hi/cert_en।
+                  फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (पढ़ाई ₹0 · परीक्षा बैज हो तो ₹0, नहीं तो ₹100 · PDF ₹125 मर्ज़ी से ·
+                  केंद्र/वर्कशॉप की सेवा केंद्र की सूचना से)। नमूने पर practical वाली पंक्ति नहीं (17-Nov नियम)।
+                  नए हिस्सों पर अपनी जाँच: लंबी रेखा नहीं, square bracket नहीं, font 16px से छोटा नहीं; fail = index नहीं बनता।
    v1.0-ब · 01-Dec-2026 (Founder: "सब बीमारी को खतम करना है"): कोर्स-घर के खंड-dropdown में "पाठ 1-39" खुलने पर
                उल्टा घूम जाता था। अब गिनती अलग <span class="ci-rng"> में, सिर्फ़ ▼ घूमता है (वेल्डिंग जैसा)।
                सिर्फ़ कोर्स-घर बदला; पाठ-पन्ने byte-वैसे ही (इसलिए पन्नों पर छपी मुहर नहीं बदली)।
@@ -40,9 +56,9 @@ for (let k = 1; k <= 12; k++){
 }
 const TPL = fs.readFileSync(path.join(ROOT, "_TEMPLATE.html"), "utf8");
 
-const STAMP = "13-Aug-2026";
+const STAMP = "01-Dec-2026";
 const GEN_NOTE =
-  "<!-- ⚙️ यह पेज generator से बना है (generator/build_mushroom_pages.js v1.0 · " + STAMP + ") —\n" +
+  "<!-- ⚙️ यह पेज generator से बना है (generator/build_mushroom_pages.js v1.2 · " + STAMP + ") —\n" +
   "     हाथ से न बदलें। बदलाव: data/टेम्पलेट में करके generator दोबारा चलाएँ (परत-4 नियम)। -->";
 
 /* ---------- देवनागरी → Roman slug ---------- */
@@ -435,6 +451,15 @@ function jumpList(all, cur){
   ' <a href="./">📖 पूरी सूची (627 पाठ)</a>';
 }
 
+/* v1.1: पाठ-फ़ोटो (डिजिटल मित्र जैसी): img/msh-NNN.webp हो तभी; न हो तो ख़ाली (टूटी तस्वीर कभी नहीं) */
+const PHOTO_DIR = path.join(ROOT, "courses", C.lang, C.slug, "img");
+function photoName(l){ return "msh-" + String(l.num).padStart(3, "0") + ".webp"; }
+function photoHtml(l){
+  if (!fs.existsSync(path.join(PHOTO_DIR, photoName(l)))) return "";
+  return '<img class="lsn-photo" src="img/' + photoName(l) + '" alt="' + esc(l.title).replace(/"/g, "&quot;") + '" loading="lazy" ' +
+    'style="display:block;width:100%;height:auto;border-radius:12px;margin:0 0 16px">\n';
+}
+
 function lessonBody(l, all, prevFile, nextFile){
   const secs = l.sections.map(s =>
     '<section class="lsn-sec">\n<h2>' + esc(s.t) + "</h2>\n" + mdToHtml(s.body).trim() + "\n</section>"
@@ -455,22 +480,23 @@ function lessonBody(l, all, prevFile, nextFile){
     "<h1>पाठ-" + l.num + ": " + esc(l.title) + "</h1>\n" +
     '<p class="lsn-meta">पढ़ाई का समय: ' + l.minutes + " मिनट · सुरक्षा: " + esc(l.safety) +
       " · पाठ " + l.num + " / " + C.totalLessons + " · पढ़ाई पूरी तरह मुफ़्त</p>\n" +
-    '<p class="lsn-tools"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button> ' +
-      '<a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a></p>\n' +
+    '<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो</button>' +   /* v1.1 */
+      '<a class="lsn-toolbtn" href="./">📖 कोर्स-परिचय</a>' +
+      '<details class="lsn-jump"><summary>📚 सभी पाठ</summary>\n<div class="lsn-jumplist">\n' +
+      jumpList(all, l.num) + "\n</div>\n</details></div>\n" +
     "</header>\n\n" +
-    '<details class="lsn-jump">\n<summary>📚 इस खंड के सब पाठ — किसी पर सीधे जाओ</summary>\n<div class="lsn-jumplist">\n' +
-    jumpList(all, l.num) + "\n</div>\n</details>\n\n" +
+    photoHtml(l) +
     '<figure class="lsn-fig lsn-hero">\n' + heroSVG(l) +
-    '\n<figcaption>पाठ-चित्र: ' + esc(l.title) + ' — एक नज़र में</figcaption>\n</figure>\n\n' +
+    '\n<figcaption>पाठ-चित्र (एक नज़र में): ' + esc(l.title) + '</figcaption>\n</figure>\n\n' +   /* v1.1: लंबी रेखा नहीं */
     secs + "\n\n" +
     '<section class="lsn-sec lsn-video">\n<h2>वीडियो (Video)</h2>\n' +
-    "<p>इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक दो जीवित रास्ते —</p>\n" +
+    "<p>इस पाठ का जाँचा-परखा वीडियो जल्द यहीं जुड़ेगा। तब तक दो जीवित रास्ते:</p>\n" +   /* v1.1: लंबी रेखा नहीं */
     '<p class="lsn-vidrow">' +
       '<a class="lsn-vidbtn" href="https://www.youtube.com/results?search_query=' +
-        encodeURIComponent("मशरूम " + l.title + " हिंदी") +
+        encodeURIComponent((l.title.indexOf("मशरूम") >= 0 ? "" : "मशरूम ") + l.title + " हिंदी") +   /* v1.1: "मशरूम" दो बार नहीं */
         '" target="_blank" rel="noopener">🎬 YouTube पर इस पाठ के वीडियो खोजें</a> ' +
-      '<a class="lsn-vidbtn lsn-vidgov" href="https://dmrsolan.res.in" target="_blank" rel="noopener">🏛️ DMR सोलन — सरकारी मशरूम अनुसंधान केंद्र</a></p>\n' +
-    '<p class="lsn-vidnote">(दोनों नई खिड़की में; वीडियो बिना भी पाठ पूरा — पढ़ाई कहीं नहीं रुकती।)</p>\n' +
+      '<a class="lsn-vidbtn lsn-vidgov" href="https://dmrsolan.res.in" target="_blank" rel="noopener">🏛️ DMR सोलन: सरकारी मशरूम अनुसंधान केंद्र</a></p>\n' +   /* v1.2: लंबी रेखा नहीं */
+    '<p class="lsn-vidnote">(दोनों नई खिड़की में खुलते हैं। बाहरी site है, जानकारी ख़ुद जाँचें। वीडियो बिना भी पाठ पूरा है, पढ़ाई कहीं नहीं रुकती।)</p>\n' +
     "</section>\n\n" +
     '<nav class="lsn-nav">' + prev + next + "</nav>\n" +
     "</article>\n";
@@ -531,6 +557,114 @@ function buildLessonPage(l, all, i){
   return { page, words };
 }
 
+/* ---------- v1.1: कोर्स-परिचय का hero, "किसके लिए", प्रमाणपत्र-नमूना, फ़ीस-चार्ट (डिजिटल मित्र जैसा) ---------- */
+/* प्रमाणपत्र का नाम: courses_data.js का SE023 cert_hi/cert_en (एक चीज़ = एक जगह; dashboard का प्रमाणपत्र भी वहीं से) */
+const COURSE_ID = "SE023";
+const CERT = (function(){ const w = {}; new Function("window", "self", fs.readFileSync(path.join(ROOT, "assets", "courses_data.js"), "utf8") + ";window.__S=SELF_EMP_COURSES;")(w, w);
+  const c = w.__S.find(x => x && x.id === COURSE_ID); if (!c || !c.cert_hi || !c.cert_en || !c.name_en) throw new Error("courses_data.js में " + COURSE_ID + " का cert_hi/cert_en/name_en नहीं"); return c; })();
+const CERT_HI = CERT.cert_hi, CERT_EN = CERT.cert_en;
+const PILL = t => '<h2 style="text-align:center;border-left:0;padding-left:0;margin:34px 0 14px"><span style="display:inline-block;background:#0B1F3A;color:#F9A825;border:2px solid #F9A825;border-radius:999px;padding:10px 26px;font-size:20px;box-shadow:0 3px 10px rgba(11,31,58,.25)">' + t + '</span></h2>\n';
+function heroBlock(firstFile){
+  const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + '</span>';
+  /* hero-चित्र: img/msh-hero.webp हो तभी (Founder का चित्र 01-Dec-2026 को आया; alt में उसी का वर्णन) */
+  const img = fs.existsSync(path.join(PHOTO_DIR, "msh-hero.webp"))
+    ? '<img src="img/msh-hero.webp" width="1200" height="675" alt="मशरूम-घर में ताज़े बटन और ऑयस्टर मशरूम तौलकर डिब्बों में पैक करते गाँव के लोग: ' + esc(C.title) + '" onerror="this.remove()" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+  return '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff">\n' +
+    '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + esc(C.title) + '</p>\n' + img +
+    '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(C.title) + '</h1>\n' +
+    '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">' + esc(CERT.name_en) + '</p>\n' +
+    '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">घर के एक कमरे से अपने मशरूम-धंधे तक: पहला चक्र, बेड और बीज, उत्पादन, साफ़-सफ़ाई और सुरक्षा, तुड़ाई के बाद की देखभाल, गाँव का हब, ऑनलाइन बिक्री और पैसे का पूरा हिसाब, कक्षा-6 की हिंदी में।</p>\n' +
+    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("📝 120-प्रश्न online परीक्षा: बैज में मुफ़्त, नहीं तो ₹100") + chip("📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो") + "\n" +
+    '<p style="margin:18px 0 0">\n' +
+    '<a href="' + firstFile + '" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px;text-decoration:none;margin:0 10px 10px 0">🚀 पाठ-1 से पढ़ना शुरू करो</a>\n' +
+    '<a href="#msh-fees" style="display:inline-block;background:transparent;color:#fff;border:2px solid #fff;font-size:18px;border-radius:10px;padding:11px 18px;text-decoration:none;margin:0 0 10px">💰 फ़ीस चार्ट देखो</a></p>\n' +
+    '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">\n' +
+    [C.parts.length + " खंड", C.totalLessons + " पाठ", (C.totalLessons * 5).toLocaleString("en-IN") + " अभ्यास-सवाल", "कक्षा-6 हिंदी · बिना login"].map(t =>
+      '<div style="flex:1 1 120px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:10px;text-align:center;font-size:17px;font-weight:bold">' + t + '</div>').join("\n") + '\n' +
+    '</div>\n</section>\n' +
+    '<p class="lsn-tools"><a class="lsn-toolbtn" href="kyon.html">💛 पहले यह पढ़ें: यह कोर्स क्यों</a></p>\n\n';
+}
+function introBlock(){
+  return '<section class="lsn-sec">\n<h2>यह कोर्स किसके लिए है</h2>\n' +
+    "<p>यह कोर्स उनके लिए है जो मशरूम उगाकर कमाना चाहते हैं: किसान, युवा, घर से काम करने वाली महिलाएँ, और छोटे समूह। पढ़ने के लिए कक्षा-6 तक की हिंदी काफ़ी है। सभी " + C.totalLessons + " पाठ पढ़ना ज़रूरी नहीं है। अपना रास्ता चुनिए।</p>\n" +
+    "<p>" + C.parts.length + " खंडों में " + C.totalLessons + " पाठ हैं। शुरुआत नींव, AI-साथी और पहले छोटे चक्र से होती है। फिर बेड (सब्सट्रेट), बीज (Spawn), उत्पादन, साफ़-सफ़ाई और समस्या-समाधान, तुड़ाई के बाद की देखभाल, धंधे का संचालन, गाँव का हब, डिजिटल दुकान, और अंत में पैसा, क़ानून, निर्यात और प्रोजेक्ट रिपोर्ट।</p>\n" +
+    "<p>पढ़ाई का रास्ता सीधा है: <b>पहले यहाँ मुफ़्त पढ़ो</b>, और साथ-साथ छोटे-छोटे काम करते चलो। हर पाठ के अंत में योग्यता-जाँच के डिब्बे और 5 छोटे अभ्यास-प्रश्न हैं। कोर्स पूरा होने पर 120-प्रश्न की ऑनलाइन परीक्षा (dashboard से) है। पास करने पर «" + esc(CERT_HI) + "» मिलता है।</p>\n" +
+    '<p class="msh-legend"><b>रंग का मतलब:</b> <span class="lg lg-done">हरा = पढ़ा और जाँच पूरी</span> · <span class="lg lg-todo">काला = अभी बाक़ी</span> · <span class="lg lg-miss">लाल = छूट गया</span></p>\n' +
+    "</section>\n\n";
+}
+function certFeeBlock(){
+  const T = C.totalLessons;
+  const tx = (x, y, size, t, o) => '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-size="' + size + '"' + (o || "") + '>' + t + '</text>';
+  const svg = '<svg viewBox="0 0 800 566" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="प्रमाणपत्र का नमूना (SAMPLE)" style="display:block;width:100%;height:auto">' +
+    '<rect x="0" y="0" width="800" height="566" fill="#F5F7FA"/><rect x="14" y="14" width="772" height="538" fill="#ffffff" stroke="#0B1F3A" stroke-width="3"/>' +
+    '<rect x="24" y="24" width="752" height="518" fill="none" stroke="#F9A825" stroke-width="2"/>' +
+    tx(400, 66, 22, "FFGPMTrust · Applied Computer School (ACS)", ' font-weight="bold" fill="#0B1F3A"') +
+    tx(400, 92, 16, "जारीकर्ता: FFGPMTrust · प्रशिक्षण-साझेदार: ACS (acslearn.com)", ' fill="#1565C0"') +
+    tx(400, 132, 24, "ऑनलाइन कोर्स-पूर्णता प्रमाणपत्र", ' font-weight="bold" fill="#1565C0"') +
+    tx(400, 156, 16, "Online Course Completion Certificate", ' fill="#1565C0"') +
+    tx(400, 196, 18, "प्रमाणित किया जाता है कि", ' fill="#0B1F3A"') +
+    tx(400, 232, 22, "__________ (विद्यार्थी का नाम) __________", ' font-weight="bold" fill="#1565C0"') +
+    tx(400, 266, 17, "ने " + T + " पाठों का यह कोर्स पढ़कर ऑनलाइन परीक्षा में ____% अंक पाए:", ' fill="#0B1F3A"') +
+    tx(400, 304, 26, esc(CERT_HI), ' font-weight="bold" fill="#0B1F3A"') +
+    tx(400, 330, 17, esc(CERT_EN), ' fill="#0B1F3A"') +
+    tx(400, 368, 16, "जारी: __.__.____ · ऑनलाइन जाँच मान्य: __.__.____ तक (5 साल)", ' fill="#2E7D32"') +
+    tx(400, 396, 16, "प्रमाणपत्र-संख्या: ACS-CC-____-______ · यह सरकारी प्रमाणपत्र नहीं है।", ' fill="#0B1F3A"') +
+    '<rect x="640" y="420" width="96" height="96" fill="none" stroke="#0B1F3A" stroke-width="2"/>' + tx(688, 474, 18, "QR", ' fill="#0B1F3A"') + tx(688, 532, 16, "जाँच-QR (यहाँ)", ' fill="#0B1F3A"') +
+    '<line x1="70" y1="492" x2="300" y2="492" stroke="#0B1F3A" stroke-width="2"/>' + tx(185, 516, 16, "अधिकृत हस्ताक्षर (FFGPMTrust)", ' fill="#0B1F3A"') +
+    '<text x="400" y="330" text-anchor="middle" font-size="110" font-weight="bold" fill="#1565C0" opacity="0.14" transform="rotate(-24 400 300)">नमूना SAMPLE</text></svg>';
+  const td = 'style="padding:10px;border:1px solid #c9d4e4"';
+  return '<section class="lsn-sec">\n' +
+    PILL("📜 प्रमाणपत्र का नमूना") +
+    "<p>पूरा कोर्स पढ़कर ऑनलाइन परीक्षा पास करने पर ऐसा डिजिटल प्रमाणपत्र मिलेगा: <b>" + esc(CERT_HI) + "</b> (" + esc(CERT_EN) + ")। इस पर आपका नाम, अंक, जारी होने की तारीख़, और जाँच (verify) के लिए अपना अलग नंबर व QR होगा। जारी होने से 5 साल तक दुनिया में कहीं से भी ऑनलाइन असली-नक़ली जाँचा जा सकेगा। नीचे सिर्फ़ नमूना है।</p>\n" +
+    '<div style="max-width:760px;margin:14px auto;border:1px solid #c9d4e4;border-radius:10px;overflow:hidden;background:#fff">\n' + svg + '\n</div>\n' +
+    '<p style="font-size:16px"><b>ध्यान:</b> ऊपर वाला चित्र सिर्फ़ नमूना (sample) है। यह किसी का असली प्रमाणपत्र नहीं है। असली प्रमाणपत्र परीक्षा पास करने पर ही बनता है।</p>\n' +
+    "<p><b>practical अलग है:</b> ऑनलाइन परीक्षा पास करने पर ऊपर वाला प्रमाणपत्र मिलता है। किसी ACS केंद्र या वर्कशॉप पर मशरूम उगाने का असली अभ्यास (practical) अलग सेवा है। उसकी जानकारी केंद्र देगा।</p>\n" +
+    PILL("💰 फ़ीस चार्ट").replace("<h2 ", '<h2 id="msh-fees" ') +
+    '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
+    '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">क्या</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">फ़ीस</th></tr>\n' +
+    "<tr><td " + td + ">सभी " + T + " पाठ online पढ़ना + हर पाठ के 5 अभ्यास-सवाल</td><td " + td + "><b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी</td></tr>\n" +
+    "<tr><td " + td + ">ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)</td><td " + td + "><b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा। (" +
+      '<a href="/dashboard/" style="color:#1565C0;font-weight:700;text-decoration:underline">ACS-ID से login</a> करके)</td></tr>\n' +
+    "<tr><td " + td + ">डिजिटल प्रमाणपत्र-PDF (" + esc(CERT_HI) + ", QR-जाँच सहित), परीक्षा पास करने के बाद</td><td " + td + "><b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए " +
+      '<a href="/join.html" style="display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;font-weight:700;border-radius:8px;padding:7px 14px;text-decoration:none">📝 यहाँ क्लिक / टच करें</a></td></tr>\n' +
+    "<tr><td " + td + ">केंद्र या वर्कशॉप पर offline प्रशिक्षण (practical)</td><td " + td + ">Paid: राशि केंद्र की सूचना से (ACS-न्यूनतम नियम लागू)</td></tr>\n" +
+    "</table>\n" +
+    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।</p>\n' +
+    "</section>\n\n";
+}
+/* v1.2 (01-Dec-2026 रात): "कमाई के सात रास्ते" + दूसरी किस्में — data (C.raste/C.saajha/C.kisme) से।
+   Founder: "इसमें अगर कुछ अपडेट करने लायक सूचना मिले तो उसको ऐड कर सकते हो" (मशरूम-मूल्य-शृंखला सर्वे)। */
+function rasteBlock(all){
+  const byNum = n => { const l = all.find(x => x.num === n); if (!l) throw new Error("रास्ते/किस्में: पाठ-" + n + " नहीं मिला"); return l; };
+  const part = no => { const p = C.parts.find(x => x.no === no); if (!p) throw new Error("रास्ते: खंड-" + no + " नहीं"); return p; };
+  const kLink = no => '<a href="' + fileName(byNum(part(no).from)) + '" style="color:#1565C0;font-weight:700;text-decoration:underline;white-space:nowrap">खंड-' + no + '</a>';
+  C.kisme.forEach(k => { if (byNum(k.n).title.indexOf(k.w) < 0) throw new Error("किस्म «" + k.t + "»: पाठ-" + k.n + " के शीर्षक में «" + k.w + "» नहीं"); });
+  const td = 'style="padding:10px;border:1px solid #c9d4e4;vertical-align:top"';
+  return '<section class="lsn-sec" id="msh-raste">\n' +
+    PILL("🧭 कमाई के सात रास्ते") +
+    "<p>मशरूम में कमाई सिर्फ़ उगाने से नहीं होती। बीज से बिक्री तक हर कड़ी अपने-आप में एक धंधा है। यह कोर्स सात रास्तों में बँटा है। अपना काम चुनिए, फिर उसका खंड पढ़िए।</p>\n" +
+    '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
+    '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">रास्ता</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">काम</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">पढ़ो</th></tr>\n' +
+    C.raste.map(x => '<tr data-rasta="' + esc(x.r) + '"><td ' + td + '><b>' + esc(x.r) + ": " + esc(x.name) + "</b></td><td " + td + ">" + esc(x.kaam) + "</td><td " + td + ">" + x.khand.map(kLink).join(", ") + "</td></tr>").join("\n") + "\n" +
+    "</table>\n" +
+    '<p style="margin-top:16px">खंड ' + C.saajha.slice(0, -1).join(", ") + " और " + C.saajha[C.saajha.length - 1] + " हर रास्ते के लिए ज़रूरी हैं। एक बार में एक रास्ता पकड़िए। सातों रास्तों की पूरी बात " +
+      '<a href="' + fileName(byNum(C.rasteLesson)) + '" style="color:#1565C0;font-weight:700;text-decoration:underline">पाठ-' + C.rasteLesson + "</a> में है।</p>\n" +
+    '<p id="msh-kisme">इस कोर्स का मुख्य मशरूम <b>बटन</b> है। दूसरी किस्मों की पहचान, मौसम और बाज़ार भी है: ' +
+      C.kisme.map(k => '<a href="' + fileName(byNum(k.n)) + '" style="color:#1565C0;text-decoration:underline">' + esc(k.t) + "</a>").join(", ") + "।</p>\n" +
+    "</section>\n\n";
+}
+/* नए हिस्सों की अपनी जाँच (fail = index नहीं बनता) */
+function checkNewIndexParts(html){
+  const vis = html.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
+  const holes = [];
+  if (vis.indexOf("—") >= 0) holes.push("लंबी रेखा");
+  if (/[\[\]]/.test(vis)) holes.push("square bracket");
+  (html.match(/font(?:-size)?\s*[:=]\s*"?0*([0-9]{1,3})(?:\.[0-9]+)?(px|")/gi) || []).forEach(m => { const n = parseInt(m.match(/([0-9]{1,3})/)[1], 10); if (n < 16) holes.push("font " + n); });
+  if (/इन्होंने अभी तक प्रैक्टिकल/.test(vis)) holes.push("practical वाली पंक्ति (17-Nov नियम)");
+  if (/\bmsh\b|\bSE023\b/i.test(vis)) holes.push("कूट-नाम");
+  if (holes.length) throw new Error("कोर्स-परिचय के नए हिस्से: " + holes.join(" · "));
+}
+
 /* ---------- कोर्स-index (हरा/काला/लाल रंग-व्यवस्था msh-progress.js से) ---------- */
 function buildIndex(all){
   function partBlock(pt){
@@ -543,19 +677,11 @@ function buildIndex(all){
       '</span><span class="ci-rng">पाठ ' + pt.from + "-" + pt.to + ' <span class="ci-arrow">▼</span></span></summary>\n' +
       '<ul class="ci-list">\n' + items + '\n</ul>\n</details>\n\n';
   }
+  const hero = heroBlock(fileName(all[0])), intro = introBlock(), raste = rasteBlock(all), certFee = certFeeBlock();
+  checkNewIndexParts(hero + intro + raste + certFee);
   const body = '\n<article class="lsn-wrap ci-wrap" data-msh-index>\n' +
     '<style>.ci-drop>summary .ci-rng{flex:0 0 auto;color:#F9A825;font-size:18px;white-space:nowrap}.ci-drop>summary .ci-rng .ci-arrow{display:inline-block}</style>\n' +   /* 01-Dec शाम: पाठ-गिनती सीधी, बस ▼ घूमे */
-    '<header class="lsn-head">\n' +
-    '<p class="lsn-crumb"><a href="/courses/hi/">कोर्स</a> › ' + esc(C.title) + "</p>\n" +
-    "<h1>" + esc(C.title) + "</h1>\n" +
-    '<p class="lsn-meta">ऑनलाइन पढ़ाई पूरी तरह मुफ़्त · बिना login · अपनी गति से · कुल ' + C.totalLessons + " पाठ · 12 खंड</p>\n" +
-    '<p class="lsn-tools"><a class="lsn-toolbtn" href="kyon.html">💛 पहले यह पढ़ें — यह कोर्स क्यों</a></p>\n' +
-    "</header>\n\n" +
-    '<section class="lsn-sec">\n<h2>यह कोर्स किसके लिए है</h2>\n' +
-    "<p>यह कोर्स उनके लिए है जो मशरूम उगाकर कमाना चाहते हैं — किसान, युवा, घर से काम करने वाली महिलाएँ, और छोटे समूह। पढ़ने के लिए कक्षा-6 तक की हिंदी काफ़ी है। सभी 627 पाठ पढ़ना ज़रूरी नहीं — अपना रास्ता चुनिए।</p>\n" +
-    "<p>पढ़ाई का रास्ता सीधा है — <b>पहले यहाँ मुफ़्त पढ़ो</b>, साथ-साथ छोटे-छोटे काम करते चलो। हर पाठ के अंत में योग्यता-जाँच के डिब्बे हैं — उन्हें टिक करते चलो।</p>\n" +
-    '<p class="msh-legend"><b>रंग का मतलब:</b> <span class="lg lg-done">हरा = पढ़ा और जाँच पूरी</span> · <span class="lg lg-todo">काला = अभी बाक़ी</span> · <span class="lg lg-miss">लाल = छूट गया (आगे बढ़ गए पर यह अधूरा)</span></p>\n' +
-    "</section>\n\n" +
+    hero + intro + raste + certFee +
     C.parts.map(partBlock).join("") +
     "</article>\n";
   const canonical = "https://acslearn.com/courses/" + C.lang + "/" + C.slug + "/";

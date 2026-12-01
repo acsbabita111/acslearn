@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.1 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.2 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,10 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.2 (01-Dec रात, Founder: "क्रम में अगला कोर्स मशरूम ... : Yes"): भाग-22 — मशरूम (SE023) डिजिटल मित्र जैसा: player v1.8 +
+        loader v2.7 (627 पाठ-पते = रोबोट के 627 पाठ-ID; कोर्स-घर, यह-कोर्स-क्यों और उद्यम-पन्ने पर नहीं), 3-बटन पंक्ति, फ़ोटो की
+        जगह, वीडियो-हिस्सा लंबी रेखा के बिना और छोटे टेस्ट से पहले, कोर्स-घर (hero-फ़ोटो, प्रमाणपत्र-नमूना, फ़ीस-चार्ट, 12 खंड)।
+        भाग-8 की "मशरूम पाठ पर player नहीं" वाली जाँच अब मशरूम के "यह कोर्स क्यों" पन्ने पर; भाग-14 में मशरूम पर अब player।
    v3.1 (01-Dec शाम, Founder: "सब बीमारी को खतम करना है"): भाग-21 — वेल्डिंग और चालक की hero-फ़ोटो (असली WEBP,
         1200×675, 200 KB से कम, एक बार, नाप, alt, न खुले तो हटे) · चालक-घर पर पुराना SVG नहीं, कमाई की सीढ़ी HTML के
         4 पायदान, फ़ोन पर हर अक्षर 16px या बड़ा, दिखने वाले पाठ में लंबी रेखा नहीं (पाठ-नाम और लाइसेंस-पंक्ति छोड़कर) ·
@@ -96,7 +100,9 @@ const DC001 = pick("courses/hi/digital/dca", /^dca-001-.*\.html$/);   /* v2.3: �
 const EC150 = pick("courses/hi/digital/ecom", /^ecm-150-.*\.html$/);   /* v2.5: ई-कॉमर्स */
 const EC001 = pick("courses/hi/digital/ecom", /^ecm-001-.*\.html$/);
 const TW134 = pick("courses/hi/two-wheeler", /^twv-13-04-.*\.html$/);   /* v2.7: टू-व्हीलर */
-const MSH = pick("courses/hi/mushroom-cultivation-marketing", /^msh-001-.*\.html$/);   /* v2.7: जिस कोर्स में अभी player नहीं */
+const MSH = pick("courses/hi/mushroom-cultivation-marketing", /^msh-001-.*\.html$/);   /* v3.2: मशरूम का पहला पाठ (अब player है) */
+const MS300 = pick("courses/hi/mushroom-cultivation-marketing", /^msh-300-.*\.html$/);   /* v3.2: मशरूम */
+const MSKYON = "/courses/hi/mushroom-cultivation-marketing/kyon.html";   /* v3.2: मशरूम का पन्ना जिस पर player नहीं */
 const FWD = pick("courses/hi/four-wheeler-driver", /^fwd-01-01-.*\.html$/);   /* v3.0: चालक का पहला पाठ (अब player है) */
 const FW105 = pick("courses/hi/four-wheeler-driver", /^fwd-10-05-.*\.html$/);   /* v3.0: चालक */
 const WL300 = pick("courses/hi/welding", /^wld-300-.*\.html$/);   /* v2.9: वेल्डिंग */
@@ -166,10 +172,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[12456]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024 */
+      if (/\/assets\/vqr\/(SE02[123456]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024; v3.2: + SE023 */
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2}|msh-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -424,11 +430,11 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       t(id + " पाठ: सूची का सही पता", o.seen.json.length === 1 && o.seen.json[0].indexOf("/assets/vqr/SE026/" + id + ".json?d=") === 0, o.seen.json.join());
       await o.ctx.close();
     }
-    for (const [u, nm] of [[MSH, "मशरूम पाठ"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v2.7: टू-व्हीलर पर अब player है (17 में); v2.9: वेल्डिंग पर भी (18 में); v3.0: चालक पर भी (19 में) */
+    for (const [u, nm] of [[MSKYON, "मशरूम का यह-कोर्स-क्यों पन्ना"], [INTRO, "डिजिटल मित्र परिचय-पन्ना"]]) {   /* v3.2: मशरूम-पाठ पर अब player है (भाग-22 में), इसलिए यहाँ उसका "यह कोर्स क्यों" पन्ना */
       o = await open(browser, base, u, { json: list("dmt-6.11", FIVE) }); await settle(o.page);
       const r = await o.page.evaluate(() => ({ box: !!document.querySelector(".vqr-box"), mark: !!document.querySelector("[data-vqr]"), react: !!document.getElementById("lsnReact") }));
-      t(nm + ": player उतरा ही नहीं, सूची माँगी ही नहीं" + (nm === "डिजिटल मित्र परिचय-पन्ना" ? "" : ", पुरानी 👍👎 पट्टी चलती"),
-        o.seen.vqrJs === 0 && o.seen.vqrCss === 0 && o.seen.json.length === 0 && !r.box && !r.mark && (nm === "डिजिटल मित्र परिचय-पन्ना" || r.react) && o.seen.errors.length === 0, JSON.stringify(r) + o.seen.errors.join());
+      t(nm + ": player उतरा ही नहीं, सूची माँगी ही नहीं",
+        o.seen.vqrJs === 0 && o.seen.vqrCss === 0 && o.seen.json.length === 0 && !r.box && !r.mark && o.seen.errors.length === 0, JSON.stringify(r) + o.seen.errors.join());
       await o.ctx.close();
     }
 
@@ -1160,7 +1166,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=", SE024: "/assets/vqr/SE024/fwd-10-05.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग, v3.0 चालक */
+      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=", SE024: "/assets/vqr/SE024/fwd-10-05.json?d=", SE023: "/assets/vqr/SE023/msh-300.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग, v3.0 चालक */
       t(c.nm + " laptop: " + (vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
         (vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
@@ -1249,8 +1255,121 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       if ([].some.call(e.childNodes, n => n.nodeType === 3 && n.textContent.trim())) m = Math.min(m, parseFloat(getComputedStyle(e).fontSize)); }); return m; });
     t("चालक कोर्स-घर, फ़ोन: कमाई की सीढ़ी का हर अक्षर कम-से-कम 16px (पहले SVG में लगभग 7px)", fs16 >= 16 && fs16 < 99, fs16 + "px");
     await o.ctx.close();
+
+    /* ---- भाग-22 (v3.2, Founder 01-Dec: "क्रम में अगला कोर्स मशरूम ... : Yes"): मशरूम (SE023) डिजिटल मित्र जैसा ---- */
+    console.log("== भाग-22: मशरूम (SE023): player v1.8, ऊपर के 3; 3-बटन पंक्ति; फ़ोटो की जगह; कोर्स-घर ==");
+    const msDir = path.join(ROOT, "courses/hi/mushroom-cultivation-marketing");
+    const msAll = fs.readdirSync(msDir).filter(f => /^msh-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const msStub = msAll.filter(f => fs.readFileSync(path.join(msDir, f), "utf8").indexOf("redirect-पर्ची") >= 0);   /* पुराने पतों की पर्चियाँ (SEO-सफ़ाई) — पाठ नहीं */
+    const msPages = msAll.filter(f => msStub.indexOf(f) < 0);
+    const msIds = msPages.map(f => f.slice(0, 7));
+    const msMdDir = path.join(ROOT, "generator/data/msh_vqr_md");
+    const msMd = fs.existsSync(msMdDir) ? fs.readdirSync(msMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(msMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]) : [];
+    const msChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_msh_vqr_md.js"), "--check"], { encoding: "utf8" });
+    t("मशरूम: 627 पाठ-पन्ने, हर पते से बना पाठ-ID (msh-NNN) रोबोट के 627 पाठ-ID से मिलता है; खोज-फ़ाइलें बिलकुल वैसी जैसी बनीं",
+      msPages.length === 627 && new Set(msIds).size === 627 && msMd.length === 627 && msIds.every(x => msMd.indexOf(x) >= 0) && msChk.status === 0, msPages.length + "/" + msMd.length + " " + (msChk.stdout || "").trim());
+    const msH = msPages.map(f => fs.readFileSync(path.join(msDir, f), "utf8"));
+    t("मशरूम: हर पाठ में वीडियो-हिस्सा, course-lesson.js और msh-progress.js (छोटा टेस्ट वहीं से)",
+      msH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf('<script src="/assets/msh-progress.js" defer></script>') >= 0));
+    t("मशरूम: हर पाठ में 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), पुराना अलग डिब्बा कहीं नहीं, अभी का पाठ एक बार",
+      msH.every(h => /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\.\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        h.indexOf("इस खंड के सब पाठ") < 0 && h.indexOf('<p class="lsn-tools">') < 0 && (h.match(/class="lsn-jump"/g) || []).length === 1 && (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1));
+    const msTi = h => (h.match(/<h1>पाठ-\d+: ([^<]*)<\/h1>/) || [])[1] || "";
+    t("मशरूम: वीडियो-हिस्सा लंबी रेखा के बिना; \"दो जीवित रास्ते:\"; DMR सोलन की कड़ी; YouTube-खोज में \"मशरूम\" एक ही बार; पाठ-चित्र की पंक्ति = \"पाठ-चित्र (एक नज़र में): \" + पाठ का नाम (पाठों के अपने नाम की लंबी रेखा अलग खुला होल)",
+      msH.every(h => { const m = h.match(/<section class="lsn-sec lsn-video">[\s\S]*?<\/section>/), q = (h.match(/search_query=([^"]+)"/) || [])[1];
+        const dq = q ? decodeURIComponent(q) : ""; return !!m && m[0].indexOf("—") < 0 && m[0].indexOf("तब तक दो जीवित रास्ते:") >= 0 &&
+        m[0].indexOf('<a class="lsn-vidbtn lsn-vidgov" href="https://dmrsolan.res.in" target="_blank" rel="noopener">') >= 0 &&
+        (dq.match(/मशरूम/g) || []).length === 1 && h.indexOf("<figcaption>पाठ-चित्र (एक नज़र में): " + msTi(h) + "</figcaption>") >= 0 && !!msTi(h); }));
+    const msImg = fs.existsSync(path.join(msDir, "img")) ? fs.readdirSync(path.join(msDir, "img")).filter(f => /^msh-\d{3}\.webp$/.test(f)) : [];
+    t("मशरूम: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (अभी " + msImg.length + "); टूटी तस्वीर कहीं नहीं",
+      msPages.every((f, i) => { const want = msImg.indexOf(f.slice(0, 7) + ".webp") >= 0; return want === (msH[i].indexOf('<img class="lsn-photo" src="img/' + f.slice(0, 7) + '.webp"') >= 0) && (msH[i].match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0); }), msImg.length + "");
+    const msNav = h => { const n = (h.match(/<nav class="lsn-nav">([\s\S]*?)<\/nav>/) || [])[1] || "";
+      return { prev: (n.match(/<a class="lsn-navbtn" href="([^"]+)">/) || [])[1], next: (n.match(/<a class="lsn-navbtn lsn-next" href="([^"]+)"[^>]*>([^<]*)</) || []).slice(1) }; };
+    const msBad = msPages.filter((f, i) => { const v = msNav(msH[i]); return v.prev !== (msPages[i - 1] || "./") ||
+      (i < 626 ? v.next[0] !== msPages[i + 1] || v.next[1] !== "अगला पाठ →" : v.next[0] !== "./" || v.next[1] !== "🎉 कोर्स-सूची पर लौटें"); });
+    t("मशरूम: पिछला/अगला 1 से 627 क्रम से (पाठ-1 पर \"कोर्स-परिचय\", पाठ-627 पर \"🎉 कोर्स-सूची पर लौटें\")", msBad.length === 0, msBad.slice(0, 3).join(" "));
+    const msIdx = fs.readFileSync(path.join(msDir, "index.html"), "utf8");
+    const msCert = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "SE023"[^}]*?"cert_hi": "([^"]+)", "cert_en": "([^"]+)"/) || []).slice(1);
+    const msC = msIdx.slice(msIdx.indexOf("<!-- PAGE-CONTENT-START -->"), msIdx.indexOf("<!-- PAGE-CONTENT-END -->"));
+    const msV = msC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
+    const msDrops = (msIdx.match(/<details class="ci-drop" data-from="(\d+)" data-to="(\d+)">/g) || []).map(x => x.match(/\d+/g).join("-"));
+    t("मशरूम कोर्स-घर: h1 एक; प्रमाणपत्र-नमूना (नाम courses_data के SE023 cert_hi/cert_en से: " + msCert[0] + "), फ़ीस-सारणी; practical वाली पंक्ति नहीं; \"यह कोर्स क्यों\" की कड़ी; ₹100 परीक्षा और ₹125 प्रमाणपत्र",
+      msCert.length === 2 && msIdx.indexOf(msCert[0]) >= 0 && msIdx.indexOf(msCert[1].replace(/&/g, "&amp;")) >= 0 && (msIdx.match(/<h1[ >]/g) || []).length === 1 &&
+      msIdx.indexOf('id="msh-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(msIdx) && msIdx.indexOf("अभी तक प्रैक्टिकल") < 0 &&
+      msIdx.indexOf('<a class="lsn-toolbtn" href="kyon.html">💛 पहले यह पढ़ें: यह कोर्स क्यों</a>') >= 0 && /बैज न हो तो ₹100/.test(msIdx) && /<b>₹125<\/b>/.test(msIdx), msCert.join(" | "));
+    t("मशरूम कोर्स-घर: 12 खंड dropdown में, 627 पाठ-कड़ियाँ, गिनती तीर से बाहर; msh-progress.js; दिखने वाले पाठ में लंबी रेखा नहीं (पाठों के अपने नाम और site का नीचे वाला हिस्सा छोड़कर)",
+      msDrops.join() === "1-39,40-73,74-123,124-177,178-233,234-293,294-359,360-413,414-461,462-493,494-559,560-627" && (msIdx.match(/<a class="msh-lsn" data-num="\d+" href="msh-/g) || []).length === 627 &&
+      (msIdx.match(/<span class="ci-rng">पाठ \d+-\d+ <span class="ci-arrow">▼<\/span><\/span>/g) || []).length === 12 && msIdx.indexOf('<script src="/assets/msh-progress.js" defer></script>') >= 0 &&
+      msV.filter(x => x.indexOf("—") >= 0).length === 0, msV.filter(x => x.indexOf("—") >= 0).slice(0, 2).join(" | "));
+    heroCk("courses/hi/mushroom-cultivation-marketing", "msh-hero.webp", "मशरूम");
+    const vis = f => { let inC = false; return fs.readFileSync(path.join(ROOT, f), "utf8").split("\n").map(l => {   /* code के दिखने वाले हिस्से: टिप्पणियाँ हटाकर */
+      let m = l; if (inC) { if (m.indexOf("*/") < 0) return ""; m = m.slice(m.indexOf("*/") + 2); inC = false; }
+      m = m.replace(/\/\*[\s\S]*?\*\//g, ""); if (m.indexOf("/*") >= 0) { inC = true; m = m.slice(0, m.indexOf("/*")); }
+      return m.replace(/(^|[^:])\/\/.*$/, "$1"); }).join("\n"); };
+    t("मशरूम: छोटे टेस्ट (msh-progress.js v1.3) और course-lesson.js (पढ़ाई-घड़ी, पाठ-परीक्षा, राय, WhatsApp) के दिखने वाले वाक्यों में लंबी रेखा नहीं",
+      vis("assets/msh-progress.js").indexOf("—") < 0 && vis("assets/course-lesson.js").indexOf("—") < 0 && /msh-progress\.js v1\.3/.test(fs.readFileSync(path.join(ROOT, "assets/msh-progress.js"), "utf8")));
+    /* v3.2: "कमाई के सात रास्ते" (Founder का भेजा मशरूम-मूल्य-शृंखला सर्वे, 01-Dec रात) — data से, हर कड़ी सही खंड/पाठ पर */
+    const MSC = require(path.join(ROOT, "generator/data/mushroom_course_data.js")).MUSHROOM_COURSE;
+    const msFirst = no => { const p = MSC.parts.find(x => x.no === no); return p && msPages.find(f => +f.slice(4, 7) === p.from); };
+    const msRs = (msIdx.match(/<section class="lsn-sec" id="msh-raste">[\s\S]*?<\/section>/) || [""])[0];
+    const msRows = msRs.match(/<tr data-rasta="[^"]+">[\s\S]*?<\/tr>/g) || [];
+    const msRowOk = MSC.raste.every((x, i) => { const r = msRows[i] || "", hrefs = (r.match(/href="([^"]+)"/g) || []).map(h => h.slice(6, -1));
+      return r.indexOf('data-rasta="' + x.r + '"') >= 0 && hrefs.length === x.khand.length && hrefs.every((h, j) => h === msFirst(x.khand[j]) && fs.existsSync(path.join(msDir, h))); });
+    const msKis = (msRs.match(/<p id="msh-kisme">[\s\S]*?<\/p>/) || [""])[0];
+    const msKisOk = MSC.kisme.every(k => { const f = msPages.find(x => +x.slice(4, 7) === k.n), h = f ? msH[msPages.indexOf(f)] : "";
+      return !!f && msKis.indexOf('<a href="' + f + '"') >= 0 && msTi(h).indexOf(k.w) >= 0; });
+    t("मशरूम कोर्स-घर: \"कमाई के सात रास्ते\" — 7 पंक्तियाँ data के क्रम से, हर \"पढ़ो\" कड़ी उसी खंड के पहले पाठ पर; पाठ-32 की कड़ी; दूसरी किस्मों की " + MSC.kisme.length + " कड़ियाँ सही पाठ पर (पाठ के शीर्षक में वही नाम); परिचय के बाद, प्रमाणपत्र से पहले; लंबी रेखा नहीं",
+      MSC.raste.length === 7 && msRows.length === 7 && msRowOk && msKisOk && msRs.indexOf('<a href="' + msPages[31] + '"') >= 0 &&
+      msIdx.indexOf("यह कोर्स किसके लिए है") < msIdx.indexOf('id="msh-raste"') && msIdx.indexOf('id="msh-raste"') < msIdx.indexOf("📜 प्रमाणपत्र का नमूना") && msRs.replace(/<[^>]+>/g, " ").indexOf("—") < 0,
+      msRows.length + " " + msRowOk + " " + msKisOk);
+    let msre = /^$NAHIN/;
+    try { msre = new RegExp((cl.match(/var msh=\/(\^\\\/courses\\\/hi\\\/mushroom-cultivation-marketing[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { msre = /^$NAHIN/; }
+    const mshit = allH.filter(u => msre.test(u));
+    const mshReal = mshit.filter(u => msStub.indexOf(u.split("/").pop()) < 0);
+    t("loader का मशरूम-नियम सिर्फ़ इन 627 पाठ-पतों पर (कोर्स-घर, यह-कोर्स-क्यों और उद्यम-पन्ने पर नहीं; पुराने पतों की " + msStub.length + " पर्चियाँ तुरंत नए पते पर भेजती हैं); दूसरे कोर्सों से कोई साझा नहीं",
+      mshReal.length === 627 && mshit.length === 627 + msStub.length && mshit.every(u => /^\/courses\/hi\/mushroom-cultivation-marketing\/msh-\d{3}-/.test(u)) && !allH.some(u => msre.test(u) && (dre.test(u) || ere.test(u) || lre.test(u) || pre.test(u) || twre.test(u) || wlre.test(u) || fwre.test(u))), mshReal.length + "+" + msStub.length);
+    t("loader और player का पता-नियम एक (मशरूम; ऊपर के 3; पाठ-ID = msh-NNN)",
+      pl.indexOf("{ re: /^\\/courses\\/hi\\/mushroom-cultivation-marketing\\/msh-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"SE023\", show: 3,   /* v1.8 */\n      lesson: function (m) { return \"msh-\" + m[1]; } }") >= 0 &&
+      String(msre) === "/^\\/courses\\/hi\\/mushroom-cultivation-marketing\\/msh-\\d{3}-[a-z0-9-]+\\.html$/");
+    const MSL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "SE023" }, over || {}));
+    const MS_ORIG = (fs.readFileSync(path.join(ROOT, MS300), "utf8").match(/<section class="lsn-sec lsn-video">\s*<h2>[^<]*<\/h2>\s*<p>([^<]*)<\/p>/) || [])[1];
+    o = await open(browser, base, MS300, { json: null }); await settle(o.page, 900); s = await state(o.page); let mq = await dcState(o.page);
+    t("मशरूम, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा; छोटा टेस्ट (5 प्रश्न) वीडियो-हिस्से के बाद",
+      s.ran && !s.box && s.cards.length === 0 && s.intro === MS_ORIG && !!MS_ORIG && s.search && mq.quiz && mq.nq === 5 && mq.vidFirst && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120) + JSON.stringify(mq) + o.seen.errors.join());
+    t("मशरूम: सूची का पता /assets/vqr/SE023/msh-300.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/SE023\/msh-300\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, MS300, { json: MSL("msh-300", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 1100); s = await state(o.page); mq = await dcState(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("मशरूम, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही, गिनती " + Array.from({ length: want }, (_, i) => (i + 1) + "/" + want).join(" "),
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(","), s.cards.join() + " " + labs(s));
+      t("मशरूम, " + n + " वीडियो: पहले " + (want - 1) + " पाठ के बीच, आख़िरी वीडियो-हिस्से में; वीडियो-हिस्सा छोटे टेस्ट (5 प्रश्न) से पहले; 👍👎 पट्टी; कोई JS-त्रुटि नहीं",
+        sl.slice(0, -1).every(x => !x.inSec && x.inArt && x.mid && /lsn-sec/.test(x.prev) && /lsn-sec/.test(x.next)) && sl.length === want && sl[sl.length - 1].inSec && mq.quiz && mq.nq === 5 && mq.vidFirst && o.seen.errors.length === 0 && s.react,
+        JSON.stringify(mq) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["DCA (PJ016) की सूची", list("msh-300", FIVE, { course_id: "PJ016" })], ["वेल्डिंग (SE021) की सूची", list("msh-300", FIVE, { course_id: "SE021" })], ["दूसरे पाठ की सूची", MSL("msh-301", FIVE)], ["पुरानी सूची", MSL("msh-300", FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, MS300, { json: json }); await settle(o.page); s = await state(o.page);
+      t("मशरूम, " + name + ": पन्ना वैसा ही", s.ran && !s.box && s.cards.length === 0 && s.intro === MS_ORIG && s.search && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, MSH, { json: j => MSL(j, FIVE) }, PHONE); await settle(o.page, 1200); s = await state(o.page);
+    const msT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? { one: Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6 } : null; });
+    t("मशरूम पाठ-1, फ़ोन: 3 वीडियो, पाठ-सूची नहीं, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && !!msT3 && msT3.one && o.seen.errors.length === 0, s.cards.length + " " + JSON.stringify(msT3));
+    await o.page.click(".lsn-tools3 .lsn-jump summary"); await settle(o.page, 300);
+    const msj = await o.page.evaluate(() => { const l = document.querySelector(".lsn-tools3 .lsn-jumplist"), b = l && l.getBoundingClientRect(); return l ? { vis: b.width > 0 && b.height > 0, inside: b.left >= 0 && b.right <= innerWidth + 1, cur: (l.querySelector(".lsn-jumpcur") || {}).textContent, n: l.querySelectorAll("a").length } : null; });
+    t("मशरूम फ़ोन: \"सभी पाठ\" छूने पर सूची खुली, स्क्रीन के भीतर, अभी का पाठ रंग से, खंड-1 के बाक़ी 38 पाठ + पूरी सूची", !!msj && msj.vis && msj.inside && msj.cur === "पाठ-1 (यही)" && msj.n === 39, JSON.stringify(msj));
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "msh-path-fon.png"), fullPage: false });
+    await o.ctx.close();
+    o = await open(browser, base, "/courses/hi/mushroom-cultivation-marketing/", { json: null }, PHONE); await settle(o.page, 900);
+    const msHome = await o.page.evaluate(() => { const f = document.getElementById("msh-fees"), sv = [].slice.call(document.querySelectorAll("svg")).filter(x => /नमूना/.test(x.textContent))[0];
+      return { fees: !!f, sample: !!sv && sv.getBoundingClientRect().width > 250, scroll: document.documentElement.scrollWidth - innerWidth }; });
+    t("मशरूम कोर्स-घर, फ़ोन: फ़ीस चार्ट और प्रमाणपत्र-नमूना दिखे, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", msHome.fees && msHome.sample && msHome.scroll <= 0 && o.seen.errors.length === 0, JSON.stringify(msHome) + o.seen.errors.join());
+    if (SHOTS) { await o.page.screenshot({ path: path.join(SHOTS, "msh-ghar-fon.png"), fullPage: false }); }
+    await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.7 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.8 · course-toc v1.2 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();

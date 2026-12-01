@@ -1,0 +1,5649 @@
+{
+ "version": "msh-vqr-khoj v1.0 (01-Dec-2026)",
+ "note": "YouTube search words for the video robot (VQR), one row per lesson of SE023 (Mushroom Farming and Business, 627 lessons): n = lesson number, q = main search, s = 3 supporting phrases (English, Hindi, Hinglish). Without the robot's banned, caution or news words. Only for the office robot; no page is made from this file.",
+ "lessons": [
+  {
+   "n": 1,
+   "q": "mushroom kya hai fungus hindi",
+   "s": [
+    "what is a mushroom fungus explained",
+    "मशरूम पौधा नहीं कवक है",
+    "mushroom fungus hai ya paudha"
+   ]
+  },
+  {
+   "n": 2,
+   "q": "mushroom life cycle hindi",
+   "s": [
+    "mushroom life cycle spore to spore",
+    "मशरूम का जीवन चक्र",
+    "mushroom ka jeevan chakra"
+   ]
+  },
+  {
+   "n": 3,
+   "q": "mushroom spore mycelium kya hai hindi",
+   "s": [
+    "spores and mycelium explained",
+    "मशरूम बीजाणु और माइसीलियम",
+    "mycelium kya hota hai"
+   ]
+  },
+  {
+   "n": 4,
+   "q": "mushroom colonization mycelium growth hindi",
+   "s": [
+    "mycelium colonization stage explained",
+    "माइसीलियम का फैलना",
+    "bag me jaal kaise failta hai"
+   ]
+  },
+  {
+   "n": 5,
+   "q": "mushroom pinning primordia hindi",
+   "s": [
+    "how mushroom pins form",
+    "मशरूम की कली कैसे बनती है",
+    "mushroom pinning kaise hoti hai"
+   ]
+  },
+  {
+   "n": 6,
+   "q": "mushroom fruiting body hindi",
+   "s": [
+    "mushroom fruiting body explained",
+    "मशरूम का फल शरीर",
+    "mushroom ka khane wala hissa"
+   ]
+  },
+  {
+   "n": 7,
+   "q": "mushroom life cycle farming decisions hindi",
+   "s": [
+    "why mushroom life cycle matters for growers",
+    "जीवन चक्र से खेती के फ़ैसले",
+    "mushroom chakra samajh kar kheti"
+   ]
+  },
+  {
+   "n": 8,
+   "q": "world mushroom production hindi",
+   "s": [
+    "global mushroom production statistics",
+    "दुनिया में मशरूम उत्पादन",
+    "mushroom production duniya me kitna"
+   ]
+  },
+  {
+   "n": 9,
+   "q": "button oyster shiitake market hindi",
+   "s": [
+    "global mushroom market button oyster shiitake",
+    "बटन ऑयस्टर शिटाके का बाज़ार",
+    "mushroom market kaun sa bikta hai"
+   ]
+  },
+  {
+   "n": 10,
+   "q": "fresh dry mushroom powder market hindi",
+   "s": [
+    "fresh vs dried mushroom market",
+    "ताज़ा सूखा और पाउडर मशरूम बाज़ार",
+    "sukha mushroom aur powder market"
+   ]
+  },
+  {
+   "n": 11,
+   "q": "mushroom shelf life problem hindi",
+   "s": [
+    "why mushrooms spoil fast",
+    "मशरूम जल्दी ख़राब क्यों होता है",
+    "mushroom kitne din chalta hai"
+   ]
+  },
+  {
+   "n": 12,
+   "q": "mushroom mandi rate list hindi",
+   "s": [
+    "how to check local mushroom prices",
+    "मशरूम का बाज़ार भाव",
+    "mushroom ka rate kaise pata kare"
+   ]
+  },
+  {
+   "n": 13,
+   "q": "button mushroom kyon chune hindi",
+   "s": [
+    "which mushroom to grow first",
+    "कौन सा मशरूम उगाएँ",
+    "button mushroom hi kyon"
+   ]
+  },
+  {
+   "n": 14,
+   "q": "mushroom market survey hindi",
+   "s": [
+    "local market survey for mushroom farming",
+    "मेरे इलाक़े में कौन सा मशरूम बिकता है",
+    "mushroom kahan bikega"
+   ]
+  },
+  {
+   "n": 15,
+   "q": "button mushroom temperature season hindi",
+   "s": [
+    "button mushroom climate requirement",
+    "बटन मशरूम के लिए ठंडा मौसम",
+    "button mushroom kis mausam me"
+   ]
+  },
+  {
+   "n": 16,
+   "q": "mushroom compost kahan se milega hindi",
+   "s": [
+    "raw material for button mushroom compost",
+    "मशरूम कम्पोस्ट का कच्चा माल",
+    "compost kahan milega mushroom"
+   ]
+  },
+  {
+   "n": 17,
+   "q": "mushroom spawn kahan se kharide hindi",
+   "s": [
+    "where to buy mushroom spawn",
+    "मशरूम बीज कहाँ से ख़रीदें",
+    "mushroom beej kahan milta hai"
+   ]
+  },
+  {
+   "n": 18,
+   "q": "mushroom farming kam jagah kam paisa hindi",
+   "s": [
+    "mushroom farming small space budget",
+    "कम जगह और कम पैसे में मशरूम",
+    "mushroom kheti kitne paise me"
+   ]
+  },
+  {
+   "n": 19,
+   "q": "mushroom farming planning hindi",
+   "s": [
+    "mushroom farm planning with weather data",
+    "मशरूम खेती की तैयारी",
+    "mushroom shuru karne se pehle"
+   ]
+  },
+  {
+   "n": 20,
+   "q": "mushroom customer first selling hindi",
+   "s": [
+    "find buyers before growing mushrooms",
+    "पहले ग्राहक फिर फ़सल",
+    "mushroom pehle grahak dhundo"
+   ]
+  },
+  {
+   "n": 21,
+   "q": "mushroom buyers types hindi",
+   "s": [
+    "types of mushroom buyers",
+    "मशरूम के ग्राहक कौन",
+    "mushroom kaun kharidta hai"
+   ]
+  },
+  {
+   "n": 22,
+   "q": "mushroom price demand payment hindi",
+   "s": [
+    "mushroom pricing for different buyers",
+    "मशरूम का दाम और भुगतान",
+    "mushroom ka sahi daam"
+   ]
+  },
+  {
+   "n": 23,
+   "q": "mushroom home customers hindi",
+   "s": [
+    "selling mushrooms to households",
+    "घर के ग्राहक को मशरूम बेचना",
+    "ghar ghar mushroom bechna"
+   ]
+  },
+  {
+   "n": 24,
+   "q": "mushroom sabzi dukan selling hindi",
+   "s": [
+    "how to sell mushrooms to vegetable shops",
+    "सब्ज़ी दुकान पर मशरूम बेचना",
+    "dukan wale se mushroom ki baat"
+   ]
+  },
+  {
+   "n": 25,
+   "q": "mushroom hotel dhaba supply hindi",
+   "s": [
+    "supplying mushrooms to hotels and restaurants",
+    "होटल ढाबे को मशरूम सप्लाई",
+    "hotel me mushroom kaise beche"
+   ]
+  },
+  {
+   "n": 26,
+   "q": "mushroom daily demand estimate hindi",
+   "s": [
+    "estimating mushroom demand",
+    "मशरूम की रोज़ की माँग",
+    "roz kitna mushroom bikega"
+   ]
+  },
+  {
+   "n": 27,
+   "q": "mushroom price mandi app hindi",
+   "s": [
+    "checking mushroom market price online",
+    "मंडी और ऐप से मशरूम का दाम",
+    "mushroom ka bhav kaise dekhe"
+   ]
+  },
+  {
+   "n": 28,
+   "q": "mushroom customer list hindi",
+   "s": [
+    "building a customer list for mushroom business",
+    "दस ग्राहकों की सूची",
+    "mushroom grahak list banao"
+   ]
+  },
+  {
+   "n": 29,
+   "q": "mushroom first order customer hindi",
+   "s": [
+    "first sales message to customers",
+    "पहला ग्राहक पहला वादा",
+    "pehla order kaise le"
+   ]
+  },
+  {
+   "n": 30,
+   "q": "mushroom demand survey shop hindi",
+   "s": [
+    "shop survey for mushroom demand",
+    "दुकानों से मशरूम माँग की जाँच",
+    "dukan se mushroom demand poocho"
+   ]
+  },
+  {
+   "n": 31,
+   "q": "mushroom farming course kiske liye hindi",
+   "s": [
+    "who should learn mushroom farming",
+    "मशरूम कोर्स किसके लिए",
+    "mushroom kheti kaun kar sakta hai"
+   ]
+  },
+  {
+   "n": 32,
+   "q": "mushroom business paths hindi",
+   "s": [
+    "ways to earn in mushroom business",
+    "मशरूम धंधे के रास्ते",
+    "mushroom se kamai ke tarike"
+   ]
+  },
+  {
+   "n": 33,
+   "q": "mushroom farming learning roadmap hindi",
+   "s": [
+    "mushroom farming step by step roadmap",
+    "मशरूम सीखने का नक़्शा",
+    "mushroom kheti kahan se shuru"
+   ]
+  },
+  {
+   "n": 34,
+   "q": "mushroom farm worker to owner hindi",
+   "s": [
+    "career ladder in mushroom farming",
+    "प्रशिक्षु से मालिक तक",
+    "mushroom farm malik kaise bane"
+   ]
+  },
+  {
+   "n": 35,
+   "q": "mushroom farm scale examples hindi",
+   "s": [
+    "small to large mushroom farm examples",
+    "मशरूम फ़ार्म के पैमाने",
+    "chhota aur bada mushroom farm"
+   ]
+  },
+  {
+   "n": 36,
+   "q": "mushroom farming lesson plan hindi",
+   "s": [
+    "how to study mushroom farming lessons",
+    "मशरूम पाठ कैसे पढ़ें",
+    "mushroom ki padhai kaise kare"
+   ]
+  },
+  {
+   "n": 37,
+   "q": "mushroom farming safety levels hindi",
+   "s": [
+    "mushroom farm safety basics",
+    "मशरूम खेती में सुरक्षा",
+    "mushroom farm me safety"
+   ]
+  },
+  {
+   "n": 38,
+   "q": "mushroom farming record keeping proof hindi",
+   "s": [
+    "records and proof for mushroom growers",
+    "मशरूम खेती का रिकॉर्ड",
+    "mushroom record kaise rakhe"
+   ]
+  },
+  {
+   "n": 39,
+   "q": "mushroom farming 90 day plan hindi",
+   "s": [
+    "mushroom farm 90 day action plan",
+    "मशरूम खेती की 90 दिन की योजना",
+    "mushroom shuru karne ki yojana"
+   ]
+  },
+  {
+   "n": 40,
+   "q": "AI kya hai farmers hindi",
+   "s": [
+    "artificial intelligence for farmers explained",
+    "किसान के लिए AI",
+    "AI kya hota hai simple"
+   ]
+  },
+  {
+   "n": 41,
+   "q": "mobile par AI kaise chalaye hindi",
+   "s": [
+    "how to use free AI on mobile",
+    "मोबाइल पर AI खोलना",
+    "phone me AI kaise use kare"
+   ]
+  },
+  {
+   "n": 42,
+   "q": "AI voice photo question hindi",
+   "s": [
+    "ask AI with voice and photo",
+    "आवाज़ और फ़ोटो से AI से पूछना",
+    "AI se bol kar sawal"
+   ]
+  },
+  {
+   "n": 43,
+   "q": "AI in agriculture uses hindi",
+   "s": [
+    "how AI helps in farming",
+    "खेती में AI की मदद",
+    "kheti me AI kaise madad kare"
+   ]
+  },
+  {
+   "n": 44,
+   "q": "AI limits in farming hindi",
+   "s": [
+    "where AI does not help farmers",
+    "AI कहाँ काम नहीं आता",
+    "haath ka kaam haath se"
+   ]
+  },
+  {
+   "n": 45,
+   "q": "mushroom farming without technology hindi",
+   "s": [
+    "simple mushroom farming at home",
+    "बिना AI के मशरूम उगाना",
+    "bina machine mushroom kheti"
+   ]
+  },
+  {
+   "n": 46,
+   "q": "farm record before AI hindi",
+   "s": [
+    "keep farm records first",
+    "पहले अपना रिकॉर्ड",
+    "farm ka data kaise rakhe"
+   ]
+  },
+  {
+   "n": 47,
+   "q": "AI se mushroom jankari hindi",
+   "s": [
+    "using AI to learn mushroom species",
+    "AI से मशरूम की जानकारी",
+    "AI se mushroom ke bare me poocho"
+   ]
+  },
+  {
+   "n": 48,
+   "q": "AI prompt kaise likhe hindi",
+   "s": [
+    "how to write a good AI prompt",
+    "AI से अच्छा सवाल पूछना",
+    "AI ko sahi sawal"
+   ]
+  },
+  {
+   "n": 49,
+   "q": "AI prompt with location season hindi",
+   "s": [
+    "give context to AI questions",
+    "सवाल में जगह और मौसम",
+    "AI ko poori jankari do"
+   ]
+  },
+  {
+   "n": 50,
+   "q": "AI ko problem detail kaise bataye hindi",
+   "s": [
+    "describe your problem to AI clearly",
+    "AI को अपनी हालत बताना",
+    "AI ko pura byora do"
+   ]
+  },
+  {
+   "n": 51,
+   "q": "AI one question at a time hindi",
+   "s": [
+    "ask AI one problem at a time",
+    "एक बार में एक सवाल",
+    "AI se ek ek sawal"
+   ]
+  },
+  {
+   "n": 52,
+   "q": "AI follow up question hindi",
+   "s": [
+    "how to ask follow up questions to AI",
+    "AI से आगे का सवाल",
+    "AI se dobara kaise poochhe"
+   ]
+  },
+  {
+   "n": 53,
+   "q": "AI se table checklist banaye hindi",
+   "s": [
+    "make tables and checklists with AI",
+    "AI से तालिका बनवाना",
+    "AI se list banwao"
+   ]
+  },
+  {
+   "n": 54,
+   "q": "AI se hisab check kaise kare hindi",
+   "s": [
+    "use AI for calculations and verify",
+    "AI से हिसाब और जाँच",
+    "AI ka hisab khud jodo"
+   ]
+  },
+  {
+   "n": 55,
+   "q": "AI prompts for farmers hindi",
+   "s": [
+    "useful AI questions for farmers",
+    "उगाने वालों के लिए AI सवाल",
+    "kisan ke kaam ke AI sawal"
+   ]
+  },
+  {
+   "n": 56,
+   "q": "AI se kheti ki samasya hindi",
+   "s": [
+    "ask AI about a real farm problem",
+    "असली समस्या पर AI से सवाल",
+    "apni samasya AI se poochho"
+   ]
+  },
+  {
+   "n": 57,
+   "q": "AI advice final decision hindi",
+   "s": [
+    "AI is an advisor not a decision maker",
+    "AI सलाह देता है फ़ैसला आपका",
+    "AI ki salah aur apna faisla"
+   ]
+  },
+  {
+   "n": 58,
+   "q": "AI galat jawab kyon deta hai hindi",
+   "s": [
+    "why AI gives wrong answers confidently",
+    "AI ग़लत जवाब भी देता है",
+    "AI galti karta hai"
+   ]
+  },
+  {
+   "n": 59,
+   "q": "AI answer verify kaise kare hindi",
+   "s": [
+    "how to check AI answers",
+    "AI के जवाब की जाँच",
+    "AI jawab sahi hai ya nahi"
+   ]
+  },
+  {
+   "n": 60,
+   "q": "mushroom photo identification limits hindi",
+   "s": [
+    "photo based mushroom identification limits",
+    "फ़ोटो से मशरूम पहचान की सीमा",
+    "photo se pehchan pakki nahi"
+   ]
+  },
+  {
+   "n": 61,
+   "q": "wrong mushroom identification danger hindi",
+   "s": [
+    "mushroom misidentification risks",
+    "ग़लत पहचान का नुक़सान",
+    "galat pehchan se nuksan"
+   ]
+  },
+  {
+   "n": 62,
+   "q": "pesticide law check official source hindi",
+   "s": [
+    "verify chemical and legal advice",
+    "दवा और क़ानून की जाँच",
+    "dawai ki jankari kahan se check"
+   ]
+  },
+  {
+   "n": 63,
+   "q": "official source kaise check kare hindi",
+   "s": [
+    "how to verify information from official sources",
+    "आधिकारिक स्रोत से मिलान",
+    "sarkari website se jankari"
+   ]
+  },
+  {
+   "n": 64,
+   "q": "AI privacy safety bank password hindi",
+   "s": [
+    "never share personal data with AI",
+    "AI को निजी जानकारी न दें",
+    "AI ko password mat do"
+   ]
+  },
+  {
+   "n": 65,
+   "q": "AI image honesty selling hindi",
+   "s": [
+    "do not sell with fake AI pictures",
+    "AI की तस्वीर से धोखा नहीं",
+    "AI photo se mat becho"
+   ]
+  },
+  {
+   "n": 66,
+   "q": "AI wrong answer example hindi",
+   "s": [
+    "find and fix AI mistakes",
+    "AI का ग़लत जवाब खोजो",
+    "AI ki galti pakdo"
+   ]
+  },
+  {
+   "n": 67,
+   "q": "mushroom farm details record hindi",
+   "s": [
+    "farm profile for better AI answers",
+    "फ़ार्म का पूरा ब्योरा",
+    "farm ki jankari likh kar rakho"
+   ]
+  },
+  {
+   "n": 68,
+   "q": "AI context farm profile hindi",
+   "s": [
+    "give same farm details to AI every time",
+    "AI को हर बार वही ब्योरा",
+    "AI ko farm detail do"
+   ]
+  },
+  {
+   "n": 69,
+   "q": "AI daily register farming hindi",
+   "s": [
+    "daily AI log for farmers",
+    "रोज़ का AI रजिस्टर",
+    "roz ka register"
+   ]
+  },
+  {
+   "n": 70,
+   "q": "mushroom growth photo record hindi",
+   "s": [
+    "weekly photo record of mushroom crop",
+    "हर हफ़्ते की फ़ोटो",
+    "mushroom ki photo record"
+   ]
+  },
+  {
+   "n": 71,
+   "q": "AI weekly work plan farm hindi",
+   "s": [
+    "weekly task list with AI",
+    "AI से हफ़्ते की काम सूची",
+    "AI se kaam ki list"
+   ]
+  },
+  {
+   "n": 72,
+   "q": "AI se galti ki jad hindi",
+   "s": [
+    "find root cause of mistakes with AI",
+    "AI से ग़लती की जड़",
+    "galti ka karan khojo"
+   ]
+  },
+  {
+   "n": 73,
+   "q": "mushroom farm profile sheet hindi",
+   "s": [
+    "create a farm profile sheet",
+    "फ़ार्म ब्योरा पत्रक",
+    "farm ka patrak banao"
+   ]
+  },
+  {
+   "n": 74,
+   "q": "first mushroom crop learning hindi",
+   "s": [
+    "first mushroom grow for beginners",
+    "पहला मशरूम चक्र",
+    "pehli baar mushroom ugana"
+   ]
+  },
+  {
+   "n": 75,
+   "q": "button mushroom bag farming material list hindi",
+   "s": [
+    "material list for small mushroom trial",
+    "मशरूम के पाँच बैग का सामान",
+    "mushroom bag ke liye kya chahiye"
+   ]
+  },
+  {
+   "n": 76,
+   "q": "ready phase 3 compost kharide hindi",
+   "s": [
+    "buy ready spawn run compost",
+    "तैयार मशरूम कम्पोस्ट ख़रीदना",
+    "ready compost kahan se le"
+   ]
+  },
+  {
+   "n": 77,
+   "q": "good mushroom compost pehchan hindi",
+   "s": [
+    "how to check mushroom compost quality",
+    "अच्छा कम्पोस्ट कैसे पहचानें",
+    "compost achha hai ya nahi"
+   ]
+  },
+  {
+   "n": 78,
+   "q": "mushroom bag tray farming hindi",
+   "s": [
+    "bags vs trays for button mushroom",
+    "बैग या ट्रे में मशरूम",
+    "bag ya tray kya behtar"
+   ]
+  },
+  {
+   "n": 79,
+   "q": "button mushroom casing kaise kare hindi",
+   "s": [
+    "how to apply casing soil",
+    "केसिंग मिट्टी चढ़ाना",
+    "casing kaise lagaye"
+   ]
+  },
+  {
+   "n": 80,
+   "q": "mushroom room temperature humidity without AC hindi",
+   "s": [
+    "cool and humid mushroom room without machine",
+    "बिना मशीन ठंडक और नमी",
+    "mushroom room thanda kaise rakhe"
+   ]
+  },
+  {
+   "n": 81,
+   "q": "mushroom daily care hindi",
+   "s": [
+    "daily checks in mushroom growing",
+    "रोज़ की नज़र",
+    "mushroom ki roz dekhbhal"
+   ]
+  },
+  {
+   "n": 82,
+   "q": "button mushroom sowing time hindi",
+   "s": [
+    "best season to start button mushroom",
+    "मशरूम लगाने का सही समय",
+    "mushroom kab lagaye"
+   ]
+  },
+  {
+   "n": 83,
+   "q": "mushroom bag weighing record hindi",
+   "s": [
+    "record weight and photos of mushroom bags",
+    "बैग की तौल और फ़ोटो",
+    "bag ka wazan likho"
+   ]
+  },
+  {
+   "n": 84,
+   "q": "mushroom room requirements hindi",
+   "s": [
+    "what a mushroom growing room needs",
+    "मशरूम कमरे की ज़रूरतें",
+    "mushroom ka kamra kaisa ho"
+   ]
+  },
+  {
+   "n": 85,
+   "q": "mushroom farming at home room hindi",
+   "s": [
+    "choosing a room at home for mushrooms",
+    "घर में मशरूम की जगह",
+    "ghar me mushroom kahan ugaye"
+   ]
+  },
+  {
+   "n": 86,
+   "q": "mushroom room cleaning hindi",
+   "s": [
+    "cleaning the mushroom growing room",
+    "मशरूम कमरे की सफ़ाई",
+    "kamra saaf kaise kare"
+   ]
+  },
+  {
+   "n": 87,
+   "q": "mushroom room floor wall preparation hindi",
+   "s": [
+    "preparing floor walls and roof",
+    "फ़र्श दीवार छत की तैयारी",
+    "mushroom room taiyar karna"
+   ]
+  },
+  {
+   "n": 88,
+   "q": "mushroom bag hanging rack hindi",
+   "s": [
+    "racks and hanging system for mushroom bags",
+    "बैग टाँगने का ढाँचा",
+    "mushroom rack kaise banaye"
+   ]
+  },
+  {
+   "n": 89,
+   "q": "mushroom room thermometer hygrometer hindi",
+   "s": [
+    "measuring temperature and humidity",
+    "तापमान और नमी मापना",
+    "hygrometer kaise lagaye"
+   ]
+  },
+  {
+   "n": 90,
+   "q": "mushroom room ventilation hindi",
+   "s": [
+    "fresh air and ventilation for mushrooms",
+    "मशरूम कमरे में हवा",
+    "mushroom room me hawa"
+   ]
+  },
+  {
+   "n": 91,
+   "q": "mushroom farm pest control rat fly hindi",
+   "s": [
+    "keeping pests out of mushroom room",
+    "चूहा कीड़ा मक्खी रोकना",
+    "mushroom me makhi kaise roke"
+   ]
+  },
+  {
+   "n": 92,
+   "q": "mushroom room hygiene rules hindi",
+   "s": [
+    "entry rules for mushroom room",
+    "कमरे में घुसने का नियम",
+    "mushroom room me safai niyam"
+   ]
+  },
+  {
+   "n": 93,
+   "q": "mushroom room temperature register hindi",
+   "s": [
+    "seven day temperature humidity log",
+    "सात दिन का नाप रजिस्टर",
+    "tapman ka register"
+   ]
+  },
+  {
+   "n": 94,
+   "q": "mushroom spawn run first week hindi",
+   "s": [
+    "first week after spawning",
+    "पहला हफ़्ता सिर्फ़ देखो",
+    "pehle hafte kya kare"
+   ]
+  },
+  {
+   "n": 95,
+   "q": "mycelium spread signs hindi",
+   "s": [
+    "signs of mycelium growth",
+    "जाल फैलने का पहला निशान",
+    "safed jaal dikhna"
+   ]
+  },
+  {
+   "n": 96,
+   "q": "mushroom contamination colored spots hindi",
+   "s": [
+    "what to do with mould spots",
+    "रंग बिरंगे धब्बे",
+    "bag me hara dhabba"
+   ]
+  },
+  {
+   "n": 97,
+   "q": "mushroom bag bad smell hindi",
+   "s": [
+    "bad smell in mushroom bag",
+    "बैग से बदबू",
+    "bag se badbu aaye to"
+   ]
+  },
+  {
+   "n": 98,
+   "q": "after casing care button mushroom hindi",
+   "s": [
+    "care after casing layer",
+    "केसिंग के बाद की देखभाल",
+    "casing ke baad pani"
+   ]
+  },
+  {
+   "n": 99,
+   "q": "mushroom pinning air hindi",
+   "s": [
+    "fresh air to start pinning",
+    "हवा देकर कली निकालना",
+    "pin kaise nikle"
+   ]
+  },
+  {
+   "n": 100,
+   "q": "mushroom watering and air balance hindi",
+   "s": [
+    "water and air balance in mushroom room",
+    "पानी और हवा का संतुलन",
+    "mushroom me kitna pani"
+   ]
+  },
+  {
+   "n": 101,
+   "q": "mushroom daily register hindi",
+   "s": [
+    "daily record for mushroom growers",
+    "रोज़ का मशरूम रजिस्टर",
+    "roz ka register mushroom"
+   ]
+  },
+  {
+   "n": 102,
+   "q": "mushroom farming common mistakes hindi",
+   "s": [
+    "common beginner mistakes in mushroom farming",
+    "मशरूम खेती की आम ग़लतियाँ",
+    "mushroom me galti kyon hoti"
+   ]
+  },
+  {
+   "n": 103,
+   "q": "mushroom farm data pattern hindi",
+   "s": [
+    "reading patterns in farm records",
+    "रजिस्टर से पैटर्न पढ़ना",
+    "record se seekh"
+   ]
+  },
+  {
+   "n": 104,
+   "q": "mushroom problem expert advice hindi",
+   "s": [
+    "check AI advice with an expert grower",
+    "AI सलाह और उस्ताद की राय",
+    "ustad se salah"
+   ]
+  },
+  {
+   "n": 105,
+   "q": "mushroom harvesting time hindi",
+   "s": [
+    "when to harvest mushrooms",
+    "मशरूम तोड़ने का सही समय",
+    "mushroom kab tode"
+   ]
+  },
+  {
+   "n": 106,
+   "q": "mushroom harvesting method hindi",
+   "s": [
+    "how to pick mushrooms correctly",
+    "मशरूम तोड़ने का सही तरीक़ा",
+    "mushroom kaise tode"
+   ]
+  },
+  {
+   "n": 107,
+   "q": "mushroom harvest hygiene hindi",
+   "s": [
+    "hand and tool hygiene at harvest",
+    "तुड़ाई से पहले सफ़ाई",
+    "haath dho kar mushroom todo"
+   ]
+  },
+  {
+   "n": 108,
+   "q": "mushroom cooling after harvest hindi",
+   "s": [
+    "cooling mushrooms right after harvest",
+    "तोड़ते ही मशरूम ठंडा करना",
+    "mushroom thanda kaise rakhe"
+   ]
+  },
+  {
+   "n": 109,
+   "q": "mushroom grading weighing hindi",
+   "s": [
+    "sorting and weighing mushrooms",
+    "मशरूम की छँटाई और तौल",
+    "mushroom chhantai"
+   ]
+  },
+  {
+   "n": 110,
+   "q": "mushroom packing punnet hindi",
+   "s": [
+    "packing fresh mushrooms for sale",
+    "मशरूम का पहला पैकेट",
+    "mushroom packet kaise banaye"
+   ]
+  },
+  {
+   "n": 111,
+   "q": "mushroom delivery to customer hindi",
+   "s": [
+    "delivering fresh mushrooms",
+    "ग्राहक तक मशरूम पहुँचाना",
+    "mushroom delivery kaise kare"
+   ]
+  },
+  {
+   "n": 112,
+   "q": "small farmer bill receipt hindi",
+   "s": [
+    "payment and receipt for farm sales",
+    "पैसा लेना और रसीद देना",
+    "raseed kaise banaye"
+   ]
+  },
+  {
+   "n": 113,
+   "q": "mushroom second third flush hindi",
+   "s": [
+    "mushroom flushes explained",
+    "मशरूम की दूसरी तीसरी फ़सल",
+    "dusri flush kab aati"
+   ]
+  },
+  {
+   "n": 114,
+   "q": "mushroom first sale record hindi",
+   "s": [
+    "record your first mushroom sale",
+    "पहली बिक्री का सबूत",
+    "pehli bikri ki raseed"
+   ]
+  },
+  {
+   "n": 115,
+   "q": "mushroom farming cost calculation hindi",
+   "s": [
+    "total cost of mushroom growing",
+    "मशरूम का पूरा ख़र्च",
+    "mushroom kheti ka kharcha"
+   ]
+  },
+  {
+   "n": 116,
+   "q": "farmer labour cost calculation hindi",
+   "s": [
+    "include your own labour in costing",
+    "अपनी मेहनत की क़ीमत",
+    "apni mehnat ka daam"
+   ]
+  },
+  {
+   "n": 117,
+   "q": "mushroom yield per bag hindi",
+   "s": [
+    "mushroom yield per bag calculation",
+    "प्रति बैग कितना मशरूम",
+    "ek bag se kitna mushroom"
+   ]
+  },
+  {
+   "n": 118,
+   "q": "mushroom biological efficiency hindi",
+   "s": [
+    "biological efficiency formula mushroom",
+    "जैविक दक्षता का सूत्र",
+    "BE kaise nikale mushroom"
+   ]
+  },
+  {
+   "n": 119,
+   "q": "mushroom yield calculation example hindi",
+   "s": [
+    "calculate yield on your own bags",
+    "अपने बैग पर उपज का हिसाब",
+    "apne bag ka hisab"
+   ]
+  },
+  {
+   "n": 120,
+   "q": "mushroom contamination percentage hindi",
+   "s": [
+    "measuring contamination rate",
+    "संदूषण का प्रतिशत",
+    "kitne bag kharab hue"
+   ]
+  },
+  {
+   "n": 121,
+   "q": "mushroom farming failure reasons hindi",
+   "s": [
+    "what went wrong in first grow",
+    "क्या ग़लत हुआ",
+    "galti ki suchi banao"
+   ]
+  },
+  {
+   "n": 122,
+   "q": "mushroom farming improvement next cycle hindi",
+   "s": [
+    "improve your next mushroom cycle",
+    "अगली बार क्या बदलें",
+    "agli baar sudhar"
+   ]
+  },
+  {
+   "n": 123,
+   "q": "mushroom first cycle report hindi",
+   "s": [
+    "first crop report card",
+    "पहला चक्र कार्ड",
+    "pehla chakra report"
+   ]
+  },
+  {
+   "n": 124,
+   "q": "mushroom substrate kya hai hindi",
+   "s": [
+    "what is mushroom substrate",
+    "मशरूम का खाना यानी सब्सट्रेट",
+    "substrate kya hota hai"
+   ]
+  },
+  {
+   "n": 125,
+   "q": "mushroom substrate by species hindi",
+   "s": [
+    "different substrates for different mushrooms",
+    "हर मशरूम का अलग खाना",
+    "kaun mushroom kis par ugta"
+   ]
+  },
+  {
+   "n": 126,
+   "q": "mushroom substrate nutrition hindi",
+   "s": [
+    "nutrient value of substrate materials",
+    "कच्चे माल का पोषण",
+    "bhusa me kya poshan"
+   ]
+  },
+  {
+   "n": 127,
+   "q": "mushroom substrate structure hindi",
+   "s": [
+    "why substrate structure matters",
+    "सब्सट्रेट का ढाँचा",
+    "bhusa ka dhancha"
+   ]
+  },
+  {
+   "n": 128,
+   "q": "carbon nitrogen ratio mushroom hindi",
+   "s": [
+    "C N ratio in mushroom compost",
+    "कार्बन नाइट्रोजन अनुपात",
+    "CN ratio kya hai"
+   ]
+  },
+  {
+   "n": 129,
+   "q": "mushroom substrate moisture test hindi",
+   "s": [
+    "squeeze test for substrate moisture",
+    "सब्सट्रेट की नमी जाँच",
+    "bhusa me kitni nami"
+   ]
+  },
+  {
+   "n": 130,
+   "q": "pH kya hai mushroom substrate hindi",
+   "s": [
+    "substrate pH for mushrooms",
+    "खट्टा और क्षारी pH",
+    "pH ko simple samjho"
+   ]
+  },
+  {
+   "n": 131,
+   "q": "mushroom substrate contamination risk hindi",
+   "s": [
+    "which substrates contaminate easily",
+    "किस माल में संदूषण ज़्यादा",
+    "kharab hone wala bhusa"
+   ]
+  },
+  {
+   "n": 132,
+   "q": "mushroom substrate mix recipe logic hindi",
+   "s": [
+    "designing a substrate mix",
+    "सोचकर मिश्रण बनाना",
+    "mishran kaise banaye"
+   ]
+  },
+  {
+   "n": 133,
+   "q": "mushroom substrate cleaning methods hindi",
+   "s": [
+    "hot water steam and sterilization levels",
+    "सब्सट्रेट साफ़ करने की सीढ़ी",
+    "bhusa saaf karne ke tarike"
+   ]
+  },
+  {
+   "n": 134,
+   "q": "pasteurization vs sterilization mushroom hindi",
+   "s": [
+    "pasteurization and sterilization difference",
+    "पाश्चुरीकरण और बाँझ करना",
+    "pasteurize aur sterilize me farak"
+   ]
+  },
+  {
+   "n": 135,
+   "q": "mushroom substrate mix practical hindi",
+   "s": [
+    "make your own substrate mix",
+    "अपना मिश्रण बनाओ",
+    "apna substrate banao"
+   ]
+  },
+  {
+   "n": 136,
+   "q": "oyster mushroom paddy straw substrate hindi",
+   "s": [
+    "why straw works for oyster mushroom",
+    "ऑयस्टर के लिए पुआल",
+    "dhingri ke liye bhusa"
+   ]
+  },
+  {
+   "n": 137,
+   "q": "straw chopping machine safety hindi",
+   "s": [
+    "straw quality cutting and machine safety",
+    "पुआल कटाई और मशीन सुरक्षा",
+    "kutti machine safety"
+   ]
+  },
+  {
+   "n": 138,
+   "q": "oyster mushroom straw hot water treatment hindi",
+   "s": [
+    "soaking and hot water treatment of straw",
+    "पुआल भिगोना और गर्म पानी",
+    "bhusa garam pani me"
+   ]
+  },
+  {
+   "n": 139,
+   "q": "mushroom straw steam chemical treatment safety hindi",
+   "s": [
+    "steam and chemical treatment rules and safety",
+    "भाप और रसायन की सुरक्षा",
+    "chemical se bhusa saaf"
+   ]
+  },
+  {
+   "n": 140,
+   "q": "oyster mushroom spawn rate hindi",
+   "s": [
+    "draining straw and spawning rate",
+    "Spawn मिलाने का अनुपात",
+    "kitna beej milaye"
+   ]
+  },
+  {
+   "n": 141,
+   "q": "oyster mushroom batch cost hindi",
+   "s": [
+    "small batch cost card",
+    "छोटे बैच की लागत",
+    "oyster mushroom ka kharcha"
+   ]
+  },
+  {
+   "n": 142,
+   "q": "sawdust mushroom substrate hindi",
+   "s": [
+    "sawdust substrate for wood loving mushrooms",
+    "लकड़ी के चूरे का सब्सट्रेट",
+    "burada par mushroom"
+   ]
+  },
+  {
+   "n": 143,
+   "q": "mushroom bag sterilization why hindi",
+   "s": [
+    "why sterilize filled bags",
+    "बैग को बाँझ करना क्यों",
+    "bag sterilize kyon"
+   ]
+  },
+  {
+   "n": 144,
+   "q": "pressure cooker sterilization safety hindi",
+   "s": [
+    "pressure cooker and drum safety",
+    "प्रेशर कुकर की सुरक्षा",
+    "cooker se sterilize"
+   ]
+  },
+  {
+   "n": 145,
+   "q": "mushroom inoculation clean room hindi",
+   "s": [
+    "inoculation in a clean space",
+    "साफ़ जगह में टीका लगाना",
+    "beej lagane ka tarika"
+   ]
+  },
+  {
+   "n": 146,
+   "q": "mushroom process flow chart hindi",
+   "s": [
+    "mushroom production process map",
+    "विधि का नक़्शा",
+    "mushroom ki vidhi"
+   ]
+  },
+  {
+   "n": 147,
+   "q": "button mushroom compost hindi",
+   "s": [
+    "why button mushroom compost is difficult",
+    "बटन मशरूम का कम्पोस्ट",
+    "button mushroom compost kyon kathin"
+   ]
+  },
+  {
+   "n": 148,
+   "q": "button mushroom compost formula hindi",
+   "s": [
+    "compost ingredients and ratio",
+    "कम्पोस्ट का सामान और अनुपात",
+    "compost me kya kya"
+   ]
+  },
+  {
+   "n": 149,
+   "q": "mushroom compost pile making hindi",
+   "s": [
+    "building a compost pile",
+    "कम्पोस्ट का ढेर बनाना",
+    "compost ka dher"
+   ]
+  },
+  {
+   "n": 150,
+   "q": "mushroom compost temperature rise hindi",
+   "s": [
+    "what happens inside a compost pile",
+    "ढेर का तापमान",
+    "compost garam kyon hota"
+   ]
+  },
+  {
+   "n": 151,
+   "q": "mushroom compost turning hindi",
+   "s": [
+    "when and why to turn compost",
+    "ढेर पलटना",
+    "compost kab palte"
+   ]
+  },
+  {
+   "n": 152,
+   "q": "mushroom compost water air balance hindi",
+   "s": [
+    "moisture and air in compost",
+    "कम्पोस्ट में पानी और हवा",
+    "compost me pani kitna"
+   ]
+  },
+  {
+   "n": 153,
+   "q": "good mushroom compost smell colour hindi",
+   "s": [
+    "judge compost by smell colour touch",
+    "महक रंग छुअन से पहचान",
+    "compost taiyar hai ya nahi"
+   ]
+  },
+  {
+   "n": 154,
+   "q": "small compost vs compost unit hindi",
+   "s": [
+    "small pile versus big compost unit",
+    "छोटा ढेर या बड़ी यूनिट",
+    "compost unit kitni badi"
+   ]
+  },
+  {
+   "n": 155,
+   "q": "button mushroom compost calendar hindi",
+   "s": [
+    "winter calendar for compost making",
+    "सर्दी का कैलेंडर",
+    "compost kab shuru kare"
+   ]
+  },
+  {
+   "n": 156,
+   "q": "mushroom compost phase 1 mistakes hindi",
+   "s": [
+    "common compost mistakes",
+    "कम्पोस्ट की आम ग़लतियाँ",
+    "compost me galti"
+   ]
+  },
+  {
+   "n": 157,
+   "q": "mushroom compost temperature graph hindi",
+   "s": [
+    "temperature curve of compost pile",
+    "तापमान वक्र बनाना",
+    "compost ka tapman record"
+   ]
+  },
+  {
+   "n": 158,
+   "q": "mushroom compost phase 2 pasteurization hindi",
+   "s": [
+    "phase two compost pasteurization",
+    "चरण दो भाप से सफ़ाई",
+    "compost phase 2"
+   ]
+  },
+  {
+   "n": 159,
+   "q": "compost pasteurization temperature time hindi",
+   "s": [
+    "temperature and time table for compost",
+    "तापमान और समय की सारणी",
+    "kitne din kitna tapman"
+   ]
+  },
+  {
+   "n": 160,
+   "q": "mushroom compost ammonia smell hindi",
+   "s": [
+    "ammonia removal in compost",
+    "अमोनिया की गंध ख़त्म",
+    "compost me ammonia"
+   ]
+  },
+  {
+   "n": 161,
+   "q": "mushroom compost phase 3 spawn run hindi",
+   "s": [
+    "phase three spawn run compost",
+    "चरण तीन जाल फैलाना",
+    "compost phase 3"
+   ]
+  },
+  {
+   "n": 162,
+   "q": "buy phase 3 compost small farmer hindi",
+   "s": [
+    "ready compost for small growers",
+    "तैयार कम्पोस्ट ख़रीदना",
+    "phase 3 compost kharido"
+   ]
+  },
+  {
+   "n": 163,
+   "q": "mushroom casing material thickness hindi",
+   "s": [
+    "casing material and depth",
+    "केसिंग की सामग्री और मोटाई",
+    "casing kitni moti"
+   ]
+  },
+  {
+   "n": 164,
+   "q": "mushroom casing soil preparation hindi",
+   "s": [
+    "make and treat casing soil",
+    "केसिंग मिट्टी बनाना",
+    "casing mitti kaise banaye"
+   ]
+  },
+  {
+   "n": 165,
+   "q": "mushroom after casing care hindi",
+   "s": [
+    "care after casing",
+    "केसिंग के बाद की देखभाल",
+    "casing ke baad kya kare"
+   ]
+  },
+  {
+   "n": 166,
+   "q": "mushroom casing mistakes hindi",
+   "s": [
+    "too wet or too dry casing",
+    "केसिंग की ग़लतियाँ",
+    "casing gili ya sukhi"
+   ]
+  },
+  {
+   "n": 167,
+   "q": "button mushroom growing systems hindi",
+   "s": [
+    "shelf and bag systems compared",
+    "दुनिया की दो पद्धतियाँ",
+    "shelf ya bag system"
+   ]
+  },
+  {
+   "n": 168,
+   "q": "button mushroom yield per square metre hindi",
+   "s": [
+    "yield standard per square metre",
+    "प्रति वर्ग मीटर उपज",
+    "kitni upaj milti hai"
+   ]
+  },
+  {
+   "n": 169,
+   "q": "mushroom compost unit visit hindi",
+   "s": [
+    "visit a compost unit",
+    "कम्पोस्ट यूनिट देखना",
+    "compost plant dekho"
+   ]
+  },
+  {
+   "n": 170,
+   "q": "mushroom compost business hindi",
+   "s": [
+    "compost making as a business",
+    "कम्पोस्ट का धंधा",
+    "compost bech kar kamai"
+   ]
+  },
+  {
+   "n": 171,
+   "q": "compost unit capacity hindi",
+   "s": [
+    "daily capacity of compost unit",
+    "रोज़ कितने बैग",
+    "compost unit ki kshamta"
+   ]
+  },
+  {
+   "n": 172,
+   "q": "compost unit machine labour hindi",
+   "s": [
+    "space machines and labour for compost unit",
+    "जगह मशीन और मज़दूर",
+    "compost unit setup"
+   ]
+  },
+  {
+   "n": 173,
+   "q": "mushroom compost price quality hindi",
+   "s": [
+    "compost cost price and quality promise",
+    "कम्पोस्ट का दाम और गुणवत्ता",
+    "compost ka rate"
+   ]
+  },
+  {
+   "n": 174,
+   "q": "compost batch record sample hindi",
+   "s": [
+    "batch samples and records",
+    "हर बैच का नमूना",
+    "batch record rakhna"
+   ]
+  },
+  {
+   "n": 175,
+   "q": "compost customer complaint hindi",
+   "s": [
+    "handling complaints about bad bags",
+    "ख़राब बैग की शिकायत",
+    "shikayat ka nipatara"
+   ]
+  },
+  {
+   "n": 176,
+   "q": "compost customers mushroom cluster hindi",
+   "s": [
+    "compost buyers as future cluster members",
+    "कम्पोस्ट ग्राहक और हब",
+    "compost grahak hub"
+   ]
+  },
+  {
+   "n": 177,
+   "q": "compost rate list agreement hindi",
+   "s": [
+    "compost price list and terms",
+    "दाम पत्रक और शर्त पत्र",
+    "compost ka rate card"
+   ]
+  },
+  {
+   "n": 178,
+   "q": "mushroom spawn kya hai hindi",
+   "s": [
+    "what is mushroom spawn",
+    "मशरूम बीज क्या है",
+    "spawn kya hota hai"
+   ]
+  },
+  {
+   "n": 179,
+   "q": "mushroom spawn importance hindi",
+   "s": [
+    "role of spawn in commercial production",
+    "व्यावसायिक उत्पादन में बीज",
+    "spawn kyon zaruri"
+   ]
+  },
+  {
+   "n": 180,
+   "q": "mushroom spawn quantity per bag hindi",
+   "s": [
+    "how many bags from one kg spawn",
+    "एक किलो बीज से कितने बैग",
+    "kitna spawn chahiye"
+   ]
+  },
+  {
+   "n": 181,
+   "q": "bad mushroom spawn signs hindi",
+   "s": [
+    "how poor spawn ruins the crop",
+    "ख़राब बीज का नुक़सान",
+    "kharab spawn pehchano"
+   ]
+  },
+  {
+   "n": 182,
+   "q": "mushroom spawn options buy make lab hindi",
+   "s": [
+    "buy or make spawn options",
+    "बीज के चार रास्ते",
+    "spawn khud banaye ya kharide"
+   ]
+  },
+  {
+   "n": 183,
+   "q": "mushroom spawn business levels hindi",
+   "s": [
+    "how far to go in spawn making",
+    "कौन कहाँ रुके",
+    "spawn kaam kitna karna"
+   ]
+  },
+  {
+   "n": 184,
+   "q": "mushroom spawn terms hindi",
+   "s": [
+    "spawn and culture terms explained",
+    "बीज की शब्दावली",
+    "spawn culture shabd"
+   ]
+  },
+  {
+   "n": 185,
+   "q": "mushroom spawn source choice hindi",
+   "s": [
+    "choose your spawn path",
+    "अपना बीज रास्ता चुनो",
+    "spawn ka rasta"
+   ]
+  },
+  {
+   "n": 186,
+   "q": "mushroom spawn supplier how to choose hindi",
+   "s": [
+    "how to find a reliable spawn supplier",
+    "भरोसेमंद बीज विक्रेता",
+    "achha spawn wala"
+   ]
+  },
+  {
+   "n": 187,
+   "q": "mushroom spawn age date hindi",
+   "s": [
+    "check spawn age and date",
+    "बीज की उम्र और तारीख़",
+    "spawn kitna purana"
+   ]
+  },
+  {
+   "n": 188,
+   "q": "mushroom spawn quality check hindi",
+   "s": [
+    "colour smell and mycelium check of spawn",
+    "बीज की रंग महक जाँच",
+    "spawn achha hai ya nahi"
+   ]
+  },
+  {
+   "n": 189,
+   "q": "mushroom spawn storage transport hindi",
+   "s": [
+    "keep spawn cool during transport",
+    "बीज को गर्मी से बचाना",
+    "spawn kaise rakhe"
+   ]
+  },
+  {
+   "n": 190,
+   "q": "mushroom spawn checklist before use hindi",
+   "s": [
+    "checklist before spawning",
+    "उपयोग से पहले जाँच",
+    "spawn lagane se pehle"
+   ]
+  },
+  {
+   "n": 191,
+   "q": "mushroom spawning rate method hindi",
+   "s": [
+    "spawning rate and method",
+    "मिलाने का अनुपात और तरीक़ा",
+    "spawn kaise milaye"
+   ]
+  },
+  {
+   "n": 192,
+   "q": "leftover mushroom spawn hindi",
+   "s": [
+    "what to do with leftover spawn",
+    "बचे बीज का क्या करें",
+    "bacha spawn"
+   ]
+  },
+  {
+   "n": 193,
+   "q": "spawn complaint supplier proof hindi",
+   "s": [
+    "how to complain about bad spawn",
+    "शिकायत का सही तरीक़ा",
+    "spawn ki shikayat"
+   ]
+  },
+  {
+   "n": 194,
+   "q": "mushroom spawn inspection sheet hindi",
+   "s": [
+    "spawn inspection record with photos",
+    "बीज जाँच पत्रक",
+    "spawn check sheet"
+   ]
+  },
+  {
+   "n": 195,
+   "q": "grain spawn wheat jowar bajra hindi",
+   "s": [
+    "choosing grain for spawn",
+    "अनाज चुनना",
+    "spawn ke liye anaj"
+   ]
+  },
+  {
+   "n": 196,
+   "q": "grain spawn boiling hindi",
+   "s": [
+    "boiling grain for spawn",
+    "अनाज उबालना",
+    "gehun ubalna spawn"
+   ]
+  },
+  {
+   "n": 197,
+   "q": "grain spawn lime gypsum hindi",
+   "s": [
+    "adding lime and gypsum to grain",
+    "चूना और जिप्सम मिलाना",
+    "chuna gypsum spawn"
+   ]
+  },
+  {
+   "n": 198,
+   "q": "grain spawn bottle bag filling hindi",
+   "s": [
+    "filling grain into bottles or bags",
+    "शीशी या बैग में भरना",
+    "spawn bottle bharna"
+   ]
+  },
+  {
+   "n": 199,
+   "q": "grain spawn autoclave sterilization hindi",
+   "s": [
+    "sterilizing grain spawn under pressure",
+    "दबाव में बाँझ करना",
+    "autoclave kaise chalaye"
+   ]
+  },
+  {
+   "n": 200,
+   "q": "autoclave pressure cooker safety hindi",
+   "s": [
+    "pressure equipment safety rules",
+    "दबाव वाले यंत्र की सुरक्षा",
+    "pressure safety"
+   ]
+  },
+  {
+   "n": 201,
+   "q": "grain spawn cooling hindi",
+   "s": [
+    "cooling before inoculation",
+    "ठंडा करना",
+    "spawn thanda karna"
+   ]
+  },
+  {
+   "n": 202,
+   "q": "grain spawn inoculation hindi",
+   "s": [
+    "inoculating grain spawn in clean space",
+    "साफ़ जगह में टीका",
+    "spawn me culture dalna"
+   ]
+  },
+  {
+   "n": 203,
+   "q": "grain spawn incubation contamination hindi",
+   "s": [
+    "incubation shaking and contamination check",
+    "इनक्यूबेशन और जाँच",
+    "spawn incubation"
+   ]
+  },
+  {
+   "n": 204,
+   "q": "grain spawn success rate hindi",
+   "s": [
+    "measure spawn success rate",
+    "सफलता दर निकालना",
+    "kitni bottle sahi bani"
+   ]
+  },
+  {
+   "n": 205,
+   "q": "mushroom culture kya hai hindi",
+   "s": [
+    "what is mushroom culture",
+    "कल्चर क्या है",
+    "culture kyon chahiye"
+   ]
+  },
+  {
+   "n": 206,
+   "q": "mushroom lab clean room hindi",
+   "s": [
+    "what a clean room really means",
+    "साफ़ कमरे का मतलब",
+    "lab saaf kaise rakhe"
+   ]
+  },
+  {
+   "n": 207,
+   "q": "still air box banaye hindi",
+   "s": [
+    "make a still air box for mushroom culture",
+    "स्टिल एयर बॉक्स बनाना",
+    "still air box DIY"
+   ]
+  },
+  {
+   "n": 208,
+   "q": "laminar air flow mushroom lab hindi",
+   "s": [
+    "laminar flow hood use and limits",
+    "लेमिनार एयर फ़्लो",
+    "laminar flow kya hai"
+   ]
+  },
+  {
+   "n": 209,
+   "q": "UV lamp safety lab hindi",
+   "s": [
+    "UV lamp dangers and correct use",
+    "यूवी लैंप का ख़तरा",
+    "UV light se bachav"
+   ]
+  },
+  {
+   "n": 210,
+   "q": "UV light sterilization limits hindi",
+   "s": [
+    "UV is not sterilization",
+    "यूवी बाँझपन नहीं",
+    "UV ki seema"
+   ]
+  },
+  {
+   "n": 211,
+   "q": "spirit lamp safety lab hindi",
+   "s": [
+    "spirit lamp and fire safety",
+    "स्पिरिट लैंप की सावधानी",
+    "aag se bachav lab"
+   ]
+  },
+  {
+   "n": 212,
+   "q": "agar plate making mushroom hindi",
+   "s": [
+    "how to make agar plates",
+    "आगर प्लेट बनाना",
+    "agar plate kaise banaye"
+   ]
+  },
+  {
+   "n": 213,
+   "q": "mushroom tissue culture hindi",
+   "s": [
+    "taking tissue culture from a mushroom",
+    "मशरूम से ऊतक निकालना",
+    "tissue culture mushroom"
+   ]
+  },
+  {
+   "n": 214,
+   "q": "clean vs contaminated mycelium hindi",
+   "s": [
+    "identify clean and contaminated mycelium",
+    "साफ़ और गंदा जाल",
+    "jaal saaf ya ganda"
+   ]
+  },
+  {
+   "n": 215,
+   "q": "agar plate record hindi",
+   "s": [
+    "ten day plate record",
+    "दो प्लेट का रिकॉर्ड",
+    "plate ka record"
+   ]
+  },
+  {
+   "n": 216,
+   "q": "mushroom spawn lab design hindi",
+   "s": [
+    "three rooms of a spawn lab",
+    "लैब के तीन कमरे",
+    "spawn lab kaisi ho"
+   ]
+  },
+  {
+   "n": 217,
+   "q": "mushroom spawn lab equipment cost hindi",
+   "s": [
+    "spawn lab equipment list and cost",
+    "यंत्र सूची और ख़र्च",
+    "lab ka kharcha"
+   ]
+  },
+  {
+   "n": 218,
+   "q": "spawn lab electricity water backup hindi",
+   "s": [
+    "power water and backup for lab",
+    "बिजली पानी और बैकअप",
+    "lab me bijli backup"
+   ]
+  },
+  {
+   "n": 219,
+   "q": "spawn lab workflow hygiene hindi",
+   "s": [
+    "lab work order and hygiene rules",
+    "लैब का काम क्रम",
+    "lab ke niyam"
+   ]
+  },
+  {
+   "n": 220,
+   "q": "spawn lab capacity labour hindi",
+   "s": [
+    "daily lab capacity and staff",
+    "रोज़ की क्षमता",
+    "lab me kitna kaam"
+   ]
+  },
+  {
+   "n": 221,
+   "q": "spawn batch numbering record hindi",
+   "s": [
+    "batch number and records in spawn lab",
+    "हर बैच का नंबर",
+    "batch number kyon"
+   ]
+  },
+  {
+   "n": 222,
+   "q": "spawn quality testing hindi",
+   "s": [
+    "quality checks for spawn",
+    "गुणवत्ता जाँच",
+    "spawn quality test"
+   ]
+  },
+  {
+   "n": 223,
+   "q": "spawn packing label dispatch licence hindi",
+   "s": [
+    "packing labelling and dispatch of spawn",
+    "पैकिंग लेबल और भेजना",
+    "spawn bhejna"
+   ]
+  },
+  {
+   "n": 224,
+   "q": "spawn lab plan budget hindi",
+   "s": [
+    "plan and budget your spawn lab",
+    "लैब का नक़्शा और बजट",
+    "lab ka budget"
+   ]
+  },
+  {
+   "n": 225,
+   "q": "mother culture spawn terms hindi",
+   "s": [
+    "mother culture and generations explained",
+    "माँ कल्चर और पीढ़ी",
+    "mother culture kya hai"
+   ]
+  },
+  {
+   "n": 226,
+   "q": "mushroom strain kya hai hindi",
+   "s": [
+    "what is a mushroom strain",
+    "मशरूम की नस्ल",
+    "strain kyon zaruri"
+   ]
+  },
+  {
+   "n": 227,
+   "q": "best mushroom strain selection hindi",
+   "s": [
+    "how to choose a good strain",
+    "अच्छी नस्ल चुनना",
+    "achhi strain kaise chune"
+   ]
+  },
+  {
+   "n": 228,
+   "q": "mushroom culture degeneration hindi",
+   "s": [
+    "why repeated subculture weakens strains",
+    "कल्चर कमज़ोर क्यों",
+    "culture kharab kyon"
+   ]
+  },
+  {
+   "n": 229,
+   "q": "mushroom culture storage hindi",
+   "s": [
+    "age storage and contamination of cultures",
+    "कल्चर की उम्र और भंडारण",
+    "culture kaise rakhe"
+   ]
+  },
+  {
+   "n": 230,
+   "q": "mushroom strain preservation hindi",
+   "s": [
+    "keeping a strain alive for years",
+    "नस्ल को ज़िंदा रखना",
+    "strain bachana"
+   ]
+  },
+  {
+   "n": 231,
+   "q": "mushroom strain trial hindi",
+   "s": [
+    "small strain test",
+    "नस्ल की जाँच",
+    "strain test kaise kare"
+   ]
+  },
+  {
+   "n": 232,
+   "q": "mushroom strain source documents hindi",
+   "s": [
+    "getting strains from outside sources",
+    "बाहर से नस्ल लेना",
+    "strain kahan se le"
+   ]
+  },
+  {
+   "n": 233,
+   "q": "mushroom strain comparison hindi",
+   "s": [
+    "compare three strains",
+    "तीन नस्लों की तुलना",
+    "strain ki tulna"
+   ]
+  },
+  {
+   "n": 234,
+   "q": "mushroom growing conditions hindi",
+   "s": [
+    "temperature humidity fresh air light",
+    "तापमान नमी हवा रोशनी",
+    "mushroom ko kya chahiye"
+   ]
+  },
+  {
+   "n": 235,
+   "q": "mushroom growing card hindi",
+   "s": [
+    "growing parameter card for mushrooms",
+    "मशरूम का कार्ड",
+    "mushroom card ke khane"
+   ]
+  },
+  {
+   "n": 236,
+   "q": "button mushroom spawn run temperature hindi",
+   "s": [
+    "conditions during spawn run",
+    "जाल फैलने की माँग",
+    "spawn run me tapman"
+   ]
+  },
+  {
+   "n": 237,
+   "q": "button mushroom pinning conditions hindi",
+   "s": [
+    "conditions for pinning",
+    "कली निकलने की माँग",
+    "pinning ka tapman"
+   ]
+  },
+  {
+   "n": 238,
+   "q": "button mushroom cropping conditions hindi",
+   "s": [
+    "conditions during cropping",
+    "फ़सल के चरण की माँग",
+    "fasal ke samay tapman"
+   ]
+  },
+  {
+   "n": 239,
+   "q": "carbon dioxide mushroom room hindi",
+   "s": [
+    "CO2 effect on mushrooms",
+    "कार्बन डाइऑक्साइड का असर",
+    "CO2 se kya hota hai"
+   ]
+  },
+  {
+   "n": 240,
+   "q": "mushroom room air circulation duct hindi",
+   "s": [
+    "airflow ducts and sensors",
+    "हवा का बहाव और नली",
+    "hawa ka bahav"
+   ]
+  },
+  {
+   "n": 241,
+   "q": "button mushroom growing parameters hindi",
+   "s": [
+    "full button mushroom parameter card",
+    "बटन का पूरा कार्ड",
+    "button mushroom niyam"
+   ]
+  },
+  {
+   "n": 242,
+   "q": "button mushroom market world hindi",
+   "s": [
+    "global button mushroom market",
+    "बटन का वैश्विक बाज़ार",
+    "button mushroom ki maang"
+   ]
+  },
+  {
+   "n": 243,
+   "q": "button mushroom cooling season machine hindi",
+   "s": [
+    "season or cooling machine for button",
+    "बटन को ठंडक चाहिए",
+    "button ke liye AC"
+   ]
+  },
+  {
+   "n": 244,
+   "q": "button mushroom full process hindi",
+   "s": [
+    "button mushroom process from compost to harvest",
+    "पूरे चक्र का नक़्शा",
+    "button mushroom kaise ugaye"
+   ]
+  },
+  {
+   "n": 245,
+   "q": "button mushroom compost filling hindi",
+   "s": [
+    "filling compost depth and weight",
+    "कम्पोस्ट भरना",
+    "compost kitna bhare"
+   ]
+  },
+  {
+   "n": 246,
+   "q": "button mushroom spawning method hindi",
+   "s": [
+    "how to spawn button mushroom",
+    "बीज मिलाने का तरीक़ा",
+    "button me beej milana"
+   ]
+  },
+  {
+   "n": 247,
+   "q": "button mushroom spawn run period hindi",
+   "s": [
+    "spawn run duration and checks",
+    "जाल फैलने की अवधि",
+    "spawn run kitne din"
+   ]
+  },
+  {
+   "n": 248,
+   "q": "button mushroom casing care hindi",
+   "s": [
+    "delicate care after casing",
+    "केसिंग के बाद देखभाल",
+    "casing ke baad dhyan"
+   ]
+  },
+  {
+   "n": 249,
+   "q": "button mushroom pinning fresh air hindi",
+   "s": [
+    "induce pinning with fresh air",
+    "हवा देकर कली",
+    "button pinning"
+   ]
+  },
+  {
+   "n": 250,
+   "q": "button mushroom flushes hindi",
+   "s": [
+    "first second third flush",
+    "फ़सल की लहरें",
+    "button mushroom flush"
+   ]
+  },
+  {
+   "n": 251,
+   "q": "button mushroom watering between flushes hindi",
+   "s": [
+    "water and air between flushes",
+    "लहरों के बीच पानी",
+    "flush ke beech pani"
+   ]
+  },
+  {
+   "n": 252,
+   "q": "button mushroom problems causes hindi",
+   "s": [
+    "common button mushroom problems",
+    "बटन की गड़बड़ियाँ",
+    "button mushroom me problem"
+   ]
+  },
+  {
+   "n": 253,
+   "q": "button mushroom harvest size grade hindi",
+   "s": [
+    "harvest size and grade",
+    "तोड़ने का सही आकार",
+    "button kis size par tode"
+   ]
+  },
+  {
+   "n": 254,
+   "q": "brown button portobello mushroom hindi",
+   "s": [
+    "brown button and portobello market",
+    "भूरा बटन और पोर्टोबेलो",
+    "portobello kya hai"
+   ]
+  },
+  {
+   "n": 255,
+   "q": "button mushroom tray yield calculation hindi",
+   "s": [
+    "yield calculation for one tray",
+    "एक ट्रे का उपज हिसाब",
+    "tray ka hisab"
+   ]
+  },
+  {
+   "n": 256,
+   "q": "button mushroom bihar winter season hindi",
+   "s": [
+    "season math for button mushroom in north india",
+    "बिहार की सर्दी और बटन",
+    "bihar me button mushroom"
+   ]
+  },
+  {
+   "n": 257,
+   "q": "button mushroom winter calendar hindi",
+   "s": [
+    "plan backward from winter window",
+    "सर्दी की खिड़की",
+    "button mushroom calendar"
+   ]
+  },
+  {
+   "n": 258,
+   "q": "mushroom room cooling desi method hindi",
+   "s": [
+    "low cost cooling without machines",
+    "बिना मशीन ठंडा कमरा",
+    "desi tarike se thanda kamra"
+   ]
+  },
+  {
+   "n": 259,
+   "q": "low cost mushroom hut scheme hindi",
+   "s": [
+    "local material mushroom hut and schemes",
+    "स्थानीय सामग्री से ढाँचा",
+    "mushroom jhopdi"
+   ]
+  },
+  {
+   "n": 260,
+   "q": "button mushroom summer AC cost hindi",
+   "s": [
+    "real cost of cooling in summer",
+    "गर्मी में ठंडक का ख़र्च",
+    "garmi me button mushroom"
+   ]
+  },
+  {
+   "n": 261,
+   "q": "cooling machine electrical gas safety hindi",
+   "s": [
+    "cooling equipment electrical and gas safety",
+    "ठंडक यंत्र की सुरक्षा",
+    "AC ki safety"
+   ]
+  },
+  {
+   "n": 262,
+   "q": "year round mushroom production decision hindi",
+   "s": [
+    "when to grow all year",
+    "सालभर उत्पादन का फ़ैसला",
+    "saal bhar mushroom"
+   ]
+  },
+  {
+   "n": 263,
+   "q": "mushroom crop insurance weather risk hindi",
+   "s": [
+    "weather risk and insurance basics",
+    "मौसम जोखिम और बीमा",
+    "mushroom ka bima"
+   ]
+  },
+  {
+   "n": 264,
+   "q": "mushroom season calendar plan hindi",
+   "s": [
+    "make your season calendar",
+    "मौसम कैलेंडर बनाओ",
+    "mausam ki yojana"
+   ]
+  },
+  {
+   "n": 265,
+   "q": "vertical farming mushroom racks hindi",
+   "s": [
+    "vertical racks to use space",
+    "खड़ी खेती",
+    "vertical farming kya hai"
+   ]
+  },
+  {
+   "n": 266,
+   "q": "mushroom rack size spacing hindi",
+   "s": [
+    "rack size and spacing",
+    "रैक का नाप",
+    "rack kitni dur"
+   ]
+  },
+  {
+   "n": 267,
+   "q": "mushroom farm sensors hindi",
+   "s": [
+    "what farm sensors measure",
+    "सेंसर क्या नापते हैं",
+    "sensor kya karta"
+   ]
+  },
+  {
+   "n": 268,
+   "q": "low cost sensor vs automation hindi",
+   "s": [
+    "cheap sensors vs automation",
+    "सस्ता सेंसर या पूरा सिस्टम",
+    "automation kitna mahanga"
+   ]
+  },
+  {
+   "n": 269,
+   "q": "farm data on mobile app hindi",
+   "s": [
+    "view farm data on phone",
+    "मोबाइल पर आँकड़े",
+    "mobile par data"
+   ]
+  },
+  {
+   "n": 270,
+   "q": "automatic humidifier fan mushroom hindi",
+   "s": [
+    "automatic misting and fans",
+    "अपने आप पानी और पंखा",
+    "automatic fogger"
+   ]
+  },
+  {
+   "n": 271,
+   "q": "AI farm data analysis hindi",
+   "s": [
+    "AI to read sensor data",
+    "AI से आँकड़ों का विश्लेषण",
+    "AI se data samjho"
+   ]
+  },
+  {
+   "n": 272,
+   "q": "power cut backup plan farm hindi",
+   "s": [
+    "plan for power cuts",
+    "बिजली जाने पर बचाव",
+    "light jaye to kya kare"
+   ]
+  },
+  {
+   "n": 273,
+   "q": "mushroom farm data decision hindi",
+   "s": [
+    "decide from seven days of data",
+    "सात दिन का आँकड़ा",
+    "data se faisla"
+   ]
+  },
+  {
+   "n": 274,
+   "q": "mushroom production planning hindi",
+   "s": [
+    "why mushroom farms need planning",
+    "बिना योजना नुक़सान",
+    "yojana kyon zaruri"
+   ]
+  },
+  {
+   "n": 275,
+   "q": "sales record analysis farm hindi",
+   "s": [
+    "use past sales records",
+    "पिछली बिक्री का रिकॉर्ड",
+    "bikri ka record"
+   ]
+  },
+  {
+   "n": 276,
+   "q": "mushroom demand festival season hindi",
+   "s": [
+    "weekday season and festival demand",
+    "त्योहार का असर",
+    "tyohar me mushroom ki maang"
+   ]
+  },
+  {
+   "n": 277,
+   "q": "mushroom price fluctuation hindi",
+   "s": [
+    "mushroom price cycle",
+    "दाम का उतार चढ़ाव",
+    "mushroom ka rate kyon girta"
+   ]
+  },
+  {
+   "n": 278,
+   "q": "AI demand forecasting farmers hindi",
+   "s": [
+    "forecast demand with AI",
+    "AI से अनुमान",
+    "AI se maang ka andaza"
+   ]
+  },
+  {
+   "n": 279,
+   "q": "mushroom variety by month temperature hindi",
+   "s": [
+    "match month temperature and variety",
+    "महीना और किस्म का मेल",
+    "kis mahine kaun mushroom"
+   ]
+  },
+  {
+   "n": 280,
+   "q": "continuous mushroom production batches hindi",
+   "s": [
+    "staggered batches for steady supply",
+    "बैच दर बैच उत्पादन",
+    "lagatar mushroom"
+   ]
+  },
+  {
+   "n": 281,
+   "q": "mushroom 12 month plan hindi",
+   "s": [
+    "twelve month production plan",
+    "बारह महीने की योजना",
+    "saal bhar ki yojana"
+   ]
+  },
+  {
+   "n": 282,
+   "q": "mushroom varieties india hindi",
+   "s": [
+    "mushroom types beyond button",
+    "बटन के बाहर की दुनिया",
+    "mushroom ki kisme"
+   ]
+  },
+  {
+   "n": 283,
+   "q": "oyster mushroom dhingri farming hindi",
+   "s": [
+    "oyster mushroom growing guide",
+    "ढींगरी मशरूम की खेती",
+    "dhingri mushroom kaise ugaye"
+   ]
+  },
+  {
+   "n": 284,
+   "q": "oyster mushroom spore allergy safety hindi",
+   "s": [
+    "oyster spores and respiratory safety",
+    "ऑयस्टर बीजाणु और साँस",
+    "spore se allergy"
+   ]
+  },
+  {
+   "n": 285,
+   "q": "milky mushroom farming hindi",
+   "s": [
+    "milky mushroom for hot climate",
+    "मिल्की मशरूम की खेती",
+    "doodhiya mushroom"
+   ]
+  },
+  {
+   "n": 286,
+   "q": "paddy straw mushroom farming hindi",
+   "s": [
+    "paddy straw mushroom guide",
+    "पैडी स्ट्रॉ मशरूम",
+    "puaal mushroom"
+   ]
+  },
+  {
+   "n": 287,
+   "q": "shiitake mushroom farming hindi",
+   "s": [
+    "shiitake on logs and blocks",
+    "शिटाके मशरूम",
+    "shiitake kaise ugaye"
+   ]
+  },
+  {
+   "n": 288,
+   "q": "king oyster wood ear mushroom hindi",
+   "s": [
+    "king oyster and wood ear mushrooms",
+    "किंग ऑयस्टर और वुड ईयर",
+    "dusri mushroom kisme"
+   ]
+  },
+  {
+   "n": 289,
+   "q": "dried shiitake mushroom market hindi",
+   "s": [
+    "selling dried mushrooms",
+    "सुखाकर बेचना",
+    "sukha mushroom bechna"
+   ]
+  },
+  {
+   "n": 290,
+   "q": "reishi lions mane mushroom hindi",
+   "s": [
+    "specialty mushrooms reishi and lions mane",
+    "रीशी और लायंस मेन",
+    "reishi mushroom"
+   ]
+  },
+  {
+   "n": 291,
+   "q": "mushroom health claims law hindi",
+   "s": [
+    "legal care with health claims",
+    "स्वास्थ्य दावों पर सावधानी",
+    "dawa wala daava mat karo"
+   ]
+  },
+  {
+   "n": 292,
+   "q": "choose second mushroom variety hindi",
+   "s": [
+    "when to add a second species",
+    "दूसरी प्रजाति कब",
+    "dusra mushroom kab"
+   ]
+  },
+  {
+   "n": 293,
+   "q": "mushroom species comparison hindi",
+   "s": [
+    "compare three mushroom species",
+    "तीन प्रजातियों की तुलना",
+    "mushroom ki tulna"
+   ]
+  },
+  {
+   "n": 294,
+   "q": "mushroom farm biosecurity hindi",
+   "s": [
+    "biosecurity basics on mushroom farms",
+    "जैव सुरक्षा",
+    "biosecurity kya hai"
+   ]
+  },
+  {
+   "n": 295,
+   "q": "mushroom farm hygiene hindi",
+   "s": [
+    "dirt and carelessness as the biggest enemy",
+    "गंदगी सबसे बड़ा दुश्मन",
+    "safai kyon zaruri"
+   ]
+  },
+  {
+   "n": 296,
+   "q": "clean dirty zone mushroom farm hindi",
+   "s": [
+    "clean and dirty zones",
+    "साफ़ और गंदे इलाक़े",
+    "zone bantwara"
+   ]
+  },
+  {
+   "n": 297,
+   "q": "mushroom farm one way movement hindi",
+   "s": [
+    "one way entry and exit",
+    "आने जाने का एक रास्ता",
+    "ek hi rasta"
+   ]
+  },
+  {
+   "n": 298,
+   "q": "mushroom farm clothes shoes hand rule hindi",
+   "s": [
+    "clothes shoes and hand hygiene",
+    "कपड़े जूते हाथ का नियम",
+    "haath dhone ka niyam"
+   ]
+  },
+  {
+   "n": 299,
+   "q": "mushroom farm tool cleaning hindi",
+   "s": [
+    "cleaning tools and crates",
+    "औज़ार और डिब्बों की सफ़ाई",
+    "auzar saaf karna"
+   ]
+  },
+  {
+   "n": 300,
+   "q": "cleaning vs disinfection hindi",
+   "s": [
+    "difference between cleaning and disinfection",
+    "सफ़ाई और कीटाणुनाशन",
+    "disinfection kya hai"
+   ]
+  },
+  {
+   "n": 301,
+   "q": "farm visitor rules biosecurity hindi",
+   "s": [
+    "rules for visitors",
+    "बाहर से आने वालों का नियम",
+    "mehman ke niyam"
+   ]
+  },
+  {
+   "n": 302,
+   "q": "biosecurity checklist farm hindi",
+   "s": [
+    "biosecurity sheet for your farm",
+    "जैव सुरक्षा पत्रक",
+    "safety chart banao"
+   ]
+  },
+  {
+   "n": 303,
+   "q": "mushroom contamination vs disease hindi",
+   "s": [
+    "contamination and disease difference",
+    "संदूषण और रोग",
+    "rog ya sandushan"
+   ]
+  },
+  {
+   "n": 304,
+   "q": "green mould mushroom trichoderma hindi",
+   "s": [
+    "identifying green mould",
+    "हरी फफूँद की पहचान",
+    "hari fafund"
+   ]
+  },
+  {
+   "n": 305,
+   "q": "mushroom black yellow mould hindi",
+   "s": [
+    "other moulds in mushroom beds",
+    "काली पीली फफूँद",
+    "kali fafund"
+   ]
+  },
+  {
+   "n": 306,
+   "q": "wet bubble dry bubble mushroom disease hindi",
+   "s": [
+    "wet and dry bubble diseases",
+    "बुलबुला रोग",
+    "bubble rog"
+   ]
+  },
+  {
+   "n": 307,
+   "q": "bacterial blotch mushroom hindi",
+   "s": [
+    "bacterial blotch on mushrooms",
+    "जीवाणु वाला धब्बा",
+    "bacteria dhabba"
+   ]
+  },
+  {
+   "n": 308,
+   "q": "mushroom fly mite rat control hindi",
+   "s": [
+    "flies mites and rats",
+    "मक्खी घुन और चूहा",
+    "mushroom makhi"
+   ]
+  },
+  {
+   "n": 309,
+   "q": "mushroom disease management steps hindi",
+   "s": [
+    "six steps for disease outbreaks",
+    "छह क़दम",
+    "rog lage to kya kare"
+   ]
+  },
+  {
+   "n": 310,
+   "q": "mushroom disease control without chemical hindi",
+   "s": [
+    "non chemical control first",
+    "बिना रसायन उपाय",
+    "bina dawa upay"
+   ]
+  },
+  {
+   "n": 311,
+   "q": "mushroom pesticide rules residue safety hindi",
+   "s": [
+    "chemical use permission dose and residue",
+    "रसायन अनुमति और अवशेष",
+    "dawa ka sahi upyog"
+   ]
+  },
+  {
+   "n": 312,
+   "q": "mushroom disease identification AI expert hindi",
+   "s": [
+    "AI then eyes then expert",
+    "AI फिर आँख फिर उस्ताद",
+    "rog ki pehchan"
+   ]
+  },
+  {
+   "n": 313,
+   "q": "mushroom spot diagnosis practice hindi",
+   "s": [
+    "run three step check on a real spot",
+    "असली धब्बे पर तीन क़दम",
+    "dhabba dekh kar faisla"
+   ]
+  },
+  {
+   "n": 314,
+   "q": "mushroom problem symptoms cause hindi",
+   "s": [
+    "from symptom to root cause",
+    "लक्षण से जड़ तक",
+    "samasya ki jad"
+   ]
+  },
+  {
+   "n": 315,
+   "q": "mycelium not spreading reasons hindi",
+   "s": [
+    "why mycelium does not run",
+    "जाल नहीं फैला",
+    "jaal kyon nahi faila"
+   ]
+  },
+  {
+   "n": 316,
+   "q": "mushroom pinning not happening hindi",
+   "s": [
+    "why no pins form",
+    "कली नहीं निकली",
+    "pin kyon nahi aaye"
+   ]
+  },
+  {
+   "n": 317,
+   "q": "small mushroom size problem hindi",
+   "s": [
+    "why mushrooms stay small",
+    "मशरूम छोटा रह गया",
+    "mushroom chhota kyon"
+   ]
+  },
+  {
+   "n": 318,
+   "q": "long stem small cap mushroom CO2 hindi",
+   "s": [
+    "long stems from high CO2",
+    "लंबा डंठल छोटी टोपी",
+    "lamba dandi kyon"
+   ]
+  },
+  {
+   "n": 319,
+   "q": "yellow watery mushroom problem hindi",
+   "s": [
+    "yellow or watery mushrooms",
+    "पीला या पानीदार मशरूम",
+    "mushroom peela kyon"
+   ]
+  },
+  {
+   "n": 320,
+   "q": "mushroom yield drop reasons hindi",
+   "s": [
+    "sudden drop in yield",
+    "उपज अचानक गिरी",
+    "upaj kyon giri"
+   ]
+  },
+  {
+   "n": 321,
+   "q": "recurring mushroom problem room hindi",
+   "s": [
+    "same problem again and again",
+    "बार बार वही समस्या",
+    "baar baar kharabi"
+   ]
+  },
+  {
+   "n": 322,
+   "q": "mushroom troubleshooting table hindi",
+   "s": [
+    "symptom cause remedy table",
+    "निदान तालिका",
+    "samasya talika"
+   ]
+  },
+  {
+   "n": 323,
+   "q": "AI diagnosis limits farming hindi",
+   "s": [
+    "limits of AI diagnosis",
+    "AI निदान की सीमा",
+    "AI pakka nahi"
+   ]
+  },
+  {
+   "n": 324,
+   "q": "mushroom problem full diagnosis hindi",
+   "s": [
+    "complete diagnosis practice",
+    "पूरा निदान",
+    "samasya ka hal"
+   ]
+  },
+  {
+   "n": 325,
+   "q": "farming failure learning hindi",
+   "s": [
+    "failure is part of learning",
+    "असफलता सीखने का हिस्सा",
+    "haar se seekho"
+   ]
+  },
+  {
+   "n": 326,
+   "q": "one mushroom bag contaminated save others hindi",
+   "s": [
+    "save other bags when one fails",
+    "एक बैग ख़राब",
+    "ek bag kharab"
+   ]
+  },
+  {
+   "n": 327,
+   "q": "whole mushroom batch failed hindi",
+   "s": [
+    "what to do when a batch fails",
+    "पूरा बैच ख़राब",
+    "pura batch kharab"
+   ]
+  },
+  {
+   "n": 328,
+   "q": "mushroom waste safe disposal hindi",
+   "s": [
+    "safe disposal of spoiled material",
+    "ख़राब माल का निपटान",
+    "kharab maal kahan dale"
+   ]
+  },
+  {
+   "n": 329,
+   "q": "farm loss calculation hindi",
+   "s": [
+    "honest loss accounting",
+    "नुक़सान का हिसाब",
+    "nuksan kitna hua"
+   ]
+  },
+  {
+   "n": 330,
+   "q": "tell customer truth supply problem hindi",
+   "s": [
+    "keeping customer trust after a loss",
+    "ग्राहक को सच बताना",
+    "grahak ka bharosa"
+   ]
+  },
+  {
+   "n": 331,
+   "q": "restart mushroom farming plan hindi",
+   "s": [
+    "small plan to restart",
+    "दोबारा शुरू करने की योजना",
+    "phir se shuru"
+   ]
+  },
+  {
+   "n": 332,
+   "q": "failure analysis report hindi",
+   "s": [
+    "write a failure analysis",
+    "असफलता का विश्लेषण",
+    "galti ka vishleshan"
+   ]
+  },
+  {
+   "n": 333,
+   "q": "mushroom quality control hindi",
+   "s": [
+    "quality at every step",
+    "हर जगह गुणवत्ता",
+    "quality control kya hai"
+   ]
+  },
+  {
+   "n": 334,
+   "q": "mushroom raw material quality check hindi",
+   "s": [
+    "checking raw materials",
+    "कच्चे माल की जाँच",
+    "kachcha maal check"
+   ]
+  },
+  {
+   "n": 335,
+   "q": "mushroom spawn quality test hindi",
+   "s": [
+    "checking spawn quality",
+    "बीज की जाँच",
+    "beej check"
+   ]
+  },
+  {
+   "n": 336,
+   "q": "mushroom bed quality check hindi",
+   "s": [
+    "checking the growing bed",
+    "बेड की जाँच",
+    "bed check"
+   ]
+  },
+  {
+   "n": 337,
+   "q": "mushroom room condition check hindi",
+   "s": [
+    "room condition audit",
+    "कमरे की जाँच",
+    "kamre ki jaanch"
+   ]
+  },
+  {
+   "n": 338,
+   "q": "mushroom harvest quality check hindi",
+   "s": [
+    "checking harvested mushrooms",
+    "फ़सल की जाँच",
+    "fasal check"
+   ]
+  },
+  {
+   "n": 339,
+   "q": "mushroom packing quality check hindi",
+   "s": [
+    "checking packed mushrooms",
+    "पैकिंग की जाँच",
+    "packing check"
+   ]
+  },
+  {
+   "n": 340,
+   "q": "customer feedback quality hindi",
+   "s": [
+    "customer feedback as a quality check",
+    "ग्राहक की राय",
+    "grahak ki raay"
+   ]
+  },
+  {
+   "n": 341,
+   "q": "mushroom quality checklist batch hindi",
+   "s": [
+    "run all checklists on one batch",
+    "सातों जाँच पत्रक",
+    "quality sheet"
+   ]
+  },
+  {
+   "n": 342,
+   "q": "farm safety first hindi",
+   "s": [
+    "safety first on the farm",
+    "सुरक्षा पहले",
+    "pehle suraksha"
+   ]
+  },
+  {
+   "n": 343,
+   "q": "hot water steam pressure safety hindi",
+   "s": [
+    "hot water steam and pressure hazards",
+    "गर्म पानी भाप और दबाव",
+    "bhap se jalna"
+   ]
+  },
+  {
+   "n": 344,
+   "q": "electric safety wet floor hindi",
+   "s": [
+    "electrical safety on wet floors",
+    "बिजली और गीला फ़र्श",
+    "bijli ka current"
+   ]
+  },
+  {
+   "n": 345,
+   "q": "cutting machine safety hindi",
+   "s": [
+    "safe use of cutting machines and blades",
+    "काटने की मशीन की सुरक्षा",
+    "machine se chot"
+   ]
+  },
+  {
+   "n": 346,
+   "q": "chemical storage safety farm hindi",
+   "s": [
+    "storing and using chemicals safely",
+    "रसायन रखने का नियम",
+    "chemical kaise rakhe"
+   ]
+  },
+  {
+   "n": 347,
+   "q": "UV light eye safety hindi",
+   "s": [
+    "protecting eyes from UV and bright light",
+    "यूवी से बचाव",
+    "aankh ki suraksha"
+   ]
+  },
+  {
+   "n": 348,
+   "q": "mushroom spore breathing problem mask hindi",
+   "s": [
+    "spores and mould breathing risks",
+    "साँस की तकलीफ़",
+    "mask kyon pehne"
+   ]
+  },
+  {
+   "n": 349,
+   "q": "safe lifting technique hindi",
+   "s": [
+    "how to lift heavy loads safely",
+    "भारी बोझ उठाना",
+    "bhaari saman kaise uthaye"
+   ]
+  },
+  {
+   "n": 350,
+   "q": "fire first aid emergency farm hindi",
+   "s": [
+    "fire injury and emergency preparedness",
+    "आग और आपात तैयारी",
+    "aag lage to kya kare"
+   ]
+  },
+  {
+   "n": 351,
+   "q": "farm safety checklist hindi",
+   "s": [
+    "make a safety checklist",
+    "सुरक्षा सूची",
+    "safety list banao"
+   ]
+  },
+  {
+   "n": 352,
+   "q": "farm water source quality hindi",
+   "s": [
+    "water source and quality",
+    "पानी का स्रोत और गुणवत्ता",
+    "pani ki quality"
+   ]
+  },
+  {
+   "n": 353,
+   "q": "potable water food safety hindi",
+   "s": [
+    "why potable water matters",
+    "पीने योग्य पानी",
+    "saaf pani kyon"
+   ]
+  },
+  {
+   "n": 354,
+   "q": "water storage cleaning drainage farm hindi",
+   "s": [
+    "water storage cleaning and drainage",
+    "पानी का भंडारण और निकास",
+    "tanki saaf"
+   ]
+  },
+  {
+   "n": 355,
+   "q": "farm electricity bill saving hindi",
+   "s": [
+    "where electricity is spent on a farm",
+    "बिजली का ख़र्च",
+    "bijli bill kam"
+   ]
+  },
+  {
+   "n": 356,
+   "q": "mushroom room energy saving hindi",
+   "s": [
+    "saving energy in cooling and fans",
+    "ठंडक में बचत",
+    "bijli bachao"
+   ]
+  },
+  {
+   "n": 357,
+   "q": "solar for small farm hindi",
+   "s": [
+    "solar and low cost energy options",
+    "सोलर और सस्ते रास्ते",
+    "solar panel farm"
+   ]
+  },
+  {
+   "n": 358,
+   "q": "spent mushroom substrate use hindi",
+   "s": [
+    "spent substrate plastic and packing waste",
+    "बचा सब्सट्रेट और कचरा",
+    "purana bhusa kya kare"
+   ]
+  },
+  {
+   "n": 359,
+   "q": "farm water electricity waste register hindi",
+   "s": [
+    "monthly water power and waste account",
+    "पानी बिजली कचरा हिसाब",
+    "mahine ka hisab"
+   ]
+  },
+  {
+   "n": 360,
+   "q": "mushroom post harvest shelf life hindi",
+   "s": [
+    "mushrooms age right after harvest",
+    "तोड़ते ही बूढ़ा होना",
+    "mushroom jaldi kharab"
+   ]
+  },
+  {
+   "n": 361,
+   "q": "mushroom late cooling loss hindi",
+   "s": [
+    "loss from late cooling",
+    "देर से ठंडा करने का नुक़सान",
+    "der se thanda"
+   ]
+  },
+  {
+   "n": 362,
+   "q": "best time to harvest mushroom day hindi",
+   "s": [
+    "which time of day to harvest",
+    "तुड़ाई का पहर",
+    "subah ya shaam"
+   ]
+  },
+  {
+   "n": 363,
+   "q": "mushroom harvest clean hands crates hindi",
+   "s": [
+    "clean hands crates and area",
+    "साफ़ हाथ साफ़ डिब्बा",
+    "saaf crate"
+   ]
+  },
+  {
+   "n": 364,
+   "q": "mushroom cooling shade air low cost hindi",
+   "s": [
+    "cheapest cooling with shade and air",
+    "छाया और हवा से ठंडक",
+    "sasta thanda"
+   ]
+  },
+  {
+   "n": 365,
+   "q": "forced air cooling vegetables hindi",
+   "s": [
+    "fan forced air cooling",
+    "पंखे से ठंडक",
+    "pankhe se thanda"
+   ]
+  },
+  {
+   "n": 366,
+   "q": "ice cooling vegetables hindi",
+   "s": [
+    "cooling with ice",
+    "बर्फ़ की मदद",
+    "barf se thanda"
+   ]
+  },
+  {
+   "n": 367,
+   "q": "cold room for vegetables hindi",
+   "s": [
+    "cold room and bigger systems",
+    "ठंडा कमरा",
+    "cold room kaise"
+   ]
+  },
+  {
+   "n": 368,
+   "q": "cold chain vegetables hindi",
+   "s": [
+    "complete cold chain and temperature log",
+    "ठंडी कड़ी",
+    "cold chain kya hai"
+   ]
+  },
+  {
+   "n": 369,
+   "q": "harvest to cooling time hindi",
+   "s": [
+    "measure and reduce harvest to cooling time",
+    "तुड़ाई से ठंडक का समय",
+    "samay naap"
+   ]
+  },
+  {
+   "n": 370,
+   "q": "mushroom grading why hindi",
+   "s": [
+    "why grade mushrooms",
+    "छँटाई क्यों",
+    "grading kyon"
+   ]
+  },
+  {
+   "n": 371,
+   "q": "mushroom grade size colour hindi",
+   "s": [
+    "size colour and freshness grades",
+    "आकार रंग और ताज़गी",
+    "mushroom grade"
+   ]
+  },
+  {
+   "n": 372,
+   "q": "broken small mushroom market hindi",
+   "s": [
+    "market for broken and small mushrooms",
+    "टूटा और छोटा माल",
+    "tuta mushroom kahan bike"
+   ]
+  },
+  {
+   "n": 373,
+   "q": "weighing counting produce hindi",
+   "s": [
+    "correct weighing and counting",
+    "तौल और गिनती",
+    "sahi tol"
+   ]
+  },
+  {
+   "n": 374,
+   "q": "batch number farm produce hindi",
+   "s": [
+    "giving batch numbers",
+    "बैच नंबर देना",
+    "batch number"
+   ]
+  },
+  {
+   "n": 375,
+   "q": "traceability record farm hindi",
+   "s": [
+    "batch to customer record",
+    "बैच से ग्राहक तक",
+    "record trace"
+   ]
+  },
+  {
+   "n": 376,
+   "q": "food traceability why hindi",
+   "s": [
+    "why traceability helps with complaints",
+    "ट्रेसिंग क्यों",
+    "tracing kya hai"
+   ]
+  },
+  {
+   "n": 377,
+   "q": "product recall simple system hindi",
+   "s": [
+    "simple product recall",
+    "माल वापस मँगाना",
+    "maal wapas"
+   ]
+  },
+  {
+   "n": 378,
+   "q": "record keeping duration food business hindi",
+   "s": [
+    "how long to keep records",
+    "रिकॉर्ड कितने दिन",
+    "record kab tak rakhe"
+   ]
+  },
+  {
+   "n": 379,
+   "q": "traceability card batch hindi",
+   "s": [
+    "make a traceability card",
+    "ट्रेसिंग कार्ड",
+    "tracing card"
+   ]
+  },
+  {
+   "n": 380,
+   "q": "mushroom packaging shelf life hindi",
+   "s": [
+    "packing that extends shelf life",
+    "पैकिंग से उम्र बढ़ना",
+    "packing se zyada din"
+   ]
+  },
+  {
+   "n": 381,
+   "q": "mushroom browning reason hindi",
+   "s": [
+    "why mushrooms turn brown",
+    "मशरूम काला क्यों",
+    "mushroom kala kyon"
+   ]
+  },
+  {
+   "n": 382,
+   "q": "mushroom storage temperature humidity hindi",
+   "s": [
+    "temperature humidity and packing together",
+    "तापमान नमी और पैकिंग",
+    "mushroom kaise store kare"
+   ]
+  },
+  {
+   "n": 383,
+   "q": "perforated film mushroom packing hindi",
+   "s": [
+    "breathable film and holes",
+    "साँस लेने वाली फ़िल्म",
+    "chhed wali packing"
+   ]
+  },
+  {
+   "n": 384,
+   "q": "modified atmosphere packaging hindi",
+   "s": [
+    "what MAP packaging is",
+    "बदली हवा वाली पैकिंग",
+    "MAP packing"
+   ]
+  },
+  {
+   "n": 385,
+   "q": "absorbent pad food packaging hindi",
+   "s": [
+    "moisture absorbing pads",
+    "नमी सोखने वाला पैड",
+    "nami pad"
+   ]
+  },
+  {
+   "n": 386,
+   "q": "food grade packaging material hindi",
+   "s": [
+    "food contact safe materials",
+    "खाने योग्य पैकिंग सामग्री",
+    "food grade packing"
+   ]
+  },
+  {
+   "n": 387,
+   "q": "food label requirements india hindi",
+   "s": [
+    "pack size and label information",
+    "लेबल पर क्या लिखें",
+    "label me kya likhe"
+   ]
+  },
+  {
+   "n": 388,
+   "q": "shelf life test vegetables hindi",
+   "s": [
+    "running a fair shelf life test",
+    "उम्र परीक्षण",
+    "shelf life test"
+   ]
+  },
+  {
+   "n": 389,
+   "q": "mushroom shelf life daily check hindi",
+   "s": [
+    "daily checks weight colour smell",
+    "रोज़ की जाँच",
+    "roz check"
+   ]
+  },
+  {
+   "n": 390,
+   "q": "mushroom packing trial hindi",
+   "s": [
+    "seven day trial of three packs",
+    "तीन पैकिंग का परीक्षण",
+    "packing trial"
+   ]
+  },
+  {
+   "n": 391,
+   "q": "food safety basics farmers hindi",
+   "s": [
+    "growing food means food safety",
+    "आप खाना बना रहे हैं",
+    "food safety kya"
+   ]
+  },
+  {
+   "n": 392,
+   "q": "food handler hygiene health hindi",
+   "s": [
+    "worker hygiene and health",
+    "काम करने वालों की सफ़ाई",
+    "kaamgar ki safai"
+   ]
+  },
+  {
+   "n": 393,
+   "q": "hand washing steps hindi",
+   "s": [
+    "correct hand washing",
+    "हाथ धोने का तरीक़ा",
+    "haath kaise dhoye"
+   ]
+  },
+  {
+   "n": 394,
+   "q": "food contact surface cleaning hindi",
+   "s": [
+    "cleaning tools and surfaces",
+    "औज़ार और सतह की सफ़ाई",
+    "satah saaf"
+   ]
+  },
+  {
+   "n": 395,
+   "q": "cross contamination food hindi",
+   "s": [
+    "avoiding cross contamination",
+    "एक दूसरे से गंदगी",
+    "cross contamination kya"
+   ]
+  },
+  {
+   "n": 396,
+   "q": "food hazard list farm hindi",
+   "s": [
+    "listing hazards",
+    "ख़तरों की सूची",
+    "khatre kahan"
+   ]
+  },
+  {
+   "n": 397,
+   "q": "HACCP critical control point hindi",
+   "s": [
+    "critical control points explained",
+    "क़ाबू का बिंदु",
+    "HACCP kya hai"
+   ]
+  },
+  {
+   "n": 398,
+   "q": "HACCP critical limits hindi",
+   "s": [
+    "setting critical limits",
+    "सीमा तय करना",
+    "seema kaise tay"
+   ]
+  },
+  {
+   "n": 399,
+   "q": "HACCP monitoring hindi",
+   "s": [
+    "daily monitoring who when how",
+    "रोज़ की निगरानी",
+    "nigrani kaise"
+   ]
+  },
+  {
+   "n": 400,
+   "q": "HACCP corrective action hindi",
+   "s": [
+    "what to do when a limit is broken",
+    "सीमा टूटे तो",
+    "galti par sudhar"
+   ]
+  },
+  {
+   "n": 401,
+   "q": "HACCP verification records hindi",
+   "s": [
+    "verification and records",
+    "जाँच और रिकॉर्ड",
+    "saboot rakho"
+   ]
+  },
+  {
+   "n": 402,
+   "q": "HACCP plan small farm hindi",
+   "s": [
+    "hazard point sheet for your farm",
+    "ख़तरा बिंदु पत्रक",
+    "HACCP sheet"
+   ]
+  },
+  {
+   "n": 403,
+   "q": "mushroom processing value addition hindi",
+   "s": [
+    "processing reduces risk",
+    "प्रसंस्करण",
+    "mushroom processing"
+   ]
+  },
+  {
+   "n": 404,
+   "q": "sun drying mushroom hindi",
+   "s": [
+    "sun drying benefits and limits",
+    "धूप में सुखाना",
+    "mushroom dhoop me sukhana"
+   ]
+  },
+  {
+   "n": 405,
+   "q": "solar dryer mushroom hindi",
+   "s": [
+    "dryer and solar dryer for mushrooms",
+    "सोलर ड्रायर",
+    "mushroom dryer"
+   ]
+  },
+  {
+   "n": 406,
+   "q": "mushroom drying temperature time hindi",
+   "s": [
+    "drying temperature and time",
+    "सुखाने का तापमान",
+    "kitne degree par sukhaye"
+   ]
+  },
+  {
+   "n": 407,
+   "q": "dried mushroom moisture test hindi",
+   "s": [
+    "checking leftover moisture",
+    "सूखे माल की नमी",
+    "nami check"
+   ]
+  },
+  {
+   "n": 408,
+   "q": "dried mushroom storage hindi",
+   "s": [
+    "storing dried mushrooms",
+    "सूखे मशरूम का भंडारण",
+    "sukha mushroom kaise rakhe"
+   ]
+  },
+  {
+   "n": 409,
+   "q": "mushroom powder making hindi",
+   "s": [
+    "making and sieving mushroom powder",
+    "मशरूम पाउडर बनाना",
+    "mushroom powder kaise banaye"
+   ]
+  },
+  {
+   "n": 410,
+   "q": "mushroom pickle soup products hindi",
+   "s": [
+    "value added mushroom products",
+    "मशरूम अचार और सूप",
+    "mushroom ka achaar"
+   ]
+  },
+  {
+   "n": 411,
+   "q": "mushroom product cost price hindi",
+   "s": [
+    "cost and price of each product",
+    "उत्पाद की लागत और दाम",
+    "product ka daam"
+   ]
+  },
+  {
+   "n": 412,
+   "q": "food processing licence documents hindi",
+   "s": [
+    "paperwork for processed products",
+    "प्रसंस्कृत माल के काग़ज़",
+    "processing ke kagaz"
+   ]
+  },
+  {
+   "n": 413,
+   "q": "mushroom value added product cost hindi",
+   "s": [
+    "make one product and cost it",
+    "एक उत्पाद बनाकर लागत",
+    "product banao"
+   ]
+  },
+  {
+   "n": 414,
+   "q": "farm purchase skill hindi",
+   "s": [
+    "buying is a skill",
+    "ख़रीद एक हुनर",
+    "kharid kaise kare"
+   ]
+  },
+  {
+   "n": 415,
+   "q": "mushroom farm purchase list hindi",
+   "s": [
+    "full purchase list",
+    "ख़रीद की पूरी सूची",
+    "kya kharidna"
+   ]
+  },
+  {
+   "n": 416,
+   "q": "find suppliers agriculture hindi",
+   "s": [
+    "how to find suppliers",
+    "आपूर्तिकर्ता खोजना",
+    "supplier kaise dhunde"
+   ]
+  },
+  {
+   "n": 417,
+   "q": "supplier quotation comparison hindi",
+   "s": [
+    "compare three supplier quotes",
+    "तीन जगह से भाव",
+    "bhav ki tulna"
+   ]
+  },
+  {
+   "n": 418,
+   "q": "supplier selection quality credit hindi",
+   "s": [
+    "look beyond price: quality time credit",
+    "सिर्फ़ दाम नहीं",
+    "supplier chunna"
+   ]
+  },
+  {
+   "n": 419,
+   "q": "sample check before purchase hindi",
+   "s": [
+    "ask for and check samples",
+    "नमूना माँगना",
+    "sample kaise jaanche"
+   ]
+  },
+  {
+   "n": 420,
+   "q": "single supplier risk hindi",
+   "s": [
+    "risk of depending on one supplier",
+    "एक आपूर्तिकर्ता का ख़तरा",
+    "ek supplier par nirbhar"
+   ]
+  },
+  {
+   "n": 421,
+   "q": "backup supplier small business hindi",
+   "s": [
+    "keep a backup supplier",
+    "दूसरा आपूर्तिकर्ता",
+    "dusra supplier"
+   ]
+  },
+  {
+   "n": 422,
+   "q": "purchase register payment terms hindi",
+   "s": [
+    "purchase register and payment terms",
+    "ख़रीद रजिस्टर",
+    "kharid ka register"
+   ]
+  },
+  {
+   "n": 423,
+   "q": "supplier comparison table hindi",
+   "s": [
+    "make a supplier comparison table",
+    "तुलना तालिका",
+    "supplier table"
+   ]
+  },
+  {
+   "n": 424,
+   "q": "inventory management small business hindi",
+   "s": [
+    "stock ties up money",
+    "भंडार में पैसा फँसा",
+    "stock kya hai"
+   ]
+  },
+  {
+   "n": 425,
+   "q": "mushroom spawn stock age hindi",
+   "s": [
+    "spawn stock and its age",
+    "बीज का भंडार",
+    "spawn stock"
+   ]
+  },
+  {
+   "n": 426,
+   "q": "raw material inventory farm hindi",
+   "s": [
+    "raw material stock",
+    "कच्चे माल का भंडार",
+    "kachcha maal stock"
+   ]
+  },
+  {
+   "n": 427,
+   "q": "packing material inventory hindi",
+   "s": [
+    "packing material stock",
+    "पैकिंग सामग्री का भंडार",
+    "packing stock"
+   ]
+  },
+  {
+   "n": 428,
+   "q": "finished goods inventory perishable hindi",
+   "s": [
+    "stock of fresh finished goods",
+    "तैयार माल का भंडार",
+    "taiyar maal"
+   ]
+  },
+  {
+   "n": 429,
+   "q": "reorder point inventory hindi",
+   "s": [
+    "how to set the reorder point",
+    "दोबारा मँगाने का बिंदु",
+    "reorder point kya"
+   ]
+  },
+  {
+   "n": 430,
+   "q": "overstock understock loss hindi",
+   "s": [
+    "too much and too little stock",
+    "ज़्यादा और कम भंडार",
+    "stock ka nuksan"
+   ]
+  },
+  {
+   "n": 431,
+   "q": "wastage tracking business hindi",
+   "s": [
+    "tracking wastage",
+    "बर्बादी का हिसाब",
+    "barbadi ka hisab"
+   ]
+  },
+  {
+   "n": 432,
+   "q": "stock register hindi",
+   "s": [
+    "make and run a stock register",
+    "भंडार रजिस्टर",
+    "stock register banao"
+   ]
+  },
+  {
+   "n": 433,
+   "q": "SOP kya hai hindi",
+   "s": [
+    "what is a standard operating procedure",
+    "SOP क्या है",
+    "SOP matlab"
+   ]
+  },
+  {
+   "n": 434,
+   "q": "SOP benefits hindi",
+   "s": [
+    "why SOPs give the same result every time",
+    "SOP से क्या बदलता है",
+    "SOP ka fayda"
+   ]
+  },
+  {
+   "n": 435,
+   "q": "how to write SOP hindi",
+   "s": [
+    "writing a good SOP",
+    "अच्छा SOP लिखना",
+    "SOP kaise likhe"
+   ]
+  },
+  {
+   "n": 436,
+   "q": "cleaning SOP farm hindi",
+   "s": [
+    "cleaning SOP",
+    "सफ़ाई का SOP",
+    "safai SOP"
+   ]
+  },
+  {
+   "n": 437,
+   "q": "mushroom spawning SOP hindi",
+   "s": [
+    "spawning SOP",
+    "बीज मिलाने का SOP",
+    "spawning SOP"
+   ]
+  },
+  {
+   "n": 438,
+   "q": "mushroom harvest packing SOP hindi",
+   "s": [
+    "harvest and packing SOP",
+    "तुड़ाई और पैकिंग का SOP",
+    "packing SOP"
+   ]
+  },
+  {
+   "n": 439,
+   "q": "delivery complaint SOP hindi",
+   "s": [
+    "delivery and complaint SOP",
+    "डिलीवरी और शिकायत SOP",
+    "complaint SOP"
+   ]
+  },
+  {
+   "n": 440,
+   "q": "mushroom contamination SOP hindi",
+   "s": [
+    "SOP when contamination is found",
+    "संदूषण का SOP",
+    "contamination SOP"
+   ]
+  },
+  {
+   "n": 441,
+   "q": "business records list hindi",
+   "s": [
+    "which records who keeps and how long",
+    "रिकॉर्ड की सूची",
+    "record list"
+   ]
+  },
+  {
+   "n": 442,
+   "q": "write SOP practice hindi",
+   "s": [
+    "write your three key SOPs",
+    "तीन ज़रूरी SOP",
+    "SOP likho"
+   ]
+  },
+  {
+   "n": 443,
+   "q": "written agreement importance hindi",
+   "s": [
+    "why written agreements matter",
+    "लिखी बात",
+    "likhit samjhauta"
+   ]
+  },
+  {
+   "n": 444,
+   "q": "supply agreement farmer buyer hindi",
+   "s": [
+    "simple supply agreement contents",
+    "आपूर्ति समझौता",
+    "supply agreement"
+   ]
+  },
+  {
+   "n": 445,
+   "q": "quantity quality grade contract hindi",
+   "s": [
+    "quantity quality and grade terms",
+    "मात्रा गुणवत्ता दर्जा",
+    "shart me quality"
+   ]
+  },
+  {
+   "n": 446,
+   "q": "price change clause agreement hindi",
+   "s": [
+    "price and price change rules",
+    "दाम बदलने का नियम",
+    "daam badalne ki shart"
+   ]
+  },
+  {
+   "n": 447,
+   "q": "delivery time place agreement hindi",
+   "s": [
+    "delivery time and place",
+    "डिलीवरी का समय",
+    "delivery shart"
+   ]
+  },
+  {
+   "n": 448,
+   "q": "payment terms late payment hindi",
+   "s": [
+    "payment terms and delays",
+    "भुगतान की शर्त",
+    "payment der se"
+   ]
+  },
+  {
+   "n": 449,
+   "q": "goods rejection clause hindi",
+   "s": [
+    "rules for rejected goods",
+    "माल अस्वीकार",
+    "maal reject"
+   ]
+  },
+  {
+   "n": 450,
+   "q": "force majeure clause hindi",
+   "s": [
+    "flood power cut and lockdown clause",
+    "मजबूरी की हालत",
+    "majboori ki shart"
+   ]
+  },
+  {
+   "n": 451,
+   "q": "dispute resolution agreement termination hindi",
+   "s": [
+    "resolving disputes and ending agreements",
+    "झगड़ा सुलझाना",
+    "jhagda kaise suljhe"
+   ]
+  },
+  {
+   "n": 452,
+   "q": "agreement draft practice hindi",
+   "s": [
+    "draft an agreement for one buyer",
+    "समझौता मसौदा",
+    "agreement draft"
+   ]
+  },
+  {
+   "n": 453,
+   "q": "business risk list hindi",
+   "s": [
+    "make a risk list",
+    "जोखिम की सूची",
+    "risk list"
+   ]
+  },
+  {
+   "n": 454,
+   "q": "risk impact probability hindi",
+   "s": [
+    "impact and likelihood of risks",
+    "असर और संभावना",
+    "risk matrix"
+   ]
+  },
+  {
+   "n": 455,
+   "q": "risk management four ways hindi",
+   "s": [
+    "four ways to manage risk",
+    "जोखिम घटाने के रास्ते",
+    "risk kam kare"
+   ]
+  },
+  {
+   "n": 456,
+   "q": "fire lightning risk farm hindi",
+   "s": [
+    "fire and lightning risk",
+    "आग और बिजली गिरना",
+    "aag ka khatra"
+   ]
+  },
+  {
+   "n": 457,
+   "q": "equipment breakdown spoilage risk hindi",
+   "s": [
+    "machine breakdown and spoilage risk",
+    "यंत्र ख़राब होना",
+    "machine kharab"
+   ]
+  },
+  {
+   "n": 458,
+   "q": "transport damage risk hindi",
+   "s": [
+    "transport losses",
+    "ढुलाई में नुक़सान",
+    "raste me nuksan"
+   ]
+  },
+  {
+   "n": 459,
+   "q": "farm insurance kya hai hindi",
+   "s": [
+    "what insurance can cover",
+    "बीमा क्या है",
+    "bima kya hai"
+   ]
+  },
+  {
+   "n": 460,
+   "q": "insurance questions before buying hindi",
+   "s": [
+    "questions to ask before buying insurance",
+    "बीमा से पहले सवाल",
+    "bima lene se pehle"
+   ]
+  },
+  {
+   "n": 461,
+   "q": "risk register small business hindi",
+   "s": [
+    "make your risk table",
+    "जोखिम तालिका",
+    "risk table"
+   ]
+  },
+  {
+   "n": 462,
+   "q": "mushroom hub cluster model hindi",
+   "s": [
+    "what a mushroom hub is",
+    "हब क्या है",
+    "mushroom hub"
+   ]
+  },
+  {
+   "n": 463,
+   "q": "mushroom hub spawn bags production hindi",
+   "s": [
+    "spawn beds and production in one hand",
+    "तीन स्तंभ",
+    "hub ke stambh"
+   ]
+  },
+  {
+   "n": 464,
+   "q": "mushroom cluster farming 20 homes hindi",
+   "s": [
+    "what changes when 20 homes join",
+    "20 घर जुड़ना",
+    "cluster farming"
+   ]
+  },
+  {
+   "n": 465,
+   "q": "mushroom cluster benefits hindi",
+   "s": [
+    "who benefits and how",
+    "किसका क्या फ़ायदा",
+    "cluster ka fayda"
+   ]
+  },
+  {
+   "n": 466,
+   "q": "why mushroom cluster works hindi",
+   "s": [
+    "short shelf life makes hubs work",
+    "हब क्यों चलता है",
+    "hub kyon"
+   ]
+  },
+  {
+   "n": 467,
+   "q": "mushroom hub size planning hindi",
+   "s": [
+    "choosing hub size",
+    "हब का आकार",
+    "kitne ghar"
+   ]
+  },
+  {
+   "n": 468,
+   "q": "mushroom hub cost example hindi",
+   "s": [
+    "hub cost example",
+    "हब की लागत",
+    "hub ka kharcha"
+   ]
+  },
+  {
+   "n": 469,
+   "q": "choose members mushroom group hindi",
+   "s": [
+    "choosing the first five homes",
+    "पहले पाँच घर",
+    "sadasya kaise chune"
+   ]
+  },
+  {
+   "n": 470,
+   "q": "first meeting farmer group hindi",
+   "s": [
+    "what to say in the first meeting",
+    "पहली बैठक",
+    "pehli baithak"
+   ]
+  },
+  {
+   "n": 471,
+   "q": "women self help group mushroom hindi",
+   "s": [
+    "opportunities for women and groups",
+    "महिलाओं और समूहों के अवसर",
+    "mahila samuh mushroom"
+   ]
+  },
+  {
+   "n": 472,
+   "q": "mushroom group members list hindi",
+   "s": [
+    "list possible member homes",
+    "घरों की सूची",
+    "sadasya list"
+   ]
+  },
+  {
+   "n": 473,
+   "q": "farmer group written agreement hindi",
+   "s": [
+    "written agreement as the base of a hub",
+    "लिखित समझौता",
+    "hub samjhauta"
+   ]
+  },
+  {
+   "n": 474,
+   "q": "group membership conditions hindi",
+   "s": [
+    "conditions to join",
+    "सदस्य की शर्तें",
+    "sadasyata shart"
+   ]
+  },
+  {
+   "n": 475,
+   "q": "mushroom bag price credit terms hindi",
+   "s": [
+    "price and credit for spawn beds",
+    "बीज बेड का दाम",
+    "bag ka daam"
+   ]
+  },
+  {
+   "n": 476,
+   "q": "buyback price farmers hindi",
+   "s": [
+    "fixed buyback price",
+    "वापस ख़रीद का दाम",
+    "buyback"
+   ]
+  },
+  {
+   "n": 477,
+   "q": "mushroom quality grade standard hindi",
+   "s": [
+    "quality grade standards",
+    "गुणवत्ता का पैमाना",
+    "grade standard"
+   ]
+  },
+  {
+   "n": 478,
+   "q": "rejected produce rules group hindi",
+   "s": [
+    "rules for rejected produce",
+    "अस्वीकार माल",
+    "reject maal"
+   ]
+  },
+  {
+   "n": 479,
+   "q": "weighing register signatures hindi",
+   "s": [
+    "weighing register signed by both",
+    "तौल रजिस्टर",
+    "tol register"
+   ]
+  },
+  {
+   "n": 480,
+   "q": "farmer payment day method hindi",
+   "s": [
+    "payment day and method",
+    "भुगतान का दिन",
+    "payment din"
+   ]
+  },
+  {
+   "n": 481,
+   "q": "member performance rules group hindi",
+   "s": [
+    "member review and exit rules",
+    "सदस्य मूल्यांकन",
+    "sadasya niyam"
+   ]
+  },
+  {
+   "n": 482,
+   "q": "hub operation sheet hindi",
+   "s": [
+    "make your hub operating sheet",
+    "हब संचालन पत्रक",
+    "hub sheet"
+   ]
+  },
+  {
+   "n": 483,
+   "q": "mushroom hub income sources hindi",
+   "s": [
+    "five ways a hub earns",
+    "हब कैसे कमाता है",
+    "hub ki kamai"
+   ]
+  },
+  {
+   "n": 484,
+   "q": "spawn bag margin service fee hindi",
+   "s": [
+    "margin on beds and service fees",
+    "बीज बेड पर मुनाफ़ा",
+    "bag par munafa"
+   ]
+  },
+  {
+   "n": 485,
+   "q": "grading packing transport value hindi",
+   "s": [
+    "value from grading packing and transport",
+    "छँटाई पैकिंग ढुलाई",
+    "packing se kamai"
+   ]
+  },
+  {
+   "n": 486,
+   "q": "mushroom processing profit hindi",
+   "s": [
+    "profit from processing",
+    "प्रसंस्करण का मुनाफ़ा",
+    "processing munafa"
+   ]
+  },
+  {
+   "n": 487,
+   "q": "member account vs hub account hindi",
+   "s": [
+    "keep member and hub accounts separate",
+    "सदस्य और हब का हिसाब",
+    "alag hisab"
+   ]
+  },
+  {
+   "n": 488,
+   "q": "win win farmer group hindi",
+   "s": [
+    "both sides must gain",
+    "दोनों तरफ़ फ़ायदा",
+    "dono ka fayda"
+   ]
+  },
+  {
+   "n": 489,
+   "q": "common register group accounts hindi",
+   "s": [
+    "one register for everyone",
+    "हब का एक रजिस्टर",
+    "ek register"
+   ]
+  },
+  {
+   "n": 490,
+   "q": "demand forecast records AI hindi",
+   "s": [
+    "forecast demand from records then AI",
+    "माँग का अनुमान",
+    "maang andaza"
+   ]
+  },
+  {
+   "n": 491,
+   "q": "fraud prevention group business hindi",
+   "s": [
+    "preventing fraud in a group",
+    "धोखाधड़ी रोकना",
+    "dhokha kaise roke"
+   ]
+  },
+  {
+   "n": 492,
+   "q": "group dispute resolution bargaining hindi",
+   "s": [
+    "dispute ladder and joint bargaining",
+    "झगड़ा सुलझाने की सीढ़ी",
+    "samuh jhagda"
+   ]
+  },
+  {
+   "n": 493,
+   "q": "hub accounts map hindi",
+   "s": [
+    "full hub accounts map",
+    "हब का हिसाब नक़्शा",
+    "hub hisab"
+   ]
+  },
+  {
+   "n": 494,
+   "q": "brand kya hai small business hindi",
+   "s": [
+    "a brand is trust not just a name",
+    "ब्रांड यानी भरोसा",
+    "brand kya hai"
+   ]
+  },
+  {
+   "n": 495,
+   "q": "business name kaise chune hindi",
+   "s": [
+    "choosing your business name",
+    "अपना नाम चुनना",
+    "naam kaise rakhe"
+   ]
+  },
+  {
+   "n": 496,
+   "q": "business name check availability hindi",
+   "s": [
+    "check if the name is taken",
+    "नाम की जाँच",
+    "naam pehle se hai kya"
+   ]
+  },
+  {
+   "n": 497,
+   "q": "AI logo name ideas hindi",
+   "s": [
+    "name and logo ideas with AI",
+    "AI से नाम और लोगो",
+    "AI se logo"
+   ]
+  },
+  {
+   "n": 498,
+   "q": "brand colour font choose hindi",
+   "s": [
+    "choosing colours and fonts",
+    "रंग और अक्षर",
+    "brand rang"
+   ]
+  },
+  {
+   "n": 499,
+   "q": "brand tagline kaise likhe hindi",
+   "s": [
+    "write a one line promise",
+    "एक लाइन का वादा",
+    "tagline"
+   ]
+  },
+  {
+   "n": 500,
+   "q": "brand story kaise likhe hindi",
+   "s": [
+    "write your true story",
+    "अपनी कहानी",
+    "brand kahani"
+   ]
+  },
+  {
+   "n": 501,
+   "q": "trademark kya hai hindi",
+   "s": [
+    "trademark basics",
+    "ट्रेडमार्क क्या है",
+    "trademark kab kare"
+   ]
+  },
+  {
+   "n": 502,
+   "q": "brand name logo story practice hindi",
+   "s": [
+    "make your name logo and story",
+    "नाम लोगो कहानी",
+    "brand banao"
+   ]
+  },
+  {
+   "n": 503,
+   "q": "customers search online before buying hindi",
+   "s": [
+    "customers search first then buy",
+    "ग्राहक पहले खोजता है",
+    "online khoj"
+   ]
+  },
+  {
+   "n": 504,
+   "q": "domain name kaise kharide hindi",
+   "s": [
+    "buying a domain name",
+    "डोमेन नाम",
+    "domain kharidna"
+   ]
+  },
+  {
+   "n": 505,
+   "q": "free website kaise banaye hindi",
+   "s": [
+    "make a website free or cheap",
+    "वेबसाइट बनाना",
+    "free website"
+   ]
+  },
+  {
+   "n": 506,
+   "q": "one page website content hindi",
+   "s": [
+    "what goes on a one page site",
+    "एक पन्ने में क्या",
+    "website me kya ho"
+   ]
+  },
+  {
+   "n": 507,
+   "q": "AI se blog likhna hindi",
+   "s": [
+    "write articles with AI and edit",
+    "AI से लेख लिखवाना",
+    "AI blog"
+   ]
+  },
+  {
+   "n": 508,
+   "q": "product photo mobile hindi",
+   "s": [
+    "real clean product photos",
+    "अपनी असली फ़ोटो",
+    "mobile se photo"
+   ]
+  },
+  {
+   "n": 509,
+   "q": "mobile friendly website hindi",
+   "s": [
+    "make the site look good on mobile",
+    "मोबाइल पर ठीक दिखना",
+    "mobile website"
+   ]
+  },
+  {
+   "n": 510,
+   "q": "google business profile kaise banaye hindi",
+   "s": [
+    "list your shop on maps",
+    "खोज नक़्शे में दुकान",
+    "google map par dukan"
+   ]
+  },
+  {
+   "n": 511,
+   "q": "website link share hindi",
+   "s": [
+    "share your website link",
+    "वेबसाइट की कड़ी",
+    "website link"
+   ]
+  },
+  {
+   "n": 512,
+   "q": "digital marketing channels small business hindi",
+   "s": [
+    "five lasting ways to reach customers",
+    "पाँच रास्ते",
+    "online marketing"
+   ]
+  },
+  {
+   "n": 513,
+   "q": "WhatsApp business kaise use kare hindi",
+   "s": [
+    "messaging customers directly",
+    "संदेश से ग्राहक",
+    "whatsapp business"
+   ]
+  },
+  {
+   "n": 514,
+   "q": "WhatsApp catalogue repeat order hindi",
+   "s": [
+    "catalogue and repeat orders on chat",
+    "सामान की सूची",
+    "whatsapp catalogue"
+   ]
+  },
+  {
+   "n": 515,
+   "q": "short video marketing farm hindi",
+   "s": [
+    "short videos of growing mushrooms",
+    "छोटा वीडियो",
+    "reel kaise banaye"
+   ]
+  },
+  {
+   "n": 516,
+   "q": "mobile video shooting tips hindi",
+   "s": [
+    "make good videos with a phone",
+    "मोबाइल से अच्छा वीडियो",
+    "mobile video"
+   ]
+  },
+  {
+   "n": 517,
+   "q": "local SEO search hindi",
+   "s": [
+    "being found when customers search",
+    "खोज से ग्राहक",
+    "search me aaye"
+   ]
+  },
+  {
+   "n": 518,
+   "q": "local community groups marketing hindi",
+   "s": [
+    "local community groups",
+    "इलाक़े के समूह",
+    "community group"
+   ]
+  },
+  {
+   "n": 519,
+   "q": "online marketplace selling hindi",
+   "s": [
+    "marketplaces with many customers",
+    "बाज़ार मंच",
+    "online market"
+   ]
+  },
+  {
+   "n": 520,
+   "q": "choose marketing channel hindi",
+   "s": [
+    "pick two channels and start",
+    "दो रास्ते चुनो",
+    "marketing shuru"
+   ]
+  },
+  {
+   "n": 521,
+   "q": "AI content plan hindi",
+   "s": [
+    "monthly content plan with AI",
+    "AI से content योजना",
+    "content plan"
+   ]
+  },
+  {
+   "n": 522,
+   "q": "AI hindi english writing hindi",
+   "s": [
+    "write in Hindi and English with AI",
+    "AI से दो भाषाओं में लिखना",
+    "AI se english likhwao"
+   ]
+  },
+  {
+   "n": 523,
+   "q": "AI photo editing honest hindi",
+   "s": [
+    "improve photos with AI but never lie",
+    "AI से फ़ोटो सुधारना",
+    "AI photo edit"
+   ]
+  },
+  {
+   "n": 524,
+   "q": "AI video script hindi",
+   "s": [
+    "write video scripts with AI",
+    "AI से वीडियो पटकथा",
+    "AI script"
+   ]
+  },
+  {
+   "n": 525,
+   "q": "AI FAQ customer answers hindi",
+   "s": [
+    "prepare answers to common questions",
+    "आम सवालों के जवाब",
+    "FAQ banao"
+   ]
+  },
+  {
+   "n": 526,
+   "q": "customer complaint reply hindi",
+   "s": [
+    "calm and correct complaint replies",
+    "शिकायत का शांत जवाब",
+    "complaint jawab"
+   ]
+  },
+  {
+   "n": 527,
+   "q": "customer list analysis AI hindi",
+   "s": [
+    "analyse customer list with AI",
+    "ग्राहक सूची का विश्लेषण",
+    "grahak data"
+   ]
+  },
+  {
+   "n": 528,
+   "q": "AI content check before publish hindi",
+   "s": [
+    "always read and fix AI writing",
+    "AI का लिखा जाँचो",
+    "AI ka likha padho"
+   ]
+  },
+  {
+   "n": 529,
+   "q": "30 day content plan hindi",
+   "s": [
+    "run a thirty day content plan",
+    "30 दिन की योजना",
+    "content calendar"
+   ]
+  },
+  {
+   "n": 530,
+   "q": "customer segmentation small business hindi",
+   "s": [
+    "not all customers are the same",
+    "सब ग्राहक एक जैसे नहीं",
+    "grahak varg"
+   ]
+  },
+  {
+   "n": 531,
+   "q": "mushroom retail home customers hindi",
+   "s": [
+    "household buyers small quantity better price",
+    "घरेलू ग्राहक",
+    "ghar ke grahak"
+   ]
+  },
+  {
+   "n": 532,
+   "q": "mushroom wholesale mandi shop hindi",
+   "s": [
+    "shops and mandi big quantity lower price",
+    "दुकान और मंडी",
+    "mandi me mushroom"
+   ]
+  },
+  {
+   "n": 533,
+   "q": "mushroom supply hotel hostel kitchen hindi",
+   "s": [
+    "institutional buyers",
+    "होटल छात्रावास रसोई",
+    "hostel supply"
+   ]
+  },
+  {
+   "n": 534,
+   "q": "mushroom processors buyers hindi",
+   "s": [
+    "processors as bulk buyers",
+    "प्रसंस्करण वाले ग्राहक",
+    "processing company"
+   ]
+  },
+  {
+   "n": 535,
+   "q": "quality requirement by customer hindi",
+   "s": [
+    "different quality needs for each buyer",
+    "हर वर्ग की गुणवत्ता",
+    "quality maang"
+   ]
+  },
+  {
+   "n": 536,
+   "q": "payment cycle customers hindi",
+   "s": [
+    "payment timing by buyer type",
+    "भुगतान समय",
+    "payment kab"
+   ]
+  },
+  {
+   "n": 537,
+   "q": "cost to price calculation hindi",
+   "s": [
+    "from cost to selling price",
+    "लागत से दाम",
+    "daam kaise tay kare"
+   ]
+  },
+  {
+   "n": 538,
+   "q": "mushroom mandi bhav season hindi",
+   "s": [
+    "mandi rate and season effect",
+    "मंडी भाव और मौसम",
+    "mandi rate"
+   ]
+  },
+  {
+   "n": 539,
+   "q": "customer grouping exercise hindi",
+   "s": [
+    "sort customers into four groups",
+    "ग्राहकों को बाँटो",
+    "grahak chhanto"
+   ]
+  },
+  {
+   "n": 540,
+   "q": "mushroom selling channels hindi",
+   "s": [
+    "seven ways to sell at a glance",
+    "सात दरवाज़े",
+    "mushroom kahan beche"
+   ]
+  },
+  {
+   "n": 541,
+   "q": "sell mushroom mandi vegetable shop hindi",
+   "s": [
+    "mandi and vegetable shops",
+    "मंडी और सब्ज़ी दुकान",
+    "mandi aur dukan"
+   ]
+  },
+  {
+   "n": 542,
+   "q": "sell mushroom hotel dhaba wedding hindi",
+   "s": [
+    "hotels dhabas and wedding kitchens",
+    "होटल ढाबा शादी",
+    "shaadi me mushroom"
+   ]
+  },
+  {
+   "n": 543,
+   "q": "weekly vegetable box delivery hindi",
+   "s": [
+    "weekly home delivery boxes",
+    "घर घर हफ़्तावार डिब्बा",
+    "weekly box"
+   ]
+  },
+  {
+   "n": 544,
+   "q": "quick commerce app selling vegetables hindi",
+   "s": [
+    "fast delivery apps",
+    "तेज़ डिलीवरी ऐप",
+    "quick delivery app"
+   ]
+  },
+  {
+   "n": 545,
+   "q": "grow kit mushroom bag selling hindi",
+   "s": [
+    "selling ready grow bags to homes",
+    "तैयार बैग घरों को",
+    "grow kit"
+   ]
+  },
+  {
+   "n": 546,
+   "q": "sell to food processing companies hindi",
+   "s": [
+    "selling to processing companies",
+    "प्रसंस्करण कंपनियाँ",
+    "company ko becho"
+   ]
+  },
+  {
+   "n": 547,
+   "q": "compare sales channels cost hindi",
+   "s": [
+    "compare channels on six points",
+    "तुलना के छह खाने",
+    "channel tulna"
+   ]
+  },
+  {
+   "n": 548,
+   "q": "most profitable sales channel hindi",
+   "s": [
+    "where selling saves most",
+    "कहाँ बचत है",
+    "kahan munafa"
+   ]
+  },
+  {
+   "n": 549,
+   "q": "single channel dependence risk hindi",
+   "s": [
+    "risk of one sales channel",
+    "एक दरवाज़े का ख़तरा",
+    "ek jagah bechna"
+   ]
+  },
+  {
+   "n": 550,
+   "q": "sales channel comparison table hindi",
+   "s": [
+    "fill the seven channel table",
+    "सातों दरवाज़ों की तालिका",
+    "channel table"
+   ]
+  },
+  {
+   "n": 551,
+   "q": "sell mushroom online fresh dried hindi",
+   "s": [
+    "online selling fresh vs dried",
+    "ऑनलाइन बिक्री",
+    "online mushroom"
+   ]
+  },
+  {
+   "n": 552,
+   "q": "online seller registration documents hindi",
+   "s": [
+    "seller requirements and documents",
+    "विक्रेता बनने की शर्तें",
+    "seller kaise bane"
+   ]
+  },
+  {
+   "n": 553,
+   "q": "product catalogue listing price hindi",
+   "s": [
+    "make a catalogue and set prices",
+    "सूची बनाना",
+    "catalogue banao"
+   ]
+  },
+  {
+   "n": 554,
+   "q": "online order payment shipping process hindi",
+   "s": [
+    "order payment and dispatch steps",
+    "ऑर्डर और भेजना",
+    "order process"
+   ]
+  },
+  {
+   "n": 555,
+   "q": "ONDC kya hai hindi",
+   "s": [
+    "open digital network ONDC explained",
+    "ONDC क्या है",
+    "ONDC seller"
+   ]
+  },
+  {
+   "n": 556,
+   "q": "fresh produce return policy hindi",
+   "s": [
+    "returns for fresh goods",
+    "ताज़ा माल की वापसी",
+    "return policy"
+   ]
+  },
+  {
+   "n": 557,
+   "q": "delivery failed refund replacement hindi",
+   "s": [
+    "failed delivery rejection replacement refund",
+    "चारों का नियम",
+    "refund niyam"
+   ]
+  },
+  {
+   "n": 558,
+   "q": "spoiled produce disposal record hindi",
+   "s": [
+    "safe disposal of returns",
+    "ख़राब माल का निपटान",
+    "kharab maal"
+   ]
+  },
+  {
+   "n": 559,
+   "q": "write return policy hindi",
+   "s": [
+    "write your fresh produce return rule",
+    "वापसी नियम लिखो",
+    "return niyam likho"
+   ]
+  },
+  {
+   "n": 560,
+   "q": "mushroom cost per kg hindi",
+   "s": [
+    "full cost of one kg mushroom",
+    "एक किलो का हिसाब",
+    "ek kilo kitne ka"
+   ]
+  },
+  {
+   "n": 561,
+   "q": "mushroom spawn substrate packing cost hindi",
+   "s": [
+    "input costs per kg",
+    "बीज सब्सट्रेट पैकिंग लागत",
+    "input cost"
+   ]
+  },
+  {
+   "n": 562,
+   "q": "labour electricity cost per kg hindi",
+   "s": [
+    "labour and power per kg",
+    "मज़दूरी और बिजली",
+    "majdoori kharcha"
+   ]
+  },
+  {
+   "n": 563,
+   "q": "mushroom yield per bag calculation hindi",
+   "s": [
+    "yield per bag",
+    "उपज प्रति बैग",
+    "bag ki upaj"
+   ]
+  },
+  {
+   "n": 564,
+   "q": "biological efficiency calculation example hindi",
+   "s": [
+    "biological efficiency worked example",
+    "जैविक दक्षता",
+    "BE formula"
+   ]
+  },
+  {
+   "n": 565,
+   "q": "contamination waste percentage hindi",
+   "s": [
+    "contamination and waste rate",
+    "बर्बादी का प्रतिशत",
+    "barbadi pratishat"
+   ]
+  },
+  {
+   "n": 566,
+   "q": "gross profit calculation hindi",
+   "s": [
+    "selling price and gross profit",
+    "सकल मुनाफ़ा",
+    "gross profit"
+   ]
+  },
+  {
+   "n": 567,
+   "q": "net profit calculation hindi",
+   "s": [
+    "net profit after all costs",
+    "शुद्ध मुनाफ़ा",
+    "net profit"
+   ]
+  },
+  {
+   "n": 568,
+   "q": "break even point hindi",
+   "s": [
+    "break even in quantity and time",
+    "बराबर होने का बिंदु",
+    "break even kya hai"
+   ]
+  },
+  {
+   "n": 569,
+   "q": "revenue investment profit business value hindi",
+   "s": [
+    "revenue investment profit and value",
+    "चार अलग बातें",
+    "aamdani aur munafa"
+   ]
+  },
+  {
+   "n": 570,
+   "q": "unit economics sheet hindi",
+   "s": [
+    "fill your unit cost sheet",
+    "इकाई हिसाब पत्रक",
+    "hisab patrak"
+   ]
+  },
+  {
+   "n": 571,
+   "q": "business dashboard why hindi",
+   "s": [
+    "why keep all numbers in one place",
+    "एक जगह पूरा हिसाब",
+    "dashboard kyon"
+   ]
+  },
+  {
+   "n": 572,
+   "q": "farm dashboard fields hindi",
+   "s": [
+    "dashboard fields from batch to profit",
+    "डैशबोर्ड के खाने",
+    "dashboard banao"
+   ]
+  },
+  {
+   "n": 573,
+   "q": "batch number tracking farm hindi",
+   "s": [
+    "start with the batch number",
+    "बैच नंबर से शुरुआत",
+    "batch se shuru"
+   ]
+  },
+  {
+   "n": 574,
+   "q": "production record fields hindi",
+   "s": [
+    "production fields",
+    "उत्पादन के खाने",
+    "utpadan record"
+   ]
+  },
+  {
+   "n": 575,
+   "q": "sales record fields hindi",
+   "s": [
+    "sales fields grade buyer price",
+    "बिक्री के खाने",
+    "bikri record"
+   ]
+  },
+  {
+   "n": 576,
+   "q": "problem improvement log hindi",
+   "s": [
+    "problem and fix log",
+    "समस्या और सुधार",
+    "sudhar register"
+   ]
+  },
+  {
+   "n": 577,
+   "q": "excel or notebook farm records hindi",
+   "s": [
+    "mobile sheet or notebook",
+    "मोबाइल या कॉपी",
+    "copy me hisab"
+   ]
+  },
+  {
+   "n": 578,
+   "q": "daily weekly monthly summary hindi",
+   "s": [
+    "daily weekly monthly summary",
+    "रोज़ हफ़्ते महीने का सार",
+    "mahine ka saar"
+   ]
+  },
+  {
+   "n": 579,
+   "q": "AI analyse business data weak point hindi",
+   "s": [
+    "find weak links with AI",
+    "कमज़ोर कड़ी पहचानना",
+    "AI se kamzori"
+   ]
+  },
+  {
+   "n": 580,
+   "q": "run farm dashboard month hindi",
+   "s": [
+    "run your dashboard for a month",
+    "एक महीना डैशबोर्ड",
+    "dashboard chalao"
+   ]
+  },
+  {
+   "n": 581,
+   "q": "income expense record hindi",
+   "s": [
+    "record income and expenses separately",
+    "आमदनी और ख़र्च",
+    "kharcha likho"
+   ]
+  },
+  {
+   "n": 582,
+   "q": "fixed cost variable cost hindi",
+   "s": [
+    "one time and running costs",
+    "एक बार और हर बार का ख़र्च",
+    "fixed variable cost"
+   ]
+  },
+  {
+   "n": 583,
+   "q": "cash flow small business hindi",
+   "s": [
+    "cash flow when money comes and goes",
+    "नक़दी का बहाव",
+    "cash flow kya"
+   ]
+  },
+  {
+   "n": 584,
+   "q": "credit register udhar hindi",
+   "s": [
+    "separate credit register",
+    "उधार रजिस्टर",
+    "udhar khata"
+   ]
+  },
+  {
+   "n": 585,
+   "q": "off season income management hindi",
+   "s": [
+    "running the business in low season",
+    "कमाई गिरे तो",
+    "off season"
+   ]
+  },
+  {
+   "n": 586,
+   "q": "reinvest profit business hindi",
+   "s": [
+    "putting profit back into the business",
+    "मुनाफ़ा दोबारा लगाना",
+    "munafa lagana"
+   ]
+  },
+  {
+   "n": 587,
+   "q": "separate business household money hindi",
+   "s": [
+    "keep home and business money apart",
+    "घर और धंधे का ख़र्च",
+    "alag khata"
+   ]
+  },
+  {
+   "n": 588,
+   "q": "bank account digital payment hindi",
+   "s": [
+    "bank account and digital payments",
+    "बैंक खाता और डिजिटल भुगतान",
+    "UPI business"
+   ]
+  },
+  {
+   "n": 589,
+   "q": "three month accounts hindi",
+   "s": [
+    "make three months of accounts",
+    "तीन महीने का हिसाब",
+    "teen mahine"
+   ]
+  },
+  {
+   "n": 590,
+   "q": "agri business laws india hindi",
+   "s": [
+    "laws change by place business and product",
+    "क़ानून बदलता है",
+    "kanoon jankari"
+   ]
+  },
+  {
+   "n": 591,
+   "q": "official information sources government hindi",
+   "s": [
+    "where to check official information",
+    "आधिकारिक जानकारी",
+    "sarkari jankari"
+   ]
+  },
+  {
+   "n": 592,
+   "q": "udyam registration kya hai hindi",
+   "s": [
+    "Udyam registration explained",
+    "उद्यम पंजीकरण",
+    "udyam registration"
+   ]
+  },
+  {
+   "n": 593,
+   "q": "FSSAI licence registration hindi",
+   "s": [
+    "food licence when and which level",
+    "खाद्य लाइसेंस",
+    "FSSAI kaise banaye"
+   ]
+  },
+  {
+   "n": 594,
+   "q": "GST registration small business hindi",
+   "s": [
+    "when GST applies",
+    "GST कब लागू",
+    "GST kab lagta"
+   ]
+  },
+  {
+   "n": 595,
+   "q": "shop establishment registration hindi",
+   "s": [
+    "shop and establishment registration",
+    "दुकान पंजीकरण",
+    "shop registration"
+   ]
+  },
+  {
+   "n": 596,
+   "q": "organic certification india hindi",
+   "s": [
+    "organic certificate benefits and cost",
+    "जैविक प्रमाण पत्र",
+    "organic certificate"
+   ]
+  },
+  {
+   "n": 597,
+   "q": "AI legal question check official hindi",
+   "s": [
+    "always match AI legal answers with official sources",
+    "AI से क़ानून पूछना",
+    "AI kanoon"
+   ]
+  },
+  {
+   "n": 598,
+   "q": "business documents checklist hindi",
+   "s": [
+    "list documents that apply to you",
+    "काग़ज़ों की सूची",
+    "kagaz list"
+   ]
+  },
+  {
+   "n": 599,
+   "q": "business funding options hindi",
+   "s": [
+    "compare funding cost debt and risk",
+    "पूँजी का स्रोत",
+    "paisa kahan se"
+   ]
+  },
+  {
+   "n": 600,
+   "q": "government scheme change state hindi",
+   "s": [
+    "schemes change by time and state",
+    "योजनाएँ बदलती हैं",
+    "yojana badalti"
+   ]
+  },
+  {
+   "n": 601,
+   "q": "government scheme portal search hindi",
+   "s": [
+    "finding schemes on official portals",
+    "आधिकारिक पोर्टल",
+    "yojana kaise dhunde"
+   ]
+  },
+  {
+   "n": 602,
+   "q": "scheme eligibility check hindi",
+   "s": [
+    "reading eligibility",
+    "पात्रता पढ़ना",
+    "patrata"
+   ]
+  },
+  {
+   "n": 603,
+   "q": "scheme documents application process hindi",
+   "s": [
+    "documents and application steps",
+    "आवेदन का क्रम",
+    "aavedan kaise"
+   ]
+  },
+  {
+   "n": 604,
+   "q": "scheme office confirmation hindi",
+   "s": [
+    "confirm at the office",
+    "दफ़्तर में पुष्टि",
+    "office jaakar poocho"
+   ]
+  },
+  {
+   "n": 605,
+   "q": "bank loan documents business hindi",
+   "s": [
+    "what a bank loan needs",
+    "बैंक क़र्ज़",
+    "bank loan kaise le"
+   ]
+  },
+  {
+   "n": 606,
+   "q": "business advisor role hindi",
+   "s": [
+    "a bridge not a bank or investor",
+    "ACS सिर्फ़ पुल है",
+    "salahkar kaun"
+   ]
+  },
+  {
+   "n": 607,
+   "q": "scheme eligibility table hindi",
+   "s": [
+    "fill a scheme eligibility table",
+    "पात्रता तालिका",
+    "yojana table"
+   ]
+  },
+  {
+   "n": 608,
+   "q": "mushroom export fresh dried hindi",
+   "s": [
+    "what mushroom products get exported",
+    "निर्यात किसका",
+    "mushroom export"
+   ]
+  },
+  {
+   "n": 609,
+   "q": "product specification sheet hindi",
+   "s": [
+    "make a product specification",
+    "उत्पाद का विवरण",
+    "product detail"
+   ]
+  },
+  {
+   "n": 610,
+   "q": "export buyer requirements hindi",
+   "s": [
+    "what foreign buyers ask for",
+    "ख़रीदार की माँग",
+    "buyer kya mange"
+   ]
+  },
+  {
+   "n": 611,
+   "q": "export quality standards moisture hindi",
+   "s": [
+    "quality shelf life and moisture norms",
+    "गुणवत्ता के मानक",
+    "export quality"
+   ]
+  },
+  {
+   "n": 612,
+   "q": "export packing labelling hindi",
+   "s": [
+    "export packing and labels",
+    "निर्यात की पैकिंग",
+    "export packing"
+   ]
+  },
+  {
+   "n": 613,
+   "q": "HS code kya hai hindi",
+   "s": [
+    "HS code explained",
+    "HS कोड",
+    "HS code"
+   ]
+  },
+  {
+   "n": 614,
+   "q": "export documents india hindi",
+   "s": [
+    "export documents check official sources",
+    "ज़रूरी काग़ज़ात",
+    "export kagaz"
+   ]
+  },
+  {
+   "n": 615,
+   "q": "freight shipping insurance export hindi",
+   "s": [
+    "freight and insurance",
+    "ढुलाई भाड़ा बीमा",
+    "freight kya"
+   ]
+  },
+  {
+   "n": 616,
+   "q": "export payment terms risk hindi",
+   "s": [
+    "payment terms and their risk",
+    "भुगतान की शर्तें",
+    "export payment"
+   ]
+  },
+  {
+   "n": 617,
+   "q": "export rejection traceability hindi",
+   "s": [
+    "rejection and traceability",
+    "माल अस्वीकार",
+    "export reject"
+   ]
+  },
+  {
+   "n": 618,
+   "q": "export product profile practice hindi",
+   "s": [
+    "make your export product profile",
+    "निर्यात विवरण बनाओ",
+    "export profile"
+   ]
+  },
+  {
+   "n": 619,
+   "q": "project report kya hai hindi",
+   "s": [
+    "what a project report is",
+    "प्रोजेक्ट रिपोर्ट क्या है",
+    "project report kaise banaye"
+   ]
+  },
+  {
+   "n": 620,
+   "q": "mushroom project report introduction hindi",
+   "s": [
+    "business introduction section",
+    "धंधे का परिचय",
+    "report parichay"
+   ]
+  },
+  {
+   "n": 621,
+   "q": "project report market survey hindi",
+   "s": [
+    "market analysis section",
+    "बाज़ार की जाँच",
+    "market survey report"
+   ]
+  },
+  {
+   "n": 622,
+   "q": "mushroom project report technical plan hindi",
+   "s": [
+    "technical plan section",
+    "तकनीकी योजना",
+    "technical yojana"
+   ]
+  },
+  {
+   "n": 623,
+   "q": "mushroom project cost estimate hindi",
+   "s": [
+    "total project cost",
+    "पूरी लागत",
+    "project cost"
+   ]
+  },
+  {
+   "n": 624,
+   "q": "mushroom project income projection hindi",
+   "s": [
+    "income projection",
+    "आमदनी का अनुमान",
+    "income anuman"
+   ]
+  },
+  {
+   "n": 625,
+   "q": "project report loan repayment risk hindi",
+   "s": [
+    "loan repayment and risk section",
+    "क़र्ज़ वापसी और जोखिम",
+    "loan wapsi"
+   ]
+  },
+  {
+   "n": 626,
+   "q": "project report manpower timeline hindi",
+   "s": [
+    "people and timeline section",
+    "लोग और समय सारणी",
+    "time table report"
+   ]
+  },
+  {
+   "n": 627,
+   "q": "mushroom farming project report complete hindi",
+   "s": [
+    "complete mushroom project report",
+    "पूरी प्रोजेक्ट रिपोर्ट",
+    "mushroom project report pdf"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 /* ============================================================
-   ACS msh-progress.js v1.2 · 13-Aug-2026 — मशरूम-कोर्स प्रगति-रंग
+   ACS msh-progress.js v1.3 · 01-Dec-2026 (v1.2 · 13-Aug-2026) — मशरूम-कोर्स प्रगति-रंग
+   v1.3 · 01-Dec-2026 (Founder: "मशरूम ... डिजिटल मित्र जैसा"): छोटे टेस्ट और "पाठ पूरा" के दिखने वाले तीन वाक्य
+           अब लंबी रेखा के बिना। बाक़ी सब v1.2 जैसा।
    ------------------------------------------------------------
    Founder-नियम (13-Aug-2026):
    • पढ़ा + योग्यता-जाँच पूरी  → सूची में पाठ-title हरा
@@ -75,7 +77,7 @@
       var box = document.createElement("section");
       box.className = "msh-quiz";
       var html = "<h2>🧪 अभ्यास-प्रश्न (" + list.length + ")</h2>" +
-        '<p style="font-size:17px;margin:0">हर प्रश्न में एक सही उत्तर चुनिए — जाँच तुरंत दिखेगी। यह अभ्यास है, परीक्षा नहीं।</p>';
+        '<p style="font-size:17px;margin:0">हर प्रश्न में एक सही उत्तर चुनिए। जाँच तुरंत दिखेगी। यह अभ्यास है, परीक्षा नहीं।</p>';
       var i, j;
       for (i = 0; i < list.length; i++) {
         html += '<p class="msh-qq">' + (i + 1) + ". " + list[i].q + "</p>";
@@ -109,7 +111,7 @@
         if (total === list.length) {
           var sc2 = document.getElementById("mshQScore");
           if (sc2) sc2.textContent = "आपका अभ्यास-फल: " + right + " / " + list.length +
-            (right === list.length ? " — शाबाश! 🎉" : " — ग़लत वाले हिस्से दोबारा पढ़कर समझ लीजिए।");
+            (right === list.length ? "। शाबाश! 🎉" : "। ग़लत वाले हिस्से दोबारा पढ़कर समझ लीजिए।");
         }
       });
     };
@@ -132,7 +134,7 @@
         if (box && !document.getElementById("mshDoneNote")) {
           var p = document.createElement("p");
           p.id = "mshDoneNote"; p.className = "msh-done-note";
-          p.textContent = "✅ शाबाश — यह पाठ पूरा हुआ। सूची में अब यह हरा दिखेगा।";
+          p.textContent = "✅ शाबाश! यह पाठ पूरा हुआ। सूची में अब यह हरा दिखेगा।";
           box.appendChild(p);
         }
       }

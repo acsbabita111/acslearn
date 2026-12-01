@@ -19,6 +19,10 @@
           (vqr-player.js v1.6; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
    v2.6 · 01-Dec-2026 (उसी योजना में पाँचवाँ कोर्स): चार पहिया पेशेवर चालक (four-wheeler-driver) के 440 पाठों पर भी
           वीडियो-player (vqr-player.js v1.7; ऊपर के 3)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा।
+   v2.7 · 01-Dec-2026 (उसी योजना में छठा कोर्स): मशरूम (mushroom-cultivation-marketing) के 627 पाठों पर भी
+          वीडियो-player (vqr-player.js v1.8; ऊपर के 3)। कोर्स-घर और "यह कोर्स क्यों" पर नहीं। सूची न हो तो पन्ना पहले जैसा।
+          साथ में (सब कोर्सों में): पढ़ाई-घड़ी, "पाठ पढ़ा", राय-संदेश, पाठ-परीक्षा का शीर्षक व नतीजा, और WhatsApp-संदेश
+          के दिखने वाले वाक्य अब लंबी रेखा के बिना (उसकी जगह ":" या "।")।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -165,7 +169,7 @@
     function count() { var n = 0, k; for (k in d.read) { if (d.read.hasOwnProperty(k)) n++; } return n; }
     function paint(justEarned) {
       var n = count();
-      var head = justEarned ? "✓ यह पाठ पढ़ा — (+10 अंक)"
+      var head = justEarned ? "✓ यह पाठ पढ़ा (+10 अंक)"
         : (d.read[path] ? "✓ यह पाठ आप पढ़ चुके हैं" : "📖 यह पाठ पढ़ते रहिए");
       box().innerHTML = "<b>" + head + "</b><br>आपके कुल अंक: " + (n * 10) + " · पाठ पढ़े: " + n +
         " &nbsp;<a href=\"/dashboard/\">📈 मेरी पूरी प्रगति</a>";
@@ -229,7 +233,7 @@
       } else {
         var rem = Math.max(0, 25 - sess);
         f.className = "";
-        f.innerHTML = clock + '<span class="fl2">📖 ' + rem + ' सेकंड (पढ़ते हुए) या नीचे तक — फिर दर्ज</span>' + total;
+        f.innerHTML = clock + '<span class="fl2">📖 ' + rem + ' सेकंड (पढ़ते हुए) या नीचे तक, फिर दर्ज</span>' + total;
       }
     }
     var done = !!d.read[path];
@@ -311,7 +315,7 @@
       '<button type="button" id="rxLike" class="lsn-rbtn" aria-pressed="false">👍 <span>पसंद</span></button>'+
       '<button type="button" id="rxDis" class="lsn-rbtn" aria-pressed="false">👎 <span>नापसंद</span></button>'+
       '<a id="rxCmt" class="lsn-rbtn" target="_blank" rel="noopener" href="'+WAPP+
-        encodeURIComponent("पाठ पर मेरी बात/सवाल: "+ttl+" — "+url)+'">💬 <span>कमेंट</span></a>'+
+        encodeURIComponent("पाठ पर मेरी बात/सवाल: "+ttl+": "+url)+'">💬 <span>कमेंट</span></a>'+
       '<button type="button" id="rxShare" class="lsn-rbtn">🔗 <span>शेयर</span></button>'+
       '</div>'+
       '<p id="rxNote" class="lsn-react-note" style="display:none"></p>';
@@ -331,7 +335,7 @@
       try{ localStorage.setItem(KEY,cur); }catch(e){}
       paint();
       if(cur==="like") note("धन्यवाद! आपकी राय दर्ज हुई।");
-      else if(cur==="dis") note("राय दर्ज। क्या सुधारें? 💬 कमेंट से बताइए — हम पढ़ते हैं।");
+      else if(cur==="dis") note("राय दर्ज। क्या सुधारें? 💬 कमेंट से बताइए। हम पढ़ते हैं।");
       else N.style.display="none";
     }
     L.onclick=function(){ vote("like"); };
@@ -342,7 +346,7 @@
         if(navigator.share){ navigator.share({title:ttl,url:url}); done=true; }
       }catch(e){}
       if(!done){
-        try{ window.open(WAPP+encodeURIComponent(ttl+" — "+url),"_blank"); }catch(e){}
+        try{ window.open(WAPP+encodeURIComponent(ttl+": "+url),"_blank"); }catch(e){}
       }
     };
     paint();
@@ -369,7 +373,7 @@
         var box=document.createElement("section");
         box.id="twvQuiz"; box.className="lsn-sec";
         box.style.cssText="border:2px solid #1565C0;border-radius:14px;background:#F5F7FA;padding:14px";
-        var h=document.createElement("h2"); h.textContent="📝 पाठ-परीक्षा — 5 प्रश्न"; box.appendChild(h);
+        var h=document.createElement("h2"); h.textContent="📝 पाठ-परीक्षा: 5 प्रश्न"; box.appendChild(h);
         var tip=document.createElement("p"); tip.style.fontSize="17px";
         tip.textContent="हर प्रश्न में सही उत्तर पर टच करें। यही प्रश्न आगे कोर्स की बड़ी परीक्षा में भी आ सकते हैं।";
         box.appendChild(tip);
@@ -399,7 +403,7 @@
                 }
                 if(done===5){
                   var r=document.getElementById("twvQuizRes");
-                  r.textContent=(score===5?"🏆 ":"")+"आपके अंक: "+score+" / 5"+(score<5?" — ग़लत वालों के खंड दोबारा पढ़ लें।":" — शाबाश!");
+                  r.textContent=(score===5?"🏆 ":"")+"आपके अंक: "+score+" / 5"+(score<5?"। ग़लत वालों के खंड दोबारा पढ़ लें।":"। शाबाश!");
                   r.style.display="block";
                 }
               };
@@ -443,7 +447,8 @@
     var twv=/^\/courses\/hi\/two-wheeler\/twv-\d{2}[a-z]?-\d{2}(?:-\d)?-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.4 */
     var wld=/^\/courses\/hi\/welding\/wld-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.5 */
     var fwd=/^\/courses\/hi\/four-wheeler-driver\/fwd-\d{2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.6 */
-    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld && !fwd) return;
+    var msh=/^\/courses\/hi\/mushroom-cultivation-marketing\/msh-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.7 */
+    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld && !fwd && !msh) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";
