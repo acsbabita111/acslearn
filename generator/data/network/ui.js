@@ -1,5 +1,6 @@
 /* ============================================================
-   network/ui.js v1.4 (27-Nov-2026, खेप N-6: बिहार की IT-सूची के शब्द secText.it में (सूचना, disclosure, "इस सूची के बारे में");
+   network/ui.js v1.5 (02-Dec-2026: बिहार की सिलाई-सूची के शब्द secText.silai में, हिंदी और English; बाक़ी शब्द अछूते)
+   v1.4 (27-Nov-2026, खेप N-6: बिहार की IT-सूची के शब्द secText.it में (सूचना, disclosure, "इस सूची के बारे में");
    पुराने शब्द नहीं बदले।)
    network/ui.js v1.3 (25-Nov-2026, खेप N-5: Founder का आदेश: नेटवर्क-पन्ने की ऊपर की गिनती-पट्टी में शून्य वाली गिनतियाँ नहीं,
    ऑनलाइन खोजी गई सूची की असली गिनती + क्षेत्रीय प्रबंधक (RM) की ज़रूरत: कुंजियाँ gintiLabel, rmNeed, rmJoin, rmBtn।
@@ -183,6 +184,27 @@ module.exports = {
         src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
         fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
         waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, IT सूची में सुधार"
+      },
+      /* v1.5 (02-Dec-2026): बिहार की सिलाई-सूची (सर्वे Wave-14J; सार्वजनिक/व्यावसायिक स्रोतों से)। */
+      silai: {
+        notice: "ये सिलाई की दुकानें और केंद्र सार्वजनिक/व्यावसायिक स्रोतों (जैसे Google Maps और व्यापार-निर्देशिका) से सूचीबद्ध हैं। सूची में नाम होने का अर्थ ACS से साझेदारी, समर्थन या प्रशिक्षण की पक्की व्यवस्था नहीं है। हर नाम के साथ उसकी जाँच की स्थिति और स्रोत लिखा है।",
+        disclosure: "यह सिलाई-सूची सार्वजनिक/व्यावसायिक स्रोतों से पूर्व-सूचीबद्ध है। ACS की ज़मीनी जाँच अभी बाक़ी है। सूची में होना प्रशिक्षण, साझेदारी या दुकान के आज भी चालू होने की गारंटी नहीं है।",
+        overviewDesc: "{s} के {n} ज़िलों में सिलाई की दुकानें, बुटीक और केंद्र, ज़िला और प्रखंड के अनुसार। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        districtDesc: "{d} ({s}) में सिलाई की दुकानें और केंद्र: प्रखंड, पता और स्रोत के साथ। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        hAbout: "इस सूची के बारे में",
+        about: [
+          "📋 सूचीबद्ध (Listed): यह नाम किसी सार्वजनिक या व्यावसायिक स्रोत (जैसे Google Maps या व्यापार-निर्देशिका) से लिया गया है।",
+          "◷ जाँच बाक़ी (To Be Verified): ACS की ज़मीनी जाँच अभी नहीं हुई। दुकान आज चालू है या नहीं, यह ACS ने नहीं देखा।",
+          "श्रेणी (जैसे लेडीज़ टेलर या बुटीक) स्रोत में लिखे काम से तय हुई है। \"सिखाने का केंद्र\" भी सिर्फ़ स्रोत का लिखा है।",
+          "प्रखंड का नाम सर्वे का अस्थायी मिलान है। जिनका प्रखंड अभी तय नहीं, वे \"प्रखंड-मिलान बाक़ी\" हिस्से में हैं।",
+          "नाम, पता और फ़ोन स्रोत से लिए गए हैं। जाने से पहले ख़ुद बात करके पुष्टि करें। 18 साल से कम के बच्चे किसी दुकान पर अकेले न जाएँ।",
+          "हर नाम की पूरी जानकारी उसके ज़िले के पन्ने पर, उसकी अपनी जगह पर है।"
+        ],
+        cvUnmapped: "प्रखंड-मिलान बाक़ी",
+        unmappedNote: "इन नामों का प्रखंड अभी तय नहीं हुआ। ACS की जाँच के बाद प्रखंड जुड़ेगा।",
+        src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
+        fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
+        waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, सिलाई सूची में सुधार"
       }
     }
   },
@@ -344,6 +366,26 @@ module.exports = {
         src: "Source", idLine: "ACS listing ID: {id}",
         fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
         waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the IT list"
+      },
+      silai: {
+        notice: "These tailoring shops and centres are listed from public and business sources (such as Google Maps and business directories). A listing does not mean an ACS partnership, endorsement or training commitment. Each name shows its verification status and source.",
+        disclosure: "This tailoring list is pre-listed from public and business sources. ACS field verification is still pending. Being on this list does not guarantee training, partnership or that the shop is open today.",
+        overviewDesc: "Tailoring shops, boutiques and centres in {n} districts of {s}, by district and block. Pre-listed from public sources; ACS verification pending.",
+        districtDesc: "Tailoring shops and centres in {d}, {s}, with block, address and source. Pre-listed from public sources; ACS verification pending.",
+        hAbout: "About this list",
+        about: [
+          "📋 Listed: this name is taken from a public or business source (such as Google Maps or a business directory).",
+          "◷ To Be Verified: the ACS field check has not been done yet. ACS has not checked whether the shop is open today.",
+          "The category (such as ladies tailoring or boutique) comes from the work written in the source. \"Teaching centre\" is also only what the source says.",
+          "The block name is a provisional match by the survey. Names whose block is not fixed yet are in the \"Block not yet matched\" part.",
+          "Name, address and phone are from the source. Please call and confirm yourself before you go. Children under 18 should not go to any shop alone.",
+          "The full details of each name are on its district page, at its own place."
+        ],
+        cvUnmapped: "Block not yet matched",
+        unmappedNote: "The block of these names is not fixed yet. It will be added after the ACS check.",
+        src: "Source", idLine: "ACS listing ID: {id}",
+        fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
+        waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the tailoring list"
       }
     }
   }

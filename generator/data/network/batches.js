@@ -1,5 +1,6 @@
 /* ============================================================
-   network/batches.js v1.3 (परत-3, 27-Nov-2026, खेप N-6: BIHAR-IT-001, बिहार की IT-सूची (ChatGPT की Publication-Ready CSV, 1,019 नाम);
+   network/batches.js v1.4 (परत-3, 02-Dec-2026: BIHAR-TLG-001, बिहार की सिलाई-सूची (सर्वे Wave-14J, 2,332 नाम); नए खाने districtAlias, blankBlock)
+   v1.3 (परत-3, 27-Nov-2026, खेप N-6: BIHAR-IT-001, बिहार की IT-सूची (ChatGPT की Publication-Ready CSV, 1,019 नाम);
    नए खाने: categoryMap (स्रोत में लिखा काम → ACS श्रेणी; जो नाम इस नक़्शे में नहीं, वह रिकॉर्ड रोककर रखा जाता है) और pinGhar
    (PIN का ज़िला ACS के पिन-घर, यानी India Post और सरकारी LGD, से मिलाकर रिपोर्ट में गिनती; बेमेल PIN नहीं छपता));
    v1.2 = 25-Nov-2026, खेप N-3.1: ChatGPT ऑडिट CSC-01/02: addressDropParts, addressUrlAsSource, notAddress के
@@ -131,6 +132,43 @@ const BATCHES = {
     internalCols: ["email", "evidence_grade", "pin_check", "geo_mapping_status", "rm_verification", "training_availability", "source_batch",
                    "district_lgd", "block_lgd", "source_locality", "gram_panchayat", "urban_local_body", "village", "urban_ward",
                    "gp_lgd", "ulb_lgd", "village_lgd", "ward_lgd", "post_office"]
+  },
+  /* v1.4 (02-Dec-2026): बिहार की सिलाई-सूची। स्रोत = ACS-Bihar-Tailoring-Garment-Network-Wave-14J-PARTIAL.xlsx, शीट Master_W14J
+     (सर्वे-टीम की मास्टर-फ़ाइल, 1-Dec-2026 का handoff; 2,332 पंक्तियाँ, सब "To Be Verified", RM-जाँच 0)। स्रोत-फ़ाइल repo में नहीं
+     रखी जाती और कभी बदली नहीं जाती। r6 की कतार (37) और चैट के 13 नाम इसमें नहीं: वे पक्के नहीं हैं।
+     सार्वजनिक: नाम, काम की श्रेणी, ज़िला, प्रखंड (सर्वे का अस्थायी मिलान), पता, PIN, दुकान का फ़ोन (स्रोत में लिखा, IT-सूची जैसा),
+     स्रोत की कड़ियाँ (2 तक) और खोज की तारीख़। कभी सार्वजनिक नहीं: LGD-कूट, PIN-जाँच, गाँव/निकाय के संभावित नाम, स्रोत का प्रकार,
+     सर्वे की टिप्पणी, RM और प्रशिक्षण के खाने।
+     districtAlias (v1.6): सर्वे के ज़िला-नाम → geo.js का नाम। blankBlock "unmapped" (v1.6): प्रखंड ख़ाली (1,066) = रोका नहीं,
+     ज़िले के पन्ने के "प्रखंड-मिलान बाक़ी" हिस्से में (प्रखंड गढ़ा नहीं जाता, PIN या शहर के नाम से भी नहीं)। */
+  "BIHAR-TLG-001": {
+    sector: "silai", state: "bihar", importedOn: "2026-12-02",
+    source: "ACS-Bihar-Tailoring-Garment-Network-Wave-14J-PARTIAL.xlsx", sheet: "Master_W14J",
+    expect: { rows: 2332, districts: 38 },
+    cols: {
+      id: "Candidate ID", district: "District", block: "Block (provisional)", name: "Firm name", primary: "Service category",
+      address: "Address as sourced", pin: "PIN as sourced", phone: "Business phone",
+      s1url: "Primary source URL", s1date: "Discovery date", s2url: "Secondary source URL", acsStatus: "ACS listing status"
+    },
+    districtAlias: { "Kaimur (Bhabua)": "Kaimur", "Pashchim Champaran": "West Champaran", "Purbi Champaran": "East Champaran" },
+    blankBlock: "unmapped",
+    pinGhar: true,
+    categoryMap: { map: {
+      "Tailoring": ["SL-01"], "Tailoring / stitching": ["SL-01"], "Tailoring / stitching (directory listing)": ["SL-01"],
+      "Tailoring / stitching (online listing)": ["SL-01"], "Tailoring / stitching (listing)": ["SL-01"], "Tailoring (directory category)": ["SL-01"],
+      "Tailoring / garment service (directory category)": ["SL-01"], "Stitching / tailoring": ["SL-01"], "Tailoring (provisional)": ["SL-01"],
+      "Tailoring / clothing": ["SL-01"], "Mixed cosmetics and sewing": ["SL-01"],
+      "Ladies tailoring": ["SL-02"], "Ladies tailoring / boutique": ["SL-02", "SL-03"], "Boutique / tailoring candidate": ["SL-03", "SL-01"],
+      "Men's tailoring": ["SL-04"],
+      "Tailoring / alterations": ["SL-01", "SL-05"], "Clothing alteration service": ["SL-05"], "Garment retail and alteration": ["SL-08", "SL-05"],
+      "Garment production / cooperative": ["SL-06"], "Garment manufacturing and tailoring": ["SL-06", "SL-01"], "Cut and sew apparel manufacturing": ["SL-06"],
+      "Tailoring / training": ["SL-07", "SL-01"], "Sewing and training centre": ["SL-07"],
+      "Tailoring and garment retail": ["SL-08", "SL-01"], "Uniform and tailoring": ["SL-08", "SL-01"],
+      "Sewing machine repair": ["SL-09"], "Knitting and stitching": ["SL-10", "SL-01"]
+    } },
+    internalCols: ["District LGD", "Block LGD (provisional)", "District PIN check", "Village name candidate", "Village LGD candidate",
+                   "Local body name candidate", "Local body LGD candidate", "Source type", "Review notes", "Discovery disposition",
+                   "RM verification", "Training availability"]
   }
 };
 module.exports = BATCHES;

@@ -1,5 +1,7 @@
 /* ============================================================
-   network/taxonomy.js v1.3 (परत-3, 27-Nov-2026, खेप N-6: Founder का आदेश "इस सूची से प्राप्त जानकारी को अपने रेपो पर लोड करना है"
+   network/taxonomy.js v1.4 (परत-3, 02-Dec-2026: सेक्टर silai (बिहार की सिलाई-सूची, सर्वे Wave-14J, 2,332 नाम), उसकी 10 श्रेणियाँ और
+   खाली SECTOR_DATA; पुराने सेक्टर अछूते)
+   v1.3 (परत-3, 27-Nov-2026, खेप N-6: Founder का आदेश "इस सूची से प्राप्त जानकारी को अपने रेपो पर लोड करना है"
    (बिहार की IT-सूची, ChatGPT की ACS-Bihar-IT-Publication-Ready-v1.0.csv, 1,019 नाम)। IT सूची अब "सूचीबद्ध": ID स्रोत की ही
    (idRegex: BR-IT-00001, KHG-IT-130, BGS-IT-001, MNG-IT-001, LKS-IT-001, PAT-IT-CAND-0001; कभी नहीं बदलती); दो नई श्रेणियाँ
    IT-13 (मोबाइल व टैबलेट मरम्मत) और IT-14 (टीवी, LED व इलेक्ट्रॉनिक्स मरम्मत), क्योंकि सर्वे की 80% से ज़्यादा जगहें यही काम करती हैं
@@ -62,7 +64,18 @@ const SECTORS = {
         hi: "सूचना प्रौद्योगिकी (IT)", en: "Information Technology",
         hiPlace: "मोबाइल, कंप्यूटर व IT सेवा की जगहें", enPlace: "Mobile, Computer and IT Service Places",
         idRegex: "(?:{ST}-IT-([A-Z]{3})-\\d{4}|{ST}-IT-\\d{5}|(?:KHG|BGS|MNG|LKS)-IT-\\d{3}|PAT-IT-CAND-\\d{4})", idHint: "{ST}-IT-<ज़िला-कूट>-0001",
-        typeMode: "controlled", recordPages: false, course: null }
+        typeMode: "controlled", recordPages: false, course: null },
+  /* v1.4 (02-Dec-2026): बिहार की सिलाई-सूची (Founder: "अब सिलाई के नेटवर्क को नेटवर्क वाले पेज पर लाइव करो")। स्रोत = सर्वे की
+     मास्टर-फ़ाइल Wave-14J (2,332 नाम)। ID स्रोत की ही (BR-TLG-KHG-0001, BR-TLG-W12-0001, BR-TLG-PUR-W03-0001), कभी नहीं बदलती;
+     ID का बीच वाला कूट सर्वे का है (ज़िला-कूट नहीं), इसलिए ज़िले से मिलाया नहीं जाता।
+     recordPages: false = हर नाम का अलग पन्ना नहीं (साइट GitHub Pages की 1 GB सीमा के पास); ज़िले के पन्ने पर हर नाम की अपनी जगह।
+     udyam 1039 = लेडीज़ टेलर का कार्ड, वही जिस पर सिलाई-कटाई कोर्स (SE010) बैठा है। */
+  silai: { id: "TLG", slug: "silai", mg: 5, udyam: 1039, icon: "🧵", status: "listed",
+        hi: "सिलाई (टेलरिंग)", en: "Tailoring",
+        hiPlace: "सिलाई केंद्र और दुकानें", enPlace: "Tailoring Centres and Shops",
+        idRegex: "{ST}-TLG-(?:[A-Z]{3}-)?(?:W\\d{2}[A-Z]?-)?\\d{4}", idHint: "{ST}-TLG-KHG-0001",
+        typeMode: "controlled", recordPages: false,
+        course: { url: "/courses/hi/silai-katai-dress-making/", hi: "सिलाई-कटाई और ड्रेस मेकिंग का मुफ़्त ऑनलाइन कोर्स", en: "Free online course: Cutting, Tailoring & Dress Making (in Hindi)" } }
 };
 const SECTOR_STATUS = {
   live:    { hi: "नेटवर्क उपलब्ध", en: "Network available" },
@@ -116,6 +129,20 @@ const CATEGORIES = {
     /* v1.3 (27-Nov-2026): सर्वे से निकली दो श्रेणियाँ (Founder की 12 के बाद; 12 में से कोई नहीं बदली) */
     { id: "IT-13", hi: "मोबाइल व टैबलेट मरम्मत", en: "Mobile & Tablet Repair" },
     { id: "IT-14", hi: "टीवी, LED व इलेक्ट्रॉनिक्स मरम्मत", en: "TV, LED & Electronics Repair" }
+  ],
+  /* v1.4 (02-Dec-2026): सिलाई-सूची की श्रेणियाँ, सर्वे के "Service category" से (नक़्शा batches.js में)। श्रेणी स्रोत के लिखे काम से है,
+     ACS की जाँच नहीं; "सिखाने का केंद्र" का अर्थ भी सिर्फ़ स्रोत का लिखा, प्रशिक्षण की पक्की व्यवस्था नहीं। */
+  silai: [
+    { id: "SL-01", hi: "सिलाई (दर्ज़ी)", en: "Tailoring" },
+    { id: "SL-02", hi: "लेडीज़ टेलर", en: "Ladies Tailoring" },
+    { id: "SL-03", hi: "बुटीक व डिज़ाइनर", en: "Boutique & Designer" },
+    { id: "SL-04", hi: "जेंट्स टेलर", en: "Men's Tailoring" },
+    { id: "SL-05", hi: "कपड़ा ठीक करना (अल्टरेशन)", en: "Alterations" },
+    { id: "SL-06", hi: "गारमेंट उत्पादन व समूह", en: "Garment Production & Groups" },
+    { id: "SL-07", hi: "सिलाई सिखाने का केंद्र (स्रोत के अनुसार)", en: "Sewing Teaching Centre (as per source)" },
+    { id: "SL-08", hi: "कपड़े की दुकान के साथ सिलाई", en: "Tailoring with Garment Shop" },
+    { id: "SL-09", hi: "सिलाई-मशीन मरम्मत", en: "Sewing Machine Repair" },
+    { id: "SL-10", hi: "कढ़ाई व बुनाई", en: "Embroidery & Knitting" }
   ],
   /* v1.2: CSC सूची की एक ही श्रेणी (batch का consts.primary)। */
   csc: [
@@ -248,6 +275,7 @@ const EMPTY = {
 const SECTOR_DATA = {
   tw: { vehicleType: { type: "enum", values: ["TWO_WHEELER"], default: "TWO_WHEELER" } },
   it: {},   /* IT के लिए अभी कोई अतिरिक्त सार्वजनिक खाना मंज़ूर नहीं */
+  silai: {},   /* v1.4: सिलाई के लिए भी अभी कोई अतिरिक्त सार्वजनिक खाना नहीं */
   /* v1.2 (CSC, ChatGPT का data-नियम 25-Nov-2026): officialCsc = "Official CSC" निशान, सिर्फ़ जहाँ स्रोत-फ़ाइल में
      official_csc_label_allowed = YES (सरकारी स्रोत); rawBlock = स्रोत में लिखा प्रखंड, वर्तनी जस-की-तस (दिखता तब, जब मिलाया
      प्रखंड इससे अलग हो या प्रखंड अभी तय न हो)। */

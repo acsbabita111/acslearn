@@ -1,5 +1,7 @@
 /* ============================================================
-   import_network.js v1.5 (परत-4, 27-Nov-2026, खेप N-6: बिहार की IT-सूची, batches.js के दो नए खाने; पुराने batch पर असर शून्य:
+   import_network.js v1.6 (परत-4, 02-Dec-2026, सिलाई-सूची: batches.js के दो नए खाने, पुराने batch पर असर शून्य: districtAlias (स्रोत का
+     ज़िला-नाम → geo.js का नाम, जैसे "Kaimur (Bhabua)" → Kaimur) · blankBlock "unmapped" (प्रखंड ख़ाली = रोका नहीं, "प्रखंड-मिलान बाक़ी" में))
+   v1.5 (परत-4, 27-Nov-2026, खेप N-6: बिहार की IT-सूची, batches.js के दो नए खाने; पुराने batch पर असर शून्य:
      categoryMap (स्रोत में लिखा काम, " | " से पहले का हिस्सा, अक्षरशः → [मुख्य श्रेणी, दूसरी…]; नक़्शे में न हो = रोककर रखा) ·
      pinGhar (PIN का ज़िला ACS के पिन-घर assets/geo/pin से: उसी ज़िले का = ठीक; दूसरे ज़िले का या पिन-घर में ही नहीं = PIN नहीं छपता,
      सूचना में; कुछ बदला या गढ़ा नहीं जाता) · तारीख़ "26 Nov 2026" जैसी लिखी हो तो वही दिन YYYY-MM-DD में (रूप बदला, दिन नहीं)।
@@ -150,6 +152,7 @@ function run(cfg, file) {
   const NOTADDR = (cfg.notAddress || []).map((x) => new RegExp(x, "i"));
   const DROPPART = (cfg.addressDropParts || []).map((x) => new RegExp(x, "i"));   /* v1.4 */
   const CMAP = cfg.categoryMap || null;   /* v1.5 */
+  const DALIAS = {}; for (const [k, v] of Object.entries(cfg.districtAlias || {})) DALIAS[low(k)] = v;   /* v1.6 */
   if (CMAP) for (const [k, v] of Object.entries(CMAP.map)) if (!Array.isArray(v) || !v.length || v.some((c) => !CATS.find((x) => x.id === c)) || new Set(v).size !== v.length)
     throw new Error("batches.js categoryMap: \"" + k + "\" की श्रेणी taxonomy.js में नहीं या दोहराई");
 
@@ -189,7 +192,7 @@ function run(cfg, file) {
     if (!g("name")) { reject(cn("name") + ": ख़ाली"); continue; }
     const idm = idRe.exec(id);
     if (!idm) { reject(cn("id") + ": रूप ग़लत (चाहिए " + idHint + ")"); continue; }
-    const dist = distByEn[low(g("district"))];
+    const dist = distByEn[low(DALIAS[low(g("district"))] || g("district"))];   /* v1.6: batches.js का districtAlias */
     if (dist && idm[1] !== undefined && idm[1] !== dist.code) { reject(cn("id") + ": ज़िला-कूट " + cn("district") + " से मेल नहीं (" + dist.en + " = " + dist.code + ")"); continue; }
     /* जाँच की स्थिति */
     const vtxt = g("verStatus") || g("acsStatus");
@@ -227,6 +230,7 @@ function run(cfg, file) {
     let unm = false;
     if (!g("block")) {
       if (cfg.unmappedBlock && sectorData[cfg.unmappedBlock]) unm = ("प्रखंड-मिलान बाक़ी (" + cn("block") + " ख़ाली): ज़िले के पन्ने के \"प्रखंड-मिलान बाक़ी\" हिस्से में, स्रोत का प्रखंड साथ");
+      else if (cfg.blankBlock === "unmapped") unm = "प्रखंड-मिलान बाक़ी (" + cn("block") + " ख़ाली): ज़िले के पन्ने के \"प्रखंड-मिलान बाक़ी\" हिस्से में (प्रखंड गढ़ा नहीं गया)";   /* v1.6 */
       else holds.push(cn("block") + ": ख़ाली");
     }
     let primary = null, mapSecondary = [];
@@ -427,6 +431,6 @@ if (require.main === module) {
   if (old === r.json) console.log("✅ " + batchId + ".json पहले जैसा (कुछ नहीं बदला)");
   else { fs.writeFileSync(outf, r.json, "utf8"); console.log("✅ लिखा: " + path.relative(process.cwd(), outf)); }
   if (val("--internal-out")) { fs.writeFileSync(val("--internal-out"), JSON.stringify({ batch: batchId, records: r.internal, unknownSourceDomains: r.rep.unknownDom }, null, 1), "utf8"); console.log("✅ भीतरी फ़ाइल (repo में न रखें): " + val("--internal-out")); }
-  console.log("🏁 import_network v1.5 : " + batchId);
+  console.log("🏁 import_network v1.6 : " + batchId);
 }
 module.exports = { run, reportText, phones, domainOf, parseCSV, normDate, pinDistricts };

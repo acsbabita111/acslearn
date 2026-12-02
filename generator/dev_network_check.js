@@ -1,4 +1,9 @@
 /* ============================================================
+   dev_network_check.js v1.8 (02-Dec-2026: बिहार की सिलाई-सूची (BIHAR-TLG-001, 2,332 नाम, सर्वे Wave-14J)। नई जाँचें: गिनती और ID-रूप,
+   श्रेणी taxonomy की, सब "जाँच बाक़ी", भीतरी खाने (LGD, PIN-जाँच, सर्वे-टिप्पणी, RM/प्रशिक्षण) कहीं नहीं, फ़ोन सही रूप का, हर नाम की
+   स्रोत-कड़ी, हर छपा PIN पिन-घर में उसी ज़िले का, प्रखंड-मिलान बाक़ी = 1,066; ज़िले के पन्ने पर हर नाम की ठीक एक जगह; कोई अलग
+   पन्ना नहीं; सत्यापन या प्रशिक्षण का दावा नहीं; पन्नों की गिनती 1948 → 2026; index.json और sitemap में सिलाई। ACS_NET_TLG_SRC=<xlsx>
+   दें तो स्रोत से हूबहू मिलान (import_network --check)।)
    dev_network_check.js v1.6 (25-Nov-2026, खेप N-5: नीचे की दोहरी चेतावनी का पहरा: disclaimer ठीक एक बार, सूचना फ़र्म-पन्ने पर नहीं;
    ऊपर की नई गिनती-पट्टी (हिंदी और English) सूची की असली गिनती से, पुरानी 9 गिनतियाँ नहीं।)
    dev_network_check.js v1.7 (27-Nov-2026, खेप N-6: बिहार की IT-सूची (BIHAR-IT-001, 1,019 नाम)। नई जाँचें: गिनती और ID-रूप, श्रेणी सिर्फ़
@@ -177,9 +182,39 @@ if (process.env.ACS_NET_IT_SRC) {
   ck("IT स्रोत: स्रोत में सब \"To Be Verified\"; email का खाना पूरा ख़ाली", src.every((y) => sp(y[ix("acs_status")]) === "To Be Verified" && !sp(y[ix("email")])));
 } else { skip++; console.log("ℹ️ ACS_NET_IT_SRC नहीं दिया: IT स्रोत-CSV से मिलान छूटा (data की बाक़ी जाँच चलती है)"); }
 
+/* ── 2d. सिलाई सूची (v1.8) ── */
+const J4 = JSON.parse(rd("generator/data/network/batches/BIHAR-TLG-001.json")), R4 = J4.records, B4 = BATCHES["BIHAR-TLG-001"];
+const TLG_ID = /^BR-TLG-(?:[A-Z]{3}-)?(?:W\d{2}[A-Z]?-)?\d{4}$/, TLG_CATS = TX.CATEGORIES.silai.map((c) => c.id);
+ck("सिलाई: पक्के आँकड़े batches.js में: स्रोत की पंक्तियाँ 2332, ज़िले 38", B4.expect.rows === 2332 && B4.expect.districts === 38);
+ck("सिलाई: गिनती 2332 रिकॉर्ड, 38 ज़िले, ID अनोखे और स्रोत के रूप में", R4.length === 2332 && J4.count === R4.length && new Set(R4.map((r) => r.district)).size === 38 &&
+  new Set(R4.map((r) => r.id)).size === R4.length && R4.every((r) => TLG_ID.test(r.id)), R4.length);
+ck("सिलाई: ID किसी दूसरी सूची के ID से नहीं टकराते; छोटे अक्षरों में भी अनोखे (पन्ने की जगह #id)", new Set(R.concat(R2, R3, R4).map((r) => r.id.toLowerCase())).size === R.length + R2.length + R3.length + R4.length);
+ck("सिलाई: सेक्टर TLG, mg 5, कार्ड 1039, 10 श्रेणियाँ; हर रिकॉर्ड की मुख्य और दूसरी श्रेणियाँ उन्हीं में से, दोहराव नहीं; सब PUBLISHED",
+  TLG_CATS.length === 10 && TX.SECTORS.silai.mg === 5 && TX.SECTORS.silai.udyam === 1039 && R4.every((r) => r.sectorId === "TLG" && r.mg === 5 && TLG_CATS.indexOf(r.primaryCategory) > -1 && r.listingStatus === "PUBLISHED" &&
+    r.secondaryCategories.every((c) => TLG_CATS.indexOf(c) > -1 && c !== r.primaryCategory) && new Set(r.secondaryCategories).size === r.secondaryCategories.length));
+ck("सिलाई: सब \"जाँच बाक़ी\", कोई सत्यापन-तारीख़/नाम नहीं, प्रशिक्षण UNKNOWN", R4.every((r) => r.verificationStatus === "TO_BE_VERIFIED" && !r.verificationDate && !r.verifiedBy && !r.lastRMCheck && r.practicalTrainingAvailability === "UNKNOWN"));
+const pp4 = R4.map((r) => N.publicProblems(r)).filter((x) => x.length);
+ck("सिलाई: 2332 पर सार्वजनिक-पहरा publicProblems() = 0", pp4.length === 0, JSON.stringify(pp4.slice(0, 3)));
+ck("सिलाई: फ़ोन सिर्फ़ सही रूप का (10 अंक का मोबाइल या 0 वाला landline); वेबसाइट, ब्रांड, हुनर, व्यवसाय-प्रकार, निर्देशांक, सेक्टर-खाने ख़ाली",
+  R4.every((r) => r.phone.every((p) => /^[6-9]\d{9}$/.test(p) || /^0\d{10}$/.test(p)) && r.website === null && r.brandOem.length === 0 &&
+    r.practicalSkillTags.length === 0 && r.businessType === null && r.latitude === null && r.longitude === null && Object.keys(r.sectorData).length === 0));
+ck("सिलाई: हर नाम की स्रोत-कड़ी (2332/2332), http(s) की; स्रोत की तारीख़ हो तो YYYY-MM-DD", R4.every((r) => r.sources.length >= 1 && r.sources.length <= 3 && /^https?:\/\//.test(r.sources[0].sourceUrl) &&
+  r.sources.every((x) => (x.sourceUrl === null || /^https?:\/\//.test(x.sourceUrl)) && (x.checkedAt === null || /^\d{4}-\d{2}-\d{2}$/.test(x.checkedAt)) && TX.SOURCE_TYPES[x.sourceType])));
+const pinBad4 = R4.filter((r) => r.pin && !(IMP.pinDistricts(r.pin) || []).some((x) => dkey3(x.en) === dkey3(N.district("bihar", r.district).en)));
+ck("सिलाई: हर छपा PIN (" + R4.filter((r) => r.pin).length + ") ACS के पिन-घर (India Post + LGD) में उसी ज़िले का", R4.filter((r) => r.pin).length === 2245 && pinBad4.length === 0, pinBad4.slice(0, 4).map((r) => r.id));
+ck("सिलाई: हर रिकॉर्ड पर batch-ID और तारीख़; प्रखंड-मिलान बाक़ी (प्रखंड ख़ाली) ठीक 1066, बाक़ी 427 प्रखंड", R4.every((r) => r.importBatch === "BIHAR-TLG-001" && r.createdAt === B4.importedOn) &&
+  R4.filter((r) => r.block === "").length === 1066 && new Set(R4.filter((r) => r.block).map((r) => r.district + "/" + r.block)).size === 427);
+const tlPub = fs.readdirSync(path.join(ROOT, "assets/network/bihar/silai")).map((f) => rd("assets/network/bihar/silai/" + f)).join("\n") + rd("generator/data/network/batches/BIHAR-TLG-001.json");
+ck("सिलाई: सार्वजनिक data में email और भीतरी खाने (LGD-कूट, PIN-जाँच, गाँव/निकाय के संभावित नाम, स्रोत का प्रकार, सर्वे-टिप्पणी, RM/प्रशिक्षण) नहीं",
+  !/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(tlPub) && !/District LGD|Block LGD|DISTRICT_MATCH|PENDING_OFFICIAL_PIN_CHECK|Village name candidate|Local body|Review notes|Discovery disposition|CANDIDATE|Public directory listing|Map listing/i.test(tlPub));
+if (process.env.ACS_NET_TLG_SRC) {
+  const r = run(["generator/import_network.js", "BIHAR-TLG-001", process.env.ACS_NET_TLG_SRC, "--check"]);
+  ck("सिलाई: data स्रोत-xlsx से हूबहू (import_network --check)", r.status === 0, r.stdout + r.stderr);
+} else { skip++; console.log("ℹ️ ACS_NET_TLG_SRC नहीं दिया: सिलाई स्रोत-xlsx से मिलान छूटा (data की बाक़ी जाँच चलती है)"); }
+
 /* ── 3. पन्ने ── */
 const urls = N.pageUrls(N.loadRecords());
-ck("पन्नों की गिनती: 2 × (1 + 38 + 857) टू-व्हीलर + 2 × (1 + 38) CSC + 2 × (1 + 38) IT = 1948 (CSC और IT के नामों के अलग पन्ने नहीं)", urls.length === 1948 && !urls.some((u) => /\/firm\/(br-csc-|[a-z]+-it-)/.test(u)), urls.length);
+ck("पन्नों की गिनती: 2 × (1 + 38 + 857) टू-व्हीलर + 2 × (1 + 38) CSC + 2 × (1 + 38) IT + 2 × (1 + 38) सिलाई = 2026 (CSC, IT और सिलाई के नामों के अलग पन्ने नहीं)", urls.length === 2026 && !urls.some((u) => /\/firm\/(br-csc-|[a-z]+-it-|br-tlg-)/.test(u)), urls.length);
 const missing = urls.filter((u) => !ex(N.fileOf(u)));
 ck("हर पन्ना मौजूद", missing.length === 0, missing.slice(0, 5));
 let devEn = [], noDisc = [], badCanon = [], badHref = [], deadLink = [], verTag = [], money = [], sq = [], noCta = [], noId = [];
@@ -191,7 +226,7 @@ for (const u of urls) {
   const s = rd(N.fileOf(u)), en = u.startsWith("/en/"), L = en ? "en" : "hi";
   if (en && DEV.test(s.replace(/<span lang="hi">[^<]*<\/span>/g, ""))) devEn.push(u);   /* v1.7: स्रोत में देवनागरी में लिखा नाम/पता <span lang="hi"> में जस-का-तस */
   const body = s.slice(s.indexOf('<div class="nw-wrap">'), s.indexOf("</main>"));
-  const lsec = (/\/network\/bihar\/(csc|it)\//.exec(u) || [])[1], isCsc = !!lsec, XT = isCsc ? UI[L].secText[lsec] : null;   /* v1.7: isCsc = अपनी सूचना/disclosure वाली सूची (CSC, IT) */
+  const lsec = (/\/network\/bihar\/(csc|it|silai)\//.exec(u) || [])[1], isCsc = !!lsec, XT = isCsc ? UI[L].secText[lsec] : null;   /* v1.7: isCsc = अपनी सूचना/disclosure वाली सूची (CSC, IT) */
   /* v1.6 (खेप N-5): disclaimer ठीक एक बार; सूचना ज़िले/सूची के पन्ने पर ऊपर ठीक एक बार, फ़र्म-पन्ने पर नहीं (वहाँ ऊपर "जाँच की स्थिति");
      नीचे सूचना + disclaimer का दोहराव (दो पैराग्राफ़ एक के बाद एक) कहीं नहीं */
   const cnt = (t) => body.split(N.esc(t)).length - 1, isFirm = /\/network\/firm\//.test(u);
@@ -260,6 +295,35 @@ for (const u of urls.filter((x) => /\/network\/bihar\/it\/[a-z-]+\/$/.test(x))) 
 }
 ck("IT ज़िला-पन्ने: हर नाम की ठीक एक जगह (#id), दोनों भाषाओं में 2 × 1019; हर कार्ड पर श्रेणी, सूचीबद्ध और जाँच-निशान, ACS सूची-नंबर, स्रोत की हर कड़ी, PIN; फ़ोन ठीक data वाला; फ़र्म और उस्ताद के बटन",
   itBad.length === 0 && itAnch === 2 * 1019, itBad.slice(0, 4).concat([itAnch]));
+/* v1.8: सिलाई के पन्ने: हर नाम की ठीक एक जगह, श्रेणी का निशान, फ़ोन सिर्फ़ data वाला, कोई सत्यापित-निशान नहीं, केंद्र का बटन नहीं */
+let tlAnch = 0, tlBad = [];
+const by4id = {}; R4.forEach((r) => { by4id[r.id.toLowerCase()] = r; });
+for (const u of urls.filter((x) => /\/network\/bihar\/silai\/[a-z-]+\/$/.test(x))) {
+  const s = rd(N.fileOf(u)), L = u.startsWith("/en/") ? "en" : "hi", dist = u.split("/").slice(-2)[0];
+  const want = R4.filter((r) => r.district === dist), cards = s.split('<li class="nw-card" id="').slice(1).map((c) => c.split("</li>")[0]);
+  const ids = cards.map((c) => c.slice(0, c.indexOf('"')));
+  if (ids.length !== want.length || new Set(ids).size !== ids.length || !want.every((r) => ids.indexOf(r.id.toLowerCase()) > -1)) { tlBad.push(u + " जगहें " + ids.length + "/" + want.length); continue; }
+  for (const c of cards) {
+    const r = by4id[c.slice(0, c.indexOf('"'))], tels = [...c.matchAll(/href="tel:\+91(\d+)"/g)].map((m) => m[1]);
+    const cl = N.esc(TX.CATEGORIES.silai.find((x) => x.id === r.primaryCategory)[L]);
+    if (c.indexOf('<span class="nw-tag cat">' + cl + "</span>") < 0) tlBad.push(u + " श्रेणी " + r.id);
+    if (JSON.stringify(tels) !== JSON.stringify(r.phone.map((p) => (p[0] === "0" ? p.slice(1) : p)))) tlBad.push(u + " फ़ोन " + r.id);
+    if (c.indexOf(N.esc(UI[L].hub.listed)) < 0 || c.indexOf('class="nw-tag tbv"') < 0 || c.indexOf(r.id) < 0) tlBad.push(u + " निशान/ID " + r.id);
+    if (r.sources.filter((x) => x.sourceUrl).some((x) => c.indexOf('href="' + N.esc(x.sourceUrl) + '" target="_blank" rel="nofollow noopener noreferrer"') < 0)) tlBad.push(u + " स्रोत-कड़ी " + r.id);
+    if (r.pin && c.indexOf(UI[L].hub.pin + " " + r.pin) < 0) tlBad.push(u + " PIN " + r.id);
+  }
+  const sb = s.slice(s.indexOf('<div class="nw-wrap">'), s.indexOf("</main>"));
+  if (/class="nw-tag ver"|nw-card ver/.test(sb) || !/role=workshop/.test(sb) || !/role=ustad/.test(sb) || /role=center/.test(sb)) tlBad.push(u + " सत्यापित/बटन");
+  tlAnch += ids.length;
+}
+ck("सिलाई ज़िला-पन्ने: हर नाम की ठीक एक जगह (#id), दोनों भाषाओं में 2 × 2332; हर कार्ड पर श्रेणी, सूचीबद्ध और जाँच-निशान, ACS सूची-नंबर, स्रोत की हर कड़ी, PIN, फ़ोन सिर्फ़ data वाला; वर्कशॉप और उस्ताद के बटन, केंद्र का नहीं",
+  tlBad.length === 0 && tlAnch === 2 * 2332, tlBad.slice(0, 4).concat([tlAnch]));
+ck("सिलाई: किसी नाम का अलग पन्ना नहीं (/network/firm/br-tlg-*)", !fs.readdirSync(path.join(ROOT, "network/firm")).some((f) => /^br-tlg-/.test(f)) && TX.SECTORS.silai.recordPages === false);
+const tlAll = urls.filter((x) => /\/network\/bihar\/silai\//.test(x)).map((x) => rd(N.fileOf(x))).join("\n");
+ck("सिलाई: कहीं \"सत्यापित सिलाई नेटवर्क\" / \"ACS-स्वीकृत\" / प्रशिक्षण-पक्का जैसा दावा नहीं",
+  !/verified[^<]{0,20}(tailor|silai)\w*\s*network|सत्यापित[^<]{0,20}नेटवर्क|acs[- ]approved|acs-स्वीकृत|authori[sz]ed by acs|training (is )?guaranteed|प्रशिक्षण पक्का/i.test(tlAll.replace(/<span class="nw-name">[^<]*(?:<span lang="hi">[^<]*<\/span>)?[^<]*<\/span>/g, "")));
+ck("टू-व्हीलर, CSC और IT के पन्ने सिलाई-शब्दों से अछूते", urls.filter((x) => /two-wheeler|\/firm\/|\/csc\/|\/it\//.test(x)).filter((x, i) => i % 5 === 0).every((x) => {
+  const t = rd(N.fileOf(x)); return t.indexOf(UI.hi.secText.silai.disclosure) < 0 && t.indexOf(UI.en.secText.silai.disclosure) < 0; }));
 ck("IT: किसी नाम का अलग पन्ना नहीं (/network/firm/*-it-*): repo-विस्तार के बाद taxonomy का recordPages बदलकर बनेगा", !fs.readdirSync(path.join(ROOT, "network/firm")).some((f) => /-it-/.test(f)) && TX.SECTORS.it.recordPages === false);
 const itAll = urls.filter((x) => /\/network\/bihar\/it\//.test(x)).map((x) => rd(N.fileOf(x))).join("\n");
 ck("IT: कहीं \"सत्यापित IT नेटवर्क\" / \"ACS-स्वीकृत\" / साझेदार / प्रशिक्षण-पक्का जैसा दावा नहीं; स्रोत की मज़बूती (Grade) नहीं छपी",
@@ -310,7 +374,11 @@ for (const st of IDX.states) for (const k of Object.keys(st.sectors)) for (const
   else { const sj = JSON.parse(rd(rel)); if (sj.r.length !== d.n) shardOk = false; sum += sj.r.length; }
   if (!ex(N.fileOf(d.page.hi)) || !ex(N.fileOf(d.page.en))) shardOk = false;
 }
-ck("index.json: ज़िला-फ़ाइलें मौजूद, छाप सही, गिनती का जोड़ 857 + 7437 + 1019", shardOk && sum === 857 + 7437 + 1019, sum);
+ck("index.json: ज़िला-फ़ाइलें मौजूद, छाप सही, गिनती का जोड़ 857 + 7437 + 1019 + 2332", shardOk && sum === 857 + 7437 + 1019 + 2332, sum);
+const IS = IDX.sectors.find((s) => s.key === "silai");
+ck("index.json: सिलाई सूची 'सूचीबद्ध', rp 0, 10 श्रेणियाँ, अपना disclosure (दोनों भाषा), बिहार में 38 ज़िले और 2332 नाम",
+  IS && IS.status === "listed" && IS.rp === 0 && IS.cats.length === 10 && IS.txt.hi.disc === UI.hi.secText.silai.disclosure && IS.txt.en.disc === UI.en.secText.silai.disclosure &&
+  IDX.states[0].sectors.silai && IDX.states[0].sectors.silai.districts.length === 38 && IDX.states[0].sectors.silai.n === 2332);
 const II = IDX.sectors.find((s) => s.key === "it");
 ck("index.json: हिंदी और English शब्द-कुंजियाँ एक-सी; IT सूची 'सूचीबद्ध', rp 0, 14 श्रेणियाँ, अपना disclosure (दोनों भाषा), बिहार में 38 ज़िले और 1019 नाम",
   JSON.stringify(Object.keys(IDX.ui.hi).sort()) === JSON.stringify(Object.keys(IDX.ui.en).sort()) &&
@@ -600,7 +668,7 @@ fs.rmSync(tmp, { recursive: true, force: true });
 
 /* ── 8. sitemap, 9. Excel-साँचा ── */
 const sm = rd("sitemap-network.xml"), locs = new Set([...sm.matchAll(/<loc>https:\/\/acslearn\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
-ck("sitemap-network.xml = सब 1948 पन्ने; पर्चियाँ नहीं; sitemap.xml में खंड दर्ज", locs.size === 1948 && urls.every((u) => locs.has(u)) && slips.every((u) => !locs.has(u)) && rd("sitemap.xml").indexOf("/sitemap-network.xml</loc>") > -1);
+ck("sitemap-network.xml = सब 2026 पन्ने; पर्चियाँ नहीं; sitemap.xml में खंड दर्ज", locs.size === 2026 && urls.every((u) => locs.has(u)) && slips.every((u) => !locs.has(u)) && rd("sitemap.xml").indexOf("/sitemap-network.xml</loc>") > -1);
 const X = require("./lib_xlsx.js"), TPL = "generator/data/network/ACS-Network-Import-Template.xlsx";
 const tr = X.readSheet(path.join(ROOT, TPL), "Firms");
 ck("Excel-साँचा: 43 कॉलम batches.js के क्रम में, कोई नमूना-पंक्ति नहीं", tr.length === 1 && JSON.stringify(tr[0]) === JSON.stringify(H));
@@ -608,5 +676,5 @@ ck("Excel-साँचा: 43 कॉलम batches.js के क्रम मे
 dom().then(() => {
   console.log("जाँचें: पास " + pass + " · फेल " + fail + (skip ? " · छूटी " + skip : ""));
   if (fail) { console.log("फेल जाँचें (ऊपर पूरा ब्योरा):"); FAILED.forEach((n, i) => console.log("   " + (i + 1) + ". ❌ " + n)); console.log("⛔ dev_network_check: फेल"); process.exit(1); }
-  console.log("🏁 dev_network_check v1.7 : नेटवर्क पास");
+  console.log("🏁 dev_network_check v1.8 : नेटवर्क पास");
 });
