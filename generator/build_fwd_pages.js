@@ -20,6 +20,11 @@
                2. पुराना heroBanner-SVG हटा (फ़ोन पर अक्षर बहुत छोटे); कमाई की सीढ़ी अब असली HTML-कार्ड।
                3. कोर्स-परिचय पर अध्याय-नाम, अध्याय-पंक्ति और स्तर-पट्टियाँ लंबी रेखा के बिना (data नहीं बदला)।
                   रामदीन चाचा की बात में भी लंबी रेखा नहीं। पाठों के अपने नाम अलग दौर में।
+   v1.4 · 02-Dec-2026 (Founder, 02-Dec: गुणवत्ता-योजना चरण-2 "अब आगे"):
+               कोर्स-परिचय पर फ़ीस-चार्ट के ठीक नीचे "प्रमाणपत्र का नमूना" (सिलाई और पायथन जैसा SVG, नमूना-ठप्पे सहित)।
+               परीक्षा अभी नहीं जुड़ी: इसलिए नमूने के ऊपर साफ़ लिखा है कि परीक्षा जुड़ने पर ऐसा प्रमाणपत्र मिलेगा।
+               प्रमाणपत्र पर भी लिखा है कि यह सरकारी ड्राइविंग लाइसेंस नहीं है। कोई फ़ीस-वादा नहीं (₹ की जाँच वैसी ही)।
+               पाठ-पन्ने अछूते (440 पन्ने byte-हूबहू)।
    ------------------------------------------------------------
    लोहे का नियम: कोई पाठ-पेज हाथ से न बने — सिर्फ़ यह script।
    स्रोत:  /_TEMPLATE.html (परत-2 — root मास्टर टेम्पलेट)
@@ -604,6 +609,37 @@ function feeBlock(){
     '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा सिर्फ़ गाड़ी चलाने के असली अभ्यास और सरकारी लाइसेंस पर लगता है, और ये दोनों ACS की फ़ीस नहीं हैं।</p>\n' +
     "</section>\n\n";
 }
+/* v1.4 (02-Dec-2026): प्रमाणपत्र का नमूना (सिलाई/पायथन वाला ढाँचा)। परीक्षा अभी नहीं: ऊपर ईमानदार पंक्ति। */
+const CERT_HI = "चार पहिया पेशेवर चालक का प्रमाणपत्र: देश से विदेश तक";
+const CERT_EN = "Certificate: Global Professional Driver (Four-Wheeler)";
+function certBlock(){
+  const t = (x, y, size, txt, extra) => '<text x="' + x + '" y="' + y + '" text-anchor="middle" font-size="' + size + '"' + (extra || ' fill="#0B1F3A"') + ">" + txt + "</text>\n";
+  return '<section class="lsn-sec">\n' + PILL("📜 प्रमाणपत्र का नमूना") +
+    '<p style="text-align:center;font-size:17px">यह सिर्फ़ नमूना है। इस कोर्स की ऑनलाइन परीक्षा अभी नहीं जुड़ी है। परीक्षा जुड़ने पर, उसे पास करने वाले को ऐसा प्रमाणपत्र मिलेगा।</p>\n' +
+    '<p style="text-align:center;font-size:17px">प्रमाणपत्र <b>FFGPMTrust</b> देता है। पढ़ाई <b>ACS</b> कराता है। दोनों के नाम प्रमाणपत्र पर रहते हैं।</p>\n' +
+    '<div style="max-width:760px;margin:14px auto;border:1px solid #c9d4e4;border-radius:10px;overflow:hidden;background:#fff">\n' +
+    '<svg viewBox="0 0 800 566" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="प्रमाणपत्र का नमूना (SAMPLE)" style="display:block;width:100%;height:auto">\n' +
+    '<rect x="0" y="0" width="800" height="566" fill="#F5F7FA"/>\n' +
+    '<rect x="14" y="14" width="772" height="538" fill="#ffffff" stroke="#0B1F3A" stroke-width="3"/>\n' +
+    '<rect x="24" y="24" width="752" height="518" fill="none" stroke="#F9A825" stroke-width="2"/>\n' +
+    t(400, 66, 22, "FFGPMTrust · Applied Computer School (ACS)", ' font-weight="bold" fill="#0B1F3A"') +
+    t(400, 92, 16, "जारीकर्ता: FFGPMTrust · प्रशिक्षण-साझेदार: ACS (acslearn.com)", ' fill="#1565C0"') +
+    t(400, 138, 24, escH(CERT_HI), ' font-weight="bold" fill="#0B1F3A"') +
+    t(400, 166, 17, escH(CERT_EN)) +
+    t(400, 208, 18, "प्रमाणित किया जाता है कि") +
+    t(400, 244, 22, "__________ (विद्यार्थी का नाम) __________", ' font-weight="bold" fill="#1565C0"') +
+    t(400, 282, 17, "ने " + C.totalLessons + " पाठों का यह कोर्स पढ़कर ऑनलाइन परीक्षा में ____ / 120 अंक (____%) पाए।") +
+    t(400, 314, 16, "जारी करने की तारीख़: __-__-____ · प्रमाणपत्र-संख्या: ACS-CC-____-______", ' fill="#2E7D32"') +
+    t(400, 350, 16, "नोट: यह online पढ़ाई और ऑनलाइन परीक्षा का प्रमाणपत्र है।") +
+    t(400, 378, 16, "यह सरकारी ड्राइविंग लाइसेंस (Driving Licence) नहीं है। लाइसेंस सिर्फ़ परिवहन विभाग देता है।", ' font-weight="bold" fill="#0B1F3A"') +
+    t(400, 406, 16, "online जाँच की मान्य तारीख़: जारी होने से 5 साल तक।") +
+    '<rect x="640" y="420" width="96" height="96" fill="none" stroke="#0B1F3A" stroke-width="2"/>\n' +
+    t(688, 474, 18, "QR") + t(688, 532, 16, "जाँच-QR (यहाँ)") +
+    '<line x1="70" y1="492" x2="300" y2="492" stroke="#0B1F3A" stroke-width="2"/>\n' +
+    t(185, 516, 16, "अधिकृत हस्ताक्षर (FFGPMTrust)") +
+    '<text x="400" y="330" text-anchor="middle" font-size="110" font-weight="bold" fill="#1565C0" opacity="0.14" transform="rotate(-24 400 300)">नमूना SAMPLE</text>\n' +
+    "</svg>\n</div>\n</section>\n\n";
+}
 /* नए हिस्सों की अपनी जाँच (fail = index नहीं बनता) */
 function checkNewIndexParts(html){
   const vis = html.replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
@@ -644,10 +680,10 @@ function buildIndex(all){
     '🎓 स्तर-' + lv.no + ": " + esc(nd(lv.name)) + '<span style="display:block;font-weight:600;font-size:17px;margin-top:4px">' + lvlSub[lv.no] + '</span></div>\n' +
     C.chapters.filter(c => c.no >= lv.from && c.no <= lv.to).map(chapterBlock).join("")
   ).join("\n");
-  const hero = heroBlock(firstFile), intro = introBlock(), fee = feeBlock(), ladder = ladderHtml();
+  const hero = heroBlock(firstFile), intro = introBlock(), fee = feeBlock(), cert = certBlock(), ladder = ladderHtml();
   /* v1.3: जाँच अब सीढ़ी, स्तर-पट्टियों और अध्याय-शीर्षकों पर भी (पाठों के अपने नाम अलग दौर में) */
   const summaries = (levelsHtml.match(/<div class="fw-lvl"[\s\S]*?<\/div>|<summary>[\s\S]*?<\/summary>/g) || []).join("\n");
-  checkNewIndexParts(hero + intro + fee + ladder + summaries);
+  checkNewIndexParts(hero + intro + fee + cert + ladder + summaries);
 
   const body = '\n<article class="lsn-wrap ci-wrap" data-course-index="' + C.slug + '">\n' + IDX_CSS + '\n' +
     hero +
@@ -661,7 +697,7 @@ function buildIndex(all){
     "<p><b>" + esc(C.licenceLine) + "</b></p>\n" +   /* v6.4 की स्थायी लाइसेंस-पंक्ति, हूबहू */
     '<p class="crs-legend"><b>रंग का मतलब:</b> <span class="lg lg-done">हरा = पढ़ लिया</span> · <span class="lg">काला = अभी बाक़ी</span> · <span class="lg lg-miss">लाल = छूट गया</span></p>\n' +
     "</section>\n\n" +
-    fee +
+    fee + cert +
     '<h2 id="fwlist" style="color:#0B1F3A">📖 पूरी पाठ-सूची: अपनी गति से, अपने रास्ते</h2>\n' +
     levelsHtml + '\n' +
     '<div class="fw-cta">' +

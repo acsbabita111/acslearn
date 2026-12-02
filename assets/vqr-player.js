@@ -1,6 +1,6 @@
 /* ============================================================
-   ACS vqr-player.js v1.9 · 02-Dec-2026
-   वीडियो-रोबोट (VQR) के चुने वीडियो, नौ कोर्सों के पाठों पर:
+   ACS vqr-player.js v2.0 · 02-Dec-2026
+   वीडियो-रोबोट (VQR) के चुने वीडियो, ग्यारह कोर्सों के पाठों पर:
      डिजिटल मित्र (SE026): ऊपर के 3 (Founder-नियम, 24-Nov)।
      पहला कोड: पायथन (SE025): ऊपर के 4 (Founder, 30-Nov: "कम से कम 3-4")।
      डीसीए (PJ016): ऊपर के 3 (v1.3; Founder, 30-Nov: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स")।
@@ -12,6 +12,12 @@
        (अध्याय और पाठ-नंबर, जैसे fwd-10-05; 440 पाठ)।
      मशरूम (SE023): ऊपर के 3 (v1.8; उसी योजना में छठा कोर्स)। पाठ की पहचान = msh-NNN (627 पाठ)।
      एआई डिजिटल मास्टर (PJ017): ऊपर के 3 (v1.9; Founder, 01-Dec: "डिजिटल मित्र के जैसा")। पाठ की पहचान = aidm-NNN (150 पाठ)।
+     सिलाई-कटाई (SE010) और सिलाई व्यवसाय-बुटीक (SE027): हर प्रश्न पर 1 (v2.0; Founder, 01-Dec: "हर प्रश्न पर एक वीडियो")।
+       पाठ की पहचान = tg-NNN, और हर प्रश्न की अपनी सूची tg-NNN-q1 से tg-NNN-q5।
+   v2.0 (02-Dec, गुणवत्ता-योजना चरण-2): "प्रश्न-वार" ढंग (perQ)। ऐसे कोर्स में पाठ के हर प्रश्न-हिस्से
+     (section.tg-ans, id="prashn-K") की अपनी सूची; उसका वीडियो उसी हिस्से में, "YouTube पर खोजें" बटन के
+     ठीक ऊपर। सूची न हो, ग़लत हो या पुरानी हो, तो वह हिस्सा वैसा ही। बाक़ी नौ कोर्स पहले जैसे:
+     पहले का सारा काम अब एक function (mount) में है, बिना बदले; वही एक बार वीडियो-हिस्से पर चलता है।
    v1.9 में सिर्फ़ यही बदला: कोर्स-सूची में एआई डिजिटल मास्टर की एक पंक्ति। बाक़ी सब v1.8 जैसा।
    v1.8 में सिर्फ़ यही बदला: कोर्स-सूची में मशरूम-कोर्स की एक पंक्ति। बाक़ी सब v1.7 जैसा।
    v1.7 में सिर्फ़ यही बदला: कोर्स-सूची में चालक-कोर्स की एक पंक्ति। बाक़ी सब v1.6 जैसा।
@@ -65,18 +71,35 @@
     { re: /^\/courses\/hi\/mushroom-cultivation-marketing\/msh-(\d{3})-[a-z0-9-]+\.html$/, id: "SE023", show: 3,   /* v1.8 */
       lesson: function (m) { return "msh-" + m[1]; } },
     { re: /^\/courses\/hi\/digital\/ai-digital-master\/aidm-(\d{3})-[a-z0-9-]+\.html$/, id: "PJ017", show: 3,   /* v1.9 */
-      lesson: function (m) { return "aidm-" + m[1]; } }
+      lesson: function (m) { return "aidm-" + m[1]; } },
+    /* (v2.0) सिलाई: प्रश्न-वार (perQ), हर प्रश्न पर 1 वीडियो; सूची = <पाठ>-qK */
+    { re: /^\/courses\/hi\/silai-katai-dress-making\/tg-(\d{3})-[a-z0-9-]+\.html$/, id: "SE010", show: 1, perQ: true,
+      lesson: function (m) { return "tg-" + m[1]; } },
+    { re: /^\/courses\/hi\/silai-vyavsay-boutique\/tg-(\d{3})-[a-z0-9-]+\.html$/, id: "SE027", show: 1, perQ: true,
+      lesson: function (m) { return "tg-" + m[1]; } }
   ];
   var CFG = null, m = null;
   for (var ci = 0; ci < COURSES.length && !m; ci++) { m = location.pathname.match(COURSES[ci].re); if (m) CFG = COURSES[ci]; }
   if (!m) return;
-  var sec = document.querySelector("section.lsn-video");
-  if (!sec || sec.getAttribute("data-vqr")) return;
-  sec.setAttribute("data-vqr", "1");
-
-  var LESSON = CFG.lesson(m);
   var COURSE = CFG.id;
-  var SHOW_MAX = CFG.show;                /* SE026: ऊपर के 3 · SE025: ऊपर के 4 · PJ016, SE009, SE022: ऊपर के 3 */
+  var SHOW_MAX = CFG.show;                /* SE026: ऊपर के 3 · SE025: ऊपर के 4 · PJ016, SE009, SE022: ऊपर के 3 · सिलाई: हर प्रश्न पर 1 */
+  var PERQ = CFG.perQ === true;           /* (v2.0) प्रश्न-वार कोर्स */
+  var MOUNTS = [];                        /* {sec, lesson} */
+  if (PERQ) {
+    var qsecs = document.querySelectorAll("section.tg-ans"), qseen = {};
+    for (var qi = 0; qi < qsecs.length; qi++) {
+      var qm = /^prashn-([1-9])$/.exec(qsecs[qi].id || "");
+      if (!qm || qseen[qm[1]] || qsecs[qi].getAttribute("data-vqr")) continue;
+      qseen[qm[1]] = 1;
+      MOUNTS.push({ sec: qsecs[qi], lesson: CFG.lesson(m) + "-q" + qm[1] });
+    }
+  } else {
+    var vsec = document.querySelector("section.lsn-video");
+    if (vsec && !vsec.getAttribute("data-vqr")) MOUNTS.push({ sec: vsec, lesson: CFG.lesson(m) });
+  }
+  if (!MOUNTS.length) return;
+  for (var mi = 0; mi < MOUNTS.length; mi++) MOUNTS[mi].sec.setAttribute("data-vqr", "1");
+
   var ID_RE = /^[A-Za-z0-9_-]{11}$/;
   var DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
   var DEAD_DAYS = 30;
@@ -103,7 +126,7 @@
   var dead = readMap(K_DEAD), hidden = readMap(K_HIDE), sessionBad = {};
   (function () { var ch = false; for (var k in dead) if (dead.hasOwnProperty(k) && daysAgo(dead[k]) > DEAD_DAYS) { delete dead[k]; ch = true; } if (ch) writeMap(K_DEAD, dead); })();
 
-  function getList(cb) {
+  function getList(LESSON, cb) {
     var x;
     try { x = new XMLHttpRequest(); } catch (e) { return; }
     var done = false;
@@ -120,7 +143,7 @@
   }
 
   /* सूची की सख़्त जाँच: कुछ भी गड़बड़ = पन्ना वैसा ही */
-  function clean(o) {
+  function clean(LESSON, o) {
     if (!o || typeof o !== "object" || o.course_id !== COURSE || o.lesson_id !== LESSON) return null;
     if (!DATE_RE.test(String(o.expires_on || "")) || !(today() < o.expires_on)) return null;
     if (!Array.isArray(o.list)) return null;
@@ -162,12 +185,15 @@
     setTimeout(function () { if (!(window.YT && window.YT.Player)) flush(false); }, API_MS);
   }
 
+  /* (v2.0) एक सूची = एक mount: पहले का सारा काम, बिना बदले; sec और LESSON इसके अपने।
+     YouTube का player-API और "नहीं चलता/छिपाया" की याद सब mount में साझा (ऊपर)। */
+  function mount(sec, LESSON) {
   /* ---- बनावट ---- */
   var data, intro, introText, queue = [], slots = [];   /* slot = {box, grid, note, lab, disc} */
 
   /* (v1.1, Founder 25-Nov) वीडियो-हिस्सा छोटे टेस्ट से पहले: पढ़ाई → वीडियो → प्रश्न।
      सूची हो या न हो, सब 109 पाठों पर। पाठ का HTML नहीं बदलता, सिर्फ़ दिखने का क्रम। */
-  var art = sec.parentNode, quiz = art && art.querySelector ? art.querySelector("section.lsn-quiz") : null;
+  var art = sec.parentNode, quiz = !PERQ && art && art.querySelector ? art.querySelector("section.lsn-quiz") : null;
   if (quiz && quiz.parentNode && (quiz.compareDocumentPosition(sec) & 4)) quiz.parentNode.insertBefore(sec, quiz);
 
   function usable(v) { return !dead[v.id] && !hidden[v.id] && !sessionBad[v.id]; }
@@ -239,7 +265,8 @@
     var ls = liveSlots(), n = ls.length, inSec = false;
     for (var i = 0; i < n; i++) {
       var sl = ls[i], last = i === n - 1;
-      sl.lab.textContent = "🎬 वीडियो " + (i + 1) + " / " + n + ": ACS के रोबोट ने चुना";
+      sl.lab.textContent = PERQ && n === 1 ? "🎬 इस प्रश्न का वीडियो: ACS के रोबोट ने चुना"
+        : "🎬 वीडियो " + (i + 1) + " / " + n + ": ACS के रोबोट ने चुना";
       sl.box.setAttribute("aria-label", "ACS का चुना वीडियो " + (i + 1) + " / " + n);
       sl.disc.textContent = last
         ? (data.disc || "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है।") + (data.checked ? " रोबोट-जाँच: " + data.checked + "।" : "")
@@ -374,7 +401,18 @@
     queue = data.list.slice();
     while (show.length < SHOW_MAX) { var v = nextSpare(); if (!v) break; show.push(v); }
     if (!show.length) { tidy(); return; }
-    var k = show.length, an = anchors(k), h = sec.querySelector("h2"), top = intro || h;
+    var k = show.length, an = PERQ ? [] : anchors(k), h = sec.querySelector("h2"), top = intro || h;
+    if (PERQ) {   /* (v2.0) प्रश्न-हिस्से में: "YouTube पर खोजें" बटन वाली पंक्ति के ठीक ऊपर (न हो तो हिस्से के अंत में) */
+      var lk = sec.querySelector("a.tg-vid"), ref = lk && lk.parentNode && lk.parentNode.parentNode === sec ? lk.parentNode : null;
+      for (var qi = 0; qi < k; qi++) {
+        var qs = makeSlot(true);
+        qs.grid.appendChild(card(show[qi]));
+        if (ref) sec.insertBefore(qs.box, ref); else sec.appendChild(qs.box);
+        slots.push(qs);
+      }
+      tidy();
+      return;
+    }
     for (var i = 0; i < k; i++) {
       var mid = i < k - 1 && !!an[i], sl = makeSlot(mid);   /* पाठ छोटा हो तो बीच की जगह नहीं: वीडियो-हिस्से में */
       sl.grid.appendChild(card(show[i]));
@@ -386,11 +424,11 @@
     tidy();
   }
 
-  getList(function (raw) {
-    var d = clean(raw);
+  getList(LESSON, function (raw) {
+    var d = clean(LESSON, raw);
     if (!d) return;
     data = d;
-    var ps = sec.getElementsByTagName("p");
+    var ps = PERQ ? [] : sec.getElementsByTagName("p");   /* (v2.0) प्रश्न-हिस्से की कोई पंक्ति नहीं बदलती */
     for (var i = 0; i < ps.length; i++) {
       var cl = " " + ps[i].className + " ";
       if (cl.indexOf(" lsn-vidrow ") < 0 && cl.indexOf(" lsn-vidnote ") < 0) { intro = ps[i]; break; }
@@ -398,4 +436,7 @@
     introText = intro ? intro.textContent : "";
     render();
   });
+  }   /* mount का अंत */
+
+  for (var mj = 0; mj < MOUNTS.length; mj++) mount(MOUNTS[mj].sec, MOUNTS[mj].lesson);
 })();

@@ -28,6 +28,8 @@
           कोर्स-घर पर नहीं। पुराने पते की पर्चियों पर यह फ़ाइल उतरती ही नहीं। सूची न हो तो पन्ना पहले जैसा।
    v2.9 · 02-Dec-2026 (Founder: "सभी लाल क्रॉस को हरे टिक में बदलो", खेप-1): सिलाई के दोनों भाग (silai-katai-dress-making,
           silai-vyavsay-boutique) के 329 पाठों पर भी laptop की बाईं पाठ-सूची (course-toc.js v1.4; SE010, SE027)। वीडियो-player नहीं।
+   v3.0 · 02-Dec-2026 (गुणवत्ता-योजना चरण-2): सिलाई के उन्हीं 329 पाठों पर वीडियो-player भी (vqr-player.js v2.0,
+          प्रश्न-वार: हर प्रश्न पर 1)। कोर्स-घर पर नहीं। सूची न हो तो पन्ना पहले जैसा। बाक़ी सब v2.9 जैसा।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -454,7 +456,8 @@
     var fwd=/^\/courses\/hi\/four-wheeler-driver\/fwd-\d{2}-\d{2}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.6 */
     var msh=/^\/courses\/hi\/mushroom-cultivation-marketing\/msh-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.7 */
     var aidm=/^\/courses\/hi\/digital\/ai-digital-master\/aidm-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v2.8 */
-    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld && !fwd && !msh && !aidm) return;
+    var tg=/^\/courses\/hi\/(silai-katai-dress-making|silai-vyavsay-boutique)\/tg-\d{3}-[a-z0-9-]+\.html$/.test(location.pathname);   /* v3.0 */
+    if(!dmt && !pl0 && !dca && !ecm && !twv && !wld && !fwd && !msh && !aidm && !tg) return;
     if(document.getElementById("vqrCss")) return;
     var l=document.createElement("link");
     l.id="vqrCss"; l.rel="stylesheet"; l.href="/assets/vqr-player.css";

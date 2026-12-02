@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.6 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.7 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,14 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.7 (02-Dec रात, गुणवत्ता-योजना चरण-2): भाग-24 — सिलाई के दोनों भाग पर प्रश्न-वार वीडियो (player v2.0, loader v3.0):
+        हर पाठ के 5 प्रश्न-हिस्से = रोबोट की 5 खोज-फ़ाइलें (silai1_vqr_md 1,225 + silai2_vqr_md 420, build_silai_vqr_md --check) ·
+        loader का सिलाई-नियम सिर्फ़ 329 पाठ-पतों पर · player की पंक्तियाँ (perQ, हर प्रश्न पर 1) · असली browser: हर प्रश्न की
+        अपनी सूची, वीडियो उसी हिस्से में "YouTube पर खोजें" के ठीक ऊपर; सूची न हो/ग़लत/पुरानी/दूसरे कोर्स की तो वह हिस्सा वैसा
+        ही; YouTube का player-API एक ही बार; न चलने वाले वीडियो की जगह अगला; रिपोर्ट में प्रश्न की पहचान; कोर्स-घर पर player
+        नहीं; फ़ोन पर आड़ा scroll नहीं। हिस्सा 14 में सिलाई पर अब "player उतरा, 5 सूचियाँ माँगी"।
+        चालक कोर्स-घर पर अब प्रमाणपत्र का नमूना (build_fwd_pages v1.4): परीक्षा अभी नहीं, इसलिए साफ़ पंक्ति; प्रमाणपत्र पर
+        "यह सरकारी ड्राइविंग लाइसेंस नहीं है"; ₹ का कोई वादा नहीं (पुरानी "नमूना नहीं" वाली जाँच उलटी)।
    v3.6 (02-Dec रात, गुणवत्ता खेप-1.1): भाग-21 में पायथन (first-code) की hero-फ़ोटो img/pl0-hero.webp भी (Founder ने भेजी)।
    v3.5 (02-Dec, गुणवत्ता खेप-1): हिस्सा 14 में सिलाई के दोनों कोर्स भी (course-toc v1.4): सिलाई-कटाई SE010 (7 खंड, 245 पाठ)
         और सिलाई व्यवसाय-बुटीक SE027 (4 खंड, 84 पाठ): data ताज़ा, हर पाठ सूची में, laptop पर पट्टी, फ़ोन पर नहीं, वीडियो-player नहीं।
@@ -184,10 +192,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[123456]|PJ01[67]|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024; v3.2: + SE023; v3.3: + PJ017 */
+      if (/\/assets\/vqr\/(SE02[1234567]|PJ01[67]|SE009|SE010)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024; v3.2: + SE023; v3.3: + PJ017; v3.7: + SE010, SE027 */
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2}|msh-\d{3}|aidm-\d{3})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2}|msh-\d{3}|aidm-\d{3}|tg-\d{3}-q\d)\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -1081,10 +1089,14 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const fwExam = /SE024/.test(fs.readFileSync(path.join(ROOT, "assets/exam_data.js"), "utf8")) || /\bSE024: true/.test(fs.readFileSync(path.join(ROOT, "assets/dashboard.js"), "utf8"));
     const fwVis = fwIdx.slice(fwIdx.indexOf("<!-- PAGE-CONTENT-START -->"), fwIdx.indexOf("<!-- PAGE-CONTENT-END -->")).replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<[^>]+>/g, " ");
     const fwDrops = (fwIdx.match(/<details class="ci-drop" data-ch="(\d+)">/g) || []).map(x => +x.match(/\d+/)[0]);
-    t("चालक कोर्स-घर: hero-चित्र " + (fwHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; h1 एक; अंग्रेज़ी नाम courses_data से (" + fwEn + "); फ़ीस-सारणी; परीक्षा अभी नहीं (exam_data और dashboard में SE024 नहीं) इसलिए \"जल्द\", प्रमाणपत्र-नमूना और ₹100/₹125 का वादा नहीं",
+    t("चालक कोर्स-घर: hero-चित्र " + (fwHero ? "ठीक एक बार" : "की फ़ाइल नहीं, तो टैग भी नहीं") + "; h1 एक; अंग्रेज़ी नाम courses_data से (" + fwEn + "); फ़ीस-सारणी; परीक्षा अभी नहीं (exam_data और dashboard में SE024 नहीं) इसलिए \"जल्द\", प्रमाणपत्र का नमूना (परीक्षा जुड़ने पर मिलने की साफ़ पंक्ति, उस पर \"ड्राइविंग लाइसेंस नहीं\"), ₹100/₹125 का वादा नहीं",
       (fwHero ? (fwIdx.match(/src="img\/fwd-hero\.webp"/g) || []).length === 1 : fwIdx.indexOf("fwd-hero.webp") < 0) && !!fwEn && fwIdx.indexOf(fwEn) >= 0 && (fwIdx.match(/<h1[ >]/g) || []).length === 1 &&
       fwIdx.indexOf('id="fwd-fees"') >= 0 && !fwExam && fwVis.indexOf("ऑनलाइन परीक्षा: जल्द") >= 0 && fwVis.indexOf("परीक्षा अभी नहीं जुड़ी है") >= 0 &&
-      !/नमूना|SAMPLE/.test(fwVis) && !/₹\s*(100|125)\b/.test(fwVis) && fwVis.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") >= 0 && fwVis.indexOf("रंग का मतलब") >= 0, "exam=" + fwExam);
+      fwVis.indexOf("📜 प्रमाणपत्र का नमूना") >= 0 && fwVis.indexOf("परीक्षा जुड़ने पर, उसे पास करने वाले को ऐसा प्रमाणपत्र मिलेगा") >= 0 &&
+      (fwIdx.match(/aria-label="प्रमाणपत्र का नमूना \(SAMPLE\)"/g) || []).length === 1 && fwIdx.indexOf(">यह सरकारी ड्राइविंग लाइसेंस (Driving Licence) नहीं है। लाइसेंस सिर्फ़ परिवहन विभाग देता है।</text>") >= 0 &&
+      fwIdx.indexOf(">चार पहिया पेशेवर चालक का प्रमाणपत्र: देश से विदेश तक</text>") >= 0 && fwIdx.indexOf(">नमूना SAMPLE</text>") >= 0 &&
+      fwIdx.indexOf('id="fwd-fees"') < fwIdx.indexOf("📜 प्रमाणपत्र का नमूना") && !/₹/.test((fwIdx.match(/<svg[^>]*aria-label="प्रमाणपत्र का नमूना \(SAMPLE\)"[\s\S]*?<\/svg>/) || [""])[0]) &&
+      !/₹\s*(100|125)\b/.test(fwVis) && fwVis.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") >= 0 && fwVis.indexOf("रंग का मतलब") >= 0, "exam=" + fwExam);
     t("चालक कोर्स-घर: 28 अध्याय dropdown में (1 से 28), 440 पाठ-कड़ियाँ; पाठ-गिनती तीर से बाहर; fwd-progress.js है, course-lesson.js नहीं; पुराना msh-निशान नहीं",
       fwDrops.join() === Array.from({ length: 28 }, (_, i) => i + 1).join() && (fwIdx.match(/<a class="crs-lsn" data-num="\d+\.\d+" href="fwd-/g) || []).length === 440 &&
       (fwIdx.match(/<span class="ci-rng">\d+ पाठ <span class="ci-arrow">▼<\/span><\/span>/g) || []).length === 28 && fwIdx.indexOf('<span class="ci-arrow">▼ ') < 0 &&
@@ -1161,7 +1173,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       { id: "SE023", nm: "मशरूम", dir: "courses/hi/mushroom-cultivation-marketing", re: /^msh-\d{3}-[a-z0-9-]+\.html$/, ch: 12, total: 627, units: "खंड", page: /^msh-300-/ },
       { id: "SE024", nm: "चार-पहिया चालक", dir: "courses/hi/four-wheeler-driver", re: /^fwd-[0-9a-z-]+\.html$/, ch: 28, total: 440, units: "अध्याय", page: /^fwd-10-05-/ },
       { id: "PJ016", nm: "DCA", dir: "courses/hi/digital/dca", re: /^dca-\d{3}-[a-z0-9-]+\.html$/, ch: 22, total: 498, units: "खंड", page: /^dca-250-/ },
-      /* v3.5 (गुणवत्ता खेप-1): सिलाई के दोनों कोर्स; यहाँ वीडियो-player अभी नहीं */
+      /* v3.5 (गुणवत्ता खेप-1): सिलाई के दोनों कोर्स; v3.7: अब यहाँ प्रश्न-वार वीडियो-player (हर पाठ पर 5 सूचियाँ) */
       { id: "SE010", nm: "सिलाई-कटाई", dir: "courses/hi/silai-katai-dress-making", re: /^tg-\d{3}-[a-z0-9-]+\.html$/, ch: 7, total: 245, units: "खंड", page: /^tg-100-/ },
       { id: "SE027", nm: "सिलाई व्यवसाय-बुटीक", dir: "courses/hi/silai-vyavsay-boutique", re: /^tg-\d{3}-[a-z0-9-]+\.html$/, ch: 4, total: 84, units: "खंड", page: /^tg-249-/ } ];
     t("आठों कोर्स (छह + सिलाई के दो) की पाठ-सूची का data ताज़ा (build_course_toc.js --check)", chk6.status === 0 && SIX.every(c => chk6.stdout.indexOf("✅ ताज़ा · " + c.id + ": ") >= 0) && !/❌/.test(chk6.stdout), (chk6.stdout + chk6.stderr).trim().slice(-300));
@@ -1181,9 +1193,12 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       const gap = await o7.page.evaluate(() => { let m = 1e9; [].forEach.call(document.querySelectorAll("#ctoc .ctoc-ls"), a => { if (a.closest("ol").hidden) return;
         const n = a.querySelector(".ctoc-n").getBoundingClientRect(), x = a.querySelector(".ctoc-t").getBoundingClientRect(); m = Math.min(m, x.left - n.right); }); return m; });
       t(c.nm + " laptop: हर पाठ-नंबर और शीर्षक के बीच जगह (\"13.25\" जैसे लंबे नंबर पर भी)", gap >= 4 && gap < 1e9, "कम-से-कम " + gap + "px");
-      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=", SE024: "/assets/vqr/SE024/fwd-10-05.json?d=", SE023: "/assets/vqr/SE023/msh-300.json?d=" }[c.id];   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग, v3.0 चालक */
-      t(c.nm + " laptop: " + (vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
-        (vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
+      const vq = { PJ016: "/assets/vqr/PJ016/dca-250.json?d=", SE009: "/assets/vqr/SE009/ecm-150.json?d=", SE022: "/assets/vqr/SE022/" + P.split("/").pop().replace(/\.html$/, "") + ".json?d=", SE021: "/assets/vqr/SE021/wld-300.json?d=", SE024: "/assets/vqr/SE024/fwd-10-05.json?d=", SE023: "/assets/vqr/SE023/msh-300.json?d=",
+        SE010: "/assets/vqr/SE010/" + P.split("/").pop().slice(0, 6) + "-q", SE027: "/assets/vqr/SE027/" + P.split("/").pop().slice(0, 6) + "-q" }[c.id];   /* v3.7: सिलाई प्रश्न-वार (5 सूचियाँ) */
+      const perQ = c.id === "SE010" || c.id === "SE027";   /* v2.4 DCA, v2.5 ई-कॉमर्स, v2.7 टू-व्हीलर, v2.9 वेल्डिंग, v3.0 चालक */
+      t(c.nm + " laptop: " + (perQ ? "वीडियो-player उतरा, हर प्रश्न की अपनी सूची (5) एक-एक बार माँगी" : vq ? "वीडियो-player उतरा, अपनी सूची एक बार माँगी" : "वीडियो-player नहीं उतरा") + ", data एक बार, कोई JS-त्रुटि नहीं, आड़ा scroll नहीं",
+        (perQ ? o7.seen.vqrJs === 1 && o7.seen.json.length === 5 && [1, 2, 3, 4, 5].every(k => o7.seen.json.filter(x => x.indexOf(vq + k + ".json?d=") === 0).length === 1) :
+         vq ? o7.seen.vqrJs === 1 && o7.seen.json.length === 1 && o7.seen.json[0].indexOf(vq) === 0 : o7.seen.vqrJs === 0) && o7.seen.toc === 1 && o7.seen.errors.length === 0 && (await o7.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0,
         "vqr=" + o7.seen.vqrJs + " toc=" + o7.seen.toc + " " + o7.seen.errors.join());
       await o7.ctx.close();
       o7 = await open(browser, base, P, { json: null }, PHONE); await settle(o7.page, 700);
@@ -1220,7 +1235,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const fwV = fwC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
     const fwDash = fwV.filter(x => x.indexOf("—") >= 0 && x.indexOf("सरकारी ड्राइविंग लाइसेंस (Driving Licence) का विकल्प नहीं") < 0);
     t("चालक कोर्स-घर (v3.1): पुराना SVG-चित्र नहीं (फ़ोन पर अक्षर बहुत छोटे थे); कमाई की सीढ़ी असली HTML के 4 पायदान, आख़िरी हरा",
-      !/<svg[^>]*viewBox="0 0 800/.test(fwC) && (fwC.match(/<li class="fw-step[^"]*"><span class="fw-step-n">पायदान \d<\/span>/g) || []).length === 4 &&
+      !/<svg[^>]*viewBox="0 0 800/.test(fwC.replace(/<svg[^>]*aria-label="प्रमाणपत्र का नमूना \(SAMPLE\)"[\s\S]*?<\/svg>/g, "")) && (fwC.match(/<li class="fw-step[^"]*"><span class="fw-step-n">पायदान \d<\/span>/g) || []).length === 4 &&
       (fwC.match(/class="fw-step fw-step-top"/g) || []).length === 1 && fwC.indexOf("🪜 कमाई की सीढ़ी: एक-एक पायदान, साफ़ रास्ता") >= 0, "");
     t("चालक कोर्स-घर (v3.1): पाठों के अपने नाम और लाइसेंस की पक्की पंक्ति छोड़कर, दिखने वाले पाठ में कहीं लंबी रेखा नहीं (अध्याय-नाम, अध्याय-पंक्ति, स्तर-पट्टी, रामदीन चाचा)",
       fwDash.length === 0, fwDash.slice(0, 3).join(" | "));
@@ -1502,8 +1517,99 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("एआई डिजिटल मास्टर कोर्स-घर, फ़ोन: बैनर खुला, फ़ीस-चार्ट और प्रमाणपत्र-नमूना दिखे, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", adHome.fees && adHome.sample && adHome.hero && adHome.scroll <= 0 && o.seen.errors.length === 0, JSON.stringify(adHome) + o.seen.errors.join());
     if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "aidm-ghar-fon.png"), fullPage: false });
     await o.ctx.close();
+
+    /* ---- 24. (v3.7, गुणवत्ता-योजना चरण-2) सिलाई: प्रश्न-वार वीडियो (player v2.0, loader v3.0) ---- */
+    console.log("\n== भाग-24: सिलाई के दोनों भाग, हर प्रश्न पर वीडियो (प्रश्न-वार) ==");
+    const tgChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_silai_vqr_md.js"), "--check"], { encoding: "utf8" });
+    t("सिलाई: रोबोट की खोज-फ़ाइलें ताज़ा (build_silai_vqr_md.js --check: भाग-1 1,225 और भाग-2 420)",
+      tgChk.status === 0 && tgChk.stdout.indexOf("silai1_vqr_md: 1225 files exactly as made") >= 0 && tgChk.stdout.indexOf("silai2_vqr_md: 420 files exactly as made") >= 0, (tgChk.stdout || "") + (tgChk.stderr || ""));
+    const TGC = [{ id: "SE010", nm: "सिलाई-कटाई", dir: "courses/hi/silai-katai-dress-making", md: "generator/data/silai1_vqr_md", n: 245 },
+                 { id: "SE027", nm: "सिलाई व्यवसाय-बुटीक", dir: "courses/hi/silai-vyavsay-boutique", md: "generator/data/silai2_vqr_md", n: 84 }];
+    for (const c of TGC) {
+      const tp = fs.readdirSync(path.join(ROOT, c.dir)).filter(f => /^tg-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort(), qids = [], badP = [];
+      tp.forEach(f => { const h = fs.readFileSync(path.join(ROOT, c.dir, f), "utf8");
+        const ks = (h.match(/<section class="lsn-sec tg-ans" id="prashn-\d+">/g) || []).map(x => x.match(/prashn-(\d+)/)[1]);
+        if (ks.join() !== "1,2,3,4,5" || (h.match(/<p><a class="tg-vid" href="https:\/\/www\.youtube\.com\/results\?search_query=/g) || []).length !== 5 || h.indexOf('class="lsn-sec lsn-video"') >= 0) badP.push(f);
+        ks.forEach(k => qids.push(f.slice(0, 6) + "-q" + k)); });
+      const mdF = fs.readdirSync(path.join(ROOT, c.md)).filter(f => /\.md$/.test(f)), mdIds = mdF.map(f => (fs.readFileSync(path.join(ROOT, c.md, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]);
+      t(c.nm + ": " + c.n + " पाठ × 5 प्रश्न-हिस्से (हर एक में YouTube-खोज बटन) = " + (5 * c.n) + "; हर प्रश्न की पहचान tg-NNN-qK रोबोट की खोज-फ़ाइल से मिलती है, उलटा भी",
+        tp.length === c.n && badP.length === 0 && qids.length === 5 * c.n && new Set(qids).size === 5 * c.n && mdIds.length === 5 * c.n &&
+          qids.every(x => mdIds.indexOf(x) >= 0) && mdIds.every(x => qids.indexOf(x) >= 0) && mdF.every(f => mdIds[mdF.indexOf(f)] + ".md" === f),
+        tp.length + " पाठ, " + qids.length + " प्रश्न, md " + mdIds.length + (badP.length ? " · बिगड़े: " + badP.slice(0, 3).join(" ") : ""));
+    }
+    let tgre = /^$NAHIN/;
+    try { tgre = new RegExp((cl.match(/var tg=\/(\^\\\/courses\\\/hi\\\/\(silai-katai-dress-making\|silai-vyavsay-boutique\)[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { tgre = /^$NAHIN/; }
+    const tghit = allH.filter(u => tgre.test(u));
+    t("loader का सिलाई-नियम सिर्फ़ इन 329 पाठ-पतों पर (दोनों कोर्स-घर पर नहीं); दूसरे किसी कोर्स के नियम से कोई साझा नहीं",
+      tghit.length === 329 && tghit.every(u => /^\/courses\/hi\/(silai-katai-dress-making|silai-vyavsay-boutique)\/tg-\d{3}-/.test(u)) &&
+        !tghit.some(u => [dre, ere, lre, pre, twre, wlre, fwre, msre, adre].some(r => r.test(u))) && !tgre.test("/courses/hi/silai-katai-dress-making/index.html"), tghit.length + "");
+    t("player की दो पंक्तियाँ (SE010, SE027): प्रश्न-वार (perQ), हर प्रश्न पर 1, पाठ-ID tg-NNN; loader और player का पता-नियम एक",
+      pl.indexOf('{ re: /^\\/courses\\/hi\\/silai-katai-dress-making\\/tg-(\\d{3})-[a-z0-9-]+\\.html$/, id: "SE010", show: 1, perQ: true,\n      lesson: function (m) { return "tg-" + m[1]; } },') >= 0 &&
+        pl.indexOf('{ re: /^\\/courses\\/hi\\/silai-vyavsay-boutique\\/tg-(\\d{3})-[a-z0-9-]+\\.html$/, id: "SE027", show: 1, perQ: true,\n      lesson: function (m) { return "tg-" + m[1]; } }') >= 0 &&
+        String(tgre) === "/^\\/courses\\/hi\\/(silai-katai-dress-making|silai-vyavsay-boutique)\\/tg-\\d{3}-[a-z0-9-]+\\.html$/");
+    const TGL = (course, lid, items, over) => list(lid, items, Object.assign({ course_id: course, show: 1 }, over || {}));
+    const tp1 = fs.readdirSync(path.join(ROOT, TGC[0].dir)).filter(f => /^tg-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const tp2 = fs.readdirSync(path.join(ROOT, TGC[1].dir)).filter(f => /^tg-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const T1 = "/" + TGC[0].dir + "/" + tp1[0], T1id = tp1[0].slice(0, 6), T2 = "/" + TGC[1].dir + "/" + tp2[0], T2id = tp2[0].slice(0, 6);
+    const T1h = fs.readFileSync(path.join(ROOT, T1), "utf8");
+    const T1heads = (T1h.match(/<p class="tg-qhead">[^<]*<\/p>/g) || []).map(x => x.replace(/<[^>]+>/g, ""));
+    const tgState = page => page.evaluate(() => [1, 2, 3, 4, 5].map(k => {
+      const sec = document.getElementById("prashn-" + k), bx = sec ? sec.querySelectorAll(".vqr-box") : [], b = bx[0], ln = sec && sec.querySelector("a.tg-vid");
+      return { ran: !!(sec && sec.getAttribute("data-vqr")), n: bx.length, cards: b ? [].map.call(b.querySelectorAll(".vqr-card"), x => x.getAttribute("data-id")) : [],
+        lab: b ? (b.querySelector(".vqr-lab") || {}).textContent || "" : "", disc: b ? (b.querySelector(".vqr-disc") || {}).textContent || "" : "",
+        before: !!(b && ln && b.nextElementSibling === ln.parentNode), mid: !!(b && b.classList.contains("vqr-mid")), link: !!ln,
+        note: b && b.querySelector(".vqr-note") && b.querySelector(".vqr-note").style.display !== "none" ? b.querySelector(".vqr-note").textContent : "",
+        head: sec ? (sec.querySelector(".tg-qhead") || {}).textContent || "" : "" }; }));
+    const LAB1 = "🎬 इस प्रश्न का वीडियो: ACS के रोबोट ने चुना";
+    const mixed = lid => { const k = +lid.slice(-1);
+      if (k === 1) return TGL("SE010", lid, [V(G(1), "सिलाई में सुरक्षा: नमूना वीडियो 1"), V(G(2), "नमूना वीडियो 2")]);
+      if (k === 2) return null;
+      if (k === 3) return TGL("SE010", lid, [V(G(3), "जोखिम का दर्जा: नमूना वीडियो 3")]);
+      if (k === 4) return TGL("SE010", T1id + "-q5", [V(G(4), "दूसरे प्रश्न की सूची")]);
+      return TGL("SE010", lid, [V(G(5), "पुरानी सूची")], { expires_on: "2020-01-01" }); };
+    o = await open(browser, base, T1, { json: mixed }); await settle(o.page, 1300); let tgs = await tgState(o.page);
+    const want24 = [1, 2, 3, 4, 5].map(k => "/assets/vqr/SE010/" + T1id + "-q" + k + ".json?d=");
+    t("सिलाई-कटाई पाठ (laptop): player उतरा, हर प्रश्न की अपनी सूची एक-एक बार माँगी (" + T1id + "-q1 से q5)",
+      o.seen.vqrJs === 1 && o.seen.json.length === 5 && want24.every(w => o.seen.json.filter(x => x.indexOf(w) === 0 && /\?d=\d{4}-\d{2}-\d{2}$/.test(x)).length === 1) && tgs.every(x => x.ran), o.seen.json.join(" "));
+    t("प्रश्न-1 (2 वीडियो की सूची): सिर्फ़ 1 वीडियो (हर प्रश्न पर 1), सुनहरे डिब्बे में, \"YouTube पर खोजें\" बटन के ठीक ऊपर; पंक्ति \"" + LAB1 + "\"; पूरा खुलासा",
+      tgs[0].n === 1 && tgs[0].cards.join() === G(1) && tgs[0].before && tgs[0].mid && tgs[0].lab === LAB1 && tgs[0].disc.indexOf("ACS ने चुना") >= 0 && tgs[0].link, JSON.stringify(tgs[0]));
+    t("प्रश्न-3 (1 वीडियो): वही ढंग · प्रश्न-2 (सूची नहीं), प्रश्न-4 (दूसरे प्रश्न की सूची), प्रश्न-5 (पुरानी सूची): हिस्सा वैसा ही, बटन बचा",
+      tgs[2].n === 1 && tgs[2].cards.join() === G(3) && tgs[2].before && tgs[2].lab === LAB1 && [1, 3, 4].every(i => tgs[i].n === 0 && tgs[i].link), tgs.map(x => x.n).join());
+    const tgOut = await o.page.evaluate(() => [].filter.call(document.querySelectorAll(".vqr-box"), b => !b.closest("section.tg-ans")).length);
+    t("सिलाई पाठ: वीडियो-डिब्बा सिर्फ़ प्रश्न-हिस्सों में (कहीं और नहीं); प्रश्न की पंक्तियाँ (\"प्रश्न K / 5 · …\") बिना बदले; कोई JS-त्रुटि नहीं",
+      tgOut === 0 && T1heads.length === 5 && tgs.map(x => x.head).join("|") === T1heads.join("|") && o.seen.errors.length === 0, tgOut + " " + o.seen.errors.join());
+    await o.page.click("#prashn-1 .vqr-poster"); await settle(o.page, 500);
+    await o.page.click("#prashn-3 .vqr-poster"); await settle(o.page, 500);
+    const tgYT = await o.page.evaluate(() => ({ yt: (window.__yt || []).map(x => x.id).join(), api: document.querySelectorAll('script[src="https://www.youtube.com/iframe_api"]').length,
+      host: (window.__yt || []).every(x => x.host === "https://www.youtube-nocookie.com") }));
+    t("दो प्रश्नों के वीडियो चलाए: दोनों अपनी जगह चले (youtube-nocookie), YouTube का player-API सिर्फ़ एक बार उतरा", tgYT.yt === G(1) + "," + G(3) && tgYT.api === 1 && tgYT.host, JSON.stringify(tgYT));
+    await o.page.click("#prashn-3 .vqr-rep"); await settle(o.page, 200);
+    const tgRep = await o.page.evaluate(() => [].map.call(document.querySelectorAll("#prashn-3 .vqr-why-a"), a => decodeURIComponent(a.getAttribute("href"))));
+    t("प्रश्न-3 की रिपोर्ट: 4 कारण, हर संदेश में उसी प्रश्न की पहचान (पाठ: " + T1id + "-q3) और वीडियो-ID",
+      tgRep.length === 4 && tgRep.every(h => h.indexOf("पाठ: " + T1id + "-q3\n") >= 0 && h.indexOf("वीडियो: " + G(3)) >= 0), tgRep[0] || "");
+    await o.ctx.close();
+    o = await open(browser, base, T1, { json: lid => +lid.slice(-1) === 2 ? TGL("SE010", lid, [V("DEADvideo01", "यह नहीं चलेगा"), V(G(7), "अगला अच्छा वीडियो")]) : null }); await settle(o.page, 1200);
+    await o.page.click("#prashn-2 .vqr-poster"); await settle(o.page, 700); tgs = await tgState(o.page);
+    t("प्रश्न-2 का वीडियो YouTube पर नहीं चलता: उसकी जगह सूची का अगला वीडियो, संदेश के साथ; बाक़ी प्रश्न वैसे ही",
+      tgs[1].n === 1 && tgs[1].cards.join() === G(7) && tgs[1].note.indexOf("यह वीडियो YouTube पर अब नहीं चलता।") >= 0 && [0, 2, 3, 4].every(i => tgs[i].n === 0) && o.seen.errors.length === 0, JSON.stringify(tgs[1]));
+    await o.ctx.close();
+    o = await open(browser, base, T2, { json: lid => TGL("SE010", lid, [V(G(1), "दूसरे कोर्स की सूची")]) }); await settle(o.page, 1100); tgs = await tgState(o.page);
+    t("सिलाई व्यवसाय-बुटीक पाठ, भाग-1 (SE010) की सूची परोसी: हर हिस्सा वैसा ही (कोर्स का मिलान ज़रूरी); सूचियाँ SE027 के पते से माँगी",
+      tgs.every(x => x.ran && x.n === 0 && x.link) && o.seen.json.length === 5 && o.seen.json.every(x => x.indexOf("/assets/vqr/SE027/" + T2id + "-q") === 0), o.seen.json.join(" "));
+    await o.ctx.close();
+    o = await open(browser, base, T2, { json: lid => TGL("SE027", lid, FIVE.slice(0, 3)) }, PHONE); await settle(o.page, 1300); tgs = await tgState(o.page);
+    const tgPh = await o.page.evaluate(() => ({ sc: document.documentElement.scrollWidth - innerWidth, small: [].filter.call(document.querySelectorAll(".vqr-box *"), e => e.childNodes.length && [].some.call(e.childNodes, n => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 16 && e.offsetParent !== null).length }));
+    t("सिलाई व्यवसाय-बुटीक पाठ, फ़ोन: पाँचों प्रश्नों पर 1-1 वीडियो (सूची में 3 हों तब भी 1), आड़ा scroll नहीं, कोई अक्षर 16px से छोटा नहीं, कोई JS-त्रुटि नहीं",
+      tgs.every(x => x.n === 1 && x.cards.join() === G(1) && x.before && x.lab === LAB1) && tgPh.sc <= 0 && tgPh.small === 0 && o.seen.errors.length === 0, JSON.stringify(tgPh) + " " + tgs.map(x => x.n).join());
+    if (SHOTS) { await o.page.locator("#prashn-1 .vqr-box").scrollIntoViewIfNeeded(); await o.page.screenshot({ path: path.join(SHOTS, "silai-prashn-video-fon.png"), fullPage: false }); }
+    await o.ctx.close();
+    for (const c of TGC) {
+      o = await open(browser, base, "/" + c.dir + "/", { json: null }); await settle(o.page, 700);
+      t(c.nm + " कोर्स-घर: वीडियो-player नहीं उतरा, कोई सूची नहीं माँगी, कोई JS-त्रुटि नहीं", o.seen.vqrJs === 0 && o.seen.json.length === 0 && o.seen.errors.length === 0, "vqr=" + o.seen.vqrJs);
+      await o.ctx.close();
+    }
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.9 · course-toc v1.4 (css v1.4)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v2.0 · course-toc v1.4 (css v1.4)");
   process.exit(fail ? 1 : 0);
 })();

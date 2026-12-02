@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v944';  // 2026-12-02 गुणवत्ता खेप-1.1: Python का हिंदी नाम «पायथन» (courses_data v2.7: t2, cert_hi) + पायथन कोर्स-घर की बैनर-फ़ोटो (img/pl0-hero.webp)
+const CACHE_VERSION = 'v945';  // 2026-12-02 गुणवत्ता खेप-2: सिलाई के दोनों भाग पर हर प्रश्न का वीडियो-स्थान (vqr-player v2.0 प्रश्न-वार + course-lesson v3.0) + चालक कोर्स-घर पर प्रमाणपत्र का नमूना
+// पिछला 'v944'  // 2026-12-02 गुणवत्ता खेप-1.1: Python का हिंदी नाम «पायथन» (courses_data v2.7: t2, cert_hi) + पायथन कोर्स-घर की बैनर-फ़ोटो (img/pl0-hero.webp)
 // पिछला 'v943'  // 2026-12-02 गुणवत्ता खेप-1: सिलाई के दोनों कोर्स में बाईं पाठ-सूची (course-toc v1.4 + toc/SE010, SE027 + course-lesson v2.9) + सब शीर्षक बीच में (course-lesson.css v1.4) + पायथन प्रमाणपत्र-नाम (courses_data v2.6) + प्रिंटर कोर्स का कार्ड 7-1049 (suchi_index)
 // पिछला 'v942'  // 2026-12-02 कन्नड़ और बांग्ला पैनल में सिलाई के दोनों कोर्स-नाम अपनी भाषा में + लॉगिन-पन्ने के नीचे की पंक्ति और पता English, कन्नड़, बांग्ला में: assets/i18n/panel_en.js, panel_kn.js, panel_bn.js : cache-first असेट + सेक्टर-पन्ना v1.2 (sector.html)
 // पिछला 'v941'  // 2026-12-02 एआई डिजिटल मास्टर (PJ017) नया, डिजिटल मित्र जैसा: vqr-player v1.9 + course-lesson v2.8 + course-toc v1.3 + course-lesson.css v1.3 + courses_data v2.5 + exam_data v2.2 + dashboard v6.49.0 + search_index (cache-first असेट बदले)
