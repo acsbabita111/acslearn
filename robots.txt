@@ -1,9 +1,13 @@
-# ACS acslearn.com — robots.txt (v264 · 04-Aug-2026)
+# ACS acslearn.com — robots.txt (v2 · 02-Dec-2026; v1 = v264 · 04-Aug-2026)
 # S1-सुधार: /assets/ अब खुला — Google पेज render करने के लिए JS/CSS पढ़ता है;
 # CSS/JS को block करना Google-guideline के विरुद्ध था (v263 की चूक)।
 User-agent: *
 Allow: /
 Disallow: /dashboard/
+# v2 (02-Dec-2026, Google Search Console Coverage report): network "nivedan" form links with ?m=... are action links.
+# Google crawled about 720 of them (all noindex). Block only the ? variants; the plain form page stays open.
+Disallow: /network/nivedan/?
+Disallow: /en/network/nivedan/?
 
 Sitemap: https://acslearn.com/sitemap.xml
 

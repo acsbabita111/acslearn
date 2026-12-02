@@ -26,6 +26,7 @@
    v1.3 (12-Nov-2026): 13) हुनर-कोर्स के पाठ-पेज: description "और / या / के / में…" जैसे अधूरे शब्द पर ख़त्म नहीं;
        पाठ से बना description पूरे वाक्य पर ख़त्म (v1.3.1 से यह सचमुच जाँचा जाता है) और 70 से 160 अक्षर का;
        schema का description = meta description।
+   v1.6 (02-Dec-2026, Search Console Coverage-रिपोर्ट): जाँच-3 में robots.txt के निवेदन-नियम (?-पते बंद, सादा पन्ना खुला) और sitemap में निवेदन-पता नहीं।
    v1.5 (26-Nov-2026): 15) सेक्टर-नियम (Founder, 26-Nov-2026): 24 सेक्टर अटल; हर कोर्स और नेटवर्क-सेक्टर 24 में से एक में,
        उद्यम-कार्ड के कोड के साथ (generator/lib_sector.js; पूरा यंत्र dev_sector_niyam_check.js)।
    v1.4 (12-Nov-2026): 14) होम-पेज की खोज-सूची (assets/search_index.json) sitemap से मेल खाए (बासी न हो),
@@ -99,7 +100,11 @@ console.log("जाँच-2 sitemap: " + kids.length + " खंड, कुल " 
 /* ---- जाँच-3: robots.txt ---- */
 const rb = fs.readFileSync(path.join(ROOT, "robots.txt"), "utf8");
 if (!rb.includes("Sitemap: https://acslearn.com/sitemap.xml")) FAIL("robots.txt में Sitemap-पंक्ति नहीं");
-console.log("जाँच-3 robots.txt: Sitemap-पंक्ति ✅");
+/* v1.6 (02-Dec-2026, Search Console की Coverage-रिपोर्ट): नेटवर्क-निवेदन के ?-वाले पते crawl से बाहर; सादा निवेदन-पन्ना खुला; /dashboard/ बंद; sitemap में निवेदन नहीं */
+for (const l of ["Disallow: /dashboard/", "Disallow: /network/nivedan/?", "Disallow: /en/network/nivedan/?"]) if (!rb.split("\n").includes(l)) FAIL("robots.txt में पंक्ति नहीं: " + l);
+if (/^Disallow:\s*\/(en\/)?network\/nivedan\/\s*$/m.test(rb) || /^Disallow:\s*\/\s*$/m.test(rb)) FAIL("robots.txt बहुत ज़्यादा रोक रहा है (सादा निवेदन-पन्ना या पूरी साइट)");
+for (const f of fs.readdirSync(ROOT).filter(x => /^sitemap.*\.xml$/.test(x))) if (fs.readFileSync(path.join(ROOT, f), "utf8").includes("/network/nivedan/")) FAIL(f + " में निवेदन-पता है (robots से रोका गया पता sitemap में नहीं होना चाहिए)");
+console.log("जाँच-3 robots.txt: Sitemap-पंक्ति ✅ · निवेदन के ?-पते बंद, सादा पन्ना खुला ✅");
 
 /* ================= v1.1 की नई जाँचें ================= */
 const BASE = "https://acslearn.com";
@@ -279,4 +284,4 @@ console.log("जाँच-5 उल्टी जाँच: खोज-योग्
 }
 
 if (fails) { console.log("\n❌ कुल विफल: " + fails + " — upload निषिद्ध"); process.exit(1); }
-console.log("\n🏁 dev_seo_check v1.5 — पंद्रहों जाँचें पास");
+console.log("\n🏁 dev_seo_check v1.6 — पंद्रहों जाँचें पास");

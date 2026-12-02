@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.5 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.6 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,7 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.6 (02-Dec रात, गुणवत्ता खेप-1.1): भाग-21 में पायथन (first-code) की hero-फ़ोटो img/pl0-hero.webp भी (Founder ने भेजी)।
    v3.5 (02-Dec, गुणवत्ता खेप-1): हिस्सा 14 में सिलाई के दोनों कोर्स भी (course-toc v1.4): सिलाई-कटाई SE010 (7 खंड, 245 पाठ)
         और सिलाई व्यवसाय-बुटीक SE027 (4 खंड, 84 पाठ): data ताज़ा, हर पाठ सूची में, laptop पर पट्टी, फ़ोन पर नहीं, वीडियो-player नहीं।
         एआई डिजिटल मास्टर की पता-नियम जाँच अब TOC-नियम में सिलाई के दो पते भी मानती है।
@@ -1213,6 +1214,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     };
     heroCk("courses/hi/welding", "wld-hero.webp", "वेल्डिंग");
     heroCk("courses/hi/four-wheeler-driver", "fwd-hero.webp", "चालक");
+    heroCk("courses/hi/first-code", "pl0-hero.webp", "पायथन");
     const fwI = fs.readFileSync(path.join(ROOT, "courses/hi/four-wheeler-driver/index.html"), "utf8");
     const fwC = fwI.slice(fwI.indexOf("<!-- PAGE-CONTENT-START -->"), fwI.indexOf("<!-- PAGE-CONTENT-END -->"));
     const fwV = fwC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);

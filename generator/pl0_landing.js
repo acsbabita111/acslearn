@@ -1,4 +1,4 @@
-/* pl0_landing.js v1.1 · 02-Dec-2026 (प्रमाणपत्र-नमूना + फ़ीस चार्ट) · v1.0 · 26-Oct-2026 — "पहला कोड" का मुख्य पन्ना (landing / कोर्स-परिचय) · परत-4 का हिस्सा
+/* pl0_landing.js v1.2 · 02-Dec-2026 रात (Founder ने बैनर-फ़ोटो भेजी: img/pl0-hero.webp हो तो वही, न हो तो पुराना SVG) · v1.1 · 02-Dec-2026 (प्रमाणपत्र-नमूना + फ़ीस चार्ट) · v1.0 · 26-Oct-2026 — "पहला कोड" का मुख्य पन्ना (landing / कोर्स-परिचय) · परत-4 का हिस्सा
    Founder-मानक (SE024 सत्र: "सूखा पहला पन्ना निराशाजनक है"): चित्र-बैनर · आँकड़ा-कार्ड · बड़े बटन · कौन करे · क्या चाहिए ·
    सफ़र-नक़्शा · पढ़कर क्या होगा · कहानी (साफ़-साफ़ काल्पनिक) · प्रमाणपत्र (ईमानदार) · सवाल-जवाब · पूरी पाठ-सूची।
    तथ्य कहाँ से (एक चीज़ = एक जगह): अवधि/पढ़ाई/पाठ-गिनती/स्तर → assets/courses_data.js (SE025) ·
@@ -43,6 +43,12 @@ function heroSVG() {
 <g transform="translate(722,182)"><circle r="44" fill="#1565C0"/><ellipse rx="44" ry="17" fill="none" stroke="#F5F7FA" stroke-width="3"/><ellipse rx="17" ry="44" fill="none" stroke="#F5F7FA" stroke-width="3"/><line x1="-44" y1="0" x2="44" y2="0" stroke="#F5F7FA" stroke-width="3"/></g>
 <text x="722" y="252" text-anchor="middle" font-size="18" fill="#F5F7FA" font-weight="bold">विश्व तक</text>
 </svg>`;
+}
+/* hero-फ़ोटो (v1.2): Founder की भेजी तस्वीर (माहौल-चित्र; पढ़ाने वाला चित्र नहीं)। फ़ाइल न हो तो पुराना SVG-बैनर। */
+function heroBlock(C) {
+  const f = path.join(__dirname, "..", "courses", C.lang, C.slug, "img", "pl0-hero.webp");
+  if (!fs.existsSync(f)) return heroSVG();
+  return '<img src="img/pl0-hero.webp" width="1200" height="675" alt="लैपटॉप और बड़े परदे पर Python का code और बिक्री का ग्राफ़ देखकर मुस्कुराती एक युवा सीखने वाली: ' + attr(C.title) + '" onerror="this.remove()" class="ld-hero-img" fetchpriority="high">';
 }
 function journeyHTML(bhag, parts) { /* फ़ोन पर पढ़ने योग्य रंगीन कार्ड (चौड़ा चित्र फ़ोन पर सिकुड़कर अपठनीय था) */
   const ic = ["🧠", "🌐", "🐍", "🪜"];
@@ -128,7 +134,7 @@ function landingBody(C, LS, partSections, se, firstFile) {
 <article class="lsn-wrap ci-wrap ld-wrap" data-course-index="${C.slug}">
 <header class="ld-hero">
 <p class="lsn-crumb"><a href="/">होम</a> › <a href="/courses/hi/">कोर्स</a> › ${esc(C.title)}</p>
-${heroSVG()}
+${heroBlock(C)}
 <p class="ld-kicker">${esc(req(L, "kicker"))}</p>
 <h1>${esc(C.title)}</h1>
 <p class="ld-full">${esc(C.fullName.replace(/\s*\([^)]*\)/g, ""))}</p>
@@ -183,6 +189,7 @@ ${partSections}
 }
 const LD_CSS = `<style>
 .ld-hero{text-align:center}.ld-hero-svg,.ld-journey-svg{width:100%;height:auto;border-radius:16px;display:block}
+.ld-hero-img{display:block;width:100%;height:auto;border-radius:16px;margin:0 0 12px;box-shadow:0 6px 24px rgba(11,31,58,.25)}
 .ld-kicker{display:inline-block;margin:14px 0 4px;font-size:17px;font-weight:700;color:#0B1F3A;background:#FFF5D6;border:2px solid #F9A825;border-radius:999px;padding:4px 14px}
 .ld-hero h1{font-size:34px;line-height:1.25;margin:8px 0 4px;color:#0B1F3A}.ld-full{font-size:19px;color:#1565C0;font-weight:700;margin:4px 0}
 .ld-tag{font-size:20px;color:#0B1F3A;margin:8px 0}
