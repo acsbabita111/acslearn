@@ -1,5 +1,7 @@
 /* ============================================================
    build_silai_pages.js: सिलाई कोर्स (दो भाग) के पाठ-पन्नों का generator (परत-4)
+   v1.6 · 02-Dec-2026 सुबह (Founder: "दोनों नए कोर्स के मुख्य पेज पर इस हीरो इमेज को सेट कर दो"): Founder के दो चित्र
+         img/tg-hero.webp (1200x675) में: भाग-1 कटिंग-सिलाई का कक्ष, भाग-2 बुटीक। img में width/height और चित्र का सच्चा वर्णन (alt)।
    v1.5 · 02-Dec-2026 सुबह (Founder: "पेज का लिंक भी नहीं बना। सर्वर पर परीक्षा भी नहीं बना"): कोर्स चालू।
          भाग-2 का कोर्स-कोड SE027 (भाग-1 SE010); "परीक्षा जल्द शुरू होगी" की जगह असली रास्ता (ACS-ID से login करके);
          release-mode (index, follow) की मुहर data/silai_release_manifest.json में। पाठ का एक भी शब्द नहीं बदला।
@@ -53,7 +55,7 @@ const path = require("path");
 const crypto = require("crypto");
 
 const ROOT = path.join(__dirname, "..");
-const VER = "v1.5";
+const VER = "v1.6";
 const STAMP = "02-Dec-2026";
 
 /* ---------- mode ---------- */
@@ -121,6 +123,7 @@ const COURSES = {
        certHi: "सिलाई-कटाई और ड्रेस मेकिंग में प्रमाणपत्र",
        certEn: "Certificate in Cutting, Tailoring & Dress Making",
        short: "सिलाई-कटाई कोर्स",
+       heroAlt: "सिलाई-कक्ष में कपड़े पर चॉक से कटिंग के निशान लगाती, फ़ीता लिए और मशीन पर सिलाई करती लड़कियाँ और महिलाएँ",
        pitch: "सुई-धागे की सुरक्षा से लेकर ब्लाउज, कुर्ता, सलवार-सूट की कटिंग और सिलाई तक, कक्षा-6 की सरल हिंदी में।" },
   2: { part: 2, code: "tg", courseId: "SE027", lang: "hi", slug: "silai-vyavsay-boutique",
        title: "सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स",
@@ -128,6 +131,7 @@ const COURSES = {
        certHi: "सिलाई व्यवसाय और बुटीक प्रबंधन में प्रमाणपत्र",
        certEn: "Certificate in Tailoring Business & Boutique Management",
        short: "सिलाई व्यवसाय कोर्स",
+       heroAlt: "बुटीक में लैपटॉप पर डिज़ाइन और हिसाब देखती, रंग-पट्टी चुनती और ग्राहक का सामान पैक करती महिलाएँ",
        pitch: "आधुनिक मशीन, डिजिटल पैटर्न, बाज़ार, हिसाब-किताब और बैंक के लिए प्रोजेक्ट रिपोर्ट तक: अपना बुटीक चलाने की पूरी तैयारी।" }
 };
 
@@ -725,7 +729,7 @@ function buildIndex(course){
   const other = COURSES[course.part === 1 ? 2 : 1];
   const chip = t => '<span style="display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:20px;padding:7px 14px;font-size:16px;margin:4px 6px 0 0">' + t + "</span>";
   const heroImg = fs.existsSync(path.join(ROOT, "courses", course.lang, course.slug, "img", "tg-hero.webp"))
-    ? '<img src="img/tg-hero.webp" alt="' + escAttr(course.title + " (" + course.titleEn + ")") + '" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
+    ? '<img src="img/tg-hero.webp" width="1200" height="675" alt="' + escAttr(course.heroAlt + ": " + course.title) + '" style="display:block;width:100%;height:auto;border-radius:14px;margin:0 0 18px;box-shadow:0 6px 24px rgba(0,0,0,.35)">\n' : "";
   const hero =
     '<section style="background:linear-gradient(135deg,#0B1F3A 0%,#1565C0 100%);border-bottom:4px solid #F9A825;border-radius:14px;padding:26px 20px;margin:0 0 26px;color:#fff;text-align:center">\n' +
     '<p class="lsn-crumb" style="color:#cfe0f5;margin:0 0 10px"><a href="/courses/hi/" style="color:#F9A825">कोर्स</a> › ' + esc(course.title) + "</p>\n" + heroImg +
