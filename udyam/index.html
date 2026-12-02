@@ -1864,12 +1864,14 @@ function udyNoneFix(){
 /* कार्ड → उसके चालू कोर्स (निकली सूची; स्रोत: assets/courses_data.js के «सेक्टर-कार्ड» कोड) */
 const UDY_K={116:{k:1,c:[['वेल्डिंग व्यवसाय का प्रमाणपत्र कोर्स','/courses/hi/welding/']]},
   132:{k:1,c:[['मोटरसाइकिल (टू-व्हीलर) सर्विसिंग व EV का प्रमाणपत्र कोर्स','/courses/hi/two-wheeler/']]},
+  210:{k:1,c:[['सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स','/courses/hi/silai-vyavsay-boutique/']]},
   269:{k:1,c:[['एआई डिजिटल मास्टर का प्रमाणपत्र कोर्स','/courses/hi/digital/ai-digital-master/']]},
   295:{k:1,c:[['ई-कॉमर्स का प्रमाणपत्र कोर्स','/courses/hi/digital/ecom/']]},
   310:{k:1,c:[['चार पहिया पेशेवर चालक का प्रमाणपत्र कोर्स: देश से विदेश तक','/courses/hi/four-wheeler-driver/']]},
   468:{k:417,l:'/bhasha.html',c:[]},
   951:{k:1,c:[['मशरूम उत्पादन व विपणन का प्रमाणपत्र कोर्स','/courses/hi/mushroom-cultivation-marketing/']]},
-  952:{k:3,c:[['ACS डिजिटल मित्र: बुनियादी कौशल में प्रमाणपत्र','/courses/hi/digital-mitra-basic/'],['पहला कोड: पायथन','/courses/hi/first-code/'],['डीसीए: डिप्लोमा इन कंप्यूटर एप्लिकेशन','/courses/hi/digital/dca/']]}};
+  952:{k:3,c:[['ACS डिजिटल मित्र: बुनियादी कौशल में प्रमाणपत्र','/courses/hi/digital-mitra-basic/'],['पहला कोड: पायथन','/courses/hi/first-code/'],['डीसीए: डिप्लोमा इन कंप्यूटर एप्लिकेशन','/courses/hi/digital/dca/']]},
+  1039:{k:1,c:[['सिलाई-कटाई और ड्रेस मेकिंग का प्रमाणपत्र कोर्स','/courses/hi/silai-katai-dress-making/']]}};
 function udyCourseLinks(s){
   var k=UDY_K[s.n],a=function(u,t){return '<a href="'+u+'" onclick="event.stopPropagation()" style="display:block;color:var(--green);font-weight:700;font-size:16px;margin-top:6px;text-decoration:none">📚 '+t+' →</a>';};
   if(!k)return s.course?a(s.course,'मुफ़्त कोर्स पढ़ें'):'';

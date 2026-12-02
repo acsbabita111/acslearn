@@ -36,12 +36,14 @@
   card: {
     "116": {"m":3,"h":"इस्पात संरचना","e":"Steel Structures","u":"/udyam/steel-structures-welding.html","k":1,"c":[["SE021","वेल्डिंग व्यवसाय का प्रमाणपत्र कोर्स","Welding Business","/courses/hi/welding/"]]},
     "132": {"m":3,"h":"दोपहिया वाहन","e":"Two-Wheeler Manufacturing","u":"/udyam/two-wheeler-manufacturing.html","k":1,"c":[["SE022","मोटरसाइकिल (टू-व्हीलर) सर्विसिंग व EV का प्रमाणपत्र कोर्स","Motorcycle & Two-Wheeler Repair, Servicing, EV & Entrepreneurship","/courses/hi/two-wheeler/"]]},
+    "210": {"m":5,"h":"डिजाइनर बुटीक","e":"Designer Boutique","u":"/udyam/designer-boutique-business.html","k":1,"c":[["SE027","सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स","Tailoring Business & Boutique Management","/courses/hi/silai-vyavsay-boutique/"]]},
     "269": {"m":7,"h":"कृत्रिम बुद्धिमत्ता/मशीन लर्निंग (Artificial Intelligence and Machine Learning (AI/ML))","e":"","u":"/udyam/ai-ml-business.html","k":1,"c":[["PJ017","एआई डिजिटल मास्टर का प्रमाणपत्र कोर्स","AI Digital Master","/courses/hi/digital/ai-digital-master/"]]},
     "295": {"m":7,"h":"ई-कॉमर्स प्लेटफॉर्म","e":"E-Commerce Platform","u":"/udyam/e-commerce-platform-business.html","k":1,"c":[["SE009","ई-कॉमर्स का प्रमाणपत्र कोर्स","E-Commerce Mastery","/courses/hi/digital/ecom/"]]},
     "310": {"m":8,"h":"टैक्सी/कैब सेवा","e":"Taxi/Cab Service","u":"/udyam/taxi-cab-service-business.html","k":1,"c":[["SE024","चार पहिया पेशेवर चालक का प्रमाणपत्र कोर्स — देश से विदेश तक","Global Professional Driver (Four-Wheeler)","/courses/hi/four-wheeler-driver/"]]},
     "468": {"m":11,"h":"भाषा संस्थान","e":"Language Institute","u":"/udyam/language-institute-business.html","k":417,"c":[],"l":"/bhasha.html"},
     "951": {"m":1,"h":"मशरूम खेती, व्यापार और उद्यमिता","e":"Mushroom Farming and Business","u":"/udyam/mushroom-kheti-vyapar-udyamita.html","k":1,"c":[["SE023","मशरूम उत्पादन व विपणन का प्रमाणपत्र कोर्स","Mushroom Farming, Business & Entrepreneurship","/courses/hi/mushroom-cultivation-marketing/"]]},
-    "952": {"m":7,"h":"डिजिटल सेवा केंद्र","e":"Digital Service Centre","u":"/udyam/digital-service-centre-business.html","k":3,"c":[["SE026","ACS डिजिटल मित्र: बुनियादी कौशल में प्रमाणपत्र","ACS Certificate in Basic Skills for Digital Mitra","/courses/hi/digital-mitra-basic/"],["SE025","पहला कोड: पायथन","First Code: Python — Start Python Programming in Hindi","/courses/hi/first-code/"],["PJ016","डीसीए — डिप्लोमा इन कंप्यूटर एप्लिकेशन","Diploma in Computer Applications (DCA)","/courses/hi/digital/dca/"]]}
+    "952": {"m":7,"h":"डिजिटल सेवा केंद्र","e":"Digital Service Centre","u":"/udyam/digital-service-centre-business.html","k":3,"c":[["SE026","ACS डिजिटल मित्र: बुनियादी कौशल में प्रमाणपत्र","ACS Certificate in Basic Skills for Digital Mitra","/courses/hi/digital-mitra-basic/"],["SE025","पहला कोड: पायथन","First Code: Python — Start Python Programming in Hindi","/courses/hi/first-code/"],["PJ016","डीसीए — डिप्लोमा इन कंप्यूटर एप्लिकेशन","Diploma in Computer Applications (DCA)","/courses/hi/digital/dca/"]]},
+    "1039": {"m":5,"h":"लेडीज़ टेलर (ब्लाउज़, सूट, लहंगा सिलाई) (Ladies Tailor (Blouse, Suit, Lehenga))","e":"","u":"/udyam/ladies-tailor-blouse-suit-lehenga.html","k":1,"c":[["SE010","सिलाई-कटाई और ड्रेस मेकिंग का प्रमाणपत्र कोर्स","Cutting, Tailoring & Dress Making","/courses/hi/silai-katai-dress-making/"]]}
   },
   url: {
     "/courses/hi/bhasha/abkhaz/": "11-468",
@@ -467,6 +469,8 @@
     "/courses/hi/four-wheeler-driver/": "8-310",
     "/courses/hi/kaithi-lipi/": "11-468",
     "/courses/hi/mushroom-cultivation-marketing/": "1-951",
+    "/courses/hi/silai-katai-dress-making/": "5-1039",
+    "/courses/hi/silai-vyavsay-boutique/": "5-210",
     "/courses/hi/tirhuta-lipi/": "11-468",
     "/courses/hi/two-wheeler/": "3-132",
     "/courses/hi/vocational/printer/": "7-0",

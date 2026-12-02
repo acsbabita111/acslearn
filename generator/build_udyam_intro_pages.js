@@ -200,11 +200,13 @@ function chhotaBazar(html, budget) {
 function ctaHtml(label, href, emoji){
   return '\n<p class="udy-cta-wrap"><a class="udy-cta" href="' + href + '">' + emoji + " " + label + "</a></p>\n";
 }
+/* 02-Dec-2026: कोष्ठक के भीतर कोष्ठक भी पूरा हटे (पहले "लेडीज़ टेलर  )" बचता था) */
+function noParen(t){ let s = String(t || ""), p; do { p = s; s = s.replace(/\([^()]*\)/g, ""); } while (s !== p); return s.replace(/\s+/g, " ").trim(); }
 function buildCtaAfter(n, udy, K){
   const map = {};
   map["leaders"] = ctaHtml("अपना सही उद्यम पता करने के लिए अभी टेस्ट शुरू करें", "/aptitude-test.html", "🧭");
   if (K && K.one){
-    map["lscale"] = ctaHtml(udy.title_hi.replace(/\(.*?\)/g, "").trim() + " कोर्स अभी शुरू करें", K.one, "📚");
+    map["lscale"] = ctaHtml(noParen(udy.title_hi) + " कोर्स अभी शुरू करें", K.one, "📚");
   } else if (K && K.list){
     map["lscale"] = ctaHtml("इस उद्यम के " + K.k + " मुफ़्त कोर्स देखें", K.list, "📚");
   } else if (K && K.many){
