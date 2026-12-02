@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.2 · 01-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.4 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,14 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.4 (02-Dec, ChatGPT ऑडिट HOLD के बाद): भाग-23 में 4 नई जाँच: फ़ोटो-श्रेय में लेखक (या «अज्ञात») · शीर्षक बीच में ·
+        क़ानून/कर पाठों में «सलाह नहीं» · रेखा-चित्र में दोहरी क्रम-संख्या नहीं; फ़ोटो 59 से 58 (पाठ-29 की बेमेल हटी)।
+   v3.3 (02-Dec, Founder 01-Dec: "AI डिजिटल मास्टर ... डिजिटल मित्र के जैसा"): भाग-23 — एआई डिजिटल मास्टर (PJ017) नए सिरे से:
+        150 पाठ = पाठ-सूची (aidm_path_suchi.js) के पते = रोबोट की 150 खोज-फ़ाइलें (aidm_lessons_md) · हर पाठ में वीडियो-हिस्सा, 5 प्रश्न,
+        3-बटन पंक्ति · पिछला/अगला 1-150 (आख़िरी पर "कोर्स पूरा", "जल्द" कहीं नहीं) · 58 फ़ोटो (v3.4: 59 थीं, पाठ-29 की बेमेल हटी), हर एक का श्रेय · 299 पुराने पते
+        पर्ची v2 (noindex नहीं) सीधे नए पते पर, /vc/ की पर्चियाँ भी (ज़ंजीर नहीं) · कोर्स-घर: बैनर 1200×675, प्रमाणपत्र-नाम courses_data से,
+        फ़ीस, लंबी रेखा नहीं · बाईं पाठ-सूची PJ017.json ताज़ा · परीक्षा-द्वार (बैंक repo में नहीं) · loader/player का नियम एक, ऊपर के 3 ·
+        असली browser: सूची न हो/ग़लत/पुरानी तो पन्ना वैसा ही; 1/3/5 वीडियो; laptop पर पाठ-सूची; फ़ोन पर 3 वीडियो, scroll नहीं; कोर्स-घर फ़ोन पर।
    v3.2 (01-Dec रात, Founder: "क्रम में अगला कोर्स मशरूम ... : Yes"): भाग-22 — मशरूम (SE023) डिजिटल मित्र जैसा: player v1.8 +
         loader v2.7 (627 पाठ-पते = रोबोट के 627 पाठ-ID; कोर्स-घर, यह-कोर्स-क्यों और उद्यम-पन्ने पर नहीं), 3-बटन पंक्ति, फ़ोटो की
         जगह, वीडियो-हिस्सा लंबी रेखा के बिना और छोटे टेस्ट से पहले, कोर्स-घर (hero-फ़ोटो, प्रमाणपत्र-नमूना, फ़ीस-चार्ट, 12 खंड)।
@@ -172,10 +180,10 @@ async function open(browser, base, url, sc, dev) {
   await ctx.route("**/*", async route => {
     const u = route.request().url();
     if (u.startsWith(base)) {
-      if (/\/assets\/vqr\/(SE02[123456]|PJ016|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024; v3.2: + SE023 */
+      if (/\/assets\/vqr\/(SE02[123456]|PJ01[67]|SE009)\//.test(u)) {   /* v2.9: + SE021; v3.0: + SE024; v3.2: + SE023; v3.3: + PJ017 */
         seen.json.push(u.slice(base.length));
         let j = sc.json;
-        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2}|msh-\d{3})\.json/) || [])[1]);
+        if (typeof j === "function") j = j((u.match(/\/(dmt-\d+\.\d+|pl0-\d{3}|dca-\d{3}|ecm-\d{3}|twv-[0-9a-z-]+|wld-\d{3}|fwd-\d{2}-\d{2}|msh-\d{3}|aidm-\d{3})\.json/) || [])[1]);
         if (j === "HANG") return;                                    /* कभी जवाब नहीं */
         if (j === null || j === undefined) return route.fulfill({ status: 404, body: "404" });
         return route.fulfill({ status: 200, contentType: "application/json", body: typeof j === "string" ? j : JSON.stringify(j) });
@@ -1368,8 +1376,126 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     t("मशरूम कोर्स-घर, फ़ोन: फ़ीस चार्ट और प्रमाणपत्र-नमूना दिखे, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", msHome.fees && msHome.sample && msHome.scroll <= 0 && o.seen.errors.length === 0, JSON.stringify(msHome) + o.seen.errors.join());
     if (SHOTS) { await o.page.screenshot({ path: path.join(SHOTS, "msh-ghar-fon.png"), fullPage: false }); }
     await o.ctx.close();
+    /* ---- भाग-23 (v3.3, Founder 01-Dec: "AI डिजिटल मास्टर ... डिजिटल मित्र के जैसा ... लेसन के नाम गूगल SEO से"): एआई डिजिटल मास्टर (PJ017) ---- */
+    console.log("== भाग-23: एआई डिजिटल मास्टर (PJ017): 150 नए पाठ, player v1.9 (ऊपर के 3), बाईं पाठ-सूची, पुराने पतों की पर्ची, कोर्स-घर, परीक्षा-द्वार ==");
+    const adDir = path.join(ROOT, "courses/hi/digital/ai-digital-master");
+    const adAll = fs.readdirSync(adDir).filter(f => /^aidm-\d{3}-[a-z0-9-]+\.html$/.test(f)).sort();
+    const adStub = adAll.filter(f => fs.readFileSync(path.join(adDir, f), "utf8").indexOf("redirect-पर्ची") >= 0);
+    const adPages = adAll.filter(f => adStub.indexOf(f) < 0);
+    const AP = require(path.join(ROOT, "generator/data/aidm_path_suchi.js")), AOLD = require(path.join(ROOT, "generator/data/legacy_rename_map_aidm.json"));
+    const adMdDir = path.join(ROOT, "generator/data/aidm_lessons_md");
+    const adMd = fs.readdirSync(adMdDir).filter(f => /\.md$/.test(f)).map(f => (fs.readFileSync(path.join(adMdDir, f), "utf8").match(/^lesson_id:\s*(\S+)/m) || [])[1]);
+    t("एआई डिजिटल मास्टर: 150 पाठ-पन्ने, ठीक पाठ-सूची (aidm_path_suchi.js) के पतों पर; हर पते का पाठ-ID (aidm-NNN) रोबोट की 150 खोज-फ़ाइलों (aidm_lessons_md) में",
+      adPages.length === 150 && adPages.join() === AP.LESSONS.map(l => l.file).join() && adMd.length === 150 && adPages.every(f => adMd.indexOf(f.slice(0, 8)) >= 0), adPages.length + "/" + adMd.length);
+    const adH = adPages.map(f => fs.readFileSync(path.join(adDir, f), "utf8"));
+    t("एआई डिजिटल मास्टर: हर पाठ में वीडियो-हिस्सा, छोटा टेस्ट (5 प्रश्न), course-lesson.js; robots=index; 3-बटन पंक्ति (सुनो | परिचय | सभी पाठ), अभी का पाठ एक बार",
+      adH.every(h => h.indexOf('<section class="lsn-sec lsn-video">') >= 0 && (h.match(/<div class="qz" /g) || h.match(/class="qz"/g) || []).length === 5 &&
+        h.indexOf('<script src="/assets/course-lesson.js" defer></script>') >= 0 && h.indexOf('name="robots" content="index, follow') >= 0 &&
+        /<div class="lsn-tools3"><button type="button" class="lsn-speakall" data-speakall>🔊 पूरा पाठ सुनो<\/button><a class="lsn-toolbtn" href="\/courses\/hi\/digital\/ai-digital-master\/">📖 कोर्स-परिचय<\/a><details class="lsn-jump"><summary>📚 सभी पाठ<\/summary>/.test(h) &&
+        (h.match(/<span class="lsn-jumpcur">/g) || []).length === 1));
+    const adNav = h => { const n = (h.match(/<nav class="lsn-nav">([\s\S]*?)<\/nav>/) || [])[1] || "";
+      return { prev: (n.match(/<a class="lsn-navbtn" href="([^"]+)">/) || [])[1], next: (n.match(/<a class="lsn-navbtn lsn-next" href="([^"]+)"[^>]*>([^<]*)</) || []).slice(1), soon: /lsn-soon/.test(n) }; };
+    const adBad = adPages.filter((f, i) => { const v = adNav(adH[i]); return v.soon || v.prev !== (adPages[i - 1] || "/courses/hi/digital/ai-digital-master/") ||
+      (i < 149 ? v.next[0] !== adPages[i + 1] || v.next[1] !== "अगला पाठ →" : v.next[0] !== "./" || v.next[1] !== "🎉 कोर्स पूरा: कोर्स-घर पर लौटें"); });
+    t("एआई डिजिटल मास्टर: पिछला/अगला 1 से 150 क्रम से (पाठ-1 पर \"कोर्स-परिचय\", पाठ-150 पर \"🎉 कोर्स पूरा: कोर्स-घर पर लौटें\", \"अगला पाठ: जल्द\" कहीं नहीं)", adBad.length === 0, adBad.slice(0, 3).join(" "));
+    const adImg = fs.readdirSync(path.join(adDir, "img")).filter(f => /^aidm-\d{3}\.webp$/.test(f));
+    const AC = JSON.parse(fs.readFileSync(path.join(ROOT, "generator/data/aidm_chitra.json"), "utf8"));
+    const acIds = (Array.isArray(AC) ? AC : AC.items || AC.photos || []).map(x => x.id);
+    t("एआई डिजिटल मास्टर: पाठ-फ़ोटो सिर्फ़ जहाँ फ़ाइल है (" + adImg.length + "), हर फ़ोटो का श्रेय (aidm_chitra.json) और पन्ने पर श्रेय-पंक्ति; टूटी तस्वीर कहीं नहीं",
+      adImg.length === 58 && acIds.length === 58 && adImg.indexOf("aidm-029.webp") < 0 && adPages.every((f, i) => { const id = f.slice(0, 8), want = adImg.indexOf(id + ".webp") >= 0, h = adH[i];
+        return want === (h.indexOf('<img class="lsn-photo" src="img/' + id + '.webp"') >= 0) && (h.match(/class="lsn-photo"/g) || []).length === (want ? 1 : 0) &&
+          want === (acIds.indexOf(id) >= 0) && (!want || /<figcaption[^>]*>फ़ोटो: /.test(h)); }), adImg.length + " " + acIds.length);
+    /* v3.4 (02-Dec, ChatGPT ऑडिट के सुधार M01/M02/M04/L01 का पहरा) */
+    const adCap = adH.map(h => (h.match(/<figcaption[^>]*>(फ़ोटो: [\s\S]*?)<\/figcaption>/) || [])[1]).filter(Boolean);
+    t("एआई डिजिटल मास्टर (ऑडिट M01): हर फ़ोटो-श्रेय में लेखक लिखा है (नाम, या नाम दर्ज न हो तो «लेखक: अज्ञात»; अनुमान नहीं)",
+      adCap.length === 58 && adCap.every(c => /लेखक: (<a [^>]+>\([^)<]+\)<\/a>|\([^)<]+\)|अज्ञात)/.test(c)) && adCap.filter(c => /लेखक: अज्ञात/.test(c)).length === 4, adCap.length + " अज्ञात=" + adCap.filter(c => /लेखक: अज्ञात/.test(c)).length);
+    const HC = '<style>.lsn-head h1{text-align:center}.lsn-sec h2{text-align:center;border-left:0;padding-left:0}';
+    t("एआई डिजिटल मास्टर (ऑडिट M02, Founder का शीर्षक-केंद्र नियम): सब 150 पाठों और कोर्स-घर में शीर्षक बीच में (सिलाई जैसा नियम); कोर्स-घर का hero भी बीच में",
+      adH.every(h => h.indexOf(HC) >= 0) && fs.readFileSync(path.join(adDir, "index.html"), "utf8").indexOf(HC) >= 0 &&
+        /<section style="background:linear-gradient\(135deg,#0B1F3A 0%,#1565C0 100%\);[^"]*text-align:center">\s*<p class="lsn-crumb"/.test(fs.readFileSync(path.join(adDir, "index.html"), "utf8")));
+    const adDisc = [107, 116, 118, 121, 123, 124, 125, 127, 128, 129].filter(n => { const h = adH[n - 1]; return !new RegExp("(क़ानूनी|कर|वित्तीय)[^<।]{0,20}सलाह नहीं है".normalize("NFD")).test(h.replace(/<[^>]+>/g, "").normalize("NFD")); });
+    t("एआई डिजिटल मास्टर (ऑडिट M04): क़ानून/कर/पैसे वाले 10 पाठों (107, 116, 118, 121, 123, 124, 125, 127, 128, 129) में «… सलाह नहीं है» चेतावनी", adDisc.length === 0, adDisc.join(","));
+    const adNumDup = adPages.filter((f, i) => (adH[i].match(/<svg[\s\S]*?<\/svg>/g) || []).some(sv => { const seen = {}; let d = false;
+      (sv.match(/<text[^>]*>\s*\d+[.-][^<]*/g) || []).forEach(x => { const xm = (x.match(/x="(\d+)"/) || [])[1] || "-", n = (x.match(/>\s*(\d+)\./) || [])[1]; if (!n) return; const k = xm + ":" + n; if (seen[k]) d = true; seen[k] = 1; }); return d; }));
+    t("एआई डिजिटल मास्टर (ऑडिट L01): रेखा-चित्रों में एक ही खाने-कतार में क्रम-संख्या दोहराई नहीं (पाठ-27 में 6-क, 6-ख)", adNumDup.length === 0 && /6-क\. स्पॉन्सर/.test(adH[26]) && /6-ख\. एफ़िलिएट/.test(adH[26]), adNumDup.join(" "));
+    /* पुराने पते: L001-L150 और 14-Sep वाले aidm-NNN-... = पर्ची v2 (noindex नहीं) सीधे नए पते पर; /vc/ की पर्चियाँ भी सीधे (ज़ंजीर नहीं) */
+    const MK2 = "<!-- ACS redirect-पर्ची v2 · build_moved_stubs.js · हाथ से न बदलें -->";
+    const slipTo = f => { const h = fs.readFileSync(f, "utf8"); return h.indexOf(MK2) >= 0 && h.indexOf("noindex") < 0 ? (h.match(/http-equiv="refresh" content="0; url=([^"]+)"/) || [])[1] : "बनावट ग़लत"; };
+    const adSlipBad = [];
+    AP.LESSONS.forEach(l => { const k = "L" + String(l.n).padStart(3, "0"), to = "/courses/hi/digital/ai-digital-master/" + l.file;
+      [k + ".html", AOLD[k]].forEach(o => { if (o === l.file) return; const f = path.join(adDir, o); if (!fs.existsSync(f) || slipTo(f) !== to) adSlipBad.push(o); }); });
+    t("एआई डिजिटल मास्टर: 299 पुराने पते (L001-L150 और 149 पुराने aidm-NNN-... नाम; पाठ-80 का नाम वही) पर्ची v2 हैं, noindex नहीं, और हर एक उसी पाठ के नए पते पर",
+      adSlipBad.length === 0 && adStub.length === 149, adSlipBad.slice(0, 3).join(" ") + " stub=" + adStub.length);
+    const vcBad = allH.filter(u => /^\/vc\//.test(u)).filter(u => { const h = fs.readFileSync(path.join(ROOT, u), "utf8"), to = (h.match(/http-equiv="refresh" content="0; url=([^"]+)"/) || [])[1];
+      if (!to || to.indexOf("/courses/hi/digital/ai-digital-master/") !== 0) return false; const tf = path.join(ROOT, to.endsWith("/") ? to + "index.html" : to);
+      return !fs.existsSync(tf) || /http-equiv="refresh"/.test(fs.readFileSync(tf, "utf8")); });
+    t("पुराने /vc/ पते: जो पर्ची एआई डिजिटल मास्टर पर भेजती है, वह सीधे असली पन्ने पर (पर्ची से पर्ची की ज़ंजीर नहीं)", vcBad.length === 0, vcBad.slice(0, 3).join(" "));
+    const adIdx = fs.readFileSync(path.join(adDir, "index.html"), "utf8");
+    const adCert = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "PJ017"[^}]*?"cert_hi": "([^"]+)", "cert_en": "([^"]+)"/) || []).slice(1);
+    const adC = adIdx.slice(adIdx.indexOf("<!-- PAGE-CONTENT-START -->"), adIdx.indexOf("<!-- PAGE-CONTENT-END -->"));
+    const adV = adC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
+    t("एआई डिजिटल मास्टर कोर्स-घर: h1 एक; बैनर img/aidm-hero.webp (1200×675 नाप लिखा, alt में वर्णन); प्रमाणपत्र-नमूना (नाम courses_data के PJ017 cert_hi/cert_en से: " + adCert[0] + "); फ़ीस-चार्ट (बैज न हो तो ₹100, प्रमाणपत्र ₹125); practical वाली पंक्ति नहीं; 150 पाठ-कड़ियाँ; दिखने वाले पाठ में लंबी रेखा नहीं",
+      adCert.length === 2 && adCert[0] === "एआई डिजिटल मास्टर में प्रमाणपत्र" && adIdx.indexOf(adCert[0]) >= 0 && adIdx.indexOf(adCert[1]) >= 0 && (adIdx.match(/<h1[ >]/g) || []).length === 1 &&
+        /<img src="img\/aidm-hero\.webp" width="1200" height="675" alt="[^"]{40,}"/.test(adIdx) && adIdx.indexOf('id="aidm-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(adIdx) &&
+        adIdx.indexOf("अभी तक प्रैक्टिकल") < 0 && /बैज न हो तो ₹100/.test(adIdx) && /<b>₹125<\/b>/.test(adIdx) &&
+        AP.LESSONS.every(l => adIdx.indexOf('href="' + l.file + '"') >= 0) && adV.filter(x => /[—–]/.test(x)).length === 0, adCert.join(" | ") + " " + adV.filter(x => /[—–]/.test(x)).slice(0, 2).join(" | "));
+    const ahero = fs.readFileSync(path.join(adDir, "img/aidm-hero.webp"));
+    t("एआई डिजिटल मास्टर बैनर: असली WEBP, 1200×675, 200 KB से कम", ahero.slice(0, 4).toString() === "RIFF" && ahero.slice(8, 12).toString() === "WEBP" && ahero.length < 200 * 1024, ahero.length + " bytes");
+    /* पाठ-सूची (laptop) और परीक्षा-द्वार */
+    const tocJ = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/toc/PJ017.json"), "utf8"));
+    const tocChk = require("child_process").spawnSync(process.execPath, [path.join(ROOT, "generator/build_course_toc.js"), "--check"], { encoding: "utf8" });
+    t("एआई डिजिटल मास्टर: बाईं पाठ-सूची का data PJ017.json ताज़ा (13 खंड, 150 पाठ, क्रम = पाठ-सूची); course-toc.js में इस कोर्स का पता",
+      tocChk.status === 0 && tocJ.total === 150 && tocJ.chapters.length === 13 && [].concat.apply([], tocJ.chapters.map(c => c.lessons.map(x => x.u))).join() === adPages.map(f => "/courses/hi/digital/ai-digital-master/" + f).join() &&
+        fs.readFileSync(path.join(ROOT, "assets/course-toc.js"), "utf8").indexOf('"/courses/hi/digital/ai-digital-master/": "/assets/toc/PJ017.json"') >= 0, (tocChk.stdout || "").split("\n").filter(x => /PJ017/.test(x)).join(""));
+    const exd = fs.readFileSync(path.join(ROOT, "assets/exam_data.js"), "utf8"), dsh = fs.readFileSync(path.join(ROOT, "assets/dashboard.js"), "utf8");
+    t("एआई डिजिटल मास्टर: परीक्षा-द्वार (exam_data.js में PJ017, प्रश्न ख़ाली = server-मोड; dashboard में SERVER_EXAM_COURSES PJ017); repo में aidm_bank कहीं नहीं",
+      /"PJ017": \{ name: "[^"]+", minLessons: 0, pass: 60, q: \[\s*\/\*[\s\S]*?\*\/\s*\] \}/.test(exd) && /SERVER_EXAM_COURSES = \{[^}]*\bPJ017: true/.test(dsh) &&
+        !fs.existsSync(path.join(ROOT, "functions")) && allH.concat(fs.readdirSync(path.join(ROOT, "assets"))).every(u => u.indexOf("aidm_bank") < 0));
+    let adre = /^$NAHIN/;
+    try { adre = new RegExp((cl.match(/var aidm=\/(\^\\\/courses\\\/hi\\\/digital\\\/ai-digital-master[^\n]*?)\/\.test\(location\.pathname\);/) || [])[1] || "^$NAHIN"); } catch (e) { adre = /^$NAHIN/; }
+    const adhit = allH.filter(u => adre.test(u)), adReal = adhit.filter(u => adStub.indexOf(u.split("/").pop()) < 0);
+    t("loader का एआई-डिजिटल-मास्टर-नियम सिर्फ़ इन 150 पाठ-पतों पर (कोर्स-घर पर नहीं; " + adStub.length + " पुराने-नाम की पर्चियाँ नियम में आती हैं, पर उन पर loader उतरता ही नहीं); किसी और कोर्स का नियम इन पर नहीं",
+      adReal.length === 150 && adhit.length === 150 + adStub.length && adhit.every(u => /^\/courses\/hi\/digital\/ai-digital-master\/aidm-\d{3}-/.test(u)) &&
+        !allH.some(u => adre.test(u) && (dre.test(u) || ere.test(u) || lre.test(u) || pre.test(u) || twre.test(u) || wlre.test(u) || fwre.test(u) || msre.test(u))) &&
+        adStub.every(f => fs.readFileSync(path.join(adDir, f), "utf8").indexOf("course-lesson.js") < 0), adReal.length + "+" + adStub.length);
+    t("loader और player का पता-नियम एक (एआई डिजिटल मास्टर; ऊपर के 3; पाठ-ID = aidm-NNN); बाईं पाठ-सूची का नियम भी",
+      pl.indexOf("{ re: /^\\/courses\\/hi\\/digital\\/ai-digital-master\\/aidm-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"PJ017\", show: 3,   /* v1.9 */\n      lesson: function (m) { return \"aidm-\" + m[1]; } }") >= 0 &&
+        String(adre) === "/^\\/courses\\/hi\\/digital\\/ai-digital-master\\/aidm-\\d{3}-[a-z0-9-]+\\.html$/" && cl.indexOf("|digital\\/dca|digital\\/ai-digital-master)\\/[a-z0-9-]+\\.html$/") >= 0);
+    const ADL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "PJ017" }, over || {}));
+    const AD030 = "/courses/hi/digital/ai-digital-master/" + adPages[29], AD001 = "/courses/hi/digital/ai-digital-master/" + adPages[0];
+    o = await open(browser, base, AD030, { json: null }); await settle(o.page, 900); s = await state(o.page);
+    t("एआई डिजिटल मास्टर, सूची नहीं (404): player चला, पन्ना वैसा ही, YouTube-खोज बटन बचा, वीडियो-हिस्सा छोटे टेस्ट से पहले", unchanged(s) && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 140) + o.seen.errors.join());
+    t("एआई डिजिटल मास्टर: सूची का पता /assets/vqr/PJ017/aidm-030.json?d=आज", o.seen.json.length === 1 && /^\/assets\/vqr\/PJ017\/aidm-030\.json\?d=\d{4}-\d{2}-\d{2}$/.test(o.seen.json[0]), o.seen.json.join());
+    const adToc = await o.page.evaluate(() => { const c = document.getElementById("ctoc"); return c ? { cur: (c.querySelector(".ctoc-cur, [aria-current]") || {}).textContent || "", n: c.querySelectorAll("a").length } : null; });
+    t("एआई डिजिटल मास्टर (laptop): बाईं पाठ-सूची आई, उसमें 150 पाठ-कड़ियाँ, data एक बार", !!adToc && adToc.n >= 150 && o.seen.toc === 1, JSON.stringify(adToc) + " toc=" + o.seen.toc);
+    await o.ctx.close();
+    for (const n of [1, 3, 5]) {
+      o = await open(browser, base, AD030, { json: ADL("aidm-030", FIVE.slice(0, n), { show: 9 }) }); await settle(o.page, 1100); s = await state(o.page);
+      const want = Math.min(n, 3), sl = s.slots;
+      t("एआई डिजिटल मास्टर, " + n + " वीडियो की सूची: " + want + " कार्ड (ऊपर के 3 से ज़्यादा कभी नहीं), क्रम वही; आख़िरी वीडियो-हिस्से में, बाक़ी पाठ के बीच; 👍👎 पट्टी; कोई JS-त्रुटि नहीं",
+        s.cards.length === want && s.cards.join() === FIVE.slice(0, want).map(x => x.id).join() && s.nbox === want && labs(s) === Array.from({ length: want }, (_, i) => (i + 1) + " / " + want).join(",") &&
+          sl.slice(0, -1).every(x => !x.inSec && x.mid) && sl[sl.length - 1].inSec && s.vidFirst && s.react && o.seen.errors.length === 0, s.cards.join() + " " + labs(s) + o.seen.errors.join());
+      await o.ctx.close();
+    }
+    for (const [name, json] of [["मशरूम (SE023) की सूची", list("aidm-030", FIVE, { course_id: "SE023" })], ["दूसरे पाठ की सूची", ADL("aidm-031", FIVE)], ["पुरानी सूची", ADL("aidm-030", FIVE, { expires_on: "2020-01-01" })]]) {
+      o = await open(browser, base, AD030, { json: json }); await settle(o.page); s = await state(o.page);
+      t("एआई डिजिटल मास्टर, " + name + ": पन्ना वैसा ही", unchanged(s) && o.seen.errors.length === 0, JSON.stringify(s).slice(0, 120));
+      await o.ctx.close();
+    }
+    o = await open(browser, base, AD001, { json: j => ADL(j, FIVE) }, PHONE); await settle(o.page, 1200); s = await state(o.page);
+    const adT3 = await o.page.evaluate(() => { const r = document.querySelector(".lsn-tools3"), b = r && [].slice.call(r.children).map(x => x.getBoundingClientRect());
+      return b && b.length === 3 ? Math.abs(b[0].top - b[1].top) < 6 && Math.abs(b[1].top - b[2].top) < 6 : false; });
+    t("एआई डिजिटल मास्टर पाठ-1, फ़ोन: 3 वीडियो, पाठ-सूची का data नहीं उतरा, आड़ा scroll नहीं, 3 बटन एक पंक्ति में", s.cards.length === 3 && o.seen.toc === 0 && (await o.page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0 && adT3 && o.seen.errors.length === 0, "");
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "aidm-path-1-fon.png"), fullPage: false });
+    await o.ctx.close();
+    o = await open(browser, base, "/courses/hi/digital/ai-digital-master/", { json: null }, PHONE); await settle(o.page, 900);
+    const adHome = await o.page.evaluate(() => { const f = document.getElementById("aidm-fees"), sv = [].slice.call(document.querySelectorAll("svg")).filter(x => /नमूना/.test(x.textContent))[0], hi = document.querySelector('img[src="img/aidm-hero.webp"]');
+      return { fees: !!f, sample: !!sv && sv.getBoundingClientRect().width > 250, hero: !!hi && hi.naturalWidth === 1200, scroll: document.documentElement.scrollWidth - innerWidth }; });
+    t("एआई डिजिटल मास्टर कोर्स-घर, फ़ोन: बैनर खुला, फ़ीस-चार्ट और प्रमाणपत्र-नमूना दिखे, आड़ा scroll नहीं, कोई JS-त्रुटि नहीं", adHome.fees && adHome.sample && adHome.hero && adHome.scroll <= 0 && o.seen.errors.length === 0, JSON.stringify(adHome) + o.seen.errors.join());
+    if (SHOTS) await o.page.screenshot({ path: path.join(SHOTS, "aidm-ghar-fon.png"), fullPage: false });
+    await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.8 · course-toc v1.2 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.9 · course-toc v1.3 (css v1.1)");
   process.exit(fail ? 1 : 0);
 })();

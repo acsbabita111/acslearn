@@ -26,6 +26,9 @@
    हर पन्ने का "← पिछला" ठीक पिछला पाठ · कुल पाठ = तय गिनती · हर अध्याय/खंड लगातार, दोबारा नहीं लौटे ·
    h1 का अध्याय = crumb का अध्याय · कोर्स-नाम हर पन्ने पर एक · redirect-पर्ची कभी सूची में नहीं।
    SE026 और SE025 का रास्ता और data byte-वही।
+   v1.3 · 02-Dec-2026 (Founder: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): सातवाँ कड़ी-वाला कोर्स PJ017 "एआई डिजिटल मास्टर"
+   (150 पाठ, 13 खंड, h1 "पाठ 12: शीर्षक")। बाक़ी आठ कोर्सों की data byte-वही रहे, इसलिए उनकी made_by-छाप v1.2 ही;
+   नई पंक्ति की छाप v1.3 (कोर्स की अपनी ver)।
    ============================================================================ */
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -49,7 +52,10 @@ const COURSES = {
   SE024: { dir: "courses/hi/four-wheeler-driver", file: /^fwd-\d{2}-\d{2}-[a-z0-9-]+\.html$/, expect: 440, chain: true,
            h1: /^पाठ-(\d{1,2})\.(\d{1,2}): (.+)$/, unit: "अध्याय", units: "अध्याय", label: "अध्याय" },
   PJ016: { dir: "courses/hi/digital/dca", file: /^dca-\d{3}-[a-z0-9-]+\.html$/, expect: 498, chain: true,
-           h1: /^पाठ-(\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड" }
+           h1: /^पाठ-(\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड" },
+  /* v1.3 */
+  PJ017: { dir: "courses/hi/digital/ai-digital-master", file: /^aidm-\d{3}-[a-z0-9-]+\.html$/, expect: 150, chain: true,
+           h1: /^पाठ (\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड", ver: "build_course_toc.js v1.3" }
 };
 
 function stop(m) { console.error("❌ " + m); process.exit(1); }
@@ -178,7 +184,7 @@ function buildChain(id) {
     if (cmp >= 0) stop(c.name + ": पाठ " + c.lessons[i - 1].n + " के बाद " + c.lessons[i].n + " (क्रम उल्टा या दोहराव)");
   } });
   if (late.length) console.log("⚠️ " + id + ": " + late.length + " पाठ कड़ी में अपने अध्याय से दूर (सूची में अपनी जगह पर रखे): " + late.join(", "));
-  return { course_id: id, made_by: VERSION, title: title, intro: home, unit: C.unit, units: C.units, total: order.length,
+  return { course_id: id, made_by: C.ver || VERSION, title: title, intro: home, unit: C.unit, units: C.units, total: order.length,
            chapters: chapters.map(c => ({ name: c.name, lessons: c.lessons })) };
 }
 

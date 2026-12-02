@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================
-   dev_sync_check.js v1.1 (जाँच-यंत्र) · 10-Nov-2026 (v1.1: career सब भाषाएँ)
+   dev_sync_check.js v1.2 (जाँच-यंत्र) · 02-Dec-2026 (v1.2: एआई डिजिटल मास्टर + पाठ-सूची) · 10-Nov-2026 (v1.1: career सब भाषाएँ)
    सवाल: "अगर आज कोई generator दोबारा चले, तो क्या live का कोई सुधार पलट जाएगा?"
    जड़ (10-Nov GSC-दौर में पकड़ी): बाद के दौर पेज/sitemap बदलते रहे पर पुराना
    generator नहीं सुधरा; अगला दौर उसी generator को चलाता तो पिछला काम चुपचाप मिटता
@@ -41,6 +41,9 @@ const PIPES = [
   { name: "career-English (build_career_en)", cmds: ["build_career_en.js"], expect: "nowrite" },
   { name: "उद्यम-परिचय 950 (build_udyam_intro_pages)", cmds: ["build_udyam_intro_pages.js"], expect: "zero" },
   { name: "redirect-पर्चियाँ (build_moved_stubs)", cmds: ["build_moved_stubs.js"], expect: "zero" },
+  /* 02-Dec-2026: एआई डिजिटल मास्टर (PJ017) नया संस्करण: 150 पाठ + कोर्स-घर (release), पर्चियाँ बचीं; बाईं पाठ-सूची की data-फ़ाइलें */
+  { name: "एआई डिजिटल मास्टर (build_aidm_pages release)", cmds: ["build_aidm_pages.js --mode=release"], expect: "zero" },
+  { name: "पाठ-सूची data (build_course_toc)", cmds: ["build_course_toc.js"], expect: "zero" },
   /* 22-Nov-2026: फ़्रेंच-गयानीज़-क्रियोल (fgc) कोर्स v3.0 का data-यंत्र और उसके दो पन्ने */
   { name: "fgc कोर्स (fgc/build → व्याकरण, चित्र-पुस्तक)", cmds: ["fgc/build.js", "build_vyakaran.js fgc", "build_chitra_pustak.js fgc"], expect: "zero" },
   /* 22-Nov-2026: ध्वनि-कार्ड वाला लिपि-पन्ना (पहली भाषा fgc) में Math.random नहीं: दोबारा बनाने पर बदलाव शून्य होना चाहिए */

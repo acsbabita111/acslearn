@@ -3,6 +3,7 @@
    v1.0 · 15-Jul-2026 · घर: /assets/course-lesson.css
    v1.1 · 26-Oct-2026 · + pre.pl-code / pre.pl-err (पहला कोड — code-डिब्बे, फ़ोन पर बग़ल-खिसकाव रोक)
    v1.2 · 26-Oct-2026 · + pre.pl-sample (दूसरी भाषाओं के न-चलने-वाले नमूने, अध्याय-24)
+   v1.3 · 01-Dec-2026 · + पाठ की सादी सूचियों (ol/ul) को बाईं जगह; पहले root-reset (padding:0) से अंक/बिंदु कटते थे
    नियम: design यहाँ, content data-फ़ाइल में (परत-बँटवारा)।
    फ़ॉन्ट-नियम: 16px से नीचे कुछ नहीं; body 19px; line-height 1.7-1.8।
    ============================================================ */
@@ -169,3 +170,7 @@ pre.pl-sample{background:#F5F7FA;color:#0B1F3A;border:2px dashed #1565C0;border-
 .ci-part>summary:hover{filter:brightness(1.04)}
 .ci-part .ci-list{margin:10px 14px}
 .ci-part .ci-soon{margin:0 16px 14px}
+
+/* ===== v1.3 (01-Dec-2026): पाठ की सादी सूचियाँ: अंक/बिंदु के लिए बाईं जगह (style.css का *{padding:0} इन्हें काट देता था) ===== */
+.lsn-sec>ol:not([class]),.lsn-sec>ul:not([class]){padding-left:28px;margin:0 0 14px}
+.lsn-sec>ol:not([class])>li,.lsn-sec>ul:not([class])>li{margin:0 0 8px}

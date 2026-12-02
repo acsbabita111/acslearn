@@ -1,5 +1,5 @@
 /* ============================================================
-   ACS course-toc.js v1.2 · 30-Nov-2026 (v1.0 · 25-Nov-2026)
+   ACS course-toc.js v1.3 · 02-Dec-2026 (v1.0 · 25-Nov-2026)
    laptop पर कोर्स के पाठ-पन्ने में बाईं ओर पूरी पाठ-सूची (Claude-पैनल जैसी)।
    Founder (25-Nov): "बाईं ओर सब खंड (chapter) दिखें; खंड छुएँ तो उसके सब पाठ;
    पाठ दाईं ओर।"
@@ -19,13 +19,16 @@
    v1.2 · 30-Nov-2026 (Founder: "डिजिटल मित्र जैसा ही सभी हुनर कोर्स"): छह और कोर्स — ई-कॉमर्स, वेल्डिंग,
    टू-व्हीलर, मशरूम, चार-पहिया चालक, DCA (assets/toc/SE009, SE021, SE022, SE023, SE024, PJ016)।
    लंबा नाम अब शब्द के बीच से नहीं कटता: आख़िरी पूरे शब्द तक, फिर "…"। बाक़ी व्यवहार वही।
+   v1.3 · 02-Dec-2026 (Founder: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): नौवाँ कोर्स एआई डिजिटल मास्टर
+   (/courses/hi/digital/ai-digital-master/ → assets/toc/PJ017.json; 13 खंड, 150 पाठ)। बाक़ी व्यवहार वही।
    ============================================================ */
 (function () {
   "use strict";
   var MAP = { "/courses/hi/digital-mitra-basic/": "/assets/toc/SE026.json", "/courses/hi/first-code/": "/assets/toc/SE025.json",
               "/courses/hi/digital/ecom/": "/assets/toc/SE009.json", "/courses/hi/welding/": "/assets/toc/SE021.json",
               "/courses/hi/two-wheeler/": "/assets/toc/SE022.json", "/courses/hi/mushroom-cultivation-marketing/": "/assets/toc/SE023.json",
-              "/courses/hi/four-wheeler-driver/": "/assets/toc/SE024.json", "/courses/hi/digital/dca/": "/assets/toc/PJ016.json" };
+              "/courses/hi/four-wheeler-driver/": "/assets/toc/SE024.json", "/courses/hi/digital/dca/": "/assets/toc/PJ016.json",
+              "/courses/hi/digital/ai-digital-master/": "/assets/toc/PJ017.json" };
   var MIN = "(min-width: 1024px)";
   var K_HIDE = "acsTocHide", K_PROG = "acs_learn_progress";
   var path = location.pathname, home = path.slice(0, path.lastIndexOf("/") + 1), src = MAP[home];

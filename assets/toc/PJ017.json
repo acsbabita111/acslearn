@@ -1,0 +1,826 @@
+{
+ "course_id": "PJ017",
+ "made_by": "build_course_toc.js v1.3",
+ "title": "एआई डिजिटल मास्टर का प्रमाणपत्र कोर्स",
+ "intro": "/courses/hi/digital/ai-digital-master/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 150,
+ "chapters": [
+  {
+   "name": "खंड-1: शुरुआत: वीडियो के प्रकार और अपना विषय",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "AI से वीडियो बनाना आज क्यों ज़रूरी है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-001-ai-video-banana-kyon-zaroori-hai.html"
+    },
+    {
+     "n": "2",
+     "t": "वीडियो कितने तरह के होते हैं, आपके लिए कौन-सा सही है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-002-video-ke-prakar-kaun-sa-sahi-hai.html"
+    },
+    {
+     "n": "3",
+     "t": "YouTube Shorts (छोटा वीडियो) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-003-youtube-shorts-video-kaise-banaye.html"
+    },
+    {
+     "n": "4",
+     "t": "1 से 3 मिनट का वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-004-1-se-3-minute-ka-video-kaise-banaye.html"
+    },
+    {
+     "n": "5",
+     "t": "लंबा वीडियो (3 मिनट से ज़्यादा) कब और कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-005-lamba-video-kab-aur-kaise-banaye.html"
+    },
+    {
+     "n": "6",
+     "t": "YouTube पर लाइव स्ट्रीम कैसे शुरू करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-006-youtube-live-stream-kaise-kare.html"
+    },
+    {
+     "n": "7",
+     "t": "बिना चेहरा दिखाए (फेसलेस) वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-007-faceless-video-kaise-banaye.html"
+    },
+    {
+     "n": "8",
+     "t": "वॉच टाइम क्या है और यह क्यों ज़रूरी है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-008-watch-time-kya-hai-kyon-zaroori.html"
+    },
+    {
+     "n": "9",
+     "t": "कंटेंट के 14 प्रकार कौन-से हैं और इन्हें कैसे मिलाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-009-content-ke-14-prakar-kaise-milaye.html"
+    },
+    {
+     "n": "10",
+     "t": "YouTube चैनल के लिए निश (विषय) कैसे चुनें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-010-youtube-niche-kaise-chune.html"
+    },
+    {
+     "n": "11",
+     "t": "पर्सनल ब्रांड क्या है और कैसे शुरू करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-011-personal-brand-kya-hai-kaise-banaye.html"
+    },
+    {
+     "n": "12",
+     "t": "लोकल (अपने इलाक़े का) कंटेंट जल्दी क्यों चलता है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-012-local-content-jaldi-kyon-chalta-hai.html"
+    },
+    {
+     "n": "13",
+     "t": "एक से ज़्यादा भाषाओं में वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-013-alag-bhasha-me-video-kaise-banaye.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: दर्शक को रोकना: हुक, कहानी और भरोसा",
+   "lessons": [
+    {
+     "n": "14",
+     "t": "दर्शक वीडियो क्यों देखते हैं और क्यों छोड़ते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-014-darshak-video-kyon-dekhte-aur-chhodte-hai.html"
+    },
+    {
+     "n": "15",
+     "t": "वीडियो के पहले 3 सेकंड का हुक कैसे लिखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-015-video-hook-kaise-likhe-pehle-3-second.html"
+    },
+    {
+     "n": "16",
+     "t": "जिज्ञासा (क्यूरियोसिटी गैप) से दर्शक कैसे रोकें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-016-curiosity-gap-se-darshak-kaise-roke.html"
+    },
+    {
+     "n": "17",
+     "t": "वीडियो में भावना (इमोशन) कैसे जगाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-017-video-me-emotion-kaise-jagaye.html"
+    },
+    {
+     "n": "18",
+     "t": "वीडियो की कहानी (स्टोरी) का ढाँचा कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-018-video-story-structure-kaise-banaye.html"
+    },
+    {
+     "n": "19",
+     "t": "दर्शकों का भरोसा कैसे जीतें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-019-darshakon-ka-bharosa-kaise-jeete.html"
+    },
+    {
+     "n": "20",
+     "t": "कॉल टू एक्शन (CTA) क्या है और कैसे कहें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-020-call-to-action-cta-kya-hai.html"
+    },
+    {
+     "n": "21",
+     "t": "रिटेंशन क्या है और दर्शक अंत तक कैसे रुकें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-021-audience-retention-kya-hai.html"
+    },
+    {
+     "n": "22",
+     "t": "लोग एक वीडियो दोबारा क्यों देखते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-022-video-dobara-kyon-dekhte-hai-rewatch.html"
+    },
+    {
+     "n": "23",
+     "t": "दर्शकों की राय (फीडबैक) कैसे लें और समझें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-023-darshak-feedback-kaise-le-aur-samjhe.html"
+    },
+    {
+     "n": "24",
+     "t": "वॉच टाइम बढ़ाने के आसान तरीक़े क्या हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-024-watch-time-kaise-badhaye.html"
+    },
+    {
+     "n": "25",
+     "t": "CTR (क्लिक दर) क्या है और कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-025-ctr-kya-hai-kaise-badhaye.html"
+    },
+    {
+     "n": "26",
+     "t": "YouTube वीडियो कितना लंबा होना चाहिए?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-026-youtube-video-kitna-lamba-hona-chahiye.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: ₹0 से शुरुआत: औज़ार और चैनल",
+   "lessons": [
+    {
+     "n": "27",
+     "t": "YouTube से पैसे कैसे मिलते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-027-youtube-se-paise-kaise-milte-hai.html"
+    },
+    {
+     "n": "28",
+     "t": "₹0 लगाकर वीडियो का काम कैसे शुरू करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-028-bina-paise-video-ka-kaam-kaise-shuru-kare.html"
+    },
+    {
+     "n": "29",
+     "t": "अपने गाँव-क़स्बे से वीडियो की पहली कमाई कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-029-gaon-se-video-ki-pehli-kamai-kaise-kare.html"
+    },
+    {
+     "n": "30",
+     "t": "मोबाइल से वीडियो बनाने के ज़रूरी औज़ार कौन-से हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-030-mobile-se-video-banane-ke-zaroori-tools.html"
+    },
+    {
+     "n": "31",
+     "t": "WhatsApp से वीडियो का काम कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-031-whatsapp-se-video-ka-kaam-kaise-kare.html"
+    },
+    {
+     "n": "32",
+     "t": "ChatGPT से वीडियो की स्क्रिप्ट और आइडिया कैसे लें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-032-chatgpt-se-video-script-kaise-likhe.html"
+    },
+    {
+     "n": "33",
+     "t": "Leonardo AI से तस्वीर (इमेज) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-033-leonardo-ai-se-image-kaise-banaye.html"
+    },
+    {
+     "n": "34",
+     "t": "Runway से AI वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-034-runway-ai-se-video-kaise-banaye.html"
+    },
+    {
+     "n": "35",
+     "t": "ElevenLabs से AI आवाज़ (वॉइस) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-035-elevenlabs-se-ai-voice-kaise-banaye.html"
+    },
+    {
+     "n": "36",
+     "t": "VN Video Editor से मोबाइल पर वीडियो एडिट कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-036-vn-video-editor-se-video-edit-kaise-kare.html"
+    },
+    {
+     "n": "37",
+     "t": "PDF का वीडियो के काम में क्या उपयोग है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-037-pdf-ka-video-ke-kaam-me-upyog.html"
+    },
+    {
+     "n": "38",
+     "t": "YouTube चैनल कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-038-youtube-channel-kaise-banaye.html"
+    },
+    {
+     "n": "39",
+     "t": "Instagram पर क्रिएटर अकाउंट कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-039-instagram-creator-account-kaise-banaye.html"
+    },
+    {
+     "n": "40",
+     "t": "Facebook पेज कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-040-facebook-page-kaise-banaye.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: वीडियो बनाना: विषय से थंबनेल तक",
+   "lessons": [
+    {
+     "n": "41",
+     "t": "वीडियो का विषय (टॉपिक) कैसे चुनें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-041-video-topic-kaise-chune.html"
+    },
+    {
+     "n": "42",
+     "t": "वीडियो के नए आइडिया रोज़ कहाँ से खोजें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-042-video-ideas-kahan-se-laye.html"
+    },
+    {
+     "n": "43",
+     "t": "YouTube वीडियो की स्क्रिप्ट कैसे लिखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-043-youtube-video-script-kaise-likhe.html"
+    },
+    {
+     "n": "44",
+     "t": "वीडियो का ढाँचा (शुरू, बीच, अंत) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-044-video-ka-dhancha-shuru-beech-ant.html"
+    },
+    {
+     "n": "45",
+     "t": "मोबाइल कैमरे से अच्छा वीडियो कैसे शूट करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-045-mobile-se-video-shoot-kaise-kare.html"
+    },
+    {
+     "n": "46",
+     "t": "बिना पैसे के वीडियो लाइटिंग का जुगाड़ कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-046-video-lighting-jugaad-bina-paise.html"
+    },
+    {
+     "n": "47",
+     "t": "वीडियो में साफ़ आवाज़ कैसे रिकॉर्ड करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-047-video-me-saaf-awaz-kaise-record-kare.html"
+    },
+    {
+     "n": "48",
+     "t": "कैमरे के सामने बोलने का अभ्यास कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-048-camera-ke-samne-bolne-ka-abhyas.html"
+    },
+    {
+     "n": "49",
+     "t": "YouTube थंबनेल कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-049-youtube-thumbnail-kaise-banaye.html"
+    },
+    {
+     "n": "50",
+     "t": "YouTube वीडियो का टाइटल कैसे लिखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-050-youtube-video-title-kaise-likhe.html"
+    },
+    {
+     "n": "51",
+     "t": "YouTube डिस्क्रिप्शन (विवरण) कैसे लिखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-051-youtube-description-kaise-likhe.html"
+    },
+    {
+     "n": "52",
+     "t": "YouTube पर हैशटैग कैसे और कितने लगाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-052-youtube-hashtag-kaise-lagaye.html"
+    },
+    {
+     "n": "53",
+     "t": "A/B टेस्ट से बेहतर थंबनेल और टाइटल कैसे चुनें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-053-ab-test-se-thumbnail-title-kaise-chune.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-5: आगे का हुनर: हुक, कहानी और रिटेंशन",
+   "lessons": [
+    {
+     "n": "54",
+     "t": "हुक की अपनी लाइब्रेरी (संग्रह) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-054-hook-library-kaise-banaye.html"
+    },
+    {
+     "n": "55",
+     "t": "वीडियो की कहानी को और दमदार कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-055-video-story-damdar-kaise-banaye.html"
+    },
+    {
+     "n": "56",
+     "t": "रिटेंशन बढ़ाने के आगे के तरीक़े क्या हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-056-retention-badhane-ke-advanced-tarike.html"
+    },
+    {
+     "n": "57",
+     "t": "सेशन टाइम क्या है और कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-057-session-time-kya-hai-kaise-badhaye.html"
+    },
+    {
+     "n": "58",
+     "t": "वीडियो की सीरीज़ कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-058-video-series-kaise-banaye.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-6: रोज़ का काम: योजना और जाँच",
+   "lessons": [
+    {
+     "n": "59",
+     "t": "पहले 100 वीडियो की योजना कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-059-pehle-100-video-ki-yojana-kaise-banaye.html"
+    },
+    {
+     "n": "60",
+     "t": "कंटेंट कैलेंडर कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-060-content-calendar-kaise-banaye.html"
+    },
+    {
+     "n": "61",
+     "t": "रोज़ एक वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-061-roz-ek-video-kaise-banaye.html"
+    },
+    {
+     "n": "62",
+     "t": "एक साथ कई वीडियो (बैच में) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-062-batch-me-video-kaise-banaye.html"
+    },
+    {
+     "n": "63",
+     "t": "अपनी कंटेंट लाइब्रेरी कैसे सँभालें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-063-content-library-kaise-sambhale.html"
+    },
+    {
+     "n": "64",
+     "t": "पुराने वीडियो को दोबारा कैसे इस्तेमाल करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-064-purane-video-dobara-istemal-kaise-kare.html"
+    },
+    {
+     "n": "65",
+     "t": "वीडियो की क्वालिटी कैसे जाँचें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-065-video-quality-kaise-jaanche.html"
+    },
+    {
+     "n": "66",
+     "t": "पोस्ट करने से पहले हुक कैसे जाँचें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-066-post-se-pehle-hook-kaise-jaanche.html"
+    },
+    {
+     "n": "67",
+     "t": "पोस्ट करने से पहले आवाज़ और दृश्य कैसे जाँचें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-067-post-se-pehle-audio-video-kaise-jaanche.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-7: YouTube Analytics और सुधार",
+   "lessons": [
+    {
+     "n": "68",
+     "t": "YouTube Analytics कैसे पढ़ें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-068-youtube-analytics-kaise-padhe.html"
+    },
+    {
+     "n": "69",
+     "t": "CTR के आँकड़े कैसे समझें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-069-ctr-ke-aankde-kaise-samjhe.html"
+    },
+    {
+     "n": "70",
+     "t": "रिटेंशन ग्राफ़ कैसे समझें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-070-retention-graph-kaise-samjhe.html"
+    },
+    {
+     "n": "71",
+     "t": "वायरल वीडियो में क्या ख़ास होता है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-071-viral-video-me-kya-khas-hota-hai.html"
+    },
+    {
+     "n": "72",
+     "t": "दूसरे चैनल (प्रतियोगी) से कैसे सीखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-072-competitor-channel-se-kaise-seekhe.html"
+    },
+    {
+     "n": "73",
+     "t": "हर वीडियो के बाद सुधार कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-073-har-video-ke-baad-sudhar-kaise-kare.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-8: YouTube के औज़ार और SEO",
+   "lessons": [
+    {
+     "n": "74",
+     "t": "YouTube प्लेलिस्ट कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-074-youtube-playlist-kaise-banaye.html"
+    },
+    {
+     "n": "75",
+     "t": "YouTube एंड स्क्रीन कैसे लगाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-075-youtube-end-screen-kaise-lagaye.html"
+    },
+    {
+     "n": "76",
+     "t": "YouTube वीडियो में कार्ड कैसे लगाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-076-youtube-cards-kaise-lagaye.html"
+    },
+    {
+     "n": "77",
+     "t": "YouTube पर वीडियो डालने का सही समय क्या है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-077-youtube-video-upload-ka-sahi-samay.html"
+    },
+    {
+     "n": "78",
+     "t": "YouTube कम्युनिटी पोस्ट कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-078-youtube-community-post-kaise-kare.html"
+    },
+    {
+     "n": "79",
+     "t": "पोल (सवाल) से दर्शकों को कैसे जोड़ें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-079-youtube-poll-kaise-banaye.html"
+    },
+    {
+     "n": "80",
+     "t": "YouTube SEO क्या है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-080-youtube-seo-kya-hai.html"
+    },
+    {
+     "n": "81",
+     "t": "YouTube के लिए कीवर्ड कैसे खोजें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-081-youtube-keyword-research-kaise-kare.html"
+    },
+    {
+     "n": "82",
+     "t": "वीडियो की फ़ाइलें और फ़ोल्डर कैसे सँभालें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-082-video-files-folder-kaise-sambhale.html"
+    },
+    {
+     "n": "83",
+     "t": "वीडियो फ़ाइलों के नाम कैसे रखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-083-video-file-ka-naam-kaise-rakhe.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-9: कम साधन, सुरक्षा और वीडियो फैलाना",
+   "lessons": [
+    {
+     "n": "84",
+     "t": "सस्ते फ़ोन से वीडियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-084-saste-phone-se-video-kaise-banaye.html"
+    },
+    {
+     "n": "85",
+     "t": "कम इंटरनेट डेटा में वीडियो का काम कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-085-kam-data-me-video-ka-kaam-kaise-kare.html"
+    },
+    {
+     "n": "86",
+     "t": "YouTube अकाउंट को हैक होने से कैसे बचाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-086-youtube-account-hack-se-kaise-bachaye.html"
+    },
+    {
+     "n": "87",
+     "t": "YouTube पर कौन-सा कंटेंट ख़तरनाक है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-087-youtube-strike-wala-content-kaun-sa-hai.html"
+    },
+    {
+     "n": "88",
+     "t": "वीडियो ज़्यादा लोगों तक कैसे पहुँचाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-088-video-zyada-logon-tak-kaise-pahunchaye.html"
+    },
+    {
+     "n": "89",
+     "t": "WhatsApp पर वीडियो कैसे फैलाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-089-whatsapp-par-video-kaise-share-kare.html"
+    },
+    {
+     "n": "90",
+     "t": "YouTube कमेंट का जवाब कैसे दें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-090-youtube-comment-ka-jawab-kaise-de.html"
+    },
+    {
+     "n": "91",
+     "t": "अपनी कम्युनिटी (दर्शक-परिवार) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-091-apni-community-kaise-banaye.html"
+    },
+    {
+     "n": "92",
+     "t": "पर्सनल ब्रांड को कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-092-personal-brand-kaise-badhaye.html"
+    },
+    {
+     "n": "93",
+     "t": "एक वीडियो कई प्लेटफ़ॉर्म पर कैसे डालें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-093-ek-video-kai-platform-par-kaise-dale.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-10: एडवांस्ड हुनर: एडिटिंग, थंबनेल, स्क्रिप्ट",
+   "lessons": [
+    {
+     "n": "94",
+     "t": "एडवांस्ड वीडियो एडिटिंग कैसे सीखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-094-advanced-video-editing-kaise-seekhe.html"
+    },
+    {
+     "n": "95",
+     "t": "आवाज़ के उतार-चढ़ाव पर नियंत्रण कैसे पाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-095-awaz-par-niyantran-voice-control.html"
+    },
+    {
+     "n": "96",
+     "t": "कैमरे के सामने आत्मविश्वास कैसे लाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-096-camera-ke-samne-aatmavishwas-kaise-laye.html"
+    },
+    {
+     "n": "97",
+     "t": "थंबनेल पर लोग क्लिक क्यों करते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-097-thumbnail-par-click-kyon-karte-hai.html"
+    },
+    {
+     "n": "98",
+     "t": "टाइटल पर लोग क्लिक क्यों करते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-098-title-par-click-kyon-karte-hai.html"
+    },
+    {
+     "n": "99",
+     "t": "डिस्क्रिप्शन में SEO कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-099-description-me-seo-kaise-kare.html"
+    },
+    {
+     "n": "100",
+     "t": "हैशटैग का सही इस्तेमाल कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-100-hashtag-ka-sahi-istemal-kaise-kare.html"
+    },
+    {
+     "n": "101",
+     "t": "लंबे वीडियो का वॉच टाइम कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-101-lambe-video-ka-watch-time-kaise-badhaye.html"
+    },
+    {
+     "n": "102",
+     "t": "दर्शक को अंत तक रोकने वाली स्क्रिप्ट कैसे लिखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-102-high-retention-script-kaise-likhe.html"
+    },
+    {
+     "n": "103",
+     "t": "CTR बढ़ाने के आगे के तरीक़े क्या हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-103-ctr-badhane-ke-advanced-tarike.html"
+    },
+    {
+     "n": "104",
+     "t": "दर्शक लगातार कई वीडियो (बिंज) कैसे देखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-104-binge-watch-kaise-badhaye.html"
+    },
+    {
+     "n": "105",
+     "t": "वीडियो सीरीज़ को बड़ा (स्केल) कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-105-video-series-ko-bada-kaise-kare.html"
+    },
+    {
+     "n": "106",
+     "t": "कई भाषाओं में चैनल कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-106-kai-bhashaon-me-channel-kaise-badhaye.html"
+    },
+    {
+     "n": "107",
+     "t": "विदेश के दर्शक कैसे पाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-107-videsh-ke-darshak-kaise-paye.html"
+    },
+    {
+     "n": "108",
+     "t": "चैनल की ब्रांड पहचान कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-108-channel-ki-brand-pehchan-kaise-banaye.html"
+    },
+    {
+     "n": "109",
+     "t": "अपना सिग्नेचर स्टाइल कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-109-apna-signature-style-kaise-banaye.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-11: कोलैब, कम्युनिटी और कॉपीराइट",
+   "lessons": [
+    {
+     "n": "110",
+     "t": "दूसरे क्रिएटर के साथ कोलैब कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-110-youtube-collab-kaise-kare.html"
+    },
+    {
+     "n": "111",
+     "t": "कोलैब के लिए क्रिएटर से संपर्क कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-111-collab-ke-liye-sampark-kaise-kare.html"
+    },
+    {
+     "n": "112",
+     "t": "दर्शकों की वफ़ादारी कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-112-darshakon-ki-wafadari-kaise-banaye.html"
+    },
+    {
+     "n": "113",
+     "t": "पक्के फ़ैन (फ़ैन बेस) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-113-fan-base-kaise-banaye.html"
+    },
+    {
+     "n": "114",
+     "t": "अपनी कम्युनिटी का नाम कैसे रखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-114-community-ka-naam-kaise-rakhe.html"
+    },
+    {
+     "n": "115",
+     "t": "वीडियो फैलाने की कड़ी (चेन) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-115-video-distribution-chain-kaise-banaye.html"
+    },
+    {
+     "n": "116",
+     "t": "एक से ज़्यादा प्लेटफ़ॉर्म पर बैकअप क्यों रखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-116-platform-backup-kyon-zaroori-hai.html"
+    },
+    {
+     "n": "117",
+     "t": "YouTube अकाउंट बंद हो जाए तो वापस कैसे पाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-117-youtube-account-wapas-kaise-paye.html"
+    },
+    {
+     "n": "118",
+     "t": "कंटेंट लाइसेंस क्या है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-118-content-license-kya-hai.html"
+    },
+    {
+     "n": "119",
+     "t": "मुफ़्त तस्वीर, वीडियो और आवाज़ कहाँ से लें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-119-free-image-video-music-kahan-se-le.html"
+    },
+    {
+     "n": "120",
+     "t": "म्यूज़िक में कॉपीराइट से कैसे बचें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-120-youtube-music-copyright-se-kaise-bache.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-12: वीडियो से कमाई के रास्ते",
+   "lessons": [
+    {
+     "n": "121",
+     "t": "वीडियो से कमाई के कितने रास्ते हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-121-video-se-kamai-ke-raste.html"
+    },
+    {
+     "n": "122",
+     "t": "YouTube मॉनिटाइज़ेशन (YPP) की शर्तें क्या हैं?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-122-youtube-monetization-ki-sharten.html"
+    },
+    {
+     "n": "123",
+     "t": "एफ़िलिएट (कमीशन) से कमाई कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-123-affiliate-marketing-se-kamai-kaise-kare.html"
+    },
+    {
+     "n": "124",
+     "t": "YouTube पर स्पॉन्सरशिप कैसे मिलती है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-124-youtube-sponsorship-kaise-milti-hai.html"
+    },
+    {
+     "n": "125",
+     "t": "वीडियो बनाने की सेवा बेचकर कमाई कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-125-video-editing-service-se-kamai-kaise-kare.html"
+    },
+    {
+     "n": "126",
+     "t": "कमाई के कई रास्ते एक साथ कैसे चलाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-126-kamai-ke-kai-raste-ek-sath.html"
+    },
+    {
+     "n": "127",
+     "t": "क्लाइंट का काम कैसे लें और पूरा करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-127-client-ka-kaam-kaise-le.html"
+    },
+    {
+     "n": "128",
+     "t": "वीडियो के काम का दाम कैसे तय करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-128-video-kaam-ka-daam-kaise-tay-kare.html"
+    },
+    {
+     "n": "129",
+     "t": "क्लाइंट के साथ सरल लिखित समझौता कैसे करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-129-client-ke-sath-samjhauta-kaise-kare.html"
+    },
+    {
+     "n": "130",
+     "t": "काम का पैसा सुरक्षित कैसे लें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-130-kaam-ka-paisa-surakshit-kaise-le.html"
+    },
+    {
+     "n": "131",
+     "t": "वीडियो के काम का पोर्टफ़ोलियो कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-131-video-portfolio-kaise-banaye.html"
+    },
+    {
+     "n": "132",
+     "t": "शो-रील (काम का नमूना वीडियो) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-132-showreel-kaise-banaye.html"
+    },
+    {
+     "n": "133",
+     "t": "प्रोजेक्ट समय पर कैसे पूरा करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-133-project-samay-par-pura-kaise-kare.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-13: टीम, सेहत और आगे की राह",
+   "lessons": [
+    {
+     "n": "134",
+     "t": "वीडियो बनाने का काम-क्रम (पाइपलाइन) कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-134-video-production-pipeline-kaise-banaye.html"
+    },
+    {
+     "n": "135",
+     "t": "वीडियो की छोटी टीम कैसे सँभालें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-135-video-team-kaise-sambhale.html"
+    },
+    {
+     "n": "136",
+     "t": "टीम में काम कैसे बाँटें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-136-team-me-kaam-kaise-baante.html"
+    },
+    {
+     "n": "137",
+     "t": "वीडियो के काम की समय-सारणी कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-137-video-kaam-ki-samay-sarni.html"
+    },
+    {
+     "n": "138",
+     "t": "लगातार वीडियो डालते कैसे रहें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-138-lagatar-video-kaise-dalte-rahe.html"
+    },
+    {
+     "n": "139",
+     "t": "थकान (बर्नआउट) से कैसे बचें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-139-creator-burnout-se-kaise-bache.html"
+    },
+    {
+     "n": "140",
+     "t": "अच्छे क्रिएटर की सोच कैसी होती है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-140-creator-ki-soch-mindset.html"
+    },
+    {
+     "n": "141",
+     "t": "क्रिएटर अपनी सेहत का ध्यान कैसे रखे?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-141-creator-sehat-ka-dhyan-kaise-rakhe.html"
+    },
+    {
+     "n": "142",
+     "t": "स्क्रीन टाइम कैसे कम करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-142-screen-time-kaise-kam-kare.html"
+    },
+    {
+     "n": "143",
+     "t": "बैठने और खड़े होने की सही मुद्रा क्या है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-143-baithne-ki-sahi-mudra-posture.html"
+    },
+    {
+     "n": "144",
+     "t": "परिवार के दबाव को कैसे सँभालें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-144-parivar-ka-dabav-kaise-sambhale.html"
+    },
+    {
+     "n": "145",
+     "t": "असफलता के बाद फिर से कैसे खड़े हों?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-145-asafalta-ke-baad-kaise-ubhre.html"
+    },
+    {
+     "n": "146",
+     "t": "रुकने के बाद चैनल दोबारा कैसे शुरू करें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-146-channel-dobara-shuru-kaise-kare.html"
+    },
+    {
+     "n": "147",
+     "t": "काम को बड़ा करने की योजना कैसे बनाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-147-kaam-bada-karne-ki-yojana.html"
+    },
+    {
+     "n": "148",
+     "t": "वीडियो से कमाई धीरे-धीरे कैसे बढ़ाएँ?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-148-video-se-kamai-kaise-badhaye.html"
+    },
+    {
+     "n": "149",
+     "t": "लंबे समय की सोच (विज़न) कैसे रखें?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-149-lambe-samay-ki-soch-vision.html"
+    },
+    {
+     "n": "150",
+     "t": "फ़ाइनल प्रोजेक्ट में क्या बनाना है?",
+     "u": "/courses/hi/digital/ai-digital-master/aidm-150-final-project-kya-banaye.html"
+    }
+   ]
+  }
+ ]
+}
