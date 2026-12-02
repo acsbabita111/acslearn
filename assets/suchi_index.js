@@ -43,7 +43,8 @@
     "468": {"m":11,"h":"भाषा संस्थान","e":"Language Institute","u":"/udyam/language-institute-business.html","k":417,"c":[],"l":"/bhasha.html"},
     "951": {"m":1,"h":"मशरूम खेती, व्यापार और उद्यमिता","e":"Mushroom Farming and Business","u":"/udyam/mushroom-kheti-vyapar-udyamita.html","k":1,"c":[["SE023","मशरूम उत्पादन व विपणन का प्रमाणपत्र कोर्स","Mushroom Farming, Business & Entrepreneurship","/courses/hi/mushroom-cultivation-marketing/"]]},
     "952": {"m":7,"h":"डिजिटल सेवा केंद्र","e":"Digital Service Centre","u":"/udyam/digital-service-centre-business.html","k":3,"c":[["SE026","ACS डिजिटल मित्र: बुनियादी कौशल में प्रमाणपत्र","ACS Certificate in Basic Skills for Digital Mitra","/courses/hi/digital-mitra-basic/"],["SE025","पहला कोड: पायथन","First Code: Python — Start Python Programming in Hindi","/courses/hi/first-code/"],["PJ016","डीसीए — डिप्लोमा इन कंप्यूटर एप्लिकेशन","Diploma in Computer Applications (DCA)","/courses/hi/digital/dca/"]]},
-    "1039": {"m":5,"h":"लेडीज़ टेलर (ब्लाउज़, सूट, लहंगा सिलाई) (Ladies Tailor (Blouse, Suit, Lehenga))","e":"","u":"/udyam/ladies-tailor-blouse-suit-lehenga.html","k":1,"c":[["SE010","सिलाई-कटाई और ड्रेस मेकिंग का प्रमाणपत्र कोर्स","Cutting, Tailoring & Dress Making","/courses/hi/silai-katai-dress-making/"]]}
+    "1039": {"m":5,"h":"लेडीज़ टेलर (ब्लाउज़, सूट, लहंगा सिलाई) (Ladies Tailor (Blouse, Suit, Lehenga))","e":"","u":"/udyam/ladies-tailor-blouse-suit-lehenga.html","k":1,"c":[["SE010","सिलाई-कटाई और ड्रेस मेकिंग का प्रमाणपत्र कोर्स","Cutting, Tailoring & Dress Making","/courses/hi/silai-katai-dress-making/"]]},
+    "1049": {"m":7,"h":"प्रिंटर एवं फोटोकॉपी मशीन रिपेयर व टोनर रिफिलिंग","e":"Printer and Photocopier Repair, Toner Refilling","u":"/udyam/printer-and-photocopier-repair-toner-refilling.html","k":1,"c":[["SE017","प्रिंटर मरम्मत का प्रमाणपत्र कोर्स","Printer Repair Business","/courses/hi/vocational/printer/"]]}
   },
   url: {
     "/courses/hi/bhasha/abkhaz/": "11-468",
@@ -473,7 +474,7 @@
     "/courses/hi/silai-vyavsay-boutique/": "5-210",
     "/courses/hi/tirhuta-lipi/": "11-468",
     "/courses/hi/two-wheeler/": "3-132",
-    "/courses/hi/vocational/printer/": "7-0",
+    "/courses/hi/vocational/printer/": "7-1049",
     "/courses/hi/welding/": "3-116"
   }
   };

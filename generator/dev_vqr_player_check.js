@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.4 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.5 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
@@ -59,6 +59,9 @@
         scroll नहीं · 3-बटन पंक्ति, "सभी पाठ" में वही 630 कड़ियाँ · वीडियो-हिस्से में लंबी रेखा नहीं, YouTube-खोज में "वेल्डिंग"
         दो बार नहीं · पाठ-फ़ोटो की फ़ाइल नहीं तो टैग नहीं · कोर्स-घर: hero, प्रमाणपत्र-नमूना, फ़ीस-सारणी, नाम courses_data से,
         12 हिस्से dropdown में (पहला अपने-आप खुला)। 8 की "वेल्डिंग पर player नहीं" अब चालक-पाठ पर; 14 की वेल्डिंग-पंक्ति अब "player उतरा"।
+   v3.5 (02-Dec, गुणवत्ता खेप-1): हिस्सा 14 में सिलाई के दोनों कोर्स भी (course-toc v1.4): सिलाई-कटाई SE010 (7 खंड, 245 पाठ)
+        और सिलाई व्यवसाय-बुटीक SE027 (4 खंड, 84 पाठ): data ताज़ा, हर पाठ सूची में, laptop पर पट्टी, फ़ोन पर नहीं, वीडियो-player नहीं।
+        एआई डिजिटल मास्टर की पता-नियम जाँच अब TOC-नियम में सिलाई के दो पते भी मानती है।
    v3.4 (02-Dec, ChatGPT ऑडिट HOLD के बाद): भाग-23 में 4 नई जाँच: फ़ोटो-श्रेय में लेखक (या «अज्ञात») · शीर्षक बीच में ·
         क़ानून/कर पाठों में «सलाह नहीं» · रेखा-चित्र में दोहरी क्रम-संख्या नहीं; फ़ोटो 59 से 58 (पाठ-29 की बेमेल हटी)।
    v3.3 (02-Dec, Founder 01-Dec: "AI डिजिटल मास्टर ... डिजिटल मित्र के जैसा"): भाग-23 — एआई डिजिटल मास्टर (PJ017) नए सिरे से:
@@ -1156,8 +1159,11 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
       { id: "SE022", nm: "टू-व्हीलर", dir: "courses/hi/two-wheeler", re: /^twv-[0-9a-z-]+\.html$/, ch: 30, total: 466, units: "अध्याय", page: /^twv-13-28-/ },
       { id: "SE023", nm: "मशरूम", dir: "courses/hi/mushroom-cultivation-marketing", re: /^msh-\d{3}-[a-z0-9-]+\.html$/, ch: 12, total: 627, units: "खंड", page: /^msh-300-/ },
       { id: "SE024", nm: "चार-पहिया चालक", dir: "courses/hi/four-wheeler-driver", re: /^fwd-[0-9a-z-]+\.html$/, ch: 28, total: 440, units: "अध्याय", page: /^fwd-10-05-/ },
-      { id: "PJ016", nm: "DCA", dir: "courses/hi/digital/dca", re: /^dca-\d{3}-[a-z0-9-]+\.html$/, ch: 22, total: 498, units: "खंड", page: /^dca-250-/ } ];
-    t("छहों नए कोर्स की पाठ-सूची का data ताज़ा (build_course_toc.js --check)", chk6.status === 0 && SIX.every(c => chk6.stdout.indexOf("✅ ताज़ा · " + c.id + ": ") >= 0) && !/❌/.test(chk6.stdout), (chk6.stdout + chk6.stderr).trim().slice(-300));
+      { id: "PJ016", nm: "DCA", dir: "courses/hi/digital/dca", re: /^dca-\d{3}-[a-z0-9-]+\.html$/, ch: 22, total: 498, units: "खंड", page: /^dca-250-/ },
+      /* v3.5 (गुणवत्ता खेप-1): सिलाई के दोनों कोर्स; यहाँ वीडियो-player अभी नहीं */
+      { id: "SE010", nm: "सिलाई-कटाई", dir: "courses/hi/silai-katai-dress-making", re: /^tg-\d{3}-[a-z0-9-]+\.html$/, ch: 7, total: 245, units: "खंड", page: /^tg-100-/ },
+      { id: "SE027", nm: "सिलाई व्यवसाय-बुटीक", dir: "courses/hi/silai-vyavsay-boutique", re: /^tg-\d{3}-[a-z0-9-]+\.html$/, ch: 4, total: 84, units: "खंड", page: /^tg-249-/ } ];
+    t("आठों कोर्स (छह + सिलाई के दो) की पाठ-सूची का data ताज़ा (build_course_toc.js --check)", chk6.status === 0 && SIX.every(c => chk6.stdout.indexOf("✅ ताज़ा · " + c.id + ": ") >= 0) && !/❌/.test(chk6.stdout), (chk6.stdout + chk6.stderr).trim().slice(-300));
     for (const c of SIX) {
       const o6 = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/toc/" + c.id + ".json"), "utf8"));
       const us = [].concat.apply([], o6.chapters.map(x => x.lessons.map(l => l.u)));
@@ -1460,7 +1466,7 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
         adStub.every(f => fs.readFileSync(path.join(adDir, f), "utf8").indexOf("course-lesson.js") < 0), adReal.length + "+" + adStub.length);
     t("loader और player का पता-नियम एक (एआई डिजिटल मास्टर; ऊपर के 3; पाठ-ID = aidm-NNN); बाईं पाठ-सूची का नियम भी",
       pl.indexOf("{ re: /^\\/courses\\/hi\\/digital\\/ai-digital-master\\/aidm-(\\d{3})-[a-z0-9-]+\\.html$/, id: \"PJ017\", show: 3,   /* v1.9 */\n      lesson: function (m) { return \"aidm-\" + m[1]; } }") >= 0 &&
-        String(adre) === "/^\\/courses\\/hi\\/digital\\/ai-digital-master\\/aidm-\\d{3}-[a-z0-9-]+\\.html$/" && cl.indexOf("|digital\\/dca|digital\\/ai-digital-master)\\/[a-z0-9-]+\\.html$/") >= 0);
+        String(adre) === "/^\\/courses\\/hi\\/digital\\/ai-digital-master\\/aidm-\\d{3}-[a-z0-9-]+\\.html$/" && cl.indexOf("|digital\\/dca|digital\\/ai-digital-master|silai-katai-dress-making|silai-vyavsay-boutique)\\/[a-z0-9-]+\\.html$/") >= 0);
     const ADL = (lid, items, over) => list(lid, items, Object.assign({ course_id: "PJ017" }, over || {}));
     const AD030 = "/courses/hi/digital/ai-digital-master/" + adPages[29], AD001 = "/courses/hi/digital/ai-digital-master/" + adPages[0];
     o = await open(browser, base, AD030, { json: null }); await settle(o.page, 900); s = await state(o.page);
@@ -1496,6 +1502,6 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     await o.ctx.close();
   } catch (e) { t("जाँच-यंत्र ख़ुद अटका: " + (e && e.message), false); }
   await browser.close(); srv.close();
-  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.9 · course-toc v1.3 (css v1.1)");
+  console.log("\n" + (fail ? "⛔ FAIL · " + pass + " पास, " + fail + " fail" : "🏁 PASS · " + pass + " पास, 0 fail") + " · vqr-player v1.9 · course-toc v1.4 (css v1.4)");
   process.exit(fail ? 1 : 0);
 })();

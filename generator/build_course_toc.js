@@ -29,6 +29,11 @@
    v1.3 · 02-Dec-2026 (Founder: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): सातवाँ कड़ी-वाला कोर्स PJ017 "एआई डिजिटल मास्टर"
    (150 पाठ, 13 खंड, h1 "पाठ 12: शीर्षक")। बाक़ी आठ कोर्सों की data byte-वही रहे, इसलिए उनकी made_by-छाप v1.2 ही;
    नई पंक्ति की छाप v1.3 (कोर्स की अपनी ver)।
+   v1.4 · 02-Dec-2026 (Founder: "सभी लाल क्रॉस को हरे टिक में बदलो", खेप-1): सिलाई के दोनों भाग, SE010 (245 पाठ) और
+   SE027 (84 पाठ)। इनके crumb में खंड का सिर्फ़ नाम है, अंक नहीं ("सुरक्षा, मशीन और कार्यस्थल"), इसलिए named-रूप:
+   खंड का अंक कड़ी में नाम के पहली बार आने के क्रम से (खंड-1, खंड-2 …); कोई नाम छूटकर दोबारा लौटे तो रुके।
+   ऊपर से एक और जाँच: कोर्स-घर (index.html) की "सभी पाठ (खंड-वार)" सूची से हूबहू मिलान: खंड के नाम, हर खंड की
+   पाठ-गिनती और पाठों का पूरा क्रम। बाक़ी नौ कोर्सों की data byte-वही (उनकी छाप v1.2/v1.3 ही)।
    ============================================================================ */
 "use strict";
 const fs = require("fs"), path = require("path");
@@ -55,7 +60,12 @@ const COURSES = {
            h1: /^पाठ-(\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड" },
   /* v1.3 */
   PJ017: { dir: "courses/hi/digital/ai-digital-master", file: /^aidm-\d{3}-[a-z0-9-]+\.html$/, expect: 150, chain: true,
-           h1: /^पाठ (\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड", ver: "build_course_toc.js v1.3" }
+           h1: /^पाठ (\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड", ver: "build_course_toc.js v1.3" },
+  /* v1.4: सिलाई के दोनों भाग (named-रूप: crumb में खंड का सिर्फ़ नाम) */
+  SE010: { dir: "courses/hi/silai-katai-dress-making", file: /^tg-\d{3}-[a-z0-9-]+\.html$/, expect: 245, chain: true, named: true,
+           h1: /^पाठ (\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड", ver: "build_course_toc.js v1.4" },
+  SE027: { dir: "courses/hi/silai-vyavsay-boutique", file: /^tg-\d{3}-[a-z0-9-]+\.html$/, expect: 84, chain: true, named: true,
+           h1: /^पाठ (\d{1,3}): (.+)$/, unit: "खंड", units: "खंड", label: "खंड", ver: "build_course_toc.js v1.4" }
 };
 
 function stop(m) { console.error("❌ " + m); process.exit(1); }
@@ -145,7 +155,7 @@ function buildChain(id) {
   if (order.length !== C.expect) stop(id + ": कड़ी में " + order.length + " पाठ, चाहिए " + C.expect + " (कोई पाठ कड़ी से बाहर)");
   const chRe = new RegExp("^" + C.label + "-(\\d{1,2}[क-ह]?): (.+)$");
   let title = "";
-  const chapters = [], keys = new Set(), late = [];
+  const chapters = [], keys = new Set(), late = [], namedKey = {};
   order.forEach(f => {
     const h = pages[f];
     const h1 = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(h), cr = /<p class="lsn-crumb">([\s\S]*?)<\/p>/.exec(h);
@@ -153,7 +163,13 @@ function buildChain(id) {
     const m = C.h1.exec(txt(h1[1]));
     if (!m) stop(f + ": h1 तय रूप में नहीं: " + txt(h1[1]).slice(0, 60));
     const parts = txt(cr[1]).split("›").map(s => s.trim());
-    const kh = chRe.exec(parts[parts.length - 1] || "");
+    let kh;
+    if (C.named) {                                              /* v1.4: crumb में सिर्फ़ खंड का नाम */
+      const nm = (parts[parts.length - 1] || "").trim();
+      if (!nm || parts.length < 3) stop(f + ": crumb के आख़िर में खंड का नाम नहीं");
+      if (!namedKey[nm]) namedKey[nm] = String(Object.keys(namedKey).length + 1);
+      kh = [null, namedKey[nm], nm];
+    } else kh = chRe.exec(parts[parts.length - 1] || "");
     if (!kh) stop(f + ": crumb के आख़िर में \"" + C.label + "-N: नाम\" नहीं");
     const t = parts.length >= 3 ? parts[parts.length - 2] : "";
     if (!title) title = t; else if (t !== title) stop(f + ": कोर्स-नाम दूसरे पन्नों से अलग");
@@ -184,6 +200,22 @@ function buildChain(id) {
     if (cmp >= 0) stop(c.name + ": पाठ " + c.lessons[i - 1].n + " के बाद " + c.lessons[i].n + " (क्रम उल्टा या दोहराव)");
   } });
   if (late.length) console.log("⚠️ " + id + ": " + late.length + " पाठ कड़ी में अपने अध्याय से दूर (सूची में अपनी जगह पर रखे): " + late.join(", "));
+  if (C.named) {                                                /* v1.4: कोर्स-घर की खंड-वार सूची से हूबहू मिलान */
+    const H = fs.readFileSync(path.join(dir, "index.html"), "utf8");
+    const hp = [];
+    H.replace(/<details class="ci-part">\s*<summary><span>([\s\S]*?)<\/span><span class="ci-rng">(\d+) पाठ[^<]*<\/span><\/summary>/g,
+      (m, nm, cnt) => { hp.push({ name: txt(nm).trim(), cnt: +cnt }); return m; });
+    if (hp.length !== chapters.length) stop(id + ": कोर्स-घर में " + hp.length + " खंड, कड़ी में " + chapters.length);
+    chapters.forEach((c, i) => {
+      const nm = c.name.slice(c.name.indexOf(": ") + 2);
+      if (hp[i].name !== nm || hp[i].cnt !== c.lessons.length)
+        stop(id + ": खंड-" + (i + 1) + " कोर्स-घर में \"" + hp[i].name + "\" (" + hp[i].cnt + "), कड़ी में \"" + nm + "\" (" + c.lessons.length + ")");
+    });
+    const homeOrder = [];
+    H.replace(/<a class="crs-lsn" data-num="\d+" href="([^"]+)"/g, (m, h) => { homeOrder.push(home + h); return m; });
+    const tocOrder = [].concat.apply([], chapters.map(c => c.lessons.map(l => l.u)));
+    if (homeOrder.join("|") !== tocOrder.join("|")) stop(id + ": पाठों का क्रम कोर्स-घर की सूची से अलग");
+  }
   return { course_id: id, made_by: C.ver || VERSION, title: title, intro: home, unit: C.unit, units: C.units, total: order.length,
            chapters: chapters.map(c => ({ name: c.name, lessons: c.lessons })) };
 }

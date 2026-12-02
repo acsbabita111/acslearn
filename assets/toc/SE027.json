@@ -1,0 +1,451 @@
+{
+ "course_id": "SE027",
+ "made_by": "build_course_toc.js v1.4",
+ "title": "सिलाई व्यवसाय और बुटीक प्रबंधन का प्रमाणपत्र कोर्स",
+ "intro": "/courses/hi/silai-vyavsay-boutique/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 84,
+ "chapters": [
+  {
+   "name": "खंड-1: रोजगार कौशल, आधुनिक मशीन और एआई (AI)",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "ऑटोमेटिक बटनहोल और कढ़ाई",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-187-automatic-buttonhole-kadhai.html"
+    },
+    {
+     "n": "2",
+     "t": "कटिंग उपकरण और जोखिम",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-188-cutting-upkaran-jokhim.html"
+    },
+    {
+     "n": "3",
+     "t": "कंप्यूटरीकृत कढ़ाई प्रदर्शन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-189-computerised-kadhai-pradarshan.html"
+    },
+    {
+     "n": "4",
+     "t": "बटनहोल या वैकल्पिक मशीन प्रदर्शन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-190-buttonhole-vaikalpik-machine-pradarshan.html"
+    },
+    {
+     "n": "5",
+     "t": "इलेक्ट्रिक कटिंग का सुरक्षित निरीक्षण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-191-electric-cutting-surakshit-nirikshan.html"
+    },
+    {
+     "n": "6",
+     "t": "मशीन क्षमता और लागत तुलना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-192-machine-kshamta-lagat-tulna.html"
+    },
+    {
+     "n": "7",
+     "t": "CAD और आकार ग्रेडिंग",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-193-cad-aakar-grading.html"
+    },
+    {
+     "n": "8",
+     "t": "डिजिटल पैटर्न की सीमाएँ",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-194-digital-pattern-seemayen.html"
+    },
+    {
+     "n": "9",
+     "t": "डिजिटल पैटर्न बनाना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-195-digital-pattern-banana.html"
+    },
+    {
+     "n": "10",
+     "t": "माप और स्केल सत्यापन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-196-maap-scale-satyapan.html"
+    },
+    {
+     "n": "11",
+     "t": "मार्कर नेस्टिंग और खपत तुलना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-197-marker-nesting-khapat-tulna.html"
+    },
+    {
+     "n": "12",
+     "t": "प्रिंट पैटर्न की कागज और कपड़ा जाँच",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-198-print-pattern-kagaz-kapda-jaanch.html"
+    },
+    {
+     "n": "13",
+     "t": "डिजाइन विचार बनाम तकनीकी पैटर्न",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-205-design-vichar-vs-takniki-pattern.html"
+    },
+    {
+     "n": "14",
+     "t": "AI उत्पादन अनुमान की सीमाएँ",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-206-ai-utpadan-anuman-seemayen.html"
+    },
+    {
+     "n": "15",
+     "t": "तीन डिजाइन अवधारणाएँ बनाना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-207-teen-design-avdharnayen-banana.html"
+    },
+    {
+     "n": "16",
+     "t": "उस्ताद से तकनीकी सत्यापन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-208-ustad-takniki-satyapan.html"
+    },
+    {
+     "n": "17",
+     "t": "सामग्री और समय योजना की तुलना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-209-samagri-samay-yojana-tulna.html"
+    },
+    {
+     "n": "18",
+     "t": "AI सुझाव में गलतियाँ सुधारना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-210-ai-sujhav-galtiyan-sudharna.html"
+    },
+    {
+     "n": "19",
+     "t": "AI ग्राहक और बिक्री सहायता",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-211-ai-grahak-bikri-sahayata.html"
+    },
+    {
+     "n": "20",
+     "t": "ऑटोमेशन और मानव अनुमोदन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-212-automation-manav-anumodan.html"
+    },
+    {
+     "n": "21",
+     "t": "ग्राहक संदेश ड्राफ्ट",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-213-grahak-sandesh-draft.html"
+    },
+    {
+     "n": "22",
+     "t": "कैटलॉग विवरण और अनुवाद",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-214-catalogue-vivran-anuvad.html"
+    },
+    {
+     "n": "23",
+     "t": "अनाम बिक्री डेटा का विश्लेषण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-215-anam-bikri-data-vishleshan.html"
+    },
+    {
+     "n": "24",
+     "t": "ऑर्डर शीट और सुरक्षित ऑटोमेशन मॉकअप",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-216-order-sheet-surakshit-automation-mockup.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: प्रतिस्पर्धा, मार्केटिंग, बिक्री और सॉफ्ट स्किल",
+   "lessons": [
+    {
+     "n": "25",
+     "t": "स्थानीय बाजार की सीमा",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-217-sthaniya-bazar-seema.html"
+    },
+    {
+     "n": "26",
+     "t": "ग्राहक वर्ग जरूरत और सीजन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-218-grahak-varg-zarurat-season.html"
+    },
+    {
+     "n": "27",
+     "t": "सर्वे प्रश्न बनाना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-219-survey-prashn-banana.html"
+    },
+    {
+     "n": "28",
+     "t": "सहमति से संभावित ग्राहक सर्वे",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-220-sahmati-sambhavit-grahak-survey.html"
+    },
+    {
+     "n": "29",
+     "t": "सेवा मांग और कीमत दर्ज करना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-221-seva-maang-keemat-darj-karna.html"
+    },
+    {
+     "n": "30",
+     "t": "लक्षित ग्राहक समूह तय करना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-222-lakshit-grahak-samuh-tay-karna.html"
+    },
+    {
+     "n": "31",
+     "t": "लीड फनल और कन्वर्जन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-235-lead-funnel-conversion.html"
+    },
+    {
+     "n": "32",
+     "t": "CAC ROAS और लाभ का अंतर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-236-cac-roas-labh-antar.html"
+    },
+    {
+     "n": "33",
+     "t": "स्थानीय दुकान स्कूल या समूह हेतु प्रस्ताव",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-237-sthaniya-dukan-school-samuh-hetu-prastav.html"
+    },
+    {
+     "n": "34",
+     "t": "फॉलोअप और रेफरल अभियान",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-238-followup-referral-abhiyan.html"
+    },
+    {
+     "n": "35",
+     "t": "अभियान के परिणाम और खर्च दर्ज करना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-239-abhiyan-parinam-kharch-darj-karna.html"
+    },
+    {
+     "n": "36",
+     "t": "90 दिन की मार्केटिंग योजना सुधारना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-240-90-din-marketing-yojana-sudharna.html"
+    },
+    {
+     "n": "37",
+     "t": "भावनात्मक समझ और आत्मविश्वास",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-247-bhavnatmak-samajh-atmavishwas.html"
+    },
+    {
+     "n": "38",
+     "t": "टीम समय और जिम्मेदारी",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-248-team-samay-zimmedari.html"
+    },
+    {
+     "n": "39",
+     "t": "काम की प्राथमिकता योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-249-kaam-prathmikta-yojana.html"
+    },
+    {
+     "n": "40",
+     "t": "टीम संघर्ष का भूमिका अभिनय",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-250-team-sangharsh-bhumika-abhinay.html"
+    },
+    {
+     "n": "41",
+     "t": "हिंदी और आवश्यक अंग्रेजी में प्रस्तुति",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-251-hindi-avashyak-angrezi-prastuti.html"
+    },
+    {
+     "n": "42",
+     "t": "प्रतिक्रिया के आधार पर सुधार",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-252-pratikriya-aadhar-sudhar.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: वित्त, संचालन और वृद्धि",
+   "lessons": [
+    {
+     "n": "43",
+     "t": "बिक्री लाभ और नकदी का अंतर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-259-bikri-labh-nakdi-antar.html"
+    },
+    {
+     "n": "44",
+     "t": "एडवांस उधार और भुगतान चक्र",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-260-advance-udhaar-bhugtan-chakra.html"
+    },
+    {
+     "n": "45",
+     "t": "रसीद और खर्च रजिस्टर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-261-rasid-kharch-register.html"
+    },
+    {
+     "n": "46",
+     "t": "मासिक नकदी प्रवाह",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-262-masik-nakdi-pravah.html"
+    },
+    {
+     "n": "47",
+     "t": "कम मांग की स्थिति का परीक्षण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-263-kam-maang-sthiti-parikshan.html"
+    },
+    {
+     "n": "48",
+     "t": "बैंक सुलह और वित्त योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-264-bank-sulah-vitt-yojana.html"
+    },
+    {
+     "n": "49",
+     "t": "सप्लायर चयन और गुणवत्ता",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-265-supplier-chayan-gunvatta.html"
+    },
+    {
+     "n": "50",
+     "t": "न्यूनतम स्टॉक और रीऑर्डर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-266-nyuntam-stock-reorder.html"
+    },
+    {
+     "n": "51",
+     "t": "तीन आपूर्तिकर्ता की तुलना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-267-teen-apurtikarta-tulna.html"
+    },
+    {
+     "n": "52",
+     "t": "कच्चा माल स्टॉक रजिस्टर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-268-kachcha-maal-stock-register.html"
+    },
+    {
+     "n": "53",
+     "t": "खरीद और प्राप्ति निरीक्षण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-269-kharid-prapti-nirikshan.html"
+    },
+    {
+     "n": "54",
+     "t": "स्क्रैप और स्टॉक सुलह",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-270-scrap-stock-sulah.html"
+    },
+    {
+     "n": "55",
+     "t": "समय क्षमता और बैच उत्पादन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-271-samay-kshamta-batch-utpadan.html"
+    },
+    {
+     "n": "56",
+     "t": "पंजीकरण कर और योजना की लागू शर्तें",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-272-panjikaran-kar-yojana-lagu-sharten.html"
+    },
+    {
+     "n": "57",
+     "t": "ऑर्डर शेड्यूल और क्षमता गणना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-273-order-schedule-kshamta-ganana.html"
+    },
+    {
+     "n": "58",
+     "t": "गुणवत्ता तथा पुनर्कार्य की लागत",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-274-gunvatta-punarkarya-lagat.html"
+    },
+    {
+     "n": "59",
+     "t": "जोखिम रजिस्टर और वैकल्पिक योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-275-jokhim-register-vaikalpik-yojana.html"
+    },
+    {
+     "n": "60",
+     "t": "घरेलू सेवा से टीम उद्यम तक विस्तार योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-276-gharelu-seva-team-udyam-tak-vistar-yojana.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: बैंक-फाइनेंस प्रोजेक्ट रिपोर्ट एवं अंतिम परीक्षण",
+   "lessons": [
+    {
+     "n": "61",
+     "t": "व्यवसाय पहचान और लक्ष्य",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-277-vyavsay-pehchan-lakshya.html"
+    },
+    {
+     "n": "62",
+     "t": "उत्पाद सेवा और ग्राहक प्रस्ताव",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-278-utpad-seva-grahak-prastav.html"
+    },
+    {
+     "n": "63",
+     "t": "बाजार और प्रतिस्पर्धी प्रमाण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-279-bazar-pratispardhi-praman.html"
+    },
+    {
+     "n": "64",
+     "t": "स्थान मशीन और उत्पादन योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-280-sthan-machine-utpadan-yojana.html"
+    },
+    {
+     "n": "65",
+     "t": "प्रोजेक्ट के प्रथम चार भाग लिखना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-281-project-pratham-char-bhag-likhna.html"
+    },
+    {
+     "n": "66",
+     "t": "साक्ष्य और अनुमानों की समीक्षा",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-282-sakshya-anuman-samiksha.html"
+    },
+    {
+     "n": "67",
+     "t": "स्थापना लागत और कार्यशील पूंजी",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-283-sthapna-lagat-karyasheel-poonji.html"
+    },
+    {
+     "n": "68",
+     "t": "सिलाई उद्यम के वित्त स्रोत और ऋण जोखिम",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-284-silai-udyam-vitt-srot-rin-jokhim.html"
+    },
+    {
+     "n": "69",
+     "t": "बिक्री लागत लाभ और नकदी अनुमान",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-285-bikri-lagat-labh-nakdi-anuman.html"
+    },
+    {
+     "n": "70",
+     "t": "मार्केटिंग एवं संचालन योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-286-marketing-sanchalan-yojana.html"
+    },
+    {
+     "n": "71",
+     "t": "अनुपालन जोखिम और क्रियान्वयन कैलेंडर",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-287-anupalan-jokhim-kriyanvayan-calendar.html"
+    },
+    {
+     "n": "72",
+     "t": "नौ अनुभाग का बैंक योग्य ड्राफ्ट",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-288-nau-anubhag-bank-yogya-draft.html"
+    },
+    {
+     "n": "73",
+     "t": "पायलट की सुरक्षा और नैतिकता",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-289-pilot-suraksha-naitikta.html"
+    },
+    {
+     "n": "74",
+     "t": "ऑर्डर और भुगतान साक्ष्य",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-290-order-bhugtan-sakshya.html"
+    },
+    {
+     "n": "75",
+     "t": "असली ग्राहक से संपर्क या नियंत्रित अभ्यास",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-291-asli-grahak-sampark-niyantrit-abhyas.html"
+    },
+    {
+     "n": "76",
+     "t": "स्वतंत्र रूप से चुना परिधान तैयार करना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-292-swatantra-roop-chuna-paridhan-taiyar-karna.html"
+    },
+    {
+     "n": "77",
+     "t": "गुणवत्ता, डिलीवरी, लागत और ग्राहक-सेवा नियम (SOP) का अभ्यास",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-293-gunvatta-delivery-lagat-grahak-seva-niyam-sop-abhyas.html"
+    },
+    {
+     "n": "78",
+     "t": "प्रतिक्रिया एवं 90 दिन योजना संशोधन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-294-pratikriya-90-din-yojana-sanshodhan.html"
+    },
+    {
+     "n": "79",
+     "t": "परीक्षा नियम और प्रमाण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-295-pariksha-niyam-praman.html"
+    },
+    {
+     "n": "80",
+     "t": "व्यवसाय रिपोर्ट प्रस्तुति तैयारी",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-296-vyavsay-report-prastuti-taiyari.html"
+    },
+    {
+     "n": "81",
+     "t": "स्वतंत्र ड्राफ्ट कटिंग और सिलाई परीक्षण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-297-swatantra-draft-cutting-silai-parikshan.html"
+    },
+    {
+     "n": "82",
+     "t": "मशीन सुरक्षा फिट और गुणवत्ता परीक्षण",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-298-machine-suraksha-fit-gunvatta-parikshan.html"
+    },
+    {
+     "n": "83",
+     "t": "AI मार्केटिंग वित्त और सॉफ्ट स्किल स्टेशन",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-299-ai-marketing-vitt-soft-skill-station.html"
+    },
+    {
+     "n": "84",
+     "t": "प्रोजेक्ट प्रस्तुति और सुधार योजना",
+     "u": "/courses/hi/silai-vyavsay-boutique/tg-300-project-prastuti-sudhar-yojana.html"
+    }
+   ]
+  }
+ ]
+}

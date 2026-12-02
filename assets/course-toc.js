@@ -21,6 +21,9 @@
    लंबा नाम अब शब्द के बीच से नहीं कटता: आख़िरी पूरे शब्द तक, फिर "…"। बाक़ी व्यवहार वही।
    v1.3 · 02-Dec-2026 (Founder: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): नौवाँ कोर्स एआई डिजिटल मास्टर
    (/courses/hi/digital/ai-digital-master/ → assets/toc/PJ017.json; 13 खंड, 150 पाठ)। बाक़ी व्यवहार वही।
+   v1.4 · 02-Dec-2026 (Founder: "सभी लाल क्रॉस को हरे टिक में बदलो", खेप-1): सिलाई के दोनों भाग
+   (/courses/hi/silai-katai-dress-making/ → assets/toc/SE010.json, 7 खंड, 245 पाठ;
+    /courses/hi/silai-vyavsay-boutique/ → assets/toc/SE027.json, 4 खंड, 84 पाठ)। बाक़ी व्यवहार वही।
    ============================================================ */
 (function () {
   "use strict";
@@ -28,7 +31,8 @@
               "/courses/hi/digital/ecom/": "/assets/toc/SE009.json", "/courses/hi/welding/": "/assets/toc/SE021.json",
               "/courses/hi/two-wheeler/": "/assets/toc/SE022.json", "/courses/hi/mushroom-cultivation-marketing/": "/assets/toc/SE023.json",
               "/courses/hi/four-wheeler-driver/": "/assets/toc/SE024.json", "/courses/hi/digital/dca/": "/assets/toc/PJ016.json",
-              "/courses/hi/digital/ai-digital-master/": "/assets/toc/PJ017.json" };
+              "/courses/hi/digital/ai-digital-master/": "/assets/toc/PJ017.json",
+              "/courses/hi/silai-katai-dress-making/": "/assets/toc/SE010.json", "/courses/hi/silai-vyavsay-boutique/": "/assets/toc/SE027.json" };
   var MIN = "(min-width: 1024px)";
   var K_HIDE = "acsTocHide", K_PROG = "acs_learn_progress";
   var path = location.pathname, home = path.slice(0, path.lastIndexOf("/") + 1), src = MAP[home];

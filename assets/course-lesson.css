@@ -4,6 +4,9 @@
    v1.1 · 26-Oct-2026 · + pre.pl-code / pre.pl-err (पहला कोड — code-डिब्बे, फ़ोन पर बग़ल-खिसकाव रोक)
    v1.2 · 26-Oct-2026 · + pre.pl-sample (दूसरी भाषाओं के न-चलने-वाले नमूने, अध्याय-24)
    v1.3 · 01-Dec-2026 · + पाठ की सादी सूचियों (ol/ul) को बाईं जगह; पहले root-reset (padding:0) से अंक/बिंदु कटते थे
+   v1.4 · 02-Dec-2026 · शीर्षक-केंद्र नियम (Founder, 01-Dec: "सभी कोर्सों के शीर्षक बीच में"; 02-Dec खेप-1): हर कोर्स के
+            पाठ-पन्ने और कोर्स-घर का मुख्य शीर्षक (h1) और खंड-शीर्षक (.lsn-sec > h2) बीच में, नीचे सुनहरी छोटी रेखा
+            (सिलाई और एआई डिजिटल मास्टर वाला रूप; उनके पन्नों का अपना वही नियम भी रहता है, दोहराव से कोई असर नहीं)।
    नियम: design यहाँ, content data-फ़ाइल में (परत-बँटवारा)।
    फ़ॉन्ट-नियम: 16px से नीचे कुछ नहीं; body 19px; line-height 1.7-1.8।
    ============================================================ */
@@ -174,3 +177,11 @@ pre.pl-sample{background:#F5F7FA;color:#0B1F3A;border:2px dashed #1565C0;border-
 /* ===== v1.3 (01-Dec-2026): पाठ की सादी सूचियाँ: अंक/बिंदु के लिए बाईं जगह (style.css का *{padding:0} इन्हें काट देता था) ===== */
 .lsn-sec>ol:not([class]),.lsn-sec>ul:not([class]){padding-left:28px;margin:0 0 14px}
 .lsn-sec>ol:not([class])>li,.lsn-sec>ul:not([class])>li{margin:0 0 8px}
+
+/* ===== v1.4 (02-Dec-2026): शीर्षक-केंद्र नियम: पाठ और कोर्स-घर के शीर्षक बीच में ===== */
+.lsn-head h1,.lsn-wrap>header h1,.ci-wrap h1{text-align:center}
+.lsn-sec>h2{text-align:center;border-left:0;padding-left:0}
+.lsn-sec>h2::after{content:"";display:block;width:84px;height:4px;background:#F9A825;border-radius:2px;margin:10px auto 0}
+/* v1.4b बाक़ी शीर्षक भी केंद्र में (Founder-नियम 01-Dec): अभ्यास-प्रश्न डिब्बा · TWV/DCA/चालक कोर्स-घर */
+.msh-quiz>h2,.ecm-quiz>h2,.wld-quiz>h2,h2.ci-layer,.fw-ladder>h2.fw-ladder-h,h2#fwlist,.lsn-wrap>h1,.lsn-wrap>section>h1{text-align:center}
+.msh-quiz>h2,.ecm-quiz>h2,.wld-quiz>h2,h2.ci-layer{border-left:0;padding-left:0}

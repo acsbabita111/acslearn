@@ -1,4 +1,4 @@
-/* pl0_landing.js v1.0 · 26-Oct-2026 — "पहला कोड" का मुख्य पन्ना (landing / कोर्स-परिचय) · परत-4 का हिस्सा
+/* pl0_landing.js v1.1 · 02-Dec-2026 (प्रमाणपत्र-नमूना + फ़ीस चार्ट) · v1.0 · 26-Oct-2026 — "पहला कोड" का मुख्य पन्ना (landing / कोर्स-परिचय) · परत-4 का हिस्सा
    Founder-मानक (SE024 सत्र: "सूखा पहला पन्ना निराशाजनक है"): चित्र-बैनर · आँकड़ा-कार्ड · बड़े बटन · कौन करे · क्या चाहिए ·
    सफ़र-नक़्शा · पढ़कर क्या होगा · कहानी (साफ़-साफ़ काल्पनिक) · प्रमाणपत्र (ईमानदार) · सवाल-जवाब · पूरी पाठ-सूची।
    तथ्य कहाँ से (एक चीज़ = एक जगह): अवधि/पढ़ाई/पाठ-गिनती/स्तर → assets/courses_data.js (SE025) ·
@@ -72,6 +72,50 @@ function journeySVG(bhag, parts) {
 }
 
 /* ---- पन्ना ---- */
+/* v1.1 · 02-Dec-2026 (Founder: "सभी लाल क्रॉस को हरे टिक में बदलो", खेप-1): डिजिटल मित्र जैसा प्रमाणपत्र-नमूना और
+   फ़ीस चार्ट। नाम और पाठ-गिनती courses_data (SE025: cert_hi/cert_en, lessons) से; हाथ से कोई कोर्स-तथ्य नहीं।
+   पाठ-प्रश्न अभी नहीं बने, इसलिए फ़ीस चार्ट की पहली पंक्ति में "हर पाठ के 5 अभ्यास-सवाल" नहीं लिखा। */
+function certSample(se) {
+  if (!se.cert_hi || !se.cert_en) throw new Error("courses_data (SE025) में cert_hi/cert_en नहीं: प्रमाणपत्र-नमूना उसी से बनता है");
+  const T = (y, size, fill, text, bold) => `<text x="400" y="${y}" text-anchor="middle" font-size="${size}"${bold ? ' font-weight="bold"' : ""} fill="${fill}">${esc(text)}</text>`;
+  return `<h3 class="ld-c">📜 प्रमाणपत्र का नमूना</h3>
+<p>पूरा कोर्स पढ़कर ऑनलाइन परीक्षा पास करने पर ऐसा डिजिटल प्रमाणपत्र मिलेगा। इस पर आपका नाम, अंक, तारीख़ और जाँच (verify) के लिए अपना अलग नंबर व QR होगा। दुनिया में कहीं से भी असली-नक़ली जाँचा जा सकेगा। नीचे सिर्फ़ नमूना है।</p>
+<div class="ld-cert"><svg viewBox="0 0 800 566" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="प्रमाणपत्र का नमूना (SAMPLE)" style="display:block;width:100%;height:auto">
+<rect x="0" y="0" width="800" height="566" fill="#F5F7FA"/>
+<rect x="14" y="14" width="772" height="538" fill="#ffffff" stroke="#0B1F3A" stroke-width="3"/>
+<rect x="24" y="24" width="752" height="518" fill="none" stroke="#F9A825" stroke-width="2"/>
+${T(66, 22, "#0B1F3A", "FFGPMTrust · Applied Computer School (ACS)", true)}
+${T(92, 16, "#1565C0", "जारीकर्ता: FFGPMTrust · प्रशिक्षण-साझेदार: ACS (acslearn.com)")}
+${T(140, 26, "#0B1F3A", se.cert_hi, true)}
+${T(168, 17, "#0B1F3A", se.cert_en)}
+${T(212, 18, "#0B1F3A", "प्रमाणित किया जाता है कि")}
+${T(248, 22, "#1565C0", "__________ (विद्यार्थी का नाम) __________", true)}
+${T(286, 17, "#0B1F3A", "ने " + se.lessons + " पाठों का यह कोर्स पूरा कर ऑनलाइन परीक्षा में ____ / 120 अंक (____%) पाए।")}
+${T(318, 16, "#2E7D32", "परीक्षा-तारीख़: __-__-____ · प्रमाणपत्र-संख्या: ACS-CC-____-______")}
+${T(356, 16, "#0B1F3A", "नोट: यह online पढ़ाई और ऑनलाइन परीक्षा का प्रमाणपत्र है।")}
+${T(390, 16, "#0B1F3A", "यह ACS का अपना कोर्स है। यह सरकारी प्रमाणपत्र नहीं है।")}
+<rect x="640" y="420" width="96" height="96" fill="none" stroke="#0B1F3A" stroke-width="2"/>
+<text x="688" y="474" text-anchor="middle" font-size="18" fill="#0B1F3A">QR</text>
+<text x="688" y="532" text-anchor="middle" font-size="16" fill="#0B1F3A">जाँच-QR (यहाँ)</text>
+<line x1="70" y1="492" x2="300" y2="492" stroke="#0B1F3A" stroke-width="2"/>
+<text x="185" y="516" text-anchor="middle" font-size="16" fill="#0B1F3A">अधिकृत हस्ताक्षर (FFGPMTrust)</text>
+<text x="400" y="330" text-anchor="middle" font-size="110" font-weight="bold" fill="#1565C0" opacity="0.14" transform="rotate(-24 400 300)">नमूना SAMPLE</text>
+</svg></div>
+<p class="ld-note"><b>ध्यान:</b> ऊपर वाला चित्र सिर्फ़ नमूना (sample) है। यह किसी का असली प्रमाणपत्र नहीं है। असली प्रमाणपत्र परीक्षा पास करने पर ही बनता है।</p>`;
+}
+function feeChart(se) {
+  const R = (a, b) => `<tr><td>${a}</td><td>${b}</td></tr>`;
+  return `<section class="lsn-sec" id="pl0-fees"><h2>💰 फ़ीस चार्ट</h2>
+<table class="ld-fee">
+<tr><th>क्या</th><th>फ़ीस</th></tr>
+${R("सभी " + se.lessons + " पाठ online पढ़ना", "<b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी")}
+${R("ऑनलाइन परीक्षा (120 प्रश्न, 3 हिस्सों में; एक दिन में 2 परीक्षाएँ तक)", "<b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा। (<a href=\"/dashboard/\">ACS-ID से login</a> करके)")}
+${R("डिजिटल प्रमाणपत्र-PDF (ऊपर जैसा, QR-जाँच सहित), परीक्षा पास करने के बाद", "<b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> <a class=\"ld-join\" href=\"/join.html\">📝 यहाँ क्लिक / टच करें</a>")}
+${R("केंद्र पर offline प्रशिक्षण (practical)", "Paid: राशि केंद्र की सूचना से (ACS-न्यूनतम नियम लागू)")}
+</table>
+<p>नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।</p></section>`;
+}
+
 function landingBody(C, LS, partSections, se, firstFile) {
   const L = C.landing; if (!L) throw new Error("PL0_COURSE.landing नहीं");
   const minEdu = EDU_HI[se.edu[0]] || se.edu[0];
@@ -121,7 +165,10 @@ ${L.story.p.map(p => `<p>${esc(p)}</p>`).join("")}
 <p class="ld-note">${esc(L.story.label)}</p></section>
 
 <section class="lsn-sec"><h2>🎓 प्रमाणपत्र</h2>
-${req(L, "certificate").map(p => `<p>${esc(p)}</p>`).join("")}</section>
+${req(L, "certificate").map(p => `<p>${esc(p)}</p>`).join("")}
+${certSample(se)}</section>
+
+${feeChart(se)}
 
 <section class="lsn-sec"><h2>❓ अक्सर पूछे जाने वाले सवाल</h2>
 ${faq}</section>
@@ -156,6 +203,9 @@ const LD_CSS = `<style>
 .ld-story{background:#FFF5D6;border-radius:16px;padding:6px 16px}
 .ld-faq{border:2px solid #0B1F3A;border-radius:12px;margin:10px 0;padding:10px 14px;background:#F5F7FA}.ld-faq summary{font-size:19px;font-weight:800;cursor:pointer}.ld-faq p{font-size:18px;margin:8px 0 0}
 .ld-end{text-align:center}
+.ld-wrap .lsn-sec h2,.ld-wrap .lsn-sec h3{text-align:center;border-left:0;padding-left:0}
+.ld-c{text-align:center;font-size:21px;margin:22px 0 8px}.ld-cert{max-width:760px;margin:14px auto;border:1px solid #c9d4e4;border-radius:10px;overflow:hidden;background:#fff}
+.ld-fee{width:100%;border-collapse:collapse;font-size:17px;margin:8px 0 12px}.ld-fee th{background:#0B1F3A;color:#fff;padding:10px;border:1px solid #c9d4e4;text-align:center}.ld-fee td{padding:10px;border:1px solid #c9d4e4;text-align:center;line-height:1.7}.ld-fee a{color:#1565C0;font-weight:700;text-decoration:underline}.ld-fee a.ld-join{display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;border-radius:8px;padding:7px 14px;text-decoration:none}
 .ld-road{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:8px}
 .ld-step{border-radius:16px;padding:14px;text-align:center}.ld-step .ld-sic{font-size:38px;display:block}.ld-step .ld-sn{display:block;font-size:20px;font-weight:900;margin:4px 0}.ld-step .ld-sd{display:block;font-size:17px;line-height:1.5}.ld-step .ld-sr{display:block;font-size:16px;margin-top:6px;font-weight:700}
 .ld-s0{background:#1565C0;color:#F5F7FA}.ld-s1{background:#2E7D32;color:#F5F7FA}.ld-s2{background:#F9A825;color:#0B1F3A}.ld-s3{background:#0B1F3A;color:#F5F7FA}

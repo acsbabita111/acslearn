@@ -1,0 +1,1271 @@
+{
+ "course_id": "SE010",
+ "made_by": "build_course_toc.js v1.4",
+ "title": "सिलाई-कटाई और ड्रेस मेकिंग का प्रमाणपत्र कोर्स",
+ "intro": "/courses/hi/silai-katai-dress-making/",
+ "unit": "खंड",
+ "units": "खंड",
+ "total": 245,
+ "chapters": [
+  {
+   "name": "खंड-1: सुरक्षा, मशीन और कार्यस्थल",
+   "lessons": [
+    {
+     "n": "1",
+     "t": "सिलाई व्यवसाय में जोखिम पहचान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-001-silai-vyavsay-jokhim-pehchan.html"
+    },
+    {
+     "n": "2",
+     "t": "कार्यस्थल की रोशनी और वेंटिलेशन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-002-karyasthal-roshni-ventilation.html"
+    },
+    {
+     "n": "3",
+     "t": "सुरक्षित बैठना और शरीर की मुद्रा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-003-surakshit-baithna-sharir-mudra.html"
+    },
+    {
+     "n": "4",
+     "t": "सुई कैंची और पिन का सुरक्षित उपयोग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-004-sui-kainchi-pin-surakshit-upyog.html"
+    },
+    {
+     "n": "5",
+     "t": "बिजली बंद करने और आपात प्रतिक्रिया का अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-005-bijli-band-karne-aapat-pratikriya-abhyas.html"
+    },
+    {
+     "n": "6",
+     "t": "कार्यस्थल सुरक्षा निरीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-006-karyasthal-suraksha-nirikshan.html"
+    },
+    {
+     "n": "7",
+     "t": "थकान और दोहराव से चोट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-007-thakan-dohrav-chot.html"
+    },
+    {
+     "n": "8",
+     "t": "धूल शोर और स्वच्छता",
+     "u": "/courses/hi/silai-katai-dress-making/tg-008-dhool-shor-swachhta.html"
+    },
+    {
+     "n": "9",
+     "t": "प्राथमिक उपचार की सीमाएँ और सहायता बुलाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-009-prathmik-upchar-seemayen-sahayata-bulana.html"
+    },
+    {
+     "n": "10",
+     "t": "सुरक्षित ब्रेक और कार्यस्थल व्यवस्था",
+     "u": "/courses/hi/silai-katai-dress-making/tg-010-surakshit-break-karyasthal-vyavastha.html"
+    },
+    {
+     "n": "11",
+     "t": "आग विद्युत दुर्घटना की मॉक ड्रिल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-011-aag-vidyut-durghatna-mock-drill.html"
+    },
+    {
+     "n": "12",
+     "t": "घटना और निकट दुर्घटना दर्ज करना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-012-ghatna-nikat-durghatna-darj-karna.html"
+    },
+    {
+     "n": "13",
+     "t": "कार्यस्थल पर सम्मान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-013-karyasthal-samman.html"
+    },
+    {
+     "n": "14",
+     "t": "लैंगिक संवेदनशीलता और उत्पीड़न शिकायत",
+     "u": "/courses/hi/silai-katai-dress-making/tg-014-laingik-samvedansheelta-utpidan-shikayat.html"
+    },
+    {
+     "n": "15",
+     "t": "दिव्यांग अनुकूल उपकरण और पहुँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-015-divyang-anukul-upkaran-pahunch.html"
+    },
+    {
+     "n": "16",
+     "t": "ग्राहक की नाप में निजता और सहमति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-016-grahak-naap-nijta-sahmati.html"
+    },
+    {
+     "n": "17",
+     "t": "सम्मानजनक सेवा का भूमिका अभिनय",
+     "u": "/courses/hi/silai-katai-dress-making/tg-017-sammanjanak-seva-bhumika-abhinay.html"
+    },
+    {
+     "n": "18",
+     "t": "समावेशी कार्यस्थल जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-018-samaveshi-karyasthal-jaanch.html"
+    },
+    {
+     "n": "19",
+     "t": "सिलाई के हाथ औजार और उनकी पहचान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-019-silai-haath-auzar-pehchan.html"
+    },
+    {
+     "n": "20",
+     "t": "घरेलू मशीन के मुख्य पुर्जे",
+     "u": "/courses/hi/silai-katai-dress-making/tg-020-gharelu-machine-mukhya-purje.html"
+    },
+    {
+     "n": "21",
+     "t": "सिलाई मशीन की निर्देश-पुस्तिका पढ़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-021-silai-machine-nirdesh-pustika-padhna.html"
+    },
+    {
+     "n": "22",
+     "t": "मशीन और सुई का सही चयन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-022-machine-sui-sahi-chayan.html"
+    },
+    {
+     "n": "23",
+     "t": "धागा लगाना और बॉबिन भरना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-023-dhaga-lagana-bobbin-bharna.html"
+    },
+    {
+     "n": "24",
+     "t": "सिलाई मशीन पर पहला टेस्ट स्टिच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-024-silai-machine-pehla-test-stitch.html"
+    },
+    {
+     "n": "25",
+     "t": "सिलाई मशीन की रोजाना देखभाल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-025-silai-machine-rozana-dekhbhal.html"
+    },
+    {
+     "n": "26",
+     "t": "सुई धागा और टेंशन की समस्या",
+     "u": "/courses/hi/silai-katai-dress-making/tg-026-sui-dhaga-tension-samasya.html"
+    },
+    {
+     "n": "27",
+     "t": "सिलाई मशीन की सफाई और तेल डालना (निर्माता के अनुसार)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-027-silai-machine-safai-tel-dalna-nirmata-anusar.html"
+    },
+    {
+     "n": "28",
+     "t": "बिजली अलग करके सिलाई मशीन की सुरक्षित सफाई",
+     "u": "/courses/hi/silai-katai-dress-making/tg-028-bijli-alag-karke-silai-machine-surakshit-safai.html"
+    },
+    {
+     "n": "29",
+     "t": "सिलाई मशीन की साधारण खराबी पहचानना और विशेषज्ञ को रेफर करना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-029-silai-machine-sadharan-kharabi-pehchanna-visheshagya.html"
+    },
+    {
+     "n": "30",
+     "t": "सिलाई मशीन का मेंटेनेंस लॉग बनाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-030-silai-machine-maintenance-log-banana.html"
+    },
+    {
+     "n": "31",
+     "t": "औजार भंडारण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-031-auzar-bhandaran.html"
+    },
+    {
+     "n": "32",
+     "t": "कच्चे माल की सुरक्षित व्यवस्था",
+     "u": "/courses/hi/silai-katai-dress-making/tg-032-kachche-maal-surakshit-vyavastha.html"
+    },
+    {
+     "n": "33",
+     "t": "काम की तैयारी और चेकलिस्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-033-kaam-taiyari-checklist.html"
+    },
+    {
+     "n": "34",
+     "t": "कपड़ा और औजार निर्गमन रिकॉर्ड",
+     "u": "/courses/hi/silai-katai-dress-making/tg-034-kapda-auzar-nirgaman-record.html"
+    },
+    {
+     "n": "35",
+     "t": "कार्य के बाद सफाई",
+     "u": "/courses/hi/silai-katai-dress-making/tg-035-karya-baad-safai.html"
+    },
+    {
+     "n": "36",
+     "t": "मशीन तत्परता का स्वतंत्र प्रदर्शन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-036-machine-tatparta-swatantra-pradarshan.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-2: वस्त्र, नाप, ड्राफ्टिंग और कटिंग",
+   "lessons": [
+    {
+     "n": "37",
+     "t": "प्राकृतिक और कृत्रिम रेशे",
+     "u": "/courses/hi/silai-katai-dress-making/tg-037-prakritik-kritrim-reshe.html"
+    },
+    {
+     "n": "38",
+     "t": "बुनाई निट और मिश्रित कपड़े",
+     "u": "/courses/hi/silai-katai-dress-making/tg-038-bunai-knit-mishrit-kapde.html"
+    },
+    {
+     "n": "39",
+     "t": "कपड़े की दिशा और सिकुड़न",
+     "u": "/courses/hi/silai-katai-dress-making/tg-039-kapde-disha-sikudan.html"
+    },
+    {
+     "n": "40",
+     "t": "कपड़ा पहचान नमूना परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-040-kapda-pehchan-namuna-parikshan.html"
+    },
+    {
+     "n": "41",
+     "t": "धुलाई प्रेस और पूर्व तैयारी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-041-dhulai-press-purv-taiyari.html"
+    },
+    {
+     "n": "42",
+     "t": "कपड़े के अनुसार उपकरण चयन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-042-kapde-anusar-upkaran-chayan.html"
+    },
+    {
+     "n": "43",
+     "t": "नाप की इकाइयाँ और रूपांतरण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-043-naap-ikaiyan-rupantaran.html"
+    },
+    {
+     "n": "44",
+     "t": "नाप लेने में सहमति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-044-naap-lene-sahmati.html"
+    },
+    {
+     "n": "45",
+     "t": "माप बिंदु और आकार चार्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-045-maap-bindu-aakar-chart.html"
+    },
+    {
+     "n": "46",
+     "t": "डमी या सहमत वयस्क का नाप",
+     "u": "/courses/hi/silai-katai-dress-making/tg-046-dummy-sahmat-vayask-naap.html"
+    },
+    {
+     "n": "47",
+     "t": "ग्राहक की फिट और डिजाइन जरूरत लिखना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-047-grahak-fit-design-zarurat-likhna.html"
+    },
+    {
+     "n": "48",
+     "t": "दोबारा नाप लेकर त्रुटि जाँचना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-048-dobara-naap-lekar-truti-jaanchna.html"
+    },
+    {
+     "n": "49",
+     "t": "डिज़ाइन के तत्व: रेखा, आकार और बनावट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-301-design-ke-tatva-rekha-aakar-banavat.html"
+    },
+    {
+     "n": "50",
+     "t": "डिज़ाइन के सिद्धांत: संतुलन, अनुपात और ज़ोर",
+     "u": "/courses/hi/silai-katai-dress-making/tg-302-design-siddhant-santulan-anupat.html"
+    },
+    {
+     "n": "51",
+     "t": "रंग-चक्र और रंग-मेल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-303-rang-chakra-rang-mel.html"
+    },
+    {
+     "n": "52",
+     "t": "रंगों की दुनिया: मन, प्रकृति और पहनावा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-304-rangon-ki-duniya-man-prakriti-pahnava.html"
+    },
+    {
+     "n": "53",
+     "t": "शरीर की बनावट और कपड़े का आकार (सिल्हूट)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-305-sharir-banavat-silhouette.html"
+    },
+    {
+     "n": "54",
+     "t": "प्रेरणा से डिज़ाइन तक: मूड बोर्ड और डिज़ाइन-प्रक्रिया",
+     "u": "/courses/hi/silai-katai-dress-making/tg-306-mood-board-design-prakriya.html"
+    },
+    {
+     "n": "55",
+     "t": "फैशन-आकृति (क्रोकी): शरीर के अनुपात",
+     "u": "/courses/hi/silai-katai-dress-making/tg-307-fashion-croquis-sharir-anupat.html"
+    },
+    {
+     "n": "56",
+     "t": "आकृति पर कपड़ा बनाना और रंग भरना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-308-croquis-par-kapda-rang-bharna.html"
+    },
+    {
+     "n": "57",
+     "t": "फ्लैट चित्र: आगे-पीछे का तकनीकी चित्र",
+     "u": "/courses/hi/silai-katai-dress-making/tg-309-flat-sketch-takniki-chitra.html"
+    },
+    {
+     "n": "58",
+     "t": "स्पेक-शीट और ऑर्डर-कार्ड (टेक-पैक की बुनियाद)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-310-spec-sheet-order-card.html"
+    },
+    {
+     "n": "59",
+     "t": "अभ्यास: एक ग्राहक के लिए तीन डिज़ाइन और एक स्पेक-शीट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-311-abhyas-teen-design-spec-sheet.html"
+    },
+    {
+     "n": "60",
+     "t": "ग्रेनलाइन और सीम अलाउंस",
+     "u": "/courses/hi/silai-katai-dress-making/tg-049-grainline-seam-allowance.html"
+    },
+    {
+     "n": "61",
+     "t": "ईज और फिट का सिद्धांत",
+     "u": "/courses/hi/silai-katai-dress-making/tg-050-ease-fit-siddhant.html"
+    },
+    {
+     "n": "62",
+     "t": "पेपर ड्राफ्ट के उपकरण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-051-paper-draft-upkaran.html"
+    },
+    {
+     "n": "63",
+     "t": "आधार बॉडिस ड्राफ्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-052-aadhar-bodice-draft.html"
+    },
+    {
+     "n": "64",
+     "t": "आधार बाजू और गला ड्राफ्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-053-aadhar-baju-gala-draft.html"
+    },
+    {
+     "n": "65",
+     "t": "पैटर्न का मिलान और लेबल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-054-pattern-milan-label.html"
+    },
+    {
+     "n": "66",
+     "t": "ड्रेपिंग क्या है: डमी, मलमल और ग्रेन की तैयारी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-312-draping-dummy-malmal-grain.html"
+    },
+    {
+     "n": "67",
+     "t": "डमी पर बॉडिस ड्रेप करके पैटर्न काग़ज़ पर उतारना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-313-bodice-draping-pattern.html"
+    },
+    {
+     "n": "68",
+     "t": "ड्राफ्ट बनाम ड्रेप: कब कौन-सा तरीक़ा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-314-draft-banam-drape.html"
+    },
+    {
+     "n": "69",
+     "t": "पेटीकोट की बनावट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-055-petticoat-banavat.html"
+    },
+    {
+     "n": "70",
+     "t": "बच्चों के वस्त्र की सुरक्षा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-056-bachchon-vastra-suraksha.html"
+    },
+    {
+     "n": "71",
+     "t": "पेटीकोट पैटर्न",
+     "u": "/courses/hi/silai-katai-dress-making/tg-057-petticoat-pattern.html"
+    },
+    {
+     "n": "72",
+     "t": "झबला फ्रॉक पैटर्न",
+     "u": "/courses/hi/silai-katai-dress-making/tg-058-jhabla-frock-pattern.html"
+    },
+    {
+     "n": "73",
+     "t": "सादा कुर्ता पैटर्न",
+     "u": "/courses/hi/silai-katai-dress-making/tg-059-sada-kurta-pattern.html"
+    },
+    {
+     "n": "74",
+     "t": "पजामा पैटर्न",
+     "u": "/courses/hi/silai-katai-dress-making/tg-060-pajama-pattern.html"
+    },
+    {
+     "n": "75",
+     "t": "ब्लाउज फिट और डार्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-061-blouse-fit-dart.html"
+    },
+    {
+     "n": "76",
+     "t": "सलवार और कुर्ती के आकार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-062-salwar-kurti-aakar.html"
+    },
+    {
+     "n": "77",
+     "t": "चार टक्स ब्लाउज की कटिंग (ड्राफ्ट)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-063-char-tucks-blouse-cutting-draft.html"
+    },
+    {
+     "n": "78",
+     "t": "कटोरी या प्रिंसेस ब्लाउज की कटिंग (ड्राफ्ट)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-064-katori-princess-blouse-cutting-draft.html"
+    },
+    {
+     "n": "79",
+     "t": "सादा और पटियाला सलवार की कटिंग (ड्राफ्ट)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-065-sada-patiala-salwar-cutting-draft.html"
+    },
+    {
+     "n": "80",
+     "t": "लहंगा की कटिंग (ड्राफ्ट): कली, घेर और अस्तर का मिलान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-066-lehenga-cutting-draft-kali-gher-astar-milan.html"
+    },
+    {
+     "n": "81",
+     "t": "पुरुषों की नाप और शर्ट का ड्राफ्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-315-purush-naap-shirt-draft.html"
+    },
+    {
+     "n": "82",
+     "t": "कॉलर, कफ़ और प्लैकेट का ड्राफ्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-316-collar-cuff-placket-draft.html"
+    },
+    {
+     "n": "83",
+     "t": "पतलून का ड्राफ्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-317-patloon-draft.html"
+    },
+    {
+     "n": "84",
+     "t": "कपड़े की खपत अनुमान (सूट और लहंगा सहित)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-067-kapde-khapat-anuman-suit-lehenga-sahit.html"
+    },
+    {
+     "n": "85",
+     "t": "दिशात्मक प्रिंट और पैटर्न प्लेसमेंट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-068-dishatmak-print-pattern-placement.html"
+    },
+    {
+     "n": "86",
+     "t": "मार्कर लेआउट बनाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-069-marker-layout-banana.html"
+    },
+    {
+     "n": "87",
+     "t": "सुरक्षित हाथ कटिंग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-070-surakshit-haath-cutting.html"
+    },
+    {
+     "n": "88",
+     "t": "जोड़ी मिलान और कट पैनल लेबल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-071-jodi-milan-cut-panel-label.html"
+    },
+    {
+     "n": "89",
+     "t": "वेस्टेज माप और सुधार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-072-wastage-maap-sudhar.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-3: सिलाई एवं परिधान उत्पादन",
+   "lessons": [
+    {
+     "n": "90",
+     "t": "टांकों और सीम के प्रकार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-073-tanke-seam-prakar.html"
+    },
+    {
+     "n": "91",
+     "t": "सुई धागा कपड़ा संगति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-074-sui-dhaga-kapda-sangati.html"
+    },
+    {
+     "n": "92",
+     "t": "मशीन पर सीधी और घुमावदार सिलाई",
+     "u": "/courses/hi/silai-katai-dress-making/tg-075-machine-seedhi-ghumavdar-silai.html"
+    },
+    {
+     "n": "93",
+     "t": "किनारा मोड़ और हेम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-076-kinara-mod-hem.html"
+    },
+    {
+     "n": "94",
+     "t": "सीम जोड़ और सीम खोलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-077-seam-jod-seam-kholna.html"
+    },
+    {
+     "n": "95",
+     "t": "सिलाई के नमूने की गुणवत्ता जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-078-silai-namune-gunvatta-jaanch.html"
+    },
+    {
+     "n": "96",
+     "t": "कपड़ों में फास्टनर और खुलने की जगह",
+     "u": "/courses/hi/silai-katai-dress-making/tg-079-kapdon-fastener-khulne-jagah.html"
+    },
+    {
+     "n": "97",
+     "t": "कपड़े की फिनिशिंग का सही क्रम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-080-kapde-finishing-sahi-kram.html"
+    },
+    {
+     "n": "98",
+     "t": "हुक काज और बटन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-081-hook-kaaj-button.html"
+    },
+    {
+     "n": "99",
+     "t": "जिप और इलास्टिक",
+     "u": "/courses/hi/silai-katai-dress-making/tg-082-zip-elastic.html"
+    },
+    {
+     "n": "100",
+     "t": "पाइपिंग बायस और फेसिंग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-083-piping-bias-facing.html"
+    },
+    {
+     "n": "101",
+     "t": "फिनिशिंग नमूनों की जाँच: हुक, बटन, जिप और पाइपिंग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-084-finishing-namunon-jaanch-hook-button-zip-piping.html"
+    },
+    {
+     "n": "102",
+     "t": "पेटीकोट और पजामा सिलने का क्रम और सामान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-085-petticoat-pajama-silne-kram-saman.html"
+    },
+    {
+     "n": "103",
+     "t": "पेटीकोट और पजामा की कमर और लंबाई का फिट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-086-petticoat-pajama-kamar-lambai-fit.html"
+    },
+    {
+     "n": "104",
+     "t": "छह कली पेटीकोट जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-087-chhah-kali-petticoat-jodna.html"
+    },
+    {
+     "n": "105",
+     "t": "कमर नाड़ा और हेम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-088-kamar-nada-hem.html"
+    },
+    {
+     "n": "106",
+     "t": "पजामा पैनल सिलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-089-pajama-panel-silna.html"
+    },
+    {
+     "n": "107",
+     "t": "पेटीकोट और पजामा की फिट और फिनिश जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-090-petticoat-pajama-fit-finish-jaanch.html"
+    },
+    {
+     "n": "108",
+     "t": "झबला और फ्रॉक में आराम और बच्चों की सुरक्षा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-091-jhabla-frock-aaram-bachchon-suraksha.html"
+    },
+    {
+     "n": "109",
+     "t": "फ्रॉक निर्माण क्रम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-092-frock-nirman-kram.html"
+    },
+    {
+     "n": "110",
+     "t": "झबला सिलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-093-jhabla-silna.html"
+    },
+    {
+     "n": "111",
+     "t": "साधारण फ्रॉक जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-094-sadharan-frock-jodna.html"
+    },
+    {
+     "n": "112",
+     "t": "सुरक्षित फास्टनर और हेम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-095-surakshit-fastener-hem.html"
+    },
+    {
+     "n": "113",
+     "t": "झबला और फ्रॉक की डमी पर गुणवत्ता जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-096-jhabla-frock-dummy-gunvatta-jaanch.html"
+    },
+    {
+     "n": "114",
+     "t": "कुर्ते की सीम और गला",
+     "u": "/courses/hi/silai-katai-dress-making/tg-097-kurte-seam-gala.html"
+    },
+    {
+     "n": "115",
+     "t": "बाजू एवं साइड फिट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-098-baju-side-fit.html"
+    },
+    {
+     "n": "116",
+     "t": "सादा कुर्ता जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-099-sada-kurta-jodna.html"
+    },
+    {
+     "n": "117",
+     "t": "गला फेसिंग और बाजू",
+     "u": "/courses/hi/silai-katai-dress-making/tg-100-gala-facing-baju.html"
+    },
+    {
+     "n": "118",
+     "t": "साइड स्लिट और हेम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-101-side-slit-hem.html"
+    },
+    {
+     "n": "119",
+     "t": "कुर्ते का फिट परीक्षण और प्रेस",
+     "u": "/courses/hi/silai-katai-dress-making/tg-102-kurte-fit-parikshan-press.html"
+    },
+    {
+     "n": "120",
+     "t": "चार टक्स ब्लाउज सिलने का क्रम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-103-char-tucks-blouse-silne-kram.html"
+    },
+    {
+     "n": "121",
+     "t": "ब्लाउज फिट की जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-104-blouse-fit-jaanch.html"
+    },
+    {
+     "n": "122",
+     "t": "डार्ट और पैनल सिलाई",
+     "u": "/courses/hi/silai-katai-dress-making/tg-105-dart-panel-silai.html"
+    },
+    {
+     "n": "123",
+     "t": "बाजू और गला जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-106-baju-gala-jodna.html"
+    },
+    {
+     "n": "124",
+     "t": "हुक पट्टी और सीम फिनिश",
+     "u": "/courses/hi/silai-katai-dress-making/tg-107-hook-patti-seam-finish.html"
+    },
+    {
+     "n": "125",
+     "t": "चार टक्स ब्लाउज का डमी पर फिट सुधार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-108-char-tucks-blouse-dummy-fit-sudhar.html"
+    },
+    {
+     "n": "126",
+     "t": "कटोरी और प्रिंसेस ब्लाउज के पैनल में अंतर",
+     "u": "/courses/hi/silai-katai-dress-making/tg-109-katori-princess-blouse-panel-antar.html"
+    },
+    {
+     "n": "127",
+     "t": "अस्तर और कपड़ा चयन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-110-astar-kapda-chayan.html"
+    },
+    {
+     "n": "128",
+     "t": "कटोरी या प्रिंसेस ब्लाउज के पैनल जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-111-katori-princess-blouse-panel-jodna.html"
+    },
+    {
+     "n": "129",
+     "t": "डिजाइनर ब्लाउज में अस्तर और गले की फिनिश",
+     "u": "/courses/hi/silai-katai-dress-making/tg-112-designer-blouse-astar-gale-finish.html"
+    },
+    {
+     "n": "130",
+     "t": "फिट तथा सीम सुधार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-113-fit-seam-sudhar.html"
+    },
+    {
+     "n": "131",
+     "t": "डिजाइन ब्लाउज का अंतिम परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-114-design-blouse-antim-parikshan.html"
+    },
+    {
+     "n": "132",
+     "t": "सलवार और लहंगा की बनावट; कली और घेर की गणना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-115-salwar-lehenga-banavat-kali-gher-ganana.html"
+    },
+    {
+     "n": "133",
+     "t": "अस्तर वाले सूट का क्रम",
+     "u": "/courses/hi/silai-katai-dress-making/tg-116-astar-wale-suit-kram.html"
+    },
+    {
+     "n": "134",
+     "t": "सादा और पटियाला सलवार सिलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-117-sada-patiala-salwar-silna.html"
+    },
+    {
+     "n": "135",
+     "t": "लहंगा: कलियाँ जोड़ना, अस्तर, कमरबंद और फिनिशिंग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-118-lehenga-kaliyan-jodna-astar-kamarband-finishing.html"
+    },
+    {
+     "n": "136",
+     "t": "अस्तर वाला सूट जोड़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-119-astar-wala-suit-jodna.html"
+    },
+    {
+     "n": "137",
+     "t": "सलवार सूट और लहंगा की फिट और फिनिश जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-120-salwar-suit-lehenga-fit-finish-jaanch.html"
+    },
+    {
+     "n": "138",
+     "t": "शर्ट: कॉलर, कफ़ और प्लैकेट लगाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-318-shirt-collar-cuff-placket-lagana.html"
+    },
+    {
+     "n": "139",
+     "t": "शर्ट जोड़ना और फिट की जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-319-shirt-jodna-fit-jaanch.html"
+    },
+    {
+     "n": "140",
+     "t": "पतलून: ज़िप-फ्लाई, जेब, कमरबंद और फिट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-320-patloon-zip-jeb-kamarband.html"
+    },
+    {
+     "n": "141",
+     "t": "घरेलू वस्त्र की बनावट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-121-gharelu-vastra-banavat.html"
+    },
+    {
+     "n": "142",
+     "t": "यूनिफॉर्म में माप एकरूपता",
+     "u": "/courses/hi/silai-katai-dress-making/tg-122-uniform-maap-ekrupta.html"
+    },
+    {
+     "n": "143",
+     "t": "तकिया या कुशन कवर",
+     "u": "/courses/hi/silai-katai-dress-making/tg-123-takiya-cushion-cover.html"
+    },
+    {
+     "n": "144",
+     "t": "पर्दा या उपयोगी कपड़ा उत्पाद",
+     "u": "/courses/hi/silai-katai-dress-making/tg-124-parda-upyogi-kapda-utpad.html"
+    },
+    {
+     "n": "145",
+     "t": "यूनिफॉर्म का एक चयनित वस्त्र",
+     "u": "/courses/hi/silai-katai-dress-making/tg-125-uniform-ek-chayanit-vastra.html"
+    },
+    {
+     "n": "146",
+     "t": "उत्पादन नमूना तुलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-126-utpadan-namuna-tulna.html"
+    },
+    {
+     "n": "147",
+     "t": "भारतीय परिधान की कहानी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-321-bhartiya-paridhan-kahani.html"
+    },
+    {
+     "n": "148",
+     "t": "बिहार और भारत की वस्त्र-विरासत: भागलपुरी रेशम, सुजनी, मधुबनी, खादी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-322-bihar-vastra-virasat.html"
+    },
+    {
+     "n": "149",
+     "t": "हाथ की कढ़ाई के बुनियादी टाँके",
+     "u": "/courses/hi/silai-katai-dress-making/tg-323-haath-kadhai-tanke.html"
+    },
+    {
+     "n": "150",
+     "t": "सुजनी-शैली रनिंग-टाँका कढ़ाई का अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-324-sujni-running-tanka-kadhai.html"
+    },
+    {
+     "n": "151",
+     "t": "बंधेज और प्राकृतिक रंगाई: सुरक्षित तरीक़ा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-325-bandhej-prakritik-rangai.html"
+    },
+    {
+     "n": "152",
+     "t": "ब्लॉक-प्रिंट और लोक-कला का सम्मान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-326-block-print-lok-kala-samman.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-4: गुणवत्ता, अल्टरेशन और अनुपालन",
+   "lessons": [
+    {
+     "n": "153",
+     "t": "स्वीकार्य गुणवत्ता के मानक",
+     "u": "/courses/hi/silai-katai-dress-making/tg-127-svikarya-gunvatta-manak.html"
+    },
+    {
+     "n": "154",
+     "t": "दोषों की श्रेणी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-128-dosh-shreni.html"
+    },
+    {
+     "n": "155",
+     "t": "सीम और माप निरीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-129-seam-maap-nirikshan.html"
+    },
+    {
+     "n": "156",
+     "t": "फिट और समरूपता परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-130-fit-samrupta-parikshan.html"
+    },
+    {
+     "n": "157",
+     "t": "दोष रजिस्टर एवं सुधार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-131-dosh-register-sudhar.html"
+    },
+    {
+     "n": "158",
+     "t": "अंतिम गुणवत्ता पास या पुनर्कार्य",
+     "u": "/courses/hi/silai-katai-dress-making/tg-132-antim-gunvatta-pass-punarkarya.html"
+    },
+    {
+     "n": "159",
+     "t": "फिट की सामान्य समस्याएँ",
+     "u": "/courses/hi/silai-katai-dress-making/tg-133-fit-samanya-samasyayen.html"
+    },
+    {
+     "n": "160",
+     "t": "मरम्मत की लागत और सीमा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-134-marammat-lagat-seema.html"
+    },
+    {
+     "n": "161",
+     "t": "लंबाई और कमर सुधार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-135-lambai-kamar-sudhar.html"
+    },
+    {
+     "n": "162",
+     "t": "सीम और जिप बदलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-136-seam-zip-badalna.html"
+    },
+    {
+     "n": "163",
+     "t": "बाजू और फिट अल्टरेशन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-137-baju-fit-alteration.html"
+    },
+    {
+     "n": "164",
+     "t": "पूर्व और बाद का निरीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-138-purv-baad-nirikshan.html"
+    },
+    {
+     "n": "165",
+     "t": "ऑर्डर स्पेसिफिकेशन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-139-order-specification.html"
+    },
+    {
+     "n": "166",
+     "t": "फिट स्वीकृति प्रक्रिया",
+     "u": "/courses/hi/silai-katai-dress-making/tg-140-fit-svikriti-prakriya.html"
+    },
+    {
+     "n": "167",
+     "t": "ट्रायल और संशोधन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-141-trial-sanshodhan.html"
+    },
+    {
+     "n": "168",
+     "t": "अंतिम प्रेस और पैकिंग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-142-antim-press-packing.html"
+    },
+    {
+     "n": "169",
+     "t": "डिलीवरी और शिकायत भूमिका अभिनय",
+     "u": "/courses/hi/silai-katai-dress-making/tg-143-delivery-shikayat-bhumika-abhinay.html"
+    },
+    {
+     "n": "170",
+     "t": "गुणवत्ता का स्वतंत्र नमूना परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-144-gunvatta-swatantra-namuna-parikshan.html"
+    },
+    {
+     "n": "171",
+     "t": "उद्योग SOP का अर्थ",
+     "u": "/courses/hi/silai-katai-dress-making/tg-145-udyog-sop-arth.html"
+    },
+    {
+     "n": "172",
+     "t": "कार्यस्थल नियम और जिम्मेदारी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-146-karyasthal-niyam-zimmedari.html"
+    },
+    {
+     "n": "173",
+     "t": "उत्पाद स्पेसिफिकेशन पढ़ना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-147-utpad-specification-padhna.html"
+    },
+    {
+     "n": "174",
+     "t": "लेबल और दस्तावेज का अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-148-label-dastavej-abhyas.html"
+    },
+    {
+     "n": "175",
+     "t": "अनुपालन जोखिम पहचान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-149-anupalan-jokhim-pehchan.html"
+    },
+    {
+     "n": "176",
+     "t": "नियम जाँच का रिकॉर्ड",
+     "u": "/courses/hi/silai-katai-dress-making/tg-150-niyam-jaanch-record.html"
+    },
+    {
+     "n": "177",
+     "t": "कपड़ा अपशिष्ट और पर्यावरण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-151-kapda-apshisht-paryavaran.html"
+    },
+    {
+     "n": "178",
+     "t": "ऊर्जा पानी और सामग्री बचत",
+     "u": "/courses/hi/silai-katai-dress-making/tg-152-urja-pani-samagri-bachat.html"
+    },
+    {
+     "n": "179",
+     "t": "स्क्रैप वर्गीकरण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-153-scrap-vargikaran.html"
+    },
+    {
+     "n": "180",
+     "t": "उपयोगी स्क्रैप उत्पाद",
+     "u": "/courses/hi/silai-katai-dress-making/tg-154-upyogi-scrap-utpad.html"
+    },
+    {
+     "n": "181",
+     "t": "उत्पादन वेस्टेज तुलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-155-utpadan-wastage-tulna.html"
+    },
+    {
+     "n": "182",
+     "t": "अपशिष्ट और बिजली लॉग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-156-apshisht-bijli-log.html"
+    },
+    {
+     "n": "183",
+     "t": "ईमानदार व्यवसाय व्यवहार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-157-imandar-vyavsay-vyavhar.html"
+    },
+    {
+     "n": "184",
+     "t": "निजता कॉपीराइट और ग्राहक अधिकार",
+     "u": "/courses/hi/silai-katai-dress-making/tg-158-nijta-copyright-grahak-adhikar.html"
+    },
+    {
+     "n": "185",
+     "t": "सहमति आधारित ऑर्डर रिकॉर्ड",
+     "u": "/courses/hi/silai-katai-dress-making/tg-159-sahmati-aadharit-order-record.html"
+    },
+    {
+     "n": "186",
+     "t": "ग्राहक फोटो और नाप की सुरक्षा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-160-grahak-photo-naap-suraksha.html"
+    },
+    {
+     "n": "187",
+     "t": "सुरक्षित भुगतान और धोखाधड़ी पहचान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-161-surakshit-bhugtan-dhokhadhadi-pehchan.html"
+    },
+    {
+     "n": "188",
+     "t": "नैतिक समस्या का समाधान अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-162-naitik-samasya-samadhan-abhyas.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-5: रोजगार कौशल, आधुनिक मशीन और एआई (AI)",
+   "lessons": [
+    {
+     "n": "189",
+     "t": "स्वरोजगार और रोजगार विकल्प",
+     "u": "/courses/hi/silai-katai-dress-making/tg-163-swarozgar-rozgar-vikalp.html"
+    },
+    {
+     "n": "190",
+     "t": "सीखने का लक्ष्य और कार्य नैतिकता",
+     "u": "/courses/hi/silai-katai-dress-making/tg-164-seekhne-lakshya-karya-naitikta.html"
+    },
+    {
+     "n": "191",
+     "t": "बुनियादी हिंदी व्यावसायिक संवाद",
+     "u": "/courses/hi/silai-katai-dress-making/tg-165-buniyadi-hindi-vyavsayik-samvad.html"
+    },
+    {
+     "n": "192",
+     "t": "आवश्यक अंग्रेजी वस्त्र शब्द",
+     "u": "/courses/hi/silai-katai-dress-making/tg-166-avashyak-angrezi-vastra-shabd.html"
+    },
+    {
+     "n": "193",
+     "t": "मोबाइल और इंटरनेट का सुरक्षित उपयोग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-167-mobile-internet-surakshit-upyog.html"
+    },
+    {
+     "n": "194",
+     "t": "डिजिटल आवेदन या प्रोफाइल अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-168-digital-aavedan-profile-abhyas.html"
+    },
+    {
+     "n": "195",
+     "t": "समय और टीम की समझ",
+     "u": "/courses/hi/silai-katai-dress-making/tg-169-samay-team-samajh.html"
+    },
+    {
+     "n": "196",
+     "t": "बैंक भुगतान बचत और धोखाधड़ी",
+     "u": "/courses/hi/silai-katai-dress-making/tg-170-bank-bhugtan-bachat-dhokhadhadi.html"
+    },
+    {
+     "n": "197",
+     "t": "बजट और बचत पत्र",
+     "u": "/courses/hi/silai-katai-dress-making/tg-171-budget-bachat-patra.html"
+    },
+    {
+     "n": "198",
+     "t": "ग्राहक से बातचीत का अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-172-grahak-baatchit-abhyas.html"
+    },
+    {
+     "n": "199",
+     "t": "डिजिटल भुगतान का सुरक्षित प्रदर्शन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-173-digital-bhugtan-surakshit-pradarshan.html"
+    },
+    {
+     "n": "200",
+     "t": "नौकरी और उद्यम अवसर का तुलनात्मक अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-174-naukri-udyam-avsar-tulnatmak-abhyas.html"
+    },
+    {
+     "n": "201",
+     "t": "व्यवसाय विचार और मूल्य प्रस्ताव",
+     "u": "/courses/hi/silai-katai-dress-making/tg-175-vyavsay-vichar-mulya-prastav.html"
+    },
+    {
+     "n": "202",
+     "t": "सरकारी सहायता की पात्रता जाँच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-176-sarkari-sahayata-patrata-jaanch.html"
+    },
+    {
+     "n": "203",
+     "t": "स्थानीय अवसर का छोटा सर्वे",
+     "u": "/courses/hi/silai-katai-dress-making/tg-177-sthaniya-avsar-chhota-survey.html"
+    },
+    {
+     "n": "204",
+     "t": "एक सेवा की लागत गणना (उदाहरण: ब्लाउज या लहंगा)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-178-ek-seva-lagat-ganana-udaharan-blouse-lehenga.html"
+    },
+    {
+     "n": "205",
+     "t": "सरल व्यवसाय परिचय और प्रस्तुति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-179-saral-vyavsay-parichay-prastuti.html"
+    },
+    {
+     "n": "206",
+     "t": "रोजगारपरक कौशल पुनरावृत्ति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-180-rozgarparak-kaushal-punravritti.html"
+    },
+    {
+     "n": "207",
+     "t": "मशीन वर्ग और उत्पादन तुलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-181-machine-varg-utpadan-tulna.html"
+    },
+    {
+     "n": "208",
+     "t": "डायरेक्ट ड्राइव और लॉकस्टिच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-182-direct-drive-lockstitch.html"
+    },
+    {
+     "n": "209",
+     "t": "उस्ताद के साथ इंडस्ट्रियल लॉकस्टिच",
+     "u": "/courses/hi/silai-katai-dress-making/tg-183-ustad-saath-industrial-lockstitch.html"
+    },
+    {
+     "n": "210",
+     "t": "ओवरलॉक सेटअप और सुरक्षित अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-184-overlock-setup-surakshit-abhyas.html"
+    },
+    {
+     "n": "211",
+     "t": "इंटरलॉक या कवरस्टिच प्रदर्शन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-185-interlock-coverstitch-pradarshan.html"
+    },
+    {
+     "n": "212",
+     "t": "मशीनवार दक्षता लॉग",
+     "u": "/courses/hi/silai-katai-dress-making/tg-186-machinewise-dakshata-log.html"
+    },
+    {
+     "n": "213",
+     "t": "AI क्या है और क्या नहीं",
+     "u": "/courses/hi/silai-katai-dress-making/tg-199-ai-kya-hai-kya-nahi.html"
+    },
+    {
+     "n": "214",
+     "t": "प्रॉम्प्ट और सत्यापन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-200-prompt-satyapan.html"
+    },
+    {
+     "n": "215",
+     "t": "हिंदी में अच्छे प्रॉम्प्ट बनाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-201-hindi-achchhe-prompt-banana.html"
+    },
+    {
+     "n": "216",
+     "t": "गलत उत्तर और स्रोत जाँचना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-202-galat-uttar-srot-jaanchna.html"
+    },
+    {
+     "n": "217",
+     "t": "अनाम डेटा से अभ्यास",
+     "u": "/courses/hi/silai-katai-dress-making/tg-203-anam-data-abhyas.html"
+    },
+    {
+     "n": "218",
+     "t": "गोपनीयता और कॉपीराइट चेक",
+     "u": "/courses/hi/silai-katai-dress-making/tg-204-gopniyata-copyright-check.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-6: प्रतिस्पर्धा, मार्केटिंग, बिक्री और सॉफ्ट स्किल",
+   "lessons": [
+    {
+     "n": "219",
+     "t": "प्रतिस्पर्धा और मूल्य प्रस्ताव",
+     "u": "/courses/hi/silai-katai-dress-making/tg-223-pratispardha-mulya-prastav.html"
+    },
+    {
+     "n": "220",
+     "t": "मूल्य गुणवत्ता समय और सुविधा",
+     "u": "/courses/hi/silai-katai-dress-making/tg-224-mulya-gunvatta-samay-suvidha.html"
+    },
+    {
+     "n": "221",
+     "t": "सार्वजनिक कीमतों की तुलना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-225-sarvajanik-keemat-tulna.html"
+    },
+    {
+     "n": "222",
+     "t": "दस प्रतिस्पर्धी का प्रस्तावित बेंचमार्क",
+     "u": "/courses/hi/silai-katai-dress-making/tg-226-das-pratispardhi-prastavit-benchmark.html"
+    },
+    {
+     "n": "223",
+     "t": "SWOT और सेवा अंतर पहचान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-227-swot-seva-antar-pehchan.html"
+    },
+    {
+     "n": "224",
+     "t": "USP और मूल्य निर्धारण का परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-228-usp-mulya-nirdharan-parikshan.html"
+    },
+    {
+     "n": "225",
+     "t": "ब्रांड पहचान और नैतिक विज्ञापन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-229-brand-pehchan-naitik-vigyapan.html"
+    },
+    {
+     "n": "226",
+     "t": "ऑफलाइन तथा डिजिटल चैनल",
+     "u": "/courses/hi/silai-katai-dress-making/tg-230-offline-digital-channel.html"
+    },
+    {
+     "n": "227",
+     "t": "व्यवसाय नाम और मूल्य चार्ट",
+     "u": "/courses/hi/silai-katai-dress-making/tg-231-vyavsay-naam-mulya-chart.html"
+    },
+    {
+     "n": "228",
+     "t": "मोबाइल फोटो कैटलॉग और AI विज्ञापन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-232-mobile-photo-catalogue-ai-vigyapan.html"
+    },
+    {
+     "n": "229",
+     "t": "WhatsApp Business और सहमति सूची",
+     "u": "/courses/hi/silai-katai-dress-making/tg-233-whatsapp-business-sahmati-suchi.html"
+    },
+    {
+     "n": "230",
+     "t": "30 दिन का प्रचार कैलेंडर",
+     "u": "/courses/hi/silai-katai-dress-making/tg-234-30-din-prachar-calendar.html"
+    },
+    {
+     "n": "231",
+     "t": "पोर्टफोलियो क्या है और उसमें क्या रखें",
+     "u": "/courses/hi/silai-katai-dress-making/tg-327-portfolio-kya-hai.html"
+    },
+    {
+     "n": "232",
+     "t": "कपड़ों की साफ़ फोटो: पहले-बाद और ग्राहक की सहमति",
+     "u": "/courses/hi/silai-katai-dress-making/tg-328-kapdon-ki-photo-sahmati.html"
+    },
+    {
+     "n": "233",
+     "t": "मोबाइल पोर्टफोलियो और इंटरव्यू में दिखाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-329-mobile-portfolio-interview.html"
+    },
+    {
+     "n": "234",
+     "t": "सुनना और सवाल पूछना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-241-sunna-sawal-puchhna.html"
+    },
+    {
+     "n": "235",
+     "t": "बातचीत और मूल्य पर समझौता",
+     "u": "/courses/hi/silai-katai-dress-making/tg-242-baatchit-mulya-samjhauta.html"
+    },
+    {
+     "n": "236",
+     "t": "ऑर्डर लेने का भूमिका अभिनय",
+     "u": "/courses/hi/silai-katai-dress-making/tg-243-order-lene-bhumika-abhinay.html"
+    },
+    {
+     "n": "237",
+     "t": "कठिन ग्राहक और शिकायत समाधान",
+     "u": "/courses/hi/silai-katai-dress-making/tg-244-kathin-grahak-shikayat-samadhan.html"
+    },
+    {
+     "n": "238",
+     "t": "समय सीमा और भुगतान शर्त समझाना",
+     "u": "/courses/hi/silai-katai-dress-making/tg-245-samay-seema-bhugtan-shart-samjhana.html"
+    },
+    {
+     "n": "239",
+     "t": "सेवा प्रस्तुति एवं बिक्री मूल्यांकन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-246-seva-prastuti-bikri-mulyankan.html"
+    }
+   ]
+  },
+  {
+   "name": "खंड-7: वित्त, संचालन और वृद्धि",
+   "lessons": [
+    {
+     "n": "240",
+     "t": "स्थिर और परिवर्ती लागत",
+     "u": "/courses/hi/silai-katai-dress-making/tg-253-sthir-parivarti-lagat.html"
+    },
+    {
+     "n": "241",
+     "t": "श्रम मूल्य घिसावट और मार्जिन",
+     "u": "/courses/hi/silai-katai-dress-making/tg-254-shram-mulya-ghisavat-margin.html"
+    },
+    {
+     "n": "242",
+     "t": "तीन उत्पादों की लागत शीट (ब्लाउज, सूट, लहंगा)",
+     "u": "/courses/hi/silai-katai-dress-making/tg-255-teen-utpad-lagat-sheet-blouse-suit-lehenga.html"
+    },
+    {
+     "n": "243",
+     "t": "अलग बाजार के लिए मूल्य निर्धारण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-256-alag-bazar-mulya-nirdharan.html"
+    },
+    {
+     "n": "244",
+     "t": "ब्रेक ईवन और क्षमता परीक्षण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-257-break-even-kshamta-parikshan.html"
+    },
+    {
+     "n": "245",
+     "t": "छूट और पुनर्कार्य लागत का विश्लेषण",
+     "u": "/courses/hi/silai-katai-dress-making/tg-258-chhoot-punarkarya-lagat-vishleshan.html"
+    }
+   ]
+  }
+ ]
+}

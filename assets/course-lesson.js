@@ -26,6 +26,8 @@
    v2.8 · 02-Dec-2026 (Founder: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): एआई डिजिटल मास्टर (digital/ai-digital-master)
           के 150 पाठों पर वीडियो-player (vqr-player.js v1.9; ऊपर के 3) और laptop की बाईं पाठ-सूची (PJ017)।
           कोर्स-घर पर नहीं। पुराने पते की पर्चियों पर यह फ़ाइल उतरती ही नहीं। सूची न हो तो पन्ना पहले जैसा।
+   v2.9 · 02-Dec-2026 (Founder: "सभी लाल क्रॉस को हरे टिक में बदलो", खेप-1): सिलाई के दोनों भाग (silai-katai-dress-making,
+          silai-vyavsay-boutique) के 329 पाठों पर भी laptop की बाईं पाठ-सूची (course-toc.js v1.4; SE010, SE027)। वीडियो-player नहीं।
    v1.5 · 27-Oct-2026 (Founder-आदेश): हर पाठ पर reaction-पट्टी — पसंद/नापसंद
    (device-local राय; बेनाम गिनती server-दौर में) · 💬 WhatsApp-सुझाव · 🔗 share
    (navigator.share, fallback WhatsApp)। साझा-असेट — पाठ-HTML regen शून्य।
@@ -470,7 +472,7 @@
    यह course-toc.js ख़ुद data से जाँचता है (पुराने पते की पर्ची/परिचय-पन्ने पर कुछ नहीं उतरता)। ═══ */
 (function(){
   try{
-    var TOC=/^\/courses\/hi\/(digital-mitra-basic|first-code|digital\/ecom|welding|two-wheeler|mushroom-cultivation-marketing|four-wheeler-driver|digital\/dca|digital\/ai-digital-master)\/[a-z0-9-]+\.html$/;   /* v2.8: + एआई डिजिटल मास्टर */
+    var TOC=/^\/courses\/hi\/(digital-mitra-basic|first-code|digital\/ecom|welding|two-wheeler|mushroom-cultivation-marketing|four-wheeler-driver|digital\/dca|digital\/ai-digital-master|silai-katai-dress-making|silai-vyavsay-boutique)\/[a-z0-9-]+\.html$/;   /* v2.8: + एआई डिजिटल मास्टर */
     if(!TOC.test(location.pathname) || /\/index\.html$/.test(location.pathname)) return;
     if(document.getElementById("ctocCss")) return;
     var l2=document.createElement("link");
