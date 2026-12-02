@@ -1,5 +1,7 @@
 /* ============================================================
-   build_udyam_suchi.js v1.4 (30-Nov-2026 रात, Founder ने /udyam/ का प्रिंट भेजा: "950+" और लंबी रेखा)
+   build_udyam_suchi.js v1.5 (02-Dec-2026, Founder: "इस सूची को वेबसाइट पर आम पब्लिक को हमेशा दिखाना है"): /udyam/ की ऊपर वाली कड़ी-पट्टी में
+         नई कड़ी "24 सेक्टर: कोर्स और नेटवर्क एक नज़र में" (/sector.html, generator/build_sector_page.js से); दोनों कड़ियाँ बीच में (केंद्र-नियम)।
+   v1.4 (30-Nov-2026 रात, Founder ने /udyam/ का प्रिंट भेजा: "950+" और लंबी रेखा)
    v1.4: शीर्षक, description, og और "नीचे … उद्यमों में से" वाली पंक्ति की गिनती भी हर दौड़ में data से (1,115 जैसा);
          कार्ड पर कोर्स के नाम lib_nodash.js से (लंबी रेखा नहीं); रेखा-द्वार: दोनों पन्नों के पढ़ने वाले पाठ में
          (script के दिखने वाले वाक्य समेत) एक भी रेखा बची, तो यंत्र रुकता है। (एक-बार सफ़ाई: fix_udyam_hub_rekha.js)
@@ -237,7 +239,7 @@ function rekhaDwar(nm2, txt) {
 /* ---------- हिंदी पन्ना ---------- */
 const src = fs.readFileSync(PAGE, "utf8");
 const { html, n } = block();
-const kadi = K_START + '\n    <p style="margin:0 0 12px"><a href="#puri-suchi" style="display:inline-block;padding:11px 14px;font-size:17px;font-weight:700;line-height:1.5;color:var(--blue);background:#EEF4FF;border:1.5px solid #BBDEFB;border-radius:10px;text-decoration:none">📋 सभी ' + n + ' उद्यमों की पूरी सूची देखें (सेक्टर के अनुसार) ↓</a></p>\n' + K_END + "\n";
+const kadi = K_START + '\n    <p style="margin:0 0 10px;text-align:center"><a href="/sector.html" style="display:inline-block;padding:11px 16px;font-size:17px;font-weight:800;line-height:1.5;color:#0B1F3A;background:#FFF8E1;border:2px solid #F9A825;border-bottom:4px solid #c47f12;border-radius:12px;text-decoration:none">📊 24 सेक्टर: कोर्स और नेटवर्क एक नज़र में ›</a></p>' + '\n    <p style="margin:0 0 12px;text-align:center"><a href="#puri-suchi" style="display:inline-block;padding:11px 14px;font-size:17px;font-weight:700;line-height:1.5;color:var(--blue);background:#EEF4FF;border:1.5px solid #BBDEFB;border-radius:10px;text-decoration:none">📋 सभी ' + n + ' उद्यमों की पूरी सूची देखें (सेक्टर के अनुसार) ↓</a></p>\n' + K_END + "\n";
 let next = place(src, START, END, html, ANCHOR, true);
 next = place(next, K_START, K_END, kadi, K_ANCHOR, false);
 next = placeCourseCall(counts(placeMg(next, "hi"), n, "hi"));
@@ -260,5 +262,5 @@ if (CHECK) {
     if (a === b) console.log("✅ पहले जैसा: " + nm2);
     else { fs.writeFileSync(P, b); console.log("✅ लिखा: " + nm2 + " (" + a.length + " → " + b.length + " अक्षर)"); }
   }
-  console.log("🏁 build_udyam_suchi v1.4 (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»; रेखा-द्वार पास)");
+  console.log("🏁 build_udyam_suchi v1.5 (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»; रेखा-द्वार पास)");
 }

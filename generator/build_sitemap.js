@@ -67,7 +67,7 @@ const main = [
   "/", "/hi/mission.html", "/hi/salah.html", "/udyam/", "/courses/hi/",
   "/join.html", "/verify/", "/hi/network.html", "/vani/", "/contact/hi/",
   "/aptitude-test.html", "/career-kit.html", "/career.html",
-  "/bhasha.html", "/hunar.html", "/udyam-shuruat.html" /* v2.2: तीन hub-पेज */
+  "/bhasha.html", "/hunar.html", "/udyam-shuruat.html" /* v2.2: तीन hub-पेज */, "/sector.html" /* v2.9 (02-Dec-2026): 24 सेक्टर एक नज़र में */
 ].concat(CAREER_LANGS.map(c => "/" + c + "/career.html")).concat([
   "/registration-guide.html",
   "/refund.html", "/privacy.html", "/terms.html",
