@@ -1,5 +1,5 @@
 /* ============================================================
-   build_sector_page.js v1.0 (परत-4, 02-Dec-2026)
+   build_sector_page.js v1.2 (02-Dec-2026: हर सेक्टर में जल्द-कोर्स का नाम ज़रूरी, न हो तो पन्ना नहीं बनता) · v1.1 (सर्वे-पट्टी का शब्द data से) · v1.0 (परत-4, 02-Dec-2026)
    Founder: "इस सूची को वेबसाइट पर आम पब्लिक को हमेशा दिखाना है।"
    बनाता है: /sector.html  ("24 सेक्टर: एक नज़र में")
    स्रोत (एक चीज़ = एक जगह; यहाँ कोई गिनती हाथ से नहीं लिखी):
@@ -22,7 +22,7 @@ const { noDashHtml, dashesInReaderText } = require("./lib_nodash.js");
 const SM = require("./data/sector_master.js");
 const TAX = require("./data/network/taxonomy.js");
 const OUT = "sector.html";
-const VER = "v1.0";
+const VER = "v1.2";
 const WA = "919431210092";
 
 let FAIL = 0;
@@ -102,7 +102,9 @@ function sectorCard(mg, i) {
       return '<p class="sm-net">' + (x.page ? '<a href="' + x.page + '">' + t + ' ›</a>' : t) + "</p>";
     }).join("");
   } else if (SM.survey[mg]) {
-    net = '<p><span class="sm-chip sv">🔍 सर्वे चल रहा है</span></p><p class="sm-net">' + esc(SM.survey[mg]) + "</p>";
+    const sv = SM.survey[mg];
+    if (!sv.chip || !sv.t) fail("sector_master.js survey " + mg + " में chip/t नहीं");
+    net = '<p><span class="sm-chip sv">' + esc(sv.chip) + '</span></p><p class="sm-net">' + String(sv.t).split("<br>").map(esc).join("<br>") + "</p>";
   } else {
     net = '<p><span class="sm-chip wt">⏳ नेटवर्क आने वाला है</span></p>';
   }
@@ -133,7 +135,7 @@ function sectorCard(mg, i) {
 }
 
 const KEYS = Object.keys(MG).map(Number).sort((a, b) => a - b);
-for (const k of KEYS) if (!(k in SM.next)) fail("sector_master.js में सेक्टर " + k + " का जल्द-कोर्स खाना नहीं");
+for (const k of KEYS) if (!SM.next[k] || !SM.next[k].t) fail("sector_master.js में सेक्टर " + k + " का जल्द-कोर्स नाम नहीं (Founder 02-Dec-2026: हर सेक्टर में कम से कम एक)");
 const NET_SECTORS = KEYS.filter(k => NETMG[k]).length;
 const COURSE_SECTORS = KEYS.filter(k => (LIVE[k] || []).length + (BH[k] || 0) > 0).length;
 const SURVEY_SECTORS = KEYS.filter(k => !NETMG[k] && SM.survey[k]).length;

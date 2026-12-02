@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v941';  // 2026-12-02 एआई डिजिटल मास्टर (PJ017) नया, डिजिटल मित्र जैसा: vqr-player v1.9 + course-lesson v2.8 + course-toc v1.3 + course-lesson.css v1.3 + courses_data v2.5 + exam_data v2.2 + dashboard v6.49.0 + search_index (cache-first असेट बदले)
+const CACHE_VERSION = 'v942';  // 2026-12-02 कन्नड़ और बांग्ला पैनल में सिलाई के दोनों कोर्स-नाम अपनी भाषा में + लॉगिन-पन्ने के नीचे की पंक्ति और पता English, कन्नड़, बांग्ला में: assets/i18n/panel_en.js, panel_kn.js, panel_bn.js : cache-first असेट + सेक्टर-पन्ना v1.2 (sector.html)
+// पिछला 'v941'  // 2026-12-02 एआई डिजिटल मास्टर (PJ017) नया, डिजिटल मित्र जैसा: vqr-player v1.9 + course-lesson v2.8 + course-toc v1.3 + course-lesson.css v1.3 + courses_data v2.5 + exam_data v2.2 + dashboard v6.49.0 + search_index (cache-first असेट बदले)
 // पिछला 'v940'  // 2026-12-02 हुनर-पन्ना: सिलाई कोर्स प्रिंटर के नीचे, कार्ड 2 प्रति पंक्ति; सिलाई कोर्स-घरों पर hero चित्र
 // पिछला 'v939'  // 2026-12-02 सिलाई कोर्स चालू (SE010, SE027): courses_data v2.4, exam_data v2.1, dashboard v6.48.2
 // पिछला 'v938'  // 2026-12-01 मशरूम (SE023) डिजिटल मित्र जैसा: vqr-player v1.8 + course-lesson v2.7 + courses_data v2.3 + msh-progress v1.3 (cache-first असेट बदले)
