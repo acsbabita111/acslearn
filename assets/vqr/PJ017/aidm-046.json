@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-046",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6CmaDowxnr8",
+   "title": "Strip Light का Connection कैसे करें | how to connection Strip Light in Adapter",
+   "channel": "Kamal Repairman",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "iPxnaznPp2s",
+   "title": "MAKE YOUR VIDEOS LOOK PRO | Lighting Setup For YouTube Video",
+   "channel": "Deepak Daiya 2.0",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y-ZrFGDlS5k",
+   "title": "Video me light effect kaise dale | Instagram reels light effect | Instagramviral Reels video editing",
+   "channel": "OM EDITING",
+   "duration_sec": 356,
+   "made_for_kids": false
+  }
+ ]
+}

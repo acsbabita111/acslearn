@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-028",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Y-_Wdn-W4bI",
+   "title": "Youtube Channel Kaise Banaye | How To Create A Youtube Channel | Youtube Channel Kaise Banaen",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "00bYKJ3oHWQ",
+   "title": "🔥 10 Best YouTube Channel Ideas 2026 | बिना पैसे लगाए शुरू करें अपना YouTube Channel!",
+   "channel": "MDP",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "5tk1LvkAVLg",
+   "title": "बिना महंगे Setup के घर बैठे YouTube Channel Monetize | सिर्फ मोबाइल से वीडियो बनाने की जबरदस्त Trick",
+   "channel": "Hidden Gyan Extra",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "EhGi4JWKGVY",
+   "title": "बिना Monetization के YouTube से पैसे कैसे कमाएँ  |  viral video | trending video | ytvideo",
+   "channel": "Technical Guide",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "aDoGIIT9dCE",
+   "title": "YouTube से पैसे कैसे कमाएं 💰 | बिना पैसे लगाए कमाई शुरू करें 🔥 | #YouTubeMonetization #monetize",
+   "channel": "Royal Tech Star ",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "LSXSDup3cC8",
+   "title": "Pehli Video Se Income Start? Real Method Without 1K Subscribers” | Timbuktu se paisa kaise kamaye",
+   "channel": "Rohit raj motivation",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

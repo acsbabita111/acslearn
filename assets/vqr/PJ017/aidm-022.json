@@ -1,0 +1,29 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-022",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "E6Td_52x_QY",
+   "title": "Rewatch Your Own Video 10 To More Times, Views ओर Watchtime Count होगा या नहीं ?",
+   "channel": "SupposeEarth Tech",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "y4Ba_-R_eZc",
+   "title": "Instagram Plus Story Rewatch Count Update | Instagram Me Story Kitni Bar Rewatch Hui Kaise Dekhe ",
+   "channel": "Technical Vishal",
+   "duration_sec": 196,
+   "made_for_kids": false
+  }
+ ]
+}

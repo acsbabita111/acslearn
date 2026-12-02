@@ -1,0 +1,29 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-007",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kGarXGSi6Ik",
+   "title": "How To Make a Faceless YouTube Channel | 100% Monetize Hoga! 🔥",
+   "channel": "Aksh Verma",
+   "duration_sec": 600,
+   "made_for_kids": false
+  },
+  {
+   "id": "hOBwl2Ien1A",
+   "title": "अब बनाओ Free & Unlimited Long AI Videos🔥 | AI Automation करना सीखो",
+   "channel": "Invisible Gyan",
+   "duration_sec": 590,
+   "made_for_kids": false
+  }
+ ]
+}

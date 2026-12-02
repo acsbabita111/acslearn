@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-034",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cXQYEPQvmXE",
+   "title": "FREE & UNLIMITED🔥 Long ai video kaise banaye | how to make ai cartoon video for youtube | ai video",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "8y5PoMBAKTI",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Techy Shivam",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "w2eoJUt09nM",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai se video banaen",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "1AfJVmIFyrw",
+   "title": "ai se video kaise banaye | ai video kaise banaye | ai se cartoon video kaise banaye | ai video",
+   "channel": "Arvind zone",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "mbL546s76rc",
+   "title": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 556,
+   "made_for_kids": false
+  }
+ ]
+}

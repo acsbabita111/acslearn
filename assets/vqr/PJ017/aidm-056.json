@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-056",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_nFnXh6UCzc",
+   "title": "ऐसे मिलेगा Videos पर 80% AUDIENCE RETENTION | Get 80% AUDIENCE RETENTION On Your YouTube Videos Now",
+   "channel": "Technical Yogi",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "Eypb2OHT3jc",
+   "title": "CTR & Audience Retention कितना होना चाहिए कि Video Viral हो जाए | Audience Retention YouTube",
+   "channel": "Technical Yogi",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "yoEBhaYXjYw",
+   "title": "YouTube Audience Retention Kaise Badhaye !! ",
+   "channel": "Tech ki Pathshala ",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "KmPliVmf8wo",
+   "title": "How to Increase Audience Retention on YouTube | YouTube Video ka Watch Time Kaise Badhaye",
+   "channel": "Creator Guide",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "TJ8VkSfZYCg",
+   "title": "Audience Retention बढ़ाना सीख लो Viral हो जाओगे  | How to Increase Audience Retention on YouTube",
+   "channel": "Technical Yogi",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "X6XlhK9EwOM",
+   "title": "Audience Retention | What's a good audience retention | Audience Retention Graph Youtube Explain",
+   "channel": "TechRiko",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "kOgKGlOxRrk",
+   "title": "How To Increase Audience Retention On Youtube | Audience Retention कैसे बढ़ाएं..?",
+   "channel": "Sanju Unfiltered ",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "AF6JJPQvWOQ",
+   "title": "How to Increase Audience Retention on YouTube | Proven Strategies for 2025",
+   "channel": "Sagar Tech Hub",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "k_Z4WFHaDlA",
+   "title": "Viewer Ko Last Tak Kaise Roke (4 Steps)",
+   "channel": "Creator Guide",
+   "duration_sec": 441,
+   "made_for_kids": false
+  }
+ ]
+}

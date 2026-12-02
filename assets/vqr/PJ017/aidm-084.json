@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-084",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2WiWLDVliFk",
+   "title": "Vlog banate samay phone kaise pakde | Mobile se vlog video kaise banaye |Mini vlog kaise banate hain",
+   "channel": "YOUTUBER PD",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "SJ2v1n5FSXY",
+   "title": "Mobile Se Professional Video Kaise Banaye ? How To Shoot Professional Video With Mobile 📱",
+   "channel": "Manoj Dey",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jm4VUWvPczE",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "EqEsdSX01IU",
+   "title": "अब Blur Video आपके फोन से🤓 Blur Video Kaise Banaye फ़ोन से (Best Trick) Background Blur Video",
+   "channel": "Active Rahul",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "wjgKGWWtSJA",
+   "title": "अपने मोबाइल को टेलीप्रॉम्पटर कैसे बनाए ? स्क्रिप्ट पढ़ते हुए वीडियो बनाए Nano Teleprompter से। 📱",
+   "channel": "Techwisdom Anurag",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "6mhO6_v7p-0",
+   "title": "5 Mobile Videography Tips for Beginners (Hindi)",
+   "channel": "Kunal Malhotra",
+   "duration_sec": 452,
+   "made_for_kids": false
+  }
+ ]
+}

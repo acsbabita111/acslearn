@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-040",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gq8882ldoNg",
+   "title": "How to Create a Facebook Page on Mobile (2026) | Facebook Page Kaise Banaye 2026",
+   "channel": "Technical Yogi",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "RNgbCFfbNJA",
+   "title": "facebook profile ko page me kaise convert kare !! facebook account ko page me kaise convert kare",
+   "channel": "Manish4u",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "WxKIWo09Nxk",
+   "title": "Facebook Page Kaise Banaye | How To Create Facebook Page | facebook page kaise banaen",
+   "channel": "Manish4u",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "xFjLCzUccMA",
+   "title": "Facebook Page Kaise Banaye | Facebook Page Kaise Banate Hain | Fb Page Kaise Banaye 2026",
+   "channel": "Manish4u",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "uGOmd-e98es",
+   "title": "Facebook Page Kaise Banaye | How To Create Facebook Page | Facebook Page Kaise Banaen | Page Banane",
+   "channel": "Technical Rest",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "UQwV033jraY",
+   "title": "How To Create A Facebook Business Page | Facebook Page Kaise Banaye",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "2iUt7kLl7Zs",
+   "title": "Facebook Page Kaise Banaye 2026 | How to create Facebook Page | Facebook Page Kaise Banaen",
+   "channel": "Carry Techmind Support",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "MgNg30AnKJY",
+   "title": "Facebook Page Kaise Banaye ? How To Create Facebook Page ?",
+   "channel": "Manoj Dey",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "y7lpj-zu78A",
+   "title": "Facebook Page Banane Ka Sahi Tarika || How To Create Facebook Page ? तुरंत Monetise होगा ✅ ",
+   "channel": "Manoj Dey",
+   "duration_sec": 514,
+   "made_for_kids": false
+  }
+ ]
+}

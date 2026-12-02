@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-041",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mayItWtDNEo",
+   "title": "YouTube पर कैसे चुने अपने वीडियो का Topic ? How To Choose Next Topic on YouTube ?",
+   "channel": "Ujjawal Trivedi",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "wxfqt88AYYM",
+   "title": "YouTube चैनल का सही Topic कैसे चुने? | High Paying Topics Revealed 😯",
+   "channel": "Tech Sala",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "E2wy7BzC8vA",
+   "title": "YouTube के लिए सही Niche कैसे चुने? 🤔 | Beginner to Pro Complete Guide | 2026",
+   "channel": "RISE WITH VISHAL ",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "aA--v8vrOWM",
+   "title": "सबसे बड़ा सवाल, Video क्या बनाये ? Topics Channel Category Kaise Find Kare ? ",
+   "channel": "Manoj Dey",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "itPQA1PEScI",
+   "title": "🤔 समझ में नहीं आ रहा है कि मैं कौन सा यूट्यूब चैनल खोलूँ | Earn Money From Youtube || Tech Raghav",
+   "channel": "Tech Raghav",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "xeeXUIkfg6o",
+   "title": "बस ये एक Channel बनालो, 3 महीने में Monetise होगा 🤑 Best Youtube Channel Idea 2025 🔥",
+   "channel": "Manoj Dey",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "mXdhVnet-Ss",
+   "title": "इस TOPIC पर वीडियो बनाओ || Viral Hoga 🔥",
+   "channel": "Manoj Dey",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZ8BttKBnbc",
+   "title": "How To Find Best Topics For Youtube Videos And Grow Fast | Manoj Dey",
+   "channel": "Manoj Dey",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "LANlzxJmW6I",
+   "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 574,
+   "made_for_kids": false
+  }
+ ]
+}

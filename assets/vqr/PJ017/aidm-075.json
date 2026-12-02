@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-075",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3ivI5-sIOuM",
+   "title": "🤔YouTube Video में End Screen कैसे लगाएं। Add End Screen In YouTube Video। End screen kaise lagaye ",
+   "channel": "Mangesh Raj Tech",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "ihjzWqhQd5w",
+   "title": "वीडियो पर End Screen कैसे लगाएं 2026 | Video par end screen kaise lagaye @TechnicalManoj91 ",
+   "channel": "Technical Manoj 91",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "0jxlEsc3gRw",
+   "title": "Mobile से YouTube Video में End Screen कैसे लगाएं 🔥📱 YouTube End Screen ✅",
+   "channel": "Tech Support Sk",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "9LbnlHi_6mc",
+   "title": "Youtube Par End Screen Kaise l Lgaye | End Screen Kaise Lagaye | Mobile Se End Screen Kaise Lagaye",
+   "channel": "MS TECHNICAL YT",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "6VzGkO1LKXs",
+   "title": "End Screen Kaise Lagaye | How to Add End Screen on YouTube Video",
+   "channel": "Naresh Kumarr",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "HZMYGICAA2A",
+   "title": "End Screen Kaise Lagaye 2026🔥| Mobile Se End Screen Kaise Lagaye | How To Set End Screen On YouTube ",
+   "channel": "Sandeep Advice",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "G4kyUYkMegk",
+   "title": "End screen kaise lagaye Mobile se end screen kaise lagaye |how to set end screen on YouTube",
+   "channel": "KnowledgewithArvind",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "8V8FiZnsy9E",
+   "title": "YouTube Video Me End Screen Kaise Lagaye 2026 | How to Add End Screen on YouTube Video to Get Views",
+   "channel": "Abhishek Ke Tech Video ",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "ARnRXcAJSpU",
+   "title": "👉 YouTube Video Me End Screen Kaise Lagaye 2026 | End Screen Add Kaise Kare ? ",
+   "channel": "Ameer Youtuber ",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "QdmGIHtoaXA",
+   "title": "Youtube Video Ke End Me Last Screen Kaise Lagaye | How To Add End Screen Youtube Video ",
+   "channel": "Paise Wala Youtuber ",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-018",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pr--KZnqc1o",
+   "title": "How to make story telling video in YouTube | Storytelling video कैसे बनाएं ?",
+   "channel": "A1 Piyush",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jm4VUWvPczE",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "kxLjzcfGJoQ",
+   "title": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "zIO8lwE5b0U",
+   "title": "1 Click में बनाएं 10 मिनट की AI Documentary Video 😱 | Gemini से Long AI Video कैसे बनाएं Free में",
+   "channel": "Rohit raj motivation",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "7F0Qb4RCr6s",
+   "title": "the only 5 Storytelling Tips you Need as a Video Editor",
+   "channel": "Abhay PS Rajawat",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "9MTsuXHt1Q4",
+   "title": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "D5RkABUQfkM",
+   "title": "The Art of Storytelling: a complete guide - NSB Pictures",
+   "channel": "NSB Pictures",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "rEP7LlmIQBk",
+   "title": "HOW TO MAKE A STORYTELLING VLOG 📖",
+   "channel": "Ajay Saini",
+   "duration_sec": 293,
+   "made_for_kids": false
+  }
+ ]
+}

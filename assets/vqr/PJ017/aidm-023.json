@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-023",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rgW82g4-LOg",
+   "title": "jan sunwai pr feed feedback kaise kare | How to give feedback on I.G.R.S. utter pradesh #jansunwai",
+   "channel": "Technical Mix",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "GZkTzoEPGIM",
+   "title": "GPDP 2026-27 में संकल्प और Facilitator Feedback Upload कैसे करें? | Meeting Online & GPDP Portal",
+   "channel": "Panchayat Technical",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "p8JVdHLJopo",
+   "title": "🔥 LIVE PROGRAM में FEEDBACK को MIXER में कैसे चलाएं? | Complete Setting & Connection Guide",
+   "channel": "Payal DJ Tech",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "s_pFvYHF8bM",
+   "title": "SBI में Feedback कैसे दिया जाता है? SBI Feedback Kaise De 2026 | SBI Feedback Service Launched |",
+   "channel": "RK Verma Online Help",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "GVmTRiqPbos",
+   "title": "Live Program Me Feedback Procecer Ko Kaise Lagaye || Feedback Conttroller का क्या फायदा है ",
+   "channel": "Ninja DJ ",
+   "duration_sec": 393,
+   "made_for_kids": false
+  }
+ ]
+}

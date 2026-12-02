@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-047",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UHtAaRHj5oQ",
+   "title": "रिकॉर्डिंग की गई आवाज को साफ करें 🎤 | Video Ki Voice Clear Kare | Background Noise Remove ✅",
+   "channel": "@Pahadi Joshi Mamta ",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yq9qww6dJMY",
+   "title": "Video Ki Kharab Awaaz Saaf Kare | Yt Create Audio Cleanup Tutorial🎙️| How To Remove Video Noise",
+   "channel": "MR Ram Pravesh",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "ce-UNYNAudE",
+   "title": "How To Record CLEAR Audio Without MIC | Record CLEAR Audio For YouTube Video",
+   "channel": "Inside Ankit",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "onqrnu1zyn4",
+   "title": "How to edit voice for youtube videos | Voice editing for Shorts | professional audio Phone से 🔥🔥",
+   "channel": "Junnu Ki TECH",
+   "duration_sec": 451,
+   "made_for_kids": false
+  },
+  {
+   "id": "fSOZvJkP9v0",
+   "title": "VN App से अपनी आवाज़ साफ करें एक CLICK में  😱 | voice eadting  | VN App Tutorial",
+   "channel": "Teach kapil ",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "sqhknkAZ7hM",
+   "title": "Make Your Audio SOUND 100% BETTER | Remove Background Noise for Free",
+   "channel": "Make Better Videos with Kunal",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfCBkfMhjOM",
+   "title": "voice editing kaise kare | voice editing | video me voice editing kaise kare | Arvind zone",
+   "channel": "Arvind zone",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "gnaYIEVLHG4",
+   "title": "How To Remove Noise From Video In Vn App | Video Se Noise Kaise Hataye | Vn App Noise Reduction",
+   "channel": "Ka Production",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "L9m76ck7-HU",
+   "title": "🔥 CapCut Me Background Noise Remove Kaise Kare | 1-Click Pro Audio Fix (Hindi)",
+   "channel": "Aniket Roy",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "SNzsnB6BjBs",
+   "title": "How to Edit Your Voice Like a Pro (Full Tutorial) 2026 | Voice Record & Edit Kaise Karen |Voice Edit",
+   "channel": "Tech Kundan",
+   "duration_sec": 425,
+   "made_for_kids": false
+  }
+ ]
+}

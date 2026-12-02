@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-052",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PduNVZjWQ8o",
+   "title": "YouTube Video Par Tags Kaise Lagaye | TAGS लगाने का सही तरीका | Tags Kya Hote Hai",
+   "channel": "Ronak Rawat",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "zG33-BHr_4k",
+   "title": "How to add tags to your youtube video| youtube video par tag kaise lagaye | tag kaise lagaye youtube",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "frgv7W5DfGs",
+   "title": "Shorts में hashtags मत लगाओ | shorts me viral hashtags kaise lagaye | shorts me tags kaise lagaye",
+   "channel": "Junnu Ki TECH",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "-QcgaspF4Qc",
+   "title": "Video me # Hastag Lagane Ka Sahi Tarika | Youtube video me hastag lagane ka sahi tarika #hashtag ",
+   "channel": "Active Rahul",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "EF71braZ4n4",
+   "title": "Tags लगाने का सही तरीका | Video Viral होगा | Tags Kaise Lagaye ?",
+   "channel": "Manoj Dey",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "mdmgl6-rH5k",
+   "title": "BEST Hashtags for YouTube Shorts Viral 2026 | Viral Hashtags for Shorts (MUST APPLY) | Short Hashtag",
+   "channel": "Abhi Rathore",
+   "duration_sec": 583,
+   "made_for_kids": false
+  },
+  {
+   "id": "vTZLPh8j4cM",
+   "title": "BEST Hashtags for YouTube Shorts Viral 2024 | Viral Hashtags for Shorts (MUST APPLY)",
+   "channel": "GROW with ME ",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "ulBJvFg-CCA",
+   "title": "YouTube Video Me Hashtag Lagane ka sahi Tarika | How to Add Hashtags on YouTube to Get More Views",
+   "channel": "Creator Guide",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZwYfhwiK2rs",
+   "title": "Hashtag Lagane se Kya Hota Hai | Best Hashtag for YouTube Views | YouTube Hashtags to get Views",
+   "channel": "Creator Guide",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "EyDmc_3bR5o",
+   "title": "Hashtag Kaise Banaye ! New Channel Ka Hashtag Kaise Banaye ! Hashtag Ka Use Kaise Kare",
+   "channel": "Abhishek K Videos",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}

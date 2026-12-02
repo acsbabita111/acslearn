@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-005",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zIO8lwE5b0U",
+   "title": "1 Click में बनाएं 10 मिनट की AI Documentary Video 😱 | Gemini से Long AI Video कैसे बनाएं Free में",
+   "channel": "Rohit raj motivation",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jx1hMVEIzfM",
+   "title": "youtube par lambi video kaise upload kare | long video kaise banaye full process",
+   "channel": "Tech nihaal",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "cXQYEPQvmXE",
+   "title": "FREE & UNLIMITED🔥 Long ai video kaise banaye | how to make ai cartoon video for youtube | ai video",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "DRZeOn5k-FY",
+   "title": "Youtube Long Video Kaise Upload Kare Sahi Tarika | How to Upload Long Video on YouTube 2026",
+   "channel": "Official Vimalesh",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ze70k3MtOkw",
+   "title": "yt create se long video kaise banaye | yt create me 10 sec se long video kaise banaye | yt create ",
+   "channel": "sonu tech official",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "WFgtFc8KHWg",
+   "title": "Youtube long video kaise upload kare sahi tarika | how to upload long video on youtube",
+   "channel": "Tech Junction ",
+   "duration_sec": 295,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-033",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nPhpUsyhApQ",
+   "title": "(Unlimited) AI Image Generator Free 2025 | AI Photo Kaise Banaye Free 🆓 | AI Free Image Tools",
+   "channel": "Techno Gold",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "NE2oEIJYWIQ",
+   "title": "Google gemini kaise use kare | google gemini photo editing kaise kare | google gemini ai prompt",
+   "channel": "Manish4u",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "2aD-_y4UlRM",
+   "title": "Free AI Image Generator 🔥 2024 | AI Photo Editing | Ai photo kaise banaye| how to make ai photo free",
+   "channel": "Mrs Gupta ",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "9aQURsT7pGY",
+   "title": "Ai se photo kaise banaye | google gemini photo editing | chatgpt photo editing",
+   "channel": "Honey4u",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "VfXWRrvVkBY",
+   "title": "Chatgpt use kaise karen | chatgpt se ai photo kaise banaye | chatgpt se video kaise banaye | chatgpt",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "mbL546s76rc",
+   "title": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "UWHblxuduYw",
+   "title": "chatgpt ai photo editing | chatgpt photo editing | chatgpt se ai photo kaise banaye ",
+   "channel": "sonu tech official",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rt_vOK5ek80",
+   "title": "ai photo editing | ai photo editing tutorial | ai photo editing kaise kare | ai photo editing prompt",
+   "channel": "sonu tech official",
+   "duration_sec": 254,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-073",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "j0OR43h7Gjg",
+   "title": "How to Find High Demand Video Topics Using YouTube's New Feature",
+   "channel": "Creator Guide",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "OfnO1n7I-YE",
+   "title": "Top Video Enhancer App Android Free 2026 | Video Enhance Kaise Kare | Video Quality Increase App | ",
+   "channel": "Toony Tales",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZNQoQoxI8lY",
+   "title": "Video enhance kaise kare || airvid app 4k video editing || 4k video editing || video hd kaise kare ",
+   "channel": "Today Edditingzone",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "3BfeV40MfcY",
+   "title": "Online video enhance kaise kare || video hd kaise kare || blur video ko 4k me kaise convert kare ||",
+   "channel": "Today Edditingzone",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "879w0Z7cZdE",
+   "title": "YouTube Algorithm Secrets: Increase Impressions Fast (Beginner to Advanced Guide)",
+   "channel": "Creator Guide",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}

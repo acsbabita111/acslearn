@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-044",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kxLjzcfGJoQ",
+   "title": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jm4VUWvPczE",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y-_Wdn-W4bI",
+   "title": "Youtube Channel Kaise Banaye | How To Create A Youtube Channel | Youtube Channel Kaise Banaen",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "O15FnfZinNc",
+   "title": "Gemini 4 Neon se Banaye LONG AI VIDEOS Bina Watermark ke! 😱🔥",
+   "channel": "Techno Vedant",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "x2ZSWPiTOYk",
+   "title": "saraswati murti ka farma kaise banayen | saraswati murti ka structure kaise banayen | part -2",
+   "channel": "Vinay Murtikar",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gw7e7ReIdm0",
+   "title": "Trending Desi Batman AI Video Kaise Banaye FREE | Sajan Sajan Song Desi Batman AI Video Editing ",
+   "channel": "Jayanta Bhai",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "LANlzxJmW6I",
+   "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "hOBwl2Ien1A",
+   "title": "अब बनाओ Free & Unlimited Long AI Videos🔥 | AI Automation करना सीखो",
+   "channel": "Invisible Gyan",
+   "duration_sec": 590,
+   "made_for_kids": false
+  }
+ ]
+}

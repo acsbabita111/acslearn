@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-066",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2BkjX_hgbtw",
+   "title": "Video Viral कर देने वाले Hook || Viral Hook Kaise Banate Hai || How To Make Hooks For Youtube 2026",
+   "channel": "We Make Creators",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "k9eWEqxIv8k",
+   "title": "🤫 DARK SECRET of Intro Midd Outro : FACT video editing for HOOK AUDIENCE",
+   "channel": "YouTube Wallah",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "BJZvr6ekgRM",
+   "title": "Viral Hook Kaise Banaye? | P.A.I.N Formula for 10x Views 🔥",
+   "channel": "Creator Guide",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "F8LDZauRaJI",
+   "title": "Instagram Reels Par Viral Hook Kaise Lagaye 😱 | 0 Se 100K Views 🚀",
+   "channel": "Cg Tech Boss ",
+   "duration_sec": 400,
+   "made_for_kids": false
+  }
+ ]
+}

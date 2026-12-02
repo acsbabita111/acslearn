@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-008",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "j_pg1gQ71f4",
+   "title": "Watch Time Ka Matlab Kya Hai? Youtube Me Watch Time Kya Hota Hai?",
+   "channel": "TechRiko",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "P_SfrF7OAzM",
+   "title": "Kitne Views Par Watch Time Complete Hota Hai?",
+   "channel": "TechRiko",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "qUPaXj9KDOw",
+   "title": "YouTube Watchtime कैसे काउंट होता है? | YouTube Monetization Watch Hours Explained 2025",
+   "channel": "Bhart Singh",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "J4-NkwmpvwQ",
+   "title": "Youtube Ne Ye Kar Diya 😭 अब 4000 Watchtime से Channel Monetise नहीं होगा ❌🥹 ",
+   "channel": "Manoj Dey",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "dNpiqJo1qac",
+   "title": "YouTube में Watchtime कैसे Count होता है | How YouTube Count Watchtime ? YouTube Watch time",
+   "channel": "Creator Guide",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "XDTXZVs6U3Q",
+   "title": "1000 Subscribers & 4000 Watchtime के पीछे पागल मत रहो । देख लो सच्चाई 😡",
+   "channel": "Manoj Dey",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "5FeqZkwFyig",
+   "title": "4000 HRS WATCHTIME SHORTS डालकर कैसे पूरा करे? Shorts Watchtime Count नहीं होता Monetise कैसे होगा ?",
+   "channel": "Manoj Dey",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "s2MDCvfi0pA",
+   "title": "4000 hours watch time kya hai? Kaise poora kare?",
+   "channel": "Kadak Content",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

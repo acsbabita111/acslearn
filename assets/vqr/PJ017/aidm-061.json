@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-061",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Gg9roe46ZIs",
+   "title": "रोज वीडियो कैसे बनाए | Daily Video Upload Kaise Kare ?",
+   "channel": "Rohit Thakur",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6xQWvkJCkA",
+   "title": "Reaction Video बनाने का 100 % सही तरीका ✅ Reaction Video Kaise Banaye | Duet video kaise banaye ",
+   "channel": "Swar santosh",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jm4VUWvPczE",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y-_Wdn-W4bI",
+   "title": "Youtube Channel Kaise Banaye | How To Create A Youtube Channel | Youtube Channel Kaise Banaen",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "z7i2DVflj9s",
+   "title": "आज Video बनाने के मन नहीं | Video रोज कैसे बनाएं | Daily Video kaise banaye | Video kaise banaye ",
+   "channel": "Bipin Dehati 01",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "LANlzxJmW6I",
+   "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "SLzw3RRFq1I",
+   "title": "instragram roast video kaise banaye|instragram roast video kaise kaise banate hain|prince dubey|",
+   "channel": "Tech Champion Prince",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Z8S84b-cqM",
+   "title": "youtube Channel Kaise Banaye | youtube channel kaise banaen 2026 | how to create a youtube channel",
+   "channel": "Arvind zone",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "vSrheuqHVR8",
+   "title": "Rocky Sharma & Kusum जैसा Comady Video कैसे Shoot & Editing करे 🔥|  @rockysharma07Day 8",
+   "channel": "Vicky Mahi ",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "l5o1woqKM2A",
+   "title": "Video ke bich mein funny meme kaise dalen | video ke last mein meme kaise dale | video me meme dalen",
+   "channel": "Tech Hippi 2.0",
+   "duration_sec": 480,
+   "made_for_kids": false
+  }
+ ]
+}

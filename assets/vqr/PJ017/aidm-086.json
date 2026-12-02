@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-086",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WtCWD6h2bRI",
+   "title": "Gmail Hack होने से कैसे बचाएं? YouTube Channel को Secure कैसे करें 2026",
+   "channel": "Pintu Pripin ",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "-rDnyqkWZkU",
+   "title": "YouTube Channel Hack Hone Se Kaise Bachaye | Full Security Guide",
+   "channel": "TechprpYT",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "6ngPM8Os0Q0",
+   "title": "😱 मेरा YouTube Channel HACK हो गया! फिर ऐसे किया RECOVER 🔥 | YouTube Channel Recovery 2026",
+   "channel": "Nandan K Tech",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "_nxw8p9j_Lc",
+   "title": "Youtube Channel Hack Hone se Kaise Bachaye | इन 3 गलतियो से होता है चैनल Hack",
+   "channel": "The YT Pathshala",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "txzF-PviacA",
+   "title": "YouTube Channel HACK hone se kaise bachaye | how to Protect/Safe Youtube Channel from hackers",
+   "channel": "Aniket Shubham Tech",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "p1doWvoGC9Y",
+   "title": "YouTube Channel Ko Hack Hone Se Kaise Bachaye ? | बस 5 काम कर लो, कभी Hack नहीं होगा !!",
+   "channel": "Vk Technical Bhaiya",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "zLLtbs0ripk",
+   "title": "सभी अपने Channel को बचालो 😰| How to Secure Your YouTube Channel | Best Tips to Secure Yt Channel",
+   "channel": "Shuvo Paul",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "vWJgY4XhdVM",
+   "title": "अपने YouTube चैनल को हैक होने से बचाने और उसे सुरक्षित रखने का तरीक़ा",
+   "channel": "YouTube Creators India",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "msBkkbu9TBQ",
+   "title": "Google Account : 2 Step Verification | Gmail/YouTube channel ko hack hone se kaise bachaye",
+   "channel": "TheeTube",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "ukyMk2bOs8E",
+   "title": "How to Recover Hacked YouTube Channel | YouTube Channel Hack ho Jaye to Kya Kare",
+   "channel": "Technical Yogi",
+   "duration_sec": 472,
+   "made_for_kids": false
+  }
+ ]
+}

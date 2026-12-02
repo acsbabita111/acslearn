@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-071",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZQjdsQLp2jE",
+   "title": "Meanwhile Mayank Ki Tarah Fact Video Kaise banaye | Viral 3D Fact Shorts Using Claude FREE",
+   "channel": "Viral india",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gw7e7ReIdm0",
+   "title": "Trending Desi Batman AI Video Kaise Banaye FREE | Sajan Sajan Song Desi Batman AI Video Editing ",
+   "channel": "Jayanta Bhai",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "zmerY0bl8aI",
+   "title": "Facebook Par Video Viral Kaise Kare | Facebook Par Reels Viral kaise Kare | facebook reels viral",
+   "channel": "Arvind zone",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

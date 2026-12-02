@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-074",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Y2q1vrj_dpY",
+   "title": "playlist Kaise banaye YouTube per mobile se।। YouTube channel per playlist Kaise banaye ।।",
+   "channel": "Technical sonam",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "4aaS9QBg9Rc",
+   "title": "Playlist kaise banaye | YouTube Par Nayi Playlist Kaise Banaye | How to Create a Playlist on YouTube",
+   "channel": "Creator Junction",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "v_235_DRRn4",
+   "title": "YouTube par Playlist kaise banate hai | Playlist kaise banaye | How to Create Playlist in YouTube",
+   "channel": "Creator Junction",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "xdMttPdorlg",
+   "title": "YouTube me Playlist kaise banaye || YouTube Playlist kaise Create करें || How to create playlist",
+   "channel": "Technical Friend Rk",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Zn2v6ZSu00",
+   "title": "Playlist Kaise Banaye YouTube Par | YouTube Channel Ka Playlist Kaise Banaye | How To Make Playlist",
+   "channel": "SIKHO COMPUTER AND TECH",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "7vpRsZ1_YAs",
+   "title": "Playlist kaise banaye | youtube par playlist kaise banaye | how to create playlist on youtube",
+   "channel": "Sachin Mourya",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "FImw-QOEqYs",
+   "title": "YouTube Playlist Kaise Banaye 2026 🔥| YouTube Playlist | YouTube Playlist Kaise Banate hain",
+   "channel": "Mp Tech Mind",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "a_hMxSKVWzI",
+   "title": "YouTube playlist kaise banaye | Youtube channel me playlist kaise banaye",
+   "channel": "Ravi Tech Trek",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "jGdD6xX562Y",
+   "title": "playlist kaise banaye | playlist kaise banaen | youtube playlist kaise banate hain",
+   "channel": "Growon Fast",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "lOWLnuQVoNg",
+   "title": "Youtube playlist kaise banate hain ? | Playlist kaise banaen | How to create playlist on youtube ",
+   "channel": "Vk Technical Bhaiya",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

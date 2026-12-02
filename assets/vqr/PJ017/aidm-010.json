@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-010",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3OQWLKDWaYE",
+   "title": "YouTube Channel Ka Niche Kaise Choose Kare? 2026 Ka Best Formula 🔥| In Hindi ✅",
+   "channel": "Ragib syed",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "5SqVV5qgAKo",
+   "title": "YouTube Niche Kaise Choose Kare? सही Topic चुनने के 3 तरीके 🔥 #shorts ",
+   "channel": "Unfiltered Praveen",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ptaqh9XqSKs",
+   "title": "🔥YouTube Niche Kaise Choose Kare 2026 | 10 Best Niches + Niche Research Complete Guide #niche ",
+   "channel": "Teach with mananjay",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "umJjR7TzExE",
+   "title": "YouTube Channel Ka Niche Kaise Choose Kare? 🔥 | Beginner Guide #aryatech",
+   "channel": "ARYA TECH ",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "0joyEbedT6E",
+   "title": "YouTube Channel Ke Liye Niche Kaise Choose Kare? (Beginner Step-by-Step Guide)",
+   "channel": "Neelam Up Lab",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "6L8bhvEAHZw",
+   "title": "YouTube चैनल का NICHE कैसे select करें || topic कैसे चुनें",
+   "channel": "Uday S Pathak",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "7rGPREHnk8o",
+   "title": "YouTube Niche Kaise Choose Kare in 2025 🔥 15+ Best Niches with Purpose (Hindi Guide)",
+   "channel": "Abhishek Sharma Tech",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "S3I6MRT54gI",
+   "title": "YouTube Channel Ke Liye Perfect Niche Kaise Choose Kare? | Best Niche for YouTube 2025",
+   "channel": "MixMore",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "NG6b3xmLVFo",
+   "title": "YouTube Niche Kaise Choose Kare?",
+   "channel": "growshyt",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4bjAJ3DkFY",
+   "title": "YouTube Niche कैसे Choose करें? | How to Find Your Perfect YouTube Niche 🔥",
+   "channel": "Shubham TechNova 23",
+   "duration_sec": 511,
+   "made_for_kids": false
+  }
+ ]
+}

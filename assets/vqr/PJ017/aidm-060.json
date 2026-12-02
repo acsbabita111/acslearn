@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-060",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gu0IWnHE8lY",
+   "title": "कंटेंट कैलेंडर क्या है? || Content Calendar 📅 || #growchannel",
+   "channel": "DigiTech Sir",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "DzdgF5Y8e1A",
+   "title": "Day 43 || YouTube Content Calendar कैसे बनाएं? 🔥 30 Days Content Plan || Beginners Guide Hindi",
+   "channel": "Tech Creators Mind",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "OzM--D_2zg8",
+   "title": "ChatGPT Se 30 Din Ka Content Calendar Kaise Banaye? 🔥 | AI Academy Hindi Season 2 Chapter 7",
+   "channel": "[AI Academy Hindi]",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZT4Hng7EeWs",
+   "title": "How to Create a Content Calendar for YouTube (Step-by-Step Growth Strategy 2026)",
+   "channel": "Creator Guide",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "yjpfom8L6YU",
+   "title": "🔥 How to Create a Content Calendar | 30-Day Content Planning Strategy (Step-by-Step Hindi Guide)",
+   "channel": "Medi Musica Grow",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "-DDlCOVXBvA",
+   "title": "Create a 30 Day Social Media Content Calendar with ChatGPT Free AI Method",
+   "channel": "SAKIR DIGITAL MARKETER",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "AeqlnsP2dLw",
+   "title": "Content Calendar Masterclass 🔥 | Social Media Content Planning | Chapter 2 Episode 3",
+   "channel": "Medi Musica Grow",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "PotWBBSjt2E",
+   "title": "How to Create a Content Calendar for Social media (Step-by-Step ) 2026 | SMO Class 12",
+   "channel": "Skill Campus",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "dJ2mksrr5oc",
+   "title": "Easy CONTENT CALENDAR for Creators (using Google Sheet)",
+   "channel": "Create With Shivam",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "qdOB-FiZROE",
+   "title": "How To Create a Content Calendar? | Step-by-Step Guide in Malayalam | Learn Content Marketing | CDA",
+   "channel": "CDA Academy",
+   "duration_sec": 272,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-036",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZpQsqFDgGLY",
+   "title": "Capcut App Video Editing Tutorial | Capcut Se Video Editing Kaise Kare | How To Edit Video In Capcut",
+   "channel": "Abhi Tech Editor ",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "QkKt3Q2IdaQ",
+   "title": "मोबाइल पर विडियो एडिट करना सीखे || Professional Video Editing on Mobile in Hindi || SGS EDUCATION",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 524,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-019",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pKSMv45miDM",
+   "title": "trust kaise banaye मंदिर ट्रस्ट कैसे बनाये |trust registration process",
+   "channel": "Advocate The Path Finder",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "--F6pyRZThI",
+   "title": "YouTube पर विश्वास कैसे बनाए रखें? | चैनल जल्दी Grow करने के 10 ज़रूरी नियम | YouTube Tips 2026",
+   "channel": "@Damini { Hydra Official}💃",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "icdTJnLCdus",
+   "title": "Trust Kaise Banaye? Trust Registration Process in India | NGO Trust Ka Full Process Hindi",
+   "channel": "Law in easy language",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "kAqGeJxRsFs",
+   "title": "अपना खुद का ट्रस्ट कैसे बनाएं? | Trust Registration Process",
+   "channel": "Azaz kaladiya",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "anW-IYOtxq0",
+   "title": "trust kaise register kare||mandir trust registration in hindi |trust kaise banaye",
+   "channel": "Advocate The Path Finder",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "5DIRfprJIo4",
+   "title": "Trust कैसे बनाए और Trust बना के Govt. Scheme का फ़ायदा कैसे ले",
+   "channel": "CS Piyush Goyal –   Custom & NCLT Litigation",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "KpceaC8nHSE",
+   "title": "TRUST RAJASTHAN ONLINE  REGISTRATION  राजस्थान में ट्रस्ट केसे और क्यों बनाए,",
+   "channel": "Vinod Singal",
+   "duration_sec": 314,
+   "made_for_kids": false
+  }
+ ]
+}

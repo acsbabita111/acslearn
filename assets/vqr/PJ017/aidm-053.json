@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ017",
+ "lesson_id": "aidm-053",
+ "language": "hi",
+ "checked_on": "2026-12-02",
+ "expires_on": "2027-01-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.4.4-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CGZIkfLcilo",
+   "title": "How to A/B Test YouTube Thumbnails (2026) | YouTube Thumbnail Test and Compare करो 🔥",
+   "channel": "Aksh Verma",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "jqLRT-qkldY",
+   "title": "Youtube A/B testing full Details | How to upload Thumbnail and Title on A/B testing youtube",
+   "channel": "Troop Tech",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "472D435bceY",
+   "title": "New YouTube Feature Update | Now Use 3 Titles in 1 Video | Title A/B Testing",
+   "channel": "Make Better Videos with Kunal",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "N3a9_ivvA68",
+   "title": "YouTube Title & Thumbnail A/B Testing Setup Kaise Kare? Full Guide 2026",
+   "channel": "Tech Rajak",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "JUOxcyTDbUQ",
+   "title": "YouTube पर A/B टेस्टिंग",
+   "channel": "YouTube Creators India",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}
