@@ -1,5 +1,6 @@
 /* ============================================================
    dev_sector_niyam_check.js v1.4 (30-Nov-2026) : सेक्टर-नियम का पहरा
+   v1.5 (03-Dec-2026): prakashit-जाँच अब बीच-बीच में छपे कार्डों के साथ भी सही (स्थान नहीं, पूरी सूची का बढ़ता क्रम जाँचती है)
    v1.4: सब नए नंबर छप गए, तो prakashit-जाँच परख-प्रति में खुद 6 «पन्ना बाक़ी» नंबर बनाकर चलती है
    v1.3: एक नंबर-कतार (Founder, 29-Nov-2026: "पहले अपना सीरियल फिक्स करो"): नया नंबर = कतार का सबसे बड़ा + 1; nambar, upnaam, prakashit
          औज़ार की परख; एक चीज़ को दो नंबर देने की हर कोशिश रुके (हिंदी, English, नुक़्ते का फ़र्क़)।
@@ -26,7 +27,7 @@ const ck = (name, ok, extra) => { if (ok) { pass++; console.log("  ✅ " + name)
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
 const run = (f, a) => cp.spawnSync(process.execPath, [path.join(__dirname, f)].concat(a || []), { encoding: "utf8" });
 
-console.log("== dev_sector_niyam_check v1.4");
+console.log("== dev_sector_niyam_check v1.5");
 console.log("-- अ) आज का data");
 const R = LIB.audit(ROOT);
 R.checks.forEach((c) => ck(c.name, c.ok, c.extra));
@@ -326,7 +327,9 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
     const r = tool(["prakashit", "--n", String(hi)]); if (r.status !== 0 || !bad()) return false;    /* sitemap में नहीं: रुकना चाहिए */
     ed("sitemap-udyam.xml", (s) => s.replace("</urlset>", "<url><loc>https://acslearn.com/udyam/" + sl(hi) + ".html</loc></url></urlset>")); if (!good()) return false;
     pageAndMap(sl(lo)); const r2 = tool(["prakashit", "--n", String(lo)]); const D = LIB.load(T), ns = D.CARDS.map((c) => c.n);
-    return r2.status === 0 && !D.LEDGER[hi].sthiti && !D.LEDGER[lo].sthiti && ns[c0] === lo && ns[c0 + 1] === hi && good() && suchiOk() &&
+    /* v1.5 (03-Dec-2026): कार्ड खेप में छपते हैं (जैसे 1160, 1192 पहले), तो lo/hi सूची के अंत में हों यह ज़रूरी नहीं; ज़रूरी: पूरी सूची बढ़ते क्रम में, दोनों ठीक एक बार, गिनती +2 */
+    const asc = ns.every((x, i) => i === 0 || ns[i - 1] < x);
+    return r2.status === 0 && !D.LEDGER[hi].sthiti && !D.LEDGER[lo].sthiti && asc && ns.length === c0 + 2 && ns.filter((x) => x === lo).length === 1 && ns.filter((x) => x === hi).length === 1 && good() && suchiOk() &&
       tool(["prakashit", "--n", String(lo)]).status !== 0; });
   t("औज़ार nambar --upnaam-se: टीम ने दूसरा नाम अलग चीज़ माना → उसी नाम को नया नंबर, दूसरा नाम हटा, मिलान-रिकॉर्ड «naya», पुराना नंबर अछूता; पिछले संस्करण से तुलना भी पास", () => {
     const rdj = (f) => JSON.parse(fs.readFileSync(path.join(T, f), "utf8")), UPF = "generator/data/suchi/upnaam.json", MIF = "generator/data/suchi/milan_gupcr_v9.json";
@@ -373,4 +376,4 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
 
 console.log("जाँचें: पास " + pass + " · फेल " + fail);
 if (fail) { console.log("⛔ dev_sector_niyam_check रुका"); process.exit(1); }
-console.log("🏁 dev_sector_niyam_check v1.4 : सेक्टर-नियम पास");
+console.log("🏁 dev_sector_niyam_check v1.5 : सेक्टर-नियम पास");

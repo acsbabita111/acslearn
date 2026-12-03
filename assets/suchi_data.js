@@ -4,7 +4,7 @@
    a = दूसरे नाम [हिंदी, English, U-नंबर] (दूसरे नाम का अपना नंबर नहीं) · k = पक्के सरकारी नंबर [प्रकार, नंबर] (सिर्फ़ दिखाने और खोजने के लिए)
    सेक्टर का नाम: assets/mg_names.js (यहाँ सिर्फ़ सेक्टर का कूट) · स्रोत: generator/data/udyam_serial_ledger.json · generator/data/suchi/ */
 window.ACS_SUCHI = {
- version:"2.0", date:"2026-11-29", ginti:{"kul":1171,"chhape":1115,"baki":56,"upnaam":88,"judwa":43,"kod":0},
+ version:"2.0", date:"2026-11-29", ginti:{"kul":1171,"chhape":1122,"baki":49,"upnaam":88,"judwa":43,"kod":0},
  c:[
   ["U0001","धान/चावल","Rice",1,"V","rice-cultivation-milling"],
   ["U0002","गेहूं","Wheat",1,"V","wheat-farming-flour-mill"],
@@ -1121,12 +1121,12 @@ window.ACS_SUCHI = {
   ["U1156","पोस्ट ऑफिस बचत, सुकन्या समृद्धि व PPF खाता एजेंट","Post Office Savings, Sukanya Samriddhi and PPF Account Agent",23,"S","post-office-savings-sukanya-samriddhi-and-ppf-account-agent"],
   ["U1157","सिबिल (CIBIL) स्कोर जाँच एवं ऋण पुनर्गठन सलाह","CIBIL Score Check and Loan Restructuring Advice",23,"S","cibil-score-check-and-loan-restructuring-advice"],
   ["U1158","मनी ट्रांसफर (DMT), बिजली बिल व फास्टैग रिचार्ज केंद्र","Money Transfer (DMT), Electricity Bill and FASTag Recharge Centre",23,"S","money-transfer-dmt-electricity-bill-and-fastag-recharge"],
-  ["U1159","बिजली मिस्त्री (घर-दुकान की वायरिंग व फ़िटिंग)","Electrician (House and Shop Wiring and Fitting)",4,"S",""],
-  ["U1160","मोबाइल फ़ोन मरम्मत (स्मार्टफ़ोन रिपेयर)","Mobile Phone (Smartphone) Repair",10,"S",""],
-  ["U1161","कंप्यूटर, लैपटॉप व नेटवर्क (इंटरनेट) फ़िटिंग-मरम्मत","Computer, Laptop and Network Installation and Repair",7,"S",""],
-  ["U1162","इलेक्ट्रॉनिक मैकेनिक (एलईडी बल्ब, चार्जर व छोटे सामान की मरम्मत)","Electronic Mechanic (LED, Charger and Small Electronics Repair)",10,"S",""],
-  ["U1163","फ़्रिज व एसी (AC) मरम्मत व गैस भराई","Refrigerator and AC Repair and Gas Refilling",10,"S",""],
-  ["U1164","चार पहिया गाड़ी (कार, जीप) मैकेनिक गैराज","Four-Wheeler (Car, Jeep) Mechanic Garage",8,"S",""],
+  ["U1159","बिजली मिस्त्री (घर-दुकान की वायरिंग व फ़िटिंग)","Electrician (House and Shop Wiring and Fitting)",4,"S","electrician-house-and-shop-wiring"],
+  ["U1160","मोबाइल फ़ोन मरम्मत (स्मार्टफ़ोन रिपेयर)","Mobile Phone (Smartphone) Repair",10,"S","mobile-phone-repair"],
+  ["U1161","कंप्यूटर, लैपटॉप व नेटवर्क (इंटरनेट) फ़िटिंग-मरम्मत","Computer, Laptop and Network Installation and Repair",7,"S","computer-laptop-and-network-repair"],
+  ["U1162","इलेक्ट्रॉनिक मैकेनिक (एलईडी बल्ब, चार्जर व छोटे सामान की मरम्मत)","Electronic Mechanic (LED, Charger and Small Electronics Repair)",10,"S","electronics-repair-led-and-charger"],
+  ["U1163","फ़्रिज व एसी (AC) मरम्मत व गैस भराई","Refrigerator and AC Repair and Gas Refilling",10,"S","fridge-and-ac-repair-gas-refilling"],
+  ["U1164","चार पहिया गाड़ी (कार, जीप) मैकेनिक गैराज","Four-Wheeler (Car, Jeep) Mechanic Garage",8,"S","car-mechanic-garage"],
   ["U1165","टायर पंचर, हवा भराई व टायर बदलाई","Tyre Puncture, Air Filling and Tyre Change",8,"S",""],
   ["U1166","गाड़ी धुलाई (बाइक-कार वॉशिंग)","Vehicle Washing (Bike and Car)",8,"S",""],
   ["U1167","जेसीबी, क्रेन, मिक्सर व निर्माण-मशीन किराया-संचालन","JCB, Crane, Mixer and Construction Machine Hire and Operation",4,"S",""],
@@ -1154,7 +1154,7 @@ window.ACS_SUCHI = {
   ["U1189","रबर-स्टाम्प (मुहर) बनाना","Rubber Stamp Making",10,"V",""],
   ["U1190","ड्राइवर सेवा (निजी व किराये का कार चालक)","Driver Service (Private and Hired Car Driver)",8,"S",""],
   ["U1191","घरेलू रसोइया (घर का खाना बनाने वाला)","Home Cook",10,"S",""],
-  ["U1192","चाय की दुकान (टी-स्टॉल)","Tea Stall",10,"D",""],
+  ["U1192","चाय की दुकान (टी-स्टॉल)","Tea Stall",10,"D","tea-stall"],
   ["U1193","दूधवाला (घर-घर दूध पहुँचाना)","Milkman (Doorstep Milk Delivery)",9,"V",""],
   ["U1194","अख़बार हॉकर (घर-घर अख़बार पहुँचाना)","Newspaper Hawker (Doorstep Delivery)",10,"D",""],
   ["U1195","मीट व मुर्गा दुकान (कसाई)","Meat and Chicken Shop (Butcher)",9,"V",""],

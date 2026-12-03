@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v946';  // 2026-12-02 56 new card numbers reserved (U1159-U1214, page pending)
+const CACHE_VERSION = 'v947';  // 2026-12-03 7 नए उद्यम-कार्ड (उद्यम-फ़ैक्टरी)
+// पिछला 'v946'  // 2026-12-02 56 new card numbers reserved (U1159-U1214, page pending)
 // पिछला 'v945'  // 2026-12-02 गुणवत्ता खेप-2: सिलाई के दोनों भाग पर हर प्रश्न का वीडियो-स्थान (vqr-player v2.0 प्रश्न-वार + course-lesson v3.0) + चालक कोर्स-घर पर प्रमाणपत्र का नमूना
 // पिछला 'v944'  // 2026-12-02 गुणवत्ता खेप-1.1: Python का हिंदी नाम «पायथन» (courses_data v2.7: t2, cert_hi) + पायथन कोर्स-घर की बैनर-फ़ोटो (img/pl0-hero.webp)
 // पिछला 'v943'  // 2026-12-02 गुणवत्ता खेप-1: सिलाई के दोनों कोर्स में बाईं पाठ-सूची (course-toc v1.4 + toc/SE010, SE027 + course-lesson v2.9) + सब शीर्षक बीच में (course-lesson.css v1.4) + पायथन प्रमाणपत्र-नाम (courses_data v2.6) + प्रिंटर कोर्स का कार्ड 7-1049 (suchi_index)
