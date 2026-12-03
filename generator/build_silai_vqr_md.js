@@ -1,4 +1,11 @@
-/* build_silai_vqr_md.js v1.0 (02-Dec-2026): one small search file per QUESTION of the two tailoring courses
+/* build_silai_vqr_md.js v1.1 (02-Dec-2026): one small search file per QUESTION of the two tailoring courses
+   v1.1 (Founder, 02-Dec-2026: "सिलाई में हर पन्ने की एक खोज वाला तरीक़ा अपनाएँ"): every file also gets page_query_hi,
+        the ONE search phrase of its lesson page. The robot (vqr_khoj.js v0.6.0) searches YouTube once per page with it
+        (50 results) and then picks the best video for each of the 5 questions from those results, with each question's
+        own words. 329 searches instead of 1,645. page_query_hi = the page heading (title in the lesson data), with the
+        part in brackets removed and "-" or ":" made a space. A page that needs a better phrase gets a row in PAGE_Q below
+        (none yet). The 5 files of one page always carry the same page_query_hi.
+   v1.0 (02-Dec-2026):
    for the video robot (VQR, office script vqr_khoj.js). Founder, 01-Dec-2026: "one public YouTube video per question".
    Quality plan stage 2 (Founder, 02-Dec-2026: "अब आगे").
    Source: generator/data/silai_lessons_m01.js ... m08.js (the same lesson data the page generator build_silai_pages.js
@@ -15,7 +22,7 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.resolve(__dirname, "..");
 const CHECK = process.argv.indexOf("--check") > -1;
-const VER = "v1.0";
+const VER = "v1.1";
 const PARTS = {
   1: { dir: "silai1_vqr_md", course: "SE010", slug: "silai-katai-dress-making", n: 245 },
   2: { dir: "silai2_vqr_md", course: "SE027", slug: "silai-vyavsay-boutique", n: 84 }
@@ -44,6 +51,17 @@ const SWAP = {
   "TG-L284|5|s3": ["illegal loan app warning hindi", "illegal lending app warning hindi"]
 };
 const usedSwap = {};
+/* (v1.1) a better page search phrase for a page, if one is ever needed: "TG-Lnnn": "phrase". None yet. */
+const PAGE_Q = {};
+function pageQuery(l) {
+  const own = PAGE_Q[l.id];
+  const t = own !== undefined ? own : String(l.title).replace(/\([^()]*\)/g, " ").replace(/[-:\u2013\u2014,]/g, " ");
+  const q = one(t);
+  if (!q || q.length > 120) fail("lesson " + l.id + ": page search phrase empty or too long: \"" + q + "\"");
+  if (/[()\[\]{}<>]/.test(q)) fail("lesson " + l.id + ": page search phrase has a bracket: \"" + q + "\"");
+  if (NO_WORDS.test(q)) fail("lesson " + l.id + ": a banned, caution or news word in the page search phrase \"" + q + "\"");
+  return q;
+}
 function phrase(lessonId, k, slot, text) {
   const key = lessonId + "|" + k + "|" + slot, w = SWAP[key];
   if (!w) return one(text);
@@ -75,7 +93,7 @@ ALL.forEach((l) => {
   if (!fs.existsSync(path.join(ROOT, l.url.slice(1)))) fail("lesson " + l.id + ": the page " + l.url + " is not in the repo");
   if (!Array.isArray(l.q) || l.q.length !== 5) fail("lesson " + l.id + ": need 5 questions");
   if (!Array.isArray(l.vqr) || l.vqr.length !== 5) fail("lesson " + l.id + ": need 5 search rows (one per question)");
-  const course = nameHi(P.course);
+  const course = nameHi(P.course), pq = pageQuery(l);
   for (let k = 0; k < 5; k++) {
     const q = one(l.q[k]), r = l.vqr[k];
     if (!q || /[\r\n]/.test(l.q[k])) fail("lesson " + l.id + " question " + (k + 1) + ": empty");
@@ -90,12 +108,15 @@ ALL.forEach((l) => {
       "course: " + course + "\n" +
       "primary_search_intent_hi: " + main + "\n" +
       "supporting_queries_hi: " + JSON.stringify(sup) + "\n" +
+      "page_query_hi: " + pq + "\n" +
       "made_by: generator/build_silai_vqr_md.js " + VER + " (from silai_lessons_m01..m08.js)\n" +
       "---\n";
   }
 });
 
 const unused = Object.keys(SWAP).filter((k) => !usedSwap[k]);
+const unusedPq = Object.keys(PAGE_Q).filter((k) => !ALL.some((l) => l.id === k));
+if (unusedPq.length) fail("page search phrase row for a lesson that is not in the data: " + unusedPq.join(", "));
 if (unused.length) fail("search-phrase fix not used (lesson data changed?): " + unused.join(", "));
 let bad = 0;
 [1, 2].forEach((p) => {
