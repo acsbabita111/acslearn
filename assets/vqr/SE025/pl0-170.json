@@ -2,27 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-170",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "JPfjn6xAv6o",
-   "title": "Python Program to Find Sum of Numbers from 1 to 100 Using Loop | Programming Question | Tukka Learn",
-   "channel": "Tukka Learn",
-   "duration_sec": 311,
-   "made_for_kids": false
-  },
   {
    "id": "0SP2WS4Fu2o",
    "title": "Python Program to print sum of series from 1 to 10 | python for loop Example | CBSE XI CS IP",
    "channel": "Learn with AK Joshi",
    "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "gkxFvneAqeo",
+   "title": "Prime Number in Python | Prime Number b/w 1 to 100 | QnA - 16 | Coding with Pritam",
+   "channel": "Coding with Pritam",
+   "duration_sec": 255,
    "made_for_kids": false
   },
   {
@@ -33,10 +33,10 @@
    "made_for_kids": false
   },
   {
-   "id": "gkxFvneAqeo",
-   "title": "Prime Number in Python | Prime Number b/w 1 to 100 | QnA - 16 | Coding with Pritam",
-   "channel": "Coding with Pritam",
-   "duration_sec": 255,
+   "id": "JPfjn6xAv6o",
+   "title": "Python Program to Find Sum of Numbers from 1 to 100 Using Loop | Programming Question | Tukka Learn",
+   "channel": "Tukka Learn",
+   "duration_sec": 311,
    "made_for_kids": false
   }
  ]

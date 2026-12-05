@@ -2,20 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-077",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "wMrb9TFd1-o",
-   "title": "#9 HTML Comments Tag with Example | How to use Comment Tag in HTML5? | Compuuter Tech Academy",
-   "channel": "Computer Tech Academy",
-   "duration_sec": 273,
+   "id": "AoCaYrsg-FU",
+   "title": "HTML Code me Comments Kaise Likhe? | How to write Comments In HTML? (In Hindi)",
+   "channel": "Coder Bhaiya",
+   "duration_sec": 251,
    "made_for_kids": false
   },
   {
@@ -26,10 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "AoCaYrsg-FU",
-   "title": "HTML Code me Comments Kaise Likhe? | How to write Comments In HTML? (In Hindi)",
-   "channel": "Coder Bhaiya",
-   "duration_sec": 251,
+   "id": "wMrb9TFd1-o",
+   "title": "#9 HTML Comments Tag with Example | How to use Comment Tag in HTML5? | Compuuter Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 273,
    "made_for_kids": false
   },
   {

@@ -2,20 +2,20 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-070",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "X6XlhK9EwOM",
-   "title": "Audience Retention | What's a good audience retention | Audience Retention Graph Youtube Explain",
-   "channel": "TechRiko",
-   "duration_sec": 585,
+   "id": "eMZOb4mre38",
+   "title": "Explained Youtube Graph📉 Ki Line Se Kaise Pata Karen Video Viral Hogi Ya Nahi 😱 | Aasan Tarika 🔥",
+   "channel": "money game challenge",
+   "duration_sec": 249,
    "made_for_kids": false
   },
   {
@@ -33,10 +33,10 @@
    "made_for_kids": false
   },
   {
-   "id": "eMZOb4mre38",
-   "title": "Explained Youtube Graph📉 Ki Line Se Kaise Pata Karen Video Viral Hogi Ya Nahi 😱 | Aasan Tarika 🔥",
-   "channel": "money game challenge",
-   "duration_sec": 249,
+   "id": "X6XlhK9EwOM",
+   "title": "Audience Retention | What's a good audience retention | Audience Retention Graph Youtube Explain",
+   "channel": "TechRiko",
+   "duration_sec": 585,
    "made_for_kids": false
   }
  ]

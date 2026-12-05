@@ -2,15 +2,43 @@
  "course_id": "SE026",
  "lesson_id": "dmt-5.11",
  "language": "hi",
- "checked_on": "2026-11-25",
- "expires_on": "2026-12-25",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "ElobUAxyRHo",
+   "title": "How to Fix ‘Printer in Error State’ in Windows 10 | Error Printing issue",
+   "channel": "Windows Techsolutions",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "FVrVRwpJddE",
+   "title": "अगर आपका प्रिंटर प्रिंट नही कर रहा है तो कैसे ठीक करें,How to fix it if your printer isn't printing",
+   "channel": "SUNIL TECH",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "KVdH8VHySRs",
+   "title": "Epson L3210, L3250 Black ink Not Printing | Epson L3210 Blank Page Printing problem 100% solution",
+   "channel": "Tech SD Support",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "KwsOoZgiSN0",
+   "title": "यदि आपका प्रिंटर प्रिंट नहीं कर रहा है kya kren , printer is not working,#printer #computerhardware",
+   "channel": "SUNIL TECH",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
   {
    "id": "QOULJv3jsp4",
    "title": "Printer se Print Nahi Nikal Raha? Agar Print na nikle toh kya kare?",
@@ -26,45 +54,10 @@
    "made_for_kids": false
   },
   {
-   "id": "gt4U4cMqVjk",
-   "title": "Canon Printer Not Printing | Printer Se Print Nahi Nikal Raha Hai",
-   "channel": "Knowledge In Hindi",
-   "duration_sec": 473,
-   "made_for_kids": false
-  },
-  {
-   "id": "jPlgBY7ylFQ",
-   "title": "Printer Command nahi la raha kya karey || How to check printer when it's not  taking commands",
-   "channel": "COMPUTER ZONE",
-   "duration_sec": 214,
-   "made_for_kids": false
-  },
-  {
    "id": "ZmIJOlxYi3I",
    "title": "How to Fix Error - Printing | Printer could not print | Error - Printing",
    "channel": "Ram Technical Help",
    "duration_sec": 261,
-   "made_for_kids": false
-  },
-  {
-   "id": "FVrVRwpJddE",
-   "title": "अगर आपका प्रिंटर प्रिंट नही कर रहा है तो कैसे ठीक करें,How to fix it if your printer isn't printing",
-   "channel": "SUNIL TECH",
-   "duration_sec": 227,
-   "made_for_kids": false
-  },
-  {
-   "id": "KwsOoZgiSN0",
-   "title": "यदि आपका प्रिंटर प्रिंट नहीं कर रहा है kya kren , printer is not working,#printer #computerhardware",
-   "channel": "SUNIL TECH",
-   "duration_sec": 190,
-   "made_for_kids": false
-  },
-  {
-   "id": "ElobUAxyRHo",
-   "title": "How to Fix ‘Printer in Error State’ in Windows 10 | Error Printing issue",
-   "channel": "Windows Techsolutions",
-   "duration_sec": 266,
    "made_for_kids": false
   },
   {
@@ -75,10 +68,17 @@
    "made_for_kids": false
   },
   {
-   "id": "KVdH8VHySRs",
-   "title": "Epson L3210, L3250 Black ink Not Printing | Epson L3210 Blank Page Printing problem 100% solution",
-   "channel": "Tech SD Support",
-   "duration_sec": 212,
+   "id": "jPlgBY7ylFQ",
+   "title": "Printer Command nahi la raha kya karey || How to check printer when it's not  taking commands",
+   "channel": "COMPUTER ZONE",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "gt4U4cMqVjk",
+   "title": "Canon Printer Not Printing | Printer Se Print Nahi Nikal Raha Hai",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 473,
    "made_for_kids": false
   }
  ]

@@ -2,36 +2,15 @@
  "course_id": "SE025",
  "lesson_id": "pl0-186",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "3BUqbzAT2NY",
-   "title": "Python Functions in Hindi | def, Parameters & Arguments Explained",
-   "channel": "CodeByAnshu",
-   "duration_sec": 417,
-   "made_for_kids": false
-  },
-  {
-   "id": "V5fyOVzH2lo",
-   "title": "Function calling aur structured output | Hindi | GenAI #15",
-   "channel": "Code Improve",
-   "duration_sec": 434,
-   "made_for_kids": false
-  },
-  {
-   "id": "xhPV09JPvX8",
-   "title": "Python Tutorial in Hindi #7 | Functions, def, return | Sale Report Card | Live Code | LogicGrid",
-   "channel": "LogicGrid Systems",
-   "duration_sec": 352,
-   "made_for_kids": false
-  },
   {
    "id": "9Wd2mbP-wrI",
    "title": "Python Recursion क्या है? 🔥 | Recursive Function & Base Case Explained | Python Hindi",
@@ -47,17 +26,24 @@
    "made_for_kids": false
   },
   {
+   "id": "3BUqbzAT2NY",
+   "title": "Python Functions in Hindi | def, Parameters & Arguments Explained",
+   "channel": "CodeByAnshu",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "3dy_PYF9xOI",
+   "title": "What is Python With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
    "id": "EXup4usGpCA",
    "title": "Python में Functions क्या होते हैं? | Built-in vs User-Defined Functions | Python Tutorial",
    "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
    "duration_sec": 476,
-   "made_for_kids": false
-  },
-  {
-   "id": "kTjTqjM5u_0",
-   "title": "Introduction to Functions in Python - In Hindi",
-   "channel": "codeitup",
-   "duration_sec": 553,
    "made_for_kids": false
   },
   {
@@ -68,10 +54,24 @@
    "made_for_kids": false
   },
   {
-   "id": "3dy_PYF9xOI",
-   "title": "What is Python With Full Information? – [Hindi] – Quick Support",
-   "channel": "Quick Support",
-   "duration_sec": 536,
+   "id": "V5fyOVzH2lo",
+   "title": "Function calling aur structured output | Hindi | GenAI #15",
+   "channel": "Code Improve",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "kTjTqjM5u_0",
+   "title": "Introduction to Functions in Python - In Hindi",
+   "channel": "codeitup",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "xhPV09JPvX8",
+   "title": "Python Tutorial in Hindi #7 | Functions, def, return | Sale Report Card | Live Code | LogicGrid",
+   "channel": "LogicGrid Systems",
+   "duration_sec": 352,
    "made_for_kids": false
   }
  ]

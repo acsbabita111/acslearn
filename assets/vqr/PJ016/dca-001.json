@@ -2,14 +2,14 @@
  "course_id": "PJ016",
  "lesson_id": "dca-001",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "8WUz4LsWYrg",
@@ -19,10 +19,10 @@
    "made_for_kids": false
   },
   {
-   "id": "cIlMZyX7Oe4",
-   "title": "कंप्यूटर बेसिक जानकारी !! Computer Basic Knowledge in (हिंदी) !! Basic Computer Course in Hindi",
-   "channel": "GULAB GURU",
-   "duration_sec": 600,
+   "id": "5dATS643pkc",
+   "title": "What is Basic Computer Course? | Basic Computer Course में क्या क्या सिखाते हैं?",
+   "channel": "E.C.C Education",
+   "duration_sec": 332,
    "made_for_kids": false
   },
   {
@@ -33,10 +33,10 @@
    "made_for_kids": true
   },
   {
-   "id": "5dATS643pkc",
-   "title": "What is Basic Computer Course? | Basic Computer Course में क्या क्या सिखाते हैं?",
-   "channel": "E.C.C Education",
-   "duration_sec": 332,
+   "id": "cIlMZyX7Oe4",
+   "title": "कंप्यूटर बेसिक जानकारी !! Computer Basic Knowledge in (हिंदी) !! Basic Computer Course in Hindi",
+   "channel": "GULAB GURU",
+   "duration_sec": 600,
    "made_for_kids": false
   }
  ]

@@ -2,20 +2,34 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-095",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "2MYE_SlYV4k",
+   "title": "Apne Mobile Phone Ko Sirf Voice Se Control Kaise Kare | Voice Commands Tricks in Hindi",
+   "channel": "Kuldeep Tech Mitra ",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
   {
    "id": "8acjzG7yS58",
    "title": "Gemini Voice Control Setting | Gemini Ko Bol Kar Kaise Bulaye | How To Use Gemini As Voice Assistant",
    "channel": "Knowledge In Hindi",
    "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "J3orGb-aV9M",
+   "title": "Voice Access App Kaise Chalaye !! Voice Access Settings !! Voice Access App Kaise Use Kare",
+   "channel": "लक्ष्य Prakash",
+   "duration_sec": 273,
    "made_for_kids": false
   },
   {
@@ -33,24 +47,10 @@
    "made_for_kids": false
   },
   {
-   "id": "2MYE_SlYV4k",
-   "title": "Apne Mobile Phone Ko Sirf Voice Se Control Kaise Kare | Voice Commands Tricks in Hindi",
-   "channel": "Kuldeep Tech Mitra ",
-   "duration_sec": 216,
-   "made_for_kids": false
-  },
-  {
    "id": "eRUiA36gwGc",
    "title": "Hey Google Bolkar Phone Lock Kaise Kare | Voice Lock Screen Kaise Set Kare | OK Google Lock My Phone",
    "channel": "Sikhe All In Hindi",
    "duration_sec": 490,
-   "made_for_kids": false
-  },
-  {
-   "id": "J3orGb-aV9M",
-   "title": "Voice Access App Kaise Chalaye !! Voice Access Settings !! Voice Access App Kaise Use Kare",
-   "channel": "लक्ष्य Prakash",
-   "duration_sec": 273,
    "made_for_kids": false
   }
  ]

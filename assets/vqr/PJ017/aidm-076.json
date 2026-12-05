@@ -2,48 +2,20 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-076",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "hlg9r157SiI",
-   "title": "YouTube Video में End Screen और Cards कैसे लगाएं | Mobile से Step by Step Guide 2025",
-   "channel": "Vishal tech away",
-   "duration_sec": 360,
-   "made_for_kids": false
-  },
   {
    "id": "1CKDOxFSB7Y",
    "title": "🔥 यूट्यूब वीडियो में I Button (Cards) कैसे लगाएं? | How to Add I Button on YouTube Videos 2026",
    "channel": "Tech With Rakesh ",
    "duration_sec": 188,
-   "made_for_kids": false
-  },
-  {
-   "id": "ZxX24KAp9IU",
-   "title": "YouTube I Button Kaise Lagaye 2026 (Cards) | Mobile Se Latest Method",
-   "channel": "Ishumehra Tech",
-   "duration_sec": 255,
-   "made_for_kids": false
-  },
-  {
-   "id": "V7Gc3vG8XjQ",
-   "title": "How to add cards to youtube videos | video में cards कैसे लगाएं ?",
-   "channel": "Technical support varun ",
-   "duration_sec": 546,
-   "made_for_kids": false
-  },
-  {
-   "id": "hpPO6aMSGQY",
-   "title": "Youtube के Video में Card कैसे 🤔 लगाए | How to Add Card On Youtube 😱 Videos 2024 |",
-   "channel": "Bharat Nibawa Tech",
-   "duration_sec": 434,
    "made_for_kids": false
   },
   {
@@ -54,10 +26,17 @@
    "made_for_kids": false
   },
   {
-   "id": "ylMUSDN_ioQ",
-   "title": "YouTube में i-Card कैसे लगाएं? | Video में Info Card लगाने का पूरा तरीका",
-   "channel": "Mukesh Dey",
-   "duration_sec": 263,
+   "id": "XUwfZqW2nxA",
+   "title": "I Button Kaise Lagaye Mobile Se  | How To Add Cards To YouTube Video |",
+   "channel": "Technical Kulmeet",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZxX24KAp9IU",
+   "title": "YouTube I Button Kaise Lagaye 2026 (Cards) | Mobile Se Latest Method",
+   "channel": "Ishumehra Tech",
+   "duration_sec": 255,
    "made_for_kids": false
   },
   {
@@ -75,10 +54,31 @@
    "made_for_kids": false
   },
   {
-   "id": "XUwfZqW2nxA",
-   "title": "I Button Kaise Lagaye Mobile Se  | How To Add Cards To YouTube Video |",
-   "channel": "Technical Kulmeet",
-   "duration_sec": 251,
+   "id": "ylMUSDN_ioQ",
+   "title": "YouTube में i-Card कैसे लगाएं? | Video में Info Card लगाने का पूरा तरीका",
+   "channel": "Mukesh Dey",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "V7Gc3vG8XjQ",
+   "title": "How to add cards to youtube videos | video में cards कैसे लगाएं ?",
+   "channel": "Technical support varun ",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "hlg9r157SiI",
+   "title": "YouTube Video में End Screen और Cards कैसे लगाएं | Mobile से Step by Step Guide 2025",
+   "channel": "Vishal tech away",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "hpPO6aMSGQY",
+   "title": "Youtube के Video में Card कैसे 🤔 लगाए | How to Add Card On Youtube 😱 Videos 2024 |",
+   "channel": "Bharat Nibawa Tech",
+   "duration_sec": 434,
    "made_for_kids": false
   }
  ]

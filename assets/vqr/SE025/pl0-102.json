@@ -2,27 +2,34 @@
  "course_id": "SE025",
  "lesson_id": "pl0-102",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "uccjqzHbSRQ",
-   "title": "CSS में Background Color Property कैसे Use करें? | Complete Guide in Hindi",
-   "channel": "education hub",
-   "duration_sec": 374,
+   "id": "RC4gs2I9NJg",
+   "title": "CSS Background Color-Hindi",
+   "channel": "Poori Padhai",
+   "duration_sec": 287,
    "made_for_kids": false
   },
   {
-   "id": "fBCmUvEPuYI",
-   "title": "Css Background Image and Color | How to add background image, color",
-   "channel": "ST Computer Classes",
-   "duration_sec": 520,
+   "id": "novCxIuAobc",
+   "title": "Html me Background Color & Image Kaise Lagaye | How to Insert Background Image & Color in Html #html",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "xbYSLdU2s_k",
+   "title": "CSS Color & Background Color |  CSS Color and Background-color in hindi Explanation |  CSS tutorial",
+   "channel": "Smart Simplified",
+   "duration_sec": 287,
    "made_for_kids": false
   },
   {
@@ -30,6 +37,27 @@
    "title": "How To Apply Background Color In Web page Using HTML and CSS In Hindi",
    "channel": "CMC IT PROGRAM",
    "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "NZgKSfmuXWw",
+   "title": "CSS Background Property | CSS Tutorial for Beginners in [Hindi] | HTML & CSS",
+   "channel": "Programming GuruJi",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "XPSmjEMAj1o",
+   "title": "W3school in hindi :- css color / Background color in css / how to add background color in css / CSS",
+   "channel": "Mastermind Narayan",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "fBCmUvEPuYI",
+   "title": "Css Background Image and Color | How to add background image, color",
+   "channel": "ST Computer Classes",
+   "duration_sec": 520,
    "made_for_kids": false
   },
   {
@@ -47,38 +75,10 @@
    "made_for_kids": false
   },
   {
-   "id": "RC4gs2I9NJg",
-   "title": "CSS Background Color-Hindi",
-   "channel": "Poori Padhai",
-   "duration_sec": 287,
-   "made_for_kids": false
-  },
-  {
-   "id": "xbYSLdU2s_k",
-   "title": "CSS Color & Background Color |  CSS Color and Background-color in hindi Explanation |  CSS tutorial",
-   "channel": "Smart Simplified",
-   "duration_sec": 287,
-   "made_for_kids": false
-  },
-  {
-   "id": "novCxIuAobc",
-   "title": "Html me Background Color & Image Kaise Lagaye | How to Insert Background Image & Color in Html #html",
-   "channel": "MS COMPUTER CLASSES",
-   "duration_sec": 252,
-   "made_for_kids": false
-  },
-  {
-   "id": "NZgKSfmuXWw",
-   "title": "CSS Background Property | CSS Tutorial for Beginners in [Hindi] | HTML & CSS",
-   "channel": "Programming GuruJi",
-   "duration_sec": 456,
-   "made_for_kids": false
-  },
-  {
-   "id": "XPSmjEMAj1o",
-   "title": "W3school in hindi :- css color / Background color in css / how to add background color in css / CSS",
-   "channel": "Mastermind Narayan",
-   "duration_sec": 321,
+   "id": "uccjqzHbSRQ",
+   "title": "CSS में Background Color Property कैसे Use करें? | Complete Guide in Hindi",
+   "channel": "education hub",
+   "duration_sec": 374,
    "made_for_kids": false
   }
  ]

@@ -2,36 +2,15 @@
  "course_id": "SE025",
  "lesson_id": "pl0-056",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "PQeyeH8M0lI",
-   "title": "वेब सर्वर क्या है?? Explained Web Server",
-   "channel": "Coding Inspiration",
-   "duration_sec": 240,
-   "made_for_kids": false
-  },
-  {
-   "id": "qRSad6NWdnU",
-   "title": "web server kya hai/ वेब सर्वर क्या है",
-   "channel": "chetan sir semariya",
-   "duration_sec": 508,
-   "made_for_kids": false
-  },
-  {
-   "id": "T4LnBo_ddmU",
-   "title": "Web Server Kya Hota Hai | What is Web Server | Web Server Kya Hai Hindi #webserver #web #technology",
-   "channel": "Security Adda",
-   "duration_sec": 303,
-   "made_for_kids": false
-  },
   {
    "id": "4rhFU_gJ6XQ",
    "title": "What is Web Server || How it Works || Hindi ||",
@@ -40,10 +19,24 @@
    "made_for_kids": false
   },
   {
-   "id": "u2cQhuDNtbM",
-   "title": "What is Web Browser and Web Server (Hindi)",
-   "channel": "Geeky Shows",
-   "duration_sec": 316,
+   "id": "7qPuzKJkzHQ",
+   "title": "What is Web Server | Lecture in Urdu/Hindi",
+   "channel": "THE FACT SCHOOL",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "PQeyeH8M0lI",
+   "title": "वेब सर्वर क्या है?? Explained Web Server",
+   "channel": "Coding Inspiration",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "gI2AGYub9cs",
+   "title": "कितनी तरह का होता है Server, ये क्यों और कैसे हो जाता है डाउन?",
+   "channel": "NMF News",
+   "duration_sec": 271,
    "made_for_kids": false
   },
   {
@@ -61,13 +54,6 @@
    "made_for_kids": false
   },
   {
-   "id": "7qPuzKJkzHQ",
-   "title": "What is Web Server | Lecture in Urdu/Hindi",
-   "channel": "THE FACT SCHOOL",
-   "duration_sec": 190,
-   "made_for_kids": false
-  },
-  {
    "id": "KqycWogup0U",
    "title": "What is Web Browser With Full Information? – [Hindi] – Quick Support",
    "channel": "Quick Support",
@@ -75,10 +61,24 @@
    "made_for_kids": false
   },
   {
-   "id": "gI2AGYub9cs",
-   "title": "कितनी तरह का होता है Server, ये क्यों और कैसे हो जाता है डाउन?",
-   "channel": "NMF News",
-   "duration_sec": 271,
+   "id": "T4LnBo_ddmU",
+   "title": "Web Server Kya Hota Hai | What is Web Server | Web Server Kya Hai Hindi #webserver #web #technology",
+   "channel": "Security Adda",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "qRSad6NWdnU",
+   "title": "web server kya hai/ वेब सर्वर क्या है",
+   "channel": "chetan sir semariya",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "u2cQhuDNtbM",
+   "title": "What is Web Browser and Web Server (Hindi)",
+   "channel": "Geeky Shows",
+   "duration_sec": 316,
    "made_for_kids": false
   }
  ]

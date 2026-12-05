@@ -2,22 +2,15 @@
  "course_id": "SE025",
  "lesson_id": "pl0-053",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "Jzj7RaoGDew",
-   "title": "Create New File, Open File, Save File and Save As in MS Word| MS Word Complete Course in Hindi-2",
-   "channel": "Gyanyagya",
-   "duration_sec": 418,
-   "made_for_kids": false
-  },
   {
    "id": "H3Bq6ZrZohg",
    "title": "Folder me file kaise save kareकंप्यूटर के किसी फोल्डर में फाइल कैसे सेव करें New folder kaise banaye",
@@ -26,10 +19,10 @@
    "made_for_kids": false
   },
   {
-   "id": "LtuCeBGl1UY",
-   "title": "किसी भी files को फोल्डर के अंदर कैसे सेव करें Folder ke under save kaise kare | ramjiTechnical टिप्स",
-   "channel": "RamjiTech01",
-   "duration_sec": 330,
+   "id": "Pc8p1ZUBMCM",
+   "title": "How To Save File In Computer Step By Step | Computer Me File Save Kaise Karte Hain",
+   "channel": "Mithilesh Online Classes",
+   "duration_sec": 262,
    "made_for_kids": false
   },
   {
@@ -47,10 +40,24 @@
    "made_for_kids": false
   },
   {
-   "id": "Pc8p1ZUBMCM",
-   "title": "How To Save File In Computer Step By Step | Computer Me File Save Kaise Karte Hain",
-   "channel": "Mithilesh Online Classes",
-   "duration_sec": 262,
+   "id": "qNQyuYRnMFY",
+   "title": "Computer Me File Kaise Banaye | File Ko Save Kaise Kare Computer Me",
+   "channel": "Concept Monitor",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jzj7RaoGDew",
+   "title": "Create New File, Open File, Save File and Save As in MS Word| MS Word Complete Course in Hindi-2",
+   "channel": "Gyanyagya",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "LtuCeBGl1UY",
+   "title": "किसी भी files को फोल्डर के अंदर कैसे सेव करें Folder ke under save kaise kare | ramjiTechnical टिप्स",
+   "channel": "RamjiTechnical",
+   "duration_sec": 330,
    "made_for_kids": false
   },
   {
@@ -58,13 +65,6 @@
    "title": "MS Excel की File को Save, New, Open, Save as और किसी दुसरे को भेजना सीखें- excel workbook save",
    "channel": "GULAB GURU",
    "duration_sec": 540,
-   "made_for_kids": false
-  },
-  {
-   "id": "qNQyuYRnMFY",
-   "title": "Computer Me File Kaise Banaye | File Ko Save Kaise Kare Computer Me",
-   "channel": "Concept Monitor",
-   "duration_sec": 219,
    "made_for_kids": false
   }
  ]

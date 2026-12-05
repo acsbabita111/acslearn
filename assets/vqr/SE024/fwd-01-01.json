@@ -2,22 +2,15 @@
  "course_id": "SE024",
  "lesson_id": "fwd-01-01",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "i4JRdOvX8Zc",
-   "title": "🇲🇹 Malta Taxi Driver Jobs 2026 | €4000+ कमाई Possible? | जैसी मेहनत, वैसी कमाई!",
-   "channel": "Tabrez Malik",
-   "duration_sec": 380,
-   "made_for_kids": false
-  },
   {
    "id": "Ix5DlEMZcGk",
    "title": "India Se Australia Truck Driver Job Kaise Milegi? | Visa, License, Salary Reality 🇦🇺🚛",
@@ -26,10 +19,10 @@
    "made_for_kids": false
   },
   {
-   "id": "hEj8tZy-MRI",
-   "title": "online ड्राइवर की नौकरीयाॅ कैसे ढूंढ ||How To Search Driver Jobs In India ||Find Driver Jobs Online",
-   "channel": "fitness lover sunderlal bhawar",
-   "duration_sec": 382,
+   "id": "NdPyHq_-zfg",
+   "title": "All Types Of Driver Job in Delhi,Salary,Requirements,Apply,and More",
+   "channel": "Jobs info career",
+   "duration_sec": 298,
    "made_for_kids": false
   },
   {
@@ -40,10 +33,17 @@
    "made_for_kids": false
   },
   {
-   "id": "NdPyHq_-zfg",
-   "title": "All Types Of Driver Job in Delhi,Salary,Requirements,Apply,and More",
-   "channel": "Jobs info career",
-   "duration_sec": 298,
+   "id": "hEj8tZy-MRI",
+   "title": "online ड्राइवर की नौकरीयाॅ कैसे ढूंढ ||How To Search Driver Jobs In India ||Find Driver Jobs Online",
+   "channel": "fitness lover sunderlal bhawar",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "i4JRdOvX8Zc",
+   "title": "🇲🇹 Malta Taxi Driver Jobs 2026 | €4000+ कमाई Possible? | जैसी मेहनत, वैसी कमाई!",
+   "channel": "Tabrez Malik",
+   "duration_sec": 380,
    "made_for_kids": false
   }
  ]

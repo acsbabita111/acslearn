@@ -2,62 +2,20 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-029",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "Z8B9tB5Y0Ww",
-   "title": "गाँव से Online कमाई 💰 | बिना शहर जाए Business कैसे खड़ा करें? | gaon se online kamai",
-   "channel": "SK MOTIVATE",
-   "duration_sec": 456,
-   "made_for_kids": false
-  },
-  {
-   "id": "tPq3cMr11P8",
-   "title": "गांव में ये धंधे मत खोलना, और ये 4 काम आज ही पकड़ो! Village Business Ideas",
-   "channel": "FiNP- Wealth Starts here",
-   "duration_sec": 535,
-   "made_for_kids": false
-  },
-  {
-   "id": "MEaE6TtaErg",
-   "title": "2026 में गरीब मत बनो ! Passive Income - गांव में शुरू करें ये 4 System Business | business ideas ",
-   "channel": "Business Wala",
-   "duration_sec": 600,
-   "made_for_kids": false
-  },
-  {
-   "id": "pMcLk2Wtn3k",
-   "title": "Village Business Ideas 2026 गांव में शुरू करें ये 4 कमाई वाले बिजनेस | Passive Income Business Ideas",
-   "channel": "Boss Wallah Daily Hindi",
-   "duration_sec": 538,
-   "made_for_kids": false
-  },
-  {
-   "id": "RB5xJxJkddI",
-   "title": "गांव में रहकर ₹25,000 कैसे कमाएं? | बिना नौकरी घर बैठे कमाई 2026 💰",
-   "channel": "Skillmate",
-   "duration_sec": 422,
-   "made_for_kids": false
-  },
-  {
-   "id": "KER55VKgWck",
-   "title": "गांव में रहकर Online पैसे कमाने के 10 तरीके | घर बैठे कमाई कैसे करें? | Online Earning in Hindi ",
-   "channel": "Finance Ki Pathshala",
-   "duration_sec": 457,
-   "made_for_kids": false
-  },
-  {
-   "id": "5gGWvL1HDWw",
-   "title": "शहर जाकर मजदूरी मत करो… गांव में रहकर ये 3 Digital Systems बनाओ | Money Motivation",
-   "channel": "Aasaan Kamaai",
-   "duration_sec": 595,
+   "id": "FiYaG6zGUuM",
+   "title": "गांव में रहकर पैसा कैसे कमाएं? ये तरीका 90% लोग नहीं जानते",
+   "channel": "FinVibe carft 1M ",
+   "duration_sec": 181,
    "made_for_kids": false
   },
   {
@@ -68,10 +26,31 @@
    "made_for_kids": false
   },
   {
-   "id": "FiYaG6zGUuM",
-   "title": "गांव में रहकर पैसा कैसे कमाएं? ये तरीका 90% लोग नहीं जानते",
-   "channel": "FinVibe carft 1M ",
-   "duration_sec": 181,
+   "id": "5gGWvL1HDWw",
+   "title": "शहर जाकर मजदूरी मत करो… गांव में रहकर ये 3 Digital Systems बनाओ | Money Motivation",
+   "channel": "Aasaan Kamaai",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "KER55VKgWck",
+   "title": "गांव में रहकर Online पैसे कमाने के 10 तरीके | घर बैठे कमाई कैसे करें? | Online Earning in Hindi ",
+   "channel": "Finance Ki Pathshala",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "MEaE6TtaErg",
+   "title": "2026 में गरीब मत बनो ! Passive Income - गांव में शुरू करें ये 4 System Business | business ideas ",
+   "channel": "Business Wala",
+   "duration_sec": 600,
+   "made_for_kids": false
+  },
+  {
+   "id": "RB5xJxJkddI",
+   "title": "गांव में रहकर ₹25,000 कैसे कमाएं? | बिना नौकरी घर बैठे कमाई 2026 💰",
+   "channel": "Skillmate",
+   "duration_sec": 422,
    "made_for_kids": false
   },
   {
@@ -79,6 +58,27 @@
    "title": "🚨 Students के लिए बड़ा मौका! 🔥 घर बैठे Online पैसे कमाने के 5 तरीके 😍 | Online Earning 2026 | RWA",
    "channel": "Arun Rojgar Academy",
    "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z8B9tB5Y0Ww",
+   "title": "गाँव से Online कमाई 💰 | बिना शहर जाए Business कैसे खड़ा करें? | gaon se online kamai",
+   "channel": "SK MOTIVATE",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "pMcLk2Wtn3k",
+   "title": "Village Business Ideas 2026 गांव में शुरू करें ये 4 कमाई वाले बिजनेस | Passive Income Business Ideas",
+   "channel": "Boss Wallah Daily Hindi",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "tPq3cMr11P8",
+   "title": "गांव में ये धंधे मत खोलना, और ये 4 काम आज ही पकड़ो! Village Business Ideas",
+   "channel": "FiNP- Wealth Starts here",
+   "duration_sec": 535,
    "made_for_kids": false
   }
  ]

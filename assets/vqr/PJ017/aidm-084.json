@@ -2,34 +2,20 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-084",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "2WiWLDVliFk",
    "title": "Vlog banate samay phone kaise pakde | Mobile se vlog video kaise banaye |Mini vlog kaise banate hain",
    "channel": "YOUTUBER PD",
    "duration_sec": 214,
-   "made_for_kids": false
-  },
-  {
-   "id": "SJ2v1n5FSXY",
-   "title": "Mobile Se Professional Video Kaise Banaye ? How To Shoot Professional Video With Mobile 📱",
-   "channel": "Manoj Dey",
-   "duration_sec": 211,
-   "made_for_kids": false
-  },
-  {
-   "id": "Jm4VUWvPczE",
-   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
-   "channel": "Creator Search 2.0",
-   "duration_sec": 530,
    "made_for_kids": false
   },
   {
@@ -40,10 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "wjgKGWWtSJA",
-   "title": "अपने मोबाइल को टेलीप्रॉम्पटर कैसे बनाए ? स्क्रिप्ट पढ़ते हुए वीडियो बनाए Nano Teleprompter से। 📱",
-   "channel": "Techwisdom Anurag",
-   "duration_sec": 460,
+   "id": "SJ2v1n5FSXY",
+   "title": "Mobile Se Professional Video Kaise Banaye ? How To Shoot Professional Video With Mobile 📱",
+   "channel": "Manoj Dey",
+   "duration_sec": 211,
    "made_for_kids": false
   },
   {
@@ -51,6 +37,20 @@
    "title": "5 Mobile Videography Tips for Beginners (Hindi)",
    "channel": "Kunal Malhotra",
    "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jm4VUWvPczE",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "wjgKGWWtSJA",
+   "title": "अपने मोबाइल को टेलीप्रॉम्पटर कैसे बनाए ? स्क्रिप्ट पढ़ते हुए वीडियो बनाए Nano Teleprompter से। 📱",
+   "channel": "Techwisdom Anurag",
+   "duration_sec": 460,
    "made_for_kids": false
   }
  ]

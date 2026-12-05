@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-197",
+ "language": "hi",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yW1Qy8rCdSo",
+   "title": "Python for AI – Episode 4: if / elif / else + Number Guessing Game | AI Learn with MAC",
+   "channel": "AI Learn with MAC",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZN4Q2FoGFaY",
+   "title": "Python Mein Apna Pehla Game Banayein | Number Guessing Game 🎮",
+   "channel": "Developers World",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "MrGBolzWdWk",
+   "title": "Build a Number Guessing Game in Python (Ep 12, Beginner Project)",
+   "channel": "Futura Tech",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "AL1Y-pRoTjU",
+   "title": "Python Mini Projects for Beginners | Build Calculator & Number Guessing Game + Interview Questions",
+   "channel": "PyRuntime",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "jf-ehtLo06Q",
+   "title": "Build Your First Python Game! 🎮 Number Guessing Game for Beginners",
+   "channel": "Unbaffle",
+   "duration_sec": 478,
+   "made_for_kids": false
+  }
+ ]
+}

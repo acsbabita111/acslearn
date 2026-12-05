@@ -2,20 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-194",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "sCirtrnpCo8",
-   "title": "Guss the number Python Program in Hindi | Python Tutorial for Beginners #1",
-   "channel": "TechWithAkash",
-   "duration_sec": 355,
+   "id": "2loUi5KxZ3E",
+   "title": "Python Exercise 3 - Guess The Number | Python Tutorials For Absolute Beginners In Hindi #20",
+   "channel": "CodeWithHarry",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "--K5rQzXN3Y",
+   "title": "How to Create a Random Number Guessing Game Using Random Module in Python",
+   "channel": "WsCube Tech",
+   "duration_sec": 501,
    "made_for_kids": false
   },
   {
@@ -30,6 +37,13 @@
    "title": "Number Guessing Game(Beginner Project) | Hindi | Python Program | IT TrainingPath #pythonshivangi",
    "channel": "Python Magicians Hub",
    "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "igxQ-WAEVHg",
+   "title": "Python Tutorials : Number Guessing Game (In Hindi)",
+   "channel": "Jugaad Bandi",
+   "duration_sec": 569,
    "made_for_kids": false
   },
   {
@@ -54,24 +68,10 @@
    "made_for_kids": false
   },
   {
-   "id": "2loUi5KxZ3E",
-   "title": "Python Exercise 3 - Guess The Number | Python Tutorials For Absolute Beginners In Hindi #20",
-   "channel": "CodeWithHarry",
-   "duration_sec": 212,
-   "made_for_kids": false
-  },
-  {
-   "id": "--K5rQzXN3Y",
-   "title": "How to Create a Random Number Guessing Game Using Random Module in Python",
-   "channel": "WsCube Tech",
-   "duration_sec": 501,
-   "made_for_kids": false
-  },
-  {
-   "id": "igxQ-WAEVHg",
-   "title": "Python Tutorials : Number Guessing Game (In Hindi)",
-   "channel": "Jugaad Bandi",
-   "duration_sec": 569,
+   "id": "sCirtrnpCo8",
+   "title": "Guss the number Python Program in Hindi | Python Tutorial for Beginners #1",
+   "channel": "TechWithAkash",
+   "duration_sec": 355,
    "made_for_kids": false
   }
  ]

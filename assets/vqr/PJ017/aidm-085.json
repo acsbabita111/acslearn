@@ -2,15 +2,22 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-085",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "-OsmhpxBbWQ",
+   "title": "YouTube पर 1GB MB में 4 Video Upload करे | YouTube Video Upload करे कम MB में HD Quality के साथ",
+   "channel": "Technical Niyush",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
   {
    "id": "Wb9fisBObA0",
    "title": "YouTube पर 1GB MB में 4 Video Upload करे || YouTube Video Upload करे कम MB में HDQuality के साथ👌",
@@ -19,10 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "-OsmhpxBbWQ",
-   "title": "YouTube पर 1GB MB में 4 Video Upload करे | YouTube Video Upload करे कम MB में HD Quality के साथ",
-   "channel": "Technical Niyush",
-   "duration_sec": 245,
+   "id": "4na6zxaQwWI",
+   "title": "Video Jaldi Upload Kaise Kare 🤔 || How To Increase Uploading Speed On Youtube",
+   "channel": " AdarsH JHa",
+   "duration_sec": 321,
    "made_for_kids": false
   },
   {
@@ -37,13 +44,6 @@
    "title": "Video Upload Karne Ka Sahi Tarika Kya Hai | How To Upload Video On YouTube 2024 ?",
    "channel": "Techyogesh",
    "duration_sec": 346,
-   "made_for_kids": false
-  },
-  {
-   "id": "4na6zxaQwWI",
-   "title": "Video Jaldi Upload Kaise Kare 🤔 || How To Increase Uploading Speed On Youtube",
-   "channel": " AdarsH JHa",
-   "duration_sec": 321,
    "made_for_kids": false
   }
  ]

@@ -2,41 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-016",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "WIEDiXTRVqA",
    "title": "Efficiency of Algorithm | 9th computer new book chapter 1",
    "channel": "Binary Classroom ",
    "duration_sec": 295,
-   "made_for_kids": false
-  },
-  {
-   "id": "5qXnnml6pVE",
-   "title": "Characteristics of Good Algorithms in DSA | Properties of Good Algorithm | Algorithm Basics in Hindi",
-   "channel": "Infomax Computer Academy",
-   "duration_sec": 437,
-   "made_for_kids": false
-  },
-  {
-   "id": "yx-IZ3wffXY",
-   "title": "What Is an Algorithm? | Algorithms Explained | Computer Science in Hindi #29",
-   "channel": "CodeLaw",
-   "duration_sec": 414,
-   "made_for_kids": false
-  },
-  {
-   "id": "sjbOrTihyXc",
-   "title": "What is Algorithm?||Algorithm क्या है?||Uses of Algorithm||Characteristics of Algorithm||Full Detail",
-   "channel": "Mastermind tech support",
-   "duration_sec": 499,
    "made_for_kids": false
   },
   {
@@ -47,10 +26,31 @@
    "made_for_kids": false
   },
   {
+   "id": "5qXnnml6pVE",
+   "title": "Characteristics of Good Algorithms in DSA | Properties of Good Algorithm | Algorithm Basics in Hindi",
+   "channel": "Infomax Computer Academy",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
    "id": "V4FsPj1KXDQ",
    "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
    "channel": "Quick Support",
    "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "sjbOrTihyXc",
+   "title": "What is Algorithm?||Algorithm क्या है?||Uses of Algorithm||Characteristics of Algorithm||Full Detail",
+   "channel": "Mastermind tech support",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "yx-IZ3wffXY",
+   "title": "What Is an Algorithm? | Algorithms Explained | Computer Science in Hindi #29",
+   "channel": "CodeLaw",
+   "duration_sec": 414,
    "made_for_kids": false
   }
  ]

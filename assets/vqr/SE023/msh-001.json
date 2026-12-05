@@ -6,23 +6,23 @@
  "expires_on": "2027-01-01",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "nffrynBHO6Y",
-   "title": "जहरीले मशरूम हो सकते हैं जानलेवा, ऐसे करें जहरीले मशरूम की पहचान l Edible vs Poisonous Mushrooms",
-   "channel": "Dr. Keshav Rajhansa",
-   "duration_sec": 416,
-   "made_for_kids": false
-  },
   {
    "id": "yKwN9gr6ba4",
    "title": "जंगली मशरूम में छिपा गुणों का खजाना [The Benefits of Medicinal Mushrooms]",
    "channel": "DW हिन्दी",
    "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "nffrynBHO6Y",
+   "title": "जहरीले मशरूम हो सकते हैं जानलेवा, ऐसे करें जहरीले मशरूम की पहचान l Edible vs Poisonous Mushrooms",
+   "channel": "Dr. Keshav Rajhansa",
+   "duration_sec": 416,
    "made_for_kids": false
   }
  ]

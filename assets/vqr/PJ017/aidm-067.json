@@ -2,36 +2,15 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-067",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "CvZc-OJ53KI",
-   "title": "How to Check Copyright Before Publish Videos on YouTube | Copyright Claim Kaise Hataye",
-   "channel": "Technical Yogi",
-   "duration_sec": 325,
-   "made_for_kids": false
-  },
-  {
-   "id": "b2Lad66HeVU",
-   "title": "PM Awas Yojana New List 2026-27 | PM Awas Yojana Status Check | PM Awas Yojana New List 2025-26",
-   "channel": "A2Z PROCESS",
-   "duration_sec": 430,
-   "made_for_kids": false
-  },
-  {
-   "id": "LANlzxJmW6I",
-   "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
-   "channel": "Creator Search 2.0",
-   "duration_sec": 574,
-   "made_for_kids": false
-  },
   {
    "id": "YcMbDqhWrAA",
    "title": "70000 Watt Speaker Check🔇 Sound Check | Dj Competition Vibration Mix | Dj Ashish",
@@ -44,6 +23,27 @@
    "title": "PF Balance Check Online | How To Check PF Balance Online | New 2026",
    "channel": "Flight Information",
    "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "CvZc-OJ53KI",
+   "title": "How to Check Copyright Before Publish Videos on YouTube | Copyright Claim Kaise Hataye",
+   "channel": "Technical Yogi",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "LANlzxJmW6I",
+   "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "b2Lad66HeVU",
+   "title": "PM Awas Yojana New List 2026-27 | PM Awas Yojana Status Check | PM Awas Yojana New List 2025-26",
+   "channel": "A2Z PROCESS",
+   "duration_sec": 430,
    "made_for_kids": false
   }
  ]

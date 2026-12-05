@@ -2,36 +2,15 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-091",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "c0BH6IWdNx4",
-   "title": "Now Get More Subscribers with Communities on YouTube | What is Visit Community",
-   "channel": "Make Better Videos with Kunal",
-   "duration_sec": 400,
-   "made_for_kids": false
-  },
-  {
-   "id": "21PwmzqyFUQ",
-   "title": "YouTube Image Poll कैसे बनाये | YouTube Community Post Kese Viral Kare | How To Make Community Post",
-   "channel": "Prince Gupta Creation",
-   "duration_sec": 426,
-   "made_for_kids": false
-  },
-  {
-   "id": "zfhNropT5Q8",
-   "title": "Youtube Mein Votes Wala Community Kaise Post Kare | How To Create Image Poll",
-   "channel": "Technical Sanaj",
-   "duration_sec": 185,
-   "made_for_kids": false
-  },
   {
    "id": "1nn2elMYuUU",
    "title": "YouTube par community post kaise kare 2026 | How To Create A Community Post On YouTube ",
@@ -44,6 +23,27 @@
    "title": "How To Create YouTube Community Poll | Complete Beginner Guide 2026",
    "channel": "Lucky Tips",
    "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "zfhNropT5Q8",
+   "title": "Youtube Mein Votes Wala Community Kaise Post Kare | How To Create Image Poll",
+   "channel": "Technical Sanaj",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "21PwmzqyFUQ",
+   "title": "YouTube Image Poll कैसे बनाये | YouTube Community Post Kese Viral Kare | How To Make Community Post",
+   "channel": "Prince Gupta Creation",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "N5-rGTiwqTw",
+   "title": "community post kaise kare | how to community post on youtube | community post kaise kare 2023",
+   "channel": "Sachin Mourya",
+   "duration_sec": 404,
    "made_for_kids": false
   },
   {
@@ -61,17 +61,10 @@
    "made_for_kids": false
   },
   {
-   "id": "xywi_zjIX2Y",
-   "title": "Youtube par community post kaise kare | how to post video on youtube community |community post ",
-   "channel": "Technical Ashish Support",
-   "duration_sec": 344,
-   "made_for_kids": false
-  },
-  {
-   "id": "N5-rGTiwqTw",
-   "title": "community post kaise kare | how to community post on youtube | community post kaise kare 2023",
-   "channel": "Sachin Mourya",
-   "duration_sec": 404,
+   "id": "c0BH6IWdNx4",
+   "title": "Now Get More Subscribers with Communities on YouTube | What is Visit Community",
+   "channel": "Make Better Videos with Kunal",
+   "duration_sec": 400,
    "made_for_kids": false
   },
   {
@@ -79,6 +72,13 @@
    "title": "Whatsapp community kaise banaye | WhatsApp community kya hai | how use WhatsApp community feature",
    "channel": "Technical Dilshad",
    "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "xywi_zjIX2Y",
+   "title": "Youtube par community post kaise kare | how to post video on youtube community |community post ",
+   "channel": "Technical Ashish Support",
+   "duration_sec": 344,
    "made_for_kids": false
   }
  ]

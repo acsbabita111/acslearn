@@ -2,20 +2,20 @@
  "course_id": "SE026",
  "lesson_id": "dmt-9.09",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "q2Vxiw_FKWs",
-   "title": "Grahak Seva Kendra Kaise Khole ग्राहक सेवा केंद्र खोले   5 मिनट में आईडी प्राप्त करें 100+ Services",
-   "channel": "BINDAS PAY",
-   "duration_sec": 240,
+   "id": "5elieHczHbk",
+   "title": "Bank Ka Grahak Seva Kendra Open Karne Ke liye Kaun Sa Degree chahiye",
+   "channel": "Sachin Digital Seva",
+   "duration_sec": 183,
    "made_for_kids": false
   },
   {
@@ -26,24 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "4IXYtf-KyDw",
-   "title": "Grahak Seva kendra kaise khole, ग्राहक सेवा केंद्र खोले, Aadhar enrolment centre, Aadhar Center 2024",
-   "channel": "Self Depend",
-   "duration_sec": 528,
-   "made_for_kids": false
-  },
-  {
-   "id": "ksR9LwAjWCI",
-   "title": "Grahak Seva kendra kaise khole । ग्राहक सेवा केंद्र खोले। Aadhaar enrolment centre। Aadhaar Center",
-   "channel": "Self Depend",
-   "duration_sec": 475,
-   "made_for_kids": false
-  },
-  {
-   "id": "Vmk4F4xoQJI",
-   "title": "ग्राहक सेवा केंद्र के लिए रजिस्ट्रेशन कैसे करें ? | How to Registration for Grahak Seva Kendra",
-   "channel": "Grahak Seva Kendra",
-   "duration_sec": 369,
+   "id": "q2Vxiw_FKWs",
+   "title": "Grahak Seva Kendra Kaise Khole ग्राहक सेवा केंद्र खोले   5 मिनट में आईडी प्राप्त करें 100+ Services",
+   "channel": "BINDAS PAY",
+   "duration_sec": 240,
    "made_for_kids": false
   },
   {
@@ -54,17 +40,10 @@
    "made_for_kids": false
   },
   {
-   "id": "_yTUrMzOsKM",
-   "title": "ग्राहक सेवा केंद्र कैसे खोले | csc centre kaise khole | jan seva kendra kaise khole | Great Help",
-   "channel": "Great Help",
-   "duration_sec": 365,
-   "made_for_kids": false
-  },
-  {
-   "id": "E-3IOOJ9wFc",
-   "title": "फिनो पेमेंट बैंक ग्राहक सेवा केंद्र कैसे ओपेन करें। How to open fino payment Bank CSP।",
-   "channel": "Technical Rajeev",
-   "duration_sec": 342,
+   "id": "4IXYtf-KyDw",
+   "title": "Grahak Seva kendra kaise khole, ग्राहक सेवा केंद्र खोले, Aadhar enrolment centre, Aadhar Center 2024",
+   "channel": "Self Depend",
+   "duration_sec": 528,
    "made_for_kids": false
   },
   {
@@ -75,10 +54,31 @@
    "made_for_kids": false
   },
   {
-   "id": "5elieHczHbk",
-   "title": "Bank Ka Grahak Seva Kendra Open Karne Ke liye Kaun Sa Degree chahiye",
-   "channel": "Sachin Digital Seva",
-   "duration_sec": 183,
+   "id": "E-3IOOJ9wFc",
+   "title": "फिनो पेमेंट बैंक ग्राहक सेवा केंद्र कैसे ओपेन करें। How to open fino payment Bank CSP।",
+   "channel": "Technical Rajeev",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vmk4F4xoQJI",
+   "title": "ग्राहक सेवा केंद्र के लिए रजिस्ट्रेशन कैसे करें ? | How to Registration for Grahak Seva Kendra",
+   "channel": "Grahak Seva Kendra",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "_yTUrMzOsKM",
+   "title": "ग्राहक सेवा केंद्र कैसे खोले | csc centre kaise khole | jan seva kendra kaise khole | Great Help",
+   "channel": "Great Help",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "ksR9LwAjWCI",
+   "title": "Grahak Seva kendra kaise khole । ग्राहक सेवा केंद्र खोले। Aadhaar enrolment centre। Aadhaar Center",
+   "channel": "Self Depend",
+   "duration_sec": 475,
    "made_for_kids": false
   }
  ]

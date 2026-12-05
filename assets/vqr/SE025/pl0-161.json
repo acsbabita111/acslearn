@@ -2,15 +2,36 @@
  "course_id": "SE025",
  "lesson_id": "pl0-161",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "LHH8PggKytY",
+   "title": "What is Indentation | Indentation in Python | How to Use Python Indentation | Python Tutorials Hindi",
+   "channel": "DataFlair Clips Hindi",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "eJ3I6XYQlPU",
+   "title": "What is Python Indentation | Python for beginners in Hindi",
+   "channel": "Arvind Programming",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "htAAktO66ts",
+   "title": "Fixing Python Indentation Error | Unexpected Indent in Python Explained!",
+   "channel": "JayantSJ",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
   {
    "id": "psBmpy0Ks4Q",
    "title": "Python में Indentation क्या होता है? | Block Structure & Indentation Error",
@@ -19,10 +40,10 @@
    "made_for_kids": false
   },
   {
-   "id": "htAAktO66ts",
-   "title": "Fixing Python Indentation Error | Unexpected Indent in Python Explained!",
-   "channel": "JayantSJ",
-   "duration_sec": 214,
+   "id": "9g7YiV81qwU",
+   "title": "Indentation in Python | What is python indentation? | Importance of python indentation | Hindi",
+   "channel": "KK HindiGyan",
+   "duration_sec": 533,
    "made_for_kids": false
   },
   {
@@ -40,17 +61,10 @@
    "made_for_kids": false
   },
   {
-   "id": "LHH8PggKytY",
-   "title": "What is Indentation | Indentation in Python | How to Use Python Indentation | Python Tutorials Hindi",
-   "channel": "DataFlair Clips Hindi",
-   "duration_sec": 231,
-   "made_for_kids": false
-  },
-  {
-   "id": "eJ3I6XYQlPU",
-   "title": "What is Python Indentation | Python for beginners in Hindi",
-   "channel": "Arvind Programming",
-   "duration_sec": 251,
+   "id": "TahqYmnkYdw",
+   "title": "Indentation in Python | Python Full Course | Part-24 | Hindi",
+   "channel": "Code Eater",
+   "duration_sec": 390,
    "made_for_kids": false
   },
   {
@@ -58,20 +72,6 @@
    "title": "Indentation in Python (Hindi)",
    "channel": "Geeky Shows",
    "duration_sec": 319,
-   "made_for_kids": false
-  },
-  {
-   "id": "9g7YiV81qwU",
-   "title": "Indentation in Python | What is python indentation? | Importance of python indentation | Hindi",
-   "channel": "KK HindiGyan",
-   "duration_sec": 533,
-   "made_for_kids": false
-  },
-  {
-   "id": "TahqYmnkYdw",
-   "title": "Indentation in Python | Python Full Course | Part-24 | Hindi",
-   "channel": "Code Eater",
-   "duration_sec": 390,
    "made_for_kids": false
   },
   {

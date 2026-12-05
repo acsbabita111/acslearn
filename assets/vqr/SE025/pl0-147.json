@@ -2,15 +2,29 @@
  "course_id": "SE025",
  "lesson_id": "pl0-147",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "mJqw4CH18XI",
+   "title": "Python Hindi Tutorial 6 - User Input",
+   "channel": "codebasics Hindi",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "1U7wsbmxRFQ",
+   "title": "Python Input(), Int() और Float() फंक्शन क्या हैं? | Data Type Conversion सीखें | Python Tutorial",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
   {
    "id": "1qaoWMKkpgk",
    "title": "input() se User se Baat Karo | Python Course in Hindi Lesson 12",
@@ -19,10 +33,24 @@
    "made_for_kids": false
   },
   {
-   "id": "vDWnxcibnus",
-   "title": "Python User Input in Hindi 🔥 | input() Function Explained with Real Coding | Episode 10",
-   "channel": "PythonBytes",
-   "duration_sec": 574,
+   "id": "3ndSxXjtJus",
+   "title": "Python INPUT function समझे हिंदी में",
+   "channel": "Python or Nothing",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "Zwmks9tWHM4",
+   "title": "Python tutorial in Hindi 13 : Requesting Input (Input function )",
+   "channel": "Harshit vashisth",
+   "duration_sec": 561,
    "made_for_kids": false
   },
   {
@@ -40,20 +68,6 @@
    "made_for_kids": false
   },
   {
-   "id": "mJqw4CH18XI",
-   "title": "Python Hindi Tutorial 6 - User Input",
-   "channel": "codebasics Hindi",
-   "duration_sec": 262,
-   "made_for_kids": false
-  },
-  {
-   "id": "3ndSxXjtJus",
-   "title": "Python INPUT function समझे हिंदी में",
-   "channel": "Python or Nothing",
-   "duration_sec": 330,
-   "made_for_kids": false
-  },
-  {
    "id": "onLBUIYv6lI",
    "title": "input ( ) function in python |  Python for Beginners | #lecture9",
    "channel": "Coding With Sagar",
@@ -61,24 +75,10 @@
    "made_for_kids": false
   },
   {
-   "id": "1U7wsbmxRFQ",
-   "title": "Python Input(), Int() और Float() फंक्शन क्या हैं? | Data Type Conversion सीखें | Python Tutorial",
-   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
-   "duration_sec": 538,
-   "made_for_kids": false
-  },
-  {
-   "id": "JdG1cVFyj5A",
-   "title": "Python in 8 Minutes (in Hindi) 🐍",
-   "channel": "CodeWithHarry",
-   "duration_sec": 509,
-   "made_for_kids": false
-  },
-  {
-   "id": "Zwmks9tWHM4",
-   "title": "Python tutorial in Hindi 13 : Requesting Input (Input function )",
-   "channel": "Harshit vashisth",
-   "duration_sec": 561,
+   "id": "vDWnxcibnus",
+   "title": "Python User Input in Hindi 🔥 | input() Function Explained with Real Coding | Episode 10",
+   "channel": "PythonBytes",
+   "duration_sec": 574,
    "made_for_kids": false
   }
  ]

@@ -2,15 +2,43 @@
  "course_id": "SE025",
  "lesson_id": "pl0-143",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "2bLgLIpIxSE",
+   "title": "Rules to Write a Variable Name in Python (Hindi) | The Learning Setu",
+   "channel": "Coding Chaska",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "A-8otxC6-3g",
+   "title": "Python में Variable क्या है? 🔥 आसान भाषा में समझें | Python Variables Explained in Hindi",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "JoqmdnKfs8I",
+   "title": "Python Hindi Tutorial 3 - Variables",
+   "channel": "codebasics Hindi",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
   {
    "id": "THj79110u0Q",
    "title": "Variable Naming Rules + Multiple Assignment | Python Course in Hindi Lesson 11",
@@ -23,13 +51,6 @@
    "title": "Python Variables: इन 5 Rules को जान लो, वर्ना आएगा Syntax Error! 🚫 | Class 11/12 CS",
    "channel": "Code With Ashish Hindi",
    "duration_sec": 578,
-   "made_for_kids": false
-  },
-  {
-   "id": "t1OOJ9l6KKw",
-   "title": "Python Identifier क्या है? | सही और गलत नाम देने के नियम | Avoid These Mistakes! ✅❌",
-   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
-   "duration_sec": 454,
    "made_for_kids": false
   },
   {
@@ -47,24 +68,10 @@
    "made_for_kids": false
   },
   {
-   "id": "2bLgLIpIxSE",
-   "title": "Rules to Write a Variable Name in Python (Hindi) | The Learning Setu",
-   "channel": "Coding Chaska",
-   "duration_sec": 422,
-   "made_for_kids": false
-  },
-  {
-   "id": "JoqmdnKfs8I",
-   "title": "Python Hindi Tutorial 3 - Variables",
-   "channel": "codebasics Hindi",
-   "duration_sec": 500,
-   "made_for_kids": false
-  },
-  {
-   "id": "A-8otxC6-3g",
-   "title": "Python में Variable क्या है? 🔥 आसान भाषा में समझें | Python Variables Explained in Hindi",
+   "id": "t1OOJ9l6KKw",
+   "title": "Python Identifier क्या है? | सही और गलत नाम देने के नियम | Avoid These Mistakes! ✅❌",
    "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
-   "duration_sec": 402,
+   "duration_sec": 454,
    "made_for_kids": false
   },
   {
@@ -72,13 +79,6 @@
    "title": "What are Variables in Python | Python Tutorial for Beginners in Hindi",
    "channel": "Coding Glitz",
    "duration_sec": 468,
-   "made_for_kids": false
-  },
-  {
-   "id": "JdG1cVFyj5A",
-   "title": "Python in 8 Minutes (in Hindi) 🐍",
-   "channel": "CodeWithHarry",
-   "duration_sec": 509,
    "made_for_kids": false
   }
  ]

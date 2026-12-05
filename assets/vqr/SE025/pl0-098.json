@@ -2,22 +2,15 @@
  "course_id": "SE025",
  "lesson_id": "pl0-098",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "ew9TtnL_hD0",
-   "title": "8. Tables and lists in HTML | HTML tutorial for beginners in Hindi | HTML Complete Course",
-   "channel": "Data is Good (Hindi)",
-   "duration_sec": 555,
-   "made_for_kids": false
-  },
   {
    "id": "SAdrLARl_h4",
    "title": "HTML List Tags | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
@@ -33,6 +26,13 @@
    "made_for_kids": false
   },
   {
+   "id": "S_58fU2L4ZY",
+   "title": "Class VIII Creating List and Tables in HTML 5",
+   "channel": "Anil Mathur",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
    "id": "VmE1f3mJOSo",
    "title": "Class 8 Computer Science Chap 5 Lists and Tables in HTML Part I",
    "channel": "Krish Info Tech",
@@ -40,17 +40,17 @@
    "made_for_kids": false
   },
   {
+   "id": "ew9TtnL_hD0",
+   "title": "8. Tables and lists in HTML | HTML tutorial for beginners in Hindi | HTML Complete Course",
+   "channel": "Data is Good (Hindi)",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
    "id": "rvVHQ8apf3c",
    "title": "HTML Lists in Hindi | Ordered List | Unordered List | Definition List",
    "channel": "Explore - The Knowledge Tv",
    "duration_sec": 456,
-   "made_for_kids": false
-  },
-  {
-   "id": "S_58fU2L4ZY",
-   "title": "Class VIII Creating List and Tables in HTML 5",
-   "channel": "Anil Mathur",
-   "duration_sec": 532,
    "made_for_kids": false
   }
  ]

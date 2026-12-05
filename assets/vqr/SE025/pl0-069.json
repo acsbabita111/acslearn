@@ -2,41 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-069",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "lPc0BdHMBUw",
-   "title": "अपनी पहली Website बनाओ | HTML से Website कैसे बनाएं | HTML Tutorial for Beginners | Computer Tantra",
-   "channel": "computer tantra",
-   "duration_sec": 359,
-   "made_for_kids": false
-  },
-  {
-   "id": "vVFb9LM_U5g",
-   "title": "✅ Design webpage using html | html की मदद से web page कैसे design करें  👍",
-   "channel": "Mehta Computer",
-   "duration_sec": 487,
-   "made_for_kids": false
-  },
-  {
-   "id": "bsX5cfZcbKc",
-   "title": "How to make a Super Simple Website with HTML only (No CSS) | Create a Simple Website using HTML",
-   "channel": "Computer Gyan Guruji",
-   "duration_sec": 597,
-   "made_for_kids": false
-  },
   {
    "id": "E8W8VrC-TPo",
    "title": "Simple HTML Web Page Kaise Banate Hai |  How To Create Simple Web page Using HTML in Hindi 2022",
    "channel": "Vikash Singh",
    "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "-kGMwaROIZk",
+   "title": "What is HTML? | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
+   "channel": "Programming GuruJi",
+   "duration_sec": 596,
    "made_for_kids": false
   },
   {
@@ -47,6 +33,20 @@
    "made_for_kids": false
   },
   {
+   "id": "bsX5cfZcbKc",
+   "title": "How to make a Super Simple Website with HTML only (No CSS) | Create a Simple Website using HTML",
+   "channel": "Computer Gyan Guruji",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "lPc0BdHMBUw",
+   "title": "अपनी पहली Website बनाओ | HTML से Website कैसे बनाएं | HTML Tutorial for Beginners | Computer Tantra",
+   "channel": "computer tantra",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
    "id": "nIpWl2GvxpY",
    "title": "notepad me html kaise banaye | how to run html program in notepad in hindi | ms coder",
    "channel": "ms coder",
@@ -54,10 +54,10 @@
    "made_for_kids": false
   },
   {
-   "id": "-kGMwaROIZk",
-   "title": "What is HTML? | HTML Course for beginners in [Hindi] | by Rahul Chaudhary",
-   "channel": "Programming GuruJi",
-   "duration_sec": 596,
+   "id": "vVFb9LM_U5g",
+   "title": "✅ Design webpage using html | html की मदद से web page कैसे design करें  👍",
+   "channel": "Mehta Computer",
+   "duration_sec": 487,
    "made_for_kids": false
   }
  ]

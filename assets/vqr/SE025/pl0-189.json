@@ -2,14 +2,14 @@
  "course_id": "SE025",
  "lesson_id": "pl0-189",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "G0aiWSurSEo",
@@ -26,24 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "YrrPJfrqESw",
-   "title": "return vs print() in Python | What is the difference? | Turorial 50",
-   "channel": "NG Allrounder",
-   "duration_sec": 415,
-   "made_for_kids": false
-  },
-  {
    "id": "X4vVibQ835Q",
    "title": "print vs return : Python tutorial 71",
    "channel": "Harshit vashisth",
    "duration_sec": 188,
-   "made_for_kids": false
-  },
-  {
-   "id": "JdG1cVFyj5A",
-   "title": "Python in 8 Minutes (in Hindi) 🐍",
-   "channel": "CodeWithHarry",
-   "duration_sec": 509,
    "made_for_kids": false
   },
   {
@@ -54,10 +40,24 @@
    "made_for_kids": false
   },
   {
+   "id": "JdG1cVFyj5A",
+   "title": "Python in 8 Minutes (in Hindi) 🐍",
+   "channel": "CodeWithHarry",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
    "id": "MFKALKb4yFQ",
    "title": "Python Print() Function - In Hindi",
    "channel": "codeitup",
    "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "YrrPJfrqESw",
+   "title": "return vs print() in Python | What is the difference? | Turorial 50",
+   "channel": "NG Allrounder",
+   "duration_sec": 415,
    "made_for_kids": false
   }
  ]

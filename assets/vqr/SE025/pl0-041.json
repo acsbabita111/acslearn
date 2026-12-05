@@ -2,41 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-041",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "ICP_dwkGUkE",
+   "title": "1. Abstraction | Decomposition | Pattern recognition | Algorithmic design | 11 Class | Chapter 2",
+   "channel": "Abu Huraira’s Tech Tutorials",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
   {
    "id": "lNH4xwyg8YY",
    "title": "Abstraction  computational thinking | abstraction concept | explain through examples | new book",
    "channel": "Bit Core65",
    "duration_sec": 291,
-   "made_for_kids": false
-  },
-  {
-   "id": "XcFM1ju6Gpw",
-   "title": "Explained in Hindi - Know Everything about Computational Thinking  & Artificial Intelligence",
-   "channel": "Goyal Brothers Prakashan",
-   "duration_sec": 442,
-   "made_for_kids": false
-  },
-  {
-   "id": "AmA9zjiQo-c",
-   "title": "FBISE Class 10 Computer Science Chapter 2 | Abstraction in Computational Thinking | Topic 2.8",
-   "channel": "Apni Computer Class ",
-   "duration_sec": 354,
-   "made_for_kids": false
-  },
-  {
-   "id": "i3HaEtj_0Pc",
-   "title": "Computational Thinking in Python | Decomposition, Pattern Recognition & Abstraction | VIT B.Tech CSE",
-   "channel": "B-Tech VIT",
-   "duration_sec": 521,
    "made_for_kids": false
   },
   {
@@ -54,10 +40,24 @@
    "made_for_kids": false
   },
   {
-   "id": "ICP_dwkGUkE",
-   "title": "1. Abstraction | Decomposition | Pattern recognition | Algorithmic design | 11 Class | Chapter 2",
-   "channel": "Abu Huraira’s Tech Tutorials",
-   "duration_sec": 291,
+   "id": "AmA9zjiQo-c",
+   "title": "FBISE Class 10 Computer Science Chapter 2 | Abstraction in Computational Thinking | Topic 2.8",
+   "channel": "Apni Computer Class ",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "XcFM1ju6Gpw",
+   "title": "Explained in Hindi - Know Everything about Computational Thinking  & Artificial Intelligence",
+   "channel": "Goyal Brothers Prakashan",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "i3HaEtj_0Pc",
+   "title": "Computational Thinking in Python | Decomposition, Pattern Recognition & Abstraction | VIT B.Tech CSE",
+   "channel": "B-Tech VIT",
+   "duration_sec": 521,
    "made_for_kids": false
   }
  ]

@@ -2,14 +2,14 @@
  "course_id": "SE026",
  "lesson_id": "dmt-8.02",
  "language": "hi",
- "checked_on": "2026-11-25",
- "expires_on": "2026-12-25",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "3eK_LMouYW8",
@@ -26,17 +26,17 @@
    "made_for_kids": false
   },
   {
-   "id": "_MV0syVsptw",
-   "title": "ChatGPT फेल ❌ अब Prompt लिखना बंद करो! बनाओ अपना खुद का Gemini Gem 🚀",
-   "channel": "mybigguide",
-   "duration_sec": 464,
+   "id": "VmYhrwbnJiQ",
+   "title": "flow ai ke liye prompt kaise banaye | ai video ke liye prompt kaise banaye | prompt kaha milega ",
+   "channel": "sonu tech official",
+   "duration_sec": 202,
    "made_for_kids": false
   },
   {
-   "id": "rRTCva-NiFo",
-   "title": "ChatGPT se Prompt Kaise Likhen | ChatGPT Prompt Engineering Full Course | Ai Prompt Kaise Likhe ",
-   "channel": "Technical Chhora",
-   "duration_sec": 471,
+   "id": "jaxUUQ48rAI",
+   "title": "Prompt Kaise Likhate Hain | image Prompt Kaise Banaye | Gemini Ka Prompt Kaha Se Milega",
+   "channel": "MR SETH INDIAN",
+   "duration_sec": 282,
    "made_for_kids": false
   },
   {
@@ -54,20 +54,6 @@
    "made_for_kids": false
   },
   {
-   "id": "jaxUUQ48rAI",
-   "title": "Prompt Kaise Likhate Hain | image Prompt Kaise Banaye | Gemini Ka Prompt Kaha Se Milega",
-   "channel": "MR SETH INDIAN",
-   "duration_sec": 282,
-   "made_for_kids": false
-  },
-  {
-   "id": "urYswAD9fV0",
-   "title": "AI Prompt Writing for Graphic Designers | Learn to Write Perfect Prompts",
-   "channel": "Designshala",
-   "duration_sec": 551,
-   "made_for_kids": false
-  },
-  {
    "id": "UlGbNf_Hjeg",
    "title": "How to Write Perfect ChatGPT Prompts (4 Steps formula)",
    "channel": "Nishtek AI",
@@ -75,10 +61,24 @@
    "made_for_kids": false
   },
   {
-   "id": "VmYhrwbnJiQ",
-   "title": "flow ai ke liye prompt kaise banaye | ai video ke liye prompt kaise banaye | prompt kaha milega ",
-   "channel": "sonu tech official",
-   "duration_sec": 202,
+   "id": "_MV0syVsptw",
+   "title": "ChatGPT फेल ❌ अब Prompt लिखना बंद करो! बनाओ अपना खुद का Gemini Gem 🚀",
+   "channel": "mybigguide",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "rRTCva-NiFo",
+   "title": "ChatGPT se Prompt Kaise Likhen | ChatGPT Prompt Engineering Full Course | Ai Prompt Kaise Likhe ",
+   "channel": "Technical Chhora",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "urYswAD9fV0",
+   "title": "AI Prompt Writing for Graphic Designers | Learn to Write Perfect Prompts",
+   "channel": "Designshala",
+   "duration_sec": 551,
    "made_for_kids": false
   }
  ]

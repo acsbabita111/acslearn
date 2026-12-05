@@ -2,15 +2,22 @@
  "course_id": "SE025",
  "lesson_id": "pl0-074",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "-bgDRqZ4cRk",
+   "title": "Br & hr tag| Line Break & draw a line tag in html in Hindi | HR & BR tag in html",
+   "channel": "TechGuru Sachin",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
   {
    "id": "Ht94IaGEyI0",
    "title": "HTML hr & br Tags Explained | Line Break & Horizontal Line in HTML | In Hindi | Vijay Sahu",
@@ -26,6 +33,13 @@
    "made_for_kids": false
   },
   {
+   "id": "YrWHcfwW39w",
+   "title": "Html BR Or HR Tag Practice Hindi Tech ps smart",
+   "channel": "Tech ps smart",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
    "id": "nxRnzs_pzec",
    "title": "br and hr tag in html | html taxila academy | html tutorial for beginners in hindi |",
    "channel": "Taxila Academy",
@@ -33,10 +47,10 @@
    "made_for_kids": false
   },
   {
-   "id": "QoSUw0KjPVE",
-   "title": "HTML Paragraph (P), BR & HR Tag in Hindi | Lecture 6 | Complete HTML Course 2026 | Web Dev Academy",
-   "channel": "Web Dev Academy",
-   "duration_sec": 362,
+   "id": "yqHrqDRikV4",
+   "title": "HTML Tutorial in Hindi | What is HR Tag | What is BR Tag",
+   "channel": "Impulse Technology By DurgeshSir",
+   "duration_sec": 279,
    "made_for_kids": false
   },
   {
@@ -44,6 +58,13 @@
    "title": "How to use HR tag Attributes and BR tag || HTML in Hindi",
    "channel": "CMC IT PROGRAM",
    "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "QoSUw0KjPVE",
+   "title": "HTML Paragraph (P), BR & HR Tag in Hindi | Lecture 6 | Complete HTML Course 2026 | Web Dev Academy",
+   "channel": "Web Dev Academy",
+   "duration_sec": 362,
    "made_for_kids": false
   },
   {
@@ -58,27 +79,6 @@
    "title": "[Hindi] Learn HTML -  centre,  br,  hr tag in html",
    "channel": "Tech Sagan",
    "duration_sec": 309,
-   "made_for_kids": false
-  },
-  {
-   "id": "yqHrqDRikV4",
-   "title": "HTML Tutorial in Hindi | What is HR Tag | What is BR Tag",
-   "channel": "Impulse Technology By DurgeshSir",
-   "duration_sec": 279,
-   "made_for_kids": false
-  },
-  {
-   "id": "-bgDRqZ4cRk",
-   "title": "Br & hr tag| Line Break & draw a line tag in html in Hindi | HR & BR tag in html",
-   "channel": "TechGuru Sachin",
-   "duration_sec": 287,
-   "made_for_kids": false
-  },
-  {
-   "id": "YrWHcfwW39w",
-   "title": "Html BR Or HR Tag Practice Hindi Tech ps smart",
-   "channel": "Tech ps smart",
-   "duration_sec": 274,
    "made_for_kids": false
   }
  ]

@@ -2,20 +2,48 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-050",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
+  {
+   "id": "pvc-jr_Kyf0",
+   "title": "Youtube video ka title hindi me kaise likhe ! how to write youtube title in hindi",
+   "channel": "App To Review",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "25Iw10XLl4o",
+   "title": "Write YouTube Titles with ChatGPT & Get 2X MORE Views!!",
+   "channel": "DecodingYT",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
   {
    "id": "9AfT0gk-Jzo",
    "title": "YouTube Video Ka Title Kaise Likhen | एसईओ फ्रेंडली टाइटल कैसे लिखें ?",
    "channel": "Ronak Rawat",
    "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "EF71braZ4n4",
+   "title": "Tags लगाने का सही तरीका | Video Viral होगा | Tags Kaise Lagaye ?",
+   "channel": "Manoj Dey",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hb8DGr5d208",
+   "title": "Views बढ़ाने का आसान तरीका🔥 AI से YouTube Title, Tags & Description लिखना सीखें !",
+   "channel": "Technical Israr",
+   "duration_sec": 449,
    "made_for_kids": false
   },
   {
@@ -33,38 +61,10 @@
    "made_for_kids": false
   },
   {
-   "id": "pvc-jr_Kyf0",
-   "title": "Youtube video ka title hindi me kaise likhe ! how to write youtube title in hindi",
-   "channel": "App To Review",
-   "duration_sec": 186,
-   "made_for_kids": false
-  },
-  {
    "id": "z_NH1IC5HFI",
    "title": "The MOST Effective Way to Write a YouTube Title in 2025 | How to Write Best Title for YouTube Video",
    "channel": "Creator Guide",
    "duration_sec": 342,
-   "made_for_kids": false
-  },
-  {
-   "id": "Hb8DGr5d208",
-   "title": "Views बढ़ाने का आसान तरीका🔥 AI से YouTube Title, Tags & Description लिखना सीखें !",
-   "channel": "Technical Israr",
-   "duration_sec": 449,
-   "made_for_kids": false
-  },
-  {
-   "id": "25Iw10XLl4o",
-   "title": "Write YouTube Titles with ChatGPT & Get 2X MORE Views!!",
-   "channel": "DecodingYT",
-   "duration_sec": 352,
-   "made_for_kids": false
-  },
-  {
-   "id": "EF71braZ4n4",
-   "title": "Tags लगाने का सही तरीका | Video Viral होगा | Tags Kaise Lagaye ?",
-   "channel": "Manoj Dey",
-   "duration_sec": 362,
    "made_for_kids": false
   }
  ]

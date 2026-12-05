@@ -2,20 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-078",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "HRAh0gT4H2w",
-   "title": "Nextjs 15 Tutorial Hindi 26 Error Handling in Nested Routes",
-   "channel": "Tarun Kumar",
-   "duration_sec": 211,
+   "id": "BTd092ssjrQ",
+   "title": "Sigmanest software per sheet ki Nesting.Please like and subscribe",
+   "channel": "THCBATTRI",
+   "duration_sec": 181,
    "made_for_kids": false
   },
   {
@@ -26,10 +26,10 @@
    "made_for_kids": false
   },
   {
-   "id": "4DUcZ9g2OFg",
-   "title": "HTML | Nesting with List Elements | Class-5 | {HTML Full Course in Hindi}",
-   "channel": "igurvinder",
-   "duration_sec": 539,
+   "id": "HRAh0gT4H2w",
+   "title": "Nextjs 15 Tutorial Hindi 26 Error Handling in Nested Routes",
+   "channel": "Tarun Kumar",
+   "duration_sec": 211,
    "made_for_kids": false
   },
   {
@@ -40,13 +40,6 @@
    "made_for_kids": false
   },
   {
-   "id": "wfQ7xFoxY-s",
-   "title": "HTML me Nested list kya hoti hai? Nested ul & ol explained in Hindi @mishra_coding ",
-   "channel": "Code with Mishra ",
-   "duration_sec": 556,
-   "made_for_kids": false
-  },
-  {
    "id": "dj2baB7mdlE",
    "title": "22 - Error Handling in Nested Routes in Next js 14 Hindi - Az Bytes",
    "channel": "Tarun Kumar",
@@ -54,10 +47,17 @@
    "made_for_kids": false
   },
   {
-   "id": "BTd092ssjrQ",
-   "title": "Sigmanest software per sheet ki Nesting.Please like and subscribe",
-   "channel": "THCBATTRI",
-   "duration_sec": 181,
+   "id": "4DUcZ9g2OFg",
+   "title": "HTML | Nesting with List Elements | Class-5 | {HTML Full Course in Hindi}",
+   "channel": "igurvinder",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "wfQ7xFoxY-s",
+   "title": "HTML me Nested list kya hoti hai? Nested ul & ol explained in Hindi @mishra_coding ",
+   "channel": "Code with Mishra ",
+   "duration_sec": 556,
    "made_for_kids": false
   }
  ]

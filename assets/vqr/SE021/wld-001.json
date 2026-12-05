@@ -2,34 +2,20 @@
  "course_id": "SE021",
  "lesson_id": "wld-001",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "CUd7i0f_7RY",
    "title": "आंखो में welding flash लगने पर तुरंत आराम |  Arc eye | welding safety  | welding flash treatment ",
    "channel": "Rajeshtop Technical",
    "duration_sec": 272,
-   "made_for_kids": false
-  },
-  {
-   "id": "3FyNHLLtIok",
-   "title": "Arc Welding Safety in Hindi 🔥 | Welding Safety Rules | ITI Welder Trade | Arc Welding Safety",
-   "channel": "crazy 4",
-   "duration_sec": 358,
-   "made_for_kids": false
-  },
-  {
-   "id": "SmpZTEgsCoY",
-   "title": "आंखों में Welding Flash लगने पर होने वाली जलन से छुटकारा पाने के लिए 10 घरेलू उपचार |",
-   "channel": "SS fibre glass and fabrication works",
-   "duration_sec": 544,
    "made_for_kids": false
   },
   {
@@ -40,13 +26,6 @@
    "made_for_kids": false
   },
   {
-   "id": "fbMY3JPYKto",
-   "title": "Welding || करते समय जल जाए  || Arc Eye || Electric Current || Radiation SE AAP KYA SAMJHTE HAI",
-   "channel": "Instructor Neeraj Sir",
-   "duration_sec": 408,
-   "made_for_kids": false
-  },
-  {
    "id": "Z7JVSkc1ANg",
    "title": "Welding Safety Equipment | welding Hazard & Precautions | Welding Safety In Hindi | Workshop Safety",
    "channel": "Vocational Instruction",
@@ -54,10 +33,31 @@
    "made_for_kids": false
   },
   {
+   "id": "3FyNHLLtIok",
+   "title": "Arc Welding Safety in Hindi 🔥 | Welding Safety Rules | ITI Welder Trade | Arc Welding Safety",
+   "channel": "crazy 4",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
    "id": "LO7TJbqEVsk",
    "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
    "channel": "HSE SAFETY GURU ",
    "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "SmpZTEgsCoY",
+   "title": "आंखों में Welding Flash लगने पर होने वाली जलन से छुटकारा पाने के लिए 10 घरेलू उपचार |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "fbMY3JPYKto",
+   "title": "Welding || करते समय जल जाए  || Arc Eye || Electric Current || Radiation SE AAP KYA SAMJHTE HAI",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 408,
    "made_for_kids": false
   }
  ]

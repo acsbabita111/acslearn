@@ -2,27 +2,20 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-002",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "y6kRtoP2K_I",
-   "title": "आग कितने प्रकार की होती है? | Types of Fire Explained in Hindi/#fire#safety #pksirfiresafety #fire",
-   "channel": "PK Sir Fire Safety (PKFSI Institute)",
-   "duration_sec": 383,
-   "made_for_kids": false
-  },
-  {
-   "id": "Y-_Wdn-W4bI",
-   "title": "Youtube Channel Kaise Banaye | How To Create A Youtube Channel | Youtube Channel Kaise Banaen",
-   "channel": "Creator Search 2.0",
-   "duration_sec": 444,
+   "id": "3dtOl0C-iVw",
+   "title": "ब्लॉग कितने प्रकार के होते है Types OF Blogs || Blogging COURSE In Hindi - PART 03",
+   "channel": "Job Future",
+   "duration_sec": 470,
    "made_for_kids": false
   },
   {
@@ -33,10 +26,17 @@
    "made_for_kids": false
   },
   {
-   "id": "3dtOl0C-iVw",
-   "title": "ब्लॉग कितने प्रकार के होते है Types OF Blogs || Blogging COURSE In Hindi - PART 03",
-   "channel": "Job Future",
-   "duration_sec": 470,
+   "id": "Y-_Wdn-W4bI",
+   "title": "Youtube Channel Kaise Banaye | How To Create A Youtube Channel | Youtube Channel Kaise Banaen",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6kRtoP2K_I",
+   "title": "आग कितने प्रकार की होती है? | Types of Fire Explained in Hindi/#fire#safety #pksirfiresafety #fire",
+   "channel": "PK Sir Fire Safety (PKFSI Institute)",
+   "duration_sec": 383,
    "made_for_kids": false
   }
  ]

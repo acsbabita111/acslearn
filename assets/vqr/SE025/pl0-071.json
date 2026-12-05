@@ -2,34 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-071",
  "language": "hi",
- "checked_on": "2026-11-30",
- "expires_on": "2026-12-30",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "U5JIZSA7RS8",
-   "title": "HTML Elements Explained in Hindi | Opening Tag, Closing Tag & Self Closing Tags | HTML5 Lecture 4",
-   "channel": "Codexani",
-   "duration_sec": 352,
-   "made_for_kids": false
-  },
-  {
-   "id": "ZwqUOCAADf8",
-   "title": "Open Tag & Close Tag in HTML | Complete HTML Tag Concept Explained",
-   "channel": "Computer Gyan Hindi",
-   "duration_sec": 428,
-   "made_for_kids": false
-  },
-  {
-   "id": "Rs2kxfZeRpY",
-   "title": "HTML Tags in Hindi: Headings, Paragraph, Bold, Comments + Pehla Intro Page | Web Dev Course #02",
-   "channel": "Coding Cush",
-   "duration_sec": 511,
+   "id": "6z4nwtcVCpM",
+   "title": "07- Why Closing Tag is Important in HTML (HTML & CSS for Beginners in Hindi) || Web Coder",
+   "channel": "Web Coder",
+   "duration_sec": 218,
    "made_for_kids": false
   },
   {
@@ -40,20 +26,6 @@
    "made_for_kids": false
   },
   {
-   "id": "yAxBZzWqbeM",
-   "title": "HTML element | closing tag and opening tag in html 5 #like  #html",
-   "channel": "𝐂𝐨𝐝𝐞 𝐖𝐢𝐭𝐡 𝐀𝐝𝐢",
-   "duration_sec": 419,
-   "made_for_kids": false
-  },
-  {
-   "id": "6z4nwtcVCpM",
-   "title": "07- Why Closing Tag is Important in HTML (HTML & CSS for Beginners in Hindi) || Web Coder",
-   "channel": "Web Coder",
-   "duration_sec": 218,
-   "made_for_kids": false
-  },
-  {
    "id": "2CgYd1914JA",
    "title": "HTML Elements & Tags Explained 🔥 | Complete Beginner Guide (Hindi)",
    "channel": "GO Coader ",
@@ -61,10 +33,17 @@
    "made_for_kids": false
   },
   {
-   "id": "m1tBprhO9jw",
-   "title": "HTML Tutorial - 3. Html Opening & Closing Tag ||  Html Opening and Closing Tag",
-   "channel": "Mahesh -  Information Technology",
-   "duration_sec": 470,
+   "id": "Rs2kxfZeRpY",
+   "title": "HTML Tags in Hindi: Headings, Paragraph, Bold, Comments + Pehla Intro Page | Web Dev Course #02",
+   "channel": "Coding Cush",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "U5JIZSA7RS8",
+   "title": "HTML Elements Explained in Hindi | Opening Tag, Closing Tag & Self Closing Tags | HTML5 Lecture 4",
+   "channel": "Codexani",
+   "duration_sec": 352,
    "made_for_kids": false
   },
   {
@@ -79,6 +58,27 @@
    "title": "Lecture-2 | html basic | structure of html opening tag and closing tag | m2-r5 web designing",
    "channel": "BOOSTING SKILLS",
    "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZwqUOCAADf8",
+   "title": "Open Tag & Close Tag in HTML | Complete HTML Tag Concept Explained",
+   "channel": "Computer Gyan Hindi",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "m1tBprhO9jw",
+   "title": "HTML Tutorial - 3. Html Opening & Closing Tag ||  Html Opening and Closing Tag",
+   "channel": "Mahesh -  Information Technology",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "yAxBZzWqbeM",
+   "title": "HTML element | closing tag and opening tag in html 5 #like  #html",
+   "channel": "𝐂𝐨𝐝𝐞 𝐖𝐢𝐭𝐡 𝐀𝐝𝐢",
+   "duration_sec": 419,
    "made_for_kids": false
   }
  ]

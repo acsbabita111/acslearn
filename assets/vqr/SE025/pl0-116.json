@@ -2,69 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-116",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "7jb4BK7_CVY",
-   "title": "HTML DIV Tag Tutorial: How to Use, Position & Style Div Elements (Full Guide in Hindi)!! #html #html",
-   "channel": "TACH TALK with Alka",
-   "duration_sec": 579,
-   "made_for_kids": false
-  },
-  {
-   "id": "XbB5T5HxEV8",
-   "title": "22- How to Use Div Tag (HTML & CSS for Beginners in Hindi) || Web Coder",
-   "channel": "Web Coder",
-   "duration_sec": 396,
-   "made_for_kids": false
-  },
-  {
-   "id": "jKrdn5ddXyY",
-   "title": "How To Use Div Tag In HTML in Hindi | Div Element Explain In Hindi - Web Boss",
-   "channel": "Web Boss",
-   "duration_sec": 328,
-   "made_for_kids": false
-  },
-  {
-   "id": "h14qGX3g1H4",
-   "title": "Div & Span Tag in HTML | Frontend Developer Course",
-   "channel": "Coding With Sagar",
-   "duration_sec": 426,
-   "made_for_kids": false
-  },
   {
    "id": "FSRXzRo64V8",
    "title": "DIV TAG IN HTML IN HINDI WITH ALL ATTRIBUTE",
    "channel": "codeproXB",
    "duration_sec": 222,
-   "made_for_kids": false
-  },
-  {
-   "id": "ArbIDhfeGFc",
-   "title": "HTML div Tag | Lecture 13 | HTML tutorial for beginners",
-   "channel": "Gyanipandit Geeky - Hindi",
-   "duration_sec": 558,
-   "made_for_kids": false
-  },
-  {
-   "id": "z9qq9w96bqs",
-   "title": "What is Div Tag in HTML | How to use Div Tag | HTML  Course | #3",
-   "channel": "Umar Tazkeer ",
-   "duration_sec": 424,
-   "made_for_kids": false
-  },
-  {
-   "id": "HRNGTZvIxwk",
-   "title": "Div tag in HTML in hindi | Html Basics lesson-27 | V.Imp. Use of Div tag in html",
-   "channel": "Computer Gyan Guruji",
-   "duration_sec": 348,
    "made_for_kids": false
   },
   {
@@ -75,10 +26,59 @@
    "made_for_kids": false
   },
   {
+   "id": "7jb4BK7_CVY",
+   "title": "HTML DIV Tag Tutorial: How to Use, Position & Style Div Elements (Full Guide in Hindi)!! #html #html",
+   "channel": "TACH TALK with Alka",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "ArbIDhfeGFc",
+   "title": "HTML div Tag | Lecture 13 | HTML tutorial for beginners",
+   "channel": "Gyanipandit Geeky - Hindi",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "HRNGTZvIxwk",
+   "title": "Div tag in HTML in hindi | Html Basics lesson-27 | V.Imp. Use of Div tag in html",
+   "channel": "Computer Gyan Guruji",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "XbB5T5HxEV8",
+   "title": "22- How to Use Div Tag (HTML & CSS for Beginners in Hindi) || Web Coder",
+   "channel": "Web Coder",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
    "id": "fW1-qgjFhpE",
    "title": "Div tag - html 5 tutorial in hindi/urdu - Class - 35",
    "channel": "Husain Sir",
    "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "h14qGX3g1H4",
+   "title": "Div & Span Tag in HTML | Frontend Developer Course",
+   "channel": "Coding With Sagar",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "jKrdn5ddXyY",
+   "title": "How To Use Div Tag In HTML in Hindi | Div Element Explain In Hindi - Web Boss",
+   "channel": "Web Boss",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "z9qq9w96bqs",
+   "title": "What is Div Tag in HTML | How to use Div Tag | HTML  Course | #3",
+   "channel": "Umar Tazkeer ",
+   "duration_sec": 424,
    "made_for_kids": false
   }
  ]

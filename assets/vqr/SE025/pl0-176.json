@@ -2,20 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-176",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "eosvw4x6HJI",
-   "title": "list in Python in Hindi | Index, Change, Loop & append | L18",
-   "channel": "eduKaksha Tech",
-   "duration_sec": 319,
+   "id": "CANNljRBvuA",
+   "title": "Python IndexError [ Scenario-1] : list assignment index out of range | In Hindi | By Neeraj Sharma",
+   "channel": "metazone Trainings - Neeraj Sharma",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "O-mlxJo9Wxo",
+   "title": "Python tutorials in Hindi|List , Methods of List, index(),reverse() ,sort",
+   "channel": "siyaramkripa",
+   "duration_sec": 285,
    "made_for_kids": false
   },
   {
@@ -23,20 +30,6 @@
    "title": "Python में List Indexing, Iteration और Slicing सीखो | Beginners के लिए",
    "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
    "duration_sec": 344,
-   "made_for_kids": false
-  },
-  {
-   "id": "rHrL7qnV1pY",
-   "title": "Python Tutorial in Hindi #6 | Lists, Index, append | Shopping List App | Live Code | LogicGrid",
-   "channel": "LogicGrid Systems",
-   "duration_sec": 390,
-   "made_for_kids": false
-  },
-  {
-   "id": "gtdf8zH_Fg8",
-   "title": "Python Tutorial in Hindi | Indexing in List | List In Python | Python Tutorial For Beginners",
-   "channel": "Code-yug",
-   "duration_sec": 348,
    "made_for_kids": false
   },
   {
@@ -54,10 +47,10 @@
    "made_for_kids": false
   },
   {
-   "id": "CANNljRBvuA",
-   "title": "Python IndexError [ Scenario-1] : list assignment index out of range | In Hindi | By Neeraj Sharma",
-   "channel": "metazone Trainings - Neeraj Sharma",
-   "duration_sec": 241,
+   "id": "U1Wa1M3LBtE",
+   "title": "List Index and Insert in Python | Hindi | Part-7",
+   "channel": "Code With Bhiya",
+   "duration_sec": 433,
    "made_for_kids": false
   },
   {
@@ -68,17 +61,24 @@
    "made_for_kids": false
   },
   {
-   "id": "U1Wa1M3LBtE",
-   "title": "List Index and Insert in Python | Hindi | Part-7",
-   "channel": "Code With Bhiya",
-   "duration_sec": 433,
+   "id": "eosvw4x6HJI",
+   "title": "list in Python in Hindi | Index, Change, Loop & append | L18",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 319,
    "made_for_kids": false
   },
   {
-   "id": "O-mlxJo9Wxo",
-   "title": "Python tutorials in Hindi|List , Methods of List, index(),reverse() ,sort",
-   "channel": "siyaramkripa",
-   "duration_sec": 285,
+   "id": "gtdf8zH_Fg8",
+   "title": "Python Tutorial in Hindi | Indexing in List | List In Python | Python Tutorial For Beginners",
+   "channel": "Code-yug",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "rHrL7qnV1pY",
+   "title": "Python Tutorial in Hindi #6 | Lists, Index, append | Shopping List App | Live Code | LogicGrid",
+   "channel": "LogicGrid Systems",
+   "duration_sec": 390,
    "made_for_kids": false
   }
  ]

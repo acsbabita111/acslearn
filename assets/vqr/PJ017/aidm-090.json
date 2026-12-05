@@ -2,22 +2,15 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-090",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 3,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.4-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "DSxfG64Me5g",
-   "title": "YouTube वीडियो के Comment में Audio (Voice Reply) कैसे करें? | How To Voice Reply in Video Comments",
-   "channel": "Tech Om Arya",
-   "duration_sec": 378,
-   "made_for_kids": false
-  },
   {
    "id": "_-AeNzlU-fw",
    "title": "How To Reply Comments in YouTube Studio | YouTube Community Option Se Comment Ka Reply Kaise Kare 🤔",
@@ -26,17 +19,24 @@
    "made_for_kids": false
   },
   {
-   "id": "GX53ykzmMWQ",
-   "title": "इज्जत से सफलता मिलेगी - How To Reply YouTube Comments | YouTube Video Ke Comment Ka Reply Kaise Kare",
-   "channel": "Ronak Rawat",
-   "duration_sec": 391,
-   "made_for_kids": false
-  },
-  {
    "id": "-Gf8X6QGExY",
    "title": "YouTube Video Ke Comment Ka Reply & Heart ♥ Kaise Kare ? Youtube Comments Reply",
    "channel": "MR Ram Pravesh",
    "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "DSxfG64Me5g",
+   "title": "YouTube वीडियो के Comment में Audio (Voice Reply) कैसे करें? | How To Voice Reply in Video Comments",
+   "channel": "Tech Om Arya",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "GX53ykzmMWQ",
+   "title": "इज्जत से सफलता मिलेगी - How To Reply YouTube Comments | YouTube Video Ke Comment Ka Reply Kaise Kare",
+   "channel": "Ronak Rawat",
+   "duration_sec": 391,
    "made_for_kids": false
   }
  ]

@@ -2,20 +2,27 @@
  "course_id": "SE025",
  "lesson_id": "pl0-163",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
-   "id": "psBmpy0Ks4Q",
-   "title": "Python में Indentation क्या होता है? | Block Structure & Indentation Error",
-   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
-   "duration_sec": 212,
+   "id": "6CHnweuECpE",
+   "title": "How to Format & Indent Your Python Code Automatically in VSCode IDE Using Black Formatter Extension",
+   "channel": "freemediatools",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "aVncdJEH2GM",
+   "title": "(Hindi) - How to AVOID Indentation Error in TCS iPA CPA - Python",
+   "channel": "CodeWithAbhinav",
+   "duration_sec": 191,
    "made_for_kids": false
   },
   {
@@ -26,10 +33,10 @@
    "made_for_kids": false
   },
   {
-   "id": "aVncdJEH2GM",
-   "title": "(Hindi) - How to AVOID Indentation Error in TCS iPA CPA - Python",
-   "channel": "CodeWithAbhinav",
-   "duration_sec": 191,
+   "id": "psBmpy0Ks4Q",
+   "title": "Python में Indentation क्या होता है? | Block Structure & Indentation Error",
+   "channel": "Kaushal Computer Shiksha कौशल कम्प्यूटर शिक्षा",
+   "duration_sec": 212,
    "made_for_kids": false
   },
   {
@@ -44,13 +51,6 @@
    "title": "Python Indentation Explained in Hindi l Python Tutorial For Beginners",
    "channel": "5 Minutes Engineering",
    "duration_sec": 393,
-   "made_for_kids": false
-  },
-  {
-   "id": "6CHnweuECpE",
-   "title": "How to Format & Indent Your Python Code Automatically in VSCode IDE Using Black Formatter Extension",
-   "channel": "freemediatools",
-   "duration_sec": 199,
    "made_for_kids": false
   }
  ]

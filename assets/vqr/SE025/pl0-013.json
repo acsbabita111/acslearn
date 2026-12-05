@@ -6,18 +6,11 @@
  "expires_on": "2026-12-30",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
-  {
-   "id": "XJV0qSkWUoY",
-   "title": "YouTube Algorithm Explained In 5 Minutes (2026)",
-   "channel": "GrowALL",
-   "duration_sec": 354,
-   "made_for_kids": false
-  },
   {
    "id": "FGLPTbPJsyk",
    "title": "अभी समझ लो | Facebook Algorithm 2025 | Facebook Algorithm Kya Hai | Facebook Algorithm 2025 In Hindi",
@@ -30,6 +23,13 @@
    "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
    "channel": "Quick Support",
    "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "XJV0qSkWUoY",
+   "title": "YouTube Algorithm Explained In 5 Minutes (2026)",
+   "channel": "GrowALL",
+   "duration_sec": 354,
    "made_for_kids": false
   }
  ]

@@ -2,27 +2,20 @@
  "course_id": "SE025",
  "lesson_id": "pl0-103",
  "language": "hi",
- "checked_on": "2026-12-01",
- "expires_on": "2026-12-31",
+ "checked_on": "2026-12-05",
+ "expires_on": "2027-01-04",
  "show": 4,
  "source": "YouTube",
- "robot_version": "vqr-core v0.4.3-pilot",
+ "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
- "disclosure_hi": "यह सूची और इसका क्रम ACS ने चुना है। यह YouTube का खोज-नतीजा नहीं है। ACS के रोबोट ने वीडियो देखा-सुना नहीं, सिर्फ़ YouTube की दी लिखित जानकारी जाँची। वीडियो YouTube से चलते हैं।",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
  "list": [
   {
    "id": "4WtOrTgM6Nk",
    "title": "CSS Color Properties समझें | RGB, RGBA & HEX Color in Hindi",
    "channel": "FCE : Firewall Computer Education ",
    "duration_sec": 596,
-   "made_for_kids": false
-  },
-  {
-   "id": "ck-BBgpw-NY",
-   "title": "CSS Hexadecimal Colors in Hindi | Hex vs RGB Explained with Practical Example | MERN Stack #28 #mern",
-   "channel": "Coding here",
-   "duration_sec": 598,
    "made_for_kids": false
   },
   {
@@ -40,6 +33,13 @@
    "made_for_kids": false
   },
   {
+   "id": "ck-BBgpw-NY",
+   "title": "CSS Hexadecimal Colors in Hindi | Hex vs RGB Explained with Practical Example | MERN Stack #28 #mern",
+   "channel": "Coding here",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
    "id": "kI00qt8H6BA",
    "title": "HTML & CSS color codes| Hex and RGB color codes | Beginners Website Development Tutorial in Hindi",
    "channel": "VACL",
@@ -47,17 +47,17 @@
    "made_for_kids": false
   },
   {
-   "id": "kXWo7T4VbxM",
-   "title": "CSS - Advanced Colors - RGB, HEX - Part - 25 - Web Design Series - Hindi",
-   "channel": "Code Easy Academy",
-   "duration_sec": 443,
-   "made_for_kids": false
-  },
-  {
    "id": "kIlBwsLE5zQ",
    "title": "What Is HEX Colors | Hexadecimal colors in hindi | HTML tutorial for beginners in hindi - Web Boss",
    "channel": "Web Boss",
    "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "kXWo7T4VbxM",
+   "title": "CSS - Advanced Colors - RGB, HEX - Part - 25 - Web Design Series - Hindi",
+   "channel": "Code Easy Academy",
+   "duration_sec": 443,
    "made_for_kids": false
   }
  ]
