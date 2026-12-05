@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-012",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "R1hXNSwTHUM",
+   "title": "कंप्यूटर को चालू कैसे करते हैं ? | Computer Start Kaise Karte Hai | Computer Ko Kaise Chalate Hai |",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "uCVovrnwTm0",
+   "title": "Computer Start Kaise Karen | Computer On Kaise Karte Hain | Computer On Kaise Kare",
+   "channel": "GULAB GURU",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "TqHUkDr30Ag",
+   "title": "कंप्यूटर चालू कैसे करते है || Computer Start kaise kare ||  Computer on kaise kare Class 1st",
+   "channel": "GULAB GURU",
+   "duration_sec": 332,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-029",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IB9MMVEydmE",
+   "title": "SSD Vs HDD: Speed, Cost, And Reliability Explained⚡| Ssd Vs Hdd Difference In Hindi",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "pv2HTcy625k",
+   "title": "Difference Between HDD & SSD in Hindi? | SSD vs HDD Key Differences? | SSD & HDD Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "aoyqsjGeXpk",
+   "title": "Best External Storage for Playstation : HDD or SSD?",
+   "channel": "Life of Shubh",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "RpS-cZyr0Ko",
+   "title": "Don't Waste Your Money buying External SSD. Buy This Instead! (HINDI)",
+   "channel": "Creators Desk",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "tGweXTEd5z0",
+   "title": "STOP BUYING 🔥Best External HDD OR SSD to Buy🔥Best External SSD 2026🔥Best External HDD 2026",
+   "channel": "TechRx Zone",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "CNL2gcUAEy8",
+   "title": "Hard Disk vs SSD || कौन है बेहतर? जानिए पूरी सच्चाई || Hard Disk और SSD में क्या फर्क है?",
+   "channel": "Tips and Solution",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "9emmzATLwtI",
+   "title": "Computer में SSD क्यों लगाएं? | HDD की जगह SSD क्यों जरूरी है? | SSD के फायदे #shorts #reels",
+   "channel": "Education Pushpraj",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "tEih3b_4Wyc",
+   "title": "Top 3 Best Hard Drive External 2026🔥Best External Hard Drive in India🔥Best 1TB External Hard 2026",
+   "channel": "TechRx Zone",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "L56c_wXADfs",
+   "title": "HDD vs SSD - Hard Disk Drive vs Solid State Drive Explained ⚡ Speed, Price, Capacity & More",
+   "channel": "Trakin Tech",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "KmnvUVC4ivs",
+   "title": "🛑 रुक जाओ! Computer के लिये गलत SSD मत खरीदना! | NVMe SSD vs SATA SSD का असली खेल",
+   "channel": "mybigguide",
+   "duration_sec": 518,
+   "made_for_kids": false
+  }
+ ]
+}

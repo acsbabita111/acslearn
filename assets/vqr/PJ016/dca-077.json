@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-077",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "R8GY7BYyRWM",
+   "title": "लिटिल फिंगर A पर या S पर रखनी चाहिए | Computer Hindi Typing | Compute English Typing | Krutidev font",
+   "channel": "Education with Arvind",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "3JSQgDFkUE4",
+   "title": "Finger Placement on  Keyboard| Typing Karte Time keyboard per finger kaise rakhe #shortsfeed2025",
+   "channel": "Dream Computer Centre RBL",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "9zUBD6AE5tY",
+   "title": "Best finger position of English and Mangal Inscript Typing- किस finger से कौन सी बटन Press करें ?",
+   "channel": "Learn Typing",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "HzGUC44tFn0",
+   "title": "Typing में fingers की सही position and movement क्या होनी चाहिए || English Typing step 2 UPPER ROW",
+   "channel": "Prashant K Support",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "0vJqgZXUr1I",
+   "title": "Fingers positions in Hindi Typing | Start from 'a' or 's' ?",
+   "channel": "TECHNOGURU AMIT",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "MjO9srtJLnM",
+   "title": "Best Hindi Typing Finger Position❗Typing Special Tips❗#surajtypingwala #typing #motivation ",
+   "channel": "Suraj Typing center",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

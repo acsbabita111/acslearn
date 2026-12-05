@@ -1,0 +1,64 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-209",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lbfixnW--sM",
+   "title": "What is SQL with Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "UOJZTqA5Loc",
+   "title": "What is SQL? Future Career Scope & Resources",
+   "channel": "Apna College",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "U2T_LCdO14Y",
+   "title": "Introduction to SQL | DDL, DML, DQL, DCL, TCL Commands in SQL",
+   "channel": "Learn Coding",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "3XMUx2f_ONs",
+   "title": "🔥 SQL Kya Hota Hai Aur Har Developer Ko Ye Kyu Seekhna Chahiye?",
+   "channel": "Let's Code with Sohail",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "vwRWbEzfXZA",
+   "title": "How to Become SQL Developer? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "p0pxGvYsrXc",
+   "title": "SQL का परिचय, SQL के प्रकार, SQL के लाभ सरल हिन्दी भाषा में",
+   "channel": "Easy Learning for you",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "HVNeA5nqjN8",
+   "title": "Difference Between | SQL, MySQL & PL-SQL | Hindi | By Kiran Sir",
+   "channel": "Kiran Academy - Java By Kiran",
+   "duration_sec": 382,
+   "made_for_kids": false
+  }
+ ]
+}

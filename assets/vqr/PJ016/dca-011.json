@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-011",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0pkbKOe13zs",
+   "title": "USB se computer mein net kaise chalayen | mobile se computer me net connect keise kare 2025",
+   "channel": "Technical Rest",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "D0EUHwVWaNo",
+   "title": "मोबाइल से Computer में USB केबल से Internet कैसे चलाये हिंदी में",
+   "channel": "Devansh",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "JGj-rQYeN40",
+   "title": "Computer ka cable kaise jode | Computer ka cable lagane ka tarika | Computer ke wire kaise jode",
+   "channel": "Easy Computer",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "sEoIqsLnEsA",
+   "title": "CPU, Monitor, Keyboard और Mouse कैसे कनेक्ट करें? 🖥️🔌",
+   "channel": "Computer With Rahul Sir",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "AWRXt_kKap4",
+   "title": "कंप्यूटर को Setup कैसे करते हैं ? | How To Connect CPU,Monitor,Keyboard,Mouse and UPS In Hindi",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "jCsscUijbxE",
+   "title": "सही से केबल लगाना सीखें | New computer setup kaise kare",
+   "channel": "Computer City",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "eyGJQFysKmA",
+   "title": "new computer setup kaise kare | how to connect monitor, cpu, keyboard, mouse, home theatre and ups",
+   "channel": "LEARNING BABA",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "RLFAn4LhcNQ",
+   "title": "Computer Ka Tar Kaise Lagate Hain | Computer Ki Wire Kaise Lagaen | Pc Setup Kaise Kare",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "uO6r1bpYiHs",
+   "title": "File Transfer के लिए एक से अधिक कंप्यूटर को आपस में कैसे जोड़े? How to Connect two PC using Lan Cable",
+   "channel": "Weblink IT Gyan with Ravi",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "QHRPPSHn10w",
+   "title": "LAN cable se computer kaise connect kare | How to connect two computers by LAN cable | Step By Step",
+   "channel": "Webtech Classes",
+   "duration_sec": 417,
+   "made_for_kids": false
+  }
+ ]
+}

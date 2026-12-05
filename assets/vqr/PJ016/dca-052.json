@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-052",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qRURa65CVjM",
+   "title": "💻 Windows 11 चलाना सीखें सिर्फ आसान तरीके से! 😍 | Desktop, Start Menu & Taskbar in Hindi",
+   "channel": "GM Digital Skills Center",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "anlIJ9fsyTo",
+   "title": "How to Pin Items To Task Bar Win 7 | how to pin or unpin program to taskbar and start menu in hindi",
+   "channel": "Igcskills",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "QYp1wsLA1z0",
+   "title": "Start Menu All Options in Hindi || Window 10 || Chapter.1 || technical Atul.",
+   "channel": "Tech Sathi With Atul ",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "hMdVyxc8W1Q",
+   "title": "Taskbar complete setting in Windows 11 in hindi  | Windows 11 me taskbar setting kaise kare ?",
+   "channel": "Tube Knowledge",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "wDr3mbXuuSA",
+   "title": "Taskbar right click all options (Chapter -6) | Basic Computer Course [Hindi]",
+   "channel": "Computer Gyan",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "G2Ip1RG5hHM",
+   "title": "Start Menu | Computer Start Menu | basic computer course [Hindi]",
+   "channel": "E.C.C Education",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "4x2k7vptqTk",
+   "title": "How to Customization Start Menu in Windows 10 | Start Menu Customize कैसे करे | Hindi",
+   "channel": "Soft Tech 4 You",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "XcT-VOLzsQE",
+   "title": "What Is A Desktop & Task Bar ? In Hindi | MS-OFFICE Day 1",
+   "channel": "Akshar Computers",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "4lKpj6jkJg4",
+   "title": "TASKBAR AND START MENU PROPERTIES || WINDOWS 7",
+   "channel": "Ankit Sharma",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "rwXsDgF9nb4",
+   "title": "Start Menu All Options in Hindi | Window 10 || Chapter 10 | Computer Gyan",
+   "channel": "Computer Gyan",
+   "duration_sec": 352,
+   "made_for_kids": false
+  }
+ ]
+}

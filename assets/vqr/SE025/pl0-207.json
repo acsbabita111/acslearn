@@ -1,0 +1,50 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-207",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eKuUrmKxGeM",
+   "title": "JavaScript Kya Hai? | What is JavaScript in Hindi | JavaScript Tutorial for Beginners #javascript",
+   "channel": "TutorialInHindi",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "tXJOpbpiFn0",
+   "title": "Introduction to JavaScript | JavaScript Introduction Tutorial in Hindi (CC)",
+   "channel": "Computer Gyan Guruji",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "PrUGKm0FhL4",
+   "title": "Javascript kya hai in Hindi | JavaScript kya hai kaise sikhe | What is JavaScript in Hindi | Info IQ",
+   "channel": "Career Clock ",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "tpojyw8OYQI",
+   "title": "What is JavaScript & How does JavaScript Works? - JavaScript Tutorial in Hindi",
+   "channel": "WsCube Tech",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "B7wHpNUUT4Y",
+   "title": "Javascript Introduction | Lecture 1 | Web Development Course",
+   "channel": "Apna College",
+   "duration_sec": 468,
+   "made_for_kids": false
+  }
+ ]
+}

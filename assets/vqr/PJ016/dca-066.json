@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-066",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OVl2sebPWm0",
+   "title": "software ko uninstall kaise karen windows 10 | how to uninstall programs in windows 10 ||",
+   "channel": "ASHISH TECHNICAL WORLD",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "ig02YD7pVqE",
+   "title": "Laptop में App Uninstall कैसे करें? | Windows 10/11 Software Uninstall Guide",
+   "channel": "RKS Tech Info",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "V1fv0d0r-Rk",
+   "title": "App delete kaise kare parmanently uninstall | uninstall app ko permanently delete kaise kare |",
+   "channel": "deepu Solution",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "kUJMTkWi4tA",
+   "title": "app delete nahi ho raha hai to kya kare || jo app delete nahi ho raha hai use delete kaise kare",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "8AS0t20c4YY",
+   "title": "App डिलीट करने के बाद Permission कैसे हटाएं || Uninstall App Permanently From Android Phone",
+   "channel": "Tech Manmohan",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "4hqz26GNTMQ",
+   "title": "App Uninstall Nahi Ho Raha Hai | Jo App Delete Nahi Hota Hai Usko Delete Kaise Kare",
+   "channel": "Star X Info",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "0J8dMTWwp5U",
+   "title": "System App Uninstall Kaise Kare | System Apps Delete Kaise Kare |Uninstall System Apps ~Without Root",
+   "channel": "SP Techz",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "Iat52pB1EQo",
+   "title": "mobile se app kaise delete kare | phone se app kaise delete kare |Kisi Bhi App Ko Kaise Delete Karen",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "orVgpwJ3UDg",
+   "title": "कंप्यूटर से Microsoft Office Uninstall (डिलीट) कैसे करते  हैं? -Word, Excel, Power",
+   "channel": "Subject Go",
+   "duration_sec": 136,
+   "made_for_kids": false
+  }
+ ]
+}

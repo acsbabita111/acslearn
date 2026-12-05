@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-074",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3xIX6lqM9xk",
+   "title": "File Management System क्या है? (Full Explanation in Hindi)",
+   "channel": "Tech Wit",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "_SuKrHbAeJo",
+   "title": "Introduction To File Organization Explained in Hindi l Database Management System Course",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "uZcKbyS7Z-c",
+   "title": "Complete File Management of CMD || MS-DOS में सीखें File बनाने के सभी Command एक ही विडियो में |",
+   "channel": "Feedback Education 2.0",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "Un5AqTjO25I",
+   "title": "File Management System 🔥 | Important MCQs | Principal/Vice Principal Exam",
+   "channel": "FactKart GK",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "-F6uXkRuLoY",
+   "title": "Class 10 Hindi Paper presentation & Time management 🔥10-15 marks extra ✅",
+   "channel": "CREATIVE LEARNING 2.0",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

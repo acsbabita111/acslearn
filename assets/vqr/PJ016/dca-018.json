@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-018",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iTZ60x2Z3NU",
+   "title": "How to Troubleshoot PC | Techsolwin #computer #troubleshooting",
+   "channel": "Techsolwin",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "L7x6e-9JCsg",
+   "title": "Laptop Troubleshooting & Diagnosis | Laptop की हर Problem कैसे Check और Repair करें?",
+   "channel": "G.K All Exam",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "0j59AkPL5bw",
+   "title": "Top 10 IT Support Troubleshooting Interview Questions & Answers in Hindi |",
+   "channel": "TECHSSKTINDIA",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "eiG9-W3FLFs",
+   "title": "PC No Display Problem | Troubleshooting Steps for Beginners | Techsolwin",
+   "channel": "Techsolwin",
+   "duration_sec": 569,
+   "made_for_kids": false
+  }
+ ]
+}

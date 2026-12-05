@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-006",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "I3iRtJOhvCQ",
+   "title": "Computer खरीदने से पहले ये Video जरूर देखो 🔥 Best PC Buying Guide 2026",
+   "channel": "ms techno hub",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "ji0Ax8ibumE",
+   "title": "पुराना कंप्यूटर कैसा खरीदना चाहिए | Second Hand Computer Buying Guide 2026 | Old Laptop Buying Guide",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "rcVAW5RHdgA",
+   "title": "Used vs New PC Parts 🔥 2026 में कौन सा लेना सही है? ⚡ Complete Buying Guide!",
+   "channel": "PC Tech Talk",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "hgrmG9Vtusw",
+   "title": "How To Buy USED Best i5 Processors 🔥 Under ₹3000/- In The 2026 Market!",
+   "channel": "PC Tech Talk",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "DtXG0NxQko4",
+   "title": "मात्र 7500 में खरीदें, ब्रांडेड कंप्यूटर सेट। Tech Junction Patna। Second Hand Computer Shop",
+   "channel": "The Indian Stories",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "MsS3jECt7pg",
+   "title": "Things to Check Before Buying Used Gaming PC in 2024! Used PC Buying Guide | Pakistan/ Urdu | #pc",
+   "channel": "TechMatched",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pv37RnnzWZc",
+   "title": "Buying Second Hand PC/Laptop ? - Watch This",
+   "channel": "Cyber सागर",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pd06eMvQRWg",
+   "title": "Computer खरीदे सीधे manufacture से मात्र 20रुपए से || Nehru place computer market, Delhi || RAM, MB",
+   "channel": "Apni Market",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "yR4N1qv53lo",
+   "title": "कंप्यूटर कौनसा खरीदना चाहिए ? | Which Pc to Buy In 2026 | Computer Konsa Lena Chahiye | Buying Guide",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "LUOwrFkEDF8",
+   "title": "पुराना कंप्यूटर खरीदने से पहले यह वीडियो जरूर देखें | How To Check Old Computer | Check Old Laptop",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 498,
+   "made_for_kids": false
+  }
+ ]
+}

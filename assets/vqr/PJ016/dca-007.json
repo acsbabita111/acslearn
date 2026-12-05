@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-007",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "I3iRtJOhvCQ",
+   "title": "Computer खरीदने से पहले ये Video जरूर देखो 🔥 Best PC Buying Guide 2026",
+   "channel": "ms techno hub",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "LtB_5PQG90c",
+   "title": "Computer Konsa Lena Chahiye? | Computer Buying Guide 2025 | Ghar ke liye Computer Konsa Lena Chahiye",
+   "channel": "Weblink IT Gyan with Ravi",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "A3a9iwfTW00",
+   "title": "कंप्यूटर खरीदने से पहले किन किन बातों का ध्यान रखना चाहिए || Tips Before Buying a Computer ",
+   "channel": "Pc Build Bytes",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "pSjt7gipZ2o",
+   "title": "नया कंप्यूटर खरीदने से पहले किन किन बातों का ध्यान रखना चाहिए || Pc Buying Guide 2026",
+   "channel": "Hero K Tech",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "SfBwKBjwOBY",
+   "title": "New PC Buying Guide 2024 | Computer Lene Se Pahle Kya Dekhe",
+   "channel": "Tech King Sandeep",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "V9LQonFnCs0",
+   "title": "कंप्यूटर खरीदने से पहले किन किन बातों का ध्यान रखना चाहिए || PC Buying Guide 2025",
+   "channel": "Pc Build Bytes",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "xcDBeqKl6Uw",
+   "title": "How to Buy a New Computer Tips in Hindi - PC Buying Guide",
+   "channel": "mybigguide",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "ji0Ax8ibumE",
+   "title": "पुराना कंप्यूटर कैसा खरीदना चाहिए | Second Hand Computer Buying Guide 2026 | Old Laptop Buying Guide",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "jemx1el6h7A",
+   "title": "नया COMPUTER खरीदने से पहले किन किन बातों का ध्यान रखना चाहिए || Cpu Buying guide ",
+   "channel": "Pc Build Bytes",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "lEw7xZUltMc",
+   "title": "Computer खरीदने से पहले आपको किन किन बातों का ध्यान रखना चाहिए|| Tips Before Buying a New Computer ",
+   "channel": "Hero K Tech",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

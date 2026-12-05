@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-027",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sVPUUaGDi8w",
+   "title": "CPU क्या है ? CPU के कितने भाग होते हैं |CPU kya hai CPU ke kitne bhag hote | CPU",
+   "channel": "SABA GURU",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDlw8vRVnC4",
+   "title": "Phone me CPU/processor kya hota hai। CPU kya kam karta hai।what is processor & CPU in Android phone ",
+   "channel": "Technical Town",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "3qzo4RDyCY4",
+   "title": "Mobile Me CPU Kya Hota Hai | What is Cpu in Android Phone",
+   "channel": "SBS TECH",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "SsPp_CenDNE",
+   "title": "What is CPU? full Explanation | Parts of CPU:-- CU & ALU",
+   "channel": "Learn Coding",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "UnVrtDzwaeI",
+   "title": "What is CPU and GPU With Full Information? – [Hindi] – Quick Support and GPU With Full Information",
+   "channel": "Quick Support",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "O-xJb8yLtAA",
+   "title": "What is CPU | CPU work categories = C.U, M.U & ALU | Basic Computer Course| Chapter -2 | in Hindi",
+   "channel": "Computer Gyan",
+   "duration_sec": 302,
+   "made_for_kids": false
+  }
+ ]
+}

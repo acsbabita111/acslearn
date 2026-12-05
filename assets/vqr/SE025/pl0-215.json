@@ -1,0 +1,43 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-215",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_N6j8HXPt2U",
+   "title": "4 Years of Coding in 4 Minutes - A Short Movie",
+   "channel": "Apna College",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gf1kKv_yAtc",
+   "title": "No Interest in Coding | Career and Placement Options for College Students",
+   "channel": "College Wallah",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "HUYPfAbiusA",
+   "title": "Career After Pharmacy Medical Coding ? समझे आसान भाषा में | For Fresher Pharmacy Students career",
+   "channel": "Amar Sayar Academy",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "yA1Mn_tdAv4",
+   "title": "What is Medical Coding Career ? || Career After Pharmacy in Medical Coding || medical coding jobs",
+   "channel": "Amar Sayar Academy",
+   "duration_sec": 597,
+   "made_for_kids": false
+  }
+ ]
+}

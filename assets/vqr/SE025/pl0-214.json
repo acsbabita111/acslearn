@@ -1,0 +1,57 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-214",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cnugcd_CXAs",
+   "title": "Free Coding Courses For Students | Hindi | Launch Course for you | #amityadav #amityadavdeveloper",
+   "channel": "Amit Yadav",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "sliTQHwKcA8",
+   "title": "5 FREE Courses to MASTER PLC Programming in 2026 - Best programming software for electrical engineer",
+   "channel": "Gemba Gyan",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "yfIJDmjh0uA",
+   "title": "Free AI COURSE for Beginners – Class 1 - What is AI? How AI Works? #course #ai",
+   "channel": "Raj Photo Editing and Much More",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "VR3397m-f7s",
+   "title": "How To Learn Coding | Free Coding Courses For Beginners | Hindi",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "zMj_v3xuOIw",
+   "title": "11 Best Mobile Apps to Learn Programming – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "4kIjoOeAzVU",
+   "title": "(FREE) Medical Coding Course | Medical Coding For Beginners | Free Pharmacy Certificate Course",
+   "channel": "Being Pharmacist",
+   "duration_sec": 452,
+   "made_for_kids": false
+  }
+ ]
+}

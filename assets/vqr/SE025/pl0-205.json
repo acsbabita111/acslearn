@@ -1,0 +1,29 @@
+{
+ "course_id": "SE025",
+ "lesson_id": "pl0-205",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 4,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uLvpzhrTd3E",
+   "title": "Types of Programming Languages in Hindi",
+   "channel": "Simply Coding",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "IygPoF9Y5O8",
+   "title": "C Language in 9 Minutes (in Hindi) 🔥",
+   "channel": "CodeWithHarry",
+   "duration_sec": 542,
+   "made_for_kids": false
+  }
+ ]
+}

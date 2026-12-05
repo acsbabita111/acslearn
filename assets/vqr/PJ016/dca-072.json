@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-072",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "atZMrm_iX1o",
+   "title": "How to Change Microsoft Account in Windows 11 | How to Change Administrator on Windows 11 Easily",
+   "channel": "Computer Guruji",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "0Q1EaUmtBAw",
+   "title": "How to Skip Microsoft Login and add Local User in Windows 11 26H2 - PRB Hindi",
+   "channel": "PRB Hindi - Learn Excel, Coding & Tech Tools",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "JLeyx-gQJFg",
+   "title": "How to Create a New User Account in Windows 10 | Add Password to User Account (हिंदी मे) ⭐",
+   "channel": "The Byte Prince",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "0fvQ_f-iYyU",
+   "title": "Windows 10 और Windows 11 में Administrator Account कैसे Enable करें |  Full Guide हिंदी",
+   "channel": "Gateway Solutions",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "NJN_RD5cz7A",
+   "title": "Windows 10 / 11 Activate कैसे करें? | बिना Error 100% Working तरीका | Hindi",
+   "channel": "Tube Knowledge",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "BChM_dqYAdo",
+   "title": "Windows Bypass कैसे करें? | Microsoft Account के बिना Windows Setup करें | Step by Step Hindi",
+   "channel": "Er. Vijendra kumar it all technology",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "GEiJWA0ulOQ",
+   "title": "How to Delete Microsoft Account from Windows 11 (2026) | PC से Microsoft Account कैसे हटाएं",
+   "channel": "Pm Net Guru",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "7fG2kHCmepA",
+   "title": "How to Add or Remove Microsoft Account on Windows 11 hindi",
+   "channel": "ProgrammingKnowledge Hindi",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "xCouHXjgOcE",
+   "title": "कंप्यूटर में User Account कैसे बनाते हैं ? | How to Create a New User Account on Windows 10 |",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "3OKOHhzZBZ4",
+   "title": "Windows 11 Me New User Account Kaise Banaye | Computer में New User Account कैसे बनाये [Hindi]",
+   "channel": "ProgrammingKnowledge Hindi",
+   "duration_sec": 439,
+   "made_for_kids": false
+  }
+ ]
+}

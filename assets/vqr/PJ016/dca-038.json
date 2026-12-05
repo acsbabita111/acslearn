@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-038",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "khCXkAeG-vc",
+   "title": "Fix laptop headphone problem Hindi | Headphone Jack Not Working On Laptop SOLVED | Fix Earphone.",
+   "channel": "Technical Gaur",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "8-WUdx1QR-I",
+   "title": "Headphone/Earphone Connected But No SOUND in Windows 10",
+   "channel": "Windows Techsolutions",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "N9Y-dARzUm0",
+   "title": "Zebronics Jet PRO Premium Wired Gaming On Ear Headphone Honest Review!",
+   "channel": "Soul Tech",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "YrsnjV-pFjY",
+   "title": "HOW TO CONNECT A MIC AND HEADPHONES TO YOUR LAPTOP (FIX)",
+   "channel": "Pwinkle R",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mqr442wPG6E",
+   "title": "PC Me Headphone Mic Setup | How to use headphone mic in pc",
+   "channel": "START GURU",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "5zCXV5rczV0",
+   "title": "Gaming Headphone Mic Use Kaise Kare | How to Setup Gaming Headphone mic in PC",
+   "channel": "START GURU",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "_rahwqYkHZE",
+   "title": "Budget 7.1 Gaming Headphones Under Rs.2000/- ONLY - Cosmic Byte CryoCore",
+   "channel": "Venom's Tech",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vsrq0xKWWrs",
+   "title": "Best Headphones with Mic for meetings like Zoom, Skype and Teams in Hindi |",
+   "channel": "Anup Giri",
+   "duration_sec": 407,
+   "made_for_kids": false
+  }
+ ]
+}

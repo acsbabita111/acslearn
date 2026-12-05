@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-056",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-NmNsqY9mBM",
+   "title": "Cut Copy Paste in MS Word | Select Text or Paragraph in MS Word | MS Word Full Course in Hindi-3",
+   "channel": "Gyanyagya",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "aQx_f3TcfSM",
+   "title": "How To Use Cut, Copy, Paste,  In Ms Paint  In Hindi (2022)",
+   "channel": "Techbikramjeet",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "FmCrqsll_2o",
+   "title": "Phone me Copy Paste kaise kare? How to  Copy, Paste, Cut, Select All, Undo and Redo text in phones?",
+   "channel": "IT KNOWLEDGE HUB",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "UV51xXxB3XQ",
+   "title": "Copy Paste Kaise Kare Mobile Se | काॅपी पेस्ट कैसे करें | Copy Paste In Mobile | Copy & Paste",
+   "channel": "Official Vimalesh",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "brvBoms8M9I",
+   "title": "How Cut Copy and Paste work in Computer? | cut copy paste in computer/laptop",
+   "channel": "KeyPoints Education",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "x9bUUvXRg10",
+   "title": "\"सिखें: MS Word में Cut, Copy, Paste, और Format Painter का उपयोग कैसे करें!\"",
+   "channel": "Shivanya Computer Education ",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "7DERtEKMP_M",
+   "title": "Computer me cut, copy, paste kaise karte hai | how to use copy/cut/paste in pc Hindi |",
+   "channel": "Vlogger Mithilesh",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "p1NawhgJMf8",
+   "title": "Word 2019 Home Tab  Clipboard Group  Cut, Copy, Paste, Format Painter | MS Office 2019 By Arvind",
+   "channel": "Sarkar Study Waves Education",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "paOuLlGHFiU",
+   "title": "Cut Copy Paste का क्या इस्तेमाल होता और कैसे use करते है || @JogendraGyan",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "E4Q7wdVNFmE",
+   "title": "Computer me cut copy paste kaise kare |notepad edit menu undo copy cut paste delete|How to Copy",
+   "channel": "E2e Computer class",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

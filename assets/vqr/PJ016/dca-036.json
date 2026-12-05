@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-036",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UO3ISgSBr0U",
+   "title": "Best Printer Buying Guide 2026 - Inkjet Vs Inktank vs Laserjet Printer ⚡Best Printer for Home Use",
+   "channel": "TechRx Zone",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "BmSQ1X1_HRI",
+   "title": "Inkjet vs Laser Printer | प्रिंटर क्या है? |  इंकजेट और लेज़र प्रिंटर में क्या अन्तर है? | laedemy",
+   "channel": "LAE Academy",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "wKsmmcY_0mI",
+   "title": "Inkjet Printer vs Laser Printer | Detail Comparision And Guide (Hindi)",
+   "channel": "United Copier",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "TkNKomaulLo",
+   "title": "Non Impact Printers In Hindi | Inkjet Printer And Laser Printer",
+   "channel": "Explore - The Knowledge Tv",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "hwQEdBZ-TyA",
+   "title": "Printer Buying Guide 2026 ✨ INK TANK vs INKJET vs LASER PRINTER | Best Printer for Home & Office",
+   "channel": "The Tech Think",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "g9O7V8Iii5o",
+   "title": "Difference Between inkjet vs inktank vs Laser Printers | Comparison Between Inktank vs Laser Printer",
+   "channel": "Multiple ideas",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "BleVPqFoa_o",
+   "title": "Inkjet vs Inktank vs Laser Printer | which printer to buy | Complete & detailed comparison #printers",
+   "channel": "Computer Guruji",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "0aZNR-Vy0yE",
+   "title": "🖨️ Printer कैसे काम करता है? 😳 Paper पर Print कैसे छपता है",
+   "channel": "Process Decoder",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "BrE0HAjx4KE",
+   "title": "Types of Printer Explained in Hindi | Inkjet, Laser, Dot Matrix Printer | CCC & O Level by Divakar",
+   "channel": "Vɪᴅʏᴀ Lᴏɢɪx",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "vd4jZBGxSQs",
+   "title": "Inkjet Vs Laser Printers? Which one to buy?",
+   "channel": "Technical Guruji",
+   "duration_sec": 413,
+   "made_for_kids": false
+  }
+ ]
+}

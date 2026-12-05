@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-060",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vRK6Z4Rb_WU",
+   "title": "Mobile Ka Video Pendrive Mein Kaise Dalen | Mobile Se Pendrive Me Data Kaise Transfer Kare",
+   "channel": "Technical Jishan",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "_y2dSppHKZg",
+   "title": "Computer/Laptop से Pen Drive में Data Transfer कैसे करें? | Copy Files to USB | Beginners Guide | CK",
+   "channel": "Computer with Kritika",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z_zt1TxIZRc",
+   "title": "कंप्यूटर या लैपटॉप के फोटो को पेन ड्राइव में कैसे डालें",
+   "channel": "Mithilesh Online Classes",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "SGEKKxGzuVk",
+   "title": "Computer se pendrive me software kaise transfer kare | Pendrive me software kaise dale",
+   "channel": "Tech Guru Support",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "SuABo5RYtMM",
+   "title": "Computer se Pendrive me File Transfer Kaise Kare | How to Transfer Data From PC to Pendrive",
+   "channel": "Gramin Tech ",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZHvjEnSBSxA",
+   "title": "Pen Drive से Computer में Data Transfer कैसे करें? 😱 | Copy Paste Files in Just 2 Minutes | Hindi",
+   "channel": "Teach with Manish ",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "NDq1EI21wHA",
+   "title": "Pendrive में Photo, Video और File कैसे डालें? 🔥 | Pendrive में File Transfer कैसे करें 2026📝",
+   "channel": "technical with Durgesh ",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "MMEjU5-0mn4",
+   "title": "How to Transfer Files From Computer to Pendrive | PC se Pendrive me File Transfer Kaise Kare",
+   "channel": "Gramin Tech ",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "lVK6bzwdg4k",
+   "title": "Pendrive Se Laptop Mein Video Copy Kaise Kare | Pendrive Ki Photo Laptop Mein Kaise Dekhen",
+   "channel": "Tech Guru Support",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "prw9vH7xOYA",
+   "title": "Mobile se Pendrive mein Kaise Transfer Karen Photo, Video, Music, Document, File",
+   "channel": "Asraf tech",
+   "duration_sec": 290,
+   "made_for_kids": false
+  }
+ ]
+}

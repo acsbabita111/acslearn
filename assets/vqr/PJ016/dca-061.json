@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-061",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "X7WORVgL72I",
+   "title": "File Types in Computer | How to Create and Extract  .ZIP and .RAR File Type in Computer.",
+   "channel": "STP Computer Education",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "Kna2_c6zvZA",
+   "title": "What is File and Folder in Computer  🔥 कंप्यूटर में फाइल फोल्डर क्या होता है ?💻 Basic Computer",
+   "channel": "Computer Kaksha",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "vu8_X-g4i8M",
+   "title": "💻 Folder और Files को Manage करना सीखे | कंप्यूटर यूज़र के लिए ज़रूरी टिप्स | Smart Tech Pathshala",
+   "channel": "Smart Tech Pathshala",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "gSTgyaRQLxk",
+   "title": "फाइल सिस्टम (File System) क्या है? | Computer Knowledge  | Complete Quick Revision in Hindi",
+   "channel": "Rajasthan Research Academy",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "x8QS2VBj9yU",
+   "title": "What is Storage in Computer? | Storage Devices of Computer in Hindi",
+   "channel": "STP Computer Education",
+   "duration_sec": 387,
+   "made_for_kids": false
+  }
+ ]
+}

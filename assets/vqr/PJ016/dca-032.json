@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-032",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RBsm63Lx914",
+   "title": "Best Mechanical Keyboard Under 5000 – Typing & Gaming Test",
+   "channel": "Techy Pathshala",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "TJWItCzmYEM",
+   "title": "Android TV में माउस-कीबोर्ड कैसे लगाएं? | बिना रिमोट Smart TV Full Control | 2025 हिंदी गाइड",
+   "channel": "PlayOnX TV",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "dj2OP0-rAKc",
+   "title": "[TOP 3]🔥Best Keyboard And Mouse Combo Under 1000 ⌨️🔥Best Keyboard Under 500 - 2000",
+   "channel": "Ten Tech Home",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "KcP4Lgvr1pA",
+   "title": "Free Fire Mouse & Keyboard Setup WITHOUT Killing Battery 🔋",
+   "channel": "RijuNeha Tech",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "0l50X-wv1A4",
+   "title": "Best Keyboard and Mouse Combo in 2026 | Keyboard and Mouse Under 1000 | For Laptop and PC",
+   "channel": "Kya Kharide Tech",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "X40ZZef9ZCA",
+   "title": "Best Bluetooth Keyboard and Mouse for Tablets | How to Connect - Step by Step Guide",
+   "channel": "Abhinav Patil",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "p9Z9QfmkHMk",
+   "title": "Computer Education Part-9 | Computer Mouse Types and Functions in Hindi - माउस के प्रकार और काम",
+   "channel": "ISHAN GURU",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "q7-7Kv8iAO8",
+   "title": "Wireless Keyboard & Mouse Combo Review | Bluetooth + 2.4G Slim Rechargeable Keyboard Mouse",
+   "channel": "Techno Bhaijan",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "zVHfjethbqY",
+   "title": "Logitech K380 Vs Rapoo E9050 - Best Multi Device Wireless Keyboard For Your Work Desk?",
+   "channel": "Venom's Tech",
+   "duration_sec": 400,
+   "made_for_kids": false
+  }
+ ]
+}

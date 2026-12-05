@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-009",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ddg4UW-sQ3M",
+   "title": "UPS क्या है? | What is UPS in Hindi? | How UPS Works? | UPS Explained in Hindi?",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "W2Hj7BKyw10",
+   "title": "UPS किसे कहते है | UPS क्या है | UPS kise kahte hain | कंप्यूटर में ups क्या है | study with sanjay",
+   "channel": "study with sanjay ",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "L3VuYM53u6c",
+   "title": "क्या कम्प्यूटर चलाने के लिए U.P.S ज़रूरी है,या Inverter से डायरेक्ट Computer 💻 चला सकते हैं ?",
+   "channel": "Skill Development",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "X0da8ImTxO0",
+   "title": "[2026]🔥Best UPS for PC in India⚡For Gaming & Editing PC 🖥️ Best 600VA , 1000VA & 1500VA UPS",
+   "channel": "TechRx Zone",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "ewjnAhSfvkM",
+   "title": "Ups Kya Hai | Ups Kis Kaam Aata Hai | Ups Ka Kya Kaam Hota Hai",
+   "channel": "Tech For You",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "e5DO7TM1Y88",
+   "title": "कंप्यूटर के लिए UPS कितना जरूरी है || Why UPS important for computer.",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "FToZpH9WH84",
+   "title": "UPS Explained – Which One Is Right for Your Setup?",
+   "channel": "Venom's Tech",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "sioi_PZDlRg",
+   "title": "कंप्यूटर में UPS क्यों लगाना चाहिए || Why UPS is important for Computer || #computer #computerzone",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "AOU_ulo-pJM",
+   "title": "यूपीएस (UPS) क्या है? | UPS in Hindi & English | Basic Computerruary 2026",
+   "channel": "BFT Labs Explorers",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "xWIrtsiF91I",
+   "title": "क्या कंप्युटर मे UPS लगाना चाहिए || Computer me UPS jaruri kyu Hota hai || @JogendraGyan",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 487,
+   "made_for_kids": false
+  }
+ ]
+}

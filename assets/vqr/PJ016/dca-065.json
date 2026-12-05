@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-065",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NSEoL9sZvc4",
+   "title": "Computer me software install kaise kare | How to install software in computer pc",
+   "channel": "Tech Guru Support",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "p5Vd3tf1f9Y",
+   "title": "Uninstall Software app ko install kaise kare laptop ,computer ,windows 10 ,windows11 | Tech Tips",
+   "channel": "RamjiTechnical",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "HNO4M2fcpns",
+   "title": "Computer Me Software Install Kaise Kare | How to Install Software in PC or Laptop",
+   "channel": "Tips and Solution",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "R2DJHpb7zLE",
+   "title": "Computer me Software Install nahi ho raha hai ???? (Software not installing in windows 10) टिप्स",
+   "channel": "RamjiTechnical",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "CXG4ucWVm0o",
+   "title": "Laptop me apps install kaise kare | Laptop me app download kaise kare | Laptop me software dale",
+   "channel": "TheeTube",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "t7mT0rbP2mM",
+   "title": "Install all SOFTWARES in just ONE Click | 1 क्लिक में सभी सॉफ्टवेयर इनस्टॉल करें |  Windows 7/8/10 😎",
+   "channel": "The Sketcher",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "IBUpzoG78jU",
+   "title": "Laptop Me Software Kaise Download Kare | Laptop Me Software Kaise Install Kare",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "3hzR3b_VtvA",
+   "title": "pc  में कोई भी software कैसे download kare | pc me software install kaise kare",
+   "channel": "Pankaj Baror",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "dPLzUHZzve4",
+   "title": "How to Install Windows 10/11 on PC or Laptop 🔧 | Step-by-Step OS Installation Guide 2025",
+   "channel": "NCL Computer",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "pyPQCN5GBd4",
+   "title": "Laptop, Computer Me Kaun Kaun Sa Software Install karwana chahiye | Important Software For Laptop |",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 290,
+   "made_for_kids": false
+  }
+ ]
+}

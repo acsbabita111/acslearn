@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-046",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zZuGbFGaBdQ",
+   "title": "e-waste क्या होता है? | What is E-waste in Hindi? | Why E-waste is Dangerous for Environment?",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "-3OFLGP7-xM",
+   "title": "E-waste management | ई कचड़ा का निपटान विवेकपूर्ण ढंग से करें | E-Waste Collection Drive ",
+   "channel": "Ravi Sir की पाठशाला",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "dq7bBZUFR14",
+   "title": "What is E-Waste ? E-Waste Recycling and Management in Hindi.",
+   "channel": "Learn EEE",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "E_ufvrT2zkU",
+   "title": "E-Waste Recycling | Save the Earth | E-Waste क्या है #ewaste #waste #wastemanagement@joyfulnest-0505",
+   "channel": "JoyfulNest",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "gEwrfQUCr48",
+   "title": "DNA: क्या होता है इलेक्ट्रॉनिक वेस्ट (E-Waste) ? | Sourabh Raaj Jain | E-Waste Management",
+   "channel": "Zee News",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZUrCUP9nA3U",
+   "title": "The Dark Side Of Tech? E-Waste🔥🔥🔥",
+   "channel": "Technical Guruji",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "3luNQRSdttQ",
+   "title": "E waste | E waste Management | E waste Classification | Environmental Science  | Class 12 Biology",
+   "channel": "Gautam Varde",
+   "duration_sec": 519,
+   "made_for_kids": false
+  },
+  {
+   "id": "54ofD1ol4IA",
+   "title": "Essay on e- waste in Hindi/ई कचरा पर निबंध/10 lines essay on e- waste in Hindi ",
+   "channel": "essay ki duniya ",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "QNWd25vs5O8",
+   "title": "E-Waste क्या है? | ई-कचरे के नुकसान और समाधान | E-Waste Collection Drive 2026 | Eco Club #umslsk #yt",
+   "channel": "UMS LAGUNIYA SURYAKANTH",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "PYom_0xo8V4",
+   "title": "Special Campaign 6। E-waste Management 2026। ई कचरा प्रबंधन एवं निपटान। कचरे का वर्गीकरण#ईकोक्लब ",
+   "channel": "Start Smart By RV",
+   "duration_sec": 371,
+   "made_for_kids": false
+  }
+ ]
+}

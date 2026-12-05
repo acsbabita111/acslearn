@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-053",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dcdFpAoJGXo",
+   "title": "Maximize Minimize Close Shortcut Ki Help Se Kaise Kare Bina Mouse Ka #ailivestudy  #Computershortcut",
+   "channel": "Ai Live Study",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "okQO47A6EDo",
+   "title": "How to use Minimize, Maximize, Restore, Close, Move and Size by using Shortcuts Keys | Class - 09",
+   "channel": "JD Online COMPUTER CLASSES",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yy217uVyW_A",
+   "title": "विंडो के तत्व | Minimize, Maximize, Close Button Kya Hota Hai? | Windows 7 CCC",
+   "channel": "Shiv Institute",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "KWARgWc0tg0",
+   "title": "How To Minimize and Maximum Windows By Shortcut | Minimize, Maximize Shortcut Key",
+   "channel": "Guffu The Computer Science",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "bhLoBYr8pl0",
+   "title": "18 What is Window? |Close , Maximize, Minimize| Basic Knowledge| Windows 10| Complete CIT Course",
+   "channel": "SK Zai",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "U2QmU8BwAWs",
+   "title": "MS Word mein minimise maximize close button ke bare mein basic jankari",
+   "channel": "SABA GURU",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "nKIVFvAWNSo",
+   "title": "what is minimize, maximize, close button in hindi",
+   "channel": "HICT Computer Center (Paluram)",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "FzWk2gwyq-4",
+   "title": "minimize maximize/close kya hai in hindi",
+   "channel": "Sanju Sir Computer Classes",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "oLdWT-mkAn0",
+   "title": "Use of Minimize, Maximize, Restore & Close button with Shortcut Keys in Hindi | By: Rajeev Monga",
+   "channel": "Alpha Technology Hisar",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "4UwP48lMGQE",
+   "title": "Minimize, Maximize and Close | MS Word full course in Hindi | MS Word Complete Video In Hindi",
+   "channel": "DevelopersGuides",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

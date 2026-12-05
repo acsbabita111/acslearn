@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-068",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "F_lxudNioBA",
+   "title": "Linux Facts - Why Linux is Best OS ? | Windows Users Don't Watch This",
+   "channel": "Technical Sagar",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "xRA7OPzBPtc",
+   "title": "Linux Use for hacking but Why ? | What is Linux hindi |  Linux kya hai in hindi |",
+   "channel": "most india info",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "H3nuw1w-X0o",
+   "title": "Linux VS Unix in hindi|What is Linux Operating System|what is unix operating system",
+   "channel": "AVR EdTech Services",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "cGkFeWwNpus",
+   "title": "Is switching to Linux a good idea ?",
+   "channel": "Prince Shah",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "XwMulKXIa8E",
+   "title": "What is Linux With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "rrw-Pv3rc0E",
+   "title": "What is LINUX for Beginners? Understand Linux Distributions & Kernel [HINDI] | MPrashant",
+   "channel": "M Prashant",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "G31xkAXm0Lw",
+   "title": "Linux vs Windows 11 - Why Linux Can't Beat Windows ?",
+   "channel": "Technical Sagar",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "8NbFygsEA5c",
+   "title": "what is linux! linux क्या होता है? operating system",
+   "channel": "site vita",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "vY7wVvoGsAg",
+   "title": "Windows Vs Linux in Hindi 👉 इस Free OS को हमसे छिपाया गया",
+   "channel": "mybigguide",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "nDXX6LIJx8A",
+   "title": "Is Linux better than Windows?",
+   "channel": "Apna College",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

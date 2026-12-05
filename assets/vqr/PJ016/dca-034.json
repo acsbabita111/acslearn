@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-034",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "khZ6VAuryDE",
+   "title": "port in hindi? different computer port? computer port hindi india 2017",
+   "channel": "Computervidya",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "a0wUjR2yQD0",
+   "title": "CPU Ports जो आपको नहीं पता होंगे! 😱 | Computer Ports Explained #Shorts",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "dAlVGv6kXP8",
+   "title": "Port Kya Hota Hai ? | What is Port in Computer Networking | Explained",
+   "channel": "Technical Sagar",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "8lzIh0b3E20",
+   "title": "Buttons and ports on a computer (हिंदी) : Computer Basics in Hindi",
+   "channel": "Code with RSV",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "BDQngtCATAU",
+   "title": "Computer Ports and Connectors on Front and Back side of CPU Uses and Functions",
+   "channel": "Technology Gyan",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "ngKYqA5P8Wc",
+   "title": "Ports in Computer Explained in Hindi | Types of Computer Ports | Marwadi Bytes",
+   "channel": "Marwadi Bytes",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "9kntz3T2gDA",
+   "title": "CPU के सारे कनेक्शंस की जानकारी। CPU Ports and Connections in Hindi.",
+   "channel": "Complete Technology",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "twfxhpli338",
+   "title": "“Computer Ports Explained in Hindi | 16 Types of Ports | HDMI, USB-C, VGA, Ethernet क्या है?”",
+   "channel": "technical Suneel MP 1.5m views . 1 hours ago ",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "6CXGRbauJl8",
+   "title": "Ports and It's Types || Serial, Parallel and USB Ports || Lecture In Urdu/Hindi",
+   "channel": "THE FACT SCHOOL",
+   "duration_sec": 469,
+   "made_for_kids": false
+  }
+ ]
+}

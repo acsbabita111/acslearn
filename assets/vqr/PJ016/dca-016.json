@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-016",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KOVi7lai9OI",
+   "title": "How to arrange and align desktop icon| What is auto arrange & align icons  on desktop #desktop",
+   "channel": "Gyan Section",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "LCY-Zxs1o8E",
+   "title": "How to Change taskbar Location | How to Change Taskbar Right Left Bottom Top | Windows 7/8/10/11",
+   "channel": "Gramin Tech ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "BBzcvpvBHyY",
+   "title": "What is desktop? | Windows Basic in hindi | icon kya hai | types of icon in computer |desktop kya h",
+   "channel": "Anshu Digital Classes",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "XcT-VOLzsQE",
+   "title": "What Is A Desktop & Task Bar ? In Hindi | MS-OFFICE Day 1",
+   "channel": "Akshar Computers",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "R5pol2-4-zk",
+   "title": "डेस्कटॉप का उद्देश्य, आइकॉन, स्टार्ट बटन, टास्क बार, रिसाइकिल बिन JTET Special | JTET SPECIAL 2026",
+   "channel": "SS TEACHING EXAM",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "dr61xIm3e8M",
+   "title": "About Computer Screen | Computer Screen ki Jankari | What is Computer Screen? | What is Desktop?",
+   "channel": "ICS SAHARGHAT ",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZXszcEdTsZw",
+   "title": "Computer Desktop Screen Full Information | Parts of Desktop Screen | Desktop ki puri jankari",
+   "channel": "Factz Inspired",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "9LaWwnoW0zw",
+   "title": "Complete Knowledge of Desktop area , Start Button, Icons, Taskbar, Notification area",
+   "channel": "Education Ka Adda   ",
+   "duration_sec": 436,
+   "made_for_kids": false
+  }
+ ]
+}

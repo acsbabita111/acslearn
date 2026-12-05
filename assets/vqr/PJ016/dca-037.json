@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-037",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5rpesd_wADY",
+   "title": "What is Scanner Kya hai in Hindi | Scanner Full Explain in Hindi | Input Device Video No. 5",
+   "channel": "PCEC - Progress Computer Education Center",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "VNpgUg1iW0I",
+   "title": "SCANNER v/s PRINTER .Get clear your concept in 2 Min. इतनी सरल भाषा में कभी नही देखा होगा |",
+   "channel": "BREAKING BARRIERS BY SUDHIR SIR",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "R4WEc33idmU",
+   "title": "बार कोड QR कोड और स्कैनर में क्या फर्क है📲 Bar Code QR Code And Scanner Difference☑️ ",
+   "channel": "FAX WORLD",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "lv-p7D_Dyro",
+   "title": "qr code scanner app use kaise kare 2022! किसी भी Documents / product के Qr code को Scan करना सीखे।",
+   "channel": "Hidden World ",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "VQbTZcFyl1w",
+   "title": "स्कैनर जॉब वेयरहाउस में क्या होती है!What is scanner Jobwarehouse #warehousejobs #warehousescanner",
+   "channel": "Supply Chain Academy by Mahboob",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "N9nDVOpSWI4",
+   "title": "बार कोड, QR कोड और स्कैनर में क्या अंतर है? UPI Scanner Latest Update📱 ",
+   "channel": "FAX INDIA",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "XgVrrexBUmU",
+   "title": "स्कैनर क्या है ? | स्कैनर के प्रकार | What is scanner ? | Types of scenar #trending #computer #2025",
+   "channel": "Advance Computer Coaching",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "RH1oYXCIgb0",
+   "title": "स्कैनर क्या है ? स्कैनर के प्रकार | स्कैनर का उपयोग | स्कैनर की परिभाषा | स्कैनर जानकारी  हिंदी में",
+   "channel": "SABA GURU",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "NEE6mbJrdn8",
+   "title": "Whatsapp qr code scan karne se kya hota hai | How to use whatsapp qr code scanner | whatsapp web",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 361,
+   "made_for_kids": false
+  }
+ ]
+}

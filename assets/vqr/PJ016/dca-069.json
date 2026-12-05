@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-069",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hnkesxJlRk0",
+   "title": "Make Your Computer 10x Faster - कंप्यूटर की स्पीड बढ़ाने के तरीके",
+   "channel": "ISHAN MONITOR",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "ssRJPTD3Zow",
+   "title": "Computer slow chal raha hai kya karen | Laptop slow chal raha hai kya karen | computer slow problem",
+   "channel": "Digital Surjeet",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "qwcMiWV4hPw",
+   "title": "Boost Your Computer/Laptop Speed in Just 5 Minutes ⚡ | Speed Up PC Fast 2025",
+   "channel": "NCL Computer",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "b0ej5dz6F5Q",
+   "title": "Laptop Slow Hai? 😡 ये 5 Setting बदलते ही Speed 🚀 ",
+   "channel": "Computer Manthan",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "p0RqYF5CY5g",
+   "title": "Slow PC ko 10X Fast Kaise Karein? | How to Speed Up Slow Computer / Laptop in Hindi",
+   "channel": "STP Computer Education",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "XHowRgY6zzU",
+   "title": "दो Setting Computer 200% fast ।। Setting to make Laptop and PC faster ।। #computer #settings",
+   "channel": "Bijay Tech Skills",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "0LbPcCoO25I",
+   "title": "Laptop PC Slow & Hang Problem Fix | Windows 10 Speed 20x Fast Kaise Kare | Best Settings",
+   "channel": "Jankari Day",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "TmdHCHVgZlA",
+   "title": "Computer Slow Kyu Chal Raha hai || कंप्यूटर क्यों स्लो चल रहा है || #computer #computerzone",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "zzwaRllT24Q",
+   "title": "Fix PC Slow At Startup | Window 10 | PC Freezing and Lagging [Fixed]",
+   "channel": "Techsolwin",
+   "duration_sec": 502,
+   "made_for_kids": false
+  }
+ ]
+}

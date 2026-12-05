@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-076",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uF2GkaVogS4",
+   "title": "Typing Course Day 1 | Intro to Typing | Typing Kaise Sikhe",
+   "channel": "STP Computer Education",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZPxtzM9Fgs",
+   "title": "laptop me hindi typing kaise kare windows 10 | computer me english se hindi typing kaise kare",
+   "channel": "most india info",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "RFWk1NMYrmA",
+   "title": "Typing सीखे फ़ोन से बिलकुल Free | Typing Full Course | Typing Kaise Sikhe",
+   "channel": "The Technical Amit",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "uzoY6KhVnbY",
+   "title": "Mobile Se Typing Kaise Sikhe | Learn Hindi Typing On Mobile | Hindi Typing |",
+   "channel": "Technical Human Boss",
+   "duration_sec": 592,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-063",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "viWKTVCxr_g",
+   "title": "How To Fix Language Bar Missing from Taskbar in Windows 11 - Hindi",
+   "channel": "Bharatiya",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZPxtzM9Fgs",
+   "title": "laptop me hindi typing kaise kare windows 10 | computer me english se hindi typing kaise kare",
+   "channel": "most india info",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "GFDh8BUuk3c",
+   "title": "Laptop Ki Basha English Kaise Kare | Window 10 English Language Kaise Kare | Laptop Language Change",
+   "channel": "Tech Guru Support",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "M5egc05Dnmo",
+   "title": "computer / laptop ki setting reset kaise kare [windows 7, 8, 10, 11] | computer ko reset kaise karen",
+   "channel": "DFS Circle",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "8EozYdeZOYk",
+   "title": "How to change date and time in windows 10 | Computer Mein Date and Time Kaise Set Kare",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "We9Yu0QJpdw",
+   "title": "How to Set Welcome Voice in Windows 10, 7| How My PC Take My Name on Startup | Startup Sound Changer",
+   "channel": "Arup Talk",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

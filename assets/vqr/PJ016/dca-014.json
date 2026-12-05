@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-014",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_kpwpRI8zEc",
+   "title": "Moush single click and double click  enable and disable! computer me singal click file open satting",
+   "channel": "Technical Lucky Star",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "TGE8kQDdP6Q",
+   "title": "Mouse चलाना नहीं आता? 🖱️ 5 मिनट में सीखें! | Move, Click, Drag & Scroll | Mouse Basics in Hindi",
+   "channel": "CS GUIDE VIVEK",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "w8ydH-MX_38",
+   "title": "Mouse Me Click Double Click Right click Drag Drop ye sab kya hota hai",
+   "channel": "Shivam Computer Institute",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "8w5f9KpA_ko",
+   "title": "Mouse Click Not working Properly, Mouse Repair without open in 2 minutes and 2 steps  hindi.",
+   "channel": "TECH TRYING",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "ymqu0RfPox0",
+   "title": "Laptop Mouse & Touchpad Kaise Use Kare | Mouse Click, Scroll & Touchpad Gestures",
+   "channel": "Tech Team ",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "yPnigACpChA",
+   "title": "कम्प्यूटर माउस के बारे में सम्पूर्ण जानकारी Computer mouse kaise chalaye || English Typing Course",
+   "channel": "Kushal Gyan",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "i3y9mZIFHoo",
+   "title": "How to use Mouse | Mouse ka use kaise karte hai . @JogendraGyan",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "edOLm_wUpfA",
+   "title": "Mouse Information for Beginners in Hindi || Online Exam मे माउस कैसे चलाये l",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 524,
+   "made_for_kids": false
+  }
+ ]
+}

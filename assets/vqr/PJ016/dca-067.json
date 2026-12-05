@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-067",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZBAYXqQ_n9Y",
+   "title": "libreoffice kya hai ? | What is Libre office in hindi ? #libreoffice",
+   "channel": "Saurabh Karwi",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "eme_1Jix_Ng",
+   "title": "What is Libre Office in hindi|(Lecture - 1)",
+   "channel": "AVR EdTech Services",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "orqxZeKun_Q",
+   "title": "How to install libreoffice in pc | Libreoffice calc,Writter, impress | how to download libreoffice",
+   "channel": "New Ideas YT",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "BHIP2L-Ckyk",
+   "title": "Ubuntu / Vedmata / Remington / Libre Office / Unicode ये सभी क्या हैं? आज सब समझा दे रहा हूँ✌️👇",
+   "channel": "Excellent Sunil Sir Tech",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "h_vFPoIXjos",
+   "title": "Introduction to libreoffice writer in hindi | Libreoffice Writer Full Tutorial in Hindi",
+   "channel": "Computer G",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "QI7ZLaKH_NE",
+   "title": "libreoffice - 5 Reason To Use libreoffice",
+   "channel": "mybigguide",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lt9etJSXkkQ",
+   "title": "Libre Office Tutorial | What is Libre Office? | Introduction to Libre Office",
+   "channel": "Computer Gyan Guruji",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "_q3K1rYQCiw",
+   "title": "Libreoffice Calc Introduction | libreoffice calc tutorial in hindi",
+   "channel": "Computer G",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "f4_QFN-VcfE",
+   "title": "लिब्रे ऑफिस क्या है | libreoffice kya hai | libreoffice writer, calc & impress kya hai #cccexamp2025",
+   "channel": "Dream Computer Centre RBL",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

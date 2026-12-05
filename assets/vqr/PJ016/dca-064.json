@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-064",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jTJ39TlTU50",
+   "title": "Laptop me screen lock profile photo kaise lagaye || lock screen profile photo kaise lagaye ||",
+   "channel": "T Rahul@Tripura",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "8_0Inez25PI",
+   "title": "how to change your profile picture in windows 10 | laptop me apna photo kaise lagaye",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "E25wsLUODs4",
+   "title": "कंप्यूटर में पासवर्ड कैसे लगाते हैं ? | Computer Me Password Kaise Lagaye | Computer Password Setup",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "oLIoEfk2bVE",
+   "title": "how to change username in windows 10 | laptop me username kaise change kare | change pc name",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "vB9r2T2fG4g",
+   "title": "Laptop ki Screen pe Photo Kaise Lagaye | How to Set Wallpaper in Laptop Windows 10",
+   "channel": "Techno Pathshala",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "p4tOXrSdX1E",
+   "title": "Laptop Me Password Kaise Dale | Laptop Me Lock Kaise Lagaye | How To Set Lock On Laptop (Windows 11)",
+   "channel": "GT Guptaji Technical",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "HTYjAcZ2c-E",
+   "title": "laptop ka password kaise change kare | How To Change Laptop Password",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "peWWTIFhpcA",
+   "title": "How to set password in laptop | laptop me password kaise dale | laptop me lock kaise lagaye",
+   "channel": "Technical Anil 91",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ijvk0eGnjdo",
+   "title": "whatsapp ke home screen pe apna photo kaise lagaye | whatsapp home screen wallpaper",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "YkP0xyRkMjE",
+   "title": "whatsapp ke home screen pe apna photo kaise lagaye | whatsapp home screen wallpaper photo set karen",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 330,
+   "made_for_kids": false
+  }
+ ]
+}

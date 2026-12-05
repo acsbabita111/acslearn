@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-004",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LmHGkLSaXBY",
+   "title": "MS Excel Se Paise Kaise Kamaye? How To Earn Money Using Excel | Part time work | Work from Home Job",
+   "channel": "Sbj Classes",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "wI73ptGM_-Y",
+   "title": "Online कमाई के Secret Tips | 2025 में पैसे कमाने के 12 धांसू तरीके",
+   "channel": "mybigguide",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "IMmT97qhoMw",
+   "title": "Earn Money By Using Your Laptop/Desktop! With this Program No Investment!",
+   "channel": "Adi 4 u",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "GswqxJzK_lM",
+   "title": "Google Se Paisa Kaise Kamaye 2025 || Paise Kaise Kamaye || Paise Kaise Kamaye Google Se",
+   "channel": "A2Z PROCESS",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "pVFq6lxTego",
+   "title": "Laptop se Paise Kaise Kamaye: How To Make Money 🤑 Using Your Laptop (Full Guide)",
+   "channel": "RamjiTechnical",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "CwyyUtQCxmo",
+   "title": "Earn Money By Using Windows 10!🔥 Microsoft Rewards - Live Money Redeem⚡Fast Method!",
+   "channel": "Adi 4 u",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "67w4Oi6Ujy8",
+   "title": "Earn Money with Excel from Day 1? Here's How (All Skill Levels)",
+   "channel": "WsCube Tech",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "pHe_nq7IoDk",
+   "title": "घर बैठे लैपटॉप से पैसे कैसे कमाएं? 10 Proven तरीके | बिना निवेश | Beginners से Professionals तक 2026",
+   "channel": "Paise Ka Gyan",
+   "duration_sec": 537,
+   "made_for_kids": false
+  }
+ ]
+}

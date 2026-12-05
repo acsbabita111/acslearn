@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-005",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AShm_ortwb0",
+   "title": "💻 Types of Computer for Kids | Desktop, Laptop, Tablet & Smartphone Explained! #typesofcomputer ",
+   "channel": " ICSE Easy Explained",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "RBCWSPbRnu8",
+   "title": "Types of Computers | Desktop, Laptop, Tablet, Server | MVM Education | Computer Hardware Course",
+   "channel": "MVM Education",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "wBnDnRGOP70",
+   "title": "TYPES OF COMPUTERS FOR KIDS | DIFFERENT TYPES OF COMPUTERS  | TYPES OF COMPUTERS GRADE 1 AND 2",
+   "channel": "Kids Learning",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "effsdBlkAeQ",
+   "title": "Types of Computer in Hindi | Micro Computer, Mini Computer, Mainframe Computer, Super Computer ",
+   "channel": "lets understand stop cramming",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mx7BTvmCFUc",
+   "title": "Types of Computers | Desktop, Laptop, Tablet, Smartphone & Supercomputer.",
+   "channel": "Vibha Computer Shortcuts",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "IZdK4KE2ies",
+   "title": "Types of Computers in Hindi",
+   "channel": "Simply Coding",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "90nt5VzKVGU",
+   "title": "💻“Types of Computer Explained for Kids 📱| Fun Learning”| Desktop, Laptop, Tablet, Smartphone & More”",
+   "channel": "Kiddo Learn",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "15dKhEpnhaU",
+   "title": "Computer Ke Prakar (Desktop, Laptop, Tablet) | Basic Computer Course Lesson 2 | Hindi",
+   "channel": "Tech Shiv",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "r6MmM3oxIMo",
+   "title": "Chapter1 Types of Computers Desktop Laptop Tablet and Smart phone",
+   "channel": "IT Education for Kids and Educators",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y0PojdqWbNs",
+   "title": "Laptop Vs Desktop - Which One Should You Buy In 2023?⚡Must Watch!",
+   "channel": "Trakin Tech",
+   "duration_sec": 559,
+   "made_for_kids": false
+  }
+ ]
+}

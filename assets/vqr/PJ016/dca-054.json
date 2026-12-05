@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-054",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cEl9M_-sjAg",
+   "title": "File aur Folder me Kya antar hai | Nya File Kaise Banate hain |",
+   "channel": "SushilZone",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4KuuClNa_Q",
+   "title": "Folder Kya Hai Aur Folder Kaise Banaye Jane Folder Kare Bare Me",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "nUfaa1dSecs",
+   "title": "Safe Folder Kya Hota Hai | Safe Folder Ka Use Kaise Kare | How To Use Safe Folder In Google Files",
+   "channel": "GT Guptaji Technical",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "dB9RyFt9Gtc",
+   "title": "Shortcut Folder कैसे बनाते हैं 🔥 | Computer Tips Hindi",
+   "channel": "Ankit Sharma",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "Kna2_c6zvZA",
+   "title": "What is File and Folder in Computer  🔥 कंप्यूटर में फाइल फोल्डर क्या होता है ?💻 Basic Computer",
+   "channel": "Computer Kaksha",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "i_0dpDOb5dU",
+   "title": "फाइल और फोल्डर में क्या अंतर है? | Difference Between File and Folder | File vs Folder in Hindi",
+   "channel": "The Educational Spot",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "l8AUT7utvk4",
+   "title": "What Is Difference Between File And Folder || फाइल और फोल्डर में क्या अंतर होता है || #computer",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "RK0Bir8R9qo",
+   "title": "फोल्डर बनाना सीखें || How to create a folder (हिंदी) || computer me folder kaise banaye in hindi",
+   "channel": "TechnoMind Shivam",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "I3FlIELKzHo",
+   "title": "File Aur Folder me kya Anter kya hota hai || What is Difference Between File And Folder || #laptop",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "n1g9GWWRTFw",
+   "title": "Folder (Chapter -7) | Window 10  |create | Rename | Delete | Copy & Move in Hindi",
+   "channel": "Computer Gyan",
+   "duration_sec": 354,
+   "made_for_kids": false
+  }
+ ]
+}

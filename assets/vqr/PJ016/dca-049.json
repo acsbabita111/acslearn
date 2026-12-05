@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-049",
+ "language": "hi",
+ "checked_on": "2026-12-06",
+ "expires_on": "2027-01-05",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HTX3e5Hf35s",
+   "title": "Computer ki Properties Kaise Dekhe || How to Check System Properties in Windows",
+   "channel": "Techie Aman",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "geEO-_ERNKs",
+   "title": "computer ka processor kaise check kare | how to check ram in computer | check ram rom/processor",
+   "channel": "Finance Wallah : Arya Yaduwanshi ",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "pEj2jUcR39s",
+   "title": "How to Check System Configuration in Windows? | Computer ki System Configuration Kaise Check Kare",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wd4QNCrd4RE",
+   "title": "Computer, Laptop का Configuration कैसे Check करे | How To Check PC or Laptop Configuration In Hindi",
+   "channel": "Tech Talk with Chandra",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "HOdpULVh1zY",
+   "title": "3 Shortcut Keys से Computer की RAM, Processor और Full Specs कैसे देखें | PC Info Check (Hindi)",
+   "channel": "Guffu The Computer Science",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZdnKAeVkF_E",
+   "title": "5 Way To Check Computer Configuration 🔥|कंप्यूटर कंफीग्रेशन कैसे चेक करे|90% नही जानते|5 Tricks|ECL|",
+   "channel": "Easy Computer Learning ",
+   "duration_sec": 373,
+   "made_for_kids": false
+  }
+ ]
+}
