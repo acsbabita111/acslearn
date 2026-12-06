@@ -81,3 +81,18 @@ footer.acs-footer a{ color:#9fb3d6; text-decoration:none; }
 
 /* v1.4: छपाई में तैरते बटन छिपें (career print-ऑडिट से पकड़ा साइट-भर होल) */
 @media print{.udy-float{display:none!important}}
+
+/* v1.5 (06-Dec-2026, SEO-सफ़ाई v3.0): "इससे जुड़े और पन्ने" की कड़ी-पट्टी (generator/lib_sambandh.js)।
+   <main> के बाद, footer से पहले। बीच में; 2 प्रति पंक्ति, अकेला बचा बीच में; अक्षर 16px से छोटे नहीं; छपाई में नहीं। */
+.acs-sb{background:#F5F7FA;color:#0B1F3A;padding:24px 14px 28px;text-align:center;border-top:4px solid #F9A825}
+.acs-sb h2{font-size:21px;line-height:1.5;margin:0 0 14px;color:#0B1F3A;font-weight:800}
+.acs-sb ul{list-style:none;margin:0 auto;padding:0;max-width:860px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.acs-sb li{margin:0;padding:0;display:flex}
+.acs-sb li.one{grid-column:1/-1;justify-content:center}
+.acs-sb li.one a{flex:0 0 calc(50% - 6px)}
+.acs-sb a{flex:1;display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 10px;border-radius:14px;border:2px solid #1565C0;background:#fff;color:#0B1F3A;font-size:17px;font-weight:700;line-height:1.45;text-decoration:none;box-shadow:0 4px 0 #1565C0;overflow-wrap:anywhere}
+.acs-sb li:nth-child(3n+2) a{border-color:#F9A825;box-shadow:0 4px 0 #F9A825}
+.acs-sb li:nth-child(3n) a{border-color:#2E7D32;box-shadow:0 4px 0 #2E7D32}
+.acs-sb a:focus-visible{outline:3px solid #0B1F3A;outline-offset:2px}
+@media(max-width:380px){.acs-sb a{font-size:16px}}
+@media print{.acs-sb{display:none}}

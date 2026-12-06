@@ -1,5 +1,8 @@
 /* ============================================================
-   network/taxonomy.js v1.4 (परत-3, 02-Dec-2026: सेक्टर silai (बिहार की सिलाई-सूची, सर्वे Wave-14J, 2,332 नाम), उसकी 10 श्रेणियाँ और
+   network/taxonomy.js v1.5 (परत-3, 06-Dec-2026: Founder का आदेश "इसको भी नेटवर्क में जोड़ दो" (ACS-Bihar-Three-Networks-Final-Consolidated.xlsx):
+   तीन नए सेक्टर msh (मशरूम), wld (वेल्डिंग व फ़ैब्रिकेशन), ca (चार्टर्ड अकाउंटेंट फ़र्म), उनकी श्रेणियाँ, ख़ाली SECTOR_DATA और स्रोत-domain;
+   पुराने सेक्टर अछूते। कौन-सी पंक्तियाँ छपीं और कौन-सी रोकी गईं, यह batches.js में लिखा है।)
+   v1.4 (परत-3, 02-Dec-2026: सेक्टर silai (बिहार की सिलाई-सूची, सर्वे Wave-14J, 2,332 नाम), उसकी 10 श्रेणियाँ और
    खाली SECTOR_DATA; पुराने सेक्टर अछूते)
    v1.3 (परत-3, 27-Nov-2026, खेप N-6: Founder का आदेश "इस सूची से प्राप्त जानकारी को अपने रेपो पर लोड करना है"
    (बिहार की IT-सूची, ChatGPT की ACS-Bihar-IT-Publication-Ready-v1.0.csv, 1,019 नाम)। IT सूची अब "सूचीबद्ध": ID स्रोत की ही
@@ -75,7 +78,26 @@ const SECTORS = {
         hiPlace: "सिलाई केंद्र और दुकानें", enPlace: "Tailoring Centres and Shops",
         idRegex: "{ST}-TLG-(?:[A-Z]{3}-)?(?:W\\d{2}[A-Z]?-)?\\d{4}", idHint: "{ST}-TLG-KHG-0001",
         typeMode: "controlled", recordPages: false,
-        course: { url: "/courses/hi/silai-katai-dress-making/", hi: "सिलाई-कटाई और ड्रेस मेकिंग का मुफ़्त ऑनलाइन कोर्स", en: "Free online course: Cutting, Tailoring & Dress Making (in Hindi)" } }
+        course: { url: "/courses/hi/silai-katai-dress-making/", hi: "सिलाई-कटाई और ड्रेस मेकिंग का मुफ़्त ऑनलाइन कोर्स", en: "Free online course: Cutting, Tailoring & Dress Making (in Hindi)" } },
+  /* v1.5 (06-Dec-2026): बिहार की तीन नई सूचियाँ (सर्वे की फ़ाइल ACS-Bihar-Three-Networks-Final-Consolidated.xlsx)। ID स्रोत की ही, कभी नहीं बदलती।
+     तीनों में हर नाम का अलग पन्ना नहीं (recordPages: false): ज़िले के पन्ने पर हर नाम की अपनी जगह।
+     msh: सिर्फ़ फ़ार्म, फ़र्म और संस्था के नाम (किसानों के निजी नाम नहीं)। udyam 951 = मशरूम का कार्ड, वही जिस पर मशरूम कोर्स (SE023) बैठा है।
+     wld: सिर्फ़ वे वर्कशॉप जिनका स्रोत मौजूद है और जिन्हें सर्वे ने "Candidate" कहा। udyam 116 = इस्पात संरचना का कार्ड, वही जिस पर वेल्डिंग कोर्स (SE021) बैठा है।
+     ca: फ़र्म और दफ़्तर की सूची (CA व्यक्तियों की नहीं)। udyam 714 = चार्टर्ड एकाउंटेंसी का कार्ड (सेक्टर 16)। course: null = इस सूची के हुनर का ACS कोर्स अभी नहीं (गढ़ा नहीं गया)। */
+  msh: { id: "MSH", slug: "mushroom", mg: 1, udyam: 951, icon: "🍄", status: "listed",
+        hi: "मशरूम (खेती व कारोबार)", en: "Mushroom",
+        hiPlace: "मशरूम फ़ार्म, विक्रेता व केंद्र", enPlace: "Mushroom Farms, Sellers and Centres",
+        idRegex: "{ST}-MSH-\\d{4}", idHint: "{ST}-MSH-0001", typeMode: "controlled", recordPages: false,
+        course: { url: "/courses/hi/mushroom-cultivation-marketing/", hi: "मशरूम उत्पादन व विपणन का मुफ़्त ऑनलाइन कोर्स", en: "Free online course: Mushroom Farming and Business (in Hindi)" } },
+  wld: { id: "WLD", slug: "welding", mg: 3, udyam: 116, icon: "🔥", status: "listed",
+        hi: "वेल्डिंग व फ़ैब्रिकेशन", en: "Welding and Fabrication",
+        hiPlace: "वेल्डिंग व फ़ैब्रिकेशन वर्कशॉप", enPlace: "Welding and Fabrication Workshops",
+        idRegex: "{ST}-WLD-L\\d{4}", idHint: "{ST}-WLD-L0001", typeMode: "controlled", recordPages: false,
+        course: { url: "/courses/hi/welding/", hi: "वेल्डिंग व्यवसाय का मुफ़्त ऑनलाइन कोर्स", en: "Free online course: Welding Business (in Hindi)" } },
+  ca: { id: "CA", slug: "chartered-accountant", mg: 16, udyam: 714, icon: "🧾", status: "listed",
+        hi: "चार्टर्ड अकाउंटेंट (CA) फ़र्म", en: "Chartered Accountant (CA) Firms",
+        hiPlace: "CA फ़र्म व दफ़्तर", enPlace: "CA Firms and Offices",
+        idRegex: "{ST}-CA-\\d{4}", idHint: "{ST}-CA-0001", typeMode: "controlled", recordPages: false, course: null }
 };
 const SECTOR_STATUS = {
   live:    { hi: "नेटवर्क उपलब्ध", en: "Network available" },
@@ -143,6 +165,26 @@ const CATEGORIES = {
     { id: "SL-08", hi: "कपड़े की दुकान के साथ सिलाई", en: "Tailoring with Garment Shop" },
     { id: "SL-09", hi: "सिलाई-मशीन मरम्मत", en: "Sewing Machine Repair" },
     { id: "SL-10", hi: "कढ़ाई व बुनाई", en: "Embroidery & Knitting" }
+  ],
+  /* v1.5 (06-Dec-2026): तीन नई सूचियों की श्रेणियाँ, सर्वे के लिखे काम से (नक़्शा batches.js में)। श्रेणी स्रोत के लिखे काम से है, ACS की जाँच नहीं;
+     "प्रशिक्षण" का अर्थ भी सिर्फ़ स्रोत का लिखा, प्रशिक्षण की पक्की व्यवस्था नहीं। */
+  msh: [
+    { id: "MS-01", hi: "मशरूम उत्पादक फ़ार्म", en: "Mushroom Producer Farm" },
+    { id: "MS-02", hi: "विक्रेता व सप्लायर", en: "Seller & Supplier" },
+    { id: "MS-03", hi: "स्पॉन (बीज) लैब व सप्लायर", en: "Spawn Lab & Supplier" },
+    { id: "MS-04", hi: "मशरूम के उत्पाद (अचार, पाउडर, भुजिया)", en: "Mushroom Products (Processing)" },
+    { id: "MS-05", hi: "प्रशिक्षण की जगह (स्रोत के अनुसार)", en: "Training Place (as per source)" },
+    { id: "MS-06", hi: "किसान समूह व संस्था", en: "Farmer Group & Organisation" }
+  ],
+  wld: [
+    { id: "WL-01", hi: "वेल्डिंग का काम", en: "Welding Job Work" },
+    { id: "WL-02", hi: "गेट, ग्रिल व स्टील फ़ैब्रिकेशन", en: "Gate, Grill & Steel Fabrication" },
+    { id: "WL-03", hi: "धातु व इंजीनियरिंग वर्कशॉप", en: "Metal & Engineering Workshop" },
+    { id: "WL-04", hi: "गाड़ी की बॉडी बनाना", en: "Vehicle Body Building" }
+  ],
+  ca: [
+    { id: "CA-01", hi: "CA फ़र्म (एक मालिक)", en: "CA Firm (Proprietorship)" },
+    { id: "CA-02", hi: "CA फ़र्म (साझेदारी)", en: "CA Firm (Partnership)" }
   ],
   /* v1.2: CSC सूची की एक ही श्रेणी (batch का consts.primary)। */
   csc: [
@@ -226,15 +268,21 @@ const SOURCE_TYPES = {
                                   /* v1.3 (IT-सूची) */
                                   "m.justdial.com", "gadgets360.com", "justvisitonline.com", "datagemba.com", "pinkbazaar.in", "servicebee.in",
                                   "bdir.in", "indiacustomercare.com", "indiabiz.info", "biashara.cybo.com", "yellowpages-af.cybo.com",
-                                  "yellowpages.webindia123.com", "shops1000.com", "yoys.in", "in.infoaboutcompanies.com", "dnb.com"] },
+                                  "yellowpages.webindia123.com", "shops1000.com", "yoys.in", "in.infoaboutcompanies.com", "dnb.com",
+                                  /* v1.5 (मशरूम, CA) */
+                                  "exportersindia.com", "tradeindia.com", "indianyellowpages.com", "freelistingindia.in", "virtualcfo.app"] },
   BRAND_DIRECTORY:    { hi: "ब्रांड की सूची (सर्विस-पॉइंट)", en: "Brand directory", domains: ["blackzone.in", "cellecor.com"] },
   CSC_DIRECTORY:      { hi: "CSC की सूची", en: "CSC directory", domains: ["digiforum.space", "goodreturns.in", "gramvikas.nskmultiservices.in"] },
   FIRM_WEBSITE:       { hi: "फ़र्म की अपनी वेबसाइट", en: "Firm website",
                         domains: ["yuvahonda.com", "ashishmotors.in", "maadurgeyhonda.com", "maashaktihonda.in", "suzukimotorcyclelaheriasarai.com",
-                                  "skhondajamui.com", "tamannabajajlkr.in", "sunrisemotor.my.canva.site", "maharanihonda.com"] },
-  GOVERNMENT:         { hi: "सरकारी पोर्टल", en: "Government portal", domains: ["dlrs.bihar.gov.in", "tele-law.in", "censusindia.mha.gov.in", "censusindia.gov.in", "betastate.bihar.gov.in"] },
+                                  "skhondajamui.com", "tamannabajajlkr.in", "sunrisemotor.my.canva.site", "maharanihonda.com",
+                                  /* v1.5 (मशरूम, वेल्डिंग) */
+                                  "bhartimushroom.com", "hntagrofarm.com", "bodybuilder.trustxcare.in"] },
+  GOVERNMENT:         { hi: "सरकारी पोर्टल", en: "Government portal", domains: ["dlrs.bihar.gov.in", "tele-law.in", "censusindia.mha.gov.in", "censusindia.gov.in", "betastate.bihar.gov.in", "icar.gov.in"] },
   RM_FIELD:           { hi: "ACS RM की ज़मीनी जाँच", en: "ACS RM field verification", domains: [] },
-  OTHER_PUBLIC:       { hi: "दूसरा सार्वजनिक स्रोत", en: "Other public source", domains: ["youtube.com", "dailyepaper.b-cdn.net", "kochas.in"] }
+  OTHER_PUBLIC:       { hi: "दूसरा सार्वजनिक स्रोत", en: "Other public source", domains: ["youtube.com", "dailyepaper.b-cdn.net", "kochas.in",
+                                  /* v1.5: छपी ख़बर (मशरूम) और ICAI की सार्वजनिक फ़र्म-सूची (CA; ICAI वैधानिक संस्था है, सरकारी पोर्टल नहीं) */
+                                  "livehindustan.com", "jagran.com", "prabhatkhabar.com", "gaonconnection.com", "lof.icai.org"] }
 };
 
 /* ---------- जाँच की स्थिति: भीतरी (9) → सार्वजनिक (2) ----------
@@ -276,6 +324,7 @@ const SECTOR_DATA = {
   tw: { vehicleType: { type: "enum", values: ["TWO_WHEELER"], default: "TWO_WHEELER" } },
   it: {},   /* IT के लिए अभी कोई अतिरिक्त सार्वजनिक खाना मंज़ूर नहीं */
   silai: {},   /* v1.4: सिलाई के लिए भी अभी कोई अतिरिक्त सार्वजनिक खाना नहीं */
+  msh: {}, wld: {}, ca: {},   /* v1.5: तीनों नई सूचियों के लिए भी नहीं (CA का FRN और CA के निजी नाम सार्वजनिक नहीं) */
   /* v1.2 (CSC, ChatGPT का data-नियम 25-Nov-2026): officialCsc = "Official CSC" निशान, सिर्फ़ जहाँ स्रोत-फ़ाइल में
      official_csc_label_allowed = YES (सरकारी स्रोत); rawBlock = स्रोत में लिखा प्रखंड, वर्तनी जस-की-तस (दिखता तब, जब मिलाया
      प्रखंड इससे अलग हो या प्रखंड अभी तय न हो)। */

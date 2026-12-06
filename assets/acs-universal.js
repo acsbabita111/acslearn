@@ -1,4 +1,10 @@
 /* ============================================================
+   acs-universal.js v2.11 (06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ):
+   (क) पता ".../index.html" पर खुले, तो वही पन्ना साफ़ पते ".../" पर चला जाता है ("?" और "#" के बाद का हिस्सा साथ जाता है)।
+       कारण: Google 876 पन्नों को दो-दो पतों से जानता था (310 पर उसने index.html वाला पता चुन लिया था)। GitHub Pages पर
+       server से redirect नहीं हो सकता, इसलिए यह काम यहाँ से। dashboard के पते इससे बाहर हैं।
+   (ख) भाषा-सूची (🌐) पन्ना खुलते ही भर जाती है (पहले: बटन दबाने पर)। दिखने में कुछ नहीं बदलता (सूची बटन दबाने पर ही खुलती है);
+       फ़ायदा: हर पन्ने से हर भाषा-घर की कड़ी Google को भी दिखती है।
    acs-universal.js v2.10 (26-Nov-2026, सेक्टर-नियम v1.2: कोर्स-घर पर «सेक्टर और उद्यम» की पट्टी; फ़ाइल के अंत का hook) · v2.9 (21-Nov-2026, खेप M-1, Founder: पैनल की चारों भाषाओं में मेन्यू का हर पन्ना उसी भाषा में):
    (क) पन्ने की भाषा पते से: पहला हिस्सा (/en/, /kn/ …) या, जहाँ हिंदी का पता /courses/hi/ जैसा है, दूसरा हिस्सा
        (/courses/en/, /contact/kn/): acsPathLang()। पहले /contact/en/ जैसे पन्ने पर यह हिंदी लिख देता।
@@ -13,6 +19,9 @@
    • भाषा-सचेत: /en/ folder → English labels/strings; अन्यथा हिंदी।
    • acs- prefix — पुराने script.js/page-JS से कोई टकराव नहीं।
    ============================================================ */
+(function(){ try{ var l=location, p=l.pathname;   /* v2.11 (क) */
+  if(/^https?:$/.test(l.protocol) && /\/index\.html$/.test(p) && p.indexOf("/dashboard/")!==0) l.replace(p.slice(0,-10)+l.search+l.hash);
+}catch(e){} })();
 var ACS_LANG_HOMES = {en:1,zh:1,es:1,ar:1,fr:1,bn:1,pt:1,ru:1,id:1,ur:1,de:1,ja:1,mr:1,te:1,ko:1,he:1,ta:1,kn:1,gu:1,ml:1,pa:1,or:1,as:1,ne:1,ms:1,tl:1,vi:1,th:1,sw:1,tr:1,fa:1,uz:1,kk:1,az:1,so:1,am:1,ha:1,yo:1,zu:1,si:1,my:1,km:1,ps:1,sd:1}; /* भाषा-रजिस्टर (hi=मूल root) — runtime भाषा-घर तालिका; एकमात्र स्रोत = generator/data/mirror_home_strings.js की कुंजियाँ; build_mirror_homes.js लिखता है — हाथ से न बदलें */
 var ACS_LANG_NAMES = {"hi":"हिन्दी","en":"English","zh":"中文","es":"Español","ar":"العربية","fr":"Français","bn":"বাংলা","pt":"Português","ru":"Русский","id":"Bahasa Indonesia","ur":"اردو","de":"Deutsch","ja":"日本語","mr":"मराठी","te":"తెలుగు","ko":"한국어","he":"עברית","ta":"தமிழ்","kn":"ಕನ್ನಡ","gu":"ગુજરાતી","ml":"മലയാളം","pa":"ਪੰਜਾਬੀ","or":"ଓଡ଼ିଆ","as":"অসমীয়া","ne":"नेपाली","ms":"Bahasa Melayu","tl":"Filipino","vi":"Tiếng Việt","th":"ไทย","sw":"Kiswahili","tr":"Türkçe","fa":"فارسی","uz":"Oʻzbekcha","kk":"Қазақша","az":"Azərbaycanca","so":"Soomaali","am":"አማርኛ","ha":"Hausa","yo":"Yorùbá","zu":"isiZulu","si":"සිංහල","my":"မြန်မာ","km":"ខ្មែរ","ps":"پښتو","sd":"سنڌي"}; /* भाषा के अपने नाम (🌐 सूची); एकमात्र स्रोत = generator/data/lang_native_names.js; हाथ से न बदलें */
 var ACS_LANG_ROMAN = {"hi":"Hindi","en":"English","zh":"Chinese","es":"Spanish","ar":"Arabic","fr":"French","bn":"Bengali","pt":"Portuguese","ru":"Russian","id":"Indonesian","ur":"Urdu","de":"German","ja":"Japanese","mr":"Marathi","te":"Telugu","ko":"Korean","he":"Hebrew","ta":"Tamil","kn":"Kannada","gu":"Gujarati","ml":"Malayalam","pa":"Punjabi","or":"Odia","as":"Assamese","ne":"Nepali","ms":"Malay","tl":"Filipino","vi":"Vietnamese","th":"Thai","sw":"Swahili","tr":"Turkish","fa":"Persian","uz":"Uzbek","kk":"Kazakh","az":"Azerbaijani","so":"Somali","am":"Amharic","ha":"Hausa","yo":"Yoruba","zu":"Zulu","si":"Sinhala","my":"Burmese","km":"Khmer","ps":"Pashto","sd":"Sindhi"}; /* भाषा के रोमन नाम (🌐 सूची में छोटे हरे अक्षर); एकमात्र स्रोत = generator/data/lang_native_names.js; हाथ से न बदलें */
@@ -122,6 +131,11 @@ if (document.readyState === "loading") {
 } else {
   acsUniversalInit();
 }
+/* v2.11 (ख): भाषा-सूची पन्ना खुलते ही भर जाती है; सूची बंद ही रहती है (बटन दबाने पर खुलती है) */
+(function(){
+  function fill(){ try{ var p=document.getElementById("acsTranslatePanel"); if(p && !p.getAttribute("data-filled") && typeof ACS_LANG_NAMES!=="undefined") acsLangFill(p); }catch(e){} }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fill); else fill();
+})();
 
 function acsOpenMenu(){ var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");
   if(d)d.classList.add("open"); if(s)s.classList.add("open"); }

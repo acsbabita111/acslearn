@@ -1,4 +1,6 @@
 /* ============================================================
+   /assets/net-nivedan.js v1.4 (06-Dec-2026): कड़ी की जानकारी (सूची, राज्य, ज़िला, नाम का ID) अब "#" के बाद से पढ़ी जाती है;
+     पुरानी "?" वाली कड़ी भी चलती है। कड़ी बदले (उसी पन्ने पर दूसरा नाम), तो पन्ना दोबारा खुलता है।
    /assets/net-nivedan.js v1.3 (27-Nov-2026) : "सुधार का निवेदन" और "नया फ़र्म जोड़ें"
    v1.3 (खेप N-6, IT-सूची): सूची-नंबर के और रूप भी चलते हैं (KHG-IT-130, PAT-IT-CAND-0057, BR-IT-KHG-0001: IT-सर्वे के अपने नंबर)।
      पहले सिर्फ़ तीन टुकड़ों वाला, दो अक्षर से शुरू होने वाला रूप चलता था। server की फ़ाइल में भी यही एक पंक्ति बदलती है (दफ़्तर वाली zip)।
@@ -31,7 +33,10 @@ if (app && TEL) main().catch(() => { app.innerHTML = '<p class="nw-note">⚠️<
 
 async function main() {
   const T = JSON.parse(TEL.textContent), L = T.lang === "hi" ? "hi" : "en";
-  const P = new URLSearchParams(location.search);
+  /* v1.4: पहले "#" के बाद का हिस्सा (नई कड़ी); वह ख़ाली हो, तो "?" के बाद का (पुरानी कड़ी) */
+  const P = new URLSearchParams(location.hash.length > 1 ? location.hash.slice(1) : location.search);
+  const H0 = location.hash;
+  window.addEventListener("hashchange", () => { if (location.hash !== H0 && /(^#|&)(m|id|k|d)=/.test(location.hash)) location.reload(); });
   const ctx = { mode: P.get("m") === "naya" || (!P.get("m") && !P.get("id")) ? "naya" : "sudhar", id: String(P.get("id") || "").toUpperCase(),
     s: P.get("s") || "", k: P.get("k") || "", d: P.get("d") || "" };
   const S = { reg: "", weSigned: false, fb: null, user: null, rec: null, dist: null, sec: null, st: null, nv: null, idle: null, timer: null, busy: false };

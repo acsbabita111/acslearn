@@ -1,4 +1,9 @@
 /* ============================================================
+   build_network.js v1.8 (परत-4, 06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ): (1) हर पन्ने के नीचे "इससे जुड़े और पन्ने" की
+   कड़ी-पट्टी (generator/lib_sambandh.js): फ़र्म-पन्ने पर उसी ज़िले की 8 और जगहें, ज़िले के पन्ने पर उसी राज्य के 8 और ज़िले, सेक्टर के
+   पन्ने पर उसी राज्य की और सूचियाँ, और हर पन्ने पर वही पन्ना दूसरी भाषा में। पहले फ़र्म-पन्ने तक पूरी साइट से सिर्फ़ 1 कड़ी आती थी
+   और English के फ़र्म-पन्ने होम से 7 क़दम दूर थे। पट्टी <main> के बाहर है: पन्ने का पाठ और sitemap की तारीख़ वही रहती है।
+   (2) निवेदन की कड़ी में "?" की जगह "#" (lib_network.js v1.5)।
    build_network.js v1.7 (परत-4, 30-Nov-2026: कार्ड के हिंदी नाम के कोष्ठक में भी रोमन हो, जैसे "(CSC हेतु)", तो English नाम आख़िरी [ ] से।
    पहले से चल रहे नामों पर कोई असर नहीं: यह रास्ता सिर्फ़ तब, जब पुराना तरीक़ा English नाम न निकाल पाए।)
    build_network.js v1.6 (परत-4, 27-Nov-2026, खेप N-6: बिहार की IT-सूची। बिना-पन्ने वाली सूची का कार्ड अब किसी भी सूची के लायक़:
@@ -45,6 +50,7 @@
 "use strict";
 const fs = require("fs"), path = require("path"), crypto = require("crypto");
 const N = require("./lib_network.js");
+const SB = require("./lib_sambandh.js");
 const { ROOT, TX, STATES, LANGS, URL, fileOf, fmt, esc } = N;
 const UI = require("./data/network/ui.js");
 const CHECK = process.argv.indexOf("--check") > -1;
@@ -106,9 +112,16 @@ function page(lang, o) {   /* o: title, desc, url, alt{hi,en}, crumbs[[name,url]
     '<script type="application/ld+json">' + JSON.stringify(bc).replace(/</g, "\\u003c") + "</script>\n" + (o.extraHead || "");
   const crumbs = '<nav class="nw-crumb" aria-label="' + esc(lang === "hi" ? "आप यहाँ हैं" : "Breadcrumb") + '">' +
     o.crumbs.map((c, i) => (i === o.crumbs.length - 1 ? '<span aria-current="page">' + esc(c[0]) + "</span>" : '<a href="' + c[1] + '">' + esc(c[0]) + "</a>")).join(" › ") + "</nav>";
-  return C.replace("@@HEAD@@", () => head.replace(/^\s+/, "")).replace("@@EXTRA@@", () => extra)
+  const html = C.replace("@@HEAD@@", () => head.replace(/^\s+/, "")).replace("@@EXTRA@@", () => extra)
           .replace("@@BODY@@", () => '<div class="nw-wrap">\n' + crumbs + "\n" + o.body + "\n</div>\n" + (o.extraJs || ""));
+  /* v1.8: कड़ी-पट्टी (खोज से बाहर वाले पन्ने, जैसे निवेदन-फ़ॉर्म, पर नहीं) */
+  if (/noindex/.test(o.robots || "")) return html;
+  const ot = lang === "hi" ? "en" : "hi", links = (o.sbLinks || []).slice();
+  if (o.alt && o.alt[ot] && o.alt[ot] !== o.url) links.push([o.alt[ot], U.sbLang, { hreflang: ot }]);
+  return SB.apply(html, SB.block(U.sbLabel, o.sbHead || U.sbLangHead, links, lang));
 }
+/* v1.8: सूची में अपने से आगे के n नाम (सूची गोल घूमती है); सूची छोटी हो, तो बाक़ी सब */
+function nextOnes(L, x, n) { const i = L.indexOf(x), k = L.length; if (k <= n + 1) return L.filter((y) => y !== x); const out = []; for (let d = 1; d <= n; d++) out.push(L[(i + d) % k]); return out; }
 
 /* ---------- शब्द और रूप ---------- */
 const SEC_OF = (sec) => TX.SECTORS[sec];
@@ -238,7 +251,9 @@ for (const lang of LANGS) {
       regBox(lang, sec) + "\n" + foot(lang, sec);
     put(fileOf(ov), page(lang, { title: fmt(U.overviewTitle, { s: stName(lang, st), place, n: dlist.length }),
       desc: fmt(X ? X.overviewDesc : U.overviewDesc, { s: stName(lang, st), place, n: dlist.length }), url: ov, alt: { hi: URL.overview("hi", st, sec), en: URL.overview("en", st, sec) },
-      crumbs: crumbBase(lang).concat([[S[lang] + " · " + stName(lang, st), ov]]), body }));
+      crumbs: crumbBase(lang).concat([[S[lang] + " · " + stName(lang, st), ov]]), body,
+      sbHead: fmt(U.sbSec, { s: stName(lang, st) }),
+      sbLinks: Object.keys(T[st]).filter((k) => k !== sec).map((k) => [URL.overview(lang, st, k), SEC_OF(k).icon + " " + fmt(U.overviewH1, { s: stName(lang, st), place: placeOf(lang, k) })]) }));
 
     /* --- ज़िले के पन्ने --- */
     for (const d of dlist) {
@@ -264,6 +279,8 @@ for (const lang of LANGS) {
         desc: fmt(X ? X.districtDesc : U.districtDesc, { d: dName(lang, d), s: stName(lang, st), place }), url: du,
         alt: { hi: URL.district("hi", st, sec, d.slug), en: URL.district("en", st, sec, d.slug) },
         crumbs: crumbBase(lang).concat([[S[lang] + " · " + stName(lang, st), ov], [dName(lang, d), du]]), body: b2,
+        sbHead: fmt(U.sbDist, { s: stName(lang, st), place }),
+        sbLinks: nextOnes(dlist, d, 8).map((x) => [URL.district(lang, st, sec, x.slug), dName(lang, x) + " (" + B.d[x.slug].n + ")"]),
         /* v1.2: नाम की जगह (#id) पर पहुँचें तो कार्ड ऊपर की पट्टी के नीचे न छिपे (network.css नहीं छुई: Two-Wheeler के पन्ने अछूते) */
         extraHead: RP ? "" : "<style>.nw-card[id],.nw-blk[id]{scroll-margin-top:120px}</style>\n" }));
     }
@@ -277,6 +294,9 @@ for (const lang of LANGS) {
       desc: fmt(U.firmDesc, { name: r.firmName, cat: catLabel(lang, sec, r.primaryCategory), loc, d: dName(lang, d), s: stName(lang, r.state) }) };
   });
   uniq(meta, "title", (x) => (x.r.locality ? " · " + x.r.locality : ""), (x) => " · " + x.r.id);
+  const NB = {};   /* v1.8: राज्य|सूची|ज़िला → उस ज़िले के सब फ़र्म (ID के क्रम में) */
+  for (const m of meta) { const k = m.r.state + "|" + m.sec + "|" + m.r.district; (NB[k] = NB[k] || []).push(m.r); }
+  Object.keys(NB).forEach((k) => NB[k].sort((x, y) => (x.id < y.id ? -1 : x.id > y.id ? 1 : 0)));
   uniq(meta, "desc", () => "", (x) => " (" + x.r.id + ")");
   for (const m of meta) {
     const { r, sec, S, d } = m, fu = URL.firm(lang, r.id), ov = URL.overview(lang, r.state, sec), du = URL.district(lang, r.state, sec, d.slug);
@@ -329,7 +349,9 @@ for (const lang of LANGS) {
       foot(lang, sec);
     const js = '<script src="/assets/appcheck-config.js"></script>\n<script type="module" src="/assets/net-sudhar.js?v=' + SUDHAR_V + '"></script>\n';
     put(fileOf(fu), page(lang, { title: m.title, desc: m.desc, url: fu, alt: { hi: URL.firm("hi", r.id), en: URL.firm("en", r.id) },
-      crumbs: crumbBase(lang).concat([[S[lang] + " · " + stName(lang, r.state), ov], [dName(lang, d), du], [r.firmName, fu]]), body, extraJs: js }));
+      crumbs: crumbBase(lang).concat([[S[lang] + " · " + stName(lang, r.state), ov], [dName(lang, d), du], [r.firmName, fu]]), body, extraJs: js,
+      sbHead: fmt(U.sbFirm, { d: dName(lang, d) }),
+      sbLinks: nextOnes(NB[r.state + "|" + sec + "|" + r.district], r, 8).map((x) => [URL.firm(lang, x.id), x.firmName + (x.block && x.block !== UNM && x.firmName.toLowerCase().indexOf(String(x.block).toLowerCase()) < 0 ? " · " + x.block : "")]) }));
   }
 
   /* --- पर्चियाँ (पते के बीच के folder) --- */
@@ -486,4 +508,4 @@ for (const f of stale) {   /* सिर्फ़ इसी generator की ब�
 }
 for (const f of changed) { fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), OUT[f], "utf8"); }
 console.log("✅ नेटवर्क: " + nPages + " पन्ने, " + (Object.keys(OUT).length - nPages) + " data-फ़ाइलें · बदलीं/नई " + changed.length + " · हटीं " + stale.length);
-console.log("🏁 build_network v1.6");
+console.log("🏁 build_network v1.8");

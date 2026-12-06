@@ -1,4 +1,8 @@
 /* ============================================================
+   dev_network_check.js v1.9 (06-Dec-2026: बिहार की तीन नई सूचियाँ: मशरूम (BIHAR-MSH-001, 77), वेल्डिंग (BIHAR-WLD-001, 8), CA फ़र्म (BIHAR-CA-001, 116)।
+   नई जाँचें (हिस्सा 2e): गिनती और ID-रूप, श्रेणी taxonomy की, सब "जाँच बाक़ी", हर नाम की स्रोत-कड़ी, सार्वजनिक-पहरा, भीतरी खाने नहीं;
+   मशरूम में किसी व्यक्ति का अकेला नाम नहीं (सर्वे की रोकी हुई पंक्तियों के नाम data में कहीं नहीं, ACS_NET_3N_SRC=<xlsx> दें तो); CA में CA के निजी नाम और FRN नहीं;
+   वेल्डिंग में फ़ोन नहीं; पन्नों की गिनती 2026 → 2120; index.json और sitemap में तीनों। ACS_NET_MSH_SRC / ACS_NET_WLD_SRC / ACS_NET_CA_SRC=<CSV> दें तो स्रोत से हूबहू मिलान।)
    dev_network_check.js v1.8 (02-Dec-2026: बिहार की सिलाई-सूची (BIHAR-TLG-001, 2,332 नाम, सर्वे Wave-14J)। नई जाँचें: गिनती और ID-रूप,
    श्रेणी taxonomy की, सब "जाँच बाक़ी", भीतरी खाने (LGD, PIN-जाँच, सर्वे-टिप्पणी, RM/प्रशिक्षण) कहीं नहीं, फ़ोन सही रूप का, हर नाम की
    स्रोत-कड़ी, हर छपा PIN पिन-घर में उसी ज़िले का, प्रखंड-मिलान बाक़ी = 1,066; ज़िले के पन्ने पर हर नाम की ठीक एक जगह; कोई अलग
@@ -212,9 +216,66 @@ if (process.env.ACS_NET_TLG_SRC) {
   ck("सिलाई: data स्रोत-xlsx से हूबहू (import_network --check)", r.status === 0, r.stdout + r.stderr);
 } else { skip++; console.log("ℹ️ ACS_NET_TLG_SRC नहीं दिया: सिलाई स्रोत-xlsx से मिलान छूटा (data की बाक़ी जाँच चलती है)"); }
 
+/* ── 2e. मशरूम, वेल्डिंग, CA फ़र्म (v1.9) ── */
+const N3 = [
+  { key: "msh", batch: "BIHAR-MSH-001", nm: "मशरूम", n: 77, d: 31, mg: 1, udyam: 951, cats: 6, idRe: /^BR-MSH-\d{4}$/, unm: 45, env: "ACS_NET_MSH_SRC" },
+  { key: "wld", batch: "BIHAR-WLD-001", nm: "वेल्डिंग", n: 8, d: 5, mg: 3, udyam: 116, cats: 4, idRe: /^BR-WLD-L\d{4}$/, unm: 0, env: "ACS_NET_WLD_SRC" },
+  { key: "ca", batch: "BIHAR-CA-001", nm: "CA फ़र्म", n: 116, d: 8, mg: 16, udyam: 714, cats: 2, idRe: /^BR-CA-\d{4}$/, unm: 14, env: "ACS_NET_CA_SRC" }
+];
+const R5 = [];
+for (const q of N3) {
+  const Jq = JSON.parse(rd("generator/data/network/batches/" + q.batch + ".json")), Rq = Jq.records, Bq = BATCHES[q.batch], Sq = TX.SECTORS[q.key], Cq = TX.CATEGORIES[q.key].map((c) => c.id);
+  q.R = Rq; Rq.forEach((r) => R5.push(r));
+  ck(q.nm + ": पक्के आँकड़े batches.js में (पंक्तियाँ " + q.n + ", ज़िले " + q.d + "); गिनती, ID अनोखे और स्रोत के रूप में",
+    Bq.expect.rows === q.n && Bq.expect.records === q.n && Bq.expect.districts === q.d && Rq.length === q.n && Jq.count === q.n &&
+    new Set(Rq.map((r) => r.district)).size === q.d && new Set(Rq.map((r) => r.id)).size === q.n && Rq.every((r) => q.idRe.test(r.id)), Rq.length);
+  ck(q.nm + ": सेक्टर " + Sq.id + ", mg " + q.mg + ", कार्ड " + q.udyam + ", " + q.cats + " श्रेणियाँ, अलग पन्ना नहीं; हर रिकॉर्ड की श्रेणियाँ उन्हीं में से; सब PUBLISHED",
+    Cq.length === q.cats && Sq.mg === q.mg && Sq.udyam === q.udyam && Sq.status === "listed" && Sq.recordPages === false &&
+    Rq.every((r) => r.sectorId === Sq.id && r.mg === q.mg && Cq.indexOf(r.primaryCategory) > -1 && r.listingStatus === "PUBLISHED" &&
+      r.secondaryCategories.every((c) => Cq.indexOf(c) > -1 && c !== r.primaryCategory) && new Set(r.secondaryCategories).size === r.secondaryCategories.length));
+  ck(q.nm + ": सब \"जाँच बाक़ी\", कोई सत्यापन-तारीख़/नाम नहीं, प्रशिक्षण UNKNOWN; सार्वजनिक-पहरा publicProblems() = 0",
+    Rq.every((r) => r.verificationStatus === "TO_BE_VERIFIED" && !r.verificationDate && !r.verifiedBy && !r.lastRMCheck && r.practicalTrainingAvailability === "UNKNOWN" && N.publicProblems(r).length === 0));
+  ck(q.nm + ": हर नाम की स्रोत-कड़ी (http(s)), स्रोत का प्रकार taxonomy का; फ़ोन सिर्फ़ सही रूप का; ब्रांड, हुनर, निर्देशांक, सेक्टर-खाने ख़ाली",
+    Rq.every((r) => r.sources.length === 1 && /^https?:\/\//.test(r.sources[0].sourceUrl) && TX.SOURCE_TYPES[r.sources[0].sourceType] &&
+      (r.sources[0].checkedAt === null || /^\d{4}-\d{2}-\d{2}$/.test(r.sources[0].checkedAt)) && r.phone.every((p) => /^[6-9]\d{9}$/.test(p) || /^0\d{10}$/.test(p)) &&
+      r.brandOem.length === 0 && r.practicalSkillTags.length === 0 && r.latitude === null && r.longitude === null && Object.keys(r.sectorData).length === 0));
+  ck(q.nm + ": हर रिकॉर्ड पर batch-ID और तारीख़; प्रखंड-मिलान बाक़ी ठीक " + q.unm, Rq.every((r) => r.importBatch === q.batch && r.createdAt === Bq.importedOn) && Rq.filter((r) => r.block === "").length === q.unm);
+  const pub = fs.readdirSync(path.join(ROOT, "assets/network/bihar/" + q.key)).map((f) => rd("assets/network/bihar/" + q.key + "/" + f)).join("\n") + rd("generator/data/network/batches/" + q.batch + ".json");
+  q.pub = pub;
+  ck(q.nm + ": सार्वजनिक data में email और सर्वे के भीतरी खाने (Desk status, Evidence, Mapping basis, Audit note, RM, FRN, Linked CA names) नहीं",
+    !/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(pub) && !/Desk status|Evidence limits|Evidence status|Mapping basis|Audit note|Business role eligible|Geography status|RM status|Not verified|Linked CA|FRN|Membership|HOLD|Candidate|recheck pending/i.test(pub));
+  if (process.env[q.env]) { const r = run(["generator/import_network.js", q.batch, process.env[q.env], "--check"]); ck(q.nm + ": data स्रोत-CSV से हूबहू (import_network --check)", r.status === 0, r.stdout + r.stderr); }
+  else { skip++; console.log("ℹ️ " + q.env + " नहीं दिया: " + q.nm + " स्रोत-CSV से मिलान छूटा (data की बाक़ी जाँच चलती है)"); }
+}
+ck("तीन नई सूचियाँ: ID किसी दूसरी सूची के ID से नहीं टकराते; छोटे अक्षरों में भी अनोखे", new Set(R.concat(R2, R3, R4, R5).map((r) => r.id.toLowerCase())).size === R.length + R2.length + R3.length + R4.length + R5.length);
+ck("वेल्डिंग: किसी नाम पर फ़ोन नहीं (स्रोत-सूची में फ़ोन नहीं था; गढ़ा नहीं गया)", N3[1].R.every((r) => r.phone.length === 0 && !r.sharedPhone));
+ck("CA फ़र्म: फ़ोन और वेबसाइट नहीं; हर छपा PIN ACS के पिन-घर में उसी ज़िले का; स्रोत सिर्फ़ ICAI की फ़र्म-सूची (53) या सार्वजनिक निर्देशिका (63)",
+  N3[2].R.every((r) => r.phone.length === 0 && r.website === null && (!r.pin || (IMP.pinDistricts(r.pin) || []).some((x) => dkey3(x.en) === dkey3(N.district("bihar", r.district).en)))) &&
+  N3[2].R.filter((r) => /^https:\/\/lof\.icai\.org\//.test(r.sources[0].sourceUrl) && r.sources[0].sourceName === "ICAI List of Firms").length === 53 &&
+  N3[2].R.filter((r) => /^https:\/\/virtualcfo\.app\//.test(r.sources[0].sourceUrl)).length === 63);
+ck("मशरूम: हर नाम किसी फ़ार्म, फ़र्म या संस्था का (नाम में देवनागरी नहीं, कोष्ठक में किसी व्यक्ति का नाम नहीं); छपे फ़ोन " + N3[0].R.filter((r) => r.phone.length).length,
+  N3[0].R.every((r) => !DEV.test(r.firmName) && !/\((?:[A-Z][a-z]+ ){1,3}[A-Z][a-z]+\)/.test(r.firmName)) && N3[0].R.filter((r) => r.phone.length).length === 24);
+/* सर्वे की मास्टर-फ़ाइल दें तो: जो पंक्ति रोकी गई (किसानों के निजी नाम, HOLD, योजना के लाभार्थी, प्रशिक्षण लेने वाले, CA के निजी नाम, सदस्यता-नंबर),
+   उसका नाम या नंबर सार्वजनिक data और पन्नों में कहीं नहीं */
+if (process.env.ACS_NET_3N_SRC) {
+  const XL = require("./lib_xlsx.js"), tab = (sh) => { const t = XL.readSheet(process.env.ACS_NET_3N_SRC, sh), h = t[0].map((x) => String(x == null ? "" : x).trim()); return t.slice(1).filter((r) => r && r.some((x) => x != null && String(x).trim())).map((r) => { const o = {}; h.forEach((k, i) => { o[k] = String(r[i] == null ? "" : r[i]).replace(/\s+/g, " ").trim(); }); return o; }); };
+  const allPub = N3.map((q) => q.pub).join("\n") + N.pageUrls(N.loadRecords()).filter((u) => /\/network\/bihar\/(mushroom|welding|chartered-accountant)\//.test(u)).map((u) => rd(N.fileOf(u))).join("\n");
+  const pubIds = new Set(R5.map((r) => r.id)), pubNames = new Set(R5.map((r) => r.firmName.toLowerCase()));
+  const heldM = tab("Mushroom").filter((r) => !pubIds.has(r["Survey ID"])), heldW = tab("Welding").filter((r) => !pubIds.has(r["Lead ID"]));
+  const leakId = heldM.map((r) => r["Survey ID"]).concat(heldW.map((r) => r["Lead ID"])).filter((id) => allPub.indexOf(id) > -1);
+  /* नाम का रिसाव: रोकी हुई पंक्ति का पूरा नाम (8+ अक्षर) सार्वजनिक पाठ में, और वह किसी छपी फ़र्म का नाम नहीं */
+  const names = heldM.map((r) => r.Name).concat(heldW.map((r) => r.Name), tab("Mushroom_Training").map((r) => r.Name), tab("CA_Official_Members").map((r) => r.Member),
+    tab("Chartered_Accountants").map((r) => r["Linked CA names (not individual verified)"]).join(";").split(/\s*[;,\/]\s*/));
+  const leakNm = [...new Set(names.filter((x) => x && x.length >= 8 && !pubNames.has(x.toLowerCase())))].filter((x) => allPub.indexOf(x) > -1 && !R5.some((r) => r.firmName.indexOf(x) > -1));
+  const nums = tab("CA_Official_Members").map((r) => r["Membership no"]).concat(tab("Chartered_Accountants").map((r) => r["FRN reported"])).filter((x) => /^\d{5,}[A-Z]?$/.test(x));
+  const leakNo = nums.filter((x) => new RegExp("(^|[^0-9])" + x + "([^0-9]|$)").test(allPub));
+  ck("तीन नई सूचियाँ: सर्वे की रोकी हुई पंक्तियों (" + (heldM.length + heldW.length) + ") के ID, उनके और प्रशिक्षण लेने वालों/CA व्यक्तियों के नाम, FRN और सदस्यता-नंबर सार्वजनिक data और पन्नों में कहीं नहीं",
+    heldM.length === 236 && heldW.length === 255 && leakId.length === 0 && leakNm.length === 0 && leakNo.length === 0, JSON.stringify({ id: leakId.slice(0, 5), nm: leakNm.length, no: leakNo.length }));
+} else { skip++; console.log("ℹ️ ACS_NET_3N_SRC नहीं दिया: सर्वे की मास्टर-फ़ाइल से \"रोके हुए नाम कहीं नहीं\" की जाँच छूटी"); }
+
 /* ── 3. पन्ने ── */
 const urls = N.pageUrls(N.loadRecords());
-ck("पन्नों की गिनती: 2 × (1 + 38 + 857) टू-व्हीलर + 2 × (1 + 38) CSC + 2 × (1 + 38) IT + 2 × (1 + 38) सिलाई = 2026 (CSC, IT और सिलाई के नामों के अलग पन्ने नहीं)", urls.length === 2026 && !urls.some((u) => /\/firm\/(br-csc-|[a-z]+-it-|br-tlg-)/.test(u)), urls.length);
+ck("पन्नों की गिनती: 2 × (1 + 38 + 857) टू-व्हीलर + 2 × (1 + 38) CSC + 2 × (1 + 38) IT + 2 × (1 + 38) सिलाई + 2 × (1 + 31) मशरूम + 2 × (1 + 5) वेल्डिंग + 2 × (1 + 8) CA = 2120 (सिर्फ़ टू-व्हीलर के नामों के अलग पन्ने)", urls.length === 2120 && !urls.some((u) => /\/firm\/(br-csc-|[a-z]+-it-|br-tlg-|br-msh-|br-wld-|br-ca-)/.test(u)), urls.length);
 const missing = urls.filter((u) => !ex(N.fileOf(u)));
 ck("हर पन्ना मौजूद", missing.length === 0, missing.slice(0, 5));
 let devEn = [], noDisc = [], badCanon = [], badHref = [], deadLink = [], verTag = [], money = [], sq = [], noCta = [], noId = [];
@@ -226,7 +287,7 @@ for (const u of urls) {
   const s = rd(N.fileOf(u)), en = u.startsWith("/en/"), L = en ? "en" : "hi";
   if (en && DEV.test(s.replace(/<span lang="hi">[^<]*<\/span>/g, ""))) devEn.push(u);   /* v1.7: स्रोत में देवनागरी में लिखा नाम/पता <span lang="hi"> में जस-का-तस */
   const body = s.slice(s.indexOf('<div class="nw-wrap">'), s.indexOf("</main>"));
-  const lsec = (/\/network\/bihar\/(csc|it|silai)\//.exec(u) || [])[1], isCsc = !!lsec, XT = isCsc ? UI[L].secText[lsec] : null;   /* v1.7: isCsc = अपनी सूचना/disclosure वाली सूची (CSC, IT) */
+  const lslug = (/\/network\/bihar\/(csc|it|silai|mushroom|welding|chartered-accountant)\//.exec(u) || [])[1], lsec = { mushroom: "msh", welding: "wld", "chartered-accountant": "ca" }[lslug] || lslug, isCsc = !!lsec, XT = isCsc ? UI[L].secText[lsec] : null;   /* v1.7: isCsc = अपनी सूचना/disclosure वाली सूची (CSC, IT) */
   /* v1.6 (खेप N-5): disclaimer ठीक एक बार; सूचना ज़िले/सूची के पन्ने पर ऊपर ठीक एक बार, फ़र्म-पन्ने पर नहीं (वहाँ ऊपर "जाँच की स्थिति");
      नीचे सूचना + disclaimer का दोहराव (दो पैराग्राफ़ एक के बाद एक) कहीं नहीं */
   const cnt = (t) => body.split(N.esc(t)).length - 1, isFirm = /\/network\/firm\//.test(u);
@@ -374,7 +435,11 @@ for (const st of IDX.states) for (const k of Object.keys(st.sectors)) for (const
   else { const sj = JSON.parse(rd(rel)); if (sj.r.length !== d.n) shardOk = false; sum += sj.r.length; }
   if (!ex(N.fileOf(d.page.hi)) || !ex(N.fileOf(d.page.en))) shardOk = false;
 }
-ck("index.json: ज़िला-फ़ाइलें मौजूद, छाप सही, गिनती का जोड़ 857 + 7437 + 1019 + 2332", shardOk && sum === 857 + 7437 + 1019 + 2332, sum);
+ck("index.json: ज़िला-फ़ाइलें मौजूद, छाप सही, गिनती का जोड़ 857 + 7437 + 1019 + 2332 + 77 + 8 + 116", shardOk && sum === 857 + 7437 + 1019 + 2332 + 77 + 8 + 116, sum);
+for (const q of N3) { const Iq = IDX.sectors.find((s) => s.key === q.key), Sq = IDX.states[0].sectors[q.key];
+  ck("index.json: " + q.nm + " सूची 'सूचीबद्ध', rp 0, " + q.cats + " श्रेणियाँ, अपना disclosure (दोनों भाषा), बिहार में " + q.d + " ज़िले और " + q.n + " नाम",
+    Iq && Iq.status === "listed" && Iq.rp === 0 && Iq.cats.length === q.cats && Iq.txt.hi.disc === UI.hi.secText[q.key].disclosure && Iq.txt.en.disc === UI.en.secText[q.key].disclosure &&
+    Sq && Sq.districts.length === q.d && Sq.n === q.n); }
 const IS = IDX.sectors.find((s) => s.key === "silai");
 ck("index.json: सिलाई सूची 'सूचीबद्ध', rp 0, 10 श्रेणियाँ, अपना disclosure (दोनों भाषा), बिहार में 38 ज़िले और 2332 नाम",
   IS && IS.status === "listed" && IS.rp === 0 && IS.cats.length === 10 && IS.txt.hi.disc === UI.hi.secText.silai.disclosure && IS.txt.en.disc === UI.en.secText.silai.disclosure &&
@@ -668,7 +733,7 @@ fs.rmSync(tmp, { recursive: true, force: true });
 
 /* ── 8. sitemap, 9. Excel-साँचा ── */
 const sm = rd("sitemap-network.xml"), locs = new Set([...sm.matchAll(/<loc>https:\/\/acslearn\.com([^<]+)<\/loc>/g)].map((m) => m[1]));
-ck("sitemap-network.xml = सब 2026 पन्ने; पर्चियाँ नहीं; sitemap.xml में खंड दर्ज", locs.size === 2026 && urls.every((u) => locs.has(u)) && slips.every((u) => !locs.has(u)) && rd("sitemap.xml").indexOf("/sitemap-network.xml</loc>") > -1);
+ck("sitemap-network.xml = सब 2120 पन्ने; पर्चियाँ नहीं; sitemap.xml में खंड दर्ज", locs.size === 2120 && urls.every((u) => locs.has(u)) && slips.every((u) => !locs.has(u)) && rd("sitemap.xml").indexOf("/sitemap-network.xml</loc>") > -1);
 const X = require("./lib_xlsx.js"), TPL = "generator/data/network/ACS-Network-Import-Template.xlsx";
 const tr = X.readSheet(path.join(ROOT, TPL), "Firms");
 ck("Excel-साँचा: 43 कॉलम batches.js के क्रम में, कोई नमूना-पंक्ति नहीं", tr.length === 1 && JSON.stringify(tr[0]) === JSON.stringify(H));
@@ -676,5 +741,5 @@ ck("Excel-साँचा: 43 कॉलम batches.js के क्रम मे
 dom().then(() => {
   console.log("जाँचें: पास " + pass + " · फेल " + fail + (skip ? " · छूटी " + skip : ""));
   if (fail) { console.log("फेल जाँचें (ऊपर पूरा ब्योरा):"); FAILED.forEach((n, i) => console.log("   " + (i + 1) + ". ❌ " + n)); console.log("⛔ dev_network_check: फेल"); process.exit(1); }
-  console.log("🏁 dev_network_check v1.8 : नेटवर्क पास");
+  console.log("🏁 dev_network_check v1.9 : नेटवर्क पास");
 });

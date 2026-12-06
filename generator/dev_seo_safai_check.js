@@ -1,5 +1,9 @@
 /* ============================================================
-   dev_seo_safai_check.js v2.0 (27-Nov-2026, खेप SEO-सफ़ाई v2; पहला रूप 25-Nov-2026) : साइट की सफ़ाई और कड़ियों का पहरा
+   dev_seo_safai_check.js v3.0 (06-Dec-2026, खेप SEO-सफ़ाई v3; v2.0 27-Nov-2026; पहला रूप 25-Nov-2026) : साइट की सफ़ाई और कड़ियों का पहरा
+   v3.0 में नया (Search Console, 06-Dec-2026 की 7 सूचियों से): हिस्सा "ए) कड़ी-पट्टी और पहुँच":
+     भाषा-कोर्स, उद्यम और नेटवर्क के हर पन्ने के नीचे "इससे जुड़े और पन्ने" की पट्टी हो (generator/lib_sambandh.js), वह <main> के बाहर हो,
+     इन पन्नों तक कम से कम 2 पन्नों से कड़ी आए और 10 में 9 तक कम से कम 5 से; निवेदन की कड़ी में "?" न हो (सिर्फ़ "#");
+     acs-universal.js ".../index.html" वाले पते को साफ़ पते पर भेजे।
    v2.0 में नया (Search Console, 27-Nov-2026 की 13 सूचियों से):
      उ) पर्चियाँ: build_moved_stubs ताज़ा; किसी पर्ची पर noindex नहीं; पर्ची से पर्ची की ज़ंजीर नहीं;
         Google को याद हटे पतों की पर्ची वहीं भेजती है, जहाँ 404-पन्ने का नक़्शा भेजता।
@@ -53,7 +57,7 @@ function walk(dir, rel, out) {
 const PUB = walk(ROOT, "", []), PUBSET = new Set(PUB);
 const HTML = PUB.filter((f) => f.endsWith(".html"));
 
-console.log("== dev_seo_safai_check v2.0 · प्रकाशित फ़ाइलें " + PUB.length + " · पन्ने " + HTML.length);
+console.log("== dev_seo_safai_check v3.0 · प्रकाशित फ़ाइलें " + PUB.length + " · पन्ने " + HTML.length);
 
 /* ================= अ) उद्यम की पूरी सूची ================= */
 console.log("-- अ) उद्यम की पूरी सूची");
@@ -181,9 +185,12 @@ console.log("-- ई) कड़ियाँ (सब " + HTML.length + " पन्
   const tf = (p) => { const x = p.replace(/^\//, ""); if (x === "" || x.endsWith("/")) return x + "index.html"; if (PUBSET.has(x)) return x; if (PUBSET.has(x + "/index.html")) return x + "/index.html"; return x; };
   const inb = new Map(), dead = [], idx = {}; let idxN = 0;
   const meta = {};
+  const SB = require("./lib_sambandh.js"), nvQ = [];   /* v3.0 */
   for (const f of HTML) {
     const s = rd(f);
     meta[f] = { slip: /<meta\b[^>]*http-equiv\s*=\s*["']refresh["']/i.test(s), noindex: /<meta\b[^>]*name\s*=\s*["']robots["'][^>]*content\s*=\s*["'][^"']*noindex/i.test(s) };
+    { const a = s.indexOf(SB.START); meta[f].sb = a > -1; meta[f].sbOut = a > -1 && a > s.lastIndexOf("</main>") && s.indexOf(SB.START, a + 1) < 0; }   /* v3.0: पट्टी है, एक ही है, <main> के बाद है */
+    if (/\/network\/nivedan\/\?/.test(s)) nvQ.push(f);
     let m; const seen = new Set();
     A.lastIndex = 0;
     while ((m = A.exec(s))) {
@@ -214,11 +221,35 @@ console.log("-- ई) कड़ियाँ (सब " + HTML.length + " पन्
   const IDX_MAX = 0;      /* v2.0 (27-Nov-2026): 25-Nov का दर्ज क़र्ज़ (8,005 कड़ियाँ, 2,940 पाठ-पन्ने) चुक गया; अब एक भी नहीं */
   const newIdx = Object.keys(idx).filter((p) => !IDX_OK.has(p));
   ck("कोई भीतरी कड़ी \"…/index.html\" लिखकर नहीं जाती (अभी " + idxN + ")", idxN <= IDX_MAX, "लक्ष्य: " + Object.keys(idx).slice(0, 5).join(", ") + " · गिनती " + idxN);
-  for (const g of ["sudhar_ghar_kadi.js", "sudhar_udyam_panna.js"]) { const r = cp.spawnSync(process.execPath, [path.join(__dirname, g), "--check"], { encoding: "utf8" }); ck("दर्ज सुधार लगा है: " + g + " --check", r.status === 0, (r.stdout || "") + (r.stderr || "")); }
+  for (const g of ["sudhar_ghar_kadi.js", "sudhar_udyam_panna.js", "sudhar_printer_halka.js"]) { const r = cp.spawnSync(process.execPath, [path.join(__dirname, g), "--check"], { encoding: "utf8" }); ck("दर्ज सुधार लगा है: " + g + " --check", r.status === 0, (r.stdout || "") + (r.stderr || "")); }
   const gsrc = ["build_dca_pages.js", "build_ecom_pages.js", "build_mushroom_pages.js", "build_fwd_pages.js", "build_legacy_migrate.js"].filter((g) => rd("generator/" + g).indexOf('href="index.html"') > -1);
   ck("कोर्स के generator भी कोर्स-घर को \"./\" लिखते हैं (अगली बार बनने पर ग़लती न लौटे)", gsrc.length === 0, gsrc.join(", "));
   const smSlip = sm.filter((f) => meta[f] && (meta[f].slip || meta[f].noindex));
   ck("sitemap में कोई पर्ची या noindex पन्ना नहीं", smSlip.length === 0, smSlip.slice(0, 5).join(", "));
+
+  /* ================= ए) कड़ी-पट्टी और पहुँच (v3.0, Search Console 06-Dec-2026) ================= */
+  console.log("-- ए) कड़ी-पट्टी और पहुँच");
+  const FAM = [["भाषा-कोर्स", (f) => /^courses\/hi\/bhasha\/[^\/]+\/(?:[^\/]+\/)?index\.html$/.test(f)],
+    ["उद्यम", (f) => /^udyam\/[^\/]+\.html$/.test(f) && f !== "udyam/index.html" && f !== "udyam/wiki.html"],
+    ["नेटवर्क", (f) => /^(en\/)?network\/.+/.test(f)]];
+  for (const [nm, test] of FAM) {
+    const pages = sm.filter(test);
+    const noSb = pages.filter((f) => !(meta[f] && meta[f].sb)), badSb = pages.filter((f) => meta[f] && meta[f].sb && !meta[f].sbOut);
+    ck(nm + ": sitemap के हर पन्ने (" + pages.length + ") पर कड़ी-पट्टी", pages.length > 0 && noSb.length === 0, noSb.length + " पन्नों पर नहीं, जैसे " + noSb.slice(0, 4).join(", "));
+    ck(nm + ": पट्टी एक ही है और <main> के बाद है (पन्ने का पाठ और sitemap की तारीख़ वही रहे)", badSb.length === 0, badSb.slice(0, 4).join(", "));
+    const lo = pages.filter((f) => !(inb.get(f) >= 2)), five = pages.filter((f) => inb.get(f) >= 5).length;
+    ck(nm + ": हर पन्ने तक कम से कम 2 पन्नों से कड़ी; " + five + " पन्नों (" + Math.floor(100 * five / Math.max(1, pages.length)) + "%) तक 5 या ज़्यादा से",
+      lo.length === 0 && five >= 0.9 * pages.length, lo.length + " पन्नों तक 2 से कम, जैसे " + lo.slice(0, 4).join(", "));
+  }
+  ck("निवेदन की कड़ी में \"?\" नहीं, सिर्फ़ \"#\" (\"?\" वाली हर कड़ी Google के लिए अलग पता बनती थी)", nvQ.length === 0 &&
+    rd("generator/lib_network.js").indexOf('URL.nivedan(lang) + "#m="') > -1 && rd("assets/net-praktik.js").indexOf('idx.nv[L] + "#m="') > -1 && rd("assets/net-nivedan.js").indexOf("location.hash.length > 1 ? location.hash.slice(1) : location.search") > -1,
+    nvQ.length + " पन्नों में \"?\" वाली कड़ी, जैसे " + nvQ.slice(0, 3).join(", "));
+  ck("पट्टी का रूप साझा फ़ाइल /acs-universal.css में है (हर पन्ने में दोहराया नहीं: साइट का आकार बचे), और पट्टी वाला हर पन्ना वह फ़ाइल लेता है",
+    rd("acs-universal.css").indexOf(".acs-sb{") > -1 && rd("acs-universal.css").indexOf("@media print{.acs-sb{display:none}}") > -1 &&
+    HTML.filter((f) => meta[f].sb).every((f) => rd(f).indexOf('href="/acs-universal.css"') > -1 && rd(f).indexOf("<style>.acs-sb") < 0));
+  { const u = rd("assets/acs-universal.js");
+    ck("acs-universal.js: \".../index.html\" वाला पता साफ़ पते पर जाता है (dashboard को छोड़कर), और भाषा-सूची पन्ना खुलते ही भरती है",
+      u.indexOf('/\\/index\\.html$/.test(p) && p.indexOf("/dashboard/")!==0) l.replace(p.slice(0,-10)+l.search+l.hash)') > -1 && /function fill\(\)\{[^}]*acsLangFill\(p\)/.test(u)); }
 }
 
 /* ================= उ) पर्चियाँ ================= */
@@ -270,4 +301,4 @@ console.log("-- ऊ) बदलाव-तारीख़ (sitemap का बह�
 
 console.log("जाँचें: पास " + pass + " · फेल " + fail);
 if (fail) { console.log("⛔ dev_seo_safai_check रुका"); process.exit(1); }
-console.log("🏁 dev_seo_safai_check v2.0 : साइट की सफ़ाई, कड़ियाँ, पर्चियाँ और बदलाव-तारीख़ पास");
+console.log("🏁 dev_seo_safai_check v3.0 : साइट की सफ़ाई, कड़ियाँ, कड़ी-पट्टी, पर्चियाँ और बदलाव-तारीख़ पास");

@@ -1,5 +1,5 @@
 /* ============================================================
-   build_seo_meta.js v1.4 (परत-4, 12-Nov-2026) : पूरी साइट की "अंतिम SEO-परत"
+   build_seo_meta.js v1.5 (परत-4, 06-Dec-2026; v1.4 12-Nov-2026) : पूरी साइट की "अंतिम SEO-परत"
    काम (हर बार वही नतीजा; दोबारा चलाने पर कुछ नहीं बदलता):
    1) सभी 8 पेज-प्रकार का title + description = lib_seo_meta.js का पाठ
       (<title>, og:title, meta description, og:description, schema का description)।
@@ -20,6 +20,9 @@
    v1.3: 11) पाठ-पेज के schema (LearningResource) का description = पेज का meta description।
          12) कोई पाठ-description "और / या / के / में…" जैसे अधूरे शब्द पर ख़त्म हो तो वह शब्द हटता है।
    v1.4: 13) कोर्स-मुखपृष्ठ के हाथ से तय शीर्षक/विवरण (data/seo_index_meta.js) : जैसे टू-व्हीलर कोर्स में "Motorcycle Repair"।
+   v1.5 (06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ): 14) भाषा-कोर्स के हर पन्ने और 15) हर उद्यम-पन्ने पर
+         "इससे जुड़े और पन्ने" की कड़ी-पट्टी (generator/lib_sambandh.js)। पहले इन पन्नों तक सिर्फ़ 1 या 2 कड़ी आती थी।
+         पट्टी <main> के बाहर लगती है, इसलिए sitemap की बदलाव-तारीख़ नहीं बदलती।
    कब चलाएँ: कोई भी भाषा-generator चलाने के बाद, sitemap से पहले। छहों generator
    इसे अंत में अपने-आप बुलाते हैं; जाँच-यंत्र dev_seo_check.js भी पहरा देता है।
    चलाना: node generator/build_seo_meta.js [--check]   (--check = सिर्फ़ जाँच, कुछ नहीं लिखता)
@@ -31,6 +34,7 @@ const TWINS = require("./data/seo_twins.js");
 const HN = require("./lib_seo_hunar.js");
 const TWIN_PAGES = require("./data/seo_twin_pages.js");
 const INDEX_META = require("./data/seo_index_meta.js");
+const SB = require("./lib_sambandh.js");
 const ROOT = path.join(__dirname, "..");
 const BASE = "https://acslearn.com/courses/hi/bhasha/";
 const unesc = s => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
@@ -67,7 +71,7 @@ function fixPage(rel, s) {
            .replace('<meta property="og:url" content="' + mine + '">', '<meta property="og:url" content="' + main + '">');
     }
   }
-  return { s: o, type: k.type, T, D };
+  return { s: o, type: k.type, T, D, hi: v.hi };
 }
 function fixReader(slug, s) {
   const self = '<link rel="canonical" href="' + BASE + slug + '/chitra-pustak/reader.html">';
@@ -163,6 +167,9 @@ function extra(errs, writes, stat) {
       const og = o.match(RE_OGT);
       if (og) o = setMeta(o, RE_OGT, (/&amp;|&quot;/.test(og[2]) || !/[&"]/.test(og[2])) ? HN.attr(HN.unesc(nt)) : qAttr(nt));
     }
+    if (!/http-equiv=["']refresh["']/i.test(s.slice(0, 20000))) {   /* v1.5: उसी सेक्टर के और उद्यम (पर्ची पर नहीं) */
+      try { o = SB.apply(o, SB.udyam(f.replace(/\.html$/, ""))); } catch (e) { errs.push("udyam/" + f + " : " + e.message); continue; }
+    }
     bump("udyam", nt === null ? tm[1] : nt, "", o !== s); if (o !== s) writes.push([full, o, "udyam/" + f]);
   }
   const sd = path.join(ROOT, "courses/hi/subject");
@@ -190,6 +197,7 @@ function run(opt) {
       if (/http-equiv=["']refresh["']/i.test(s.slice(0, 20000))) continue; /* पता-बदली पर्ची : छूना नहीं */
       const r = fixPage(rel, s);
       if (r.err) { errs.push(rel + " : " + r.err); continue; }
+      try { r.s = SB.apply(r.s, SB.bhasha(slug, sub, r.hi)); } catch (e) { errs.push(rel + " : " + e.message); continue; }   /* v1.5: इस भाषा के सब पन्ने */
       stat[r.type] = stat[r.type] || { n: 0, ch: 0, tmax: 0, dmax: 0 };
       stat[r.type].n++; stat[r.type].tmax = Math.max(stat[r.type].tmax, SEO.len(r.T)); stat[r.type].dmax = Math.max(stat[r.type].dmax, SEO.len(r.D));
       if (r.s !== s) { stat[r.type].ch++; writes.push([f, r.s, rel]); }
@@ -207,7 +215,7 @@ function run(opt) {
   writes.forEach(w => fs.writeFileSync(w[0], w[1], "utf8"));
   if (!opt.quiet) {
     Object.keys(stat).forEach(t => console.log("  " + t + " : " + stat[t].n + " पेज, बदले " + stat[t].ch + ", सबसे लंबा title " + stat[t].tmax + ", description " + stat[t].dmax));
-    console.log("🏁 build_seo_meta v1.4 : " + writes.length + " फ़ाइलें लिखीं");
+    console.log("🏁 build_seo_meta v1.5 : " + writes.length + " फ़ाइलें लिखीं");
   } else if (writes.length) console.log("  (SEO-परत: " + writes.length + " पेज अद्यतन)");
   return { pending: [], stat, written: writes.length };
 }

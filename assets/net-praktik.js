@@ -1,4 +1,5 @@
 /* ============================================================
+   /assets/net-praktik.js v1.5 (06-Dec-2026): निवेदन के दो बटनों की कड़ी में "?" की जगह "#" (generator/lib_network.js v1.5 जैसा ही)।
    /assets/net-praktik.js v1.4 (27-Nov-2026, खेप N-6: बिहार की IT-सूची। बिना-पन्ने वाली सूची का कार्ड अब कई श्रेणियों वाली सूची के लायक़:
    श्रेणी का निशान (दूसरी श्रेणियाँ भी) और दुकान का फ़ोन (data में हो तभी)। CSC का कार्ड अक्षरशः वैसा ही (एक श्रेणी, फ़ोन नहीं)।
    /assets/net-praktik.js v1.3 (25-Nov-2026, खेप N-4, Founder: "नेटवर्क के सर्च में पंचायत भी"): (1) नया खाना "पंचायत / गाँव"
@@ -55,7 +56,7 @@
   /* v1.3: कार्ड के नीचे दो बटन; stSlug = राज्य का slug, dd = ज़िला (index.json)। (नाम st नहीं: कार्ड में st = जाँच की स्थिति) */
   NP.nvBtns = function (L, idx, sec, r, stSlug, dd) {
     if (!idx.nv || !idx.nv[L] || !dd || !stSlug) return "";
-    var U = idx.ui[L], base = idx.nv[L] + "?m=", tail = "&s=" + encodeURIComponent(stSlug) + "&k=" + encodeURIComponent(sec.key) + "&d=" + encodeURIComponent(dd.slug);
+    var U = idx.ui[L], base = idx.nv[L] + "#m=", tail = "&s=" + encodeURIComponent(stSlug) + "&k=" + encodeURIComponent(sec.key) + "&d=" + encodeURIComponent(dd.slug);
     return '<div class="nw-nv"><a href="' + NP.esc(base + "sudhar&id=" + encodeURIComponent(r.i) + tail) + '">' + NP.esc(U.nvBtn) + "</a>" +
       '<a class="ny" href="' + NP.esc(base + "naya" + tail) + '">' + NP.esc(U.nyBtn) + "</a></div>";
   };

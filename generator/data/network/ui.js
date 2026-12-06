@@ -1,5 +1,7 @@
 /* ============================================================
-   network/ui.js v1.5 (02-Dec-2026: बिहार की सिलाई-सूची के शब्द secText.silai में, हिंदी और English; बाक़ी शब्द अछूते)
+   network/ui.js v1.6 (06-Dec-2026: बिहार की मशरूम, वेल्डिंग और CA-फ़र्म सूची के शब्द secText.msh, secText.wld, secText.ca में, हिंदी और English;
+   "इससे जुड़े और पन्ने" पट्टी के शब्द (sbLabel …); बाक़ी शब्द अछूते)
+   v1.5 (02-Dec-2026: बिहार की सिलाई-सूची के शब्द secText.silai में, हिंदी और English; बाक़ी शब्द अछूते)
    v1.4 (27-Nov-2026, खेप N-6: बिहार की IT-सूची के शब्द secText.it में (सूचना, disclosure, "इस सूची के बारे में");
    पुराने शब्द नहीं बदले।)
    network/ui.js v1.3 (25-Nov-2026, खेप N-5: Founder का आदेश: नेटवर्क-पन्ने की ऊपर की गिनती-पट्टी में शून्य वाली गिनतियाँ नहीं,
@@ -18,6 +20,9 @@
 module.exports = {
   hi: {
     locale: "hi_IN", net: "🤝 नेटवर्क", siteNet: "ACS नेटवर्क",
+    /* 06-Dec-2026 (build_network.js v1.8): पन्ने के नीचे की कड़ी-पट्टी के शब्द */
+    sbLabel: "इससे जुड़े और पन्ने", sbFirm: "{d} ज़िले की और जगहें", sbDist: "{s} के और ज़िले: {place}", sbSec: "{s} की और सूचियाँ",
+    sbLang: "🌐 यह पन्ना English में", sbLangHead: "यह पन्ना दूसरी भाषा में",
     places: "{n} जगहें", place1: "1 जगह",
     overviewH1: "{s} के {place}", overviewTitle: "{s} के {place}: {n} ज़िले | ACS नेटवर्क",
     overviewDesc: "{s} के {n} ज़िलों में {place} की सूची: ज़िला और प्रखंड के अनुसार। ACS व्यावहारिक प्रशिक्षण नेटवर्क।",
@@ -205,11 +210,78 @@ module.exports = {
         src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
         fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
         waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, सिलाई सूची में सुधार"
+      },
+      /* v1.6 (06-Dec-2026): बिहार की मशरूम, वेल्डिंग और CA-फ़र्म सूची (तीनों "जाँच बाक़ी") */
+      msh: {
+        notice: "ये मशरूम के फ़ार्म, विक्रेता और केंद्र सार्वजनिक/व्यावसायिक स्रोतों (जैसे Google Maps, व्यापार-निर्देशिका और छपी ख़बर) से सूचीबद्ध हैं। सूची में नाम होने का अर्थ ACS से साझेदारी, समर्थन या प्रशिक्षण की पक्की व्यवस्था नहीं है। हर नाम के साथ उसकी जाँच की स्थिति और स्रोत लिखा है।",
+        disclosure: "यह मशरूम-सूची सार्वजनिक/व्यावसायिक स्रोतों से पूर्व-सूचीबद्ध है। ACS की ज़मीनी जाँच अभी बाक़ी है। सूची में होना प्रशिक्षण, साझेदारी या फ़ार्म के आज भी चालू होने की गारंटी नहीं है।",
+        overviewDesc: "{s} के {n} ज़िलों में मशरूम के फ़ार्म, विक्रेता, स्पॉन-लैब और केंद्र, ज़िला और प्रखंड के अनुसार। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        districtDesc: "{d} ({s}) में मशरूम के फ़ार्म, विक्रेता और केंद्र: प्रखंड, पता और स्रोत के साथ। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        hAbout: "इस सूची के बारे में",
+        about: [
+          "📋 सूचीबद्ध (Listed): यह नाम किसी सार्वजनिक या व्यावसायिक स्रोत (जैसे Google Maps, व्यापार-निर्देशिका या छपी ख़बर) से लिया गया है।",
+          "◷ जाँच बाक़ी (To Be Verified): ACS की ज़मीनी जाँच अभी नहीं हुई। फ़ार्म आज चालू है या नहीं, यह ACS ने नहीं देखा।",
+          "इस सूची में सिर्फ़ फ़ार्म, फ़र्म और संस्था के नाम हैं। ख़बरों में आए किसानों के निजी नाम और प्रशिक्षण लेने वालों के नाम यहाँ नहीं छापे गए।",
+          "श्रेणी (जैसे उत्पादक फ़ार्म या स्पॉन-लैब) स्रोत में लिखे काम से तय हुई है। \"प्रशिक्षण की जगह\" भी सिर्फ़ स्रोत का लिखा है।",
+          "प्रखंड का नाम सर्वे का अस्थायी मिलान है। जिनका प्रखंड अभी तय नहीं, वे \"प्रखंड-मिलान बाक़ी\" हिस्से में हैं।",
+          "नाम, पता और फ़ोन स्रोत से लिए गए हैं। जाने से पहले ख़ुद बात करके पुष्टि करें। 18 साल से कम के बच्चे किसी फ़ार्म पर अकेले न जाएँ।",
+          "हर नाम की पूरी जानकारी उसके ज़िले के पन्ने पर, उसकी अपनी जगह पर है।"
+        ],
+        cvUnmapped: "प्रखंड-मिलान बाक़ी",
+        unmappedNote: "इन नामों का प्रखंड अभी तय नहीं हुआ। ACS की जाँच के बाद प्रखंड जुड़ेगा।",
+        src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
+        fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
+        waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, मशरूम सूची में सुधार"
+      },
+      wld: {
+        notice: "ये वेल्डिंग और फ़ैब्रिकेशन की वर्कशॉप सार्वजनिक/व्यावसायिक स्रोतों (जैसे Google Maps और व्यापार-निर्देशिका) से सूचीबद्ध हैं। सूची में नाम होने का अर्थ ACS से साझेदारी, समर्थन या प्रशिक्षण की पक्की व्यवस्था नहीं है। हर नाम के साथ उसकी जाँच की स्थिति और स्रोत लिखा है।",
+        disclosure: "यह वेल्डिंग-सूची सार्वजनिक/व्यावसायिक स्रोतों से पूर्व-सूचीबद्ध है। ACS की ज़मीनी जाँच अभी बाक़ी है। सूची में होना प्रशिक्षण, साझेदारी या वर्कशॉप के आज भी चालू होने की गारंटी नहीं है।",
+        overviewDesc: "{s} के {n} ज़िलों में वेल्डिंग, गेट-ग्रिल और स्टील फ़ैब्रिकेशन की वर्कशॉप, ज़िला और प्रखंड के अनुसार। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        districtDesc: "{d} ({s}) में वेल्डिंग और फ़ैब्रिकेशन की वर्कशॉप: प्रखंड, जगह और स्रोत के साथ। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        hAbout: "इस सूची के बारे में",
+        about: [
+          "📋 सूचीबद्ध (Listed): यह नाम किसी सार्वजनिक या व्यावसायिक स्रोत (जैसे Google Maps या व्यापार-निर्देशिका) से लिया गया है।",
+          "◷ जाँच बाक़ी (To Be Verified): ACS की ज़मीनी जाँच अभी नहीं हुई। वर्कशॉप आज चालू है या नहीं, यह ACS ने नहीं देखा।",
+          "यह सूची अभी छोटी है। जिन नामों का स्रोत दोबारा देखना बाक़ी है, वे अभी नहीं छापे गए। सर्वे चल रहा है, और नाम जुड़ते जाएँगे।",
+          "श्रेणी (जैसे गेट-ग्रिल या वेल्डिंग का काम) स्रोत में लिखे काम से तय हुई है।",
+          "प्रखंड का नाम सर्वे का अस्थायी मिलान है।",
+          "वेल्डिंग का काम जोखिम वाला है। सुरक्षा के सामान और उस्ताद की देखरेख के बिना कोई औज़ार न चलाएँ। 18 साल से कम के बच्चे किसी वर्कशॉप पर अकेले न जाएँ।",
+          "नाम और जगह स्रोत से ली गई है। जाने से पहले ख़ुद पुष्टि करें। हर नाम की पूरी जानकारी उसके ज़िले के पन्ने पर, उसकी अपनी जगह पर है।"
+        ],
+        cvUnmapped: "प्रखंड-मिलान बाक़ी",
+        unmappedNote: "इन नामों का प्रखंड अभी तय नहीं हुआ। ACS की जाँच के बाद प्रखंड जुड़ेगा।",
+        src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
+        fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
+        waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, वेल्डिंग सूची में सुधार"
+      },
+      ca: {
+        notice: "ये चार्टर्ड अकाउंटेंट (CA) फ़र्म सार्वजनिक स्रोतों (ICAI की फ़र्म-सूची और एक सार्वजनिक निर्देशिका) से सूचीबद्ध हैं। सूची में नाम होने का अर्थ ACS से साझेदारी, समर्थन, सिफ़ारिश या प्रशिक्षण की पक्की व्यवस्था नहीं है। हर नाम के साथ उसकी जाँच की स्थिति और स्रोत लिखा है।",
+        disclosure: "यह CA फ़र्म-सूची सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध है। ACS की ज़मीनी जाँच अभी बाक़ी है। यह किसी फ़र्म का विज्ञापन या सिफ़ारिश नहीं है, और सूची में होना फ़र्म के आज भी चालू होने की गारंटी नहीं है।",
+        overviewDesc: "{s} के {n} ज़िलों में चार्टर्ड अकाउंटेंट (CA) फ़र्म और दफ़्तर, ज़िला और प्रखंड के अनुसार। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        districtDesc: "{d} ({s}) में चार्टर्ड अकाउंटेंट (CA) फ़र्म: प्रखंड, दफ़्तर का इलाक़ा और स्रोत के साथ। सार्वजनिक स्रोतों से पूर्व-सूचीबद्ध; ACS की जाँच बाक़ी।",
+        hAbout: "इस सूची के बारे में",
+        about: [
+          "📋 सूचीबद्ध (Listed): यह नाम ICAI (इंस्टीट्यूट ऑफ़ चार्टर्ड अकाउंटेंट्स ऑफ़ इंडिया) की सार्वजनिक फ़र्म-सूची से, या एक सार्वजनिक निर्देशिका से लिया गया है। स्रोत हर नाम के साथ लिखा है।",
+          "◷ जाँच बाक़ी (To Be Verified): ACS की ज़मीनी जाँच अभी नहीं हुई। फ़र्म आज चालू है या नहीं, यह ACS ने नहीं देखा।",
+          "यह फ़र्म और दफ़्तर की सूची है, CA व्यक्तियों की नहीं। किसी CA का निजी नाम, सदस्यता-नंबर या फ़ोन यहाँ नहीं छापा गया।",
+          "किसी फ़र्म या CA की आज की स्थिति ICAI की अपनी वेबसाइट (icai.org) पर ख़ुद जाँचें।",
+          "यह सूची विज्ञापन या सिफ़ारिश नहीं है। श्रेणी (एक मालिक या साझेदारी) स्रोत में लिखे प्रकार से तय हुई है।",
+          "प्रखंड का नाम सर्वे का अस्थायी मिलान है। जिनका प्रखंड अभी तय नहीं, वे \"प्रखंड-मिलान बाक़ी\" हिस्से में हैं।",
+          "हर नाम की पूरी जानकारी उसके ज़िले के पन्ने पर, उसकी अपनी जगह पर है।"
+        ],
+        cvUnmapped: "प्रखंड-मिलान बाक़ी",
+        unmappedNote: "इन नामों का प्रखंड अभी तय नहीं हुआ। ACS की जाँच के बाद प्रखंड जुड़ेगा।",
+        src: "स्रोत", idLine: "ACS सूची-नंबर: {id}",
+        fixH: "ग़लत जानकारी बताएँ", fixText: "किसी नाम की जानकारी ग़लत लगे, तो उस नाम का ACS सूची-नंबर लिखकर WhatsApp पर बताएँ। ACS की जाँच के बाद ही सूची बदलती है।",
+        waFix: "💬 WhatsApp पर बताएँ", waText: "ACS नेटवर्क, CA फ़र्म सूची में सुधार"
       }
     }
   },
   en: {
     locale: "en_US", net: "🤝 Network", siteNet: "ACS Network",
+    /* 06-Dec-2026 (build_network.js v1.8): words of the related-links strip at the bottom of each page */
+    sbLabel: "More pages like this", sbFirm: "More places in {d} district", sbDist: "More districts of {s}: {place}", sbSec: "More lists for {s}",
+    sbLang: "🌐 This page in Hindi", sbLangHead: "This page in another language",
     places: "{n} locations", place1: "1 location",
     overviewH1: "{place} in {s}", overviewTitle: "{place} in {s}: {n} Districts | ACS Learn Network",
     overviewDesc: "List of {place} in {n} districts of {s}, by district and block. ACS Learn Practical Training Network.",
@@ -386,6 +458,69 @@ module.exports = {
         src: "Source", idLine: "ACS listing ID: {id}",
         fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
         waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the tailoring list"
+      },
+      msh: {
+        notice: "These mushroom farms, sellers and centres are listed from public and business sources (such as Google Maps, business directories and published news). A listing does not mean an ACS partnership, endorsement or training commitment. Each name shows its verification status and source.",
+        disclosure: "This mushroom list is pre-listed from public and business sources. ACS field verification is still pending. Being on this list does not guarantee training, partnership or that the farm is running today.",
+        overviewDesc: "Mushroom farms, sellers, spawn labs and centres in {n} districts of {s}, by district and block. Pre-listed from public sources; ACS verification pending.",
+        districtDesc: "Mushroom farms, sellers and centres in {d}, {s}, with block, address and source. Pre-listed from public sources; ACS verification pending.",
+        hAbout: "About this list",
+        about: [
+          "📋 Listed: this name is taken from a public or business source (such as Google Maps, a business directory or published news).",
+          "◷ To Be Verified: the ACS field check has not been done yet. ACS has not checked whether the farm is running today.",
+          "This list has only the names of farms, firms and organisations. Personal names of farmers mentioned in news reports and names of training participants are not published here.",
+          "The category (such as producer farm or spawn lab) comes from the work written in the source. \"Training place\" is also only what the source says.",
+          "The block name is a provisional match by the survey. Names whose block is not fixed yet are in the \"Block not yet matched\" part.",
+          "Name, address and phone are from the source. Please call and confirm yourself before you go. Children under 18 should not go to any farm alone.",
+          "The full details of each name are on its district page, at its own place."
+        ],
+        cvUnmapped: "Block not yet matched",
+        unmappedNote: "The block of these names is not fixed yet. It will be added after the ACS check.",
+        src: "Source", idLine: "ACS listing ID: {id}",
+        fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
+        waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the mushroom list"
+      },
+      wld: {
+        notice: "These welding and fabrication workshops are listed from public and business sources (such as Google Maps and business directories). A listing does not mean an ACS partnership, endorsement or training commitment. Each name shows its verification status and source.",
+        disclosure: "This welding list is pre-listed from public and business sources. ACS field verification is still pending. Being on this list does not guarantee training, partnership or that the workshop is open today.",
+        overviewDesc: "Welding, gate and grill, and steel fabrication workshops in {n} districts of {s}, by district and block. Pre-listed from public sources; ACS verification pending.",
+        districtDesc: "Welding and fabrication workshops in {d}, {s}, with block, place and source. Pre-listed from public sources; ACS verification pending.",
+        hAbout: "About this list",
+        about: [
+          "📋 Listed: this name is taken from a public or business source (such as Google Maps or a business directory).",
+          "◷ To Be Verified: the ACS field check has not been done yet. ACS has not checked whether the workshop is open today.",
+          "This list is still small. Names whose source has to be checked again are not published yet. The survey is going on and more names will be added.",
+          "The category (such as gate and grill or welding job work) comes from the work written in the source.",
+          "The block name is a provisional match by the survey.",
+          "Welding is risky work. Do not use any tool without safety gear and without a trained person watching. Children under 18 should not go to any workshop alone.",
+          "Name and place are from the source. Please confirm yourself before you go. The full details of each name are on its district page, at its own place."
+        ],
+        cvUnmapped: "Block not yet matched",
+        unmappedNote: "The block of these names is not fixed yet. It will be added after the ACS check.",
+        src: "Source", idLine: "ACS listing ID: {id}",
+        fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
+        waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the welding list"
+      },
+      ca: {
+        notice: "These Chartered Accountant (CA) firms are listed from public sources (the ICAI list of firms and a public directory). A listing does not mean an ACS partnership, endorsement, recommendation or training commitment. Each name shows its verification status and source.",
+        disclosure: "This CA firm list is pre-listed from public sources. ACS field verification is still pending. It is not an advertisement or recommendation of any firm, and being on this list does not guarantee that the firm is working today.",
+        overviewDesc: "Chartered Accountant (CA) firms and offices in {n} districts of {s}, by district and block. Pre-listed from public sources; ACS verification pending.",
+        districtDesc: "Chartered Accountant (CA) firms in {d}, {s}, with block, office locality and source. Pre-listed from public sources; ACS verification pending.",
+        hAbout: "About this list",
+        about: [
+          "📋 Listed: this name is taken from the public list of firms of ICAI (The Institute of Chartered Accountants of India), or from a public directory. The source is written with each name.",
+          "◷ To Be Verified: the ACS field check has not been done yet. ACS has not checked whether the firm is working today.",
+          "This is a list of firms and offices, not of individual CAs. No personal name, membership number or phone of any CA is published here.",
+          "Please check the current status of any firm or CA yourself on ICAI's own website (icai.org).",
+          "This list is not an advertisement or a recommendation. The category (proprietorship or partnership) comes from the type written in the source.",
+          "The block name is a provisional match by the survey. Names whose block is not fixed yet are in the \"Block not yet matched\" part.",
+          "The full details of each name are on its district page, at its own place."
+        ],
+        cvUnmapped: "Block not yet matched",
+        unmappedNote: "The block of these names is not fixed yet. It will be added after the ACS check.",
+        src: "Source", idLine: "ACS listing ID: {id}",
+        fixH: "Report wrong information", fixText: "If the details of a name look wrong, send its ACS listing ID on WhatsApp. The list changes only after an ACS check.",
+        waFix: "💬 Tell us on WhatsApp", waText: "ACS Network, correction in the CA firm list"
       }
     }
   }

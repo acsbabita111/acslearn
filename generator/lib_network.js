@@ -1,4 +1,7 @@
 /* ============================================================
+   lib_network.js v1.5 (06-Dec-2026): निवेदन की कड़ी में "?" की जगह "#" (URL.nivedanFor)। कारण: "?" वाली हर कड़ी Google के लिए
+   एक अलग पता थी (25,004 कड़ियाँ, 11,797 पते हर भाषा में); Google ने नवंबर में ऐसे क़रीब 1,000 पते पढ़े। "#" के बाद का हिस्सा
+   पते में नहीं गिना जाता: अब सब कड़ियाँ एक ही पन्ने /network/nivedan/ पर जाती हैं। पुरानी "?" वाली कड़ी भी चलती रहेगी।
    lib_network.js v1.4 (25-Nov-2026, खेप N-4: panchayatOf (स्रोत के पते से पंचायत/गाँव) और URL.nivedan / URL.nivedanFor
    ("सुधार का निवेदन" और "नया फ़र्म जोड़ें" का एक पन्ना)। v1.3 (परत-4 का साझा हिस्सा, 25-Nov-2026, खेप N-3: CSC सूची। जिस सूची में हर नाम का अलग पन्ना नहीं
    (taxonomy recordPages: false), उसके नाम का पता = ज़िले के पन्ने पर उसकी जगह (URL.record → …/<ज़िला>/#<id>); pageUrls में
@@ -47,7 +50,7 @@ const URL = {
 /* v1.4 (खेप N-4): "सुधार का निवेदन" पन्ना (रजिस्टर्ड यूज़र का सुधार, RM की स्वीकृति से)। noindex; sitemap में नहीं। */
 URL.nivedan = (lang) => pre(lang) + "/network/nivedan/";
 /* m = "sudhar" (इस नाम में सुधार) या "naya" (इसी ज़िले/सूची में नया फ़र्म); सूची, राज्य, ज़िला कार्ड से पहले से भरे */
-URL.nivedanFor = (lang, r, m) => URL.nivedan(lang) + "?m=" + m + (m === "sudhar" ? "&id=" + r.id : "") + "&s=" + r.state + "&k=" + secKey(r) + "&d=" + r.district;
+URL.nivedanFor = (lang, r, m) => URL.nivedan(lang) + "#m=" + m + (m === "sudhar" ? "&id=" + r.id : "") + "&s=" + r.state + "&k=" + secKey(r) + "&d=" + r.district;
 /* v1.3: किसी रिकॉर्ड का पक्का पता: अपना पन्ना, या (recordPages: false) ज़िले के पन्ने पर उसकी जगह */
 URL.record = (lang, r) => (recordPages(secKey(r)) ? URL.firm(lang, r.id) : URL.district(lang, r.state, secKey(r), r.district) + "#" + r.id.toLowerCase());
 const fileOf = (u) => u.replace(/^\//, "") + (u.endsWith("/") ? "index.html" : "");

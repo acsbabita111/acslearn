@@ -268,11 +268,17 @@ console.log("-- ई) लाँघने की कोशिशें (नक़�
     if (tool(["sector", "--n", "949", "--mg", "21", "--badlo"]).status === 0) return false;   /* 949 जुड़वाँ: कार्ड-सूची में नहीं */
     const r = tool(["sector", "--n", "948", "--mg", "21", "--badlo"]); const D2 = LIB.load(T), k = D2.CARDS.find((x) => x.n === 948);
     return r.status === 0 && k.mg === 21 && D2.LEDGER[948].mg === 21 && D2.LEDGER[948].u === k.intro && good(); });
-  t("औज़ार: जिस कार्ड पर कोर्स के कोड लगे हैं, वह --saath के बिना नहीं हिलता (कार्ड 116); --saath से कोर्स भी साथ जाते हैं; 25 में कभी नहीं", () => {
-    if (tool(["sector", "--n", "116", "--mg", "4", "--badlo"]).status === 0 || !good()) return false;
-    if (tool(["sector", "--n", "116", "--mg", "25", "--badlo", "--saath"]).status === 0 || !good()) return false;
-    const r = tool(["sector", "--n", "116", "--mg", "4", "--badlo", "--saath"]); const D2 = LIB.load(T);
-    return r.status === 0 && course("SE021").mg === 4 && course("LJ011").mg === 4 && D2.CLEDGER.SE021 === "4-116" && D2.CLEDGER.LJ011 === "4-116" && good(); });
+  /* 06-Dec-2026: कार्ड 116 पर अब नेटवर्क-सेक्टर wld (वेल्डिंग सूची) भी है, इसलिए वह औज़ार से हिलता ही नहीं (यह भी यहीं जाँचा जाता है)।
+     कोर्स साथ ले जाने की जाँच अब data से चुने कार्ड पर: जिस पर कोड वाले कोर्स हैं और कोई नेटवर्क-सेक्टर नहीं। */
+  t("औज़ार: जिस कार्ड पर कोर्स के कोड लगे हैं, वह --saath के बिना नहीं हिलता; --saath से कोर्स भी साथ जाते हैं; 25 में कभी नहीं; नेटवर्क-सेक्टर वाला कार्ड (116) --saath से भी नहीं हिलता", () => {
+    const D0 = LIB.load(T), tied = (n) => Object.keys(D0.NET).some((y) => D0.NET[y].udyam === n), on = (n) => D0.COURSES.filter((x) => x.udyam === n);
+    const k = D0.CARDS.find((c) => on(c.n).length >= 1 && on(c.n).length <= 3 && !tied(c.n)); if (!k || !tied(116)) return false;
+    const ids = on(k.n).map((x) => x.id), to = k.mg === 4 ? 3 : 4, n = String(k.n);
+    if (tool(["sector", "--n", "116", "--mg", "4", "--badlo", "--saath"]).status === 0 || !good()) return false;
+    if (tool(["sector", "--n", n, "--mg", String(to), "--badlo"]).status === 0 || !good()) return false;
+    if (tool(["sector", "--n", n, "--mg", "25", "--badlo", "--saath"]).status === 0 || !good()) return false;
+    const r = tool(["sector", "--n", n, "--mg", String(to), "--badlo", "--saath"]); const D2 = LIB.load(T);
+    return r.status === 0 && ids.every((id) => course(id).mg === to && D2.CLEDGER[id] === to + "-" + n) && good(); });
   t("औज़ार: mg आदेश चालू या कोड वाले कोर्स का सेक्टर नहीं बदलता (PJ018), बिना पन्ने वाले का लिखता है (GJ001)", () =>
     tool(["mg", "--id", "PJ018", "--mg", "10"]).status !== 0 && tool(["mg", "--id", "GJ001", "--mg", "11"]).status === 0 && course("GJ001").mg === 11 && good());
   t("औज़ार: खाते दोबारा नहीं बनते (khata-v2, kcode-banao दूसरी बार मना)", () => tool(["khata-v2"]).status !== 0 && tool(["kcode-banao"]).status !== 0 && good());

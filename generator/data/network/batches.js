@@ -1,5 +1,6 @@
 /* ============================================================
-   network/batches.js v1.4 (परत-3, 02-Dec-2026: BIHAR-TLG-001, बिहार की सिलाई-सूची (सर्वे Wave-14J, 2,332 नाम); नए खाने districtAlias, blankBlock)
+   network/batches.js v1.5 (परत-3, 06-Dec-2026: BIHAR-MSH-001, BIHAR-WLD-001, BIHAR-CA-001: बिहार की मशरूम, वेल्डिंग और CA-फ़र्म सूची)
+   v1.4 (परत-3, 02-Dec-2026: BIHAR-TLG-001, बिहार की सिलाई-सूची (सर्वे Wave-14J, 2,332 नाम); नए खाने districtAlias, blankBlock)
    v1.3 (परत-3, 27-Nov-2026, खेप N-6: BIHAR-IT-001, बिहार की IT-सूची (ChatGPT की Publication-Ready CSV, 1,019 नाम);
    नए खाने: categoryMap (स्रोत में लिखा काम → ACS श्रेणी; जो नाम इस नक़्शे में नहीं, वह रिकॉर्ड रोककर रखा जाता है) और pinGhar
    (PIN का ज़िला ACS के पिन-घर, यानी India Post और सरकारी LGD, से मिलाकर रिपोर्ट में गिनती; बेमेल PIN नहीं छपता));
@@ -169,6 +170,57 @@ const BATCHES = {
     internalCols: ["District LGD", "Block LGD (provisional)", "District PIN check", "Village name candidate", "Village LGD candidate",
                    "Local body name candidate", "Local body LGD candidate", "Source type", "Review notes", "Discovery disposition",
                    "RM verification", "Training availability"]
+  },
+  /* v1.5 (06-Dec-2026): Founder का आदेश "इसको भी नेटवर्क में जोड़ दो"। सर्वे की फ़ाइल = ACS-Bihar-Three-Networks-Final-Consolidated.xlsx
+     (मशरूम 313, वेल्डिंग 263, CA 116 पंक्तियाँ; RM-जाँच 0; फ़ाइल की अपनी टिप्पणी: "स्रोत-जाँच अधूरी")। वह फ़ाइल repo में नहीं रखी जाती
+     और कभी बदली नहीं जाती। उससे तीन छपने-योग्य CSV (ACS के साँचे के कॉलम) बनीं; नियम नीचे लिखा है। जो पंक्ति CSV में नहीं, वह सार्वजनिक नहीं।
+     तीनों में सब नाम "जाँच बाक़ी"; "सत्यापित" सिर्फ़ RM के रजिस्टर से (अभी नहीं बना)।
+     categoryMap: स्रोत का लिखा काम (अक्षरशः) → [मुख्य श्रेणी, दूसरी श्रेणियाँ…]। नया नाम आए तो वह रिकॉर्ड रोककर रखा जाता है।
+     blankBlock "unmapped": प्रखंड ख़ाली = ज़िले के पन्ने के "प्रखंड-मिलान बाक़ी" हिस्से में (प्रखंड गढ़ा नहीं जाता)।
+
+     मशरूम (313 में से 77 छपे): सर्वे का Desk status "Candidate" + Business role eligible "YES" + नाम किसी फ़ार्म, फ़र्म या संस्था का।
+       रोके गए 236: HOLD (81) · काम की भूमिका पक्की नहीं (41) · सिर्फ़ किसी व्यक्ति का नाम (114; ख़बरों में आए किसान, जीविका के घरेलू
+       उत्पादक: निजी लोगों के नाम ACS नहीं छापता)। शीट Mushroom_Training (66 प्रशिक्षण लेने वाले) और Mushroom_Linked_People भी नहीं।
+       एक नाम (BR-MSH-0175) से कोष्ठक में लिखा व्यक्ति का नाम हटाया गया; फ़र्म का नाम वही। "District only" पता नहीं है, इसलिए ख़ाली।
+       सार्वजनिक: नाम, काम की श्रेणी, ज़िला, प्रखंड, पता, कारोबार का फ़ोन (स्रोत में लिखा), स्रोत-कड़ी, खोज की तारीख़। */
+  "BIHAR-MSH-001": {
+    sector: "msh", state: "bihar", importedOn: "2026-12-06", template: true, source: "ACS-Bihar-Mushroom-Publication-v1.0.csv",
+    expect: { rows: 77, records: 77, districts: 31 },
+    blankBlock: "unmapped",
+    categoryMap: { map: {
+      "Producer": ["MS-01"], "Producer / seller": ["MS-01"], "Producer / seller lead": ["MS-01"], "Producer / supplier": ["MS-01"],
+      "Producer / supplier lead": ["MS-01"], "Producer / retail": ["MS-01"], "Farm / direct seller": ["MS-01"], "Produce seller / farm lead": ["MS-01"],
+      "Listed supplier": ["MS-02"], "Seller": ["MS-02"], "Wholesale directory listing": ["MS-02"], "Organic mushroom wholesale listing": ["MS-02"],
+      "Agricultural wholesaler / mushroom seller lead": ["MS-02"], "Wholesale / producer lead": ["MS-02", "MS-01"], "Wholesale / processing": ["MS-02", "MS-04"],
+      "Spawn supplier": ["MS-03"], "Spawn laboratory": ["MS-03"],
+      "Processor / seller": ["MS-04"], "Processor / farm": ["MS-04", "MS-01"],
+      "Producer / training": ["MS-01", "MS-05"], "Producer / wholesale / training": ["MS-01", "MS-02", "MS-05"],
+      "Training / processing": ["MS-05", "MS-04"], "Training / demonstration producer": ["MS-05", "MS-01"],
+      "Farmer group": ["MS-06"], "Production / kits / aggregation / processing / marketing / training": ["MS-06", "MS-01", "MS-04", "MS-05"]
+    } }
+  },
+  /* वेल्डिंग (263 में से 8 छपे): Type "Firm" + Desk status "Candidate" (स्रोत-कड़ी मौजूद)।
+       रोके गए 255: पुराने नाम जिनका स्रोत ही नहीं लिखा (199; "source recheck pending") · स्रोत है पर सर्वे ने HOLD रखा (32; प्रखंड या
+       काम पक्का नहीं) · सरकारी योजना के लाभार्थी (24; ये लोग हैं, वर्कशॉप नहीं)। स्रोत के बिना कोई नाम ACS नहीं छापता।
+       सार्वजनिक: नाम, काम की श्रेणी, ज़िला, प्रखंड, जगह (स्रोत में लिखी), स्रोत-कड़ी। फ़ोन इस सूची में नहीं है। */
+  "BIHAR-WLD-001": {
+    sector: "wld", state: "bihar", importedOn: "2026-12-06", template: true, source: "ACS-Bihar-Welding-Publication-v1.0.csv",
+    expect: { rows: 8, records: 8, districts: 5 },
+    categoryMap: { map: {
+      "Welding job works": ["WL-01"], "Steel fabrication": ["WL-02"], "Steel fabricator": ["WL-02"], "Steel fabricator / iron works": ["WL-02"],
+      "Lathe and gate grill": ["WL-03", "WL-02"], "Metal workshop": ["WL-03"], "Truck body fabrication / welding": ["WL-04", "WL-01"]
+    } }
+  },
+  /* CA फ़र्म (116 में से 116 छपीं): शीट Chartered_Accountants की सब फ़र्म-पंक्तियाँ (53 ICAI की सार्वजनिक फ़र्म-सूची lof.icai.org से,
+       63 एक सार्वजनिक निर्देशिका से)। सार्वजनिक: फ़र्म का नाम, प्रकार (एक मालिक / साझेदारी), ज़िला, प्रखंड, दफ़्तर का इलाक़ा, PIN, स्रोत-कड़ी।
+       कभी सार्वजनिक नहीं: "Linked CA names" (CA के निजी नाम), FRN (63 में दोबारा जाँच बाक़ी), शीट CA_Official_Members (सदस्यता-नंबर)।
+       pinGhar: PIN का ज़िला ACS के पिन-घर से मिलाया जाता है; बेमेल PIN नहीं छपता। स्रोत की तारीख़ (ICAI सूची: 01-04-2026) "देखने की
+       तारीख़" नहीं है, इसलिए तारीख़ का खाना ख़ाली है। */
+  "BIHAR-CA-001": {
+    sector: "ca", state: "bihar", importedOn: "2026-12-06", template: true, source: "ACS-Bihar-CA-Publication-v1.0.csv",
+    expect: { rows: 116, records: 116, districts: 8 },
+    blankBlock: "unmapped", pinGhar: true,
+    categoryMap: { map: { "Proprietorship": ["CA-01"], "Partnership": ["CA-02"] } }
   }
 };
 module.exports = BATCHES;
