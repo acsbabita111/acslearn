@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /* ============================================================
+   (05-Dec-2026, Google Join v1.1): नक़ली claimSession अब असली server की तरह sessionId लौटाता है (लॉगिन-पन्ना अब
+     sessionId के बिना आगे नहीं बढ़ता, स्वतंत्र ऑडिट GJ-H03)।
    v2.5 (20-Nov-2026, E-5b): वेबसाइट की परीक्षा में पहले चेहरे की जाँच, इसलिए परीक्षा-जाँच नक़ली कैमरे से उस पन्ने से गुज़रती है (dev_panel_dash_check.js का startExamWithFace), और वह पन्ना भी इसी भाषा में जाँचा जाता है।
    dev_panel_lang_check.js v1.9 (17-Nov-2026) · English के अलावा हर पैनल-भाषा का पहरेदार (पहली भाषा: कन्नड़, खेप क-1)
    Founder का आदेश (15-Nov-2026): "कोई यूजर एक बार अपने पैनल को ... ले तो उसको देवनागरी में कुछ भी नहीं दिखना चाहिए।"
@@ -212,7 +214,7 @@ function staticSuite() {
 async function loginSuite() {
   const OPEN = o => openPage("dashboard/index.html", Object.assign({ transform: loginTransform, urlPath: "/dashboard/" }, o));
   const H = {
-    "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true }),
+    "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true, sessionId: "s-robot" }), "gjLogin": (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) }),
     "rulesStatus": () => ({ applies: true, need: true, current: "1.3" }), "rulesAccept": () => ({ ok: true }),
     "requestLoginOtp": () => ({ ok: true }), "verifyLoginOtp": () => ({ ok: true }),
     "requestPasswordResetOtp": () => ({ ok: true }), "verifyPasswordResetOtp": () => ({ ok: true }),
@@ -293,7 +295,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
     noErr(g, "LGF " + tg); g.dom.window.close();
   }
   /* L7 session-विफलता */
-  c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H, { claimSession: () => rej("unavailable") }) });
+  c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H, { gjLogin: () => rej("unavailable") }) });   /* (Google Join v1.1.3) लॉगिन का session server का gjLogin बनाता है */
   click(c, c.d.querySelectorAll("#roleGrid .role-card")[0]); c.w.goStep2(); c.d.getElementById("f-email").value = "a@b.co"; c.d.getElementById("f-pass").value = "x";
   await c.w.doLogin(); await settle(c); clean(c, "L7 session शुरू नहीं हुई");
   c.dom.window.close();
@@ -306,7 +308,9 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   clean(c, "L8 OTP-चरण (घड़ी चलते हुए)");
   await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP अधूरा");
   ["o1", "o2", "o3", "o4", "o5", "o6"].forEach((id, i) => { c.d.getElementById(id).value = String(i + 1); });
-  c.handlers.verifyLoginOtp = () => ({ ok: false }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP ग़लत (server ok:false)");
+  c.handlers.gjLogin = () => rej("permission-denied", "wrong", { reason: "wrong", attemptsLeft: 2 }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP ग़लत (server wrong)");
+  c.handlers.gjLogin = () => rej("permission-denied", "locked", { reason: "locked", hoursLeft: 12 }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP रोक (server locked)");
+  c.handlers.gjLogin = (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) });
   c.handlers.requestLoginOtp = () => ({ ok: true }); await c.w.resendLoginOtp(); await settle(c); clean(c, "L8 नया OTP भेजा");
   c.handlers.requestLoginOtp = () => { throw {}; }; await c.w.resendLoginOtp(); await settle(c); clean(c, "L8 दोबारा OTP अभी नहीं");
   noErr(c, "L7-L8");

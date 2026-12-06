@@ -1,5 +1,32 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.53.0 · 05-Dec-2026 (Google Join v1.1.3; चौथा स्वतंत्र ऑडिट GJ112-H02-B, H04): (1) OTP का सबूत अब server पर:
+            सीखने वाली 3 भूमिकाओं के अलावा हर पैनल sessions/{uid} में server (gjLogin) के लिखे otp, otpExp और otpRoles
+            से ही खुलता है (browser वाला acs_otp_sid निशान अब कहीं नहीं; मिलता है तो हटाया जाता है)। otpExp बीतते ही पर्दा।
+            Founder के देखने वाले मोड (?nazar=) में भी OTP वाला session ज़रूरी। (2) session पहले, फिर सब: पैनल पहले session
+            की पुष्टि करता है (server से, cache या अधूरी लिखाई से नहीं), उसके बाद ही अपना data पढ़ता और दिखाता है; पुष्टि न हो,
+            तो कुछ नहीं पढ़ा जाता। (3) "दोबारा कोशिश करें" उसी session को दोबारा जाँचता है; session ग़ायब हो, तो सीखने वाले पैनल
+            नया session (gjLogin) बनाते हैं, staff-पैनल पर सिर्फ़ "बाहर निकलें"। पुष्टि के बाद इंटरनेट कटे, तो पैनल खुला
+            रहता है (हर सुरक्षित काम server और Firestore के नियम ही करते हैं), लौटते ही दोबारा जाँच। (4) भूमिका-पट्टी
+            googleSetRole को session-नंबर भी भेजती है। DASH_VER भी v6.53.0।
+   v6.52.0 · 05-Dec-2026 (Google Join v1.1.2; तीसरा स्वतंत्र ऑडिट): (1) रजिस्ट्रेशन की स्थिति की तय सूची (REG_OK, server जैसी):
+            निलंबित या अनजान स्थिति वाला रजिस्ट्रेशन पैनल नहीं खोलता। (2) session का पहरा "पक्का होने तक बंद": पैनल पर पारदर्शी
+            परदा रहता है, जब तक server का sessions/{uid} इसी session-नंबर की पुष्टि न करे; पत्र ग़ायब, ख़ाली session, सुनने में
+            ग़लती, या 15 सेकंड में जवाब नहीं = "दोबारा कोशिश करें / बाहर निकलें" वाला पर्दा; पुराना listener बंद होता है।
+            (3) सीखने वाली 3 भूमिकाओं के अलावा हर पैनल (शिक्षक, केंद्र, टीम ...) सिर्फ़ उसी session में खुलता है जिसमें OTP सही
+            डला (localStorage acs_otp_sid = acs_sid, लॉगिन पन्ना रखता है); वरना पर्दा और "बाहर निकलें"।
+            DASH_VER भी v6.52.0।
+   v6.51.0 · 05-Dec-2026 (Google Join v1.1.1; Founder 11:44: नया यूजर = नौकरी-इच्छुक पैनल; दूसरा स्वतंत्र ऑडिट):
+            (1) भूमिका-पट्टी में सहमति की पंक्ति + नियम-पत्र की कड़ी; नई सीखने वाली भूमिका पर server को consent:true, ui:"panel"।
+            (2) विद्यार्थी, नौकरी-इच्छुक, उद्यमी के अलावा हर भूमिका (शिक्षक, केंद्र, टीम ...) लॉगिन-पन्ने से होकर खुलती है
+                (/dashboard/?go=1&sw=1), ताकि पुराने नियम का Email-OTP वहीं हो। (3) नई ग़लतियाँ: पुराना रजिस्ट्रेशन बंद,
+                रजिस्ट्रेशन में गड़बड़ी। (4) session शुरू न हो सके (पन्ने पर session-नंबर नहीं, और server से भी न मिले),
+                तो पूरा पैनल ढक जाता है: "दोबारा कोशिश करें" और "बाहर निकलें" (पहले चुपचाप बिना पहरे के खुल जाता था)।
+            बाक़ी कुछ नहीं बदला। DASH_VER भी v6.51.0।
+   v6.50.0 · 05-Dec-2026 (Google Join v1.1; Founder: "पैनल पर ही भूमिका सेट है। जो भूमिका सेट हुई, वही बार-बार खुलेगी।"
+            और "पूरा प्रोसेस आसान"): Google से आए यूजर के पैनल में सबसे ऊपर "मेरी भूमिका" का dropdown (सब 14 भूमिकाएँ, matrix से);
+            बदलते ही server googleSetRole, फिर उसी भूमिका का पैनल (या शिक्षक-केंद्र जैसी भूमिका का आवेदन-फ़ॉर्म)।
+            ईमेल-पासवर्ड वालों को, और Founder के देखने वाले मोड में, नहीं दिखता। बाक़ी कुछ नहीं बदला। DASH_VER भी v6.50.0।
    v6.49.0 · 02-Dec-2026 (Founder, 01-Dec: "AI डिजिटल मास्टर को डिजिटल मित्र जैसा"): एआई डिजिटल मास्टर की server-परीक्षा:
             PJ017 SERVER_EXAM_COURSES में (aidm_bank 750 = 150 पाठ x 5, server-निजी; वही generic इंजन, 120 प्रश्न, pass 60%)।
             प्रमाणपत्र का नाम courses_data के cert_hi/cert_en से («एआई डिजिटल मास्टर में प्रमाणपत्र»)। कोई नया दिखने वाला वाक्य नहीं।
@@ -232,7 +259,7 @@ const $ = (id)=>document.getElementById(id);
                     (3) VIEW_READ के काम server को viewAs के साथ जाते हैं; server (class_server.js v1.4) ख़ुद जाँचता है कि बुलाने वाला Founder है।
    यह सिर्फ़ पर्दा है: जो Founder नहीं है, उसे database और server दोनों मना करते हैं (matrix-सुरक्षा नियम)। */
 let VIEW = null;                                   /* { uid, regNo, sample } */
-const VIEW_OWN  = { claimSession:1 };               /* Founder के अपने खाते का काम: ज्यों का त्यों */
+const VIEW_OWN  = { claimSession:1, gjLogin:1 };    /* Founder के अपने खाते का काम: ज्यों का त्यों (v6.53.0: gjLogin = session) */
 const VIEW_READ = { listMyClasses:1, classRoster:1, listAttendance:1, myAttendance:1, listWork:1, myWork:1, listNotices:1, myNotices:1, listMyOnlineCourses:1, listOnlineClasses:1, listOnlineCatalog:1, myOnlineCourses:1, listOnlineLearners:1, listMyThreads:1, openThread:1, myGuardianContact:1, myBannerRequest:1, liveBoardState:1, listLiveHands:1 };
 /* पहरा जब तक तय न कर ले कि पन्ना किस रूप में खुला है (अपना खाता, या देखने का मोड), server का कोई काम आगे नहीं जाता:
    वरना पन्ना खुलते ही चलने वाला काम Founder के अपने खाते से चल जाता और दूसरे की नज़र वाले पर्दे पर Founder का data दिखता। */
@@ -251,7 +278,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.49.0";
+const DASH_VER = "v6.53.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -291,6 +318,12 @@ function pubName(a){
 }
 /* v1.3-(क) की तीन प्रशिक्षु-श्रेणियाँ — approval-द्वार नहीं (login के NO_OTP जैसा दर्ज-स्थिरांक) */
 const NO_GATEWAY_EXT = ["student","jobseeker","entrepreneur"];
+/* (v6.52.0) पैनल खोलने वाली रजिस्ट्रेशन-स्थितियाँ (server google_join.js का ROUTABLE भी यही) */
+const REG_OK_SET = ["", "provisional", "pending", "approved", "rejected", "active", "verified"];
+function REG_OK(st){ return REG_OK_SET.indexOf(String(st||"").toLowerCase())>-1; }
+/* (v6.52.0) इस पैनल के लिए इसी session का OTP चाहिए? (सीखने वाली 3 भूमिकाओं के अपने पैनल को छोड़कर सब)
+   (v6.53.0) Founder का देखने वाला मोड (?nazar=) भी: वह किसी और का data दिखाता है। */
+const NEED_OTP = !(MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0])>-1) || NZ!==null;
 /* (v6.13.0, 15-Nov-2026, पैनल-2) English अब पैनल के साझा भाषा-इंजन /assets/panel_i18n.js से (सब 31 dashboard,
    पन्ने के <head> में)। पुरानी learner-परत (dash_i18n_en.js) हटी। भाषा वही localStorage "acs_dash_lang"। */
 
@@ -1050,13 +1083,118 @@ document.addEventListener("click", function(ev){
 });
 
 /* ═══ पहरा (display-gate) — MODE से शाखा ═══ */
+let BOOTED = false;
 onAuthStateChanged(auth, async (user)=>{
   if(!user){ location.href="/dashboard/index.html"; return; }
+  if(BOOTED) return; BOOTED = true;
+  /* (v6.53.0) session पहले: पुष्टि होने तक न कुछ पढ़ा जाता है, न दिखता है (पर्दा/परदा startSessionWatch में) */
+  startSessionWatch(user);
+  await SS_READY;
   try{
     if(MODE==="external"){ await guardExternal(user); return; }
     await guardTeam(user);
-  } finally { modeKnown(); }
+  } finally { modeKnown(); if(!VIEW && !NZ) addRoleBar(user); }
 });
+
+/* (v6.50.0, 05-Dec-2026, Google Join v1.1) पैनल में सबसे ऊपर "मेरी भूमिका" का dropdown।
+   Founder: "पैनल पर अभी वाले सभी बटन dropdown में, एक बार जो भूमिका सेट करेगा, वही सेव हो जाए।"
+   बदलते ही server googleSetRole (functions/google_join.js): भूमिका सेव (अगली बार लॉगिन पर वही पैनल)।
+   सीखने वाली भूमिका: रजिस्ट्रेशन (न हो तो तुरंत), फिर उसका पैनल। शिक्षक, केंद्र, टीम जैसी भूमिका का रजिस्ट्रेशन न हो:
+   उसका आवेदन-फ़ॉर्म (join.html?role=…), क्योंकि वहाँ दस्तावेज़ और जाँच ज़रूरी है।
+   सिर्फ़ Google से आए यूजर को (server भी सिर्फ़ Google-खाते की बात मानता है); Founder के देखने वाले मोड में नहीं। */
+const RB_T = {
+  lbl: "मेरी भूमिका:",
+  g1: "सीखने वाले", g2: "सेवा देने वाले", g3: "ACS टीम",
+  save: "आपकी भूमिका सेव हो रही है। कृपया रुकें।",
+  apply: "इस भूमिका का आवेदन-फ़ॉर्म खुल रहा है। कृपया रुकें।",
+  other: "यह ईमेल इस भूमिका में किसी दूसरे खाते से जुड़ा है। ACS से संपर्क करें।",
+  net: "इंटरनेट ठीक से नहीं चल रहा। थोड़ी देर बाद दोबारा कोशिश करें।",
+  later: "अभी हमारी तरफ़ से दिक़्क़त है। थोड़ी देर बाद दोबारा कोशिश करें।",
+  relog: "कृपया एक बार बाहर निकलकर दोबारा लॉगिन करें।",
+  gen: "कुछ गड़बड़ हुई। दोबारा कोशिश करें।",
+  closed: "इस भूमिका का आपका पुराना रजिस्ट्रेशन बंद है। ACS से संपर्क करें।",
+  mism: "आपके रजिस्ट्रेशन में गड़बड़ी है। ACS से संपर्क करें।",
+  cons: "नई भूमिका चुनने का अर्थ है कि आप ACS का नियम-पत्र मानते हैं।",
+  rules: "📜 नियम-पत्र पढ़ें"
+};
+const RB_LEARN = ["student","jobseeker","entrepreneur"];
+function rbCurrent(){
+  const keys = MXC.map(c=>c.key), all = (CFG.allowed||[]).concat(CFG.extRoles||[]);
+  for(const k of all) if(k!=="team" && keys.indexOf(k)>-1) return k;
+  return MODE==="team" ? "team" : "";
+}
+function rbErr(e){
+  const r = e && e.details && e.details.reason, c = String((e && e.code) || "");
+  if(r==="otherAccount") return RB_T.other;
+  if(r==="regClosed") return RB_T.closed;
+  if(r==="regMismatch") return RB_T.mism;
+  if(r==="notMember"||r==="googleOnly"||r==="login"||r==="session") return RB_T.relog;
+  if(r==="rulesUnavailable"||r==="busy"||r==="internal"||r==="notOpen"||r==="notReady") return RB_T.later;
+  if(/unavailable|network|deadline/.test(c)) return RB_T.net;
+  return RB_T.gen;
+}
+/* सीखने वाली भूमिका: सीधे उसका पैनल। बाक़ी (शिक्षक, केंद्र, टीम ...): लॉगिन-पन्ने से होकर (वहीं Email-OTP, पुराने नियम जैसा) */
+function rbGo(role){
+  if(RB_LEARN.indexOf(role)>-1){ const c=MXC.find(x=>x.key===role); location.href=(c&&c.dashboard)||"/dashboard/"; return; }
+  location.href="/dashboard/?go=1&sw=1";
+}
+function addRoleBar(user){
+  try{
+    if(document.getElementById("rbBar")) return;
+    const g=(user&&user.providerData||[]).some(function(p){ return p&&p.providerId==="google.com"; });
+    if(!g) return;
+    const tb=document.querySelector(".topbar"); if(!tb) return;
+    if(!document.getElementById("rbCss")){
+      const st=document.createElement("style"); st.id="rbCss";
+      st.textContent=".rbBar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;background:#FFF8E1;border-bottom:2px solid var(--gold,#F9A825);padding:8px 12px;font-size:16px}"
+        +".rbBar label{font-weight:800;color:var(--navy,#0B1F3A)}"
+        +".rbBar select{font:inherit;font-size:17px;padding:7px 10px;border:2px solid var(--blue,#1565C0);border-radius:9px;background:#fff;max-width:100%}"
+        +".rbCons{width:100%;text-align:center;font-size:16px;line-height:1.6;color:var(--navy,#0B1F3A)}.rbCons a{color:var(--blue,#1565C0);font-weight:700}"
+        +".rbMsg{display:none;width:100%;text-align:center;font-weight:700;line-height:1.6}.rbMsg.ok{color:var(--green,#2E7D32)}.rbMsg.bad{color:#B71C1C}";
+      document.head.appendChild(st);
+    }
+    const bar=document.createElement("div"); bar.id="rbBar"; bar.className="rbBar";
+    const lb=document.createElement("label"); lb.setAttribute("for","rbSel"); lb.textContent=RB_T.lbl;
+    const sel=document.createElement("select"); sel.id="rbSel";
+    const msg=document.createElement("div"); msg.id="rbMsg"; msg.className="rbMsg"; msg.setAttribute("role","status"); msg.setAttribute("aria-live","polite");
+    const groups=[[RB_T.g1, MXC.filter(c=>RB_LEARN.indexOf(c.key)>-1)],
+                  [RB_T.g2, MXC.filter(c=>RB_LEARN.indexOf(c.key)<0 && c.key!=="team")],
+                  [RB_T.g3, MXC.filter(c=>c.key==="team")]];
+    groups.forEach(function(gr){
+      if(!gr[1].length) return;
+      const og=document.createElement("optgroup"); og.label=gr[0];
+      gr[1].forEach(function(c){ const o=document.createElement("option"); o.value=c.key; o.textContent=c.public_label||c.label||c.key; og.appendChild(o); });
+      sel.appendChild(og);
+    });
+    const cur=rbCurrent();
+    if(cur && sel.querySelector('option[value="'+cur+'"]')) sel.value=cur;
+    else { const o=document.createElement("option"); o.value=""; o.textContent="भूमिका चुनें"; sel.insertBefore(o, sel.firstChild); sel.value=""; }
+    function say(t,ok){ msg.textContent=t||""; msg.className="rbMsg"+(t?(ok?" ok":" bad"):""); msg.style.display=t?"block":"none"; }
+    sel.onchange=async function(){
+      const role=String(sel.value||"");   /* बदलते समय की भूमिका */
+      if(!role || role===cur) return;
+      sel.disabled=true; say(RB_T.save,true);
+      try{
+        let sid=""; try{ sid=localStorage.getItem("acs_sid")||""; }catch(_e){}
+        const r=await fbCallable(functions,"googleSetRole")({ role: role, consent: true, ui: "panel", sid: sid });
+        const d=(r&&r.data)||{};
+        if(d.apply){ say(RB_T.apply,true); location.href="/join.html?role="+encodeURIComponent(role); return; }
+        rbGo(d.role||role);
+      }catch(e){
+        say(rbErr(e),false);
+        if(cur) sel.value=cur;
+        sel.disabled=false;
+      }
+    };
+    const cons=document.createElement("div"); cons.className="rbCons";
+    const ct=document.createElement("span"); ct.textContent=RB_T.cons;
+    const ca=document.createElement("a"); ca.href="/rules-consent-learner.html"; ca.setAttribute("data-href-en","/en/rules-consent-learner.html");
+    ca.target="_blank"; ca.rel="noopener"; ca.textContent=RB_T.rules;
+    cons.appendChild(ct); cons.appendChild(document.createTextNode(" ")); cons.appendChild(ca);
+    bar.appendChild(lb); bar.appendChild(sel); bar.appendChild(cons); bar.appendChild(msg);
+    tb.parentNode.insertBefore(bar, tb.nextSibling);
+  }catch(e){}
+}
 
 /* ═══ साझा helpers (v4.0: team-block से बाहर — external का docChips-होल बंद) ═══ */
 const DOC_HI = { doc_photo:"आपका फ़ोटो", doc_guardian_id:"अभिभावक का पहचान-पत्र", doc_id:"पहचान-पत्र",
@@ -1163,8 +1301,7 @@ async function guardTeamRender(user, team, desig){
     uid:user.uid, lang:"hi" }; }catch(e){}
   initNav("team");
 
-  /* ── single-session (v1.2 नियम): sessions/{uid} सुनो ── */
-  startSessionWatch(user);
+  /* ── single-session (v1.2 नियम): sessions/{uid} पहले ही पक्का (v6.53.0: बूट की शुरुआत में) ── */
   /* ── 10-मिनट auto-logout ── */
   startIdleTimer();
 }
@@ -1813,7 +1950,7 @@ async function guardExternal(user){
     const qs = await getDocs(query(collection(db,"registrations"), where("authUid","==",user.uid)));
     qs.forEach(d=>{
       const r=d.data();
-      if(r.status==="cancelled") return;
+      if(!REG_OK(r.status)) return;   /* (v6.52.0) निरस्त, निलंबित, अनजान स्थिति: नहीं */
       const okRoles = EXT_ROLES.length ? EXT_ROLES : ALLOWED;
       if(okRoles.indexOf(String(r.role||"").toLowerCase())===-1) return;
       const t=(r.createdAt&&r.createdAt.toMillis)?r.createdAt.toMillis():0;
@@ -1931,29 +2068,88 @@ async function guardExternalRender(user, reg){
   if(typeof window.__acsBadgeMark==="function"){ try{ window.__acsBadgeMark(); }catch(e){} }
   /* v4.1: role-इंजन (जैसे विद्यार्थी-इंजन) को reg सौंपो — hook न हो तो चुप */
   if(typeof window.__acsExtReady==="function"){ try{ window.__acsExtReady(reg); }catch(e){} }
-  startSessionWatch(user);
-  startIdleTimer();
+  startIdleTimer();   /* session बूट की शुरुआत में पक्का हो चुका (v6.53.0) */
 }
 
 /* ═══ single-session: sessions/{uid}.activeSession बदले तो logout ═══ */
-async function startSessionWatch(user){
-  let mySid = null;
-  try{ mySid = localStorage.getItem("acs_sid"); }catch(e){}
-  if(!mySid){
-    try{
-      const res = await httpsCallable(functions,"claimSession")({});
-      mySid = res && res.data && res.data.sessionId;
-      if(mySid){ try{ localStorage.setItem("acs_sid", mySid); }catch(e){} }
-    }catch(e){ /* claim न हो पाए तो चुपचाप — पहरा server पर */ }
+/* (v6.51.0 → v6.52.0 → v6.53.0) session का पहरा "पक्का होने तक बंद"।
+   v6.53.0 (चौथा ऑडिट): बूट की शुरुआत में चलता है; पुष्टि (SS_READY) से पहले पैनल कुछ नहीं पढ़ता, कुछ नहीं दिखाता।
+   पुष्टि = server की बात (fromCache नहीं, अधूरी लिखाई नहीं) कि sessions/{uid}.activeSession इसी पन्ने का session-नंबर है;
+   staff-पैनल पर साथ में server का otp:true, otpExp आगे, और otpRoles में इस पैनल की भूमिका (या "team")।
+   पर्दे: "session" (जाँच न हो सकी: दोबारा कोशिश = इसी session को फिर जाँचो), "lost" (session ग़ायब: दोबारा कोशिश = सीखने
+   वाले पैनल पर नया session, gjLogin), "otp" (OTP वाला session नहीं या समय गया: सिर्फ़ "बाहर निकलें")।
+   पुष्टि के बाद इंटरनेट कटे (सिर्फ़ cache की बात): पैनल जैसा था वैसा; लौटते ही server की बात फिर जाँची जाती है।
+   दूसरी जगह login = logout (पहले जैसा)। */
+const SS_T = { msg: "आपका session शुरू नहीं हो सका। Internet जाँचकर दोबारा कोशिश करें।", retry: "दोबारा कोशिश करें", out: "बाहर निकलें (Logout)",
+  otp: "इस पैनल के लिए इसी login का OTP ज़रूरी है। बाहर निकलकर दोबारा login करें।" };
+let SS_UNSUB = null, SS_TIMER = null, SS_EXP = null, SS_OK = false, SS_RES = null;
+const SS_READY = new Promise(function(r){ SS_RES = r; });
+try{ localStorage.removeItem("acs_otp_sid"); }catch(e){}   /* v1.1.2 का browser वाला OTP-निशान: अब किसी काम का नहीं */
+function ssStop(){ if(SS_UNSUB){ try{ SS_UNSUB(); }catch(e){} SS_UNSUB=null; } clearTimeout(SS_TIMER); SS_TIMER=null; clearTimeout(SS_EXP); SS_EXP=null; }
+function ssBlock(on){
+  let b=document.getElementById("ssBlock");
+  if(on){ if(!b){ b=document.createElement("div"); b.id="ssBlock"; b.setAttribute("aria-hidden","true");
+      b.style.cssText="position:fixed;inset:0;z-index:99998;background:rgba(255,255,255,0)"; document.body.appendChild(b); } }
+  else if(b) b.remove();
+}
+/* server के लिखे otpRoles में इस पैनल की भूमिका? टीम-पैनल: "team" (या dual-घर की बाहरी भूमिका); बाहरी पैनल: अपनी भूमिका या "team" (Founder) */
+function otpRoleOk(list){
+  list = Array.isArray(list) ? list.map(String) : [];
+  if(list.indexOf("team")>-1) return true;
+  if(MODE==="team") return EXT_ROLES.some(function(r){ return list.indexOf(r)>-1; });
+  return NZ===null && ALLOWED.some(function(r){ return list.indexOf(r)>-1; });
+}
+function sessionCurtain(user, kind){
+  ssStop();
+  const old=document.getElementById("ssCurtain"); if(old) old.remove();
+  const c=document.createElement("div"); c.id="ssCurtain"; c.setAttribute("role","alertdialog");
+  c.style.cssText="position:fixed;inset:0;z-index:99999;background:rgba(11,31,58,.96);display:flex;align-items:center;justify-content:center;padding:20px";
+  const b=document.createElement("div"); b.style.cssText="background:#fff;border-radius:14px;padding:22px 18px;max-width:420px;width:100%;text-align:center;font-size:17px;line-height:1.7";
+  const m=document.createElement("div"); m.textContent=(kind==="otp")?SS_T.otp:SS_T.msg; m.style.cssText="font-weight:700;color:#0B1F3A;margin-bottom:14px";
+  b.appendChild(m);
+  if(kind!=="otp"){
+    const r=document.createElement("button"); r.type="button"; r.textContent=SS_T.retry; r.style.cssText="display:block;width:100%;margin:8px 0;padding:12px;font:inherit;font-weight:800;border:0;border-radius:10px;background:#1565C0;color:#fff;cursor:pointer";
+    r.onclick=function(){ c.remove(); if(kind==="lost"){ try{ localStorage.removeItem("acs_sid"); }catch(e){} } startSessionWatch(user); };
+    b.appendChild(r);
   }
-  if(!mySid) return;
-  onSnapshot(doc(db,"sessions",user.uid),(snap)=>{
-    const d = snap.exists() ? snap.data() : null;
-    if(d && d.activeSession && d.activeSession!==mySid){
+  const o=document.createElement("button"); o.type="button"; o.textContent=SS_T.out; o.style.cssText="display:block;width:100%;margin:8px 0;padding:12px;font:inherit;font-weight:800;border:2px solid #1565C0;border-radius:10px;background:#fff;color:#1565C0;cursor:pointer";
+  o.onclick=function(){ if(window.doLogout) window.doLogout(); };
+  b.appendChild(o); c.appendChild(b); document.body.appendChild(c);
+}
+async function startSessionWatch(user){
+  ssStop(); ssBlock(true);
+  let mySid = ""; try{ mySid = localStorage.getItem("acs_sid")||""; }catch(e){}
+  if(!mySid){
+    /* staff-पैनल: OTP के बिना नया session नहीं (दूसरे फ़ोन का session बेवजह बंद न हो); सीखने वाला पैनल: नया session server से */
+    if(NEED_OTP){ sessionCurtain(user, "otp"); return; }
+    try{
+      const res = await httpsCallable(functions,"gjLogin")({});
+      mySid = (res && res.data && res.data.sessionId) || "";
+      if(mySid){ try{ localStorage.setItem("acs_sid", mySid); }catch(e){} }   /* लिखा न जा सके, तब भी इस पन्ने का पहरा इसी नंबर से */
+    }catch(e){}
+  }
+  if(!mySid){ sessionCurtain(user, "session"); return; }
+  SS_TIMER=setTimeout(function(){ if(!SS_OK) sessionCurtain(user, "session"); }, 15000);
+  SS_UNSUB = onSnapshot(doc(db,"sessions",user.uid), { includeMetadataChanges: true }, (snap)=>{
+    const md = snap && snap.metadata;
+    if(md && (md.fromCache || md.hasPendingWrites)) return;   /* सिर्फ़ server की पक्की बात */
+    const d = (snap && snap.exists()) ? snap.data() : null;
+    const act = d && d.activeSession;
+    if(!act){ sessionCurtain(user, NEED_OTP ? "otp" : "lost"); return; }
+    if(act!==mySid){
+      ssStop();
       alert("आपने दूसरी जगह login किया — यह session बंद हो रहा है।");
-      doLogout();
+      doLogout(); return;
     }
-  },()=>{ /* rules पढ़ने से रोकें तो चुप */ });
+    if(NEED_OTP){
+      const exp = Number(d.otpExp || 0);
+      if(!(d.otp===true && exp>Date.now() && otpRoleOk(d.otpRoles))){ sessionCurtain(user, "otp"); return; }
+      clearTimeout(SS_EXP); SS_EXP=setTimeout(function(){ sessionCurtain(user, "otp"); }, Math.min(exp-Date.now(), 2147000000));
+    }
+    clearTimeout(SS_TIMER); SS_TIMER=null;
+    ssBlock(false);
+    if(!SS_OK){ SS_OK=true; if(SS_RES) SS_RES(true); }
+  },()=>{ sessionCurtain(user, "session"); });
 }
 
 /* ═══ 10-मिनट auto-logout (screen-silent) ═══ */
@@ -1964,7 +2160,7 @@ function startIdleTimer(){
   resetIdle();
 }
 
-window.doLogout = async ()=>{ try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); }catch(e){} location.href="/dashboard/index.html"; };
+window.doLogout = async ()=>{ try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); localStorage.removeItem("acs_otp_sid"); }catch(e){} location.href="/dashboard/index.html"; };
 
 /* ═══════════════════════════════════════════════════════════════
    v4.2 (काम-6 चरण-1+2) — प्रशिक्षु-इंजन: तीनों प्रशिक्षु-घरों पर जागे

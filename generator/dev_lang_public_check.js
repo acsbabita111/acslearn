@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/dev_lang_public_check.js : v1.0 (17-Nov-2026, कन्नड़ क-4) · जाँच-यंत्र
+   generator/dev_lang_public_check.js : v1.1 (06-Dec-2026: साइट की भाषा-सूची .acs-langs जाँच से बाहर, क्योंकि वह अब पन्ना खुलते ही भरी रहती है; v1.0 17-Nov-2026, कन्नड़ क-4) · जाँच-यंत्र
    काम: एक भाषा के तीन सार्वजनिक पन्ने (भाषा-घर, करियर, करियर टेस्ट) चलते हुए रूप में देखना।
    Founder का आदेश (16-Nov-2026): "कन्नड मे सब कुछ कन्नड मे ही हो। अंग्रेजी कहे को रहेगा।"
    यह यंत्र पन्ने को नक़ली browser (jsdom) में उसकी अपनी scripts के साथ खोलता है (links.js, acs-universal.js,
@@ -59,7 +59,7 @@ async function open(file) {
 }
 function texts(c) {
   /* छोड़े जाते हैं: भाषा चुनने की सूची (हर भाषा का नाम उसकी अपनी लिपि में) और डाक-पता (#acsAddr: नियम से Latin में) */
-  const out = [], SKIP = "script,style,noscript,template,#acsLangList,[data-lname],#acsAddr";
+  const out = [], SKIP = "script,style,noscript,template,#acsLangList,[data-lname],#acsAddr,#acsTranslatePanel .acs-langs";   /* (06-Dec-2026, v1.1) साइट की भाषा-सूची अब पन्ना खुलते ही भरी रहती है; उसमें हर भाषा का नाम तीन रूप में (Founder का नियम, 15-Nov-2026) */
   const tw = c.d.createTreeWalker(c.d.body, c.w.NodeFilter.SHOW_TEXT); let n;
   while ((n = tw.nextNode())) { const t = n.nodeValue.replace(/\s+/g, " ").trim(); if (!t) continue; const e = n.parentElement; if (!e || e.closest(SKIP)) continue; out.push({ where: "पाठ", t }); }
   c.d.querySelectorAll("[aria-label],[title],[alt],[placeholder]").forEach(e => { if (e.closest(SKIP)) return; ["aria-label", "title", "alt", "placeholder"].forEach(a => { const v = e.getAttribute(a); if (v && v.trim()) out.push({ where: a, t: v.trim() }); }); });

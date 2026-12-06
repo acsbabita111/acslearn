@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 /* ================================================================
    dev_panel_i18n_check.js v1.9 (21-Nov-2026) : पैनल-1 का पहरेदार
+   (05-Dec-2026, Google Join v1.1): नक़ली claimSession अब असली server की तरह sessionId लौटाता है (लॉगिन-पन्ना अब
+     sessionId के बिना आगे नहीं बढ़ता, स्वतंत्र ऑडिट GJ-H03)।
+   (05-Dec-2026, Google से जुड़ें): रजिस्ट्रेशन का पन्ना पहले Google वाला कार्ड दिखाता है; joinStep1 पहले "ईमेल वाले फ़ॉर्म" का बटन दबाता है (JG);
+     लॉगिन के module में google-join.js का dynamic import भी नक़ली (window.__importGJ) से बदलता है।
    v1.9 (खेप M-1): LE जाँच में भाषा-घर का "Login / Dashboard": पैनल वाली भाषा (kn) पर ?lang=kn, बाक़ी (te) पर ?lang=en,
    और /contact/en/ जैसे पते (भाषा दूसरे हिस्से में) पर ?lang=en (acs-universal.js v2.9)।
    v1.8 (कन्नड़ क-1 v1.3, ऑडिट की शर्त): English नियम-पत्र बासी या ग़ायब हो, तो हिंदी नियम पन्ने के भीतर नहीं दिखते (J6, J7, J7b):
@@ -106,14 +110,15 @@ class Loader extends ResourceLoader {
   }
 }
 function loginTransform(html) {
-  let n = 0, dyn = 0;
+  let n = 0, dyn = 0, gj = 0;
   const out = html.replace(/<script type="module">([\s\S]*?)<\/script>/, function (m, body) {
     n++;
     body = body.replace(/^import \{([^}]*)\} from "[^"]*";$/gm, function (x, names) { n++; return "const {" + names.replace(/(\w+) as (\w+)/g, "$1: $2") + "} = window.__FB;"   /* "a as b" (import) = "a: b" (destructuring) */; });
     body = body.replace('import("/assets/rules-gate.js")', function () { dyn++; return "window.__importGate()"; });
+    body = body.replace('import("/assets/google-join.js")', function () { gj++; return "window.__importGJ()"; });   /* (05-Dec-2026) Google से लॉगिन */
     return "<script>(async function(){\n" + body + "\n})();</script>";
   });
-  if (n !== 5 || dyn !== 1) throw new Error("लॉगिन का module-script बदला हुआ है (imports " + (n - 1) + ", dynamic " + dyn + ") : robot अद्यतन करें");
+  if (n !== 5 || dyn !== 1 || gj !== 1) throw new Error("लॉगिन का module-script बदला हुआ है (imports " + (n - 1) + ", dynamic " + dyn + ", google " + gj + ") : robot अद्यतन करें");
   return out;
 }
 const GATE_CLASSIC = GATE.replace("export function rulesGate", "function rulesGate") + "\n;window.__RG={rulesGate:rulesGate};";
@@ -167,6 +172,7 @@ async function openPage(file, opt) {
         getFunctions: () => ({}), httpsCallable: (f, name) => (d => w.__CALL(name, d).then(r => ({ data: r })))
       };
       w.__importGate = () => { if (!w.__RG) w.eval(GATE_CLASSIC); return Promise.resolve(w.__RG); };
+      w.__importGJ = () => (opt.gj ? Promise.resolve(opt.gj(w, ctx)) : Promise.reject(new Error("google-join.js robot में नहीं")));   /* (05-Dec-2026) */
       if (opt.fb) w.__FB = opt.fb(w, ctx);   /* (v1.2) dashboard-robot अपना नक़ली Firebase देता है */
     }
   });
@@ -218,7 +224,9 @@ function clean(ctx, where, opts) { const L = hindiLeaks(ctx, opts); return ck(wh
 function noErr(ctx, where) { const e = ctx.errors.splice(0); return ck(where + " : पन्ने में JS-त्रुटि शून्य", e.length === 0, e.slice(0, 4).join(" ‖ ")); }
 function bodyText(ctx) {
   const c = ctx.d.body.cloneNode(true);
-  c.querySelectorAll("#acsPanelLangBar,script,style").forEach(x => x.remove());
+  /* (06-Dec-2026, SEO-सफ़ाई v3.0 के बाद) साइट की भाषा-सूची (🌐, .acs-langs) अब पन्ना खुलते ही भरी रहती है (acs-universal.js v2.11)। उसमें हर भाषा का नाम
+     तीन रूप में होता है (Founder का नियम, 15-Nov-2026: देवनागरी, रोमन, अपनी लिपि)। इसलिए वह सूची इस तुलना से बाहर है, पैनल की भाषा-पट्टी की तरह। */
+  c.querySelectorAll("#acsPanelLangBar,#acsTranslatePanel .acs-langs,script,style").forEach(x => x.remove());
   return c.innerHTML.replace(/\s+/g, " ");
 }
 
@@ -230,7 +238,7 @@ const R = (() => { const w = { ACS_DESIGNATIONS: MX }; new Function("window", RC
 async function loginSuite() {
   const OPEN = (o) => openPage("dashboard/index.html", Object.assign({ transform: loginTransform, urlPath: "/dashboard/" }, o));
   const H = {
-    "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true }),
+    "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true, sessionId: "s-robot" }), "gjLogin": (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) }),
     "rulesStatus": () => ({ applies: true, need: true, current: "1.3" }), "rulesAccept": () => ({ ok: true }),
     "requestLoginOtp": () => ({ ok: true }), "verifyLoginOtp": () => ({ ok: true }),
     "requestPasswordResetOtp": () => ({ ok: true }), "verifyPasswordResetOtp": () => ({ ok: true }),
@@ -307,7 +315,7 @@ async function loginSuite() {
   c.w.doLogin(); await waitFor(c, () => c.d.getElementById("rulesGateRetry"), 3000); await settle(c);
   clean(c, "L7 नियम-स्थिति जाँच विफल परदा");
   c.dom.window.close();
-  c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, H, { claimSession: () => rej("unavailable") }) });
+  c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, H, { gjLogin: () => rej("unavailable") }) });   /* (Google Join v1.1.3) लॉगिन का session server का gjLogin बनाता है */
   click(c, c.d.querySelectorAll("#roleGrid .role-card")[0]); c.w.goStep2(); c.d.getElementById("f-email").value = "a@b.co"; c.d.getElementById("f-pass").value = "x";
   await c.w.doLogin(); await settle(c); clean(c, "L7 session शुरू नहीं हुई");
   c.dom.window.close();
@@ -322,7 +330,9 @@ async function loginSuite() {
   clean(c, "L8 OTP-चरण (घड़ी चलते हुए)");
   await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP अधूरा");
   ["o1", "o2", "o3", "o4", "o5", "o6"].forEach((id, i) => { c.d.getElementById(id).value = String(i + 1); });
-  c.handlers.verifyLoginOtp = () => ({ ok: false }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP ग़लत (server ok:false)");
+  c.handlers.gjLogin = () => rej("permission-denied", "wrong", { reason: "wrong", attemptsLeft: 2 }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP ग़लत (server wrong)");
+  c.handlers.gjLogin = () => rej("permission-denied", "locked", { reason: "locked", hoursLeft: 12 }); await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP रोक (server locked)");
+  c.handlers.gjLogin = (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) });
   c.handlers.requestLoginOtp = () => ({ ok: true }); await c.w.resendLoginOtp(); await settle(c); clean(c, "L8 नया OTP भेजा");
   c.handlers.requestLoginOtp = () => { throw {}; }; await c.w.resendLoginOtp(); await settle(c); clean(c, "L8 दोबारा OTP अभी नहीं");
   noErr(c, "L7-L8");
@@ -420,6 +430,9 @@ const HJ = {
 };
 async function joinStep1(c, o) {
   const $ = id => c.d.getElementById(id);
+  /* (05-Dec-2026, Google से जुड़ें) पन्ना पहले "Google से जुड़ें" कार्ड दिखाता है; ईमेल वाला फ़ॉर्म उसके बटन से खुलता है */
+  if (c.d.body.classList.contains("gj-mode")) { click(c, c.d.querySelector("[data-gj-old]")); await settle(c); }
+  if (!ck("JG ईमेल वाला फ़ॉर्म खुला (Google कार्ड से आगे)", !c.d.body.classList.contains("gj-mode"))) return;
   typeIn(c, $("nameLocal"), "राम कुमार"); c.userVals.add("राम कुमार");
   typeIn(c, $("nameRoman"), "RAM KUMAR"); typeIn(c, $("fatherNameRoman"), "RAM PRASAD");
   typeIn(c, $("mobile"), "9876543210"); typeIn(c, $("email"), "ram@example.com");

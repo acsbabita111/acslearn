@@ -1,7 +1,7 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v949';  // 2026-12-06 SEO-safai v3.0 (Search Console 06-Dec-2026): कड़ी-पट्टी, निवेदन की कड़ी में #, index.html वाला पता साफ़ पते पर; नेटवर्क में मशरूम, वेल्डिंग और CA फ़र्म की सूची; प्रिंटर के पाठ-पन्ने हल्के
+const CACHE_VERSION = 'v950';  // 2026-12-06 Google Join v1.1.4: एक बटन से पैनल; session और OTP का सबूत server पर (gjLogin); पैनल पहले session पक्का करता है; Google वाला रास्ता पहले सिर्फ़ जाँच वाले Gmail के लिए (assets/google-join.js नई, dashboard.js v6.53.0, en/kn/bn पैनल-पैक)
 // पिछला 'v948'  // 2026-12-04 49 नए उद्यम-कार्ड (उद्यम-फ़ैक्टरी)
 // पिछला 'v947'  // 2026-12-03 7 नए उद्यम-कार्ड (उद्यम-फ़ैक्टरी)
 // पिछला 'v946'  // 2026-12-02 56 new card numbers reserved (U1159-U1214, page pending)

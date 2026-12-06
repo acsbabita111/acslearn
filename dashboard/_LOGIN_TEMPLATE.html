@@ -205,6 +205,23 @@ a{text-decoration:none;color:inherit}
   .role-name,.role-card.learner .role-name{font-size:17px}
 }
 @media(min-width:1000px){.role-grid{grid-template-columns:repeat(6,1fr);gap:12px}}
+
+/* ═══ (05-Dec-2026, Google Join v1.1) एक बटन से पैनल: पहला कार्ड c0 ═══ */
+body.gj-front .step-wrap{display:none}
+.gjEnter{text-align:center}
+.gjEnterSub{font-size:16px;color:var(--gray);margin:4px 0 2px;line-height:1.6}
+.gjBtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:340px;margin-top:12px;font-family:inherit;font-size:18px;font-weight:700;color:#1f1f1f;background:#fff;border:2px solid #747775;border-radius:999px;padding:11px 18px;cursor:pointer;box-shadow:0 4px 0 #9aa0a6;line-height:1.4}
+.gjBtn:active{transform:translateY(2px);box-shadow:0 2px 0 #9aa0a6}
+.gjBtn[disabled]{opacity:.6;cursor:wait}
+.gjBtn svg{flex:0 0 auto}
+.gjConsent{font-size:16px;color:var(--text);margin:10px auto 0;max-width:400px;line-height:1.6;text-align:center}
+.gjConsent a{color:var(--blue);font-weight:700}
+.gjInapp{display:none;margin:10px auto 0;max-width:420px;background:#FFF8E1;border:2px solid var(--gold);border-radius:10px;padding:12px;font-size:16px;line-height:1.6;text-align:center}
+.gjInapp b{display:block;color:var(--navy)}
+.gjInapp a.gjChrome{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;font-weight:800;text-decoration:none;border-radius:9px;padding:9px 16px}
+.gjCopied{display:none;color:var(--green);font-weight:700;margin-top:6px}
+.gjUrl{display:none;margin-top:6px;font-size:16px;word-break:break-all;background:#fff;border:1px dashed var(--gold);border-radius:8px;padding:6px}
+.gjSmall{font-family:inherit;font-size:16px;font-weight:700;color:var(--blue);background:#fff;border:2px solid var(--blue);border-radius:9px;padding:8px 14px;cursor:pointer;margin-top:8px}
 </style>
 <title>लॉगिन / डैशबोर्ड — अप्लाइड कंप्यूटर स्कूल</title>
 <script src="/assets/acs-config.js"></script>
@@ -215,7 +232,7 @@ a{text-decoration:none;color:inherit}
 <meta name="robots" content="noindex,follow" />
 <link rel="canonical" href="https://acslearn.com/dashboard/" />
 </head>
-<body class="hi">
+<body class="hi gj-front">
 
 <!-- ── NAVBAR ── -->
 <div class="tiranga-bar"></div>
@@ -265,14 +282,59 @@ a{text-decoration:none;color:inherit}
   </div>
 </div>
 
+<!-- ── (05-Dec-2026, Google Join v1.1) पहला कार्ड: एक बटन से पैनल ──
+     Founder का आदेश: "नया हो या पुराना, हर यूजर एक क्लिक पर अपने पैनल पर जाए। लॉगिन पर कोई विकल्प नहीं।"
+     और (10:57): "पूरा प्रोसेस आसान"। इसलिए सिर्फ़ एक बटन। नया यूजर सीधे नौकरी-इच्छुक पैनल में (11:44); भूमिका पैनल के ऊपर
+     वाले dropdown से बदलती है। विद्यार्थी, नौकरी-इच्छुक, उद्यमी के अलावा हर भूमिका पर पुराने नियम की तरह Email-OTP। ईमेल-पासवर्ड वाला पुराना रास्ता सिर्फ़ तब दिखता है, जब Google वाला रास्ता न चले
+     (या पते में ?email=1 हो); वरना पुराने ईमेल-पासवर्ड वाले यूजर का पैनल बंद हो जाता। -->
+<div class="card show gjEnter" id="c0">
+  <div class="card-title">अपने पैनल में जाएँ</div>
+  <div class="gjEnterSub">नया हो या पुराना, सबके लिए एक ही बटन।</div>
+  <button type="button" class="gjBtn" id="gjEnterBtn" onclick="doGoogleEnter()"><svg width="24" height="24" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Google से आगे बढ़ें</span></button>
+  <div class="gjConsent">
+    <div>आगे बढ़ने का अर्थ है कि आप ACS का नियम-पत्र मानते हैं।</div>
+    <div><a href="/rules-consent-learner.html" data-href-en="/en/rules-consent-learner.html" target="_blank" rel="noopener">📜 नियम-पत्र पढ़ें</a></div>
+    <div>18 साल से कम हैं, तो माता-पिता की अनुमति से आगे बढ़ें।</div>
+  </div>
+  <div class="alert alert-err" id="a0" role="status" aria-live="polite" style="margin-top:10px"></div>
+  <div class="gjInapp" id="gjInapp">
+      <b>⚠️ यह पन्ना किसी ऐप (Instagram या Facebook) के अंदर खुला है।</b>
+      <span>Google ऐसे ऐप के अंदर जुड़ने नहीं देता। कृपया यह पन्ना Chrome में खोलें।</span><br>
+      <a class="gjChrome" data-gj-chrome href="#">Chrome में खोलें</a><br>
+      <button type="button" class="gjSmall" data-gj-copy>पन्ने का पता कॉपी करें</button>
+      <div class="gjCopied" data-gj-copied>पता कॉपी हो गया। अब Chrome खोलें और ऊपर पता चिपकाएँ।</div>
+      <div class="gjCopied" data-gj-copyfail>पता कॉपी नहीं हुआ। नीचे लिखा पता Chrome में ख़ुद लिखें।</div>
+      <div class="gjUrl" data-gj-url data-i18n-skip></div>
+    </div>
+  <button type="button" class="btn btn-outline" id="gjEmailWay" style="display:none" onclick="goStep(1)">ईमेल-पासवर्ड से लॉगिन करें</button>
+  <div id="gjText" hidden>
+    <span data-k="m_wait">Google की खिड़की खुल रही है। अपना खाता चुनें।</span>
+    <span data-k="m_check">आपका खाता जाँचा जा रहा है। कृपया रुकें।</span>
+    <span data-k="e_closed">Google की खिड़की बंद हो गई। दोबारा बटन दबाएँ।</span>
+    <span data-k="e_blocked">फ़ोन ने Google की खिड़की रोक दी। दोबारा बटन दबाएँ।</span>
+    <span data-k="e_net">इंटरनेट ठीक से नहीं चल रहा। थोड़ी देर बाद दोबारा कोशिश करें।</span>
+    <span data-k="e_notReady">Google वाला रास्ता अभी चालू नहीं है। नीचे ईमेल और पासवर्ड से लॉगिन करें।</span>
+    <span data-k="e_otherCred">यह ईमेल पहले ईमेल और पासवर्ड से जुड़ा है। उसी से लॉगिन करें।</span>
+    <span data-k="e_emailNv">इस Google खाते का ईमेल पक्का नहीं है। कोई दूसरा खाता चुनें।</span>
+    <span data-k="e_reauth">लॉगिन पुराना हो गया है। दोबारा Google बटन दबाएँ।</span>
+    <span data-k="e_other">यह ईमेल पहले से किसी दूसरे खाते से जुड़ा है। नीचे के बटन से ईमेल और पासवर्ड से लॉगिन करें।</span>
+    <span data-k="e_later">अभी हमारी तरफ़ से दिक़्क़त है। थोड़ी देर बाद दोबारा कोशिश करें।</span>
+    <span data-k="e_regClosed">इस भूमिका का आपका पुराना रजिस्ट्रेशन बंद है। ACS से संपर्क करें।</span>
+    <span data-k="e_regMismatch">आपके रजिस्ट्रेशन में गड़बड़ी है। ACS से संपर्क करें।</span>
+    <span data-k="e_inapp">यह पन्ना किसी ऐप के अंदर खुला है। ऊपर के बटन से इसे Chrome में खोलें।</span>
+    <span data-k="e_generic">कुछ गड़बड़ हुई। दोबारा कोशिश करें, या नीचे ईमेल और पासवर्ड से लॉगिन करें।</span>
+  </div>
+</div>
+
 <!-- ── STEP 1: ROLE ── -->
-<div class="card show" id="c1">
+<div class="card" id="c1">
   <!-- (login v2, 12-Jul-2026) tiles hardcode निरस्त — matrix v1.4 + roles.js से
        अपने-आप बनते हैं (join.html जैसा; 13वाँ कार्ड आए तो यहाँ कुछ नहीं बदलना)।
        लिपि-bracket नियम: हर English शब्द का देवनागरी-उच्चारण पहले। -->
   <div class="role-grid" id="roleGrid"></div>
   <div class="alert alert-err" id="a1"></div>
   <button class="btn btn-blue" style="margin-top:12px" onclick="goStep2()" id="btn1">आगे बढ़ें →</button>
+  <button type="button" class="btn btn-outline" onclick="goStep(0)">← एक बटन वाले आसान रास्ते पर लौटें</button>
 </div>
 
 <!-- ── STEP 2: LOGIN ── -->
@@ -441,8 +503,9 @@ const app = initializeApp({apiKey:"AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",auth
 const auth = getAuth(app), db = getFirestore(app);
 const functions = getFunctions(app, "us-central1");
 const fnReqOtp = httpsCallable(functions, "requestLoginOtp");
-const fnVerOtp = httpsCallable(functions, "verifyLoginOtp");
-const fnClaim  = httpsCallable(functions, "claimSession");
+/* (v1.1.3, Google Join; चौथा ऑडिट) हर लॉगिन का session server का gjLogin बनाता है। OTP वाली भूमिका में वही server
+   OTP भी जाँचता है (office का verifyLoginOtp अब यहाँ नहीं): सबूत sessions/{uid} में, browser में नहीं। */
+const fnLogin  = httpsCallable(functions, "gjLogin");
 const fnReqReset = httpsCallable(functions, "requestPasswordResetOtp");
 const fnVerReset = httpsCallable(functions, "verifyPasswordResetOtp");
 
@@ -526,7 +589,8 @@ const $ = (id) => document.getElementById(id);
   });
 })();
 /* UI helpers */
-function show(id){ ["c1","c2","c3","c5","cFP"].forEach((c)=>{ const el=$(c); if(el) el.classList.remove("show"); }); const t=$(id); if(t) t.classList.add("show"); }
+function show(id){ ["c0","c1","c2","c3","c5","cFP"].forEach((c)=>{ const el=$(c); if(el) el.classList.remove("show"); }); const t=$(id); if(t) t.classList.add("show");
+  document.body.classList.toggle("gj-front", id==="c0"); }   /* (05-Dec-2026) एक-बटन वाले कार्ड पर ऊपर की 1-2-3 पट्टी नहीं */
 function setStep(n){ for(let i=1;i<=3;i++){ const c=$("sc"+i); if(c) c.className="step-circle"+(i<n?" done":i===n?" active":""); } const l1=$("sl1"),l2=$("sl2"); if(l1) l1.className="step-line"+(n>1?" done":""); if(l2) l2.className="step-line"+(n>2?" done":""); }
 function fieldErr(id,msg){ const e=$(id); if(e) e.textContent=msg||""; }
 function box(id,msg,ok){ const a=$(id); if(a){ a.textContent=msg||""; a.style.display=msg?"block":"none"; a.className="alert"+(ok?"":" alert-err"); } }
@@ -566,6 +630,90 @@ function startOtpTimer(){
   },1000);
 }
 
+/* ═══ (05-Dec-2026, Google Join v1.1) एक बटन से पैनल ═══
+   Google से लॉगिन → server googleEnter: सेव भूमिका, या (बिल्कुल नया यूजर) विद्यार्थी का रजिस्ट्रेशन तुरंत।
+   फिर finishLogin (session का दावा, नियम-पत्र की जाँच, सही पैनल)। बीच में कोई सवाल नहीं (Founder, 05-Dec)।
+   (v1.1.1) विद्यार्थी, नौकरी-इच्छुक, उद्यमी के अलावा हर भूमिका (शिक्षक, केंद्र, टीम ...): पहले Email-OTP (पुराने
+   ईमेल-पासवर्ड रास्ते जैसा, वही c3 कार्ड और वही verifyLoginOtp), फिर finishLogin।
+   भूमिका बदलना: पैनल के ऊपर वाला dropdown (assets/dashboard.js)।
+   ?go=1 : join.html के बटन से Google-लॉगिन होकर आया (hint = वहाँ चुनी सीखने वाली भूमिका; सहमति join पर दिखी)।
+   ?go=1&sw=1 : पैनल के dropdown से OTP वाली भूमिका चुनकर आया (सहमति का कोई नया काम नहीं)।
+   ?email=1 : ईमेल-पासवर्ड वाला पुराना रास्ता सीधे। साझा काम /assets/google-join.js में। */
+function gjT(k){ const e=document.querySelector('#gjText [data-k="'+k+'"]'); return e?e.textContent:""; }
+let GJP=null;
+function gjLoad(){ if(!GJP){ GJP=import("/assets/google-join.js"); GJP.catch(function(){ GJP=null; }); } return GJP; }
+window.__gjPreload=function(){ try{ gjLoad(); }catch(_e){} };
+const GJQ=new URLSearchParams(location.search), GJ_GO=GJQ.get("go")==="1", GJ_SW=GJQ.get("sw")==="1", GJ_EMAIL=GJQ.get("email")==="1", GJ_HINT=String(GJQ.get("hint")||"");
+/* (v1.1.3) Google वाला रास्ता पहले सिर्फ़ जाँच वाले Gmail के लिए (server gj_launch.json); ?gj=1 = जाँच करने वाला */
+const GJ_FORCE=GJQ.get("gj")==="1";
+let GJ_BUSY=false;
+let GJ_OTP=false;   /* Google वाले यूजर का OTP-कार्ड खुला है */
+const GJ_EMAIL_WAY=["e_notReady","e_otherCred","e_other","e_generic"];
+function gjFail(k){
+  show("c0"); box("a0",gjT(k)||gjT("e_generic"));
+  const w=$("gjEmailWay"); if(w) w.style.display=(GJ_EMAIL_WAY.indexOf(k)>-1)?"":"none";
+}
+/* Google से लॉगिन हो चुका: server बताता है कि कौन-सा पैनल */
+async function gjAfterSignIn(G,u,ui){
+  box("a0",gjT("m_check"),true);
+  const res=await G.callEnter(GJ_HINT,ui);
+  if(!res || !res.role) throw new Error("no role");
+  box("a0","");
+  const email=String((u&&u.email)||"").trim().toLowerCase();
+  if(NO_OTP.includes(res.role)){ await finishLogin(res.role,email,"a0"); return; }
+  /* शिक्षक, केंद्र, टीम ...: पुराने नियम की तरह Email-OTP, फिर finishLogin (verifyLoginOtp में) */
+  ROLE=res.role;
+  const fe=$("f-email"); if(fe) fe.value=email;
+  await fnReqOtp({email:email,lang:otpMailLang()});
+  GJ_OTP=true;
+  const b3=$("back3"); if(b3) b3.onclick=gjOtpBack;
+  show("c3"); setStep(3); clearOtp(); startOtpTimer(); window.scrollTo(0,0);
+}
+async function gjOtpBack(){
+  if(!GJ_OTP){ goStep(2); return; }
+  GJ_OTP=false; ROLE="";
+  try{ const G=await gjLoad(); await G.signOutQuiet(); }catch(_e){}
+  show("c0"); box("a0",""); window.scrollTo(0,0);
+}
+window.doGoogleEnter = async function(){
+  box("a0","");
+  const btn=$("gjEnterBtn"); if(!btn||btn.disabled) return;
+  let G=null;
+  try{ G=await gjLoad(); }catch(e){ gjFail("e_notReady"); return; }
+  if(G.wireInapp($("gjInapp"),[btn])){ box("a0",gjT("e_inapp")); return; }
+  btn.disabled=true; GJ_BUSY=true; box("a0",gjT("m_wait"),true);
+  let signed=false;
+  try{
+    const u=await G.googleSignIn(); signed=true;
+    await gjAfterSignIn(G,u,"login");
+  }catch(e){
+    const k=G.errKey(e);
+    if(signed) await G.signOutQuiet();
+    if(k==="e_inapp") G.wireInapp($("gjInapp"),[btn]);
+    gjFail(k);
+  }
+  btn.disabled=false;
+};
+/* पन्ना खुलते ही: फ़ाइल पहले से लदी रहे (बटन दबाते ही Google की खिड़की खुले; देर हो तो फ़ोन खिड़की रोक देता है)।
+   ?go=1 हो और Google से लॉगिन यूजर हो, तो बिना दोबारा बटन दबाए आगे। ?email=1 हो, तो सीधे पुराना रास्ता। */
+(async function(){
+  if(GJ_EMAIL){ show("c1"); return; }
+  if(!GJ_GO){
+    setTimeout(window.__gjPreload,300);
+    /* (v1.1.3) Google वाला रास्ता अभी सबके लिए खुला नहीं (या पता न चले): पहले जैसा ईमेल-पासवर्ड वाला रास्ता */
+    if(!GJ_FORCE){ let open=null; try{ const G=await gjLoad(); open=await G.launchOpen(); }catch(_e){}
+      if(open!==true && !GJ_BUSY) show("c1"); }
+    return;
+  }
+  let G=null; try{ G=await gjLoad(); }catch(_e){ return; }
+  let u=null; try{ u=await G.currentGoogleUser(); }catch(_e){}
+  if(!u) return;
+  const btn=$("gjEnterBtn"); if(btn) btn.disabled=true;
+  try{ await gjAfterSignIn(G,u,GJ_SW?"":"join"); }
+  catch(e){ const k=G.errKey(e); await G.signOutQuiet(); gjFail(k); }
+  if(btn) btn.disabled=false;
+})();
+
 /* 2) LOGIN — password → role-check → OTP या सीधे */
 window.doLogin = async function(){
   fieldErr("e-email",""); fieldErr("e-pass",""); box("a2","");
@@ -604,11 +752,14 @@ window.verifyLoginOtp = async function(){
   const btn=$("btn3"); btn.disabled=true; const old=btn.textContent; btn.textContent="जाँच…";
   try{
     const email=($("f-email").value||"").trim().toLowerCase();
-    const res=await fnVerOtp({email,code});
-    if(res&&res.data&&res.data.ok===false) throw new Error(res.data.message||"OTP ग़लत");
-    await finishLogin(ROLE,email,"a3");
+    /* (v1.1.3) OTP server पर जँचता है (gjLogin): सही हो, तभी session और पैनल */
+    const res=await finishLogin(ROLE,email,"a3",code);
+    if(res&&res.otpErr){
+      box("a3",(res.otpErr==="locked")?"बहुत बार ग़लत — थोड़ी देर बाद कोशिश करें।":"OTP ग़लत या समाप्त।");
+      clearOtp(); const o=$("o1"); if(o) o.focus();
+    }
   }catch(e){
-    box("a3",(e&&e.message)||"OTP ग़लत या समाप्त।");
+    box("a3","OTP ग़लत या समाप्त।");
     clearOtp(); const o=$("o1"); if(o) o.focus();
   }
   btn.disabled=false; btn.textContent=old;
@@ -712,15 +863,31 @@ window.submitForgotReset = async function(){
 };
 
 /* single-session claim → dashboard */
-async function finishLogin(role,email,errBox){
+/* (05-Dec-2026, ऑडिट GJ-H03) नया session-नंबर याद रखो। पहले याद नहीं होता था: पिछली बार का बचा नंबर
+   dashboard खुलते ही "आपने दूसरी जगह login किया" कहकर बाहर कर देता था। लिखना न हो सके, तो पुराना मिटाओ
+   (तब dashboard ख़ुद नया दावा करता है); मिटाना भी न हो सके, तो login आगे नहीं बढ़ता। */
+function gjKeepSid(sid){
+  try{ localStorage.setItem("acs_sid",sid); if(localStorage.getItem("acs_sid")===sid) return true; }catch(_e){}
+  try{ localStorage.removeItem("acs_sid"); return localStorage.getItem("acs_sid")===null; }catch(_e){ return false; }
+}
+async function finishLogin(role,email,errBox,code){
   /* single-session (v1.2 नियम) — session-claim अनिवार्य: विफल हो तो login न बढ़े
      (H-6, काम-13 कदम-2)। network झपकी के लिए एक बार retry; फिर भी विफल तो
-     signOut + साफ़ संदेश — चुप-fail व आधा-login दोनों निषेध। */
-  let claimed=false;
-  for(let att=1; att<=2 && !claimed; att++){
-    try{ await fnClaim({}); claimed=true; }
-    catch(e){ if(att<2) await new Promise(function(r){ setTimeout(r,1000); }); }
+     signOut + साफ़ संदेश — चुप-fail व आधा-login दोनों निषेध।
+     (v1.1.3) session server का gjLogin बनाता है; code हो, तो वही OTP भी जाँचता है (एक ही कोशिश: OTP एक बार ही चलता है)।
+     OTP की ग़लती (wrong, expired, locked, noOtp ...) पर {otpErr} लौटता है: OTP-कार्ड वहीं रहता है। */
+  let claimed=false, otpErr="";
+  const tries = code ? 1 : 2;
+  for(let att=1; att<=tries && !claimed; att++){
+    try{ const cr=await fnLogin(code?{code:code}:{}); const sid=cr&&cr.data&&cr.data.sessionId;
+      if(!sid) throw new Error("no session id");
+      if(code && !(cr.data.otp===true)) throw new Error("no otp");
+      claimed=gjKeepSid(sid);
+    }
+    catch(e){ const rs=e&&e.details&&e.details.reason; if(code&&rs){ otpErr=String(rs); break; } if(att<tries) await new Promise(function(r){ setTimeout(r,1000); }); }
   }
+  try{ localStorage.removeItem("acs_otp_sid"); }catch(_e){}   /* v1.1.2 का browser वाला निशान अब किसी काम का नहीं */
+  if(otpErr) return { otpErr: otpErr };
   if(!claimed){
     try{ await auth.signOut(); }catch(_e){}
     box(errBox||"a2","session शुरू नहीं हो सकी — Internet जाँचकर फिर से login करें।");

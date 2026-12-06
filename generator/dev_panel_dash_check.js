@@ -2,6 +2,11 @@
 /* ============================================================
    dev_panel_dash_check.js v4.1 (26-Nov-2026: "🧩 मेरे सेक्टर" पैनल की जाँचें S1 से S12, और "📚 मेरे विषय" का सुरक्षा-पहरा S13) · v4.0.1 (24-Nov-2026: प्रमाणपत्र के नारे का दर्ज क़र्ज़, ⚠️ के साथ; site का नारा बदला, प्रमाणपत्र अगले दौर में) · v4.0 (20-Nov-2026; v4.0 E-5b: वेबसाइट की परीक्षा में पहले चेहरे की जाँच, इसलिए परीक्षा-जाँच नक़ली कैमरे (एक चेहरा) से उस पन्ने से गुज़रती है, और वह पन्ना भी English में जाँचा जाता है; v3.9 E-5b: चेहरे की जाँच वाले पैनल में ऐप या वेबसाइट, वेबसाइट की चेतावनियाँ, "कैमरा बंद रहा" (O17); v3.8 E-4b: प्रमाणपत्र पर फ़ोटो (O16); v3.7 E-3b: परीक्षा में चेहरे की जाँच वाला पैनल (pnl-xface) data के साथ: झंडे, फ़ोटो, फ़ैसला (O15);
    v3.6 (19-Nov-2026; v3.6 P-8b: भरपाई-कक्षा और रद्द-गिनती (O14); v3.5 P-7b: कक्षा-पट (O13); v3.4 N-2b: बैनर-नाम माँगना और ACS की जाँच (O12); v3.3 N-1b: बोर्ड और बैनर वाला नाम: पहचान-कार्ड, online कोर्स के कार्ड (O11); v3.2 P-6b: "✉️ संदेश" (बातचीत, भेजना, अभिभावक का email, शिकायत), शिक्षक की विद्यार्थी-सूची और विद्यार्थी के कार्ड से बातचीत, ACS की "🚩 शिकायतें" (O10); v3.1 P-5b: विद्यार्थी-सूची, कोर्स रद्द करना, ACS की "रद्द" सूची और "वापसी आगे बढ़ाएँ", अटकी वापसी, विद्यार्थी के कार्ड पर रद्द कोर्स (O9); v3.0 P-3b: विद्यार्थी का online-कोर्स पर्दा, ACS की वापसी-सूची, खाता-बही (O6-O8); v2.9 P-2b: कक्षाएँ और YouTube कड़ी की जाँचें (O4, O5); v2.8 P-1b: शिक्षक के paid online कोर्स की जाँचें (O1-O3); v2.7 design D-4: टीम के पैनलों की जाँचें (D4 …); v2.6 design D-3: केंद्र के "Enrollment" की जाँचें (D3 …); v2.5 design D-2: विद्यार्थी के "मेरा केंद्र" की जाँचें (D2 …); v2.4 design D-1: कक्षा-कार्ड का नया रूप और "मेरा रूप" की जाँचें (D1 …, R1 … R11); v2.3 K-5b: प्रगति और सूचना-पट की जाँचें (K5 …); v2.2 K-4b: "काम व अंक" की जाँचें (K4 …); v2.1 K-3b: हाज़िरी की जाँचें (K3 …); v2.0 Founder का देखने वाला मोड (nazarChecks): 13 बाहरी घर नमूना-रूप में, किसी खाते की नज़र से, लिखने वाले काम बंद, तीनों भाषाएँ; v1.9 K-2b: शिकायत वाले रास्ते की जाँचें (K2 …) और Founder/Admin का पैनल pnl-abandon; v1.8 कक्षा-परत K-1b: class_server.js के नक़ली जवाब (K1_HANDLERS), पर्दों की 23 अपनी जाँचें (k1Checks), और हर भाषा की जाँच में सूची, सौंपने का फ़ॉर्म और खोज भी खुलते हैं; v1.7 15-Nov-2026; v1.7 कन्नड़ क-1: openDash, openDoc, openH अब हर पैनल-भाषा के लिए, और बाहर भी मिलते हैं (dev_panel_lang_check.js के लिए); English की जाँचें वही; v1.6 प्रमाणपत्र: नाम पूछने का डिब्बा (पिता / माता / अभिभावक), server में एक बार सहेजना, और बहुत लंबा नाम किनारे के भीतर; v1.5 पैनल-5: नियम-पत्र की कड़ी English नियम-पत्र पर; v1.4 प्रमाणपत्र पर नाम की नई पंक्तियाँ; v1.0 पैनल-2; v1.1 पैनल-3: server के संदेश; v1.2 पैनल-4: काग़ज़; v1.3 पैनल-4ख: सहेजा हुआ हिंदी data): सब 31 dashboard का English पहरेदार
+   (05-Dec-2026, Google Join v1.1.3): नक़ली Firebase में sessions/{uid} असली server (gjLogin) जैसा: activeSession "s-robot", otp:true,
+   otpExp एक घंटा आगे, otpRoles (team + सब सेवा-भूमिकाएँ); localStorage में सिर्फ़ acs_sid (browser वाला OTP-निशान अब नहीं)।
+   onSnapshot का नक़ली रूप dashboard.js v6.53.0 वाले options-तर्क ({ includeMetadataChanges: true }) को भी मानता है; नक़ली gjLogin।
+   (05-Dec-2026, Google Join v1.1.2): नक़ली Firebase में sessions/{uid}.activeSession = "s-robot" और localStorage में acs_sid/acs_otp_sid (असली staff-login जैसा)।
+   (05-Dec-2026, Google Join v1.1.1): नक़ली claimSession अब असली server की तरह sessionId लौटाता है (dashboard.js v6.51.0 में session-नंबर न मिले, तो पूरा पैनल ढकता है)।
    (v1.2, पैनल-4) काग़ज़ जो DOM में नहीं होते: प्रमाणपत्र का चित्र, परिचय-पत्र का चित्र, WhatsApp के पहले से लिखे संदेश,
    रिपोर्ट की छपाई, अभिरुचि-परीक्षण की कड़ी। English पैनल में इनमें देवनागरी शून्य (उपयोगकर्ता का अपना लिखा नाम छोड़कर);
    हिंदी पैनल में ये हिंदी में ही; भाषा बदलने पर कड़ियाँ और कार्ड साथ बदलते हैं।
@@ -62,7 +67,13 @@ function installDocKit(w, ctx) {
 }
 function makeFB(data, user) {
   return function (w, ctx) {
-    installDocKit(w, ctx); ctx.fbData = data;   /* (v3.5) जाँच नक़ली data बदल सके (कक्षा-पट का listener) */
+    installDocKit(w, ctx); ctx.fbData = data;
+    /* (05-Dec-2026, Google Join v1.1.2) असली login जैसा: server का sessions/{uid}.activeSession, और staff-पैनल के लिए
+       इसी session का OTP-निशान (dashboard.js v6.52.0 इनके बिना पैनल ढक देता है) */
+    data.sessions = data.sessions || {};
+    data.sessions[user.uid] = Object.assign({}, data.sessions[user.uid] || {}, { activeSession: "s-robot", otp: true, otpExp: Date.now() + 3600000,
+      otpRoles: ["team", "teacher", "ustad", "center", "workshop", "counselor", "employer", "foreign_agent", "finance_mitra", "vendor", "volunteer"] });
+    try { if (!w.localStorage.getItem("acs_sid")) w.localStorage.setItem("acs_sid", "s-robot"); } catch (e) {}   /* (v3.5) जाँच नक़ली data बदल सके (कक्षा-पट का listener) */
     const ref = (coll, id) => ({ __t: "doc", coll, id });
     const snapOf = (coll, id) => { const d = (data[coll] || {})[id]; return { exists: () => !!d, data: () => d, id, ref: { id } }; };
     return {
@@ -80,7 +91,7 @@ function makeFB(data, user) {
         return Promise.resolve({ docs, empty: !docs.length, size: docs.length, forEach: f => docs.forEach(f) });
       },
       /* (v3.5, P-7b) listener दर्ज रहते हैं: जाँच data बदलकर ctx.fire(coll, id) से उन्हें फिर चला सकती है; बंद करने पर हटते हैं */
-      onSnapshot: (r, cb, er) => { const rec = { r, cb, er }; ctx.snaps = (ctx.snaps || []).concat([rec]); setTimeout(() => cb(snapOf(r.coll, r.id)), 0);
+      onSnapshot: (r, a, b, c) => { const hasOpt = a && typeof a === "object"; const cb = hasOpt ? b : a, er = hasOpt ? c : b; const rec = { r, cb, er }; ctx.snaps = (ctx.snaps || []).concat([rec]); setTimeout(() => cb(snapOf(r.coll, r.id)), 0);
         ctx.fire = (coll, id) => (ctx.snaps || []).filter(x => x.r.coll === coll && x.r.id === id).forEach(x => x.cb(snapOf(coll, id))); ctx.fbData = data;
         return () => { ctx.snaps = (ctx.snaps || []).filter(x => x !== rec); }; },
       getFunctions: () => ({}), httpsCallable: (f, name) => (d => w.__CALL(name, d).then(r => ({ data: r })))
@@ -152,7 +163,7 @@ function fixture(info, sc) {
   }
   return data;
 }
-const HANDLERS = { claimSession: () => ({ ok: true }), rulesStatus: () => ({ applies: false }) };
+const HANDLERS = { claimSession: () => ({ ok: true, sessionId: "s-robot" }), gjLogin: () => ({ sessionId: "s-robot", otp: false }), rulesStatus: () => ({ applies: false }) };   /* (05-Dec-2026, Google Join v1.1.1) असली server की तरह sessionId; dashboard.js v6.51.0 बिना session-नंबर के पूरा पैनल ढक देता है */
 
 async function openDash(file, sc, lang, noEngine) {
   const info = pageInfo(file);
@@ -179,6 +190,7 @@ async function runPage(file, sc) {
   await settle(c); await settle(c);
   const tag = file.replace(/^dashboard\//, "").replace(/\/index\.html$/, "") + (sc === "base" ? "" : " [" + sc + "]");
   ck(tag + " : dashboard खुला", up && !c.d.getElementById("appView").classList.contains("hidden"), "appView नहीं खुला");
+  ck(tag + " : session पक्का (पर्दा नहीं, पारदर्शी परदा हटा)", !c.d.getElementById("ssCurtain") && !c.d.getElementById("ssBlock"), (c.d.getElementById("ssCurtain") || {}).textContent || "ssBlock बचा");   /* (Google Join v1.1.2) */
   { const bt = k => ((c.d.querySelector('#acsPanelLangBar button[data-plang="' + k + '"]') || {}).textContent || "").trim();
     if (sc === "base") ck(tag + " : भाषा-पट्टी tagline के नीचे, बटनों पर नाम तीनों रूप में (हिन्दी · Hindi, अंग्रेज़ी · English)", !!c.d.querySelector("#acsPanelLangSlot #acsPanelLangBar") && bt("hi") === "हिन्दी · Hindi" && bt("en") === "अंग्रेज़ी · English", bt("hi") + " | " + bt("en")); }
   const navs = Array.from(c.d.querySelectorAll("#sideNav .si"));
@@ -1368,7 +1380,7 @@ async function roopChecks(pages) {
     click(c, q('[data-roop="bc"][data-v="p"]')); await settle(c);
     ck("R11 टीम का घर: बटन का रंग बदला", c.d.documentElement.style.getPropertyValue("--blue") === "#5E35B1"); c.dom.window.close(); }
 }
-const NZ_OK = { claimSession: 1, myBannerRequest: 1, liveBoardState: 1, listLiveHands: 1, listMyOnlineCourses: 1, listOnlineClasses: 1, listOnlineCatalog: 1, myOnlineCourses: 1, listOnlineLearners: 1, listMyThreads: 1, openThread: 1, myGuardianContact: 1, listMyClasses: 1, classRoster: 1, listAttendance: 1, myAttendance: 1, listWork: 1, myWork: 1, listNotices: 1, myNotices: 1 };   /* देखने के मोड में server तक सिर्फ़ ये जा सकते हैं */
+const NZ_OK = { claimSession: 1, gjLogin: 1, myBannerRequest: 1, liveBoardState: 1, listLiveHands: 1, listMyOnlineCourses: 1, listOnlineClasses: 1, listOnlineCatalog: 1, myOnlineCourses: 1, listOnlineLearners: 1, listMyThreads: 1, openThread: 1, myGuardianContact: 1, listMyClasses: 1, classRoster: 1, listAttendance: 1, myAttendance: 1, listWork: 1, myWork: 1, listNotices: 1, myNotices: 1 };   /* देखने के मोड में server तक सिर्फ़ ये जा सकते हैं */
 async function nazarChecks(pages) {
   const has = (c, sel) => !!c.d.querySelector(sel), txt = (c, id) => { const e = c.d.getElementById(id); return e ? e.textContent : ""; };
   const shown = (c, id) => { const e = c.d.getElementById(id); return !!e && !e.classList.contains("hidden"); };

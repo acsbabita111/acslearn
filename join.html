@@ -125,6 +125,34 @@
   .docPreviewWrap .docMeta b{display:block;color:var(--green);font-size:16px}
   .docRemoveBtn{background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:8px;padding:6px 12px;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
   .docBadRow{color:var(--red);font-size:16px;margin-top:6px;font-weight:700}
+
+  /* ═══ (05-Dec-2026, Google Join v1.1) एक बटन से पैनल ═══
+     gj-mode में यह कार्ड दिखता है और पुराना (ईमेल वाला) फ़ॉर्म छिपा रहता है। सब बीच में (center)। */
+  .gjCard,.gjBack{display:none}
+  body.gj-mode .gjCard{display:block}
+  body.gj-mode .steps,body.gj-mode #panel1{display:none !important}
+  body.gj-can:not(.gj-mode) .gjBack{display:block}
+  .gjCard{background:#fff;border:2px solid var(--blue);border-radius:16px;padding:18px 14px 16px;margin-bottom:14px;text-align:center;box-shadow:0 6px 0 #0d4a8f,0 10px 22px rgba(11,31,58,.16)}
+  .gjTitle{font-size:21px;font-weight:800;color:var(--navy);line-height:1.5}
+  .gjSub{font-size:17px;color:#2b3a4f;line-height:1.6}
+  .gjBtn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:260px;margin-top:16px;max-width:100%;font:inherit;font-size:20px;font-weight:700;color:#1f1f1f;background:#fff;border:2px solid #747775;border-radius:999px;padding:12px 24px;cursor:pointer;box-shadow:0 4px 0 #9aa0a6;line-height:1.4}
+  .gjBtn:active{transform:translateY(2px);box-shadow:0 2px 0 #9aa0a6}
+  .gjBtn[disabled]{opacity:.6;cursor:wait}
+  .gjBtn svg{flex:0 0 auto}
+  .gj-msg{display:none;margin:12px auto 0;max-width:560px;border-radius:10px;padding:10px 12px;font-size:17px;font-weight:700;line-height:1.6;background:#EEF4FC;color:var(--navy);border:1.5px solid var(--blue)}
+  .gj-msg.ok{background:#EAF3EC;color:#1b4d20;border-color:var(--green)}
+  .gj-msg.bad{background:#FBEAEA;color:#7a1f1f;border-color:var(--red)}
+  .gjSmall{font:inherit;font-size:17px;font-weight:700;color:var(--blue);background:#fff;border:2px solid var(--blue);border-radius:10px;padding:9px 14px;cursor:pointer;margin-top:10px;line-height:1.5}
+  .gjInapp{display:none;margin:12px auto 0;max-width:560px;background:#FFF8E1;border:2px solid var(--gold);border-radius:12px;padding:12px;font-size:17px;line-height:1.6}
+  .gjInapp b{display:block;color:var(--navy)}
+  .gjInapp a.gjChrome{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;font-weight:800;text-decoration:none;border-radius:10px;padding:10px 16px}
+  .gjInapp .gjCopied{display:none;color:var(--green);font-weight:700;margin-top:6px}
+  .gjConsent{max-width:560px;margin:10px auto 0;font-size:16px;color:#2b3a4f;line-height:1.6}
+  .gjConsent a{color:var(--blue);font-weight:700}
+  .gjUrl{display:none;margin-top:6px;font-family:'Inter',sans-serif;font-size:16px;word-break:break-all;background:#fff;border:1px dashed var(--gold);border-radius:8px;padding:6px}
+  .gjCard.busy .gjBtn{pointer-events:none}
+  .gjPriv{font-size:16px;color:#4a5668;margin-top:14px;line-height:1.6}
+  .gjBack{text-align:center;margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -173,8 +201,82 @@
     <h1>सुंदर भविष्य के लिए ACS से जुड़ें!</h1>
 <p class="acs-orig-lang" style="font-size:16px;font-weight:600;text-align:center;margin:6px 0;opacity:.9">मूल भाषा: हिंदी</p>
     <div id="acsPanelLangSlot"></div>
-    <div class="sub">Applied Computer School™ · FFGPMTrust</div>
+    <div class="sub">Applied Computer School® · FFGPMTrust</div>
   </div>
+
+  <!-- ═══════ (05-Dec-2026, Google Join v1.1) एक बटन से अपने पैनल में ═══════
+       Founder का आदेश: "नया हो या पुराना, हर यूजर एक क्लिक पर अपने पैनल पर जाए। लॉगिन पर कोई विकल्प नहीं।
+       पैनल पर ही भूमिका सेट है।" बटन Google से लॉगिन करता है और /dashboard/?go=1 पर भेजता है;
+       भूमिका का dropdown और सेव भूमिका वाला पैनल वहीं (एक ही जगह)। कार्ड /assets/google-join.js चलाता है।
+       वह फ़ाइल न खुले, तो नीचे का साधारण script ईमेल वाले फ़ॉर्म का रास्ता खुला रखता है।
+       जिनके पास Google खाता नहीं, और शिक्षक-केंद्र जैसी भूमिकाओं का सीधा आवेदन: पुराना फ़ॉर्म (नीचे), जैसा था। -->
+  <script>
+  (function(){ try{
+    var r=(location.search.match(/[?&]role=([a-z_\-]+)/)||[])[1]||'';
+    var ok=(r===''||/^(student|jobseeker|entrepreneur)$/.test(r));
+    var off=/[?&]email=1(&|$)/.test(location.search); try{ off=off||sessionStorage.getItem('acs_gj_off')==='1'; }catch(e){}
+    if(ok) document.body.classList.add('gj-can');
+    if(ok && !off) document.body.classList.add('gj-mode');
+  }catch(e){} })();
+  </script>
+  <div class="gjCard" id="gjCard">
+    <div class="gjTitle">सबसे आसान रास्ता: एक बटन से अपने पैनल में</div>
+    <div class="gjSub">पासवर्ड नहीं बनाना है।</div>
+    <div class="gjSub">OTP का इंतज़ार नहीं करना है।</div>
+    <button type="button" class="gjBtn" id="gjBtn"><svg width="24" height="24" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span>Google से आगे बढ़ें</span></button>
+    <div class="gjConsent">
+      <div>आगे बढ़ने का अर्थ है कि आप ACS का नियम-पत्र मानते हैं।</div>
+      <div><a href="/rules-consent-learner.html" data-href-en="/en/rules-consent-learner.html" target="_blank" rel="noopener">📜 नियम-पत्र पढ़ें</a></div>
+      <div>18 साल से कम हैं, तो माता-पिता की अनुमति से आगे बढ़ें।</div>
+    </div>
+    <div class="gj-msg" id="gjMsg" role="status" aria-live="polite"></div>
+    <div class="gjInapp" id="gjInapp">
+      <b>⚠️ यह पन्ना किसी ऐप (Instagram या Facebook) के अंदर खुला है।</b>
+      <span>Google ऐसे ऐप के अंदर जुड़ने नहीं देता। कृपया यह पन्ना Chrome में खोलें।</span><br>
+      <a class="gjChrome" data-gj-chrome href="#">Chrome में खोलें</a><br>
+      <button type="button" class="gjSmall" data-gj-copy>पन्ने का पता कॉपी करें</button>
+      <div class="gjCopied" data-gj-copied>पता कॉपी हो गया। अब Chrome खोलें और ऊपर पता चिपकाएँ।</div>
+      <div class="gjCopied" data-gj-copyfail>पता कॉपी नहीं हुआ। नीचे लिखा पता Chrome में ख़ुद लिखें।</div>
+      <div class="gjUrl" data-gj-url data-i18n-skip></div>
+    </div>
+    <div class="gjPriv">🔒 Google से हमें सिर्फ़ आपका नाम, ईमेल और फ़ोटो मिलता है। आपका Google पासवर्ड हमें कभी नहीं मिलता।</div>
+    <!-- (05-Dec, Founder: "पूरा प्रोसेस आसान") ईमेल वाला फ़ॉर्म सिर्फ़ तब दिखे, जब Google वाला रास्ता न चले -->
+    <button type="button" class="gjSmall" data-gj-old style="display:none">ईमेल वाले फ़ॉर्म से रजिस्ट्रेशन करें</button>
+    <div id="gjText" hidden>
+      <span data-k="m_wait">Google की खिड़की खुल रही है। अपना खाता चुनें।</span>
+      <span data-k="m_open">आपका पैनल खुल रहा है। कृपया रुकें।</span>
+      <span data-k="e_closed">Google की खिड़की बंद हो गई। दोबारा बटन दबाएँ।</span>
+      <span data-k="e_blocked">फ़ोन ने Google की खिड़की रोक दी। दोबारा बटन दबाएँ।</span>
+      <span data-k="e_net">इंटरनेट ठीक से नहीं चल रहा। थोड़ी देर बाद दोबारा कोशिश करें।</span>
+      <span data-k="e_notReady">Google वाला रास्ता अभी चालू नहीं है। नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
+      <span data-k="e_otherCred">यह ईमेल पहले ईमेल और पासवर्ड से जुड़ा है। उसी से लॉगिन करें।</span>
+      <span data-k="e_inapp">यह पन्ना किसी ऐप के अंदर खुला है। ऊपर के बटन से इसे Chrome में खोलें।</span>
+      <span data-k="e_fallback">इस फ़ोन पर Google वाला रास्ता नहीं खुला। नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
+      <span data-k="e_generic">कुछ गड़बड़ हुई। दोबारा कोशिश करें, या नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
+    </div>
+  </div>
+  <div class="gjBack"><button type="button" class="gjSmall" id="gjBackBtn">← Google खाते से जुड़ने वाले आसान रास्ते पर लौटें</button></div>
+  <script>
+  /* (05-Dec-2026) दोनों रास्तों के बीच आना-जाना यहीं से (google-join.js न भी खुले, तब भी काम करे) */
+  (function(){
+    function gjT(k){ var e=document.querySelector('#gjText [data-k="'+k+'"]'); return e?e.textContent:''; }
+    function top(){ try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(e){ window.scrollTo(0,0); } }
+    var olds=document.querySelectorAll('[data-gj-old]');
+    for(var i=0;i<olds.length;i++) olds[i].onclick=function(){
+      try{ sessionStorage.setItem('acs_gj_off','1'); }catch(e){}
+      document.body.classList.remove('gj-mode'); top();
+    };
+    var back=document.getElementById('gjBackBtn');
+    if(back) back.onclick=function(){
+      try{ sessionStorage.removeItem('acs_gj_off'); }catch(e){}
+      document.body.classList.add('gj-mode'); top();
+    };
+    /* google-join.js खुलते ही यह बटन अपना असली काम ले लेता है; न खुले, तो साफ़ संदेश */
+    var b=document.getElementById('gjBtn'), m=document.getElementById('gjMsg');
+    if(b&&m) b.onclick=function(){ m.textContent=gjT('e_fallback'); m.className='gj-msg bad'; m.style.display='block'; if(olds[0]) olds[0].style.display='inline-block'; };
+  })();
+  </script>
+  <script type="module" src="/assets/google-join.js"></script>
 
   <div class="steps">
     <span id="stepTab1" class="active">1. जानकारी+OTP</span>
@@ -1237,6 +1339,10 @@
     maybeLoadRules();
   }
   roleSel.addEventListener('change', onRoleChange);
+  /* (05-Dec-2026, होल-बंदी) गाइड से ?role= लेकर आने वाले के लिए भूमिका पहले से चुनी होती है, पर onRoleChange
+     नहीं चलता था: छिपा हुआ "पिता/माता का नाम" ज़रूरी बना रहता और OTP का बटन कभी नहीं खुलता था।
+     अब पन्ना बनते ही एक बार चलता है (setTimeout: इस हिस्से के नीचे वाले सब वेरिएबल पहले तैयार हो जाएँ)। */
+  setTimeout(function(){ if(roleSel.value) onRoleChange(); }, 0);
   staffLevelSel.addEventListener('change', onStaffLevelChange);
   countrySel.addEventListener('change', onCountryChange);
   stateSel.addEventListener('change', onStateChange);
@@ -2074,7 +2180,7 @@
       box.innerHTML =
         '<div class="docPreviewWrap">'+
           previewHtml+
-          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+file.name+'</span> · '+fileSizeText(file.size)+'</div>'+
+          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+file.name+'</span> · '+fileSizeText(isImage ? Math.round((String(dataUrl).length - String(dataUrl).indexOf(',') - 1) * 3 / 4) : file.size)+'</div>'+
           '<button type="button" class="docRemoveBtn">हटाएँ</button>'+
         '</div>';
       box.querySelector('.docRemoveBtn').addEventListener('click', function(e){
@@ -2115,11 +2221,15 @@
         return false;
       });
       if(!okType){ showBadMsg('गलत फ़ाइल-प्रकार। सिर्फ़ '+acceptToExtHint(doc.accept)+' स्वीकार होगा।'); return; }
-      if(file.size > MAX_DOC_MB*1024*1024){ showBadMsg('फ़ाइल बहुत बड़ी है — अधिकतम '+MAX_DOC_MB+'MB।'); return; }
       var isImg = file.type.indexOf('image')===0;
+      /* (05-Dec-2026, होल-बंदी) फ़ोन के कैमरे की फ़ोटो अक्सर 3 से 9 MB की होती है। पहले 2MB की जाँच छोटा करने से पहले
+         होती थी, इसलिए कैमरे की लगभग हर फ़ोटो रुक जाती थी। अब फ़ोटो पहले छोटी होती है, फिर जाँच। PDF की जाँच पहले जैसी। */
+      if(!isImg && file.size > MAX_DOC_MB*1024*1024){ showBadMsg('फ़ाइल बहुत बड़ी है — अधिकतम '+MAX_DOC_MB+'MB।'); return; }
       if(isImg){
         /* फ़ोटो को 1200px + JPEG-70% पर संकुचित करना — PDF/ईमेल हल्की रहे, पढ़ने-योग्यता बरक़रार */
         compressImage(file, 1200, 0.7).then(function(dataUrl){
+          var cBytes = Math.round((String(dataUrl).length - String(dataUrl).indexOf(',') - 1) * 3 / 4);
+          if(cBytes > MAX_DOC_MB*1024*1024){ showBadMsg('फ़ाइल बहुत बड़ी है — अधिकतम '+MAX_DOC_MB+'MB।'); return; }
           docFiles[doc.id] = { file:file, dataUrl:dataUrl, isImage:true };
           showFilled(file, dataUrl);
           validateStep3();
@@ -2165,7 +2275,7 @@
         var f = docFiles[doc.id];
         var previewHtml = f.isImage ? '<img src="'+f.dataUrl+'" alt="preview">' : '<div class="fileIcon">'+docIconFor(f.file.name)+'</div>';
         box.innerHTML = '<div class="docPreviewWrap">'+previewHtml+
-          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+f.file.name+'</span> · '+fileSizeText(f.file.size)+'</div>'+
+          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+f.file.name+'</span> · '+fileSizeText(f.isImage ? Math.round((String(f.dataUrl).length - String(f.dataUrl).indexOf(',') - 1) * 3 / 4) : f.file.size)+'</div>'+
           '<button type="button" class="docRemoveBtn">हटाएँ</button></div>';
         box.querySelector('.docRemoveBtn').addEventListener('click', function(e){
           e.stopPropagation(); delete docFiles[doc.id];
