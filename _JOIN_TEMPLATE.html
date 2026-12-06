@@ -123,10 +123,9 @@
 
   /* ═══ (05-Dec-2026, Google Join v1.1) एक बटन से पैनल ═══
      gj-mode में यह कार्ड दिखता है और पुराना (ईमेल वाला) फ़ॉर्म छिपा रहता है। सब बीच में (center)। */
-  .gjCard,.gjBack{display:none}
+  .gjCard{display:none}
   body.gj-mode .gjCard{display:block}
   body.gj-mode .steps,body.gj-mode #panel1{display:none !important}
-  body.gj-can:not(.gj-mode) .gjBack{display:block}
   .gjCard{background:#fff;border:2px solid var(--blue);border-radius:16px;padding:18px 14px 16px;margin-bottom:14px;text-align:center;box-shadow:0 6px 0 #0d4a8f,0 10px 22px rgba(11,31,58,.16)}
   .gjTitle{font-size:21px;font-weight:800;color:var(--navy);line-height:1.5}
   .gjSub{font-size:17px;color:#2b3a4f;line-height:1.6}
@@ -147,7 +146,6 @@
   .gjUrl{display:none;margin-top:6px;font-family:'Inter',sans-serif;font-size:16px;word-break:break-all;background:#fff;border:1px dashed var(--gold);border-radius:8px;padding:6px}
   .gjCard.busy .gjBtn{pointer-events:none}
   .gjPriv{font-size:16px;color:#4a5668;margin-top:14px;line-height:1.6}
-  .gjBack{text-align:center;margin-bottom:12px}
 </style>
 </head>
 <body>
@@ -203,15 +201,13 @@
        Founder का आदेश: "नया हो या पुराना, हर यूजर एक क्लिक पर अपने पैनल पर जाए। लॉगिन पर कोई विकल्प नहीं।
        पैनल पर ही भूमिका सेट है।" बटन Google से लॉगिन करता है और /dashboard/?go=1 पर भेजता है;
        भूमिका का dropdown और सेव भूमिका वाला पैनल वहीं (एक ही जगह)। कार्ड /assets/google-join.js चलाता है।
-       वह फ़ाइल न खुले, तो नीचे का साधारण script ईमेल वाले फ़ॉर्म का रास्ता खुला रखता है।
-       जिनके पास Google खाता नहीं, और शिक्षक-केंद्र जैसी भूमिकाओं का सीधा आवेदन: पुराना फ़ॉर्म (नीचे), जैसा था। -->
+       (06-Dec-2026, Founder: "लॉगिन की पुरानी व्यवस्था ख़त्म") विद्यार्थी, नौकरी-इच्छुक और उद्यमी के लिए ईमेल वाला फ़ॉर्म अब नहीं खुलता
+       (न बटन से, न ?email=1 से): उनका रजिस्ट्रेशन सिर्फ़ Google से। शिक्षक-केंद्र जैसी भूमिकाओं का आवेदन-फ़ॉर्म (नीचे) जैसा था। -->
   <script>
   (function(){ try{
     var r=(location.search.match(/[?&]role=([a-z_\-]+)/)||[])[1]||'';
     var ok=(r===''||/^(student|jobseeker|entrepreneur)$/.test(r));
-    var off=/[?&]email=1(&|$)/.test(location.search); try{ off=off||sessionStorage.getItem('acs_gj_off')==='1'; }catch(e){}
-    if(ok) document.body.classList.add('gj-can');
-    if(ok && !off) document.body.classList.add('gj-mode');
+    if(ok) document.body.classList.add('gj-mode');
   }catch(e){} })();
   </script>
   <div class="gjCard" id="gjCard">
@@ -235,40 +231,25 @@
       <div class="gjUrl" data-gj-url data-i18n-skip></div>
     </div>
     <div class="gjPriv">🔒 Google से हमें सिर्फ़ आपका नाम, ईमेल और फ़ोटो मिलता है। आपका Google पासवर्ड हमें कभी नहीं मिलता।</div>
-    <!-- (05-Dec, Founder: "पूरा प्रोसेस आसान") ईमेल वाला फ़ॉर्म सिर्फ़ तब दिखे, जब Google वाला रास्ता न चले -->
-    <button type="button" class="gjSmall" data-gj-old style="display:none">ईमेल वाले फ़ॉर्म से रजिस्ट्रेशन करें</button>
     <div id="gjText" hidden>
       <span data-k="m_wait">Google की खिड़की खुल रही है। अपना खाता चुनें।</span>
       <span data-k="m_open">आपका पैनल खुल रहा है। कृपया रुकें।</span>
       <span data-k="e_closed">Google की खिड़की बंद हो गई। दोबारा बटन दबाएँ।</span>
       <span data-k="e_blocked">फ़ोन ने Google की खिड़की रोक दी। दोबारा बटन दबाएँ।</span>
       <span data-k="e_net">इंटरनेट ठीक से नहीं चल रहा। थोड़ी देर बाद दोबारा कोशिश करें।</span>
-      <span data-k="e_notReady">Google वाला रास्ता अभी चालू नहीं है। नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
-      <span data-k="e_otherCred">यह ईमेल पहले ईमेल और पासवर्ड से जुड़ा है। उसी से लॉगिन करें।</span>
+      <span data-k="e_notReady">Google वाला रास्ता अभी चालू नहीं है। थोड़ी देर बाद दोबारा कोशिश करें।</span>
+      <span data-k="e_otherCred">यह ईमेल Google से नहीं जुड़ पाया। ACS से संपर्क करें।</span>
       <span data-k="e_inapp">यह पन्ना किसी ऐप के अंदर खुला है। ऊपर के बटन से इसे Chrome में खोलें।</span>
-      <span data-k="e_fallback">इस फ़ोन पर Google वाला रास्ता नहीं खुला। नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
-      <span data-k="e_generic">कुछ गड़बड़ हुई। दोबारा कोशिश करें, या नीचे के बटन से ईमेल वाला फ़ॉर्म भरें।</span>
+      <span data-k="e_fallback">इस फ़ोन पर Google वाला रास्ता नहीं खुला। पन्ना दोबारा खोलकर कोशिश करें।</span>
+      <span data-k="e_generic">कुछ गड़बड़ हुई। दोबारा कोशिश करें।</span>
     </div>
   </div>
-  <div class="gjBack"><button type="button" class="gjSmall" id="gjBackBtn">← Google खाते से जुड़ने वाले आसान रास्ते पर लौटें</button></div>
   <script>
-  /* (05-Dec-2026) दोनों रास्तों के बीच आना-जाना यहीं से (google-join.js न भी खुले, तब भी काम करे) */
+  /* google-join.js खुलते ही यह बटन अपना असली काम ले लेता है; न खुले, तो साफ़ संदेश */
   (function(){
     function gjT(k){ var e=document.querySelector('#gjText [data-k="'+k+'"]'); return e?e.textContent:''; }
-    function top(){ try{ window.scrollTo({top:0,behavior:'smooth'}); }catch(e){ window.scrollTo(0,0); } }
-    var olds=document.querySelectorAll('[data-gj-old]');
-    for(var i=0;i<olds.length;i++) olds[i].onclick=function(){
-      try{ sessionStorage.setItem('acs_gj_off','1'); }catch(e){}
-      document.body.classList.remove('gj-mode'); top();
-    };
-    var back=document.getElementById('gjBackBtn');
-    if(back) back.onclick=function(){
-      try{ sessionStorage.removeItem('acs_gj_off'); }catch(e){}
-      document.body.classList.add('gj-mode'); top();
-    };
-    /* google-join.js खुलते ही यह बटन अपना असली काम ले लेता है; न खुले, तो साफ़ संदेश */
     var b=document.getElementById('gjBtn'), m=document.getElementById('gjMsg');
-    if(b&&m) b.onclick=function(){ m.textContent=gjT('e_fallback'); m.className='gj-msg bad'; m.style.display='block'; if(olds[0]) olds[0].style.display='inline-block'; };
+    if(b&&m) b.onclick=function(){ m.textContent=gjT('e_fallback'); m.className='gj-msg bad'; m.style.display='block'; };
   })();
   </script>
   <script type="module" src="/assets/google-join.js"></script>
@@ -317,6 +298,8 @@
       <div class="row">
         <label>ईमेल पता</label>
         <input type="email" id="email" placeholder="जैसे: name@example.com">
+        <!-- (06-Dec-2026) लॉगिन अब सिर्फ़ Google से: ईमेल वही हो, जो आवेदक के Google खाते का है -->
+        <div class="hint">वही ईमेल लिखें, जो आपके Google खाते का है। लॉगिन सिर्फ़ Google से होता है।</div>
         <div class="badrow" id="emailBad">⚠️ सही ईमेल पता भरें।</div>
       </div>
       <div class="row">
