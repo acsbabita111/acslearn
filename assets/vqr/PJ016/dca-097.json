@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-097",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sh9EV9OFkno",
+   "title": "CTSP CG टाइपिंग परीक्षा कैसे होगी? Hardcopy Or Softcopy में . पूरी जानकारी",
+   "channel": "Excellent Sunil Sir",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "GKAc71CdUQo",
+   "title": "हिंदी टाइपिंग सीरीज - 1 | LDC HINDI TYPING TYPING | HINDI TYPING KAISE KAREN | HINDI TYPING TEST ",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "6MSfVcCeJXg",
+   "title": "CTSP Computer Typing Skills Test | 5000/8000 Key Depressions Exam Kaise Nikale",
+   "channel": "Computer City",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

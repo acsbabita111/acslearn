@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-142",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3wtWXqzBrnI",
+   "title": "Ms Word Me Photo Kaise Lagaye | How To Insert Photo In Word | Ms Word Tutorial ! Aman Raja Official",
+   "channel": "Skill With Aman",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "OaEW7CRXpEk",
+   "title": "Ms Word Me Photo Kaise Add Kare | How To Image In Ms Word",
+   "channel": "Tech For You",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "hLCUitia6Jk",
+   "title": "ms word online pictures kaise use karte hai || How to use ms word online pictures use",
+   "channel": "Shivam Computer Institute",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "-OOACiOjvNc",
+   "title": "How to Insert Image in MS Word (हिंदी में) | Word में फोटो कैसे डालें ? Photo insert in word file",
+   "channel": "Abhishek Ke Tech Video ",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "X8e5WCdxbx0",
+   "title": "MS Word  - Insert Pictures",
+   "channel": "TutorialsPoint",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "pLCWbAOmnA0",
+   "title": "How to Insert Pictures in Ms Word | Ms Word Me Picture Kaise Insert Karte Hain",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "yCWRXG_ZI98",
+   "title": "MS Word Me Picture Kaise Insert Kare | Step by Step Hindi Tutorial।",
+   "channel": "Computer master@shailesh",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "GaaA0s0fTGM",
+   "title": "Photo Edit in Microsoft Word | ms word me photo edit karna sikhe bilkul naya tariko se || Edit Photo",
+   "channel": "Ad Real Tech",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "wV95bmTTY2o",
+   "title": "Insert, Rotate and Resize Picture in MS Word | Insert Image in MS Word | Add Picture in MS Word - 14",
+   "channel": "Gyanyagya",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "X3utVd1TaIw",
+   "title": "Add Multiple Picture On Ms Word Page | Ms Word Page Me Multiple Picture kaise Add Karte Hai | Msword",
+   "channel": "Computer Ka Gyan",
+   "duration_sec": 310,
+   "made_for_kids": false
+  }
+ ]
+}

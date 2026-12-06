@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-121",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "993uf9VmL2c",
+   "title": "महाराष्ट्र SIR का Online फॉर्म भरना सीखें | Maharashtra SIR Online Form Kaise Bhare 2026",
+   "channel": "Hindi Masterji",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NfTBS_mYYs",
+   "title": "SIR form online kaise bhare | how to fill sir form online | sir form bharne ka tarika | Full Guide",
+   "channel": "ISHAN LLB",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "tj2BRaw_0M4",
+   "title": "जनगणना फॉर्म भरने का आसान तरीका।",
+   "channel": "Arshad Ateeq",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "paPmQQwtC_k",
+   "title": "Mobile se form kaise bhare -3  सरकारी जॉब के फॉर्म मोबाइल से कैसे भरे| online form kaise bhare",
+   "channel": "Rajasthan pariksha2020 vedprakash devil",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "42WVff6FEcA",
+   "title": "Online Form Kaise Bhare Computer Se | How To Fill Online Form From Laptop",
+   "channel": "Tech Guru Support",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "XNrxUOU6YfA",
+   "title": "Online form kaise bhare mobile se | how to fill online form for goverment job in hindi",
+   "channel": "Techmyway",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "RX3VxdlnJhc",
+   "title": "Form 6 Kaise Bhare | Voter ID Card Online Apply | How To fill Form 6 For Voter Id Online | #Form 6",
+   "channel": "Vishnu Technical Guru",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZDB5I-HkD-I",
+   "title": "How to fill janganana form Janganana ka form kaise bhare How to fill census form 2026 Janganana form",
+   "channel": "Anira Academy",
+   "duration_sec": 396,
+   "made_for_kids": false
+  }
+ ]
+}

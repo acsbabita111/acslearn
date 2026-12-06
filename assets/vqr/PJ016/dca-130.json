@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-130",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BRHnbVbL1_E",
+   "title": "Internet Basics - Computer Networks | Chapter 1 Class 10 Information Technology",
+   "channel": "Youth Af",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "FmfFPpGQ2xE",
+   "title": "Computer Internet Class-1 || इंटरनेट क्या है हिंदी में जानकारी || what is Internet in hindi",
+   "channel": "GULAB GURU",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "qSeWTYjq2-o",
+   "title": "Top 25 important  interview and viva questions on internet in hindi || internet GK || internet mcqs",
+   "channel": "Study with Dr. Sushil Naik",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

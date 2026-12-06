@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-169",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "disqwUtIYjM",
+   "title": "MS Excel - COUNT, COUNTA, COUNTBLANK Function | Use of COUNT, COUNTA, COUNTBLANK in Microsoft Excel",
+   "channel": "StudySpan",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "_l1QEyvG3UQ",
+   "title": "COUNTIF and COUNTIFS Formula in Excel | How to Use COUNTIF & COUNTIFS Functions #excel #excelformula",
+   "channel": "Smart IT Class",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "dQ9u0E1zfQ8",
+   "title": "Excel Count COUNTA, COUNTBLANK Function Tutorial Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "xFb7m9BiIIQ",
+   "title": "COUNT, COUNTA, COUNTIF & COUNTIFS Formula in Excel | Excel Counting Formulas in Hindi",
+   "channel": "Computer Point Lmp",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "4mqYS3-NEg8",
+   "title": "Excel COUNT, COUNTA, COUNTIF & COUNTIFS Formulas in Hindi | Excel Tutorial for Beginners",
+   "channel": "akram ambivert",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "el4W0FyvYk4",
+   "title": "All COUNT Formula in Excel | COUNT, COUNTA, COUNTIF, COUNTFS and COUNTBLANK Formula in Excel",
+   "channel": "Computer Grow",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZO65tj7Vmzc",
+   "title": "Microsoft Excel: COUNT COUNTA COUNTBLANK COUNTIF COUNTIFS Functions| COUNTIF & COUNTIFS in Excel- 54",
+   "channel": "Gyanyagya",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPtV7UkmFX8",
+   "title": "TOP 5 Excel Count Formulas | How to use COUNT , COUNTA , COUNTBLANK , COUNTIF and COUNTIFS",
+   "channel": "Innozant",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "stsjWWcLc0M",
+   "title": "Excel COUNT, COUNTA, COUNTBLANK, COUNTIF & COUNTIFS Formula in Hindi | #ExcelTutorial #ExcelHindi",
+   "channel": "Mother Blessing",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "ytp5FIhwJMg",
+   "title": "Use Of CountA, Countif Function in MS Excel 2007 in Hindi Part 18",
+   "channel": "Gyanyagya",
+   "duration_sec": 565,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-126",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a50iRgTPiBI",
+   "title": "Internet speed kaise badhaye | net slow chalta hai | internet bahut slow chalta hai kaise Sahi Karen",
+   "channel": "Technical Rest",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "-iCKIHvVXRY",
+   "title": "WiFi की Speed कैसे बढ़ाएं? Mobile Hotspot से Laptop में Internet Slow है तो ये Settings करें",
+   "channel": "maxindia",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "mhqhLFF2iGc",
+   "title": "jio internet slow problem | internet ki speed Kaise badhaye | jio network problem slow internet ",
+   "channel": "Technical boss",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "IP_z--8BnCM",
+   "title": "Internet slow problem in samsung solution l How to fix slow Internet speed in samsung",
+   "channel": "Technical Sunny Hindi",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "VwGaKYQp35w",
+   "title": "#WiFi Slow Hai? 😱 Internet Speed बढ़ाने की 6 Tricks 🔥 | WiFi Speed Increase 2026 ",
+   "channel": "Aao Kuchh Seekhe",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "zxzA81bMguE",
+   "title": "🔥 फोन में दो SIM चलाते हो? Slow Internet की ये Setting जरूर चेक करो! @TechNitinguru ",
+   "channel": "Tech Nitin guru",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "ATMxbv3jyrI",
+   "title": "Internet Slow Problem Solve ! मोबाइल का इंटरनेट धीरे धीरे चल रहा है तो क्या करें",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "nQRzMhqqUz0",
+   "title": "Internet Slow Problem Solve ! मोबाइल का इंटरनेट रुक रुक के चल रहा है तो क्या करें",
+   "channel": "Hoga Toga",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "vq-mVEwedkg",
+   "title": "Internet slow problem solution | phone me network problem | phone mein internet speed Kaise badhaye",
+   "channel": "Technical boss",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cfb9X5CRwKQ",
+   "title": "Windows 11 Me WiFi Slow Hai ❓ Try Kro Ye 3 Killer Fixes!",
+   "channel": "PC Tech Talk",
+   "duration_sec": 556,
+   "made_for_kids": false
+  }
+ ]
+}

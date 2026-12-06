@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-113",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BPY9b-5GZM4",
+   "title": "Capcut kaise download karen | How To Download Capcut | Capcut Latest 2026",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mo8JEBbPa3o",
+   "title": "Capcut kaise download karen | How To Download Capcut in Android | Capcut pro Latest 2026 iphone",
+   "channel": "Spreading Gyan",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "J5tm9lgw3tQ",
+   "title": "Best Movie Download App 2026 | Movie Download Kaise Karen | New Movie | Movie Download Website?",
+   "channel": "Bindass Sikho",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "M1S7cjXboto",
+   "title": "How To Download Capcut v19.3.0 | How To Download Capcut | Capcut Latest 2026",
+   "channel": "Arvind zone",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "-A8Y0qc40rk",
+   "title": "CapCut Kaise Download Karen | How To Download Capcut | Capcut Latest 2026 | CapCut Install",
+   "channel": "Tech Kundan",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "9qQEtb9TTsQ",
+   "title": "CapCut Kaise Download Kare | How To Download CapCut | CapCut Latest 2026",
+   "channel": "Shuvo Paul",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "b4oV3NeUTQU",
+   "title": "Capcut Download Kaise Kare 2026 | Android Me CapCut Install Step By Step Hindi",
+   "channel": "Shuvo Paul",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "9zfaYo1ZJK4",
+   "title": "Best Movies Download App 2026 | Koi Bhi Movie Download Kaise Kare | Movie Download App Name ",
+   "channel": "Android Junction",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "n1R-loMJgp8",
+   "title": "HdHub4u Download Kaise Kare | Hd Hub 4 u Kais Download Karen Google Se | Hd hub 4 u site not working",
+   "channel": "Technaverse 2.0",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "HQxu7857Bzo",
+   "title": "Best Movie Download App ( Android & iPhone ) Movie Download kaise karen? | New Movie Apps 2026",
+   "channel": "Bindass Sikho",
+   "duration_sec": 483,
+   "made_for_kids": false
+  }
+ ]
+}

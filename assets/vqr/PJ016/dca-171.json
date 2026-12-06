@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-171",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uP4aKjxGEf0",
+   "title": "Excel Formatting in Hindi | Bold, Color, Border, Alignment | Excel for Beginners Day 5",
+   "channel": "Excel with Anas",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "W9Vq178gosE",
+   "title": "3_Excel में Font Style, Size, Color और Border | Excel Formatting Hindi",
+   "channel": "KS NEXTGEN ACADEMY LLP",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "cEeM0U2493Q",
+   "title": "Advanced Conditional Formatting in Excel | Conditional Formatting in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bw9EABG0EFI",
+   "title": "Highlight Cells Based on Criteria in Excel | Conditional Formatting in Excel",
+   "channel": "PowerEx by Jitendra",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "DVECTvcJdRw",
+   "title": "Format Menu :(Hindi )Cell Formatting (Number, Alignment, Create Border,Shading Color) 3",
+   "channel": "GNB Classes",
+   "duration_sec": 597,
+   "made_for_kids": false
+  }
+ ]
+}

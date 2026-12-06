@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-109",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lACuMuYiWm4",
+   "title": "What is URL? | URL क्या है? | URL in Hindi | Parts of URL",
+   "channel": "GrowWithSkills",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "-qts-QJSfiM",
+   "title": "What are URL? How URL Work? - Explained - Hindi",
+   "channel": "Code Easy Academy",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "VLw9l4krlEM",
+   "title": "URL and DOMAIN NAME में क्या अंतर है | Explain URL and Domain | #URL #domain_name",
+   "channel": "Computerपुर ",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "PXpuUSDAQpI",
+   "title": "Instagram URL Link Kaise Nikale || Instagram Ka Link Kaise Nikale || Technical Dilshad",
+   "channel": "Technical Dilshad",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "H7bDwI5nUl8",
+   "title": "Internet Gyan : WWW, http vs https, IP Address ,URL , Client & Server",
+   "channel": "Technology Gyan",
+   "duration_sec": 594,
+   "made_for_kids": false
+  }
+ ]
+}

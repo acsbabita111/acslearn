@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-152",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nJjjlw9c1cw",
+   "title": "Hindu professional wedding card meter download ms. Word free //wedding card design ms word 2021",
+   "channel": "RAVI COMPUTER TECH",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "9EEXrneUWdM",
+   "title": "Ms Word Tutorial : Wedding Card Design🔥in Ms Word | Golden Invitation Card Design in Ms Word",
+   "channel": "Awi Tech 1M",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "aSsmwLWMLBk",
+   "title": "Invitation Card Design in Microsoft Word | Create Invitation Card For Wedding | Hindi Tutorial",
+   "channel": "Webtech Classes",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "zB4Q5P4HLks",
+   "title": "\"Modern Wedding Invitation Card Design in MS Word | Simple & Stylish\"@EditingwithNadia ",
+   "channel": "Editing With Nadia",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "6fn2tfGDBuE",
+   "title": "How to design wedding card in ms word | Wedding Card Design | Shadi Card Kaise Banaye | MS Word",
+   "channel": "TopTech",
+   "duration_sec": 494,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZbEhWc_W6G0",
+   "title": "How to design wedding card in ms word. शादी कार्ड कैसे बनाएं। Step by Step.",
+   "channel": "Aman Computer 2.O",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "yGYDRVd-I6E",
+   "title": "Shadi Ka Card MS Word Me Kaise Banaye | Wedding Poster Design 2026 | Wedding card design in ms word ",
+   "channel": "Krishna Computer edu",
+   "duration_sec": 571,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-103",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8qE3FVCfq1U",
+   "title": "English to Hindi Typing in MS Word | MS Word में English से Hindi Typing कैसे करे | CTA #hindityping",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "p1099ld8iCI",
+   "title": "टाइपिंग में Number (0-9) कैसे टाइप करें ? ldc typing test kaise hota hai |typing speed kaise badhaye",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "uF2GkaVogS4",
+   "title": "Typing Course Day 1 | Intro to Typing | Typing Kaise Sikhe",
+   "channel": "STP Computer Education",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "6vLy7qkhu04",
+   "title": "हिंदी और अंग्रेजी एक साथ टाइपिंग करें !! Hindi English Mix typing kaise kare !! Typing Shortcut",
+   "channel": "GULAB GURU",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "0k3uPbAOBgQ",
+   "title": "CPCT Exam 2026 | Hindi + English Typing के लिए FREE Software | #CPCT Pass Kaise Karen 2026",
+   "channel": "MP Rojgar Info",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "35VFPeYbxT4",
+   "title": "Type Hindi With English Fast - Keyboard Shortcuts For Changing Font Increase Your Typing Speed",
+   "channel": "mybigguide",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "jLjHJPw6FQk",
+   "title": "Home Row+Upper Row Practice|| अब टाइपिंग का सारा डर खत्म || Grow your typing speed by Rakesh sir",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 579,
+   "made_for_kids": false
+  }
+ ]
+}

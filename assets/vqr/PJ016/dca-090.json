@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-090",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aRFQKo58URQ",
+   "title": "Hindi Typing Made Easy | Remington Gail Keyboard Setup Tutorial for CPCT By Arvind",
+   "channel": "Sarkar Study Waves Education",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "xTFr-g07IYg",
+   "title": "Hindi Typing Software Free Download | हिंदी टाइपिंग कैसे सीखें - Learn Hindi Typing",
+   "channel": "Tech Unroot",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "clcjA33EsoE",
+   "title": "How to Learn Inscript Hindi Typing mangal font for Free for Allahabad High Court, Junior Assistant",
+   "channel": "Study Faster 247",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "qaV6T07b1iI",
+   "title": "UPSSSC JR.ASST TYPING | Hindi Typing | मंगल font कैसे सीखें | TYPING SPEED कैसे बढ़ाए #typing",
+   "channel": "Govt Exam Study",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "9zUBD6AE5tY",
+   "title": "Best finger position of English and Mangal Inscript Typing- किस finger से कौन सी बटन Press करें ?",
+   "channel": "Learn Typing",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Y0tV7vgI5E",
+   "title": "हिंदी टाइपिंग कोड//Most Important Hindi Typing Code | Hindi Mangal Inscript Typing Codes",
+   "channel": "Dream with TP ",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

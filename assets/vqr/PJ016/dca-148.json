@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-148",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HNdo_7sOLuo",
+   "title": "😎💥 Mail Merge in MS Word Step by Step 🔥 MS Word Advance Trick #shorts #ytshorts #msword #computer",
+   "channel": "Knowledge World",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "MTKo0bDlXIY",
+   "title": "Mail Merge in MS Word | Mail Merge | #msword #wordtricks #ytshorts #ytviral #mailmerge #yt_shorts",
+   "channel": "Global Computer World",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "GmSaTt3aE9Q",
+   "title": "How to use Mail Merge using Excel in Hindi",
+   "channel": "GYAN UTKARSH",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "fhN_6LeoATg",
+   "title": "👉 Ek Sath Multiple Offer Letters Generate Kare 😲 | Mail Merge Trick ⚡ #mailmerge",
+   "channel": "Global Computer World",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "KAi6juPrpGY",
+   "title": "mail merge in ms word | ms word | mailing tab in ms word  | ms word mailing tab in hindi",
+   "channel": "AICDM FOUNDATION",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "0vBVrjUofAs",
+   "title": "Mail Merge from Excel to Microsoft Word",
+   "channel": "StudySpan",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "_8dxUJU3iWA",
+   "title": "Ms word me mail merge in hindi | How to Mail Merge in MS Word in Hindi",
+   "channel": "Techmyway",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Micuwo7MoU",
+   "title": "Save Time With Mail Merge in MS Word | What is Mail Merge in MS Word | Mail Merge in Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "8h7pKUc66JY",
+   "title": "Mail Merge in Hindi 🔥 Word, Excel & Outlook से Letter और Email भेजें | Full Practical Tutorial",
+   "channel": "Excel with Nitin",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}

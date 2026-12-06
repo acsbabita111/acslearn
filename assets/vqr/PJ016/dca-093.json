@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-093",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8qE3FVCfq1U",
+   "title": "English to Hindi Typing in MS Word | MS Word में English से Hindi Typing कैसे करे | CTA #hindityping",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "m7InJW6tPs8",
+   "title": "हिंदी और अंग्रेजी एक साथ टाइपिंग करें, Hindi English Mix typing kaise kare #hindityping",
+   "channel": "vedcomputer",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "QECHOs0fx0Y",
+   "title": "MS Word Me English Se Hindi Typing Kaise Kare | MS Word Me Hindi Typing Ki Setting Kaise Kare",
+   "channel": "GT Guptaji Technical",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "oFffJfOZNUc",
+   "title": "Typing Speed Slow है? ये Mistakes Avoid करो 😳 #typing #excel #computer",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "4KjOPldIbRo",
+   "title": "ms word में hindi-english एक साथ कैसे टाइप करें. ms word me hindi english ek sath kese type kare",
+   "channel": "RCI Education",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "6vLy7qkhu04",
+   "title": "हिंदी और अंग्रेजी एक साथ टाइपिंग करें !! Hindi English Mix typing kaise kare !! Typing Shortcut",
+   "channel": "GULAB GURU",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "35VFPeYbxT4",
+   "title": "Type Hindi With English Fast - Keyboard Shortcuts For Changing Font Increase Your Typing Speed",
+   "channel": "mybigguide",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "tZ_wvFIKeT8",
+   "title": "Hindi and English Mix Typing Easy & Advance Way. Shortcut Smart Trick For Typing",
+   "channel": "Krishna Classes",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "SqzzObiLl_8",
+   "title": "7 Typing Tips to Increase typing speed || अब Typing Speed बढ़ेगा नहीं दौड़ेगा",
+   "channel": "Learn More",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "uEoAgZdloa4",
+   "title": "Ubuntu+Libre Office + Kruti Dev में टाइपिंग करते हुए इंग्लिश फॉण्ट टाइप करने का शॉर्टकट कैसे बनायें",
+   "channel": "Excellent Sunil Sir",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

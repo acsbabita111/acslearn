@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-122",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xCj52E0RWpY",
+   "title": "क्लाउड स्टोरेज क्या है? | What is Cloud Storage? | Cloud Storage के क्या फायदे हैं?",
+   "channel": "Tech Net India",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "6-anahdqSfw",
+   "title": "Cloud Storage क्या होता है ? || Cloud Storage के क्या फायदे हैं || Tech Gyan [Hindi]",
+   "channel": "Computer Gyan",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "K75QhaXwWTI",
+   "title": "Cloud Storage Explained in Hindi",
+   "channel": "KK World",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDAU7frAJUI",
+   "title": "Mobile Me Cloud Kya Hota Hai | What is Cloud in Smartphone",
+   "channel": "SBS TECH",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "gOUnMXlBRJg",
+   "title": "Cloud Storage क्या होता है ? || Cloud Storage के क्या फायदे हैं || what is cloud storage??",
+   "channel": "smart tech & techniques",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "-PNrQa9a5Ug",
+   "title": "CLOUD STORAGE क्या होती है? // CLOUD STARAGE कैसे खरीदा जाता है // HOW TO PURCHASE CLOUD STORAGE",
+   "channel": "Computer wale bhaiya",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "aJuJe5ukd6M",
+   "title": "Best Cloud Storage 2026 - Jio Free Offer is not Forever",
+   "channel": "Technical Sagar",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "z2dIcaY1XYg",
+   "title": "Cloud Storage क्या है? | Cloud Storage Kya Hoti Hai | What Is Cloud Storage In Hindi | Cloud Storage",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "5b9Df1QQL-I",
+   "title": "Cloud Storage Explained in Hindi [A-Z]  - is it Safe? How Does it Work? Cost? Advantages?",
+   "channel": "Kripesh Adwani",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "IUcR1MhgBNk",
+   "title": "What are the Difference Between Cloud Computing and Cloud Storage? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 524,
+   "made_for_kids": false
+  }
+ ]
+}

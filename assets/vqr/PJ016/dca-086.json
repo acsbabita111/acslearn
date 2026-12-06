@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-086",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oFffJfOZNUc",
+   "title": "Typing Speed Slow है? ये Mistakes Avoid करो 😳 #typing #excel #computer",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "JTg_lm3s-Iw",
+   "title": "Typing Speed 100% कैसे बढ़ाएं? 🚀 बस ये ट्रिक सीख लो | Hindi + English Typing | Manoj Sir",
+   "channel": "Manoj Sir Tech World",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "vzl2HhIB8-Y",
+   "title": "हिन्दी टाइपिंग स्पीड कैसे बढ़ाएँ | How to Increase Hindi Typing Speed",
+   "channel": "Prashant K Support",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "SqzzObiLl_8",
+   "title": "7 Typing Tips to Increase typing speed || अब Typing Speed बढ़ेगा नहीं दौड़ेगा",
+   "channel": "Learn More",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "_-Dpgpqgmo4",
+   "title": "Typing Speed कैसे बढ़ाएं? | How To Increase Typing Speed? | How To Become A Fast Typist?",
+   "channel": "Guru Chakachak",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ZREvSD-1Ks",
+   "title": "🔥 ACCURACY कैसे 98+ करें 😱| ACCURACY कैसे बढ़ाए | Typing kaise karen | Typing Speed Techniques #ntpc",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "yG8Db-SjtkI",
+   "title": "English Typing में 20+ WPM के बाद Speed नहीं बढ़ रही? 😱 ये GENUINE तरीका अपनाओ |  Typing Test 2026",
+   "channel": "ASI PUSHKER",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sdqtq0EghK0",
+   "title": "टाइपिंग स्पीड कैसे बढ़ाए | Trick To Increase Typing Speed | टाइपिंग स्पीड बढ़ाने का जबरदस्त तरीका",
+   "channel": "Hiplex Computer ",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "FZKFHqOGIy0",
+   "title": "Typing Speed बढ़ाने का जबरदस्त तरीका | 5 Best & Genuine Tricks | by Rahul Chaudhary",
+   "channel": "Computer Gyan",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "EHSQsweypBk",
+   "title": "Double typing speed in 3 days!! सिर्फ 3 दिनों में टाइपिंग स्पीड दुगुनी करे !!",
+   "channel": "Knowledge Kingdom",
+   "duration_sec": 365,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-156",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "C4Tcmi8jEY0",
+   "title": "Print Kaise Nikale,एमएस वर्ड 2021 में प्रिंट कैसे करे?, Ms Word Page Setup And Print in Hindi",
+   "channel": "RAJESH COMPUTER EDUCATION",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "S3S-5CdtUi4",
+   "title": "Ms Word me print-Quick print-print preview ko samjho हिंदी में",
+   "channel": "SABA GURU",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "wdhtZKe8vzQ",
+   "title": "How to Print a Document in Microsoft Word | Print Page Setup in MS Word",
+   "channel": "StudySpan",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "wfBZe6Wh3k0",
+   "title": "MS Word में Print Option कैसे Use करें? 🖨️ | Print Settings in Hindi",
+   "channel": "Simmi Computer Academy ",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "Okm33AYTNkE",
+   "title": "MS Word में Print & Print Settings की पूरी जानकारी | Ctrl+P, Print Preview, A4 & PDF | Lesson 17",
+   "channel": "Gouri computer course ",
+   "duration_sec": 459,
+   "made_for_kids": false
+  }
+ ]
+}

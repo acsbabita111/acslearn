@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-166",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hQ4vJwMyga0",
+   "title": "Formula of Addition, Subtraction, Multiplication, Division, Percentage, Average In Excel in Hindi",
+   "channel": "Jairam Pandit",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "cAG2BOy11-E",
+   "title": "How to Sum, Subtract, Multiple and Divide in MS-Excel in Hindi",
+   "channel": "Happy 2 Smile",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "0EQAxn6tps4",
+   "title": "Formula of Addition, Subtraction, Multiplication, Division, Percentage in Excel Full Details",
+   "channel": "SoldiKumari143",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "I5QSOQbTTdc",
+   "title": "Formula of Excel | Part 3 | Addition, Subtraction, Multiplication, Division, Percentage, Tutorial",
+   "channel": "Ajay Gupta",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "N62U_8XvqrM",
+   "title": "Formula of Addition, Subtraction, Multiplication, Division, Average in Excel | MS Excel Formulas -25",
+   "channel": "Gyanyagya",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "16UuV0lOTCE",
+   "title": "Excel me Percentage kaise nikale | Percentage in Excel | MS Excel Percentage Calculate Kaise Kare",
+   "channel": "GULAB GURU",
+   "duration_sec": 375,
+   "made_for_kids": false
+  }
+ ]
+}

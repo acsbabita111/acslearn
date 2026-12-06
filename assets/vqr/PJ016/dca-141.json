@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-141",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LdrWdH7i8OU",
+   "title": "Merge in Split Cells of Table, Split Table In MS Word In Hindi Iword सेल मर्ज स्प्लिटऔर टेबल स्प्लिट",
+   "channel": "MS Online Computer Solution",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "la8DJovob1g",
+   "title": "Merge & Unmerge Kaise Kare Ms Word Table Cells | How to Merge Ms Word Table Cell",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "7TlyEA82l4s",
+   "title": "Merge Cells/ Split Cells/ Split Table/ Autofit Table in MS Word | Table Tutorial | SCC Center",
+   "channel": "SCC Center",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "pni2MllwdTo",
+   "title": "Merge Cell and Split Cell in Table in MS Word| Merge Cell in Table in Word| Merge & Unmerge Table-23",
+   "channel": "Gyanyagya",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "211DX7p0j-Q",
+   "title": "MS Word में Table कैसे बनाएं और Merge Cells करें | Professional Table Formatting Tutorial (Hindi)",
+   "channel": "Ashish Edutech",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "nd686Zwn7xc",
+   "title": "How to draw table in Ms Word, Merge, Insert , Split, Table Setting 4th Day in Urdu/Hindi",
+   "channel": "Technical Rehan Haidar",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "hGFv8hLpbDQ",
+   "title": "How To Use Merge Cells and Split Cells in Microsoft Word Tutorial in Hindi",
+   "channel": "The Kohli Tutorials",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "AY8_TTk1H5M",
+   "title": "MS Word Part 14 | Merge Cells Practice | Table Design Practice in MS Word | Hindi",
+   "channel": "Deepak Digital Computer Institute ",
+   "duration_sec": 502,
+   "made_for_kids": false
+  }
+ ]
+}

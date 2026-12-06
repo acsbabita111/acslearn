@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-134",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4-tJdX3x99Q",
+   "title": "Bold,Italic and underline in MS Word #computerhindilesson",
+   "channel": "Computer hindi lesson",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "lKxyih6pigk",
+   "title": "MS Word में किसी भी Word को Bold Italic Underline करना सीखे ||",
+   "channel": "TARGET COMPUTER TC",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "dRz0lK5AlHE",
+   "title": "Font Formatting in MS Word | Bold Italic Underline कैसे करें? | MS Word Tutorial Hindi",
+   "channel": "Rawal Computer Education Society",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "sO2ySWlbBTM",
+   "title": "MS Word Font Section in Hindi | Bold, Italic, Underline & Font Size | Day 2",
+   "channel": "Mak Computer Institute",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "JDPWaP0eE30",
+   "title": "Change Font Size and Style in MS Word | Bold, Italic, Underline, Subscript Superscript in MS Word- 5",
+   "channel": "Gyanyagya",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "sMopQev3eHU",
+   "title": "MS Word में Text Formatting कैसे करें? | Bold, Italic, Underline, Font Size & Color in Hindi",
+   "channel": "MR. N EDUCATION",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "oNI-Ku7MSWA",
+   "title": "MS WORD | HOME TAB (FONT BOX) DETAIL EXPLAIN IN HINDI PART-1",
+   "channel": "rajat bansal",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "YKmvPrHwB9M",
+   "title": "How to use Bold, Italic and Underline in MS Word in Hindi मस वर्ड में bold इटैलिक कैसे करे",
+   "channel": "Akash Computer 24*7",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "btWiJhqgpkw",
+   "title": "MS Word 2007: BOLD, ITALIC, UNDERLINE.. (HINDI, URDU)",
+   "channel": "Web & Beyond",
+   "duration_sec": 531,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q2sZHm7XBDo",
+   "title": "🔥 MS Word 2019 Home Tab Part-2 | Bold, Italic, Underline Ka Use | Hindi Tutorial",
+   "channel": "Maths platform",
+   "duration_sec": 594,
+   "made_for_kids": false
+  }
+ ]
+}

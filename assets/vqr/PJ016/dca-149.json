@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-149",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Y9jbL9o3iHg",
+   "title": "Create Best CV for Free in MS Word | Best CV Format 2025 | How to Create Resume in MS Word",
+   "channel": "TheeTube",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "B8RNcJfo4W0",
+   "title": "Ms Word me Resume Kaise Banaye - How to Make Resume on MS Word - Resume Writing Tips Hindi",
+   "channel": "BUSINESS EXCEL",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "cqnV_jA89vU",
+   "title": "Ms word me resume kaise banaye | How to make Bio-data on ms word in hindi 2007/2013",
+   "channel": "Techmyway",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "c_V-dgUUcKk",
+   "title": "Ms Word Me Resume Kaise Banaye - How to Make Resume On MS Word - Resume Writing Tips 2019 Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "h-zTmteQeqs",
+   "title": "MS Word me Resume kaise banaye | How to Make Resume in MS Word (2021)",
+   "channel": "TheeTube",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDHg2SLJrRo",
+   "title": "Resume kaise banaye mobile se 2026 | Resume kaise banaye | How to make resume | #resumemaker",
+   "channel": "GULAB GURU",
+   "duration_sec": 525,
+   "made_for_kids": false
+  }
+ ]
+}

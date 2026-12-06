@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-112",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rvNnByp9TxQ",
+   "title": "कंप्यूटर और लैपटॉप में इंटरनेट कैसे चलाते हैं | Computer Me Internet Kaise Chalaye | SGS EDUCATION",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "8f7OYzvE5e8",
+   "title": "How does Starlink's satellite internet work? | स्टारलिंक कैसे काम करता है? | STARLINK",
+   "channel": "The SCIENCE news - हिन्दी",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "HpApld2lE5o",
+   "title": "Internet safety (Hindi) | इंटरनेट पर सुरक्षित कैसे रहें",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "KIMK2Kx2wQM",
+   "title": "Free internet app 2026 | Free me internet kaise chalaye | Free net app | Free jio net",
+   "channel": "Hindi Techy Tips",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "u36boZdZr2A",
+   "title": "Apna Tunnel Lite App Kaise Use Kare | 🚀Free Unlimited Internet kaise chalaye",
+   "channel": "AM GYAN",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "qxN4fff6ayI",
+   "title": "इंटरनेट क्या है? और कैसे काम करता है? | What is the Internet and How Does It Work | Internet Kya Hai",
+   "channel": "Tech Net India",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "nKKQXZhye38",
+   "title": "Purane Computer me Internet kaise chalaye || पुराने कंप्युटर मे इन्टरनेट कैसे चलाये |l",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "d5UMS3Ay07E",
+   "title": "Internet कैसे काम करता है?",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "sCWt8yAFQeI",
+   "title": "इंटरनेट कैसे काम करता है? 😳 समुद्र के नीचे छिपा है असली राज! How Does the Internet Work?",
+   "channel": "Process Decoder",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "LODH5ABjAPo",
+   "title": "Free me internet kaise chalaye | फ्री में इंटरनेट डाटा कैसे मिलेगा | Free internet app",
+   "channel": "Hindi Techy Tips",
+   "duration_sec": 493,
+   "made_for_kids": false
+  }
+ ]
+}

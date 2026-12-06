@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-139",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "n4KIENGwG4A",
+   "title": "How to insert Bullet Points in Word | How to Insert Bullet list in Word | Insert Number list in Word",
+   "channel": "Gyanyagya",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "jTI_IKcNjhc",
+   "title": "What is Bullet | Numbering  option in MS Word  in Hindi",
+   "channel": "Ok Result",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "9IfFAlaoDLY",
+   "title": "Microsoft Word-How to use Bullets and Numbering option in Hindi | Bullets,Numbering and multilevel.",
+   "channel": "My Big Ideas",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "DDB5740IpXs",
+   "title": "MS Word 2007 Tutorial in Hindi / Urdu : Bullets & Numbering - 3",
+   "channel": "Gyanyagya",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "4qEiN1hF9Gs",
+   "title": "How to use Bullets and Numbering option In MS Word 2016/2013/2010/2007 in Hindi - Lec 10",
+   "channel": "AkashDeep Foundation",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZRRcWewKyrU",
+   "title": "Ms Word Bullets क, ख, ग  kese lagay ||  Hindi Number Bullets",
+   "channel": "SIKHO SIKHAO",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "N8Z9zH-hcVI",
+   "title": "Multilevel List को Details में जानें| Bullets and Numbering in hindi | MS Word Bullets and Numbering",
+   "channel": "Techno Mukesh",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "ApMWHBxxeO4",
+   "title": "MS Word में Bullets, Numbering और Indentation कैसे करें | Complete Formatting Tutorial",
+   "channel": "Daasha Digital",
+   "duration_sec": 580,
+   "made_for_kids": false
+  }
+ ]
+}

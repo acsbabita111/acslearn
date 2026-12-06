@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-110",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aYWQcEg9ids",
+   "title": "Google Search Tips, Tricks & Hacks to Try in 2021[Hindi]",
+   "channel": "Tech Incognito",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "gxNn5LfKZAg",
+   "title": "Google search tips and tricks in hindi | google tips and tricks 2020",
+   "channel": "Retail Gyaan ",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "g3r3haf27UQ",
+   "title": "Google search tips and tricks | गूगल के बारे में ये नहीं जानते होंगे आप | Indian knowledge wala",
+   "channel": "Indian Knowledge Wala",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "D15ijj9b41k",
+   "title": "Advanced Google Search: Tips and tricks (Hindi) | एडवांस्ड गूगल सर्च: टिप्स और ट्रिक्स",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "M6GPClTr8_k",
+   "title": "7 Useful Google Search Tips & Trick in Hindi || How To Search on Google || Full Explain in Hindi",
+   "channel": "Tech DaLiL",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "HvLGAy_I8GY",
+   "title": "How to Google Like a Pro !! | Top Google Search Tips & Tricks 2020 | HINDI",
+   "channel": "CodinGyaan",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "mtzt3rU-aLs",
+   "title": "Google Search Karne Ka Tarika | Google Search Tips",
+   "channel": "Technical Joydeep",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "bMwR1Aa0nVA",
+   "title": "Google search tips and tricks 2024 In Hindi || 10 Secret Ways To Google Search",
+   "channel": "Hot Trends",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Z9hrz2Cypk",
+   "title": "Google search tips and tricks 2023 in hindi",
+   "channel": "Kalpesh Garg - ज्ञान बांटने से बढ़ता है",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "BD3s1Orhq00",
+   "title": "google search tips and tricks in hindi | google search tips and tricks 2022",
+   "channel": "Bestech Videos",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

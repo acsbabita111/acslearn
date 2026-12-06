@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-173",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aemAk9s5pLI",
+   "title": "How to use Filter Function in Microsoft Excel | Filter Formula in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "CooitvuuC5M",
+   "title": "Data Filter use in MS Excel | Excel में Data Filter कैसे लगायें | Advanced Excel Tutorial | CTA",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "IYacfV0J9v8",
+   "title": "Sort & Filter Data in Excel Hindi | How to Sorting and filtering data #exceltutorial #excel #filter",
+   "channel": "Learn With Rakhi",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "8aK7yh_AIRU",
+   "title": "Excel Tutorial For Beginners : Sort and Filter in Excel | Microsoft Excel",
+   "channel": "Excel with Rahul Chaudhary",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "NDWMwGOFRso",
+   "title": "Sort & Filter [EXCEL] || Express Large data in Small View || Excel Series in Hindi",
+   "channel": "Computer Gyan",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "npNSMEECi5Q",
+   "title": "Excel Sort and Filter Block Video | एक्सेल में सॉर्ट और फ़िल्टर ऑप्शन का उपयोग कैसे करते हैं ?",
+   "channel": "Subject Go",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "J0-buohY_Co",
+   "title": "Filter in MS Excel - How To Filtering Data in Excel - Excel Tutorial Part 14",
+   "channel": "My Computer Course",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "9luEMDfLVgE",
+   "title": "You Don't Know the power of FILTER Formula in excel - Filter by multiple list in excel",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "OvFo_95R_6M",
+   "title": "🔥MS Excel Advanced Filter Tips & Tricks | Advanced Filter Tutorial | Advanced Filter Settings",
+   "channel": "mybigguide",
+   "duration_sec": 526,
+   "made_for_kids": false
+  }
+ ]
+}

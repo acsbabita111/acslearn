@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-084",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qnu0fWBOrgU",
+   "title": "Gross & Net Typing Speed दोनों में क्या अंतर है ?",
+   "channel": "S.R. LEARNING CENTRE",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "OpeFSqKHyvE",
+   "title": "Typing speed kaise calculate hoti hai | gross speed kya hai | net speed kya hoti hai,",
+   "channel": "Educational kranti",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "FfxgsEp-QDo",
+   "title": "35 Se 40 WPM Typing Speed badhaye Hindi Or English dono typing me MAHAMANTRA #fastesttyping #shorts",
+   "channel": "Infinity Solution Adda",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "bUl6qCCZgek",
+   "title": "How to Improve Typing Speed ll टाइपिंग स्पीड को कैसे बढ़ाएं ll  टाइपिंग स्पीड बढ़ाने के तरीका",
+   "channel": "English from Bihar",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sdqtq0EghK0",
+   "title": "टाइपिंग स्पीड कैसे बढ़ाए | Trick To Increase Typing Speed | टाइपिंग स्पीड बढ़ाने का जबरदस्त तरीका",
+   "channel": "Hiplex Computer ",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "aQLtBpCDvrk",
+   "title": "What is key depression per hour? what is kph in typing test? Explained in hindi",
+   "channel": "Excellent Sunil Sir",
+   "duration_sec": 463,
+   "made_for_kids": false
+  }
+ ]
+}

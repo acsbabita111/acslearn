@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-140",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oc3NEcARgSI",
+   "title": "MS Word me Table kaise banaye in Hindi | How to make Table in MS Word in Hindi #word #msword",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "r4pTkS-WolE",
+   "title": "Ms Word Table Tutorial | Ms Word Me Table Kaise Banaye | Ms Word Table Kaise Banaye",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "qYHWGvDQYq0",
+   "title": "MS Word में Table Insert करने के 6 तरीके | 6 Ways to Insert Table in MS Word | MS Word Tutorial",
+   "channel": "Manisha Madam",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "XLhukeWIzLg",
+   "title": "How to Create and Format Table in Microsoft Word | Table in MS Word",
+   "channel": "StudySpan",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "A4DiOIPzNNc",
+   "title": "MS WORD TABLE 👉 TIPS TRICKS and Important Shortcut Keys Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "8oh9-0HNhTI",
+   "title": "How to Insert Table In Microsoft Word (Step-by-Step)",
+   "channel": "GULAB GURU",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "THm-HpSnn9M",
+   "title": "How to Make Time Table for School in Microsoft Word | Simple Class Routine in MS Word",
+   "channel": "StudySpan",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "aYgSn9BbzYg",
+   "title": "word me table kaise banaye | How to make table in MS Word in Hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "cALLZoY67oA",
+   "title": "एम एस वर्ड में मुश्किल टेबल कैसे डिज़ाइन करें ।। HOW TO DESIGN  TABLE IN MS WORD",
+   "channel": "AJI HANJI",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "m9dXwSm0nqY",
+   "title": "How to Create Marksheet in Microsoft Word | Table in MS Word",
+   "channel": "StudySpan",
+   "duration_sec": 333,
+   "made_for_kids": false
+  }
+ ]
+}

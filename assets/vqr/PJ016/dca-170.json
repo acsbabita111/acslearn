@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-170",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ftYfZHifLcg",
+   "title": "How to Use Auto Fill Option in MS Excel | Auto Fill Option of MS Excel | MS Excel in Hindi",
+   "channel": "Office Gyan Clip",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "inS1vGZbH3w",
+   "title": "Excel fill handle not working | Excel auto fill nahi ho raha kaise thik kare | excel fill handle",
+   "channel": "GULAB GURU",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "dJtsQtboys4",
+   "title": "MS Excel Series All Option की पूरी जानकारी | Linear | Growth | Date | Autofill | Trend | Date Unit",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "ys2qID4JlSg",
+   "title": "Excel Basics Ep 2: Data Entry, Autofill aur Flash Fill (Hindi) | Excel for Beginners",
+   "channel": "Ajay & Sachi - Tech Life",
+   "duration_sec": 306,
+   "made_for_kids": false
+  }
+ ]
+}

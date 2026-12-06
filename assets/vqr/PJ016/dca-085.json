@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-085",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "82Fg7qP454k",
+   "title": "🔥 50 WPM speed करने का तरीका | ldc typing test | ldc typing test kaise hota hai |dausa computer wala",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "KMMBV-vfEvc",
+   "title": "टाइपिंग कितना Time करें || कितनी Speed से करें || Bsf Hcm Typing test kaise hota hai by Rakesh sir",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "iDUkmN5KQ00",
+   "title": "टाइपिंग कितने दिन में सीख सकते है,hindi/english typing kitne din me sikh sakte है,typing kaise sikhe",
+   "channel": "Toppers 24",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "SqzzObiLl_8",
+   "title": "7 Typing Tips to Increase typing speed || अब Typing Speed बढ़ेगा नहीं दौड़ेगा",
+   "channel": "Learn More",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "wqxUMe-DCkM",
+   "title": "Typing tips without backspace। आइए देखे क्या धीरे-धीरे टाइप करके भी पास हो सकते है?| Suraj sir",
+   "channel": "Suraj Typing center",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "YHwPZdRhAPc",
+   "title": "RSSB LDC 2026 Typing Test 🔥 इतने दिन प्रैक्टिस के बाद भी Speed क्यों नहीं बढ़ रही? | Part 1",
+   "channel": "Go DigiTal",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "B7tpopWRh6Q",
+   "title": "🤩SSC Typing Test Complete Guide 2026⭐| CGL, CHSL, Delhi Police HCM| Speed, Accuracy & Practice Tips✅",
+   "channel": "Vishwajeet Maan",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "xTFr-g07IYg",
+   "title": "Hindi Typing Software Free Download | हिंदी टाइपिंग कैसे सीखें - Learn Hindi Typing",
+   "channel": "Tech Unroot",
+   "duration_sec": 427,
+   "made_for_kids": false
+  }
+ ]
+}

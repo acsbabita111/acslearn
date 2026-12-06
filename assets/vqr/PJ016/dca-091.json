@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-091",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZJeYlzfbN3g",
+   "title": "मोबाइल से हिंदी टाइपिंग में आधा अक्षर कैसे लिखें How to write half letter in Hindi",
+   "channel": "simple tips gyan",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "GNO1xiAo-ns",
+   "title": "Hindi Typing Me Aadha Akshar Kaise Likhe ? How to write half letter in Hindi typing",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "uSJVcQmDkb8",
+   "title": "मंगल फॉण्ट में आधे अक्षर कैसे लिखें ?#mangal font me hindi typing kaise karen#mangalfont typing",
+   "channel": "smmcc gonda",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "x1F9alpt7Ac",
+   "title": "कृतिदेव फॉन्ट में आधे अक्षर कैसे लिखें || Krutidev font aadhe akshar kaise likhe || half letter",
+   "channel": "Techline Insaan",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "_jzxB6TDmZk",
+   "title": "Hindi typing me aadha akshar kaise likhe | Hindi typing me half word kaise likhe",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "miQp66wj_xM",
+   "title": "Special characters in Hindi typing | hindi typing easy tricks | hindi typing all shortcut keys chart",
+   "channel": "Learn with Vaya",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "XFy6zB1VezM",
+   "title": "आधे अक्षर को लिखना पढ़ना सीखें  | Aadhe Akshar Alag Alag Tarah kaise Likhe jate Hain | Chitra Garg",
+   "channel": "Logic Touch",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "0c0JjzuOq6E",
+   "title": "How to type half or difficult letter in Hindi. Muskil aksharon ko Hindi mai kaise type kare.",
+   "channel": "Nai Zpd : 10",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "vTMokHktF7s",
+   "title": "( ् ) हलंत के बिना आपकी हिंदी टाइपिंग अधूरी है। Use of Halant ( ् ) in Mangal Hindi Unicode Typing",
+   "channel": "Computics Lab",
+   "duration_sec": 470,
+   "made_for_kids": false
+  }
+ ]
+}

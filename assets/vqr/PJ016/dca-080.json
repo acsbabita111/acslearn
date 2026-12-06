@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-080",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_5sFcoo3nOA",
+   "title": "Lower Row Typing Exercises for Beginners",
+   "channel": "Manoj Sir Tech World",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "-ySdxfmgI50",
+   "title": "Hindi Typing Bottom Row Practice | हिंदी टाइपिंग फुल कोर्स | Lesson 5",
+   "channel": "Hindusthan KOM",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "W_JIxmW6DNU",
+   "title": "Krutidev Hindi  Typing Course- DAY 6  | Bottom Row Hindi Typing | Typing With Abhay",
+   "channel": "Typing With Abhay",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "zEBXcF_bXEU",
+   "title": "Hindi Typing Course Day 8 | Bottom Row Practice Words | Hindi Typing Kaise Kare",
+   "channel": "The Learning Vault",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fv1puASENcE",
+   "title": "English Typing Tutorial : Day 4 || Bottom Row | Typing Kaise Sikhe || Touch Typing Tutorial | Typing",
+   "channel": "Amit Tech Guide",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "dHw6YUwyIeY",
+   "title": "Krutidev Hindi Typing Classes Day 7 I Hindi Typing Bottom Row",
+   "channel": "Typing With Abhay",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "cZbdXTAahBo",
+   "title": "English Typing || Down Row Practice || Bottom row practice || Free Typing Lessons || Day-3",
+   "channel": "ज्ञान LO",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "tmCQCH8JzJ4",
+   "title": "Hindi Typing Bottom Row With Shift Practice | Typing Tutorial playlist | Full Course । Lesson 6",
+   "channel": "Hindusthan KOM",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "n72Cb0m1lto",
+   "title": "Keyboard Typing Tutorial Day3 | Keyboard Typing Lession3 | Bottom Row Typing On Keyboard |Hindi",
+   "channel": "Soft Tech 4 You",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "mcaBiHJn8Ik",
+   "title": "Bottom row typing practice.अब ऐसे सीखें टाइपिंग आसानी से। learn English typing bottom row,(part - 3)",
+   "channel": "RBP EDUCATIONAL TRICK'S",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

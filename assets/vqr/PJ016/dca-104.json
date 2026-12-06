@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-104",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "82Fg7qP454k",
+   "title": "🔥 50 WPM speed करने का तरीका | ldc typing test | ldc typing test kaise hota hai |dausa computer wala",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "A9LJxPgeAos",
+   "title": "LDC Typing Keyboard Practice #shorts #ytshorts #ldc2026 #rssbldc #typing #onemillion #wgitachi #fyp",
+   "channel": "Rajasthan Exams With Hari 📖",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "u7A4U7cs0d4",
+   "title": "ldc typing test 2026 | ldc typing test kaise hota hai | ldc hindi typing test #ldc2026 #ldctyping",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "6MSfVcCeJXg",
+   "title": "CTSP Computer Typing Skills Test | 5000/8000 Key Depressions Exam Kaise Nikale",
+   "channel": "Computer City",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "CZxD4NFr4CI",
+   "title": "LDC MOCK TEST पर एक खास चर्चा 😱 | कितना रहेगा word lenth | ldc typing mock test |dausa computer wala",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "oV2PQYUMPTs",
+   "title": "RSSB LDC 2026 Typing Test 🔥 Word Length, Alt Key, Ctrl Key | क्या करें और क्या नहीं? | Typing Speed",
+   "channel": "Notes Guruji",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "_-Dpgpqgmo4",
+   "title": "Typing Speed कैसे बढ़ाएं? | How To Increase Typing Speed? | How To Become A Fast Typist?",
+   "channel": "Guru Chakachak",
+   "duration_sec": 441,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-133",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6GqkB680Th4",
+   "title": "How to Undo and Redo in MS Word | Undo in MS Word| Redo in MS Word | MS Word Full Course in Hindi- 6",
+   "channel": "Gyanyagya",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "o_Xp8DprrIs",
+   "title": "How To Enable Undo Redo In MS Word 10 | माइक्रोसॉफ्ट वर्ड 10 में कीबोर्ड से अनडू रिडू कैसे सेट करें",
+   "channel": "Sarkari Selection",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "h8B8X57JS7Q",
+   "title": "Learn MS Word Undo and Redo | Microsoft Word Complete Course for Beginners in Hindi (हिंदी)",
+   "channel": "GIMT College Budhlada",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "9vygAtdeiPY",
+   "title": "MS Word 2016 Tutorial in Hindi - Undo and Redo in a Word Document (Video 6)",
+   "channel": "KDS Bhaati Shergarh",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "EnwLlffi8f8",
+   "title": "Find and Replace in MS Word | Find and Replace Font in Word | MS Word Full Course in Hindi-4",
+   "channel": "Gyanyagya",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "z4Us9ILg-DI",
+   "title": "How to use Undo & Redo options in MS Word 2016/2019/365 in Hindi",
+   "channel": "Learnerz Academy",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "-NmNsqY9mBM",
+   "title": "Cut Copy Paste in MS Word | Select Text or Paragraph in MS Word | MS Word Full Course in Hindi-3",
+   "channel": "Gyanyagya",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "zx5cQicE2Zk",
+   "title": "Undo & Redo in MS Word | Undo Redo क्या है? | MS Word Tutorial Hindi",
+   "channel": "Rawal Computer Education Society",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "5vD0qya7IRw",
+   "title": "How To Use Undo and Redo Options In MS Word in Hindi | Undo & Redo | Microsoft Word tutorial",
+   "channel": "Technical Vinod",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "6zAo7WkPo24",
+   "title": "MS Word में Undo और Redo का उपयोग कैसे करें? | Hindi Tutorial for Beginners |  MS Word Class- 4",
+   "channel": "Techno Xe",
+   "duration_sec": 345,
+   "made_for_kids": false
+  }
+ ]
+}

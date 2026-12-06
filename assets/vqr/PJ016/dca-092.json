@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-092",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vzl2HhIB8-Y",
+   "title": "हिन्दी टाइपिंग स्पीड कैसे बढ़ाएँ | How to Increase Hindi Typing Speed",
+   "channel": "Prashant K Support",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "oFffJfOZNUc",
+   "title": "Typing Speed Slow है? ये Mistakes Avoid करो 😳 #typing #excel #computer",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "2putEyIm_Mg",
+   "title": "इन 5 गलतियों को सुधार लो आपकी हिंदी टाइपिंग की स्पीड 100% बढ़ जाएगी ।",
+   "channel": "My Computer Classes",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "_U6-lkaxOK8",
+   "title": "@हिंदी टाइपिंग में स्पीड कैसे बढ़ाएं #typing #hindityping",
+   "channel": "revision master rewa9303",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "cmnW8TWeLx4",
+   "title": "हिन्दी टाइपिंग में शब्द कैसे पढ़े | हिंदी टाइपिंग में स्पीड कैसे बढ़ाए | Manoj Sir| JCT TYPING ",
+   "channel": "JCT COMPUTER CLASSES",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "YsXw7jHVkPA",
+   "title": "Ldc हिंदी टाइपिंग में पूरे 400 शब्द सही 😱 | हिंदी टाइपिंग में पूरे 25 मार्क्स |dausa computer wala",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "_-Dpgpqgmo4",
+   "title": "Typing Speed कैसे बढ़ाएं? | How To Increase Typing Speed? | How To Become A Fast Typist?",
+   "channel": "Guru Chakachak",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "aTGUyFzFyxA",
+   "title": "15 WPM से 35 WPM तक Speed कैसे बढ़ाएँ | Typing Speed Boost Trick | KeyMastery 2.0",
+   "channel": "KeyMastery 2.0 – The King of Effortless Typing",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "twt1Y-Z3abU",
+   "title": "Learn Hindi Typing & Improve typing speed 👍 Tips for Hindi typing",
+   "channel": "mybigguide",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sdqtq0EghK0",
+   "title": "टाइपिंग स्पीड कैसे बढ़ाए | Trick To Increase Typing Speed | टाइपिंग स्पीड बढ़ाने का जबरदस्त तरीका",
+   "channel": "Hiplex Computer ",
+   "duration_sec": 479,
+   "made_for_kids": false
+  }
+ ]
+}

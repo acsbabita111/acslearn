@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-146",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "e4ZdYt2nY8M",
+   "title": "How to create an application in ms word | ms word में प्रार्थना-पत्र कैसे प्रिंट करे? प्रार्थना-पत्र",
+   "channel": "DC HELPING",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "jHx0aZXPilc",
+   "title": "MS Word me Hindi Typing Kaise Kare | कंप्यूटर में हिंदी टाइपिंग कैसे करते है | Hindi Type in MS Word",
+   "channel": "GULAB GURU",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "HwgjrfIjJNs",
+   "title": "How to Write a Letter in MS Word | MS Word me Letter Type kaise karen | Leave Letter Type in Ms Word",
+   "channel": "Ad Real Tech",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "h4VG5ZMDQZA",
+   "title": "How to write a Letter in Microsoft Word | Application for Leave in MS Word",
+   "channel": "StudySpan",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "QYcOvs3i6PA",
+   "title": "How to Write a Letter in Microsoft Word 2022 | MS Word Me Letter Kaise Banaye |  @amanrajaofficial |",
+   "channel": "Skill With Aman",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "mZAgFvuGEQE",
+   "title": "MS Word में लेटर की सेटिंग कैसे करे || Word में लेटर की फ़ॉर्मेटिंग करना सीखे",
+   "channel": "Technical Education UC",
+   "duration_sec": 531,
+   "made_for_kids": false
+  },
+  {
+   "id": "xQLGnoUW8fU",
+   "title": "How to type Professional application in MS Word",
+   "channel": "Daood Computer Centre",
+   "duration_sec": 541,
+   "made_for_kids": false
+  },
+  {
+   "id": "oaeyOW8cgzQ",
+   "title": "Computer Me Hindi Application Kaise Type Kare || Ms Word में हिन्दी में आवेदन पत्र कैसे लिखें|",
+   "channel": "Twsh Official",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "q1p7j6E_aCI",
+   "title": "Ms Word Letter Typing | How To Type Letter In Ms Word | Leave Letter Ms Word | Application Writing",
+   "channel": "Fatafat Sikhe",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "L-FFaVk4bHM",
+   "title": "📝हाथ से लिखे नोट्स को टाइप मत करो ये सीखो ✅ || How to Convert Handwritten Notes in MS Word (हिंदी)",
+   "channel": "GULAB GURU",
+   "duration_sec": 587,
+   "made_for_kids": false
+  }
+ ]
+}

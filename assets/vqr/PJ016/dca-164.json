@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-164",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JeG6tT6WWmA",
+   "title": "MACRO in Excel [Hindi] | घंटो का काम मिनटों में | by Rahul Chaudhary",
+   "channel": "Computer Gyan",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "7gikY2_xgJU",
+   "title": "Data Entry using Form in Microsoft Excel | Data Entry in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lz3OYdm3FmQ",
+   "title": "Excel में Bill Entry कैसे करें? | Complete Billing Entry Tutorial for Beginners (2026)",
+   "channel": "GULAB GURU",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NI90wCyA9E",
+   "title": "Bill entry in MS Excel | Data entry in Excel | MS Excel [Hindi] #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "OtlH-LHCWMM",
+   "title": "How to use Macros in ms excel ? excel me macros se data entry kaise kare ? macros in excel.",
+   "channel": "DC HELPING",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "zV-9Mpr16CA",
+   "title": "Create a Data Entry Form in MS-Excel | data entry form kaise banaye in excel | data entry form",
+   "channel": "GULAB GURU",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

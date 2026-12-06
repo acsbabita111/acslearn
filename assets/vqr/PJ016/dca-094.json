@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-094",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rgGSJKFoHQY",
+   "title": "voice typing kaise kare | mobile me voice typing kare | hindi me voice typing kaise kare",
+   "channel": "Android Junction",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "JZy7qzZ2QZA",
+   "title": "Whatsapp par bolkar hindi me typing kaise kare ? Whatsapp me hindi voice typing kaise kare",
+   "channel": "Gyan Tube",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mj7450vnxhQ",
+   "title": "मोबाइल में बोलकर टाइपिंग कैसे करें || Voice Typing",
+   "channel": "Hindi Web",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "AV2BbS9xV5s",
+   "title": "Phone Mein Voice Typing Kaise Kare | Hindi Aur English Mein Voice Typing Kaise Kare",
+   "channel": "Star X Info",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "FE5f8_7yq7k",
+   "title": "Mobile Keyboard Me Voice Ka Option Kaise Laye | mic icon not showing in keyboard problem | keyboard",
+   "channel": "Tech Counsel",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "MMYOfeYIT4o",
+   "title": "Keyboard Me Voice Typing Kaise Kare ? Mobile Keyboard me Voice kaise kare",
+   "channel": "Gyan Tube",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "IqCyuZrCl2k",
+   "title": "no permission to enable voice typing , how to enable voice typing in whatsapp",
+   "channel": "Akhilesh Gupt",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "SDvn6biWiq0",
+   "title": "Whatsapp Me Hindi Voice Typing Kaise Kare | Whatsapp Par Bolkar Hindi Me Typing Kaise Kare",
+   "channel": "Star X Info",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "b8mb0c6FTfg",
+   "title": "Samsung keyboard me bolkar Hindi me kaise likhe / samsung me hindi typing kaise kare",
+   "channel": "Shivam One X",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "93zfxJs9Oc8",
+   "title": "Voice Typing Hindi Aur English Mein Kaise Karen | Voice Typing Karne Ka Tarika",
+   "channel": "Star X Info",
+   "duration_sec": 238,
+   "made_for_kids": false
+  }
+ ]
+}

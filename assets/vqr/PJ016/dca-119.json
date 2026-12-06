@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-119",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TtiJzxtUS1g",
+   "title": "Online पढाई करते हो तो ये 4 बातें मान लो अंधे हो जाओगे कोई नहीं बताएगा ये बाते |",
+   "channel": "Aditya Patel WiNNERS",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "i5_aQUGvmKY",
+   "title": "घर बैठे online padhai करने का नया तरीका ! bina School जाए online padhai kaise kare",
+   "channel": "Nano Gyan ",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qw6qY8LPfbU",
+   "title": "YouTube से 95% कैसे लाएं? | Study on YouTube Like a Pro – Complete Strategy 🔥",
+   "channel": "You Can Learn it",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "tkcW8JIQxjA",
+   "title": "Padhai Ke Sath YouTube Kaise Manage Kare ??",
+   "channel": "Deepak Daiya 2.0",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "rodQPvbneX4",
+   "title": "पास होना बिल्कुल आसान! | IGNOU की पढ़ाई YouTube से Online कैसे करें_Online Learning for all Students",
+   "channel": "Tech Guide Naveen",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "t3bo382_MI8",
+   "title": "पढ़ाई के साथ 1 छोटा सा यूट्यूब चैनल बनाओ | Earn 25-30,000 per month | YouTube channel with study",
+   "channel": "MK Sir Inspiration",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "fux9hyXVy4I",
+   "title": "रटना छोड़ दो! पढ़ाई करने का सही तरीका सीखो 🔥 | 6 Months Study Strategy | Aditya Ranjan Sir",
+   "channel": "Aditya Ranjan Talks",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

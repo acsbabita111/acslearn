@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-144",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "EnwLlffi8f8",
+   "title": "Find and Replace in MS Word | Find and Replace Font in Word | MS Word Full Course in Hindi-4",
+   "channel": "Gyanyagya",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "o9wyubkhSKA",
+   "title": "Find And Replace Hindi Font In Ms Word | Krutidev font को फाइंड और रिप्लेस कैसे करते हैं ",
+   "channel": "OD POINT",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "o_JMFYFLHV0",
+   "title": "find and replace in MS Word class 5th",
+   "channel": "Digital IT Lectures",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "P1jyeAENBfo",
+   "title": "Find replace In Hindi Word / हिंदी शब्द का Replace कैसे करे ।Ms,Word,Excel, Access । कोई नहीं जानता",
+   "channel": "BSC EDUCATION LEARNER",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ppst6BmGWdk",
+   "title": "ms word मे find और replace का use कैसे करें। how to use find and replace in ms word। ms word tips।",
+   "channel": "NEVIKA COMPUTER",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "bjLYt3_QXgM",
+   "title": "find and replace font in word | in Hindi",
+   "channel": "Tech 4a mind",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "3iZLEPKlO_I",
+   "title": "MS Word  Find Replace | Styles, Editing Group Full Guide in Hindi 💻 #MSWord #WordTutorial",
+   "channel": "Shree Ji Computer Academy",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "pPjWzs8tLUU",
+   "title": "MS Word Find & Replace | MS Word for beginners [Hindi] | MS Word",
+   "channel": "E.C.C Education",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "mGzEj4hYQEA",
+   "title": "How to Use Find, Replace, Go to In Word 2016/2013/2010/2007 in Hindi",
+   "channel": "My Computer Course",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "ErQeZ3kx3YY",
+   "title": "Page Setup Using Wildcards in MS Word || Advance Find and Replace in MS Word",
+   "channel": "Creative Learning by Ritesh",
+   "duration_sec": 415,
+   "made_for_kids": false
+  }
+ ]
+}

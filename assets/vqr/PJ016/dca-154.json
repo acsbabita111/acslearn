@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-154",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pPYKz3sx6sg",
+   "title": "Table of Content | Reference Tab | Microsoft Word | Computer Gyan",
+   "channel": "Computer Gyan",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "mfT5gFcIl_o",
+   "title": "MS Word में Table of Contents (Index) कैसे बनाएं? | Automatic Index in MS Word | Step-by-Step Hindi",
+   "channel": "Ashish Edutech",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "TWI2biPnKJU",
+   "title": "How To Create Table of Contents in MS Word | Table of Contents For Thesis in Urdu Hindi",
+   "channel": "Sir G",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "-VWjDsidlxU",
+   "title": "Table of Content बनाने का सबसे आसान तरीका | Insert Table of Content in Microsoft Word Trick",
+   "channel": "Buzz2day Tech",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "HGGAZJkvdlM",
+   "title": "MS Word Table of Contents Complete Tutorial 📑 | Automatic Index Kaise Banaye? | Word Tips 2026 #word",
+   "channel": "Shree Ji Computer Academy",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "IK4In_Nhza4",
+   "title": "Creating Table of Contents Automatically in MS Word | Step-by-Step Tutorial in Hindi",
+   "channel": "Explore - The Knowledge Tv",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "5mmpkF5XZH0",
+   "title": "Header and Footer | MS Word for beginners [Hindi] | MS Word",
+   "channel": "E.C.C Education",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "LsaUsfZE2yQ",
+   "title": "ms word in hindi | reference tab in ms word | ms word reference tab in hindi | ms word references",
+   "channel": "AICDM FOUNDATION",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "oNI-Ku7MSWA",
+   "title": "MS WORD | HOME TAB (FONT BOX) DETAIL EXPLAIN IN HINDI PART-1",
+   "channel": "rajat bansal",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "A4DiOIPzNNc",
+   "title": "MS WORD TABLE 👉 TIPS TRICKS and Important Shortcut Keys Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 530,
+   "made_for_kids": false
+  }
+ ]
+}

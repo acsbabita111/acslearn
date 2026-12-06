@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-116",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "e96ojZbM0-c",
+   "title": "Attachment के साथ ईमेल कैसे भेजे | मोबाइल से ईमेल कैसे भेजते हैं",
+   "channel": "Theandroidportal",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "xRuMS-2-ECo",
+   "title": "Attach File in Outlook Email | Rohit Narang",
+   "channel": "Advancement",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "KzZKG5UYI7M",
+   "title": "Gmail se Attachment Kaise Bheje | How to Send Attachment Mail in Gmail",
+   "channel": "The Technical Assist",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "8DJdXUE6T0M",
+   "title": "How to attach a gmail email to another gmail email, how to attach an email into another email",
+   "channel": "UP English TGT/ PGT Paper",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "av1n-D2-pUM",
+   "title": "How to send folder on email | Email per folder kaise send kare | Computer ka folder email kaise kare",
+   "channel": "Tech Guru Support",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "c4ZfXNvTRck",
+   "title": "How to Attach File in Gmail from Whatsapp | Whatsapp se file Gmail me kaise bheje  #gmail #whatsapp",
+   "channel": "Knowledge Sharing Channel",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "G_2bvU9gVSg",
+   "title": "Gmail Me File Attach Nahi Ho Raha Hai | File Attachment Problem In Gmail",
+   "channel": "Star X Info",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "9ZPd3vCWdp0",
+   "title": "Laptop se email kaise bheje in hindi | how to send email from laptop | email kaise bheje laptop se",
+   "channel": "GULAB GURU",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "0V-80Gk_9Mg",
+   "title": "ms excel ki file gmail par kasie bheje | excel ki file ko mail kaise kare | mail kaise bhejte hai",
+   "channel": "GULAB GURU",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

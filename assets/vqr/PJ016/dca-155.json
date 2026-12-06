@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-155",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FDqR2yYD_MI",
+   "title": "How to Convert Word File into PDF | Hindi",
+   "channel": "TheeTube",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "268ezbeio30",
+   "title": "Ms Word Hindi (Krutidev font ) file convert to PDF file in hindi | Ms word file Convert PDF file",
+   "channel": "most india info",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "8wuS2hs9oNY",
+   "title": "Hindi ms word file convert to pdf file (krutidevo10) | ms word ki file ko pdf me kaise convert kare",
+   "channel": "most india info",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "q9jkk6kxuH8",
+   "title": "MS word 2007 me file ko PDF me Kasie Save Kare || How to export in PDF in MS Word 2007",
+   "channel": "MENTOR NIRAJ",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "nxS8yfC9vm0",
+   "title": "How to Convert Word to Pdf in Mobile Phone | Convert Word to Pdf in Mobile | Doc To PDF In Mobile",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "2YrVkPtFpQE",
+   "title": "MS Word ki file ko pdf me kaise convert kare (हिंदी) | Word to PDF Convert | Online PDF Converter",
+   "channel": "GULAB GURU",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "-E9e2i7dNvE",
+   "title": "pdf kaise banaye computer se | pdf aksie banate hain | computer se pdf kaise banaye #pdf",
+   "channel": "GULAB GURU",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "3n1k1dlFnQQ",
+   "title": "Doc to PDF file कैसे Convert करें | How to Convert any file to PDF & PDF to Other Doc File? | CTA",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 430,
+   "made_for_kids": false
+  }
+ ]
+}

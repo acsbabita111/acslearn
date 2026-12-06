@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-083",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TFDGPBXwXjU",
+   "title": "बिना देखे TYPE करना सीखो ⌨️ | ",
+   "channel": "Creator Rishi",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "duY_8Cf3H5c",
+   "title": "Touch Typing कैसे करें ? बिना keyboard ko देखे टाइप कैसे करते है ?",
+   "channel": "POONAM SAH",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "uF2GkaVogS4",
+   "title": "Typing Course Day 1 | Intro to Typing | Typing Kaise Sikhe",
+   "channel": "STP Computer Education",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZW01rcKRgfg",
+   "title": "बिना देखे टाइपिंग कैसे करें || Computer Hindi Typing Sikhen || Hindi Typing kaise kare",
+   "channel": "Education with Arvind",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "oFffJfOZNUc",
+   "title": "Typing Speed Slow है? ये Mistakes Avoid करो 😳 #typing #excel #computer",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z81zR647ZBo",
+   "title": "Keyboard Typing Master बने |बिना देखे सबसे तेज Keyboard typing करे |",
+   "channel": "HINDI TECH",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "9iCNH6Her_s",
+   "title": "बिना देखे Typing कैसे करें? 🔥 | Touch Typing सीखें | Typing Speed & Accuracy बढ़ाएं",
+   "channel": "Veer Computer Education",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "FZKFHqOGIy0",
+   "title": "Typing Speed बढ़ाने का जबरदस्त तरीका | 5 Best & Genuine Tricks | by Rahul Chaudhary",
+   "channel": "Computer Gyan",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "G0jgQvKASpU",
+   "title": "Touch Typing Day 8 | बिना Keyboard देखे Typing कैसे करें | Typing Practice Hindi",
+   "channel": "Tech Guru Bhandari ",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "EmbSK02VJUc",
+   "title": "बिना देखे हिंदी टाइपिंग कैसे करें || Computer hindi typing sikhen || computer typing kaise kare",
+   "channel": "Education with Arvind",
+   "duration_sec": 349,
+   "made_for_kids": false
+  }
+ ]
+}

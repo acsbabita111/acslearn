@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-132",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KHJKNWBzGEM",
+   "title": "MS Word में नया Document कैसे बनाएं और Save कैसे करें? | MS Word Tutorial in Hindi",
+   "channel": "Learn Tech With Vikas",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "-2betv-afT4",
+   "title": "How to save, Open, Create  ,New file in MS Word in Hindi",
+   "channel": "Radhe Tech World",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "5c5SviF-SOE",
+   "title": "MS Word में New Page, Open और Save File | Shortcut Keys Tutorial in Hindi",
+   "channel": "radhaccfree",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "9QrBA-tH3A8",
+   "title": "Ms Word Mein Document Ko Save Kaise Kare || File Save Karna Sikehn Ms word mein#short",
+   "channel": "Roy Infotech",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "FDqR2yYD_MI",
+   "title": "How to Convert Word File into PDF | Hindi",
+   "channel": "TheeTube",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "ruHpFIR8_80",
+   "title": "MS-Word : New, Open, Save & Save As",
+   "channel": "GyanOcean",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "p4V-SNQiD1A",
+   "title": "MS Word Part 3 | File & Document Management | New, Open, Save, Save As, Print & PDF | Hindi",
+   "channel": "VCC",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "W521cww08mA",
+   "title": "Microsoft Word Part 2 | File Menu पूरी जानकारी | MS Word in Hindi",
+   "channel": "Mpatel Education",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

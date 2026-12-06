@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-137",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3YxrerIh7y8",
+   "title": "Ms Word Me Hindi Font Kaise Download Kare | How To Download Hindi Font For Ms Word",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "QECHOs0fx0Y",
+   "title": "MS Word Me English Se Hindi Typing Kaise Kare | MS Word Me Hindi Typing Ki Setting Kaise Kare",
+   "channel": "GT Guptaji Technical",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZPxtzM9Fgs",
+   "title": "laptop me hindi typing kaise kare windows 10 | computer me english se hindi typing kaise kare",
+   "channel": "most india info",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "8qE3FVCfq1U",
+   "title": "English to Hindi Typing in MS Word | MS Word में English से Hindi Typing कैसे करे | CTA #hindityping",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "dZM3IxFm44M",
+   "title": "MS Word में हिंदी Typing कैसे करें? Hindi Font Install कैसे करें | MS Word Hindi Typing 2026",
+   "channel": "Mayank tech Gyan ",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "J2cgUCgoRUw",
+   "title": "MS Word में Krutidev 010 Font कैसे Download & Install करें | Hindi Typing Font Install |",
+   "channel": "Computer Com",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "J3MvoWaV8_A",
+   "title": "Laptop Me Hindi Typing Kaise Kare | MS Word Me English Se Hindi Typing Without Software",
+   "channel": "Tech Chacha",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "jHx0aZXPilc",
+   "title": "MS Word me Hindi Typing Kaise Kare | कंप्यूटर में हिंदी टाइपिंग कैसे करते है | Hindi Type in MS Word",
+   "channel": "GULAB GURU",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "hko1pwq_ih0",
+   "title": "computer me hindi font kaise install kare | computer me hindi font kaise download kare",
+   "channel": "GULAB GURU",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "2GWU1orCLJU",
+   "title": "How to Download & Install Hindi Font in MS Word? MS Word में Hindi Typing कैसे करे | Hindi Typing",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 584,
+   "made_for_kids": false
+  }
+ ]
+}

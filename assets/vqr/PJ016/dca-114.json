@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-114",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "K_y6TkzRkH0",
+   "title": "हिंदी में जीमेल आईडी कैसे बनाएं || new email ID kaise banaen mobile se",
+   "channel": "सीधी जानकारी",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "hwJ4sF10gx8",
+   "title": "Email id kaise banaye | New email id kaise banaye | Gmail id kaise banaye",
+   "channel": "Sani Tricks",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "IC0qgTHT6SI",
+   "title": "Email id kaise banaye | New email id kaise banaye | Gmail id kaise banaye |New gmail id kaise banaye",
+   "channel": "Sani Tricks",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "Od5jAfkB9FM",
+   "title": "Email id kaise banaye | New email id kaise banaye | Gmail id kaise banaye | how to create email id",
+   "channel": "Spreading Gyan",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "ttyEeHRbL2c",
+   "title": "work email id kaise banaye play store✅ | work email problem solution",
+   "channel": "Manish4u",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "om0DdMTRB70",
+   "title": "Playstore ki id kaise banaye, How to Create Email id, play store ki id kaise banti hai",
+   "channel": "Tech AjaY YouTuber",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "U8_NlOH_s5A",
+   "title": "New Gmail Account Kaise Banaye | how to create gmail account | gmail id kaise banaye | email id",
+   "channel": "Spreading Gyan",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "TLbmfMELhxk",
+   "title": "ईमेल आईडी कैसे बनाएं हिंदी | Email ID Kaise Banaye",
+   "channel": "BHARAT01",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "HExNlVNakU0",
+   "title": "Gmail id banane ka tarika | How to Create Gmail Account | Email id Kaise banaye",
+   "channel": "Manish4u",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "JW4dFPfvq3k",
+   "title": "Email id kaise banaye | Gmail id kaise banaye | Email id kaise banante hai | How to Create Email id",
+   "channel": "Youtube Wale Baba",
+   "duration_sec": 583,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-082",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uuejbfQNaDY",
+   "title": "Modifier Keys in Keyboard Alt, Ctrl, Shift use in hindi | Computer Keyboard keys name",
+   "channel": "Upciss Prime",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "IO5A8cIFzdQ",
+   "title": "English Typing Tutorial : Day 5 || Shift Key | Typing Kaise Sikhe || Touch Typing Tutorial || Typing",
+   "channel": "Amit Tech Guide",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "0PwmC5FG2I0",
+   "title": "Uses Of Caps Lock Key And Shift Key In Computer||बहुत ही आसान तरीका से समझाया गया है|#computer#share",
+   "channel": "ChandanTek and Cashback",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "B6Me00SF_b4",
+   "title": "How to Used Shift Key to Disable CapsLock on Windows 10",
+   "channel": "Tech Tales",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "auZphKMsiK0",
+   "title": "Caps Lock & Shift Key का सही इस्तेमाल | Hindi Typing में Caps Lock और Shift Key का Use कैसे करें?",
+   "channel": "Veer Computer Education",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "JWVnIcDSHXY",
+   "title": "Press Shift Key 5 times | Keyboard Shift Key को पांच बार Press करने से क्या होता है | Hindi",
+   "channel": "Soft Tech 4 You",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "XWMcx_9t0Qs",
+   "title": "Uses of Shift key in Keyboard | Shift Key के Keyboard में क्या उपयोग क्या हैं Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "MreSmBih9II",
+   "title": "Uses of Shift Key & CapsLock Key | Hindi | Rajiv Computer Learning |",
+   "channel": "RAJIV Computer Learning",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "pPDbx6g4ll0",
+   "title": "5 Use of Shift Key | शिफ्ट Key का प्रयोग 5 तरीके से | Know Every Computer Users",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "s6QkrEeki28",
+   "title": "How to use Keyboard in Hindi (Use of Shift, Caps, Locks, Enter, Keys etc.)",
+   "channel": "General Topics",
+   "duration_sec": 589,
+   "made_for_kids": false
+  }
+ ]
+}

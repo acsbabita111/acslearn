@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-128",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uomlhsX5BnI",
+   "title": "Telecaller job email कैसे लिखें | how to write job application email | email for job application |",
+   "channel": "Devarshi Mishra Training Channel",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "BDEmEIJh9I4",
+   "title": "Gmail Par Resume Kaise Bheje | Resume Mail Kaise Kare Mobile Se | HR Ko Resume Kaise Send Kare",
+   "channel": "Hindi Tech And Tips",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "gQ1vpvPNZLo",
+   "title": "HR को CV भेजने का सही तरीका | STEP BY STEP | How To Send Your CV To HR | Resume Kaise Bheje | Tips",
+   "channel": "Jio Cartoon India",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "DiYyTaA7b44",
+   "title": "How to write a formal email for your job application | company को Resume E-Mail कैसे करे | #email",
+   "channel": "Rohan Saurabh",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "GsWBP0IPICQ",
+   "title": "how to send email to hr for job application |how to write email to hr for sending resume",
+   "channel": "Amir Hyderabad Vlog Official",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "pbxjmkbIdXk",
+   "title": "Apply For Job By Email | How to send cv by email | Write E Mail Easy Method",
+   "channel": "Deeldar Production",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "MUqc9iokGxI",
+   "title": "How to write a formal email for your job application | Tips & Trick for writing job application mail",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "QNyLR1gPRy8",
+   "title": "ईमेल लिखना और भेजना सीखें | Email Kaise Bhejte hai | How to Send Email in Hindi | Humsafar Tech",
+   "channel": "Humsafar Tech",
+   "duration_sec": 346,
+   "made_for_kids": false
+  },
+  {
+   "id": "CuyBN2V1CX0",
+   "title": "ChatGPT से Professional Email कैसे लिखें? | Job, College & Client Emails (FREE) |",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "bkDWyJVC3To",
+   "title": "जॉबसाठी ई मेल कसा पाठवायचा | How to send Email for Job Application",
+   "channel": "Pratik The Warrior",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

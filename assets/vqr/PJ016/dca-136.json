@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-136",
+ "language": "hi",
+ "checked_on": "2026-12-07",
+ "expires_on": "2027-01-06",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aHLev_zyK7I",
+   "title": "How to Use of Align Left, Center, Right & Justify in MS Word [In Hindi]",
+   "channel": "Rajendra Sharma Computer Tips",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "ASktr0WxrsU",
+   "title": "Right/ Left/ Justify Alignment in Ms Word | How to Remove Line & Paragraph Spacing | SCC Center",
+   "channel": "SCC Center",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "xU_0R2Z2648",
+   "title": "Paragraph Alignment in MS Word| Left, Right, Center Align in MS Word Justify Alignment in MS Word-11",
+   "channel": "Gyanyagya",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "P5TJrB77n3E",
+   "title": "MS Word mein Text Alignment kaise kare — Left, Center, Right aur Justify ka sahi use | Hindi",
+   "channel": "आपका DIGITAL साथी (Aapka Digital Sathi)",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "akfO3Naw2KY",
+   "title": "Left align, Center align, Right align, Justify align, Line spacing in Hindi Ms word",
+   "channel": "MukiTalk",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "XHmzYgYmjE4",
+   "title": "MS Word Class 6 | Paragraph Formatting in MS Word | Alignment, Line Spacing & Indent | Hindi",
+   "channel": "Vicky's Hub",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "31yA2tSNJP0",
+   "title": "How To Use Left, Right, Centre, Justify And Line Spacing In Word In Hindi | Ms -Office Day 35",
+   "channel": "Akshar Computers",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "2rH8hVQQ1UY",
+   "title": "Text Alignment in MS Word in Hindi || Left , Right, Center, Justify Align @LSDIGITALACADEMY",
+   "channel": "LS DIGITAL ACADEMY",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZiBtPZwLo3U",
+   "title": "INDENTATION |  ALIGN | IN MS WORD | HOME TAB | PARAGRAPH | DETAIL EXPLAIN IN HINDI",
+   "channel": "rajat bansal",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "g3FzOv_OwJc",
+   "title": "SUPER TRICK FOR Use of Align Left, Center, Right & Justify in MS Word 2016 (हिन्दी मे)With Notes",
+   "channel": "Knowledge Classroom",
+   "duration_sec": 441,
+   "made_for_kids": false
+  }
+ ]
+}
