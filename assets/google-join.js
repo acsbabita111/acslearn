@@ -1,7 +1,4 @@
-/* /assets/google-join.js : v1.2.0 (06-Dec-2026)
-   v1.2.0 (Founder, 06-Dec-2026: "लॉगिन की पुरानी व्यवस्था ख़त्म"): ईमेल-पासवर्ड वाला पुराना रास्ता हट गया।
-   launchOpen() और EMAIL_WAY हटे (उनका एक ही काम था: पुराना रास्ता दिखाना)। ?email=1 और ?gj=1 अब कुछ नहीं करते।
-   Google वाला रास्ता न चले, तो सिर्फ़ साफ़ संदेश (पन्ने के #gjText से)। नीचे v1.1.3 तक की टिप्पणियाँ इतिहास हैं।
+/* /assets/google-join.js : v1.1.3 (05-Dec-2026)
    v1.1.3 (चौथा स्वतंत्र ऑडिट, GJ112-H03): Google वाला रास्ता पहले सिर्फ़ जाँच वाले Gmail के लिए खुला है (server की
    gj_launch.json; Founder फ़ोन पर जाँच करके KHOLO.bat चलाए, तब सबके लिए)। launchOpen() server से पूछता है; खुला न हो
    (या पता न चले), तो लॉगिन और join दोनों पन्ने पहले जैसा ईमेल वाला रास्ता दिखाते हैं। पते में ?gj=1 = जाँच करने वाला।
@@ -99,6 +96,17 @@ export async function callEnter(hint, ui) {
   if (ui === "login" || ui === "join") { d.consent = true; d.ui = ui; }
   const r = await fn("googleEnter")(d); return (r && r.data) || {};
 }
+/* (v1.1.3) Google वाला रास्ता सबके लिए खुला है? true / false / null (पता न चला)। बिना लॉगिन, कोई निजी जानकारी नहीं। */
+export async function launchOpen() {
+  try {
+    const r = await Promise.race([fn("googleEnter")({ probe: "gj-build" }), new Promise(function (res) { setTimeout(function () { res(null); }, 6000); })]);
+    const d = r && r.data;
+    return (d && typeof d.open === "boolean") ? d.open : null;
+  } catch (e) { return null; }
+}
+/* इन ग़लतियों पर ईमेल वाला पुराना रास्ता दिखे (Google वाला रास्ता इस यूजर के लिए नहीं चला) */
+export const EMAIL_WAY = ["e_notReady", "e_otherCred", "e_other", "e_generic", "e_fallback"];
+
 export async function signOutQuiet() {
   try { await signOut(getAuth(fb())); } catch (e) {}
 }
@@ -133,6 +141,10 @@ function mountJoin() {
     msg.className = "gj-msg" + (ok ? " ok" : (k.indexOf("e_") === 0 ? " bad" : ""));
     msg.style.display = t ? "block" : "none";
   }
+  /* (v1.1.3) Google वाला रास्ता सबके लिए खुला न हो (या पता न चले): पहले जैसा ईमेल वाला फ़ॉर्म (?gj=1 = जाँच करने वाला) */
+  if (!/[?&]gj=1(&|$)/.test(location.search)) launchOpen().then(function (o) {
+    if (o !== true && !busy) { document.body.classList.remove("gj-mode"); document.body.classList.remove("gj-can"); }
+  });
   if (wireInapp(document.getElementById("gjInapp"), [btn])) return;
   btn.onclick = async function () {
     if (busy) return;
@@ -147,6 +159,7 @@ function mountJoin() {
       const k = errKey(e);
       if (k === "e_inapp") wireInapp(document.getElementById("gjInapp"), [btn]);
       say(k);
+      if (EMAIL_WAY.indexOf(k) > -1) { const o = document.querySelector("[data-gj-old]"); if (o) o.style.display = "inline-block"; }
     }
     busy = false; btn.disabled = false; card.classList.remove("busy");
   };

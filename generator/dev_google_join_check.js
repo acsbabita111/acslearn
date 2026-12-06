@@ -1,8 +1,5 @@
 #!/usr/bin/env node
-/* dev_google_join_check.js v1.2.0 (06-Dec-2026) : "Google से आगे बढ़ें" (एक बटन से पैनल) का पहरेदार (स्थिर जाँच)
-   v1.2.0 (Founder, 06-Dec-2026: "लॉगिन की पुरानी व्यवस्था ख़त्म"): G8 और G17 अब उलटी बात पर पहरा देते हैं:
-     लॉगिन पन्ने पर भूमिका के कार्ड, ईमेल-पासवर्ड का फ़ॉर्म, "पासवर्ड भूल गए", ?email=1 और ?gj=1 कहीं नहीं;
-     join पन्ने पर विद्यार्थी, नौकरी-इच्छुक, उद्यमी के लिए ईमेल वाले फ़ॉर्म का कोई बटन नहीं; google-join.js में launchOpen और EMAIL_WAY नहीं।
+/* dev_google_join_check.js v1.1.3 (05-Dec-2026) : "Google से आगे बढ़ें" (एक बटन से पैनल) का पहरेदार (स्थिर जाँच)
    v1.1.3 (चौथा स्वतंत्र ऑडिट):
      G15 हर लॉगिन का session server का gjLogin बनाता है; OTP वही server जाँचता है (verifyLoginOtp/claimSession अब लॉगिन पन्ने पर नहीं);
          browser वाला acs_otp_sid निशान कहीं नहीं बनता (मिले तो हटता है)।
@@ -41,7 +38,7 @@ let pass = 0, fail = 0;
 function ck(n, ok, info) { if (ok) pass++; else { fail++; console.log("❌ " + n + (info ? "\n     " + String(info).slice(0, 600) : "")); } }
 const GJ = rd("assets/google-join.js"), J = rd("join.html"), JT = rd("_JOIN_TEMPLATE.html"), L = rd("dashboard/index.html"), LT = rd("dashboard/_LOGIN_TEMPLATE.html"), D = rd("assets/dashboard.js");
 const card = (h, id) => { const i = h.indexOf('id="' + id + '"'); return i < 0 ? "" : h.slice(i, h.indexOf("\n</div>", i) > -1 ? h.indexOf("\n</div>", i) : i + 8000); };
-const jCard = (() => { const a = J.indexOf('<div class="gjCard" id="gjCard">'), b = J.indexOf('<script type="module" src="/assets/google-join.js"></script>'); return a > -1 && b > a ? J.slice(a, b) : ""; })();
+const jCard = (() => { const a = J.indexOf('<div class="gjCard" id="gjCard">'), b = J.indexOf('<div class="gjBack">'); return a > -1 && b > a ? J.slice(a, b) : ""; })();
 
 /* G1 */
 for (const [nm, h] of [["join", jCard], ["लॉगिन", card(L, "c0")]]) {
@@ -98,22 +95,19 @@ const cfg = h => ((h.match(/apiKey:\s*"([^"]+)"/) || [])[1] || "") + "|" + ((h.m
 ck("G7 Firebase config एक (google-join.js = लॉगिन)", cfg(GJ) !== "|" && cfg(GJ) === cfg(L));
 
 /* G8 */
-ck("G8 लॉगिन: पहला कार्ड एक बटन (c0 show), ऊपर की 1-2-3 पट्टी छिपी", /<div class="card show gjEnter" id="c0">/.test(L) && /<body class="hi gj-front">/.test(L) && /body\.gj-front \.step-wrap\{display:none\}/.test(L));
+ck("G8 लॉगिन: पहला कार्ड एक बटन (c0 show), भूमिका-ग्रिड (c1) छिपा, ऊपर की 1-2-3 पट्टी छिपी", /<div class="card show gjEnter" id="c0">/.test(L) && /<div class="card" id="c1">/.test(L) && /<body class="hi gj-front">/.test(L) && /body\.gj-front \.step-wrap\{display:none\}/.test(L));
 ck("G8 लॉगिन: सिर्फ़ एक card पर show (c0)", (L.match(/class="card show/g) || []).length === 1);
 ck("G8 लॉगिन: बीच में भूमिका चुनने का कोई कार्ड/dropdown नहीं (एक बटन, सीधे पैनल)", !/id="c6"|id="gjRoleSel"|GJ_PICK|gjShowRole|doGoogleSetRole/.test(L) && /const res=await G\.callEnter\(GJ_HINT,ui\);\n  if\(!res \|\| !res\.role\) throw new Error\("no role"\);/.test(L) && /await finishLogin\(res\.role,/.test(L));
 ck("G8 लॉगिन: c0 में सिर्फ़ एक दिखने वाला बटन (ईमेल वाला छिपा)", (card(L, "c0").match(/<button(?![^>]*display:none)[^>]*>/g) || []).filter(b => !/data-gj-copy/.test(b)).length === 1);
 ck("G8 लॉगिन: session-नंबर server से मिले बिना आगे नहीं; लिखा न जा सके तो पुराना मिटे", /if\(!sid\) throw new Error\("no session id"\);/.test(L) && /claimed=gjKeepSid\(sid\);/.test(L) && /function gjKeepSid\(sid\)\{/.test(L) && /localStorage\.removeItem\("acs_sid"\); return localStorage\.getItem\("acs_sid"\)===null;/.test(L));
-ck("G8 लॉगिन: ईमेल-पासवर्ड वाला पुराना रास्ता कहीं नहीं (कार्ड, फ़ॉर्म, पासवर्ड भूल गए, ?email=1, ?gj=1)", !/id="c1"|id="c2"|id="cFP"|id="roleGrid"|id="f-pass"|id="gjEmailWay"|type="password"/.test(L) && !/signInWithEmailAndPassword|requestPasswordResetOtp|verifyPasswordResetOtp|doLogin|goForgot|goStep2|goStep\(|GJ_EMAIL|GJ_FORCE|launchOpen/.test(L) && !/ईमेल-पासवर्ड से लॉगिन करें|ईमेल और पासवर्ड से लॉगिन करें|पासवर्ड भूल गए/.test(L.replace(/<!--[\s\S]*?-->/g, "").replace(/\/\*[\s\S]*?\*\//g, "")) && /function show\(id\)\{ \["c0","c3","c5"\]\.forEach\(/.test(L) && /import \{ getAuth, signOut \} from/.test(L));
-ck("G8 लॉगिन: OTP-कार्ड में छिपा ईमेल-खाना, और वापसी Google से बाहर निकालकर पहले कार्ड पर", /<div class="card" id="c3">\n  <input type="hidden" id="f-email"\/>/.test(L) && /onclick="gjOtpBack\(\)" id="back3"/.test(L) && /window\.gjOtpBack = async function\(\)\{\n  ROLE="";\n  try\{ const G=await gjLoad\(\); await G\.signOutQuiet\(\); \}catch\(_e\)\{\}\n  show\("c0"\);/.test(L));
-ck("G8 लॉगिन: ग़लती पर सिर्फ़ संदेश (कोई दूसरा रास्ता नहीं); वाक्यों में ईमेल-पासवर्ड की बात नहीं", /function gjFail\(k\)\{\n  show\("c0"\); box\("a0",gjT\(k\)\|\|gjT\("e_generic"\)\);\n\}/.test(L) && /<span data-k="e_notReady">Google वाला रास्ता अभी चालू नहीं है। थोड़ी देर बाद दोबारा कोशिश करें।<\/span>/.test(L) && /<span data-k="e_otherCred">यह ईमेल Google से नहीं जुड़ पाया। ACS से संपर्क करें।<\/span>/.test(L) && /<span data-k="e_generic">कुछ गड़बड़ हुई। दोबारा कोशिश करें।<\/span>/.test(L));
-ck("G8 join: सीखने वाली भूमिकाओं के लिए ईमेल वाले फ़ॉर्म का कोई बटन या रास्ता नहीं (?email=1 भी नहीं)", !/data-gj-old|gjBackBtn|class="gjBack"|acs_gj_off|gj-can/.test(J) && !/\[\?&\]email=1/.test(J) && !/class="gjOr"/.test(J) && !/EMAIL_WAY|launchOpen|data-gj-old|gj-can/.test(GJ.replace(/\/\*[\s\S]*?\*\//g, "")) && /if\(ok\) document\.body\.classList\.add\('gj-mode'\);/.test(J) && !/ईमेल वाला फ़ॉर्म भरें|ईमेल वाले फ़ॉर्म से/.test(jCard));
-ck("G8 join: आवेदन-फ़ॉर्म के ईमेल-खाने के नीचे साफ़ पंक्ति (ईमेल वही, जो Google खाते का है)", /<input type="email" id="email" placeholder="जैसे: name@example\.com">\n[^\n]*\n        <div class="hint">वही ईमेल लिखें, जो आपके Google खाते का है। लॉगिन सिर्फ़ Google से होता है।<\/div>/.test(J));
+ck("G8 लॉगिन: ईमेल-पासवर्ड वाला पुराना रास्ता सिर्फ़ ग़लती पर, या ?email=1", /<button type="button" class="btn btn-outline" id="gjEmailWay" style="display:none" onclick="goStep\(1\)">ईमेल-पासवर्ड से लॉगिन करें</.test(L) && /const GJ_EMAIL_WAY=\["e_notReady","e_otherCred","e_other","e_generic"\];/.test(L) && /if\(GJ_EMAIL\)\{ show\("c1"\); return; \}/.test(L) && /onclick="goStep\(0\)">← एक बटन वाले आसान रास्ते पर लौटें</.test(L));
+ck("G8 join: ईमेल वाला फ़ॉर्म-बटन छिपा, सिर्फ़ ग़लती पर दिखे (या ?email=1)", /<button type="button" class="gjSmall" data-gj-old style="display:none">/.test(J) && !/class="gjOr"/.test(J) && /if \(EMAIL_WAY\.indexOf\(k\) > -1\)/.test(GJ) && /\[\?&\]email=1/.test(J));
 ck("G8 join: बटन Google से लॉगिन करके /dashboard/?go=1 पर भेजता है", /location\.href = "\/dashboard\/\?go=1"/.test(GJ) && /await googleSignIn\(\);/.test(GJ));
 ck("G8 join: ?role= से आने पर onRoleChange एक बार चलता है (पुरानी होल-बंदी)", /roleSel\.addEventListener\('change', onRoleChange\);\n[\s\S]{0,400}setTimeout\(function\(\)\{ if\(roleSel\.value\) onRoleChange\(\); \}, 0\);/.test(J));
 ck("G8 पैनल: सबसे ऊपर \"मेरी भूमिका\" dropdown (सिर्फ़ Google वाले यूजर; देखने वाले मोड में नहीं), server googleSetRole", /function addRoleBar\(user\)\{/.test(D) && /if\(!VIEW && !NZ\) addRoleBar\(user\);/.test(D) && /p\.providerId==="google\.com"/.test(D) && /fbCallable\(functions,"googleSetRole"\)\(\{ role: role, consent: true, ui: "panel", sid: sid \}\)/.test(D) && /tb\.parentNode\.insertBefore\(bar, tb\.nextSibling\);/.test(D) && !/addRoleSwitch|pick=1/.test(D));
 ck("G8 पैनल: dropdown की भूमिकाएँ matrix से (MXC), आवेदन वाली भूमिका पर join.html?role=", /MXC\.filter\(c=>RB_LEARN\.indexOf\(c\.key\)>-1\)/.test(D) && /location\.href="\/join\.html\?role="\+encodeURIComponent\(role\)/.test(D));
 /* G9 */
-ck("G9 लॉगिन: सीखने वाली 3 भूमिकाओं पर सीधे, बाक़ी पर Email-OTP (वही c3 और fnReqOtp), पीछे जाने पर Google से बाहर", /if\(NO_OTP\.includes\(res\.role\)\)\{ await finishLogin\(res\.role,email,"a0"\); return; \}/.test(L) && /ROLE=res\.role;/.test(L) && /await fnReqOtp\(\{email:email,lang:otpMailLang\(\)\}\);/.test(L) && /show\("c3"\); setStep\(3\);/.test(L) && /window\.gjOtpBack = async function\(\)\{/.test(L) && /const NO_OTP = \["student","jobseeker","entrepreneur"\];/.test(L));
+ck("G9 लॉगिन: सीखने वाली 3 भूमिकाओं पर सीधे, बाक़ी पर Email-OTP (वही c3 और fnReqOtp), पीछे जाने पर Google से बाहर", /if\(NO_OTP\.includes\(res\.role\)\)\{ await finishLogin\(res\.role,email,"a0"\); return; \}/.test(L) && /ROLE=res\.role;/.test(L) && /await fnReqOtp\(\{email:email,lang:otpMailLang\(\)\}\);/.test(L) && /show\("c3"\); setStep\(3\);/.test(L) && /async function gjOtpBack\(\)\{/.test(L) && /const NO_OTP = \["student","jobseeker","entrepreneur"\];/.test(L));
 ck("G9 लॉगिन: सहमति का ui सही जगह से (बटन = login, join से = join, पैनल से = कुछ नहीं)", /await gjAfterSignIn\(G,u,"login"\);/.test(L) && /await gjAfterSignIn\(G,u,GJ_SW\?"":"join"\);/.test(L) && /if \(ui === "login" \|\| ui === "join"\) \{ d\.consent = true; d\.ui = ui; \}/.test(GJ));
 ck("G9 लॉगिन और google-join.js: नई ग़लतियाँ (पुराना रजिस्ट्रेशन बंद, गड़बड़ी)", kL.has("e_regClosed") && kL.has("e_regMismatch") && /regClosed: "e_regClosed", regMismatch: "e_regMismatch"/.test(GJ));
 /* G10 */
@@ -137,12 +131,12 @@ ck("G15 browser वाला OTP-निशान (acs_otp_sid) कहीं ब�
 ck("G16 पैनल: बूट में पहले session की पुष्टि (SS_READY), फिर पढ़ना/दिखाना; render में session-watch दोबारा नहीं", /startSessionWatch\(user\);\n  await SS_READY;\n  try\{/.test(D) && (D.match(/startSessionWatch\(user\)/g) || []).length === 3 && /const VIEW_OWN  = \{ claimSession:1, gjLogin:1 \};/.test(D));
 ck("G16 dashboard.js v6.53.0", /const DASH_VER = "v6\.53\.0";/.test(D));
 /* G17 */
-ck("G17 Google वाला रास्ता बंद हो: सिर्फ़ संदेश (notOpen/notReady), पन्ना server से पहले कुछ नहीं पूछता", !/launchOpen|probe: "gj-build"/.test(GJ.replace(/\/\*[\s\S]*?\*\//g, "")) && /if\(!GJ_GO\)\{ setTimeout\(window\.__gjPreload,300\); return; \}/.test(L) && /notOpen: "e_notReady", notReady: "e_notReady"/.test(GJ));
+ck("G17 बंद हो तो ईमेल वाला रास्ता: लॉगिन (?gj=1 = जाँच), join (gj-mode हटे), ग़लती notOpen/notReady", /const GJ_FORCE=GJQ\.get\("gj"\)==="1";/.test(L) && /if\(open!==true && !GJ_BUSY\) show\("c1"\);/.test(L) && /export async function launchOpen\(\)/.test(GJ) && /document\.body\.classList\.remove\("gj-mode"\); document\.body\.classList\.remove\("gj-can"\);/.test(GJ) && /notOpen: "e_notReady", notReady: "e_notReady"/.test(GJ));
 /* G11 */
 ck("G11 join का कार्ड: Applied Computer School® (™ नहीं)", /<div class="sub">Applied Computer School® · FFGPMTrust<\/div>/.test(J) && !/Applied Computer School™ · FFGPMTrust/.test(J));
 const hv = (D.slice(0, 900).match(/v(\d+\.\d+\.\d+)/) || [])[1], dv = (D.match(/const DASH_VER = "v([\d.]+)";/) || [])[1];
 ck("G8 dashboard.js का संस्करण शीर्ष और DASH_VER में एक (" + hv + ")", hv && hv === dv);
 
 console.log("\nजाँचें: पास " + pass + " · FAIL " + fail);
-if (fail) { console.log("⛔ dev_google_join_check v1.2.0 फेल"); process.exit(1); }
-console.log("🏁 dev_google_join_check v1.2.0 : Google से आगे बढ़ें (एक बटन से पैनल) पास");
+if (fail) { console.log("⛔ dev_google_join_check v1.1.3 फेल"); process.exit(1); }
+console.log("🏁 dev_google_join_check v1.1.3 : Google से आगे बढ़ें (एक बटन से पैनल) पास");
