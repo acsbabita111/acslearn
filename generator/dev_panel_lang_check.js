@@ -214,10 +214,12 @@ function staticSuite() {
 async function loginSuite() {
   const OPEN = o => openPage("dashboard/index.html", Object.assign({ transform: loginTransform, urlPath: "/dashboard/" }, o));
   const H = {
-    "__signIn": () => ({ user: { uid: "u1" } }), "claimSession": () => ({ ok: true, sessionId: "s-robot" }), "gjLogin": (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) }),
+    /* (06-Dec-2026, Founder: "लॉगिन की पुरानी व्यवस्था ख़त्म") लॉगिन का हर दृश्य Google वाले एक बटन से:
+       __gSignIn = Google की खिड़की; googleEnter = server बताता है कि कौन-सा पैनल (असली google-join.js, harness dev_panel_i18n_check.js में) */
+    "__gSignIn": () => ({ user: { uid: "u1", email: "a@b.co", providerData: [{ providerId: "google.com" }] } }), "googleEnter": () => ({ ok: true, role: "student", roles: ["student"] }),
+    "claimSession": () => ({ ok: true, sessionId: "s-robot" }), "gjLogin": (d) => ({ sessionId: "s-robot", otp: !!(d && d.code) }),
     "rulesStatus": () => ({ applies: true, need: true, current: "1.3" }), "rulesAccept": () => ({ ok: true }),
     "requestLoginOtp": () => ({ ok: true }), "verifyLoginOtp": () => ({ ok: true }),
-    "requestPasswordResetOtp": () => ({ ok: true }), "verifyPasswordResetOtp": () => ({ ok: true }),
     "__getDoc": () => ({ exists: () => true, data: () => ({ designation: "hq_admin" }) })
   };
   let c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H) });
@@ -230,28 +232,29 @@ async function loginSuite() {
     ck("L0 भाषा-पट्टी के नीचे AI-मसौदा की सूचना, उसी भाषा में", !!dn && own(dn.textContent) && !DEV.test(dn.textContent), dn && dn.textContent); }
   clean(c, "L1 लॉगिन पहला दृश्य (सब चरण, छिपे भी)");
   ck("L1 <title> में देवनागरी नहीं", !DEV.test(c.d.title), c.d.title);
-  const tops = MX.cards.filter(x => !x.parent);
-  ck("L2 भूमिका-कार्ड गिनती = matrix", c.d.querySelectorAll("#roleGrid .role-card").length === tops.length);
-  for (const card of tops.filter(x => x.children)) {
-    const tile = Array.from(c.d.querySelectorAll("#roleGrid .role-card"))[tops.indexOf(card)];
-    click(c, tile); await settle(c);
-    clean(c, "L2 कार्ड " + card.key + " खुला (प्रकार चुनें)");
-    const back = Array.from(c.d.querySelectorAll("#roleGrid .role-card")).find(x => /↩/.test(x.textContent));
-    click(c, back); await settle(c);
+  /* L2 पुराना रास्ता कहीं नहीं */
+  ck("L2 लॉगिन पर भूमिका के कार्ड, ईमेल-पासवर्ड का फ़ॉर्म और \"पासवर्ड भूल गए\" नहीं", !$("roleGrid") && !$("c1") && !$("c2") && !$("cFP") && !$("f-pass") && !$("gjEmailWay") && !c.d.querySelector('input[type="password"]')
+    && typeof c.w.doLogin === "undefined" && typeof c.w.goForgot === "undefined" && typeof c.w.goStep === "undefined");
+  ck("L2 पहला कार्ड: सिर्फ़ Google वाला एक बटन दिखता है", $("c0").classList.contains("show") && Array.from($("c0").querySelectorAll("button")).filter(b => b.style.display !== "none" && !b.closest("#gjInapp")).length === 1);
+  /* L5 Google वाले रास्ते की हर ग़लती: सिर्फ़ संदेश (इसी भाषा में), उसी कार्ड पर */
+  const LOGIN_HI = rd("dashboard/index.html");
+  const hiText = k => { const m = LOGIN_HI.match(new RegExp('<span data-k="' + k + '">([^<]*)</span>')); return m ? m[1] : ""; };
+  const shown = () => ($("a0").textContent || "").trim();
+  for (const [k, code] of [["e_closed", "auth/popup-closed-by-user"], ["e_blocked", "auth/popup-blocked"], ["e_net", "auth/network-request-failed"], ["e_notReady", "auth/operation-not-allowed"],
+    ["e_otherCred", "auth/account-exists-with-different-credential"], ["e_inapp", "auth/web-storage-unsupported"], ["e_generic", "auth/other"]]) {
+    c.handlers.__gSignIn = () => rej(code); await c.w.doGoogleEnter(); await settle(c);
+    ck("L5 Google की खिड़की की ग़लती " + code + " : संदेश इसी भाषा में, पहला कार्ड ही, बटन फिर चालू", $("c0").classList.contains("show") && !!shown() && shown() === c.w.ACS_PANEL_I18N.tr(hiText(k)) && own(shown()) && !DEV.test(shown()) && !$("gjEnterBtn").disabled, k + " | " + shown());
+    clean(c, "L5 ग़लती " + code);
   }
-  c.w.goStep2(); await settle(c); clean(c, "L3 बिना भूमिका आगे बढ़ना");
-  click(c, c.d.querySelectorAll("#roleGrid .role-card")[0]); c.w.goStep2(); await settle(c);
-  ck("L4 भूमिका-पट्टी उसी भाषा में", own($("role-tag").textContent) && !DEV.test($("role-tag").textContent), $("role-tag").textContent);
-  clean(c, "L4 चरण-2");
-  await c.w.doLogin(); await settle(c); clean(c, "L5 email ख़ाली");
-  $("f-email").value = "a@b.co"; await c.w.doLogin(); await settle(c); clean(c, "L5 password ख़ाली");
-  $("f-pass").value = "x";
-  for (const code of ["auth/invalid-credential", "auth/too-many-requests", "auth/network-request-failed", "auth/other"]) {
-    c.handlers.__signIn = () => rej(code); await c.w.doLogin(); await settle(c); clean(c, "L5 लॉगिन-ग़लती " + code);
+  c.handlers.__gSignIn = H.__gSignIn;
+  for (const [k, reason] of [["e_notReady", "notOpen"], ["e_other", "otherAccount"], ["e_emailNv", "emailNotVerified"], ["e_reauth", "reauth"], ["e_later", "busy"], ["e_regClosed", "regClosed"], ["e_regMismatch", "regMismatch"]]) {
+    c.handlers.googleEnter = () => rej("failed-precondition", reason, { reason: reason }); await c.w.doGoogleEnter(); await settle(c);
+    ck("L5 server की ग़लती " + reason + " : संदेश इसी भाषा में, पहला कार्ड ही", $("c0").classList.contains("show") && !!shown() && shown() === c.w.ACS_PANEL_I18N.tr(hiText(k)) && own(shown()) && !DEV.test(shown()), k + " | " + shown());
+    clean(c, "L5 server-ग़लती " + reason);
   }
+  c.handlers.googleEnter = H.googleEnter;
   /* L6 विद्यार्थी: session → नियम-परदा (इसी भाषा में; नियम-पत्र की कड़ी English पत्र पर) → सफलता */
-  c.handlers.__signIn = H.__signIn;
-  const loginP = c.w.doLogin(); await waitFor(c, () => $("rulesGate"), 3000); await settle(c); await settle(c);
+  const loginP = c.w.doGoogleEnter(); await waitFor(c, () => $("rulesGate"), 3000); await settle(c); await settle(c);
   if (ck("L6 नियम-परदा खुला", !!$("rulesGate"))) {
     const gt = $("rulesGate").textContent;
 const gh = $("rulesGateHi"), gl = $("rulesGateLink");
@@ -271,8 +274,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   if (OWNR(LF)) {   /* LGE (v1.4) इस भाषा का पत्र न मिले या बासी हो, पर English का ठीक हो: कड़ी English पत्र पर, सहमति में भाषा en */
     for (const [tg, o] of [["इस भाषा का पत्र ग़ायब (404)", { missing: ["/" + LG + "/" + LF] }], ["इस भाषा का पत्र पुराने संस्करण का", { rewrite: { ["/" + LG + "/" + LF]: STALE } }]]) {
       const g = await OPEN(Object.assign({ ls: LS(), expect: LG, handlers: Object.assign({}, H) }, o)), G = id => g.d.getElementById(id), TR = t => g.w.ACS_PANEL_I18N.tr(t);
-      click(g, g.d.querySelectorAll("#roleGrid .role-card")[0]); g.w.goStep2(); G("f-email").value = "a@b.co"; G("f-pass").value = "x";
-      const lp = g.w.doLogin(); await waitFor(g, () => G("rulesGate"), 3000); await waitFor(g, () => g.fetched.indexOf("/en/" + LF) > -1, 3000); await settle(g); await settle(g);
+      const lp = g.w.doGoogleEnter(); await waitFor(g, () => G("rulesGate"), 3000); await waitFor(g, () => g.fetched.indexOf("/en/" + LF) > -1, 3000); await settle(g); await settle(g);
       const gl = G("rulesGateLink"), gt = G("rulesGate") ? G("rulesGate").textContent : "";
       ck("LGE " + tg + " : कड़ी English नियम-पत्र पर, कड़ी का पाठ इसी भाषा में", !!gl && gl.getAttribute("href") === "/en/" + LF && gl.textContent === TR("नियम-पत्र पढ़ें (English में) ↗") && own(gl.textContent) && !DEV.test(gt), gl && (gl.getAttribute("href") + " | " + gl.textContent));
       G("rulesGateChk").checked = true; G("rulesGateChk").dispatchEvent(new g.w.Event("change")); click(g, G("rulesGateOk")); await lp; await settle(g);
@@ -283,8 +285,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   }
   for (const [tg, o] of [["अनुवाद वाले पत्र ग़ायब (404)", { missing: RMISS(LF) }], ["अनुवाद वाले पत्र पुराने संस्करण के", { rewrite: RMISS(LF).reduce((m, p) => (m[p] = STALE, m), {}) }]]) {
     const g = await OPEN(Object.assign({ ls: LS(), expect: LG, handlers: Object.assign({}, H) }, o)), G = id => g.d.getElementById(id), TR = t => g.w.ACS_PANEL_I18N.tr(t);
-    click(g, g.d.querySelectorAll("#roleGrid .role-card")[0]); g.w.goStep2(); G("f-email").value = "a@b.co"; G("f-pass").value = "x";
-    const lp = g.w.doLogin(); await waitFor(g, () => G("rulesGate"), 3000); await waitFor(g, () => G("rulesGateLink") && G("rulesGateLink").getAttribute("href") === "/rules-consent-learner.html", 3000); await settle(g);
+    const lp = g.w.doGoogleEnter(); await waitFor(g, () => G("rulesGate"), 3000); await waitFor(g, () => G("rulesGateLink") && G("rulesGateLink").getAttribute("href") === "/rules-consent-learner.html", 3000); await settle(g);
     const gl = G("rulesGateLink"), gn = G("rulesGateNote"), gt = G("rulesGate") ? G("rulesGate").textContent : "";
     ck("LGF " + tg + " : कड़ी हिंदी नियम-पत्र पर; कड़ी और सूचना इसी भाषा में", !!gl && gl.getAttribute("href") === "/rules-consent-learner.html" && gl.textContent === TR("नियम-पत्र पढ़ें (हिंदी में) ↗") && own(gl.textContent) && !!gn && gn.textContent === TR("इस नियम-पत्र का अनुवाद अभी तैयार नहीं है। क़ानूनी मूल हिंदी में है।") && own(gn.textContent), gl && (gl.getAttribute("href") + " | " + gl.textContent + " | " + (gn && gn.textContent)));
     ck("LGF " + tg + " : परदे में देवनागरी शून्य, English का वाक्य नहीं", !DEV.test(gt) && !/not ready yet|legal original|Read the rules letter/.test(gt), gt.slice(0, 200));
@@ -296,14 +297,13 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   }
   /* L7 session-विफलता */
   c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H, { gjLogin: () => rej("unavailable") }) });   /* (Google Join v1.1.3) लॉगिन का session server का gjLogin बनाता है */
-  click(c, c.d.querySelectorAll("#roleGrid .role-card")[0]); c.w.goStep2(); c.d.getElementById("f-email").value = "a@b.co"; c.d.getElementById("f-pass").value = "x";
-  await c.w.doLogin(); await settle(c); clean(c, "L7 session शुरू नहीं हुई");
+  await c.w.doGoogleEnter(); await settle(c);
+  ck("L7 session शुरू नहीं हुई: संदेश पहले कार्ड पर ही, इसी भाषा में", c.d.getElementById("c0").classList.contains("show") && own(c.d.getElementById("a0").textContent || ""), c.d.getElementById("a0").textContent);
+  clean(c, "L7 session शुरू नहीं हुई");
   c.dom.window.close();
   /* L8 OTP वाली भूमिका */
-  c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H) });
-  click(c, c.d.querySelectorAll("#roleGrid .role-card")[tops.findIndex(x => x.key === "counselor")]); c.w.goStep2();
-  c.d.getElementById("f-email").value = "a@b.co"; c.d.getElementById("f-pass").value = "x";
-  await c.w.doLogin(); await sleep(1100); await settle(c);
+  c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H, { googleEnter: () => ({ ok: true, role: "counselor", roles: ["counselor"] }) }) });
+  await c.w.doGoogleEnter(); await sleep(1100); await settle(c);
   ck("L8 OTP-चरण खुला", c.d.getElementById("c3").classList.contains("show"));
   clean(c, "L8 OTP-चरण (घड़ी चलते हुए)");
   await c.w.verifyLoginOtp(); await settle(c); clean(c, "L8 OTP अधूरा");
@@ -317,21 +317,10 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   { const q = c.calls.filter(x => x.name === "requestLoginOtp");
     /* (v1.6, क-2ख) पैनल अपनी भाषा का कोड भेजता है; server तय करता है: उस भाषा का email बना है तो उसी में, वरना English में */
     ck("L8 OTP की माँग में lang = " + LG + " (पैनल की भाषा; email की भाषा server तय करता है), और सिर्फ़ email + lang", q.length === 3 && q.every(x => x.data && x.data.lang === LG && Object.keys(x.data).sort().join() === "email,lang"), JSON.stringify(q.map(x => x.data))); }
-  c.dom.window.close();
-  /* L9 पासवर्ड भूल गए */
-  c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H) });
-  c.w.goForgot(); await settle(c); clean(c, "L9 पासवर्ड भूले: पहला दृश्य");
-  await c.w.requestForgotOtp(); await settle(c); clean(c, "L9 email ग़लत");
-  c.d.getElementById("fp-email").value = "a@b.co"; await c.w.requestForgotOtp(); await sleep(1100); await settle(c); clean(c, "L9 OTP भेजा + शर्तें");
-  typeIn(c, c.d.getElementById("fp-pass1"), "abcDEF123!@#x"); typeIn(c, c.d.getElementById("fp-pass2"), "zz"); await settle(c); clean(c, "L9 पासवर्ड मेल नहीं");
-  await c.w.submitForgotReset(); await settle(c); clean(c, "L9 OTP अधूरा");
-  ["p1", "p2", "p3", "p4", "p5", "p6"].forEach((id, i) => { c.d.getElementById(id).value = String(i + 1); });
-  typeIn(c, c.d.getElementById("fp-pass1"), "abc"); await c.w.submitForgotReset(); await settle(c); clean(c, "L9 पासवर्ड की शर्तें अधूरी");
-  typeIn(c, c.d.getElementById("fp-pass1"), "abcDEF123!@#x"); typeIn(c, c.d.getElementById("fp-pass2"), "abcDEF123!@#y"); await c.w.submitForgotReset(); await settle(c); clean(c, "L9 दोनों पासवर्ड अलग");
-  c.handlers.verifyPasswordResetOtp = () => { throw {}; }; typeIn(c, c.d.getElementById("fp-pass2"), "abcDEF123!@#x"); await c.w.submitForgotReset(); await settle(c); clean(c, "L9 OTP ग़लत");
-  c.handlers.verifyPasswordResetOtp = H.verifyPasswordResetOtp; ["p1", "p2", "p3", "p4", "p5", "p6"].forEach((id, i) => { c.d.getElementById(id).value = String(i + 1); });
-  await c.w.submitForgotReset(); await settle(c); clean(c, "L9 पासवर्ड बदल गया");
-  noErr(c, "L9");
+  /* L9 OTP-कार्ड से वापसी: पहला कार्ड (पुराना ईमेल-पासवर्ड कार्ड नहीं) */
+  click(c, c.d.getElementById("back3")); await settle(c); await settle(c);
+  ck("L9 OTP-कार्ड से वापसी: पहला कार्ड, बटन चालू", c.d.getElementById("c0").classList.contains("show") && !c.d.getElementById("c3").classList.contains("show") && !c.d.getElementById("gjEnterBtn").disabled);
+  clean(c, "L9 OTP से वापसी");
   /* L10 menu की कड़ियाँ: इस भाषा के पन्ने अभी नहीं, इसलिए English पन्नों पर (हिंदी पर नहीं); हिंदी पर लौटने पर मूल पते */
   const mis = Array.from(c.d.querySelectorAll("#acsMenuList a,#acsFooterMenu a")).filter(a => /mission/.test(a.getAttribute("href")));
   if (ck("L10 (E3) menu: जिस पन्ने का इस भाषा में रूप नहीं (मिशन), उसकी कड़ी English पन्ने पर", mis.length > 0 && mis.every(a => /^\/en\//.test(a.getAttribute("href"))), mis.map(a => a.getAttribute("href")).join(","))) HOLES.E3++;

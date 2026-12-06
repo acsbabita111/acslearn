@@ -1,7 +1,11 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v952';  // 2026-12-06 Google Join v1.1.4: एक बटन से पैनल; session और OTP का सबूत server पर (gjLogin); पैनल पहले session पक्का करता है; Google वाला रास्ता पहले सिर्फ़ जाँच वाले Gmail के लिए (assets/google-join.js नई, dashboard.js v6.53.0, en/kn/bn पैनल-पैक)
+const CACHE_VERSION = 'v953';  // 2026-12-07 लॉगिन सिर्फ़ Google से (दूसरी बार; Founder: "लॉगिन की पुरानी व्यवस्था ख़त्म"): ईमेल-पासवर्ड वाला रास्ता लॉगिन और join से हटा (google-join.js v1.2.0, पैनल-पैक en/kn/bn)
+// पिछला 'v952'  // 2026-12-06 23:15 वापसी: लॉगिन सिर्फ़ Google से v1.0 (v951) वापस लिया गया; फ़ाइलें v950 जैसी
+// पिछला 'v951'  // 2026-12-06 23:08 लॉगिन सिर्फ़ Google से v1.0 (7 मिनट live रहा)
+// पिछला 'v950'  // 2026-12-06 Google Join v1.1.4: एक बटन से पैनल; session और OTP का सबूत server पर (gjLogin); पैनल पहले session पक्का करता है; Google वाला रास्ता पहले सिर्फ़ जाँच वाले Gmail के लिए (assets/google-join.js नई, dashboard.js v6.53.0, en/kn/bn पैनल-पैक)
+// पिछला 'v949'  // 2026-12-06 SEO-सफ़ाई v3.0 और बिहार की नेटवर्क-सूचियाँ
 // पिछला 'v948'  // 2026-12-04 49 नए उद्यम-कार्ड (उद्यम-फ़ैक्टरी)
 // पिछला 'v947'  // 2026-12-03 7 नए उद्यम-कार्ड (उद्यम-फ़ैक्टरी)
 // पिछला 'v946'  // 2026-12-02 56 new card numbers reserved (U1159-U1214, page pending)
