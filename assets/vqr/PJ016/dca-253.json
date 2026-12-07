@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-253",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MBmtpFMO85U",
+   "title": "Top 3 Highest Paying Mobile Recharge Commission App 2026 💸",
+   "channel": "Pro eGyan",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "q1JVlSTdiVk",
+   "title": "IndSmart App Recharge Problem🥵🤯🔥| IndSmart App Mobile Recharge Problem | Indian Bank🏦",
+   "channel": "Tech with Kirani",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "kyABj0iaECI",
+   "title": "Bhim Upi App se Mobile Recharge Kaise Kare |   Bhim Upi mobile Recharge pe Cashback kaise milega",
+   "channel": "Mani Banker",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "BhxubT8zeMQ",
+   "title": "Phonepe se mobile recharge kaise kare | phone pe se mobile recharge kaise kare debit card se",
+   "channel": "Manish4u",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "5FlIxbY-pyk",
+   "title": "Super money app se recharge kaise kare | Super money app se mobile recharge kaise kare ",
+   "channel": "Info Tube",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "G5mr2Nipcgs",
+   "title": "Mobile Recharge Commission App, New Mobile Recharge Commission App, Mobile Recharge App",
+   "channel": "Technical Expert Baba",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "W1D41qmbgIQ",
+   "title": "Phone Pe और GPay छोड़ो ये Best Recharge App देगा 5% Commission | Online Payment Services | MaxPe App",
+   "channel": "Shashi Shukla Tech",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "xUsDeLF7n7Q",
+   "title": "Mobile Recharge Utility Bill Payment Cashback Offer | Slice And Paytm Cashback Offer | FinTech Aman",
+   "channel": "FinTech Aman",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "E6GCF4nyHig",
+   "title": "Mobile Recharge Commission App | Best New Mobile Recharge Commission App | Best Recharge New App",
+   "channel": "Android Junction",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "nZTqjOs8qlM",
+   "title": "How To Recharge , Pay Bills Through Boi Mobile Banking App | BOI MOBILE APP SE Mobile Recharge",
+   "channel": "HELPtuber™",
+   "duration_sec": 332,
+   "made_for_kids": false
+  }
+ ]
+}

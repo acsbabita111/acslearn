@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-254",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Mf0yTnoPonI",
+   "title": "What is online fraud in hindi | types of online fraud fraud | online fraud meaning | explained",
+   "channel": "whatiz",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "QU8fJOaDaPc",
+   "title": "Online Fraud - New Types of Online Fraud",
+   "channel": "Your Education Guide ",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "KQZ0S8lG3rY",
+   "title": "हिंदी मैं UPI FRAUD Types and examples with explanation In Hindi। UPI। fraud।",
+   "channel": "Knowledge Videos",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Za8heolWko",
+   "title": "Cyber Fraud: 12 Types of Online Scams in India | बचें इन 12 तरीकों से!",
+   "channel": "Ram Dudeja",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "R9rsIzXNFp0",
+   "title": "14 types of 'Cyber ​​Fraud' Cyber ​​criminals have found a new way to cheat",
+   "channel": "Ram Sir Law 2.0",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "BFX8MldCd5Y",
+   "title": "7 Types of Cyber Crime You Must Know! ⚠️ | Online Fraud Explained in Hindi | Cyber Safety 2026",
+   "channel": "Decode Cybercrime ",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "ymMF-fnzdu0",
+   "title": "भारत में हर दिन ₹62 करोड़ का Cyber Scam! 😱 | Online Fraud की खौफनाक सच्चाई | Cyber Crime Documentary",
+   "channel": "Kahaniyon Kaa Sach",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "k38XaoHY2BA",
+   "title": "Online Fraud Se Kaise Bache I Types of Frauds I Bank Fraud Se Kaise Bache",
+   "channel": "MyFintax by CA Suraj Soni",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "809wsGVIHsI",
+   "title": "Types of Online Fraud in India, How to be Safe from Internet Scam in India Hindi",
+   "channel": "Ujjwal Kumar Sen",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "8VFCPneILuY",
+   "title": "Cyber Crime :Types of Online Fraud in India, How to be Safe from Internet Scam in india Hindi",
+   "channel": "Legal expert in delhi",
+   "duration_sec": 600,
+   "made_for_kids": false
+  }
+ ]
+}

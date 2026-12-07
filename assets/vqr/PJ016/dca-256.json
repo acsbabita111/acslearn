@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-256",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "okmUYP92Sqk",
+   "title": "How To Recover Cyber Fraud Amount | File Cyber Crime Complaint | Bank Account Unfreeze Court Order ",
+   "channel": "Online Legal Center",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "IXssQBjAXVs",
+   "title": "ऑनलाइन फ्रॉड में कटे हुए पैसे वापस पाए||Cyber Crime ||1930",
+   "channel": "CopShashank17",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "x9M37VmVNgQ",
+   "title": "क्या है 1930 हेल्पलाइन? जानिए कौन-कौन सी साइबर शिकायतें की जा सकती हैं | Cyber Crime Helpline Number",
+   "channel": "BNIT Computer Education",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xtrxgp0cZpE",
+   "title": "Online Cyber Complaint करने के बाद ये 1 काम ज़रूर करें || After Cyber Complaint Follow This Process",
+   "channel": "Cyber Rakshak",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "4-mG7gtpUEo",
+   "title": "Cyber Crime 1930 me Compliant karne ke baad police apke ghar par kitne din baad aati hai?",
+   "channel": "Rahul Bambale",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "mbvqpT8XkH4",
+   "title": "Live call 1930 Cyber Helpline number || very important video || सभी के लिए जरूरी है ak morning",
+   "channel": "Ak Morning",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "v4m-ZT8x2Ew",
+   "title": "Cyber Crime Complaint Kaise Kare | UPI Fraud Complaints | Google pay, Paytm, Phonepe Fraud Complaint",
+   "channel": "infosuch",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "x_l3Vm8nvLM",
+   "title": "Cyber Complaint Kaise Kare ? || Online Fraud Money Recovery Full Guide (Step-By-Step)",
+   "channel": "TechwithSatya",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "pikTFCdHrmU",
+   "title": "1930 Par Complaint Kaise Kare? Online Cyber Fraud Ki Complaint Kaise Kare?",
+   "channel": "Abhishek Anand-Learn And Earn",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "uf4KTJlWWG8",
+   "title": "ऑनलाइन फ्रॉड में कटे हुए पैसे वापस पाएं || Cyber Crime ||1930",
+   "channel": "CopShashank17",
+   "duration_sec": 408,
+   "made_for_kids": false
+  }
+ ]
+}

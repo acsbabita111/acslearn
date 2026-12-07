@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-201",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k9KOp30tMdM",
+   "title": "Transition and Animation kaise lagate Hain | Power Point presentation",
+   "channel": "Anurag Laptop",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "d36mMzm4AIw",
+   "title": "PowerPoint Difference Between Animation and Transition for Beginners - Hindi AppliedK",
+   "channel": "AppliedK",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "xZHOqpOLcg4",
+   "title": "Happy new year PowerPoint presentation | Happy new year powerpoint animation video | New Year",
+   "channel": "Krishna Computer Education Center Aligarh",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "rcqqkYF-ReI",
+   "title": "How to Make PowerPoint Presentation with Animation | PowerPoint Nature Title Slide Design",
+   "channel": "Smart Skills by Saif",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "j54TMRMiV5Y",
+   "title": "PowerPoint Me Transition Kaise Lagaye? | PPT Transition Effects in Hindi | MS PowerPoint Tutorial",
+   "channel": "IT Tech Class",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "87CscRc_VJs",
+   "title": "Power point मे animation और effect || presentation मे animation  || power point मे text effect",
+   "channel": "Anurag Laptop",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "AzFOf65HljU",
+   "title": "Republic day powerpoint animation | 26 January powerpoint animation | Powerpoint animation",
+   "channel": "Krishna Computer Education Center Aligarh",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "9z78OFqGA4E",
+   "title": "Ceiling fan in MS PowerPoint || Animated Fan ||Learn PowerPoint || पॉवरपॉइंट एनीमेशन हिंदी में सीखें",
+   "channel": "Moin Tech Support",
+   "duration_sec": 391,
+   "made_for_kids": false
+  }
+ ]
+}

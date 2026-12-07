@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-220",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BemHbFgBEr0",
+   "title": "#ai का उपयोग अपने बच्चों की पढ़ाई के लिए कैसे करें?",
+   "channel": "EduBoard Young Minds",
+   "duration_sec": 261,
+   "made_for_kids": true
+  },
+  {
+   "id": "QMQLiVsyuBs",
+   "title": "Artificial Intelligence:शिक्षा मंत्रालय फ्री में करा रहा ये 5 AI कोर्स, जानें कैसे करें अप्लाई -TV9D",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "BZm1aLk9vqA",
+   "title": "ChatGPT से पढ़ाई कैसे करें? (Topper Secret 2026)",
+   "channel": "Yashraj Suner ",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "L-NzZEgqkQM",
+   "title": "AI से पढ़ो - 10 घंटे की पढ़ाई 3 घंटे में ! 100 में 100% Confirm Guaranteed तरीका by IT Shiva",
+   "channel": "IT Shiva Motivation",
+   "duration_sec": 576,
+   "made_for_kids": false
+  },
+  {
+   "id": "yfIJDmjh0uA",
+   "title": "Free AI COURSE for Beginners – Class 1 - What is AI? How AI Works? #course #ai",
+   "channel": "Raj Photo Editing and Much More",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "8jhqOSRTjDQ",
+   "title": "AI से पढ़ाई कैसे करें? Students के लिए 10 तरीके AI for students in Hindi  #chatgpt #gemini #claudai",
+   "channel": "ITS - IQRA WITH TAJ SIR 🖊️",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "m70CYAIE-b4",
+   "title": "AI से पढ़ाई कैसे करें | Students के लिए Best AI Tools | Study With Artificial Intelligence#AIStudy",
+   "channel": "current gk hub",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "1fUodsLkDPw",
+   "title": "AI में करियर बनाना है?  जानिए 2026 के लिए सबसे बेस्ट AI कोर्सेज!",
+   "channel": "Jagran Josh",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

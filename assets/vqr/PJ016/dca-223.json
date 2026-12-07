@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-223",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XWpThexGx9w",
+   "title": "How to write formal emails using ChatGPT & AI tools | Hindi | Ritika AI",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "rlMI3Q0S6aM",
+   "title": "ChatGPT से Professional Email लिखना सीखें | CTF Formula से Perfect Job Email | Hindi",
+   "channel": "GKIT Computer Skills",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "0UeQc5Qi7KQ",
+   "title": "अब Email लिखने में गलती नहीं! | ChatGPT का इस्तेमाल करें",
+   "channel": "Tech with Amit",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "GkJx-0sxdPI",
+   "title": "“ChatGPT से Professional Email सिर्फ 30 Seconds में कैसे लिखें?”",
+   "channel": "Updates ",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "jftzPvUYDyc",
+   "title": "ChatGPT से Professional Email कैसे लिखें? | 30 सेकंड में Email लिखें | Hindi",
+   "channel": "AI Sakhi Hub",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "d8X1c63_zDs",
+   "title": "ChatGPT se mail Likhna Seekhen | Write Email to boss using ChatGPT @tradingtacticsbyVRS",
+   "channel": "TRADING TACTICS",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "CuyBN2V1CX0",
+   "title": "ChatGPT से Professional Email कैसे लिखें? | Job, College & Client Emails (FREE) |",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pjec7oYDxb0",
+   "title": "How To Write Emails Using Chatgpt | Chat Gpt Se Professional Email Kese Likhe |",
+   "channel": "Technical Human Boss",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "GTbbbOVhJW0",
+   "title": "AI Se Professional Email Kaise Likhe 2026 | ChatGPT Se Email Kaise Banaye",
+   "channel": "Tech Team ",
+   "duration_sec": 382,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-188",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DookMuWX9aA",
+   "title": "Excel Me Hindi Typing Kaise Kare in Hindi ! Aman Raja Official !",
+   "channel": "Skill With Aman",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "ipBLi9kNCcM",
+   "title": "MS Excel me Hindi to English kaise karen new trick google sheet translate hindi to english in excel",
+   "channel": "RS GYAN",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "T6zz7wNDsjc",
+   "title": "How to convert english to hindi in excel ? use google translate formula in google sheets.",
+   "channel": "DC HELPING",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "aA3NISrqO-I",
+   "title": "Microsoft Excel Me Hindi Typing Kaise Kare in Hindi | How to type hindi in microsoft excel",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZPxtzM9Fgs",
+   "title": "laptop me hindi typing kaise kare windows 10 | computer me english se hindi typing kaise kare",
+   "channel": "most india info",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "zMtyI79kHns",
+   "title": "Excel me hindi typing kaise kare | English to Hindi Typing Software for Pc | Laptop | Free Download",
+   "channel": "Syscom Computer Education Center ",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "j8l7a9YAoT8",
+   "title": "Excel me Hindi Typing Kaise Kare | Hindi Typing in Excel | MS Excel Hindi Typing",
+   "channel": "GULAB GURU",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "wkgHgcYkgfw",
+   "title": "Data Entry करना सीखे, डाटा एन्‍ट्री कैसे करते है ? How to data entry work in excel I",
+   "channel": "Skill With Aman",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "jDAppmijj7g",
+   "title": "Excel में HINDI टाइपिंग  कैसे करते है ? Hindi Typing in Excel with Kruti Dev 10 font",
+   "channel": "OD POINT",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "nb37pIysieE",
+   "title": "मोबाइल में excel फ़ाइल के fonts को हिंदी में कैसे देखें || excel file hindi fonts @eGyanPortal",
+   "channel": "eGyan Portal",
+   "duration_sec": 383,
+   "made_for_kids": false
+  }
+ ]
+}

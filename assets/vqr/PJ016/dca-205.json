@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-205",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VWfmFSj7JOA",
+   "title": "Insert Charts in Powerpoint Hindi",
+   "channel": "My E-Lesson",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "4HCGJ4qB7EQ",
+   "title": "Link Excel Data to PowerPoint | Auto Update Charts & Tables Instantly #ExcelTips",
+   "channel": "Sandeep Mishra Hindi",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "XsFIHgPtWAs",
+   "title": "HOW TO CREATE PIE CHART IN MS POWERPOINT | PPT MEIN PIE CHART KAISE BANAYE",
+   "channel": "Technology Station",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "zth1bM3lf8A",
+   "title": "How to MAKE GRAPH & CHART in POWERPOINT/PPT, WORD without use of Excel Explain in Hindi: PPT CLASS 2",
+   "channel": "AYT India Academy",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "-aR7M1vC4RE",
+   "title": "How to link or insert Excel data in Powerpoint and Update automatically [ In Hindi ]",
+   "channel": "IT Junction",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "salXOzgTEgw",
+   "title": "Excel me Chart Kaise Banaye | How to Create Chart in Microsoft Excel | Chart in Excel | Excel Chart",
+   "channel": "GULAB GURU",
+   "duration_sec": 528,
+   "made_for_kids": false
+  }
+ ]
+}

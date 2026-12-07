@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-265",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UKfCbMlsKg8",
+   "title": "Aadhaar Document Update 2026 | आधार कार्ड अपडेट कैसे करें? | How to Update Aadhaar Card #shorts",
+   "channel": "Gyan Bhandar 3M",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "WGrQxurNEkY",
+   "title": "Aadhaar Update Online: 10 साल पुराना Aadhaar Card कैसे करें Update,फॉलो करें ये स्टेप्स",
+   "channel": "NDTV India",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pg8N8UsNdZE",
+   "title": "Aadhar Update Online 2026 | आधार कार्ड में Document Update Kaise Kare | How to update aadhar card",
+   "channel": "Smart Shop",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "yic6ukCB48c",
+   "title": "How To Update Mobile Number In Aadhaar Card Online | New Process 2026",
+   "channel": "MySimpleGuide",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "sOf0EcNOWrY",
+   "title": "Aadhaar Update Kaise Kare 2026 | Mobile Se Aadhaar Card Update Ka Full Process | myAadhaar Live",
+   "channel": "Smart Shop",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "q68bKLjcGrI",
+   "title": "How to Update Aadhaar Card Online 2026 | Aadhaar Document Update 2026 | Aadhaar Card Update",
+   "channel": "Smart Shop",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "TBA1_vchHzo",
+   "title": "Aadhaar Document Update 2026 | आधार कार्ड अपडेट कैसे करें? | How to Update Aadhaar Card Online 2026",
+   "channel": "Sarkari DNA",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "B4STpWTgB_c",
+   "title": "Aadhaar Card का 3 Service फ्री हुआ खुद से Online Update करें 2026 || Aadhar Card Update Online",
+   "channel": "A2Z PROCESS",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-251",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZqqbbMxKEG8",
+   "title": "Bank Statement को समझना सीखें! Bank Statement की कौन सी किस Voucher में करना है? Tally Prime में",
+   "channel": "T.A.G. [Tally,Account,GST]",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "JX9g7eQdAb4",
+   "title": "Bank statement kaise nikale, how to download bank statement, bank statement pdf download in mobile",
+   "channel": "Android Junction",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "TQ9jTdWNkzc",
+   "title": "Bank Statement क्या होती है? | What is Bank Statement in Hindi? | Bank Statement Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "P1ptIgLwinc",
+   "title": "How to download bank statement | Bank statement pdf download in mobile | Bank statement kaise nikale",
+   "channel": "Vaishali technical guru ji",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "2gLjyMUlh6Y",
+   "title": "How to Read and Understand Information in Saving Bank Account statement",
+   "channel": "अपना मैनेजर ",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "kfbY-WrH478",
+   "title": "BANK PASSBOOK KI ENTRY KAISE READ KARE | HOW TO READ ENTRIES OF BANK PASSBOOK | पासबुक कैसे पढ़ें",
+   "channel": "BANKMATE",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "dS_MolM6yDo",
+   "title": "How to Download Axis Bank Statement Online | Axis Bank Statement Kaise Nikale | Axis Bank Statement",
+   "channel": "Techy SANU",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "2I6Wh09LDKo",
+   "title": "bank statement kya hai ? What is Bank Statement in Hindi? | Bank Statement Explained in Hindi",
+   "channel": "TechNet Me",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "5yZorYZ1KWs",
+   "title": "Bank Statement कैसे पढ़ें? UPI, NEFT, IMPS, Debit-Credit का मतलब 🏦 #BankStatement #UPI #Banking",
+   "channel": "Money Vault Hindi",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "V8dCmzNmrJk",
+   "title": "Savings Bank Account Passbook Entry Kaise Read Kare in HINDI -SBI UBI Passbook Entry Fully Explained",
+   "channel": "EveryDay Banking",
+   "duration_sec": 551,
+   "made_for_kids": false
+  }
+ ]
+}

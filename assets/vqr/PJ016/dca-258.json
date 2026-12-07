@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-258",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TnfSUdaoh44",
+   "title": "प्रतिदिन खर्च विवरण के लिए एक्सेल में शीट कैसे तैयार करें ।। DAILY EXPENSES DETAIL SHEET",
+   "channel": "AJI HANJI",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "nUi4cjNJRhs",
+   "title": "Data entry in excel | Excel bank statement | Bank data entry | Create my bank account",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "W9pDBTw9UfI",
+   "title": "How to Create Debit and Credit Account Ledger in Microsoft Excel | Debit and Credit in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "1PW31nnVr30",
+   "title": "Bank Reconciliation as per Tally and as per Bank Statement in Excel | How to Compare 2 Excel Sheets",
+   "channel": "BUSINESS EXCEL",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lz3OYdm3FmQ",
+   "title": "Excel में Bill Entry कैसे करें? | Complete Billing Entry Tutorial for Beginners (2026)",
+   "channel": "GULAB GURU",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "JNrEGN5HyI0",
+   "title": "Very Simple & Automated Income/Expense Tracker in Excel | Manage Your Finances Effortlessly",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NI90wCyA9E",
+   "title": "Bill entry in MS Excel | Data entry in Excel | MS Excel [Hindi] #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

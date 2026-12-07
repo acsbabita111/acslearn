@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-186",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PdMrDwxN9Rk",
+   "title": "Excel me Page Setup kaise kare | Page Setup in Excel in Hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "NIbBz6uLlsQ",
+   "title": "How to Print Large Data in Excel Perfectly !!! ~ Print Setup in MS Excel",
+   "channel": "Excel Learning By Ritesh",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "0Y3NAYTZH_0",
+   "title": "Page Setting in Excel for Print , How to Print Data in Excel",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "co8whipNtxs",
+   "title": "MS Excel - Print Page Setup | Print Page Setup in Excel | Print in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "f_HsiR8jNZc",
+   "title": "How to Print in Excel | Print Page Setup in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 388,
+   "made_for_kids": false
+  },
+  {
+   "id": "avgyKo0QnEc",
+   "title": "Excel data print in one page | How to print in excel | Page setup in excel | Print in excel",
+   "channel": "GULAB GURU",
+   "duration_sec": 489,
+   "made_for_kids": false
+  }
+ ]
+}

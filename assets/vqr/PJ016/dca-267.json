@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-267",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zcS-bLp0B9o",
+   "title": "✅ How to Find Government Jobs in 2026 || How to Find Government Jobs on Google || How To Check Go...",
+   "channel": "OFFLINE FORM",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "up-vlBqenAs",
+   "title": "सरकारी रिजल्ट क्या है? | sarkariresult.com | सरकारी रिजल्ट | sarkari result | sarkari results online",
+   "channel": "RM TECHNICAL COMPUTER",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "f0Q6eNgS98I",
+   "title": "Asli Sarkari Website Kaise Pehchaanein ? | Fake Govt Site Se Bachne Ka Tarika | SR Digitech Junction",
+   "channel": "SR DIGITECH JUNCTION",
+   "duration_sec": 346,
+   "made_for_kids": false
+  },
+  {
+   "id": "NMZay7dtppo",
+   "title": "किसी भी Government Website का असली Link कैसे पहचानें? 😱 Fake Website से बचें! | Cyber Safety",
+   "channel": "Youtech Badal",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "N40HQTijXA0",
+   "title": "🏛️ Govt Website Use 🔥 | Official Site पहचानें | Online Services Practical Guide (Hindi)",
+   "channel": "Computer by Vikas Sir",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "mQFObYp_Rew",
+   "title": "Office real hai ya fake kaise pata kare | videsh bhejne wala office ka details kaise nikale #fraud",
+   "channel": "Gulf Travel Information",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

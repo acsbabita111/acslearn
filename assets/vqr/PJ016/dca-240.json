@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-240",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UtS-Ow0WFvY",
+   "title": "Cartoon Video Kaise Banaye | 30 Min Wali Long Animation Video Kaise Banaye | AutoDraft AI Tutorial",
+   "channel": "Autodraft AI",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "LxmfkQxGT_0",
+   "title": "90 के दशक में गाँव में गन्ने की कटाई 🌾 | बैलगाड़ी और जाड़े की पुरानी यादें | 90s Wala Gaon",
+   "channel": "90s Wala Gaon ",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "AYrKjLNrqYk",
+   "title": "लंदन से आई खूबसूरत लड़की को गांव के लड़के से हुआ प्यार ❤️ | Romantic Love Story |#shorts#ai#viral",
+   "channel": "Manindra Kumar AI story",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "NyrgeECYIpA",
+   "title": "Make Your AI Voice Sound 100% REAL For Free (Step-by-Step) 🤯",
+   "channel": "Abhishek Side ",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "6ZqNBQDZcKY",
+   "title": "1994 की सर्द रात और गाँव में प्रोजेक्टर पर रामायण ❤️ | बचपन की सुनहरी यादें | 90s Wala Gaon",
+   "channel": "90s Wala Gaon ",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "KfvbH_zL7Xc",
+   "title": "ai voice generator free | ai voice kaise generate kare | text to speech | best ai voice generator",
+   "channel": "Tech Aakash Help",
+   "duration_sec": 600,
+   "made_for_kids": false
+  }
+ ]
+}

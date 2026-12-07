@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-244",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "E9AWBEKIDts",
+   "title": "डिजिटल भुगतान || Digital Payment",
+   "channel": "FM per jankari ",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "qPegbyDqZvw",
+   "title": "RBI Digital Payment Rule Changes Effective April 1 : RBI ने ये Digital Payment में क्‍यों किए बदलाव?",
+   "channel": "News18 MP Chhattisgarh",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "2JRHUvlGvR8",
+   "title": "Digital Banking क्या है? | What is Digital Banking in Hindi? | Digital Banking Explained In Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "qyUU3aI2bjU",
+   "title": "Digital Rupee क्या होता है? | Digital Rupee क्या होता है? | Digital Rupee Explained in Hindi ",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "0mSdbk2yHAk",
+   "title": "Rules Change From 1st April: अब Digital Payment के लिए करना होगा ये काम, जानें कैसे होगा भुगतान?",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "EVU_mHztkfI",
+   "title": "Digital Payment: e-Rupee क्या है? अब जेब में नोट रखने की ज़रूरत नहीं, समझिए पूरा खेल |Online Payment",
+   "channel": "KADAK",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "W3CGCAEWobk",
+   "title": "Digital Payments, Digital Payments System | Types of Digital Payments | How Digital Payments Works",
+   "channel": "Commerce Classes Gourav Miglani Aol",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "amNrjq95hS4",
+   "title": "Digital Rupee क्या है? UPI से कितना अलग है e₹ | RBI Digital Currency Explained",
+   "channel": "Zee Business",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "SeUuafqgnWI",
+   "title": "UPI क्या है? | UPI कैसे काम करता है? | Digital Payment Explained in Hindi",
+   "channel": "Gkaajtak",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "xwq5PI1sCAU",
+   "title": "UPI Payment Rule: 2000 तक पेमेंट 'चार्जलेस', फिर क्या होगा आगे? | Digital Payment | India TV",
+   "channel": "IndiaTV",
+   "duration_sec": 336,
+   "made_for_kids": false
+  }
+ ]
+}

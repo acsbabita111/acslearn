@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-259",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a36mX3R1zZk",
+   "title": "Internet Banking क्या है? | What is Internet Banking in Hindi? | Internet Banking Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fr2U3iox6hg",
+   "title": "Net Banking क्या है और इसके फायदे? | Net Banking क्या होती है? | Net Banking Explained In Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "q-X8-ALQFt0",
+   "title": "Net banking kya hota hai|mobile banking kya hai|net banking aur mobile banking mein kya antar hai",
+   "channel": "World KandE",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "7YlFDksg5eo",
+   "title": "Net Banking ka Matlab Kya Hota Hai | Net Banking Kaise Kaam Karta Hai | Online Banking Kya Hai",
+   "channel": "Tech With Expert Asif",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZPnMG5D3yR8",
+   "title": "Net banking or Mobile banking Me Difference Kya Hai | Mobile Banking and Net Banking Kya Hai",
+   "channel": "Anshu Digital Classes",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "mOjt1v90WOw",
+   "title": "Net Banking vs Mobile Banking में क्या अन्तर होता है? || Difference b/w Net Banking & Mobile Banking",
+   "channel": "GYAN KI KHIDKI",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "KHzxC-BbmXU",
+   "title": "What is internet banking In Hindi | Internet Banking kya hai? | Internet Banking Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "0yQpO0zeOcM",
+   "title": "Net banking meaning in Hindi | Net banking ka matlab kya hota hai | English to hindi",
+   "channel": "Worldwide Spoken English By VS",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "X5Ak9saMhEs",
+   "title": "Net Banking kya hai | Net Banking Full Information in Hindi || What is Internet Banking",
+   "channel": "P7 Career",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "k-y9KK_vJpg",
+   "title": "Net Banking क्या है और इसके फायदे ? | Net Banking क्याहोती है? | Net Banking Explained In Hindi",
+   "channel": "Ethan Tech Official",
+   "duration_sec": 152,
+   "made_for_kids": false
+  }
+ ]
+}

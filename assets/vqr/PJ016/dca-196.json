@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-196",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LjMx9uE3D58",
+   "title": "Use of New Slide And Layout In MS PowerPoint",
+   "channel": "Twist In Coding",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "3yz3yxUPO_c",
+   "title": "Slide Layout in Powerpoint - Home Tab Slide Layout in Powerpoint",
+   "channel": "Ken Video Tutorials",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "4u4_GhOQyZo",
+   "title": "DCA Course Class 100 | MS PowerPoint Home Menu Explained | Slides, Layout, Font, Paragraph [Hindi]",
+   "channel": "Hack For Tech",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "j8I-epwz8KM",
+   "title": "MS POWER POINT IN HINDI | PART-5 | SLIDE LAYOUT | TYPES OF SLIDE | SLIDE STYLES |  DIGITAL BHANDAR",
+   "channel": "Digital Bhandar",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "hqlDmawDoFM",
+   "title": "PowerPoint Tutorial in Hindi | PPT में स्लाइड कैसे Add करे  | PowerPoint Tips in Hindi",
+   "channel": "WebAniMax Academy",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "VyvAvoRDJ6k",
+   "title": "New Slide/Add Slide with different Layout/All about Slide in PowerPoint 2016 in Hindi/Urdu Part-172",
+   "channel": "New Creative Activity",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "HRnpv3q4SVE",
+   "title": "Slide Show Effects in PowerPoint (Hindi)",
+   "channel": "Kaushal Sharma",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "onIYUcitc4M",
+   "title": "MS PowerPoint 2007  Inserting New Slide & Changing Slide Layouts  (हिंदी)- 2",
+   "channel": "Mukesh Kumar",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "xf6fUFdtxX4",
+   "title": "Slide Master in PowerPoint | How to use Slide Master in PowerPoint | Slide Master in PPT - 47",
+   "channel": "Gyanyagya",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "6QI4E84nNOE",
+   "title": "MS PowerPoint 2007 Tutorial in Hindi / Urdu : Inserting New Slide & Changing Slide Layouts - 2",
+   "channel": "Gyanyagya",
+   "duration_sec": 369,
+   "made_for_kids": false
+  }
+ ]
+}

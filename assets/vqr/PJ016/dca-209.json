@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-209",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "88hKDsTK2oQ",
+   "title": "How to Connect Projector to Laptop || Sony VPL EX430 Projector Connect to Laptop Projector Review ⚡",
+   "channel": "The Surya Tecknowledge",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "2TBAyqRKSsE",
+   "title": "Laptop Se Projector Kaise Connect Kare | Projector Se Laptop Kaise Connect Kare",
+   "channel": "Concept Technology",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "RtXuAc3deyk",
+   "title": "projector ko laptop se kaise connect karen l zebronics projector ko laptop se kaise connect kare",
+   "channel": "Kalpesh Garg - ज्ञान बांटने से बढ़ता है",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "_e9kbbkpcuc",
+   "title": "Projector Ko Computer Se Kaise Connect Kare | Computer Se Projector Kaise Connect Kare",
+   "channel": "Concept Technology",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "IB0Wg8hUApI",
+   "title": "how to connect laptop to projector ll how to connect projector to laptop in hindi",
+   "channel": "Kalpesh Garg - ज्ञान बांटने से बढ़ता है",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "59MBFjohKv8",
+   "title": "How to Mirror Laptop Screen to Projector | Wired & Wireless Methods (Step by Step)",
+   "channel": "Tech Tales",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "kam6I3OCCyU",
+   "title": "EPSON PROJECTOR HOW TO CONNECT WITH LAPTOP (EPSON प्रोजेक्टर को लैपटॉप से ​​कैसे कनेक्ट करें)",
+   "channel": "Our Future Tech",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "HTb_tNrYTMM",
+   "title": "Projector kaise chalaya jata hai || Projector ko computer se kaise connect kare  ||  Computer Course",
+   "channel": "Computer Course With JPS",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "WG_uy9zG278",
+   "title": "Laptop Ko Projector ke Sath Kaise Connect Karen ⚡How To Display Laptop Screen On Projector ||",
+   "channel": "Toju Tech",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "W5z02C1xpBg",
+   "title": "How to Connect Projector To Laptop | Laptop Screen Cast To Projector | Projector Connect To Laptop",
+   "channel": "Technology Town",
+   "duration_sec": 425,
+   "made_for_kids": false
+  }
+ ]
+}

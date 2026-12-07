@@ -1,0 +1,29 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-260",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "54JuK2yu2-A",
+   "title": "Barabanki पुलिस का सामने आया बड़ा कारनामा, 70 साल के बुजुर्ग से वसूले 4 लाख? जानें पूरा मामला",
+   "channel": "Local18 Uttar Pradesh",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "c--jOiXEfi4",
+   "title": "बुजुर्ग माता-पिता को सताने वाले जाएंगे जेल। संपत्ति से भी होंगे बेदखल। Senior citizen Act kya hai",
+   "channel": "New light with deepak",
+   "duration_sec": 483,
+   "made_for_kids": false
+  }
+ ]
+}

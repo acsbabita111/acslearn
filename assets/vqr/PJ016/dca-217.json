@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-217",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vroJUUfHeTY",
+   "title": "ChatGPT ka Use Karke Application Kaise Likhe | Application Writing with ChatGPT in Hindi ✍️",
+   "channel": "Skill Yantra21",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "3eK_LMouYW8",
+   "title": "chatgpt se prompt kaise likhen | chatgpt se prompt kaise banaye | chatgpt prompts ",
+   "channel": "sonu tech official",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "HH4XhJd5wMU",
+   "title": "ChatGPT Hindi Me Kaise Chalaye | ChatGPT Hindi Mein Kaise Karen",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "GtUOcsnRw-E",
+   "title": "Chatgpt kaise use kare | Chatgpt app use kaise kare | Chatgpt app review",
+   "channel": "Prajapati Tricks",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "lHUB46U4rfc",
+   "title": "Chatgpt Se Shayari Kaise Likhe | Chatgpt Me Shayari Kaise Banaye | How To Create Poetry In Chatgpt",
+   "channel": "Gyan Ideal",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "6bwJnppR4yk",
+   "title": "\t“Application Kaise Likhe ChatGPT Se | School, Office, Bank Leave Application” सिर्फ 2 मिनट में ! ",
+   "channel": "k sanni14",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "nCdkyhqkoGY",
+   "title": "Ai Se Letter Kaise Likhe | Ai Se Application Kaise Likhe",
+   "channel": "Smart Techy Gyan ",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "R6WmZPg1KGI",
+   "title": "Chat Gpt Kya Hai Aur Kaise Use Kare | chatgpt kaise use kare | chatgpt se video kaise banaye",
+   "channel": "Apps update",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "kX_p3r2eLwY",
+   "title": "chatgpt kaise use kare - chatgpt how to use",
+   "channel": "Manish4u",
+   "duration_sec": 467,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-216",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jaxUUQ48rAI",
+   "title": "Prompt Kaise Likhate Hain | image Prompt Kaise Banaye | Gemini Ka Prompt Kaha Se Milega",
+   "channel": "MR SETH INDIAN",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "3eK_LMouYW8",
+   "title": "chatgpt se prompt kaise likhen | chatgpt se prompt kaise banaye | chatgpt prompts ",
+   "channel": "sonu tech official",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "L4y5n7NAxVM",
+   "title": "ChatGPT से Prompt लिखना सीखें और AI Video बनाएं",
+   "channel": "Rahul Technical",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZnDcLc8mWY",
+   "title": "Learn Prompt Engineering ✅ 02/100 Days of AI Basics⚡",
+   "channel": "AI Fiesta",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "0otx6bKzYM4",
+   "title": "The Perfect ChatGPT Prompt Formula | ChatGPT Prompts Guide in Hindi | Ritika AI",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "UlGbNf_Hjeg",
+   "title": "How to Write Perfect ChatGPT Prompts (4 Steps formula)",
+   "channel": "Nishtek AI",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "_MV0syVsptw",
+   "title": "ChatGPT फेल ❌ अब Prompt लिखना बंद करो! बनाओ अपना खुद का Gemini Gem 🚀",
+   "channel": "mybigguide",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "0KNh_zv-6cU",
+   "title": "Master Prompt Kaise Banaye | Create Master Prompt ChatGPT | Master Prompt Engineering With Chatgpt",
+   "channel": "Technical Chhora",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "OCcDccb4bws",
+   "title": "Ai Video Prompt Kaise Banaye | Ai Video Prompt Generator | Ai Video ke Liye Prompt Kaise Banaye",
+   "channel": "Technical Chhora",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "CkXWT_Hj9qQ",
+   "title": "Prompt क्या है? कैसे लिखते हैं | Prompt Writing Full Guide in Hindi",
+   "channel": "itls computer education",
+   "duration_sec": 319,
+   "made_for_kids": false
+  }
+ ]
+}

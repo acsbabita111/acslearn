@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-221",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UNHPzY9T6zw",
+   "title": "Ai se resume kaise bnaye | gemini se resume kaise bnaye | resume kaise bnaye | How to make resume",
+   "channel": "How to with Arun ",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "kcxIdmP07TM",
+   "title": "ChatGPT Se Resume Kaise Banaye? | Make Your Resume in Just 5 Minutes Using AI (2025)",
+   "channel": "Gauraj World",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "j1XjHk6GEyI",
+   "title": "Resume Kaise Banaye | Resume Kaise Banaye Mobile Se | How to Create Resume in Mobile",
+   "channel": "STP Computer Education",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "gtfK1lV7Eeo",
+   "title": "AI से Professional Resume कैसे बनाएं? Ai se resume kaise Banaye |AI से Resume बनाएं सिर्फ 5 मिनट में",
+   "channel": "Technical Guruji UP72",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "KogOC8lVg5w",
+   "title": "ai se resume kaise banaye | ai se biodata kaise banaye | resume kaise banaye ai se",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "KX0dn6ylZb0",
+   "title": "ChatGPT से Professional Resume कैसे बनाएं? | AI Se Resume Kaise Banaye | AI Ki Pathshala",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "kojHcdDVXSo",
+   "title": "AI से Resume कैसे बनाएं? | Professional Job Resume सिर्फ 1 Prompt में",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "YgOqyT1Di4I",
+   "title": "AI से Resume/CV कैसे बनाएं? 🔥  सिर्फ 2 मिनट में Professional Resume | 100% FREE",
+   "channel": "Tech Zone Suraj",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "w2GxoycsbC0",
+   "title": "AI Se Professional Resume Kaise Banaye | ChatGPT Se Resume Banaye in 5 Minutes | 100% Free | Resume",
+   "channel": "NEVIKA COMPUTER",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDHg2SLJrRo",
+   "title": "Resume kaise banaye mobile se 2026 | Resume kaise banaye | How to make resume | #resumemaker",
+   "channel": "GULAB GURU",
+   "duration_sec": 525,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-262",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZT64qi8B6_s",
+   "title": "Calculation of MDR on UPI Payments | UPI Transaction Charges Explained | MDR on UPI  | AK Arun Sir",
+   "channel": "SANSKRITI IAS",
+   "duration_sec": 145,
+   "made_for_kids": false
+  },
+  {
+   "id": "8Edv32blUok",
+   "title": "क्या फिर से नोटबंदी होगी? | Central Bank Digital Currency (CBDC) | Digital Currency | Ak Arun Sir",
+   "channel": "SANSKRITI IAS",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "EAux2r3AO3E",
+   "title": "How UPI Payment Works | Benefits of UPI | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "oJJiIVb2T6o",
+   "title": "New UPI Charges 2026 | UPI Transaction Limits & MDR Rules Explained",
+   "channel": "Asset Yogi",
+   "duration_sec": 542,
+   "made_for_kids": false
+  }
+ ]
+}

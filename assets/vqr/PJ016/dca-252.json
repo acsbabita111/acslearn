@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-252",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IP54Gf7dsDU",
+   "title": "Online Payment  करते समय गलती से पैसा चला जाए दूसरे Account में तो एक कॉल पर होगा वापस, कैसे?",
+   "channel": "Live Cities Media Private Limited",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "SFTQF8kqDQc",
+   "title": "Paytm Wrong Payment Paisa Refund Kaise Milega | paytm se galat account me paisa transfer ho gaya",
+   "channel": "Unique Offers Trick",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "5bD4NyZugc0",
+   "title": "phone pay se galat account me paise transfer ho jaye to kya kare | phone pe wrong transaction refund",
+   "channel": "Seraj Ansari",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "5cRG8-71E3o",
+   "title": "Money Transfer Refund: गलत खाते में हो गया पैसा ट्रांसफर? ऐसे पाएं वापस! | Digital Banking | RBI",
+   "channel": "Aaj Tak",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "7vW2V9Wb7mU",
+   "title": "Phonepe se Galat account me paise transfer hone par kya kare | phonepe/Gpay wrong transaction refund",
+   "channel": "MH Creator",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "_yknZpBck-Y",
+   "title": "Google pay se galat account mein Paisa transfer Ho Gaya refund Kaise len || Google pay wrong account",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "6J5sXfo_Aig",
+   "title": "Google Pay Wrong Transaction Refund Kaise Kare || UPI Galat Payment Refund Process | Manindra Tech ",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "N1HfWPq3YB4",
+   "title": "Phonepe se galat account me paise transfer hone par kya kare | Phone pe wrong transaction refund",
+   "channel": "Technical Cluster",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "0GORhCc3Gz8",
+   "title": "Wrong UPI Transaction | Gpay Se Galat Account Me Paisa Transfer Ho Jaye To Kya Kare | Google Pay",
+   "channel": "FinSumit",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "I4uife3_Dz4",
+   "title": "Google Pay Se Galat Account Mein Paisa Transfer Ho Gaya Refund Kaise Len | Google Pay Wrong Payment",
+   "channel": "Technical Expert Baba",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}

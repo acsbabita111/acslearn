@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-177",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zAf5BFuAn6c",
+   "title": "How to Calculate Profit & Loss Percentage in Microsoft Excel | Profit & Loss Calculation in MS Excel",
+   "channel": "StudySpan",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "PpMyYxz3fbs",
+   "title": "Find profit margin in MS Excel in Hindi  | Excel me profit margin kaise find kare in Hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "6cKqK5xJbY8",
+   "title": "Fully Automatic Profit & Loss Calculation in MS Excel | Stock Management with Profit & Loss in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "wQAZ11M5kwE",
+   "title": "find profit and loss in excel | profit and loss in excel in hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "3NdjTeS3q0Q",
+   "title": "Stock Management System in MS Excel | MS Excel for beginners | #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pfmx4g2OuPE",
+   "title": "Profit and loss excel me  kaise nikale  | Stock Management with Profit & Loss in Excel",
+   "channel": "Technical  Lucknow Computer",
+   "duration_sec": 440,
+   "made_for_kids": false
+  }
+ ]
+}

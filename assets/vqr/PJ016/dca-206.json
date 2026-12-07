@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-206",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jBkwq_ygvn0",
+   "title": "Presentation kaise de in hindi",
+   "channel": "Study Lovers Kapil Gangwani",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "nl4oCTEpXLA",
+   "title": "How to give better presentation? बेहतर Presentation कैसे दे? पूरी जानकारी  -[Hindi]- Raj Support",
+   "channel": "Raj Support",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "8SMtGx9nfoM",
+   "title": "Presentation kaise den, #howtogivepresentation,  #easyenglishgyan, topic pr kaise bole, speech,",
+   "channel": "Easy English Gyan",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "iTE6kvnOYN8",
+   "title": "how to make ppt on mobile | ppt kaise banate hai phone se | presentation kaise banaye mobile se",
+   "channel": "most india info",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "cM8HVt3Inh4",
+   "title": "How To Give Effective Presentation In Hindi | How To Give a Presentation",
+   "channel": "Career Bhai",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "V2q7Q2j7ESs",
+   "title": "How to start a Speech or Presentation? : Public Speaking Skills - 5",
+   "channel": "Him-eesh Madaan",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "fl-KDB1oBio",
+   "title": "How to Speak with Confidence | Overcome Hesitation and Fear with this 1 Tip | by Him eesh Madaan",
+   "channel": "Him-eesh Madaan",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "oUvS89ADGD4",
+   "title": "Presentation कैसे दें? Best Presentation Skills in Hindi",
+   "channel": "Dr. Lokender Kumar हिन्दी",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "FqmiHj9hPG4",
+   "title": "How to Start a Presentation || How to Give best Presentation and Speech || Presentations tips",
+   "channel": "HAMARA PAKISTAN",
+   "duration_sec": 548,
+   "made_for_kids": false
+  }
+ ]
+}

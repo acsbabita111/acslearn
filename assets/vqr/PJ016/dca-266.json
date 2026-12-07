@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-266",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "na0_OS9wuEc",
+   "title": "Digilocker me document kaise upload kare | How to upload documents in digilocker | Digilocker",
+   "channel": "Technical Cluster",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "qYYM-k-pUgs",
+   "title": "DigiLocker Me Document Kaise Upload Kare | How to Upload Documents in Digilocker 2026 | New Update",
+   "channel": "Official Nomaan",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "IDLcy8EWw80",
+   "title": "Digilocker Account Kaise Banaye 2026 | How to Create a Digilocker Account | Digilocker Kya Hai",
+   "channel": "Kamao Aur Kamane Do - Finance",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "6DtgZfHumSI",
+   "title": "digilocker account kaise banaye 2026 - digilocker kaise use kare",
+   "channel": "P K C VLOGS",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "sz8sc6sxQVQ",
+   "title": "Digilocker Account Kaise Banaye | How to create digilocker account | Digilocker account create",
+   "channel": "Kamao Aur Kamane Do",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "BcmsWVuWKE8",
+   "title": "DigiLocker Kya Hai? | DigiLocker Kaise Use Kare 2026 | DigiLocker Benefits & Full Details | Shiv Sir",
+   "channel": "Vision JRF",
+   "duration_sec": 566,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ne0ale8ZeDg",
+   "title": "Digilocker Account Kaise Banaye 2026 | How To Create Digilocker Account | Digilocker App",
+   "channel": "Help Point",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "5lJjVDJgPD8",
+   "title": "DigiLocker Kya Hai | DigiLocker Kaise Use Kare | DigiLocker Full Tutorial Hindi 2026",
+   "channel": "Ask Hindi Gyan",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "h7IsoosCgxk",
+   "title": "Digilocker Account Kaise Banaye / How To Create Digilocker Account / Digilocker App",
+   "channel": "Tech Deep",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "03qfE_SiRZg",
+   "title": "Digilocker account kaise banaye 2025 | How to create digilocker account 2025 | digilocker account",
+   "channel": "Sarkari DNA",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

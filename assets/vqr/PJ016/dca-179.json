@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-179",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eGAqPOkY0zI",
+   "title": "Excel me Marksheet Kaise Banaye | How to Make Marksheet in Excel Step by Step | Word me marksheet",
+   "channel": "TechSeed Hindi",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "RwksoTvbOFE",
+   "title": "MS Excel me marksheet kaise banaye | How to create marksheet in excel in hindi step by step",
+   "channel": "Techmyway",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "PLVxzb6fZFo",
+   "title": "🔥🔥 Excel Marksheet | Excel Marksheet kaise banaye | Formula of Sum, Percentage, Pass & Fail, Grade.",
+   "channel": "Global Star Edupoint",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "w6n97nl3jRw",
+   "title": "How to create Marksheet in Excel - Every excel users must know this excel Mark sheet tips Hindi",
+   "channel": "mybigguide",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "c9_kqHbB5uo",
+   "title": "Excel me marksheet kaise banaye | how to make marksheet in MS Excel in Hindi #excel",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 465,
+   "made_for_kids": false
+  }
+ ]
+}

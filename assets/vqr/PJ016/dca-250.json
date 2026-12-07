@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-250",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "i7DcdpKxPsA",
+   "title": "UPI द्वारा पेमेंट करते समय इन सेफ्टी टिप्स को याद रखें | UPI Safety Shield Tips | UPI Chalega",
+   "channel": "UPI Chalega",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "TwXvrInffPM",
+   "title": "UPI Payment करते समय ये 5 गलतियां कभी मत करना | Phonepe Google pay Paytm Safety Tips 2027",
+   "channel": "ij bro",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "BmWL6Dl4rjw",
+   "title": "How to Secure your UPI? BHIM UPI Safety Tips - Phonepe, Gpay, Paytm",
+   "channel": "Apni Apps",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "KZ73jR99YBU",
+   "title": "Wrong UPI PIN entered 3 times problem solve google pay // Google pay wrong UPI PIN problem solve",
+   "channel": "Manish4u",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "ok8nL1na-zU",
+   "title": "UPI PIN Change कैसे करें Google Pay | 2026 में Gpay के PIN Reset का तरीका",
+   "channel": "Manish4u",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "QFpFzUtV-wQ",
+   "title": "Phonepe me UPI PIN set nahi ho raha hai kya kare |Unable to set upi pin in phonepe aadhar card solve",
+   "channel": "MH Creator",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "YiaT6u24SFA",
+   "title": "PhonePe Me UPI PIN Set Nahi Ho Raha Hai 2026 | Unable to Set UPI PIN in PhonePe",
+   "channel": "Technical Sumitt",
+   "duration_sec": 451,
+   "made_for_kids": false
+  },
+  {
+   "id": "f8kU_s4g0mA",
+   "title": "आधार UPI से फ्रॉड करना आसान।क्या आधार UPI सुरक्षित नहीं? देखें विस्तार से। Aadhaar UPI Vs Debit card",
+   "channel": "Tech Pressure",
+   "duration_sec": 330,
+   "made_for_kids": false
+  }
+ ]
+}

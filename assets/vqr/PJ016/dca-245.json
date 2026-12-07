@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-245",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2C6F43BQQWQ",
+   "title": "ATM Card क्या होता है? | What is ATM Card in Hindi? | ATM Card Uses? | ATM Card Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "1C-HaIlL6No",
+   "title": "ATM or Debit Card में अंतर क्या है? | Difference Between ATM Card And Debit Card Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSNvwlVR38o",
+   "title": "ATM क्या होता है? | What is ATM Machine in Hindi? | Uses of an ATM Machine? | ATM Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "5DsCYq4Fc64",
+   "title": "ATM Se Paise Kaise Nikale | ATM Card Kaise Use Kare | ATM Se Paise Kaise Nikale 2026",
+   "channel": "Learn With Rahul",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "S1BnqNzLL8Y",
+   "title": "Atm Se Paise Kaise Nikale SBI Bank | ATM Se Paise Kaise Nikale | SBI ATM Se Paise Kaise Nikale",
+   "channel": "Soft Gyan",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "1s5GDTnooCY",
+   "title": "PNB ATM CASH DEPOSIT 2025 🔴 | PNB ATM Se Paise Kaise Jamaa Kare | Step-by-Step Guide in Hindi",
+   "channel": "Dekhte Rahiye Sikhte Rahiye",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "rWn87hq9mL0",
+   "title": "Airtel Payments Bank Debit Card | Delivery to ATM Withdrawal Full Process 💳🏧 (Step-by-Step Guide)",
+   "channel": "DK Banking Point",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "WT8Gei4OHJc",
+   "title": "Types of Bank Accounts in India | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "qHAGiBnJlYk",
+   "title": "ATM Me Card Daalne Ka Sahi Tarika | ATM में कार्ड डालना सीखे कभी कार्ड फसेगा नही || TAPAN",
+   "channel": "Typical Tapan",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "eEtZFB1EgpI",
+   "title": "SBI ATM Card Types & charges in 2024 | SBI ATM cards Withdrawal limit and Benefits | Best ATM Card",
+   "channel": "Edutimoney India",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

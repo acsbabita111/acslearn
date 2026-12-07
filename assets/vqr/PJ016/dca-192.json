@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-192",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0RBmRWPxvcY",
+   "title": "How to Calculate Loan Interest and Installment in Excel | Loan Installment Calculation in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "W9pDBTw9UfI",
+   "title": "How to Create Debit and Credit Account Ledger in Microsoft Excel | Debit and Credit in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NI90wCyA9E",
+   "title": "Bill entry in MS Excel | Data entry in Excel | MS Excel [Hindi] #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

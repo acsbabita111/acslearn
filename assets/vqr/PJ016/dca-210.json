@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-210",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iTE6kvnOYN8",
+   "title": "how to make ppt on mobile | ppt kaise banate hai phone se | presentation kaise banaye mobile se",
+   "channel": "most india info",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Jb3vjpmIDo",
+   "title": "Presentation kaise Banaye in phone | ppt kaise banate hai phone se | how to make ppt on mobile phone",
+   "channel": "most india info",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "cYCigRfxvgw",
+   "title": "मोबाइल से PPT कैसे बनाएं? 📱 | AI से Professional PPT बनाएं सिर्फ 5 मिनट में 🔥",
+   "channel": "DK Tch....",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "-J4nYKvwmIY",
+   "title": "Ppt kaise banaye mobile se | how to make presentation using phone | Canva app se ppt banaye",
+   "channel": "Digital Keeda TDZ ",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oze5wsGOcEw",
+   "title": "Mobile me ppt kaise banaye | Mobile me Powerpoint kaise chalaye | Make ppt on mobile phone",
+   "channel": "TheeTube",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "pdjiue2YbgY",
+   "title": "How to Make PowerPoint PPT in Mobile | ppt in mobile phone | Powerpoint in mobile",
+   "channel": "TheeTube",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "KLfIGwIJR3Y",
+   "title": "Make Professional PPT on Mobile in 2 Minutes! 🤯 (Gamma AI Free)",
+   "channel": "Super Technolgy",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "83W2jeaRgDs",
+   "title": "Mobile se PPT kaise banaye | How to Make PowerPoint PPT in Mobile | Mobile se Presentation banaye",
+   "channel": "uTech Arya",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "v3ZTil7CanM",
+   "title": "PowerPoint mobile me kaise chalaye | How to make PPT PowerPoint presentation in mobile | MS PPT",
+   "channel": "Aman Tech Fix",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "qEFAjEPjX88",
+   "title": "😍AI से PPT बनाना सीखो | AI से Professional PPT कैसे बनाएं ✅",
+   "channel": "GULAB GURU",
+   "duration_sec": 584,
+   "made_for_kids": false
+  }
+ ]
+}

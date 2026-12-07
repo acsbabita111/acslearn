@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-208",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "afKk_EdK6E8",
+   "title": "PPT to PDF Kaise Banaye Laptop Mein | PowerPoint ko PDF Convert Kaise Kare",
+   "channel": "most india info",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "LdZMOvZegyg",
+   "title": "Ppt Ko Pdf File Kaise Banaye | Ppt Ko Pdf File Kaise Banaye In Laptop | Powerpoint To Pdf Converter",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "KBYHq0kdyVU",
+   "title": "How to Convert PowerPoint to PDF | Convert PPT to PDF | PowerPoint to PDF",
+   "channel": "StudySpan",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "LGgZdw9pAuo",
+   "title": "AI से PDF को PPT में Convert कैसे करें? | PDF to PowerPoint Converter सिर्फ 1 Prompt से!",
+   "channel": "PDF Solution",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "-eb8eXeJ95E",
+   "title": "Convert PPT to PDF in Mobile Without App | Convert Powerpoint toPDF in Mobile Without App",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "fDiqZDhGOG4",
+   "title": "Open PDF In PowerPoint PPT | PDF File Ko PowerpPoint PPT Me Open Kaise Kare",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "0qXqWhP8_UI",
+   "title": "How to Convert PowerPoint to PDF",
+   "channel": "mybigguide",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZJQ7T08eav4",
+   "title": "PowerPoint File Ko PDF Me Kaise Save Kare | How to Convert PowerPoint to PDF | PPT to PDF Converter",
+   "channel": "GULAB GURU",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "q7Lrs8sTTAo",
+   "title": "Digital Board के लिए PPT कैसे बनाएं I How To Create PPT For Digital Board Demo Tutorial in Hindi",
+   "channel": "Smart Infovision ",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oze5wsGOcEw",
+   "title": "Mobile me ppt kaise banaye | Mobile me Powerpoint kaise chalaye | Make ppt on mobile phone",
+   "channel": "TheeTube",
+   "duration_sec": 411,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-232",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zG_IeRr8-d8",
+   "title": "AI खा गया नौकरी? Oracle, TCS, Meta में हज़ारों की छंटनी की सच्चाई ! | Shubhankar Mishra",
+   "channel": "NewsBook",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "LnN_jHR7E9k",
+   "title": "Bill Gates On AI-Proof Jobs: Artificial Intelligence किन-किन Professionals की नौकरी नहीं खा पाएगा?",
+   "channel": "NDTV India",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "a20hYsEEWKQ",
+   "title": "क्या AI छोटी नौकरियां खत्म कर देगा? [ Is the Entry-Level Job Dying?]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "dy0sbiOmd6s",
+   "title": "Kya AI Sabki Job Kha Jayega? 😨 | AI Ka Sach Jo Koi Nahi Batata!",
+   "channel": "ALEXIYO ",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "HrR2EEHhflg",
+   "title": "AI से अपनी नौकरी ऐसे बचाएं [Future-proof your career in the AI age]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "BKPeZIQIlq0",
+   "title": "Artificial Intelligence Affect Jobs: क्या AI से नौकरियां खत्म होने का खतरा है? | AI Impacts | AajTak",
+   "channel": "Aaj Tak",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "SI3X3969fQU",
+   "title": "AI Job Crisis: AI की वजह से जाएगी करोड़ों लोगों की नौकरी? जानिए कितना बड़ा खतरा!",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 578,
+   "made_for_kids": false
+  }
+ ]
+}

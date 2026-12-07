@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-189",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zyX3siv0ZbE",
+   "title": "ChatGPT से Excel का काम कैसे करें | ChatGPT for Excel in Hindi | ChatGPT से Data Analysis | viral",
+   "channel": "Technical Guide",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "GCK31qodkAM",
+   "title": "ChatGPT Se Excel Formula Kaise Banaye | IF Formula (Hindi)",
+   "channel": "W3Buddy",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "udlvO-Sd2Lc",
+   "title": "\"Image ko Excel Sheet Me Convert Karein ChatGPT Se | AI Excel Hack",
+   "channel": "Skill Yantra21",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pvdbva1cSvw",
+   "title": "Excel formula ChatGPT se kaise banaye | SUMIF, VLOOKUP, error fix | Hindi (Free)",
+   "channel": "Kaam Ka AI",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "WeUOqfz-Vi8",
+   "title": "AI से Excel Formula बनाना सीखें | ChatGPT से Excel Work आसान करें | Hindi Tutorial",
+   "channel": "Purvansh Knowledge",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "tnUZCgiW-kU",
+   "title": "OMG 🔥Excel Formulas Made Easy | Tips and Tricks for Beginners with ChatGPT | Excel With Chat GPT",
+   "channel": "mybigguide",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "TdfFmbXUXxs",
+   "title": "ChatGPT से Excel में Formula कैसे लगाएं ?",
+   "channel": "Technical Guide",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "1HjtN08PdN0",
+   "title": "ChatGPT + Excel से Marksheet बनाएं 😍 | AI से Excel का काम आसान | Excel + ChatGPT Tutorial in Hindi",
+   "channel": "Computer Tips & Tricks _ with Swapnil",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "ktvZAbZLPm0",
+   "title": "Microsoft Excel and chatgpt Tutorial in Hindi | excel tutorial in Hindi | chatgpt Tutorial in Hindi ",
+   "channel": "Technical Guide",
+   "duration_sec": 324,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-184",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aN4zG7rbV7I",
+   "title": "Date Formula Kya Hai Excel Sheet Me Date Formula Kaise Use Kare?",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "XGRVbHOS6Wc",
+   "title": "Excel me date sahi kaise likhey | Excel me date format kaise set kare | Set Date in Excel #msexcel",
+   "channel": "Krishna Computer Education Center Aligarh",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "qAqNyKghjoU",
+   "title": "Date and Time in Excel | Date And Time Format in Ms Excel in Hindi | Excel Tutorial Part 18",
+   "channel": "My Computer Course",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "ft3342SP5kQ",
+   "title": "How to Use Date And Time Function in Excel | Today | Month | Year | Date | Day| Now| Excel Formulas",
+   "channel": "Learnerz Academy",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "WykvZBV-jGo",
+   "title": "Excel: 🔥How do I create a list of months and Year with Date in Excel? |  टाइप मत करो फार्मूला लगाओ",
+   "channel": "Buzz2day Tech",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "jzIkV0vuvAw",
+   "title": "Part-7 | DAY || MONTH || YEAR || DATE || DAYS360 Excel Formula in Hindi | Excel Top 50 formulas",
+   "channel": "GULAB GURU",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "lVfChEjnBu8",
+   "title": "MS Excel - Date Functions Part 1",
+   "channel": "TutorialsPoint",
+   "duration_sec": 402,
+   "made_for_kids": false
+  }
+ ]
+}

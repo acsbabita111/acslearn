@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-241",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "L79t3sCC480",
+   "title": "AI Chatbots पर सरकार की लगाम? Children's Safety के लिए नए नियम! | AI Safety Fund",
+   "channel": "News Nation",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "KQ0MgFV9HXo",
+   "title": "AI को कंट्रोल करेगी सरकार? Artificial Intelligence Safety पर भारत का बड़ा प्लान, खतरा कितना बड़ा?",
+   "channel": "NDTV India",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "vtZlGIunEyY",
+   "title": "AI Agents क्या होते हैं? Chatbot vs AI Agent आसान हिंदी में समझें | Safety & Limits (2026)",
+   "channel": "EduMantra",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSS0h9J54XE",
+   "title": "Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi",
+   "channel": "Safety Jankari",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gy-H7TQtN8g",
+   "title": "Don't Use WhatsApp Meta AI Before Watching This..! | Kya WhatsApp Meta AI Safe Hai?",
+   "channel": "Everything For All",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "XrG8P81BOYY",
+   "title": "Complete AI Masterclass in Hindi | AI Se Paise Kaise Kamaye, Smart Study & Prompting (R-C-T-O)#ai ",
+   "channel": "Asif Motivation Voice",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "5DNDMt--KLY",
+   "title": "Meta Ai - Biggest Risk ! | Whatsapp, Facebook, Instagram Everywhere - Safe or Not ?",
+   "channel": "Technical Sagar",
+   "duration_sec": 355,
+   "made_for_kids": false
+  }
+ ]
+}

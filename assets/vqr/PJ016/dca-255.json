@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-255",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4g5VVhf59Cw",
+   "title": "Bajaj Finance का नाम इस्तेमाल करके Lottery Fraud किया जा रहा है | सभी लोग सतर्क हो जाओ सावधान रहें 😱",
+   "channel": "Dubey Loan Credit Card Finance Help",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "gklg7ULBuaY",
+   "title": "25 लाख लॉटरी का झांसा देकर करते थे ठगी, KBC lottery fraud caller caught || WhatsApp Frauds || fraud",
+   "channel": "Technical Prabal 7M",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "HEL2T3rdzyY",
+   "title": "क्या है पुराने पांच रुपये के नोट पर पांच लाख के इनाम की सच्चाई ?",
+   "channel": "NDTV India",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "a7A294_Sr8U",
+   "title": "Live Scam Lottery Fraud",
+   "channel": "My daily vlog report ",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "LwjaRCt2IoQ",
+   "title": "देखिए कैसे लॉटरी वाले गांव गांव घूम कर के लोगों को बेवकूफ बनाते है ? Live Village lottery Scam",
+   "channel": "DANIK LIFE",
+   "duration_sec": 468,
+   "made_for_kids": false
+  }
+ ]
+}

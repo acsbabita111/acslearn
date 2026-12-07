@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-257",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7xdKgp_iEV8",
+   "title": "अपने दुकान के लिए Qr code कैसे बुक करें|#howtoodergoogleQrcode",
+   "channel": "Shyam Tech",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "i-zONXWQcs4",
+   "title": "अपने दुकान पर भी QR CODE लगाएं फ्री में ! Google Pay QR Code Order Kare || G Pay QR Code Order",
+   "channel": "Apna Digital Gyan",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z8zOgMP_cLU",
+   "title": "Phonepe Business ka QR Code kaise mangaye / how to order phonepe business QR Code",
+   "channel": "Tech Deep",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "fgGBrQhkDBo",
+   "title": "अपने SHOP के लिए FREE QR CODE कैसे बनाएं? 😱 | Paytm, PhonePe, GPay से QR Code | UPI QR Code 2026",
+   "channel": "Bankers advise",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "68eazcn-Xec",
+   "title": "PhonePe QR Code Kaise Order Kare? | Step-by-Step Hindi Guide 2026",
+   "channel": "JAIKI TECH",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "gwsxwgmdGBU",
+   "title": "Paytm QR Code kaise mangaye | Paytm QR Code order free ? | Paytm QR Code for Shop",
+   "channel": "Apps Ki Duniya",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "MTW9kHqPtCM",
+   "title": "Online Payment QR Code Amount Set || Online Payment Scanner mein Payment Kaise add karte Hain",
+   "channel": "Hindi Web",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "LuYc-21scV8",
+   "title": "अपने दुकान पर भी QR CODE लगाएं फ्री में ! Phone Pe QR Code Order Kare || Google Pay QR Code Order",
+   "channel": "Sy Technical",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "yn0hdX0bDXQ",
+   "title": "QR Code Kaise Banate Hain | How to Generate QR Code from Mobile Phone | How To Make QR Code | 2024",
+   "channel": "Fatafat Sikhe",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "fWhV7BXfEIg",
+   "title": "Phone pay qr code order kaise kare - how to order qr code with Phonepe - phonepe",
+   "channel": "Super Technical Sir ji",
+   "duration_sec": 216,
+   "made_for_kids": false
+  }
+ ]
+}

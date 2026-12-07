@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-249",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "C_g1iAZQ5fY",
+   "title": "PhonePe Se Paise Kaise Bheje 2026 | UPI Se Money Transfer Step by Step (Hindi)",
+   "channel": "Pawan Monitor",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "-1xvSmSRoto",
+   "title": "Google pay se upi id per paisa transfer kaise kare - upi id se payment kaise kare google pay",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ewt_P9myo28",
+   "title": "Phonepe me UPI id se Paise Kaise Transfer Kare | How to Transfer Money to UPI id From Phonepe",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "kU4diAReKHg",
+   "title": "UPI Se Payment Kaise Kare 2024 | upi se online payment | How to pay online using upi id",
+   "channel": "GRN OFFICIAL",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "cuB3LmlsCvk",
+   "title": "PhonePe Upi Lite Se Paisa Bank Account Me Kaise Bheje | How To transfer Upi Lite Balance Bank 2024",
+   "channel": "Super Technical Sir ji",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "sK8JNDfiHDU",
+   "title": "Bharatpe se paise kaise bheje | how to transfer money from bharat pay",
+   "channel": "Info Hindi",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "6KKBNcM2MCU",
+   "title": "Bhim app se paise kaise bheje | how to send money from bhim app",
+   "channel": "Info Hindi",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "_ceWOksVGb4",
+   "title": "PhonePe (UPI) Se Bank Account Me Paise Kaise Transfer Kare (Bheje) | Transfer Money To Bank Account",
+   "channel": "GT Guptaji Technical",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "QVmc5u3ya8Y",
+   "title": "Google pay se mobile number par paise kaise bheje | google pay se phone number par paisa kaise bheje",
+   "channel": "Info Tube",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "SpJ6gpqwNks",
+   "title": "BHIM UPI se Paise Kaise Bheje !! BHIM UPI se Paise Kaise Transfer Kare ! BHIM UPI Money Transfer",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 412,
+   "made_for_kids": false
+  }
+ ]
+}

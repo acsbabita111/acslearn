@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-195",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rcqqkYF-ReI",
+   "title": "How to Make PowerPoint Presentation with Animation | PowerPoint Nature Title Slide Design",
+   "channel": "Smart Skills by Saif",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "gZB8FBpKzV0",
+   "title": "🔥 MS PowerPoint First Slide Design in Hindi | Attractive PPT Presentation Kaise Banaye?",
+   "channel": "skillnexa",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "p7PoR2KEE8M",
+   "title": "How to add logo on each slide of PPT.",
+   "channel": "360 Degree Gyan",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "WtNndWSkDdI",
+   "title": "Easy PowerPoint title slide design 2021 | Nature title slide design in PowerPoint",
+   "channel": "Powerpoint Graphic",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "CaFSQKs1fKA",
+   "title": "Create a Professional PowerPoint Welcome Slide Step-by-Step",
+   "channel": "Presentation Tutor ",
+   "duration_sec": 360,
+   "made_for_kids": false
+  }
+ ]
+}

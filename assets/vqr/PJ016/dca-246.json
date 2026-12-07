@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-246",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AwEYwVfIKgg",
+   "title": "UPI Number क्या होता है? | UPI कैसे Use करें? पूरी जानकारी हिंदी में",
+   "channel": "Humsafar Tech",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "CnH9_n5L4Nc",
+   "title": "Meaning of UPI ? || UPI कैसे काम करता है ? || All About UPI in Hindi",
+   "channel": "Computer Gyan",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "TtDT33sHI2A",
+   "title": "upi pin kya hota hai - what is upi pin - upi kya hai kaya kare",
+   "channel": "Super Technical Sir ji",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "UzC4foo1YGY",
+   "title": "Enter Upi Id | Enter Your Upi Id | Inter Upi Id | Enter Your Upi Id Kya Hota Hai",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "YcJ12s8r810",
+   "title": "UPI Id kya hai || UPI Id kya hoti hai || UPI Id kaise pata kare || How to check upi id",
+   "channel": "Techy Jeetu",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "becNeWuz12g",
+   "title": "कौन सा UPI App सबसे अच्छा है📲 PhonePe PayTM Google Pay Amazon Pay📱",
+   "channel": "FAX WORLD",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6X9g0JKV5g",
+   "title": "UPI ID क्या है? | What Is UPI ID In Hindi? | How to Check UPI ID? | UPI ID Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "JUyKX7LrWqg",
+   "title": "UPI और QR Code कैसे काम करता है? देखिए || कैसे UPI पूरी दुनियां में छा गया है?",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "51TM2IwzzIg",
+   "title": "UPI ID Kya Hai? Google Pay, Phonepe, Paytm में UPI ID Kaise Banate Hain?",
+   "channel": "Aapka Paisa",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "oH6k4DET860",
+   "title": "UPI क्या है? | UPI कैसे काम करता है? | What is UPI Payment System? | UPI Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 481,
+   "made_for_kids": false
+  }
+ ]
+}

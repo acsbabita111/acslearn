@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-211",
+ "language": "hi",
+ "checked_on": "2026-12-08",
+ "expires_on": "2027-01-07",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VWfmFSj7JOA",
+   "title": "Insert Charts in Powerpoint Hindi",
+   "channel": "My E-Lesson",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "rcqqkYF-ReI",
+   "title": "How to Make PowerPoint Presentation with Animation | PowerPoint Nature Title Slide Design",
+   "channel": "Smart Skills by Saif",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "QD5dg-P6gv4",
+   "title": "MS PowerPoint से पैसे कैसे कमाएँ ? | PowerPoint tutorial in Hindi | viral video | trending video",
+   "channel": "Technical Guide",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "PKo2UqIVU0o",
+   "title": "🔴 PowerPoint to YouTube Video⚡️Secret Method 🤫 Using AI 🔥🔥",
+   "channel": "Nidhi Mishra",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}
