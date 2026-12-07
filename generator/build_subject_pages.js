@@ -54,7 +54,7 @@ module.exports = function buildSubjectPages(buildSpecial) {
     buildSpecial({
       out: "courses/hi/subject/" + slug + ".html",
       langStrict: true,
-      title: nameHi + " — विषय | Applied Computer School™",
+      title: nameHi + " — विषय | Applied Computer School®",
       desc: nameHi + " विषय की पढ़ाई — ACS पर जल्द उपलब्ध।",
       head: [],
       foot: [],

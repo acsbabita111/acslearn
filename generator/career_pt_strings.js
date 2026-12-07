@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Escolha sua carreira: prévia gratuita de 24 perguntas + teste completo (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Escolha sua carreira: prévia gratuita de 24 perguntas + teste completo (Career Interest Test) | ACS\",\"description\":\"Prévia gratuita de 24 perguntas do Teste de Interesse Profissional: descubra onde sua mente realmente se envolve. Nada é certo ou errado. Há também um teste completo de 120 perguntas. Em inglês e hindi, no seu celular.\",\"url\":\"https://acslearn.com/pt/career.html\",\"inLanguage\":\"pt\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Idioma",
 /*004*/ "Menu",
 /*005*/ "Em 130 idiomas: da aldeia ao Sul Global!",

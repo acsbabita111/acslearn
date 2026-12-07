@@ -50,7 +50,12 @@ const ACS_LINKS = {
           register: "নিবন্ধন", verify: "সার্টিফিকেট", network: "নেটওয়ার্ক", vani: "বাণী", contact: "যোগাযোগ",
           refund: "ফেরত নীতি", privacy: "গোপনীয়তা নীতি", terms: "নিয়ম ও শর্তাবলি",
           top: "পাতার উপরে যান", back: "পিছনে যান", menu: "মেনু", close: "বন্ধ করুন",
-          footer: "নিচের মেনু", wa: "WhatsApp-এ যোগাযোগ করুন", logo: "ACS লোগো" }
+          footer: "নিচের মেনু", wa: "WhatsApp-এ যোগাযোগ করুন", logo: "ACS লোগো" },
+    or: { home: "ମୂଳ ପୃଷ୍ଠା", mission: "ଲକ୍ଷ୍ୟ", salah: "ମାର୍ଗଦର୍ଶନ", udyam: "ଉଦ୍ୟୋଗ", courses: "କୋର୍ସ",
+          register: "ପଞ୍ଜୀକରଣ", verify: "ପ୍ରମାଣପତ୍ର", network: "ନେଟୱର୍କ", vani: "ବାଣୀ", contact: "ଯୋଗାଯୋଗ",
+          refund: "ଫେରସ୍ତ ନୀତି", privacy: "ଗୋପନୀୟତା ନୀତି", terms: "ନିୟମ ଓ ସର୍ତ୍ତାବଳୀ",
+          top: "ପୃଷ୍ଠାର ଉପରକୁ ଯାଆନ୍ତୁ", back: "ପଛକୁ ଯାଆନ୍ତୁ", menu: "ମେନୁ", close: "ବନ୍ଦ କରନ୍ତୁ",
+          footer: "ତଳ ମେନୁ", wa: "WhatsAppରେ ଯୋଗାଯୋଗ କରନ୍ତୁ", logo: "ACS ଲୋଗୋ" }
   },
 
   /* ---------- ख़ास paths (single source) ---------- */

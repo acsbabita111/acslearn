@@ -9,7 +9,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Wähle deinen Beruf: 24 Fragen gratis testen + Volltest (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Wähle deinen Beruf: 24 Fragen gratis testen + Volltest (Career Interest Test) | ACS\",\"description\":\"Gratis-Vorschau mit 24 Fragen zum Berufsinteressen-Test: Finde heraus, wo dein Herz wirklich hängt. Keine richtigen oder falschen Antworten. Auch ein Volltest mit 120 Fragen. Auf Englisch und Hindi, auf deinem Handy.\",\"url\":\"https://acslearn.com/de/career.html\",\"inLanguage\":\"de\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Sprache",
 /*004*/ "Menü",
 /*005*/ "In 130 Sprachen: vom Dorf in den Globalen Süden!",

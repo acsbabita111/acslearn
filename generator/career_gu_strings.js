@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "તમારી કારકિર્દી પસંદ કરો: 24 પ્રશ્નોની મફત ઝલક + પૂરી કસોટી (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"તમારી કારકિર્દી પસંદ કરો: 24 પ્રશ્નોની મફત ઝલક + પૂરી કસોટી (Career Interest Test) | ACS\",\"description\":\"કારકિર્દી રુચિ કસોટી (Career Interest Test) ની 24 પ્રશ્નોની મફત ઝલક: તમારું મન ખરેખર ક્યાં લાગે છે તે જાણો. કંઈ સાચું કે ખોટું નથી. 120 પ્રશ્નોની પૂરી કસોટી પણ છે. અંગ્રેજી અને હિન્દીમાં, તમારા ફોન પર.\",\"url\":\"https://acslearn.com/gu/career.html\",\"inLanguage\":\"gu\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ભાષા",
 /*004*/ "મેનુ",
 /*005*/ "130 ભાષાઓમાં: ગામથી ગ્લોબલ સાઉથ સુધી!",

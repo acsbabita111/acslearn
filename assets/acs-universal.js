@@ -59,7 +59,7 @@ function acsUniversalInit(){
     var o=C.org||{};
     if(lang!=="mirror"){ /* mirror-पेजों पर baked अनुवाद अछूता */
     var name = (lang==="en" ? (o.name_en||o.name_hi) : o.name_hi);
-    if(name){ setTxt("acsName",name+"™"); setTxt("acsFootName",name+"™"); setTxt("acsCopy",name+"™"); }
+    if(name){ setTxt("acsName",name+"®"); setTxt("acsFootName",name+"®"); setTxt("acsCopy",name+"®"); }
     var tag  = (lang==="en" ? (o.tagline_en||o.tagline_hi) : o.tagline_hi);
     var tagF = (lang==="en" ? (o.tagline_full_en||o.tagline_full_hi) : o.tagline_full_hi);
     setTxt("acsTagline", tag); setTxt("acsFootTag", tagF);

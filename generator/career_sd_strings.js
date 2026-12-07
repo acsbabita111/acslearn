@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "پنهنجو ڪيريئر چونڊيو: 24 سوالن جي مفت جهلڪ + مڪمل ٽيسٽ (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"پنهنجو ڪيريئر چونڊيو: 24 سوالن جي مفت جهلڪ + مڪمل ٽيسٽ (Career Interest Test) | ACS\",\"description\":\"ڪيريئر دلچسپي ٽيسٽ (Career Interest Test) جي 24 سوالن جي مفت جهلڪ: ڳوليو ته توهان جو ذهن سچ پچ ڪنهن طرف مائل آهي. ڪجهه به صحيح يا غلط ناهي. 120 سوالن جو مڪمل ٽيسٽ به آهي. انگريزي ۽ هندي ۾، توهان جي فون تي.\",\"url\":\"https://acslearn.com/sd/career.html\",\"inLanguage\":\"sd\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ٻولي",
 /*004*/ "مينيو",
 /*005*/ "130 ٻولين ۾: ڳوٺ کان عالمي ڏکڻ تائين!",

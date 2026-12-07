@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Kasbingizni tanlang: 24 savollik bepul sinov + toʻliq test (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Kasbingizni tanlang: 24 savollik bepul sinov + toʻliq test (Career Interest Test) | ACS\",\"description\":\"Kasbiy qiziqish testining (Career Interest Test) 24 savollik bepul sinovi: ongingiz aslida qayerga moyilligini bilib oling. Hech narsa toʻgʻri yoki notoʻgʻri emas. 120 savollik toʻliq test ham bor. Ingliz va hind tillarida, telefoningizda.\",\"url\":\"https://acslearn.com/uz/career.html\",\"inLanguage\":\"uz\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Til",
 /*004*/ "Menyu",
 /*005*/ "130 tilda: qishloqdan Global Janubgacha!",

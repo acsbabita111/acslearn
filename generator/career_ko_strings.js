@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "진로를 선택하세요: 24문항 무료 맛보기 + 전체 검사 (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"진로를 선택하세요: 24문항 무료 맛보기 + 전체 검사 (Career Interest Test) | ACS\",\"description\":\"진로 흥미 검사 (Career Interest Test)의 24문항 무료 맛보기: 당신의 마음이 진짜로 끌리는 곳을 알아보세요. 정답도 오답도 없습니다. 120문항 전체 검사도 있습니다. 영어와 힌디어로, 당신의 휴대폰에서.\",\"url\":\"https://acslearn.com/ko/career.html\",\"inLanguage\":\"ko\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "언어",
 /*004*/ "메뉴",
 /*005*/ "130개 언어로: 마을에서 글로벌 사우스까지!",

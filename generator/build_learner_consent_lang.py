@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v2.5 (परत-4)
+# generator/build_learner_consent_lang.py v2.6 (परत-4)
+# v2.6 (07-Dec-2026, ओड़िया): or जुड़ी (font Noto Sans Oriya); "।" ओड़िया का अपना पूर्ण-विराम है, इसलिए देवनागरी-जाँच उसे नहीं गिनती (DANDA)। बाक़ी 14 पन्ने अक्षर-अक्षर वही।
 # v2.5 (28-Nov-2026, खेप S-2 "सदस्यता ज़रूरी"): संस्करण 1.3; नियम 6 के तीन लंगर नए (R6A: रजिस्ट्रेशन मुफ़्त, सेवा के लिए ₹300 की सालाना सदस्यता; F_J: नौकरी-इच्छुक की सदस्यता; F_E: उद्यमी की सदस्यता)।
 # v2.4 (17-Nov-2026, बांग्ला ब-1): घर की कड़ी उसी भाषा के घर पर और हिंदी मूल की कड़ी का नाम उसी भाषा में अब हर उस भाषा में, जिसकी तालिका में X_HI है (पहले: सिर्फ़ 15 की सूची के बाहर की भाषा)। बांग्ला के वाक्य नए (data में LANGS['bn'])। नया वैकल्पिक खाना X_EG: नाम के खाने का उदाहरण उसी भाषा के शब्द के साथ (बांग्ला और कन्नड़)। बाक़ी 12 पन्ने अक्षर-अक्षर वही।
 # v2.3 (16-Nov-2026, कन्नड़ क-2क): kn जुड़ी। जो भाषा 15 की सूची (L15) में नहीं, उसके पन्ने में वही 15 hreflang + उसका अपना (17 पंक्तियाँ); बाक़ी 13 पन्ने अक्षर-अक्षर वही।
@@ -27,8 +28,10 @@ FONT={'zh':("Noto+Sans+SC:wght@400;600;700;800","'Noto Sans SC',sans-serif"),
  'bn':("Noto+Sans+Bengali:wght@400;600;700;800","'Noto Sans Bengali',sans-serif"),
  'te':("Noto+Sans+Telugu:wght@400;600;700;800","'Noto Sans Telugu',sans-serif"),
  'kn':("Noto+Sans+Kannada:wght@400;600;700;800","'Noto Sans Kannada',sans-serif"),
+ 'or':("Noto+Sans+Oriya:wght@400;600;700;800","'Noto Sans Oriya',sans-serif"),
  'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
 RTL={'ar','ur'}
+DANDA={'or','as','pa'}   # v2.6: अपना पूर्ण-विराम "।" (बांग्ला L15 में है, वहाँ यह जाँच लगती ही नहीं)
 # RTL-अलगाव नियम (ऑडिट-2, B1): data-* attributes व JS-strings में HTML <bdi> निषिद्ध —
 # वहाँ Unicode LRI(U+2066)/PDI(U+2069); <bdi> सिर्फ़ दिखते HTML-body में।
 ATTR_KEYS={'A_S','A_J','A_E','B_S','B_J','B_E','F_S','F_J','F_E','RF_S','RF_J','RF_E','RK_S','RK_J','RK_E'}
@@ -157,6 +160,7 @@ if __name__=='__main__':
                 assert '<' not in mm.group(1), code+' attr में HTML: '+mm.group(1)[:50]
         if code not in L15:
             vis=re.sub(r'<!--[\s\S]*?-->|/\*[\s\S]*?\*/','',out)
-            assert not re.search(r'[\u0900-\u097F]',vis), code+' में देवनागरी बची'
+            # v2.6 (07-Dec-2026, ओड़िया): जिन लिपियों का अपना पूर्ण-विराम "।" "॥" है (ओड़िया, असमिया, पंजाबी), उनमें वे दो चिह्न देवनागरी नहीं गिने जाते
+            assert not re.search(r'[\u0900-\u0963\u0966-\u097F]' if code in DANDA else r'[\u0900-\u097F]',vis), code+' में देवनागरी बची'
         print(code,'OK',len(out))
     print('BUILD %d/%d OK'%(len(LANGS),len(LANGS)))

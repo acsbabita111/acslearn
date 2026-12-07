@@ -221,13 +221,13 @@ ORDER.forEach(function(code){
   s = R(s, '>⚠️ Payments only via the official Razorpay link.<', '>'+warn+'<', 1, code+"-w");
   s = R(s, '</span> Login / Dashboard</a>', '</span> '+T.login+'</a>', 1, code+"-lg");
   if (T.dir === "rtl") { /* bdi-बाड़: Latin/अंक टुकड़े अपनी दिशा में */
-    s = R(s, '<span class="name" id="acsName">Applied Computer School™</span>',
-            '<span class="name" id="acsName">'+bdi("Applied Computer School™")+'</span>', 1, code+"-bdi1");
+    s = R(s, '<span class="name" id="acsName">Applied Computer School®</span>',
+            '<span class="name" id="acsName">'+bdi("Applied Computer School®")+'</span>', 1, code+"-bdi1");
     s = R(s, '>Applied Computer School<br>', '>'+bdi("Applied Computer School")+'<br>', 1, code+"-bdi2");
-    s = R(s, '<h5 id="acsFootName">Applied Computer School™</h5>',
-            '<h5 id="acsFootName">'+bdi("Applied Computer School™")+'</h5>', 1, code+"-bdi3");
-    s = R(s, '<span id="acsCopy">Applied Computer School™</span>',
-            '<span id="acsCopy">'+bdi("Applied Computer School™")+'</span>', 1, code+"-bdi4");
+    s = R(s, '<h5 id="acsFootName">Applied Computer School®</h5>',
+            '<h5 id="acsFootName">'+bdi("Applied Computer School®")+'</h5>', 1, code+"-bdi3");
+    s = R(s, '<span id="acsCopy">Applied Computer School®</span>',
+            '<span id="acsCopy">'+bdi("Applied Computer School®")+'</span>', 1, code+"-bdi4");
     s = R(s, '>+91-9431210092</a>', '>'+bdi("+91-9431210092")+'</a>', 1, code+"-bdi5");
     s = R(s, '>info@ffgpmt.org</a>', '>'+bdi("info@ffgpmt.org")+'</a>', 1, code+"-bdi6");
     s = R(s, '>📍 ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar — 851201<',

@@ -10,7 +10,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "选择你的职业:免费24题预览 + 完整测试(Career Interest Test)| ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"选择你的职业:免费24题预览 + 完整测试(Career Interest Test)| ACS\",\"description\":\"免费24题职业兴趣测试(Career Interest Test)预览:找到你的心真正喜欢的工作。没有对错。还有完整的120题测试。英语和印地语,在你的手机上。\",\"url\":\"https://acslearn.com/zh/career.html\",\"inLanguage\":\"zh\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "语言",
 /*004*/ "菜单",
 /*005*/ "130种语言:从乡村到全球南方!",

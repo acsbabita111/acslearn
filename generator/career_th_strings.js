@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "เลือกอาชีพของคุณ: ทดลองฟรี 24 ข้อ + แบบทดสอบฉบับเต็ม (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"เลือกอาชีพของคุณ: ทดลองฟรี 24 ข้อ + แบบทดสอบฉบับเต็ม (Career Interest Test) | ACS\",\"description\":\"ทดลองฟรี 24 ข้อของแบบทดสอบความสนใจด้านอาชีพ (Career Interest Test): ค้นหาว่าใจของคุณผูกพันกับอะไรจริง ๆ ไม่มีถูกหรือผิด มีฉบับเต็ม 120 ข้อด้วย เป็นภาษาอังกฤษและภาษาฮินดี บนมือถือของคุณ\",\"url\":\"https://acslearn.com/th/career.html\",\"inLanguage\":\"th\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ภาษา",
 /*004*/ "เมนู",
 /*005*/ "ใน 130 ภาษา: จากหมู่บ้านสู่โลกใต้!",

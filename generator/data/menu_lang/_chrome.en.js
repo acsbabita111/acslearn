@@ -10,7 +10,7 @@ module.exports = {
   T: {
     "अप्लाइड कंप्यूटर स्कूल": "Applied Computer School",
     "मुख्य content पर जाएँ": "Skip to main content",
-    "अप्लाइड कंप्यूटर स्कूल™": "Applied Computer School™",
+    "अप्लाइड कंप्यूटर स्कूल®": "Applied Computer School®",
     "भाषा": "Language",
     "मेन्यू": "Menu",
     "अपनी भाषा में, गाँव से ग्लोबल साउथ तक!": "In your own language, from villages to the Global South!",

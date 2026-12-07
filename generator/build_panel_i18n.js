@@ -1,5 +1,13 @@
 /* ════════════════════════════════════════════════════════════
-   build_panel_i18n.js v1.8 · 16-Nov-2026 · पैनल-भाषा-पैक का generator (परत-4)
+   build_panel_i18n.js v1.9 · 07-Dec-2026 · पैनल-भाषा-पैक का generator (परत-4)
+   v1.9 (ओड़िया): "पूरा पैनल" (complete) का सच्चा हिसाब। पहले SCOPE में "canvas" (काग़ज़) और "rules" (नियम-पत्र) कभी नहीं जुड़ते थे,
+     क्योंकि ये दोनों इस generator के बनाए हिस्से नहीं हैं; इसलिए हर पैक complete:false रहता और panelGate (lib_apt_langs.js) नई भाषा का
+     करियर टेस्ट हमेशा रोक देता। अब हर हिस्से का सबूत repo से देखा जाता है और पैक के नए खाने "A" में लिखा जाता है:
+       canvas: "own" = उस भाषा के अपने काग़ज़ (English में dashboard.js का DOC_EN; दूसरी भाषा में पैक का "C" खाना);
+               "en" = Founder का फ़ैसला (16-Nov-2026): अपने काग़ज़ बनने तक काग़ज़ English में (dashboard.js का docEn और DT मौजूद हों तो)।
+       rules:  "own" = सब भूमिकाओं के नियम-पत्र उस भाषा के folder में (गिनती और नाम root के हिंदी पत्रों जैसे);
+               "en" = Founder का फ़ैसला (16-Nov-2026): अपने पत्र बनने तक English पत्र (en/ में सब पत्र, और इंजन की data-href-en कड़ी)।
+     जिस हिस्से का कोई सबूत न मिले, वह "" रहता है और complete:false। SCOPE वही रहता है (सिर्फ़ इस generator के बनाए हिस्से)।
    v1.8 (कन्नड़ क-3; Founder: "कन्नड मे सब कुछ कन्नड मे ही हो"): (1) उस भाषा का शब्द-नियम (<भाषा>_terms.json, lib_lang_terms.js) हो, तो हर अनुवाद
      उससे जाँचा जाता है: छूट-सूची (brand के नाम, छोटे रूप) के बाहर कोई English शब्द नहीं; हिंदी मूल का रोमन शब्द अनुवाद में अपनी लिपि में जा सकता है।
      (2) पैक के नए खाने "N" और "NT": data के नाम (कोर्स, भाषा, समूह, उद्यम) उस भाषा में (स्रोत: <भाषा>.json के "names" और "name_tpl")।
@@ -324,7 +332,7 @@ if(bad.length){ bad.forEach(b=>console.log("  ⛔ "+b)); console.log("⛔ को
 /* ---------- 5. पैक लिखना ---------- */
 const keys=Object.keys(D).sort();
 const SD={}; keys.forEach(k=>SD[k]=D[k]);
-const complete=(ALL_AREAS[LANG]||ALL_AREAS.en).every(a=>SCOPE.indexOf(a)>-1);
+let complete=false;   /* (v1.9) नीचे, सब खाने बनने के बाद, हर हिस्से के सबूत से तय होता है */
 /* (v1.5) पैक का ढाँचा: English में वही जो पहले था (अक्षर-भर नहीं बदला); दूसरी भाषा में draft_note हो तो "draft" भी */
 const PACKOBJ={v:VER,lang:LANG,name:MAN.name||LANG,scope:SCOPE,complete:complete};
 if(DANDA) PACKOBJ.dn=1;   /* (v1.9) इस भाषा का अपना पूर्ण-विराम "।" है: इंजन उसे "." में नहीं बदलता और "हिंदी बची" नहीं मानता */
@@ -398,6 +406,17 @@ if(!EN_MODE){ const P={};
     const u=x=>"/"+x.replace(/(^|\/)index\.html$/,"$1");
     P[u(rel)]=u(own); } })("en");
   if(Object.keys(P).length){ const SP={}; Object.keys(P).sort().forEach(k=>SP[k]=P[k]); PACKOBJ.P=SP; } }
+/* (v1.9, ओड़िया) "पूरा पैनल" का हिसाब: SCOPE के हिस्से (पहुँच-जाँच ऊपर पास) + canvas और rules का सबूत (ऊपर header में ब्योरा) */
+{ const rd=f=>fs.readFileSync(path.join(ROOT,f),"utf8"), DASH=rd("assets/dashboard.js"), ENG=rd("assets/panel_i18n.js");
+  const RULES=fs.readdirSync(ROOT).filter(f=>/^rules-consent-[a-z0-9-]+\.html$/.test(f)).sort();
+  const allIn=dir=>RULES.length>0&&RULES.every(f=>fs.existsSync(path.join(ROOT,dir,f)));
+  const A={};
+  A.canvas = EN_MODE ? (/const DOC_EN\s*=/.test(DASH)?"own":"")
+           : (PACKOBJ.C ? "own" : ((/function docEn\(/.test(DASH)&&/function DT\(/.test(DASH))?"en":""));
+  A.rules  = allIn(EN_MODE?"en":LANG) ? "own" : ((!EN_MODE&&allIn("en")&&ENG.indexOf("data-href-en")>-1)?"en":"");
+  const AREAS=ALL_AREAS[LANG]||ALL_AREAS.en;
+  complete=AREAS.every(a=>SCOPE.indexOf(a)>-1||!!A[a]);
+  PACKOBJ.complete=complete; PACKOBJ.A=A; }
 const out="/* panel_"+LANG+".js · पैनल का "+(MAN.name||LANG)+" पैक v"+VER+" — generator/build_panel_i18n.js से बना, हाथ से न बदलें।\n"
   +"   हिंदी मूल है; यह सिर्फ़ दिखावट बदलता है। हिस्से: "+SCOPE.join(", ")+" · प्रविष्टियाँ "+keys.length+" */\n"
   +"window.ACS_PANEL_PACKS=window.ACS_PANEL_PACKS||{};\n"

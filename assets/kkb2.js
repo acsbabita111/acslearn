@@ -241,7 +241,7 @@
   function home() {
     var dn = doneDays(), pct = Math.round(dn * 100 / TOTAL_DAYS);
     var h = '<div class="kkb2-hero">' +
-      '<div class="kkb2-hero-kicker">ACS · Applied Computer School™</div>' +
+      '<div class="kkb2-hero-kicker">ACS · Applied Computer School®</div>' +
       '<h2 class="kkb2-hero-title"' + DIRw() + '>' + esc(D2.heroTitle || "Certificate in Spoken English") + '</h2>' +
       '<div class="kkb2-hero-sub">' + esc(D2.heroSub || "अंग्रेज़ी बोलने का पूरा कोर्स — एक ही जगह, स्तर 1 + 2") + '</div>' +
       '<div class="kkb2-stats">' +

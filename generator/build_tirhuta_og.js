@@ -14,7 +14,7 @@ body{margin:0;width:1200px;height:630px;background:#0B1F3A;font-family:'Noto San
 .s{font-size:30px;line-height:1.35;font-weight:700}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .chips span{font-size:24px;font-weight:800;background:#F9A825;color:#0B1F3A;border-radius:999px;padding:6px 18px}
 .u{margin-top:auto;padding-bottom:30px;font-size:24px;color:#F5F7FA}</style></head><body>
-<div class="l"><div class="org">अप्लाइड कंप्यूटर स्कूल™ · ACS</div><div class="t">${esc(C.title.replace(/\s*\([^)]*\)/, ""))}</div>
+<div class="l"><div class="org">अप्लाइड कंप्यूटर स्कूल® · ACS</div><div class="t">${esc(C.title.replace(/\s*\([^)]*\)/, ""))}</div>
 <div class="s">विद्यापति की धरती की पोथी-लिपि — मिथिलाक्षर अब अपनी आँख से पढ़ो</div>
 <div class="chips"><span>मुफ़्त</span><span>${se.lessons} पाठ</span><span>${C.parts.length} ${esc(C.partLabel)}</span><span>बिना login</span></div>
 <div class="u">acslearn.com/courses/hi/${C.slug}/</div></div><div class="r">${LD.heroSVG()}</div></body></html>`;

@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → ओड़िया प्रश्न का अनिवार्य अंत। जाँच: generator/dev_apt_ant_check.js or <टुकड़ा> altPrefix: हिंदी के \"यह …?\" वाले अंत में ओड़िया \"ଏହା/ଏହାକୁ\" (यह/इसे) जुड़ सकता है, जैसे बांग्ला में \"এটা\"। संबोधन \"ଆପଣ\"।",
+  "map": {
+    "how does that feel?": "କେମିତି ଲାଗେ?",
+    "how does it feel to think about it?": "ଭାବିଲେ କେମିତି ଲାଗେ?",
+    "how would that feel?": "କେମିତି ଲାଗିବ?",
+    "how would that be?": "କେମିତି ହେବ?",
+    "would you enjoy it?": "ଆପଣଙ୍କୁ ଭଲ ଲାଗିବ?",
+    "would you like it?": "ପସନ୍ଦ ହେବ?",
+    "would it suit you?": "ଆପଣଙ୍କ ସହ ଖାପ ଖାଇବ?",
+    "does it appeal to you?": "ମନକୁ ପାଇବ?",
+    "would it be fun?": "ମଜା ଲାଗିବ?",
+    "would that feel good?": "ଭଲ ଲାଗିବ?",
+    "would you want to?": "କରିବାକୁ ଇଚ୍ଛା ହେବ?",
+    "would you enjoy doing it?": "କାମରେ ମନ ଲାଗିବ?",
+    "could you do it?": "କରିପାରିବେ?",
+    "would you do it?": "କରିବେ?",
+    "would you think about it?": "ଭାବି ଦେଖିବେ?",
+    "do you have the courage?": "ସାହସ ଅଛି?",
+    "would you have the patience?": "ଧୈର୍ଯ୍ୟ ରହିବ?",
+    "would you learn this skill?": "ଏହି ଦକ୍ଷତା ଶିଖିବେ?",
+    "does the idea appeal to you?": "ଏହି ଭାବନା ମନକୁ ପାଉଛି?",
+    "do you want to do it?": "କରିବାକୁ ମନ ହେଉଛି?"
+  },
+  "altPrefix": [
+    "ଏହା ",
+    "ଏହାକୁ "
+  ]
+}

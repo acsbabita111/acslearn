@@ -3,7 +3,7 @@
 **आधुनिक ढंग · AI के सहयोग से · शून्य से शिखर तक**
 बिहार से शुरुआत — भारत और Global South के छोटे उत्पादकों के लिए बना कोर्स।
 
-Applied Computer School™ | acslearn.com | FFGPMTrust
+Applied Computer School® | acslearn.com | FFGPMTrust
 
 ---
 ---
@@ -20,7 +20,7 @@ Applied Computer School™ | acslearn.com | FFGPMTrust
 
 | बात | जवाब |
 |---|---|
-| कोर्स बनाने वाला | Applied Computer School™ (ACS) |
+| कोर्स बनाने वाला | Applied Computer School® (ACS) |
 | प्रमाण पत्र जारी करने वाला | FFGPMTrust |
 | पढ़ाई | online, बिल्कुल मुफ़्त, हिंदी में |
 | हाथ का अभ्यास | उस्ताद की लाइव वर्कशॉप — उस्ताद की तय फीस पर |
@@ -223,6 +223,6 @@ Applied Computer School™ | acslearn.com | FFGPMTrust
 
 ---
 
-**© 2026 Applied Computer School™ / FFGPMTrust — सर्वाधिकार सुरक्षित।**
+**© 2026 Applied Computer School® / FFGPMTrust — सर्वाधिकार सुरक्षित।**
 पूर्व अनुमति के बिना व्यावसायिक पुनर्प्रकाशन या पुनर्ब्रांडिंग अनुमत नहीं।
 संस्करण: 4.0 · प्रकाशित: 09 अगस्त 2026 · acslearn.com

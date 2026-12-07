@@ -42,7 +42,8 @@ module.exports = {
     note2: "🎁 The full test has 120 questions. It is free for Badge holders, and without a Badge you can take 1 test for ₹100.",
     note3: "📄 The full test report is saved for ₹125. Taking it or not is your choice.",
     btnAgain: "🔄 Take the test again",
-    btnUdyam: "🌍 Explore 950 enterprise opportunities"
+    btnUdyam: "🌍 Explore 950 enterprise opportunities",
+    backDash: "↩ Dashboard"
   },
   mg: {
     1: "Agriculture", 2: "Mining", 3: "Manufacturing", 4: "Construction",

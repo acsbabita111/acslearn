@@ -10,7 +10,7 @@ for(const code of ["en","mr","sw","ta","kn","afb","ar","de","fr","it","ms","ru",
   for(const f of new Set(imgs))if(!fs.existsSync(path.join(ROOT,"assets","chitra",f)))fail(code+": चित्र नहीं "+f);
   const cards=(ix.match(/class="cp-card[" ]/g)||[]).length;const want=code==="en"?174:(D.akshar?D.akshar.groups.reduce((a,g)=>a+g.items.length,0)+D.words.length+100:D.alpha.length+48+100);if(cards!==want)fail(code+": कार्ड "+cards+" ("+want+" चाहिए)");
   if((ix.match(/class="cp-card[^"]*" data-a="[^"]+"/g)||[]).length!==cards)fail(code+": कुछ कार्ड बिना आवाज़-पाठ");
-  for(const [n,h] of [["index",ix],["reader",rd]]){if(!h.includes("Applied Computer School™")||!h.includes("acslearn™"))fail(code+" "+n+": ™ पंक्ति नहीं");if(!h.includes("FFGPMTrust के सौजन्य से ऑनलाइन शिक्षा निःशुल्क और प्रमाणपत्र सशुल्क"))fail(code+" "+n+": FFGPMTrust पंक्ति नहीं");}
+  for(const [n,h] of [["index",ix],["reader",rd]]){if(!h.includes("Applied Computer School®")||!h.includes("acslearn™"))fail(code+" "+n+": ™ पंक्ति नहीं");if(!h.includes("FFGPMTrust के सौजन्य से ऑनलाइन शिक्षा निःशुल्क और प्रमाणपत्र सशुल्क"))fail(code+" "+n+": FFGPMTrust पंक्ति नहीं");}
   const pr=[...ix.matchAll(/class="cp-p">([^<]*)</g)].map(m=>m[1]);if(pr.some(p=>/[A-Za-z]/.test(p)))fail(code+": उच्चारण में Latin");if(code!=="en"&&pr.some(p=>/[^\u0900-\u097F\s'()\-]/u.test(p.replace(/&#39;|&quot;/g,""))))fail(code+": उच्चारण में देवनागरी के बाहर का अक्षर");
   if(code!=="en"&&(ix.match(/class="acs-reg"[^>]*>[\s\S]*?href="\/join\.html"/g)||[]).length<3)fail(code+": रजिस्ट्रेशन-अपील 3 जगह नहीं");
   if((ix.match(/class="cp-mic"/g)||[]).length<cards)fail(code+": हर कार्ड पर 🎙️ बोलो नहीं");if(!ix.includes("/assets/acs-bolo.js"))fail(code+": acs-bolo.js नहीं");

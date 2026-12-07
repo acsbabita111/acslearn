@@ -35,10 +35,10 @@ function scripts(s, fn) {   /* script के भीतर के वाक्य
 /* ---------- हिंदी पन्ना ---------- */
 function hindi(s) {
   const P = "udyam/index.html";
-  s = rep(s, "<title>उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School™</title>",
-    "<title>उद्यम केंद्र: " + NF + " उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School™</title>", 1, P);
-  s = rep(s, '<meta property="og:title" content="उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School™"/>',
-    '<meta property="og:title" content="उद्यम केंद्र: ' + NF + ' उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School™"/>', 1, P);
+  s = rep(s, "<title>उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®</title>",
+    "<title>उद्यम केंद्र: " + NF + " उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®</title>", 1, P);
+  s = rep(s, '<meta property="og:title" content="उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®"/>',
+    '<meta property="og:title" content="उद्यम केंद्र: ' + NF + ' उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®"/>', 1, P);
   s = rep(s, 'content="ACS उद्यम केंद्र — 950+ उद्यम, 24 मास्टर-समूह। स्वरोजगार, सरकारी नौकरी, प्राइवेट नौकरी व स्थानीय नौकरी — हर रास्ता एक जगह।"',
     'content="ACS उद्यम केंद्र: ' + NF + ' उद्यम, 24 सेक्टर। स्वरोजगार, सरकारी नौकरी, प्राइवेट नौकरी, स्थानीय नौकरी और विदेश में नौकरी: हर रास्ता एक जगह।"', 2, P);
   s = rep(s, "नीचे 950+ उद्यमों में से अपना चुनें।", "नीचे " + NF + " उद्यमों में से अपना चुनें।", 1, P);

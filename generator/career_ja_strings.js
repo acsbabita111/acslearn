@@ -9,7 +9,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "キャリアを選ぼう: 24問の無料プレビュー + フルテスト (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"キャリアを選ぼう: 24問の無料プレビュー + フルテスト (Career Interest Test) | ACS\",\"description\":\"キャリア興味テストの24問無料プレビュー: 自分の心が本当にどこに向いているかを知ろう。正解も不正解もありません。120問のフルテストもあります。英語とヒンディー語で、あなたのスマホで。\",\"url\":\"https://acslearn.com/ja/career.html\",\"inLanguage\":\"ja\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "言語",
 /*004*/ "メニュー",
 /*005*/ "130言語で: 村からグローバル・サウスへ!",

@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Dooro Xirfaddaada: Tijaabo Bilaash ah oo 24 su'aalood + Imtixaan Dhammaystiran (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Dooro Xirfaddaada: Tijaabo Bilaash ah oo 24 su'aalood + Imtixaan Dhammaystiran (Career Interest Test) | ACS\",\"description\":\"Tijaabo bilaash ah oo 24 su'aalood oo Imtixaanka Xiisaha Xirfadda (Career Interest Test): ogow halka maskaxdaadu dhab ahaan u janjeerto. Waxba sax ama khalad ma aha. Imtixaan dhammaystiran oo 120 su'aalood ah ayaa sidoo kale jira. Ingiriisi iyo Hindi, taleefankaaga.\",\"url\":\"https://acslearn.com/so/career.html\",\"inLanguage\":\"so\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Luqad",
 /*004*/ "Liis",
 /*005*/ "130 luqadood: tuulada ilaa Koonfurta Caalamka!",

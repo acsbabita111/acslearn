@@ -394,7 +394,7 @@ const DOC_EN = {
   "कोई फीस-प्रविष्टि नहीं": "No fee entries",
   "नाम": "Name",
   "ACS केंद्र": "ACS Center",
-  "अप्लाइड कंप्यूटर स्कूल™": "Applied Computer School™",
+  "अप्लाइड कंप्यूटर स्कूल®": "Applied Computer School®",
   "🎓 विद्यार्थी परिचय-पत्र": "🎓 Student ID Card",
   "👨‍🏫 Staff परिचय-पत्र": "👨‍🏫 Staff ID Card",
   "📅 वैध: जारी-तिथि से 365 दिन": "📅 Valid: 365 days from issue date"
@@ -3209,7 +3209,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     /* संस्था के नाम */
     let y=122;
     x.font="800 50px "+FF; x.fillStyle="#0B1F3A";
-    x.fillText("Applied Computer School™",CX,y); y+=46;
+    x.fillText("Applied Computer School®",CX,y); y+=46;
     x.font="800 30px "+FF; x.fillStyle="#1565C0";
     x.fillText("&",CX,y); y+=42;
     x.font="700 29px "+FF; x.fillStyle="#0B1F3A";
@@ -3320,7 +3320,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
      • लंबा कोर्स-नाम या 2 पंक्तियों का नाम हो, तो बीच की ख़ाली जगहें अपने-आप घटती हैं (पहले नापकर), ताकि नीचे का पता भीतर की रेखा से बाहर न जाए। */
   function certOwn(){
     const C=docOwn(); if(!C) return null;
-    const S={ C:C, brand:docTr("अप्लाइड कंप्यूटर स्कूल™")||"Applied Computer School™", trust:docTr("फ़्रीडम फ़ाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट"),
+    const S={ C:C, brand:docTr("अप्लाइड कंप्यूटर स्कूल®")||"Applied Computer School®", trust:docTr("फ़्रीडम फ़ाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट"),
       title:docTr("ऑनलाइन कोर्स-पूर्णता प्रमाणपत्र"), certify:docTr("प्रमाणित किया जाता है कि"), name:docTr("नाम :"),
       wish:docTr("हम इनके उज्ज्वल भविष्य की कामना करते हैं।"), certno:docTr("प्रमाणपत्र नं / Certificate No"), scan:docTr("स्कैन कर सत्यापित करें"),
       sign:docTr("प्राधिकृत हस्ताक्षर"), trustee:docTr("प्रधान ट्रस्टी, FFGPMT"), slogan:docTr("130 भाषा में, गाँव से ग्लोबल साउथ तक!"),
@@ -3568,9 +3568,9 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     /* संस्था-नाम केंद्र में — अंग्रेज़ी नाम बड़ा (Founder: "और बड़ा करो") */
     let y=110;
     x.font="800 46px 'Noto Sans Devanagari',sans-serif"; x.fillStyle="#0B1F3A";
-    x.fillText("अप्लाइड कंप्यूटर स्कूल™",CX,y); y+=42;
+    x.fillText("अप्लाइड कंप्यूटर स्कूल®",CX,y); y+=42;
     x.font="800 27px 'Noto Sans Devanagari',sans-serif"; x.fillStyle="#0B1F3A";
-    x.fillText("Applied Computer School™",CX,y); y+=36;
+    x.fillText("Applied Computer School®",CX,y); y+=36;
     x.font="800 30px 'Noto Sans Devanagari',sans-serif"; x.fillStyle="#1565C0";
     x.fillText("&",CX,y); y+=6;
     x.font="700 24px 'Noto Sans Devanagari',sans-serif"; x.fillStyle="#0B1F3A";
@@ -3822,6 +3822,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
         if(String(p.role||"jobseeker").toLowerCase()!==BADGE_ROLE) return;
         const t=(p.createdAt&&p.createdAt.toMillis)?p.createdAt.toMillis():0;
         if(!latest||t>t0){ latest=p; t0=t; } });
+      /* [BADGE-RENEW-07DEC] (07-Dec-2026): स्वीकृत बैज की मियाद बीत चुकी हो, तो वह "सक्रिय" नहीं।
+         तब नीचे की पहले से मौजूद पंक्ति ("सदस्यता नहीं है") और भुगतान का बटन दिखते हैं (server का hasActiveBadge भी यही मानता है)। */
+      if(latest && latest.status==="paid" && latest.rmStatus==="approved"){
+        const exAt=(latest.badgeExpiresAt&&latest.badgeExpiresAt.toMillis)?latest.badgeExpiresAt.toMillis():0;
+        if(exAt && exAt<=Date.now()) latest=null;
+      }
       if(latest && latest.status==="paid" && latest.rmStatus==="approved"){
         let till="";
         try{ const ex=latest.badgeExpiresAt&&latest.badgeExpiresAt.toDate?latest.badgeExpiresAt.toDate():null;
@@ -4827,7 +4833,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     x.fillStyle=g; x.fillRect(6,6,W-12,12);
     /* header — brand */
     x.fillStyle="#F5F7FA"; x.textAlign="left"; x.font="800 30px 'Noto Sans Devanagari',sans-serif";
-    x.fillText(DT("अप्लाइड कंप्यूटर स्कूल™"),44,62);
+    x.fillText(DT("अप्लाइड कंप्यूटर स्कूल®"),44,62);
     x.fillStyle="#9fb3cc"; x.font="700 19px sans-serif"; x.fillText("acslearn.com",44,90);
     /* बड़ी पहचान-पट्टी: किसका कार्ड */
     x.fillStyle="#F9A825"; rr(x,W-268,34,224,44,22); x.fill();

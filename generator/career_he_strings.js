@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "בחרו קריירה: טעימה חינמית של 24 שאלות + מבחן מלא (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"בחרו קריירה: טעימה חינמית של 24 שאלות + מבחן מלא (Career Interest Test) | ACS\",\"description\":\"טעימה חינמית של 24 שאלות במבחן נטיות מקצועיות (Career Interest Test): גלו איפה הלב שלכם באמת מתחבר. אין נכון או לא נכון. יש גם מבחן מלא של 120 שאלות. באנגלית ובהינדי, בטלפון שלכם.\",\"url\":\"https://acslearn.com/he/career.html\",\"inLanguage\":\"he\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "שפה",
 /*004*/ "תפריט",
 /*005*/ "ב-130 שפות: מהכפר אל הדרום הגלובלי!",

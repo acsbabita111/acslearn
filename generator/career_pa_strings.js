@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "ਆਪਣਾ ਕਰੀਅਰ ਚੁਣੋ: 24 ਸਵਾਲਾਂ ਦੀ ਮੁਫ਼ਤ ਝਲਕ + ਪੂਰਾ ਟੈਸਟ (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"ਆਪਣਾ ਕਰੀਅਰ ਚੁਣੋ: 24 ਸਵਾਲਾਂ ਦੀ ਮੁਫ਼ਤ ਝਲਕ + ਪੂਰਾ ਟੈਸਟ (Career Interest Test) | ACS\",\"description\":\"ਕਰੀਅਰ ਰੁਚੀ ਟੈਸਟ (Career Interest Test) ਦੀ 24 ਸਵਾਲਾਂ ਦੀ ਮੁਫ਼ਤ ਝਲਕ: ਜਾਣੋ ਤੁਹਾਡਾ ਮਨ ਅਸਲ ਵਿੱਚ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ। ਕੁਝ ਵੀ ਸਹੀ ਜਾਂ ਗ਼ਲਤ ਨਹੀਂ। 120 ਸਵਾਲਾਂ ਦਾ ਪੂਰਾ ਟੈਸਟ ਵੀ ਹੈ। ਅੰਗਰੇਜ਼ੀ ਅਤੇ ਹਿੰਦੀ ਵਿੱਚ, ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ।\",\"url\":\"https://acslearn.com/pa/career.html\",\"inLanguage\":\"pa\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ਭਾਸ਼ਾ",
 /*004*/ "ਮੀਨੂ",
 /*005*/ "130 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ: ਪਿੰਡ ਤੋਂ ਗਲੋਬਲ ਸਾਊਥ ਤੱਕ!",

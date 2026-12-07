@@ -100,7 +100,7 @@ th{background:#0B1F3A;color:#fff;font-size:19px}
 def hdr(t):
     return ('<div class="tiranga"></div>'
             '<div class="brand"><img src="data:image/png;base64,%s">'
-            '<div><div class="bn">अप्लाइड कंप्यूटर स्कूल™ <span style="color:#1565C0">(Applied Computer School)</span></div>'
+            '<div><div class="bn">अप्लाइड कंप्यूटर स्कूल® <span style="color:#1565C0">(Applied Computer School)</span></div>'
             '<div class="bt">From Village to World — 130 भाषाओं में मुफ़्त शिक्षा · acslearn.com</div></div>'
             '<div style="margin-left:auto;font-size:13px;color:#1565C0;font-weight:700">📜 तिरहुता व्याकरण-पुस्तिका</div></div>'
             '<div class="hdr"><span class="l">%s</span><span class="r">FFGPMTrust · ISO 9001:2015</span></div>') % (LOGO, t)
@@ -126,7 +126,7 @@ P = []
 P.append("""<div class="pg"><div class="cover">
 <div class="wm kai">𑒞</div>
 <div style="display:flex;align-items:center;gap:12px"><img src="data:image/png;base64,""" + LOGO + """" style="height:60px;background:#fff;border-radius:12px;padding:5px">
-<div><div style="font-size:22px;font-weight:800;color:#F9A825">अप्लाइड कंप्यूटर स्कूल™</div>
+<div><div style="font-size:22px;font-weight:800;color:#F9A825">अप्लाइड कंप्यूटर स्कूल®</div>
 <div style="font-size:14px;color:#F5F7FA">Applied Computer School · FFGPMTrust · स्थापना 2011 · ISO 9001:2015</div></div></div>
 <hr class="gold-rule">
 <div style="text-align:center;margin-top:22mm">
@@ -246,13 +246,13 @@ for _i in range(1, len(P)):
 P.append(('<div class="pg"><div class="cover" style="min-height:280mm">'
  '<div class="wm kai">' + D["mith"][0] + '</div>'
  '<h1 style="border:none;color:#F9A825;font-size:34px;margin-top:20mm">ACS क्या है?</h1>'
- '<p style="font-size:18px;color:#F5F7FA;text-align:justify">अप्लाइड कंप्यूटर स्कूल™ (2011 से) — FFGPMTrust के अधीन, खगड़िया (बिहार) से चलने वाला मुफ़्त शिक्षा-मंच। 130 भाषाओं में कोर्स · 950 उद्यमों की जानकारी · अभिरुचि-टेस्ट · रोजगार-राह — सब गाँव के बच्चे के फ़ोन पर, मुफ़्त।</p>'
+ '<p style="font-size:18px;color:#F5F7FA;text-align:justify">अप्लाइड कंप्यूटर स्कूल® (2011 से) — FFGPMTrust के अधीन, खगड़िया (बिहार) से चलने वाला मुफ़्त शिक्षा-मंच। 130 भाषाओं में कोर्स · 950 उद्यमों की जानकारी · अभिरुचि-टेस्ट · रोजगार-राह — सब गाँव के बच्चे के फ़ोन पर, मुफ़्त।</p>'
  '<hr class="gold-rule">'
  '<p style="font-size:17px;color:#F5F7FA">📚 तिरहुता के मुफ़्त पाठ · 🎓 प्रमाणपत्र-परीक्षा · 🔤 यह पुस्तिका + दीवार-चार्ट</p>'
  '<div style="display:flex;gap:16px;align-items:center;margin-top:12mm">'
  '<img src="data:image/png;base64,' + QR_SITE + '" style="height:85px;border:4px solid #F9A825;border-radius:10px">'
  '<div style="font-size:17px;color:#F5F7FA">🌐 acslearn.com<br>📝 <b style="color:#F9A825">मुफ़्त रजिस्ट्रेशन: acslearn.com/join.html</b><br>📱 WhatsApp: wa.me/919431210092<br>✉️ acs.chautham@gmail.com<br>📺 youtube.com/@AppliedComputerSchool</div></div>'
- '<p style="position:absolute;bottom:14mm;left:14mm;right:14mm;text-align:center;font-size:13px;color:#F5F7FA">© FFGPMTrust · Applied Computer School™ · मुफ़्त वितरण हेतु — बेचना मना · फ़ॉन्ट: Noto Sans Tirhuta (OFL) · Unicode U+11480-114DF</p>'
+ '<p style="position:absolute;bottom:14mm;left:14mm;right:14mm;text-align:center;font-size:13px;color:#F5F7FA">© FFGPMTrust · Applied Computer School® · मुफ़्त वितरण हेतु — बेचना मना · फ़ॉन्ट: Noto Sans Tirhuta (OFL) · Unicode U+11480-114DF</p>'
  '</div></div>'))
 pustika = "<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>%s</style></head><body>%s</body></html>" % (CSS, "".join(P))
 open(os.path.join(OUT, "_pustika.html"), "w", encoding="utf-8").write(pustika)
@@ -268,7 +268,7 @@ h2{font-size:17px;margin:5px 0 3px}
 </style></head><body>
 <div class="tiranga"></div>
 <div class="brand" style="padding-bottom:2px"><img src="data:image/png;base64,__LOGO__">
-<div><div class="bn">अप्लाइड कंप्यूटर स्कूल™ <span style="color:#1565C0">(Applied Computer School)</span></div>
+<div><div class="bn">अप्लाइड कंप्यूटर स्कूल® <span style="color:#1565C0">(Applied Computer School)</span></div>
 <div class="bt">From Village to World · FFGPMTrust · acslearn.com</div></div>
 <img src="data:image/png;base64,__QRC__" style="height:44px;margin-left:auto;border:2px solid #0B1F3A;border-radius:6px"></div>
 <h1>📜 तिरहुता वर्णमाला-चार्ट <span class="kai">%s</span> — एक नज़र में</h1>

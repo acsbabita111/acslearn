@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Pilih Kariermu: Pratinjau Gratis 24 Soal + Tes Lengkap (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Pilih Kariermu: Pratinjau Gratis 24 Soal + Tes Lengkap (Career Interest Test) | ACS\",\"description\":\"Pratinjau gratis 24 soal Tes Minat Karier: temukan di mana pikiranmu benar-benar tertarik. Tidak ada jawaban benar atau salah. Ada juga tes lengkap 120 soal. Dalam bahasa Inggris dan Hindi, di ponselmu.\",\"url\":\"https://acslearn.com/id/career.html\",\"inLanguage\":\"id\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Bahasa",
 /*004*/ "Menu",
 /*005*/ "Dalam 130 bahasa: dari desa ke Global Selatan!",

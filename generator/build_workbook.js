@@ -112,7 +112,7 @@ tr{break-inside:avoid}
 .foot{font-size:18px;color:#334155;text-align:center;margin-top:6mm}
 `;
 function coverHTML(L, title, sub, days, extra) {
-  return `<section class="cover"><p style="font-size:28px;font-weight:800">अप्लाइड कंप्यूटर स्कूल™ · ACS काम की भाषा</p><h1>${esc(L.hi)} — लिखो-workbook</h1><div class="big">${esc(title)}</div><h2>${esc(sub)}</h2>
+  return `<section class="cover"><p style="font-size:28px;font-weight:800">अप्लाइड कंप्यूटर स्कूल® · ACS काम की भाषा</p><h1>${esc(L.hi)} — लिखो-workbook</h1><div class="big">${esc(title)}</div><h2>${esc(sub)}</h2>
 <p>${days.length} दिन · ${days.reduce((a, d) => a + d.items.length, 0)} वाक्य · हर वाक्य ऊपर, नीचे 5 लाइनें आपके लिए</p>
 <div class="rule">✍️ <b>तीन काम, रोज़:</b><br>1. ऊपर का वाक्य ज़ोर से 3 बार बोलो (फ़ोन के कोर्स में 🔊 दबाकर सुनो)।<br>2. नीचे की लाइनों में वही वाक्य 3 बार लिखो — धीरे, साफ़।<br>3. दिन के अंत में ☐ पर ✔ लगाओ।</div>
 <p>${extra || ""}</p><p style="font-size:22px">मूल भाषा: हिंदी · मुफ़्त · acslearn.com/courses/hi/bhasha/${L.slug}/ · छपाई: A4, एक तरफ़</p></section>`;
@@ -130,7 +130,7 @@ function dictHTML(title, rows, note) {
   rows.forEach(r => { h += `<tr${(String(r[0]).length > 15 || String(r[1]).length > 18) ? ' class="lg"' : ""}><td class="w">${esc(r[0])}</td><td class="d">${esc(r[1])}</td><td class="m">${esc(r[2])}</td></tr>`; });
   return h + `</table></section>`;
 }
-function doc(L, body) { return `<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><title>workbook</title><style>${CSS(L)}</style></head><body>${body}<p class="foot">ACS काम की भाषा · अप्लाइड कंप्यूटर स्कूल™ · FFGPMTrust · मूल भाषा: हिंदी · generator: build_workbook.js v${VER}</p></body></html>`; }
+function doc(L, body) { return `<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><title>workbook</title><style>${CSS(L)}</style></head><body>${body}<p class="foot">ACS काम की भाषा · अप्लाइड कंप्यूटर स्कूल® · FFGPMTrust · मूल भाषा: हिंदी · generator: build_workbook.js v${VER}</p></body></html>`; }
 
 /* ---- PDF: playwright (python) ---- */
 function htmlToPdf(jobs) { /* jobs: [{html, pdf}] */

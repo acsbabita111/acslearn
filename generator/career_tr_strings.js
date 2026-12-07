@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Kariyerinizi Seçin: 24 Soruluk Ücretsiz Ön İzleme + Tam Test (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Kariyerinizi Seçin: 24 Soruluk Ücretsiz Ön İzleme + Tam Test (Career Interest Test) | ACS\",\"description\":\"Kariyer İlgi Testi'nin (Career Interest Test) 24 soruluk ücretsiz ön izlemesi: aklınızın gerçekten nereye yöneldiğini keşfedin. Doğru ya da yanlış yok. 120 soruluk tam test de var. İngilizce ve Hintçe, telefonunuzda.\",\"url\":\"https://acslearn.com/tr/career.html\",\"inLanguage\":\"tr\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Dil",
 /*004*/ "Menü",
 /*005*/ "130 dilde: köyden Küresel Güney'e!",

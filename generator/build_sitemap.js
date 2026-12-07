@@ -160,13 +160,15 @@ if (USE_GIT) {
    style हटती है; tag और उनके attribute (कड़ी का पता, class, version) हटते हैं; पन्ने के भीतर की script का पाठ रहता है
    (कुछ पन्नों का पाठ वहीं से बनता है)। ख़ाली जगह एक हो जाती है। इसलिए मेन्यू, footer, कड़ी के पते या
    head की कोई पंक्ति बदले, तो छाप नहीं बदलती; पन्ने का पाठ बदले, तो बदलती है। */
-function textHash(f) {
+function textHash(f, tm) {
   const s = fs.readFileSync(f, "utf8").replace(/\r\n/g, "\n");
   const t = (s.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [, ""])[1];
   const d = (s.match(/<meta\b[^>]*name=["']description["'][^>]*>/i) || [""])[0];
   const m = s.match(/<main\b[\s\S]*<\/main>/i) || s.match(/<body\b[\s\S]*<\/body>/i) || [s];
   const body = m[0].replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ").replace(/<[^>]+>/g, " ");
-  const txt = (t + "\n" + d.replace(/^.*?content=["']/i, "").replace(/["'][^"']*$/, "") + "\n" + body).replace(/\s+/g, " ").trim();
+  const txt0 = (t + "\n" + d.replace(/^.*?content=["']/i, "").replace(/["'][^"']*$/, "") + "\n" + body).replace(/\s+/g, " ").trim();
+  /* 07-Dec-2026 (v1.1 ओड़िया-दौर): ब्रांड-चिह्न ™ से ® बदला, पेज का पाठ नहीं। tm=true : ® को ™ गिनकर पुरानी छाप (बदलाव से पहले की) बनती है। */
+  const txt = tm ? txt0.replace(/®/g, "™") : txt0;
   return crypto.createHash("sha1").update(txt, "utf8").digest("hex").slice(0, 12);
 }
 let KEPT_BY_TEXT = 0;
@@ -174,7 +176,9 @@ function lastmod(u) {
   const rel = urlToFile(u), h = fileHash(path.join(ROOT, rel)), t = textHash(path.join(ROOT, rel));
   const old = LEDGER_OLD && LEDGER_OLD[u];
   let d;
-  if (old && old[2]) { d = old[2] === t ? old[1] : today; if (old[2] === t && old[0] !== h) KEPT_BY_TEXT++; }   /* पाठ वही : तारीख़ वही (फ़ाइल बदली हो तब भी) */
+  /* ™ से ® का बदलाव (07-Dec-2026) पाठ का बदलाव नहीं: पुरानी छाप ® को ™ गिनकर भी मिलाई जाती है। */
+  const same = old && old[2] && (old[2] === t || old[2] === textHash(path.join(ROOT, rel), true));
+  if (old && old[2]) { d = same ? old[1] : today; if (same && old[0] !== h) KEPT_BY_TEXT++; }   /* पाठ वही : तारीख़ वही (फ़ाइल बदली हो तब भी) */
   else if (old && old[0] === h) d = old[1];        /* पुरानी पंक्ति, फ़ाइल नहीं बदली : तारीख़ वही, पाठ-छाप अब दर्ज */
   else if (LEDGER_OLD) d = today;                   /* पेज बदला (पाठ-छाप पहले दर्ज नहीं थी) या नया पता : आज */
   else d = "";                                      /* बही की पहली भराई : तारीख़ अज्ञात */

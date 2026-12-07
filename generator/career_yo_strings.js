@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Yan Iṣẹ́ Rẹ: Ìdánwò Ọ̀fẹ́ Ìbéèrè 24 + Ìdánwò Kíkún (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Yan Iṣẹ́ Rẹ: Ìdánwò Ọ̀fẹ́ Ìbéèrè 24 + Ìdánwò Kíkún (Career Interest Test) | ACS\",\"description\":\"Ìdánwò ọ̀fẹ́ ìbéèrè 24 ti Ìdánwò Ìfẹ́ Iṣẹ́ (Career Interest Test): mọ ibi tí ọkàn rẹ fà sí gan-an. Kò sí èyí tó tọ́ tàbí tí kò tọ́. Ìdánwò kíkún ìbéèrè 120 náà wà. Ní Gẹ̀ẹ́sì àti Hindi, lórí fóònù rẹ.\",\"url\":\"https://acslearn.com/yo/career.html\",\"inLanguage\":\"yo\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Èdè",
 /*004*/ "Àkójọ",
 /*005*/ "Ní èdè 130: láti abúlé dé Gúúsù Àgbáyé!",

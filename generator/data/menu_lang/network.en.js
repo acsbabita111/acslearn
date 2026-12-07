@@ -11,7 +11,7 @@
 "use strict";
 const geoInject = require("./_geo_inject.js");
 const T = {
-    "ACS का नेटवर्क — गाँव से दुनिया तक | Applied Computer School™": "The ACS Network: from villages to the world | Applied Computer School™",
+    "ACS का नेटवर्क — गाँव से दुनिया तक | Applied Computer School®": "The ACS Network: from villages to the world | Applied Computer School®",
     "ACS नेटवर्क — देश, राज्य व ज़िले के अनुसार सेंटर, शिक्षक, काउंसलर, नियोक्ता व एजेंट खोजें। नेटवर्क में जुड़ें; अपना कोर्स बनाने वाले शिक्षक को जीवन भर रॉयल्टी मिलती है।": "The ACS network: find centers, teachers, counselors, employers and agents by country, state and district. Join the network; a teacher who makes their own course gets royalty on it for life.",
     "✅ जुड़ना और सीखना — सबके लिए निःशुल्क": "✅ Joining and learning are free for everyone",
     "ACS का नेटवर्क": "The ACS Network",

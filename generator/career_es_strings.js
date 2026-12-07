@@ -11,7 +11,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Elige tu carrera: vista previa gratis de 24 preguntas + test completo (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Elige tu carrera: vista previa gratis de 24 preguntas + test completo (Career Interest Test) | ACS\",\"description\":\"Vista previa gratis de 24 preguntas del Test de Inter\u00e9s Profesional (Career Interest Test): encuentra el trabajo que de verdad le gusta a tu coraz\u00f3n. Sin respuestas correctas o incorrectas. Tambi\u00e9n hay un test completo de 120 preguntas. En ingl\u00e9s e hindi, en tu m\u00f3vil.\",\"url\":\"https://acslearn.com/es/career.html\",\"inLanguage\":\"es\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Idioma",
 /*004*/ "Men\u00fa",
 /*005*/ "\u00a1130 idiomas: del pueblo al Sur Global!",

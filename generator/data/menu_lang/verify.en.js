@@ -12,7 +12,7 @@ module.exports = {
   T: {
     "प्रमाण पत्र की जाँच (Certificate Verification) | अप्लाइड कंप्यूटर स्कूल": "Certificate Verification | Applied Computer School (ACS)",
     "ACS के प्रमाण पत्र या करियर टेस्ट की सहेजी हुई रिपोर्ट का नंबर लिखकर उसकी सच्चाई जाँचिए।": "Type the number of an ACS certificate or a saved career test report to check whether it is genuine.",
-    "अप्लाइड कंप्यूटर स्कूल™": "Applied Computer School™",
+    "अप्लाइड कंप्यूटर स्कूल®": "Applied Computer School®",
     "भाषा": "Language",
     "मेन्यू": "Menu",
     "अपनी भाषा में, गाँव से ग्लोबल साउथ तक!": "In your own language, from villages to the Global South!",

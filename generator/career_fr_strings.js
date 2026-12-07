@@ -11,7 +11,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Choisis ton métier : aperçu gratuit de 24 questions + test complet (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Choisis ton métier : aperçu gratuit de 24 questions + test complet (Career Interest Test) | ACS\",\"description\":\"Aperçu gratuit de 24 questions du Test d'Intérêt Professionnel (Career Interest Test) : trouve le travail que ton cœur aime vraiment. Pas de bonnes ou de mauvaises réponses. Il existe aussi un test complet de 120 questions. En anglais et en hindi, sur ton mobile.\",\"url\":\"https://acslearn.com/fr/career.html\",\"inLanguage\":\"fr\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Langue",
 /*004*/ "Menu",
 /*005*/ "130 langues : du village au Sud global !",

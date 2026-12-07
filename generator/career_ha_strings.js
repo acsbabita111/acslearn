@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Zaɓi Sana'arka: Gwaji Kyauta na Tambayoyi 24 + Cikakken Gwaji (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Zaɓi Sana'arka: Gwaji Kyauta na Tambayoyi 24 + Cikakken Gwaji (Career Interest Test) | ACS\",\"description\":\"Gwaji kyauta na tambayoyi 24 na Gwajin Sha'awar Sana'a (Career Interest Test): gano inda zuciyarka take karkata da gaske. Babu daidai ko kuskure. Akwai cikakken gwaji na tambayoyi 120 ma. Da Turanci da Hindi, a wayarka.\",\"url\":\"https://acslearn.com/ha/career.html\",\"inLanguage\":\"ha\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Harshe",
 /*004*/ "Menu",
 /*005*/ "A cikin harsuna 130: daga ƙauye zuwa Kudancin Duniya!",

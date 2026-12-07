@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Chagua Kazi Yako: Jaribio Fupi la Bure la Maswali 24 + Jaribio Kamili (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Chagua Kazi Yako: Jaribio Fupi la Bure la Maswali 24 + Jaribio Kamili (Career Interest Test) | ACS\",\"description\":\"Jaribio fupi la bure la maswali 24 la Jaribio la Mapendeleo ya Kazi (Career Interest Test): gundua akili yako inavutiwa kweli wapi. Hakuna sahihi wala si sahihi. Jaribio kamili la maswali 120 lipo pia. Kwa Kiingereza na Kihindi, kwenye simu yako.\",\"url\":\"https://acslearn.com/sw/career.html\",\"inLanguage\":\"sw\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Lugha",
 /*004*/ "Menyu",
 /*005*/ "Kwa lugha 130: kutoka kijijini hadi Kusini mwa Dunia!",

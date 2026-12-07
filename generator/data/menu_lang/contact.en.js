@@ -8,7 +8,7 @@ module.exports = {
   /* पते में लंबी रेखा नहीं (Founder का नियम); हिंदी पन्ने में यह पता Latin में ही लिखा है, इसलिए यहाँ अदला-बदली */
   SWAPS: [{ from: "Khagaria, Bihar — 851201", to: "Khagaria, Bihar 851201" }],
   T: {
-    "संपर्क करें | Applied Computer School™": "Contact Us | Applied Computer School™",
+    "संपर्क करें | Applied Computer School®": "Contact Us | Applied Computer School®",
     "ACS से संपर्क करें — फ़ोन, WhatsApp, ईमेल या संदेश भेजें। ACS Building, Chautham, Khagaria, Bihar। हम आपकी मदद के लिए हैं।": "Contact ACS by phone, WhatsApp, email or a message. ACS Building, Chautham, Khagaria, Bihar. We are here to help you.",
     "✅ जुड़ना और सीखना — सबके लिए निःशुल्क": "✅ Joining and learning are free for everyone",
     "संपर्क करें": "Contact Us",

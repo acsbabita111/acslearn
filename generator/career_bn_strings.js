@@ -16,7 +16,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "নিজের পেশা বেছে নাও: 24 প্রশ্নের ফ্রি ঝলক + সম্পূর্ণ পরীক্ষা (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"নিজের পেশা বেছে নাও: 24 প্রশ্নের ফ্রি ঝলক + সম্পূর্ণ পরীক্ষা (Career Interest Test) | ACS\",\"description\":\"পেশা-আগ্রহ পরীক্ষার (Career Interest Test) 24 প্রশ্নের ফ্রি ঝলক: যে কাজ তোমার মন সত্যিই ভালোবাসে, সেটা খুঁজে নাও। কোনো উত্তর ঠিক বা ভুল নয়। 120 প্রশ্নের সম্পূর্ণ পরীক্ষাও আছে। বাংলা, ইংরেজি ও হিন্দিতে, তোমার মোবাইলে।\",\"url\":\"https://acslearn.com/bn/career.html\",\"inLanguage\":\"bn\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ভাষা",
 /*004*/ "মেনু",
 /*005*/ "130 ভাষা: গ্রাম থেকে গ্লোবাল সাউথ!",

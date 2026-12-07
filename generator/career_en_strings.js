@@ -19,7 +19,7 @@ const COUNT = 261;
 const EN = [
 /*000*/ "Choose Your Career: Free 24-Question Preview + Full Test (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Choose Your Career: Free 24-Question Preview + Full Test (Career Interest Test) | ACS\",\"description\":\"Free 24-question Career Interest Test preview: find where your mind truly engages. Nothing is right or wrong. A full 120-question test is also available. In English, Hindi, Bengali, Kannada and Marathi, on your phone.\",\"url\":\"https://acslearn.com/en/career.html\",\"inLanguage\":\"en\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Language",
 /*004*/ "Menu",
 /*005*/ "In your own language: from villages to the Global South!",

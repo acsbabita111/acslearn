@@ -35,7 +35,7 @@ var fs = require("fs"), path = require("path");
 var ORDER = ["hi", "en", "bn", "mr", "te", "ta", "ur", "gu", "kn", "ml", "pa", "or", "as", "ne", "sd",
              "zh", "es", "ar", "fr", "pt", "id", "vi", "ha", "sw", "tl",
              "ru", "de", "ja", "tr", "fa"];
-var LIVE = ["hi", "en", "bn", "kn", "mr"];
+var LIVE = ["hi", "en", "bn", "kn", "mr", "or"];   /* (07-Dec-2026) ओड़िया जुड़ी: पैनल पूरा (build_panel_i18n.js v1.9 का A खाना), करियर टेस्ट खेप ओ-9 से ओ-13 */
 var NOTICE = ["as", "or", "sd", "ha"];
 /* script: लिपि का नाम (रजिस्टर के "lipi" स्तंभ जैसा) · dateLocale: तारीख़ का रूप · hi: हिंदी में भाषा का नाम */
 var L = {

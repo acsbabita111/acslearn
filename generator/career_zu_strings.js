@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Khetha Umsebenzi Wakho: Isivivinyo Samahhala Semibuzo Engu-24 + Ukuhlolwa Okuphelele (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Khetha Umsebenzi Wakho: Isivivinyo Samahhala Semibuzo Engu-24 + Ukuhlolwa Okuphelele (Career Interest Test) | ACS\",\"description\":\"Isivivinyo samahhala semibuzo engu-24 sokuhlolwa kwentshisekelo yomsebenzi (Career Interest Test): thola ukuthi ingqondo yakho ithambekele kuphi ngempela. Akukho okulungile noma okungalungile. Kukhona nokuhlolwa okuphelele kwemibuzo engu-120. NgesiNgisi nesiHindi, efonini yakho.\",\"url\":\"https://acslearn.com/zu/career.html\",\"inLanguage\":\"zu\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Ulimi",
 /*004*/ "Imenyu",
 /*005*/ "Ngezilimi ezingu-130: kusukela esigodini kuya eNingizimu Yomhlaba!",

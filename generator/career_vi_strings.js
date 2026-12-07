@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Chọn nghề nghiệp của bạn: Bản xem thử miễn phí 24 câu + Bài kiểm tra đầy đủ (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Chọn nghề nghiệp của bạn: Bản xem thử miễn phí 24 câu + Bài kiểm tra đầy đủ (Career Interest Test) | ACS\",\"description\":\"Bản xem thử miễn phí 24 câu của Bài kiểm tra sở thích nghề nghiệp (Career Interest Test): tìm ra nơi tâm trí bạn thật sự gắn bó. Không có gì đúng hay sai. Cũng có bài đầy đủ 120 câu. Bằng tiếng Anh và tiếng Hindi, trên điện thoại của bạn.\",\"url\":\"https://acslearn.com/vi/career.html\",\"inLanguage\":\"vi\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Ngôn ngữ",
 /*004*/ "Menu",
 /*005*/ "Bằng 130 ngôn ngữ: từ làng quê đến Phương Nam toàn cầu!",

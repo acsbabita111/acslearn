@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Pilih Kerjaya Anda: Pratonton Percuma 24 Soalan + Ujian Penuh (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Pilih Kerjaya Anda: Pratonton Percuma 24 Soalan + Ujian Penuh (Career Interest Test) | ACS\",\"description\":\"Pratonton percuma 24 soalan Ujian Minat Kerjaya (Career Interest Test): ketahui di mana minda anda benar-benar terlibat. Tiada yang betul atau salah. Ujian penuh 120 soalan juga tersedia. Dalam bahasa Inggeris dan Hindi, di telefon anda.\",\"url\":\"https://acslearn.com/ms/career.html\",\"inLanguage\":\"ms\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Bahasa",
 /*004*/ "Menu",
 /*005*/ "Dalam 130 bahasa: dari kampung ke Selatan Global!",

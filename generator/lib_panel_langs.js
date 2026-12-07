@@ -27,7 +27,7 @@ const emo=s=>(s.match(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u2190-\u21FF\u2B00-\u2B
 const dig=s=>(s.replace(/\{\d+\}/g,"").match(/\d+/g)||[]).sort().join(",");
 const ph=s=>(s.match(/\{\d+\}/g)||[]).sort().join(",");
 const lat=s=>(s.match(/[A-Za-z][A-Za-z0-9.+@\/_-]*[A-Za-z0-9]|[A-Za-z]{2,}/g)||[]);
-const sym=s=>(s.match(/[₹%→·™©]/g)||[]).sort().join("");
+const sym=s=>(s.match(/[₹%→·™©®]/g)||[]).sort().join("");
 /* brand का नाम हर भाषा में रोमन में ही (Founder का स्थायी नियम, 09-Nov-2026): अपनी लिपि में लिखा या अनूदित brand-नाम नहीं */
 const BRAND=[["अप्लाइड कंप्यूटर स्कूल","Applied Computer School"],["एसीएस","ACS"]];
 const noBrand=s=>BRAND.reduce((x,b)=>x.split(b[1]).join(" "),String(s));
@@ -43,7 +43,7 @@ function parity(code, hi, tr, latinOk, T){
   if(dig(h)!==dig(t)) out.push("अंक अलग ("+dig(h)+" ≠ "+dig(t)+")");
   if(ph(h)!==ph(t)) out.push("{n} अलग");
   if(emo(h)!==emo(t)) out.push("emoji या तीर अलग");
-  if(sym(h)!==sym(t)) out.push("चिह्न ₹ % → · ™ © अलग");
+  if(sym(h)!==sym(t)) out.push("चिह्न ₹ % → · ™ © ® अलग");
   const tl=t.toLowerCase(), hl=new Set(lat(h).map(w=>w.toLowerCase())), ok=new Set((latinOk||[]).map(w=>w.toLowerCase()));
   for(const b of BRAND) if(h.indexOf(b[0])>-1){ if(t.indexOf(b[1])<0) out.push("brand का नाम रोमन में नहीं (\""+b[1]+"\" चाहिए)"); else lat(b[1]).forEach(w=>ok.add(w.toLowerCase())); }
   for(const w of lat(h)) if(tl.indexOf(w.toLowerCase())<0){

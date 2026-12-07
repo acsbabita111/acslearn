@@ -76,7 +76,7 @@ function staticSuite() {
   ck("S2 पैक पढ़ने-योग्य JSON", !!P);
   if (P) {
     const vals = Object.values(P.D);
-    ck("S3 पैक का दायरा login + join + guide + सब dashboard + server के संदेश (पैनल-3), पूरा पैनल अभी नहीं (canvas, नियम-पत्र बाक़ी)", JSON.stringify(P.scope) === '["login","join","guide","dash-ext","dash-team","server"]' && P.complete === false && Array.isArray(P.T) && P.T.length > 40, JSON.stringify(P.scope) + " " + P.complete);
+    ck("S3 पैक का दायरा login + join + guide + सब dashboard + server के संदेश (पैनल-3); पूरा पैनल हाँ, क्योंकि English के काग़ज़ (DOC_EN) और 27 नियम-पत्र अपने हैं (v1.9 का A खाना)", JSON.stringify(P.scope) === '["login","join","guide","dash-ext","dash-team","server"]' && P.complete === true && JSON.stringify(P.A) === '{"canvas":"own","rules":"own"}' && Array.isArray(P.T) && P.T.length > 40, JSON.stringify(P.scope) + " " + P.complete + " " + JSON.stringify(P.A));
     ck("S4 पैक के English में हिंदी अक्षर शून्य", vals.every(v => !DEV.test(v)), vals.filter(v => DEV.test(v)).slice(0, 5).join(" | "));
     ck("S5 पैक में em dash (—) और टूटा अक्षर (U+FFFD) शून्य", vals.every(v => v.indexOf("—") < 0 && v.indexOf("�") < 0));
   }

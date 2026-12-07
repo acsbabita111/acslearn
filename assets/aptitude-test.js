@@ -195,7 +195,7 @@
     var step = flow[ST.pos], html = "";
     var qn = qIndexAt(ST.pos);
     html += '<div class="apt-top"><span class="apt-prog">' + S("progQ") + qn + ' / ' + TOTAL_Q + '</span>' +
-      '<span><a class="apt-back-dash" href="' + BACK + '">↩ Dashboard</a> ' +
+      '<span><a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a> ' +
       '<button class="apt-x" id="apt-close" type="button">' + S("btnClose") + '</button></span></div>';
     html += '<div class="apt-bar"><i style="width:' + Math.round((qn - 1) * 100 / TOTAL_Q) + '%"></i></div>';
 
@@ -363,7 +363,7 @@
     rows.sort(function (a, b) { return b.s - a.s; });
     var max = Math.max(rows[0].s, 1);
     var html = '<div class="apt-top"><span class="apt-prog">' + S("resHead") + esc(ST.doneAt || "") + ')</span>' +
-      '<a class="apt-back-dash" href="' + BACK + '">↩ Dashboard</a></div>';
+      '<a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a></div>';
 
     html += '<div class="apt-res-top"><h3>' + S("resStrong") + MG[rows[0].m].e + " " + esc(mgN(rows[0].m)) + "</h3>";
     html += "<p>" + S("resNext");

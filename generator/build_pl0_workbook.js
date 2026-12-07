@@ -159,13 +159,13 @@ function answerHTML(Ls) {
   return h + `</section>`;
 }
 function coverHTML(title, big, sub, Ls) {
-  return `<section class="cover"><p class="org">अप्लाइड कंप्यूटर स्कूल™ · ACS · ${esc(C.title)}</p><h1>अभ्यास-पुस्तिका (Workbook)</h1><div class="big">${esc(big)}</div><h2>${esc(sub)}</h2>
+  return `<section class="cover"><p class="org">अप्लाइड कंप्यूटर स्कूल® · ACS · ${esc(C.title)}</p><h1>अभ्यास-पुस्तिका (Workbook)</h1><div class="big">${esc(big)}</div><h2>${esc(sub)}</h2>
 <div class="rule">✍️ <b>हर पाठ के चार कदम:</b> (1) फ़ोन पर पाठ पढ़ो → (2) इस पुस्तिका में 🔮 अंदाज़ा <b>पहले काग़ज़ पर</b> → (3) फ़ोन पर चलाकर मिलाओ → (4) अभ्यास-खेल हाथ से, फिर ☐ पर ✔। उत्तर-पन्ने अंत में — पहले ख़ुद करो।</div>
 <div class="who"><div>मेरा नाम:</div><div>शुरू किया (तारीख़):</div><div>गाँव / स्कूल:</div><div>पूरा किया (तारीख़):</div></div>
 <div class="toc">${Ls.map(L => `<p>☐ पाठ-${L.num}: ${esc(L.title)}</p>`).join("")}</div>
 <p class="note" style="margin-top:5mm">मूल भाषा: हिंदी · मुफ़्त · acslearn.com/courses/hi/${C.slug}/ · छपाई: A4 · ${esc(title)}</p></section>`;
 }
-const doc = body => `<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><title>workbook</title><style>${CSS}</style></head><body>${body}<p class="foot">ACS · ${esc(C.title)} · अभ्यास-पुस्तिका · अप्लाइड कंप्यूटर स्कूल™ · FFGPMTrust · मूल भाषा: हिंदी · generator: build_pl0_workbook.js v${VER}</p></body></html>`;
+const doc = body => `<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><title>workbook</title><style>${CSS}</style></head><body>${body}<p class="foot">ACS · ${esc(C.title)} · अभ्यास-पुस्तिका · अप्लाइड कंप्यूटर स्कूल® · FFGPMTrust · मूल भाषा: हिंदी · generator: build_pl0_workbook.js v${VER}</p></body></html>`;
 
 /* ---- PDF (playwright, python) + गट्ठर (pypdf) ---- */
 function runPython(py, arg) {

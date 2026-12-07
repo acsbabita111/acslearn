@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Piliin ang Iyong Karera: Libreng Silip na 24 Tanong + Buong Pagsusulit (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Piliin ang Iyong Karera: Libreng Silip na 24 Tanong + Buong Pagsusulit (Career Interest Test) | ACS\",\"description\":\"Libreng silip na 24 tanong ng Pagsusulit sa Interes sa Karera (Career Interest Test): alamin kung saan talaga nakatuon ang iyong isip. Walang tama o mali. May buong pagsusulit din na 120 tanong. Sa English at Hindi, sa iyong telepono.\",\"url\":\"https://acslearn.com/tl/career.html\",\"inLanguage\":\"tl\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Wika",
 /*004*/ "Menu",
 /*005*/ "Sa 130 wika: mula sa nayon hanggang sa Global South!",

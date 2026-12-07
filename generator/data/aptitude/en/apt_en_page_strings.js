@@ -33,7 +33,7 @@ module.exports = {
      'content="One question at a time, full screen. Free preview without an account: your answers stay on your phone. Based on RIASEC interest science."', 2],
 
     /* ---- shell (reused:true : /en/index.html की शब्दावली byte-हूबहू) ---- */
-    ['>अप्लाइड कंप्यूटर स्कूल™<', '>Applied Computer School™<', 3],
+    ['>अप्लाइड कंप्यूटर स्कूल®<', '>Applied Computer School®<', 3],
     ['>भाषा<', '>Language<', 1],
     ['>मेन्यू<', '>Menu<', 2],
     ['अपनी भाषा में, गाँव से ग्लोबल साउथ तक!', 'In your own language, from village to the Global South!', 1],

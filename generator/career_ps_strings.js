@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "خپل مسلک وټاکئ: د 24 پوښتنو وړیا مخکتنه + بشپړه ازموینه (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"خپل مسلک وټاکئ: د 24 پوښتنو وړیا مخکتنه + بشپړه ازموینه (Career Interest Test) | ACS\",\"description\":\"د مسلک د لېوالتیا ازموینې (Career Interest Test) د 24 پوښتنو وړیا مخکتنه: ومومئ چې ستاسو ذهن په رښتیا څه ته لېوال دی. هېڅ شی سم یا غلط نه دی. د 120 پوښتنو بشپړه ازموینه هم شته. په انګلیسي او هندي، ستاسو په ټیلیفون کې.\",\"url\":\"https://acslearn.com/ps/career.html\",\"inLanguage\":\"ps\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ژبه",
 /*004*/ "مینو",
 /*005*/ "په 130 ژبو: له کلي څخه تر نړیوال سویل پورې!",

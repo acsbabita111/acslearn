@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "شغل خود را انتخاب کنید: پیش‌نمایش رایگان 24 پرسشی + آزمون کامل (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"شغل خود را انتخاب کنید: پیش‌نمایش رایگان 24 پرسشی + آزمون کامل (Career Interest Test) | ACS\",\"description\":\"پیش‌نمایش رایگان 24 پرسشی آزمون علاقه‌مندی شغلی (Career Interest Test): کشف کنید ذهن شما واقعاً به کجا گرایش دارد. هیچ چیز درست یا غلط نیست. آزمون کامل 120 پرسشی هم هست. به انگلیسی و هندی، روی گوشی شما.\",\"url\":\"https://acslearn.com/fa/career.html\",\"inLanguage\":\"fa\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "زبان",
 /*004*/ "منو",
 /*005*/ "به 130 زبان: از روستا تا جنوب جهانی!",

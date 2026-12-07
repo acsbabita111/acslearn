@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "Peşənizi seçin: 24 sualdan ibarət pulsuz sınaq + tam test (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Peşənizi seçin: 24 sualdan ibarət pulsuz sınaq + tam test (Career Interest Test) | ACS\",\"description\":\"Peşə Maraq Testinin (Career Interest Test) 24 sualdan ibarət pulsuz sınağı: ağlınızın həqiqətən hara meyilli olduğunu öyrənin. Heç nə düzgün və ya səhv deyil. 120 sualdan ibarət tam test də var. İngilis və hind dillərində, telefonunuzda.\",\"url\":\"https://acslearn.com/az/career.html\",\"inLanguage\":\"az\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "Dil",
 /*004*/ "Menyu",
 /*005*/ "130 dildə: kənddən Qlobal Cənuba qədər!",

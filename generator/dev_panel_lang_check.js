@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================
+   (07-Dec-2026, ओड़िया): S8 अब "पूरा पैनल हाँ" माँगता है, और पैक का A खाना (काग़ज़, नियम-पत्र: own या en) repo के सच से मिलाता है (build_panel_i18n.js v1.9)।
    (05-Dec-2026, Google Join v1.1): नक़ली claimSession अब असली server की तरह sessionId लौटाता है (लॉगिन-पन्ना अब
      sessionId के बिना आगे नहीं बढ़ता, स्वतंत्र ऑडिट GJ-H03)।
    v2.5 (20-Nov-2026, E-5b): वेबसाइट की परीक्षा में पहले चेहरे की जाँच, इसलिए परीक्षा-जाँच नक़ली कैमरे से उस पन्ने से गुज़रती है (dev_panel_dash_check.js का startExamWithFace), और वह पन्ना भी इसी भाषा में जाँचा जाता है।
@@ -184,8 +185,11 @@ function staticSuite() {
   { const sp = Object.keys(P.D).filter(h => { const a = EP.D[h], b = P.D[h]; return /^\s*/.exec(a)[0] !== /^\s*/.exec(b)[0] || /\s*$/.exec(a)[0] !== /\s*$/.exec(b)[0]; });
     ck("S7 अनुवाद के आगे-पीछे की ख़ाली जगह English पैक जैसी (टुकड़े उसी तरह जुड़ें)", sp.length === 0, sp.slice(0, 5).join(" | ")); }
   { const bad = Object.keys(P.D).filter(h => PL.BRAND.some(b => h.indexOf(b[0]) > -1 && P.D[h].indexOf(b[1]) < 0));
-    ck("S7b brand का नाम हर जगह रोमन में (Applied Computer School, ACS): अपनी लिपि में लिखा रूप नहीं", bad.length === 0 && P.D["अप्लाइड कंप्यूटर स्कूल™"] === "Applied Computer School™", bad.slice(0, 4).join(" | ")); }
-  ck("S8 पैक का दायरा वही जो English का; पूरा पैनल अभी नहीं (काग़ज़ बाक़ी); AI-मसौदा की सूचना पैक में", JSON.stringify(P.scope) === JSON.stringify(EP.scope) && P.complete === false && typeof P.draft === "string" && own(P.draft) && !DEV.test(P.draft), JSON.stringify(P.scope) + " " + P.complete + " " + P.draft);
+    ck("S7b brand का नाम हर जगह रोमन में (Applied Computer School, ACS): अपनी लिपि में लिखा रूप नहीं", bad.length === 0 && P.D["अप्लाइड कंप्यूटर स्कूल®"] === "Applied Computer School®", bad.slice(0, 4).join(" | ")); }
+  { /* (v2.6, ओड़िया) पूरा पैनल: काग़ज़ अपने ("C" खाना) और नियम-पत्र अपने, या Founder के 16-Nov-2026 फ़ैसले से English (जब तक अपने न बनें) */
+    const ownRules = fs.readdirSync(ROOT).filter(f => /^rules-consent-[a-z0-9-]+\.html$/.test(f)).every(f => fs.existsSync(path.join(ROOT, LG, f)));
+    const wantA = JSON.stringify({ canvas: P.C ? "own" : "en", rules: ownRules ? "own" : "en" });
+    ck("S8 पैक का दायरा वही जो English का; पूरा पैनल हाँ, और A खाना repo के सच जैसा (" + wantA + "); AI-मसौदा की सूचना पैक में", JSON.stringify(P.scope) === JSON.stringify(EP.scope) && P.complete === true && JSON.stringify(P.A) === wantA && typeof P.draft === "string" && own(P.draft) && !DEV.test(P.draft), JSON.stringify(P.scope) + " " + P.complete + " " + JSON.stringify(P.A) + " " + P.draft); }
   /* इंजन की भाषा-सूची और साइट के 🌐 बटन की तालिकाएँ: नाम तीनों रूप में हूबहू */
   const ENG = rd("assets/panel_i18n.js"), UNI = rd("assets/acs-universal.js");
   const row = new RegExp('\\["' + LG + '","([^"]+)","([^"]+)","([^"]+)"\\]').exec(ENG);
@@ -755,7 +759,7 @@ async function dashSuite() {
         const core = tK.filter(t => t !== "ACS · FFGPMT");   /* पीछे की हल्की छाप (watermark) असली canvas पर एक ही बार लिखी जाती है */
         const half = core.length / 2, t1 = core.slice(0, half), t2 = core.slice(half), J = " " + t2.join(" ") + " ", cnt = t => t2.filter(z => z === t).length;
         const fixed = ["ऑनलाइन कोर्स-पूर्णता प्रमाणपत्र", "प्रमाणित किया जाता है कि", "हम इनके उज्ज्वल भविष्य की कामना करते हैं।", "प्रमाणपत्र नं / Certificate No", "स्कैन कर सत्यापित करें", "प्राधिकृत हस्ताक्षर", "प्रधान ट्रस्टी, FFGPMT", "130 भाषा में, गाँव से ग्लोबल साउथ तक!", "फ़्रीडम फ़ाइटर गंगाधर प्रसाद मेमोरियल ट्रस्ट", "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"];
-        const missF = fixed.filter(z => !own(TRK(z)) || cnt(TRK(z)) < 1), enL = ["Applied Computer School™", "Online Course Completion Certificate", "We wish him/her a bright future.", "Scan to verify", "Authorized Signatory", "Chief Trustee, FFGPMT", "ISO 9001:2015  |  UDYAM-BR-17-0000507  |  Trademark App. 6167674", DC.cert_details], missE = enL.filter(z => cnt(z) !== 1);
+        const missF = fixed.filter(z => !own(TRK(z)) || cnt(TRK(z)) < 1), enL = ["Applied Computer School®", "Online Course Completion Certificate", "We wish him/her a bright future.", "Scan to verify", "Authorized Signatory", "Chief Trustee, FFGPMT", "ISO 9001:2015  |  UDYAM-BR-17-0000507  |  Trademark App. 6167674", DC.cert_details], missE = enL.filter(z => cnt(z) !== 1);
         const sent = DC.cert_sentence.split(/\{[a-z]+\}/).map(z => z.trim()).filter(Boolean), missS = sent.filter(z => J.indexOf(" " + z.split(" ")[0] + " ") < 0 && J.indexOf(z.split(" ")[0]) < 0);
         ck("D student : प्रमाणपत्र इस भाषा + English में (" + half + " पंक्तियाँ): हर पक्की पंक्ति इसी भाषा की, नीचे English पंक्तियाँ, वाक्य साँचे से भरा ({खाना} नहीं बचा), देवनागरी शून्य, फ़ाइल सहेजी",
           okK && okH && half > 30 && Number.isInteger(half) && JSON.stringify(t1) === JSON.stringify(t2) && !tK.some(t => DEV.test(t)) && !tK.some(t => /[{}]/.test(t)) && missF.length === 0 && missE.length === 0 && missS.length === 0 &&

@@ -950,7 +950,7 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
 
 buildSpecial({
   out: "hi/salah.html", langStrict: false,
-  title: "करियर सलाह — सही रास्ता चुनें | Applied Computer School™",
+  title: "करियर सलाह — सही रास्ता चुनें | Applied Computer School®",
   desc: "ACS सलाह — अभिरुचि परखें, 5 करियर रास्ते (सरकारी/कॉर्पोरेट/प्राइवेट नौकरी, व्यवसाय, स्वरोजगार) समझें, और विशेषज्ञ काउंसलर से मुफ़्त बात करें।",
   head: [
     '<link rel="stylesheet" href="/assets/aptitude-test.css">',
@@ -3567,7 +3567,7 @@ function kkb2IntroBelow(c) {
     '<h2>दुनिया के मानक से मेल</h2><p>72 "मैं कर सकता/सकती हूँ" लक्ष्य (ऊपर 🎯 में), स्तर-1 = A1, स्तर-2 = A2 पर आधारित। यही ढाँचा जापान-कोरिया के सरकारी कामगार-भाषा कार्यक्रमों में है — हिंदी-माध्यम में यह ACS ही देता है। हर पेज पर मूल भाषा का निशान; अनुवाद का क्रम हिंदी → अंग्रेज़ी → बाक़ी।</p>' +
     '<h2>अक्सर पूछे सवाल</h2>' + faqHtml +
     kkbShodh(c) + kkbSamiti(c) +
-    '<p class="kkb-below-note">मूल भाषा: हिंदी · संस्था: Applied Computer School™ (FFGPMTrust, ISO 9001:2015), खगड़िया, बिहार · <a href="/courses/hi/bhasha/' + c.slug + '/brief/">एक-पन्ना परिचय (हिंदी + English)</a></p>' +
+    '<p class="kkb-below-note">मूल भाषा: हिंदी · संस्था: Applied Computer School® (FFGPMTrust, ISO 9001:2015), खगड़िया, बिहार · <a href="/courses/hi/bhasha/' + c.slug + '/brief/">एक-पन्ना परिचय (हिंदी + English)</a></p>' +
     '</section>' +
     '<div class="acs-raay" id="kkb-raay" data-page="ACS-KKB-' + c.code + '" data-title="' + esc(c.hi_name + " बोलने का कोर्स") + '" style="max-width:600px;margin:0 auto 30px"></div>';
 }
@@ -3758,7 +3758,7 @@ function briefContent(c) {
   const canList = KKB_CANDO.weeks.map(w => '<li><b>सप्ताह ' + w.w + ' (' + w.level + ') ' + esc(w.title) + ':</b> ' + w.can.map(x => esc(x.replace(/\{L\}/g, c.hi_name))).join(' ') + '</li>').join('');
   const box = (t, b) => '<section class="bf-sec"><h2>' + t + '</h2>' + b + '</section>';
   let hi = '<article class="bf-wrap" id="bf-hi">' +
-    '<p class="bf-kicker">अप्लाइड कंप्यूटर स्कूल™ · FFGPMTrust · ACS काम की भाषा</p>' +
+    '<p class="bf-kicker">अप्लाइड कंप्यूटर स्कूल® · FFGPMTrust · ACS काम की भाषा</p>' +
     '<h1>' + esc(c.hi_name) + ' बोलने का प्रमाणपत्र कोर्स — एक-पन्ना परिचय (दूतावास, नियोक्ता व भर्ती-एजेंसी के लिए)</h1>' +
     '<div class="bf-actions"><a class="bf-btn" href="#bf-en">English version ↓</a><button type="button" class="bf-btn bf-btn2" onclick="window.print()">🖨️ छापें / PDF</button><a class="bf-btn bf-btn3" href="' + url + '">🗣️ कोर्स खोलें</a></div>' +
     box('1. कोर्स एक नज़र में', '<table class="bf-t"><tr><td>भाषा</td><td>' + esc(c.hi_name) + ' (' + esc(c.en_name) + ')</td></tr><tr><td>माध्यम</td><td>हिंदी (देवनागरी उच्चारण + हिंदी अर्थ + असली लिपि)</td></tr><tr><td>स्तर</td><td>CEFR A1–A2 पर आधारित/प्रेरित (CEFR-प्रमाणित नहीं)</td></tr><tr><td>अवधि</td><td>90 दिन · 3 महीने · रोज़ 20–30 वाक्य</td></tr><tr><td>सामग्री</td><td>' + items.toLocaleString("en-IN") + ' वाक्य (स्तर-1: 500 · स्तर-2: 1,650), संवाद, साप्ताहिक शब्दकोश, हर वाक्य पर आवाज़</td></tr><tr><td>परीक्षा</td><td>ऑनलाइन: 40 सुनो + 40 बोलो + 40 पढ़ो (प्रश्न-बैंक लगभग 3,000; हर बार नए)</td></tr><tr><td>प्रमाणपत्र</td><td>FFGPMTrust द्वारा, unique नंबर + QR से दुनिया में कहीं से जाँच; कोर्स मुफ़्त; अंतिम परीक्षा बैज में मुफ़्त, नहीं तो ₹100; प्रमाणपत्र ₹125</td></tr><tr><td>पता</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
@@ -3766,15 +3766,15 @@ function briefContent(c) {
     box('3. विषय-नक़्शा', '<p>स्तर-1 (दिन 1–25): पहली ज़रूरत · रोज़ की ज़िंदगी · काम की जगह · पैसा-यात्रा-सुरक्षा · नौकरी-फ़ोन-पेशा। स्तर-2 (दिन 26–90): परिवार-घर · दिनचर्या · पड़ोस · आदतें-समय · मेरा काम-हुनर · पैसा-दोस्त-तरक्की · काम की जगहें-ठिकाना-हक़ · इंटरव्यू-रिपोर्ट · बाज़ार · बस-ट्रेन-सफ़र · वीज़ा-हवाई-अड्डा · आराम-ख़ुशी · जीवन-रक्षा-आवाज़-हक़ (सुरक्षा व शोषण-बचाव परिशिष्ट)।</p>') +
     box('4. आगे की मान्य परीक्षा (ACS कोर्स = तैयारी; वही परीक्षा नहीं)', '<p>' + esc(nextTxt).split("\u0001").map(x => x.trim()).join('<br>') + '</p>') +
     box('5. रोजगार-देश और दूतावास', corHtml + '<p class="bf-note">सुरक्षा-कड़ियाँ: <a href="https://emigrate.gov.in" target="_blank" rel="noopener">eMigrate</a> · <a href="https://www.madad.gov.in" target="_blank" rel="noopener">MADAD</a> · <a href="https://www.mea.gov.in" target="_blank" rel="noopener">विदेश मंत्रालय</a>। जानकारी जाँची: सितंबर 2026 — बाहरी site, ख़ुद verify करें।</p>') +
-    box('6. संस्था', '<p>Applied Computer School™ (acslearn.com) — FFGPMTrust (ffgpmt.org, ISO 9001:2015) की परियोजना। ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar 851201 · +91-9431210092 · info@ffgpmt.org। कोर्स सभी के लिए निःशुल्क; offline चलता है; login के बिना पढ़ाई।</p><p class="bf-note">ईमानदारी-पंक्ति: यह बोलने की तैयारी का कोर्स है — किसी सरकारी भाषा-परीक्षा, वीज़ा या नौकरी की गारंटी नहीं। मूल भाषा: हिंदी।</p>') +
+    box('6. संस्था', '<p>Applied Computer School® (acslearn.com) — FFGPMTrust (ffgpmt.org, ISO 9001:2015) की परियोजना। ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar 851201 · +91-9431210092 · info@ffgpmt.org। कोर्स सभी के लिए निःशुल्क; offline चलता है; login के बिना पढ़ाई।</p><p class="bf-note">ईमानदारी-पंक्ति: यह बोलने की तैयारी का कोर्स है — किसी सरकारी भाषा-परीक्षा, वीज़ा या नौकरी की गारंटी नहीं। मूल भाषा: हिंदी।</p>') +
     '</article>';
   let en = '<article class="bf-wrap bf-en" id="bf-en" lang="en">' +
-    '<p class="bf-kicker">Applied Computer School™ · FFGPMTrust · ACS Language for Work</p>' +
+    '<p class="bf-kicker">Applied Computer School® · FFGPMTrust · ACS Language for Work</p>' +
     '<h1>ACS Certificate in Spoken ' + esc(c.en_name) + ' — one-page brief (for embassies, employers, recruiters)</h1>' +
     box('1. At a glance', '<table class="bf-t"><tr><td>Language</td><td>' + esc(c.en_name) + ' (' + esc(c.hi_name) + ')</td></tr><tr><td>Medium of instruction</td><td>Hindi (Devanagari pronunciation + Hindi meaning + native script)</td></tr><tr><td>Level</td><td>Based on / inspired by CEFR A1–A2 (not CEFR-certified)</td></tr><tr><td>Duration</td><td>90 days · 3 months · 20–30 sentences a day</td></tr><tr><td>Content</td><td>' + items.toLocaleString("en-IN") + ' sentences (Level 1: 500 · Level 2: 1,650), dialogues, weekly word lists, audio for every sentence</td></tr><tr><td>Assessment</td><td>Online exam: 40 listening + 40 speaking + 40 reading (bank of about 3,000 items, randomised)</td></tr><tr><td>Certificate</td><td>Issued by FFGPMTrust; unique number + QR, verifiable worldwide; course free; final exam free with a learner badge, otherwise ₹100; certificate ₹125</td></tr><tr><td>URL</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
     box('2. Learner outcomes', '<p>' + canN + ' Can-do statements (A1: weeks 1–5 · A2: weeks 6–18) covering first needs, daily life, workplace instructions, money and banking, safety, job interviews, phone calls, family, habits, markets, travel, visa and airport, and workers\' rights. Full list in the Hindi section above.</p>') +
     box('3. Employment corridors and Indian Missions', corEn + '<p class="bf-note">Safety links: <a href="https://emigrate.gov.in" target="_blank" rel="noopener">eMigrate</a> · <a href="https://www.madad.gov.in" target="_blank" rel="noopener">MADAD</a> · <a href="https://www.mea.gov.in" target="_blank" rel="noopener">MEA</a>. Verified: September 2026 — external sites, please re-verify.</p>') +
-    box('4. Institution', '<p>Applied Computer School™ (acslearn.com), a project of FFGPMTrust (ffgpmt.org, ISO 9001:2015). ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar 851201, India · +91-9431210092 · info@ffgpmt.org. The course is free for all, works offline, no login needed to study.</p><p class="bf-note">Honesty line: this course prepares learners to speak; it does not guarantee any government language test, visa or job. Original language: Hindi — this section is a translation.</p>') +
+    box('4. Institution', '<p>Applied Computer School® (acslearn.com), a project of FFGPMTrust (ffgpmt.org, ISO 9001:2015). ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar 851201, India · +91-9431210092 · info@ffgpmt.org. The course is free for all, works offline, no login needed to study.</p><p class="bf-note">Honesty line: this course prepares learners to speak; it does not guarantee any government language test, visa or job. Original language: Hindi — this section is a translation.</p>') +
     '</article>';
   return hi + en;
 }

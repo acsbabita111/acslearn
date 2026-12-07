@@ -15,7 +15,7 @@ const MENU_HTML=loadMenu().map(m=>'<a class="acs-mitem" href="'+m.href+'"><span 
 const MENU_FALLBACK_JS='<script>if(typeof acsOpenMenu!=="function"){window.acsOpenMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.add("open");if(s)s.classList.add("open");};window.acsCloseMenu=function(){var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");if(d)d.classList.remove("open");if(s)s.classList.remove("open");};}</scr'+'ipt>';
 const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
-const TM='© 2026 <b>Applied Computer School™</b> · <b>acslearn™</b> · acslearn.com';const LINE='FFGPMTrust के सौजन्य से ऑनलाइन शिक्षा निःशुल्क और प्रमाणपत्र सशुल्क';
+const TM='© 2026 <b>Applied Computer School®</b> · <b>acslearn™</b> · acslearn.com';const LINE='FFGPMTrust के सौजन्य से ऑनलाइन शिक्षा निःशुल्क और प्रमाणपत्र सशुल्क';
 const LP={A:"ए",B:"बी",C:"सी",D:"डी",E:"ई",F:"एफ़",G:"जी",H:"एच",I:"आइ",J:"जे",K:"के",L:"एल",M:"एम",N:"एन",O:"ओ",P:"पी",Q:"क्यू",R:"आर",S:"एस",T:"टी",U:"यू",V:"वी",W:"डब्ल्यू",X:"एक्स",Y:"वाइ",Z:"ज़ेड"};
 /* 29-Oct: बिना-space लिपियाँ (जापानी, चीनी, थाई आदि) — शब्द-सीमा नहीं होती, इसलिए सीधा मिलान */
 function hlRe(h,uni){if(/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u.test(h))return new RegExp("("+reEsc(h)+")","u");return uni?new RegExp("(?<![\\p{L}\\p{M}])("+reEsc(h)+")(?![\\p{L}\\p{M}])","u"):new RegExp("(?<![A-Za-z])("+reEsc(h)+")(?![A-Za-z])");}
@@ -36,7 +36,7 @@ function cImg(k,cls){return '<img class="'+cls+'" src="/assets/chitra/'+COVER_IM
 function rainbowWord(w){const seg=new Intl.Segmenter("hi",{granularity:"grapheme"});const C=["#E53935","#FB8C00","#43A047","#1E88E5","#8E24AA"];return [...seg.segment(w)].map((x,i)=>'<span style="color:'+C[i%C.length]+'">'+esc(x.segment)+"</span>").join("");}
 function coverHtml(D,L,bk){const cv=L.cover||{};
   return '<div class="vk-cover" role="img" aria-label="'+esc("आवरण — मेरा पहला व्याकरण, "+L.hi)+'">'+
-   '<div class="vkc-top"><div class="vkc-brand"><img src="/logo.png" alt="ACS लोगो" onerror="this.replaceWith(document.createTextNode(\'ACS\'))"><div><b>Applied Computer School™</b><i>From Village to World</i></div></div>'+cImg("sun","vkc-sun")+'</div>'+
+   '<div class="vkc-top"><div class="vkc-brand"><img src="/logo.png" alt="ACS लोगो" onerror="this.replaceWith(document.createTextNode(\'ACS\'))"><div><b>Applied Computer School®</b><i>From Village to World</i></div></div>'+cImg("sun","vkc-sun")+'</div>'+
    '<div class="vkc-card"><h1 class="vkc-h1"><span class="vkc-t1">मेरा पहला</span> <span class="vkc-t2">'+rainbowWord("व्याकरण")+'</span></h1>'+(cv.native_title?'<div class="vkc-t3">'+esc(cv.native_title)+'</div>':"")+
    '<div class="vkc-pill">'+esc(L.hi)+' व्याकरण — वर्ग 5 स्तर</div><div class="vkc-code">पुस्तक-कोड: '+bk+' · भाषा: '+L.code+' ('+esc(L.en)+') · धुरी: हिंदी</div></div>'+
    '<div class="vkc-scene">'+cImg("rain","vkc-rain")+cImg("cloud","vkc-cloud")+cImg("boy","vkc-boy")+cImg("girl","vkc-girl")+cImg("plane","vkc-plane")+

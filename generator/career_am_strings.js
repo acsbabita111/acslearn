@@ -8,7 +8,7 @@ const COUNT = 261;
 const T = [
 /*000*/ "ሙያዎን ይምረጡ: የ24 ጥያቄዎች ነፃ ሙከራ + ሙሉ ፈተና (Career Interest Test) | ACS",
 /*001*/ "{\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"ሙያዎን ይምረጡ: የ24 ጥያቄዎች ነፃ ሙከራ + ሙሉ ፈተና (Career Interest Test) | ACS\",\"description\":\"የሙያ ፍላጎት ፈተና (Career Interest Test) የ24 ጥያቄዎች ነፃ ሙከራ: አእምሮዎ በእውነት ወደ የት እንደሚያዘነብል ይወቁ። ምንም ትክክል ወይም ስህተት የለም። የ120 ጥያቄዎች ሙሉ ፈተናም አለ። በእንግሊዝኛ እና በሂንዲ፣ በስልክዎ።\",\"url\":\"https://acslearn.com/am/career.html\",\"inLanguage\":\"am\"}",
-/*002*/ "Applied Computer School™",
+/*002*/ "Applied Computer School®",
 /*003*/ "ቋንቋ",
 /*004*/ "ማውጫ",
 /*005*/ "በ130 ቋንቋዎች: ከመንደር እስከ ዓለም አቀፍ ደቡብ!",
