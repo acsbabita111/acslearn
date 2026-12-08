@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-282",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "13LDzWDdPK4",
+   "title": "Jati Niwas Aay Application Status Kaise Check Kare | How to check RTPS Application Status 2025",
+   "channel": "Online Update STM",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "LGrfOr3MjJo",
+   "title": "RRB NTPC Graduate Level Application status 2026 | NTPC Graduate form status check 2026 ",
+   "channel": "MF Job Updates",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "GHwGrK0k_cw",
+   "title": "RRB NTPC Graduate Application Status 2026 | How to Check RRB NTPC Graduate Application Status 2026",
+   "channel": "ANKUSH A2Z KNOWLEDGE",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "yu_ditkLVo4",
+   "title": "RRB Group D Application Status Kaise Check Kare | Railway Group D Application Status 2026",
+   "channel": "Online Update STM",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "L_3G-sAxWkM",
+   "title": "RRB NTPC Application Status Out: Check Now! #rrbntpc #ntpc #railwayexam",
+   "channel": "RWA Railway Exams",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "C94TFX0EnmU",
+   "title": "स्कॉलरशिप स्टेटस कैसे चेक करें 2026🔥| Scholarship Status Kaise Check Kare 2026 | Scholarship Status",
+   "channel": "Jk Digital World",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "OFyyR5t4C7c",
+   "title": "Form 6 & 8 Status Kaise Check Kare | Voter ID Card Application Status Track Online 2026",
+   "channel": "SK smart guide ",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZnWsGp6bc-Y",
+   "title": "Sahara Refund Portal Application Status Kaise Check Kare | Sahara Refund Portal Online Form Status",
+   "channel": "DS HELPING FOREVER",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "oEMKNKmvOjY",
+   "title": "Driving Licence Application Status Check | driving licence application status kaise check kare ",
+   "channel": "MrTech बाबा_",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "FuyfAs5zBqU",
+   "title": "नया वोटर कार्ड कब तक मिलेगा? 🔥 Application Status Check कैसे करें | Voter ID Card 2026",
+   "channel": "Vikram Csc Centre ",
+   "duration_sec": 337,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-309",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hZ2DB5hk84o",
+   "title": "google photos me backup ka kya matlab hota hai | google photos backup on rakhe ya off",
+   "channel": "TechNet Me",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "bc1IkO7Equ4",
+   "title": "Whatsapp Me Backup Ka Matlab Kya Hota Hai | whatsapp backup kya hota hai ? Whatsapp Backup In Hindi",
+   "channel": "TechNet Me",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "r-RoFIj10Xs",
+   "title": "Whatsapp Par Backup Ka Matlab Kya Hota Hai | What Is Chat Backup In Whatsapp In Hindi",
+   "channel": "Techno Akshay",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "lkyxzXStIWo",
+   "title": "Backup और Data Security क्या है? | डेटा सुरक्षित रखने के तरीके | Complete Guide in Hindi | CH-4",
+   "channel": "Rising Govind Academy",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "9WcWiJ6k55M",
+   "title": "Phone का Data कैसे Safe रखें? Backup Guide in Hindi | NBT Tech",
+   "channel": "NBT Tech on the Go",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "jyF6Tu9LYLw",
+   "title": "Vivo phone ka data backup kaise kare || how to backup data in vivo",
+   "channel": "Ak Technology Gyan",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "9_gzqmnwuZY",
+   "title": "Whatsapp chat backup and restore 2024 | Whatsapp ka chat backup kaise le |Whatsapp backup kaise kare",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "kqV3VC-9R04",
+   "title": "Reset karne se pahle phone ka backup kaise len | photo video & number backup on gmail",
+   "channel": "Tech Deep",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

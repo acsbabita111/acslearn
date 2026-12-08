@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-312",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ggt92gL5yV0",
+   "title": "Cyber crime kya hota hai || साइबर क्राइम क्या होता है|| साइबर क्राइम किसे कहते है||",
+   "channel": "smart tech & techniques",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "HpApld2lE5o",
+   "title": "Internet safety (Hindi) | इंटरनेट पर सुरक्षित कैसे रहें",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "FuJYlOFWpTU",
+   "title": "Cyber Safety for Kids | Internet Safety Rules | Online Safety in Hindi & English",
+   "channel": "नन्हे कदम",
+   "duration_sec": 124,
+   "made_for_kids": true
+  },
+  {
+   "id": "gbQZxtDVF44",
+   "title": "Cyber security क्या है? | What is Cyber Security in Hindi? | Why Cyber Security is Important?",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "VBejkJSsHZ0",
+   "title": "What is Cyber Security With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "e3ree2c8DtY",
+   "title": "Your Data, Your Safety | Cyber Crime Awareness Film ft. Pankaj Tripathi | Maharashtra Cyber Police",
+   "channel": "Be you with Shraddha S",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "iGqQahWV-xA",
+   "title": "Cybersecurity क्या है? | What Is Cybersecurity [Hindi]| Cyber Security Explained HINDI | Simplilearn",
+   "channel": "Simplilearn",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "BX2CNdSoCLU",
+   "title": "Cyber Suraksha Par Bhashan | साइबर सुरक्षा जागरूकता भाषण | Cyber Security Speech in Hindi | Essay",
+   "channel": "भाषण ",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "3GP_MWoW9SE",
+   "title": "History of Cyber Security Full Documentary in hindi",
+   "channel": "PRAMOD CYBER LAB",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "rsPXh5Fd3Lg",
+   "title": "10 cyber safety tips and advice for your children- बच्चों के लिए साइबर सुरक्षा टिप्स",
+   "channel": "lawyer guruji",
+   "duration_sec": 484,
+   "made_for_kids": false
+  }
+ ]
+}

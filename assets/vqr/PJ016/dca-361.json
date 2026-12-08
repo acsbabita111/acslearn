@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-361",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_wFahE9q-64",
+   "title": "Photocopy & Printing Shop Kaise Khole? | How to Start Xerox & Printing Business in India",
+   "channel": "Great Help",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "rB5sx-_4hhU",
+   "title": "The Economics Of Xerox & Printing Shop | Business Case Study",
+   "channel": "HindiBiz",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "g6ob5E3kDIQ",
+   "title": "Xerox Shop - QR to Print Automatic Printing Software Apne Business Automate Kare Setup Now",
+   "channel": "ApnaPrinter",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "_2bKPkTAXOo",
+   "title": "Self Printing Kiosk - Xerox shop owners Printer Automate using ApnaPrinter Software | Fast & Easy",
+   "channel": "ApnaPrinter",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "T5PGnpSRPbY",
+   "title": "Printing Press Business Ideas | How To Start Printing Shop Business | Alok Dinkar",
+   "channel": "Alok Dinkar",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "-zn3ncBqMjQ",
+   "title": "🔥 हमारी दुकान पर क्या-क्या होता है? 😍 | Career Printing Press की पूरी जानकारी | Hindi Vlog 💥",
+   "channel": "Shah Rukh Abbas Vlogs",
+   "duration_sec": 461,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-276",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "O5aAMm1-SLM",
+   "title": "Best Govt Jobs for girls in 2026 | Best Sarkari Naukri for girls | Best sarkari jobs for girls #ssc",
+   "channel": "Kapoor GuruCool",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "paPmQQwtC_k",
+   "title": "Mobile se form kaise bhare -3  सरकारी जॉब के फॉर्म मोबाइल से कैसे भरे| online form kaise bhare",
+   "channel": "Rajasthan pariksha2020 vedprakash devil",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "6rWQjlWnFHU",
+   "title": "Sarkari Result : Join Indian Army Agniveer Registration 2026 | Form Kaise Bhare Step by Step (Hindi)",
+   "channel": "Sarkari Result : Sarkari Results SarkariResult Com",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "SB6Tc2z1gf8",
+   "title": "CSC से सरकारी परीक्षा Online Registration कैसे करें | हर फॉर्म भरें आसान तरीके से 2026",
+   "channel": "𝐑𝐚𝐤𝐞𝐬𝐡 𝐇𝐞𝐥𝐩 𝐂𝐞𝐧𝐭𝐞𝐫",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "ns2BZJnumWM",
+   "title": "Sarkari Result : UPESSC One Time Registration OTR 2026 Kaise Kare | TGT, Headmaster, Principal Form",
+   "channel": "Sarkari Result : Sarkari Results SarkariResult Com",
+   "duration_sec": 444,
+   "made_for_kids": false
+  }
+ ]
+}

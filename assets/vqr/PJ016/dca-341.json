@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-341",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-3ODATBjsAk",
+   "title": "Algorithm क्या है | What is Algorithm | Algorithm full information in hindi",
+   "channel": "Today Tips",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "d8fFi263-zQ",
+   "title": "Algorithm Kya Hai? 🤔 आसान भाषा में समझिए | Algorithm Explained in Hindi",
+   "channel": "Techno Stack",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "nMtmYE6RmK4",
+   "title": "How The YouTube Algorithm Works",
+   "channel": "Deepak Daiya 2.0",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y9ExcL0R7gM",
+   "title": "How Instagram Algorithm works ? INstagram Algorithm Explained in just a minute",
+   "channel": "Upcoming World",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "bXmwv8ccv24",
+   "title": "Instagram Algorithm Ka Matlab Kya Hota Hai ? What Is The Meaning of Instagram Algorithm ?",
+   "channel": "Shekhar Sipka",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4FsPj1KXDQ",
+   "title": "What is Algorithm With Full Information? – [Hindi] - Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "XJV0qSkWUoY",
+   "title": "YouTube Algorithm Explained In 5 Minutes (2026)",
+   "channel": "GrowALL",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "0qGW_iSlMVg",
+   "title": "YouTube New Algorithm 2025 | अब ऐसे होगा Channel Grow !!",
+   "channel": "Manoj Dey",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "h01y80tjLJI",
+   "title": "Introduction to Analysis of Algorithms in Hindi 🔥🔥",
+   "channel": "Perfect Computer Engineer",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "8XRL5SVUsTE",
+   "title": "Instagram Algorithm 2026 EXPLAINED 🔥 Grow Fast Before It Changes Again! ( 10X GROWTH ) 😍",
+   "channel": "Click Ankit",
+   "duration_sec": 536,
+   "made_for_kids": false
+  }
+ ]
+}

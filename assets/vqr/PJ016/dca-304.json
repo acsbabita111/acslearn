@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-304",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1rbC1uTzbIY",
+   "title": "Online Safety For Women - इंटरनेट पर सुरक्षा का अधिकार (in Hindi)",
+   "channel": "Women's Web",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "jWx9xYZQkMw",
+   "title": "महिला सुरक्षा पर निबंध। mahila surksha par nibandh।women safety essay in hindi।Essay on women safety",
+   "channel": "Shandar Study",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "9mAh1z_68t8",
+   "title": "Safety and security of women | Hindi story | हिंसा के खिलाफ सुरक्षा",
+   "channel": "Moral Education For Kids",
+   "duration_sec": 343,
+   "made_for_kids": true
+  },
+  {
+   "id": "ubNnf7Mo0Jc",
+   "title": "PM Modi Schemes For Women: घर में शौचालय, नल से जल और तीन तलाक कानून से महिलाओं को कितनी मिली ताकत?",
+   "channel": "Aaj Tak",
+   "duration_sec": 331,
+   "made_for_kids": false
+  }
+ ]
+}

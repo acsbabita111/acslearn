@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-273",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sHRCxO4ggZs",
+   "title": "Old Age Pension Yojna Scheme | Free Online Apply | वृद्धा पेंशन योजना फ्री में चालू कराएं | UMANG ",
+   "channel": "Trick Info",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sb6CAwJ3-w8",
+   "title": "Widow Pension Yojana 2025 | ₹3000 हर महीने | विधवा पेंशन योजना में आवेदन शुरू तुरंत करें रजिस्ट्रेशन",
+   "channel": "Deepti Singh Academy | दीप्ति सिंह अकैडमी इंदौर ",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "D_-VZx1mXaU",
+   "title": "How to apply Old Age Pension Scheme in Punjab । Procedure । KNOWLEDGE BULLETIN - 74 । THE KHALAS TV",
+   "channel": "The Khalas TV",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "slVRuVMUjYk",
+   "title": "Pension Online Apply Kaise Kare 2025 | Old Age Pension Online Apply 2025 | पेंशन आवेदन कैसे करें l",
+   "channel": "Rakesh Thakur Official",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "sLEl7fWXG4E",
+   "title": "Pension Online Apply Kaise Kare 2025 | Old Age Pension Online Apply 2025 | पेंशन आवेदन कैसे करें",
+   "channel": "Akhil Tech info",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "yFHohIcBRMY",
+   "title": "Rajasthan Pension Form Kaise Bhare 2025 - सामाजिक सुरक्षा पेंशन योजना ऑनलाइन आवेदन कैसे करें ईमित्र",
+   "channel": "Emitra Training Course",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "cfrIhj_BBGI",
+   "title": "Vidhwa Pension Online Form kaise bhare 2026 | Vidhwa Pension Online Apply UP | Widow Pension Apply",
+   "channel": "Sarkari DNA",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "WzNVXqc6Y2g",
+   "title": "PMSYM Pension Scheme 2026 | Shram Yogi Maandhan Yojana Apply Online 2026",
+   "channel": "DIGITAL PATHSHALA",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "72cmKm0Pi34",
+   "title": "Atal pension yojana in hindi full details | Atal pension yojana | apy atal pension yojana | APY",
+   "channel": "Flight Information",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

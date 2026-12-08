@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-311",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ruAZgGwR1W0",
+   "title": "Security Checkup Recommendations Action | 5 Security Tips To Protect Your Google Account in Android",
+   "channel": "Tech Buying",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "UvS_sKdrN90",
+   "title": "Security check up | sign - in and recovery | recovery email | Amit kishor",
+   "channel": "Amit kishor",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "veAmeb2Zxpk",
+   "title": "Google Account Security Checkup 2026 | 7 Important Security Settings Har Android User Must Check",
+   "channel": "Tech Raj",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "O6hvPzIZHvU",
+   "title": "Google account ko secure kaise karen ।। Gmail Account Security । Gmail Security checkup ",
+   "channel": "Cyber Nikk",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "tbrklWsCU8E",
+   "title": "Android Security Patch Update क्या होता है ? | क्यों जरूरी है ? | Binod Tech",
+   "channel": "Binod Tech",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "rl8ZhU89vvU",
+   "title": "मोबाइल की ज़रूरी सेटिंग सिखलो वरना पछताओगे !! Security Checkup !! Google Dashboard Setting",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "14HziZIgnLg",
+   "title": "how to fix critical security issues found || critical security alert kaise hataye Gmail se",
+   "channel": "Tech Gyanu",
+   "duration_sec": 346,
+   "made_for_kids": false
+  }
+ ]
+}

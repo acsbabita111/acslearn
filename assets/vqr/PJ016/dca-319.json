@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-319",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZAqJjXAlM_0",
+   "title": "Sync Kya Hota Hai | What Is Sync | Sync Kya Hai In Chrome | Mobile Me Sync Kya Hota Hai",
+   "channel": "Real Technical",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "11tMsHKcazE",
+   "title": "Sync Kya Hota Hai | What Is Sync | Sync Kya Hai In Chrome | Sync Kya Hota Hai In Hindi",
+   "channel": "Real Technical",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "M0dtPaiYL0s",
+   "title": "Gmail Sync Kaise Kare | How To Sync Gmail Accounts",
+   "channel": "Tech For You",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "_F8eSZ1iTSk",
+   "title": "[Hindi - हिन्दी] HOW TO SYNC OR SENT GOOGLE/GMAIL ACCOUNT CONTACTS TO ANY  IPHONE EASILY",
+   "channel": "Ms Techno",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "OGT7aiKCpVA",
+   "title": "Gmail Sync Error Problem || How To Fix Gmail Sync Error On Android Phone",
+   "channel": "Star X Info",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "VDCwAC5GswE",
+   "title": "How to Turn On Sync in Google Chrome on PC or Laptop - Hindi",
+   "channel": "Bharatiya",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "ev8kNGJei84",
+   "title": "Google Drive से अपने Computer का Data Automatically Backup और Sync करें | Google DriveTutorial",
+   "channel": "Nivransh Chaudhary",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "OePJL0g-A5s",
+   "title": "How to backup phone contacts to gmail - Hindi - Sync countinues",
+   "channel": "Tube 4 Tech",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "K_0CvJ5a-0Y",
+   "title": "Google account kitne device mein logged in hai kaise pata Kare ?",
+   "channel": "Sunil techie",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

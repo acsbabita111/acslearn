@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-363",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TnfSUdaoh44",
+   "title": "प्रतिदिन खर्च विवरण के लिए एक्सेल में शीट कैसे तैयार करें ।। DAILY EXPENSES DETAIL SHEET",
+   "channel": "AJI HANJI",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "LOePQVc5mas",
+   "title": "प्रतिदिन खर्च टेबल  एक्सेल में कैसे बनाये  || Daily Expenses Table in Excel",
+   "channel": "AJI HANJI",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "9SpvCx2FC_A",
+   "title": "Day wise Purchase, Sales and Profit Maintain in Microsoft Excel | Stock Management in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "JNrEGN5HyI0",
+   "title": "Very Simple & Automated Income/Expense Tracker in Excel | Manage Your Finances Effortlessly",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 577,
+   "made_for_kids": false
+  }
+ ]
+}

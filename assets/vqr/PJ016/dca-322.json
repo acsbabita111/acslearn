@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-322",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "15mTDRQy67o",
+   "title": "Google docs app kaise use kare ? How to use google docs app ?",
+   "channel": "AK Master Point",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "SwkyU5b0jOY",
+   "title": "Docs app se PDF Kaise Banaye | Google Docs Me Pdf Kaise Banaye",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "8v03Fze8NMM",
+   "title": "Google Docs क्या है? और इसका फीचर्स क्या है?",
+   "channel": "POONAM SAH",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "iCIVb2N7tJk",
+   "title": "Google doc voice typing in mobile | Google doc me voice typing kaise kare | voice typing in hindi",
+   "channel": "TechNet Me",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "YP1DeQ_6uSM",
+   "title": "How to make typed PDF document||How to type essay on mobile||how to use google docs||@Eduteen",
+   "channel": "EduTeen",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "WVQlbD8HJ-Y",
+   "title": "✅ Convert & Edit PDF in Google Docs on Mobile | Full Guide to PDF to Google Docs in Phone",
+   "channel": "Nerdy Saim",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "EPV_jkeVZFI",
+   "title": "How to use google docs in mobile 2026 | Google docs complete tutorial 2026",
+   "channel": "Techie Adarsh",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "CUyhV-pbvNo",
+   "title": "Google Docs all A to Z settings in hindi | Google Docs settings | Google docs settings and features",
+   "channel": "RMS LIVE LEARNING",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "IeuVDF-jAyM",
+   "title": "Google Sheet  - How to Use Google Sheet  - Google Sheet Tips 2020 Hindi",
+   "channel": "My Mobile Guide",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "aJvJHjYsx3E",
+   "title": "Google Docs: Page Setup and Print Options | Google Docs Tutorial in Hindi #31",
+   "channel": "Knowledge Gainer",
+   "duration_sec": 398,
+   "made_for_kids": false
+  }
+ ]
+}

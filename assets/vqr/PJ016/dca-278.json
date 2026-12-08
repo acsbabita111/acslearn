@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-278",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dhR4Y-D1LcQ",
+   "title": "UP बिजली बिभाग में ऑनलाइन शिकायत कैसे करे | How To Complain Online In Up Bijali Bibhag | Up Bijali",
+   "channel": "Bijali Bill Details",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pcrw3-dOyzQ",
+   "title": "Mahavitaran online complaint | महावितरण ऑनलाईन तक्रार नोंदणी | mahavitaran bill download online",
+   "channel": "Rahul Shinde Tech",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "IbkZZJIV7JM",
+   "title": "राजस्थान में बिजली की शिकायत कैसे करें | बिजली की शिकायत कहां करें | बिजली की शिकायत कैसे करें",
+   "channel": "Aditor Rajendara",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "51qF_be5ddY",
+   "title": "हरयाणा बिजली बिभाग में ऑनलाइन ऑफलाइन  शिकायत कैसे करे | Haryana Bijali Bibhag Online Complain Proces",
+   "channel": "Bijali Bill Details",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "j0CFN0TIs7A",
+   "title": "बिजली बिल का ऑनलाइन कंप्लेंट कैसे करें? | बिजली का बिल ऑनलाइन कैसे जमा करें?",
+   "channel": "Cogitable Kuldeep",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "P1RVs2vY1ag",
+   "title": "Bihar Bijali Bill Complaint Online Kaise Kare | ज्यादा बिजली बिल,मीटर, कनेक्शन अब शिकायत ऑनलाइन करे",
+   "channel": "Umesh Talks",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "QAR9lv9RFLE",
+   "title": "MP बिजली बिभाग में ऑनलाइन शिकायत कैसे करे | Mp Bijali Bibhag Online Complain New Process | MP Bijali",
+   "channel": "Bijali Bill Details",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "qfKCbFnKKDc",
+   "title": "राजस्थान बिजली बिभाग में किसी भी शिकायत के लिए ऑनलाइन complain कैसे करे | Online Complain New Proces",
+   "channel": "Now Notification ",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "4LwqGzbSgYY",
+   "title": "How to Complaint Online in Electricity Department| Uppcl me online complain kaise kare| Bijli bill|",
+   "channel": "D.Prabhash Official",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "pjPJXbwTyP0",
+   "title": "Bihar Bijali Bill Complaint Online Kaise Kare | Bihar Bijli bill shikayat kaise kare | Umesh Talks",
+   "channel": "Umesh Talks",
+   "duration_sec": 407,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-310",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Xtrxgp0cZpE",
+   "title": "Online Cyber Complaint करने के बाद ये 1 काम ज़रूर करें || After Cyber Complaint Follow This Process",
+   "channel": "Cyber Rakshak",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "9IUGnALoBxI",
+   "title": "Online Fraud How To Money Recovery In 24 Hours ( Paytm, Google Pay, Phone pay, Quick support & Bank)",
+   "channel": "Chaliye Jante hai india",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "caMk_TXAcPc",
+   "title": "Cyber Fraud के बाद पैसा वापस आता है क्या ? Amit Dubey | Hacker | Online Fraud | BOLE BHARAT",
+   "channel": "Bole Bharat",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "okmUYP92Sqk",
+   "title": "How To Recover Cyber Fraud Amount | File Cyber Crime Complaint | Bank Account Unfreeze Court Order ",
+   "channel": "Online Legal Center",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "WIBLGcs1Eh4",
+   "title": "Instagram Shopping Fraud? जानिए तुरंत क्या करें! #onlinefrauds",
+   "channel": "GO LEGAL",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "v4m-ZT8x2Ew",
+   "title": "Cyber Crime Complaint Kaise Kare | UPI Fraud Complaints | Google pay, Paytm, Phonepe Fraud Complaint",
+   "channel": "infosuch",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

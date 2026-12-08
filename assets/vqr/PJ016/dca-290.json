@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-290",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-RiYyl5EgUY",
+   "title": "8 Character Strong Password Kaise Banaye - Strong Password Kaise Banate Hain",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "jeO46XXCOvA",
+   "title": "iPhone Weak Password Problem Solve || iPhone Me Strong Password Kaise Banaye",
+   "channel": "SBS TECH",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "hKjw_-TYWsQ",
+   "title": "🔐 2026 में मोबाइल से PF / UAN का पासवर्ड कैसे बनाये ✅ How to make UAN / PF Password",
+   "channel": "Online PF Consultant",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "oX7GEzNvEzg",
+   "title": "Strong password kaise banaye | how to create strong password google gmail account ",
+   "channel": "Sanjit Kumar",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "kiLmcxM5sXg",
+   "title": "Create a Strong Password Kaise Banaye | How to Create a Strong Password With Examples",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "S-86tS6ikxY",
+   "title": "How to Create Strong Password in Hindi | Net Banking Secure Password Kaise Banaye | Majboot Password",
+   "channel": "Humsafar Tech",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "KWsu1yhlEJw",
+   "title": "SSO ID Me Password Kaise Banaye",
+   "channel": "Suvidha Point",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "OHIh70Z_dOw",
+   "title": "✅ 2026 में मोबाइल से  पीएफ का पासवर्ड कैसे बनाये ✅ How to make UAN / PF Password",
+   "channel": "Online PF Consultant",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "jF7Vr4eVtR8",
+   "title": "मजबूत पासवर्ड कैसे बनाएं? पासवर्ड याद कैसे रखें?",
+   "channel": "MSTechTalks",
+   "duration_sec": 432,
+   "made_for_kids": false
+  }
+ ]
+}

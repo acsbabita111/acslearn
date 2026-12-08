@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-331",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "79N2mxGcZQE",
+   "title": "मोबाइल रिपेयरिंग की दुकान से कितनी कमाई होती है? | Mobile Repair Business Profit in India",
+   "channel": "SpellOut [ हिंदी ]",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "VGZRYQ8lRoA",
+   "title": "इस मोबाइल वाले ने एक सवाल पूछना शुरू किया, कमाई 3 गुना हो गई",
+   "channel": "Vyapaar Nama",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "Arlql7sUJ0c",
+   "title": "AI ने कैसे बदल दिया नौकरी और कमाई का गणित? | Dr. Purushottam Meghwal",
+   "channel": "Dr. PURUSHOTTAM MEGHWAL - Meghwal's IAS",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "98YeDn8Hmx0",
+   "title": "Mobile Repair Shop Income Reality 💰 | ₹20,000 या ₹1 लाख महीना? सच जान लो!",
+   "channel": "Business Khojee",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "7dEIuBiflIU",
+   "title": "1️⃣ Mobile Repair = Paisa Hi Paisa? 😱 Ek Din Ki Kamai ₹10,000 🔥",
+   "channel": "MANIK TECH",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "OiChUAGcZss",
+   "title": "The Economics of Owning a Mobile Repair Shop in India | Cost, Income & Profit",
+   "channel": "Yogesh Satone",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "BUm-RlRNrr4",
+   "title": " Mobile Repair Shop Me Kitni Kamai Hoti Hai? 🤑 | Day 3 Shop Vlog | Mobile Repairing Business",
+   "channel": "Deepak Dhania",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "hSVVM-UK1Zg",
+   "title": "Mobile Service Center Business And Earn Good Income मोबाइल सर्विस सेंटर खोलकर प्रति माह कमाई करें",
+   "channel": "Shyama Tips",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "3U0UXQ0DP6I",
+   "title": "मोबाइल ऑयल चेंज सर्विस बिजनेस | ₹15,000 से शुरू करें | रोज़ कमाई वाला नया बिजनेस 2026",
+   "channel": "World Business ldea ",
+   "duration_sec": 373,
+   "made_for_kids": false
+  }
+ ]
+}

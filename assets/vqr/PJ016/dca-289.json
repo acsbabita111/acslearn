@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-289",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zpzkd5xWCRE",
+   "title": "What is Cyber Security With Full Information? – [Hindi]  | Cyber security kya hota hai |",
+   "channel": "smart tech & techniques",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "gbQZxtDVF44",
+   "title": "Cyber security क्या है? | What is Cyber Security in Hindi? | Why Cyber Security is Important?",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "k8PSumgykXo",
+   "title": "B.Sc साइबर सिक्योरिटी कोर्स की पूरी जानकारी हिंदी में || B.Sc साइबर सिक्योरिटी क्या होता है",
+   "channel": "Career फोकस 2.0",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "_qEqQoCyh54",
+   "title": "Career in Cybersecurity After 12th – India Mein Kaise Bane Ethical Hacker?",
+   "channel": "Hack to root",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "MO-I1MBc7u0",
+   "title": "Cyber security in hindi/urdu | Cyber security kya hai",
+   "channel": "Computer Teacher",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "VBejkJSsHZ0",
+   "title": "What is Cyber Security With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "iGqQahWV-xA",
+   "title": "Cybersecurity क्या है? | What Is Cybersecurity [Hindi]| Cyber Security Explained HINDI | Simplilearn",
+   "channel": "Simplilearn",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "yywMI4pQbbc",
+   "title": "What is Cyber Security & What to Learn to Become a Cyber Analyst (Full Guide) | 2025",
+   "channel": "WsCube Cyber Security",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "b4-ZZb_4Zr4",
+   "title": "what is cyber security ? | Introduction | Cyber security needs and meaning for beginners | MCA/Btech",
+   "channel": "Unbeaten Learning",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "3GP_MWoW9SE",
+   "title": "History of Cyber Security Full Documentary in hindi",
+   "channel": "PRAMOD CYBER LAB",
+   "duration_sec": 484,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-325",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Nxg0iCVUxGc",
+   "title": "PDF kaise banaye 2026 | Mobile se pdf file kaise banaye | How to create a PDF file on mobile | #PDF",
+   "channel": "Tech Gyan New",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "UnQh9QVNa3U",
+   "title": "pdf file kaise banaye | pdf kaise banate hain | how to make pdf file in mobile | google drive",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "mvaf1gWN_rU",
+   "title": "How To Make Pdf File In Mobile | Pdf Banane Ka Tarika Mobile Mein",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "e3pUPNAQGBE",
+   "title": "PDF kaise banaye | Mobile se pdf file kaise banaye | How to create a PDF file on mobile | #PDF",
+   "channel": "Gautam Crazy",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "i2ySYld-i6s",
+   "title": "Photo ko PDF kaise banaye | Convert Photo into PDF | Gallery Image se PDF Kaise Banaye",
+   "channel": "Harsh Technical",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "FZL_ArjqSzc",
+   "title": "Kisi Bhi Document Ko Pdf Kaise Banate Hain | Pdf File Kaise Banaye Mobile Me",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "q5bF1ZgpVpg",
+   "title": "How to make PDF in mobile FREE 🔥 - mobile me pdf kaise banaye | Best Indian PDF Scanner App 2021",
+   "channel": "ISHAN MONITOR",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "pMNz468nmlI",
+   "title": "Gallery ke photo se pdf kaise banaye | Mobile se pdf file banaye | Photo ka pdf file kaise banaye",
+   "channel": "TheeTube",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "XiQUbyOL-aE",
+   "title": "Ab सीधे फोन गैलरी से बनाएं PDF! | No App Needed | How to Make PDF from Gallery",
+   "channel": "mamta's tech classes",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "RQkHBlko7VI",
+   "title": "Aadhar card ka pdf kaise banaye mobile se | आधार कार्ड का पीडीएफ कैसे बनाएं मोबाइल से",
+   "channel": "Crazee Creason",
+   "duration_sec": 121,
+   "made_for_kids": false
+  }
+ ]
+}

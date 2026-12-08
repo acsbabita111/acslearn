@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-359",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PYIiVnzKgZk",
+   "title": "लेमिनेशन मशीन कैसे चलते हैं | How to use lamination machine |",
+   "channel": "Bmvk Tips",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "WrtW2txurtw",
+   "title": "Lamination machine kaise use karen | How to use Gobbler Lamination Machine",
+   "channel": "Excellent Tech Support 2.0",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "yher0cSGWaQ",
+   "title": "Frontech laminator lam 0001 | Frontech lamination machine use kaise kare | frontech lamination",
+   "channel": "Haripal Tech",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "l9xwKq_p0gE",
+   "title": "Lamination Machine को कैसे Use करे।।How to Use Lamination Machine 📌✅#viral #technology #Ashu tech",
+   "channel": "Ashu TechX",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "3LtIdogS8V8",
+   "title": "HOW TO USE LAMINATION MACHINE ! LAMINATION MACHINE USE KESE KRE",
+   "channel": "4 ENTERTAINMENT ",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "3YjGuVezaJ4",
+   "title": "Lamination Kaise Kare | Lamination Karne ka Sahi Tarika | Lamination Time Temperature Kitna Rakhe |",
+   "channel": "knowledge house for youuuu",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "mB2EypkxwKc",
+   "title": "Best Lamination Machines Heavy Duty Work लेमिनेशन मशीन कैसे चलते हैं | How to use lamination machine",
+   "channel": "M.S.Electronics",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "GJ3sYEtcFGw",
+   "title": "How to Set Lamination Machine Temperature | Best Affordable Lamination Machines | How to Use a La...",
+   "channel": "T Engineer",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "W6XG-c-daCQ",
+   "title": "Lamination Kaise Karen🔥🔥लेमिनेशन कैसे करें 🔥🔥",
+   "channel": "Tech Jerwa",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "xjAa8Zc_C84",
+   "title": "दुनिया का सबसे बेस्ट लेमिनेशन मशीन | Best Lamination Machine 2026 For Cyber Cafe CSC Center | VMS LM",
+   "channel": "tech vihaar",
+   "duration_sec": 517,
+   "made_for_kids": false
+  }
+ ]
+}

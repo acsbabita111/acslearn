@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-283",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1x0wFrpPabs",
+   "title": "Samadhan Portal Complaints status check l समाधान पोर्टल पर शिकायत का स्टेटस चेक करें | S-by-S Part-2",
+   "channel": "Voice For Rights",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "YC-aC2dV8g4",
+   "title": "Cyber crime complaint under process | Cyber crime complaint status pending problem.",
+   "channel": "Rahul Bambale",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "458Gz74wBf4",
+   "title": "ऑनलाइन फिर चेक कैसे करें/ online complaint status check kaise karen/FIR status check",
+   "channel": "technical help",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "v4BIGANd9jY",
+   "title": "Uttrakhand CM Portal ऑनलाइन शिकायत Process || How to Complain In Cm Help line",
+   "channel": "BeDigital",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "dBmlW7ATF_E",
+   "title": "Cyber Fraud Ka Paisa Kaise Recover Hota Hai? MRM Portal Explained | I4C",
+   "channel": "CyberDost I4C",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "5emuAmVz218",
+   "title": "Uttarakhand CM Helpline  से Complaint कैसे करें | Live Demo & Full Process Hindi",
+   "channel": "शिवालिक शिक्षा संस्थान ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "-Lm0kAmb-Zw",
+   "title": "Vehicle Application Pending At RTO Level  | Vehicle Application Pending Complaint Kaise Kare | RTO",
+   "channel": "Dilip Technical Assam",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "KZ9zUnBaOu4",
+   "title": "परिमार्जन Reject/Pending है? अब ऐसे करें शिकायत पैसा नहीं लगेगा, जल्दी होगा काम!",
+   "channel": "U.K.J Knowledge ",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "pFdday99AnU",
+   "title": "Cyber Complaint Status Explained 2026 || Pending , Under Process , Resolved , Closed Ka Actual Mtlb ",
+   "channel": "TechwithSatya",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "PUri5urI9Sg",
+   "title": "मुख्यमंत्री जनसुनवाई पोर्टल पर शिकायत कैसे करें? Online Complaint Kaise Kare |",
+   "channel": "TECHMIND WORLD",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

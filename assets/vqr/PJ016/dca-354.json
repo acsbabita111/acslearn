@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-354",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PY3GuS7Lgtk",
+   "title": "book ka qr code kaise scan kare how to scan book qr code qr code kaise kaise scan kare ",
+   "channel": "TKG technical",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wh2NSj4M64o",
+   "title": "kisi bhi product ko scan kaise kare product me lage qr code ko scan kaise kare ",
+   "channel": "TKG technical",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "l56uZEduRkE",
+   "title": "Whatsapp पर आए QR Code को कैसे करें Scan? | How to scan QR code on WhatsApp? | How To Use QR Code?",
+   "channel": "Intech India",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "O7BOqpvicg8",
+   "title": "मोबाइल से QR Codes कैसे Scan करें | How To Scans QR Code From Mobile | QR Code Scanner",
+   "channel": "Yah Kaise",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "LiFpsQQUtoI",
+   "title": "How to scan QR code | How to use google lens || mobile me QR code kaise scan kare | ramji technical",
+   "channel": "RamjiTechnical",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "OGT9qbeQWtw",
+   "title": "QR code या Bar code स्कैन कैसे करें ? || how to scan QR code & Bar Code in Hindi",
+   "channel": "DK TECHNICAL",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "eS7WNypSr4w",
+   "title": "प्रिंटर से स्कैन कैसे करें ? | Printer se Document Scan Kaise Kare | Humsafar Tech",
+   "channel": "Humsafar Tech",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "lv-p7D_Dyro",
+   "title": "qr code scanner app use kaise kare 2022! किसी भी Documents / product के Qr code को Scan करना सीखे।",
+   "channel": "Hidden World ",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "WaQwfUREoqs",
+   "title": "प्रिन्टर से स्कैन कैसे करे ? Printer se Document Scan Kaise kare ||@JogendraGyan",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "J6LZhA3D2Ek",
+   "title": "प्रिंटर से स्कैन कैसे करें | Printer se Document Scan Kaise Kare | marksheet scan in hindi | printer",
+   "channel": "Tech With Ashok",
+   "duration_sec": 399,
+   "made_for_kids": false
+  }
+ ]
+}

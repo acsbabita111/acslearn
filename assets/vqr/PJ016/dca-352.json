@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-352",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OhUSi22AW_Q",
+   "title": "HP 181A Toner Cartridge Refill First Time | HP 181 Toner Cartridge कैसे Refill करें",
+   "channel": "Prefect Computer Solution ",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "OUUhjPlb0UA",
+   "title": "how to refill toner cartridge in shortcut || how to refill toner cartridge",
+   "channel": "Tech AB",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "5CWK4dMKc0s",
+   "title": "Refill HP 36A, 78A, 79A, 83A, 85A, 88A Toner Cartridges in 2 Minutes! Quick DIY Guide",
+   "channel": "Electronics&Computers",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "p36oVCVz0kQ",
+   "title": "HP LaserJet Pro M126nw Printer Cartridge Refill In Hindi | How to refill HP 88A/cc388A, M126",
+   "channel": "Shree Balaji Computer",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "8-Lv52-7Qfs",
+   "title": "How To Refill HP 88A Toner | HP 88A Cartridge Refilling | HP 88A Toner Refill Kaise Kare",
+   "channel": "Raj Tech Guide",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "L4RafLYVQW4",
+   "title": "DCP B7500D  Toner refill | printer ka cartridge kaise refill karen",
+   "channel": "Khan Electricals",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "hRNOJiKrXLg",
+   "title": "How To Refill Kyocera 2040 Toner TK 1178 टोनर में इंक कैसे रिफिल करें",
+   "channel": "DIZISHOP",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "-kiSyKKakSg",
+   "title": "How to refilling HP cartridge at Home| Hp laserjet 1018 | Hp laserjet 1020 | Hp1005 🔥🔥In Hindi🔥🔥",
+   "channel": "Basic knowledge ",
+   "duration_sec": 590,
+   "made_for_kids": false
+  }
+ ]
+}

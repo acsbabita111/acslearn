@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-342",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "m23fIjs8MOc",
+   "title": "Run Scratch Software in Android Mobile Phone l Scratch Program Download And Install kaise kare l",
+   "channel": "Dream Tech",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "dXqWJZpS5hg",
+   "title": "1. Scratch Tutorial in Hindi - Introduction",
+   "channel": "Kalateet Kaushal",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "DaIoUl3Z-xo",
+   "title": "Scratch Tutorial in Hindi|How to make two characters to talk|Start Conversations|Scratch story",
+   "channel": "Fortify Academy",
+   "duration_sec": 517,
+   "made_for_kids": true
+  },
+  {
+   "id": "Cuj7bnMzU3g",
+   "title": "Introduction to Scratch | Scratch Tutorial in Hindi",
+   "channel": "The Coding Jungle",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "YapQOeJ4jKY",
+   "title": "3. Scratch Tutorial in Hindi - Motion",
+   "channel": "Kalateet Kaushal",
+   "duration_sec": 587,
+   "made_for_kids": false
+  }
+ ]
+}

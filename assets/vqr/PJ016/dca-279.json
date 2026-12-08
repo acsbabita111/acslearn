@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-279",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wQniPdFI5Ak",
+   "title": "Pm kisan yojana status check problem solved | Pm kisan status check otp nahi aa raha | pm kisan otp",
+   "channel": "Jan info",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "H4miDL65esk",
+   "title": "pm kisan ka paisa kaise check kare| pm kisan ka paisa kaise check karen| आ गया 2000 rs",
+   "channel": "Learn ntech",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "71qv7LF-wTw",
+   "title": "PM Kisan Samman Nidhi का पैसा कैसे चेक करें | PM Kisan Samman Nidhi 24th Installment Status Check",
+   "channel": "Financial Bonding",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "NvJlnBPvPHg",
+   "title": "PM Kisan Payment Status Kaise Check Kare | पीएम किसान की अगली किस्त मिलेगी या नहीं? ऐसे चेक करें",
+   "channel": "Online Update STM",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "yqfCBcLYMAg",
+   "title": "PM Kisan Status Check Without OTP | Bina OTP PM Kisan Yojana Status Kaise Dekhe | PM Kisan",
+   "channel": "Deepu Rathore",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "pqkcuTuEQyI",
+   "title": "Pm Kisan Status Check 2026 | pm kisan status kaise check kare | how to check pm kisan beneficiary ✅",
+   "channel": "Mr Miush ",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "tvfYetMKZBA",
+   "title": "Pm Kisan Status Check 2026 | pm kisan status kaise check kare | pm kisan 24th installment kab milega",
+   "channel": "Seraj Ansari",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "mI2xWDLUt-U",
+   "title": "PM Kisan Status Check 2026 | पीएम किसान का पैसा आया या नहीं? मोबाइल से ऐसे चेक करें अपना स्टेटस",
+   "channel": "Technical MK Dear",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "Smoa2rWOBiw",
+   "title": "पीएम किसान का पेमेंट स्टेटस चेक करें अपने मोबाइल मे इस नये ट्रिक से pm kisan  status check in mobile",
+   "channel": "Hindi Tricks ",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "nAepnJRsPaI",
+   "title": "PM किसान स्टेटस ऐसे चेक करें न्यू तरीका 2025||pm Kisan beneficiary status kaise dekhe#palamutalks",
+   "channel": "Palamu talks",
+   "duration_sec": 129,
+   "made_for_kids": false
+  }
+ ]
+}

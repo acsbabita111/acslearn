@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-275",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qgjUHW0_WVw",
+   "title": "🚨 रोजगार संगम पोर्टल पर Job Apply कैसे करें 2026 | Rojgar Sangam Online Registration & Apply Process",
+   "channel": "UP Pension Update",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "TvwphfV29CE",
+   "title": "सेवायोजन पोर्टल पर रजिस्ट्रेशन कैसे करें | Sewayojan me registration kaise kare | Rojgar sangam up",
+   "channel": "Digital Vashu 45",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "ePfFxJSKFP8",
+   "title": "How To Apply Rojgar Sangam Portal 2026 | Sewayojan Me Registration Kaise Kare | Rojgar Sangam Apply",
+   "channel": "Hindi World",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "n6L3RIHMuKE",
+   "title": "रोजगार प्रयाग पोर्टल पर रजिस्ट्रेशन कैसे करें | How to registration rojgar prayag portal |",
+   "channel": "study with Uttarakhandi..",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "_E4IhCKFFSU",
+   "title": "Madhya Pradesh Rojgar Panjiyan Kaise Kare 2026 | MP Rojgar Registration Online Full Process",
+   "channel": "Rahul ahirwar official",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "3lyvEJJGXvI",
+   "title": "Uttarakhand Employment Registration Online 2026 || उत्तराखण्ड सेवायोजन कार्यालय पंजीकरण Certificate",
+   "channel": "Study With iR",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "awfdfYy1R2A",
+   "title": "Sewayojan Portal Registration 2026 | Rojgar Sangam Registration Kaise Kare | UP Rojgar Registration",
+   "channel": "Hindi World",
+   "duration_sec": 325,
+   "made_for_kids": false
+  }
+ ]
+}

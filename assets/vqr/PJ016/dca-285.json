@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-285",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UNjI52MTKY8",
+   "title": "सभी जनसेवा केंद्र वाले  जान लीजिये कि CSC सेण्टर पर किस सर्विस का कितना चार्ज कटता है |",
+   "channel": "Digitech Shailesh",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "xy5rzU2zt2o",
+   "title": "CSC VLE Alert! ₹236 Annual Activation Charge लागू | CSC VLE Latest Update | जानें कैसे जमा करें",
+   "channel": "Hindi World",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "tMFjXgcoF7A",
+   "title": "CSC Services Rate List 2026 | Cyber Cafe Price List | Professional CSC Rate Chart | Csc New Update",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "NJ3hPgk4UBI",
+   "title": "CSC Government Fees kitni hoti hai 2026| CSC Center All Services Charges And Fees",
+   "channel": "Haseen Khadouli",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "3MnvgHoksSs",
+   "title": "CSC Centre Latest Price List 2025 | किस Service का कितना Charge करना चाहिए ! #csc  @csc_vle_mitra_03",
+   "channel": "CSC VLE MITRA",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "hO9XVWLjnZE",
+   "title": "Cyber Cafe New Rate List  2025 | CSC सेण्टर पर किस सर्विस के लिए ग्राहक से कितना पैसा ले ?",
+   "channel": "Digitech Shailesh",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "HjU8BzoVGp0",
+   "title": "CSC Rate Chart Published | CSC Rate List Download | CSC Service Rate Chart | जल्दी कर लो ये काम",
+   "channel": "Anytime Tips",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "xdnUQ5Uwmkc",
+   "title": "Cyber Cafe New Price List 2026 | कौन सा काम का कितना पैसा लें? | Complete Cyber Cafe Rate Chart 2026",
+   "channel": "Gupta Cyber Cafe, Patna City",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "hN_4hKEouY0",
+   "title": "CSC vs CSP Which is Better ? CSC CSP Commission Full Details - कौनसा अच्छा है ?",
+   "channel": "Technical Meher - Choubas",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

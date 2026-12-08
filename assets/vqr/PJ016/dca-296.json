@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-296",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pSV_Cakp18o",
+   "title": "Fake Website की पहचान आसान तरीकों से | Online ठगी से ऐसे बचें! | Mamta Chopra | Cyber Alert",
+   "channel": "DD News",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "N-czp6H5mr8",
+   "title": "How To Check/Identify Fake Links |  Fraud URL/Link Kaise Pehchane",
+   "channel": "Techno Pathshala",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "XkbdnRTuyjg",
+   "title": "fake website kaise check kare | how to check fake website online  | Real website checker tool😳 टिप्स",
+   "channel": "RamjiTechnical",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "SK_sN9ZPqNs",
+   "title": "Fake Website की पहचान ऐसे करें! 😱 आपका पैसा और Data बच जाएगा",
+   "channel": "Cyber Safe With Ravi ",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "gXoSkk73Bu0",
+   "title": "सही link 🔗 पहचाने | fraud link ko kaise pehchane | original website kaise pahchane",
+   "channel": "new creator support",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "FFyQCQwnJDs",
+   "title": "Scam Alert🚨:Fake Websites कैसे पहचाने | Check Fake Website | Google Ads Fraud Click",
+   "channel": "भारत Shining",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "ukvehg2jj-E",
+   "title": "Ways to Identify Fake Websites | Difference Between Real and Fake Websites | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "UtjWR5j_aRQ",
+   "title": "how to check fake or real website | real or fake website checker | fake website kaise pata kare",
+   "channel": "DNKB Popular",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "uMTDr4DfuiM",
+   "title": "सावधान! फेक वेबसाइट से बचें | Fake Website Ko Kaise Pahchane",
+   "channel": "PC Tech Talk",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "F2PYOEwAXbU",
+   "title": "How To Check Fake & Real Website | kaise pata kare real & fake website ka | असली वेबसाइट कैसे पहचाने",
+   "channel": "knowledge House 4u",
+   "duration_sec": 361,
+   "made_for_kids": false
+  }
+ ]
+}

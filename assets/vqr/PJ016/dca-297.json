@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-297",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dUDTjmoeEtQ",
+   "title": "⚠️ What is Phishing? | Simple Explanation in Hindi | Cyber Security Awareness",
+   "channel": "Decode with Pradhyumna",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "APdewpQ5yqM",
+   "title": "Phishing Attack Kya Hota Hai? | Kaise Bachaye Apna Data | Cyber Security Tips in Hindi",
+   "channel": "HACKER ATTITUDE STATUS ",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "FLlBU8sgjPI",
+   "title": "Phishing Kya Hota Hai | Phishing Attack Explained in Hindi",
+   "channel": "Dr. Kapil Govil",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "id9L71cOi2g",
+   "title": "How Do Hackers Use PHISHING to Scam? What Are Phishing Attacks and How Can You Stop Them?",
+   "channel": "WsCube Cyber Security",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "X986e9O8k0s",
+   "title": "What is Phishing? || फिशिंग क्या है || Cyber crime Phishing |फिशिंग क्या होता है यह कैसे काम करता है",
+   "channel": "Sunil LLB",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "eQor_ysjmVU",
+   "title": "Hacking & Phishing Explained in Hindi | Cyber Fraud से बचें",
+   "channel": "Advanced Computer with Kalveer",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "ObNNRJhkND4",
+   "title": "What is Phishing attack | Types of Phishing | How to prevent phishing | Explained in Hindi",
+   "channel": "MSTechTalks",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xcp1xndjLk4",
+   "title": "Cyber Attacks में Phishing क्या है? | Phishing Attack Explained in Hind",
+   "channel": "Infomax Computer Academy",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "vI_l8AD5FaQ",
+   "title": "What is Phishing Attack | How to Perform Phishing Attack & How to Secure Ethical Hacking In-Hindi",
+   "channel": "Coding Junction",
+   "duration_sec": 403,
+   "made_for_kids": false
+  }
+ ]
+}

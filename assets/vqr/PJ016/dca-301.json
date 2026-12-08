@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-301",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nz0nrslbwxE",
+   "title": "Facebook per privacy kaise lagaye | Facebook me privacy kaise lagaye | Facebook privacy settings",
+   "channel": "Tech Guru Support",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "w8eTlsNIhB0",
+   "title": "Social Media Privacy Settings in Hindi: 60-Second Stranger Test | L16",
+   "channel": "eduKaksha Tech",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "9b-WkqGOKHg",
+   "title": "Privacy Settings A to Z Khufiya Feature | Privacy Setting Hai to ese kabhi on Mat karna",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "sChgcseckyo",
+   "title": "Facebook Privacy Settings | Privacy and Tagging Page Settings (in Hindi)",
+   "channel": "WsCube Tech",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "PXJ3NxUoaLg",
+   "title": "Protect Your Smartphone - Best Tips For 100% Security & Privacy 🔥🔥🔥",
+   "channel": "Technical Guruji",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "vRZQD8v5AjM",
+   "title": "😍 BGMI NEW PRIVACY & SOCIAL ALL SETTINGS GUIDE IN HINDI | BEST SETTINGS FOR BGMI | BGMI KA SETTINGS",
+   "channel": "Mukesh Hrx Gaming",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}

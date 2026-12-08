@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-299",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1cQD0mHaLl0",
+   "title": "Free Wi-Fi का जाल: एक Login से Account खतरे में! | SHADOW Hindi EP11",
+   "channel": "ByteNira Tech",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "x2GDuXBRFaY",
+   "title": "[100% Working]✅ Mobile Tower Se FREE INTERNET Wifi Kaise Connect Kare | Jio Private Net",
+   "channel": "Technico Himanshu",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "7xxBQlPqfZg",
+   "title": "Free WiFi Kaise Use Kare? 😱 100% Working Trick 2026",
+   "channel": "Vikash Ki Tech",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "QgtiO0HQjYA",
+   "title": "Kisi bhi WiFi ka Password Kaise Pata Karen | How To Connect WiFi without Password 2023 WiFi password",
+   "channel": "Tech Deepu",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "JaNtgmL5dRQ",
+   "title": "अपने आस-पास या किसी भी wifi का पासवर्ड कैसे पता करें | wifi ka password kaise pata kare | wifi",
+   "channel": "Mitesh Srivastava",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "QHfUcX2fUkM",
+   "title": "PM WANI Wifi kaise Lagwaye - PM-WANI Wifi vs Jio Airfiber !!",
+   "channel": "ShivaTips",
+   "duration_sec": 361,
+   "made_for_kids": false
+  }
+ ]
+}

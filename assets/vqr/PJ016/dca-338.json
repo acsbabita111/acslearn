@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-338",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vx30NFj-O1s",
+   "title": "MS Access me Report kaise banaye | How to make Report in MS Access in Hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "nd5zxJS4o8Q",
+   "title": "How To Create Report in Microsoft Access | Report in MS Access",
+   "channel": "StudySpan",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "5pOGdE1Tepw",
+   "title": "Ms Access Me Report Kaise Banaye | How To Create Report in Ms Access | Access Me Report Kaise Banaye",
+   "channel": "LEARN COMPUTER 2024",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "cW-fkSGvDZs",
+   "title": "Access में Data Report Generate करना सीखें Hindi में",
+   "channel": "mybigguide",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "oZIfaxho0fE",
+   "title": "MS ACCESS IN HINDI | PART-33 REPORT WIAZRD | REPORT CREATION USING WIZARD | WIZARD | DIGITAL BHANDAR",
+   "channel": "Digital Bhandar",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "9wrLKR961Bw",
+   "title": "How to Use MS Access | Learn to Make Database in MS Access",
+   "channel": "Learn Coding",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "La8kZ_dY_-Y",
+   "title": "How to generate query in MS Access? | MS Access में Query कैसे Generate करे? | Computer Tech Academy",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "BpdKf4ktfpo",
+   "title": "ms access me marksheet kaise banaye in Hindi | How to make Marksheet in MS Access in Hindi #msaccess",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "cJ7yyX0t1fk",
+   "title": "MS ACCESS IN HINDI | PART-34 REPORT DESIGN VIEW | CREATE REPORT IN DESIGN VIEW  | DIGITAL BHANDAR",
+   "channel": "Digital Bhandar",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

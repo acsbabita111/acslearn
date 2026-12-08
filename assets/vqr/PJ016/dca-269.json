@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-269",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "YfBiKLKCX0s",
+   "title": "form bharne ke liye photo ka size kaise kam kare | How to reduce photo size below 100 kb in mobile",
+   "channel": "TheeTube",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "MIy1p0LQnj8",
+   "title": "SIGNATURE RESIZE KESE KARE/KB ME/ CROPS KESE KARE ALL #signature #exam",
+   "channel": "Ganesh Lal Roat",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "dwTYx-_5WxA",
+   "title": "Image Resize Tutorial: Image Resize Kaise Kare | how to resize image online | Complete Tutorial 2024",
+   "channel": "Sarkari Yuva",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "gfDlNzcXMmI",
+   "title": "140*60 pixels signature in mobile | signature resize 10 to 20 kb | signature 140 x 60 pixels mobile",
+   "channel": "MathanPedia",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "9R6qiLnJUf4",
+   "title": "RRB SIGNATURE RESIZE KESE KARE UPLOAD PROBLEM MOBILE 📲 SE NTPC ALP GROUP D APPLICATION ALL SOLUTION",
+   "channel": "Ganesh Lal Roat",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "DusEisO1_IE",
+   "title": "photo ka size kaise kam kare mobile se | how to resize photo and signature | photo resize kaise kare",
+   "channel": "JUGAL TECHNICAL",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "d9eU0KBcoOI",
+   "title": "RRB NTPC Signature Upload Problem | RRB NTPC Signature Resize Blur Problem | NTPC Signature Problem",
+   "channel": "ANKUSH A2Z KNOWLEDGE",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "uDz7RRLGVdE",
+   "title": "Pan card ke liye photo signature resize kaise kare | Pan card ke liye document 2025",
+   "channel": "Vikas zey",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "o0iGeks2x_0",
+   "title": "How To Resize Signature in Paint | 140×60 Pixels JPG Below 20 KB for Online Form (2026)",
+   "channel": "GULAB GURU",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z-x4TjcfR0k",
+   "title": "photo ka size kaise kam kare mobile se | how to resize photo and signature, document in mobile",
+   "channel": "GULAB GURU",
+   "duration_sec": 575,
+   "made_for_kids": false
+  }
+ ]
+}

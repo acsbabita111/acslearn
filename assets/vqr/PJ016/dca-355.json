@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-355",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Tt_ptAk8FSs",
+   "title": "सिर्फ 1 Click में Passport Size Photo बनाएं | Mobile Se Passport Photo Kaise Banaye 2026",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "JuDHz6eL1uI",
+   "title": "Passport Size Photo Kaise Banaye | 2 Minutes Only | 2025",
+   "channel": "STP Computer Education",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "U2ZJsUd8uaM",
+   "title": "Mobile Se Passport Size Photo Kaise Banaye !! Passport Size Photo In Mobile",
+   "channel": "लक्ष्य Prakash",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lxn9soHupnk",
+   "title": "How to make passport size photo in Microsoft word 2007 | passport size photo kaise banaye ?",
+   "channel": "TopTech",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "28hkhtTORf4",
+   "title": "Passport size photo kaise banaye | Photoshop me passport size photo kaise banaye ",
+   "channel": "Online Information 2.0",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "BlF6q9VDYG0",
+   "title": "Passport size photo in photoshop - passport size photo kaise banaye | Passport size photo",
+   "channel": "Ritesh BNK",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "e7ImTyWx8Vw",
+   "title": "How to Make a Passport Size Photo in Photoshop | #Photoshop 7.0 se Passport Size Photo Kaise Banaye",
+   "channel": "SIYARAM DIGITAL",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "n64arGDLGyI",
+   "title": "How to Make Passport Size Photo in Microsoft Word | Passport Size photo | Complete Guide",
+   "channel": "mybigguide",
+   "duration_sec": 450,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-271",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bh6Df9z3WSk",
+   "title": "AAY Praman Patra Kaise Banaye 2026 | Income Certificate Apply Online | आय प्रमाण पत्र कैसे बनाये",
+   "channel": "Smart Shop",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "mDuGFtavkuc",
+   "title": "Jati Praman Patra Kaise Banaye 2026 | जाति प्रमाण पत्र कैसे बनवाएं | caste certificate apply online",
+   "channel": "Sarkari Job Sangam",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "LR7O_Ga6wD8",
+   "title": "Bihar Central OBC NCL Certificate Apply 2025 | How to Apply Central OBC NCL Certificate Online |",
+   "channel": "Niraj Online Tak [ NOT ]",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gm7gvpqdI0A",
+   "title": "Bihar Caste Certificate Online Apply 2026 | Bihar Jati Praman Patra Kaise Banaye 2026 | Umesh Talks",
+   "channel": "Umesh Talks",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yptz-T65PL8",
+   "title": "जाति,आवासीय,आय को लेकर नया पोर्टल हुआ जारी अब यहाँ से बनेगा सभी प्रमाण पत्र  | Bihar One Portal 2026",
+   "channel": "Online Update STM",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "4qRbGNnoLUo",
+   "title": "Niwas Praman Patra Kaise Banaye | Bihar Residence Certificate Online Apply 2026",
+   "channel": "Online Update STM",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "-R0HLk4JbB8",
+   "title": "सिर्फ Aadhaar OTP से आय, जाति, निवास प्रमाण पत्र बनाएं 2026 | Income, Caste & Domicile Online Apply",
+   "channel": "Hindi World",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "7slQ3Q8Tlmc",
+   "title": "Jati सर्टिफिकेट ऑनलाइन अप्लाई कैसे करे 2026 | Jati Certificate Online Kaise Banaye 2026",
+   "channel": "DS HELPING FOREVER",
+   "duration_sec": 593,
+   "made_for_kids": false
+  }
+ ]
+}

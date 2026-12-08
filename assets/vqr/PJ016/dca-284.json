@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-284",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7Rv9Sq44ueE",
+   "title": "Solution Auth verification I Login Geo Location Discrepancy Detected I CSC location problem I CSC",
+   "channel": "Welcome Amroha",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "psO2rre85FM",
+   "title": "CSC Geo Location Discrepancy detected problem fix | CSC login problem solve #csc #shorts #shortvideo",
+   "channel": "CSC VLE MITRA",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "gOANYSDXjDE",
+   "title": "CSC Login Geo Location Problem Solution 2026 | How to Fix CSC Login Location Error | In 2 Minutes",
+   "channel": "Technical Bia",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "wAtqTKzbwJo",
+   "title": "CSC Update | VLE पुलिस वेरिफिकेशन लेटर कैसे निकाले | CSC Police Verification Upload | CSC VLE |",
+   "channel": "Anupendra SINGH",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "J-XNUeJCdNk",
+   "title": "CSC New Portal Launch 2026 | VLE Banking & Aadhar Service | एक ही पोर्टल पर मिलेंगी CSC की नई सेवाएं",
+   "channel": "Hindi World",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "XDA_j0lW0to",
+   "title": "CSC location Error को सही करे I CSC Auth Verification Login Problem I CSC Login Geo location error",
+   "channel": "Welcome Amroha",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "vJEEj6KFICU",
+   "title": "CSC Login Problem 20 KM Geo Location Discrepancy Detected Solve | CSC Geo Location Update Kaise Kare",
+   "channel": "DS Digital Support",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "apntgiynf8M",
+   "title": "CSC VLE Location Access Required Problem 😱| 1 मिनट में समाधान | Digital Seva Location Issue Fix 2026",
+   "channel": "Hindi World",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "pR1yYE-r4EE",
+   "title": "CSC Geo Location Problem Fix 2026 | CSC Login Problem Solve | CSC Geo Location Update Kaise Kare",
+   "channel": "Hindi World",
+   "duration_sec": 402,
+   "made_for_kids": false
+  }
+ ]
+}

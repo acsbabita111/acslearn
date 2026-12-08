@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-324",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "74a9BEsrZa4",
+   "title": "win7 simu me ms word kaise chalaye ll win7 simu me ms Excel kaise chalaye ll 2024 ll win7 simu ll",
+   "channel": "Anil Tech Guide",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "kMU9gjkmbco",
+   "title": "Mobile me Word, Excel, Power Point kaise download karen | MS office 365 Mobile me kaise chalaye",
+   "channel": "GULAB GURU",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "BEXEt9i8cUg",
+   "title": "Mobile Me MS Word Kaise Chalaye | MS Word in Mobile | How to Use MS Word in Mobile | MS Word",
+   "channel": "Computer Mastermind",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "zclaczDzw_U",
+   "title": "Microsoft account kaise banaye mobile me | How to Create Microsoft Account in Phone",
+   "channel": "GULAB GURU",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "6D_d8Ur40_8",
+   "title": "How to use MS Excel in Mobile Phone | MS Excel Tutorial in Mobile | MS Excel App in Android",
+   "channel": "TheeTube",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "aJvg7XMX9AU",
+   "title": "Laptop Nahi Hai? Phone Me MS Office Use Karo 😎",
+   "channel": "Mobile & PC Tips",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "NtTxmSLWTwc",
+   "title": "Mobile Me MS Word Kaise Chalaye | MS Word App Kaise Use Kare | How to Use Microsoft Word in Mobile",
+   "channel": "Ask Hindi Gyan",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "KWNVPwAQhYg",
+   "title": "How To Use Ms Exal In Your Mobile Phone 🔥 With Keyboard And Mouse || 🔥 Exal Kaise Chalaye Mobile Me",
+   "channel": "App Wala Bhai ",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "YG0l_2hNbFs",
+   "title": "Install MS Office In Android Mobile /MS Word/ MS Excel MS PowerPoint / MS Word मोबाइल में चलाएं",
+   "channel": "SANDEEP KUMAR JAYSWAL",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "YYS_I5A8l78",
+   "title": "MS Office  की छुट्टी 👉 1-Click में बनाओ PDF, Excel, Sheets और Slides | Google Gemini New Update 2026",
+   "channel": "mybigguide",
+   "duration_sec": 593,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-357",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JtpvYRtExgg",
+   "title": "PDF Merge, Split & Compress कैसे करें? | आसान तरीका",
+   "channel": "Anything Wallah",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Lj39rpkiAQ",
+   "title": "PDF Merge & Split Tool | PDF Merge Split Kaise Kare | Offline Software | Lifetime Validity",
+   "channel": "Hargun Shop",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "xVtoGtbn0cg",
+   "title": "Quickest way to Merge, Split, Convert, Order , Protect your PDF file in seconds!",
+   "channel": "Buzz2day Tech",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "ENO1wqxl0C8",
+   "title": "11 Best Free PDF Tools Online (2026) | Edit, Merge, Split & Compress PDF | No Watermark | in Hindi",
+   "channel": "Pipara Academy",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "jfvov5bH8WA",
+   "title": "How to Compress and Convert Multiple PDF Files | Merge PDF | Split PDf | Edit PDf",
+   "channel": "Rajul Raturi",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "NLsGJKd0vFM",
+   "title": "Free Tool to Merge, Split & Compress PDF Files Online  100% Automatic Method",
+   "channel": "Online Charcha",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "am0N0G4oBqQ",
+   "title": "I Love PDF Full Tutorial | PDF Edit, Merge, Compress, Convert Complete Guide in Hindi #ilovepdf ",
+   "channel": "Pappu Tech Guru",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "L02Hj_fi0mU",
+   "title": "How to Merge pdf files into one | Combine PDF | Hindi || pdf file merge kaise kare 2026",
+   "channel": "Nootan Solution World",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "kwhSoM57JwI",
+   "title": "PDF Merge Kaise Kare in Mobile I PDF Merge App Android I How To Merge PDF File",
+   "channel": "@Aslam87",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "KeqrFOVDo7Y",
+   "title": "PDF Merge Kaise kare in Laptop | How To Merge PDF Files into One in Laptop | PDF Merge",
+   "channel": "@Aslam87",
+   "duration_sec": 265,
+   "made_for_kids": false
+  }
+ ]
+}

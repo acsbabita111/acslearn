@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-349",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_wFahE9q-64",
+   "title": "Photocopy & Printing Shop Kaise Khole? | How to Start Xerox & Printing Business in India",
+   "channel": "Great Help",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "acrHDDYaB_c",
+   "title": "How to Start a T-shirt Printing Business From Home | Print on Demand 2025 | Hindi",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "T5PGnpSRPbY",
+   "title": "Printing Press Business Ideas | How To Start Printing Shop Business | Alok Dinkar",
+   "channel": "Alok Dinkar",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "1giGvxrvXnI",
+   "title": "Flex Printing business kaise shuru Karen? | फ्लेक्स प्रिंटिंग बिजनेस कैसे शुरू करें? ",
+   "channel": "Kishan Patwa",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "ieoqr9bXQz8",
+   "title": "Shaadi Card Printing Business | Investment, Machines, Profit - Sab Kuch Ek Video Me!",
+   "channel": "United Copier",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "-_60hMwQFDs",
+   "title": "Printing Press Business Plan In Hindi-Printing Business In India,Printing Business,New Business Idea",
+   "channel": "Solid Business Ideas",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "aQsP6Af82jk",
+   "title": "Printing business start kaise kare प्रिंटिंग बिजनेस कैसे शुरू करें | shop visit|",
+   "channel": "Diksha Design & Print ",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "rB5sx-_4hhU",
+   "title": "The Economics Of Xerox & Printing Shop | Business Case Study",
+   "channel": "HindiBiz",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "nT4Gxo3rh8o",
+   "title": "आफसेट प्रिंटिंग का व्यवसाय कैसे शुरू करे  || How To Start Offset Printing Business",
+   "channel": "Udyami India",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "XivLv5iPZVQ",
+   "title": "₹5 लाख में Digital Printing Business! | High Profit Business | मशीन, कच्चा माल, लागत और मुनाफा",
+   "channel": "Inspector Gyan",
+   "duration_sec": 468,
+   "made_for_kids": false
+  }
+ ]
+}

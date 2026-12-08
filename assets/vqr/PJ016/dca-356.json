@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-356",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Tt_ptAk8FSs",
+   "title": "सिर्फ 1 Click में Passport Size Photo बनाएं | Mobile Se Passport Photo Kaise Banaye 2026",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "YsUNZxEwJsU",
+   "title": "A4 पेपर में एक ही फोटो को 3, 6, 9 कैसे प्रिंट करें? | Photo Printing Tips | Hindi",
+   "channel": "Tips and Solution",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "_zJLW2mnztA",
+   "title": "create passport size photo online free | 8 passport size photo in 4x6 paper online free ",
+   "channel": "Emitra Training Course",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "tlm84USL7gY",
+   "title": "Passport size photo kaise banaye | How to passport size photo in mobile | Passport size photo",
+   "channel": "Sonu Gyan Tips",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "uPsp6_25I6k",
+   "title": "How Get Perfect print from whatsapp images documents | whatsapp image print in photoshop",
+   "channel": "ABCD Gyan",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "foVxg-dnO_E",
+   "title": "Photoshop Se Passport Size Photo Kaise Nikale | Passport Photo Print Karne Ka Easy Tarika 2026",
+   "channel": "Pintu Pripin ",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "0CLZJ18G47o",
+   "title": "4x6 Page par 12 photo print kaise karen | passport size photo 12 pcs print kaise karen | 6 pcs print",
+   "channel": "Online Suvidha",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "n64arGDLGyI",
+   "title": "How to Make Passport Size Photo in Microsoft Word | Passport Size photo | Complete Guide",
+   "channel": "mybigguide",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "oO0NFCvBmhg",
+   "title": "1 Click में Passport Photo Ready | Multiple Passport Photos Print करें | Passport Size Photo Maker",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "HNZkSsusaww",
+   "title": "Epson L805 में 2 मिनट में Passport Photo कैसे Print करें |  Full Step by Step Tutorial (2026)",
+   "channel": "Ankit की जानकारीयां",
+   "duration_sec": 384,
+   "made_for_kids": false
+  }
+ ]
+}

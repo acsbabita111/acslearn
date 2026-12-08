@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-305",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QUo_veZpcT0",
+   "title": "Cyber crime complaint kaise kare 2024 | Cyber crime complaint loan app",
+   "channel": "Online Help & tricks",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "oIlnd9_ljpU",
+   "title": "अगर कोई गंदे मैसेज या वीडियो कॉल रिकॉर्ड करके ब्लैकमेल करता है, तो कैसे करें सामना ?",
+   "channel": "Jansatta",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "B1ER66H0fNU",
+   "title": "Online Blackmail Complaint Kaise Kare? Cyber Crime Complaint Kaise Kare?",
+   "channel": "Sikhoabhi",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q8XBef36VXY",
+   "title": "WhatsApp Video Call Blackmailing से जुड़े सभी सवालों के जवाब |Sextortion Scam| M Harsha Vardhan, IPS",
+   "channel": "Radio Dwarka",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "m4mPQlYGxdQ",
+   "title": "Cyber Crime Portal पर शिकायत कैसे करें? | Online Fraud Complaint | WhatsApp Helpline & Status Check",
+   "channel": "My Sarkari Guide",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "63QinyILBeo",
+   "title": "कोई Private Photo/Video से आपको Blackmail करे तो यहाँ रिपोर्ट करे !",
+   "channel": "Law Tuber",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "NN4figeblYo",
+   "title": "ब्लैकमेल का शिकायत करें | Black mail ka Sikayat kaise kare | Complain of Blackmail @SampatTechno",
+   "channel": "Sampat Techno",
+   "duration_sec": 559,
+   "made_for_kids": false
+  }
+ ]
+}

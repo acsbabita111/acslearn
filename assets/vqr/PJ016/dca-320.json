@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-320",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qrgSpEA92cY",
+   "title": "mobile se print kaise nikale | how to connect printer to mobile | mobile se print kaise kare",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "rgvNknEwCBY",
+   "title": "How to Take Printout from Mobile Wireless | Mobile Phone se Print kaise nikale without cable",
+   "channel": "Humsafar Tech",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oli5v_B2DwU",
+   "title": "Mobile Se Print Out Kaise Nikale | मोबाइल से Printer में Print कैसे करें 2026 ",
+   "channel": "Study & tech",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "6yqC8yUvnrA",
+   "title": "How to print from mobile phone | Easy & best methods | How to print from mobile phone |",
+   "channel": "Smart Tech Guruji",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "BOnfaozy8fY",
+   "title": "Print adjuster | A4 size par mobile se ID card print kaise kare | Aadhar card print mobile se",
+   "channel": "MOBILE TACH GURU",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "rqUB_Tw8jj4",
+   "title": "Hp ink tank wireless 410 series printer || mobile se print kaise nikale",
+   "channel": "Rajdeep Bagdi",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "8urZL6GVdKs",
+   "title": "Mobile se print kaise nikale | Mobile se print kaise kare | How to Print from mobile in Hindi ?",
+   "channel": "Today Pathshala",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "YfifyOqs-7A",
+   "title": "Mobile Se Print Kaise Nikale || How To Print From Mobile || lazer printer HP",
+   "channel": "Winteck Talks",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZhYdNYoSbZQ",
+   "title": "Mobile se print kaise nikale | Mobile se printer kaise connect Karen | mobile se print kaise kare",
+   "channel": "Haripal Tech",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z0y1cdAlXgc",
+   "title": "mobile se print kaise nikale | how to connect printer to mobile | phone se print kaise nikale wifi",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

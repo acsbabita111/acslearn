@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-280",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IpAHhoR0f7A",
+   "title": "Ayushman card kaise banaye | how to apply Ayushman card online -Ayushman card mobile se kaise banaye",
+   "channel": "Flight Information",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "bcSZ_-eew9s",
+   "title": "Ayushman card kaise banaye | Ayushman card kaise banaen | Aayushman card kaise banaen",
+   "channel": "Online Update STM",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "jwCr9VyOLc8",
+   "title": "Ayushman Card Kaise Banaye | How To Apply Ayushman Card Online | आयुष्मान कार्ड कैसे बनाएं",
+   "channel": "A2Z PROCESS",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "lbdCzWMd5a4",
+   "title": "Ayushman Card Kaise Banaye | Ayushman Card | Apply for Ayushman Card | Aayushman Health Card Online",
+   "channel": "A2Z PROCESS",
+   "duration_sec": 566,
+   "made_for_kids": false
+  }
+ ]
+}

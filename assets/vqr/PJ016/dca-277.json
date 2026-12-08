@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-277",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Pcpvj52UQdQ",
+   "title": "किसी भी परीक्षा का रिजल्ट देखना सीखें | exam result kaise check karen",
+   "channel": "NetMaster",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "kFSuwki7Y1I",
+   "title": "UPSMF Result 2026 OUT 🔴 September Exam Result जारी | ऐसे चेक करें अपना रिजल्ट",
+   "channel": "Labseekho hindi",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "8HMiMpcRffU",
+   "title": "Exam Result & Marksheet Print Online Process 2026 | MP Bhoj University | mp bhoj का रिजल्टकैसे देखें",
+   "channel": "MCBU INFO",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "_lwo4QIOMT8",
+   "title": "Scholarship exam 4th 8th Result 2026 |शिष्यवृत्ती परीक्षा इयत्ता ४थी ७वी निकाल कसा पाहावा? #result",
+   "channel": "Let's LearnAK",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "qZnktd5iK_0",
+   "title": "CBSE 10th Second Exam Result 2026 | CBSE Board Secondary Result 2026 Kaise Dekhe ? CBSE 10th Result ",
+   "channel": "Everyday Results • 20k views • 9 minutes ago \n\n\n..",
+   "duration_sec": 131,
+   "made_for_kids": false
+  }
+ ]
+}

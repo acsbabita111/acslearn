@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-350",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TNhf8Odr2oc",
+   "title": "Laptop Me Printer Add Kaise Kare | Computer Me New Printer Add Kaise Kare",
+   "channel": "Gramin Tech ",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "3lKfuKIs7XA",
+   "title": "HP Laserjet M1005 Printer Installation and Setup | HP M1005 Peinter ka Installation Kaise Kare",
+   "channel": "NCL Computer",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "1wNfnxQbDts",
+   "title": "EPSON L3210 INSTALLATION | EPSON L3210 PRINTER FULL SETUP ",
+   "channel": "Support Idea",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "xr1pXMTlYWs",
+   "title": "Epson L3210 Printer Driver Download & Install कैसे करें? | Windows 11/10 Hindi",
+   "channel": "Tube Knowledge",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "jZXdgAnBZo8",
+   "title": "How To Download and install Epson L3110 Printer Driver | Epson L3110 Driver installation 2022",
+   "channel": "Tech SD Support",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "IxhGeSalyPs",
+   "title": "Canon LBP2900B Driver Download & install, How To Install Canon 2900B Printer Driver in 2022",
+   "channel": "S.M Computer",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "jXBBTlG3w-0",
+   "title": "How to Download & Install Canon LBP 2900B Printer Driver in Windows 11 or Windows 10",
+   "channel": "Support Idea",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "3DJi5BUSxYs",
+   "title": "HP Smart Tank 589 All-in-One Printer Unboxing & Installation Setup | BR Tech Films",
+   "channel": "BR Tech Films",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "aUolpwTfJM0",
+   "title": "Printer ko Computer se kaise Connect kare | PC me Printer kaise install kare | Humsafar Tech",
+   "channel": "Humsafar Tech",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "MxD1Jr6jdZI",
+   "title": "HP ke kisi bhi Printer ka Driver Download aur Install karna sikhen || HP Printer Install process ||",
+   "channel": "Technical Step",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

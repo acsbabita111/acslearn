@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-329",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vsovwoGJjyk",
+   "title": "Purana Phone Bechne Se Pehle Ruk Jaaiye! Ye 7 Kaam Nahi Kiye To Data Leak🤔",
+   "channel": "Tech Suraj",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "XFZ42_4M3cs",
+   "title": "Don't Sell Old Phone Without This Setting | Factory Reset Data | Permanently Delete Data From Phone",
+   "channel": "Switch",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "wm9kGD0zOUQ",
+   "title": "Phone Bech Diya, Data Chala Gaya? | Bechne Se Pehle Ye Galti Mat Karna | NKMOBICARE",
+   "channel": "NKMOBICARE ",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfCUQRIGHNw",
+   "title": "Flipkart Old Phone Sell Online 2026| Flipkart Par Purana Phone kaise beche online in best price",
+   "channel": "Amazing TechWorld",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "856wT1aDP2g",
+   "title": "Mobile Bechne Se Pehle Kya Karna Chahiye || What To do Before You Sell Your Android Phone || Sale",
+   "channel": "Tech Tok Free Simple  Easy",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "CUCClBYM664",
+   "title": "Smartphone Bechne Se Pehle⚡ये  5 चीज़े जरूर करे ??",
+   "channel": "Technology Gyan",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "vBQgu01hmHA",
+   "title": "🚨*Purana Phone Bechane Se Pahle? Ye 5 Settings Jarur OFF Kar Dena*",
+   "channel": "𝗢𝗙𝗙𝗜𝗖𝗜𝗔𝗟 𝗧𝗘𝗖𝗛 𝗔𝗥𝗠𝗔𝗡",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "2wfDVOuFfkI",
+   "title": "🛑 पुराना फोन बेचने से पहले ये 4 काम जरूर कर लेना! | Mobile Data Scam",
+   "channel": "mybigguide",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "39XnfYaXdm8",
+   "title": "Mobile Bechne Se Pehle Data Kaise Delete Karein? Complete Guide - Factory Reset Karne Ka Sahi Tarika",
+   "channel": "Mind & Markets",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "ponJ36c-36o",
+   "title": "Purana Mobile Bechne Se Pehle Ye 10 Settings Zaroor Karo!",
+   "channel": "Rajxtech7 Shorts ",
+   "duration_sec": 542,
+   "made_for_kids": false
+  }
+ ]
+}

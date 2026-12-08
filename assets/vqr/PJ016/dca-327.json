@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-327",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a9Y1yD9WAWw",
+   "title": "Mobile ka Storage Full Ho Gaya hai Kya kare | Storage Full Problem Solve | Fix Storage Full Problem",
+   "channel": "Tech Gyan New",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "IMUm_tw9Vio",
+   "title": "Mobile Storage Full? ये 2 तरीके भी आजमाओ! फोन की और Storage खाली करो",
+   "channel": "Bijay Tech Skills",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "LDAWd0sathE",
+   "title": "iPhone Ka Storage Khali Kaise Kare 2027 | iPhone Storage Full Problem Fix | iPhone Storage Fix",
+   "channel": "Mobile Tricks",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "eto8OX8iGHc",
+   "title": "बिना कुछ Delete किये फोन स्टोरेज खाली कैसे करें | Bina Kuch Delete Kiye Storage Kaise Khali Kare",
+   "channel": "Talk and Tips",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZTRXJ3wCU3k",
+   "title": "Phone Storage Khali kaise kare Bina kuch delete kiye | Fix Storage Full Problem | Storage Problem",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "94EXI8MIaFo",
+   "title": "Phone ka Storage Khali Kaise Kare Bina Kuch Delete Kiye | Fix Storage Problem |Storage Problem Solve",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "UzgFS6TowlI",
+   "title": "phone ki storage khali kaise kare | apne phone ka storage kaise khali kare",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "QSzDZJMenCE",
+   "title": "​Mobile Storage Full Problem Solution 📱 | बिना कुछ डिलीट किये Memory खाली करें! | Bijay Tech Skills",
+   "channel": "Bijay Tech Skills",
+   "duration_sec": 493,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-270",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8WaPQIyEIVs",
+   "title": "Image to Pdf Under 200kb | pdf file size reduce less than 200kb",
+   "channel": "Sahi Bataoo",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "4vRGYLRTLhk",
+   "title": "pdf ka size kaise kam kare | how to reduce pdf file size mb to kb | compress pdf file size",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "f5Ij2_4l9TU",
+   "title": "how to reduce jpeg file size without losing quality ! jpg file ka size kaise kam kare windows 10 !",
+   "channel": "Solesh finance info",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "g9HRCEVoF6I",
+   "title": "how to convert pdf to jpg without use any app | convert pdf file to jpg file In mobile | pdf to jpg",
+   "channel": "GR TECHNICAL INFO",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "1kmDfwOh9Hk",
+   "title": "How to Convert PDF to JPG | Convert PDF to JPG in Laptop, Computer | JPG to PDF",
+   "channel": "Crush of Curiosity",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "dXAK_2sAgGQ",
+   "title": "Pdf file ko compress kaise kare mobile se | Pdf file ka size kam kaise kare mobile se.",
+   "channel": "Technical Jishan",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "jL0pDoscF0g",
+   "title": "Photo ka size kam kaise kare || Jpeg to pdf || pdf to jpeg || pdf ka size kam kaise kare",
+   "channel": "Frugal Sahil",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "YxoG7K2N7X4",
+   "title": "How to comppres pdf file size || jpg/pdf ki size kaise kam kare (hindi) ||Mobile phone se",
+   "channel": "Ravi",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "mcDjJO29TrE",
+   "title": "JPG file PDF file ka Size MB Se 100 kb मैं कैसे करें कम Online | How to Reduce PDF JPG File by Paint",
+   "channel": "Kothari G",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "jB8eIGfTeWY",
+   "title": "PDF Jpg Ka Size Chota ya Kam Kare | How To Reduce pdf Jpg File Size Adobe Scan",
+   "channel": "Mokhtar Alam",
+   "duration_sec": 312,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-362",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ys1_qjLMuzE",
+   "title": "Cyber cafe price list 2026 || cyber : cafe all services price list || cyber... #cyber #price ",
+   "channel": "RISHAV COMPUTER ",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "ppprNq5ScpU",
+   "title": "Cyber Cafe में कौन-कौन से काम होते हैं? | Cyber Cafe All Work List 2025",
+   "channel": "Quick Academy",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "xdnUQ5Uwmkc",
+   "title": "Cyber Cafe New Price List 2026 | कौन सा काम का कितना पैसा लें? | Complete Cyber Cafe Rate Chart 2026",
+   "channel": "Gupta Cyber Cafe, Patna City",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "tMFjXgcoF7A",
+   "title": "CSC Services Rate List 2026 | Cyber Cafe Price List | Professional CSC Rate Chart | Csc New Update",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "hO9XVWLjnZE",
+   "title": "Cyber Cafe New Rate List  2025 | CSC सेण्टर पर किस सर्विस के लिए ग्राहक से कितना पैसा ले ?",
+   "channel": "Digitech Shailesh",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

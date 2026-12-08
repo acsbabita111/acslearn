@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-339",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5tu3vLf7XIg",
+   "title": "Still Wasting Hours Building Database? This AI Tool Designs Your Database in Minutes!  #vibecoding",
+   "channel": "Chandan Shaw",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "9wrLKR961Bw",
+   "title": "How to Use MS Access | Learn to Make Database in MS Access",
+   "channel": "Learn Coding",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "YTdqRcBJsIQ",
+   "title": "ms access me relationship in hindi | Relationship in ms access #access",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "s3_SlfV9IdM",
+   "title": "How to Create a Database and Tables In MYSQL Workbench | MYSQL Workbench Tutorial  |",
+   "channel": "Smart Simplified",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "8WY1jJCdv0I",
+   "title": "How to Create Firebase Database | Firebase Account & Project Tutorial | Free Database 2026",
+   "channel": "TECHNO KRRISH",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "BZcnhU0Mn4M",
+   "title": "How to Create Database in MongoDB Atlas & Compass (2026) 🔥 | Tutorial For Free MongoDB Cloud",
+   "channel": "WebX Learner",
+   "duration_sec": 409,
+   "made_for_kids": false
+  }
+ ]
+}

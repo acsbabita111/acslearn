@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-295",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KBwbFlOPxHo",
+   "title": "Antivirus क्या है | Antivirus kya hota hai |  Antivirus in computers Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "DWGnVsIRG9I",
+   "title": "कंप्यूटर वायरस और एंटीवायरस क्या है ? what is computer virus || what is antivirus .",
+   "channel": "SABA GURU",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "jRtpJaxcoYc",
+   "title": "What is Antivirus and how it works (Hindi)",
+   "channel": "ComputerHindiNotes",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "teF2R3a3bJw",
+   "title": "Kya Computer Me Antivirus Hona Jaruri Hai? | Antivirus important for Pirated Windows?",
+   "channel": "NCL Computer",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "ksYSNat3WBk",
+   "title": "Antivirus Software Kya Hota Hai | Antivirus Explained in Hindi",
+   "channel": "Dr. Kapil Govil",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "7PvPJvE792w",
+   "title": "Why no one use Antivirus ? | End of Antivirus",
+   "channel": "Technical Sagar",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "tjBIZ-sByCg",
+   "title": "एंटीवायरस क्या है? | Antivirus क्या होता है और यह कैसे काम करता है? | Cybersecurity Guide in Hindi",
+   "channel": "A7 Security Hunters",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "HsxquMmZmTA",
+   "title": "Windows 11 Ka Apna Antivirus?! Kya Aapko Alag Antivirus Ki Zarurat Hai?",
+   "channel": "Rounak Verma",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "m3lWu_PRpeI",
+   "title": "McAfee Antivirus क्या है | McAfee Antivirus Kaise Use Kare | McAfee Antivirus Full Information|",
+   "channel": "Game Freak",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "fcswFzMrVNc",
+   "title": "How Antivirus Works? Best Antivirus Software? Android Antivirus?",
+   "channel": "Technical Guruji",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

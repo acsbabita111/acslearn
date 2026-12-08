@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-315",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "P9pxz-OpYH0",
+   "title": "Mobile Se Computer Me Photo Kaise Dale | Phone Se Computer Me Photo Kaise Bheje",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "SZK-S3GucrE",
+   "title": "Mobile से Computer में Photos, Videos, Audio कैसे डालें  | Mobile Ka Video Compute Me Kaise Dale |",
+   "channel": "BK COMPUTER LAB",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "-EwBZVQjNRU",
+   "title": "Mobile Ka Photo Computer Mein Kaise Daale ? Mobile se Laptop me photo kaise dale",
+   "channel": "Gyan Tube",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "QNPRnqMI7-M",
+   "title": "Mobile se computer me Photo/ Video kaise dale📱| Mobile se computer me file transfer kaise kare",
+   "channel": "Tech Guru Support",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qx0BHAemVeI",
+   "title": "Whatsapp Se Computer Me Photo Kaise Dale |  Computer me photo kaise bheje whatsapp se",
+   "channel": "LEARN COMPUTER 2024",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "7m4CtdlOqsE",
+   "title": "Mobile Se Computer Me Photo Video Kaise Daale | How to Transfer Photo Video Mobile to Computer 2022",
+   "channel": "Tech Masala",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "tegLHg0I2NY",
+   "title": "Mobile ka photo computer mein kaise dalen | Phone ka photo pc me kaise bheje | Send photo in pc",
+   "channel": "GULAB GURU",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "XcWT9nNrR3w",
+   "title": "Apne Phone se Photo Computer/Laptop Mein Kaise Dalen | Apne Phone Ki Photo Laptop Mein Kaise Dalen",
+   "channel": "GULAB GURU",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "0CY3yPZfU9Y",
+   "title": "Mobile se Computer me Photo/ Video Kaise Dale (Without USB Cable) | Mobile Se Laptop me File Bheje",
+   "channel": "Tech Guru Support",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "Th9lYxUIpC0",
+   "title": "Apne Phone Ki Photo Laptop Mein Kaise Dalen| Mobile Ka Photo Computer Mein Kaise Daale",
+   "channel": "Mithilesh Online Gyan",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

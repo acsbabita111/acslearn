@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-316",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "o2BGCc_Tf7s",
+   "title": "WhatsApp Web Kaise Use Karte Hai, How to Use WhatsApp Web on Android, By Sikhe All in Hindi",
+   "channel": "Sikhe All In Hindi",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "uJVz1C1fpS8",
+   "title": "Laptop me whatsapp kaise chalaye | how to use whatsapp in laptop |how to download whatsapp in laptop",
+   "channel": "Manish Tech",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "RwEp5T20Irc",
+   "title": "Whatsapp web kaise use karte hai | how to use whatsapp web Without Qr Code Scan",
+   "channel": "Fabing Tech",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dg0C3G2F7mM",
+   "title": "Whatsapp web kaise use karte hai | How to use whatsapp web | Ek WhatsApp 2 mobile me kaise chalaye",
+   "channel": "TheeTube",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "tVuDtojCQAA",
+   "title": "Ek WhatsApp 2 Mobile Me Kaise Chalaye | How to use same WhatsApp Two Phones | 1 WhatsApp 2 mobile",
+   "channel": "TheeTube",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jh84OG8rAyw",
+   "title": "Whatsapp web kaise use karte hai | how to use whatsapp web | whatsapp web kaise use kare",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "SApwP8sTLHA",
+   "title": "WhatsApp Web Login Without QR Code I Laptop Me WhatsApp Web Kaise Chalayen Without QR",
+   "channel": "RKS Tech Info",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "AIejzxMFWns",
+   "title": "Whatsapp web kaise use karte hai | Whatsapp link device kaise kare | Whatsapp New Update 2024 🔥",
+   "channel": "Fabing Tech",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "ndIsBbtC7K8",
+   "title": "whatsapp web in iphone | how to use one whatsapp in two phones | whatsapp new update in iphone",
+   "channel": "Fabing Tech",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "8mBz-zF4xPg",
+   "title": "Whatsapp Web kaise use karte hai | How to use whatsapp web",
+   "channel": "Fabing Tech",
+   "duration_sec": 182,
+   "made_for_kids": false
+  }
+ ]
+}

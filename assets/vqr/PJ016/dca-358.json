@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-358",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LHvFxZ1IWrA",
+   "title": "Mobile se pdf me signature kaise kare | add signature in pdf in mobile",
+   "channel": "Techsore",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "OL483PeTDtw",
+   "title": "How To Add Signature In PDF File FREE | PDF Me Signature Kaise Kare Online",
+   "channel": "Techno Uplift",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "z6wjO28mNc0",
+   "title": "Pdf Me Signature Copy Paste Kaise Kare | How To Copy Paste Signature From Documents",
+   "channel": "SBS TECH",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "i15B5c9EqrM",
+   "title": "How to add Signature in any PDF File | Add Hand Signature in Any PDF | Pdf me Signature Kaise Kare",
+   "channel": "Study Worlds Technology",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "mVrO6NdsqIY",
+   "title": "Digital Signature Validate Kaise Kare | Digital Sign Verify Kaise Kare | Pdf Digital Sign Validate",
+   "channel": "Technical Teacher",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jtt-IjONju4",
+   "title": "Pdf File Me Signature Kaise Kare | How To Add Signature In Pdf File",
+   "channel": "Parasar Tech",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "lhDG3j2GPxU",
+   "title": "How To Add Signature In Pdf File | Pdf Mein Signature Kaise Kare?",
+   "channel": "Tech Guru Support",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "VRM4Oahrt_8",
+   "title": "How to Digitally Sign A PDF or Documents with DSC (Digital Signature)",
+   "channel": "CA Sumit Sharma",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "LIQyLTFdQUI",
+   "title": "How To Add Signature In Pdf File In iPhone | iPhone se Pdf Me Sign Kaise Add Kare",
+   "channel": "Techsore",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "r34ixTAw_54",
+   "title": "PDF File Me Signature Kaise Kare? PDF में हाथ से लिखा Signature कैसे डाले?",
+   "channel": "My Hindi Tricks",
+   "duration_sec": 293,
+   "made_for_kids": false
+  }
+ ]
+}

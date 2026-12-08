@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-307",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ADoYrEawgJ8",
+   "title": "4G Data Balance ki Chori??? Why Daily Data Limit exhausting very fast | Solution for Jio Airtel & Vi",
+   "channel": "Utsab Rocks Tech",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "CPyYfwhuhMw",
+   "title": "Mobile data चोरी होने से कैसे बचाएं ☑️",
+   "channel": "Tech With Shani",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "XQz-Js2jkUg",
+   "title": "data chori ho raha hai kaise pata karenge ? सावधान रहे इस ऐप्स से #tech #ytshorts",
+   "channel": "Irshad Tech official",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "IIDHoYhl17k",
+   "title": " अपने Phone को Data Chori Se Kaise Bachaye 2025 🤫 How to avoid data theft 😱 डेटा चोरी से कैसे बचें।।",
+   "channel": "Himachal Mahto ",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "KgbX6g0ENCg",
+   "title": "क्या आपका data चोरी हो रहा है? 😱 Mobile hacking का पूरा सच | Data Theft Explained in Hindi",
+   "channel": "सनातन भक्ति ⭐",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "6I5sB3tKooM",
+   "title": "Mobile Data (Internet) Jaldi Khatam Ho Jata Hai | Mb/Data Jaldi Khatam Ho Jata Hai Kya Kare | 2025",
+   "channel": "Hindi Tutorials",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nee58K89TBQ",
+   "title": "Biggest Data Theft: India में अब तक की सबसे बड़ी डाटा-चोरी, क्या करती हैं कंपनियां आपके डाटा का?",
+   "channel": "Uncut",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vozgdfrz2is",
+   "title": "MOBILE में DATA चोरी कैसे होता है APPLICATION चुराते हैं आपका PRIVATE DATA Android Privacy& Security",
+   "channel": "Exam Tech Solution",
+   "duration_sec": 527,
+   "made_for_kids": false
+  }
+ ]
+}

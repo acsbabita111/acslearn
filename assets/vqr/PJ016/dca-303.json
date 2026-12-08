@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-303",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PS8gXCGsRQ0",
+   "title": "Digital Safety | बच्चों की ऑनलाइन सुरक्षा | Educational Cartoon in Hindi | Narayani Kids Academy",
+   "channel": "Dombivali News",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "meM_HLWnWi4",
+   "title": "🪔 Happy Diwali 2025 🪔 | Safety Tips | Hindi Nursery Rhymes - Zappy Toons",
+   "channel": "ZappyToons - Hindi Nursery Rhymes and Stories",
+   "duration_sec": 130,
+   "made_for_kids": true
+  },
+  {
+   "id": "SP72F6Llvkc",
+   "title": "सड़क सुरक्षा पर बच्चों के लिए वीडियो | यातायात के नियम | सड़क सुरक्षा क्यों आवश्यक है? | Road Safety",
+   "channel": "Learning Junction Hindi",
+   "duration_sec": 209,
+   "made_for_kids": true
+  },
+  {
+   "id": "rsPXh5Fd3Lg",
+   "title": "10 cyber safety tips and advice for your children- बच्चों के लिए साइबर सुरक्षा टिप्स",
+   "channel": "lawyer guruji",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "lFkZaSz6xQ4",
+   "title": "बच्चों की सुरक्षा के लिए प्रार्थना | हर मसीही माता पिता जरूर इस देखे और बच्चों के लिए अंगीकार करे।",
+   "channel": "Masihi Prayer",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "1RueZcBIL_o",
+   "title": "GPS Tracker for Kids | How to track your kids | बच्चों की सुरक्षा अब आपके हाथो में | 9599510596",
+   "channel": "Fox Track",
+   "duration_sec": 399,
+   "made_for_kids": false
+  }
+ ]
+}

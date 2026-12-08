@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-300",
+ "language": "hi",
+ "checked_on": "2026-12-09",
+ "expires_on": "2027-01-08",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "T4hHBtcqCbw",
+   "title": "How To Check Apps Permissions | Apps Ke Permission Ko Kaise Check Kare.",
+   "channel": "Tech",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "Uyj3jgorkS8",
+   "title": "Phone Mein Secret App Permissions Kaise Check Aur Band Karein?😰 | How to Stop Hidden Permissions 🚀",
+   "channel": "Technical Shrotriy ",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "Jo1eo_5E6r4",
+   "title": "Phone में App Permission कैसे Check करें? Camera, Location और Mic Settings",
+   "channel": "Tec Raja Help ",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "mJH9dGpiGLI",
+   "title": "ऐप परमिशन कैसे चेक करें?Allow and deny Location permission",
+   "channel": "TECH INFORMATION VIDEOS",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "q0CCd2MajkA",
+   "title": "iPhone App Permissions कैसे Check करें? 😱 कौन सा App आपको Track कर रहा है | iPhone Privacy Settings ",
+   "channel": "Mototech vikki ",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "wFEQiHR2NKY",
+   "title": "अपनी बिल्डिंग परमिशन फाइल को कैसे चेक करें, Online Building Permission File Status Check, #abpas3",
+   "channel": "i'm Engineer_21",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "RDNGUZidtg0",
+   "title": "आपकी बिल्डिंग परमिशन फाइल किसके पास है कैसे चेक करें। #Online Building Permission File Check।।",
+   "channel": "i'm Engineer_21",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "HH8-VQCJznQ",
+   "title": "How to check all application permission || किसी भी ऐप का परमिशन कैसे देखें",
+   "channel": "Irshad YT AKHTA",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "k1Lbi_3_XRk",
+   "title": "Gmail कहाँ कहाँ Login है कैसे Check करें? WhatsApp और Phone Spy Check करें | How To Chake Gmail Long",
+   "channel": "Mannu Tech",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "UlvGK-0Ott8",
+   "title": "How to check App permission App क्या क्या देख रहा है कैसे Check करते है",
+   "channel": "All is here Tv",
+   "duration_sec": 350,
+   "made_for_kids": false
+  }
+ ]
+}
