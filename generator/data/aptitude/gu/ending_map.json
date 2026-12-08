@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → गुजराती प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में गुजराती \"આ/આને\" जुड़ सकता है। संबोधन \"તમે\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "કેવું લાગે છે?",
+    "how does it feel to think about it?": "વિચારીને કેવું લાગે છે?",
+    "how would that feel?": "કેવું લાગશે?",
+    "how would that be?": "કેવું રહેશે?",
+    "would you enjoy it?": "તમને સારું લાગશે?",
+    "would you like it?": "ગમશે?",
+    "would it suit you?": "તમને ફાવશે?",
+    "does it appeal to you?": "મનને ગમે છે?",
+    "would it be fun?": "મજા આવશે?",
+    "would that feel good?": "સારું લાગશે?",
+    "would you want to?": "કરવા માગશો?",
+    "would you enjoy doing it?": "કામમાં મન લાગશે?",
+    "could you do it?": "કરી શકશો?",
+    "would you do it?": "કરશો?",
+    "would you think about it?": "વિચારી જોશો?",
+    "do you have the courage?": "હિંમત છે?",
+    "would you have the patience?": "ધીરજ રહેશે?",
+    "would you learn this skill?": "આ હુનર શીખશો?",
+    "does the idea appeal to you?": "આ વિચાર મનને ગમે છે?",
+    "do you want to do it?": "કરવાનું મન થાય છે?"
+  },
+  "altPrefix": [
+    "આ ",
+    "આને "
+  ]
+}

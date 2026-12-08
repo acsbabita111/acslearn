@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v2.7 (परत-4)
+# generator/build_learner_consent_lang.py v2.9 (परत-4)
+# v2.9 (08-Dec-2026, गुजराती पैनल): gu जुड़ी (font Noto Sans Gujarati; पूर्ण-विराम "."); बाक़ी 15 पन्ने अक्षर-अक्षर वही।
 # v2.8 (08-Dec-2026): bdi() tag के भीतर नहीं (ऊपर देखें)।
 # v2.7 (08-Dec-2026, उर्दू पैनल): उर्दू की नई पूरी तालिका (X_HI, X_EG समेत; पुरानी पंक्ति की जगह)। दाएँ से बाएँ वाली पैनल-भाषा की VER-पंक्ति यंत्र के <bdi> से नहीं गुज़रती:
 #   rules-gate.js पन्ने में "<b>Version: 1.3</b>" हूबहू खोजता है; तालिका ख़ुद उसे <bdi dir="ltr"> में रखती है। अरबी (पैनल-भाषा नहीं) अक्षर-अक्षर पहले जैसी।
@@ -32,6 +33,7 @@ FONT={'zh':("Noto+Sans+SC:wght@400;600;700;800","'Noto Sans SC',sans-serif"),
  'te':("Noto+Sans+Telugu:wght@400;600;700;800","'Noto Sans Telugu',sans-serif"),
  'kn':("Noto+Sans+Kannada:wght@400;600;700;800","'Noto Sans Kannada',sans-serif"),
  'or':("Noto+Sans+Oriya:wght@400;600;700;800","'Noto Sans Oriya',sans-serif"),
+ 'gu':("Noto+Sans+Gujarati:wght@400;600;700;800","'Noto Sans Gujarati',sans-serif"),
  'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
 RTL={'ar','ur'}
 DANDA={'or','as','pa'}   # v2.6: अपना पूर्ण-विराम "।" (बांग्ला L15 में है, वहाँ यह जाँच लगती ही नहीं)
