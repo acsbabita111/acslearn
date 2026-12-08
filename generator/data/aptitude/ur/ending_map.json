@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → उर्दू प्रश्न का अनिवार्य अंत (उर्दू का प्रश्नचिह्न ؟)। altPrefix: हिंदी के \"यह …?\" वाले अंत में उर्दू \"یہ/اسے\" जुड़ सकता है। संबोधन \"آپ\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "کیسا لگتا ہے؟",
+    "how does it feel to think about it?": "سوچ کر کیسا لگتا ہے؟",
+    "how would that feel?": "کیسا لگے گا؟",
+    "how would that be?": "کیسا رہے گا؟",
+    "would you enjoy it?": "آپ کو اچھا لگے گا؟",
+    "would you like it?": "پسند آئے گا؟",
+    "would it suit you?": "آپ کو راس آئے گا؟",
+    "does it appeal to you?": "دل کو بھاتا ہے؟",
+    "would it be fun?": "مزہ آئے گا؟",
+    "would that feel good?": "اچھا لگے گا؟",
+    "would you want to?": "کرنا چاہیں گے؟",
+    "would you enjoy doing it?": "کام میں دل لگے گا؟",
+    "could you do it?": "کر سکیں گے؟",
+    "would you do it?": "کریں گے؟",
+    "would you think about it?": "سوچ کر دیکھیں گے؟",
+    "do you have the courage?": "ہمت ہے؟",
+    "would you have the patience?": "صبر رہے گا؟",
+    "would you learn this skill?": "یہ ہنر سیکھیں گے؟",
+    "does the idea appeal to you?": "یہ خیال دل کو بھاتا ہے؟",
+    "do you want to do it?": "کرنے کا دل کرتا ہے؟"
+  },
+  "altPrefix": [
+    "یہ ",
+    "اسے "
+  ]
+}

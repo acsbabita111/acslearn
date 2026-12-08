@@ -1,0 +1,64 @@
+/* ════════════════════════════════════════════════════════════
+   panel_rtl.css v1.0 · 08-Dec-2026 · उर्दू उ-0 · पैनल की दाएँ-से-बाएँ (RTL) परत
+   यह फ़ाइल सिर्फ़ तब लगती है जब पैनल किसी दाएँ-से-बाएँ भाषा (पहली: उर्दू) में हो:
+   assets/panel_i18n.js v2.0 पन्ने पर <html dir="rtl" class="acs-rtl"> लगाता है और यह फ़ाइल जोड़ता है।
+   हर नियम html.acs-rtl के भीतर है, इसलिए हिंदी, English और बाक़ी भाषाओं पर इसका कोई असर नहीं।
+   font और पंक्ति की ऊँचाई पैक से आती हैं (--acs-rtl-ff, --acs-rtl-lh); इस फ़ाइल में किसी भाषा का नाम नहीं।
+   ═══════════════════════════════════════════════════════════ */
+
+/* 1. अक्षर: उस भाषा का font; Latin अक्षर Inter से; अक्षरों के बीच की दूरी शून्य (जुड़ी लिपि टूटे नहीं) */
+html.acs-rtl body, html.acs-rtl button, html.acs-rtl input, html.acs-rtl select,
+html.acs-rtl textarea, html.acs-rtl option, html.acs-rtl label{
+  font-family:var(--acs-rtl-ff),'Inter','Noto Sans',sans-serif!important; letter-spacing:0!important }
+html.acs-rtl body{ line-height:var(--acs-rtl-lh,1.9) }
+html.acs-rtl body p, html.acs-rtl body li, html.acs-rtl body label, html.acs-rtl body button,
+html.acs-rtl body a, html.acs-rtl body td, html.acs-rtl body th, html.acs-rtl body small,
+html.acs-rtl body summary, html.acs-rtl body .pd, html.acs-rtl body .hint, html.acs-rtl body .note{
+  line-height:var(--acs-rtl-lh,1.9)!important }
+html.acs-rtl body h1, html.acs-rtl body h2, html.acs-rtl body h3, html.acs-rtl body h4{ line-height:1.8!important; letter-spacing:0!important }
+
+/* 2. जो हमेशा बाएँ से दाएँ पढ़ा जाता है: email, फ़ोन, संख्या, पासवर्ड, पता (URL), OTP */
+html.acs-rtl input[type=email], html.acs-rtl input[type=tel], html.acs-rtl input[type=number],
+html.acs-rtl input[type=password], html.acs-rtl input[type=url], html.acs-rtl input[inputmode=numeric],
+html.acs-rtl input[autocomplete=one-time-code], html.acs-rtl input[name*=email], html.acs-rtl input[id*=email],
+html.acs-rtl input[id*=Email], html.acs-rtl input[id*=mobile], html.acs-rtl input[id*=phone], html.acs-rtl input[id*=pin]{
+  direction:ltr; text-align:right }
+html.acs-rtl input[type=date]{ direction:ltr; text-align:right }
+
+/* 3. पन्नों में बाएँ/दाएँ लिखे नियम उलटे (dashboard.css, लॉगिन, रजिस्ट्रेशन, गाइड) */
+html.acs-rtl [style*="text-align:left"], html.acs-rtl [style*="text-align: left"]{ text-align:right!important }
+html.acs-rtl .lvthead span:first-child, html.acs-rtl .lvc-name, html.acs-rtl .crscard.v2 .crsbody,
+html.acs-rtl .nazar .nzr, html.acs-rtl .rpin, html.acs-rtl .rswb, html.acs-rtl .role-card,
+html.acs-rtl .docPreviewWrap, html.acs-rtl .acc-head, html.acs-rtl table.qual th, html.acs-rtl table.qual td{ text-align:right }
+html.acs-rtl .side .si{ text-align:right }
+/* रंगीन किनारी: बाएँ की जगह दाएँ */
+html.acs-rtl .k1card{ border-left:1px solid var(--border); border-right:6px solid #9aa9bd }
+html.acs-rtl .k1card.st-active, html.acs-rtl .k1card.st-approved{ border-right-color:var(--green) }
+html.acs-rtl .k1card.st-notice, html.acs-rtl .k1card.st-offered, html.acs-rtl .k1card.st-review{ border-right-color:var(--gold) }
+html.acs-rtl .k1card.st-left_no_notice, html.acs-rtl .k1card.st-returned, html.acs-rtl .k1card.st-cancelled{ border-right-color:#B71C1C }
+html.acs-rtl .rpin{ border-left:1.5px solid var(--border); border-right:5px solid var(--blue) }
+html.acs-rtl .omg{ border-left:none; border-right:4px solid var(--gold) }
+html.acs-rtl .k1ar.ocs.ocmiss{ border-left:none; border-right:4px solid #B71C1C; padding-left:0; padding-right:10px }
+html.acs-rtl .role-group-head{ border-left:1px solid var(--border); border-right:5px solid var(--gold) }
+html.acs-rtl [style*="border-left:6px solid #F9A825"]{ border-left:1px solid #F9A825!important; border-right:6px solid #F9A825!important }
+/* बाएँ/दाएँ की दूरी */
+html.acs-rtl .gstat b, html.acs-rtl .nazar .nzl{ margin-left:0; margin-right:6px }
+html.acs-rtl .k1day{ margin-right:0; margin-left:4px }
+html.acs-rtl .spin{ margin-right:0; margin-left:4px }
+html.acs-rtl .ocrules .ocrl{ padding-left:0; padding-right:26px }
+html.acs-rtl .acc-body ul{ padding-left:0; padding-right:24px }
+html.acs-rtl [style*="padding-left:22px"]{ padding-left:4px!important; padding-right:22px!important }
+html.acs-rtl .pwdwrap input{ padding-right:12px; padding-left:46px }
+html.acs-rtl .eyeBtn{ right:auto; left:6px }
+/* बातचीत: अपना संदेश दूसरी तरफ़ */
+html.acs-rtl .omb.me{ margin-left:0; margin-right:auto }
+/* खुलने-बंद होने का निशान, प्रगति-पट्टी का भराव और उसका अंक */
+html.acs-rtl .k1acc summary::after{ right:auto; left:14px }
+html.acs-rtl .cgbar i{ left:auto; right:0 }
+html.acs-rtl .cgpc{ right:auto; left:12px }
+html.acs-rtl .lvtbl .lvtrow::before{ left:auto; right:0; border-radius:0 16px 16px 0 }
+
+
+/* 4. brand का नाम (Applied Computer School®) और रोमन पहचान: अक्षर बाएँ से दाएँ, ® नाम के बाद ही */
+html.acs-rtl .tt strong, html.acs-rtl #acsName{ direction:ltr; unicode-bidi:isolate }
+html.acs-rtl #acsFootName, html.acs-rtl .sub{ unicode-bidi:plaintext }

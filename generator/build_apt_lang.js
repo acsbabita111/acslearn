@@ -207,9 +207,11 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
   if (fails.length) return;
   var out = hi, rtl = META.dir === "rtl";
   /* दाएँ-से-बाएँ भाषा: Latin/अंक के टुकड़े <bdi dir="ltr"> में (फ़ोन-नंबर, ब्रांड, दाम उलटे न दिखें) */
-  var BDI = /[A-Za-z0-9](?:[A-Za-z0-9\u20b9$@.,:+%\/'&#;-]|(?: )(?=[A-Za-z0-9\u20b9$]))*[A-Za-z0-9%.\u20b9$]|[A-Za-z0-9\u20b9$]/g;
+  /* (08-Dec-2026, उर्दू v1.0) टुकड़े के अंत का ® या ™ भी उसी टुकड़े में: "Applied Computer School®" में निशान "School" के ठीक बाद दिखे */
+  /* (08-Dec-2026, उर्दू v1.0) ( ) के भीतर का टुकड़ा, जैसे "(Aptitude Test)", दो पंक्तियों में न टूटे: उसकी खाली जगहें न-टूटने वाली (no-break space) */
+  var BDI = /[A-Za-z0-9](?:[A-Za-z0-9\u20b9$@.,:+%\/'&#;-]|(?: )(?=[A-Za-z0-9\u20b9$]))*[A-Za-z0-9%.\u20b9$\u00ae\u2122]|[A-Za-z0-9\u20b9$]/g;
   an.slice().sort(function (a, b) { return b.length - a.length; }).forEach(function (x, idx) {
-    var t = tr[x]; if (rtl && t.indexOf("<") < 0 && x !== an[0]) t = t.replace(BDI, function (r) { return '<bdi dir="ltr">' + r + "</bdi>"; });
+    var t = tr[x]; if (rtl && t.indexOf("<") < 0 && x !== an[0]) t = t.replace(BDI, function (r, o, str) { if (str.charAt(o - 1) === "(" && str.charAt(o + r.length) === ")") r = r.replace(/ /g, "\u00a0"); return '<bdi dir="ltr">' + r + "</bdi>"; });
     var from = ">" + x + "<"; if (count(out, from) < 1) { bad(st, "खंड नहीं मिला: " + x.slice(0, 50)); return; } out = out.split(from).join(">" + t + "<"); });
   aa.slice().sort(function (a, b) { return b.length - a.length; }).forEach(function (x) { var from = '="' + x + '"'; if (count(out, from) < 1) { bad(st, "गुण नहीं मिला: " + x.slice(0, 50)); return; } out = out.split(from).join('="' + trA[x] + '"'); });
   function one(from, to, label, n) { var c = count(out, from); if (c !== (n || 1)) { bad(st, label + ": " + c + " बार मिला, चाहिए " + (n || 1)); return; } out = out.split(from).join(to); }

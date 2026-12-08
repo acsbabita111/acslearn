@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    panel_i18n.js v1.8 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   • (v2.0, 08-Dec-2026, उर्दू उ-0) छठी भाषा: उर्दू (ur), पहली दाएँ-से-बाएँ (RTL) भाषा। पैक में "rtl" खाना हो (generator
+     lib_panel_langs.js के isRtl से लिखता है: {ff: font का नाम, gf: Google Fonts का नाम, lh: पंक्ति की ऊँचाई}), तो पन्ने पर
+     <html dir="rtl" class="acs-rtl">, उस भाषा का font (एक बार), और /assets/panel_rtl.css (दिशा वाले नियम) लगते हैं।
+     दूसरी भाषा या हिंदी पर लौटते ही पन्ने की पुरानी दिशा वापस, class हटती है। बाक़ी भाषाओं का व्यवहार वही।
    • (07-Dec-2026, ओड़िया) पाँचवीं भाषा: ओड़िया (or)। सिर्फ़ भाषा-सूची (LANGS) में एक पंक्ति और पैक का पता (PACK); इंजन का बर्ताव वही।
      ओड़िया का पूर्ण-विराम "।" पैक के dn:1 से (बांग्ला जैसा)।
    • (v1.8, कन्नड़ क-3) data के नाम उस भाषा में: पैक की नाम-तालिका "N" (English नाम → उस भाषा का नाम) और साँचे "NT"
@@ -50,14 +54,14 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="1.9";
+var VER="2.0";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
    (जो रूप दूसरे जैसा ही हो, वह दोबारा नहीं)। तीनों नाम साइट के 🌐 बटन की तालिका (acs-universal.js:
    ACS_LANG_DEVA, ACS_LANG_ROMAN, ACS_LANG_NAMES) से हूबहू; पहरा: dev_lang_switch_check.js। */
-var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"]];
-var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js"};
+var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"]];
+var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js"};
 /* (v1.9, बांग्ला ब-1) DEVC = "इस पाठ में हिंदी बची है?"। आम तौर पर देवनागरी-खंड का कोई भी चिह्न (DEVA)। जिस भाषा का अपना
    पूर्ण-विराम "।" है (पैक में dn:1: बांग्ला, असमिया, ओड़िया, पंजाबी), वहाँ "।" और "॥" नहीं गिने जाते (DEVL): वरना बदला हुआ
    पाठ "हिंदी" दिखता और उसका "।" "." में बदल जाता। भाषा बदलते ही useLang इसे दोबारा तय करता है। */
@@ -301,7 +305,7 @@ function restore(){
     for(a in rec){ if(!rec.hasOwnProperty(a)) continue;
       if(a==="value"){ if(el.value===rec[a].t) el.value=rec[a].o; }
       else if(el.getAttribute(a)===rec[a].t) el.setAttribute(a,rec[a].o); } }
-  swapNav(false); bodyCls(false); sortAll(false);
+  swapNav(false); bodyCls(false); sortAll(false); dirOn(false);
   if(TITLE0!==null) document.title=TITLE0;
 }
 /* कोड के लिए: किसी element का हिंदी मूल पाठ (option, लॉक-पट्टी आदि) */
@@ -370,13 +374,33 @@ function emit(){ try{ var ev; if(typeof CustomEvent==="function") ev=new CustomE
 /* (19-Nov-2026, खेप E-4) ACS EXAM ऐप के भीतर: ऐप के अपने कुछ शब्द (पीछे का बटन, इंटरनेट न होने का पन्ना) इसी भाषा में दिखें */
 function appLang(){ try{ if(window.ACSApp && typeof window.ACSApp.setLang==="function") window.ACSApp.setLang(String(CUR)); }catch(e){} }
 document.addEventListener("acs-panel-lang", appLang);
+/* (v2.0, उर्दू उ-0) दाएँ से बाएँ: RT = पैक का "rtl" खाना (या null)। DIR0 = पन्ने की अपनी दिशा (लौटाने के लिए)। */
+var RT=null, DIR0=null, RTLCSS=false, RTFONT={};
+function dirOn(on){
+  var h=document.documentElement; if(!h) return;
+  try{
+    if(on&&RT){
+      if(DIR0===null) DIR0=h.getAttribute("dir")||"";
+      h.setAttribute("dir","rtl"); if(h.classList) h.classList.add("acs-rtl");
+      if(RT.ff&&/^[A-Za-z0-9 ]+$/.test(RT.ff)) h.style.setProperty("--acs-rtl-ff","'"+RT.ff+"'");
+      if(RT.lh&&/^[0-9.]+$/.test(String(RT.lh))) h.style.setProperty("--acs-rtl-lh",String(RT.lh));
+      var hd=document.head||h, l;
+      if(!RTLCSS){ RTLCSS=true; l=document.createElement("link"); l.rel="stylesheet"; l.href="/assets/panel_rtl.css?v="+VER; hd.appendChild(l); }
+      if(RT.gf&&/^[A-Za-z0-9+]+$/.test(RT.gf)&&!RTFONT[RT.gf]){ RTFONT[RT.gf]=1; l=document.createElement("link"); l.rel="stylesheet";
+        l.href="https://fonts.googleapis.com/css2?family="+RT.gf+":wght@400;700&display=swap"; hd.appendChild(l); }
+    } else if(DIR0!==null){
+      if(DIR0) h.setAttribute("dir",DIR0); else h.removeAttribute("dir");
+      if(h.classList) h.classList.remove("acs-rtl"); h.style.removeProperty("--acs-rtl-ff"); h.style.removeProperty("--acs-rtl-lh"); DIR0=null;
+    }
+  }catch(e){}
+}
 var TITLE0=null;
 function activate(){
   if(!D||!document.body) return;
   ACTIVE=true;
   try{ document.documentElement.setAttribute("lang",CUR); }catch(e){}
   try{ if(TITLE0===null) TITLE0=document.title; if(DEVC.test(document.title)) document.title=tr(document.title); }catch(e){}
-  walk(document.body); sortAll(true); swapNav(true); bodyCls(true); startObs(); bar();
+  dirOn(true); walk(document.body); sortAll(true); swapNav(true); bodyCls(true); startObs(); bar();
 }
 /* जिन पन्नों पर body.hi/body.en से फ़ॉन्ट चुना जाता है (जैसे लॉगिन), वहाँ class भी बदले */
 var HADHI=null;
@@ -405,7 +429,7 @@ function bar(){
   if(!document.body) return;
   var b=document.getElementById("acsPanelLangBar");
   if(!b){
-    b=document.createElement("div"); b.id="acsPanelLangBar"; b.setAttribute("role","group");
+    b=document.createElement("div"); b.id="acsPanelLangBar"; b.setAttribute("role","group"); b.setAttribute("dir","ltr");   /* (v2.0) भाषा-पट्टी हर भाषा में एक ही दिशा में */
     b.setAttribute("aria-label","भाषा / Language");
     b.style.cssText="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:8px auto;font-size:16px";
     var slot=document.getElementById("acsPanelLangSlot");
@@ -418,7 +442,7 @@ function bar(){
       +(on?'background:#1565C0;color:#fff':'background:#fff;color:#1565C0')+'">'+names3(LANGS[i])+'</button>';
   }
   /* (v1.6) AI-मसौदा की सूचना: पैक की भाषा में, पट्टी के नीचे पूरी चौड़ाई में */
-  if(ACTIVE&&DRAFT) h+='<div id="acsPanelDraft" lang="'+CUR+'" style="flex-basis:100%;text-align:center;font-size:16px;line-height:1.5;color:#5a4300;background:#FFF8E1;border:1px solid #F9A825;border-radius:8px;padding:6px 10px">ℹ️ '+String(DRAFT).replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</div>';
+  if(ACTIVE&&DRAFT) h+='<div id="acsPanelDraft" lang="'+CUR+'" dir="'+(RT?"rtl":"auto")+'" style="flex-basis:100%;text-align:center;font-size:16px;line-height:1.5;color:#5a4300;background:#FFF8E1;border:1px solid #F9A825;border-radius:8px;padding:6px 10px">ℹ️ '+String(DRAFT).replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</div>';
   b.innerHTML=h;
   var bs=b.querySelectorAll("button[data-plang]");
   for(i=0;i<bs.length;i++) bs[i].onclick=function(){ set(this.getAttribute("data-plang")); };
@@ -435,12 +459,12 @@ function load(c, cb){
   (document.head||document.documentElement).appendChild(s);
 }
 function useLang(c, cb){
-  if(c==="hi"){ if(ACTIVE){ ACTIVE=false; restore(); } CUR="hi"; D=null; KEYS=[]; MEMO={}; TPL=[]; DRAFT=""; OWN={}; NM=null; NT=[]; DEVC=DEVA; compileL(null);
+  if(c==="hi"){ if(ACTIVE){ ACTIVE=false; restore(); } dirOn(false); RT=null; CUR="hi"; D=null; KEYS=[]; MEMO={}; TPL=[]; DRAFT=""; OWN={}; NM=null; NT=[]; DEVC=DEVA; compileL(null);
     try{ document.documentElement.setAttribute("lang","hi"); }catch(e){} bar(); unwait(); emit(); if(cb) cb(true); return; }
   load(c, function(pk){
     if(!pk){ unwait(); bar(); if(cb) cb(false); return; }
     if(ACTIVE&&CUR!==c){ ACTIVE=false; restore(); }
-    CUR=c; D=pk.D; DEVC=pk.dn?DEVL:DEVA; DRAFT=pk.draft||""; OWN=pk.P||{}; MEMO={}; KEYS=Object.keys(D).sort(function(a,b){ return b.length-a.length; }); TPL=compileT(pk.T);
+    CUR=c; D=pk.D; DEVC=pk.dn?DEVL:DEVA; RT=(pk.rtl&&typeof pk.rtl==="object")?pk.rtl:null; if(!RT) dirOn(false); DRAFT=pk.draft||""; OWN=pk.P||{}; MEMO={}; KEYS=Object.keys(D).sort(function(a,b){ return b.length-a.length; }); TPL=compileT(pk.T);
     GEO={}; var g=pk.G||[], gi; for(gi=0;gi<g.length;gi++) GEO[g[gi]]=1;
     NM=pk.N||null; NT=compileN(pk.NT); compileL(pk.L, pk.LK, pk.LS, pk.LP);
     function go(){ activate(); unwait(); emit(); if(cb) cb(true); }
@@ -466,5 +490,6 @@ function boot(){ bar(); if(START!=="hi") useLang(START); else appLang(); }
 if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",boot); else boot();
 
 window.ACS_PANEL_I18N={ version:VER, lang:function(){ return CUR; }, langs:LANGS, has:known, set:set, tr:function(t){ return tr(String(t)); },
-  walk:walk, src:src, own:function(h){ return ACTIVE?ownHref(String(h)):String(h); }, name:function(en){ return nameOwn(en); }, get active(){ return ACTIVE; } };
+  walk:walk, src:src, own:function(h){ return ACTIVE?ownHref(String(h)):String(h); }, name:function(en){ return nameOwn(en); }, get active(){ return ACTIVE; },
+  rtl:function(){ return !!(ACTIVE&&RT); } };
 })();

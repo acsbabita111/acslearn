@@ -1,5 +1,6 @@
 /* ============================================================
-   generator/dev_lang_public_check.js : v1.1 (06-Dec-2026: साइट की भाषा-सूची .acs-langs जाँच से बाहर, क्योंकि वह अब पन्ना खुलते ही भरी रहती है; v1.0 17-Nov-2026, कन्नड़ क-4) · जाँच-यंत्र
+   generator/dev_lang_public_check.js : v1.2 (08-Dec-2026, उर्दू: दाएँ से बाएँ वाले पन्ने पर <bdi> के भीतर का Latin टुकड़ा पड़ोस के अक्षरों के साथ पढ़ा जाता है, ताकि "अपनी लिपि (Latin)" वाली छूट वैसी ही लगे। बाएँ से दाएँ वाले पन्नों पर कुछ नहीं बदला।)
+   v1.1 (06-Dec-2026: साइट की भाषा-सूची .acs-langs जाँच से बाहर, क्योंकि वह अब पन्ना खुलते ही भरी रहती है; v1.0 17-Nov-2026, कन्नड़ क-4) · जाँच-यंत्र
    काम: एक भाषा के तीन सार्वजनिक पन्ने (भाषा-घर, करियर, करियर टेस्ट) चलते हुए रूप में देखना।
    Founder का आदेश (16-Nov-2026): "कन्नड मे सब कुछ कन्नड मे ही हो। अंग्रेजी कहे को रहेगा।"
    यह यंत्र पन्ने को नक़ली browser (jsdom) में उसकी अपनी scripts के साथ खोलता है (links.js, acs-universal.js,
@@ -61,7 +62,11 @@ function texts(c) {
   /* छोड़े जाते हैं: भाषा चुनने की सूची (हर भाषा का नाम उसकी अपनी लिपि में) और डाक-पता (#acsAddr: नियम से Latin में) */
   const out = [], SKIP = "script,style,noscript,template,#acsLangList,[data-lname],#acsAddr,#acsTranslatePanel .acs-langs";   /* (06-Dec-2026, v1.1) साइट की भाषा-सूची अब पन्ना खुलते ही भरी रहती है; उसमें हर भाषा का नाम तीन रूप में (Founder का नियम, 15-Nov-2026) */
   const tw = c.d.createTreeWalker(c.d.body, c.w.NodeFilter.SHOW_TEXT); let n;
-  while ((n = tw.nextNode())) { const t = n.nodeValue.replace(/\s+/g, " ").trim(); if (!t) continue; const e = n.parentElement; if (!e || e.closest(SKIP)) continue; out.push({ where: "पाठ", t }); }
+  while ((n = tw.nextNode())) { let t = n.nodeValue.replace(/\s+/g, " ").trim(); if (!t) continue; const e = n.parentElement; if (!e || e.closest(SKIP)) continue;
+    /* (08-Dec-2026, v1.2, उर्दू) दाएँ से बाएँ वाले पन्ने पर Latin टुकड़ा <bdi> के भीतर अलग text-node होता है। उसे पड़ोस के अक्षरों के साथ पढ़ो,
+       ताकि "अपनी लिपि (Latin)" वाली छूट वैसे ही लगे जैसे बाएँ से दाएँ वाले पन्नों पर लगती है। बाक़ी पन्नों पर कुछ नहीं बदलता। */
+    if (e.tagName === "BDI") { const pv = e.previousSibling, nx = e.nextSibling; t = (((pv && pv.nodeType === 3) ? pv.nodeValue.slice(-12) : "") + t + ((nx && nx.nodeType === 3) ? nx.nodeValue.slice(0, 3) : "")).replace(/\s+/g, " ").trim(); }
+    out.push({ where: "पाठ", t }); }
   c.d.querySelectorAll("[aria-label],[title],[alt],[placeholder]").forEach(e => { if (e.closest(SKIP)) return; ["aria-label", "title", "alt", "placeholder"].forEach(a => { const v = e.getAttribute(a); if (v && v.trim()) out.push({ where: a, t: v.trim() }); }); });
   return out;
 }
@@ -112,7 +117,7 @@ function english(t) { let x = " " + t + " "; PUBLIC_KEEP.forEach(k => { x = x.sp
     c.dom.window.close(); }
   await wait(200);
   console.log("\nजाँचें: पास " + pass + " · फेल " + fail + (RACE ? " · (jsdom की बंद खिड़की वाली दौड़ " + RACE + " बार छोड़ी गई)" : ""));
-  if (fail) { console.log("⛔ dev_lang_public_check v1.0 : " + LG + " के सार्वजनिक पन्ने ठीक नहीं"); process.exit(1); }
-  console.log("🏁 dev_lang_public_check v1.0 : " + LG + " के तीन सार्वजनिक पन्ने पास");
+  if (fail) { console.log("⛔ dev_lang_public_check v1.2 : " + LG + " के सार्वजनिक पन्ने ठीक नहीं"); process.exit(1); }
+  console.log("🏁 dev_lang_public_check v1.2 : " + LG + " के तीन सार्वजनिक पन्ने पास");
   process.exit(0);
 })().catch(function (e) { console.log("⛔ जाँच बीच में रुकी: " + (e && e.stack || e)); process.exit(1); });

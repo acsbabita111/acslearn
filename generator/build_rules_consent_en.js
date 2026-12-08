@@ -1,4 +1,8 @@
-/* generator/build_rules_consent_en.js v1.3 (परत-4; 17-Nov-2026, बांग्ला ब-2)
+/* generator/build_rules_consent_en.js v1.4 (परत-4; 08-Dec-2026, उर्दू पैनल)
+   v1.4: दाएँ से बाएँ लिखी जाने वाली भाषा (उर्दू; lib_panel_langs.isRtl): <html dir="rtl">, body की दिशा rtl, नस्तालीक़ की पंक्ति-ऊँचाई 2.1;
+     "<b>Version: …</b>" <bdi dir="ltr"> में (हूबहू वही पाठ रहता है, rules-gate.js उसे खोजता है)। अनुवाद में तीर उलटे हों (→ = ←, गिनती उलटकर मिलती है)
+     और "?" की जगह "؟" भी चलता है। बाक़ी भाषाओं के पत्र अक्षर-अक्षर पहले जैसे।
+   --- v1.3 (17-Nov-2026, बांग्ला ब-2) ---
    v1.3: "।" और "॥" उन लिपियों का अपना पूर्ण-विराम भी हैं जिन्हें lib_panel_langs.js का dandaOwn बताता है (बांग्ला, असमिया, ओड़िया, गुरुमुखी)।
      ऐसी भाषा के अनुवाद और बने पत्र में "देवनागरी बची?" की जाँच सिर्फ़ देवनागरी अक्षर, मात्रा और अंक देखती है (PL.devRe)। हिंदी मूल की पहचान पहले जैसी।
      English के पत्र अक्षर-अक्षर पहले जैसे।
@@ -45,6 +49,7 @@ if (!EN && (!LI || LI.script === "Deva" || LI.script === "Latn")) { console.log(
 const REG = EN ? null : require("./lib_lang_registry.js").load()[LANG];
 if (!EN && (!REG || !REG.font || !/^[A-Za-z0-9+]+$/.test(REG.gfam || ""))) { console.log("⛔ भाषा-कोड " + LANG + ": भाषा-रजिस्टर में font नहीं मिला।"); process.exit(1); }
 const DEV = /[ऀ-ॿ]/;
+const RTL = !EN && PL.isRtl(LANG);   /* (v1.4, उर्दू) दाएँ से बाएँ लिखी जाने वाली भाषा */
 /* DEVT: अनुवाद की ओर की जाँच (तालिका का अनुवाद, meta की सूचना, बना पत्र)। DEV: हिंदी मूल की इकाई पहचानने के लिए (कभी नहीं बदलता)। */
 const DEVT = EN ? DEV : PL.devRe(LANG);
 const sha = s => crypto.createHash("sha256").update(s.replace(/\r\n/g, "\n"), "utf8").digest("hex");
@@ -77,7 +82,7 @@ function langBad(r, t) {
   if (/Applied Computer School/.test(r.hi) && !/Applied Computer School/.test(t)) return "brand का नाम \"Applied Computer School\" रोमन में नहीं";
   if (r.k === "attr" && /["<>]/.test(t)) return "attribute के पाठ में \" < >";
   const he = r.hi.trim().slice(-1), te = t.slice(-1);
-  if (/[:?!]/.test(he) && he !== te) return "अंत का चिह्न \"" + he + "\" नहीं";
+  if (/[:?!]/.test(he) && he !== te && !(RTL && PL.RTL_PUNCT[he] === te)) return "अंत का चिह्न \"" + he + "\" नहीं";   /* (v1.4) उर्दू में "?" = "؟" */
   return "";
 }
 for (const r0 of (EN ? RAW : RAW.units)) {
@@ -91,8 +96,9 @@ for (const r0 of (EN ? RAW : RAW.units)) {
   const nums = x => (x.replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)*/g) || []).map(y => y.replace(/,/g, "")).sort().join(" ");
   const cnt = (x, re) => (x.match(re) || []).length;
   if (nums(r.hi) !== nums(r.en)) { console.log("⛔ तालिका: संख्याएँ हिंदी से अलग: " + r.en.slice(0, 70) + " | hi: " + nums(r.hi) + " | en: " + nums(r.en)); process.exit(1); }
+  const rt = RTL ? PL.flipArrows(r.en) : r.en;   /* (v1.4) दाएँ से बाएँ वाली भाषा में तीर उलटे (→ = ←): गिनती उलटकर मिलाई जाती है */
   for (const re of [/<b>/g, /<\/b>/g, /→/g, /₹/g, /%/g, /<span/g, /<br/g, /·/g, /🟢/g, /🟡/g])
-    if (cnt(r.hi, re) !== cnt(r.en, re)) { console.log("⛔ तालिका: चिह्न " + re.source + " की गिनती हिंदी से अलग: " + r.en.slice(0, 70)); process.exit(1); }
+    if (cnt(r.hi, re) !== cnt(rt, re)) { console.log("⛔ तालिका: चिह्न " + re.source + " की गिनती हिंदी से अलग: " + r.en.slice(0, 70)); process.exit(1); }
   if (/—|–/.test(r.en)) { console.log("⛔ तालिका के English में लंबा डैश: " + r.en.slice(0, 60)); process.exit(1); }
   TABLE[k] = r.en;
 }
@@ -135,13 +141,17 @@ function build(file) {
   if (miss.length) return { file, miss };
   /* पन्ने की पहचान: भाषा, canonical, hreflang, होम की कड़ी, अनुवाद की सूचना, स्रोत की छाप */
   const one = (a, b) => { if (h.split(a).length !== 2) throw new Error(file + ": ठीक एक बार नहीं मिला: " + a); h = h.replace(a, b); };
-  one('<html lang="hi">', '<html lang="' + LANG + '">');
+  one('<html lang="hi">', '<html lang="' + LANG + '"' + (RTL ? ' dir="rtl"' : '') + '>');
   one('<link rel="canonical" href="https://acslearn.com/' + file + '"/>',
     '<link rel="canonical" href="https://acslearn.com/' + LANG + '/' + file + '"/><link rel="alternate" hreflang="hi" href="https://acslearn.com/' + file + '"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/' + file + '"/>' + (EN ? '' : '<link rel="alternate" hreflang="' + LANG + '" href="https://acslearn.com/' + LANG + '/' + file + '"/>') + '<link rel="alternate" hreflang="x-default" href="https://acslearn.com/' + file + '"/>');
   h = h.split('<a href="/" style=').join('<a href="/' + LANG + '/" style=');
   if (!EN) {   /* अपनी लिपि का font (रजिस्टर से); देवनागरी का font इस पन्ने को नहीं चाहिए */
     one("family=Noto+Sans+Devanagari:", "family=" + REG.gfam + ":");
     one("font-family:'Noto Sans Devanagari','Inter',sans-serif", "font-family:'" + REG.font + "','Inter',sans-serif");
+    if (RTL) {   /* (v1.4) दाएँ से बाएँ: पन्ने की दिशा, नस्तालीक़ की ऊँची पंक्तियाँ; "<b>Version: …</b>" बाएँ से दाएँ ही रहे (rules-gate.js उसे हूबहू खोजता है) */
+      one("body{font-family:'" + REG.font + "','Inter',sans-serif;font-size:19px;line-height:1.8;", "body{direction:rtl;font-family:'" + REG.font + "','Inter',sans-serif;font-size:19px;line-height:" + (/Nastaliq/.test(REG.font) ? "2.1" : "1.9") + ";letter-spacing:0;");
+      h = h.replace(/<b>Version: [^<]*<\/b>/g, m => '<bdi dir="ltr">' + m + '</bdi>');
+    }
   }
   const esc = x => x.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const note = EN ? '\n\n  <div class="trnote" style="background:#EEF4FB;border:1.5px solid #1565C0;border-radius:10px;padding:10px 13px;font-size:16px;margin-bottom:12px;color:#0B1F3A">🌐 This is an English translation provided for convenience. In case of any difference in meaning, the <a href="/' + file + '" style="color:#1565C0;font-weight:700">Hindi original</a> is the legally authoritative text.</div>'
@@ -211,4 +221,4 @@ for (const r of outs) {
   if (CHECK) console.log("⛔ बासी या ग़ायब: " + LANG + "/" + r.file); else fs.writeFileSync(p, r.out);
 }
 if (CHECK && stale) { console.log("⛔ " + stale + " " + (EN ? "English" : LANG) + " नियम-पत्र बासी हैं। चलाएँ: node generator/build_rules_consent_en.js" + (EN ? "" : " " + LANG)); process.exit(1); }
-console.log("🏁 build_rules_consent_en v1.3: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · देवनागरी 0");
+console.log("🏁 build_rules_consent_en v1.4: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · देवनागरी 0");

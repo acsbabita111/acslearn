@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.54.0 · 08-Dec-2026 (उर्दू पैनल उ-0; Founder 08-Dec 15:15: "उर्दू, गुजराती, फिर तमिल"): दाएँ से बाएँ लिखी जाने वाली भाषा
+            (उर्दू) का प्रमाणपत्र: नाम-पंक्ति और प्रमाणीकरण-वाक्य के शब्द दाएँ से बाएँ रखे जाते हैं (richDrawRtl); रोमन नाम और
+            अंकों के टुकड़े अपने क्रम में रहते हैं; उस भाषा की हर पंक्ति rtl दिशा में, English पंक्ति हमेशा ltr।
+            प्रमाणपत्र और परिचय-पत्र का canvas पैनल उर्दू होने पर भी ltr से शुरू होता है। DASH_VER भी v6.54.0।
    v6.53.0 · 05-Dec-2026 (Google Join v1.1.3; चौथा स्वतंत्र ऑडिट GJ112-H02-B, H04): (1) OTP का सबूत अब server पर:
             सीखने वाली 3 भूमिकाओं के अलावा हर पैनल sessions/{uid} में server (gjLogin) के लिखे otp, otpExp और otpRoles
             से ही खुलता है (browser वाला acs_otp_sid निशान अब कहीं नहीं; मिलता है तो हटाया जाता है)। otpExp बीतते ही पर्दा।
@@ -278,7 +282,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.53.0";
+const DASH_VER = "v6.54.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -3028,7 +3032,30 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
   }
   /* rich-text centered word-wrap (31-Jul, Founder-लिखा पैराग्राफ़-प्रारूप) — कई अलग-अलग रंग/वज़न के
      शब्दों को एक साथ बहते वाक्य में wrap करता है (नाम/कोर्स/तारीख़/% इनलाइन-हाइलाइट के लिए)। */
-  function wrapRichCentered(ctx, segments, cx, y, maxW, lh){
+  /* (v6.54.0, उर्दू उ-0) दाएँ से बाएँ लिखी जाने वाली भाषा (उर्दू): एक पंक्ति के शब्द दाएँ से बाएँ रखे जाते हैं।
+     रोमन/अंकों के लगातार शब्द (जैसे रोमन नाम "RAJESH KUMAR") अपने बाएँ से दाएँ क्रम में ही एक टुकड़ा रहते हैं।
+     हर शब्द अपनी दिशा से छपता है (उर्दू शब्द rtl, रोमन ltr), ताकि विराम-चिह्न सही तरफ़ रहें। */
+  const RTL_CH=/[\u0590-\u05FF\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
+  function richDir(ctx, d){ try{ ctx.direction=d; }catch(e){} }
+  function richRtlOrder(line){
+    const isN=function(it){ return !RTL_CH.test(it.w) && /[A-Za-z0-9]/.test(it.w); }, isL=function(it){ return !RTL_CH.test(it.w) && /[A-Za-z]/.test(it.w); };
+    const groups=[]; let i=0;
+    while(i<line.length){
+      if(isN(line[i])){ let j=i; while(j<line.length && isN(line[j])) j++; const run=line.slice(i,j);
+        if(run.some(isL)){ groups.push(run); i=j; continue; } }
+      groups.push([line[i]]); i++; }
+    const out=[]; for(let g=groups.length-1; g>=0; g--) groups[g].forEach(function(it){ out.push(it); });
+    return out;   /* बाएँ से दाएँ छपने का क्रम */
+  }
+  function richDrawRtl(ctx, line, cx, y){
+    const vis=richRtlOrder(line);
+    const ws=vis.map(function(it){ ctx.font=it.font; return {w:ctx.measureText(it.w).width, sp:ctx.measureText(" ").width}; });
+    let t=0; ws.forEach(function(m,i){ t+=m.w+(i<ws.length-1?m.sp:0); });
+    let sx=cx-t/2; ctx.textAlign="left";
+    vis.forEach(function(it,i){ ctx.font=it.font; ctx.fillStyle=it.color; richDir(ctx, RTL_CH.test(it.w)?"rtl":"ltr"); ctx.fillText(it.w, sx, y); sx+=ws[i].w+ws[i].sp; });
+    richDir(ctx,"ltr");
+  }
+  function wrapRichCentered(ctx, segments, cx, y, maxW, lh, rtl){
     var words=[];
     segments.forEach(function(seg){ String(seg.text).split(" ").forEach(function(w){ words.push({w:w,font:seg.font,color:seg.color}); }); });
     var lines=[[]], curWidth=0;
@@ -3038,6 +3065,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       lines[lines.length-1].push(item); curWidth+=wWidth;
     });
     lines.forEach(function(line,li){
+      if(rtl){ richDrawRtl(ctx, line, cx, y+li*lh); return; }
       var totalW=0; line.forEach(function(item){ ctx.font=item.font; totalW+=ctx.measureText(item.w+" ").width; });
       var startX=cx-totalW/2; ctx.textAlign="left";
       line.forEach(function(item){ ctx.font=item.font; ctx.fillStyle=item.color; ctx.fillText(item.w,startX,y+li*lh); startX+=ctx.measureText(item.w+" ").width; });
@@ -3071,7 +3099,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     parts.forEach(function(ch){ if(cur && ctx.measureText(cur+ch+" ").width>maxW){ out.push(cur); cur=ch; } else cur+=ch; });
     if(cur) out.push(cur); return out.join(" ");
   }
-  function fitRich(ctx, segs, ni, mk, px, min, floor, cx, y, maxW, lh){
+  function fitRich(ctx, segs, ni, mk, px, min, floor, cx, y, maxW, lh, rtl){
     const S=segs.map(function(q){ return {text:String(q.text), font:q.font, color:q.color}; });
     const lay=function(p){ S[ni].font=mk(p); return richLay(ctx, S, maxW); };
     let p=px, L=lay(p);
@@ -3085,6 +3113,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         const g=richGraphemes(ln[0].w); if(g.length<=1) break; g.pop(); ln[0]={w:g.join(""), font:ln[0].font, color:ln[0].color}; }
       L=richMeasure(ctx, two, maxW); }
     L.lines.forEach(function(line,li){
+      if(rtl){ richDrawRtl(ctx, line, cx, y+li*lh); return; }
       let t=0; const adv=line.map(function(it,i){ ctx.font=it.font; const a=ctx.measureText(it.w+" ").width; t += (i===line.length-1) ? ctx.measureText(it.w).width : a; return a; });
       let sx=cx-t/2; ctx.textAlign="left";
       line.forEach(function(it,i){ ctx.font=it.font; ctx.fillStyle=it.color; ctx.fillText(it.w, sx, y+li*lh); sx+=adv[i]; });
@@ -3332,6 +3361,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     const f=String(C.font||"").replace(/[^A-Za-z0-9 ]/g,"");
     S.ff=(f ? "'Noto Sans Devanagari','"+f+"',sans-serif" : "'Noto Sans Devanagari',sans-serif");   /* रोमन अक्षर वही font जो बाक़ी प्रमाणपत्रों में; उस भाषा के अक्षर उसके अपने font से */
     S.font=f; S.gfam=/^[A-Za-z0-9+]+$/.test(String(C.gfam||"")) ? String(C.gfam) : "";
+    try{ S.rtl=!!(window.ACS_PANEL_I18N && typeof window.ACS_PANEL_I18N.rtl==="function" && window.ACS_PANEL_I18N.rtl()); }catch(e){ S.rtl=false; }   /* (v6.54.0) उर्दू: दाएँ से बाएँ */
     return S;
   }
   function certDayOwn(S, s){ const p=String(s||"").split("-"); return p.length===3 ? docFill(S.C.cert_date,{d:Number(p[2]), month:S.months[Number(p[1])-1]||"", y:p[0]}) : "—"; }
@@ -3354,7 +3384,9 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
   async function certTextOwn(x, c, W, S, k, dry){
     const CX=W/2, FF=S.ff, SAFE=W-240; let gaps=0;
     const G=function(n){ gaps+=n; return Math.round(n*k); };
-    x.textAlign="center";
+    const RT=!!S.rtl, OWN=function(){ richDir(x, RT?"rtl":"ltr"); }, LTR=function(){ richDir(x,"ltr"); };   /* (v6.54.0) उस भाषा की पंक्ति उसकी दिशा में; English पंक्ति हमेशा बाएँ से दाएँ */
+    const ZQ=function(n){ return /Nastaliq/.test(S.font) ? Math.round(n*0.82) : n; };   /* (v6.54.0) नस्तालीक़ के अक्षर ऊँचे होते हैं: हस्ताक्षर-खंड की तंग पंक्तियों में थोड़े छोटे, ताकि ऊपर की English पंक्ति से न टकराएँ */
+    x.textAlign="center"; LTR();
     /* संस्था के नाम: brand रोमन में; ट्रस्ट उस भाषा में, नीचे English में */
     let y=120;
     x.font="800 48px "+FF; x.fillStyle="#0B1F3A";
@@ -3362,7 +3394,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     x.font="800 28px "+FF; x.fillStyle="#1565C0";
     x.fillText("&",CX,y); y+=38;
     x.fillStyle="#0B1F3A"; certFitLine(x, S.trust, "700", 27, 18, FF, W-420);
-    x.fillText(S.trust,CX,y); y+=32;
+    OWN(); x.fillText(S.trust,CX,y); LTR(); y+=32;
     x.font="700 19px "+FF; x.fillStyle="#5a6b80";
     x.fillText("Freedom Fighter Gangadhar Prasad Memorial Trust (FFGPMTrust)",CX,y); y+=32;
     x.strokeStyle="#F9A825"; x.lineWidth=4;
@@ -3370,23 +3402,23 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
 
     /* शीर्षक */
     x.fillStyle="#1565C0"; certFitLine(x, S.title, "800", 46, 30, FF, SAFE);
-    x.fillText(S.title,CX,y); y+=50;
+    OWN(); x.fillText(S.title,CX,y); LTR(); y+=50;
     x.font="700 24px "+FF; x.fillStyle="#1565C0";
     x.fillText("Online Course Completion Certificate",CX,y); y+=40+G(40);
 
     x.font="700 24px "+FF; x.fillStyle="#0B1F3A";
-    x.fillText(S.certify,CX,y); y+=44+G(22);
+    OWN(); x.fillText(S.certify,CX,y); LTR(); y+=44+G(22);
 
     /* नाम: मुख्य-फ़ोकस */
     const gd=c.guardian||null, nmOwn=certNameOwn(c.name)||"—", rn=certNameEn(c.name);
     const twoNames=/[^\x00-\x7F]/.test(nmOwn) && !!rn && !/[^\x00-\x7F]/.test(rn);   /* ऊपर का नाम अपनी लिपि में है और रोमन नाम मालूम है: तभी नीचे English पंक्तियाँ */
-    const f1=fitRich(x, [{text:S.name, font:"700 26px "+FF, color:"#0B1F3A"},{text:nmOwn, font:"", color:"#2E7D32"}], 1, function(p){ return "800 "+p+"px "+FF; }, 56, 32, 22, CX, y, SAFE, 58);
+    const f1=fitRich(x, [{text:S.name, font:"700 26px "+FF, color:"#0B1F3A"},{text:nmOwn, font:"", color:"#2E7D32"}], 1, function(p){ return "800 "+p+"px "+FF; }, 56, 32, 22, CX, y, SAFE, 58, RT);
     y+=(f1.n-1)*58+12;
     const uw=Math.max(240, Math.min(SAFE/2, f1.w/2+24));
     x.strokeStyle="#2E7D32"; x.lineWidth=3;
     x.beginPath(); x.moveTo(CX-uw,y); x.lineTo(CX+uw,y); x.stroke(); y+=42;
     if(gd && S.rel[gd.rel]){
-      const f2=fitRich(x, [{text:S.rel[gd.rel], font:"800 24px "+FF, color:"#0B1F3A"},{text:certGuardEn(gd.name)||"-", font:"", color:"#0B1F3A"}], 1, function(p){ return "800 "+p+"px "+FF; }, 24, 17, 14, CX, y, SAFE, 30);
+      const f2=fitRich(x, [{text:S.rel[gd.rel], font:"800 24px "+FF, color:"#0B1F3A"},{text:certGuardEn(gd.name)||"-", font:"", color:"#0B1F3A"}], 1, function(p){ return "800 "+p+"px "+FF; }, 24, 17, 14, CX, y, SAFE, 30, RT);
       y+=(f2.n-1)*30+32; }
     if(twoNames){
       const f3=fitRich(x, [{text:"Name:", font:"italic 700 17px "+FF, color:"#4a5a70"},{text:rn, font:"", color:"#2E7D32"}], 1, function(p){ return "italic 800 "+p+"px "+FF; }, 22, 15, 12, CX, y, SAFE, 26);
@@ -3402,7 +3434,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       if(t==="{course}") segs.push({text:nameOwn(crs), font:navyB, color:"#1565C0"});   /* (v6.20.0) कोर्स का नाम उस भाषा में (नीचे की English पंक्ति में English नाम) */
       else if(t==="{pct}") segs.push({text:pct, font:navyB, color:"#2E7D32"});
       else if(t.trim()) segs.push({text:t.trim(), font:navy, color:"#0B1F3A"}); });
-    const nOwn=wrapRichCentered(x, segs, CX, y, W-260, 44);
+    const nOwn=wrapRichCentered(x, segs, CX, y, W-260, 44, RT);
     y+=(nOwn-1)*44+46;
     const eng="italic 700 18px "+FF, engB="italic 800 19px "+FF;
     const nEn=wrapRichCentered(x, [
@@ -3415,7 +3447,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     y+=(nEn-1)*29+26+G(24);
 
     x.fillStyle="#0B1F3A"; certFitLine(x, S.wish, "700", 24, 17, FF, SAFE);
-    x.fillText(S.wish,CX,y); y+=36;
+    OWN(); x.fillText(S.wish,CX,y); LTR(); y+=36;
     x.font="italic 700 16px "+FF; x.fillStyle="#6b7a90";
     x.fillText("We wish him/her a bright future.",CX,y); y+=44+G(44);
 
@@ -3423,7 +3455,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     x.fillStyle="#0B1F3A"; x.font="800 32px monospace";
     x.fillText(c.certNo,CX,y); y+=34;
     x.fillStyle="#4a5a70"; certFitLine(x, S.certno, "700", 19, 14, FF, SAFE);
-    x.fillText(S.certno,CX,y); y+=44+G(50);
+    OWN(); x.fillText(S.certno,CX,y); LTR(); y+=44+G(50);
 
     /* QR बायीं तरफ़, हस्ताक्षर और मुहर दायीं तरफ़ */
     const rowY=y, leftX=CX-300, rightX=CX+260;
@@ -3441,26 +3473,26 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         x.fillText("QR",leftX,rowY+76);
       }
     }
-    x.fillStyle="#0B1F3A"; certFitLine(x, S.scan, "700", 16, 12, FF, 300);
-    x.fillText(S.scan,leftX,rowY+172);
+    x.fillStyle="#0B1F3A"; certFitLine(x, S.scan, "700", ZQ(16), ZQ(12), FF, 300);
+    OWN(); x.fillText(S.scan,leftX,rowY+172); LTR();
     x.font="italic 700 14px "+FF; x.fillStyle="#6b7a90";
     x.fillText("Scan to verify",leftX,rowY+192);
 
     drawSignature(x, rightX, rowY+55, 1.1);
     x.strokeStyle="#0B1F3A55"; x.lineWidth=1.3;
     x.beginPath(); x.moveTo(rightX-86,rowY+74); x.lineTo(rightX+86,rowY+74); x.stroke();
-    x.fillStyle="#0B1F3A"; certFitLine(x, S.sign, "700", 17, 12, FF, 300);
-    x.fillText(S.sign,rightX,rowY+98);
+    x.fillStyle="#0B1F3A"; certFitLine(x, S.sign, "700", ZQ(17), ZQ(12), FF, 300);
+    OWN(); x.fillText(S.sign,rightX,rowY+98); LTR();
     x.font="italic 700 14px "+FF; x.fillStyle="#6b7a90";
     x.fillText("Authorized Signatory",rightX,rowY+118);
-    x.fillStyle="#0B1F3A"; certFitLine(x, S.trustee, "800", 20, 13, FF, 320);
-    x.fillText(S.trustee,rightX,rowY+140);
+    x.fillStyle="#0B1F3A"; certFitLine(x, S.trustee, "800", ZQ(20), ZQ(13), FF, 320);
+    OWN(); x.fillText(S.trustee,rightX,rowY+140); LTR();
     x.font="italic 700 13px "+FF; x.fillStyle="#6b7a90";
     x.fillText("Chief Trustee, FFGPMT",rightX,rowY+158);
     drawSeal(x, rightX, rowY+13, 36, "FFGPMT", "Digital Seal");
 
     y=rowY+206+G(34);
-    const nV=wrapRichCentered(x,[{text:docFill(S.C.cert_issued,{issued:certDayNum(c.issuedOn), valid:certDayNum(c.validUntil)}),font:"700 17px "+FF,color:"#0B1F3A"}],CX,y,W-260,23);
+    const nV=wrapRichCentered(x,[{text:docFill(S.C.cert_issued,{issued:certDayNum(c.issuedOn), valid:certDayNum(c.validUntil)}),font:"700 17px "+FF,color:"#0B1F3A"}],CX,y,W-260,23,RT);
     y+=(nV-1)*23+30;
     x.font="italic 700 14px "+FF; x.fillStyle="#6b7a90";
     x.fillText("Issued "+certDayNum(c.issuedOn)+" · Online verification valid till "+certDayNum(c.validUntil)+" (acslearn.com/verify)",CX,y);
@@ -3470,21 +3502,21 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     x.strokeStyle="#0B1F3A18"; x.lineWidth=1.5;
     x.beginPath(); x.moveTo(90,y-20); x.lineTo(W-90,y-20); x.stroke();
     x.fillStyle="#4a5a70"; certFitLine(x, S.C.cert_details, "700", 17, 12, FF, SAFE);
-    x.fillText(S.C.cert_details,CX,y+8); y+=50;
+    OWN(); x.fillText(S.C.cert_details,CX,y+8); LTR(); y+=50;
     x.font="700 16px monospace"; x.fillStyle="#5a6b80";
     x.fillText("ISO 9001:2015  |  UDYAM-BR-17-0000507  |  Trademark App. 6167674",CX,y); y+=42+G(26);
 
     /* नारा (उस भाषा में) */
     x.fillStyle="#0B1F3A"; certFitLine(x, S.slogan, "800", 40, 24, FF, W-200);
     x.lineWidth=1.4; x.strokeStyle="#0B1F3A";
-    x.strokeText(S.slogan,CX,y);
-    x.fillText(S.slogan,CX,y); y+=54;
+    OWN(); x.strokeText(S.slogan,CX,y);
+    x.fillText(S.slogan,CX,y); LTR(); y+=54;
     x.strokeStyle="#F9A825"; x.lineWidth=3;
     x.beginPath(); x.moveTo(90,y); x.lineTo(W-90,y); x.stroke(); y+=38;
 
     /* मुख्यालय का पता */
     x.fillStyle="#4a5a70"; certFitLine(x, S.office, "700", 16, 11, FF, W-200);
-    x.fillText(S.office,CX,y);
+    OWN(); x.fillText(S.office,CX,y); LTR();
     return {y:y, gaps:gaps};
   }
   /* पहले अलग canvas पर नापना; पता भीतर की रेखा से बाहर जाता हो, तो ख़ाली जगहें उतनी घटाना (आधे से कम नहीं) */
@@ -3514,7 +3546,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
   async function certDraw(c){
     const W=1240,H=1754;   /* A4 पोर्ट्रेट @ 150dpi */
     const cv=document.createElement("canvas"); cv.width=W; cv.height=H;
-    const x=cv.getContext("2d");
+    const x=cv.getContext("2d"); richDir(x,"ltr");   /* (v6.54.0) पैनल उर्दू (दाएँ से बाएँ) हो, तब भी प्रमाणपत्र का English हिस्सा बाएँ से दाएँ */
     x.fillStyle="#F5F7FA"; x.fillRect(0,0,W,H);
 
     const [acsLogo, ffLogo] = await Promise.all([loadImg("/logo.png"), loadImg("/assets/cert/ffgpmt-logo.png")]);
@@ -4924,7 +4956,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     x.arcTo(px+pw,py+ph,px,py+ph,r); x.arcTo(px,py+ph,px,py,r); x.arcTo(px,py,px+pw,py,r); x.closePath(); }
   function idDraw(){
     var cv=$("idCanvas"); if(!cv) return;
-    var x=cv.getContext("2d"), W=cv.width, H=cv.height;
+    var x=cv.getContext("2d"), W=cv.width, H=cv.height; try{ x.direction="ltr"; }catch(e){}
     var name=($("idName")&&$("idName").value.trim())||DT("नाम");   /* (v6.14.0, पैनल-4) पक्के शब्द पैनल की भाषा में (DT) */
     var role=($("idRole")&&$("idRole").value.trim())||"";
     var no=($("idNo")&&$("idNo").value.trim())||"";

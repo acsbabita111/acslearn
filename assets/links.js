@@ -2,6 +2,7 @@
    links.js  —  menu + paths का एकमात्र घर (परत 1)
    जगह: /assets/links.js
    ------------------------------------------------------------
+   v5.1 (08-Dec-2026): labels.ur (उर्दू, खेप उ-1; शब्द उर्दू पैनल-पैक जैसे)।
    v5 (17-Nov-2026): labels = भाषा-घर के पन्नों के लिए मेन्यू के नाम उसी भाषा में (पहली पंक्ति: कन्नड़)।
    v4: दो consumers + दो भाषाएँ, एक source —
    • label_en/href_en: EN pages के लिए (होल: courses/network/contact के EN pages बनने पर href_en बदलें)
@@ -55,7 +56,12 @@ const ACS_LINKS = {
           register: "ପଞ୍ଜୀକରଣ", verify: "ପ୍ରମାଣପତ୍ର", network: "ନେଟୱର୍କ", vani: "ବାଣୀ", contact: "ଯୋଗାଯୋଗ",
           refund: "ଫେରସ୍ତ ନୀତି", privacy: "ଗୋପନୀୟତା ନୀତି", terms: "ନିୟମ ଓ ସର୍ତ୍ତାବଳୀ",
           top: "ପୃଷ୍ଠାର ଉପରକୁ ଯାଆନ୍ତୁ", back: "ପଛକୁ ଯାଆନ୍ତୁ", menu: "ମେନୁ", close: "ବନ୍ଦ କରନ୍ତୁ",
-          footer: "ତଳ ମେନୁ", wa: "WhatsAppରେ ଯୋଗାଯୋଗ କରନ୍ତୁ", logo: "ACS ଲୋଗୋ" }
+          footer: "ତଳ ମେନୁ", wa: "WhatsAppରେ ଯୋଗାଯୋଗ କରନ୍ତୁ", logo: "ACS ଲୋଗୋ" },
+    ur: { home: "ہوم", mission: "مشن", salah: "رہنمائی", udyam: "کاروبار", courses: "کورس",
+          register: "رجسٹریشن", verify: "سرٹیفکیٹ", network: "نیٹ ورک", vani: "وانی", contact: "رابطہ",
+          refund: "رقم واپسی کی پالیسی", privacy: "رازداری کی پالیسی", terms: "قواعد و شرائط",
+          top: "صفحے کے اوپر جائیں", back: "پیچھے جائیں", menu: "مینو", close: "بند کریں",
+          footer: "نیچے کا مینو", wa: "WhatsApp پر رابطہ کریں", logo: "ACS لوگو" }
   },
 
   /* ---------- ख़ास paths (single source) ---------- */

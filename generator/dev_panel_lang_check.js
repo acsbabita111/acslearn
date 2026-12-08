@@ -150,7 +150,7 @@ function staticSuite() {
     ck("SL3 पैक में नाम-तालिका (N), साँचे (NT) और शब्द-तालिका (L, LK, LS) हैं", !!P.N && Object.keys(P.N).length > 900 && Array.isArray(P.NT) && P.NT.length > 5 && !!P.L && Object.keys(P.L).length === Object.keys(TERMS.terms).length && Array.isArray(P.LK) && typeof P.LS === "string", (P.N ? Object.keys(P.N).length : 0) + " नाम");
     const eng = rd("assets/panel_i18n.js");
     ck("SL5 \"।\" का नियम: पैक का निशान (dn) भाषा की लिपि से मेल खाता है; इंजन उसे पढ़ता है (DEVC = dn ? DEVL : DEVA)", (!!P.dn) === PL.dandaOwn(LG) && /DEVC=pk\.dn\?DEVL:DEVA;/.test(eng) && /DEVC=DEVA; compileL\(null\)/.test(eng), "dn=" + P.dn);
-    ck("SL4 इंजन v1.9: नाम-तालिका और शब्द-तालिका पढ़ता है; नाम का रास्ता (name) देता है", /var VER="1\.9"/.test(eng) && /function nameFind\(/.test(eng) && /function latinFix\(/.test(eng) && /name:function\(en\)/.test(eng));
+    ck("SL4 इंजन v1.9 या नया (v2.0: दाएँ से बाएँ वाली भाषा): नाम-तालिका और शब्द-तालिका पढ़ता है; नाम का रास्ता (name) देता है", /var VER="(1\.9|2\.\d+)"/.test(eng) && /function nameFind\(/.test(eng) && /function latinFix\(/.test(eng) && /name:function\(en\)/.test(eng));
   }
   { /* SR (v1.4, क-2क) इस भाषा के अपने नियम-पत्र: या तो एक भी नहीं, या सब के सब; हर पत्र ताज़ा, हिंदी मूल के संस्करण का, देवनागरी शून्य, हिंदी मूल की कड़ी के साथ; पैक उन्हें जानता है */
     const HIF = fs.readdirSync(ROOT).filter(f => /^rules-consent-[a-z-]+\.html$/.test(f)).sort(), OWF = HIF.filter(OWNR);

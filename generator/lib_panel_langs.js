@@ -1,7 +1,11 @@
 /* ════════════════════════════════════════════════════════════
-   lib_panel_langs.js v1.1 · 17-Nov-2026 · पैनल की भाषाओं का घर (मशीन की तरफ़) + मिलान के नियम
+   lib_panel_langs.js v1.2 · 08-Dec-2026 · पैनल की भाषाओं का घर (मशीन की तरफ़) + मिलान के नियम
    Founder का क्रम (15-Nov-2026): हिंदी मूल, English पूरा; फिर
      1 कन्नड़ · 2 बांग्ला · 3 ओड़िया · 4 तमिल · 5 मलयालम · 6 तेलुगु · 7 असमिया · 8 मराठी · 9 गुजराती · 10 पंजाबी · 11 उर्दू;
+   Founder का नया क्रम (08-Dec-2026, ओड़िया के बाद): 4 उर्दू · 5 गुजराती · 6 तमिल, फिर बाक़ी भाषाएँ पुराने क्रम में
+     (मलयालम · तेलुगु · असमिया · मराठी · पंजाबी)। नीचे ORDER इसी क्रम में है।
+   (v1.2) दाएँ से बाएँ लिखी जाने वाली लिपियाँ (अरबी लिपि, हिब्रू): parity() में विराम-चिह्न का जोड़ा
+     ("?" = "؟", "," = "،", ";" = "؛", "।" = "۔") और दिशा वाले तीर उल्टे (→ ←, ↩ ↪, ↗ ↖) सही माने जाते हैं।
    उसके बाद लगभग 15 विदेशी भाषाएँ (नई भाषा = ORDER में एक कोड + generator/data/panel_i18n/<कोड>.json)।
    लिपि का घर यह फ़ाइल नहीं है: लिपि generator/lib_apt_langs.js (L) से पढ़ी जाती है, जो उसे भाषा-रजिस्टर से मिलाता है (एक चीज़ = एक जगह)।
    fail-closed: जो कोड ORDER में नहीं, या जिसकी लिपि lib_apt_langs.js में नहीं, उसका पैक बनता ही नहीं।
@@ -11,7 +15,7 @@
    ═══════════════════════════════════════════════════════════ */
 "use strict";
 const APT=require("./lib_apt_langs.js");
-const ORDER=["en","kn","bn","or","ta","ml","te","as","mr","gu","pa","ur"];
+const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa"];
 function info(code){
   if(ORDER.indexOf(code)<0) return null;
   const L=APT.L[code]; if(!L||!L.script) return null;
@@ -23,6 +27,12 @@ function info(code){
 const DANDA_SCRIPTS=["Beng","Orya","Guru"];
 function dandaOwn(code){ const I=info(code); return !!I&&DANDA_SCRIPTS.indexOf(I.script)>-1; }
 function devRe(code){ return dandaOwn(code)?/[\u0900-\u0963\u0966-\u097F]/:/[\u0900-\u097F]/; }
+/* (v1.2) दाएँ से बाएँ (RTL) लिपियाँ */
+const RTL_SCRIPTS=["Arab","Hebr"];
+function isRtl(code){ const I=info(code); return !!I&&RTL_SCRIPTS.indexOf(I.script)>-1; }
+const RTL_FLIP={"\u2192":"\u2190","\u2190":"\u2192","\u21A9":"\u21AA","\u21AA":"\u21A9","\u2197":"\u2196","\u2196":"\u2197"};
+const flipArrows=s=>String(s).replace(/[\u2190\u2192\u21A9\u21AA\u2196\u2197]/g,c=>RTL_FLIP[c]);
+const RTL_PUNCT={"?":"\u061F",",":"\u060C",";":"\u061B","\u0964":"\u06D4"};
 const emo=s=>(s.match(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u2190-\u21FF\u2B00-\u2BFF]/gu)||[]).sort().join("");
 const dig=s=>(s.replace(/\{\d+\}/g,"").match(/\d+/g)||[]).sort().join(",");
 const ph=s=>(s.match(/\{\d+\}/g)||[]).sort().join(",");
@@ -36,7 +46,7 @@ const noBrand=s=>BRAND.reduce((x,b)=>x.split(b[1]).join(" "),String(s));
    जा सकता है; और अनुवाद में छूट-सूची के बाहर कोई English शब्द नहीं रह सकता। */
 function parity(code, hi, tr, latinOk, T){
   const I=info(code), out=[]; if(!I) return ["अनजान भाषा-कोड "+code];
-  const h=String(hi), t=String(tr), th=h.trim(), tt=t.trim();
+  const h=String(hi), rtl=RTL_SCRIPTS.indexOf(I.script)>-1, t0=String(tr), t=rtl?flipArrows(t0):t0, th=h.trim(), tt=t.trim();
   if(!tt) return ["ख़ाली अनुवाद"];
   if(/[\u2014\u2013]/.test(t)) out.push("लंबी रेखा (em dash या en dash)");
   if(t.indexOf("\uFFFD")>-1) out.push("टूटा अक्षर (U+FFFD)");
@@ -52,8 +62,8 @@ function parity(code, hi, tr, latinOk, T){
   if(T){ const left=require("./lib_lang_terms.js").scan(t, T, h); if(left.length) out.push("English शब्द अपनी लिपि में नहीं: "+left.join(", ")); }
   if(I.script!=="Latn") for(const w of lat(t)){ const k=w.toLowerCase(); if(!hl.has(k)&&!ok.has(k)&&h.toLowerCase().indexOf(k)<0) out.push("रोमन शब्द \""+w+"\" हिंदी मूल में नहीं (अनुवाद छूटा?)"); }
   const e1=th.slice(-1), e2=tt.slice(-1);
-  if(/[:?!,;(\[]/.test(e1)&&e1!==e2) out.push("अंत का चिह्न \""+e1+"\" नहीं");
-  if(/^[,;:)\]\u0964.]/.test(th)&&th[0]!==tt[0]&&!(th[0]==="\u0964"&&tt[0]===".")) out.push("शुरू का चिह्न \""+th[0]+"\" नहीं");
+  if(/[:?!,;(\[]/.test(e1)&&e1!==e2&&!(rtl&&RTL_PUNCT[e1]===e2)) out.push("अंत का चिह्न \""+e1+"\" नहीं");
+  if(/^[,;:)\]\u0964.]/.test(th)&&th[0]!==tt[0]&&!(th[0]==="\u0964"&&tt[0]===".")&&!(rtl&&RTL_PUNCT[th[0]]===tt[0])) out.push("शुरू का चिह्न \""+th[0]+"\" नहीं");
   let own=false, i, cp, sc;
   for(i=0;i<t.length;i++){ cp=t.codePointAt(i); if(cp>0xFFFF) i++;
     sc=APT.scriptOf(cp); if(!sc) continue;
@@ -63,4 +73,4 @@ function parity(code, hi, tr, latinOk, T){
   if(I.script==="Deva"){ const m=APT.hindiMark(code,t); if(m) out.push(m); }
   return out;
 }
-module.exports={ ORDER:ORDER, info:info, parity:parity, noBrand:noBrand, BRAND:BRAND, dandaOwn:dandaOwn, devRe:devRe };
+module.exports={ ORDER:ORDER, info:info, parity:parity, noBrand:noBrand, BRAND:BRAND, dandaOwn:dandaOwn, devRe:devRe, isRtl:isRtl, flipArrows:flipArrows, RTL_PUNCT:RTL_PUNCT };

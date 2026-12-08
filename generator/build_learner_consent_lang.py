@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v2.6 (परत-4)
+# generator/build_learner_consent_lang.py v2.7 (परत-4)
+# v2.8 (08-Dec-2026): bdi() tag के भीतर नहीं (ऊपर देखें)।
+# v2.7 (08-Dec-2026, उर्दू पैनल): उर्दू की नई पूरी तालिका (X_HI, X_EG समेत; पुरानी पंक्ति की जगह)। दाएँ से बाएँ वाली पैनल-भाषा की VER-पंक्ति यंत्र के <bdi> से नहीं गुज़रती:
+#   rules-gate.js पन्ने में "<b>Version: 1.3</b>" हूबहू खोजता है; तालिका ख़ुद उसे <bdi dir="ltr"> में रखती है। अरबी (पैनल-भाषा नहीं) अक्षर-अक्षर पहले जैसी।
 # v2.6 (07-Dec-2026, ओड़िया): or जुड़ी (font Noto Sans Oriya); "।" ओड़िया का अपना पूर्ण-विराम है, इसलिए देवनागरी-जाँच उसे नहीं गिनती (DANDA)। बाक़ी 14 पन्ने अक्षर-अक्षर वही।
 # v2.5 (28-Nov-2026, खेप S-2 "सदस्यता ज़रूरी"): संस्करण 1.3; नियम 6 के तीन लंगर नए (R6A: रजिस्ट्रेशन मुफ़्त, सेवा के लिए ₹300 की सालाना सदस्यता; F_J: नौकरी-इच्छुक की सदस्यता; F_E: उद्यमी की सदस्यता)।
 # v2.4 (17-Nov-2026, बांग्ला ब-1): घर की कड़ी उसी भाषा के घर पर और हिंदी मूल की कड़ी का नाम उसी भाषा में अब हर उस भाषा में, जिसकी तालिका में X_HI है (पहले: सिर्फ़ 15 की सूची के बाहर की भाषा)। बांग्ला के वाक्य नए (data में LANGS['bn'])। नया वैकल्पिक खाना X_EG: नाम के खाने का उदाहरण उसी भाषा के शब्द के साथ (बांग्ला और कन्नड़)। बाक़ी 12 पन्ने अक्षर-अक्षर वही।
@@ -38,7 +41,9 @@ ATTR_KEYS={'A_S','A_J','A_E','B_S','B_J','B_E','F_S','F_J','F_E','RF_S','RF_J','
 JS_SKIP={'CNT_JS','FIN_JS'}
 UNI_KEYS=ATTR_KEYS|{'ALERT'}
 LTOK=re.compile(r'(₹?[0-9][0-9,.%–-]*|ACS|FFGPMTrust|OTP|POCSO|DPDP|UNCITRAL|HQ Legal|ID|Password|L1-L15|Student|Job-seeker|Entrepreneur|Village|Town|Metro|Cloud Function|Brevo|Exam|Result|Certificate|Golden Pass|escrow)')
-def bdi(t):return LTOK.sub(lambda m:'<bdi dir="ltr">'+m.group(0)+'</bdi>',t)
+# v2.8 (08-Dec-2026): <bdi> सिर्फ़ tag के बाहर के पाठ में। पहले tag के भीतर (style="color:#1565C0") भी लग जाता था: अरबी और उर्दू पत्र की
+#   "हिंदी मूल" वाली कड़ी टूटती थी (ऑडिट: उर्दू नमूने की तस्वीर)।
+def bdi(t):return ''.join(x if x.startswith('<') else LTOK.sub(lambda m:'<bdi dir="ltr">'+m.group(0)+'</bdi>',x) for x in re.split(r'(<[^>]*>)',t))
 def uni(t):return LTOK.sub(lambda m:'\u2066'+m.group(0)+'\u2069',t)
 K=dict(
  TITLE='<title>Rules &amp; Consent — Learner | ACS</title>',
@@ -141,7 +146,7 @@ def build(code,D,outdir):
         if kname.startswith('X_'): continue
         k=K[kname]
         n=s.count(k); assert n>=1, code+" MISSING: "+kname+" :: "+k[:60]
-        if code in RTL and kname not in JS_SKIP:
+        if code in RTL and kname not in JS_SKIP and not (kname=='VER' and D.get('X_HI')):   # v2.7: पैनल वाली दाएँ-से-बाएँ भाषा (उर्दू) की VER-पंक्ति लेखक के <bdi> के साथ हूबहू (rules-gate.js "<b>Version: 1.3</b>" खोजता है)
             v = uni(v) if kname in UNI_KEYS else bdi(v)
         s=s.replace(k,v)
     os.makedirs(outdir,exist_ok=True)

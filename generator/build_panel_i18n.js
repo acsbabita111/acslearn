@@ -1,5 +1,6 @@
 /* ════════════════════════════════════════════════════════════
-   build_panel_i18n.js v1.9 · 07-Dec-2026 · पैनल-भाषा-पैक का generator (परत-4)
+   build_panel_i18n.js v1.10 · 08-Dec-2026 · पैनल-भाषा-पैक का generator (परत-4)
+   v1.10 (उर्दू उ-0): दाएँ से बाएँ की भाषा के पैक में "rtl" खाना (font, Google Fonts का नाम, पंक्ति की ऊँचाई); इंजन उससे दिशा बदलता है।
    v1.9 (ओड़िया): "पूरा पैनल" (complete) का सच्चा हिसाब। पहले SCOPE में "canvas" (काग़ज़) और "rules" (नियम-पत्र) कभी नहीं जुड़ते थे,
      क्योंकि ये दोनों इस generator के बनाए हिस्से नहीं हैं; इसलिए हर पैक complete:false रहता और panelGate (lib_apt_langs.js) नई भाषा का
      करियर टेस्ट हमेशा रोक देता। अब हर हिस्से का सबूत repo से देखा जाता है और पैक के नए खाने "A" में लिखा जाता है:
@@ -336,6 +337,14 @@ let complete=false;   /* (v1.9) नीचे, सब खाने बनने �
 /* (v1.5) पैक का ढाँचा: English में वही जो पहले था (अक्षर-भर नहीं बदला); दूसरी भाषा में draft_note हो तो "draft" भी */
 const PACKOBJ={v:VER,lang:LANG,name:MAN.name||LANG,scope:SCOPE,complete:complete};
 if(DANDA) PACKOBJ.dn=1;   /* (v1.9) इस भाषा का अपना पूर्ण-विराम "।" है: इंजन उसे "." में नहीं बदलता और "हिंदी बची" नहीं मानता */
+/* (v1.10, उर्दू उ-0, 08-Dec-2026) दाएँ से बाएँ लिखी जाने वाली भाषा (lib_panel_langs.js का isRtl): पैक का "rtl" खाना।
+   ff = font का नाम, gf = Google Fonts का नाम (दोनों भाषा-रजिस्टर से), lh = पंक्ति की ऊँचाई (नस्तालीक़ के लंबे अक्षरों के लिए ज़्यादा)।
+   इंजन (panel_i18n.js v2.0) इससे पन्ने पर dir="rtl", font और assets/panel_rtl.css लगाता है। font दर्ज न हो, तो पैक नहीं बनता। */
+if(!EN_MODE&&PL.isRtl(LANG)){
+  const RR=require("./lib_lang_registry.js").load()[LANG];
+  if(!RR||!RR.font||!/^[A-Za-z0-9 ]+$/.test(RR.font)||!/^[A-Za-z0-9+]+$/.test(RR.gfam||"")){ console.log("⛔ दाएँ से बाएँ की भाषा, पर भाषा-रजिस्टर में font नहीं मिला। कोई फ़ाइल नहीं लिखी गई।"); process.exit(1); }
+  PACKOBJ.rtl={ff:RR.font, gf:RR.gfam, lh:(/Nastaliq/.test(RR.font)?2.1:1.8)};
+}
 if(!EN_MODE&&typeof MAN.draft_note==="string"&&MAN.draft_note.trim()){ for(const x of PL.parity(LANG,"मसौदा",MAN.draft_note,MAN.latin_ok||["AI"],TERMS)) { console.log("⛔ draft_note: "+x); process.exit(1); } PACKOBJ.draft=MAN.draft_note.trim(); }
 /* (v1.6, Founder का आदेश 16-Nov-2026: "कन्नड़ पैनल से कन्नड़ पन्ने पर ही जाना चाहिए") इस भाषा के अपने पन्ने:
    repo के en/ folder का जो पन्ना <भाषा>/ folder में भी मौजूद है, उसका जोड़ा पैक के "P" खाने में ("/en/x" → "/<भाषा>/x")।

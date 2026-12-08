@@ -98,8 +98,10 @@ else bad('hero cross-link anchor \u00d7' + count(out, oldA));
 /* 3b) RTL auto-bdi: wrap Latin/digit runs inside translated text nodes so
    phone numbers, brands, prices render LTR inside RTL flow (v7.9 rule).
    Exempt: title/JSON-LD indices (META.bdiExempt), nodes that already carry
-   markup, and attribute strings (markup is invalid there). */
-const BDI_RUN = /[A-Za-z0-9](?:[A-Za-z0-9\u20b9$@.,:+%\/'&#;-]|(?: )(?=[A-Za-z0-9\u20b9$]))*[A-Za-z0-9%.\u20b9$]|[A-Za-z0-9\u20b9$]/g;
+   markup, and attribute strings (markup is invalid there).
+   08-Dec-2026 (Urdu v1.0): a trailing ® or ™ stays inside the run, so "Applied Computer School®"
+   shows the mark right after "School" in RTL (before, the mark jumped to the left of the name). */
+const BDI_RUN = /[A-Za-z0-9](?:[A-Za-z0-9\u20b9$@.,:+%\/'&#;-]|(?: )(?=[A-Za-z0-9\u20b9$]))*[A-Za-z0-9%.\u20b9$\u00ae\u2122]|[A-Za-z0-9\u20b9$]/g;
 const TT = T.slice();
 function inSvg(doc, pos) { const a = doc.lastIndexOf('<svg', pos); const b2 = doc.lastIndexOf('</svg>', pos); return a !== -1 && a > b2; }
 if (META.dir === 'rtl') {
@@ -114,7 +116,9 @@ if (META.dir === 'rtl') {
          Unicode bidi isolates LRI(U+2066)…PDI(U+2069) instead. */
       TT[i] = TT[i].replace(BDI_RUN, function (run) { isolated++; return '\u2066' + run + '\u2069'; });
     } else {
-      TT[i] = TT[i].replace(BDI_RUN, function (run) { wrapped++; return '<bdi dir="ltr">' + run + '</bdi>'; });
+      /* 08-Dec-2026 (Urdu v1.0): a run inside ( ) keeps its spaces as no-break spaces, so "(Career Interest Test)"
+         never breaks over two lines (a broken LTR run in RTL put the brackets on the wrong ends of the lines). */
+      TT[i] = TT[i].replace(BDI_RUN, function (run, off, str) { wrapped++; if (str.charAt(off - 1) === '(' && str.charAt(off + run.length) === ')') run = run.replace(/ /g, '\u00a0'); return '<bdi dir="ltr">' + run + '</bdi>'; });
     }
   }
   ok('RTL auto-bdi: ' + wrapped + ' bdi runs + ' + isolated + ' SVG isolate runs');
