@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → तमिल प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में तमिल \"இது/இதை\" जुड़ सकता है। संबोधन \"நீங்கள்\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "எப்படி இருக்கிறது?",
+    "how does it feel to think about it?": "நினைத்துப் பார்த்தால் எப்படி இருக்கிறது?",
+    "how would that feel?": "எப்படி உணர்வீர்கள்?",
+    "how would that be?": "எப்படி இருக்கும்?",
+    "would you enjoy it?": "உங்களுக்கு மகிழ்ச்சியாக இருக்குமா?",
+    "would you like it?": "பிடிக்குமா?",
+    "would it suit you?": "உங்களுக்கு ஒத்துவருமா?",
+    "does it appeal to you?": "மனதுக்குப் பிடிக்கிறதா?",
+    "would it be fun?": "வேடிக்கையாக இருக்குமா?",
+    "would that feel good?": "நன்றாக இருக்குமா?",
+    "would you want to?": "செய்ய விரும்புவீர்களா?",
+    "would you enjoy doing it?": "செய்வதில் மனம் ஈடுபடுமா?",
+    "could you do it?": "செய்ய முடியுமா?",
+    "would you do it?": "செய்வீர்களா?",
+    "would you think about it?": "யோசித்துப் பார்ப்பீர்களா?",
+    "do you have the courage?": "துணிவு இருக்கிறதா?",
+    "would you have the patience?": "பொறுமை இருக்குமா?",
+    "would you learn this skill?": "இந்தத் திறனைக் கற்பீர்களா?",
+    "does the idea appeal to you?": "இந்த எண்ணம் மனதுக்குப் பிடிக்கிறதா?",
+    "do you want to do it?": "செய்ய மனம் வருகிறதா?"
+  },
+  "altPrefix": [
+    "இது ",
+    "இதை "
+  ]
+}
