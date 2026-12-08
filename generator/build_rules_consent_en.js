@@ -1,4 +1,9 @@
-/* generator/build_rules_consent_en.js v1.4 (परत-4; 08-Dec-2026, उर्दू पैनल)
+/* generator/build_rules_consent_en.js v1.5 (परत-4; 09-Dec-2026, मराठी पैनल)
+   v1.5: देवनागरी लिपि वाली भाषा (मराठी; lib_panel_langs.info().script === "Deva") भी। ऐसी भाषा में "देवनागरी बची?" की जाँच का अर्थ
+     "हिंदी बची?" है: (क) अनुवाद में हिंदी के निशान नहीं (lib_apt_langs.hindiMark: हिंदी के शब्द, नुक़्ता, पूर्ण-विराम "।");
+     (ख) बने पत्र से हर डाला गया अनुवाद हटाने पर एक भी देवनागरी अक्षर न बचे (यानी हिंदी मूल का कोई टुकड़ा अनुवाद के बिना न रह जाए)।
+     अनुवाद डालते ही वह टुकड़ा छिपा दिया जाता है, ताकि आगे की खोज उसे दोबारा "हिंदी" समझकर न पकड़े। बाक़ी भाषाओं के पत्र अक्षर-अक्षर पहले जैसे।
+   --- v1.4 (08-Dec-2026, उर्दू पैनल) ---
    v1.4: दाएँ से बाएँ लिखी जाने वाली भाषा (उर्दू; lib_panel_langs.isRtl): <html dir="rtl">, body की दिशा rtl, नस्तालीक़ की पंक्ति-ऊँचाई 2.1;
      "<b>Version: …</b>" <bdi dir="ltr"> में (हूबहू वही पाठ रहता है, rules-gate.js उसे खोजता है)। अनुवाद में तीर उलटे हों (→ = ←, गिनती उलटकर मिलती है)
      और "?" की जगह "؟" भी चलता है। बाक़ी भाषाओं के पत्र अक्षर-अक्षर पहले जैसे।
@@ -45,13 +50,14 @@ const EN = LANG === "en";
 /* दूसरी भाषा: क्रम की सूची और लिपि (fail-closed) + रजिस्टर से font */
 const PL = EN ? null : require("./lib_panel_langs.js"), APT = EN ? null : require("./lib_apt_langs.js");
 const LI = EN ? null : PL.info(LANG);
-if (!EN && (!LI || LI.script === "Deva" || LI.script === "Latn")) { console.log("⛔ भाषा-कोड " + LANG + ": यह मशीन अभी सिर्फ़ उन भाषाओं के लिए है जो lib_panel_langs.js के ORDER में हैं और जिनकी लिपि देवनागरी या रोमन नहीं।"); process.exit(1); }
+if (!EN && (!LI || LI.script === "Latn")) { console.log("⛔ भाषा-कोड " + LANG + ": यह मशीन अभी सिर्फ़ उन भाषाओं के लिए है जो lib_panel_langs.js के ORDER में हैं और जिनकी लिपि रोमन नहीं।"); process.exit(1); }
 const REG = EN ? null : require("./lib_lang_registry.js").load()[LANG];
 if (!EN && (!REG || !REG.font || !/^[A-Za-z0-9+]+$/.test(REG.gfam || ""))) { console.log("⛔ भाषा-कोड " + LANG + ": भाषा-रजिस्टर में font नहीं मिला।"); process.exit(1); }
 const DEV = /[ऀ-ॿ]/;
 const RTL = !EN && PL.isRtl(LANG);   /* (v1.4, उर्दू) दाएँ से बाएँ लिखी जाने वाली भाषा */
 /* DEVT: अनुवाद की ओर की जाँच (तालिका का अनुवाद, meta की सूचना, बना पत्र)। DEV: हिंदी मूल की इकाई पहचानने के लिए (कभी नहीं बदलता)। */
-const DEVT = EN ? DEV : PL.devRe(LANG);
+const DVL = !EN && LI.script === "Deva";   /* (v1.5, मराठी) देवनागरी लिपि वाली भाषा: "देवनागरी बची?" = "हिंदी बची?" */
+const DEVT = EN ? DEV : DVL ? { test: s => !!APT.hindiMark(LANG, String(s).replace(/<[^>]+>/g, " ")) } : PL.devRe(LANG);
 const sha = s => crypto.createHash("sha256").update(s.replace(/\r\n/g, "\n"), "utf8").digest("hex");
 const norm = s => s.replace(/\s+/g, " ").trim();
 
@@ -115,23 +121,27 @@ if (TERMS) {   /* (v1.3) meta.eg: "e.g." का इस भाषा का श�
 }
 function build(file) {
   const hi = fs.readFileSync(path.join(ROOT, file), "utf8").replace(/\r\n/g, "\n");
-  const miss = [];
+  const miss = [], PUT = [];
+  const keep = [];
+  const hold = s => { keep.push(s); return "\u0000" + (keep.length - 1) + "\u0000"; };
   const tr = (kind, raw) => {               /* आगे-पीछे की ख़ाली जगह जस की तस; बीच का पाठ तालिका से */
     const core = norm(raw); if (!DEV.test(core)) return raw;
     const k = kind + "\u0001" + core, en = TABLE[k];
     if (en === undefined) { miss.push(kind + ": " + core.slice(0, 90)); return raw; }
     used.add(k);
-    return /^\s*/.exec(raw)[0] + en + /\s*$/.exec(raw)[0];
+    const out = /^\s*/.exec(raw)[0] + en + /\s*$/.exec(raw)[0];
+    if (!DVL) return out;
+    PUT.push(en);   /* (v1.5) देवनागरी भाषा: डाला गया अनुवाद छिपा दो, ताकि आगे की खोज उसे हिंदी न समझे */
+    return kind === "js" ? out : hold(out);
   };
   let h = hi.replace(/<!--[\s\S]*?-->/g, m => DEV.test(m) ? "" : m);      /* हिंदी टिप्पणियाँ English पन्ने में नहीं */
-  const keep = [];
-  const hold = s => { keep.push(s); return "\u0000" + (keep.length - 1) + "\u0000"; };
   h = h.replace(/<style>[\s\S]*?<\/style>/g, hold);
   h = h.replace(/<script>[\s\S]*?<\/script>/g, m => hold(m.replace(/"((?:[^"\\\n]|\\.)*)"|'((?:[^'\\\n]|\\.)*)'/g, (a, d, s) => {
     const q = a[0], body = d !== undefined ? d : s;
     if (!DEV.test(body)) return a;
     const en = tr("js", body); if (en === body) return a;
-    return q + en.replace(/\\/g, "\\\\").split(q).join("\\" + q) + q;
+    const js = en.replace(/\\/g, "\\\\").split(q).join("\\" + q); if (DVL) PUT.push(js);
+    return q + js + q;
   })));
   const BLOCK = [/<(title|h1|h3|label|option|button)\b([^>]*)>([\s\S]*?)<\/\1>/g, /<(div) (class="(?:part|sub|ver|note|count|org)"[^>]*)>([\s\S]*?)<\/div>/g,
     /<(p) (class="foot"[^>]*)>([\s\S]*?)<\/p>/g, /<(a)\b([^>]*)>([\s\S]*?)<\/a>/g];
@@ -161,7 +171,12 @@ function build(file) {
   one("<head>", "<head>\n<!-- generated: generator/build_rules_consent_en.js " + (EN ? "v1.0" : "v1.1") + " | " + (EN ? "" : "lang: " + LANG + " | ") + "source: /" + file + " | source-sha256: " + sha(hi) + " | do not edit by hand -->");
   /* जाँचें */
   const bad = [];
-  if (DEVT.test(h)) bad.push("देवनागरी बची: " + (h.match(new RegExp("[^\\n]{0,40}" + DEVT.source + "[^\\n]{0,40}")) || [""])[0]);
+  if (DVL) {   /* (v1.5) डाले गए हर अनुवाद को हटाओ: बचा कोई भी देवनागरी अक्षर = हिंदी मूल का टुकड़ा जो अनुवाद के बिना रह गया */
+    let c = h.split(note).join(" ");
+    for (const t of PUT.concat([esc(META.note_a), esc(META.note_link), esc(META.note_b)]).sort((a, b) => b.length - a.length)) c = c.split(t).join(" ");
+    const lm = /[^\n]{0,40}[ऀ-ॿ][^\n]{0,40}/.exec(c); if (lm) bad.push("हिंदी बची: " + lm[0]);
+    for (const t of PUT) { const hm = APT.hindiMark(LANG, t.replace(/<[^>]+>/g, " ")); if (hm) { bad.push("अनुवाद में हिंदी का निशान: " + hm); break; } }
+  } else if (DEVT.test(h)) bad.push("देवनागरी बची: " + (h.match(new RegExp("[^\\n]{0,40}" + DEVT.source + "[^\\n]{0,40}")) || [""])[0]);
   if (!verNum(hi) || verNum(hi) !== verNum(h)) bad.push("संस्करण नहीं मिला/अलग: " + verNum(hi) + " बनाम " + verNum(h));
   if (!ruleNos(hi) || ruleNos(hi) !== ruleNos(h)) bad.push("नियमों के क्रमांक अलग");
   for (const [nm, re] of [["checkbox", /type="checkbox"/g], ["id=", /\bid="[^"]+"/g], ["<div", /<div\b/g], ["<b>", /<b>/g], ["option value", /<option value="[^"]*"/g]])
@@ -221,4 +236,4 @@ for (const r of outs) {
   if (CHECK) console.log("⛔ बासी या ग़ायब: " + LANG + "/" + r.file); else fs.writeFileSync(p, r.out);
 }
 if (CHECK && stale) { console.log("⛔ " + stale + " " + (EN ? "English" : LANG) + " नियम-पत्र बासी हैं। चलाएँ: node generator/build_rules_consent_en.js" + (EN ? "" : " " + LANG)); process.exit(1); }
-console.log("🏁 build_rules_consent_en v1.4: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · देवनागरी 0");
+console.log("🏁 build_rules_consent_en v1.5: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · " + (DVL ? "हिंदी बची 0" : "देवनागरी 0"));

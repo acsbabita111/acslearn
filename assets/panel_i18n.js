@@ -5,6 +5,14 @@
      <html dir="rtl" class="acs-rtl">, उस भाषा का font (एक बार), और /assets/panel_rtl.css (दिशा वाले नियम) लगते हैं।
      दूसरी भाषा या हिंदी पर लौटते ही पन्ने की पुरानी दिशा वापस, class हटती है। बाक़ी भाषाओं का व्यवहार वही।
    • (08-Dec-2026, गुजराती गु-0) सातवीं भाषा: गुजराती (gu), बाएँ से दाएँ। सिर्फ़ भाषा-सूची (LANGS) में एक पंक्ति और पैक का पता (PACK); इंजन का बर्ताव वही।
+   • (v2.1, 09-Dec-2026, मराठी म-0) नौवीं भाषा: मराठी (mr), पहली देवनागरी भाषा। पैक में dv:1। अब तक इंजन मानता था:
+     "देवनागरी दिखे = हिंदी बची"; मराठी में यह सच नहीं। इसलिए dv वाले पैक में (और सिर्फ़ उसी में): (1) fragSwap में बदला
+     हुआ टुकड़ा तुरंत नहीं, निशान (U+E000 + एक अक्षर) बनकर बैठता है और अंत में भरता है, ताकि मराठी शब्द दोबारा न बदले;
+     (2) OUTS = इंजन का बनाया हर मराठी पाठ (और पैक के सब मान): वह पाठ दोबारा अनुवाद नहीं होता (पन्ने का MutationObserver
+     अपना ही बदला पाठ फिर देखता है); (3) full(हिंदी) = पूरा पाठ बदला या कुछ हिंदी बची (dashboard के काग़ज़ इसी से
+     तय करते हैं); (4) पैक का FS (frag_skip) = वे हिंदी कुंजियाँ जो मराठी में भी आम शब्द हैं ("या", "अंक", "उद्यम"):
+     ये सिर्फ़ पूरे मिलान पर बदलती हैं, वाक्य के भीतर नहीं; (5) हिंदी टुकड़ा मराठी में भी वैसा ही रहे ("केंद्र Dashboard"),
+     तब भी उसके English शब्द शब्द-तालिका से बदलते हैं (latinFix)। dv के बिना (बाक़ी आठ भाषाएँ) हर रास्ता अक्षर-अक्षर पहले जैसा।
    • (09-Dec-2026, तमिल त-0) आठवीं भाषा: तमिल (ta), बाएँ से दाएँ। सिर्फ़ भाषा-सूची (LANGS) में एक पंक्ति और पैक का पता (PACK); इंजन का बर्ताव वही।
    • (07-Dec-2026, ओड़िया) पाँचवीं भाषा: ओड़िया (or)। सिर्फ़ भाषा-सूची (LANGS) में एक पंक्ति और पैक का पता (PACK); इंजन का बर्ताव वही।
      ओड़िया का पूर्ण-विराम "।" पैक के dn:1 से (बांग्ला जैसा)।
@@ -56,14 +64,14 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="2.0";
+var VER="2.1";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
    (जो रूप दूसरे जैसा ही हो, वह दोबारा नहीं)। तीनों नाम साइट के 🌐 बटन की तालिका (acs-universal.js:
    ACS_LANG_DEVA, ACS_LANG_ROMAN, ACS_LANG_NAMES) से हूबहू; पहरा: dev_lang_switch_check.js। */
-var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"]];
-var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js"};
+var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"]];
+var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js"};
 /* (v1.9, बांग्ला ब-1) DEVC = "इस पाठ में हिंदी बची है?"। आम तौर पर देवनागरी-खंड का कोई भी चिह्न (DEVA)। जिस भाषा का अपना
    पूर्ण-विराम "।" है (पैक में dn:1: बांग्ला, असमिया, ओड़िया, पंजाबी), वहाँ "।" और "॥" नहीं गिने जाते (DEVL): वरना बदला हुआ
    पाठ "हिंदी" दिखता और उसका "।" "." में बदल जाता। भाषा बदलते ही useLang इसे दोबारा तय करता है। */
@@ -81,6 +89,9 @@ function pick(){
 }
 
 var CUR="hi", D=null, KEYS=[], GEO={}, ACTIVE=false, mo=null, pend=[], raf=false, DRAFT="", OWN={};
+var DV=false, OUTS={}, FULLX=true, FS={};   /* (v2.1) dv: देवनागरी में लिखी भाषा (मराठी); OUTS: इंजन का बनाया पाठ; FULLX: पिछला tr पूरा हुआ? */
+function outIs(v){ return DV&&Object.prototype.hasOwnProperty.call(OUTS,v); }
+function outAdd(v){ if(DV&&v) OUTS[v]=1; return v; }
 /* (v1.7) English पते को इस भाषा के अपने पन्ने पर मोड़ना (पैक का "P": "/en/x" → "/<भाषा>/x"); अपना पन्ना न हो, तो English पता वैसा ही */
 function ownHref(h){ if(!h) return h; var m=/^([^?#]*)(.*)$/.exec(String(h)); return (m&&Object.prototype.hasOwnProperty.call(OWN,m[1]))?OWN[m[1]]+m[2]:h; }
 var MEMO={};   /* (v1.2) एक ही पाठ बार-बार आए तो दोबारा न खोजें (कमज़ोर फ़ोन) */
@@ -88,10 +99,12 @@ var ORIG=(typeof WeakMap==="function")?new WeakMap():null;   /* textNode → {o:
 var AORIG=(typeof WeakMap==="function")?new WeakMap():null;  /* element → {attr:{o,t}} */
 
 function devAt(s,i){ var c=s.charCodeAt(i); return c>=0x0900&&c<=0x097F; }
+/* (v2.1, मराठी) fragSwap के निशान (U+E000 + एक अक्षर) की जगह उसका असली पाठ: जगह-नाम के पड़ोस (":" "·" ",") की जाँच के लिए */
+function phx(s,vals){ return vals?s.replace(/\uE000([\uE100-\uF8FF])/g,function(m,c){ return vals[c.charCodeAt(0)-0xE100]; }):s; }
 function fragSwap(t){
-  var out=t, i, k, idx, res, pos, e, okL, okR;
+  var out=t, i, k, idx, res, pos, e, okL, okR, vals=DV?[]:null;
   for(i=0;i<KEYS.length;i++){
-    k=KEYS[i]; if(k.length<2) continue;
+    k=KEYS[i]; if(k.length<2||(DV&&FS[k])) continue;   /* frag_skip: दोनों भाषाओं का आम शब्द, वाक्य के भीतर नहीं */
     idx=out.indexOf(k); if(idx===-1) continue;
     res=""; pos=0;
     while(idx!==-1){
@@ -100,8 +113,8 @@ function fragSwap(t){
       okR=!(e<out.length&&devAt(out,e)&&devAt(k,k.length-1));
       /* जगह का नाम (पैक की G-सूची) वाक्य के बीच सिर्फ़ सूची-जैसी जगह पर: पहले ":" "," "·" "(" या शुरुआत,
          बाद में "," "·" ")" "।" "." या अंत। ("गया" जिला बदले, "भेजा गया" की क्रिया नहीं) */
-      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(])\s*$/.test(out.slice(0,idx)); okR=/^\s*($|[,\u00b7()\u0964.])/.test(out.slice(e)); }
-      if(okL&&okR){ res+=out.slice(pos,idx)+D[k]; pos=e; }
+      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(])\s*$/.test(phx(out.slice(0,idx),vals)); okR=/^\s*($|[,\u00b7()\u0964.])/.test(phx(out.slice(e),vals)); }   /* (v2.1) dv: निशान की जगह उसका पाठ देखकर */
+      if(okL&&okR){ if(vals){ res+=out.slice(pos,idx)+"\uE000"+String.fromCharCode(0xE100+vals.length); vals.push(D[k]); } else res+=out.slice(pos,idx)+D[k]; pos=e; }
       idx=out.indexOf(k,e);
     }
     res+=out.slice(pos); out=res;
@@ -109,6 +122,7 @@ function fragSwap(t){
   }
   /* बाक़ी सिर्फ़ पूर्ण-विराम बचा हो तो उसे "." (पूरा हिंदी वाक्य बचा हो तो नहीं छूते) */
   if(DEVC.test(out)&&!/[\u0900-\u0963\u0966-\u097F]/.test(out)) out=out.replace(/\s*\u0964/g,".").replace(/\u0965/g,".");
+  if(vals){ if(DEVA.test(out)) FULLX=false; out=out.replace(/\uE000([\uE100-\uF8FF])/g,function(m,c){ return vals[c.charCodeAt(0)-0xE100]; }); }
   return out;
 }
 /* (v1.3) साँचे: पैक का T = [[हिंदी साँचा, दूसरी भाषा का साँचा], ...]; {0}, {1} = बदलने वाला हिस्सा।
@@ -195,7 +209,7 @@ function latinOwn(v){
 }
 /* पैक में पूरा वाक्य जैसा है वैसा मिले, तो वही (पैक बनाते समय जाँचा हुआ; प्रमाणपत्र की दो भाषा वाली पंक्तियाँ भी ऐसे ही रहती हैं);
    शब्द-तालिका सिर्फ़ उस पाठ पर, जो टुकड़े जोड़कर बना */
-function tr(t){ var r; if(D&&DEVC.test(t)&&D.hasOwnProperty(t)) return D[t]; EXACT=false; r=tr0(t); return (LXRE&&r!==t&&!EXACT)?latinFix(r,false):r; }
+function tr(t){ var r; FULLX=true; if(D&&DEVC.test(t)&&D.hasOwnProperty(t)) return D[t]; if(outIs(t)) return t; EXACT=false; r=tr0(t); r=(LXRE&&(r!==t||(DV&&DEVC.test(t)))&&!EXACT)?latinFix(r,false):r; if(DV&&r!==t) outAdd(r); return r; }
 var EXACT=false;
 function tr0(t){
   if(!D||!DEVC.test(t)) return t;
@@ -249,13 +263,14 @@ function doText(n){
     if(p&&p.nodeType===1&&p.hasAttribute("data-i18n-user")) return;
     alt=latinOwn(v); if(alt!==v){ if(ORIG) ORIG.set(n,{o:v,t:alt}); n.nodeValue=alt; } return; }
   if(!v||!DEVC.test(v)) return;
+  if(outIs(v)) return;   /* (v2.1) dv: इंजन का अपना बनाया पाठ */
   /* (v1.5) उपयोगकर्ता का लिखा हिस्सा (data-i18n-user) जैसा है वैसा; उसके आगे-पीछे का पाठ बदलता है */
   var uv=(p&&p.nodeType===1)?p.getAttribute("data-i18n-user"):null, nv, parts, pi;
   if(uv&&v.indexOf(uv)>-1){ parts=v.split(uv); for(pi=0;pi<parts.length;pi++) if(DEVC.test(parts[pi])) parts[pi]=tr(parts[pi]); nv=parts.join(uv); }
   else nv=MEMO.hasOwnProperty(v)?MEMO[v]:(MEMO[v]=tr(v));
   if(nv===v) return;
   if(ORIG) ORIG.set(n,{o:v,t:nv});
-  n.nodeValue=nv;
+  outAdd(nv); n.nodeValue=nv;
 }
 function doAttrs(root){
   if(!root.querySelectorAll) return;
@@ -265,10 +280,10 @@ function doAttrs(root){
     /* (v1.2) textarea का भीतर का पाठ उपयोगकर्ता का है, पर उसका placeholder/title बदलते हैं */
     if(el.tagName==="TEXTAREA"?(skipped(el.parentNode)||el.hasAttribute("data-i18n-skip")||el.getAttribute("translate")==="no"):skipped(el)) continue;
     for(i=0;i<ATTRS.length;i++){ a=ATTRS[i]; v=el.getAttribute(a);
-      if(v&&(DEVC.test(v)||LXRE||NM)){ nv=DEVC.test(v)?tr(v):latinOwn(v); if(nv!==v){
+      if(v&&!outIs(v)&&(DEVC.test(v)||LXRE||NM)){ nv=DEVC.test(v)?tr(v):latinOwn(v); if(nv!==v){
         if(AORIG){ rec=AORIG.get(el)||{}; rec[a]={o:v,t:nv}; AORIG.set(el,rec); }
         el.setAttribute(a,nv); } } }
-    if(el.tagName==="INPUT"&&/^(button|submit)$/i.test(el.type||"")&&DEVC.test(el.value||"")){
+    if(el.tagName==="INPUT"&&/^(button|submit)$/i.test(el.type||"")&&DEVC.test(el.value||"")&&!outIs(el.value)){
       v=el.value; nv=tr(v); if(nv!==v){ if(AORIG){ rec=AORIG.get(el)||{}; rec.value={o:v,t:nv}; AORIG.set(el,rec); } el.value=nv; } }
   }
 }
@@ -401,7 +416,7 @@ function activate(){
   if(!D||!document.body) return;
   ACTIVE=true;
   try{ document.documentElement.setAttribute("lang",CUR); }catch(e){}
-  try{ if(TITLE0===null) TITLE0=document.title; if(DEVC.test(document.title)) document.title=tr(document.title); }catch(e){}
+  try{ if(TITLE0===null) TITLE0=document.title; if(DEVC.test(document.title)&&!outIs(document.title)) document.title=tr(document.title); }catch(e){}
   dirOn(true); walk(document.body); sortAll(true); swapNav(true); bodyCls(true); startObs(); bar();
 }
 /* जिन पन्नों पर body.hi/body.en से फ़ॉन्ट चुना जाता है (जैसे लॉगिन), वहाँ class भी बदले */
@@ -461,12 +476,12 @@ function load(c, cb){
   (document.head||document.documentElement).appendChild(s);
 }
 function useLang(c, cb){
-  if(c==="hi"){ if(ACTIVE){ ACTIVE=false; restore(); } dirOn(false); RT=null; CUR="hi"; D=null; KEYS=[]; MEMO={}; TPL=[]; DRAFT=""; OWN={}; NM=null; NT=[]; DEVC=DEVA; compileL(null);
+  if(c==="hi"){ if(ACTIVE){ ACTIVE=false; restore(); } dirOn(false); RT=null; CUR="hi"; D=null; KEYS=[]; MEMO={}; TPL=[]; DRAFT=""; OWN={}; NM=null; NT=[]; DV=false; OUTS={}; FS={}; DEVC=DEVA; compileL(null);
     try{ document.documentElement.setAttribute("lang","hi"); }catch(e){} bar(); unwait(); emit(); if(cb) cb(true); return; }
   load(c, function(pk){
     if(!pk){ unwait(); bar(); if(cb) cb(false); return; }
     if(ACTIVE&&CUR!==c){ ACTIVE=false; restore(); }
-    CUR=c; D=pk.D; DEVC=pk.dn?DEVL:DEVA; RT=(pk.rtl&&typeof pk.rtl==="object")?pk.rtl:null; if(!RT) dirOn(false); DRAFT=pk.draft||""; OWN=pk.P||{}; MEMO={}; KEYS=Object.keys(D).sort(function(a,b){ return b.length-a.length; }); TPL=compileT(pk.T);
+    CUR=c; D=pk.D; DEVC=pk.dn?DEVL:DEVA; DV=!!pk.dv; OUTS={}; FS={}; if(DV&&pk.FS) for(var fi=0;fi<pk.FS.length;fi++) FS[pk.FS[fi]]=1; if(DV){ for(var dk in D) if(Object.prototype.hasOwnProperty.call(D,dk)) OUTS[D[dk]]=1; if(pk.N) for(dk in pk.N) if(Object.prototype.hasOwnProperty.call(pk.N,dk)) OUTS[pk.N[dk]]=1; } RT=(pk.rtl&&typeof pk.rtl==="object")?pk.rtl:null; if(!RT) dirOn(false); DRAFT=pk.draft||""; OWN=pk.P||{}; MEMO={}; KEYS=Object.keys(D).sort(function(a,b){ return b.length-a.length; }); TPL=compileT(pk.T);
     GEO={}; var g=pk.G||[], gi; for(gi=0;gi<g.length;gi++) GEO[g[gi]]=1;
     NM=pk.N||null; NT=compileN(pk.NT); compileL(pk.L, pk.LK, pk.LS, pk.LP);
     function go(){ activate(); unwait(); emit(); if(cb) cb(true); }
@@ -493,5 +508,10 @@ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded"
 
 window.ACS_PANEL_I18N={ version:VER, lang:function(){ return CUR; }, langs:LANGS, has:known, set:set, tr:function(t){ return tr(String(t)); },
   walk:walk, src:src, own:function(h){ return ACTIVE?ownHref(String(h)):String(h); }, name:function(en){ return nameOwn(en); }, get active(){ return ACTIVE; },
-  rtl:function(){ return !!(ACTIVE&&RT); } };
+  rtl:function(){ return !!(ACTIVE&&RT); },
+  /* (v2.1) dv: hi पूरा बदला? (बाक़ी भाषाओं में पुराना नियम: बदला हुआ पाठ, उसमें देवनागरी नहीं) */
+  full:function(hi){ hi=String(hi); var t=tr(hi); if(DV) return FULLX&&t!==""?t:""; return (t&&t!==hi&&!/[\u0900-\u0963\u0966-\u097F]/.test(t))?t:""; },
+  dv:function(){ return !!(ACTIVE&&DV); },
+  /* (v2.1) dv: page का code जो इस भाषा का बना-बनाया पाठ (काग़ज़ के साँचे से) DOM में रखे, उसे इंजन दोबारा न छुए */
+  mark:function(t){ t=String(t); outAdd(t); return t; } };
 })();

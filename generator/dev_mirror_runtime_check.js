@@ -1,4 +1,4 @@
-/* dev_mirror_runtime_check.js v1.2 (17-Nov-2026: links.js के "labels" की जाँच जुड़ी; जिस भाषा की शब्द-तालिका है, वहाँ नामों में English शब्द की रोक भी) · v1.1 — universal v2.2 नक़ली-DOM परीक्षा
+/* dev_mirror_runtime_check.js v1.3 (09-Dec-2026: देवनागरी वाली भाषा (मराठी) के labels में "हिंदी का निशान नहीं" की जाँच) · v1.2 (17-Nov-2026: links.js के "labels" की जाँच जुड़ी; जिस भाषा की शब्द-तालिका है, वहाँ नामों में English शब्द की रोक भी) · v1.1 — universal v2.2 नक़ली-DOM परीक्षा
    चलाना: repo-रूट से  node generator/dev_mirror_runtime_check.js */
 "use strict";
 const fs = require("fs");
@@ -61,7 +61,9 @@ const LB = REAL_LINKS.labels || {}, KEYS = REAL_LINKS.menu.map(m => m.key);
 A(Object.keys(LB).length >= 1 && !!LB.kn, "links.js: labels में कन्नड़ की पंक्ति");
 Object.keys(LB).forEach(function (lg) {
   const o = LB[lg], need = KEYS.concat(["refund","privacy","terms","top","back","menu","close","footer","wa","logo"]);
-  A(need.every(k => typeof o[k] === "string" && o[k] && !/[<>"&]/.test(o[k]) && !/[\u0900-\u097F]/.test(o[k])), "labels." + lg + ": सब खाने भरे, सादा पाठ, देवनागरी नहीं");
+  /* v1.3 (09-Dec-2026, मराठी म-5): देवनागरी लिपि वाली भाषा (मराठी) में "देवनागरी नहीं" का अर्थ "हिंदी नहीं" (lib_apt_langs.hindiMark) */
+  const DVL = require("./lib_panel_langs.js").info(lg) && require("./lib_panel_langs.js").info(lg).script === "Deva", APTL = require("./lib_apt_langs.js");
+  A(need.every(k => typeof o[k] === "string" && o[k] && !/[<>"&]/.test(o[k]) && (DVL ? !APTL.hindiMark(lg, o[k]) : !/[\u0900-\u097F]/.test(o[k]))), "labels." + lg + ": सब खाने भरे, सादा पाठ, " + (DVL ? "हिंदी का निशान नहीं" : "देवनागरी नहीं"));
   /* जिस भाषा की शब्द-तालिका है (generator/data/panel_i18n/<भाषा>_terms.json), वहाँ हर नाम उसी लिपि में और English शब्द के बिना (यह जाँच jsdom के बिना चलती है) */
   if (fs.existsSync(path.join(__dirname, "data", "panel_i18n", lg + "_terms.json"))) { const LT = require("./lib_lang_terms.js"), T = LT.load(lg);
     const badN = need.filter(k => !T.own.test(o[k]) || LT.scan(" " + o[k] + " ", T, null).length);

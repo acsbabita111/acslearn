@@ -15,6 +15,7 @@
    ============================================================ */
 module.exports = {
   lang: "mr",
+  login: "लॉगिन / डॅशबोर्ड",
   ui: {
     "dateLocale": "mr-IN-u-nu-latn",
     "faces": [

@@ -1,4 +1,6 @@
-/* /assets/rules-gate.js : v1.6 (28-Nov-2026)
+/* /assets/rules-gate.js : v1.7 (09-Dec-2026)
+   v1.7 (मराठी पैनल म-0): देवनागरी लिपि वाली पैनल-भाषा (मराठी, पैक में dv) में "वाक्य पैक में मिला?" की जाँच "देवनागरी बची?" से नहीं,
+     इंजन के full() से (पूरा बदला = उसी भाषा का वाक्य)। बाक़ी भाषाओं का बर्ताव अक्षर-अक्षर वही।
    v1.6 (खेप S-2 "सदस्यता ज़रूरी"): विद्यार्थी का नियम-पत्र 1.3; परदे का वाक्य अब सही भाग बताता है: नियम 6 (सालाना सदस्यता)। बाक़ी बर्ताव वही।
    v1.5 (बांग्ला ब-1): "वाक्य पैक में मिला या नहीं" की जाँच में "।" और "॥" अब नहीं गिने जाते (ये बांग्ला, असमिया, ओड़िया और पंजाबी का अपना
      पूर्ण-विराम भी हैं); देवनागरी का हर अक्षर पहले की तरह गिना जाता है। हिंदी, English और कन्नड़ में बर्ताव वही।
@@ -52,7 +54,8 @@ function gateOwn() {
     var I = window.ACS_PANEL_I18N; if (!I || !I.active || !I.lang || !I.tr) return null;
     var l = I.lang(); if (l === "hi" || l === "en") return null;
     var o = { lang: l }, k, t;
-    for (k in GATE_HI) { t = I.tr(GATE_HI[k]); if (/[\u0900-\u0963\u0966-\u097F]/.test(t)) return null; o[k] = t; }
+    var dv = typeof I.dv === "function" && I.dv() && typeof I.full === "function";   /* (v1.7) देवनागरी लिपि वाली भाषा (मराठी): "पूरा बदला?" इंजन के full() से */
+    for (k in GATE_HI) { if (dv) { t = I.full(GATE_HI[k]); if (!t) return null; o[k] = t; continue; } t = I.tr(GATE_HI[k]); if (/[\u0900-\u0963\u0966-\u097F]/.test(t)) return null; o[k] = t; }
     return o;
   } catch (e) { return null; }
 }

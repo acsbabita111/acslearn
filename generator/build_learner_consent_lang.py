@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v3.0 (परत-4)
+# generator/build_learner_consent_lang.py v3.1 (परत-4)
+# v3.1 (09-Dec-2026, मराठी पैनल): mr की नई पूरी तालिका (consent_learner_strings.py के अंत में LANGS['mr']; X_HI, X_EG समेत; "<b>Version: 1.3</b>" हूबहू); बाक़ी 16 पन्ने अक्षर-अक्षर वही।
 # v3.0 (09-Dec-2026, तमिल पैनल): ta जुड़ी (font Noto Sans Tamil; पूर्ण-विराम "."); बाक़ी 16 पन्ने अक्षर-अक्षर वही।
 # v2.9 (08-Dec-2026, गुजराती पैनल): gu जुड़ी (font Noto Sans Gujarati; पूर्ण-विराम "."); बाक़ी 15 पन्ने अक्षर-अक्षर वही।
 # v2.8 (08-Dec-2026): bdi() tag के भीतर नहीं (ऊपर देखें)।

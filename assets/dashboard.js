@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.55.0 · 09-Dec-2026 (मराठी पैनल म-0; Founder 09-Dec: "मराठी को भी लाइव कर ही दो"): पहली देवनागरी लिपि वाली पैनल-भाषा
+            (मराठी; पैक में dv:1)। काग़ज़ (प्रमाणपत्र, परिचय-पत्र, संदेश) अब "देवनागरी दिखे = हिंदी बची" नहीं मानते: dv वाले पैक में
+            पाठ इंजन के full() से (पूरा बदला = मराठी), साँचे से भरा पाठ इंजन को mark() (दोबारा न बदले), नाम-तालिका का नाम
+            बदला हो तो वही, प्रमाणपत्र पर देवनागरी नाम वैसा ही। बाक़ी आठ भाषाओं में हर रास्ता अक्षर-अक्षर पहले जैसा। DASH_VER भी v6.55.0।
    v6.54.0 · 08-Dec-2026 (उर्दू पैनल उ-0; Founder 08-Dec 15:15: "उर्दू, गुजराती, फिर तमिल"): दाएँ से बाएँ लिखी जाने वाली भाषा
             (उर्दू) का प्रमाणपत्र: नाम-पंक्ति और प्रमाणीकरण-वाक्य के शब्द दाएँ से बाएँ रखे जाते हैं (richDrawRtl); रोमन नाम और
             अंकों के टुकड़े अपने क्रम में रहते हैं; उस भाषा की हर पंक्ति rtl दिशा में, English पंक्ति हमेशा ltr।
@@ -282,7 +286,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.54.0";
+const DASH_VER = "v6.55.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -379,13 +383,14 @@ const DOC_KEYS=["cert_sentence","cert_date","cert_issued","cert_details","report
 function docOwn(){
   try{ const P=window.ACS_PANEL_I18N; if(!(P && P.active)) return null; const L=P.lang(); if(L==="hi"||L==="en") return null;
     const pk=(window.ACS_PANEL_PACKS||{})[L], C=pk&&pk.C; if(!C) return null;
-    for(const k of DOC_KEYS) if(typeof C[k]!=="string" || !C[k].trim() || /[\u0900-\u0963\u0966-\u097F]/.test(C[k])) return null;
+    for(const k of DOC_KEYS) if(typeof C[k]!=="string" || !C[k].trim() || (!pk.dv && /[\u0900-\u0963\u0966-\u097F]/.test(C[k]))) return null;   /* (v6.x म-0) dv: देवनागरी में लिखी भाषा (मराठी): साँचे पैक-यंत्र ने जाँचे */
     return C; }catch(e){ return null; }
 }
-function docFill(t, o){ return String(t).replace(/\{([a-z]+)\}/g, function(m,k){ return Object.prototype.hasOwnProperty.call(o,k) ? String(o[k]) : m; }); }
+function docFill(t, o){ const r=String(t).replace(/\{([a-z]+)\}/g, function(m,k){ return Object.prototype.hasOwnProperty.call(o,k) ? String(o[k]) : m; }); if(panelDv()){ try{ window.ACS_PANEL_I18N.mark(r); }catch(e){} } return r; }   /* (म-0) मराठी: बना पाठ इंजन दोबारा न बदले */
 /* (v6.20.0, कन्नड़ क-3) data का नाम (कोर्स, भाषा) पैनल की भाषा में: पैक की नाम-तालिका से (ACS_PANEL_I18N.name); तालिका में न हो, तो वही English नाम */
-function nameOwn(en){ try{ const P=window.ACS_PANEL_I18N; if(en && P && P.active && typeof P.name==="function"){ const t=P.name(String(en)); if(t && !/[\u0900-\u0963\u0966-\u097F]/.test(t)) return t; } }catch(e){} return en; }
-function docTr(hi){ try{ const t=window.ACS_PANEL_I18N.tr(hi); return (t && t!==hi && !/[\u0900-\u0963\u0966-\u097F]/.test(t)) ? t : ""; }catch(e){ return ""; } }
+function panelDv(){ try{ const P=window.ACS_PANEL_I18N; return !!(P && typeof P.dv==="function" && P.dv()); }catch(e){ return false; } }   /* (म-0) पैनल देवनागरी वाली भाषा (मराठी) में */
+function nameOwn(en){ try{ const P=window.ACS_PANEL_I18N; if(en && P && P.active && typeof P.name==="function"){ const t=P.name(String(en)); if(t && (panelDv() ? t!==String(en) : !/[\u0900-\u0963\u0966-\u097F]/.test(t))) return t; } }catch(e){} return en; }
+function docTr(hi){ try{ const P=window.ACS_PANEL_I18N; if(panelDv()) return P.full(hi); const t=P.tr(hi); return (t && t!==hi && !/[\u0900-\u0963\u0966-\u097F]/.test(t)) ? t : ""; }catch(e){ return ""; } }
 /* (v6.18.0, कन्नड़ क-1) पैनल हिंदी के अलावा किसी भी भाषा में चल रहा है। data के नाम (कोर्स) तब English में दिखते हैं (data-tr-en),
    जब तक उस भाषा का अपना नाम data में न हो। काग़ज़ (प्रमाणपत्र, परिचय-पत्र, संदेश) की भाषा इससे नहीं, docEn से तय होती है। */
 function panelOther(){ try{ const P=window.ACS_PANEL_I18N; return !!(P && P.active && P.lang()!=="hi"); }catch(e){ return false; } }
@@ -408,7 +413,7 @@ function DE(hi){ return Object.prototype.hasOwnProperty.call(DOC_EN,hi) ? DOC_EN
    पैक में न मिले (देवनागरी बचे), तो English */
 function DT(hi){
   if(!docEn()) return hi;
-  try{ const P=window.ACS_PANEL_I18N; if(P.lang()!=="en"){ const t=P.tr(hi); if(t && t!==hi && !/[\u0900-\u0963\u0966-\u097F]/.test(t)) return t; } }catch(e){}
+  try{ const P=window.ACS_PANEL_I18N; if(P.lang()!=="en"){ if(panelDv()){ const t=P.full(hi); if(t) return t; } else { const t=P.tr(hi); if(t && t!==hi && !/[\u0900-\u0963\u0966-\u097F]/.test(t)) return t; } } }catch(e){}
   return DE(hi);
 }
 /* (v6.18.1) पहले से लिखे संदेश (WhatsApp) की कड़ी, पैनल की अपनी भाषा में: English संदेश की शुरुआत का पक्का वाक्य (DOC_EN का मान) उसी भाषा के वाक्य से
@@ -418,10 +423,10 @@ function ownMsgHref(en){
     const m=/^(https:\/\/wa\.me\/[^?]*\?text=)(.*)$/.exec(String(en||"")); if(!m) return "";
     const txt=decodeURIComponent(m[2]); let best="";
     for(const k in DOC_EN) if(txt.indexOf(DOC_EN[k])===0 && DOC_EN[k].length>best.length) best=k;
-    if(!best) return ""; const t=P.tr(best); if(!t || t===best || /[\u0900-\u0963\u0966-\u097F]/.test(t)) return "";
+    if(!best) return ""; const DV=panelDv(), t=DV?P.full(best):P.tr(best); if(!t || (!DV && (t===best || /[\u0900-\u0963\u0966-\u097F]/.test(t)))) return "";
     /* (v6.20.0) संदेश के बाक़ी टुकड़े (" · " से अलग): पक्का वाक्य हो तो उस भाषा में, कोर्स का नाम हो तो नाम-तालिका से; बाक़ी (नाम, संख्या, link) वैसे ही */
     const rest=txt.slice(DOC_EN[best].length).split(" · ").map(function(seg){
-      for(const k in DOC_EN) if(DOC_EN[k]===seg){ const t2=P.tr(k); return (t2 && t2!==k && !/[\u0900-\u0963\u0966-\u097F]/.test(t2)) ? t2 : seg; }
+      for(const k in DOC_EN) if(DOC_EN[k]===seg){ if(DV){ const t3=P.full(k); return t3||seg; } const t2=P.tr(k); return (t2 && t2!==k && !/[\u0900-\u0963\u0966-\u097F]/.test(t2)) ? t2 : seg; }
       return nameOwn(seg); }).join(" · ");
     return m[1]+encodeURIComponent(t+rest);
   }catch(e){ return ""; }
@@ -3377,7 +3382,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       await Promise.race([Promise.all([document.fonts.load("700 24px '"+S.font+"'", t), document.fonts.load("800 40px '"+S.font+"'", t)]), new Promise(function(res){ setTimeout(res,2500); })]);
     }catch(e){}
   }
-  function certNameOwn(nm){ nm=String(nm||"").trim(); return /[ऀ-ॿ]/.test(nm) ? certNameEn(nm) : nm; }
+  function certNameOwn(nm){ nm=String(nm||"").trim(); return (/[ऀ-ॿ]/.test(nm) && !panelDv()) ? certNameEn(nm) : nm; }   /* (म-0) मराठी प्रमाणपत्र: देवनागरी नाम वैसा ही */
   /* एक पंक्ति, जो सुरक्षित चौड़ाई से बाहर न जाए: अक्षर छोटे होते हैं (min तक) */
   function certFitLine(x, text, weight, px, min, FF, maxW){ let p=px; x.font=weight+" "+p+"px "+FF; while(p>min && x.measureText(text).width>maxW){ p-=1; x.font=weight+" "+p+"px "+FF; } return p; }
   /* k = बीच की ख़ाली जगहों का गुणक (1 = पूरा)। dry = सिर्फ़ नापना (अलग canvas पर; QR नहीं बनता)। लौटाता है {y: पते की पंक्ति, gaps: घटने लायक़ जगहों का जोड़} */

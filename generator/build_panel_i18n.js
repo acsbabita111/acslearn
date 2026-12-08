@@ -1,5 +1,14 @@
 /* ════════════════════════════════════════════════════════════
    build_panel_i18n.js v1.10 · 08-Dec-2026 · पैनल-भाषा-पैक का generator (परत-4)
+   v1.12 (मराठी म-5, 09-Dec-2026): टकराव-जाँच में सिर्फ़ जगह (space) का फ़र्क़ ख़तरा नहीं गिना जाता; नया खाना "frag_skip":
+     वे हिंदी कुंजियाँ जो मराठी में भी आम शब्द हैं ("या", "अंक", "उद्यम"): इंजन उन्हें सिर्फ़ पूरे मिलान पर बदलता है, वाक्य के भीतर नहीं
+     (पैक का "FS" खाना; panel_i18n.js v2.1)। बाक़ी भाषाओं में कुछ नहीं बदला।
+   v1.11 (मराठी म-0, 09-Dec-2026; Founder: "अब फिर मराठी को भी लाइव कर ही दो"): देवनागरी में लिखी भाषा (मराठी) का पैक।
+     (1) "हिंदी बची?" लिपि से नहीं पहचाना जा सकता: मान की जाँच lib_apt_langs.js के hindiMark से (मराठी में न आने वाले हिंदी
+     शब्द और चिह्न); पहुँच-जाँच इंजन के full() से (panel_i18n.js v2.1: बदला हुआ टुकड़ा निशान बनकर बैठता है, बचा पाठ देवनागरी हो =
+     अधूरा)। (2) पैक में dv:1। (3) टकराव-जाँच: कोई हिंदी कुंजी किसी दूसरी कुंजी के मराठी मान जैसी न हो (इंजन का OUTS उसे छोड़
+     देता); और मराठी मान/नाम/काग़ज़ों के साँचे के भीतर कोई हिंदी कुंजी न मिले (वरना इंजन उसे दोबारा बदल देता)।
+     बाक़ी भाषाओं में हर जाँच अक्षर-अक्षर पहले जैसी।
    v1.10 (उर्दू उ-0): दाएँ से बाएँ की भाषा के पैक में "rtl" खाना (font, Google Fonts का नाम, पंक्ति की ऊँचाई); इंजन उससे दिशा बदलता है।
    v1.9 (ओड़िया): "पूरा पैनल" (complete) का सच्चा हिसाब। पहले SCOPE में "canvas" (काग़ज़) और "rules" (नियम-पत्र) कभी नहीं जुड़ते थे,
      क्योंकि ये दोनों इस generator के बनाए हिस्से नहीं हैं; इसलिए हर पैक complete:false रहता और panelGate (lib_apt_langs.js) नई भाषा का
@@ -57,11 +66,12 @@ if(!/^[a-z]{2,3}$/.test(LANG)||LANG==="hi"||(process.argv.indexOf("--todo")>-1&&
 /* (v1.5) भाषा का घर: lib_panel_langs.js। कोड वहाँ न हो, या लिपि दर्ज न हो = पैक नहीं बनता (fail-closed) */
 const PL=require("./lib_panel_langs.js"), LI=PL.info(LANG), EN_MODE=(LANG==="en");
 if(!LI){ console.log("⛔ भाषा-कोड \""+LANG+"\" पैनल-भाषाओं की सूची (generator/lib_panel_langs.js का ORDER) में नहीं, या उसकी लिपि lib_apt_langs.js में दर्ज नहीं।"); process.exit(1); }
-if(LI.script==="Deva"){ console.log("⛔ देवनागरी में लिखी जाने वाली भाषा ("+LANG+") की पहुँच-जाँच और इंजन का पहरा अभी नहीं बना (\"हिंदी बची या नहीं\" लिपि से नहीं पहचाना जा सकता)। यह उस भाषा की खेप में बनेगा।"); process.exit(1); }
+const DVL=(!EN_MODE&&LI.script==="Deva");   /* (v1.11) देवनागरी में लिखी भाषा (मराठी) */
+if(DVL&&!require("./lib_apt_langs.js").HINDI_MARKS[LANG]){ console.log("⛔ देवनागरी भाषा ("+LANG+") की हिंदी-पहचान सूची (lib_apt_langs.js का HINDI_MARKS) नहीं है। कोई फ़ाइल नहीं लिखी गई।"); process.exit(1); }
 const DEV=/[ऀ-ॿ]/;
 /* (v1.9, बांग्ला ब-1) अनुवाद में "देवनागरी बची?" की जाँच: जिन लिपियों का अपना पूर्ण-विराम "।" है (lib_panel_langs.js: dandaOwn),
    उनमें "।" और "॥" नहीं गिने जाते; बाक़ी भाषाओं में पहले जैसा। कुंजी (हिंदी मूल) की जाँच वही पुरानी DEV। */
-const DEVV=PL.devRe(LANG), DANDA=PL.dandaOwn(LANG);
+const DEVV=DVL?{ test:function(t){ return !!require("./lib_apt_langs.js").hindiMark(LANG,String(t)); }, source:"(hindiMark)" }:PL.devRe(LANG), DANDA=PL.dandaOwn(LANG);
 const VER="1.2";   /* 1.2 (पैनल-3): पैक में T (साँचे) */
 /* पैक किन हिस्सों को ढकता है (पैनल-खेपों के साथ बढ़ेगा)। सब हिस्से पूरे = complete:true।
    करियर-टेस्ट की नई भाषा का द्वार (lib_apt_langs.js panelGate) इसी पर चलता है। */
@@ -113,6 +123,7 @@ if(autoConf.length){ console.log("⛔ data-फ़ाइलों में ए�
 /* (v1.5) नई भाषा: शब्दकोश-फ़ाइल अभी न हो तो --todo पूरी सूची देता है (काम यहीं से शुरू होता है); बिना --todo साफ़ संदेश */
 if(!fs.existsSync(path.join(ROOT,"generator/data/panel_i18n/"+LANG+".json"))&&!TODO){ console.log("⛔ generator/data/panel_i18n/"+LANG+".json नहीं मिली। नई भाषा का पहला क़दम: node generator/build_panel_i18n.js "+LANG+" --todo <फ़ाइल> (अनुवाद के लिए पूरी सूची), फिर "+LANG+".json लिखें (ढाँचा: generator/data/panel_i18n/README.md)।"); process.exit(1); }
 const MAN=fs.existsSync(path.join(ROOT,"generator/data/panel_i18n/"+LANG+".json")) ? readJSON("generator/data/panel_i18n/"+LANG+".json") : { lang:LANG, ui:{}, geo:{}, server:{}, data:{} };
+const FSK=new Set(DVL&&Array.isArray(MAN.frag_skip)?MAN.frag_skip:[]);   /* (v1.12) frag_skip: ऐसी हिंदी कुंजियाँ जो मराठी में भी आम शब्द हैं ("या" = हिंदी "or", मराठी "इस"): इंजन इन्हें सिर्फ़ पूरे मिलान पर बदलता है, वाक्य के भीतर नहीं */
 if(MAN.lang!==LANG){ console.log("⛔ "+LANG+".json में lang खाना ग़लत"); process.exit(1); }
 const D={}; let overrides=0; const pre=[];
 if(EN_MODE) for(const [h,v] of auto) D[h]=v.en;
@@ -310,24 +321,37 @@ function engineTr(){
   sb.window=sb; sb.alert=sb.confirm=sb.prompt=function(){};
   vm.createContext(sb);
   vm.runInContext(fs.readFileSync(path.join(ROOT,"assets/panel_i18n.js"),"utf8"),sb,{filename:"panel_i18n.js"});
-  sb.ACS_PANEL_PACKS={}; sb.ACS_PANEL_PACKS[LANG]=DANDA?{D:D,G:[...GEOK],T:TP,dn:1}:{D:D,G:[...GEOK],T:TP};
+  sb.ACS_PANEL_PACKS={}; sb.ACS_PANEL_PACKS[LANG]=DANDA?{D:D,G:[...GEOK],T:TP,dn:1}:(DVL?{D:D,G:[...GEOK],T:TP,dv:1,FS:Array.from(FSK)}:{D:D,G:[...GEOK],T:TP});
   sb.ACS_PANEL_I18N.set(LANG);
   if(sb.ACS_PANEL_I18N.lang()!==LANG){ console.log("⛔ इंजन ने भाषा नहीं ली (panel_i18n.js की PACK-सूची में "+LANG+" है?)"); process.exit(1); }
-  return sb.ACS_PANEL_I18N.tr;
+  ENG=sb.ACS_PANEL_I18N; return sb.ACS_PANEL_I18N.tr;
 }
-const TR=engineTr(), miss=[];
-for(const [t,src] of need){ const o=TR(t); if(DEVV.test(o)) miss.push(src+" :: "+t+"  ⇒  "+o); }
+let ENG=null; const TR=engineTr(), miss=[];
+/* (v1.11) देवनागरी भाषा: पूरा बदला = इंजन का full(); बाक़ी भाषाओं में पहले जैसा (बचा पाठ देवनागरी नहीं) */
+const LEFT=(t,o)=>DVL?!ENG.full(t):DEVV.test(o);
+for(const [t,src] of need){ const o=TR(t); if(LEFT(t,o)) miss.push(src+" :: "+t+"  ⇒  "+o); }
 /* (v1.4) server के संदेश: {n} की जगह नमूना-मान रखकर; अकेले भी और "नहीं हुआ: " के बाद भी (dashboard ऐसे ही दिखाता है)।
    साँचे वाले संदेश का नतीजा ठीक वही हो जो अनुवाद में लिखा है (कोई दूसरा टुकड़ा बीच में न घुसे)। */
 if(SCOPE.indexOf("server")>-1) for(const hi of SRV){ const en=MSRV[hi]; if(typeof en!=="string") continue;
   const fill=t=>t.replace(/\{(\d+)\}/g,(_,d)=>"X"+d+"7");
   const o=TR(fill(hi)), o2=TR("नहीं हुआ: "+fill(hi)), o3=TR(fill(hi)+" पहले login करें।");   /* o3: संदेश के बाद भी पाठ हो (साँचे के आगे-पीछे दोनों ओर बदले) */
-  if(DEVV.test(o)||DEVV.test(o2)||DEVV.test(o3)) miss.push("server :: "+hi+"  ⇒  "+o+"  |  "+o2+"  |  "+o3);
+  if(LEFT(fill(hi),o)||LEFT("नहीं हुआ: "+fill(hi),o2)||LEFT(fill(hi)+" पहले login करें।",o3)) miss.push("server :: "+hi+"  ⇒  "+o+"  |  "+o2+"  |  "+o3);
   else if(norm(o)!==norm(fill(en))) miss.push("server (नतीजा अनुवाद से अलग) :: "+hi+"  ⇒  "+o+"  ≠  "+fill(en));
   else if(o2.indexOf(norm(fill(en)))<0) miss.push("server (\"नहीं हुआ: \" के बाद नतीजा अलग) :: "+hi+"  ⇒  "+o2); }
 /* (v1.3) अनुवाद-सूची बनाने का औज़ार: ACS_MISS=<फ़ाइल> पर छूटे टुकड़े (स्रोत :: हिंदी) उस फ़ाइल में */
 if(process.env.ACS_MISS) fs.writeFileSync(process.env.ACS_MISS, miss.join("\n")+"\n");
 if(miss.length){ bad.push("पहुँच-जाँच: "+miss.length+" हिंदी टुकड़े "+(MAN.name||LANG)+" में नहीं बदले:"); miss.slice(0,Number(process.env.ACS_SHOW||60)).forEach(x=>bad.push("   "+x)); }
+/* (v1.11) देवनागरी भाषा: (क) कोई हिंदी कुंजी किसी दूसरी कुंजी का अनुवाद-मान न हो (इंजन अपना बनाया पाठ दोबारा नहीं छूता);
+   (ख) इस भाषा के मान, नाम और काग़ज़ों के साँचों के भीतर कोई ऐसी हिंदी कुंजी शब्द की तरह न मिले, जिसका अनुवाद अलग है
+   (पन्ने का code वह पाठ DOM में रखे, तो इंजन उसे बदल देता)। */
+if(DVL&&MAN.frag_skip!==undefined){ if(!Array.isArray(MAN.frag_skip)) bad.push("\"frag_skip\" एक सूची होनी चाहिए"); else MAN.frag_skip.forEach(k=>{ if(typeof k!=="string"||!(k in D)) bad.push("frag_skip की कुंजी शब्दकोश में नहीं: "+k); }); }
+if(!DVL&&MAN.frag_skip!==undefined) bad.push("\"frag_skip\" सिर्फ़ देवनागरी भाषा में");
+if(DVL){ const VAL=new Set(Object.values(D)), KS=Object.keys(D).filter(k=>k.length>=2&&D[k].trim()!==k.trim()&&!FSK.has(k)).sort((a,b)=>b.length-a.length);   /* (v1.12) सिर्फ़ जगह का फ़र्क़ ख़तरा नहीं; frag_skip वाली कुंजियाँ इंजन वाक्य के भीतर नहीं बदलता */
+  for(const k of Object.keys(D)) if(D[k].trim()!==k.trim()&&VAL.has(k)&&!FSK.has(k)) bad.push("टकराव (हिंदी कुंजी किसी दूसरे मराठी मान जैसी): "+k+" → "+D[k]);
+  const isD=c=>{ const x=c.charCodeAt(0); return x>=0x0900&&x<=0x097F; };
+  const hitIn=v=>{ for(const k of KS){ let i=v.indexOf(k); while(i>-1){ const e=i+k.length; if(!(i>0&&isD(v[i-1])&&isD(k[0]))&&!(e<v.length&&isD(v[e])&&isD(k[k.length-1]))) return k; i=v.indexOf(k,e); } } return ""; };
+  const own=[].concat(Object.values(D).map(v=>["मान",v])).concat(Object.values(MAN.names||{}).map(v=>["नाम",v])).concat(Object.entries(MAN.docs||{}).map(([k,v])=>["काग़ज़ "+k,v]));
+  for(const [w,v] of own){ if(typeof v!=="string") continue; const k=hitIn(v); if(k) bad.push("दोबारा-बदलाव का ख़तरा ("+w+"): \""+v+"\" में हिंदी कुंजी \""+k+"\" ("+D[k]+")"); } }
 if(bad.length){ bad.forEach(b=>console.log("  ⛔ "+b)); console.log("⛔ कोई फ़ाइल नहीं लिखी गई।"); process.exit(1); }
 
 /* ---------- 5. पैक लिखना ---------- */
@@ -336,7 +360,8 @@ const SD={}; keys.forEach(k=>SD[k]=D[k]);
 let complete=false;   /* (v1.9) नीचे, सब खाने बनने के बाद, हर हिस्से के सबूत से तय होता है */
 /* (v1.5) पैक का ढाँचा: English में वही जो पहले था (अक्षर-भर नहीं बदला); दूसरी भाषा में draft_note हो तो "draft" भी */
 const PACKOBJ={v:VER,lang:LANG,name:MAN.name||LANG,scope:SCOPE,complete:complete};
-if(DANDA) PACKOBJ.dn=1;   /* (v1.9) इस भाषा का अपना पूर्ण-विराम "।" है: इंजन उसे "." में नहीं बदलता और "हिंदी बची" नहीं मानता */
+if(DANDA) PACKOBJ.dn=1;
+if(DVL) PACKOBJ.dv=1; if(FSK.size) PACKOBJ.FS=Array.from(FSK).sort();   /* (v1.11) देवनागरी में लिखी भाषा: इंजन का dv-रास्ता (panel_i18n.js v2.1) */   /* (v1.9) इस भाषा का अपना पूर्ण-विराम "।" है: इंजन उसे "." में नहीं बदलता और "हिंदी बची" नहीं मानता */
 /* (v1.10, उर्दू उ-0, 08-Dec-2026) दाएँ से बाएँ लिखी जाने वाली भाषा (lib_panel_langs.js का isRtl): पैक का "rtl" खाना।
    ff = font का नाम, gf = Google Fonts का नाम (दोनों भाषा-रजिस्टर से), lh = पंक्ति की ऊँचाई (नस्तालीक़ के लंबे अक्षरों के लिए ज़्यादा)।
    इंजन (panel_i18n.js v2.0) इससे पन्ने पर dir="rtl", font और assets/panel_rtl.css लगाता है। font दर्ज न हो, तो पैक नहीं बनता। */

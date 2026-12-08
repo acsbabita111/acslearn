@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/dev_lang_public_check.js : v1.2 (08-Dec-2026, उर्दू: दाएँ से बाएँ वाले पन्ने पर <bdi> के भीतर का Latin टुकड़ा पड़ोस के अक्षरों के साथ पढ़ा जाता है, ताकि "अपनी लिपि (Latin)" वाली छूट वैसी ही लगे। बाएँ से दाएँ वाले पन्नों पर कुछ नहीं बदला।)
+   generator/dev_lang_public_check.js : v1.3 (09-Dec-2026, मराठी: देवनागरी वाली भाषा में "हिंदी का निशान शून्य") · v1.2 (08-Dec-2026, उर्दू: दाएँ से बाएँ वाले पन्ने पर <bdi> के भीतर का Latin टुकड़ा पड़ोस के अक्षरों के साथ पढ़ा जाता है, ताकि "अपनी लिपि (Latin)" वाली छूट वैसी ही लगे। बाएँ से दाएँ वाले पन्नों पर कुछ नहीं बदला।)
    v1.1 (06-Dec-2026: साइट की भाषा-सूची .acs-langs जाँच से बाहर, क्योंकि वह अब पन्ना खुलते ही भरी रहती है; v1.0 17-Nov-2026, कन्नड़ क-4) · जाँच-यंत्र
    काम: एक भाषा के तीन सार्वजनिक पन्ने (भाषा-घर, करियर, करियर टेस्ट) चलते हुए रूप में देखना।
    Founder का आदेश (16-Nov-2026): "कन्नड मे सब कुछ कन्नड मे ही हो। अंग्रेजी कहे को रहेगा।"
@@ -26,7 +26,10 @@ function loadJsdom() {
   console.log("⛔ jsdom नहीं मिला। ACS_JSDOM में उसका पता दें।"); process.exit(1);
 }
 const { JSDOM, ResourceLoader, VirtualConsole } = loadJsdom();
-const T = LT.load(LG), OWN = T.own, DEV = /[ऀ-ॣ०-ॿ]/;
+const T = LT.load(LG), OWN = T.own, DEV0 = /[ऀ-ॣ०-ॿ]/;
+/* (v1.3, 09-Dec-2026, मराठी) देवनागरी लिपि वाली भाषा: "देवनागरी शून्य" का अर्थ "हिंदी का निशान शून्य" (lib_apt_langs.hindiMark) */
+const PLI = require("./lib_panel_langs.js").info(LG), DVL = !!(PLI && PLI.script === "Deva"), APTL = require("./lib_apt_langs.js");
+const DEV = DVL ? { test: t => !!APTL.hindiMark(LG, t) } : DEV0;
 /* दूसरों के नाम: ये जैसे उनके मालिक लिखते हैं, वैसे ही रहते हैं (हिंदी पन्ने पर भी Latin में हैं) */
 const PUBLIC_KEEP = ["RIASEC", "MBTI", "MAPP", "O*NET Interest Profiler", "Self-Directed Search", "Truity", "Gallup", "Mindler", "Coursera Plus", "Udemy Personal Plan",
   "Skillshare Membership", "LinkedIn Premium Career", "LinkedIn Learning", "John Holland", "Freedom Fighter Gangadhar Prasad Memorial Trust", "Career Interest Test",
