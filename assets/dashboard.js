@@ -3822,6 +3822,14 @@ if (MODE==="external" && ALLOWED.length>=1) {
         if(String(p.role||"jobseeker").toLowerCase()!==BADGE_ROLE) return;
         const t=(p.createdAt&&p.createdAt.toMillis)?p.createdAt.toMillis():0;
         if(!latest||t>t0){ latest=p; t0=t; } });
+      /* [SB3-WEB-08DEC] इस व्यक्ति की सालाना सदस्यता (किसी भी भूमिका से) सक्रिय है? और RM-अस्वीकृति के बाद चुनाव बाक़ी है? (server sb3Pick जैसा) */
+      let memberActive=false, choiceP=null; const nowMs=Date.now();
+      qs.forEach(d=>{ const p=d.data()||{};
+        if(p.purpose!=="badge"||p.status!=="paid"||p.coveredBy) return;
+        const ms=function(x){ return (x&&x.toMillis)?x.toMillis():0; };
+        if((p.rmStatus==="approved"&&ms(p.badgeExpiresAt)>nowMs)||(p.rmStatus==="rejected"&&p.memberChoice==="keep"&&ms(p.memberUntil)>nowMs)) memberActive=true;
+        if(p.rmStatus==="rejected"&&p.memberChoice==="pending") choiceP=Object.assign({ _id:d.id }, p); });
+      sb3ChoiceBox(choiceP);
       /* [BADGE-RENEW-07DEC] (07-Dec-2026): स्वीकृत बैज की मियाद बीत चुकी हो, तो वह "सक्रिय" नहीं।
          तब नीचे की पहले से मौजूद पंक्ति ("सदस्यता नहीं है") और भुगतान का बटन दिखते हैं (server का hasActiveBadge भी यही मानता है)। */
       if(latest && latest.status==="paid" && latest.rmStatus==="approved"){
@@ -3840,6 +3848,21 @@ if (MODE==="external" && ALLOWED.length>=1) {
         markPhotoBadge(latest); setAptGate(latest);
         const pr=$("badgePinRow"); if(pr) pr.style.display="none"; return;
       }
+      /* [SB3-WEB-08DEC] अस्वीकृत रिकॉर्ड भी "paid" होता है: पहले यही जाँच (पहले यह पंक्ति नीचे थी और कभी नहीं चलती थी; अस्वीकृत बैज "जाँच जारी" दिखता था) */
+      if(latest && latest.status==="paid" && latest.rmStatus==="rejected"){
+        clearAptGate();
+        if(!latest.coveredBy && latest.memberChoice==="pending"){
+          st.textContent="⚠️ RM ने यह भूमिका अस्वीकार की। पहले चुनें: पैसा वापस या सदस्यता रखना।"; st.style.color="#B71C1C"; btn.style.display="none"; return; }
+        if(!latest.coveredBy && latest.memberChoice==="keep" && memberActive){
+          st.textContent="⚠️ RM ने यह भूमिका अस्वीकार की। आपकी सालाना सदस्यता बनी है। यह भूमिका आप बिना नए शुल्क के फिर जाँच के लिए भेज सकते हैं।"; st.style.color="#1565C0";
+          btn.style.display="inline-block"; { const rn=$("badgeRmNote"); if(rn) rn.style.display="none"; } return; }
+        st.textContent="⚠️ पिछला बैज-आवेदन अस्वीकृत हुआ था — आप दोबारा ले सकते हैं।";
+        st.style.color="#B71C1C"; btn.style.display="inline-block"; return;
+      }
+      if(latest && latest.status==="paid" && latest.coveredBy){
+        st.textContent="⏳ यह भूमिका आपकी सालाना सदस्यता से जुड़ी है। RM की जाँच जारी है।";
+        st.style.color="#8a5a00"; btn.style.display="none"; clearAptGate(); return;
+      }
       if(latest && latest.status==="paid"){
         st.textContent=IS_GOLD?"⏳ भुगतान की पुष्टि हो रही है — कुछ पल में Golden Badge सक्रिय दिखेगा।"
                       :IS_NOW?"⏳ भुगतान की पुष्टि हो रही है। कुछ पल में सदस्यता सक्रिय दिखेगी।"
@@ -3849,6 +3872,11 @@ if (MODE==="external" && ALLOWED.length>=1) {
       if(latest && latest.rmStatus==="rejected"){
         st.textContent="⚠️ पिछला बैज-आवेदन अस्वीकृत हुआ था — आप दोबारा ले सकते हैं।";
         st.style.color="#B71C1C"; btn.style.display="inline-block"; clearAptGate(); return;
+      }
+      if(memberActive){   /* [SB3-WEB-08DEC] सदस्यता किसी दूसरी भूमिका से सक्रिय: यह भूमिका बिना नए शुल्क के */
+        st.textContent="💳 आपकी सालाना सदस्यता सक्रिय है। यह भूमिका बिना नए शुल्क के जुड़ेगी।"; st.style.color="#1565C0";
+        { const rn=$("badgeRmNote"); if(rn) rn.style.display="none"; }
+        btn.style.display="inline-block"; clearAptGate(); return;
       }
       st.textContent="अभी इस भूमिका में आपकी सालाना सदस्यता नहीं है। सेवा लेने या देने के लिए यह ज़रूरी है।"; st.style.color="#555";
       btn.style.display="inline-block"; clearAptGate();
@@ -4022,6 +4050,42 @@ if (MODE==="external" && ALLOWED.length>=1) {
     }catch(e){}
   };
 
+  /* [SB3-WEB-08DEC] भुगतान-खिड़की बंद की (भुगतान नहीं किया), तो server को बताओ: दूसरी भूमिका को 15 मिनट रुकना न पड़े।
+     जवाब का इंतज़ार नहीं; गलती हो तो चुप (server 15 मिनट बाद अपने-आप छोड़ देता है)। */
+  function sb3Release(oid){
+    try{ if(oid) httpsCallable(functions,"sb3ReleaseOrder")({ orderId:oid }).catch(function(){}); }catch(e){}
+  }
+  /* [SB3-WEB-08DEC] RM ने सदस्यता वाली भूमिका (जिससे सालाना शुल्क दिया था) अस्वीकार की हो और चुनाव बाक़ी हो:
+     Founder 08-Dec-2026 "व्यक्ति ख़ुद चुने": हर बैज-पैनल पर दो बटन: 70% पैसा वापस (सदस्यता ख़त्म), या सदस्यता रखें। */
+  function sb3ChoiceBox(p){
+    const st=$("badgeStatus"); let bx=$("sb3Choice");
+    if(!p){ if(bx) bx.remove(); return; }
+    if(!st||!st.parentNode) return;
+    if(!bx){ bx=document.createElement("div"); bx.id="sb3Choice"; st.parentNode.insertBefore(bx, st); }
+    bx.style.cssText="border:2px solid #B71C1C;border-radius:10px;padding:10px 12px;margin:8px 0;background:#fff7f7";
+    bx.innerHTML='<div style="font-weight:800;color:#B71C1C">'+esc("⚠️ RM ने आपकी सदस्यता वाली भूमिका अस्वीकार की है। आप चुनें:")+'</div>'
+      +'<div class="r2" style="margin-top:4px"><span>'+esc("राशि:")+'</span> ₹'+Math.round((p.amount||0)/100)+'</div>'
+      +'<div style="margin-top:8px"><button class="abtn no" data-act="sb3-choice" data-ch="refund" data-oid="'+esc(p._id)+'">'+esc("💸 70% पैसा वापस लें (सदस्यता ख़त्म होगी)")+'</button></div>'
+      +'<div style="margin-top:8px"><button class="abtn ok" data-act="sb3-choice" data-ch="keep" data-oid="'+esc(p._id)+'">'+esc("🎫 सदस्यता रखें (365 दिन; बाक़ी भूमिकाएँ बिना शुल्क)")+'</button></div>';
+  }
+  async function sb3Choose(b){
+    const ch=b.getAttribute("data-ch"), oid=b.getAttribute("data-oid"), msg=$("badgeMsg");
+    if(!confirm(ch==="refund"
+      ? "पक्का? 70% पैसा वापस होगा और आपकी सालाना सदस्यता ख़त्म हो जाएगी। यह चुनाव बदला नहीं जा सकेगा।"
+      : "पक्का? पैसा वापस नहीं होगा। सदस्यता भुगतान के दिन से 365 दिन चलेगी। यह चुनाव बदला नहीं जा सकेगा।")) return;
+    const all=document.querySelectorAll('[data-act="sb3-choice"]');
+    all.forEach(function(x){ x.disabled=true; });
+    if(msg){ msg.className="msg"; msg.textContent="server पर दर्ज हो रहा है…"; }
+    try{
+      await httpsCallable(functions,"sb3MemberChoice")({ orderId:oid, choice:ch });
+      if(msg){ msg.className="msg ok"; msg.textContent=(ch==="refund"?"✅ दर्ज हुआ: 70% पैसा वापस होगा (Razorpay से)।":"✅ दर्ज हुआ: आपकी सालाना सदस्यता बनी रहेगी।"); }
+      setTimeout(loadBadgeStatus, 900);
+    }catch(e){
+      all.forEach(function(x){ x.disabled=false; });
+      if(msg){ msg.className="msg err"; msg.textContent="नहीं हो पाया: "+(e&&e.message?e.message:e); }
+    }
+  }
+
   async function buyBadge(){
     const btn=$("badgeBuyBtn"), msg=$("badgeMsg");
     if(!btn) return;
@@ -4041,8 +4105,15 @@ if (MODE==="external" && ALLOWED.length>=1) {
     try{
       let refCode=(($("refCode")||{}).value||"").trim();
       if(!refCode){ try{ refCode=(localStorage.getItem("acs_ref_code")||"").trim(); }catch(e){} }
-      const res=await httpsCallable(functions,"createBadgeOrder")({ role:BADGE_ROLE, pincode:pin, referralCode:refCode });
+      const res=await httpsCallable(functions,"createBadgeOrder")({ role:BADGE_ROLE, pincode:pin, referralCode:refCode, coverOk:true });
       const o=(res&&res.data)||{};
+      /* [SB3-WEB-08DEC] एक व्यक्ति, एक सदस्यता (Founder 07-Dec-2026): सालाना सदस्यता पहले से सक्रिय हो, तो server नया शुल्क नहीं लेता
+         और यह भूमिका उसी सदस्यता से जोड़ देता है (covered, ₹0)। यह सफलता है, गलती नहीं (ChatGPT अंतिम ऑडिट, 08-Dec-2026)। */
+      if(o.ok && o.covered){
+        btn.disabled=false;
+        if(msg){ msg.className="msg ok"; msg.textContent="✅ नया शुल्क नहीं लगा। यह भूमिका आपकी सालाना सदस्यता से जुड़ गई।"; }
+        loadBadgeStatus(); return;
+      }
       if(!o.ok||!o.orderId) throw new Error("order नहीं बना");
       const rupee=Math.round((o.amount||0)/100);
       let line="हर जगह एक ही दर"+" · शुल्क ₹"+rupee+" (365 दिन)।";
@@ -4069,7 +4140,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         : IS_GOLD
         ? "भुगतान होते ही Badge तुरंत सक्रिय — RM-जाँच नहीं। 18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
         : "भुगतान के बाद RM आपकी जानकारी जाँचेंगे। सत्यापन असफल हुआ तो 30% जाँच-शुल्क कटेगा।\n\nभुगतान करें?"));
-      if(!go){ btn.disabled=false; if(msg) msg.textContent=""; return; }
+      if(!go){ btn.disabled=false; if(msg) msg.textContent=""; sb3Release(o.orderId); return; }
       if(msg) msg.textContent="भुगतान-पृष्ठ खुल रहा है…";
       await loadRazorpay();
       const rzp=new window.Razorpay({
@@ -4091,7 +4162,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
           }
           btn.disabled=false;
         },
-        modal:{ ondismiss:function(){ btn.disabled=false; if(msg){ msg.className="msg"; msg.textContent="भुगतान रद्द किया गया।"; } } }
+        modal:{ ondismiss:function(){ btn.disabled=false; sb3Release(o.orderId); if(msg){ msg.className="msg"; msg.textContent="भुगतान रद्द किया गया।"; } } }
       });
       rzp.open();
     }catch(e){
@@ -4102,6 +4173,10 @@ if (MODE==="external" && ALLOWED.length>=1) {
   document.addEventListener("click",(ev)=>{
     const b=ev.target.closest('[data-act="badge-buy"]'); if(!b) return;
     buyBadge();
+  });
+  document.addEventListener("click",(ev)=>{   /* [SB3-WEB-08DEC] सदस्यता का चुनाव */
+    const b=ev.target.closest('[data-act="sb3-choice"]'); if(!b) return;
+    sb3Choose(b);
   });
 }
 
@@ -4177,6 +4252,10 @@ if (MODE==="external" && ALLOWED.length>=1) {
     student:"विद्यार्थी",entrepreneur:"उद्यमी",employer:"नियोक्ता",volunteer:"स्वयंसेवक"};   /* (v6.48.0) चार नाम जुड़े */
   let LG_ALL=[], LG_SHOWN=0; const LG_PAGE=50;
   function stLine(p){
+    /* [SB3-WEB-08DEC] दूसरा सदस्यता-शुल्क (दो भुगतान एक साथ): पूरी वापसी देय; RM-अस्वीकृति के बाद व्यक्ति का चुनाव */
+    if(p.refundReason==="duplicate-membership") return ["↩ दोहरा भुगतान: पूरी राशि वापस","#8a5a00"];
+    if(p.status==="paid" && p.rmStatus==="rejected" && !p.coveredBy && p.memberChoice==="pending") return ["⚠️ सत्यापन असफल: आपका चुनाव बाक़ी है","#B71C1C"];
+    if(p.status==="paid" && p.rmStatus==="rejected" && !p.coveredBy && p.memberChoice==="keep") return ["💳 सदस्यता बनी है: यह भूमिका अस्वीकृत","#1565C0"];
     if(p.status==="paid" && p.rmStatus==="approved" && p.badgeType==="member") return ["💳 सदस्यता सक्रिय","#1565C0"];   /* (v6.48.0) नियोक्ता, उद्यमी */
     if(p.status==="paid" && p.rmStatus==="approved") return ["✅ बैज सक्रिय","#1b4d20"];
     if(p.status==="paid" && p.rmStatus==="rejected") return ["⚠️ सत्यापन असफल — वापसी नियम लागू","#B71C1C"];
@@ -4253,12 +4332,46 @@ if (MODE==="external" && ALLOWED.length>=1) {
     center:"केंद्र",workshop:"वर्कशॉप",foreign_agent:"विदेश एजेंट",finance_mitra:"वित्त मित्र",vendor:"विक्रेता",
     student:"विद्यार्थी",entrepreneur:"उद्यमी",employer:"नियोक्ता",volunteer:"स्वयंसेवक"};   /* (v6.48.0) चार नाम जुड़े */
 
+  /* [SB3-WEB-08DEC] Founder के लिए: दो बार सदस्यता-शुल्क देने वालों की सूची। सिर्फ़ देखना: server (sb3DoubleFeeList) कुछ नहीं बदलता।
+     ChatGPT अंतिम ऑडिट (08-Dec-2026): Founder की अनुमति के बिना आर्थिक रिकॉर्ड में परिवर्तन नहीं। */
+  function sb3DupButton(){
+    const box=$("badgeqList"); if(!box||!box.parentNode||$("sb3DupWrap")) return;
+    const w=document.createElement("div"); w.id="sb3DupWrap"; w.style.marginTop="14px";
+    w.innerHTML='<button class="abtn" data-sb3dup="1">'+esc("🔎 दो बार सदस्यता-शुल्क देने वालों की सूची")+'</button>'
+      +'<div class="note" style="margin-top:6px">'+esc("यह सूची सिर्फ़ देखने के लिए है। किसी भुगतान-रिकॉर्ड में बदलाव Founder की अनुमति से ही होगा।")+'</div>'
+      +'<div id="sb3DupList" style="margin-top:8px"></div>';
+    box.parentNode.insertBefore(w, box.nextSibling);
+  }
+  async function sb3DupLoad(){
+    const out=$("sb3DupList"); if(!out) return;
+    out.innerHTML='<span class="note">सूची आ रही है…</span>';
+    try{
+      const res=await httpsCallable(functions,"sb3DoubleFeeList")({});
+      const ppl=(res&&res.data&&res.data.people)||[];
+      if(!ppl.length){ out.innerHTML='<span class="note">'+esc("✅ ऐसा कोई व्यक्ति नहीं मिला।")+'</span>'; return; }
+      const dd=function(iso){ if(!iso) return "—"; const d=new Date(iso); return ("0"+d.getDate()).slice(-2)+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+d.getFullYear(); };
+      const stw=function(it){ return it.refundMarked?"100% वापसी पहले से दर्ज":(it.rmStatus==="approved"?"सक्रिय":(it.memberChoice==="keep"?"सदस्यता रखी":(it.memberChoice==="pending"?"चुनाव बाक़ी":"जाँच में"))); };
+      let h='<div class="note"><span>'+esc("कुल व्यक्ति:")+'</span> '+ppl.length+'</div>';
+      ppl.forEach(function(x){
+        h+='<div class="mem"><div class="r1"><span class="nm">'+US(x.name||"—")+' · '+esc(x.regNo||"—")+'</span></div>'
+          +'<div class="r2"><span>'+esc("ज़्यादा दिया:")+'</span> ₹'+(x.extraRupees||0)+'</div>';
+        (x.items||[]).forEach(function(it){
+          h+='<div class="r2">'+esc(ROLE_HI[it.role]||it.role)+' · ₹'+(it.rupees||0)+' · '+dd(it.paidAt)+' · <span>'+esc(stw(it))+'</span></div>'; });
+        h+='</div>'; });
+      out.innerHTML=h;
+    }catch(e){
+      out.innerHTML='<span class="note" style="color:#B71C1C">सूची नहीं खुली: '+esc((e&&e.message)||e)+'</span>';
+    }
+  }
+  document.addEventListener("click",function(ev){ const b=ev.target.closest&&ev.target.closest("[data-sb3dup]"); if(b) sb3DupLoad(); });
+
   async function loadQueue(){
     const box=$("badgeqList"); if(!box) return;
     box.innerHTML='<span class="note">सूची आ रही है…</span>';
     try{
       const res=await httpsCallable(functions,"listBadgeQueue")({});
       const items=(res&&res.data&&res.data.items)||[];
+      if(String((res&&res.data&&res.data.scope)||"").toLowerCase()==="founder") sb3DupButton();
       if(items.length===0){
         box.innerHTML='<span class="note">✅ अभी कोई लंबित बैज-सत्यापन नहीं — क़तार ख़ाली है।</span>'; return;
       }
@@ -4276,7 +4389,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         + '<button class="abtn ok" data-bqact="approve" data-oid="'+it.orderId+'">✅ स्वीकृत — बैज दें (365 दिन)</button> '
         + '<button class="abtn no" data-bqact="rejopen" data-oid="'+it.orderId+'">❌ अस्वीकृत</button></div>'
         + '<div class="rejbox" id="bqrej-'+it.orderId+'"><textarea id="bqtx-'+it.orderId+'" rows="2" '
-        + 'placeholder="अस्वीकृति का कारण (अनिवार्य) — आवेदक को दिखेगा; 70% वापसी देय + 7-दिन सुधार-खिड़की"></textarea>'
+        + 'placeholder="अस्वीकृति का कारण (अनिवार्य)। सदस्यता का शुल्क इसी भूमिका से दिया गया हो, तो व्यक्ति ख़ुद चुनेगा: 70% वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"></textarea>'
         + '<button class="abtn no" style="margin-top:6px" data-bqact="reject" data-oid="'+it.orderId+'">कारण के साथ अस्वीकृत करें</button></div>'
         + '<div class="msg" id="bqmsg-'+it.orderId+'"></div>';
         box.appendChild(row);
@@ -4371,7 +4484,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     try{
       await httpsCallable(functions,"decideBadge")({ orderId:oid, action:(act==="reject"?"reject":"approve"), reason:reason });
       if(msg){msg.className="msg ok";msg.textContent = act==="reject"
-        ? "⚠️ अस्वीकृत दर्ज — 70% वापसी देय (office Razorpay से) + 7-दिन सुधार-खिड़की।"
+        ? "⚠️ अस्वीकृत दर्ज। सदस्यता का शुल्क इसी भूमिका से दिया गया था, तो व्यक्ति ख़ुद चुनेगा: 70% वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"
         : "✅ बैज सक्रिय — 365 दिन।";}
       setTimeout(loadQueue, 900);
     }catch(e){
