@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 # generator/build_learner_consent_lang.py v3.2 (परत-4)
+# v3.5 (09-Dec-2026, पंजाबी पैनल): pa जुड़ी (font Noto Sans Gurmukhi; पूर्ण-विराम "।" गुरमुखी का अपना: DANDA में पहले से); LANGS['pa'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 19 पन्ने अक्षर-अक्षर वही।
 # v3.4 (09-Dec-2026, असमिया पैनल): as जुड़ी (font Noto Sans Bengali; पूर्ण-विराम "।" असमिया का अपना: DANDA में पहले से); LANGS['as'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 18 पन्ने अक्षर-अक्षर वही।
 # v3.3 (09-Dec-2026, मलयालम पैनल): ml जुड़ी (font Noto Sans Malayalam; पूर्ण-विराम "."); LANGS['ml'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 17 पन्ने अक्षर-अक्षर वही।
 # v3.2 (09-Dec-2026, तेलुगु पैनल): te की नई पूरी तालिका (consent_learner_strings.py के अंत में LANGS['te']; X_HI, X_EG समेत; "<b>Version: 1.3</b>" हूबहू); बाक़ी 16 पन्ने अक्षर-अक्षर वही।
@@ -42,6 +43,7 @@ FONT={'zh':("Noto+Sans+SC:wght@400;600;700;800","'Noto Sans SC',sans-serif"),
  'ta':("Noto+Sans+Tamil:wght@400;600;700;800","'Noto Sans Tamil',sans-serif"),
  'ml':("Noto+Sans+Malayalam:wght@400;600;700;800","'Noto Sans Malayalam',sans-serif"),
  'as':("Noto+Sans+Bengali:wght@400;600;700;800","'Noto Sans Bengali',sans-serif"),
+ 'pa':("Noto+Sans+Gurmukhi:wght@400;600;700;800","'Noto Sans Gurmukhi',sans-serif"),
  'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
 RTL={'ar','ur'}
 DANDA={'or','as','pa'}   # v2.6: अपना पूर्ण-विराम "।" (बांग्ला L15 में है, वहाँ यह जाँच लगती ही नहीं)

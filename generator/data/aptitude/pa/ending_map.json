@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → पंजाबी प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में पंजाबी \"ਇਹ/ਕੀ\" जुड़ सकता है। संबोधन \"ਤੁਸੀਂ\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "ਕਿਹੋ ਜਿਹਾ ਲੱਗਦਾ ਹੈ?",
+    "how does it feel to think about it?": "ਸੋਚ ਕੇ ਕਿਹੋ ਜਿਹਾ ਲੱਗਦਾ ਹੈ?",
+    "how would that feel?": "ਕਿਹੋ ਜਿਹਾ ਲੱਗੇਗਾ?",
+    "how would that be?": "ਕਿਹੋ ਜਿਹਾ ਰਹੇਗਾ?",
+    "would you enjoy it?": "ਤੁਹਾਨੂੰ ਭਾਵੇਗਾ?",
+    "would you like it?": "ਤੁਹਾਨੂੰ ਪਸੰਦ ਆਵੇਗਾ?",
+    "would it suit you?": "ਤੁਹਾਡੇ ਲਈ ਠੀਕ ਰਹੇਗਾ?",
+    "does it appeal to you?": "ਤੁਹਾਨੂੰ ਜਚੇਗਾ?",
+    "would it be fun?": "ਮਜ਼ਾ ਆਵੇਗਾ?",
+    "would that feel good?": "ਚੰਗਾ ਲੱਗੇਗਾ?",
+    "would you want to?": "ਮਨ ਕਰੇਗਾ?",
+    "would you enjoy doing it?": "ਮਨ ਲੱਗੇਗਾ?",
+    "could you do it?": "ਕਰ ਸਕੋਗੇ?",
+    "would you do it?": "ਕਰੋਗੇ?",
+    "would you think about it?": "ਸੋਚੋਗੇ?",
+    "do you have the courage?": "ਹਿੰਮਤ ਹੈ?",
+    "would you have the patience?": "ਧੀਰਜ ਰਹੇਗਾ?",
+    "would you learn this skill?": "ਇਹ ਹੁਨਰ ਸਿੱਖੋਗੇ?",
+    "does the idea appeal to you?": "ਇਹ ਸੋਚ ਭਾਉਂਦੀ ਹੈ?",
+    "do you want to do it?": "ਕਰਨ ਦਾ ਮਨ ਹੈ?"
+  },
+  "altPrefix": [
+    "ਇਹ ",
+    "ਕੀ "
+  ]
+}
