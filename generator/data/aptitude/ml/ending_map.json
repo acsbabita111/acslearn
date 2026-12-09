@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → मलयालम प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में मलयालम \"ഇത്/ഇതിൽ\" जुड़ सकता है। संबोधन \"നിങ്ങൾ\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "എങ്ങനെ തോന്നുന്നു?",
+    "how does it feel to think about it?": "ആലോചിക്കുമ്പോൾ എങ്ങനെ തോന്നുന്നു?",
+    "how would that feel?": "നിങ്ങൾക്ക് എങ്ങനെ തോന്നും?",
+    "how would that be?": "എങ്ങനെയിരിക്കും?",
+    "would you enjoy it?": "നിങ്ങൾക്ക് സന്തോഷം തോന്നുമോ?",
+    "would you like it?": "നിങ്ങൾക്ക് ഇഷ്ടമാകുമോ?",
+    "would it suit you?": "നിങ്ങൾക്ക് അനുയോജ്യമാകുമോ?",
+    "does it appeal to you?": "നിങ്ങളുടെ മനസ്സിന് ഇഷ്ടപ്പെടുമോ?",
+    "would it be fun?": "രസകരമായിരിക്കുമോ?",
+    "would that feel good?": "നല്ലതായി തോന്നുമോ?",
+    "would you want to?": "ചെയ്യാൻ ആഗ്രഹിക്കുമോ?",
+    "would you enjoy doing it?": "ചെയ്യുന്നതിൽ മനസ്സ് മുഴുകുമോ?",
+    "could you do it?": "ചെയ്യാൻ കഴിയുമോ?",
+    "would you do it?": "ചെയ്യുമോ?",
+    "would you think about it?": "ആലോചിക്കുമോ?",
+    "do you have the courage?": "ധൈര്യമുണ്ടോ?",
+    "would you have the patience?": "ക്ഷമയുണ്ടാകുമോ?",
+    "would you learn this skill?": "ഈ നൈപുണ്യം പഠിക്കുമോ?",
+    "does the idea appeal to you?": "ഈ ആശയം നിങ്ങളുടെ മനസ്സിന് ഇഷ്ടപ്പെടുമോ?",
+    "do you want to do it?": "ചെയ്യാൻ മനസ്സുണ്ടോ?"
+  },
+  "altPrefix": [
+    "ഇത് ",
+    "ഇതിൽ "
+  ]
+}

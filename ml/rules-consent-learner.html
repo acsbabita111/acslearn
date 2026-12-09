@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://acslearn.com/ml/rules-consent-learner.html"/>
+  <link rel="alternate" hreflang="hi" href="https://acslearn.com/rules-consent-learner.html"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/rules-consent-learner.html"/><link rel="alternate" hreflang="zh" href="https://acslearn.com/zh/rules-consent-learner.html"/><link rel="alternate" hreflang="es" href="https://acslearn.com/es/rules-consent-learner.html"/><link rel="alternate" hreflang="ar" href="https://acslearn.com/ar/rules-consent-learner.html"/><link rel="alternate" hreflang="fr" href="https://acslearn.com/fr/rules-consent-learner.html"/><link rel="alternate" hreflang="bn" href="https://acslearn.com/bn/rules-consent-learner.html"/><link rel="alternate" hreflang="pt" href="https://acslearn.com/pt/rules-consent-learner.html"/><link rel="alternate" hreflang="ru" href="https://acslearn.com/ru/rules-consent-learner.html"/><link rel="alternate" hreflang="id" href="https://acslearn.com/id/rules-consent-learner.html"/><link rel="alternate" hreflang="ur" href="https://acslearn.com/ur/rules-consent-learner.html"/><link rel="alternate" hreflang="de" href="https://acslearn.com/de/rules-consent-learner.html"/><link rel="alternate" hreflang="ja" href="https://acslearn.com/ja/rules-consent-learner.html"/><link rel="alternate" hreflang="mr" href="https://acslearn.com/mr/rules-consent-learner.html"/><link rel="alternate" hreflang="te" href="https://acslearn.com/te/rules-consent-learner.html"/><link rel="alternate" hreflang="ml" href="https://acslearn.com/ml/rules-consent-learner.html"/><link rel="alternate" hreflang="x-default" href="https://acslearn.com/rules-consent-learner.html"/>
+  <meta name="description" content="നിയമങ്ങളും സമ്മതവും (പഠിതാവ്): ACS (Applied Computer School)-ൽ രജിസ്ട്രേഷന് മുമ്പ് വായിച്ച് അംഗീകരിക്കേണ്ട നിയമങ്ങൾ."/>
+<title>നിയമങ്ങളും സമ്മതവും: പഠിതാവ് | ACS</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  ⚙️ अनुवाद-फ़ाइल (09-Nov-2026, खेप-consent-ml1 v1.2): क़ानूनी master = /rules-consent-learner.html (हिंदी, Version 1.1)।
+  ढाँचा/id/script-तर्क hi-फ़ाइल से हूबहू — join.html इसी #bulkConsentChk को adopt करता है।
+  नई भाषा = इसी ढाँचे की /<ACS-कोड>/rules-consent-learner.html प्रति (पता-नियम v1.1); 400+ भाषा इसी साँचे से।
+-->
+<style>
+  :root{--navy:#0B1F3A;--blue:#1565C0;--gold:#F9A825;--green:#2E7D32;--off:#F5F7FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans Malayalam',sans-serif;letter-spacing:0;font-size:19px;line-height:1.8;color:#1a2433;background:var(--off);padding:12px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tiranga-bar{height:7px;display:flex;border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .tiranga-bar div{flex:1}
+  .tiranga-bar .saffron{background:#FF9933}
+  .tiranga-bar .white{background:#FFFFFF}
+  .tiranga-bar .greenstripe{background:#138808}
+  .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
+  .head h1{font-size:22px;line-height:1.5}
+  .head .org{color:var(--gold);font-weight:700;font-size:16px;margin-top:4px}
+  .head .sub{font-size:16px;color:#cfd8e3;margin-top:2px}
+  .ver{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:8px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:var(--navy)}
+  .transnote{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:9px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:#5a4500}
+  .idbox{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:14px;margin-bottom:12px}
+  .idbox h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+  .idrow{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+  .idrow label{font-size:16px;color:#555;font-weight:600}
+  .idrow input, .idrow select{font:inherit;font-size:18px;padding:9px 10px;border:1.5px solid #cfd8e3;border-radius:8px;background:#fff}
+  .guardianBox{display:none;background:#EAF3EC;border:1.5px solid var(--green);border-radius:9px;padding:10px;margin-top:6px}
+  .guardianBox.show{display:block}
+  .note{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:17px;margin-bottom:12px}
+  .part{background:var(--navy);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:17px;font-weight:800;margin:14px 0 6px}
+  .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
+  .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
+  .rule:last-child{border-bottom:none}
+  .rule input[type=checkbox]{width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:var(--green);cursor:pointer}
+  .rule .no{font-weight:800;color:var(--blue);min-width:38px;margin-top:2px}
+  .rule label{cursor:pointer;flex:1}
+  .rule.special{background:#FFF8E1;border-radius:8px}
+  .bar{position:sticky;bottom:0;background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:12px;margin-top:12px;box-shadow:0 -4px 14px rgba(11,31,58,.08)}
+  .count{font-size:16px;text-align:center;color:#555;margin-bottom:8px}
+  .final{display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:1.5px solid var(--green);border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:17px}
+  .final input{width:26px;height:26px;min-width:26px;margin-top:5px;accent-color:var(--green)}
+  .final input:disabled{opacity:.45}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1;min-width:150px;border:none;border-radius:10px;padding:14px;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+  #otpBtn{background:#c7cfda;color:#6b7686;cursor:not-allowed;transition:.3s}
+  #otpBtn.on{background:var(--green);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(46,125,50,.35)}
+  .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/ml/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 ഹോം</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← രജിസ്ട്രേഷൻ ഗൈഡ്</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 ഹിന്ദി മൂലം</a></div>
+
+  <div class="tiranga-bar"><div class="saffron"></div><div class="white"></div><div class="greenstripe"></div></div>
+
+  <div class="head">
+    <h1>നിയമങ്ങൾ, അവകാശങ്ങൾ, കടമകൾ: പഠിതാവ്</h1>
+    <div class="org">Applied Computer School® · FFGPMTrust</div>
+    <div class="sub">മൂല ഭാഷ: ഹിന്ദി · റോൾ: വിദ്യാർത്ഥി · തൊഴിൽ അന്വേഷകൻ · സംരംഭകൻ</div>
+  </div>
+
+  <div class="ver"><b>Version: 1.3</b> · പ്രാബല്യ തീയതി: 28 നവംബർ 2026</div>
+
+  <div class="transnote">🌐 സൗകര്യത്തിനായി നൽകിയ മലയാളം വിവർത്തനമാണിത് (AI കരട്: ഭാഷാ സമിതിയുടെ പരിശോധന ബാക്കിയുണ്ട്). അർത്ഥത്തിൽ എന്തെങ്കിലും വ്യത്യാസമുണ്ടെങ്കിൽ <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">ഹിന്ദി മൂല നിയമ പത്രം</a> ആണ് നിയമപരമായി സാധുവായത്.</div>
+
+  <div class="idbox">
+    <h3>👤 നിങ്ങളുടെ വിവരങ്ങൾ</h3>
+    <div class="idrow"><label>പേര്: നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ</label><input type="text" placeholder="ഉദാ: രാജേഷ് കുമാർ"></div>
+    <div class="idrow"><label>പേര്: റോമൻ വലിയ അക്ഷരങ്ങളിൽ</label><input type="text" placeholder="ഉദാ: RAJESH KUMAR"></div>
+    <div class="idrow"><label>നിങ്ങൾ ആരാണ്?</label>
+      <select id="typeSel">
+        <option value="student">വിദ്യാർത്ഥി</option>
+        <option value="jobseeker">തൊഴിൽ അന്വേഷകൻ</option>
+        <option value="entrepreneur">സംരംഭകൻ</option>
+      </select>
+    </div>
+    <div class="idrow"><label>പ്രായം</label><input type="number" id="ageInput" min="10" max="90" placeholder="നിങ്ങളുടെ പ്രായം നൽകുക"></div>
+    <div class="guardianBox" id="guardianBox">
+      <div class="idrow"><label>രക്ഷിതാവിന്റെ പേര് (പ്രായപൂർത്തിയാകാത്തവർക്ക് നിർബന്ധം)</label><input type="text" placeholder="രക്ഷിതാവിന്റെ മുഴുവൻ പേര്"></div>
+      <div class="idrow"><label>രക്ഷിതാവുമായുള്ള ബന്ധം</label><input type="text" placeholder="ഉദാ: അച്ഛൻ, അമ്മ, രക്ഷാകർത്താവ്"></div>
+    </div>
+  </div>
+
+  <div class="note">🙏 ഓരോ നിയമവും ശ്രദ്ധയോടെ വായിക്കുക (പ്രായപൂർത്തിയാകാത്തവർ രക്ഷിതാവിന്റെ സഹായത്തോടെ വായിക്കണം). <b>താഴെയുള്ള പച്ച "എല്ലാം ഒറ്റയടിക്ക് അംഗീകരിക്കുന്നു" പട്ടയിൽ ☑ ചെയ്താൽ, മുകളിൽ ബാധകമായ എല്ലാ നിയമങ്ങളും "അന്തിമ സ്ഥിരീകരണവും" ഒരുമിച്ച് അംഗീകരിക്കപ്പെടും: അപ്പോൾ മാത്രമേ "OTP അയയ്ക്കുക" ബട്ടൺ പ്രവർത്തിക്കൂ.</b> നിങ്ങൾക്ക് വേണമെങ്കിൽ നിയമങ്ങൾ ഓരോന്നായി വായിച്ച് ☑ ചെയ്യാം; അപ്പോൾ അവസാനം "അന്തിമ സ്ഥിരീകരണം" പ്രത്യേകം ☑ ചെയ്യുക.</div>
+
+  <div class="part">ഭാഗം എ : ACS-ന്റെ പ്രധാന വാഗ്ദാനം</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">1.</span><label>ACS-ന്റെ അഞ്ച് അടിസ്ഥാന തത്വങ്ങൾ (നിങ്ങളുമായുള്ള ഓരോ ബന്ധത്തിന്റെയും അടിസ്ഥാനം): (1) <b>പഠിതാവ് ആദ്യം</b>, (2) <b>സത്യസന്ധത</b>, (3) <b>സ്വകാര്യതാ സംരക്ഷണം</b>, (4) <b>നീതി</b>, (5) <b>വിവേചനമില്ലായ്മ</b>. ഇവ ACS ഗ്ലോബൽ സൗത്ത് ചാർട്ടറിനെ (ഇതിനകം പ്രാബല്യത്തിലുള്ളത്) അടിസ്ഥാനമാക്കിയുള്ളതാണ്.</label></div>
+  </div>
+
+  <div class="part">ഭാഗം ബി : പ്രായം, ചേരൽ, അവകാശങ്ങൾ</div>
+  <div class="rules">
+    <div class="rule special"><input type="checkbox"><span class="no">2.</span><label><b>പ്രായ നിയമം:</b> <span id="ruleAge" data-s="വിദ്യാർത്ഥി: 10 വയസ്സ് മുതൽ ചേരാം; 10-17 വയസ്സിന് രക്ഷിതാവിന്റെ സമ്മതം നിർബന്ധം." data-j="തൊഴിൽ അന്വേഷകൻ: 16 വയസ്സ് മുതൽ ജോലിക്കുള്ള തയ്യാറെടുപ്പ് (16-17 വയസ്സിന് രക്ഷിതാവിന്റെ സമ്മതം); യഥാർത്ഥ ജോലി/അപേക്ഷ/ചേരൽ 18+ വയസ്സിൽ മാത്രം." data-e="സംരംഭകൻ: കുറഞ്ഞ പ്രായം 16; വ്യാവസായിക യാത്രയ്ക്ക് 16-17 വയസ്സിൽ രക്ഷിതാവിന്റെ നോട്ടറി അനുമതി നിർബന്ധം.">വിദ്യാർത്ഥി: 10 വയസ്സ് മുതൽ ചേരാം; 10-17 വയസ്സിന് രക്ഷിതാവിന്റെ സമ്മതം നിർബന്ധം.</span></label></div>
+    <div class="rule"><input type="checkbox"><span class="no">3.</span><label>ലോഗിൻ ചെയ്യാതെ തന്നെ സൗജന്യമായി കാണാം: എല്ലാ കോഴ്സുകളും, 950 ബിസിനസ് അവസരങ്ങളുടെ പട്ടികയും, ഉപകരണങ്ങൾ/പരിശീലനം സംബന്ധിച്ച വിവരങ്ങളും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">4.</span><label><b>നിങ്ങളുടെ പ്രധാന നേട്ടങ്ങൾ:</b> <span id="ruleBenefit" data-s="രജിസ്ട്രേഷന് ശേഷം: കരിയർ താൽപ്പര്യ പരീക്ഷ, കൗൺസിലിംഗ്, കേന്ദ്ര കോഴ്സുകൾ, നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ ഉള്ളടക്കം, സർട്ടിഫിക്കറ്റ്." data-j="ജോലി വിവരങ്ങൾ/അവസരങ്ങൾ കാണുക; 18+ വയസ്സിൽ ഡാഷ്ബോർഡിൽ നിന്ന് നേരിട്ട് തൊഴിലുടമകളെ ബന്ധപ്പെടുക; പ്ലാറ്റ്‌ഫോം ഫീസ് നേരിട്ട് ACS-ലേക്ക് പോകുന്നു: ഒരിക്കലും ഒരു തൊഴിലുടമയ്ക്കും/ഏജന്റിനും പ്രത്യേകം അല്ല." data-e="950 ബിസിനസുകളുടെ ബാങ്ക് വായ്പയ്ക്ക് തയ്യാറായ റിപ്പോർട്ടുകൾ, വിപണി ഗവേഷണം, ഉപകരണ പട്ടികകൾ, കോഴ്സുകൾ, നിക്ഷേപ ഗോവണി (L1-L15), വ്യാവസായിക യാത്രാ പാക്കേജുകൾ.">രജിസ്ട്രേഷന് ശേഷം: കരിയർ താൽപ്പര്യ പരീക്ഷ, കൗൺസിലിംഗ്, കേന്ദ്ര കോഴ്സുകൾ, നിങ്ങളുടെ സ്വന്തം ഭാഷയിൽ ഉള്ളടക്കം, സർട്ടിഫിക്കറ്റ്.</span></label></div>
+    <div class="rule special jobseeker-only" id="jsPoliceRule" style="display:none"><input type="checkbox"><span class="no">5.</span><label><b>പോലീസ് സ്ഥിരീകരണം (തൊഴിൽ അന്വേഷകന് മാത്രം നിർബന്ധം):</b> യഥാർത്ഥ ജോലിക്കായി തൊഴിലുടമയെ ബന്ധപ്പെടുന്നതിനോ അപേക്ഷിക്കുന്നതിനോ മുമ്പ് പോലീസ് സ്ഥിരീകരണം സമർപ്പിക്കണം. അതിന്റെ പരിശോധന HQ നിയമ വിഭാഗ മേധാവി നടത്തും. സ്ഥിരീകരണം പൂർത്തിയാകുന്നതുവരെ തൊഴിലുടമയെ ബന്ധപ്പെടാനോ അപേക്ഷിക്കാനോ ഉള്ള സൗകര്യം ലഭിക്കില്ല.</label></div>
+  </div>
+
+  <div class="part">ഭാഗം സി : ഫീസ്, റീഫണ്ട്, അപകടസാധ്യതാ മുന്നറിയിപ്പ്</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">6.</span><label>രജിസ്ട്രേഷനും കാണലും എപ്പോഴും സൗജന്യമാണ്; ഏത് സേവനവും വാങ്ങാനോ വിൽക്കാനോ ₹300-ന്റെ വാർഷിക അംഗത്വം ആവശ്യമാണ് (എല്ലായിടത്തും ഒരേ ഫീസ്; വിദ്യാർത്ഥിക്ക് ഇതാണ് ഗോൾഡൻ പാസ്); ₹100-ന്റെ അവസരവും ₹125-ന്റെ സർട്ടിഫിക്കറ്റോ റിപ്പോർട്ടോ അംഗത്വമില്ലാതെയും ലഭിക്കും; <span id="ruleFee" data-s="ഈ സേവനങ്ങൾക്ക് മാത്രം ഫീസ്: പ്രിന്റ് ചെയ്യാവുന്ന താൽപ്പര്യ റിപ്പോർട്ട് ₹125 (24 ചോദ്യങ്ങളുടെ ഝലക് സൗജന്യം); പൂർണ്ണ 120 ചോദ്യ പരീക്ഷ ഓരോ ശ്രമത്തിനും ₹100; സജീവ ഗോൾഡൻ പാസ് ഉണ്ടെങ്കിൽ (₹300; 18 വയസ്സിന് താഴെ ജനനത്തീയതി അനുസരിച്ച് കിഴിവ്) പൂർണ്ണ പരീക്ഷ സൗജന്യം, ഒരു ദിവസം 2 തവണ വരെ · നേരിട്ടുള്ള പരിശീലനം · വർക്ക്‌ഷോപ്പ് പരിശീലനം · കൗൺസിലറുടെ ഉപദേശം · വിദേശ ഏജന്റ് ബന്ധം" data-j="വാർഷിക അംഗത്വം ₹300 (എല്ലായിടത്തും ഒരേ ഫീസ് · 365 ദിവസം; പണമടച്ച ശേഷം RM പരിശോധിക്കും, തുടർന്ന് പരിശോധിച്ചതിന്റെ അടയാളത്തോടെ അംഗത്വം ആരംഭിക്കും)" data-e="സംരംഭകന്റെ വാർഷിക അംഗത്വം ₹300 (എല്ലായിടത്തും ഒരേ ഫീസ് · 365 ദിവസം; 18 വയസ്സിന് താഴെ ജനനത്തീയതി അനുസരിച്ച് കിഴിവ്; പണമടച്ചാലുടൻ സജീവം) · വ്യാവസായിക യാത്ര (നിങ്ങൾ എടുക്കുകയാണെങ്കിൽ)">ഈ സേവനങ്ങൾക്ക് മാത്രം ഫീസ്: പ്രിന്റ് ചെയ്യാവുന്ന താൽപ്പര്യ റിപ്പോർട്ട് ₹125 (24 ചോദ്യങ്ങളുടെ ഝലക് സൗജന്യം); പൂർണ്ണ 120 ചോദ്യ പരീക്ഷ ഓരോ ശ്രമത്തിനും ₹100; സജീവ ഗോൾഡൻ പാസ് ഉണ്ടെങ്കിൽ (₹300; 18 വയസ്സിന് താഴെ ജനനത്തീയതി അനുസരിച്ച് കിഴിവ്) പൂർണ്ണ പരീക്ഷ സൗജന്യം, ഒരു ദിവസം 2 തവണ വരെ · നേരിട്ടുള്ള പരിശീലനം · വർക്ക്‌ഷോപ്പ് പരിശീലനം · കൗൺസിലറുടെ ഉപദേശം · വിദേശ ഏജന്റ് ബന്ധം</span><span id="ruleFeeX">. കോഴ്സിന്റെ അവസാന ഓൺലൈൻ പരീക്ഷ: സജീവ ബാഡ്ജ് (ഗോൾഡൻ പാസ് അല്ലെങ്കിൽ പരിശോധിച്ച ബാഡ്ജ്) ഉണ്ടെങ്കിൽ സൗജന്യം, ഇല്ലെങ്കിൽ ഓരോ പരീക്ഷയ്ക്കും ₹100; ₹100-ന്റെ ഒരു അവസരം കരിയർ പരീക്ഷയ്ക്കോ ഒരു കോഴ്സ് പരീക്ഷയ്ക്കോ ഉപയോഗിക്കാം, പണമടച്ച ദിവസം മുതൽ 30 ദിവസം സാധുവാണ്; എല്ലാ പരീക്ഷകളും ചേർത്ത് ഒരു ദിവസം പരമാവധി 2. കോഴ്സ് സർട്ടിഫിക്കറ്റ്: പരീക്ഷ പാസായ ശേഷം ₹125; അതിന്റെ ഓൺലൈൻ പരിശോധന നൽകിയ തീയതി മുതൽ 5 വർഷം, ₹1000 അടച്ചാൽ 5 വർഷം കൂടി (സാധുതാ തീയതിക്ക് ശേഷം വൈകിയ ഫീസ് ചേരും: 1 വർഷം വരെ വൈകിയാൽ ₹500, അതിൽ കൂടുതലായാൽ ₹1000). സേവ് ചെയ്ത കരിയർ റിപ്പോർട്ട് 5 വർഷം ഓൺലൈനായി പരിശോധിക്കാം</span>. ഓരോ ഫീസും മുൻകൂട്ടി വ്യക്തമായി പറയും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">7.</span><label><b>റീഫണ്ട് നിയമങ്ങൾ:</b> <span id="ruleRefund" data-s="താൽപ്പര്യ പരീക്ഷ: 24 ചോദ്യങ്ങളുടെ ഝലക് എല്ലാവർക്കും സൗജന്യം; പൂർണ്ണ പരീക്ഷ ഓരോ ശ്രമത്തിനും ₹100 (സജീവ ഗോൾഡൻ പാസ് ഉണ്ടെങ്കിൽ സൗജന്യം); പ്രിന്റ് ചെയ്യാവുന്ന റിപ്പോർട്ട് ₹125: വേണമെങ്കിൽ മാത്രം എടുക്കുക. കൗൺസിലിംഗ്: സെഷന് കുറഞ്ഞത് 1 മണിക്കൂർ മുമ്പ് റദ്ദാക്കിയാൽ = 90% തിരികെ (പഠിതാവ് റദ്ദാക്കിയാലും കൗൺസിലർ റദ്ദാക്കിയാലും). മരണം/ദുരന്തം ആണെങ്കിൽ = 75% തിരികെ." data-j="ബാഡ്ജ് സ്ഥിരീകരണത്തിന് മുമ്പ് റദ്ദാക്കൽ = 90% തിരികെ (10% പ്രോസസിംഗ്); ബാഡ്ജ് ലഭിച്ച ശേഷം = (മുഴുവൻ തുക − 30%) × ബാക്കി ദിവസങ്ങൾ ÷ 365." data-e="വ്യാവസായിക യാത്രയുടെ പണം എസ്ക്രോ അക്കൗണ്ടിൽ സൂക്ഷിക്കും; ഇതിനകം ചെലവായ തുക (വിസ/ടിക്കറ്റ്/ബുക്കിംഗ്) തിരികെ നൽകില്ല, ബാക്കി തിരികെ നൽകും.">താൽപ്പര്യ പരീക്ഷ: 24 ചോദ്യങ്ങളുടെ ഝലക് എല്ലാവർക്കും സൗജന്യം; പൂർണ്ണ പരീക്ഷ ഓരോ ശ്രമത്തിനും ₹100 (സജീവ ഗോൾഡൻ പാസ് ഉണ്ടെങ്കിൽ സൗജന്യം); പ്രിന്റ് ചെയ്യാവുന്ന റിപ്പോർട്ട് ₹125: വേണമെങ്കിൽ മാത്രം എടുക്കുക. കൗൺസിലിംഗ്: സെഷന് കുറഞ്ഞത് 1 മണിക്കൂർ മുമ്പ് റദ്ദാക്കിയാൽ = 90% തിരികെ (പഠിതാവ് റദ്ദാക്കിയാലും കൗൺസിലർ റദ്ദാക്കിയാലും). മരണം/ദുരന്തം ആണെങ്കിൽ = 75% തിരികെ.</span> <span id="ruleRefundX">₹100-ന്റെ അവസരം തിരികെ നൽകില്ല, ACS-ന്റെ സാങ്കേതിക തകരാർ ഉണ്ടായാൽ മാത്രം തിരികെ (30 ദിവസത്തിനുള്ളിൽ ഉപയോഗിച്ചില്ലെങ്കിലും തിരികെയില്ല). ₹125 ഫീസ് (സർട്ടിഫിക്കറ്റ് അല്ലെങ്കിൽ കരിയർ റിപ്പോർട്ട്), സർട്ടിഫിക്കറ്റ് സാധുതാ നീട്ടൽ ഫീസ്, വൈകിയ ഫീസ് എന്നിവ തിരികെ നൽകില്ല; സാങ്കേതിക പിശക് കാരണം പണം രണ്ടുതവണയോ തെറ്റായോ പോയാൽ, പരിശോധനയ്ക്ക് ശേഷം തിരുത്തും (പണമടയ്ക്കൽ തിരുത്തൽ). മരണം/ദുരന്തം എന്നിവയ്ക്കുള്ള 75% നിയമം നടന്നുകൊണ്ടിരിക്കുന്ന സേവനങ്ങൾക്ക് മാത്രം (പരിശീലനം, വർക്ക്‌ഷോപ്പ്, കോഴ്സ് ഫീസ്, ബാഡ്ജ്); ₹100 അവസരം, ₹125 ഫീസ്, നീട്ടൽ ഫീസ്, വൈകിയ ഫീസ് എന്നിവയ്ക്ക് ബാധകമല്ല. പൂർണ്ണ നിയമം: acslearn.com/refund.html</span></label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">8.</span><label><b>അപകടസാധ്യതാ മുന്നറിയിപ്പ് (നിർബന്ധമായും വായിക്കുക):</b> <span id="ruleRisk" data-s="ഒരു കോഴ്സും/പരിശീലനവും ജോലിക്കോ വരുമാനത്തിനോ ഉറപ്പ് നൽകുന്നില്ല; സർട്ടിഫിക്കറ്റ് കഴിവിന്റെ തെളിവാണ്, ജോലിയുടെ വാഗ്ദാനമല്ല." data-j="ജോലിയിലോ നിയമനത്തിലോ വിജയത്തിന് ഉറപ്പില്ല; നിയമനത്തിന്റെ അന്തിമ തീരുമാനം തൊഴിലുടമയുടേതാണ്; ACS ഒരു ഇടനിലക്കാരൻ (പ്ലാറ്റ്‌ഫോം) മാത്രമാണ്." data-e="ബിസിനസിൽ അപകടസാധ്യത എപ്പോഴുമുണ്ട്. ACS, FFGPMTrust, കൗൺസിലർമാർ ഒരു നഷ്ടത്തിനും ഉത്തരവാദികളല്ല; നിക്ഷേപവും അതിന്റെ ഫലങ്ങളും പൂർണ്ണമായും നിങ്ങളുടെ ഉത്തരവാദിത്തമാണ്.">ഒരു കോഴ്സും/പരിശീലനവും ജോലിക്കോ വരുമാനത്തിനോ ഉറപ്പ് നൽകുന്നില്ല; സർട്ടിഫിക്കറ്റ് കഴിവിന്റെ തെളിവാണ്, ജോലിയുടെ വാഗ്ദാനമല്ല.</span></label></div>
+  </div>
+
+  <div class="part">ഭാഗം ഡി : സുരക്ഷയും പെരുമാറ്റവും</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">9.</span><label>കുട്ടികളുടെ സുരക്ഷ (POCSO), നിങ്ങളുടെ വ്യക്തിഗത ഡാറ്റയുടെ സംരക്ഷണം (DPDP): രണ്ട് നിയമങ്ങളും പൂർണ്ണമായി ബാധകമാണ്.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">10.</span><label>നിങ്ങളുടെ ID/പാസ്‌വേഡ് ആർക്കും നൽകരുത്; രജിസ്ട്രേഷനിൽ സത്യവും ശരിയുമായ വിവരങ്ങൾ മാത്രം നൽകുക.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">11.</span><label>ACS പ്ലാറ്റ്‌ഫോം ഒരു രാഷ്ട്രീയ പ്രചാരണത്തിനും ഉപയോഗിക്കരുത്.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">12.</span><label>മറ്റ് പഠിതാക്കളോടും ACS ടീമിനോടും എപ്പോഴും ബഹുമാനത്തോടെ പെരുമാറുക.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">13.</span><label><b>സർട്ടിഫിക്കറ്റ്:</b> യഥാർത്ഥ പരീക്ഷ → ഫലം → സർട്ടിഫിക്കറ്റ് പ്രക്രിയയിലൂടെ മാത്രമേ നൽകൂ: ആർക്കും ഒരു കുറുക്കുവഴിയുമില്ല.</label></div>
+  </div>
+
+  <div class="part">ഭാഗം ഇ : ചേരൽ, ലോഗിൻ, രേഖകൾ</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">14.</span><label>ചേരുന്ന രീതി: ഫോം പൂരിപ്പിക്കുക → OTP വഴി നിങ്ങളുടെ ഇമെയിൽ സ്ഥിരീകരിക്കുക → <b>നേരിട്ട് സജീവം</b>: കാത്തിരിപ്പില്ല; ഉടനടി ഉപയോഗിച്ചുതുടങ്ങാം.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">15.</span><label><b>ലോഗിൻ നിയമം (നിങ്ങൾക്ക് മാത്രം):</b> ഓരോ ലോഗിനും ID + പാസ്‌വേഡ് മാത്രം മതി: OTP വീണ്ടും ചോദിക്കില്ല (ഇത് മറ്റ് റോളുകളിൽ നിന്ന് വ്യത്യസ്തമാണ്). 10 മിനിറ്റ് ഒരു പ്രവർത്തനവുമില്ലെങ്കിൽ സ്വയം ലോഗൗട്ട് ആകും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">16.</span><label>നിങ്ങളുടെ സുരക്ഷയ്ക്കും ഏതെങ്കിലും തർക്കമുണ്ടായാൽ അതിനും വേണ്ടി, ലോഗിനുകളുടെയും പ്രവർത്തനങ്ങളുടെയും ഇലക്ട്രോണിക് രേഖ സൂക്ഷിക്കും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">17.</span><label>സർട്ടിഫിക്കറ്റ് രേഖകൾ സ്ഥിരമായി സൂക്ഷിക്കും; മറ്റ് ഭരണപരമായ രേഖകൾ കുറഞ്ഞത് 7 വർഷം.</label></div>
+  </div>
+
+  <div class="part">ഭാഗം എഫ് : നിയമ മാറ്റം, തർക്കം, പരമാധികാരം</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">18.</span><label>നിയമങ്ങൾ മാറ്റാനുള്ള അവകാശം സ്ഥാപകനുണ്ട്; മാറ്റങ്ങൾ 7 ദിവസത്തിനുള്ളിൽ നിങ്ങളെ അറിയിക്കും. ഒരു മാറ്റവും ഇതിനകം അടച്ച ഫീസിനോ ഇതിനകം ലഭിച്ച സേവനത്തിനോ പിന്നോട്ട് ബാധകമാകില്ല.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">19.</span><label>ഈ സമ്മതത്തിന് തുല്യമായ രണ്ട് പകർപ്പുകൾ ഉണ്ടാകും: ഒന്ന് നിങ്ങളുടെ (ബാധകമെങ്കിൽ രക്ഷിതാവിന്റെയും) പക്കൽ, ഒന്ന് ACS-ന്റെ (HQ നിയമ വിഭാഗം) പക്കൽ.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">20.</span><label>ഏത് നിയമ തർക്കവും <b>ഖഗഡിയ (ബിഹാർ) കോടതി</b> അല്ലെങ്കിൽ പട്നയിലെ യോഗ്യതയുള്ള സിവിൽ കോടതി എന്നിവയുടെ അധികാരപരിധിക്ക് മാത്രം വിധേയമായിരിക്കും. അന്താരാഷ്ട്ര വിഷയങ്ങളിൽ UNCITRAL നിയമങ്ങൾ ബാധകമാകും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">21.</span><label><b>രാജ്യ അനുബന്ധം:</b> ഇന്ത്യയ്ക്ക് പുറത്ത് ബാധകമായ അധിക നിയമങ്ങൾ ബന്ധപ്പെട്ട രാജ്യത്തിന്റെ അനുബന്ധം വഴി പുറപ്പെടുവിക്കും.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">22.</span><label>എല്ലാറ്റിനും മുകളിൽ: ACS-ന്റെ ഏറ്റവും പുതിയതായി രേഖപ്പെടുത്തിയ നിയമങ്ങളും സ്ഥാപകന്റെ നിർദേശവുമാണ് അന്തിമം.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">23.</span><label><b>ACS-ന്റെ പ്രത്യേക അവകാശം:</b> തട്ടിപ്പ്, തെറ്റായ വിവരങ്ങൾ അല്ലെങ്കിൽ നിയമങ്ങളുടെ ഗുരുതരമായ ലംഘനം ഉണ്ടായാൽ, നിങ്ങളുടെ അക്കൗണ്ട് ഉടനടി പ്രാബല്യത്തോടെ സസ്പെൻഡ് ചെയ്യുകയോ അവസാനിപ്പിക്കുകയോ ചെയ്യാം: 12 മുതൽ 24 മണിക്കൂറിനുള്ളിൽ ഇലക്ട്രോണിക് നോട്ടീസ് നൽകും. അടച്ച ഫീസുകൾ മുകളിലെ റീഫണ്ട് നിയമങ്ങൾ (നിയമം 7) പ്രകാരം തീർപ്പാക്കും.</label></div>
+    <div class="bulk-consent" id="bulkConsentWrap" style="display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:2px solid #2E7D32;border-radius:10px;padding:11px 10px;margin-top:8px">
+      <input type="checkbox" id="bulkConsentChk" style="width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:#2E7D32;cursor:pointer">
+      <label for="bulkConsentChk" style="font-weight:700">✅ എല്ലാം ഒറ്റയടിക്ക് അംഗീകരിക്കുന്നു: മുകളിലെ എല്ലാ നിയമങ്ങളും ഞാൻ വായിച്ചു, എല്ലാം അംഗീകരിക്കുന്നു. <span style="font-weight:400">(നിങ്ങൾക്ക് വേണമെങ്കിൽ നിയമങ്ങൾ ഓരോന്നായും ☑ ചെയ്യാം.)</span></label>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="count" id="count">0 / 22 നിയമങ്ങൾ അംഗീകരിച്ചു (ലോഡ് ചെയ്യുന്നു...)</div>
+    <div class="final" id="finalRow">
+      <input type="checkbox" id="finalChk" disabled>
+      <label for="finalChk"><b>അന്തിമ സ്ഥിരീകരണം:</b> ഞാൻ (ബാധകമെങ്കിൽ എന്റെ രക്ഷിതാവും) മുകളിലെ എല്ലാ നിയമങ്ങളും വായിച്ചു, എല്ലാം അംഗീകരിക്കുന്നു.</label>
+    </div>
+    <div class="btns">
+      <button id="otpBtn" type="button" disabled>📩 OTP അയയ്ക്കുക</button>
+    </div>
+  </div>
+
+  <p class="foot">ഒരു പകർപ്പ് നിങ്ങളുടെ പക്കൽ, ഒന്ന് ACS-ന്റെ പക്കൽ. മൂല ഭാഷ: ഹിന്ദി. അന്തിമ നിയമ അംഗീകാരം HQ നിയമ വിഭാഗ മേധാവിയുടേതാണ്.</p>
+
+</div>
+
+<script>
+(function(){
+  var typeSel = document.getElementById('typeSel');
+  var jsPoliceRule = document.getElementById('jsPoliceRule');
+  function updateText(){
+    var t = typeSel.value;
+    var k = {student:'s',jobseeker:'j',entrepreneur:'e'}[t];
+    ['ruleAge','ruleBenefit','ruleFee','ruleRefund','ruleRisk'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getAttribute && el.getAttribute('data-'+k)) el.textContent = el.getAttribute('data-'+k);
+    });
+    if (t === 'jobseeker') { jsPoliceRule.style.display = ''; }
+    else { jsPoliceRule.style.display = 'none'; jsPoliceRule.querySelector('input').checked = false; }
+    refresh();
+  }
+  typeSel.addEventListener('change', updateText);
+
+  var ageInput = document.getElementById('ageInput');
+  var guardianBox = document.getElementById('guardianBox');
+  ageInput.addEventListener('input', function(){
+    var age = parseInt(this.value, 10);
+    if(!isNaN(age) && age < 18 && age > 0){ guardianBox.classList.add('show'); }
+    else { guardianBox.classList.remove('show'); }
+  });
+
+  var boxes = document.querySelectorAll('.rule input[type=checkbox]:not(#bulkConsentChk)');
+  var otp = document.getElementById('otpBtn');
+  var fin = document.getElementById('finalChk');
+  var count = document.getElementById('count');
+  function visibleBoxes(){
+    return Array.prototype.filter.call(boxes, function(b){
+      var el = b.closest('.rule');
+      return el.style.display !== 'none' && el.offsetParent !== null;
+    });
+  }
+  function refresh(){
+    var vb = visibleBoxes();
+    var done = 0;
+    vb.forEach(function(b){ if(b.checked) done++; });
+    count.textContent = done + ' / ' + vb.length + ' നിയമങ്ങൾ അംഗീകരിച്ചു';
+    var finalLabel = document.querySelector('label[for="finalChk"]');
+    finalLabel.innerHTML = '<b>അന്തിമ സ്ഥിരീകരണം:</b> ഞാൻ (ബാധകമെങ്കിൽ എന്റെ രക്ഷിതാവും) മുകളിലെ എല്ലാ ' + vb.length + ' നിയമങ്ങളും വായിച്ചു, എല്ലാം അംഗീകരിക്കുന്നു.';
+    if(bulk && done < vb.length){ bulk.checked = false; }
+    if(done === vb.length){ fin.disabled = false; }
+    else { fin.disabled = true; fin.checked = false; }
+    if(fin.checked && done === vb.length){ otp.classList.add('on'); otp.disabled = false; }
+    else { otp.classList.remove('on'); otp.disabled = true; }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', refresh); });
+  /* (09-Nov-2026, खेप-consent-en-1) Accept-all — standalone wiring.
+     Inside join.html this file is injected and join does the wiring itself
+     (#rulesContainer present = join world ⇒ do not attach a listener here, duplication guard). */
+  var bulk = document.getElementById('bulkConsentChk');
+  if(bulk && !document.getElementById('rulesContainer')){
+    bulk.addEventListener('change', function(){
+      var on = bulk.checked;
+      visibleBoxes().forEach(function(b){ b.checked = on; });
+      fin.disabled = !on; fin.checked = on;
+      refresh();
+    });
+  }
+  fin.addEventListener('change', refresh);
+  otp.addEventListener('click', function(){ if(!otp.disabled) alert('✅ (മാതൃക) യഥാർത്ഥ പേജ് ഇവിടെ നിന്ന് OTP അയയ്ക്കും: ക്ലൗഡ് ഫംഗ്ഷൻ + Brevo വഴി.'); });
+  updateText();
+})();
+</script>
+
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/ml/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 ഹോം</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← രജിസ്ട്രേഷൻ ഗൈഡ്</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 ഹിന്ദി മൂലം</a></div>
+</body>
+</html>
