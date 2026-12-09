@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-391",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6pkOOUuly9Q",
+   "title": "How Will You Handle Angry Customer | How To Handle Frustrated Customer | BPO Angry Customer",
+   "channel": "Job By Rahul Tomar",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "PNJ4HwpXE4E",
+   "title": "HOW TO HANDLE  DIFFICULT AND ANGRY CUSTOMERS ||Difficult & Angry   Customer को कैसे Handle करें ? ||",
+   "channel": "GET YOUR SOLUTION3195",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "JVFNHNHSjfw",
+   "title": "Customer Complaints को Handle कैसे करें",
+   "channel": "TNV Akademi Hindi",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "AqAwEkv5CrY",
+   "title": "Guest Complaint Kaise Handle Kare? | Waiter Training Tips | Hotel Management Hindi",
+   "channel": "FOOD & BEVERAGE GYAN",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "lxEol0i4Oes",
+   "title": "ग्राहक हैंडल कैसे करें | Customer Handle Kaise Kare | Mobile Repairing Shop",
+   "channel": "My Easy Knowledge",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "8_LwDhKFOug",
+   "title": "जब कोई इंसान गुस्से में हो तो उससे ऐसे बात करें | HOW TO TALK TO AN ANGRY PERSON? BY ANUBHAV JAIN",
+   "channel": "Anubhav Jain",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "k40zuWKU9qk",
+   "title": "मोलभाव वाले ग्राहक को कैसे हैंडल करे? | Fixrate shop | business tips | Tejas vlogs",
+   "channel": "TEJAS VLOGS ",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZmI45_DbcZY",
+   "title": "5 Tips How to Handle Angry Customer | Customer Service Interview Questions | BPO Interview Questions",
+   "channel": "Able: Jobs, Courses & Interviews",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "rfEp4IxkShg",
+   "title": "how to handle customer complain | step by step guide",
+   "channel": "Sanjay Jha: Restaurant Manager Trainer",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "nIpdcqMshQ8",
+   "title": "5 Tips : How To Deal With an Angry Customer in Hindi [Talk to Angry Customers]",
+   "channel": "Dheeru Talks",
+   "duration_sec": 339,
+   "made_for_kids": false
+  }
+ ]
+}

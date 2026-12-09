@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-401",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7uVPo6xG0Io",
+   "title": "Salary आते ही शुरू करें Savings, 50:30:20 फॉर्मूला आएगा काम | Save Money Using 50:30:20 Formula",
+   "channel": "Zee Business",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "kvJSjl2pWsg",
+   "title": "फिजूल खर्च से कैसे बचें | How to Save money in Hindi ? |अपना पैसा बचाना सीखें| TRT | Muneer Smarty",
+   "channel": "The Right Track",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "wosNl8aoNJs",
+   "title": "पैसे बचाने के ८ आसान तरीके 8 Money saving tips | Powerful mantras",
+   "channel": "Powerful Mantras",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "o03rdC_UsQE",
+   "title": "पैसे बचत करने का बेस्ट तरीका | How Much Minimum Amount You Must Save Every Month",
+   "channel": "Hindi Financial Education",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "cDSiFdFJXGw",
+   "title": "पैसा बचाने के 6 सबसे आसान तरीके | Money Saving Tips in Hindi",
+   "channel": "Ali Wealth ",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "tQiMYRJdsNE",
+   "title": "Bachatt App kya hai Kese use karen बचत ऐप क्या है कैसे यूज करें Bachatt App Full Review Hindi",
+   "channel": "banking Zone बैंकिंग जोन",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "MTtBq6dG6m0",
+   "title": "घर का खर्च कैसे कम करें | पैसे बचाने के आसान तरीके | 10 Smart Ways to Save Money| ",
+   "channel": "Easy Life With Monika ",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "mMLBHYFMg0c",
+   "title": "₹50 Weekly Saving Challenge: 1 साल में ₹70,000 कैसे जोड़ें? (New Trick)",
+   "channel": "Ali Wealth ",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "oitfpDUim70",
+   "title": "घर बैठे बिना कमाई के पैसे बचाने के 7 तरीके | महिलाओं के लिए खास|saving tips|how to save money",
+   "channel": "Paisa ki Pathshala",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "KcWoq992d5g",
+   "title": "Housewife पैसे कैसे बचाएं? | गृहिणियों के लिए 15 स्मार्ट Saving Tips | Money Saving Guide Hindi",
+   "channel": "AKS Explainer",
+   "duration_sec": 556,
+   "made_for_kids": false
+  }
+ ]
+}

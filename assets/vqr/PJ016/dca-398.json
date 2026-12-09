@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-398",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yoXHzNzsvUQ",
+   "title": "Vikas Divyakirti ने Work Life Balance पर मीडिल क्लास और गरीबों के लिए कही दिलचस्प बात",
+   "channel": "ABP NEWS",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z3pxGE7E3m8",
+   "title": "काम और जीवन में संतुलन कैसे बनाएं? | There Is No Work Life Balance | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "XnYZDmWLhXA",
+   "title": "वर्क-लाइफ बैलेंस, मुमकिन है या नहीं [Work-life balance: is it possible?]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z6PtoTMaytE",
+   "title": "How to Balance Your Work-Life in Hindi | Balancing Work & Personal Life | Dr. Neha Mehta",
+   "channel": "Dr Neha Mehta",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "f-ND1AofvSA",
+   "title": "The Power of Balance Book Summary Hindi | Work Life Balance Explained | Eliofotos Orfanou| Audiobook",
+   "channel": "Stocky library ",
+   "duration_sec": 493,
+   "made_for_kids": false
+  }
+ ]
+}

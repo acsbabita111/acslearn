@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-443",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QQzePgtXKcQ",
+   "title": "Instagram business account kaise banaye | How to create instagram business account",
+   "channel": "Indian Prem",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "dGT_oLTe5_w",
+   "title": "How To Create Instagram Business Account 2026",
+   "channel": "Tech Guru Support",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "ExRv4ayLSO0",
+   "title": "How to Create an Instagram Page for Business |  Instagram Business Account kaise bnaye 😱",
+   "channel": "Click Ankit",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "aNiZmGuDX6o",
+   "title": "How to Create Instagram Account 2026 | Personal, Professional & Business Account Kaise Banaye",
+   "channel": "Technical Therapist",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "HyNecYGkb2M",
+   "title": "How to Create Instagram Page for Business 2026 | Instagram Par Page Kaise Banaye",
+   "channel": "TechBit Studio",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y_6glyZ1EHc",
+   "title": "How to Create an Instagram Business Account on Laptop/PC ",
+   "channel": "Tech Guru Support",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "oQyB6JPKTI0",
+   "title": "How to Create Instagram Business Account | Instagram Business Account kaise bnaye | Business Account",
+   "channel": "Manish4u",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "zvOKlN2RdOg",
+   "title": "how to create business account on instagram | instagram account kaise banaye | instagram page",
+   "channel": "Click Ankit",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "q7PRxCeewBk",
+   "title": "Instagram Account Kaise Banaye ? Instagram Page Kaise Banaye ? How To Create Instagram Account ?",
+   "channel": "Manoj Dey",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "cyBK0amgnaI",
+   "title": "Instagram ki id kaise banaye | How to create Instagram account | instagram account kaise banaye ",
+   "channel": "Spreading Gyan",
+   "duration_sec": 588,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-390",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gfwK5YK2SA4",
+   "title": "Airtel कस्टमर केयर से बात करने का सही तरीका ये है 100% बात हो जायेगी | Airtel customer service call",
+   "channel": "SS Tech Knowledge",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "wR5w6i6hCW8",
+   "title": "ग्राहक से कैसे बात किया जाता है | ,how to talk to customers",
+   "channel": "Gurukul Business School ",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "m52gs4-AZ8Y",
+   "title": "jio customer care se kaise baat karen | how to call jio customer care | jio customer care number",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "u361saedzew",
+   "title": "Airtel customer se baat kaise karen 2025 | airtel customer care new number | Airtel Customer Se Baat",
+   "channel": "Tech Gyan New",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "WIc6wAaloxU",
+   "title": "Airtel customer Care ko call kaise karen | Airtel customer care ka number",
+   "channel": "Mr. Info",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "BiftVbInx6k",
+   "title": "jio ka customer care number 2026, jio customer care se kaise baat kare, jio helpline number",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "vjL21R0U7ow",
+   "title": "नये Customer से कैसे बात करें। #HowToTalkWithNewCustomer || #howToSellLICpOlicy ||  #licpolicy",
+   "channel": "Bhawani Meena",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "EIX_sqINdnk",
+   "title": "Airtel Customer Care Number | Airtel Customer  Care Se Kaise Baat Karen | Airtel Customer Number ",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sx-7Xc1G_No",
+   "title": "फोन पर कस्टमर से कैसे बात करें | How to Talk to Customers in Call Center | Telecaller Job",
+   "channel": "Dheeru Talks",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "yyYh8Zotl0k",
+   "title": "कस्टमर से फ़ोन पर कैसे बात करें ? How to Talk to Customers in BPO or Call Center in Hindi",
+   "channel": "Dheeru Talks",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

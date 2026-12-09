@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-414",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fR3X0SwSADQ",
+   "title": "Google पर अपने शहर में Job कैसे ढूंढें? | Factory, Office, Shop Jobs | 10वीं, 12वीं पास और Graduate",
+   "channel": "Online offline",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Kpdo3TkyuY",
+   "title": "JOB नहीं मिल रही क्या करें? Don't Waste your Free Time (Best Motivational Video in Hindi)",
+   "channel": "Theyogi",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "WOBpDs3Xx-A",
+   "title": "LinkedIn Me Job Kaise Dhunde | LinkedIn Job Search Tips Or Apply Job Step By Step",
+   "channel": "Tech N Joy",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "yTxEk47ROuw",
+   "title": "😱 ChatGPT से Job कैसे पाएं? 🤖💼 #chatgpt #job #shorts",
+   "channel": "TKG RAHUL OFFICIAL",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "zp9Aelxk7GE",
+   "title": "Private Job Search Kaise kare | प्राइवेट नौकरी कैसे ढूढ़े । Job kaise dhunde |",
+   "channel": "Er Technical Bro",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rq16JAFRGoU",
+   "title": "यहाँ गए तो Job पक्की | Mumbai की Best 5 Free Job Agencies in 2026 | Mumbai Vlog",
+   "channel": "Mumbai Vlog",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZZAAIed6Dlw",
+   "title": "JOB MUMBAI | मुंबई में जॉब कैसे ढूंढे | Mumbai Job Kaise Paye | jobs in mumbai ",
+   "channel": "Krishna Business ",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "_oglb4aSuLw",
+   "title": "Best Way To Find Jobs On Naukri.Com & LinkedIn | Get HR Contact Directly | Find Latest Jobs Easily",
+   "channel": "Akash Soni",
+   "duration_sec": 570,
+   "made_for_kids": false
+  }
+ ]
+}

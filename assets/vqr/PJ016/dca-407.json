@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-407",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pv77fN7h4CI",
+   "title": "Financial Planning For Beginners | Benefits of Financial Planning | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dn5tpWXLp-w",
+   "title": "The Forever Financial Plan | Simple Financial Plan for 20 Years",
+   "channel": "Pranjal Kamra",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "KgL3egde4iY",
+   "title": "Budgeting Guide for Beginners | How I Track My Money | Sanjay Kathuria",
+   "channel": "Sanjay Kathuria ",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "ggquKD1fckE",
+   "title": "Savings & Investment Planning for Beginners",
+   "channel": "Asset Yogi",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bm8WXGLz2_o",
+   "title": "06 Steps to Create a Perfect Financial Plan | Hindi | Financial planning for Beginners | Amit Manral",
+   "channel": "Amit Manral CFP®",
+   "duration_sec": 494,
+   "made_for_kids": false
+  },
+  {
+   "id": "dcI-nVq4Gvs",
+   "title": "Financial Planning क्या है? | Wealth Creation Guide for Beginners | Compounding Guru Hindi",
+   "channel": "Compounding Guru Hindi",
+   "duration_sec": 559,
+   "made_for_kids": false
+  }
+ ]
+}

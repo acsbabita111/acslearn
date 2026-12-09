@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-423",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NrKCsEhM9ZA",
+   "title": "मोबाइल में हिसाब - किताब manage करना सीखें // Mobile से हिसाब कैसे करें",
+   "channel": "Satish Tech Hub",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "9_d5qgVaQr4",
+   "title": "Dukhan Ka Hisab Kaise Rakhe | How to maintenance Day Book of Shop 🏬",
+   "channel": "Accounting Solutions",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "uajIkYim-eE",
+   "title": "hisab app kaise use kare | hisab kitab app kaise use kare | hisab track expenses & budget app",
+   "channel": "Jagruk Bano 2M",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "GJgcFGyOkb0",
+   "title": "How to Maintenance home expenses By House wife in Petty cash book Ghar Ka Hisab Kitab Kaise Kare",
+   "channel": "Accounting Solutions",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "oZyqZolzQfg",
+   "title": "How To Maintenance Day book/Petty cash book | Day ko kaise bhare | accounting solutions",
+   "channel": "Accounting Solutions",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "sk2u1NHgMns",
+   "title": "क्यों रहता है  business मे cash ka टोटा? || Cash Shortage in Business? || ये है राम बाण उपाय।",
+   "channel": "CA Rahul Malodia",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "NbRpW_FFHQQ",
+   "title": "daily hisab kitab app | hisab kitab app kaise use kare | daily hisab kitab rakhne wala app",
+   "channel": "MR SETH INDIAN",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "_kN1wEnvGRg",
+   "title": "Daily Kharcha Ka Hisab Mobile Se Kaise Rakhe? 💰 Best Expense Tracker Apps 2026",
+   "channel": "BNR Universe",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "D7c3_2BR_Do",
+   "title": "मारवाड़ी व्यापारी का हिसाब-किताब सीख लो, दुकान का नुकसान कम हो जाएगा! 💰 | Marwadi Business Secrets",
+   "channel": "NITIN WEALTH CRAFT ",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "APOlVWQweIM",
+   "title": "Dukan ka hisab kitab kaise rakhe||How to maintain shop register||Cosmetic business ideas||",
+   "channel": "Monaveer Lifestyle",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

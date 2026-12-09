@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-396",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nN1znHIAIxc",
+   "title": "Meesho customer care se baat kaise kare | how to contact to meesho customer care | Meesho",
+   "channel": "Manish4u",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "BiftVbInx6k",
+   "title": "jio ka customer care number 2026, jio customer care se kaise baat kare, jio helpline number",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "UIQkh2vtnKg",
+   "title": "Airtel customer care number | Airtel customer care se kaise baat karen | Airtel customer number 2026",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "R0i9LbUA0ho",
+   "title": "indigo customer care number | indigo customer care se kaise baat kare | how to talk with indigo",
+   "channel": "TechTudex",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "WIc6wAaloxU",
+   "title": "Airtel customer Care ko call kaise karen | Airtel customer care ka number",
+   "channel": "Mr. Info",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "pUINaxjv6QU",
+   "title": "facebook team से कैसे बात करें | facebook customer care se kaise baat kare #shorts #short #viral",
+   "channel": "Tech Amit Yadav ",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "2W-TTvEv4EM",
+   "title": "Airtel Customer Care Se Kaise Baat Kare, Airtel Customer Care Number, Airtel Customer Number 2026",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "ny7wSe2DdLg",
+   "title": "SBI Customer Care Number | SBI Customer Care Se Kaise Baat Kare? SBI Helpline Number Toll-free",
+   "channel": "Technical Saathi",
+   "duration_sec": 309,
+   "made_for_kids": false
+  }
+ ]
+}

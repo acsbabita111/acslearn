@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-449",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9JW2Z4ywasg",
+   "title": "Best Refer & Earn App 2026 | Up to ₹15,000 Earning Guide!",
+   "channel": "Pushkar Raj Thakur: Stock Market Educator 📈",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "DYXUR-6A_bw",
+   "title": "Mall91 Referral Code कैसे बनाएं ? क्या होता है ? कैसे डालें ? Mr.Growth",
+   "channel": "Cars Mr.Growth",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "KskuhDH7nbg",
+   "title": "Referral code meaning in Hindi | Referral code kya hota hai ? | Referral Code मतलब क्या हैं ?",
+   "channel": "My Pro Guide",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "f2QcZcNkgDg",
+   "title": "FLP Referral Commission || Forever Marketing Plan || Gaurav Kumar",
+   "channel": "#gauravkr.official",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZc8Uct0L7w",
+   "title": "Referral Marketing vs Affiliate Marketing क्या है? दोनों में अंतर और कमाई कैसे करें | Hindi",
+   "channel": "john smart support",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qc_DqoFNY9Y",
+   "title": "Dropbox Referral marketing Case Study Explained | Referral marketing क्या हैं? | 1 Minute Marketing",
+   "channel": "Edusquadz AV",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "k7qw6lnnz80",
+   "title": "Hostinger Refer And Earn | How to Join Hostinger Referral Program | Hostinger Referral Program",
+   "channel": "Digital_Growth",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "flbpo9Jai1Q",
+   "title": "रेफरल सिस्टम बनाम नेटवर्क मार्केटिंग बनाम एमएलएम (मल्टी लेवल मार्केटिंग) के बीच अंतर  #mlm #business",
+   "channel": "MLM Software in Hindi",
+   "duration_sec": 524,
+   "made_for_kids": false
+  }
+ ]
+}

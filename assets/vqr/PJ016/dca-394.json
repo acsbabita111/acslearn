@@ -1,0 +1,71 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-394",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3LY3QVB_1yY",
+   "title": "What is Business Ethics ? Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "pF7pRxnsVpQ",
+   "title": "व्यवसायक नैतिकता का अर्थ और तत्व | व्यवसाय अध्ययन (BST) | कक्षा 11वी | अध्याय 6 | भाग-8",
+   "channel": "EXCELLENCE FAMILY",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "oKvT_x7PX8s",
+   "title": "Business  ethics in hindi - meaning, definition, importance and characteristics #Yourquestionmate",
+   "channel": "Your QuestionMate",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "sJFKo0iTlp0",
+   "title": "व्यवसायिक नैतिकता Professional Ethics",
+   "channel": "iLawTalks",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "LJ3PO9tmf7M",
+   "title": "Business Ethics - Social Responsibility of Business | Class 11 Business Studies Chapter 6 | 2023-24",
+   "channel": "Magnet Brains",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vl_B7RDTXI0",
+   "title": "MCO-024 Business Ethics & CSR: Most Repeated Questions for December 2026 | IGNOU M.Com",
+   "channel": "Kumar Nirmal Prasad",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "0v2jbtO1Mfw",
+   "title": "What is Business Ethics ? | Definitions, Nature, Scope, Advantages, Disadvantages| Unbeaten Learning",
+   "channel": "Unbeaten Learning",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "L8OyNddJNxA",
+   "title": "Social Responsibilities of Business Ethics | CBSE Class 11 Business Studies | Full Chapter in 8 Mins",
+   "channel": "Next Toppers - 11th Commerce",
+   "duration_sec": 565,
+   "made_for_kids": false
+  }
+ ]
+}

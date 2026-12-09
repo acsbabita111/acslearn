@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-426",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8JLAwZFcF4Q",
+   "title": "Digital Health Card क्या है, इससे जुड़े फ़ायदे और चिंताएं क्या-क्या हैं? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "XFv9xcHw6Yo",
+   "title": "जन सेवा केंद्र खोलने के लिए कौन सा कंप्यूटर कोर्स करें | Jan Seva Kendra | Common Service Centre#CSC",
+   "channel": "Computerपुर ",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ftt7bpl0Ts0",
+   "title": "₹15,000 में डिजिटल सर्विस सेंटर कैसे खोलें? गाँव में शुरू करें यह बिजनेस | Business Ideas Hindi",
+   "channel": "धंधा दर्पण ",
+   "duration_sec": 429,
+   "made_for_kids": false
+  }
+ ]
+}

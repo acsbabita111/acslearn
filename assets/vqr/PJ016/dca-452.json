@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-452",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tjAnL4T-KpU",
+   "title": "Google Search Console Ka Naya Feature 🔥 Insights Se Samjho SEO Ka Future (Must Watch)",
+   "channel": "Digital Hustle Academy",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLa5go8Pv2s",
+   "title": "Instagram professional dashboard 😍 instagram views insights 🥰 instagram insights #instagram",
+   "channel": "Tech Shubh",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "Susg9Vo7Wo4",
+   "title": "2 Ways to Remove View Insights on Instagram Post (2026) | View Insights Kaise Hataye",
+   "channel": "TechBit Studio",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "_-Vi9_QcmVs",
+   "title": "Google My Business Insights Kya Hai? [2019 VERSION]",
+   "channel": "Amit Tiwari",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "7EOvVnHpoR0",
+   "title": "Google My Business Insights Concepts (Views, Customer Action & Direction) - Full Explanation",
+   "channel": "WsCube Tech",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "qX2J_xlB0LM",
+   "title": "Google My Business Insights Concepts (Phone Calls, Photo Views & Photo Quantity) - Full Explanation",
+   "channel": "WsCube Tech",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ez-UmMDebd0",
+   "title": "Direct vs Discovery vs Branded | GMB Insights से कौन सा Search ज़्यादा Leads देता है",
+   "channel": "Digital Star",
+   "duration_sec": 576,
+   "made_for_kids": false
+  },
+  {
+   "id": "vmDF0uAeuwU",
+   "title": "Auction Insights in Google Ads Tutorial (Hindi)",
+   "channel": "WsCube Tech",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gj5BxFM3K0o",
+   "title": "Concept of Query and Customer Search Insights in GMB | Complete Tutorial",
+   "channel": "WsCube Tech",
+   "duration_sec": 521,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-416",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "llMhGfAzuGQ",
+   "title": "इंटरव्यू की घबराहट कैसे दूर करे | Interview Tips | Awal",
+   "channel": "TsMadaan",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "nHo-9t6_NnQ",
+   "title": "Interviewer को Impress करने वाली 5 Tips | Job Interview Tips By Dipti Ma'am",
+   "channel": "Utkarsh Classes",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "RqYVrbvwDxM",
+   "title": "आज के बाद कभी नहीं डरोगे💪Best Interview Guidance by Vikas divyakirti sir Drishti ias Upsc guidance",
+   "channel": "Lbsnaa Wale",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "KVY4z9aNdOc",
+   "title": "आज के बाद INTERVIEW देने में डर नहीं लगेगा | DEALING WITH INTERVIEW ANXIETY | BY ANUBHAV JAIN",
+   "channel": "Anubhav Jain",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Yc8YzSO7oM",
+   "title": "Job Interview कैसे दे ? - By Sandeep maheshwari",
+   "channel": "Sandeep Maheshwari HINDI",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "wKssW-tk46o",
+   "title": "Job Interview Tips | हर इंटरव्यू में पूछे जाने वाले 10 सवाल | इंटरव्यू की तैयारी कैसे करें",
+   "channel": "Treasure of Knowledge",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "PjdzCp4lCmo",
+   "title": "138. Tell me about yourself interview best answer for freshers & experienced, answer example",
+   "channel": "Study Buddy Club",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

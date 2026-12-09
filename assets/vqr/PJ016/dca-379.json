@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-379",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LpA05ypSjVk",
+   "title": "What is Diary Number and Dispatch Number for Interview of LDC UDC Accountant Assistant | Jawad Tahir",
+   "channel": "GreenPakistani",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "5gPrarG8JHs",
+   "title": "Letter receipt register or Dispatch register kese bhare",
+   "channel": "Jamandas ",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sh6qPOZUpdI",
+   "title": "Javak register kaise banaye | जावक (डाक पंजिका) रजिस्टर की जानकारी | school record",
+   "channel": "RF competition",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "oedq1fUlP4s",
+   "title": "Aavak register ka lekhan kaise kare | आवक रजिस्टर का संधारण विद्यालय में कैसे करें?",
+   "channel": "RF competition",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "bJxZI42j1PU",
+   "title": "AI Se Daily Dispatch Report Excel Sheet Format Kaise Banaye | Daily Dispatch Report Excel",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 416,
+   "made_for_kids": false
+  }
+ ]
+}

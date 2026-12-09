@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-429",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UgOPFHuGeL4",
+   "title": "CSC Kya Hota Hai? | CSC Se Kya fayde Hain? | CSC centre ka matlab kya hai?",
+   "channel": "Abhishek Anand-Learn And Earn",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "XFv9xcHw6Yo",
+   "title": "जन सेवा केंद्र खोलने के लिए कौन सा कंप्यूटर कोर्स करें | Jan Seva Kendra | Common Service Centre#CSC",
+   "channel": "Computerपुर ",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "wIfvn2SvlGc",
+   "title": "🖥️ CSC ID लेने के बाद Regret ना करें | इन सच्चाइयों को जानना जरूरी है | CSC Center Ka Complete Guide",
+   "channel": "Sumit Digital Creators",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZGTlmyaszfM",
+   "title": "CSC सेंटर खोलने से पहले यह सच्चाई जरूर जान लें | CSC Center Reality in India",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "M4iffXyoUMU",
+   "title": "✅ CSC Portal से क्या-क्या काम कर सकते हैं? | CSC id se kya kya kam hota hai | csc id 2025",
+   "channel": "DIGI DUNDI INFO",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "hiEro1sKhBg",
+   "title": "CSC v/s eMitra :: ईमित्र व CSC में क्या अंतर है कमाई व सर्विस की पूरी जानकारी हिंदी में || CSC 2022",
+   "channel": "E-Mitra Help Video",
+   "duration_sec": 583,
+   "made_for_kids": false
+  }
+ ]
+}

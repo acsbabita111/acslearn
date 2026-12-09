@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-405",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "m2eeEhMlCsM",
+   "title": "Atal Pension Yojna क्या है और इसका फ़ायदा कैसे मिल सकता है?  (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "jthcofOZe-k",
+   "title": "Atal Pension Yojana APY: अटल पेंशन योजना में बदल गए ये नियम! PFRDA | Money Control #tv9d",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "72cmKm0Pi34",
+   "title": "Atal pension yojana in hindi full details | Atal pension yojana | apy atal pension yojana | APY",
+   "channel": "Flight Information",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "QpLjT_87J70",
+   "title": "APY Scheme: Atal Pension Yojana Extended Till 2031 | Who Is Eligible & How to Benefit?",
+   "channel": "SANSKRITI IAS",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "2iwcK3G6nNw",
+   "title": "Atal Pension Yojana in Hindi - अटल पेंशन योजना की पूरी जानकारी | APY Scheme Details in Hindi 2020",
+   "channel": "ISHAN LLB",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "poGqBm3tF9s",
+   "title": "Atal Pension Yojana 2026 क्या है | Atal Pension Yojana 2026 Full Guide | APY Benefits | Pension Plan",
+   "channel": "Smart Shop",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "qJ-QKxpzYrM",
+   "title": "How to Closed APY (Atal Pension Yojana ) अटल पेंशन योजना कैसे बंद करें | बैंक करेगा पूरा पैसा वापस",
+   "channel": "Smart Shop",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-439",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZucOiqzRznA",
+   "title": "Digital Marketing in 5 Minutes | Digital Marketing for Beginners in Hindi",
+   "channel": "Saddam Kassim",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "3XD1oMKg-N0",
+   "title": "What is Digital Marketing With Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "1p7cDmzU6zI",
+   "title": "Digital Marketing me Kya Kaam Hota Hai | How to Earn Money from Digital Marketing",
+   "channel": "Creator Guide",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "M8eIAop5qCk",
+   "title": "What is Digital Marketing in Hindi 2026 - Full Explanation",
+   "channel": "The Career Skool",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "xD8JAiMep5s",
+   "title": "डिजिटल मार्केटिंग क्या है || what is Digital marketing﻿ 2021 पूरी जानकारी हिंदी में",
+   "channel": "Technical Bhattji",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "wuCEUELSKyo",
+   "title": "What is DIGITAL MARKETING Explained in 10 Mins | 2025 Updated 🔥",
+   "channel": "Damini Tripathi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bn-ENX_pPKA",
+   "title": "Digital Marketing Kya Hai?| URDU/हिंदी | Digital Marketing 101 in 5 Mins (Explained)",
+   "channel": "Shah Wajahat Ali",
+   "duration_sec": 354,
+   "made_for_kids": false
+  }
+ ]
+}

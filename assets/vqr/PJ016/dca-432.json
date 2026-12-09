@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-432",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XKmq-IkWro8",
+   "title": "What is VLE || CSC क्या है||कैसे आवेदन करे || full details video ||Ragistration कैसे करें||",
+   "channel": "Hariom Yadav ",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "wIfvn2SvlGc",
+   "title": "🖥️ CSC ID लेने के बाद Regret ना करें | इन सच्चाइयों को जानना जरूरी है | CSC Center Ka Complete Guide",
+   "channel": "Sumit Digital Creators",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "GPLoGx_zI9o",
+   "title": "CSC ID Registration 2027 | CSC Center खोलने का नया तरीका | CSC Center Kaise Khole | CSC VLE Update",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "fVv002LGOqg",
+   "title": "CSC HDFC BC Apply 2026 | घर बैठे बनाएं HDFC BC ID & Password | CSC VLE New Registration Process",
+   "channel": "Hindi World",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "5EVBxj454lU",
+   "title": "CSC New Registration 2026 🔥 सीएससी रजिस्ट्रेशन का नया तरीका | CSC ID Kaise Banaye | Complete Proces",
+   "channel": "Hindi World",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZTRrAU3Q_88",
+   "title": "CSC VLE Big Update 2026 🔥 | Tele-Law Registration | Case Add करें और ₹3000/Month Earn करें",
+   "channel": "Hindi World",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "pRpW6YuELl8",
+   "title": "नये साल से CSC VLE को हर महीने सैलरी | Tele Law Registration Full Process | CSC New Update 2026",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 369,
+   "made_for_kids": false
+  }
+ ]
+}

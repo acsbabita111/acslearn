@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-441",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1Q0PKpmxgbo",
+   "title": "What Is Business Account In Whatsapp !! Whatsapp Me Business Account Ka Matlab Kya Hota Hai 2026",
+   "channel": "Technical Dilshad",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "WLATR9TvGnA",
+   "title": "WhatsApp Business Account Kaise Banaye | WhatsApp Business Account Kaise Banaen 2026",
+   "channel": "Manish4u",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "HAXcDfW-w1Y",
+   "title": "Difference Between Whatsapp And Whatsapp Business in hindi । whatsapp vs whatsapp business 2024",
+   "channel": "Easy Tech With Pankaj",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "X6oaiCSp8tg",
+   "title": "WhatsApp Business Account Kaise Banaye | How to make whatsapp business account",
+   "channel": "Gyan Tube",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "xX0GLBnVuZY",
+   "title": "Ek Whatsapp Business Do Mobile Me Kaise Chalaye !! 1 Whatsapp Business 2 Mobile Me Kaise Chalaye",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "q9LDb7cVdlc",
+   "title": "Whatsapp Business Account Kaise Banaye | How to Open Whatsapp Business Account",
+   "channel": "E-Tec Finaance Extraa",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "kpWYE9KJxjo",
+   "title": "WhatsApp Business Account Kaise Banaye 2026 | Step by Step Full Guide (Hindi)",
+   "channel": "SPS Gaming Zone",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "Od5BTqjXgSc",
+   "title": "ऑनलाइन स्टोर खोले Whatsapp Business से catalogue making | online fruits and vegetables",
+   "channel": "Free Gyan Tv",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "iAMz9aLiqKY",
+   "title": "WhatsApp Marketing kaise kare | WhatsApp Marketing Automation for Business",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZBOtWyOuVgU",
+   "title": "WhatsApp Business Kya Hai? Explained in 5 Minutes | How To USE & Importance? 2024 in HINDI",
+   "channel": "WsCube Tech",
+   "duration_sec": 333,
+   "made_for_kids": false
+  }
+ ]
+}

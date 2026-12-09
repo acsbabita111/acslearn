@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-444",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bLUkIgY8MTE",
+   "title": "What is SEO and How Does it Work? | Types of SEO | Search Engine Optimization Full Information",
+   "channel": "WsCube Tech",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "ASNEqPUAQ0c",
+   "title": "What is Local SEO and Why It's Important? | Local SEO Explained - Full Tutorial",
+   "channel": "WsCube Tech",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "HQTl_lK9FFM",
+   "title": "What is Local SEO? | Local SEO Course 1 | Robin Mehta",
+   "channel": "Robin Mehta",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dj9q4oNjUIs",
+   "title": "Local SEO Services | Local SEO Kaise Karte Hai? Local SEO Se Leads Kaise Aati Hai?",
+   "channel": "Pointersoft",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "gp0HAi57MME",
+   "title": "How to Rank on Google My Business Fast | Local SEO 2025 MASTERCLASS 🚀",
+   "channel": "Damini Tripathi",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "A1ltcUUzw7c",
+   "title": "What Is Local SEO?  PART-1 [2019 VERSION]",
+   "channel": "Amit Tiwari",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "TwQc_wqzzAY",
+   "title": "Technical SEO Kya Hai? | Techniques & Benefit of Technical SEO | SEO Course 2023",
+   "channel": "WsCube Tech",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y8jiSfWz0AE",
+   "title": "What is YouTube SEO? Complete 2026 Guide | YouTube SEO Kya Hai?  YouTube Video SEO Kaise Kare",
+   "channel": "Creator Guide",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "nX9CV3wj6Pk",
+   "title": "On-Page vs. Off-Page SEO: What’s the Difference? - Types of SEO",
+   "channel": "WsCube Tech",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

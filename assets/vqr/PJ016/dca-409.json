@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-409",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UptbrJYPFe0",
+   "title": "DCA कोर्स करने से पहले इसकी जानकारी होना बहुत जरूरी है l DCA करने के बाद 5 अच्छी Jobs l @SubjectGo",
+   "channel": "ARNAV PARTH TECH",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "aKA6eKwKIB0",
+   "title": "5 Good Salary Job after DCA course l Best computer course l job after dca l सबसे ज्यादा कमाई करने",
+   "channel": "ARNAV PARTH TECH",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "besMhXLELA8",
+   "title": "DCA करने के बाद इतना सारा जॉब | Full Job Process after DCA | DCA | Jobs after DCA @mybigguidehindi",
+   "channel": "Career Vibes",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "tsmXeL0u3xk",
+   "title": "DCA - Diploma in Computer Applications | Best Job Oriented Courses | DCA kya hai @CareerVibes",
+   "channel": "Career Vibes",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "1V3h1N8pN_Q",
+   "title": "DCA Course की सच्चाई 😳 | Fees, Syllabus, Job, Salary पूरी जानकारी 🔥 | Complete Guide 2026",
+   "channel": "Computer master@shailesh",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "nuzakCDQkNM",
+   "title": "What is DCA Computer Course? | DCA Course में क्या क्या सिखाते हैं? [Hindi]",
+   "channel": "E.C.C Education",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "VAx6PCC3PH0",
+   "title": "DCA कोर्स क्या होता हैं ।। DCA करने के बाद कौन सी जॉब मिलती हैं ।। पूरी जानकारी हिंदी ।।",
+   "channel": "Tech2 Technical",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ffs3IuOTHq8",
+   "title": "🎓 DCA Course करने के बाद Part Time Job कैसे मिलेगी। 💼 Job After DCA | 💻Computer Course",
+   "channel": "Tomar Sir Classes👍",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "PjQfdE8W9G0",
+   "title": "Best Job Oriented Computer Courses DCA Computer Course Best Computer Courses After 10th & 12th",
+   "channel": "mybigguide",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "3FLYpgkqc9Y",
+   "title": "🔥 DCA Course करने के बाद 👉 Job कहाँ और कैसे मिलेगी",
+   "channel": "Tomar Sir Classes👍",
+   "duration_sec": 593,
+   "made_for_kids": false
+  }
+ ]
+}

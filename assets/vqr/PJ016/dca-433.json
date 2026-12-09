@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-433",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TecejZv1bac",
+   "title": "AePS Payment System क्या है? | What is AEPS In Hindi? | AEPS Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q8I9SEplqKQ",
+   "title": "AePS Service Kya hota hai/ aeps service is disabled for this bank/ boi AePS Service Disabled message",
+   "channel": "Credit Gyan",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "IjHPP5HNTCc",
+   "title": "AEPS 😡 AEPS Kya Hota Hai 💰 Aeps kya hai 🤑",
+   "channel": "Deepak Sahu",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "rWttlBxSM-I",
+   "title": "AEPS kya hai | What is AEPS Service in hindi | aeps kya hota hai | aeps kya hai in hindi",
+   "channel": "Taknik ki bat",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "uAF4rkNsRoU",
+   "title": "AEPS/DBT क्या है? क्या अंतर है दोनो मे? क्या आधार से पैसा निकल रहा,इसका मतलब डीबीटी चालू है ? जानें।",
+   "channel": "Tech Pressure",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "qqPHZKqPOsI",
+   "title": "Aadhaar Enabled Payment System AePS Form Kaise Bharen/SBI Aadhaar Enabled Payment System Form Fillup",
+   "channel": "IA Support",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "DqA5Ht8FfMo",
+   "title": "Your AEPS BE txn for a/c has declined due to ACCOUNT IS INACTIVE OR DORMANT ka matlab kya hai",
+   "channel": "Dainik Tricks",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "pC4bqB1Oj5s",
+   "title": "AePS Service Kya hota hai /Your AEPS CW txn for A/c with Indian Bank is declined withdue restricted ",
+   "channel": "Niranjan Banking ",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "dhJvNpTbYQ0",
+   "title": "What is AEPS ? | AEPS लेनदेन कैसे शुरू करें SBI A/c में ? @Banking101Tips",
+   "channel": "Banking 101 Tips",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "U5I8EqwslMw",
+   "title": "AePS ID Kaise Le 💳 | Best AePS Portal for Retailer | AePS ID Kaise Banaye | Paise Nikalne Ki ID 2026",
+   "channel": "Technical Wasim",
+   "duration_sec": 534,
+   "made_for_kids": false
+  }
+ ]
+}

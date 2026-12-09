@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-422",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lJNjMdNmoNU",
+   "title": "HOW TO ENABLE QUANTITY AND RATE COLUMN IN SERVICE BILL | TDL FOR TALLY PRIME",
+   "channel": "Hetansh Academy",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "dFmuea0ykOE",
+   "title": "Multiple GST Rate Mein Item Entry Kaise Kare? Service Ke Sath GST Entry | Tally Prime",
+   "channel": "Rojgaar Accounting",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "lNsQT1Kfar4",
+   "title": "🔥 Service Bill Me Standard Rate & Qty Entry in Tally Prime | TDL",
+   "channel": "Hetansh Academy",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "tMFjXgcoF7A",
+   "title": "CSC Services Rate List 2026 | Cyber Cafe Price List | Professional CSC Rate Chart | Csc New Update",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "5qbMsgUrqIE",
+   "title": "LAUNDRY में अपने सर्विस का रेट तय कैसे करें।",
+   "channel": "Sangam Shukla",
+   "duration_sec": 414,
+   "made_for_kids": false
+  }
+ ]
+}

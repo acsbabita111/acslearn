@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-380",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9YqR4cBiAog",
+   "title": "Basic Etiquette And Grooming (Hindi)",
+   "channel": "Train2 Success",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mu9l3gyoSgM",
+   "title": "Reason: You Should Not Speak in Hindi in You're Office/Workplace/Naukri | Office Etiquette",
+   "channel": "Angineer",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "nd-INvrM6Fg",
+   "title": "Office politics: How can you stay away from it? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "1IKnl0217fo",
+   "title": "Office Etiquettes - Do's and Don'ts | ऑफिस में कैसे बर्ताव करें? | Sugandh",
+   "channel": "Boss Wallah (Hindi)",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "J4uS-GoxawU",
+   "title": "HOW TO DEAL WITH OFFICE POLITICS? कड़वा सच #CAREER #JOB BY ANUBHAV JAIN",
+   "channel": "Anubhav Jain",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "7KCqqd9L_3s",
+   "title": "Workplace Etiquette Tips Every Professional Should Know| Hindi Video | Sambhav Live",
+   "channel": "Sambhav Live",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLD6BVMCLHQ",
+   "title": "Etiquette Tips In Hindi Office Behaviour | ऑफिस Etiquette क्या है kaise sahi kare  inspired factory",
+   "channel": "Inspired Factory",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "jgyX-2eWHWA",
+   "title": "Understand Basics of Office Etiquettes - Hindi | Ms. Alka Maheshwari",
+   "channel": "JBS Academy Private Limited",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "BMg2yKlQjbo",
+   "title": "वर्कप्लेस जॉइन करने वाले छात्रों के लिए प्रोफेशनल शिष्टाचार | वर्कप्लेस एटीकेट क्या होते हैं",
+   "channel": "Skill Nagar",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

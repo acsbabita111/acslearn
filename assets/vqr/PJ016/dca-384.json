@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-384",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sHkOeBAoNG4",
+   "title": "FREE Typing Speed Certificate! (Check Now)",
+   "channel": "CA Shivam Palan_CA Monk",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "82Fg7qP454k",
+   "title": "🔥 50 WPM speed करने का तरीका | ldc typing test | ldc typing test kaise hota hai |dausa computer wala",
+   "channel": "Dausa Computer Wala",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "oFffJfOZNUc",
+   "title": "Typing Speed Slow है? ये Mistakes Avoid करो 😳 #typing #excel #computer",
+   "channel": "TLS Computer Classes",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "52TvwbehXYg",
+   "title": "🔥 Typing में SPEED कैसे बढ़ाएं? 😱 Backspace होगा कम! | रामबाण उपाय 💯 | Suraj Sir #surajtypingwala",
+   "channel": "Suraj Typing center",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "wJp-I6WfuH4",
+   "title": "Typing Certificate कहां से बनवायें | नया फॉर्म कब शुरू होगा | CTSP कंप्यूटर टाइपिंग परीक्षा 2026",
+   "channel": "CGPSC Smart Learning",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "6MSfVcCeJXg",
+   "title": "CTSP Computer Typing Skills Test | 5000/8000 Key Depressions Exam Kaise Nikale",
+   "channel": "Computer City",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "SqzzObiLl_8",
+   "title": "7 Typing Tips to Increase typing speed || अब Typing Speed बढ़ेगा नहीं दौड़ेगा",
+   "channel": "Learn More",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "_-Dpgpqgmo4",
+   "title": "Typing Speed कैसे बढ़ाएं? | How To Increase Typing Speed? | How To Become A Fast Typist?",
+   "channel": "Guru Chakachak",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "cfD5Mty8uYM",
+   "title": "Typing ke baare me sabkuch 🔥/Rrb ntpc typing rules/ typing complete information 🔥",
+   "channel": "Crack with Drivesh ",
+   "duration_sec": 426,
+   "made_for_kids": false
+  }
+ ]
+}

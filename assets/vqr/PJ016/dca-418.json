@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-418",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jmB2GhM60so",
+   "title": "Freelancing क्या है? | What is Freelancing in Hindi? | Earn With Freelance | Freelancing Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "S_1t3dI2E-E",
+   "title": "Freelancing क्या है? कैसे शुरू करें और Freelancing कैसे सीखें? 🔥 | Complete Beginner Guide",
+   "channel": "successwithatishay",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "3j9EPMYU7wo",
+   "title": "Freelancer meaning in Hindi | Freelancer ka matlab kya hota hai | English to hindi",
+   "channel": "Worldwide Spoken English By VS",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "7cmPIpp5USg",
+   "title": "How to Start Freelancing in 2025 complete guide for beginners",
+   "channel": "Dheeraj Mehra",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "LSKy7uSE6W0",
+   "title": "What are the Freelancing Opportunities after learning Google ads ? Digital Marketing Wallah",
+   "channel": "Digital Marketing Wallah",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "UxLjwGM1-5Y",
+   "title": "What is Freelancing in Hindi | Work From Home | Earn Money Online in 2023 | Freelancing kya hai?",
+   "channel": "Ankit Chandel",
+   "duration_sec": 395,
+   "made_for_kids": false
+  }
+ ]
+}

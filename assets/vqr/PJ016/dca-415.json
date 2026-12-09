@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-415",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BDEmEIJh9I4",
+   "title": "Gmail Par Resume Kaise Bheje | Resume Mail Kaise Kare Mobile Se | HR Ko Resume Kaise Send Kare",
+   "channel": "Hindi Tech And Tips",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "4t0T-YNE7C8",
+   "title": "Company ko job ke liye email kaise beje |how to send email for job application with resume in mobile",
+   "channel": "Tech nihaal",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "tBPo5rpRzEQ",
+   "title": "gmail se resume send kaise kare | company ko resume mail kaise kare",
+   "channel": "Tech nihaal",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "y_-qmBEdGuE",
+   "title": "Resume Mail Kaise Kare | Resume Mail Kaise Kare Mobile Se | Hr Ko Resume Kaise Send Kare",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "gQ1vpvPNZLo",
+   "title": "HR को CV भेजने का सही तरीका | STEP BY STEP | How To Send Your CV To HR | Resume Kaise Bheje | Tips",
+   "channel": "Jio Cartoon India",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "Kli41Iis6d8",
+   "title": "Resume Mail Kaise Kare Mobile Se? 😱 | HR Ko Resume Send Kare",
+   "channel": "Krrish Inkhiya",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "dwdXqfCjn4A",
+   "title": "resume mail kaise kare | biodata | bio data | how to send biodata in email | cv mail kaise kare",
+   "channel": "Vikash Ji Techno",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "wnx0RSaSPBQ",
+   "title": "Resume Mail Kaise Kare | First Time Email Kaise Kare | Job Ke Liye Resume Kaise Bheje",
+   "channel": "Techjagdish Help",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Mq4FU_UVZY",
+   "title": "email karne ka tarika | email cv from mobile | email kase likhe | mobile se cv kase send karain",
+   "channel": "Technical Muhammad Rizwan",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "QNyLR1gPRy8",
+   "title": "ईमेल लिखना और भेजना सीखें | Email Kaise Bhejte hai | How to Send Email in Hindi | Humsafar Tech",
+   "channel": "Humsafar Tech",
+   "duration_sec": 346,
+   "made_for_kids": false
+  }
+ ]
+}

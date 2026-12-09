@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-388",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7XX-oC4LXCk",
+   "title": "Cracking Your Data Entry Interview: Essential Answers & Freshers Guide | From DOTNET Institute",
+   "channel": "DOTNET Institute",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "bvcrLkDgM6k",
+   "title": "Data Entry in MS Access | Add, Delete & Edit Records in Hindi | DCA & PGDCA 2026",
+   "channel": "Sarkar Study Waves Education",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "n2S5oFNe3fs",
+   "title": "5 Common Data Entry Job Interview Ke Questions Aur Sample Answers | Indeed India",
+   "channel": "Indeed India",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "5OFmNqYK0LE",
+   "title": "Class 10th Data Entry Operations (229) Very Important Questions | Study With Arihant",
+   "channel": "Study with ARIHANT",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-435",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fJudSiRlWVY",
+   "title": "चतुर सब्जी वाली की सफलता Sabji Wali Ki Safaltha हिंदी कहानियां Hindi Kahani",
+   "channel": "Rimjim TV Moral Stories",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "ruUx33J9AeE",
+   "title": "पापड़वाला की सफलता Hindi Kahaniya - Papadwala hindi kahani @majedarkahaniya1587",
+   "channel": "Majedar Kahaniya",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "-0HCV8_YBIQ",
+   "title": "झूठी अफवाह से डूबने लगा था कारोबार, फिर माधव ने सबके सामने ऐसे साबित की सच्चाई ll Hindi Kahani",
+   "channel": "Kissa Toonz",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "hPhkdTi3eXw",
+   "title": "Gheewala Ki Safalta Hindi Kahaniya - घी वाला की सफलता हिन्दी कहानी- hindi comedy videos funny comedy",
+   "channel": "Khushi - Hindi Stories Super Comedy Videos",
+   "duration_sec": 496,
+   "made_for_kids": true
+  }
+ ]
+}

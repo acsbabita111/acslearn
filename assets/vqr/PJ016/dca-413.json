@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-413",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2Nr1rXS5wGg",
+   "title": "कंप्यूटर ऑपरेटर कैसे बनें? |Computer Operator बनने की पूरी प्रक्रिया |योग्यता, कोर्स और सैलरी |Hindi",
+   "channel": "Pooja didi",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Q-6sho5RpA",
+   "title": "Computer Operators Job in Delhi,Salary,Requirements,Complete Details ",
+   "channel": "Jobs info career",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "DBURaqLNmro",
+   "title": "Computer Operator बनने के लिए क्या योग्यता चाहियें? | Computer Operator Skills and Requirements",
+   "channel": "Your Growth",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "u6tpT9RNlFY",
+   "title": "कंप्यूटर की जॉब कैसे मिलगी? | Computer Job Ke Liye Kya Kare | Computer Operator Ki Job Kaise Paye",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "jYehwgfS4a4",
+   "title": "Computer operator ke hospital me kya kam hote hai kya hai computer operator ke work hospital job me?",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 388,
+   "made_for_kids": false
+  }
+ ]
+}

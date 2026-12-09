@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-419",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "n2nP5b5pqRM",
+   "title": "कंप्यूटर शॉप कैसे खोलें? | How to start computer shop | new computer shop business tips ",
+   "channel": "Kishan Patwa",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "QQb2CL_nFFc",
+   "title": "फोटोकॉपी और ऑनलाइन की शॉप कैसे खोले | How to start online service centre | photocopy shop",
+   "channel": "RM Business Ideas",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "N1SvhWVYGz4",
+   "title": "Cyber cafe कैसे खोले? | cyber cafe business 2024",
+   "channel": "Online Pandey Ji",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "yhKlZCrKMII",
+   "title": "Computer ka Shop open karna hai || कंप्युटर का दुकान खोलना है तो वीडियो देखे || @JogendraGyan",
+   "channel": "Jogendra Gyan",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "XLzgvGSYLvo",
+   "title": "Computer Shop Business Ideas | How To Start A Computer Business | Alok Dinkar",
+   "channel": "Alok Dinkar",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "HBkISjtPfJ4",
+   "title": "Computer center kaise khole | Computer centre kaise khole | Computer institute kaise khole 2025",
+   "channel": "Online Suvidha",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "5ttA3Sx7xQ4",
+   "title": "Computer ki shop kaise khole | How to start mp online shop business",
+   "channel": "Mansingh ki Shop",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "tkR4ofoD7RA",
+   "title": "Cyber Cafe kholne ke liye kya kare | साइबर कैफे कैसे खोले 2023 मैं",
+   "channel": "ComputerEpic",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "F4eaMwBSdjQ",
+   "title": "Laptop repairing shop kaise khole | Computer repairing shop kaise khole |EARNING DUNIYA",
+   "channel": "Earning Duniya",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "F6_Bws_CJVw",
+   "title": "Computer Laptop Repairing Shop Kaise Khole | Laptop Repairing Business Plan 2026",
+   "channel": "TradeAbhay",
+   "duration_sec": 326,
+   "made_for_kids": false
+  }
+ ]
+}

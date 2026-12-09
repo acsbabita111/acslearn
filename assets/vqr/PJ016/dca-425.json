@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-425",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XQEgnqEWQqE",
+   "title": "How to Scale Your Business? || What is Ansoff Matrix? || Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "fCW-Ulm_2HM",
+   "title": "Business Growth Strategy | Business Growth Mantra | Business Growth Tips | How to Grow Your Business",
+   "channel": "CA Rahul Malodia",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "COn39zcxi8U",
+   "title": "अपने दुकान और व्यापार को कैसे आगे बढ़ाएं || Business Growth Tips || ",
+   "channel": "FAX INDIA",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "B4zSIiS1FBA",
+   "title": "Baniya Business Secrets | Dukaan Ki Bikri Kaise Badhaye (2026)",
+   "channel": "Correct Business Point",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "L49oDsW-OHA",
+   "title": "अपने दुकान को बड़ा कैसे बनाएं || Dukaan Chalaaane Ka Sahi Tarika || Small Shop Keeper ||",
+   "channel": "FAX INDIA",
+   "duration_sec": 414,
+   "made_for_kids": false
+  }
+ ]
+}

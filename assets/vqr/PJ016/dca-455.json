@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-455",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4M4JpBs-4oM",
+   "title": "5 Best Marketing Ideas For Fast Food Business, Restaurant & Hotels (Hindi)",
+   "channel": "Dukan 360",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "mX-R4p9uFl8",
+   "title": "5 ऑफर जो सैलून मे भीड़ लगा देंगे | Salon Offers Ideas | Salon Offers kaise banaye | Salon Offer",
+   "channel": "Navyug Digital Official",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Tf9NHbRPYM",
+   "title": "How To Market Your Business? || अपने Business की मार्केटिंग कैसे करें? || Rahul Malodia",
+   "channel": "CA Rahul Malodia",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "gGT1gwydkkU",
+   "title": "How To Increase Restaurant Sales I Restaurant Marketing Ideas I Ways To Increase Sales I Sales",
+   "channel": "Kishan Jainani",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "BH86tK_pPjU",
+   "title": "Sales Promotion & Offers Ideas | Festivals में बिक्री और ग्राहक कैसे बढ़ाएं ? | OkCredit",
+   "channel": "OkCredit",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "dTNvV_b5JDA",
+   "title": "Salon कंपटीशन से आगे कैसे रहे | Beauty Salon Business | Salon Marketing ideas | Salon Business Plan",
+   "channel": "Navyug Digital Official",
+   "duration_sec": 483,
+   "made_for_kids": false
+  }
+ ]
+}

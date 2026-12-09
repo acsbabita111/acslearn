@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-385",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "y11HA8Xk6wI",
+   "title": "Indeed Se Data Entry Job Kaise Apply Kare 2026 | Work From Home Data Entry Jobs on Indeed",
+   "channel": "Tech by Lalit",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "rWeYVlHzHu8",
+   "title": "Data Entry Operator ka kya kaam hota hai | Date Entry Operator kaise bane | Job | Salary",
+   "channel": "Sarkari Naukri Exam",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "91CQ26Itkzs",
+   "title": "Data Entry Job में क्या काम होता है? | Data Entry Work for Job 2026",
+   "channel": "Quick Academy",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "XLz8xioTy_g",
+   "title": "Real DATA ENTRY JOB: Steps to Apply Directly | Full Guide | Praveen Dilliwala Job & Career",
+   "channel": "Praveen Dilliwala Careers",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "v9iT6vD5OBU",
+   "title": "Data Entry Work From Home Job | Freshers/Experience Can Apply | Remote Job 2026",
+   "channel": "career with yogita ",
+   "duration_sec": 404,
+   "made_for_kids": false
+  }
+ ]
+}

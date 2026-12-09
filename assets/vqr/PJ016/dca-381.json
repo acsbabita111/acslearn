@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-381",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ax3XSOrGAmw",
+   "title": "Date Entry Job Se Kaise Kare | Data Entry Job Fraud से बचने के उपाय | Job Fraud Complaint कैसे करे",
+   "channel": "Online Legal Center",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "nY55O24c42k",
+   "title": "Data Entry Frauds | Data Entry Fraud Se Kaise Bache | Freelancing Websites | Hindi",
+   "channel": "Anil Kumar Verma",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "7ikT2w4kxrY",
+   "title": "Data Entry Jobs Work From Home Scam | Data Entry Job Reality | Data Entry Work | Data Entry Jobs",
+   "channel": "Job By Rahul Tomar",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "vJlwpsH4KbM",
+   "title": "Data Entry Scam Legal Notice || Data Entry Scammers Se Kaise Bache in Hindi 2022",
+   "channel": "techMahiFlay",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "Br9_ETTYWsU",
+   "title": "Online Data Entry Fraud | Work From Home | Online Fraud Se Kaise Bache | In Hindi | By RR Advocates",
+   "channel": "RR Advocatess",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "vT1FBkp5qCU",
+   "title": "Data Entry Fraud Legal Notice | Data Entry Job Scam Exposed | Data Entry Fraud Se Kaise Bache",
+   "channel": "Job By Rahul Tomar",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hp3WJRV2_Nc",
+   "title": "फेक जॉब देने वालों को कैसे पहचाने | How to Check Fake Company Jobs",
+   "channel": "Career Adda",
+   "duration_sec": 315,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-446",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7htd2xXWgUo",
+   "title": "👉Ai Video Kaise Banaye (Full Details) | ai se video kaise banaen #ai #aivideo #shorts #spreadinggyan",
+   "channel": "Spreading Gyan",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "FSWZbu2lfTU",
+   "title": "how to make advertisement video ads for your business || make ad video || अपने दुकान के लिए विज्ञापन",
+   "channel": "KAJAL COMPUTER",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "23J174s8Kyo",
+   "title": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+   "channel": "Arvind zone",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "LxAxV6Eg8mo",
+   "title": "🎙️Podcast Shorts Kaise Banaye ? Shorts Editing Tutorial",
+   "channel": "Social Sunil",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "BWN9ZKJ2hFk",
+   "title": "How to sell on Instagram 2025 | Reel Ideas for Online Business | @tdsbyprakash",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "XTvStZd_q4I",
+   "title": "AI Ghibli Food Short Video Kaise Banaye  Using Just 1 Prompt || Ai Automation 2026",
+   "channel": "Editing with piyush",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "fzzFhnmxtyc",
+   "title": "AI Se Professional Ad Video Kaise Banaye (Step-by-Step Guide 2026)",
+   "channel": "Deep Work Studio ",
+   "duration_sec": 340,
+   "made_for_kids": false
+  }
+ ]
+}

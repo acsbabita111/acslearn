@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-451",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TxUW5muIGQ4",
+   "title": "Whatsapp Business Catalogue Kaise Banaen | How To Create Catalogue In Whatsapp Business",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "vKoivhb0i-g",
+   "title": "How to Create WhatsApp Catalog for Free in 2026 | WhatsApp Business Features | WhatsApp Marketing",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "vqqOD4pFzGs",
+   "title": "How to Create & Manage, and Update WhatsApp Business Catalog",
+   "channel": "WsCube Tech",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "0rijYCWrAEA",
+   "title": "🔥 WhatsApp Business में Catalog कैसे बनाएं? 😱 | घर बैठे अपने Products Online बेचें! 📱💰 #Shorts",
+   "channel": "Moni Enterpreneur",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "uD7fB_VaXJY",
+   "title": "👉 How to Create Catalogue in Business WhatsApp | Step by Step Guide (2025)",
+   "channel": "Twowheelerguru",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "5SrNG1avj_8",
+   "title": "WhatsApp Business Catalogue Kaise Banaye 2026 | Product Add Kare Hindi #Shorts",
+   "channel": "IMO 360",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y8_4d8SblRI",
+   "title": "WhatsApp Business Account Kaise Banaye 2026 | How to Add Catalog in WhatsApp Business | DrAmA Tech",
+   "channel": "DRaMa teCh",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "8XnHSl271HQ",
+   "title": "WhatsApp Business me Catalogue Create Kaise Kare | How to add catalogue in your Business Whatsapp",
+   "channel": "RMS LIVE LEARNING",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "Od5BTqjXgSc",
+   "title": "ऑनलाइन स्टोर खोले Whatsapp Business से catalogue making | online fruits and vegetables",
+   "channel": "Free Gyan Tv",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "VmqRtYEGswc",
+   "title": "How To Create Whatsapp Business Catalogue | Whatsapp Par Catalogue Kaise Banaye ",
+   "channel": "Problem Solvers",
+   "duration_sec": 374,
+   "made_for_kids": false
+  }
+ ]
+}

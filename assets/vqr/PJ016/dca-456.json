@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-456",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pVaEnklsMok",
+   "title": "बिना खर्चा किये Brand Viral कैसे करें | Zero budget Branding | Marketing Strategy  | Rajan Chaudhary",
+   "channel": "Rajan Chaudhary Motivational Speaker",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Yw5JRAnS4o",
+   "title": "How To Budget For Digital Marketing in Hindi | बजट कैसे बनाए डिजिटल मार्केटिंग में | Prof Seema",
+   "channel": "Prof. Seema Gupta",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "vQqPG7LKQdY",
+   "title": "Filmora AI से Marketing Video कैसे बनाएं? 🔥 | Complete Tutorial in Hindi,how to make Marketing Video",
+   "channel": "Top info Hindi",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "RGrETXa7s7w",
+   "title": "Zero Budget में रोज़ Customers कैसे लाएं? | Small Business Marketing Strategy Hindi | Haren invest",
+   "channel": "Haren invest ",
+   "duration_sec": 534,
+   "made_for_kids": false
+  }
+ ]
+}

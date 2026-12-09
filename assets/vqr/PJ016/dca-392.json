@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-392",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "srBOrTaF1PQ",
+   "title": "सैलून मे कस्टमर्स को हैंडल कैसे करें | Salon Customer handling tips | Salon Me Customer kaise banaye",
+   "channel": "Navyug Digital Official",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZvRQdq2xCs",
+   "title": "How To Handle Multiple Orders At Kitchen | Manage Busy Restaurant Kitchen | Restaurant Business",
+   "channel": "Chef Dheeraj Bhandari(Billionaire Chef Media Pvt)",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "H1P2o4m10ds",
+   "title": "How to give best Customer Service ? कस्टमर को बेस्ट सर्विस कैसे दे ?",
+   "channel": "Lets learn Food & Beverage industry",
+   "duration_sec": 337,
+   "made_for_kids": false
+  }
+ ]
+}

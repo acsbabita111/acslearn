@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-406",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JQOMg4kfo0E",
+   "title": "Bank में Nominee क्या होता है? | What is Nominee in Bank Account? | Why Nominee is Important in Bank",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "JCFAuste2XQ",
+   "title": "Nominee and Legal Heirs | Nominee kya hota hai in Hindi",
+   "channel": "Advocate Yogesh Aggarwal",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "ECCsCRqU9cw",
+   "title": "Nominee Rights: जानिए क्या हैं नॉमिनी के कानूनी अधिकार? | Legal Knowledge | #tv9hindi",
+   "channel": "TV9 Hindi News",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "9dI0MdRZD_8",
+   "title": "nominee name kya hota hai | enter nominee name kya hota hai | nominee name me kya dale",
+   "channel": "Tech With Expert Asif",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "HXo_XAHe3W8",
+   "title": "बैंक खाते में Nominee को जोड़ना बहुत ही आवश्यक क्यों है ? Nomine Kaise Add Kare Online & Offline !",
+   "channel": "A2Z Banking Information",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "l4AOOhb9mKs",
+   "title": "बैंक में नॉमिनी का अधिकार क्या है🔥 Bank Account Me Nominee Ka Rights✍️",
+   "channel": "FAX WORLD",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "5isw_T1J2s4",
+   "title": "Bank खाते में नॉमिनी का नया नियम 2026 से लागू|| Bank Nominee Rules | RBI Rules 1 जून 2026",
+   "channel": "Gyaan Bytes",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "ALrVoxmMjfY",
+   "title": "बैंक अकाउंट में नॉमिनी का अधिकार || Bank Account Nominee Latest Update || ",
+   "channel": "FAX INDIA",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "8B8dDZjwvHw",
+   "title": "Nominee Cannot Use Money | Useful Facts About Nominee | Nominee vs Legal Heir | नॉमिनी क्या होता है",
+   "channel": "Banking Baba",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "C7mlNznsFuY",
+   "title": "नॉमिनी के कानूनी अधिकार? क्या नॉमिनी सिर्फ़ नाम का होता है? कैसे तय होतें है उत्तराधिकारी?",
+   "channel": "Legal and social awareness ",
+   "duration_sec": 364,
+   "made_for_kids": false
+  }
+ ]
+}

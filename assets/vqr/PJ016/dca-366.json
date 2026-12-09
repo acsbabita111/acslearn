@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-366",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ppprNq5ScpU",
+   "title": "Cyber Cafe में कौन-कौन से काम होते हैं? | Cyber Cafe All Work List 2025",
+   "channel": "Quick Academy",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "c6LYMoKkvYw",
+   "title": "Cyber Cafeकैसे शुरू करें?Beginnersकी 5 बड़ी गलतियाँ Cyber Cafe Business#csc#cybercafe#onlineservices",
+   "channel": "Manpreet Tax 2 Travel ",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "ffif9o8RTV8",
+   "title": "Cyber Cafe Wale Ye 5 Badi Galti Kabhi Na Kare | Cyber Cafe Business Tips 2026 | CSC Alert",
+   "channel": "Sk Photos 2.0",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "N1SvhWVYGz4",
+   "title": "Cyber cafe कैसे खोले? | cyber cafe business 2024",
+   "channel": "Online Pandey Ji",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "cT9-rd8EjAA",
+   "title": "Cyber Cafe Ke Sath 5+ Aur Business | Ek Hi Dukan Se Multiple Income | Cyber Cafe Business Ideas 2025",
+   "channel": "Sumit Digital Creators",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "CNO4PEohOyo",
+   "title": "Cyber Cafe Me Kaun-Kaun Se Kaam Hote Hai 2025 | Cyber Cafe Me Kya-Kya Kaam Kar Sakte Hain ?",
+   "channel": "Sumit Digital Creators",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "MWnWRy0RYDI",
+   "title": "क्या साइबर कैफे खोलने के लिए कंप्यूटर कोर्स करना जरूरी है? | Cyber Cafe Business Truth",
+   "channel": "Sumit Digital Creators",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "vCnsZbdsttI",
+   "title": "Cyber cafe business plan 🤔 || Cyber cafe kholne ke liye kya kare || internet cafe shop kaise khole",
+   "channel": "Smart Printing 2m",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "wIanpM1aelM",
+   "title": "Cyber Cafe Business Me Sabse Jyada Kamai Wale TOP 7 Kaam 💰 | Cyber Cafe High Earning Services",
+   "channel": "Cyber Wala Deepak",
+   "duration_sec": 499,
+   "made_for_kids": false
+  }
+ ]
+}

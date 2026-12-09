@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-411",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ItKYhGtKM7s",
+   "title": "Best Computer Course for government Job | Best computer course for getting a job | Computer Course",
+   "channel": "Sparkup Classes",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "r-4uAnGhPx0",
+   "title": "Government Job के लिए Best Computer Course कौन सा है?| सरकारी नौकरी लिए कौन सा Computer Course करें?",
+   "channel": "Study & tech",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "nR_jyMaJ8mE",
+   "title": "Course for Govt Job | सरकारी नौकरी के लिए ये Computer Course करो  [Hindi]",
+   "channel": "E.C.C Education",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "TGwsViFSm-8",
+   "title": "सरकारी नौकरियों के लिए सर्वश्रेष्ठ कंप्यूटर कोर्स | सीसीसी कोर्स | एडीसीए कोर्स | सरकारी नौकरियां",
+   "channel": "Career फोकस 2.0",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "DrFp4Tz2F1s",
+   "title": "कंप्यूटर कोर्स करने के बाद कौन सी जॉब मिल सकती है | Best Computer Jobs After DCA, ADCA, PGDCA Course",
+   "channel": "EasyTech Class",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "vxOSe48zHmk",
+   "title": "Top 6 Months Computer Courses After 12th for High Salary | High Demand Courses | DOTNET Institute",
+   "channel": "DOTNET Institute",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dp4B20nTZfc",
+   "title": "5 Good Salary Jobs After ADCA Course | Best Computer Courses | Jobs after ADCA | DOTNET Institute",
+   "channel": "DOTNET Institute",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "1nAn0XIFjPo",
+   "title": "घर बैठे सरकारी कंप्यूटर कोर्स कैसे करें जो Govt Jobs में Valid हो Best Computer Course for govt jobs",
+   "channel": "Knowledge Tv / देशी ताऊ",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "nVjwGetEj0o",
+   "title": "3 Months Best Computer Courses after 12th | Short term Courses | Career after 12th | Computer Course",
+   "channel": "DOTNET Institute",
+   "duration_sec": 413,
+   "made_for_kids": false
+  }
+ ]
+}

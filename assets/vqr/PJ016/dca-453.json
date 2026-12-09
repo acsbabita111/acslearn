@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-453",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k1x_nbLbj0s",
+   "title": "Koi bhi apps nahi khul rahi ads aa jata hai problem solve✅ Ads problem solve in mobile phone|| #ads",
+   "channel": "Anand Technical",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "lYROFNx7d-c",
+   "title": "Mobile Screen Par Aane Wale Ads Ko Kaise Band Kare 2025 | How to Block Ads Mobile Screen 2025",
+   "channel": "Apps update",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "300LshT7EMg",
+   "title": "Vivo mobile me add kaise band kare, Add kaise band kare vivo mobile, Screen ads kaise band kare Vivo",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

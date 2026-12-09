@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-377",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UbPJv2cS0u4",
+   "title": "How  to Field survey Data entry in Excel file #canalfieldengineer #canalwork",
+   "channel": "Binod Mahto official",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "rqvaPSiZeWY",
+   "title": "ULLAS APP Par Survey Kaise Kare | Ullas App Aar Registration Kaise Kare | नव भारत साक्षरता |2025-26",
+   "channel": "Basic Ki ABCD",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "rNNeELgw4hc",
+   "title": "Rajdhara App OBC Survey Offline Kaise Kare? | राजधरा ऐप समस्या समाधान & Data Sync | #OBCSURVEY",
+   "channel": "RsUeducation",
+   "duration_sec": 213,
+   "made_for_kids": false
+  }
+ ]
+}

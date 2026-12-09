@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-403",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J8oTuUxAnL0",
+   "title": "PMJJBY Kya Hai? ₹436 Mein ₹2 Lakh Insurance! | Pradhanmantri Jeevan Jyoti Bima Yojana Details 2025",
+   "channel": "Sanjay Trick ",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "AM3wDU8xDFE",
+   "title": "प्रधानमंत्री जीवन ज्योति बीमा और सुरक्षा बीमा योजना में अंतर क्या है || और इसका लाभ किसे मिलेगा ||",
+   "channel": "Palamu talks",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZZ6-er521j0",
+   "title": "प्रधानमंत्री जीवन ज्योति बीमा योजना क्या है?| Pradhanmantri Jeevan Jyoti Bima Yojana Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "xjPcTakqvqo",
+   "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana | Sagar Sinha Money Bytes",
+   "channel": "Sagar Sinha Money Bytes",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "g7Sz57Jbalc",
+   "title": "PMSBY VS PMJJBY Difference - दोनों योजनाओं में क्या अंतर है ?",
+   "channel": "Finance Wala",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "1dKefgEV0xw",
+   "title": "APY | PMJJBY | PMSBY | इन सभी बिमा योजना की पूरी जानकारी दी गई है तो तुरंत इस बिमा का लाभ ले |",
+   "channel": "Catchy Technical",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "HHFOTGwgRKQ",
+   "title": "PMJJBY PMSBY Policy Band Kaise Kare 2026 | Bank Mana Kare To Kya Kare?",
+   "channel": "Sanjay Trick ",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "riuQrvo1Gr8",
+   "title": "PMSBY Kya Hai? ₹20 Mein Milega ₹2 Lakh Insurance | Full Details 2025 | PM Suraksha Bima Yojana",
+   "channel": "Sanjay Trick ",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "X0bh1Eoqm24",
+   "title": "SBI बैंक 436₹ + 20₹ क्यों काट रहा है? PMJJBY , PMSBY का सच जान लो! 😱",
+   "channel": "Smart Shop",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "gE6bfN_X-LI",
+   "title": "PMSBY, PMJJBY Certificate PDF Download करें 2 मिनट में | UBI, SBI, PNB, HDFC सभी बैंक के लिए",
+   "channel": "Govind Shah",
+   "duration_sec": 473,
+   "made_for_kids": false
+  }
+ ]
+}

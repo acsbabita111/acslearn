@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-404",
+ "language": "hi",
+ "checked_on": "2026-12-10",
+ "expires_on": "2027-01-09",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HFBsAulZqBw",
+   "title": "Ayushman Bharat Yojana Benefits : आयुष्मान कार्ड से 1 साल में कितनी बार करवा सकते हैं फ्री इलाज?",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "y48VGhj3-xs",
+   "title": "आयुष्मान कार्ड से क्या-क्या मुफ्त? 🏥 पूरी जानकारी | अस्पताल में ऐसे उठाएं लाभ | Ayushman Card📝",
+   "channel": "Smart Zone ",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "mKbhJSZNIhY",
+   "title": "Ayushman Bharat Yojana क्या है? | What is Pradhanmantri Ayushman Bharat Yojana? | Ayushman Yojana",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "TcAYYlT71JU",
+   "title": "Ayushman Bharat Health Scheme: आयुष्मान भारत योजना क्या है और किसे इसका लाभ मिलेगा? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y95nVSgzSiI",
+   "title": "What is  Ayushman Bharat Yojana | क्या है आयुष्मान भारत योजना?",
+   "channel": "Jagran Josh",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "x60wND19hNY",
+   "title": "Ayushman Card का फायदा उठाने के लिए क्या करना होगाा जरूरी? Benefits Of Ayushman Card | India TV",
+   "channel": "IndiaTV",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "uVxi8wLvu8k",
+   "title": "Ayushman Bharat Card explained: 16 FAQs you must know! 🤓",
+   "channel": "Digit Hindi",
+   "duration_sec": 541,
+   "made_for_kids": false
+  },
+  {
+   "id": "HRnX5SP5V7Q",
+   "title": "सबका बनेगा आयुष्मान कार्ड || Ayushman Bharat Big Update || ",
+   "channel": "FAX INDIA",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZa43dOEZ_o",
+   "title": "आयुष्मान भारत योजना  / Ayushman Bharat yojna in hindi",
+   "channel": "csp rizwan",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "2A-DmRvni8g",
+   "title": "Aushman Bharat Health Account Ke Fayde✍️ ABHA Card Kya Hai🔥 New Government Schemes✍️",
+   "channel": "FAX INDIA",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}
