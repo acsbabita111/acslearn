@@ -5,6 +5,8 @@
      sessionId के बिना आगे नहीं बढ़ता, स्वतंत्र ऑडिट GJ-H03)।
    (05-Dec-2026, Google से जुड़ें): रजिस्ट्रेशन का पन्ना पहले Google वाला कार्ड दिखाता है; joinStep1 पहले "ईमेल वाले फ़ॉर्म" का बटन दबाता है (JG);
      लॉगिन के module में google-join.js का dynamic import भी नक़ली (window.__importGJ) से बदलता है।
+   v2.0 (असमिया v1.0, 09-Dec-2026): LE जाँच का बासी उदाहरण सुधरा: te का अब अपना पैनल है, तो /te/ पर ?lang=te; /as/ पर ?lang=as;
+     पैनल-रहित भाषा-घर का उदाहरण अब /zh/ (?lang=en)।
    v1.9 (खेप M-1): LE जाँच में भाषा-घर का "Login / Dashboard": पैनल वाली भाषा (kn) पर ?lang=kn, बाक़ी (te) पर ?lang=en,
    और /contact/en/ जैसे पते (भाषा दूसरे हिस्से में) पर ?lang=en (acs-universal.js v2.9)।
    v1.8 (कन्नड़ क-1 v1.3, ऑडिट की शर्त): English नियम-पत्र बासी या ग़ायब हो, तो हिंदी नियम पन्ने के भीतर नहीं दिखते (J6, J7, J7b):
@@ -402,7 +404,7 @@ async function loginSuite() {
     '<script src="/assets/acs-config.js"></script><script src="/assets/links.js"></script><script src="/assets/acs-universal.js"></script></body></html>';
   /* v1.9 (21-Nov-2026, खेप M-1; Founder 16-Nov: "हिंदी के बाद कहीं हिंदी नहीं, दक्षिण भारत में English डिफ़ॉल्ट"):
      जिस भाषा-घर का पैनल है (kn, bn) वहाँ ?lang=<कोड>; बाक़ी भाषा-घर (जैसे te) से ?lang=en (पहले हिंदी पैनल खुल सकता था) */
-  for (const [p, want] of [["/en/", "/dashboard/?lang=en"], ["/", "/dashboard/"], ["/te/", "/dashboard/?lang=en"], ["/kn/", "/dashboard/?lang=kn"], ["/contact/en/", "/dashboard/?lang=en"]]) {
+  for (const [p, want] of [["/en/", "/dashboard/?lang=en"], ["/", "/dashboard/"], ["/te/", "/dashboard/?lang=te"], ["/as/", "/dashboard/?lang=as"], ["/zh/", "/dashboard/?lang=en"], ["/kn/", "/dashboard/?lang=kn"], ["/contact/en/", "/dashboard/?lang=en"]]) {
     const dom = new JSDOM(mini, { url: "https://acslearn.com" + p, runScripts: "dangerously", resources: new Loader(), virtualConsole: new VirtualConsole() });
     await new Promise(r => { dom.window.addEventListener("load", r); setTimeout(r, 3000); });
     ck("LE " + p + " पर Login-कड़ी = " + want, dom.window.document.getElementById("acsLogin").getAttribute("href") === want, dom.window.document.getElementById("acsLogin").getAttribute("href"));

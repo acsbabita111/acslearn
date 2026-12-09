@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → असमिया प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में असमिया \"এইটো/ইয়াত\" जुड़ सकता है। संबोधन \"আপুনি\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "কেনে লাগে?",
+    "how does it feel to think about it?": "ভাবিলে কেনে লাগে?",
+    "how would that feel?": "আপোনাৰ কেনে লাগিব?",
+    "how would that be?": "কেনে হ’ব?",
+    "would you enjoy it?": "আপুনি আনন্দ পাব নে?",
+    "would you like it?": "আপোনাৰ ভাল লাগিব নে?",
+    "would it suit you?": "আপোনাৰ উপযোগী হ’ব নে?",
+    "does it appeal to you?": "আপোনাৰ মনত ধৰিব নে?",
+    "would it be fun?": "আমোদজনক হ’ব নে?",
+    "would that feel good?": "ভাল লাগিব নে?",
+    "would you want to?": "কৰিবলৈ বিচাৰিব নে?",
+    "would you enjoy doing it?": "কৰি মন ভৰিব নে?",
+    "could you do it?": "কৰিব পাৰিব নে?",
+    "would you do it?": "কৰিব নে?",
+    "would you think about it?": "ভাবিব নে?",
+    "do you have the courage?": "সাহস আছে নে?",
+    "would you have the patience?": "ধৈৰ্য থাকিব নে?",
+    "would you learn this skill?": "এই দক্ষতা শিকিব নে?",
+    "does the idea appeal to you?": "এই ভাবনাটো আপোনাৰ মনত ধৰিব নে?",
+    "do you want to do it?": "কৰিবলৈ মন আছে নে?"
+  },
+  "altPrefix": [
+    "এইটো ",
+    "ইয়াত "
+  ]
+}
