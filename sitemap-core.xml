@@ -40,7 +40,7 @@
   <url><loc>https://acslearn.com/pa/career.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/or/career.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://acslearn.com/as/career.html</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://acslearn.com/ne/career.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://acslearn.com/ne/career.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://acslearn.com/ms/career.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://acslearn.com/tl/career.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://acslearn.com/vi/career.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -122,7 +122,7 @@
   <url><loc>https://acslearn.com/pa/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://acslearn.com/or/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://acslearn.com/as/</loc><lastmod>2026-11-26</lastmod></url>
-  <url><loc>https://acslearn.com/ne/</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://acslearn.com/ne/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://acslearn.com/ms/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://acslearn.com/tl/</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://acslearn.com/vi/</loc><lastmod>2026-11-26</lastmod></url>
@@ -164,6 +164,7 @@
   <url><loc>https://acslearn.com/pa/rules-consent-learner.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/or/rules-consent-learner.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://acslearn.com/as/rules-consent-learner.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-learner.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://acslearn.com/en/rules-consent-center.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://acslearn.com/en/rules-consent-content-creator.html</loc><lastmod>2026-11-15</lastmod></url>
   <url><loc>https://acslearn.com/en/rules-consent-continental.html</loc><lastmod>2026-11-15</lastmod></url>
@@ -476,6 +477,32 @@
   <url><loc>https://acslearn.com/as/rules-consent-volunteer.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/as/rules-consent-workshop.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/as/rules-consent-zm.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-center.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-content-creator.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-continental.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-counselor.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-employer.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-finance-mitra.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-foreign-agent.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-academic.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-admin.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-employment.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-establishment.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-examination.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-finance.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-legal.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-network.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-hq-staff.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-intern.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-rm.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-social-media.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-system-security.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-teacher.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-ustad.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-vendor.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-volunteer.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-workshop.html</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://acslearn.com/ne/rules-consent-zm.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://acslearn.com/bn/aptitude-test.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://acslearn.com/kn/aptitude-test.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://acslearn.com/mr/aptitude-test.html</loc><lastmod>2026-11-14</lastmod></url>
@@ -487,6 +514,7 @@
   <url><loc>https://acslearn.com/ml/aptitude-test.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/as/aptitude-test.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://acslearn.com/pa/aptitude-test.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://acslearn.com/ne/aptitude-test.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://acslearn.com/en/verify/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://acslearn.com/contact/en/</loc><lastmod>2026-11-24</lastmod></url>
   <url><loc>https://acslearn.com/en/network.html</loc><lastmod>2026-12-06</lastmod></url>

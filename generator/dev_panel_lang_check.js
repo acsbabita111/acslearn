@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /* ============================================================
+   (09-Dec-2026, नेपाली ने-5): देवनागरी भाषा में "हिंदी नाम बचा?" का निशान पूरा हिंदी नाम "धान/चावल" है, अकेला "धान" नहीं
+     (नेपाली में "धान" अपना शब्द है: उद्यम 1 = "धान/चामल")। बाक़ी भाषाओं में अक्षर-अक्षर पहले जैसा।
    (09-Dec-2026, मराठी म-6): पहली देवनागरी लिपि वाली पैनल-भाषा (मराठी)। उसमें "देवनागरी बची?" की हर जाँच का अर्थ "हिंदी बची?"
      (lib_apt_langs.hindiMark: हिंदी के शब्द, नुक़्ता, "।")। बाक़ी भाषाओं की हर जाँच अक्षर-अक्षर पहले जैसी।
    (07-Dec-2026, ओड़िया): S8 अब "पूरा पैनल हाँ" माँगता है, और पैक का A खाना (काग़ज़, नियम-पत्र: own या en) repo के सच से मिलाता है (build_panel_i18n.js v1.9)।
@@ -724,7 +726,7 @@ async function dashSuite() {
         if (f.split("/")[1] === "student") {
           /* (v1.7) पैक में नाम-तालिका ("N") हो, तो कोर्स का सहेजा नाम इसी भाषा में; न हो, तो सूची के English नाम में */
           const NMo = x => { try { return e.w.ACS_PANEL_I18N.name(x); } catch (er) { return x; } }, n1 = NMo("Data Entry Operator"), n2 = NMo("Computer Operator");
-          ck("D student [हिंदी data] : कोर्स का सहेजा नाम " + (n1 !== "Data Entry Operator" ? "इसी भाषा में (नाम-तालिका से)" : "सूची के English नाम से") + ", हिंदी नाम नहीं बचा", tE.indexOf(n1) > -1 && tE.indexOf(n2) > -1 && !/धान/.test(tE) && (!TERMS || (own(n1) && own(n2) && !/Data Entry Operator|Computer Operator/.test(tE))), n1 + " | " + (tE.match(/.{0,40}(धान|कृषि|ऑपरेटर|Operator).{0,40}/) || [""])[0]);
+          ck("D student [हिंदी data] : कोर्स का सहेजा नाम " + (n1 !== "Data Entry Operator" ? "इसी भाषा में (नाम-तालिका से)" : "सूची के English नाम से") + ", हिंदी नाम नहीं बचा", tE.indexOf(n1) > -1 && tE.indexOf(n2) > -1 && !(DVL ? /धान\/चावल/ : /धान/).test(tE) && (!TERMS || (own(n1) && own(n2) && !/Data Entry Operator|Computer Operator/.test(tE))), n1 + " | " + (tE.match(/.{0,40}(धान|कृषि|ऑपरेटर|Operator).{0,40}/) || [""])[0]);
           const eb = e.d.querySelector("[data-exam]");
           if (eb) { click(e, eb); await waitFor(e, () => e.d.getElementById("xmStart"), 4000); await settle(e);
             await P2.startExamWithFace(e, async ok => {   /* (v2.5, E-5b) वेबसाइट की परीक्षा में पहले चेहरे की जाँच (नक़ली कैमरा); वह पन्ना भी इसी भाषा में */

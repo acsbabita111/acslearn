@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 # generator/build_learner_consent_lang.py v3.2 (परत-4)
+# v3.6 (09-Dec-2026, नेपाली पैनल): ne जुड़ी (font Noto Sans Devanagari)। नेपाली देवनागरी में लिखी जाती है, इसलिए "देवनागरी बची?" की जगह
+#   हिंदी-पहचान की जाँच (lib_apt_langs.js की hindiMark, HINDI_MARKS.ne: एक चीज़ = एक जगह); LANGS['ne'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 20 पन्ने अक्षर-अक्षर वही।
 # v3.5 (09-Dec-2026, पंजाबी पैनल): pa जुड़ी (font Noto Sans Gurmukhi; पूर्ण-विराम "।" गुरमुखी का अपना: DANDA में पहले से); LANGS['pa'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 19 पन्ने अक्षर-अक्षर वही।
 # v3.4 (09-Dec-2026, असमिया पैनल): as जुड़ी (font Noto Sans Bengali; पूर्ण-विराम "।" असमिया का अपना: DANDA में पहले से); LANGS['as'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 18 पन्ने अक्षर-अक्षर वही।
 # v3.3 (09-Dec-2026, मलयालम पैनल): ml जुड़ी (font Noto Sans Malayalam; पूर्ण-विराम "."); LANGS['ml'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 17 पन्ने अक्षर-अक्षर वही।
@@ -44,9 +46,17 @@ FONT={'zh':("Noto+Sans+SC:wght@400;600;700;800","'Noto Sans SC',sans-serif"),
  'ml':("Noto+Sans+Malayalam:wght@400;600;700;800","'Noto Sans Malayalam',sans-serif"),
  'as':("Noto+Sans+Bengali:wght@400;600;700;800","'Noto Sans Bengali',sans-serif"),
  'pa':("Noto+Sans+Gurmukhi:wght@400;600;700;800","'Noto Sans Gurmukhi',sans-serif"),
- 'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
+ 'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif"),
+ 'ne':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
 RTL={'ar','ur'}
-DANDA={'or','as','pa'}   # v2.6: अपना पूर्ण-विराम "।" (बांग्ला L15 में है, वहाँ यह जाँच लगती ही नहीं)
+DANDA={'or','as','pa'}
+DEVA={'ne'}   # v3.6: देवनागरी में लिखी जाने वाली पैनल-भाषा (L15 के बाहर): "देवनागरी बची?" की जगह हिंदी-पहचान की जाँच (hindiMark)
+def hindi_left(code,t):
+    import subprocess
+    js='const A=require(process.argv[1]);const t=require("fs").readFileSync(0,"utf8");const x=A.hindiMark(process.argv[2],t);process.stdout.write(x?String(x):"")'
+    r=subprocess.run(['node','-e',js,os.path.join(HERE,'lib_apt_langs.js'),code],input=t,capture_output=True,text=True)
+    assert r.returncode==0, code+' hindiMark यंत्र नहीं चला: '+r.stderr[:200]
+    return r.stdout   # v2.6: अपना पूर्ण-विराम "।" (बांग्ला L15 में है, वहाँ यह जाँच लगती ही नहीं)
 # RTL-अलगाव नियम (ऑडिट-2, B1): data-* attributes व JS-strings में HTML <bdi> निषिद्ध —
 # वहाँ Unicode LRI(U+2066)/PDI(U+2069); <bdi> सिर्फ़ दिखते HTML-body में।
 ATTR_KEYS={'A_S','A_J','A_E','B_S','B_J','B_E','F_S','F_J','F_E','RF_S','RF_J','RF_E','RK_S','RK_J','RK_E'}
@@ -178,6 +188,9 @@ if __name__=='__main__':
         if code not in L15:
             vis=re.sub(r'<!--[\s\S]*?-->|/\*[\s\S]*?\*/','',out)
             # v2.6 (07-Dec-2026, ओड़िया): जिन लिपियों का अपना पूर्ण-विराम "।" "॥" है (ओड़िया, असमिया, पंजाबी), उनमें वे दो चिह्न देवनागरी नहीं गिने जाते
-            assert not re.search(r'[\u0900-\u0963\u0966-\u097F]' if code in DANDA else r'[\u0900-\u097F]',vis), code+' में देवनागरी बची'
+            if code in DEVA:
+                vt=re.sub(r'<style[\s\S]*?</style>|<[^>]+>',' ',vis); h=hindi_left(code,vt); assert not h, code+' में हिंदी बची: '+h
+            else:
+                assert not re.search(r'[\u0900-\u0963\u0966-\u097F]' if code in DANDA else r'[\u0900-\u097F]',vis), code+' में देवनागरी बची'
         print(code,'OK',len(out))
     print('BUILD %d/%d OK'%(len(LANGS),len(LANGS)))

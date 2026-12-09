@@ -15,7 +15,7 @@
    ═══════════════════════════════════════════════════════════ */
 "use strict";
 const APT=require("./lib_apt_langs.js");
-const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa"];
+const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa","ne"];   /* (09-Dec-2026, नेपाली ने-0) ne जुड़ी: देवनागरी (मराठी जैसा dv-रास्ता); "।" नेपाली का अपना पूर्ण-विराम (hindiMark ने इसे छूट दी) */
 function info(code){
   if(ORDER.indexOf(code)<0) return null;
   const L=APT.L[code]; if(!L||!L.script) return null;
