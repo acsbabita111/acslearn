@@ -1,0 +1,29 @@
+{
+  "_note": "English पुल-प्रश्न का अंत (': ' के बाद) → तेलुगु प्रश्न का अनिवार्य अंत। altPrefix: हिंदी के \"यह …?\" वाले अंत में तेलुगु \"ఇది/దీన్ని\" जुड़ सकता है। संबोधन \"మీరు\"। AI-मसौदा, समिति-जाँच बाक़ी।",
+  "map": {
+    "how does that feel?": "ఎలా అనిపిస్తుంది?",
+    "how does it feel to think about it?": "ఆలోచిస్తే ఎలా అనిపిస్తుంది?",
+    "how would that feel?": "మీకు ఎలా అనిపిస్తుంది?",
+    "how would that be?": "ఎలా ఉంటుంది?",
+    "would you enjoy it?": "మీకు ఆనందంగా ఉంటుందా?",
+    "would you like it?": "మీకు ఇష్టమేనా?",
+    "would it suit you?": "మీకు సరిపోతుందా?",
+    "does it appeal to you?": "మీ మనసుకు నచ్చుతుందా?",
+    "would it be fun?": "సరదాగా ఉంటుందా?",
+    "would that feel good?": "బాగుంటుందా?",
+    "would you want to?": "చేయాలనుకుంటారా?",
+    "would you enjoy doing it?": "చేయడంలో మనసు లగ్నమవుతుందా?",
+    "could you do it?": "చేయగలరా?",
+    "would you do it?": "చేస్తారా?",
+    "would you think about it?": "ఆలోచిస్తారా?",
+    "do you have the courage?": "ధైర్యం ఉందా?",
+    "would you have the patience?": "ఓపిక ఉంటుందా?",
+    "would you learn this skill?": "ఈ నైపుణ్యం నేర్చుకుంటారా?",
+    "does the idea appeal to you?": "ఈ ఆలోచన మీ మనసుకు నచ్చుతుందా?",
+    "do you want to do it?": "చేయాలని మనసు ఉందా?"
+  },
+  "altPrefix": [
+    "ఇది ",
+    "దీన్ని "
+  ]
+}

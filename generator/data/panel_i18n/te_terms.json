@@ -1,0 +1,1575 @@
+{
+ "_": "तेलुगु पैनल का शब्द-नियम (खेप ते-1, 09-Dec-2026)। Founder का आदेश (16-Nov-2026): जिस भाषा का पैनल हो, उसमें सब कुछ उसी भाषा में। terms = English शब्द → तेलुगु लिपि (AI-मसौदा, तेलुगु जानने वाले की जाँच बाक़ी)। keep = जो Latin अक्षरों में रहते हैं (brand, छोटे रूप)। तेलुगु में विभक्ति शब्द से जुड़ती है; Latin शब्द के बाद space से (ACS లో); particles और suffix_forms ख़ाली हैं।",
+ "lang": "te",
+ "script": "\\u0C00-\\u0C7F",
+ "block": "0C00",
+ "keep": [
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "father",
+  "mother",
+  "allow",
+  "pan",
+  "roles",
+  "sharma"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "వ్యవస్థాపకులు"
+  ],
+  "head": [
+   "అధిపతి"
+  ],
+  "heads": [
+   "అధిపతులు"
+  ],
+  "head office": [
+   "ప్రధాన కార్యాలయం"
+  ],
+  "admin": [
+   "అడ్మిన్"
+  ],
+  "legal head": [
+   "న్యాయ విభాగ అధిపతి"
+  ],
+  "finance head": [
+   "ఆర్థిక విభాగ అధిపతి"
+  ],
+  "establishment head": [
+   "స్థాపన విభాగ అధిపతి"
+  ],
+  "academic head": [
+   "విద్యా విభాగ అధిపతి"
+  ],
+  "examination head": [
+   "పరీక్షల విభాగ అధిపతి"
+  ],
+  "employment head": [
+   "ఉపాధి విభాగ అధిపతి"
+  ],
+  "network head": [
+   "నెట్‌వర్క్ అధిపతి"
+  ],
+  "system security head": [
+   "సిస్టమ్ భద్రతా అధిపతి"
+  ],
+  "state head": [
+   "రాష్ట్ర అధిపతి"
+  ],
+  "country head": [
+   "దేశ అధిపతి"
+  ],
+  "continental head": [
+   "ఖండ అధిపతి"
+  ],
+  "continental": [
+   "ఖండ"
+  ],
+  "zonal": [
+   "జోనల్"
+  ],
+  "regional": [
+   "ప్రాంతీయ"
+  ],
+  "legal": [
+   "న్యాయ"
+  ],
+  "finance": [
+   "ఆర్థిక"
+  ],
+  "establishment": [
+   "స్థాపన విభాగం"
+  ],
+  "academic": [
+   "విద్యా"
+  ],
+  "examination": [
+   "పరీక్షల విభాగం"
+  ],
+  "employment": [
+   "ఉపాధి విభాగం"
+  ],
+  "department": [
+   "విభాగం"
+  ],
+  "system security": [
+   "సిస్టమ్ భద్రత"
+  ],
+  "system": [
+   "సిస్టమ్"
+  ],
+  "security": [
+   "భద్రత"
+  ],
+  "call center": [
+   "కాల్ సెంటర్"
+  ],
+  "content creator": [
+   "కంటెంట్ క్రియేటర్"
+  ],
+  "course creator": [
+   "కోర్సు క్రియేటర్"
+  ],
+  "creator": [
+   "క్రియేటర్"
+  ],
+  "social media manager": [
+   "సోషల్ మీడియా మేనేజర్"
+  ],
+  "social media": [
+   "సోషల్ మీడియా"
+  ],
+  "social": [
+   "సామాజిక"
+  ],
+  "media": [
+   "మీడియా"
+  ],
+  "manager": [
+   "మేనేజర్"
+  ],
+  "data entry operator": [
+   "డేటా ఎంట్రీ ఆపరేటర్"
+  ],
+  "operator": [
+   "ఆపరేటర్"
+  ],
+  "officer": [
+   "అధికారి"
+  ],
+  "referring officer": [
+   "సిఫార్సు చేసే అధికారి"
+  ],
+  "volunteer": [
+   "వాలంటీర్"
+  ],
+  "intern": [
+   "ఇంటర్న్"
+  ],
+  "internship": [
+   "ఇంటర్న్‌షిప్"
+  ],
+  "staff": [
+   "సిబ్బంది"
+  ],
+  "field staff": [
+   "క్షేత్ర సిబ్బంది"
+  ],
+  "field": [
+   "క్షేత్ర"
+  ],
+  "teacher": [
+   "ఉపాధ్యాయులు"
+  ],
+  "student": [
+   "విద్యార్థి"
+  ],
+  "students": [
+   "విద్యార్థులు"
+  ],
+  "learner": [
+   "అభ్యాసకులు"
+  ],
+  "employer": [
+   "యజమాని"
+  ],
+  "employers": [
+   "యజమానులు"
+  ],
+  "vendor": [
+   "వెండర్"
+  ],
+  "counselor": [
+   "కౌన్సెలర్"
+  ],
+  "counselling": [
+   "కౌన్సెలింగ్"
+  ],
+  "agent": [
+   "ఏజెంట్"
+  ],
+  "foreign agent": [
+   "విదేశీ ఏజెంట్"
+  ],
+  "foreign": [
+   "విదేశీ"
+  ],
+  "overseas": [
+   "విదేశాలు"
+  ],
+  "agency": [
+   "ఏజెన్సీ"
+  ],
+  "firm": [
+   "సంస్థ"
+  ],
+  "consultants": [
+   "సలహాదారులు"
+  ],
+  "worker": [
+   "కార్మికుడు"
+  ],
+  "guardian": [
+   "సంరక్షకులు"
+  ],
+  "owner": [
+   "యజమాని"
+  ],
+  "mentor": [
+   "మార్గదర్శి"
+  ],
+  "ustad": [
+   "ఉస్తాద్"
+  ],
+  "customer": [
+   "కస్టమర్"
+  ],
+  "candidate": [
+   "అభ్యర్థి"
+  ],
+  "publisher": [
+   "ప్రచురణకర్త"
+  ],
+  "writer": [
+   "రచయిత"
+  ],
+  "script writer": [
+   "స్క్రిప్ట్ రచయిత"
+  ],
+  "editor": [
+   "ఎడిటర్"
+  ],
+  "designer": [
+   "డిజైనర్"
+  ],
+  "animator": [
+   "యానిమేటర్"
+  ],
+  "artist": [
+   "కళాకారుడు"
+  ],
+  "entrepreneur": [
+   "వ్యవస్థాపకుడు"
+  ],
+  "job seeker": [
+   "ఉద్యోగార్థి"
+  ],
+  "job seekers": [
+   "ఉద్యోగార్థులు"
+  ],
+  "seeker": [
+   "అన్వేషకుడు"
+  ],
+  "sweeper": [
+   "పారిశుద్ధ్య కార్మికుడు"
+  ],
+  "superior": [
+   "పై అధికారి"
+  ],
+  "immediate superior": [
+   "తక్షణ పై అధికారి"
+  ],
+  "intermediary": [
+   "మధ్యవర్తి"
+  ],
+  "minor": [
+   "మైనర్"
+  ],
+  "team": [
+   "బృందం"
+  ],
+  "mitra": [
+   "మిత్ర"
+  ],
+  "finance mitra": [
+   "ఫైనాన్స్ మిత్ర"
+  ],
+  "digital mitra": [
+   "డిజిటల్ మిత్ర"
+  ],
+  "bank mitra": [
+   "బ్యాంక్ మిత్ర"
+  ],
+  "center": [
+   "కేంద్రం"
+  ],
+  "centre": [
+   "కేంద్రం"
+  ],
+  "workshop": [
+   "వర్క్‌షాప్"
+  ],
+  "office": [
+   "కార్యాలయం"
+  ],
+  "state": [
+   "రాష్ట్రం"
+  ],
+  "country": [
+   "దేశం"
+  ],
+  "metro": [
+   "మెట్రో"
+  ],
+  "metropolitan": [
+   "మహానగర"
+  ],
+  "town": [
+   "పట్టణం"
+  ],
+  "village": [
+   "గ్రామం"
+  ],
+  "area": [
+   "ప్రాంతం"
+  ],
+  "india": [
+   "భారతదేశం"
+  ],
+  "global south": [
+   "గ్లోబల్ సౌత్"
+  ],
+  "global": [
+   "ప్రపంచ"
+  ],
+  "university": [
+   "విశ్వవిద్యాలయం"
+  ],
+  "shop": [
+   "దుకాణం"
+  ],
+  "lab": [
+   "ల్యాబ్"
+  ],
+  "platform": [
+   "ప్లాట్‌ఫారమ్"
+  ],
+  "platform fee": [
+   "ప్లాట్‌ఫారమ్ ఫీజు"
+  ],
+  "network": [
+   "నెట్‌వర్క్"
+  ],
+  "trust": [
+   "ట్రస్ట్"
+  ],
+  "trust policy": [
+   "నమ్మక విధానం"
+  ],
+  "bank": [
+   "బ్యాంక్"
+  ],
+  "police": [
+   "పోలీస్"
+  ],
+  "police verification": [
+   "పోలీస్ ధృవీకరణ"
+  ],
+  "dashboard": [
+   "డాష్‌బోర్డ్"
+  ],
+  "panel": [
+   "ప్యానెల్"
+  ],
+  "login": [
+   "లాగిన్"
+  ],
+  "logout": [
+   "లాగౌట్"
+  ],
+  "password": [
+   "పాస్‌వర్డ్"
+  ],
+  "account": [
+   "ఖాతా"
+  ],
+  "accounts": [
+   "ఖాతాలు"
+  ],
+  "email": [
+   "ఈమెయిల్"
+  ],
+  "mobile": [
+   "మొబైల్"
+  ],
+  "inbox": [
+   "ఇన్‌బాక్స్"
+  ],
+  "spam": [
+   "స్పామ్"
+  ],
+  "session": [
+   "సెషన్"
+  ],
+  "server": [
+   "సర్వర్"
+  ],
+  "browser": [
+   "బ్రౌజర్"
+  ],
+  "internet": [
+   "ఇంటర్నెట్"
+  ],
+  "online": [
+   "ఆన్‌లైన్"
+  ],
+  "offline": [
+   "ఆఫ్‌లైన్"
+  ],
+  "website": [
+   "వెబ్‌సైట్"
+  ],
+  "portal": [
+   "పోర్టల్"
+  ],
+  "app": [
+   "యాప్"
+  ],
+  "software": [
+   "సాఫ్ట్‌వేర్"
+  ],
+  "device": [
+   "పరికరం"
+  ],
+  "laptop": [
+   "ల్యాప్‌టాప్"
+  ],
+  "desktop": [
+   "డెస్క్‌టాప్"
+  ],
+  "computer": [
+   "కంప్యూటర్"
+  ],
+  "link": [
+   "లింక్"
+  ],
+  "button": [
+   "బటన్"
+  ],
+  "master button": [
+   "మాస్టర్ బటన్"
+  ],
+  "master": [
+   "మాస్టర్"
+  ],
+  "menu": [
+   "మెనూ"
+  ],
+  "page": [
+   "పేజీ"
+  ],
+  "form": [
+   "ఫారం"
+  ],
+  "format": [
+   "ఫార్మాట్"
+  ],
+  "font": [
+   "ఫాంట్"
+  ],
+  "code": [
+   "కోడ్"
+  ],
+  "referral code": [
+   "రెఫరల్ కోడ్"
+  ],
+  "referral": [
+   "రెఫరల్"
+  ],
+  "click": [
+   "క్లిక్"
+  ],
+  "copy": [
+   "కాపీ"
+  ],
+  "download": [
+   "డౌన్‌లోడ్"
+  ],
+  "upload": [
+   "అప్‌లోడ్"
+  ],
+  "print": [
+   "ప్రింట్"
+  ],
+  "share": [
+   "షేర్"
+  ],
+  "submit": [
+   "సమర్పించు"
+  ],
+  "refresh": [
+   "రిఫ్రెష్"
+  ],
+  "search": [
+   "వెతుకు"
+  ],
+  "preview": [
+   "ప్రివ్యూ"
+  ],
+  "free preview": [
+   "ఉచిత ప్రివ్యూ"
+  ],
+  "status": [
+   "స్థితి"
+  ],
+  "step": [
+   "దశ"
+  ],
+  "mode": [
+   "విధానం"
+  ],
+  "slot": [
+   "స్లాట్"
+  ],
+  "seat": [
+   "సీటు"
+  ],
+  "batch": [
+   "బ్యాచ్"
+  ],
+  "tag": [
+   "ట్యాగ్"
+  ],
+  "banner": [
+   "బ్యానర్"
+  ],
+  "poster": [
+   "పోస్టర్"
+  ],
+  "thumbnail": [
+   "థంబ్‌నెయిల్"
+  ],
+  "logo": [
+   "లోగో"
+  ],
+  "image": [
+   "చిత్రం"
+  ],
+  "video": [
+   "వీడియో"
+  ],
+  "live video": [
+   "లైవ్ వీడియో"
+  ],
+  "voice": [
+   "స్వరం"
+  ],
+  "recording": [
+   "రికార్డింగ్"
+  ],
+  "live": [
+   "లైవ్"
+  ],
+  "live class": [
+   "లైవ్ క్లాస్"
+  ],
+  "post": [
+   "పోస్ట్"
+  ],
+  "channel": [
+   "ఛానెల్"
+  ],
+  "script": [
+   "స్క్రిప్ట్"
+  ],
+  "prompt": [
+   "ప్రాంప్ట్"
+  ],
+  "tools": [
+   "సాధనాలు"
+  ],
+  "robot": [
+   "రోబోట్"
+  ],
+  "check robot": [
+   "తనిఖీ రోబోట్"
+  ],
+  "data": [
+   "డేటా"
+  ],
+  "database": [
+   "డేటాబేస్"
+  ],
+  "record": [
+   "రికార్డు"
+  ],
+  "log": [
+   "లాగ్"
+  ],
+  "backup": [
+   "బ్యాకప్"
+  ],
+  "key": [
+   "కీ"
+  ],
+  "access": [
+   "యాక్సెస్"
+  ],
+  "permission": [
+   "అనుమతి"
+  ],
+  "credentials": [
+   "లాగిన్ వివరాలు"
+  ],
+  "hack": [
+   "హ్యాక్"
+  ],
+  "leak": [
+   "లీక్"
+  ],
+  "block": [
+   "బ్లాక్"
+  ],
+  "crash": [
+   "క్రాష్"
+  ],
+  "patch": [
+   "ప్యాచ్"
+  ],
+  "firewall": [
+   "ఫైర్‌వాల్"
+  ],
+  "cyber": [
+   "సైబర్"
+  ],
+  "uptime": [
+   "అప్‌టైమ్"
+  ],
+  "connectivity": [
+   "కనెక్టివిటీ"
+  ],
+  "connection": [
+   "కనెక్షన్"
+  ],
+  "control": [
+   "నియంత్రణ"
+  ],
+  "audit": [
+   "ఆడిట్"
+  ],
+  "audit trail": [
+   "ఆడిట్ ట్రయల్"
+  ],
+  "trail": [
+   "ట్రయల్"
+  ],
+  "privacy": [
+   "గోప్యత"
+  ],
+  "privacy by design": [
+   "ప్రైవసీ బై డిజైన్"
+  ],
+  "deploy": [
+   "డిప్లాయ్"
+  ],
+  "function": [
+   "ఫంక్షన్"
+  ],
+  "cloud": [
+   "క్లౌడ్"
+  ],
+  "push": [
+   "పుష్"
+  ],
+  "feature": [
+   "ఫీచర్"
+  ],
+  "flow": [
+   "ప్రవాహం"
+  ],
+  "source": [
+   "మూలం"
+  ],
+  "handover": [
+   "అప్పగింత"
+  ],
+  "delegation": [
+   "బాధ్యత అప్పగింత"
+  ],
+  "approval": [
+   "ఆమోదం"
+  ],
+  "approve": [
+   "ఆమోదించు"
+  ],
+  "approved": [
+   "ఆమోదించబడింది"
+  ],
+  "reject": [
+   "తిరస్కరించు"
+  ],
+  "provisional": [
+   "తాత్కాలిక"
+  ],
+  "pending": [
+   "పెండింగ్"
+  ],
+  "active": [
+   "యాక్టివ్"
+  ],
+  "hold": [
+   "హోల్డ్"
+  ],
+  "un hold": [
+   "హోల్డ్ తొలగింపు"
+  ],
+  "transfer": [
+   "బదిలీ"
+  ],
+  "verification": [
+   "ధృవీకరణ"
+  ],
+  "verify": [
+   "ధృవీకరించు"
+  ],
+  "verified": [
+   "ధృవీకరించబడింది"
+  ],
+  "verified badge": [
+   "వెరిఫైడ్ బ్యాడ్జ్"
+  ],
+  "badge": [
+   "బ్యాడ్జ్"
+  ],
+  "golden pass": [
+   "గోల్డెన్ పాస్"
+  ],
+  "golden badge": [
+   "గోల్డెన్ బ్యాడ్జ్"
+  ],
+  "golden": [
+   "గోల్డెన్"
+  ],
+  "pass": [
+   "పాస్"
+  ],
+  "green tick": [
+   "గ్రీన్ టిక్"
+  ],
+  "green": [
+   "ఆకుపచ్చ"
+  ],
+  "tick": [
+   "టిక్"
+  ],
+  "yellow": [
+   "పసుపు"
+  ],
+  "notice": [
+   "నోటీసు"
+  ],
+  "short notice": [
+   "తక్కువ వ్యవధి నోటీసు"
+  ],
+  "short": [
+   "చిన్న"
+  ],
+  "show cause": [
+   "షోకాజ్"
+  ],
+  "suspension": [
+   "సస్పెన్షన్"
+  ],
+  "emergency suspension": [
+   "అత్యవసర సస్పెన్షన్"
+  ],
+  "emergency": [
+   "అత్యవసరం"
+  ],
+  "rules": [
+   "నియమాలు"
+  ],
+  "terms": [
+   "నిబంధనలు"
+  ],
+  "policy": [
+   "విధానం"
+  ],
+  "charter": [
+   "చార్టర్"
+  ],
+  "annexure": [
+   "అనుబంధం"
+  ],
+  "article": [
+   "అధికరణం"
+  ],
+  "act": [
+   "చట్టం"
+  ],
+  "agreement": [
+   "ఒప్పందం"
+  ],
+  "compliance": [
+   "నిబంధనల పాటింపు"
+  ],
+  "license": [
+   "లైసెన్స్"
+  ],
+  "copyright": [
+   "కాపీరైట్"
+  ],
+  "moral rights": [
+   "నైతిక హక్కులు"
+  ],
+  "moral": [
+   "నైతిక"
+  ],
+  "rights": [
+   "హక్కులు"
+  ],
+  "integrity": [
+   "నిజాయితీ"
+  ],
+  "fairness": [
+   "న్యాయబద్ధత"
+  ],
+  "fraud": [
+   "మోసం"
+  ],
+  "complaint": [
+   "ఫిర్యాదు"
+  ],
+  "disclaimer": [
+   "నిరాకరణ ప్రకటన"
+  ],
+  "guarantee": [
+   "హామీ"
+  ],
+  "guaranteed": [
+   "హామీ ఇవ్వబడిన"
+  ],
+  "warranty": [
+   "వారంటీ"
+  ],
+  "official": [
+   "అధికారిక"
+  ],
+  "original": [
+   "మూల"
+  ],
+  "public": [
+   "బహిరంగ"
+  ],
+  "internal": [
+   "అంతర్గత"
+  ],
+  "technical": [
+   "సాంకేతిక"
+  ],
+  "norm": [
+   "ప్రమాణం"
+  ],
+  "child labor": [
+   "బాల కార్మికత"
+  ],
+  "minimum wage act": [
+   "కనీస వేతనాల చట్టం"
+  ],
+  "minimum wage": [
+   "కనీస వేతనం"
+  ],
+  "minimum": [
+   "కనీస"
+  ],
+  "wage": [
+   "వేతనం"
+  ],
+  "human trafficking": [
+   "మానవ అక్రమ రవాణా"
+  ],
+  "human": [
+   "మానవ"
+  ],
+  "trafficking": [
+   "అక్రమ రవాణా"
+  ],
+  "work from home": [
+   "ఇంటి నుండి పని"
+  ],
+  "bypass": [
+   "దాటవేత"
+  ],
+  "shortcut": [
+   "అడ్డదారి"
+  ],
+  "manual": [
+   "మాన్యువల్"
+  ],
+  "designation": [
+   "పదవి"
+  ],
+  "role": [
+   "పాత్ర"
+  ],
+  "fee": [
+   "ఫీజు"
+  ],
+  "fees": [
+   "ఫీజులు"
+  ],
+  "paid": [
+   "చెల్లింపు ఉన్న"
+  ],
+  "free": [
+   "ఉచితం"
+  ],
+  "payment": [
+   "చెల్లింపు"
+  ],
+  "refund": [
+   "రీఫండ్"
+  ],
+  "commission": [
+   "కమీషన్"
+  ],
+  "royalty": [
+   "రాయల్టీ"
+  ],
+  "revenue": [
+   "ఆదాయం"
+  ],
+  "income": [
+   "ఆదాయం"
+  ],
+  "stipend": [
+   "స్టైపెండ్"
+  ],
+  "fund": [
+   "నిధి"
+  ],
+  "gift": [
+   "బహుమతి"
+  ],
+  "loan": [
+   "రుణం"
+  ],
+  "disbursement": [
+   "రుణ విడుదల"
+  ],
+  "slab": [
+   "శ్లాబ్"
+  ],
+  "rate": [
+   "రేటు"
+  ],
+  "bill": [
+   "బిల్లు"
+  ],
+  "order": [
+   "ఆర్డర్"
+  ],
+  "booking": [
+   "బుకింగ్"
+  ],
+  "cancel": [
+   "రద్దు"
+  ],
+  "escrow": [
+   "ఎస్క్రో"
+  ],
+  "cheque": [
+   "చెక్కు"
+  ],
+  "passbook": [
+   "పాస్‌బుక్"
+  ],
+  "processing": [
+   "ప్రాసెసింగ్"
+  ],
+  "advance": [
+   "అడ్వాన్స్"
+  ],
+  "split": [
+   "విభజన"
+  ],
+  "empanelment": [
+   "ఎంప్యానెల్‌మెంట్"
+  ],
+  "course": [
+   "కోర్సు"
+  ],
+  "class": [
+   "తరగతి"
+  ],
+  "lesson": [
+   "పాఠం"
+  ],
+  "module": [
+   "మాడ్యూల్"
+  ],
+  "content": [
+   "కంటెంట్"
+  ],
+  "material": [
+   "సామగ్రి"
+  ],
+  "study material": [
+   "అధ్యయన సామగ్రి"
+  ],
+  "study": [
+   "అధ్యయనం"
+  ],
+  "notes": [
+   "నోట్స్"
+  ],
+  "coaching": [
+   "కోచింగ్"
+  ],
+  "training": [
+   "శిక్షణ"
+  ],
+  "practical": [
+   "ప్రాక్టికల్"
+  ],
+  "exam": [
+   "పరీక్ష"
+  ],
+  "test": [
+   "టెస్ట్"
+  ],
+  "result": [
+   "ఫలితం"
+  ],
+  "score": [
+   "స్కోరు"
+  ],
+  "grade": [
+   "గ్రేడ్"
+  ],
+  "fail": [
+   "ఫెయిల్"
+  ],
+  "qualifying": [
+   "అర్హత"
+  ],
+  "certificate": [
+   "సర్టిఫికెట్"
+  ],
+  "aptitude": [
+   "అభిరుచి"
+  ],
+  "career": [
+   "కెరీర్"
+  ],
+  "admission": [
+   "ప్రవేశం"
+  ],
+  "enrollment": [
+   "నమోదు"
+  ],
+  "enrolled": [
+   "నమోదైన"
+  ],
+  "registration": [
+   "రిజిస్ట్రేషన్"
+  ],
+  "registrations": [
+   "రిజిస్ట్రేషన్లు"
+  ],
+  "register": [
+   "రిజిస్టర్"
+  ],
+  "registered": [
+   "నమోదు చేసుకున్న"
+  ],
+  "apprenticeship": [
+   "అప్రెంటిస్‌షిప్"
+  ],
+  "placement": [
+   "ప్లేస్‌మెంట్"
+  ],
+  "job": [
+   "ఉద్యోగం"
+  ],
+  "jobs": [
+   "ఉద్యోగాలు"
+  ],
+  "joining": [
+   "చేరిక"
+  ],
+  "work": [
+   "పని"
+  ],
+  "tour": [
+   "టూర్"
+  ],
+  "industrial tour": [
+   "ఇండస్ట్రియల్ టూర్"
+  ],
+  "industrial area": [
+   "పారిశ్రామిక ప్రాంతం"
+  ],
+  "industrial": [
+   "పారిశ్రామిక"
+  ],
+  "business": [
+   "వ్యాపారం"
+  ],
+  "project": [
+   "ప్రాజెక్ట్"
+  ],
+  "project report": [
+   "ప్రాజెక్ట్ రిపోర్ట్"
+  ],
+  "bank finance ready": [
+   "బ్యాంక్ రుణానికి సిద్ధమైన"
+  ],
+  "report": [
+   "రిపోర్ట్"
+  ],
+  "ready": [
+   "సిద్ధం"
+  ],
+  "marketing": [
+   "మార్కెటింగ్"
+  ],
+  "branding": [
+   "బ్రాండింగ్"
+  ],
+  "brand": [
+   "బ్రాండ్"
+  ],
+  "packaging": [
+   "ప్యాకేజింగ్"
+  ],
+  "delivery": [
+   "డెలివరీ"
+  ],
+  "export": [
+   "ఎగుమతి"
+  ],
+  "listing": [
+   "లిస్టింగ్"
+  ],
+  "rating": [
+   "రేటింగ్"
+  ],
+  "star rating": [
+   "స్టార్ రేటింగ్"
+  ],
+  "star": [
+   "స్టార్"
+  ],
+  "testimonials": [
+   "అనుభవ సాక్ష్యాలు"
+  ],
+  "portfolio": [
+   "పోర్ట్‌ఫోలియో"
+  ],
+  "ecosystem": [
+   "పర్యావరణ వ్యవస్థ"
+  ],
+  "blueprint": [
+   "బ్లూప్రింట్"
+  ],
+  "mission": [
+   "మిషన్"
+  ],
+  "first customer mission": [
+   "మొదటి కస్టమర్ మిషన్"
+  ],
+  "first": [
+   "మొదటి"
+  ],
+  "recovery": [
+   "పునరుద్ధరణ"
+  ],
+  "turn key": [
+   "టర్న్‌కీ"
+  ],
+  "design": [
+   "డిజైన్"
+  ],
+  "electronics": [
+   "ఎలక్ట్రానిక్స్"
+  ],
+  "digital": [
+   "డిజిటల్"
+  ],
+  "analytics": [
+   "విశ్లేషణ"
+  ],
+  "sector": [
+   "రంగం"
+  ],
+  "stand up india": [
+   "స్టాండ్ అప్ ఇండియా"
+  ],
+  "name": [
+   "పేరు"
+  ],
+  "number": [
+   "సంఖ్య"
+  ],
+  "unique": [
+   "ప్రత్యేక"
+  ],
+  "unique number": [
+   "ప్రత్యేక సంఖ్య"
+  ],
+  "detail": [
+   "వివరం"
+  ],
+  "details": [
+   "వివరాలు"
+  ],
+  "history": [
+   "చరిత్ర"
+  ],
+  "action": [
+   "చర్య"
+  ],
+  "cycle": [
+   "చక్రం"
+  ],
+  "functioning": [
+   "పనితీరు"
+  ],
+  "support": [
+   "సహాయం"
+  ],
+  "review": [
+   "సమీక్ష"
+  ],
+  "version": [
+   "వెర్షన్"
+  ],
+  "tier": [
+   "శ్రేణి"
+  ],
+  "best": [
+   "ఉత్తమ"
+  ],
+  "immediate": [
+   "తక్షణ"
+  ],
+  "final": [
+   "చివరి"
+  ],
+  "lifetime": [
+   "జీవితకాల"
+  ],
+  "future": [
+   "భవిష్యత్తు"
+  ],
+  "other": [
+   "ఇతర"
+  ],
+  "english": [
+   "ఇంగ్లిష్"
+  ],
+  "japanese": [
+   "జపనీస్"
+  ],
+  "roman capital": [
+   "రోమన్ పెద్ద అక్షరాలు"
+  ],
+  "roman": [
+   "రోమన్"
+  ],
+  "capital": [
+   "పెద్ద అక్షరం"
+  ],
+  "bracket": [
+   "బ్రాకెట్"
+  ],
+  "square bracket": [
+   "చతురస్ర బ్రాకెట్"
+  ],
+  "square": [
+   "చతురస్ర"
+  ],
+  "space": [
+   "ఖాళీ"
+  ],
+  "text": [
+   "పాఠ్యం"
+  ],
+  "passport": [
+   "పాస్‌పోర్ట్"
+  ],
+  "voter": [
+   "ఓటరు"
+  ],
+  "masters": [
+   "మాస్టర్స్"
+  ],
+  "govt": [
+   "ప్రభుత్వ"
+  ],
+  "just in time": [
+   "సరైన సమయానికి"
+  ],
+  "close up": [
+   "దగ్గరి చిత్రం"
+  ],
+  "publish": [
+   "ప్రచురించు"
+  ],
+  "apply": [
+   "దరఖాస్తు"
+  ],
+  "add": [
+   "జోడించు"
+  ],
+  "valid": [
+   "చెల్లుబాటు"
+  ],
+  "generation": [
+   "తయారీ"
+  ],
+  "kind": [
+   "రకం"
+  ],
+  "reason": [
+   "కారణం"
+  ],
+  "purpose": [
+   "ఉద్దేశ్యం"
+  ],
+  "type": [
+   "రకం"
+  ],
+  "label": [
+   "లేబుల్"
+  ],
+  "labels": [
+   "లేబుళ్లు"
+  ],
+  "diagram": [
+   "రేఖాచిత్రం"
+  ],
+  "element": [
+   "అంశం"
+  ],
+  "sync": [
+   "సమకాలీకరణ"
+  ],
+  "parse": [
+   "విశ్లేషించు"
+  ],
+  "call": [
+   "కాల్"
+  ],
+  "video call": [
+   "వీడియో కాల్"
+  ],
+  "registration no": [
+   "రిజిస్ట్రేషన్ సంఖ్య"
+  ],
+  "reg no": [
+   "రిజి. సంఖ్య"
+  ],
+  "data entry": [
+   "డేటా ఎంట్రీ"
+  ],
+  "entry": [
+   "ఎంట్రీ"
+  ],
+  "voter id": [
+   "ఓటరు గుర్తింపు కార్డు"
+  ],
+  "supersedes": [
+   "దీనిని రద్దు చేస్తుంది"
+  ],
+  "original content only": [
+   "మూల కంటెంట్ మాత్రమే"
+  ],
+  "only": [
+   "మాత్రమే"
+  ],
+  "institutional details": [
+   "సంస్థ వివరాలు"
+  ],
+  "accreditations": [
+   "గుర్తింపులు"
+  ],
+  "view": [
+   "చూడు"
+  ],
+  "reg": [
+   "రిజి."
+  ],
+  "company": [
+   "కంపెనీ"
+  ],
+  "international": [
+   "అంతర్జాతీయ"
+  ],
+  "driving licence": [
+   "డ్రైవింగ్ లైసెన్స్"
+  ],
+  "licence": [
+   "లైసెన్స్"
+  ]
+ }
+}
