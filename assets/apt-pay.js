@@ -1,4 +1,8 @@
-/* /assets/apt-pay.js : v2.7 (14-Nov-2026; खेप 4 भाग 2: login होते ही नियम-पत्र की जाँच; server के "rules" वाले जवाब पर सहमति का परदा; परदे की फ़ाइल न लदे तो भी आगे नहीं) · v2.5 (14-Nov-2026; खेप 3-ख भाग 1: reportNumber जुड़ा, बाक़ी सब v2.4 जैसा) · v2.4 (13-Nov-2026)
+/* /assets/apt-pay.js : v2.8 (10-Dec-2026, पैनल-ऑडिट v1.1; Founder: "जितने भी त्रुटि पकड़ा चुका है, उसको खतम करने का फूल प्रूफ पैकेज"):
+   ग़ैर-हिंदी करियर टेस्ट के पन्ने पर server का त्रुटि-संदेश और "नियम-पत्र की जाँच नहीं हो पाई" वाला परदा अब उसी भाषा में।
+   अनुवाद /assets/i18n/apt_srv_<भाषा>.js से (generator/build_apt_srv.js, पैनल की json से बनी); फ़ाइल सिर्फ़ ज़रूरत पड़ने पर आती है।
+   server का संदेश सूची में न मिले, तो उसी भाषा का आम वाक्य दिखता है (हिंदी संदेश नहीं)। हिंदी पन्ने का बर्ताव अक्षर-अक्षर वही।
+   /assets/apt-pay.js : v2.7 (14-Nov-2026; खेप 4 भाग 2: login होते ही नियम-पत्र की जाँच; server के "rules" वाले जवाब पर सहमति का परदा; परदे की फ़ाइल न लदे तो भी आगे नहीं) · v2.5 (14-Nov-2026; खेप 3-ख भाग 1: reportNumber जुड़ा, बाक़ी सब v2.4 जैसा) · v2.4 (13-Nov-2026)
    Founder के 13-Nov-2026 के नियम: द्वार अब server (aptGate) तय करता है; खंड के प्रश्न aptStart और aptNext से आते हैं;
    परीक्षा पूरी होने की सूचना aptFinish से जाती है। बिना ₹125 के नतीजा server पर नहीं भेजा जाता
    (पुराने saveAptitudeResult और latestAptitudeResult के रास्ते हटाए गए)। login होने पर मुफ़्त झलक छिप जाती है। */
@@ -34,6 +38,48 @@ import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/
 const APT_PAY_LANG = (typeof window.APT_LANG === "string" && window.APT_LANG) ? window.APT_LANG : "hi";
 const APT_PAY_SX = (APT_PAY_LANG !== "hi" && window.APT_SX && window.APT_SX[APT_PAY_LANG]) || null;
 function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_PAY_SX, s)) ? APT_PAY_SX[s] : s; }
+/* (v2.8) server के संदेश उसी भाषा में: /assets/i18n/apt_srv_<भाषा>.js (D = पूरे वाक्य, T = {0} वाले साँचे)।
+   हिंदी पन्ने पर यह कुछ नहीं करता। फ़ाइल पहली ज़रूरत पर ही आती है (पन्ना खुलते ही नहीं)। */
+const APT_SRV_ON = APT_PAY_LANG !== "hi";
+let APT_SRV_P = null;
+function srvPack() { return (window.ACS_APT_SRV && window.ACS_APT_SRV[APT_PAY_LANG]) || null; }
+function srvLoad() {
+  if (!APT_SRV_ON || srvPack()) return Promise.resolve();
+  if (APT_SRV_P) return APT_SRV_P;
+  APT_SRV_P = new Promise(function (res) {
+    var s = document.createElement("script");
+    s.src = "/assets/i18n/apt_srv_" + APT_PAY_LANG + ".js";
+    s.onload = function () { res(); };
+    s.onerror = function () { APT_SRV_P = null; res(); };
+    (document.head || document.body).appendChild(s);
+  });
+  return APT_SRV_P;
+}
+const APT_SRV_RX = {};
+function srvTr(m) {
+  var P = srvPack(), k = String(m == null ? "" : m).trim();
+  if (!APT_SRV_ON) return m;
+  if (P && Object.prototype.hasOwnProperty.call(P.D, k)) return P.D[k];
+  if (P) for (var i = 0; i < P.T.length; i++) {
+    var hi = P.T[i][0], r = APT_SRV_RX[hi];
+    if (!r) {
+      var order = [], parts = hi.split(/\{(\d+)\}/), src = "";
+      for (var j = 0; j < parts.length; j++) { if (j % 2) { order.push(parts[j]); src += "([\\s\\S]+?)"; } else src += parts[j].replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+      r = APT_SRV_RX[hi] = { rx: new RegExp("^" + src + "$"), order: order };
+    }
+    var mm = r.rx.exec(k);
+    if (mm) return P.T[i][1].replace(/\{(\d+)\}/g, function (_, n) { var at = r.order.indexOf(n); return at > -1 ? mm[at + 1] : _; });
+  }
+  /* सूची में नहीं मिला: उसी भाषा का आम वाक्य (हिंदी या server का कच्चा English नहीं) */
+  return (P && P.D.__generic) || "There is a problem on our side right now. Try again after a while.";
+}
+/* Firebase (server) की त्रुटि का संदेश उसी भाषा में; यहाँ बनी (L वाली) त्रुटि जैसी है वैसी */
+function srvErr(e) {
+  if (!APT_SRV_ON || !e || !/^functions\//.test(String(e.code || ""))) return e;
+  var x = new Error(srvTr(e.message || String(e)));
+  x.code = e.code; x.details = e.details;
+  return x;
+}
 
 (function () {
   "use strict";
@@ -68,18 +114,22 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
   /* server के जवाब की ग़लती को सादे रूप में बदलना */
   function callErr(e) {
     var d = (e && e.details) || {};
-    return { message: (e && e.message) || String(e), code: d.code || "", waitSec: d.waitSec, sid: d.sid, exp: d.exp, quota: d.quota };
+    return { message: APT_SRV_ON ? srvTr((e && e.message) || String(e)) : ((e && e.message) || String(e)), code: d.code || "", waitSec: d.waitSec, sid: d.sid, exp: d.exp, quota: d.quota };
   }
   /* (v2.7, खेप 4 भाग 2) नियम-पत्र बदला हो, तो आगे बढ़ने से पहले दोबारा सहमति। परदा साझा फ़ाइल /assets/rules-gate.js में है।
      बिना जाँच आगे नहीं: वह फ़ाइल न लद पाए या उसमें ग़लती आए, तो आगे का काम (then) नहीं चलता;
      पन्ना ढक दिया जाता है, "दोबारा कोशिश करें" और "Logout" के साथ। */
   function rulesFirst(then, again) {
     import("/assets/rules-gate.js" + (again ? "?r=" + Date.now() : "")).then(function (m) {
-      return m.rulesGate({ functions: functions, httpsCallable: httpsCallable, logout: rulesOut });
+      return m.rulesGate({ functions: functions, httpsCallable: httpsCallable, logout: rulesOut, pack: APT_SRV_ON ? srvLoad : null });
     }).then(function () { then(); }, function () { rulesBlock(then); });
   }
   function rulesOut() { auth.signOut().then(function () { location.reload(); }, function () { location.reload(); }); }
   function rulesBlock(then) {
+    if (APT_SRV_ON) { srvLoad().then(function () { rulesBlockDraw(then); }); return; }
+    rulesBlockDraw(then);
+  }
+  function rulesBlockDraw(then) {
     var ov = document.getElementById("rulesGate");
     if (!ov) {
       ov = document.createElement("div"); ov.id = "rulesGate"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true");
@@ -87,6 +137,19 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
       document.body.appendChild(ov);
     }
     var B = "font-size:20px;padding:12px 18px;margin:8px 8px 0 0;border-radius:10px;border:2px solid #0B1F3A;cursor:pointer;";
+    if (APT_SRV_ON) {   /* (v2.8) ग़ैर-हिंदी पन्ना: सिर्फ़ उसी भाषा में (rules-gate.js के परदे वाले वाक्य); पैक न मिले तो English */
+      var P = srvPack(), K = function (hi, en) { return (P && P.D[hi]) || en; };
+      var es = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+      ov.setAttribute("data-i18n-skip", "1");
+      ov.innerHTML = '<div style="background:#fff;color:#0B1F3A;border-radius:14px;max-width:560px;width:100%;padding:20px;margin:24px 0;font-size:18px;line-height:1.7">' +
+        '<h2 style="font-size:22px;margin:0 0 8px">' + es(K("📜 नियम-पत्र की स्थिति नहीं जाँची जा सकी", "📜 The rules letter status could not be checked")) + '</h2>' +
+        '<p style="margin:0 0 6px">' + es(K("इंटरनेट देखकर दोबारा कोशिश करें।", "Check the internet and try again.")) + '</p>' +
+        '<button id="rulesBlockRetry" type="button" style="' + B + 'background:#1565C0;color:#fff">' + es(K("दोबारा कोशिश करें", "Try again")) + '</button>' +
+        '<button id="rulesBlockOut" type="button" style="' + B + 'background:#fff;color:#0B1F3A;font-size:18px">Logout</button></div>';
+      document.getElementById("rulesBlockRetry").onclick = function () { ov.remove(); rulesFirst(then, true); };
+      document.getElementById("rulesBlockOut").onclick = rulesOut;
+      return;
+    }
     ov.innerHTML = '<div style="background:#fff;color:#0B1F3A;border-radius:14px;max-width:560px;width:100%;padding:20px;margin:24px 0;font-size:18px;line-height:1.7">' +
       '<h2 style="font-size:22px;margin:0 0 4px">📜 नियम-पत्र की जाँच नहीं हो पाई</h2><p style="color:#4a5a70;font-size:16px;margin:0 0 10px">The rules letter could not be checked.</p>' +
       '<p style="margin:0 0 6px">इंटरनेट देखकर दोबारा कोशिश करें। (Check the internet and try again.)</p>' +
@@ -100,6 +163,7 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
       .catch(function (e) {
         /* server ने नियम-पत्र पर रोका: परदा दिखाकर, सहमति के बाद वही काम दोबारा */
         if (e && e.details && e.details.code === "rules" && !call._again) { call._again = true; rulesFirst(function () { call(name, data, function (a, b) { call._again = false; cb(a, b); }); }); return; }
+        if (APT_SRV_ON) { srvLoad().then(function () { cb(callErr(e)); }); return; }
         cb(callErr(e));
       });
   }
@@ -174,6 +238,7 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
       if (v) { setMsg(L("✅ भुगतान सफल — टेस्ट खुल रहा है…"), "msg ok"); refreshStatus(true); }
     }).catch(function (e) {
       buying = false;
+      if (APT_SRV_ON) { srvLoad().then(function () { var x = srvErr(e); setMsg(L("नहीं हो पाया: ") + (x && x.message ? x.message : x), "msg err"); }); return; }
       setMsg(L("नहीं हो पाया: ") + (e && e.message ? e.message : e), "msg err");
     });
   }
@@ -253,6 +318,7 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
       if (!made && e && /invalid-argument/.test(String(e.code || ""))) {   /* server अभी पुराने रूप में है */
         onDone(new Error(L("रिपोर्ट सेव करने की सुविधा कुछ ही देर में चालू होगी। थोड़ी देर बाद दोबारा दबाइए।"))); return;
       }
+      if (APT_SRV_ON) { srvLoad().then(function () { onDone(srvErr(e)); }); return; }
       onDone(e);
     });
   }
@@ -278,7 +344,10 @@ function L(s) { return (APT_PAY_SX && Object.prototype.hasOwnProperty.call(APT_P
     fetchLatestReport: fetchLatestReport,
     /* (v2.5, खेप 3-ख भाग 1) सहेजी हुई रिपोर्ट का जाँच-नंबर और मान्य तिथि, server से */
     reportNumber: function (cb) {
-      httpsCallable(functions, "reportNumber")({}).then(function (res) { cb(null, (res && res.data) || {}); }, function (e) { cb(e || new Error("fail")); });
+      httpsCallable(functions, "reportNumber")({}).then(function (res) { cb(null, (res && res.data) || {}); }, function (e) {
+        if (APT_SRV_ON && e) { srvLoad().then(function () { cb(srvErr(e)); }); return; }
+        cb(e || new Error("fail"));
+      });
     },
     whenLoggedIn: function (cb) {
       if (auth.currentUser) { cb(auth.currentUser); return; }

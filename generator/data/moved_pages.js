@@ -442,7 +442,6 @@ var MOVED_PAGES = {
     ["/courses/acs-ai-ecommerce-product-listing/hi/lesson-118-final-business-plan.html", "/courses/hi/digital/ecom/"],
     ["/courses/acs-ai-ecommerce-product-listing/hi/lesson-119-viva-safety-check.html", "/courses/hi/digital/ecom/"],
     ["/courses/acs-ai-ecommerce-product-listing/hi/lesson-120-final-audit-completion.html", "/courses/hi/digital/ecom/"],
-    ["/courses/en/", "/courses/hi/"],
     ["/courses/hi/agriculture.html", "/courses/hi/"],
     ["/courses/hi/art-culture.html", "/courses/hi/"],
     ["/courses/hi/digital.html", "/courses/hi/"],

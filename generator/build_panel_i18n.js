@@ -269,7 +269,21 @@ for(const a of SCOPE) for(const p of (AREA_SRC[a]||[])) htmlSegs(p).forEach(t=>w
 if(SCOPE.some(a=>/^dash-/.test(a))) for(const f of DASH_JS) literals(fs.readFileSync(path.join(ROOT,f),"utf8")).forEach(t=>want(t,f));
 /* लॉगिन पन्ने पर acs-universal.js भी चलता है (मेनू, footer, नीचे के बटन) : उसकी हर हिंदी पंक्ति भी।
    सिर्फ़ भाषा-सूची की तालिकाएँ (var ACS_LANG_...) छोड़कर: वहाँ भाषाओं के अपने नाम हैं, जो जान-बूझकर वैसे ही रहते हैं। */
-if(SCOPE.indexOf("login")>-1){ const u=fs.readFileSync(path.join(ROOT,"assets/acs-universal.js"),"utf8").split("\n").filter(l=>!/^var ACS_LANG_/.test(l)).join("\n");
+/* (v1.13, 10-Dec-2026, पैनल-ऑडिट v1.1) acs-universal.js का "अपने-आप भाषा" खंड (v3.0) भी छोड़कर: वह पैनल पर चलता ही नहीं
+   (उसका skipPage: /dashboard/, /admin/, /exam/, join, login, ?lang=, ACS_PANEL_I18N वाले पन्ने); खंड की सीमा और यह नियम यहीं जाँचे जाते हैं। */
+function uniPanelText(){
+  let t=fs.readFileSync(path.join(ROOT,"assets/acs-universal.js"),"utf8");
+  const A="/* ── v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा ──", Z="/* acs-auto-lang: अंत";
+  const i=t.indexOf(A), j=t.indexOf(Z);
+  if(i>-1||j>-1){
+    if(!(i>-1&&j>i)){ console.log("⛔ acs-universal.js: अपने-आप-भाषा खंड की सीमा टूटी"); process.exit(1); }
+    const blk=t.slice(i,j);
+    if(!/\(dashboard\|admin\|exam\)/.test(blk)||!/ACS_PANEL_I18N/.test(blk)){ console.log("⛔ acs-universal.js: अपने-आप-भाषा पैनल पर रुकती नहीं (skipPage)"); process.exit(1); }
+    t=t.slice(0,i)+t.slice(j);
+  }
+  return t;
+}
+if(SCOPE.indexOf("login")>-1){ const u=uniPanelText().split("\n").filter(l=>!/^var ACS_LANG_/.test(l)).join("\n");
   literals(u).forEach(t=>want(t,"assets/acs-universal.js")); }
 /* (v1.6) नियम-परदा (login और dashboard पर): उसके वाक्य GATE_HI तालिका में हैं और पैनल की भाषा में दिखते हैं */
 if(SCOPE.indexOf("login")>-1){ const g=fs.readFileSync(path.join(ROOT,"assets/rules-gate.js"),"utf8"), gm=/var GATE_HI = \{[\s\S]*?\n\};/.exec(g);

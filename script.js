@@ -88,7 +88,7 @@
     panel.innerHTML =
       '<div class="menu-panel-header">' +
         "<h3>ACS Menu</h3>" +
-        '<button id="closeMenuPanel" type="button" aria-label="मेन्यू बंद करें">✕</button>' +
+        '<button id="closeMenuPanel" type="button" aria-label="' + ({ hi: "मेन्यू बंद करें", en: "Close the menu", kn: "ಮೆನು ಮುಚ್ಚಿ", bn: "মেনু বন্ধ করুন" }[String((document.documentElement && document.documentElement.getAttribute("lang")) || "hi").slice(0, 2)] || "Close the menu") + '">✕</button>' +   /* v2.2 (10-Dec-2026): भाषा-पन्ने पर हिंदी aria-label नहीं */
       "</div>" +
       '<ul class="menu-panel-links">' + links +
         '<li><a href="/dashboard/" class="acs-login">' + login.icon + " " + loginText + "</a></li>" +

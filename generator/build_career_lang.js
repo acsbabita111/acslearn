@@ -1,4 +1,5 @@
-/* build_career_lang.js v1.6 (17-Nov-2026, Kannada batch K-4; v1.5 13-Nov-2026)
+/* build_career_lang.js v1.7 (10-Dec-2026, panel audit v1.1: baked menu links never to Hindi pages; forbidden-word gate reads page text, not link addresses)
+   v1.6 (17-Nov-2026, Kannada batch K-4; v1.5 13-Nov-2026)
    v1.6: META.requiredOwn (optional): for a language whose page writes the product words in its own script
    (Founder order of 16-Nov-2026 for Kannada), the two required product phrases are checked in that form.
    A language without META.requiredOwn is checked exactly as before, and its page comes out byte-identical.
@@ -158,6 +159,14 @@ rew('href="/aptitude-test.html"', 'href="' + META.previewHref + '"', 1, 'test-pa
 if (count(out, 'href="/aptitude-test.html#apt-full"') === fullKeep && fullKeep >= 1) ok('#apt-full (Hindi full test) untouched \u00d7' + fullKeep);
 else bad('#apt-full changed');
 rew('href="/"', 'href="' + META.homeHref + '"', 1, 'home link');
+/* 6b) 10-Dec-2026 (panel audit v1.1): the other baked menu links never go to a Hindi page: the language's own page
+   (links.js href_lang) if it exists, else English (Founder rule 16-Nov-2026). Before this, 7 items opened Hindi pages. */
+require('./lib_menu_lang.js').readLinks().menu.forEach(m => {
+  if (m.key === 'home') return;
+  const to = (m.href_lang && m.href_lang[code]) || m.href_en;
+  if (!to || to === m.href) return;
+  rew('class="acs-mitem" href="' + m.href + '"', 'class="acs-mitem" href="' + to + '"', 1, 'menu link ' + m.key);
+});
 
 /* 7) head */
 function one(from, to, label) {
@@ -218,7 +227,8 @@ if (META.scriptRe) {
  '100% guarantee', 'certified by RIASEC', 'RIASEC-certified',
  'not proof of ability', 'not a qualification certificate', 'qualification certificate']
  .concat(META.forbidden).forEach(w => {
-  if (out.indexOf(w) === -1) ok('forbidden absent: ' + w);
+  /* 10-Dec-2026: page text only; link addresses (href/src/action) are fixed slugs, e.g. /en/industries/ (address rule v1.1) */
+  if (out.replace(/\s(?:href|src|action)="[^"]*"/g, '').indexOf(w) === -1) ok('forbidden absent: ' + w);
   else bad('forbidden present: ' + w);
 });
 ['ACS GOLDEN PASS', 'RIASEC', '22,651', 'Golden Pass Included', 'Applied Computer School']

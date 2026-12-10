@@ -17,6 +17,8 @@ const ROOT = path.join(__dirname, "..");
 const F = path.join(ROOT, "courses/hi/index.html");
 let s = fs.readFileSync(F, "utf8");
 const before = s;
+/* 10-Dec-2026: पन्ना अब साफ़ रूप में (generator/sudhar_courses_saaf.js, Founder: "सिर्फ 2 बटन, कोई भाषण नहीं"); गिनती वाले वाक्य हट गए, यह पुराना यंत्र अब नहीं चलता */
+if (s.indexOf("courses-saaf v1.0") > -1) { console.log("courses/hi/index.html साफ़ रूप में है (sudhar_courses_saaf.js): यह पुराना यंत्र अब कुछ नहीं बदलता"); process.exit(0); }
 const MARK = "bhasha-khoj v1.0";
 
 /* data से गिनती (पन्ने का runtime bhCounts() भी यही नियम मानता है) */

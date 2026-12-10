@@ -1,4 +1,4 @@
-/* bhasha-khoj.js v1.0 · 24-Nov-2026 : भाषा-कोर्स की खोज (courses/hi भाषा-टैब), बच्चे के हिसाब से।
+/* bhasha-khoj.js v1.2 · 10-Dec-2026 (बहुत संवेदनशील खोज: लंबा वाक्य, आवाज़-ढाँचा, समूह-नाम, विदेश-काम; Founder: "6 क्लास तक पढ़ा आदमी आसानी से कोर्स खोज सके") · v1.1 · 10-Dec-2026 (o.T: पन्ने के अपने शब्द; /courses/en/ पर English) · v1.0 · 24-Nov-2026 : भाषा-कोर्स की खोज (courses/hi भाषा-टैब), बच्चे के हिसाब से।
    Founder (24-Nov-2026): "भाषा खोजते समय आदमी खो जाता है ... चाइल्ड मनोविज्ञान के हिसाब से भी कोडिंग"।
    क्या करती है:
    - हिंदी, English, Hinglish (japani, angrezi, arbi), अपनी लिपि, भाषा-कोड (de, ms), कोर्स-id, देश/शहर (Japan, दुबई) से खोज;
@@ -23,6 +23,28 @@
   }
   function tokens(s) { return norm(s).split(/[\s\-\/(),.·:;'"’]+/).filter(function (t) { return t.length > 0; }); }
   function flat(s) { return norm(s).replace(/[\s\-\/(),.·:;'"’]+/g, ""); }
+  /* v1.2 (10-Dec-2026, Founder: "भाषा सर्च को बहुत सेंसीटिव बना दो"): लंबा वाक्य भी चले।
+     "मुझे जापानी भाषा सीखनी है", "japani bhasha", "japan job", "हिंदी से अरबी": भरती के शब्द हटाकर भाषा का नाम खोजो।
+     नौकरी/विदेश वाले शब्द अकेले हों, तो विदेश में काम की बड़ी भाषाएँ (KKB_POPULAR) दिखाओ। */
+  var STOP_W = ["भाषा", "भासा", "भाषाएँ", "bhasha", "bhasa", "basha", "language", "languages", "lang", "कोर्स", "course", "courses", "cource",
+    "सीखना", "सीखनी", "सीखने", "सीखो", "सीख", "सिखना", "सिखाओ", "सिखाइए", "sikhna", "sikhni", "sikhne", "sikho", "seekhna", "seekhni", "seekh", "sikhaye", "learn", "learning",
+    "बोलना", "बोलनी", "बोलने", "बोलो", "बोलचाल", "bolna", "bolni", "bolne", "bolo", "spoken", "speak", "speaking",
+    "मुझे", "mujhe", "muje", "मैं", "है", "हैं", "hai", "की", "का", "के", "को", "से", "ki", "ka", "ke", "ko", "se", "में", "मे", "me", "mein", "main",
+    "चाहिए", "chahiye", "chahie", "chaiye", "प्रमाणपत्र", "सर्टिफिकेट", "certificate", "free", "फ्री", "मुफ़्त", "online", "ऑनलाइन", "क्लास", "class",
+    "पढ़ाई", "padhai", "और", "aur", "and", "for", "in", "the", "a", "of", "to", "i", "want", "how", "कैसे", "kaise", "वाला", "वाली", "wala", "wali",
+    "लिए", "liye", "हिंदी", "हिन्दी", "hindi", "लिपि", "lipi", "script"];
+  var JOB_W = ["नौकरी", "naukri", "nokri", "naukari", "job", "jobs", "काम", "kaam", "work", "विदेश", "videsh", "foreign", "abroad", "बाहर", "bahar",
+    "रोजगार", "rojgar", "rozgar", "कमाई", "kamai", "परदेस", "pardes"];
+  var STOP = {}, JOB = {}, si;
+  for (si = 0; si < STOP_W.length; si++) STOP[flat(STOP_W[si])] = 1;
+  for (si = 0; si < JOB_W.length; si++) JOB[flat(JOB_W[si])] = 1;
+  /* v1.2: आवाज़ का ढाँचा (सिर्फ़ व्यंजन): रशियन = Russian, इटालियन = Italian, तामिल = Tamil, आसामी = असमिया */
+  function skel(s) {
+    s = flat(s); if (!s || /[^a-z]/.test(s)) return "";
+    s = s.replace(/ph/g, "f").replace(/sh/g, "s").replace(/ch/g, "C").replace(/([kgjtdbpr])h/g, "$1").replace(/c/g, "k").replace(/C/g, "c")
+      .replace(/q/g, "k").replace(/x/g, "ks").replace(/z/g, "j").replace(/w/g, "v").replace(/y/g, "i");
+    return s.replace(/[aeiou]+/g, "").replace(/(.)\1+/g, "$1");
+  }
   /* Latin की आवाज़-छूट (सिर्फ़ मिलती-जुलती वर्तनी के लिए) */
   function squash(s) {
     s = flat(s);
@@ -104,9 +126,9 @@
     return m ? m[1].trim() : "";
   }
   function slugOf(url) { var p = String(url || "").split("/").filter(Boolean); return p[p.length - 1] || ""; }
-  function build(list, extra) {
-    extra = extra || {};
-    return list.map(function (c, order) {
+  function build(list, extra, opts) {
+    extra = extra || {}; opts = opts || {};
+    var idx = list.map(function (c, order) {
       var hi = coreHi(c), en = coreEn(c), slug = slugOf(c.url), X = extra[c.id] || {};
       var head = [], core = [], nat = [], place = [], rom = [];
       function add(arr, s) { var f = flat(s); if (f && arr.indexOf(f) < 0) arr.push(f); }
@@ -118,8 +140,25 @@
       (X.p || []).forEach(function (s) { add(place, s); tokens(s).forEach(function (t) { if (t.length > 2) add(place, t); }); roman(s).forEach(function (r) { add(place, r); }); });
       var num = parseInt(String(c.id).replace(/\D/g, ""), 10);
       return { id: c.id, order: order, rank: isNaN(num) ? 9999 : num, code: X.c ? flat(X.c) : "", idf: flat(c.id), head: head, core: core, nat: nat, place: place, rom: rom,
-        sq: head.concat(core, rom, place).map(squash).filter(function (s) { return s.length > 2; }) };
+        sq: head.concat(core, rom, place).map(squash).filter(function (s) { return s.length > 2; }),
+        sk: head.concat(core, rom).map(skel).filter(function (s, k, A) { return s.length >= 2 && A.indexOf(s) === k; }) };
     });
+    /* v1.2: समूह (यूरोप, अफ़्रीका, एशिया, खाड़ी, पड़ोसी) और विदेश-काम की बड़ी भाषाएँ */
+    var pos = {}; idx.forEach(function (E, k) { pos[E.id] = k; });
+    var SKIPW = {};
+    ["भाषाएँ", "लिपि", "लिपियाँ", "अन्य", "देश", "सबसे", "बड़ा", "कमाई", "गलियारा", "देवनागरी", "languages", "script", "scripts", "other", "countries",
+      "the", "biggest", "earning", "corridor", "and", "reading", "old", "documents", "devanagari", "पढ़ना"].forEach(function (w) { SKIPW[flat(w)] = 1; });
+    idx.groups = (opts.groups || []).filter(function (g) { return g && g.ids && g.ids.length <= 60; }).map(function (g) {
+      var words = [];
+      tokens(String(g.t || "") + " " + String(g.en || "")).forEach(function (t) {
+        if (t.length < 3 || SKIPW[t]) return;
+        if (words.indexOf(t) < 0) words.push(t);
+        roman(t).forEach(function (r) { var f = flat(r); if (f.length >= 3 && words.indexOf(f) < 0) words.push(f); });
+      });
+      return { words: words, sk: words.map(skel).filter(function (k) { return k.length >= 3; }), at: g.ids.map(function (id) { return pos[id]; }).filter(function (k) { return k != null; }) };
+    });
+    idx.popular = (opts.popular || []).map(function (id) { return pos[id]; }).filter(function (k) { return k != null; });
+    return idx;
   }
 
   /* ---------- खोज ---------- */
@@ -154,13 +193,66 @@
     }
     return best;
   }
+  function rawScores(index, query) {
+    var q = flat(query), out = [], i; if (!q) return out;
+    var qs = squash(query), short = q.length <= 2;
+    for (i = 0; i < index.length; i++) out[i] = scoreOne(index[i], q, qs, short);
+    return out;
+  }
+  /* ध्वनि-ढाँचा मिलाओ (आख़िरी रास्ता, जब कुछ और न मिले) */
+  function soundScores(index, query, tot) {
+    var q = flat(query); if (q.length < 3) return;
+    var forms = /^[a-z0-9]+$/.test(q) ? [q] : roman(query), ks = [], i, j, k;
+    forms.forEach(function (f) { var x = skel(f); if (x && ks.indexOf(x) < 0) ks.push(x); });
+    for (i = 0; i < index.length; i++) {
+      var E = index[i], best = 0;
+      for (k = 0; k < ks.length; k++) {
+        var K = ks[k]; if (K.length < 2 || (K.length === 2 && q.length < 4)) continue;
+        for (j = 0; j < E.sk.length; j++) {
+          if (E.sk[j] === K) { if ((K.length >= 3 ? 36 : 33) > best) best = K.length >= 3 ? 36 : 33; }
+          else if (K.length >= 4 && E.sk[j].length >= 4 && q.length >= 5 && Math.abs(E.sk[j].length - K.length) <= 1 && lev(K, E.sk[j], 1) <= 1 && best < 30) best = 30;
+        }
+      }
+      if (best > (tot[i] || 0)) tot[i] = best;
+    }
+  }
+  /* समूह का नाम (यूरोप, अफ़्रीका, एशिया, खाड़ी, पड़ोसी): उस समूह की सब भाषाएँ */
+  function groupScores(index, parts, tot) {
+    var G = index.groups || [], ws = [];
+    parts.forEach(function (p) { tokens(p).forEach(function (t) { if (t.length >= 3) ws.push(t); }); });
+    G.forEach(function (g) {
+      var hit = ws.some(function (t) {
+        var k = skel(t);
+        return g.words.some(function (w) { return w === t || (t.length >= 4 && w.indexOf(t) === 0); }) || (k.length >= 3 && g.sk.indexOf(k) > -1);
+      });
+      if (hit) g.at.forEach(function (k) { if ((tot[k] || 0) < 55) tot[k] = 55; });
+    });
+  }
   function search(index, query, limit) {
-    var q = flat(query); if (!q) return [];
-    var qs = squash(query), short = q.length <= 2, res = [], i, s;
-    for (i = 0; i < index.length; i++) { s = scoreOne(index[i], q, qs, short); if (s > 0) res.push({ id: index[i].id, score: s, rank: index[i].rank, order: index[i].order }); }
+    var all = tokens(query); if (!all.length) return [];
+    var job = false, keep = [], tot = [], i, j;
+    for (i = 0; i < all.length; i++) { var f = flat(all[i]); if (JOB[f]) job = true; if (!STOP[f] && !JOB[f]) keep.push(all[i]); }
+    var parts = all.length === 1 ? [query] : keep;
+    /* v1.2.1 (10-Dec-2026, ChatGPT-ऑडिट): "ko bhasha", "ka language": बचा सिर्फ़ भाषा-कोड हो, तो वही खोजो (ko = कोरियाई) */
+    if (!parts.length) for (i = 0; i < all.length; i++) { var fc = flat(all[i]); if (!JOB[fc] && index.some(function (E) { return E.code === fc; })) parts.push(all[i]); }
+    for (i = 0; i < index.length; i++) tot[i] = 0;
+    if (parts.length) {
+      var full = rawScores(index, parts.join(" ")), per = parts.length > 1 ? parts.map(function (p) { return rawScores(index, p); }) : [full];
+      for (i = 0; i < index.length; i++) {
+        var best = full[i] || 0, n = 0;
+        for (j = 0; j < per.length; j++) { var v = per[j][i] || 0; if (v > best) best = v; if (v >= 45) n++; }
+        if (best) tot[i] = Math.min(100, best + (n > 1 ? (n - 1) * 3 : 0));
+      }
+      if (Math.max.apply(null, tot.concat([0])) < 45) parts.forEach(function (p) { soundScores(index, p, tot); });
+      groupScores(index, parts, tot);
+    }
+    var top = Math.max.apply(null, tot.concat([0]));
+    if ((job || !parts.length) && top < 45) (index.popular || []).forEach(function (k) { if ((tot[k] || 0) < 50) tot[k] = 50; });
+    var res = [];
+    for (i = 0; i < index.length; i++) if (tot[i] > 0) res.push({ id: index[i].id, score: tot[i], rank: index[i].rank, order: index[i].order });
     res.sort(function (a, b) { return (b.score - a.score) || (a.rank - b.rank) || (a.order - b.order); });
     if (res.length && res[0].score >= 60) res = res.filter(function (x) { return x.score >= 45; });   /* अच्छा मेल मिला तो सिर्फ़ "मिलती-जुलती वर्तनी" वाले हटाओ (भीड़ नहीं) */
-    else if (res.length && res[0].score < 45) { var top = res[0].score; res = res.filter(function (x) { return x.score > top - 6; }); }   /* सिर्फ़ वर्तनी-मेल: सबसे पास वाले ही (japanis → जापानी; दो अक्षर दूर वाले नहीं) */
+    else if (res.length && res[0].score < 45) { var tp = res[0].score; res = res.filter(function (x) { return x.score > tp - 6; }); }   /* सिर्फ़ वर्तनी-मेल: सबसे पास वाले ही */
     return limit ? res.slice(0, limit) : res;
   }
   /* कुछ न मिले तो: ढीली मिलती-जुलती वर्तनी (3 तक) */
@@ -180,7 +272,10 @@
   function mount(o) {
     var inp = document.getElementById(o.input), out = document.getElementById(o.out);
     if (!inp || !out) return null;
-    var index = build(o.list, o.extra), shown = 24, timer = null;
+    var index = build(o.list, o.extra, { groups: o.groups || root.KKB_GROUPS || [], popular: o.popular || root.KKB_POPULAR || [] }), shown = 24, timer = null;
+    /* v1.1 (10-Dec-2026, पैनल-ऑडिट v1.1): पन्ना अपने शब्द दे सकता है (o.T) : /courses/en/ पर English। न दे, तो यही हिंदी शब्द। */
+    var TT = o.T || {};
+    function tx(k, d) { return (TT[k] != null && TT[k] !== "") ? TT[k] : d; }
     function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
     function setHidden(on) { (o.hide || []).forEach(function (id) { var el = document.getElementById(id); if (el) el.style.display = on ? "none" : ""; }); }
     function render() {
@@ -191,19 +286,19 @@
       var r = search(index, q), h = "";
       if (/^(hindi|हिंदि|हिन्दि)$/.test(flat(q))) {   /* बच्चा "हिंदी" लिखे: नरम समझाइश, ग़लत भाषा नहीं */
         r = [];
-        h += '<div class="bk-none"><div class="bk-none-t">🙂 हिंदी तो आप जानते हो!</div><div class="bk-tip">यहाँ हिंदी से <b>दूसरी भाषा</b> सीखते हैं। जैसे: <b>अंग्रेज़ी</b>, <b>अरबी</b>, <b>जापानी</b>। उसका नाम लिखो।</div></div>';
+        h += '<div class="bk-none"><div class="bk-none-t">' + tx("hiT", "🙂 हिंदी तो आप जानते हो!") + '</div><div class="bk-tip">' + tx("hiTip", "यहाँ हिंदी से <b>दूसरी भाषा</b> सीखते हैं। जैसे: <b>अंग्रेज़ी</b>, <b>अरबी</b>, <b>जापानी</b>। उसका नाम लिखो।") + '</div></div>';
         out.innerHTML = h; return;
       }
       if (r.length) {
-        h += '<div class="bk-head">🔎 <b>' + r.length + '</b> ' + (r.length === 1 ? "भाषा मिली" : "भाषाएँ मिलीं") + ' · सबसे सही सबसे ऊपर</div><div class="bh-chips bk-list">';
+        h += '<div class="bk-head">🔎 <b>' + r.length + '</b> ' + (r.length === 1 ? tx("one", "भाषा मिली") : tx("many", "भाषाएँ मिलीं")) + tx("best", " · सबसे सही सबसे ऊपर") + '</div><div class="bh-chips bk-list">';
         h += r.slice(0, shown).map(function (x) { return o.chip(x.id); }).join("") + '</div>';
-        if (r.length > shown) h += '<div class="bk-more"><button type="button" class="bk-btn" id="bkMore">और ' + Math.min(24, r.length - shown) + ' भाषाएँ दिखाओ ⬇</button></div>';
+        if (r.length > shown) h += '<div class="bk-more"><button type="button" class="bk-btn" id="bkMore">' + tx("more", "और {n} भाषाएँ दिखाओ ⬇").replace("{n}", String(Math.min(24, r.length - shown))) + '</button></div>';
       } else {
         var sg = suggest(index, q, 3);
-        h += '<div class="bk-none"><div class="bk-none-t">😕 "' + esc(q) + '" नाम की भाषा नहीं मिली।</div>' +
-          '<div class="bk-tip">ऐसे लिखकर देखो: <b>जापानी</b>, <b>japani</b>, <b>Japan</b> या देश का नाम।</div>';
-        if (sg.length) h += '<div class="bk-tip">क्या आप इनमें से कोई खोज रहे हो? 👇</div><div class="bh-chips bk-list">' + sg.map(function (x) { return o.chip(x.id); }).join("") + '</div>';
-        if (o.wa) h += '<a class="bk-btn bk-wa" href="https://wa.me/' + esc(o.wa) + '?text=' + encodeURIComponent("नमस्ते ACS, मुझे यह भाषा सीखनी है: " + q) + '" target="_blank" rel="noopener">💬 यह भाषा हमें बताओ (व्हाट्सऐप)</a>';
+        h += '<div class="bk-none"><div class="bk-none-t">' + tx("none", "😕 \"{q}\" नाम की भाषा नहीं मिली।").replace("{q}", function () { return esc(q); }) + '</div>' +
+          '<div class="bk-tip">' + tx("tryTip", "ऐसे लिखकर देखो: <b>जापानी</b>, <b>japani</b>, <b>Japan</b> या देश का नाम।") + '</div>';
+        if (sg.length) h += '<div class="bk-tip">' + tx("sug", "क्या आप इनमें से कोई खोज रहे हो? 👇") + '</div><div class="bh-chips bk-list">' + sg.map(function (x) { return o.chip(x.id); }).join("") + '</div>';
+        if (o.wa) h += '<a class="bk-btn bk-wa" href="https://wa.me/' + esc(o.wa) + '?text=' + encodeURIComponent(tx("waMsg", "नमस्ते ACS, मुझे यह भाषा सीखनी है: ") + q) + '" target="_blank" rel="noopener">' + tx("wa", "💬 यह भाषा हमें बताओ (व्हाट्सऐप)") + '</a>';
         h += '</div>';
       }
       out.innerHTML = h;
@@ -217,7 +312,7 @@
     return { index: index, render: render };
   }
 
-  var API = { norm: norm, flat: flat, squash: squash, lev: lev, roman: roman, build: build, search: search, suggest: suggest, mount: mount, coreHi: coreHi, coreEn: coreEn, VER: "1.0" };
+  var API = { norm: norm, flat: flat, squash: squash, lev: lev, roman: roman, build: build, search: search, suggest: suggest, mount: mount, coreHi: coreHi, coreEn: coreEn, skel: skel, VER: "1.2.1" };
   if (typeof module !== "undefined" && module.exports) module.exports = API;
   root.BhashaKhoj = API;
 })(typeof window !== "undefined" ? window : this);

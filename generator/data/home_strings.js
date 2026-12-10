@@ -46,7 +46,7 @@ module.exports = {
     pill: "✨ For a Bright Future", h1a: "Free online courses:", h1b: "learn skills and languages!",
     sAria: "Search skills, languages, enterprises or career", sPh: "Search courses…", sBtn: "🔍 Search", sEg: "e.g. welding, Japanese, DCA",
     kind: { b: "Language", h: "Skill", u: "Enterprise", k: "Career" },
-    none: "not found. Try another word, or", fail: "The list did not open.", allLabel: "See all courses →", allUrl: "/courses/hi/",
+    none: "not found. Try another word, or", fail: "The list did not open.", allLabel: "See all courses →", allUrl: "/courses/en/",   /* 10-Dec-2026: English कोर्स-पन्ना बना */
     startQ: "Not sure where to start?", startA: "Take the Career Test →", testUrl: "/en/career.html",
     doors: [["/en/career.html", "", "🧭 Choose Your Career!"], ["/bhasha.html", " stack", "🗣️ Learn a New Language!"], ["/hunar.html", "", "🛠️ Learn a New Skill!"], ["/udyam-shuruat.html", "", "🏭 Start Your Enterprise!"]],
     pathH: "Your path on ACS: 6 steps", pathSub: "",

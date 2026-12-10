@@ -83,10 +83,11 @@ function mirrorT(code, html) {
   /* 27-Nov-2026 (खेप SEO-सफ़ाई v2): नेटवर्क की कड़ी English पन्ने पर (नेटवर्क के पन्ने हिंदी और English में ही हैं;
      दूसरी भाषा के पाठक के लिए पुल English है)। पहले यह हिंदी पन्ने पर जाती थी, और English के 935 नेटवर्क-पन्नों तक
      किसी होम से सीधी कड़ी नहीं थी। */
+  /* 10-Dec-2026 (पैनल-ऑडिट v1.1): "सभी कोर्स" की कड़ी (allUrl) English कोर्स-पन्ने /courses/en/ पर; हिंदी /courses/hi/ पर नहीं (Founder 16-Nov)। */
   const test = doors[0][0], hrefs = [test, "/hunar.html", "/bhasha.html", "/career-kit.html", "/en/network.html", "WA"];
   if (!fs.existsSync(path.join(ROOT, test.replace(/^\//, "")))) throw new Error("build_home (" + code + "): करियर-पेज नहीं मिला: " + test);
   return { title: a[0], desc: a[1] + " Applied Computer School (ACS).", ogdesc: null, pill: unesc(pill), h1a: a[2], h1b: a[3], sAria: a[4], sPh: a[5], sBtn: "🔍 " + a[6], sEg: a[7],
-    kind: { b: a[8], h: a[9], u: a[10], k: a[11] }, none: a[12], fail: a[13], allLabel: a[14], allUrl: "/courses/hi/", startQ: a[15], startA: a[16], testUrl: test, doors,
+    kind: { b: a[8], h: a[9], u: a[10], k: a[11] }, none: a[12], fail: a[13], allLabel: a[14], allUrl: "/courses/en/", startQ: a[15], startA: a[16], testUrl: test, doors,
     pathH: a[17], pathSub: "", steps: [0, 1, 2, 3, 4, 5].map(i => [EMO[i] + " " + a[18 + i * 3], a[19 + i * 3], a[20 + i * 3], hrefs[i]]),
     share: a[36] + ": https://acslearn.com/" + code + "/", truth: a[37], seoWords: ["ACS"] };
 }

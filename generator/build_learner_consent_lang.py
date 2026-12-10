@@ -155,12 +155,13 @@ def build(code,D,outdir):
     if code in RTL: s=s.replace('body{font-family','body{direction:rtl;font-family')
     assert "'" not in D['ALERT'], code+" ALERT में ASCII-apostrophe (JS टूटेगी) — ’ उपयोग करें"
     assert code in L15 or D.get('X_HI'), code+' X_HI'
-    if D.get('X_HI'):   # v2.4: जिस भाषा की तालिका में X_HI है (kn, bn), सिर्फ़ उसी में; बाक़ी पन्ने अक्षर-अक्षर वही
-        # v2.3: नई भाषा में घर की कड़ी उसी भाषा के घर पर, और हिंदी मूल की कड़ी का नाम उसी भाषा में (पन्ने पर देवनागरी नहीं)।
-        a='<a href="/" style="color:#1565C0;font-weight:700;text-decoration:none">'+K['EX_H']; assert s.count(a)==2, code+' घर की कड़ी'
-        s=s.replace(a,a.replace('href="/"','href="/%s/"'%code))
-        h='🇮🇳 हिंदी</a>'; assert s.count(h)==2 and D.get('X_HI'), code+' हिंदी कड़ी का नाम'
-        s=s.replace(h,'🇮🇳 '+D['X_HI']+'</a>')
+    # v2.8 (10-Dec-2026, पैनल-ऑडिट v1.1): en साँचे में घर की कड़ी अब /en/ (English होम) और हिंदी मूल की कड़ी का नाम "Hindi"।
+    # हर भाषा में घर की कड़ी उसी भाषा के होम पर (पहले X_HI वाली भाषाओं को छोड़ बाक़ी में हिंदी होम "/" पर जाती थी);
+    # हिंदी मूल की कड़ी का नाम: X_HI हो तो वही, वरना पहले जैसा "हिंदी" (उन पन्नों का पाठ अक्षरशः वही)।
+    a='<a href="/en/" style="color:#1565C0;font-weight:700;text-decoration:none">'+K['EX_H']; assert s.count(a)==2, code+' घर की कड़ी'
+    s=s.replace(a,a.replace('href="/en/"','href="/%s/"'%code))
+    h='🇮🇳 Hindi</a>'; assert s.count(h)==2, code+' हिंदी कड़ी का नाम'
+    s=s.replace(h,'🇮🇳 '+(D.get('X_HI') or 'हिंदी')+'</a>')
     if D.get('X_EG'):   # v2.4: नाम के खाने का उदाहरण ("e.g. RAJESH KUMAR") उसी भाषा के शब्द के साथ; नाम रोमन बड़े अक्षरों में ही (खाना वही माँगता है)
         e='placeholder="e.g. RAJESH KUMAR"'; assert s.count(e)==1, code+' नाम का उदाहरण'
         s=s.replace(e,'placeholder="'+D['X_EG']+'"')

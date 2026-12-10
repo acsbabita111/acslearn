@@ -225,6 +225,11 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
   if (css) one("</title>", "</title>\n<style>" + css + "</style>", "styleInject");
   one('href="/career.html"', 'href="/' + code + '/career.html"', "करियर-कड़ी", 2);
   one('href="/"', 'href="/' + code + '/"', "होम-कड़ी", 2);
+  /* (10-Dec-2026, पैनल-ऑडिट v1.1) मेन्यू के बाक़ी पते: हिंदी पन्ना कभी नहीं। उस भाषा का अपना पन्ना (links.js href_lang) हो तो वही,
+     वरना English (Founder का नियम 16-Nov-2026)। पहले 7 आइटम हिंदी पन्नों पर खुलते थे। */
+  require("./lib_menu_lang.js").readLinks().menu.forEach(function (m) {
+    if (m.key === "home") return; var to = (m.href_lang && m.href_lang[code]) || m.href_en; if (!to || to === m.href) return;
+    one('class="acs-mitem" href="' + m.href + '"', 'class="acs-mitem" href="' + to + '"', "मेन्यू-कड़ी " + m.key); });
   one('<script src="/assets/apt_strings.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',
     '<script>window.APT_LANG="' + code + '";</script>\n<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt_' + code + '.js"></script>\n<script src="/assets/apt_session_' + code + '.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>', "scripts");
   one("<!-- परत 1: CONFIG + LINKS -->", "<!-- layer 1: CONFIG + LINKS -->", "टिप्पणी");

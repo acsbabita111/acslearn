@@ -1,0 +1,19 @@
+<div id="coursesApp">
+<!-- courses-saaf v1.0 (10-Dec-2026, Founder): सिर्फ़ दो बड़े बटन (भाषा कोर्स, हुनर कोर्स); कोई लंबा वाक्य नहीं; बड़े साफ़ कार्ड।
+     भाषा दबाओ: भाषा के समूह; समूह दबाओ: उस समूह की भाषाएँ। हुनर दबाओ: हुनर के कोर्स। स्रोत: generator/data/courses_saaf/ -->
+<div class="cx-wrap">
+  <h1 class="cx-sr">कोर्स</h1>
+  <div class="cx-two" role="group" aria-label="कोर्स चुनें">
+    <button type="button" class="cx-big cx-big-bh" id="tab0" aria-pressed="false" aria-controls="sec0" onclick="goTab(0)"><span class="cx-bemo" aria-hidden="true">🗣️</span>भाषा कोर्स</button>
+    <button type="button" class="cx-big cx-big-hu" id="tab6" aria-pressed="false" aria-controls="sec6" onclick="goTab(6)"><span class="cx-bemo" aria-hidden="true">🛠️</span>हुनर कोर्स</button>
+  </div>
+  <div class="sec" id="sec0">
+    <div class="bk-box cx-khoj" id="bhKhoj">
+      <div class="bk-field"><input type="search" class="bk-input" id="bhashaSearch" placeholder="🔍 भाषा का नाम लिखो" aria-label="भाषा का नाम लिखो" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="bhKhojOut"/><button type="button" class="bk-clear" id="bhKhojClear" aria-label="खोज मिटाओ" style="display:none">✕</button></div>
+      <div class="bk-out" id="bhKhojOut" aria-live="polite" style="display:none"></div>
+    </div>
+    <div id="bhBrowse"><div id="bhashaGroups"></div><div id="bhGroupView" style="display:none"></div></div>
+  </div>
+  <div class="sec" id="sec6"><div class="bh-chips cx-hgrid" id="grid6"></div></div>
+</div>
+</div>

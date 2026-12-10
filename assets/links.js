@@ -3,6 +3,7 @@
    जगह: /assets/links.js
    ------------------------------------------------------------
    v5.2 (08-Dec-2026): labels.gu (ગુજરાતી, खेप गु-5; शब्द गुजराती पैनल-पैक जैसे)।
+   v6.0 (10-Dec-2026, पैनल-ऑडिट v1.1): courses.href_en = /courses/en/ (English कोर्स-पन्ना बना; अब तक 13 भाषाओं में कोर्स-मेन्यू हिंदी पन्ने पर खुलता था)।
    v5.9 (09-Dec-2026): labels.ne (नेपाली, खेप ने-5; मेन्यू के दस नाम नेपाली करियर-पन्ने के मेन्यू जैसे हूबहू (वाणी = वाणी), बाक़ी शब्द नेपाली पैनल-पैक और करियर-पन्ने जैसे)।
    v5.8 (09-Dec-2026): labels.pa (ਪੰਜਾਬੀ, खेप प-5; मेन्यू के दस नाम पंजाबी करियर-पन्ने के मेन्यू जैसे हूबहू (वाणी = ਵਾਣੀ), बाक़ी शब्द पंजाबी पैनल-पैक और करियर-पन्ने जैसे)।
    v5.7 (09-Dec-2026): labels.as (অসমীয়া, खेप अ-5; मेन्यू के दस नाम असमिया करियर-पन्ने के मेन्यू जैसे हूबहू (वाणी = বাণী), बाक़ी शब्द असमिया पैनल-पैक और करियर-पन्ने जैसे)।
@@ -27,7 +28,7 @@ const ACS_LINKS = {
     { key: "mission",  icon: "🎯", label: "मिशन",        href: "/hi/mission.html", label_en: "Mission", href_en: "/en/mission.html" },
     { key: "salah",    icon: "🧭", label: "सलाह",         href: "/hi/salah.html", label_en: "Counseling", href_en: "/en/counseling.html" },
     { key: "udyam",    icon: "🌍", label: "उद्यम",        href: "/udyam/", label_en: "Enterprises", href_en: "/en/industries/" },
-    { key: "courses",  icon: "📚", label: "कोर्स",        href: "/courses/hi/", label_en: "Courses", href_en: "/courses/hi/" },
+    { key: "courses",  icon: "📚", label: "कोर्स",        href: "/courses/hi/", label_en: "Courses", href_en: "/courses/en/" },
     /* (Founder-आदेश 14-Jul-2026) रजिस्ट्रेशन अब पहले guide-पृष्ठ खोले — 12 भूमिकाएँ,
        दस्तावेज़-सूची, अधिकार-कर्तव्य, टीम-योग्यताएँ; वहीं से form का बटन। menu-नाम वही (10-लॉक)। */
     { key: "register", icon: "📝", label: "रजिस्ट्रेशन",   href: "/registration-guide.html", label_en: "Registration", href_en: "/registration-guide.html" },

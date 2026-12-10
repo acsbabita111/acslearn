@@ -96,8 +96,9 @@ function registerOne(code) {
   /* ── (9) courses/hi गिनती ── */
   {
     const s = R("courses/hi/index.html"); const m = s.match(/(\d+) भाषाओं का पूरा कोर्स/);
-    if (!m) { console.log("⛔ गिनती-वाक्य नहीं मिला"); process.exit(1); }
-    edit("courses/hi/index.html", m[0], (Number(m[1]) + 1) + " भाषाओं का पूरा कोर्स", "गिनती " + m[1] + "→" + (Number(m[1]) + 1));
+    if (!m && s.indexOf("courses-saaf v1.0") > -1) console.log("  (कोर्स-सूची साफ़ रूप में: वहाँ गिनती-वाक्य नहीं, कुछ नहीं बदला)");   /* 10-Dec-2026 */
+    else if (!m) { console.log("⛔ गिनती-वाक्य नहीं मिला"); process.exit(1); }
+    else edit("courses/hi/index.html", m[0], (Number(m[1]) + 1) + " भाषाओं का पूरा कोर्स", "गिनती " + m[1] + "→" + (Number(m[1]) + 1));
   }
   /* ── (10) sw.js version bump ── */
   if (!NOSW) {

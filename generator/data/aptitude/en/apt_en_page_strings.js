@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/data/aptitude/en/apt_en_page_strings.js — v1.1 (12-Nov-2026: पूरी 120-प्रश्न परीक्षा English पन्ने पर; v1.0 09-Nov-2026)
+   generator/data/aptitude/en/apt_en_page_strings.js — v1.2 (10-Dec-2026: मेन्यू के पते links.js से, brand English होम पर) · v1.1 (12-Nov-2026: पूरी 120-प्रश्न परीक्षा English पन्ने पर; v1.0 09-Nov-2026)
    /en/aptitude-test.html दर्पण-पेज की अदला-बदली तालिका (परत-3)।
    मूल भाषा: हिंदी (/aptitude-test.html, build_specials v2.2 से बना)।
    हर जोड़ा: [पुराना, नया, गिनती] : build_mirror_apt.js गिनती-assert
@@ -53,27 +53,15 @@ module.exports = {
     ['aria-label="मेन्यू"', 'aria-label="Menu"', 1],
     ['aria-label="बंद करें"', 'aria-label="Close"', 1],
 
-    /* ---- baked menu (label_en + href_en, links.js से मेल) ---- */
-    ['<a class="acs-mitem" href="/"><span class="e">🏠</span> होम</a>',
-     '<a class="acs-mitem" href="/en/"><span class="e">🏠</span> Home</a>', 1],
-    ['<a class="acs-mitem" href="/hi/mission.html"><span class="e">🎯</span> मिशन</a>',
-     '<a class="acs-mitem" href="/en/mission.html"><span class="e">🎯</span> Mission</a>', 1],
-    ['<a class="acs-mitem" href="/hi/salah.html"><span class="e">🧭</span> सलाह</a>',
-     '<a class="acs-mitem" href="/en/counseling.html"><span class="e">🧭</span> Counseling</a>', 1],
-    ['<a class="acs-mitem" href="/udyam/"><span class="e">🌍</span> उद्यम</a>',
-     '<a class="acs-mitem" href="/en/industries/"><span class="e">🌍</span> Enterprises</a>', 1],
-    ['<a class="acs-mitem" href="/courses/hi/"><span class="e">📚</span> कोर्स</a>',
-     '<a class="acs-mitem" href="/courses/hi/"><span class="e">📚</span> Courses</a>', 1],
-    ['<a class="acs-mitem" href="/registration-guide.html"><span class="e">📝</span> रजिस्ट्रेशन</a>',
-     '<a class="acs-mitem" href="/registration-guide.html"><span class="e">📝</span> Registration</a>', 1],
-    ['<a class="acs-mitem" href="/verify/"><span class="e">🏆</span> प्रमाण पत्र</a>',
-     '<a class="acs-mitem" href="/verify/"><span class="e">🏆</span> Certificate</a>', 1],
-    ['<a class="acs-mitem" href="/hi/network.html"><span class="e">🤝</span> नेटवर्क</a>',
-     '<a class="acs-mitem" href="/hi/network.html"><span class="e">🤝</span> Network</a>', 1],
-    ['<a class="acs-mitem" href="/vani/"><span class="e">📱</span> वाणी</a>',
-     '<a class="acs-mitem" href="/vani/en/"><span class="e">📱</span> Vani</a>', 1],
-    ['<a class="acs-mitem" href="/contact/hi/"><span class="e">📞</span> संपर्क</a>',
-     '<a class="acs-mitem" href="/contact/hi/"><span class="e">📞</span> Contact</a>', 1],
+    /* ---- baked menu: label_en + href_en सीधे links.js से (v1.2, 10-Dec-2026, पैनल-ऑडिट v1.1)। पहले यहाँ हाथ से लिखे
+       पते थे और बासी हो गए थे: कोर्स, प्रमाण पत्र, नेटवर्क, संपर्क हिंदी पन्नों पर खुलते थे, जबकि उनके English पन्ने बन चुके थे। ---- */
+    ...require("../../../lib_menu_lang.js").readLinks().menu.map(function (m) {
+      if (!m.href_en || !m.label_en) throw new Error("links.js: English पता/नाम नहीं: " + m.key);
+      return ['<a class="acs-mitem" href="' + m.href + '"><span class="e">' + m.icon + '</span> ' + m.label + '</a>',
+              '<a class="acs-mitem" href="' + m.href_en + '"><span class="e">' + m.icon + '</span> ' + m.label_en + '</a>', 1];
+    }),
+    /* ऊपर की पट्टी का नाम (brand): English होम पर (पहले हिंदी होम "/" पर जाता था) */
+    ['<a class="acs-brand" href="/">', '<a class="acs-brand" href="/en/">', 1],
     ['<span class="e">🔑</span> लॉगिन / डैशबोर्ड', '<span class="e">🔑</span> Login / Dashboard', 1],
 
     /* ---- content (hero + झलक-खंड) ---- */

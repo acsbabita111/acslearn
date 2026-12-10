@@ -3858,7 +3858,6 @@ const OLD_PREFIX = [
   ["/level-", "/courses/hi/digital/ai-digital-master/"],
   ["/layer-", "/courses/hi/digital/ai-digital-master/"],
   ["/academy", "/courses/hi/"],
-  ["/courses/en/", "/courses/hi/"],
   ["/courses.html", "/courses/hi/"],
   ["/offline-courses.html", "/courses/hi/"],
   ["/courses/hi/vocational.html", "/courses/hi/"],

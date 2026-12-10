@@ -1,4 +1,8 @@
-/* /assets/rules-gate.js : v1.7 (09-Dec-2026)
+/* /assets/rules-gate.js : v1.8 (10-Dec-2026, पैनल-ऑडिट v1.1)
+   v1.8: करियर टेस्ट के ग़ैर-हिंदी पन्ने (जहाँ पैनल का भाषा-इंजन नहीं होता) पर परदा अब हिंदी में नहीं आता।
+     वहाँ उस भाषा के वाक्य /assets/i18n/apt_srv_<भाषा>.js से आते हैं (apt-pay.js "pack" देकर उसे लाता है; फ़ाइल तभी आती है
+     जब परदा सचमुच दिखाना हो)। फ़ाइल न मिले, तो परदा English में (हिंदी नहीं)। पैनल वाले पन्नों और हिंदी पन्ने का बर्ताव वही।
+   v1.7 (09-Dec-2026)
    v1.7 (मराठी पैनल म-0): देवनागरी लिपि वाली पैनल-भाषा (मराठी, पैक में dv) में "वाक्य पैक में मिला?" की जाँच "देवनागरी बची?" से नहीं,
      इंजन के full() से (पूरा बदला = उसी भाषा का वाक्य)। बाक़ी भाषाओं का बर्ताव अक्षर-अक्षर वही।
    v1.6 (खेप S-2 "सदस्यता ज़रूरी"): विद्यार्थी का नियम-पत्र 1.3; परदे का वाक्य अब सही भाग बताता है: नियम 6 (सालाना सदस्यता)। बाक़ी बर्ताव वही।
@@ -49,9 +53,22 @@ var GATE_HI = {
   noTr: "इस नियम-पत्र का अनुवाद अभी तैयार नहीं है। क़ानूनी मूल हिंदी में है।"
 };
 /* पैनल की भाषा हिंदी और English के अलावा हो, तो उस भाषा के वाक्य; एक भी वाक्य पैक में न मिले (देवनागरी बचे), तो null (तब English परदा) */
+/* (v1.8) पन्ने की भाषा (html lang), हिंदी और English के अलावा: करियर टेस्ट के पन्ने */
+function pageOwnLang() {
+  var dl = String(document.documentElement.getAttribute("lang") || "").toLowerCase().split("-")[0];
+  return (dl && dl !== "hi" && dl !== "en") ? dl : "";
+}
 function gateOwn() {
   try {
-    var I = window.ACS_PANEL_I18N; if (!I || !I.active || !I.lang || !I.tr) return null;
+    var I = window.ACS_PANEL_I18N;
+    if (!I || !I.active || !I.lang || !I.tr) {
+      /* (v1.8) पैनल-इंजन नहीं (करियर टेस्ट का पन्ना): उस भाषा के वाक्य apt_srv पैक से; एक भी न मिले तो English */
+      var pl = pageOwnLang(), P = pl && window.ACS_APT_SRV && window.ACS_APT_SRV[pl];
+      if (!P || !P.D) return null;
+      var q = { lang: pl }, kk;
+      for (kk in GATE_HI) { if (typeof P.D[GATE_HI[kk]] !== "string") return null; q[kk] = P.D[GATE_HI[kk]]; }
+      return q;
+    }
     var l = I.lang(); if (l === "hi" || l === "en") return null;
     var o = { lang: l }, k, t;
     var dv = typeof I.dv === "function" && I.dv() && typeof I.full === "function";   /* (v1.7) देवनागरी लिपि वाली भाषा (मराठी): "पूरा बदला?" इंजन के full() से */
@@ -63,6 +80,7 @@ function gateLang() {
   try { var I = window.ACS_PANEL_I18N; if (I && I.lang) return I.lang() === "hi" ? "hi" : "en"; } catch (e) {}   /* (v1.3) पैनल की हर ग़ैर-हिंदी भाषा: हिंदी वाला परदा नहीं */
   var dl = String(document.documentElement.getAttribute("lang") || "").toLowerCase();
   if (dl.indexOf("en") === 0) return "en";
+  if (pageOwnLang()) return "en";   /* (v1.8) करियर टेस्ट का ग़ैर-हिंदी पन्ना: हिंदी वाला परदा नहीं (अपनी भाषा, वरना English) */
   try { if (/\/dashboard\//.test(location.pathname) && localStorage.getItem("acs_dash_lang") && localStorage.getItem("acs_dash_lang") !== "hi") return "en"; } catch (e) {}
   return "hi";
 }
@@ -72,6 +90,12 @@ export function rulesGate(o) {
     var ov = document.getElementById("rulesGate");
     var EO = gateLang() === "en";
     var KO = EO ? gateOwn() : null;   /* (v1.3) पैनल की अपनी भाषा के वाक्य (हिंदी और English के अलावा) */
+    /* (v1.8) करियर टेस्ट का पन्ना: परदा दिखाने से ठीक पहले उस भाषा का पैक (o.pack) लाकर वाक्य लेना */
+    function withKO(fn) {
+      if (KO || !EO || !o.pack || !pageOwnLang()) { fn(); return; }
+      var go = function () { KO = gateOwn(); fn(); };
+      try { o.pack().then(go, go); } catch (e) { go(); }
+    }
     var HIL = 'href="/rules-consent-learner.html" target="_blank" rel="noopener" style="color:#1565C0;font-weight:700"';   /* हिंदी नियम-पत्र (क़ानूनी मूल) की कड़ी */
     function T(hi, en) { return EO ? en : hi; }
     function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -92,6 +116,7 @@ export function rulesGate(o) {
       status({}).then(function (r) {
         var st = (r && r.data) || {};
         if (!st.applies || !st.need) { done(); return; }
+        withKO(function () {
         if (KO) show('<h2 style="font-size:22px;margin:0 0 8px">' + esc(KO.h) + '</h2>' +
           '<p style="margin:0 0 10px">' + esc(KO.p1) + ' <b id="rulesGateVer">' + esc(st.current) + "</b>. " + esc(KO.p2) + "</p>" +
           '<p style="margin:0 0 10px"><a id="rulesGateLink" href="/en/rules-consent-learner.html" target="_blank" rel="noopener" style="color:#1565C0;font-weight:800">' + esc(KO.rdEn) + '</a><br><span id="rulesGateNote" style="' + EN + '">' + esc(KO.legal) + ' <a id="rulesGateHi" ' + HIL + ">" + esc(KO.hiLink) + "</a></span></p>" +
@@ -151,7 +176,9 @@ export function rulesGate(o) {
             msg.textContent = KO ? KO.err : T("सहमति दर्ज नहीं हो पाई। इंटरनेट देखकर दोबारा दबाएँ। (Could not record your consent. Check the internet and press again.)", "Could not record your consent. Check the internet and press again."); okb.disabled = false;
           });
         };
+        });
       }, function () {
+        withKO(function () {
         if (KO) show('<h2 style="font-size:22px;margin:0 0 8px">' + esc(KO.fh) + '</h2>' +
           '<p style="margin:0 0 6px">' + esc(KO.fp) + '</p>' +
           '<button id="rulesGateRetry" type="button" style="' + BTN + 'background:#1565C0;color:#fff">' + esc(KO.retry) + '</button>' + OUT);
@@ -163,6 +190,7 @@ export function rulesGate(o) {
           '<p style="margin:0 0 6px">इंटरनेट देखकर दोबारा कोशिश करें। (Check the internet and try again.)</p>' +
           '<button id="rulesGateRetry" type="button" style="' + BTN + 'background:#1565C0;color:#fff">दोबारा कोशिश करें (Try again)</button>' + OUT);
         document.getElementById("rulesGateRetry").onclick = function () { ask(); };
+        });
       });
     }
     ask();

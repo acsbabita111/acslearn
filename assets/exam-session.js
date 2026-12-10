@@ -1,5 +1,5 @@
 /* ============================================================================
-   /assets/exam-session.js : v1.6 (19-Nov-2026, खेप E-5: वेबसाइट पर भी कैमरे से चेहरे की जाँच) · v1.5 (19-Nov-2026, खेप E-4: वेबसाइट पर 3 चेतावनी, प्रमाणपत्र जाँच के बाद) · v1.4 (19-Nov-2026, खेप E-3: ऐप में चेहरे की जाँच) · v1.3 (19-Nov-2026, खेप E-2: ACS EXAM ऐप का ताला) · v1.2 (15-Nov-2026; v1.2 पैनल-4ख: प्रश्न/विकल्प भाषा-इंजन से सुरक्षित, विकल्प-अक्षर और कोर्स-नाम English पैनल में English; v1.1 13-Nov-2026)
+   /assets/exam-session.js : v1.7 (10-Dec-2026, भुगतान-द्वार ऑडिट: ₹100 वाले चांस का Razorpay-विवरण पैनल की भाषा में) · v1.6 (19-Nov-2026, खेप E-5: वेबसाइट पर भी कैमरे से चेहरे की जाँच) · v1.5 (19-Nov-2026, खेप E-4: वेबसाइट पर 3 चेतावनी, प्रमाणपत्र जाँच के बाद) · v1.4 (19-Nov-2026, खेप E-3: ऐप में चेहरे की जाँच) · v1.3 (19-Nov-2026, खेप E-2: ACS EXAM ऐप का ताला) · v1.2 (15-Nov-2026; v1.2 पैनल-4ख: प्रश्न/विकल्प भाषा-इंजन से सुरक्षित, विकल्प-अक्षर और कोर्स-नाम English पैनल में English; v1.1 13-Nov-2026)
    कोर्स की अंतिम परीक्षा का फ़ोन-इंजन (खेप 2)। dashboard.js इसे तभी लाता है जब विद्यार्थी "परीक्षा दें" दबाता है।
    Founder के नियम (13-Nov-2026): बैज या ₹100 · दिन में 2 परीक्षाएँ · 3 खंड x 40 प्रश्न · हर खंड 20 से 40 मिनट ·
    खंड 1 और 2 के बाद 1 से 5 मिनट का विराम · हर कोर्स में सबसे अच्छा अंक ही दर्ज · कोर्स के 5 हिस्सों का प्रतिशत, 7 दिन तक।
@@ -515,12 +515,14 @@
     busyCard("परीक्षा छोड़ी जा रही है…");
     C.call("examFinish", K({ sid: sid, cancel: true, reason: "user" })).then(function () { drop(); changed = true; appOff(); gate(); }).catch(function (e) { if (codeOf(e) === "gone") { drop(); appOff(); gate(); } else errCard(msgOf(e), gate); });
   }
+  /* (v1.7, 10-Dec-2026, भुगतान-द्वार ऑडिट) Razorpay की खिड़की पन्ने के बाहर खुलती है: उसका विवरण पैनल की चुनी भाषा में (हिंदी पैनल में वैसा ही) */
+  function rzT(x) { try { var I = window.ACS_PANEL_I18N; if (I && I.lang && I.lang() !== "hi") return I.tr(String(x)); } catch (e) {} return x; }
   function pay() {
     if (busy) return; busy = true; var m = $("xmMsg"); if (m) m.textContent = "⏳ भुगतान की तैयारी…";
     C.call("createAptitudeAttemptOrder", {}).then(function (o) {
       return C.loadRazorpay().then(function () {
         return new Promise(function (res, rej) {
-          var rz = new window.Razorpay({ key: o.keyId, order_id: o.orderId, amount: o.amount, currency: o.currency || "INR", name: "Applied Computer School", description: "एक परीक्षा का चांस ₹100",
+          var rz = new window.Razorpay({ key: o.keyId, order_id: o.orderId, amount: o.amount, currency: o.currency || "INR", name: "Applied Computer School", description: rzT("एक परीक्षा का चांस ₹100"),
             handler: function (rsp) { C.call("verifyAptitudeAttemptPayment", { razorpay_order_id: rsp.razorpay_order_id, razorpay_payment_id: rsp.razorpay_payment_id, razorpay_signature: rsp.razorpay_signature }).then(res, rej); },
             modal: { ondismiss: function () { rej({ message: "भुगतान पूरा नहीं हुआ।" }); } } });
           rz.open();

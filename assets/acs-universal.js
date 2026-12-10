@@ -1,4 +1,6 @@
 /* ============================================================
+   acs-universal.js v3.1 (10-Dec-2026, पैनल-ऑडिट v1.2: English-पन्ना और ?…/#… साथ) · v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा (फ़ाइल के अंत में): यूजर की चुनी भाषा, फिर मोबाइल की भाषा,
+       English मोबाइल वाले भारतीय से जगह पूछकर राज्य की भाषा, वरना English (Founder 10-Dec-2026)। 🌐 सूची से चुनी भाषा याद रहती है।
    acs-universal.js v2.11 (06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ):
    (क) पता ".../index.html" पर खुले, तो वही पन्ना साफ़ पते ".../" पर चला जाता है ("?" और "#" के बाद का हिस्सा साथ जाता है)।
        कारण: Google 876 पन्नों को दो-दो पतों से जानता था (310 पर उसने index.html वाला पता चुन लिया था)। GitHub Pages पर
@@ -173,7 +175,7 @@ function acsLangTargets(c){
 }
 function acsLangGo(c, ev){
   if(ev&&ev.preventDefault) ev.preventDefault();
-  try{ localStorage.setItem("acs_lang", c); localStorage.setItem("acs_dash_lang", c); }catch(e){}
+  try{ localStorage.setItem("acs_lang", c); localStorage.setItem("acs_dash_lang", c); localStorage.setItem("acs_lang_pick", c); }catch(e){}   /* v3.0: यूजर की चुनी भाषा (अपने-आप भाषा इसी को मानती है) */
   if(typeof ACS_PANEL_I18N!=="undefined" && ACS_PANEL_I18N && ACS_PANEL_I18N.has && ACS_PANEL_I18N.has(c)){
     ACS_PANEL_I18N.set(c);
     var pp=document.getElementById("acsTranslatePanel"); if(pp&&pp.classList) pp.classList.remove("open");
@@ -412,3 +414,123 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") acsCloseMe
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go);
   else go();
 })();
+
+/* ── v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा ──
+   Founder का आदेश (10-Dec-2026): "जिस भाषा बोलने वाले का भौगोलिक क्षेत्र / राज्य हो, वहाँ का भाषा या इंग्लिश, उपभोक्ता के
+   मोबाईल में जो डिफ़ॉल्ट भाषा हो, अगर अपने साइट में वो भाषा है तो उसी भाषा में खुले या फिर इंग्लिश में खुले।"
+   फ़ैसले (10-Dec): English मोबाइल वाले भारतीय से जगह पूछकर राज्य की भाषा; यूजर जो भाषा चुने वही रहे।
+   क्रम (साइट पर बाहर से आते ही, एक सत्र में एक बार; साइट के भीतर की कड़ी से आए, तो कुछ नहीं बदलता):
+     1. यूजर की चुनी भाषा (🌐 सूची या जगह-सवाल का जवाब; localStorage "acs_lang_pick") : वही।
+     2. मोबाइल की भाषा (navigator.languages में पहली जो साइट पर है), English न हो : वही।
+     3. मोबाइल English (या साइट पर न हो) और फ़ोन भारत के समय-क्षेत्र में : नीचे छोटा सवाल "📍 अपने राज्य की भाषा में खोलें?"।
+        "हाँ" = जगह की अनुमति; राज्य की भाषा साइट पर हो तो वही, वरना English। मना/English = English। ✕ = इस बार कुछ नहीं।
+        जगह फ़ोन में ही राज्य से मिलती है (assets/geo/in_state_lang.js, generator/build_jagah_bhasha.js); कहीं भेजी नहीं जाती।
+     4. भारत के बाहर, मोबाइल की भाषा साइट पर नहीं : English।
+   जाना: उसी पन्ने का उस भाषा वाला रूप (links.js के पते, फिर पता-नियम); वह न हो, तो उसी पन्ने का English रूप (v3.1);
+   वह भी न हो, तो होम-पन्ने से उस भाषा का होम, भीतरी पन्ना वहीं रहे। यूजर की चुनी भाषा (acs_lang_pick) कभी नहीं बदलती।
+   v3.1 (10-Dec-2026, ChatGPT-ऑडिट HOLD के दो सुधार): (1) ऊपर वाला English-पन्ना; (2) पते के ?… (जैसे utm_source, ref) और #…
+   नए पते पर वैसे ही साथ जाते हैं।
+   नहीं चलता: खोज-इंजन/जाँच-यंत्र (bot), पैनल (dashboard, join, ?lang=), 404। */
+(function(){
+  var KEY = "acs_lang_pick", ONCE = "acs_lang_auto_once";
+  var ALIAS = { iw: "he", "in": "id", fil: "tl", ji: "yi" };
+  function ls(k, v){ try{ if(v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); }catch(e){} return null; }
+  function have(c){ return c === "hi" || c === "en" || !!ACS_LANG_HOMES[c]; }
+  function isBot(){ var ua = navigator.userAgent || ""; return !!navigator.webdriver || /bot|crawl|spider|slurp|bingpreview|lighthouse|pagespeed|headless|inspectiontool|facebookexternalhit|whatsapp|telegram|preview/i.test(ua); }
+  function skipPage(){ var p = location.pathname || "/";
+    return /^\/(dashboard|admin|exam)\//.test(p) || /^\/(join|login|404)\.html$/.test(p) || /[?&]lang=/.test(location.search || "") ||
+      typeof ACS_PANEL_I18N !== "undefined" || !!document.querySelector('meta[name="robots"][content*="noindex"]'); }
+  function fromOutside(){ var r = document.referrer || ""; if(!r) return true; try{ return new URL(r).origin !== location.origin; }catch(e){ return true; } }
+  function deviceLang(){
+    var L = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || navigator.userLanguage || ""];
+    for(var i = 0; i < L.length; i++){ var c = String(L[i] || "").toLowerCase().split(/[-_]/)[0]; c = ALIAS[c] || c; if(c && have(c)) return c; }
+    return "";
+  }
+  function inIndia(){ try{ var z = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; return z === "Asia/Kolkata" || z === "Asia/Calcutta"; }catch(e){ return false; } }
+  function isHomePage(){ var s = (location.pathname || "/").split("/").filter(Boolean); return s.length === 0 || (s.length === 1 && (s[0] === "index.html" || s[0] === "en" || !!ACS_LANG_HOMES[s[0]])); }
+  /* उसी पन्ने का उस भाषा वाला पता: links.js का मेन्यू पहले (उद्यम, सलाह जैसे पन्नों के पते भाषा में अलग हैं), फिर पता-नियम */
+  function targets(c){
+    var p = location.pathname || "/", out = [], L = window.ACS_LINKS;
+    if(L && L.menu) L.menu.forEach(function(m){
+      var all = [m.href, m.href_en].concat(m.href_lang ? Object.keys(m.href_lang).map(function(k){ return m.href_lang[k]; }) : []);
+      if(all.indexOf(p) < 0) return;
+      var t = c === "hi" ? m.href : (c === "en" ? m.href_en : ((m.href_lang && m.href_lang[c]) || ""));
+      if(t) out.push(t);
+    });
+    return out.concat(acsLangTargets(c));
+  }
+  /* v3.1: पते के ?… और #… साथ ले जाओ (नए पते में पहले से ? हो तो & से जोड़ो; उसमें अपना # हो तो वही रहे) */
+  function keep(u){
+    var s = location.search || "", h = location.hash || "";
+    if(u.indexOf("#") > -1) h = "";
+    if(s && u.indexOf("?") > -1) s = "&" + s.slice(1);
+    return u + s + h;
+  }
+  function go(c){
+    var cur = acsPathLang(); if(cur === c) return;
+    /* v3.1: चुनी भाषा का पन्ना न हो, तो उसी पन्ने का English रूप (हिंदी चुनी हो या पन्ना पहले से English हो, तो नहीं) */
+    var list = targets(c).concat((c !== "en" && c !== "hi" && cur !== "en") ? targets("en") : []), i = 0, here = location.pathname, home = isHomePage();
+    function next(){
+      if(i >= list.length || typeof fetch !== "function"){ if(home) location.replace(keep(acsLangHome(c))); return; }
+      var u = list[i++]; if(u === here) return next();
+      fetch(u, { method: "HEAD" }).then(function(r){ if(r && r.ok) location.replace(keep(u)); else next(); }).catch(next);
+    }
+    next();
+  }
+  /* जगह → राज्य (फ़ोन में ही) */
+  function pip(x, y, R){ var c = false; for(var i = 0, j = R.length - 1; i < R.length; j = i++){ var xi = R[i][0], yi = R[i][1], xj = R[j][0], yj = R[j][1];
+    if(((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi) + xi)) c = !c; } return c; }
+  function stateOf(lat, lon){
+    var D = window.ACS_STATE_LANG, best = null, bd = 1e9; if(!D || !D.s) return null;
+    for(var i = 0; i < D.s.length; i++){ var s = D.s[i];
+      for(var j = 0; j < s.p.length; j++){ var R = s.p[j]; if(pip(lon, lat, R)) return s;
+        for(var k = 0; k < R.length; k++){ var dx = R[k][0] - lon, dy = R[k][1] - lat, d = dx * dx + dy * dy; if(d < bd){ bd = d; best = s; } } } }
+    return bd < 0.09 ? best : null;   /* सीमा/समुद्र-तट की छोटी चूक: लगभग 30 km तक सबसे पास का राज्य */
+  }
+  window.acsStateOf = stateOf;   /* जाँच-यंत्र (generator/dev_auto_lang_check.js) के लिए */
+  function ask(cur){
+    if(!navigator.geolocation){ ls(KEY, "en"); go("en"); return; }
+    var hiP = cur === "hi", b = document.createElement("div");
+    b.id = "acsJagah"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", hiP ? "भाषा चुनें" : "Choose language");
+    b.innerHTML = '<div class="acs-jg-t">' + (hiP ? '📍 अपने राज्य की भाषा में खोलें?<br><span lang="en">Open in your state’s language?</span>' : '📍 Open in your state’s language?') + '</div>' +
+      '<div class="acs-jg-b"><button type="button" class="acs-jg-yes">' + (hiP ? '📍 हाँ · Yes' : '📍 Yes') + '</button><button type="button" class="acs-jg-en">English</button>' +
+      '<button type="button" class="acs-jg-x" aria-label="' + (hiP ? 'बंद करें' : 'Close') + '">✕</button></div>' +
+      '<div class="acs-jg-n">' + (hiP ? 'जगह सिर्फ़ आपके फ़ोन में रहती है।' : 'Your location stays on your phone.') + '</div>';
+    var st = document.createElement("style");
+    st.textContent = "#acsJagah{position:fixed;left:10px;right:10px;bottom:12px;z-index:99999;max-width:520px;margin:0 auto;background:#0B1F3A;color:#F5F7FA;border:3px solid #F9A825;border-radius:16px;padding:14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.35);font-size:18px;line-height:1.5}" +
+      "#acsJagah .acs-jg-t{font-weight:800}#acsJagah .acs-jg-b{display:flex;gap:10px;justify-content:center;margin-top:10px;flex-wrap:wrap}" +
+      "#acsJagah button{font:inherit;font-weight:800;border-radius:12px;min-height:48px;padding:8px 18px;cursor:pointer;border:2px solid #F9A825}" +
+      "#acsJagah .acs-jg-yes{background:#F9A825;color:#0B1F3A}#acsJagah .acs-jg-en{background:#F5F7FA;color:#0B1F3A}#acsJagah .acs-jg-x{background:transparent;color:#F5F7FA;min-width:48px}" +
+      "#acsJagah .acs-jg-n{font-size:16px;opacity:.85;margin-top:8px}#acsJagah button:focus-visible{outline:3px solid #fff;outline-offset:2px}";
+    document.head.appendChild(st); document.body.appendChild(b);
+    function close(){ if(b.parentNode) b.parentNode.removeChild(b); }
+    function pick(c){ c = have(c) ? c : "en"; ls(KEY, c); close(); go(c); }
+    b.querySelector(".acs-jg-en").onclick = function(){ pick("en"); };
+    b.querySelector(".acs-jg-x").onclick = close;
+    b.querySelector(".acs-jg-yes").onclick = function(){
+      b.querySelector(".acs-jg-t").textContent = "📍 …";
+      navigator.geolocation.getCurrentPosition(function(pos){
+        function done(){ var s = stateOf(pos.coords.latitude, pos.coords.longitude); pick(s ? s.l : "en"); }
+        if(window.ACS_STATE_LANG) return done();
+        var sc = document.createElement("script"); sc.src = "/assets/geo/in_state_lang.js"; sc.onload = done; sc.onerror = function(){ pick("en"); };
+        document.head.appendChild(sc);
+      }, function(){ pick("en"); }, { timeout: 15000, maximumAge: 600000, enableHighAccuracy: false });
+    };
+  }
+  function decide(){
+    try{
+      if(isBot() || skipPage()) return;
+      try{ if(sessionStorage.getItem(ONCE)) return; sessionStorage.setItem(ONCE, "1"); }catch(e){}
+      if(!fromOutside()) return;
+      var cur = acsPathLang(), p = ls(KEY);
+      if(p && have(p)){ if(p !== cur) go(p); return; }          /* यूजर जो भाषा चुने वही रहे */
+      var d = deviceLang();
+      if(d && d !== "en"){ if(d !== cur) go(d); return; }        /* मोबाइल की भाषा साइट पर है */
+      if(inIndia()){ ask(cur); return; }                          /* English मोबाइल, भारत: जगह पूछकर राज्य की भाषा */
+      if(cur !== "en") go("en");                                  /* बाक़ी: English */
+    }catch(e){}
+  }
+  window.acsAutoLang = { decide: decide, deviceLang: deviceLang, targets: targets, KEY: KEY };
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", decide); else decide();
+})();
+/* acs-auto-lang: अंत (पैनल-भाषा-पैक का पहुँच-जाँच यह खंड नहीं पढ़ता: skipPage से पैनल पर यह चलता ही नहीं) */

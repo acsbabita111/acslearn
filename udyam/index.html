@@ -2179,16 +2179,10 @@ window.showToast=showToast;
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'hi',includedLanguages:'en,hi,kn,mr,te,ta,bn,gu,pa,ur'},'google_translate_element');};
 
 // INIT
-document.addEventListener('DOMContentLoaded',function(){
-  initStateDropdowns();
-  initStateJobDropdown();
-  initEmbassyDropdown();
-  renderSectors();
-});
-initStateDropdowns();
-initStateJobDropdown();
-initEmbassyDropdown();
-renderSectors();
+/* init-ek-baar v1.0 (generator/sudhar_init_ek_baar.js) */
+var __acsInitDone=false;
+function __acsInitOnce(){ if(__acsInitDone) return; __acsInitDone=true; initStateDropdowns(); initStateJobDropdown(); initEmbassyDropdown(); renderSectors(); }
+if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded',__acsInitOnce); } else { __acsInitOnce(); }
 </script>
 
 <!-- home से deep-link: #jobs → नौकरी tab, #udyam → स्वरोजगार/उद्यम tab -->

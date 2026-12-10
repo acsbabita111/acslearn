@@ -1,5 +1,5 @@
 /* ============================================================
-   dev_menu_lang_check.js v1.0 (जाँच-यंत्र, 21-Nov-2026, खेप M-1)
+   dev_menu_lang_check.js v1.1 (जाँच-यंत्र, 21-Nov-2026, खेप M-1; v1.1 10-Dec-2026: सब पैनल-भाषाएँ, links.js से)
    Founder का आदेश (21-Nov-2026): पैनल की चारों भाषाओं (हिंदी, English, कन्नड़, बांग्ला) में मेन्यू का हर आइटम उसी
    भाषा के पन्ने पर खुले। यह यंत्र 4 × 10 की तालिका बनाता है: हर भाषा में हर मेन्यू-आइटम कहाँ खुलता है।
      ✅ = उसी भाषा का पन्ना · 🔄 = पन्ना पैनल की भाषा में अपने-आप बदलता है (रजिस्ट्रेशन गाइड)
@@ -15,9 +15,13 @@ const fs = require("fs"), path = require("path");
 const M = require("./lib_menu_lang.js");
 const ROOT = M.ROOT, STRICT = process.argv.indexOf("--strict") > -1;
 const L = M.readLinks();
-const LG = ["hi", "en", "kn", "bn"];
+/* (v1.1, 10-Dec-2026, पैनल-ऑडिट, Founder: "मेनू के सभी आइटम का जांच कर बताओ की सभी 14 भाषा आपस में सिंक है या नहीं"):
+   भाषाएँ हाथ से नहीं लिखी: हिंदी, English और links.js के labels की हर भाषा (अभी 12) = 14। हर भाषा में मेन्यू के सब नाम भी (labels की हर कुंजी)। */
+const LG = ["hi", "en"].concat(Object.keys(L.labels || {}));
+const LKEYS = L.menu.map(m => m.key);
 let fail = 0, pend = 0;
 const bad = m => { console.log("  ❌ " + m); fail++; };
+for (const lg of Object.keys(L.labels || {})) { const lb = L.labels[lg], miss = LKEYS.filter(k => !lb[k] || !String(lb[k]).trim()); if (miss.length) bad(lg + ": मेन्यू के नाम नहीं: " + miss.join(", ")); }
 
 function urlFor(m, lang) {
   if (lang === "hi") return m.href;
@@ -53,4 +57,4 @@ for (const k of Object.keys(M.PAGES)) {
 }
 console.log("बाक़ी (🟡/🔴): " + pend);
 if (fail || (STRICT && pend)) { console.log("⛔ dev_menu_lang_check: FAIL " + (fail || pend)); process.exit(1); }
-console.log("🏁 dev_menu_lang_check v1.0 : पास (बाक़ी काम " + pend + ")");
+console.log("🏁 dev_menu_lang_check v1.1 : पास (" + LG.length + " भाषाएँ; बाक़ी काम " + pend + ")");

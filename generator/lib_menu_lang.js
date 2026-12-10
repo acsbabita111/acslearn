@@ -28,7 +28,8 @@ const LANGS = {
 const PAGES = {
   verify:  { src: "verify/index.html",     make: ["en"], hiOwner: "build_specials.js" },   /* हिंदी पन्ना build_specials.js लिखता है */
   contact: { src: "contact/hi/index.html", make: ["en"] },
-  network: { src: "hi/network.html",       make: ["en"] }
+  network: { src: "hi/network.html",       make: ["en"] },
+  courses: { src: "courses/hi/index.html", make: ["en"] }
 };
 
 function readLinks() {

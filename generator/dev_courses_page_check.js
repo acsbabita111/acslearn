@@ -1,4 +1,4 @@
-/* dev_courses_page_check.js v1.4 (24-Nov-2026: गिनती में सिर्फ़ भाषाएँ; ऊपर का बड़ा अंक, title, og:title, ItemList, description और लिपि-गिनती data से) · v1.3 (24-Nov-2026: भाषा-खोज के दो नए असेट पन्ने के script-क्रम में; असली mount + "japani" खोज नक़ली-DOM में; हर भाषा-कार्ड #shuru पर) · v1.2 (13-Sep-2026 रात: आलसी-render + 50-खेप जाँच, ऑडिट H1) · v1.1 (13-Sep-2026: तीन-लिपि कार्ड नियम t3/seal + नाम-एकरूपता + ACS-टैग निषेध) · v1.0 (10-Sep-2026) — /courses/hi/ पेज का असली-render check-robot
+/* dev_courses_page_check.js v2.0 (10-Dec-2026: पन्ना साफ़ रूप में: दो बटन, समूह से भाषाएँ, हुनर; कार्ड का नाम BhashaKhoj.coreHi/coreEn से; t3 अब सिर्फ़ चेतावनी) · v1.4 (24-Nov-2026: गिनती में सिर्फ़ भाषाएँ; ऊपर का बड़ा अंक, title, og:title, ItemList, description और लिपि-गिनती data से) · v1.3 (24-Nov-2026: भाषा-खोज के दो नए असेट पन्ने के script-क्रम में; असली mount + "japani" खोज नक़ली-DOM में; हर भाषा-कार्ड #shuru पर) · v1.2 (13-Sep-2026 रात: आलसी-render + 50-खेप जाँच, ऑडिट H1) · v1.1 (13-Sep-2026: तीन-लिपि कार्ड नियम t3/seal + नाम-एकरूपता + ACS-टैग निषेध) · v1.0 (10-Sep-2026) — /courses/hi/ पेज का असली-render check-robot
    जन्म-कारण: ALL27-शृंखला की courses_data में `}, , {` ख़ाली-slot (PJ138 हटाते-सरकाते छूटा) —
    node --check इसे वैध मानता है, data-गिनती वाले यंत्र इसे छोड़ देते हैं, पर browser में
    kkbCourse() की for-loop `undefined.id` पर टूटती है → renderBhasha रुका → init() अधूरा →
@@ -35,84 +35,109 @@ ok(arrs.G.length >= 7, "KKB_GROUPS < 7 समूह");
 ok(new Set(gIds).size === gIds.length, "KKB_GROUPS में id-दोहराव");
 gIds.forEach(id => ok(byId[id], "समूह-id data में नहीं: " + id));
 arrs.POP.forEach(id => ok(byId[id], "popular-id data में नहीं: " + id));
-const goldExpected = gIds.filter(id => ((byId[id] || {}).name_hi || "").indexOf("प्रमाणपत्र कोर्स") > -1).length;
 /* url जीवित */
 gIds.forEach(id => { const u = (byId[id] || {}).url; ok(u, "url-रहित भाषा: " + id); if (u) ok(fs.existsSync(path.join(ROOT, u.replace(/\/$/, "/index.html"))), "मरी कड़ी: " + id + " → " + u); });
 
-/* ── (C) पेज का असली inline-JS नक़ली-DOM में ── */
+/* ── (C) पेज का असली inline-JS नक़ली-DOM में (v2.0, 10-Dec-2026: साफ़ रूप, Founder "सिर्फ 2 बटन, कोई भाषण नहीं, बड़े साफ़ कार्ड") ── */
 const lines = html.split("\n");
 const start = lines.findIndex(l => l.trim() === "<script>");
 const end = lines.findIndex((l, i) => i > start && l.includes("</script>"));
 ok(start > 0 && end > start, "inline <script> नहीं मिला");
 const inline = lines.slice(start + 1, end).join("\n");
+ok(html.indexOf("courses-saaf v1.0") > -1, "पन्ना साफ़ रूप में नहीं (node generator/sudhar_courses_saaf.js)");
 const store = {};
-const mkEl = id => ({ id, innerHTML: "", textContent: "", value: "", style: {}, children: [], appendChild() {}, querySelectorAll() { return []; }, querySelector() { return null; },
-  classList: { add() {}, remove() {}, toggle() {}, contains() { return false; } }, setAttribute() {}, removeAttribute() {}, getAttribute() { return ""; }, addEventListener() {} });
+const mkEl = id => {
+  const o = { id, innerHTML: "", textContent: "", value: "", style: {}, children: [], _cls: {}, _at: {},
+    appendChild() {}, querySelectorAll() { return []; }, querySelector() { return null; },
+    setAttribute(k, v) { o._at[k] = String(v); }, removeAttribute(k) { delete o._at[k]; }, getAttribute(k) { return o._at[k] || null; },
+    addEventListener() {}, scrollIntoView() {}, focus() {} };
+  o.classList = { add(c) { o._cls[c] = 1; }, remove(c) { delete o._cls[c]; }, toggle(c, on) { if (on === undefined) on = !o._cls[c]; if (on) o._cls[c] = 1; else delete o._cls[c]; return on; }, contains(c) { return !!o._cls[c]; } };
+  return o;
+};
 const idsInHtml = new Set((html.match(/\sid="([^"]+)"/g) || []).map(x => x.replace(/^\sid="|"$/g, "")));
 const el = id => { if (!idsInHtml.has(id)) return null; /* असली DOM-नियम: अनजान id = null */
-  if (!store[id]) { store[id] = mkEl(id); if (/^eduFilter\d$/.test(id)) store[id].value = "all"; } return store[id]; };
+  if (!store[id]) store[id] = mkEl(id); return store[id]; };
 const fakeWin = { location: { hash: "", search: "", pathname: "/courses/hi/" }, addEventListener() {}, scrollTo() {}, navigator: { language: "hi" },
   localStorage: { getItem() { return null; }, setItem() {}, removeItem() {} } };
 fakeWin.sessionStorage = fakeWin.localStorage;
-const fakeDoc = { getElementById: el, querySelectorAll() { return []; }, querySelector() { return null; }, addEventListener() {}, readyState: "complete", body: {},
-  createElement() { return mkEl("_tmp"); } };
-/* पेज के script-क्रम से (courses_data → bhasha_khoj_data → bhasha-khoj → academic_subjects → subject_slugs → mg_names → udyam_data → inline) */
-const seq = ["assets/courses_data.js", "assets/bhasha_khoj_data.js", "assets/bhasha-khoj.js", "assets/academic_subjects.js", "assets/subject_slugs.js", "assets/mg_names.js", "assets/udyam_data.js"];
-seq.forEach(f => ok(fs.existsSync(path.join(ROOT, f)), "asset नहीं: " + f));
-let initErr = null; let renderTabRef = [];
+const fakeDoc = { getElementById: el, querySelectorAll() { return []; }, querySelector() { return null; }, addEventListener() {}, readyState: "complete", body: mkEl("_body"),
+  documentElement: mkEl("_html"), createElement() { return mkEl("_tmp"); } };
+fakeDoc.documentElement.lang = "hi";
+fakeWin.document = fakeDoc;
+/* पेज के script-क्रम से (courses_data → bhasha_khoj_data → bhasha-khoj → inline) */
+const seq = ["assets/courses_data.js", "assets/bhasha_khoj_data.js", "assets/bhasha-khoj.js"];
+seq.forEach(f => ok(html.indexOf('<script src="/' + f + '"></script>') > -1, "पन्ने में script नहीं: " + f));
+let initErr = null;
 try {
-  const code = seq.map(f => R(f)).join("\n;\n") + "\n;\n" + inline + "\n;\n try { init(); } catch (e) { __initErr(e); }\n try { window.goTab(6); } catch (e) { __initErr(e); }\n __renderTabRef([1,2,3,4,5].map(t => () => renderTab(t)));";
-  new Function("window", "document", "location", "localStorage", "sessionStorage", "navigator", "addEventListener", "__initErr", "__renderTabRef", code)
-    (fakeWin, fakeDoc, fakeWin.location, fakeWin.localStorage, fakeWin.sessionStorage, fakeWin.navigator, fakeWin.addEventListener, e => { initErr = e; }, arr => { renderTabRef = arr; });
+  const code = seq.map(f => R(f)).join("\n;\n") + "\n;\n" + inline + "\n;\n";
+  new Function("window", "document", "location", "localStorage", "sessionStorage", "navigator", "addEventListener", "self", code)
+    (fakeWin, fakeDoc, fakeWin.location, fakeWin.localStorage, fakeWin.sessionStorage, fakeWin.navigator, fakeWin.addEventListener, fakeWin);
 } catch (e) { initErr = e; }
 ok(!initErr, "पेज-JS टूटा: " + (initErr && (initErr.message + " @ " + String(initErr.stack).split("\n")[1])));
+const W = name => (typeof fakeWin[name] === "function") ? fakeWin[name] : null;
 const chips = h => (String(h || "").match(/class="bh-chip[" ]/g) || []).length;
-const gold = h => (String(h || "").match(/bh-chip-full/g) || []).length;
-const groupsHtml = (store.bhashaGroups || {}).innerHTML;
-ok(chips(groupsHtml) === gIds.length, "भाषा-समूह chips " + chips(groupsHtml) + " ≠ data " + gIds.length + " (सूची ख़ाली/अधूरी)");
-ok(gold(groupsHtml) === goldExpected, "सुनहरी chips " + gold(groupsHtml) + " ≠ अपेक्षित " + goldExpected);
-ok(chips((store.bhPopular || {}).innerHTML) === arrs.POP.length, "⭐ popular chips " + chips((store.bhPopular || {}).innerHTML) + " ≠ " + arrs.POP.length);
-ok(/<details/.test(String(groupsHtml)) && (String(groupsHtml).match(/<details/g) || []).length === arrs.G.length, "समूह-accordion गिनती ≠ " + arrs.G.length);
-/* v1.1 (13-Sep): तीन-लिपि कार्ड नियम — हर भाषा-प्रविष्टि में t3 (3-4 पंक्तियाँ) + seal; render में lc-hi/lc-nat/lc-en हर कार्ड पर */
-gIds.forEach(id => { const c = byId[id] || {}; ok(Array.isArray(c.t3) && c.t3.length >= 3 && c.t3.length <= 4 && c.t3.every(x => x && String(x).trim()), "t3 (तीन-लिपि नाम) अधूरा: " + id); ok(c.seal && String(c.seal).trim(), "seal (लिपि-मुहर) नहीं: " + id); ok(!/ACS काम की भाषा/.test(c.name_hi || ""), "पुराना 'ACS काम की भाषा' टैग बचा: " + id); ok(/बोलने का प्रमाणपत्र कोर्स \(Certificate in Spoken /.test(c.name_hi || ""), "नाम-एकरूपता टूटी: " + id); });
-const cnt = (h, cls) => (String(h || "").match(new RegExp('class="' + cls + '"', "g")) || []).length;
-ok(cnt(groupsHtml, "lc-hi") === gIds.length && cnt(groupsHtml, "lc-nat") === gIds.length && cnt(groupsHtml, "lc-en") === gIds.length, "कार्ड में तीन-लिपि पंक्तियाँ अधूरी (hi/nat/en ≠ " + gIds.length + ")");
-ok(cnt(groupsHtml, "lc-alt") === gIds.filter(id => (byId[id].t3 || []).length === 4).length, "चार-लिपि कार्ड गिनती ≠ data");
-ok(!/\[\s*[\u0900-\u097F]/.test(String(groupsHtml)), "कार्ड-पाठ में चौकोर कोष्ठक");
-/* tab-6 हुनर-सूची (03-Oct: भाषा tab-0, हुनर tab-6 — अलग-अलग) + बाक़ी tab */
-const g0 = (store.grid6 || {}).innerHTML || "";
-ok(chips(g0) > 0, "tab-6 हुनर-सूची ख़ाली (grid6)");
-ok(chips(g0) >= 8, "tab-6 हुनर chips " + chips(g0) + " < 8 (SE024 समेत पूरे हुनर-कोर्स)");
-/* v1.2 (13-Sep, ऑडिट H1): आलसी-render — init पर सिर्फ़ tab-0; बाक़ी tab renderTab(t) से; 50-खेप में "और देखें" अनिवार्य जब सूची >50 */
-[1, 2, 3, 4, 5].forEach(t => ok(((store["grid" + t] || {}).innerHTML || "").length === 0, "tab-" + t + " init पर render हुआ (आलसी-render नियम टूटा)"));
-try { renderTabRef.forEach(fn => fn()); } catch (e) { ok(false, "renderTab(1..5) टूटा: " + e.message); }
-[1, 2, 3, 4, 5].forEach(t => ok(((store["grid" + t] || {}).innerHTML || "").length > 50, "tab-" + t + " grid ख़ाली"));
-[1, 2, 3].forEach(t => { const h = (store["grid" + t] || {}).innerHTML || ""; ok((h.match(/class="course-card"/g) || []).length <= 50 && /और देखें/.test(h), "tab-" + t + " 50-खेप नियम टूटा (कार्ड " + (h.match(/class="course-card"/g) || []).length + ")"); });
-/* v1.3 (24-Nov): भाषा-खोज असली mount (नक़ली-DOM) + कार्ड सीधे पाठ पर */
-ok(fakeWin.__bhK && fakeWin.__bhK.index && fakeWin.__bhK.index.length === gIds.length, "भाषा-खोज mount नहीं हुआ (सूचकांक " + (fakeWin.__bhK && fakeWin.__bhK.index ? fakeWin.__bhK.index.length : 0) + " ≠ " + gIds.length + ")");
-if (fakeWin.__bhK) {
-  store.bhashaSearch.value = "japani"; fakeWin.__bhK.render();
+const S = id => store[id] || mkEl(id);
+/* दो बटन: पहले कोई खंड खुला नहीं; भाषा दबाओ = भाषा-खंड; हुनर दबाओ = हुनर-खंड */
+ok(!S("sec0").classList.contains("active") && !S("sec6").classList.contains("active"), "पन्ना खुलते ही कोई खंड खुला (पहले सिर्फ़ दो बटन)");
+ok(W("goTab"), "goTab नहीं"); if (W("goTab")) { try { W("goTab")(0); } catch (e) { ok(false, "goTab(0) टूटा: " + e.message); } }
+ok(S("sec0").classList.contains("active") && !S("sec6").classList.contains("active"), "भाषा बटन: भाषा-खंड नहीं खुला");
+ok(S("tab0").getAttribute("aria-pressed") === "true" && S("tab6").getAttribute("aria-pressed") === "false", "भाषा बटन: aria-pressed ठीक नहीं");
+const groupsHtml = S("bhashaGroups").innerHTML || "";
+const gCards = (groupsHtml.match(/class="cx-gcard"/g) || []).length;
+ok(gCards === arrs.G.length, "भाषा-समूह कार्ड " + gCards + " ≠ " + arrs.G.length);
+ok(chips(groupsHtml) === 0, "समूह-सूची में भाषा-कार्ड (समूह दबाने से पहले भाषाएँ नहीं दिखनी चाहिए)");
+/* हर समूह खोलो: उसकी हर भाषा का कार्ड, नाम + दूसरी पंक्ति, कड़ी #shuru पर, नाम में "प्रमाणपत्र" या [ ] नहीं */
+let allCards = 0; const noName = [], badHref = [];
+arrs.G.forEach((g, gi) => {
+  if (!W("cxOpenGroup")) return;
+  try { W("cxOpenGroup")(gi); } catch (e) { ok(false, "cxOpenGroup(" + gi + ") टूटा: " + e.message); return; }
+  const v = S("bhGroupView").innerHTML || "";
+  ok(chips(v) === g.ids.length, "समूह " + gi + ": कार्ड " + chips(v) + " ≠ " + g.ids.length);
+  ok(v.indexOf("cxCloseGroup()") > -1, "समूह " + gi + ": वापसी-बटन नहीं");
+  ok(S("bhashaGroups").style.display === "none" && S("bhGroupView").style.display !== "none", "समूह " + gi + ": खोलने पर समूह-सूची नहीं छिपी");
+  allCards += chips(v);
+  (v.match(/<a class="bh-chip[^>]*>[\s\S]*?<\/a>/g) || []).forEach(a => {
+    const nm = (a.match(/<span class="cx-name">([^<]*)<\/span>/) || [])[1] || "", sub = (a.match(/<span class="cx-sub">([^<]*)<\/span>/) || [])[1] || "";
+    if (!nm.trim() || !sub.trim() || /प्रमाणपत्र|\[|\]/.test(nm)) noName.push(nm + "|" + sub);
+    if (!/href="[^"]+#shuru"/.test(a)) badHref.push(a.slice(0, 80));
+  });
+});
+ok(W("cxOpenGroup") && allCards === gIds.length, "सब समूहों के कार्ड " + allCards + " ≠ data " + gIds.length);
+ok(noName.length === 0, "कार्ड का नाम ख़ाली/लंबा/[ ] वाला (" + noName.length + "): " + noName.slice(0, 4).join(", "));
+ok(badHref.length === 0, "भाषा-कार्ड की कड़ी #shuru पर नहीं (" + badHref.length + ")");
+if (W("cxCloseGroup")) { try { W("cxCloseGroup")(); } catch (e) { ok(false, "cxCloseGroup टूटा: " + e.message); } }
+ok(S("bhashaGroups").style.display !== "none" && S("bhGroupView").style.display === "none", "वापसी-बटन से समूह-सूची वापस नहीं");
+/* हुनर */
+if (W("goTab")) { try { W("goTab")(6); } catch (e) { ok(false, "goTab(6) टूटा: " + e.message); } }
+ok(S("sec6").classList.contains("active") && !S("sec0").classList.contains("active"), "हुनर बटन: हुनर-खंड नहीं खुला");
+const g6 = S("grid6").innerHTML || "";
+ok(chips(g6) >= 8, "हुनर-कार्ड " + chips(g6) + " < 8");
+ok(!/प्रमाणपत्र/.test((g6.match(/<span class="cx-name">[^<]*/g) || []).join("")), "हुनर-कार्ड के नाम में \"प्रमाणपत्र\" (छोटा नाम चाहिए)");
+/* भाषा-खोज असली mount + कार्ड सीधे पाठ पर */
+const K = fakeWin.__bhK;
+ok(K && K.index && K.index.length === gIds.length, "भाषा-खोज mount नहीं हुआ (सूचकांक " + (K && K.index ? K.index.length : 0) + " ≠ " + gIds.length + ")");
+if (K && typeof K.render === "function") {
+  S("bhashaSearch").value = "japani"; K.render();
   const jp = gIds.find(id => /\/japanese\/$/.test((byId[id] || {}).url || ""));
-  const out = (store.bhKhojOut || {}).innerHTML || "";
+  const out = S("bhKhojOut").innerHTML || "";
   ok(jp && out.indexOf((byId[jp] || {}).url + "#shuru") > -1, "\"japani\" खोज पर जापानी कार्ड नतीजा-डिब्बे में नहीं");
-  ok((store.bhashaGroups || {}).style.display === "none", "खोजते समय भाषा-समूह नहीं छिपे");
-  store.bhashaSearch.value = ""; fakeWin.__bhK.render();
-  ok((store.bhashaGroups || {}).style.display === "", "खोज मिटाने पर भाषा-समूह वापस नहीं");
+  ok(S("bhBrowse").style.display === "none", "खोजते समय समूह नहीं छिपे");
+  S("bhashaSearch").value = ""; K.render();
+  ok(S("bhBrowse").style.display !== "none", "खोज मिटाने पर समूह वापस नहीं");
 }
-ok((String(groupsHtml).match(/#shuru"/g) || []).length === gIds.length, "भाषा-कार्ड की कड़ियाँ #shuru पर नहीं (" + (String(groupsHtml).match(/#shuru"/g) || []).length + ")");
-/* पेज-गिनती वाक्य data से मेल */
-const mCnt = html.match(/(\d+) भाषाओं का पूरा कोर्स/); const mAll = html.match(/दुनिया की (\d+) भाषाएँ/);
-/* v1.4 (24-Nov-2026, Founder: "अब 130 भाषा का कोई लॉजिक नहीं"): गिनती में सिर्फ़ भाषाएँ (कड़ी /courses/hi/bhasha/); कैथी और तिरहुता लिपि-कोर्स अलग */
-const langIds = gIds.filter(id => /^\/courses\/hi\/bhasha\//.test((byId[id] || {}).url || "")), lipiN = gIds.length - langIds.length;
-const goldLang = langIds.filter(id => ((byId[id] || {}).name_hi || "").indexOf("प्रमाणपत्र कोर्स") > -1).length;
-ok(mCnt && +mCnt[1] === goldLang, "पेज-वाक्य '" + (mCnt && mCnt[0]) + "' ≠ data पूरे भाषा-कोर्स " + goldLang);
-ok(mAll && +mAll[1] === langIds.length, "पेज-वाक्य '" + (mAll && mAll[0]) + "' ≠ data भाषाएँ " + langIds.length);
-const mBig = html.match(/<span class="h130-num"[^>]*>([^<]*)<\/span>/);
-ok(mBig && +mBig[1] === langIds.length, "ऊपर का बड़ा अंक '" + (mBig && mBig[1]) + "' ≠ data भाषाएँ " + langIds.length);
+/* भाषण हटा: पुराने खंड और वाक्य markup/script में नहीं */
+const noStyle = html.replace(/<style\b[\s\S]*?<\/style>/g, "");
+["h130-num", "formula-strip", "tab-bar", "raah-row", "bhPopular", "bhCorridors", "सफलता का सूत्र", "आपको क्या सीखना है", 'id="sec1"', 'id="sec5"'].forEach(x => ok(noStyle.indexOf(x) < 0, "पुराना भाषण/खंड बचा: " + x));
+/* title, og:title, ItemList और description की गिनती data से */
+const langIds = gIds.filter(id => /^\/courses\/hi\/bhasha\//.test((byId[id] || {}).url || ""));
+const mAll = html.match(/दुनिया की (\d+) भाषाएँ/);
+ok(mAll && +mAll[1] === langIds.length, "description '" + (mAll && mAll[0]) + "' ≠ data भाषाएँ " + langIds.length);
 const mTitles = html.match(/\d+ भाषाएँ बोलना सीखो/g) || [];
 ok(mTitles.length === 3 && mTitles.every(t => +t.split(" ")[0] === langIds.length), "title, og:title, ItemList की गिनती ≠ data भाषाएँ " + langIds.length + " (" + mTitles.join(", ") + ")");
-ok(html.indexOf('<span id="bhLipiTxt">' + lipiN + " पुरानी लिपियों</span>") > -1, "लिपि-कोर्स की गिनती ≠ data " + lipiN);
+/* data-गुणवत्ता (सिर्फ़ चेतावनी): कार्ड का नाम अब BhashaKhoj.coreHi/coreEn से बनता है, t3 पन्ने पर नहीं दिखता */
+const t3bad = gIds.filter(id => { const c = byId[id] || {}; return !(Array.isArray(c.t3) && c.t3.length >= 3 && c.t3.length <= 4); }).length;
+warn(t3bad === 0, "t3 (तीन-लिपि नाम) अधूरा: " + t3bad + " भाषाएँ (पन्ने पर अब नहीं दिखता, data-गुणवत्ता)");
 
-console.log("dev_courses_page_check: भाषा " + gIds.length + " · सुनहरी " + goldExpected + " · popular " + arrs.POP.length + " · tab-6 chips " + chips(g0) + " · समूह " + arrs.G.length);
+console.log("dev_courses_page_check: भाषा " + gIds.length + " (भाषा-पाठ " + langIds.length + ") · समूह " + arrs.G.length + " · हुनर-कार्ड " + chips(g6));
 if (fails) { console.log("⛔ dev_courses_page_check: " + fails + " fail — upload नहीं"); process.exit(1); }
-console.log("🏁 dev_courses_page_check: पेज असली-render पास" + (warns ? " · ⚠️ " + warns : ""));
+console.log("🏁 dev_courses_page_check v2.0: पेज असली-render पास" + (warns ? " · ⚠️ " + warns : ""));

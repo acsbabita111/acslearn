@@ -1,5 +1,7 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.56.0 · 10-Dec-2026 (भुगतान-द्वार ऑडिट, 14 भाषाएँ): Razorpay की खिड़की को दिया नाम और विवरण (बैज, Golden Badge, सदस्यता,
+     कोर्स-प्रमाणपत्र, प्रमाणपत्र की अवधि) अब पैनल की चुनी भाषा में (RZT)। पहले हिंदी पैनल के बाहर भी हिंदी जाता था। बाक़ी व्यवहार वही।
    v6.55.0 · 09-Dec-2026 (मराठी पैनल म-0; Founder 09-Dec: "मराठी को भी लाइव कर ही दो"): पहली देवनागरी लिपि वाली पैनल-भाषा
             (मराठी; पैक में dv:1)। काग़ज़ (प्रमाणपत्र, परिचय-पत्र, संदेश) अब "देवनागरी दिखे = हिंदी बची" नहीं मानते: dv वाले पैक में
             पाठ इंजन के full() से (पूरा बदला = मराठी), साँचे से भरा पाठ इंजन को mark() (दोबारा न बदले), नाम-तालिका का नाम
@@ -260,6 +262,9 @@ const app = initializeApp({apiKey:"AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",auth
 const auth = getAuth(app), db = getFirestore(app);
 const functions = getFunctions(app, "us-central1");
 const $ = (id)=>document.getElementById(id);
+/* (v6.56.0, 10-Dec-2026, भुगतान-द्वार ऑडिट, Founder: "सभी 14 भाषा पेमेंट गेट सही है ? सभी को चेक करो"): Razorpay की खिड़की पन्ने के
+   बाहर खुलती है, इसलिए पैनल-इंजन उसका पाठ नहीं बदल पाता। Razorpay को दिया हमारा नाम और विवरण पैनल की चुनी भाषा में (हिंदी पैनल में वैसा ही)। */
+function RZT(s){ try{ const I=window.ACS_PANEL_I18N; if(I && I.lang && I.lang()!=="hi") return I.tr(String(s)); }catch(e){} return s; }
 /* ═══ (v6.23.0 · 17-Nov-2026, Founder का आदेश: "Founder को सभी पैनल देखने का अधिकार") Founder का देखने वाला मोड ═══
    Founder हर बाहरी घर (विद्यार्थी, केंद्र, शिक्षक ...) खोल सकता है: नमूना-रूप में, या किसी खाते की नज़र से (?nazar=<ACS नंबर>)।
    VIEW चालू हो तो:  (1) data उस खाते की पहचान से पढ़ा जाता है (vu) : database के नियम Founder को यह पढ़ने देते हैं;
@@ -286,7 +291,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.55.0";
+const DASH_VER = "v6.56.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -2866,7 +2871,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       try{ const o=await httpsCallable(functions,"createCourseCertOrder")({resultId:rid});
         await loadRazorpay();
         const rz=new window.Razorpay({ key:o.data.keyId, order_id:o.data.orderId, amount:o.data.amount,
-          name:"ACS प्रमाणपत्र", description:"कोर्स-परीक्षा प्रमाणपत्र ₹125 (यह फ़ीस वापस नहीं होती)",
+          name:RZT("ACS प्रमाणपत्र"), description:RZT("कोर्स-परीक्षा प्रमाणपत्र ₹125 (यह फ़ीस वापस नहीं होती)"),
           handler:async function(rsp){
             try{ const v=await httpsCallable(functions,"verifyCourseCertPayment")({
                 orderId:rsp.razorpay_order_id, paymentId:rsp.razorpay_payment_id, signature:rsp.razorpay_signature });
@@ -2917,7 +2922,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         }
         await loadRazorpay();
         const rz=new window.Razorpay({ key:o.data.keyId, order_id:o.data.orderId, amount:o.data.amount,
-          name:"ACS प्रमाणपत्र", description:"online जाँच की अवधि 5 साल बढ़ाना (यह फ़ीस वापस नहीं होती)",
+          name:RZT("ACS प्रमाणपत्र"), description:RZT("online जाँच की अवधि 5 साल बढ़ाना (यह फ़ीस वापस नहीं होती)"),
           handler:async function(rsp){
             try{ const v=await httpsCallable(functions,"certExtendVerify")({
                 razorpay_order_id:rsp.razorpay_order_id, razorpay_payment_id:rsp.razorpay_payment_id, razorpay_signature:rsp.razorpay_signature });
@@ -4182,7 +4187,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
       await loadRazorpay();
       const rzp=new window.Razorpay({
         key:o.keyId, order_id:o.orderId, amount:o.amount, currency:o.currency||"INR",
-        name:o.name||"Applied Computer School", description:IS_GOLD?"Student Golden Badge (365 दिन)":IS_NOW?"सालाना सदस्यता (365 दिन)":"Verified Badge (365 दिन)",
+        name:o.name||"Applied Computer School", description:RZT(IS_GOLD?"Student Golden Badge (365 दिन)":IS_NOW?"सालाना सदस्यता (365 दिन)":"Verified Badge (365 दिन)"),
         prefill:{ email:(auth.currentUser&&auth.currentUser.email)||"" },
         theme:{ color:"#0B1F3A" },
         handler: async function(r){

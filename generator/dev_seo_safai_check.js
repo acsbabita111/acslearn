@@ -103,7 +103,7 @@ console.log("-- आ) 404 का पुराना-पता नक़्शा"
     ["/courses/acs-ai-ecommerce-product-listing/hi/index.html", "/courses/hi/digital/ecom/"],
     ["/vc/ar/L023.html", "/courses/hi/digital/ai-digital-master/L023.html"], ["/vc/hi/level-4/l220a-ai-compliance-workflow.html", "/courses/hi/digital/ai-digital-master/"], ["/vc/index.html", "/courses/hi/digital/ai-digital-master/"],
     ["/level-1/l041-capcut-mobile-editing-master.html", "/courses/hi/digital/ai-digital-master/"], ["/layer-b-cybersecurity/cy001-strong-password.html", "/courses/hi/digital/ai-digital-master/"],
-    ["/academy/hi/class-11-12.html", "/courses/hi/"], ["/academy-class-6-8.html", "/courses/hi/"], ["/courses/en/", "/courses/hi/"], ["/courses.html", "/courses/hi/"],
+    ["/academy/hi/class-11-12.html", "/courses/hi/"], ["/academy-class-6-8.html", "/courses/hi/"], ["/courses.html", "/courses/hi/"],
     ["/courses/hi/vocational.html", "/courses/hi/"], ["/courses/hi/art-culture.html", "/courses/hi/"], ["/courses/hi/agriculture.html", "/courses/hi/"], ["/courses/hi/digital.html", "/courses/hi/"],
     ["/counselors/hi/book.html", "/hi/salah.html"], ["/mentors/hi/index.html", "/hi/salah.html"], ["/career/hi/government-employment.html", "/career.html"],
     ["/students/hi/resume-builder.html", "/career-kit.html"], ["/employers/hi/index.html", "/hi/network.html"], ["/partners/hi/index.html", "/hi/network.html"],

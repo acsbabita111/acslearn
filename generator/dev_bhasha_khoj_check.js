@@ -1,4 +1,4 @@
-/* dev_bhasha_khoj_check.js v1.1 · 24-Nov-2026 (v1.1: गिनती में सिर्फ़ भाषाएँ, लिपि-कोर्स अलग; ऊपर का बड़ा अंक और "पूरा कोर्स" का दावा data से; 130 की पुरानी गिनती कहीं नहीं, नारे में भी नहीं) · v1.0.1 (DOMContentLoaded-क्रम की जाँच) : भाषा-खोज और "कार्ड से सीधा पहला पाठ" का स्थायी जाँच-यंत्र।
+/* dev_bhasha_khoj_check.js v1.2.1 · 10-Dec-2026 (B2: बहुत संवेदनशील खोज + भाषा-कोड वाले वाक्य) · v1.1 · 24-Nov-2026 (v1.1: गिनती में सिर्फ़ भाषाएँ, लिपि-कोर्स अलग; ऊपर का बड़ा अंक और "पूरा कोर्स" का दावा data से; 130 की पुरानी गिनती कहीं नहीं, नारे में भी नहीं) · v1.0.1 (DOMContentLoaded-क्रम की जाँच) : भाषा-खोज और "कार्ड से सीधा पहला पाठ" का स्थायी जाँच-यंत्र।
    जन्म-कारण (Founder 24-Nov-2026): "भाषा का सर्च बॉक्स ... सर्च नहीं हो रहा ... कोड से तो बिल्कुल नहीं ...
    12-13 साल का बच्चा पहला लेसन को खोज नहीं पाता"। पुरानी खोज सिर्फ़ हूबहू अक्षर मिलाती थी:
    "japani", "angrezi", "अंग्रेजी" (बिना नुक़्ता), "Germany", "dubai" से कुछ नहीं; "de" से 15 और "en" से 392 कार्ड;
@@ -87,7 +87,7 @@ ok(dub.indexOf(bySlug.english) > -1 && dub.indexOf(bySlug.arabic) > -1, "dubai: 
 ok(dubH.indexOf(bySlug.arabic) > -1, "दुबई: अरबी ऊपर के 4 में नहीं");
 /* बेमतलब खोज: 0 नतीजे; वर्तनी-ग़लती पर सुझाव */
 ok(K.search(ix, "xyzq").length === 0 && K.suggest(ix, "xyzq").length === 0, "xyzq पर नतीजा/सुझाव नहीं होना चाहिए");
-ok(K.search(ix, "fransisi").length === 0 && K.suggest(ix, "fransisi").some(x => x.id === bySlug.french), "fransisi पर सुझाव में फ़्रेंच नहीं");
+ok((K.search(ix, "fransisi")[0] || {}).id === bySlug.french || K.suggest(ix, "fransisi").some(x => x.id === bySlug.french), "fransisi पर फ़्रेंच न नतीजे में, न सुझाव में");
 ok(K.search(ix, "").length === 0 && K.search(ix, "   ").length === 0, "ख़ाली खोज पर नतीजे");
 /* 1-2 अक्षर: बीच के अक्षर से नहीं (पहले "de" पर 50+ आते थे) */
 ok(K.search(ix, "d").length <= 60, "एक अक्षर पर भी बीच-के-अक्षर मेल");
@@ -96,32 +96,75 @@ ok(K.flat("अंग्रेज़ी") === K.flat("अंग्रेजी") 
 ok(K.roman("अरबी").indexOf("arbi") > -1 && K.roman("जापानी").indexOf("japani") > -1, "देवनागरी → Hinglish ग़लत");
 console.log("   " + TOP.length + " खोजें जाँचीं");
 
+/* B2 (v1.2, 10-Dec-2026, Founder: "भाषा सर्च को बहुत सेंसीटिव बना दो ... 6 क्लास तक पढ़ा आदमी आसानी से कोर्स खोज सके") */
+console.log("B2 बहुत संवेदनशील खोज (लंबा वाक्य, बोलचाल के नाम, ग़लत वर्तनी, राज्य/शहर, समूह, विदेश-काम)");
+const ixG = K.build(list, X, { groups: w.KKB_GROUPS, popular: w.KKB_POPULAR });
+const S2 = [
+  /* लंबा वाक्य */
+  ["जापानी भाषा", "japanese"], ["japani bhasha", "japanese"], ["japanese language", "japanese"], ["मुझे जापानी सीखनी है", "japanese"],
+  ["japan job", "japanese"], ["जापान में नौकरी", "japanese"], ["अरबी सीखो", "arabic"], ["हिंदी से अरबी", "arabic"], ["सऊदी अरब", "arabic"],
+  ["bhojpuri sikhe", "bhojpuri"], ["maithili course", "maithili"], ["अंगिका भाषा", "angika"], ["नेपाली भाषा का कोर्स", "nepali"],
+  /* अंग्रेज़ी नाम हिंदी अक्षरों में, पुराने हिंदी नाम */
+  ["रशियन", "russian"], ["इटालियन", "italian"], ["कोरियन", "korean"], ["इंगलिश", "english"], ["अरबिक", "arabic"], ["पुर्तगीज", "portuguese"],
+  ["इब्रानी", "hebrew"], ["यूनानी", "greek"], ["आसामी", "assamese"], ["बंगाली", "bengali"], ["ओडिया", "odia"], ["कनड़", "kannada"],
+  /* ग़लत वर्तनी */
+  ["जपानी", "japanese"], ["मैथली", "maithili"], ["तामिल", "tamil"], ["तेलगु", "telugu"], ["अंग्रजी", "english"], ["इंगलिस", "english"],
+  ["जरमन", "german"], ["मलयालमा", "malayalam"], ["rashiyan", "russian"], ["italiyan", "italian"], ["jpnse", "japanese"],
+  /* शहर, राज्य, देश */
+  ["कोलकाता", "bengali"], ["चेन्नई", "tamil"], ["बेंगलुरु", "kannada"], ["मुंबई", "marathi"], ["खगड़िया", "angika"], ["भागलपुर", "angika"],
+  ["पटना", "magahi"], ["किशनगंज", "surjapuri"], ["झाँसी", "bundeli"], ["डेनमार्क", "danish"], ["इसराइल", "hebrew"], ["अफगानिस्तान", "pashto"],
+  ["ऑस्ट्रेलिया", "english"],
+  /* v1.2.1 (ChatGPT-ऑडिट): भाषा-कोड लंबे वाक्य में; भरती-शब्द (ki, ko, ka) असली भाषा-नाम को न खाएँ, न किसी और भाषा को ऊपर लाएँ */
+  ["ko bhasha", "korean"], ["ko language", "korean"], ["ka bhasha", "georgian"], ["japani ki bhasha", "japanese"], ["korean ko", "korean"],
+  ["हिंदी से कोरियाई", "korean"], ["ta bhasha", "tamil"], ["de language", "german"]
+];
+let s2Bad = 0;
+S2.forEach(([q, sl]) => {
+  const want = bySlug[sl];
+  if (!want) { s2Bad++; console.log("     जाँच-सूची में अनजान भाषा: " + sl); return; }
+  const r = K.search(ixG, q);
+  if (!r.length || r[0].id !== want) { s2Bad++; console.log("     \"" + q + "\" → सबसे ऊपर " + (r[0] ? K.coreHi(byId[r[0].id]) : "कुछ नहीं") + " (चाहिए " + K.coreHi(byId[want]) + ")"); }
+});
+ok(s2Bad === 0, "संवेदनशील खोज: सबसे-ऊपर नतीजा ग़लत: " + s2Bad + " / " + S2.length);
+/* कई भाषाएँ: राज्य/समूह/विदेश-काम */
+const has = (q, sls, n) => { const top = K.search(ixG, q).slice(0, n).map(x => x.id); return sls.every(sl => top.indexOf(bySlug[sl]) > -1); };
+ok(has("बिहार", ["bhojpuri", "maithili", "magahi", "angika", "bajjika"], 8), "\"बिहार\": भोजपुरी, मैथिली, मगही, अंगिका, बज्जिका ऊपर के 8 में नहीं");
+ok(has("दक्षिण भारत", ["tamil", "telugu", "kannada", "malayalam"], 4), "\"दक्षिण भारत\": तमिल, तेलुगु, कन्नड, मलयालम ऊपर के 4 में नहीं");
+ok(has("यूरोप", ["german", "french", "spanish", "russian"], 40), "\"यूरोप\": यूरोप की भाषाएँ नहीं");
+ok(has("अफ्रीका", ["swahili"], 45), "\"अफ्रीका\": अफ़्रीका की भाषाएँ नहीं");
+ok(has("खाड़ी", ["arabic"], 3), "\"खाड़ी\": अरबी ऊपर के 3 में नहीं");
+["विदेश", "विदेश में नौकरी", "job", "भाषा सीखना है"].forEach(q => ok(has(q, ["english", "arabic", "japanese"], 12), "\"" + q + "\": विदेश-काम की बड़ी भाषाएँ नहीं"));
+/* बेमतलब पर कुछ नहीं (भीड़ नहीं) */
+["xyzq", "qwerty", "asdf", "zzz", "कखग"].forEach(q => ok(K.search(ixG, q).length === 0, "\"" + q + "\" पर नतीजा नहीं होना चाहिए"));
+ok(K.search(ixG, "japani").length === 1 && K.search(ixG, "जापानी भाषा").length === 1, "साफ़ खोज पर भीड़ (जापानी)");
+console.log("   " + S2.length + " संवेदनशील खोजें जाँचीं");
+
 /* C */
 console.log("C  पन्ना");
 const html = R("courses/hi/index.html");
 const iC = html.indexOf('<script src="/assets/courses_data.js">'), iD = html.indexOf('<script src="/assets/bhasha_khoj_data.js">'), iE = html.indexOf('<script src="/assets/bhasha-khoj.js">'), iI = html.indexOf("function bhKhojMount");
 ok(iC > 0 && iC < iD && iD < iE && iE < iI, "script-क्रम (courses_data → bhasha_khoj_data → bhasha-khoj → inline) ग़लत");
-["bhKhoj", "bhashaSearch", "bhKhojOut", "bhKhojClear", "bhAllTxt", "bhGoldTxt", "bhIntroTxt", "bhLipiTxt", "bhBigNum", "bhGoldNum"].forEach(id => ok((html.match(new RegExp('id="' + id + '"', "g")) || []).length === 1, "id=" + id + " ठीक एक बार नहीं"));
-ok(/<label class="bk-label" for="bhashaSearch">/.test(html), "खोज-डिब्बे का label नहीं");
+/* 10-Dec-2026: पन्ना साफ़ रूप में (sudhar_courses_saaf.js, Founder: "सिर्फ 2 बटन, कोई भाषण नहीं"): गिनती-वाक्य, लंबा label, बड़ा अंक हटे */
+["bhKhoj", "bhashaSearch", "bhKhojOut", "bhKhojClear", "bhBrowse", "bhashaGroups", "bhGroupView", "tab0", "tab6", "sec0", "sec6"].forEach(id => ok((html.match(new RegExp('id="' + id + '"', "g")) || []).length === 1, "id=" + id + " ठीक एक बार नहीं"));
+ok(/id="bhashaSearch"[^>]*aria-label="[^"]+"/.test(html), "खोज-डिब्बे का नाम (aria-label) नहीं");
 ok(/id="bhashaSearch"[^>]*type="search"|type="search"[^>]*id="bhashaSearch"/.test(html), "खोज-डिब्बा type=search नहीं (मोबाइल पर खोज-बटन)");
-ok((html.match(/onclick="bhKhojFocus\(\)"/g) || []).length === 2, "\"अपनी भाषा चुनो\"/\"दूसरी भाषा\" बटन खोज पर नहीं ले जाते");
+ok((html.match(/class="cx-big /g) || []).length === 2 && html.indexOf('onclick="goTab(0)"') > -1 && html.indexOf('onclick="goTab(6)"') > -1, "दो बड़े बटन (भाषा कोर्स, हुनर कोर्स) नहीं");
 ok(html.indexOf("🌍 सब 130") < 0 && html.indexOf("135 भाषाओं का पूरा कोर्स") < 0, "पुरानी गिनती (130/135) बची");
 /* v1.1: भाषा = कड़ी /courses/hi/bhasha/ के नीचे; कैथी और तिरहुता लिपि-कोर्स अलग (Founder: "अब 130 भाषा का कोई लॉजिक नहीं") */
 const langs = list.filter(c => /^\/courses\/hi\/bhasha\//.test(c.url || "")), lipiN = list.length - langs.length;
 const gold = langs.filter(c => (c.name_hi || "").indexOf("प्रमाणपत्र कोर्स") > -1).length, intro = langs.filter(c => (c.name_hi || "").indexOf("परिचय-कोर्स") > -1).length;
 ok(lipiN === 2, "लिपि-कोर्स 2 नहीं: " + lipiN);
-ok(html.indexOf('<span id="bhLipiTxt">' + lipiN + " पुरानी लिपियों</span>") > -1 && html.indexOf('<span class="h130-num" id="bhBigNum">' + langs.length + "</span>") > -1, "लिपि-गिनती या ऊपर का बड़ा अंक data से बेमेल");
+ok(html.indexOf("h130-num") < 0 || html.replace(/<style[\s\S]*?<\/style>/g, "").indexOf("h130-num") < 0, "ऊपर का बड़ा अंक (भाषण-खंड) बचा");
 ok(!/\b130 भाषा/.test(html), "पन्ने में 130 भाषा की पुरानी गिनती बची (नारा भी अब \"अपनी भाषा में\")");
 /* ऊपर का दावा: "हर भाषा का पूरा कोर्स" झूठ था (परिचय-कोर्स में 90 दिन नहीं); पूरे कोर्स की गिनती data से, चलते समय भी */
-ok(html.indexOf("हर भाषा का पूरा कोर्स") < 0 && html.indexOf('<p class="h130-claim"><span id="bhGoldNum">' + gold + "</span> भाषाओं का पूरा कोर्स — ") > -1 && html.indexOf("set('bhGoldNum',String(gold));") > -1, "ऊपर का दावा \"पूरा कोर्स\" data की गिनती से नहीं");
+ok(html.indexOf("हर भाषा का पूरा कोर्स") < 0, "झूठा दावा \"हर भाषा का पूरा कोर्स\" बचा");
 /* ChatGPT ऑडिट S130 (24-Nov-2026): description और og:description में भी "हर भाषा का 90-दिन" नहीं; पूरे कोर्स की गिनती data से */
 ok(html.indexOf("हर भाषा का 90-दिन") < 0 && html.split("भाषाएँ — " + gold + " भाषाओं का 90-दिन कोर्स").length === 3, "description/og:description में \"हर भाषा का 90-दिन\" या पूरे कोर्स की गिनती data से बेमेल");
 /* "नई भाषा सीखें" पन्ना (bhasha.html, build_landing4.js v1.9): वही तीन गिनतियाँ, कोई झूठा "हर भाषा का पूरा कोर्स" नहीं */
 { const bh = R("bhasha.html");
   ok(bh.indexOf('<span id="bhCount">' + langs.length + "</span> भाषाओं के कोर्स") > -1 && bh.indexOf('<span id="bhGold">' + gold + "</span> भाषाओं का पूरा कोर्स") > -1 && bh.indexOf('<span id="bhIntro">' + intro + "</span> भाषाओं का छोटा परिचय-कोर्स") > -1, "bhasha.html की तीन गिनतियाँ data से बेमेल (node generator/build_landing4.js)");
   ok(bh.indexOf("हर भाषा का पूरा कोर्स") < 0 && bh.indexOf("भाषाओं में प्रमाणपत्र कोर्स") < 0 && !/\b130 भाषा/.test(bh), "bhasha.html में पुराना दावा या 130 बचा"); }
-ok(html.indexOf('<span id="bhAllTxt">' + langs.length + " भाषाओं के कोर्स</span>") > -1 && html.indexOf('<span id="bhGoldTxt">' + gold + " भाषाओं का पूरा कोर्स</span>") > -1 && html.indexOf('<span id="bhIntroTxt">' + intro + " भाषाओं का परिचय-कोर्स</span>") > -1,
-  "पन्ने की गिनती data से बेमेल (node generator/sudhar_courses_khoj.js चलाओ)");
+ok(html.indexOf("bhAllTxt") < 0 && html.indexOf("bhGoldTxt") < 0, "पुराने गिनती-वाक्य बचे");
 /* असली mount, नक़ली DOM */
 const els = {};
 const mk = id => els[id] || (els[id] = { id, value: "", innerHTML: "", style: {}, _ev: {}, addEventListener(t, f) { this._ev[t] = f; }, focus() { this._f = 1; }, blur() { }, scrollIntoView() { } });
@@ -146,7 +189,7 @@ h = typeQ("a");
 ok((h.match(/class="bh-chip"/g) || []).length <= 24, "पहली खेप 24 से ज़्यादा कार्ड");
 els.bhashaSearch.value = "japani"; M.render(); els.bhKhojClear.onclick();
 ok(els.bhashaSearch.value === "" && els.bhKhojOut.style.display === "none" && els.bhashaGroups.style.display === "" && els.bhashaSearch._f === 1, "✕ से सब वापस नहीं / डिब्बे पर उँगली नहीं लौटी");
-ok(/var href=c\.url\?c\.url\+'#shuru':'#';/.test(html), "भाषा-कार्ड की कड़ी #shuru पर नहीं");
+ok(/cxCard\(c\.url\?c\.url\+'#shuru':'#'/.test(html), "भाषा-कार्ड की कड़ी #shuru पर नहीं");
 delete global.document;
 
 /* D */

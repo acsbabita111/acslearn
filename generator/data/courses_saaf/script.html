@@ -1,0 +1,104 @@
+<script>
+// ══ भाषा-परत (PG_EN) ══
+/* PG_EN v1.0 */ /* 10-Dec-2026: यही script /courses/en/ पर भी चलता है (build_menu_lang.js से बना English पन्ना)। वहाँ data के English नाम दिखें; हिंदी पन्ने का व्यवहार वही। */
+var PG_EN=!!(document.documentElement&&document.documentElement.lang==='en');
+var PG_DEV=/[\u0900-\u097F]/;
+/* courses-saaf v1.0 (10-Dec-2026, Founder: "सिर्फ 2 बटन, कोई भाषण नहीं, बड़ा-बड़ा साफ सुथरा कार्ड")।
+   भाषा-समूह का एकमात्र घर assets/courses_data.js (window.KKB_GROUPS); हुनर-सूची data से (url वाले कोर्स जो भाषा-समूह में नहीं)।
+   कार्ड का नाम छोटा: भाषा का नाम (BhashaKhoj.coreHi/coreEn), हुनर का नाम (t2, "में प्रमाणपत्र" के बिना)। तर्क के हिंदी शब्द \u-रूप में। */
+var KKB_GROUPS=window.KKB_GROUPS||[];
+function kkbCourse(id){ var L=(typeof PRIVATE_JOB_COURSES!=='undefined')?PRIVATE_JOB_COURSES:[]; for(var i=0;i<L.length;i++){ if(L[i]&&L[i].id===id) return L[i]; } return null; }
+function esc(t){ return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+var CX_INTRO=/\u092a\u0930\u093f\u091a\u092f-\u0915\u094b\u0930\u094d\u0938/, CX_CUT=/\s*(\u0938\u093e\u092e\u093e\u0928\u094d\u092f\s*)?\u092a\u0930\u093f\u091a\u092f-\u0915\u094b\u0930\u094d\u0938.*$/, CX_LIPI=/\s*\u092a\u0922\u093c\u0928\u0947-\u0932\u093f\u0916\u0928\u0947 \u0915\u093e$/, CX_CERT=/\s*(\u0915\u093e|\u092e\u0947\u0902)\s\u092a\u094d\u0930\u092e\u093e\u0923\u092a\u0924\u094d\u0930$/;
+function cxIntro(c){ return CX_INTRO.test(c.name_hi||'')||/Introductory/.test(c.name_en||''); }
+function cxHi(c){ var K=window.BhashaKhoj, t=K?K.coreHi(c):((c.t3&&c.t3[0])||c.name_hi||''); return String(t).replace(CX_CUT,'').replace(CX_LIPI,'').trim(); }
+function cxEn(c){ var K=window.BhashaKhoj, e=K?K.coreEn(c):''; if(!e){ var m=/Introductory\s+([^—(]+)/.exec(c.name_en||''); e=m?m[1].trim():String(c.name_en||'').replace(/^ACS\s+/,''); } return e; }
+function cxSeal(c,id){ var x=c.seal||'🗣️'; if(!PG_EN||!PG_DEV.test(x)) return x; var k=((window.BHASHA_KHOJ||{})[id]||{}).c||''; return k?k.charAt(0).toUpperCase()+k.slice(1):'🗣️'; }
+function cxCard(href,seal,big,small,tag,nm){
+  return '<a class="bh-chip bh-chip-full lang-card cx-card" href="'+esc(href)+'"'+(nm?' data-nm="'+esc(nm)+'"':'')+'>'
+    +'<span class="lc-seal" aria-hidden="true">'+esc(seal)+'</span>'
+    +'<span class="cx-name">'+esc(big)+'</span>'
+    +(small?'<span class="cx-sub">'+esc(small)+'</span>':'')
+    +(tag?'<span class="cx-tag">'+esc(tag)+'</span>':'')
+    +'</a>';
+}
+/* भाषा-कार्ड (url-नियम: कड़ी सिर्फ़ courses_data.url से; #shuru = सीधे अगला अधूरा पाठ) */
+function bhChip(id){
+  var c=kkbCourse(id); if(!c) return '';
+  var hi=cxHi(c), en=cxEn(c);
+  return cxCard(c.url?c.url+'#shuru':'#', cxSeal(c,id), PG_EN?en:hi, PG_EN?'':en, cxIntro(c)?'परिचय':'', ((c.t3||[]).join(' ')+' '+(c.name_en||'')).toLowerCase());
+}
+function cxGName(g){ return String(PG_EN?(g.en||g.t):g.t).split(' (')[0].replace(' \u2014 ',': '); }
+function renderBhasha(){
+  var host=document.getElementById('bhashaGroups'); if(!host) return;
+  host.innerHTML='<div class="cx-groups">'+KKB_GROUPS.map(function(g,gi){
+    return '<button type="button" class="cx-gcard" id="g'+gi+'" onclick="cxOpenGroup('+gi+')"><span class="cx-gemo" aria-hidden="true">'+esc(g.e)+'</span><span class="cx-gname">'+esc(cxGName(g))+'</span><span class="cx-gcount">'+g.ids.length+'</span></button>';
+  }).join('')+'</div>';
+  /* 13-Sep SEO: भाषा-कोर्स की ItemList (schema.org) — data से runtime, दोहराव नहीं */
+  try{ var ld=document.createElement('script'); ld.type='application/ld+json';
+    var items=[]; KKB_GROUPS.forEach(function(g){ g.ids.forEach(function(id){ var c=kkbCourse(id); if(c&&c.url) items.push({"@type":"ListItem","position":items.length+1,"name":(PG_EN?(c.name_en||""):(c.t3||[c.name_hi])[0]),"url":"https://acslearn.com"+c.url}); }); });
+    ld.textContent=JSON.stringify({"@context":"https://schema.org","@type":"ItemList","name":"415 भाषाएँ बोलना सीखो — ACS काम की भाषा (हिंदी से)","numberOfItems":items.length,"itemListElement":items});
+    document.head.appendChild(ld); }catch(e){}
+  bhKhojMount();
+}
+function cxOpenGroup(gi){
+  var g=KKB_GROUPS[gi], v=document.getElementById('bhGroupView'), host=document.getElementById('bhashaGroups'); if(!g||!v||!host) return;
+  v.innerHTML='<button type="button" class="cx-back" onclick="cxCloseGroup()">← सभी समूह</button><div class="cx-vtitle">'+esc(g.e)+' '+esc(cxGName(g))+' ('+g.ids.length+')</div><div class="bh-chips">'+g.ids.map(bhChip).join('')+'</div>';
+  host.style.display='none'; v.style.display='';
+  try{ v.scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
+}
+function cxCloseGroup(){
+  var v=document.getElementById('bhGroupView'), host=document.getElementById('bhashaGroups'); if(!v||!host) return;
+  v.style.display='none'; v.innerHTML=''; host.style.display='';
+  try{ document.getElementById('tab0').scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
+}
+window.cxOpenGroup=cxOpenGroup; window.cxCloseGroup=cxCloseGroup;
+/* /courses/hi/#g0 … #g7: भाषा खोलो और वही समूह */
+function bhGoHash(){ var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
+window.addEventListener('hashchange',bhGoHash);
+/* bhasha-khoj.js v1.1 के शब्द (o.T): हिंदी पन्ने पर हूबहू वही जो engine के अपने हैं; English पन्ने पर अनुवाद-फ़ाइल से English */
+var BK_T={hiT:'🙂 हिंदी तो आप जानते हो!',hiTip:'यहाँ हिंदी से <b>दूसरी भाषा</b> सीखते हैं। जैसे: <b>अंग्रेज़ी</b>, <b>अरबी</b>, <b>जापानी</b>। उसका नाम लिखो।',one:'भाषा मिली',many:'भाषाएँ मिलीं',best:' · सबसे सही सबसे ऊपर',more:'और {n} भाषाएँ दिखाओ ⬇',none:'😕 "{q}" नाम की भाषा नहीं मिली।',tryTip:'ऐसे लिखकर देखो: <b>जापानी</b>, <b>japani</b>, <b>Japan</b> या देश का नाम।',sug:'क्या आप इनमें से कोई खोज रहे हो? 👇',waMsg:'नमस्ते ACS, मुझे यह भाषा सीखनी है: ',wa:'💬 यह भाषा हमें बताओ (व्हाट्सऐप)'};
+function bhKhojMount(){
+  if(window.__bhK||!window.BhashaKhoj||typeof KKB_GROUPS==='undefined') return;
+  var list=[]; KKB_GROUPS.forEach(function(g){ g.ids.forEach(function(id){ var c=kkbCourse(id); if(c) list.push(c); }); });
+  try{ window.__bhK=window.BhashaKhoj.mount({input:'bhashaSearch',out:'bhKhojOut',clear:'bhKhojClear',list:list,extra:window.BHASHA_KHOJ||{},chip:bhChip,hide:['bhBrowse'],wa:'919431210092',T:BK_T}); }
+  catch(e){ window.__bhK=null; try{ console.log('bhasha-khoj:', e); }catch(x){} }
+}
+/* हुनर-कोर्स (26-Nov-2026, सेक्टर-नियम v1.2): जिसका पन्ना चालू है (url) और जो भाषा-समूह में नहीं; एक पन्ने के दो कोर्स एक बार; "top" बड़ा पहले */
+function hunarList(){
+  var all=[].concat(typeof SELF_EMP_COURSES!=='undefined'?SELF_EMP_COURSES:[], typeof PRIVATE_JOB_COURSES!=='undefined'?PRIVATE_JOB_COURSES:[]);
+  var kk={}, seen={}; KKB_GROUPS.forEach(function(g){ (g.ids||[]).forEach(function(id){ kk[id]=1; }); });
+  return all.filter(function(c){ return c&&c.url&&!kk[c.id] && !seen[c.url] && (seen[c.url]=1); })
+    .map(function(c,i){ return {c:c,i:i}; }).sort(function(a,b){ return ((b.c.top||0)-(a.c.top||0))||(a.i-b.i); }).map(function(x){ return x.c; });
+}
+function renderHunar(){
+  var grid=document.getElementById('grid6'); if(!grid) return;
+  grid.innerHTML=hunarList().map(function(c){
+    var t2=c.t2||[c.name_hi||'',c.name_en||''], hi=String(t2[0]).split(' \u2014 ')[0].replace(CX_CERT,''), en=String(t2[1]||c.name_en||'').split(' \u2014 ')[0].replace(/^Certificate(:|\s+in)\s+/,'');
+    return cxCard(c.url, c.seal||'🎓', PG_EN?en:hi, PG_EN?'':en, '', '');
+  }).join('');
+}
+/* दो बटन: पहले कुछ नहीं खुला; दबाने पर वही खंड */
+window.goTab=function(n){
+  [0,6].forEach(function(i){
+    var s=document.getElementById('sec'+i), t=document.getElementById('tab'+i);
+    if(s) s.classList.toggle('active',i===n);
+    if(t){ t.classList.toggle('active',i===n); t.setAttribute('aria-pressed',i===n?'true':'false'); }
+  });
+};
+// NAV (पुराना ढाँचा: script.js का menu-panel)
+function openMenu(){var p=document.getElementById('menuPanel'),o=document.getElementById('menuOverlay');if(p)p.classList.add('open');if(o)o.classList.add('open');}
+function closeMenu(){var p=document.getElementById('menuPanel'),o=document.getElementById('menuOverlay');if(p)p.classList.remove('open');if(o)o.classList.remove('open');}
+window.openMenu=openMenu; window.closeMenu=closeMenu;
+function toggleTranslate(){var p=document.getElementById('translatePanel');if(p)p.classList.toggle('open');}
+window.toggleTranslate=toggleTranslate;
+window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'hi',includedLanguages:'en,hi,kn,mr,te,ta,bn,gu,pa,ur'},'google_translate_element');};
+// INIT (एक बार)
+function init(){
+  if(window.__acsInitDone) return;
+  window.__acsInitDone=1;
+  renderBhasha(); renderHunar(); setTimeout(bhGoHash,0);
+}
+document.addEventListener('DOMContentLoaded', init);
+init();
+</script>

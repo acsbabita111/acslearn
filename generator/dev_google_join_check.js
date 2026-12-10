@@ -135,7 +135,7 @@ ck("G15 लॉगिन: OTP की ग़लती पर OTP-कार्ड �
 ck("G15 browser वाला OTP-निशान (acs_otp_sid) कहीं बनता नहीं; मिले तो हटता है", !/setItem\("acs_otp_sid"/.test(L) && !/setItem\("acs_otp_sid"/.test(D) && /localStorage\.removeItem\("acs_otp_sid"\)/.test(L) && /localStorage\.removeItem\("acs_otp_sid"\)/.test(D) && !/getItem\("acs_otp_sid"\)/.test(D));
 /* G16 */
 ck("G16 पैनल: बूट में पहले session की पुष्टि (SS_READY), फिर पढ़ना/दिखाना; render में session-watch दोबारा नहीं", /startSessionWatch\(user\);\n  await SS_READY;\n  try\{/.test(D) && (D.match(/startSessionWatch\(user\)/g) || []).length === 3 && /const VIEW_OWN  = \{ claimSession:1, gjLogin:1 \};/.test(D));
-ck("G16 dashboard.js v6.55.0", /const DASH_VER = "v6\.55\.0";/.test(D));   /* (09-Dec-2026) मराठी पैनल म-0: v6.54.0 → v6.55.0 */
+ck("G16 dashboard.js v6.56.0", /const DASH_VER = "v6\.56\.0";/.test(D));   /* (09-Dec-2026) मराठी पैनल म-0: v6.54.0 → v6.55.0; (10-Dec-2026) पैनल-ऑडिट, Razorpay का पाठ पैनल की भाषा में: v6.56.0 */
 /* G17 */
 ck("G17 Google वाला रास्ता बंद हो: सिर्फ़ संदेश (notOpen/notReady), पन्ना server से पहले कुछ नहीं पूछता", !/launchOpen|probe: "gj-build"/.test(GJ.replace(/\/\*[\s\S]*?\*\//g, "")) && /if\(!GJ_GO\)\{ setTimeout\(window\.__gjPreload,300\); return; \}/.test(L) && /notOpen: "e_notReady", notReady: "e_notReady"/.test(GJ));
 /* G11 */

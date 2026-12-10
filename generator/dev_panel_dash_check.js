@@ -1582,7 +1582,9 @@ async function docChecks(pages) {
     const REL = /\bS\/o\b|\bD\/o\b|\bW\/o\b|\bC\/o\b|_{4,}/i;   /* (v1.4) रिश्ता बताने वाली पंक्ति कभी नहीं; "Mother / Father / Guardian's name" वाली बिना-रिश्ते की रेखा Founder का फ़ैसला है */
     ck("प्रमाणपत्र : English प्रमाणपत्र पर \"S/o\", \"D/o\" या ख़ाली रेखा नहीं; उसकी जगह विद्यार्थी का चुना और server में सहेजा नाम (Mother's name: Sita Devi)", tE.length > 30 && !tE.some(t => REL.test(t)) && /Mother's name: Sita Devi /.test(para + " ") && !/Father's name|Guardian's name/.test(para), tE.filter(t => REL.test(t)).join(" ‖ ") + " | " + (/[A-Za-z']+ name: [^:]{0,30}/.exec(para.replace(/^.*?Name: /, "")) || [""])[0]);
     ck("प्रमाणपत्र : English प्रमाणपत्र पर \"Accreditations\" शब्द नहीं; शीर्षक \"Institutional Details\"", tE.length > 30 && !tE.some(t => /accredit/i.test(t)) && tE.indexOf("Institutional Details") > -1, tE.filter(t => /accredit|Registrations/i.test(t)).join(" ‖ "));
-    ck("प्रमाणपत्र : कोर्स का नाम कोर्स-सूची का English नाम; परीक्षा-तिथि, अंक और जारी/मान्य तिथि", /Motorcycle & Two-Wheeler Repair, Servicing, EV & Entrepreneurship/.test(para) && /held on 8 November 2026, with/.test(para) && /72%/.test(para) && /Issued 09\.11\.2026 · Online verification valid till 09\.11\.2031 \(acslearn\.com\/verify\)/.test(para), para.slice(0, 300));
+    /* (10-Dec-2026, पैनल-ऑडिट) courses_data v2.1 (01-Dec-2026, Founder): प्रमाणपत्र पर कोर्स का नाम cert_en/cert_hi से
+       ("Certificate in Motorcycle & Two-Wheeler Servicing & EV"), name_en से नहीं। पुरानी अपेक्षा बासी थी। */
+    ck("प्रमाणपत्र : कोर्स का नाम कोर्स-सूची का प्रमाणपत्र वाला English नाम (cert_en); परीक्षा-तिथि, अंक और जारी/मान्य तिथि", /for Certificate in Motorcycle & Two-Wheeler Servicing & EV held on/.test(para) && /held on 8 November 2026, with/.test(para) && /72%/.test(para) && /Issued 09\.11\.2026 · Online verification valid till 09\.11\.2031 \(acslearn\.com\/verify\)/.test(para), para.slice(0, 300));
     /* हिंदी पर लौटकर वही बटन: हिंदी + English वाला पुराना रूप */
     click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e); await settle(e);
     await certClick(e); const tB = e.canvasText.filter(z => z.w === 1240).map(z => z.t);
@@ -1595,9 +1597,11 @@ async function docChecks(pages) {
     if (process.env.ACS_CERT_DUMP) fs.writeFileSync(process.env.ACS_CERT_DUMP, JSON.stringify(pinOf(tH)));
     /* छाप: हिंदी प्रमाणपत्र की हर पंक्ति (पाठ, जगह, अक्षर-आकार)। हिंदी रूप जान-बूझकर बदले, तभी यह छाप बदलें।
        15-Nov-2026 (Founder का फ़ैसला): नाम की पंक्तियाँ बदलीं ("नाम :", "माता / पिता / अभिभावक का नाम :"); पुरानी छाप fb08a7a7…
-       15-Nov-2026 (Founder का आदेश, दूसरा): ख़ाली रेखा की जगह विद्यार्थी का चुना नाम ("माता का नाम : सीता देवी"); पुरानी छाप 887edc4b… */
+       15-Nov-2026 (Founder का आदेश, दूसरा): ख़ाली रेखा की जगह विद्यार्थी का चुना नाम ("माता का नाम : सीता देवी"); पुरानी छाप 887edc4b…
+       10-Dec-2026 (पैनल-ऑडिट): कोर्स का नाम courses_data v2.1 के cert_hi से ("मोटरसाइकिल (टू-व्हीलर) सर्विसिंग व EV में प्रमाणपत्र", Founder 01-Dec-2026);
+       नई छाप से पहले हर पंक्ति का पाठ पढ़कर जाँचा गया (कोर्स-नाम cert_hi वाला; बाक़ी पंक्तियाँ ऊपर की जाँचों से मेल); पुरानी छाप e838ccee… */
     const pin = require("crypto").createHash("sha256").update(JSON.stringify(pinOf(tH))).digest("hex");
-    ck("प्रमाणपत्र : हिंदी प्रमाणपत्र की हर पंक्ति, जगह और अक्षर-आकार तय रूप जैसा (" + tH.length + " लिखावटें, छाप मिली)", pin === "e838ccee2fb748db69e339b37f879b02d166d9f195e511384b783fd95a5b4c72", pin);
+    ck("प्रमाणपत्र : हिंदी प्रमाणपत्र की हर पंक्ति, जगह और अक्षर-आकार तय रूप जैसा (" + tH.length + " लिखावटें, छाप मिली)", pin === "c651817570741eb2ac0bcc1e541819fa85248c3db582c85a4648ff80a99ab0f2", pin);
     /* ---- (v1.6) नाम पूछने वाला डिब्बा: पिता / माता / अभिभावक; एक बार server में सहेजना ---- */
     {
       const mk = (over) => { const st = { g: null, saves: 0 }; return { st, hx: Object.assign({ certList: () => ({ certs: [CERT1], guardian: st.g }),
@@ -1916,7 +1920,7 @@ async function secChecks(pages) {
   } catch (e) { ck("सेक्टर-पैनल की जाँच चली", false, String(e && e.stack || e).slice(0, 500)); }
 }
 
-module.exports = { pinChecks, secChecks, openSec, SEC_READY, startExamWithFace, fakeFaceWeb, openNazar, nazarChecks, k1Checks, roopChecks, ocChecks, tally: () => ({ pass: pass, fail: fail }), dashTransform, makeFB, fixture, openDash, openAll, pageInfo, HANDLERS, NAME_HI, openDoc, openH, certClick, docLinks, decText, HU, HQ, visText, countOf };
+module.exports = { OC_HANDLERS, pinChecks, secChecks, openSec, SEC_READY, startExamWithFace, fakeFaceWeb, openNazar, nazarChecks, k1Checks, roopChecks, ocChecks, tally: () => ({ pass: pass, fail: fail }), dashTransform, makeFB, fixture, openDash, openAll, pageInfo, HANDLERS, NAME_HI, openDoc, openH, certClick, docLinks, decText, HU, HQ, visText, countOf };
 if (require.main === module) (async function main() {
   const only = process.argv[2] || "";
   const listPages = () => fs.readdirSync(path.join(ROOT, "dashboard"), { withFileTypes: true }).filter(e => e.isDirectory())

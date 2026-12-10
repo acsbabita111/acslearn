@@ -126,6 +126,12 @@ en = read("en/index.html");
 if (count(en, GUARD_MARK) === 0) { en = R(en, "</head>", GUARD, 1, "en-guard"); write("en/index.html", en); console.log("en: बहाव-रोक जोड़ा ✅"); }
 else { A(count(en, GUARD_MARK) === 1, "en-guard-one"); }
 
+/* ---------- 1-घ) ऊपर की पट्टी का नाम (brand) (10-Dec-2026, पैनल-ऑडिट v1.1): English होम पर "/" (हिंदी होम) नहीं, /en/।
+   भाषा-होम नीचे लूप में /कोड/ पाते हैं। ---------- */
+en = read("en/index.html");
+if (count(en, '<a class="acs-brand" href="/">') === 1) { en = R(en, '<a class="acs-brand" href="/">', '<a class="acs-brand" href="/en/">', 1, "en-brand"); write("en/index.html", en); console.log("en: brand → /en/ ✅"); }
+else A(count(en, '<a class="acs-brand" href="/en/">') === 1, "en-brand-verify");
+
 /* ---------- 2) root (hi): सिर्फ़ hreflang ---------- */
 let hi = read("index.html");
 if (hi.indexOf('hreflang="x-default"') === -1) {
@@ -196,6 +202,7 @@ ORDER.forEach(function(code){
   s = R(s, '<meta property="og:locale" content="en_US" />',
           '<meta property="og:locale" content="'+T.locale+'" />', 1, code+"-ogl");
   s = R(s, FONT_LINK_OLD, fontLink(T), 1, code+"-font");
+  s = R(s, '<a class="acs-brand" href="/">', '<a class="acs-brand" href="/'+code+'/">', 1, code+"-brand");   /* 10-Dec-2026: brand उसी भाषा के होम पर */
   s = R(s, '<link rel="stylesheet" href="/acs-style.css">',
           '<link rel="stylesheet" href="/acs-style.css">\n'+fontStyle(code, T), 1, code+"-fstyle");
   s = R(s, '<span class="pill">✨ For a Bright Future</span>', '<span class="pill">'+T.pill+'</span>', 1, code+"-pill");
