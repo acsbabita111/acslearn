@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-053",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HR5RthvvV1g",
+   "title": "How to use WhatsApp Payments Feature (Hindi) 2018",
+   "channel": "Flash News Tv",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "NuMYC9qWni4",
+   "title": "WhatsApp payment details delete kaise kare | how to delete payment method on what's app | what's app",
+   "channel": "Tech invented",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "n2vqnz39W6s",
+   "title": "WhatsApp Business API में UPI से पैसे कैसे Add करें? UPI Payment Method Setup Guide",
+   "channel": "Genius Devel",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "SIe2HyT6tlY",
+   "title": "WhatsApp Business API Wallet में UPI से Payment कैसे Add करें  UPI Payment Method | Genius Devel",
+   "channel": "Genius Devel",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "yFLczkw1ZcA",
+   "title": "Whatsapp Payment Kaise Chalu Karen 2025 | How To Use Whatsapp Payment | Full Process",
+   "channel": "Manish Advice",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "4a8DSFO7Cfw",
+   "title": "NPCI UPI Complaint Kaise Kare || NPCI UPI Complaint Online | UPI Payment Complaint Kaise Kare ",
+   "channel": "Manindra Tech Videos",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "DESg5oEzrms",
+   "title": "WhatsApp Free Bill Payment: Meta का Secret Business Model?",
+   "channel": "RiKPanaN",
+   "duration_sec": 393,
+   "made_for_kids": false
+  }
+ ]
+}

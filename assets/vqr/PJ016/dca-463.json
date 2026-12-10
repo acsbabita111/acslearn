@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-463",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "H87yfVdMItc",
+   "title": "कहानी #cashflow की.! A #businessman  shared this story about circulating #money #learning #story #yt",
+   "channel": "Vikram Sharma India",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "SvNNDmDPvIs",
+   "title": "cash flow in tally prime for beginners | #tallyprime #cashflow #tally",
+   "channel": "KP WITH TRENDS",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "rG-Lb7-7JS4",
+   "title": "What is Cash Flow Statement | How it is Calculated | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "adShTKSt0r4",
+   "title": "Cashflow Statement Kya Hota Hai? Cash Flow Statement Kaise Banate Hai?",
+   "channel": "Let's Go Digital",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "6vd7FBXQfr4",
+   "title": "कैश फ्लो क्या होता है  What is Cash Flow and its Calculation  By Hindi Financial Education",
+   "channel": "Hindi Financial Education",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

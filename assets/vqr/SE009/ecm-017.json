@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-017",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BhyMJuzNMlI",
+   "title": "How to create Fake Background for YouTube Videos for FREE With AI (2026)",
+   "channel": "Dheeraj Mehra",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "cSF83hvaJkU",
+   "title": "🔥 AI से Video का Background Change Kaise Karen | Video Ka Background Change Kaise Karen | Remove Bg",
+   "channel": "Rahul Punsal",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "a6YQmeQTOmE",
+   "title": "AI Se Video Ka Background Kaise Change Kare | How to Change Video Background With AI in Hindi 2026",
+   "channel": "Arunankratech ",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "6KdtlrIXqTo",
+   "title": "AI से Video का Background Change Kaise Karen 😱| Video Ka Background Change Kaise Karen |#nirajtechyt",
+   "channel": "Niraj Tech Yt ",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yp0PPdRHOVA",
+   "title": "Photo में से किसी को कैसे हटाये ||Howto remove someone from Photo using Mobile #tech",
+   "channel": "FataFat Tech02. 739k view . 2 day ago",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "xD_vI1E5BEs",
+   "title": "Capcut Se Video Ka Background Kaise Change Kare | Video Ka Background Kaise Change Kare",
+   "channel": "Technical Amit Arya",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "r4_tgxADZpI",
+   "title": "AI से Video का Background Change कैसे करें | बिना किसी App के | Free AI Tool🔥#backgroundchange#viral",
+   "channel": "Tech with Harish 23",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "O6Gb5-7z4Nk",
+   "title": "Ai से Video का Background Change करना सीखो 🔥 | बिना Green Screen 😱",
+   "channel": "Dipu Gyani ",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "-t_TrFsTQrA",
+   "title": "AI से Video का Background Change Kaise Karen? | Remove Video Background | remove bg",
+   "channel": "Parth gyan ",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "9WLP9l8ugEg",
+   "title": "Photo ka background kaise change kare | how to change photo background | Ai background change 2025",
+   "channel": "Technical Real",
+   "duration_sec": 340,
+   "made_for_kids": false
+  }
+ ]
+}

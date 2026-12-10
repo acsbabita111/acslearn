@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-038",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9uYQuwgYHe0",
+   "title": "Whatsapp Me Broadcast List Kya Hota Hai | Whatsapp Me Broadcast Kaise Chalu Kare",
+   "channel": "Techsore",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "XYVCSTIhSYc",
+   "title": "What is WhatsApp Broadcast in Hindi | WhatsApp Broadcast Feature Kya hai😯",
+   "channel": "Technical Dilshad",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "zzdQLTwKXKM",
+   "title": "WhatsApp Broadcast List Kaise Banaye Aur Use Kare? | 1 Message Sabko Kaise Bheje 😱",
+   "channel": "Techno Hub",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "lY2FDJ6H7wI",
+   "title": "WhatsApp Business Broadcast Kya Hai | Ek Message Se 1000 Logo Ko Message Kaise Bheje",
+   "channel": "We Make Reseller",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "DeuEKjI9lgQ",
+   "title": "WhatsApp Broadcast List Kya Hai | WhatsApp Me Broadcast List Kaise Banaye 2027",
+   "channel": "Hindi_tutor",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "xk1MSyggWqI",
+   "title": "WhatsApp Broadcasts Lists Kya Hota Hai | WhatsApp new update broadcast use Kaise Kare Hindi ",
+   "channel": "Techno Amit",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "RNu8ysC0xyc",
+   "title": "whatsapp group and broadcast | difference between whatsapp group and broadcast | difference between",
+   "channel": "Technical Anet ",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "A_tM__fjvk4",
+   "title": "whatsapp broadcast message limit kaise badhaye | whatsapp broadcast list limit increase kaise kare",
+   "channel": "Mohit YT",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "TTZ0DgCKCqY",
+   "title": "broadcast kya hota hai | broadcast group kaise banaye | whatsapp broadcast kaise banaye",
+   "channel": "Techno Subhash",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "KSqR1UGVA24",
+   "title": "WhatsApp Broadcast Group Kaise Banaye (2025) | How to Create Broadcast Group in WhatsApp",
+   "channel": "TechBit Studio",
+   "duration_sec": 137,
+   "made_for_kids": false
+  }
+ ]
+}

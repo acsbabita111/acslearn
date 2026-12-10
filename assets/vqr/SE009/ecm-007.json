@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-007",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "d_wRGfvYDCs",
+   "title": "How to Sell on Zepto in 2026 | Step-by-Step Zepto Seller Registration",
+   "channel": "Scale With Ishan",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "0PnxrAc64qs",
+   "title": "Start Your Dropshipping Business with Dropdash 🔥 | Complete Dropshipping Tutorial in Hindi",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "AAKuTXONn8w",
+   "title": "Honeygain App Kaise Use kare 2026 | Complete Account Setup 🎁 5000 Free Credits | Internet Data sell",
+   "channel": "Tech From UK04",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "q_19WGWQqdw",
+   "title": "Marg Erp Complete Step by Step Sale Entry in Hindi | Marg Free Demo Call Now @ 8076783949",
+   "channel": "Accounting Software Solutions",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

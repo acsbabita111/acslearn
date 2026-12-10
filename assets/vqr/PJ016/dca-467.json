@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-467",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LOePQVc5mas",
+   "title": "प्रतिदिन खर्च टेबल  एक्सेल में कैसे बनाये  || Daily Expenses Table in Excel",
+   "channel": "AJI HANJI",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "aib3F37KOjQ",
+   "title": "Consolidation in Excel (Hindi) | How to Consolidate Data in Excel",
+   "channel": "PowerEx by Jitendra",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "qAv58IP7FDU",
+   "title": "How to Prepare Cost Sheet in Excel | Cost Accounting in Excel (Hindi) 🔥",
+   "channel": "SV TECH",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "wQAZ11M5kwE",
+   "title": "find profit and loss in excel | profit and loss in excel in hindi",
+   "channel": "MS COMPUTER CLASSES",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "9NI90wCyA9E",
+   "title": "Bill entry in MS Excel | Data entry in Excel | MS Excel [Hindi] #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "iQFT5xMed-Y",
+   "title": "How to Create Balance Sheet in Microsoft Excel | Accounting Balance Sheet in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "W9pDBTw9UfI",
+   "title": "How to Create Debit and Credit Account Ledger in Microsoft Excel | Debit and Credit in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "3NdjTeS3q0Q",
+   "title": "Stock Management System in MS Excel | MS Excel for beginners | #ms_excel",
+   "channel": "Computer Gyan",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "salXOzgTEgw",
+   "title": "Excel me Chart Kaise Banaye | How to Create Chart in Microsoft Excel | Chart in Excel | Excel Chart",
+   "channel": "GULAB GURU",
+   "duration_sec": 528,
+   "made_for_kids": false
+  }
+ ]
+}

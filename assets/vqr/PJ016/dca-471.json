@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-471",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BhzFBs6JNIY",
+   "title": "जनगणना द्वितीय चरण में आ रही Location की समस्या का पूरा समाधान |Census 2027 Phase 2 Location Problem",
+   "channel": "Gyanpahel ",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "HMhcG4cYvok",
+   "title": "Food Business शुरू करने से पहले सही Location चुनना सीखें! #foodbusiness #shorts #viral #location",
+   "channel": "Yumme Momos (Frozen Momo Manufacturer)",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "7EwhDmyin2Y",
+   "title": "इन 4 जगहो  पर खोलें किराना दुकान, पहले दिन से बढ़ेगी बिक्री | kirana business idea || #business ",
+   "channel": "DukanX",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "mwEaWnXEIzo",
+   "title": "Stationery Shop Business Plan | Kitna Kharcha, Kitna Profit?  #bussiness #viralvideo  ",
+   "channel": "Dhandha Diary",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "DZXW5k3YTiI",
+   "title": "cosmetic shop kaise start kare 💥 cosmetic shop ki investment #bangles #jewellery #fashion #cosmetic ",
+   "channel": "Verma Cosmetics 2021",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-016",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fjbVuJLQwPE",
+   "title": "Mobile Se Karen Product Photography | Sirf 2 minute main | How to shoot mobile product photography",
+   "channel": "Front Camera",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "WN1crCOkDqY",
+   "title": "Mobile Product & E-commerce Photography Kaise Kare? | Amazon Flipkart product  Photography At Home",
+   "channel": "Lights Camera Action Guide",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "0ea56HzjlFc",
+   "title": "BASIC Product Photography from SMARTPHONE! - With Samples",
+   "channel": "Shuttergames",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "5HpR4sTBkGI",
+   "title": "5 FREE Ai Tools for AMAZING Ecommerce Product Photography in 2026",
+   "channel": "Ecommerce Doctor",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "LZ2m4arCkQs",
+   "title": "Easy Product Photography Tips Using Smartphone And Natural Light [Hindi]",
+   "channel": "Nishtek AI",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "X6kMYI5tWc4",
+   "title": "Professional Product Photography & Editing with Mobile for ecommerce (Amazon, Flipkart, meesho)",
+   "channel": "Balaram Paul",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "2E-vVlUt96w",
+   "title": "FREE AI TOOL for Ecommerce Product Photography 📸 Amazon Flipkart & Meesho Seller Guide 2025 🚀",
+   "channel": "Sellers School",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "8rhypHthsIE",
+   "title": "AI Product Photography  📷 Create Free Ecommerce Product Images for Amazon Flipkart",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z-1E5BekHyI",
+   "title": "FREE AI Product Photography 🔥 For Meesho, Flipkart & Amazon Sellers",
+   "channel": "Apna Masti House",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "JJsQ8ZCKikA",
+   "title": "FREE AI TOOL 📷 Ecommerce Business Product Photography for Amazon, Flipkart & Meesho",
+   "channel": "Konnection Business",
+   "duration_sec": 528,
+   "made_for_kids": false
+  }
+ ]
+}

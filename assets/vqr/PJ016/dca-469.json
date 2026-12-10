@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-469",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "t7i1mlrT2-I",
+   "title": "CSC Center Kaise Khole 2026? | Jan Seva Kendra Kaise Khole? | Important ID",
+   "channel": "VLE IQ",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "Aot98ucqkXw",
+   "title": "😃जन सेवा केंद्र का पूरा काम सीखें 🔥✅| CSC Full Course | Cyber Cafe Complete Course #csc",
+   "channel": "GULAB GURU",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "hM1tguYP4M0",
+   "title": " NEW DIGITAL SEVA PORTAL REGISTRATION 2026 START | Grahak. Seva Kendra Khole 5 Min",
+   "channel": "LUCKY RJ",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "UvoEs7A9fxc",
+   "title": "Digital Seva Center NEW PORTAL | New Portal, Registration Process और जरूरी जानकारी step-by-step",
+   "channel": "BBFT INFO ",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "qpRpgStlxac",
+   "title": "Digital Seva Center Real Ya Fake? Online Service Mein Ho Rahe Fraud Ka Sach | Full Detail 2026",
+   "channel": "Amresh Kumar 2.2 • 30.9k views • 7 hou......",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "SXIqqlZdcXc",
+   "title": "इंडिया की No1 पोर्टल 🚀 ID बिल्कुल फ्री में | CSC ID kaise banaye | All service portal ID",
+   "channel": "The You Tech",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "iJiMfqj-CHs",
+   "title": "🔥 Digital Seva Portal A to Z | CSC में क्या-क्या मिलता है? | Recharge, PAN, Aadhaar & Commission",
+   "channel": "Cdsk csc",
+   "duration_sec": 583,
+   "made_for_kids": false
+  }
+ ]
+}

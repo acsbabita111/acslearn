@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-487",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wEx5DWACgFo",
+   "title": "How do you handle customer complaint | interview question & answer | Sanjay Jha",
+   "channel": "Sanjay Jha: Restaurant Manager Trainer",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "AqAwEkv5CrY",
+   "title": "Guest Complaint Kaise Handle Kare? | Waiter Training Tips | Hotel Management Hindi",
+   "channel": "FOOD & BEVERAGE GYAN",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "alSe5jUfwmA",
+   "title": "Hindi_Attending Phone Calls - Complaint Call",
+   "channel": "ICICI Foundation for Inclusive Growth",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "61-sn8wkg8k",
+   "title": "Role Play | Customer Service | Complaint Handling | Resolving Customer Concern | Retail",
+   "channel": "VIDYANAGAR G.D. VIDYAMANDIR",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "CvS2U1Aiye0",
+   "title": "ग्राहक ने शिकायत की तो क्या करें? | Customer Complaint Handling | Business Tips Hindi | Ep. 31",
+   "channel": "Anand Singh Dharmesh",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "rfEp4IxkShg",
+   "title": "how to handle customer complain | step by step guide",
+   "channel": "Sanjay Jha: Restaurant Manager Trainer",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "BYTOGUr4kQ0",
+   "title": "How to handle customer complain of your restaurant ? | Sanjay Jha | Restaurant Business",
+   "channel": "Sanjay Jha: Restaurant Manager Trainer",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "IfdR7ZtBaog",
+   "title": "QM - Customer complaint (हिंदी में समझेंगे / In Hindi) - TPM",
+   "channel": "Improve Quality of work using TPM",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "1mKW9nAXOTw",
+   "title": "Restaurant में Complaint कैसे Handle करते हैं? | How to Handle Guest Complaints - Ep.1",
+   "channel": "Ganesh Das Hotelier",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

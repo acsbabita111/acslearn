@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-019",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "M2VHoFhoov4",
+   "title": "Amazon par listing kaise kare 🤔| e-commerces business |listing",
+   "channel": "Life With Nilesh sarle !!",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "rTUzxfDqr0Q",
+   "title": "How to Shoot and Upload Products Photos on Amazon & Flipkart | Product Photo Format for eCommerce!",
+   "channel": "Rohan Explains",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "-W9z1WoTDK4",
+   "title": "How to Return Flipkart Order | Flipkart order return kaise kare | flipkart product return kaise kare",
+   "channel": "Mobile Ka Tech",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "kfsjTqjGIvc",
+   "title": "Amazon & Flipkart Products Image Size (1500pix × 1500pix) and Format |",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "8rhypHthsIE",
+   "title": "AI Product Photography  📷 Create Free Ecommerce Product Images for Amazon Flipkart",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "BGDQshH9Vhk",
+   "title": "🔥Product Photo Kaise Banaye | Amazon Flipkart Meesho Listing Image Design Tutorial",
+   "channel": "Team Indraj Digital ",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

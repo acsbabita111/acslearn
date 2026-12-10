@@ -1,0 +1,64 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-488",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oShD-OPhFxs",
+   "title": "बिजनेस प्लान क्या है और बिजनेस प्लान कैसे बनाएं - How to make a Perfect Business Plan #businessplan",
+   "channel": "Rajan Chaudhary Motivational Speaker",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "uWGOI616_nc",
+   "title": "बिज़नेस प्लान कैसे करें? | Business Planning Tips | Startup Success Formula | Corpbiz",
+   "channel": "Corpbiz",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "tfwBDxami_A",
+   "title": "Business Plan kaise banaye | Business Plan कैसे लिखें | Business Plan in Hindi | Dukaan",
+   "channel": "Dukaan",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "GWnK6vrW1qM",
+   "title": "Business को Auto-Pilot पे कैसे चलाएँ | Passive Income | Dr Vivek Bindra | Business Coach",
+   "channel": "Dr. Vivek Bindra: Motivational Speaker",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vbl7_5uYCl8",
+   "title": "Awpl में प्लान दिखाने का बेस्ट फॉर्मूला | Awpl Plan in Hindi | Awpl Income Plan | Awpl Brand",
+   "channel": "AWPL BRAND",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "4jy2KkB75Xg",
+   "title": "How to make a Business Proposal | Business Proposal Kaise Banaye | Social Seller Academy",
+   "channel": "Social Seller Academy",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "PwA8ezsd6dw",
+   "title": "प्लान दिखाने पहले पूछे ये एक सवाल | Ask this Question Before Plan Show | MLM | Chetan Chavda",
+   "channel": "Chetan Chavda",
+   "duration_sec": 584,
+   "made_for_kids": false
+  }
+ ]
+}

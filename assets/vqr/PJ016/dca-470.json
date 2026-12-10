@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-470",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yiEkAdL4R0k",
+   "title": "Cyber Cafe के लिए कौन सा Printer खरीदें? 🖨️ | Best Printer for Cyber Cafe in Hindi",
+   "channel": "Rakesh Digital Academy",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "vlO1bgjOcy0",
+   "title": "CSC या Cyber Cafe के लिए Best Printer 😱 PVC Card, Xerox & All Work Machine 🔥 कम कीमत में सभी काम",
+   "channel": "Hindi World",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "GJ8N4XoRT18",
+   "title": "Cyber Cafe Business के लिए Laptop | i3 या i5 कौन सा लें? 🤔",
+   "channel": "Rakesh Digital Academy",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "m3y1a_BtPQw",
+   "title": "Cyber Cafe के लिए कौन सा Best प्रिंटर है A4 Size Photo Print के लिए मैं कौन सा प्रिंटर इस्तेमाल करता",
+   "channel": "Online Cafe Tak",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "eJSf_Iv28Is",
+   "title": "Csp Csc Cyber Cafe ke liya sabse best printer | Csp ke liye sabse best printer| #cspbestprinter #csp",
+   "channel": "AAO KUCH NAYA KARE",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "shAgz2Kvfjk",
+   "title": "Best Printer for Cyber Cafe | Best Printer for CSC Center | Canon vs Epson vs Brother",
+   "channel": "VLE IQ",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "hQ_mUlHXEvM",
+   "title": "साइबर केफे के लिए बेस्ट प्रिंटर कोन सा है 2026 | Cyber Cafe Ke Liye Best Printer | Cyber Cefe Class",
+   "channel": "General Seva",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "ttDcBI4-1ZE",
+   "title": "😃जन सेवा केंद्र के लिए BEST प्रिंटर 2026✅| Kon Sa Printer Lena Chahiye | CSC Ke Liye Best Printer",
+   "channel": "GULAB GURU",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "qvYr_J-ECKo",
+   "title": "Cyber Cafe Ke Liye Computer Aur Printer Kaise Chune? | Paisa Barbaad Mat Karna! 🔥 | Cyber Cafe ",
+   "channel": "Cyber Wala Deepak",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "z4Ods7MRQD8",
+   "title": "Best printer for cyber cafe use || best printer for cyber csc center || Epson Vs canon printer",
+   "channel": "Smart Printing 2m",
+   "duration_sec": 557,
+   "made_for_kids": false
+  }
+ ]
+}

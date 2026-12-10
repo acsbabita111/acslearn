@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-004",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9uvrOGTfcG8",
+   "title": "Dropshipping for Beginners on Amazon & Flipkart | Online Business Ideas 2025 | Konnection Business",
+   "channel": "Konnection Business",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "0PnxrAc64qs",
+   "title": "Start Your Dropshipping Business with Dropdash 🔥 | Complete Dropshipping Tutorial in Hindi",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "rmS-JLDABLc",
+   "title": "Dropshipping Business क्या होता है? | Dropshipping Business Explained in Hindi ",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "lLQoXVu0lQo",
+   "title": "Start Ecommerce Business without Products | Business Ideas 2024 | Social Seller Academy",
+   "channel": "Social Seller Academy",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Z4ebHgIAAY",
+   "title": "Amazon Dropshipping 2026 Full Guide 🔥 Scam Ya Real Business? (Complete Hindi Guide)",
+   "channel": "Boss Wallah Daily Hindi",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

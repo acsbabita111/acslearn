@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-055",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dKrcmm4ZuTg",
+   "title": "Instagram View Insights Ka Matlab Kya Hota Hai",
+   "channel": "Tech Guru Support",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "71MqJgB1sJY",
+   "title": "WhatsApp new update | WhatsApp status boost | whatsapp boost status kya hai",
+   "channel": "Technical Dilshad",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "5_Avab00894",
+   "title": "WhatsApp Business Broadcast Feature | New Updates & Features 2025 | WhatsApp Business Tips",
+   "channel": "insights Fix ",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLa5go8Pv2s",
+   "title": "Instagram professional dashboard 😍 instagram views insights 🥰 instagram insights #instagram",
+   "channel": "Tech Shubh",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "feQzwHg87MQ",
+   "title": "How to Switch WhatsApp Business to Normal WhatsApp | Business Ko Normal WhatsApp Me Kaise Le Jaye",
+   "channel": "TopTipTech",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Ill450cHwE",
+   "title": "WhatsApp Business AI Agent Not Showing? Here's What to Do | Meta AI Agent",
+   "channel": "Guddu Kumar",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "oSa4EKykuIs",
+   "title": "WhatsApp Business Community Kaise Banaye? | Part 2: Naye Updates Aur Tips Hindi Mein",
+   "channel": "Mandar Thorat | Digital Growth Expert",
+   "duration_sec": 520,
+   "made_for_kids": false
+  }
+ ]
+}

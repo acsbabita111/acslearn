@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-005",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "odQwt7GLQf0",
+   "title": "New Sellers Ko Account Management Service Leni Chahiye Ya Nahi",
+   "channel": "Ek Entrepreneur",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZwWuLbWdPnI",
+   "title": "1 JAN 2027 से Flipkart, Amazon और Meesho Sellers के लिए बदलेंगे ये 7 बड़े नियम‼️",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "lLQoXVu0lQo",
+   "title": "Start Ecommerce Business without Products | Business Ideas 2024 | Social Seller Academy",
+   "channel": "Social Seller Academy",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "_JIMKlWTP4c",
+   "title": "GST Return Filing for Ecommerce Sellers in 2026 | How to file Amazon, Flipkart, Meesho GST Return",
+   "channel": "MyOnlineCA",
+   "duration_sec": 571,
+   "made_for_kids": false
+  }
+ ]
+}

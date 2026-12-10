@@ -1,0 +1,36 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-484",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "caMk_TXAcPc",
+   "title": "Cyber Fraud के बाद पैसा वापस आता है क्या ? Amit Dubey | Hacker | Online Fraud | BOLE BHARAT",
+   "channel": "Bole Bharat",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "b4-ZZb_4Zr4",
+   "title": "what is cyber security ? | Introduction | Cyber security needs and meaning for beginners | MCA/Btech",
+   "channel": "Unbeaten Learning",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "KtuCsBlJXk8",
+   "title": "Meaning and Scope of Cyber Law | Cyber Law | Law Guru",
+   "channel": "Law Guru Anurag Rishi",
+   "duration_sec": 426,
+   "made_for_kids": false
+  }
+ ]
+}

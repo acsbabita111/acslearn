@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-490",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1-5LntXR_RE",
+   "title": "Create a Dashboard in Just 2 Minutes! 🚀📊 #exceltraining",
+   "channel": "Excel Wale Sir",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wc2LKiSWiiI",
+   "title": "🎓 How to Design Certificate in Microsoft Word | MS Word Certificate Design Tutorial in Hindi",
+   "channel": "Sharda Computer ",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "jdcl5IKPm1k",
+   "title": "Excel Freelancing Work Example | How to Get Freelancing Work on Excel #excelwalesir #excel #work",
+   "channel": "Excel Wale Sir",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "salXOzgTEgw",
+   "title": "Excel me Chart Kaise Banaye | How to Create Chart in Microsoft Excel | Chart in Excel | Excel Chart",
+   "channel": "GULAB GURU",
+   "duration_sec": 528,
+   "made_for_kids": false
+  }
+ ]
+}

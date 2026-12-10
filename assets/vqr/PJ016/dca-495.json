@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-495",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fNKNHcVu0dY",
+   "title": "SBI Invest App me SIP Status & Portfolio Kaise Dekhe | Mutual Fund Balance & Returns Live Check",
+   "channel": "AK Online Support",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "qMdzdQ0SR8U",
+   "title": "How Online Check HDFC MUTUAL FUND Investment। HDFC Mutual Fund का Investment कैसे चेक करें।",
+   "channel": "Tech Yadav",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "uqNLvT65L-Y",
+   "title": "What is a Portfolio? How to Make a Portfolio? Portfolio Explained in Simple Hindi #TrueInvesting",
+   "channel": "True Investing Academy",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "1CBztZQJeGc",
+   "title": "Groww App me Mutual Fund Investment Details kaise check kare | folio number, portfolio, fund units |",
+   "channel": "TECHMIND WORLD",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "l0bTgY71MR8",
+   "title": "बार-बार पेपर में आने वाला पोर्टफोलियो,महत्वपूर्ण प्रश्नो के साथ Ctet 31Jan 2021 uptet mptet reet",
+   "channel": "SACHIN ACADEMY",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

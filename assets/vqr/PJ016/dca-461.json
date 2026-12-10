@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-461",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GiNJ_PMpZUA",
+   "title": "Is Skoda Kylaq’s service cost is at par with Brezza, 3XO and Venue? Find out! #skoda #kylaq #brezza",
+   "channel": "Sunderdeep Singh",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "c2fvXKQgzbc",
+   "title": "Honda City Maintenance Cost 😳 | 1,000 km to 1,00,000 km Service Cost Breakdown #hondacity #honda",
+   "channel": "Vroom Vlogs",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "o9EvojmWfBM",
+   "title": "Honda Amaze Maintenance Cost 😳 | Every Service from 1K km to 100K km Explained #hondaamaze #amaze",
+   "channel": "Vroom Vlogs",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "lw_htmaBenY",
+   "title": "थाली का Cost कैसे निकालें ?? |Food Cost |Recipe Cost #Foodcost #Recipecost #ramchef",
+   "channel": "Ram Chef",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tnkrw-gBGwo",
+   "title": "3 Easy ways to Calculate Maintenance cost of your Society | No झंझट #expenses #monthlybills",
+   "channel": "BM InfoGuide",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "QaXqSMRGegs",
+   "title": "Petrol vs CNG Cost Calculation in Hindi - Mileage, Breakeven & Full Cost Analysis",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "nvNILwKXZdE",
+   "title": "CNC machining cost calculation || cnc machining cost calculation formula & method || हिंदी मैं",
+   "channel": "CNC CAD CAM ACADEMY of SIGMA YOUTH ENGINEERS",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xy1Ooajzd20",
+   "title": "Catering Food Cost Calculation | Plate Rate कैसे Fix करें? | Catering Business #foodcost #ramchef",
+   "channel": "Ram Chef",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "tToUK7ypRaU",
+   "title": "How to calculate the Cost of product! Product Cost कैसे निकाले ! Aalok Sharma !",
+   "channel": "The Engineering Zone ",
+   "duration_sec": 457,
+   "made_for_kids": false
+  }
+ ]
+}

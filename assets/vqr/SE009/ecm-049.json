@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-049",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jKX1gR1ZPqY",
+   "title": "How to Enable Meta AI in WhatsApp Business | How to Activate Meta AI in WhatsApp Business",
+   "channel": "How To Kunal",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "YZQk6XxzLZw",
+   "title": "WhatsApp Business Account Kaise Banaye? | New Tarika 2026",
+   "channel": "Technical Boy Mk Yt",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "PRTeBbXorKc",
+   "title": "WhatsApp Business AI Agent Not Showing? 😱 How to Get \"Your AI Agent\" Feature | 100% Fix! DrAmA Tech",
+   "channel": "DRaMa teCh",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y2X4wDyFQwk",
+   "title": "WhatsApp Business AI Agent 2026 | WhatsApp AI Agent Free Kaisay Banay | WhatsApp AI Agent",
+   "channel": "AU Tech Hub",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "oJAwL5BL1BQ",
+   "title": "Business Whatsapp Mein Auto Reply Message Kaise Set Karen | WhatsApp Business Auto Reply Setting",
+   "channel": "Star X Info",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "o6zGJU47cLY",
+   "title": "WhatsApp Business AI Agent आ गया! 😱 FREE 24/7 Auto Reply | New Feature 2026",
+   "channel": "Support SEO AnandAalgi",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Ill450cHwE",
+   "title": "WhatsApp Business AI Agent Not Showing? Here's What to Do | Meta AI Agent",
+   "channel": "Guddu Kumar",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "FlzvFva2is8",
+   "title": "WhatsApp Business Account Kaise Banaye | How To Make Whatsapp Business Account",
+   "channel": "Manish4u",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "5vYLT2aYw90",
+   "title": "WhatsApp Automation in HINDI | WhatsApp Business API | Social Seller Academy",
+   "channel": "Social Seller Academy",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "Od5BTqjXgSc",
+   "title": "ऑनलाइन स्टोर खोले Whatsapp Business से catalogue making | online fruits and vegetables",
+   "channel": "Free Gyan Tv",
+   "duration_sec": 428,
+   "made_for_kids": false
+  }
+ ]
+}

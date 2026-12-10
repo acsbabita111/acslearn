@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-027",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aHMH0PNEUbs",
+   "title": "How to Upload Products in Bulk on Amazon.in | Excel/Flat File Tutorial 2026 (Hindi) ⭐",
+   "channel": "new ecom trainer",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "lTqWCwedQa4",
+   "title": "How to Do Bulk Listing on Flipkart | Category Selection, Image Upload & Catalog File Step-by-Step",
+   "channel": "Sell on Flipkart",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "aRg0gaX8YKk",
+   "title": "Flipkart Bulk Listing: Save Hours with AI",
+   "channel": "Seller Bandhu",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "C8HVXs4HXjs",
+   "title": "Learn how to Do Bulk Listing | Flipkart Seller Hub",
+   "channel": "Sell on Flipkart",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "EWFBWOGLDkM",
+   "title": "Flipkart Inventory Bulk Update Kaise Kare? Complete Tutorial for Sellers | Excel File Method Explain",
+   "channel": "Desi seller gyan",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "bP95dv-Y95Y",
+   "title": "Myntra Bulk Listing Full Tutorial 2026 🔥 | Excel Se 100+ Products Upload Kaise Kare | Hindi",
+   "channel": "Umesh Ecom Academy | Hindi",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "EpoD3h9JvbE",
+   "title": "Use Amazon Bulk Upload to list products through Feed file for Listings 2026",
+   "channel": "AI Commerce with Hamza ",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "9Cdiqliu8sg",
+   "title": "Meesho Bulk Listing With Claude AI | Fill XL Sheet 10x Faster (Complete Tutorial)",
+   "channel": "Seller Bandhu",
+   "duration_sec": 468,
+   "made_for_kids": false
+  }
+ ]
+}

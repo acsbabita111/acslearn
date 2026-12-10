@@ -1,0 +1,43 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-494",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DS2g13Gbkmk",
+   "title": "O Level Paper कैसे होगा? 😱 | Theory + Practical + Viva सब कुछ जानें! | O Level Exam Pattern 2027",
+   "channel": "Computerपुर ",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "PieK1n1n_a0",
+   "title": "\"📚 PGDCA First Subject Marks & Practical Paper Guide! 🚀",
+   "channel": "Sarkar Study Waves Education",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "FZWaafMS8KY",
+   "title": "Computer Practical Kaise hota hai ? | Elementary Computer Practical Exam Pattern | Syllabus | File ?",
+   "channel": "Kotputli Education",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "DumTi45HASc",
+   "title": "Practical pariksha kaise hota hai 2026 || practical Viva kaise hota hai || प्रैक्टिकल परीक्षा 2026",
+   "channel": "Study Grow",
+   "duration_sec": 444,
+   "made_for_kids": false
+  }
+ ]
+}

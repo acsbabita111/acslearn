@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-473",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sYGuEVDhaRo",
+   "title": "Inverter Or Generator Which Is Best For Home Use | Best Power Backup For Home",
+   "channel": "Solarev Tech",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZRVOxiMp-_Y",
+   "title": "दुकान के लिए सोलर सेटअप // Best solar setup for shop in under budget ",
+   "channel": "The Malik Studio",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "p4xmPdk3XzU",
+   "title": "छोटा सोलर लाइट सिस्टम mini home solar ups for lights ",
+   "channel": "Tech sumu",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "rfrjRBjS3O4",
+   "title": "MINI inverter soler battery set only 3500 सबसे सस्ता inverter सेट अब सब कुछ चलेगा 3500 में #inverter",
+   "channel": "The Malik Studio",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "14_Osb-428A",
+   "title": "Low Budget Solar System Under 3500₹ (इन्वर्टर बैटरी सोलर पैनल पूरा सैटअप)",
+   "channel": "Technical Madar",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "iGRLkrsl05Q",
+   "title": "LUXNTEK powerful portable mini Solar inverter for ￼shop & home in emergency use ",
+   "channel": "The Malik Studio",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "ctSVlcWJeEY",
+   "title": "दुकान का पूरा लोड चलाए बिना बिजली के - डीप फ्रीज़र, लाइट, फेन | Solar for Deep Freezer 2023",
+   "channel": "Solarable",
+   "duration_sec": 581,
+   "made_for_kids": false
+  },
+  {
+   "id": "3SYjMlzaYt8",
+   "title": "सबसे सस्ता इन्वर्टर सेट // mini inverter 200 watt set For home home use in Very low budget ",
+   "channel": "The Malik Studio",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "l8EQrpFfYMk",
+   "title": "Mini Solar Light Setup For Home & Shop || Dark Fight Mini Solar Inverter #sloarlightsetup",
+   "channel": "Tanu Superstar",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "hVaNm1wDxVI",
+   "title": "बिना बिजली वाला 500 वाट का सोलर इन्वर्टर सेटअप || Solar inverter battery setup ",
+   "channel": "The Malik Studio",
+   "duration_sec": 454,
+   "made_for_kids": false
+  }
+ ]
+}

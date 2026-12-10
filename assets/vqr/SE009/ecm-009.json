@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-009",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HXZVGfOCC3s",
+   "title": "E-Commerce Business Documents Required in India 2026 | GST, PAN, Amazon, Meesho & Flipkart",
+   "channel": "Navesh Enterprises ",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "FYA6JZJ6ZXM",
+   "title": "GST Registration for E-commerce business in 2hrs🥳 How to make gst certificate for online selling?",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "CX3yCzaZymk",
+   "title": "Documents for current account opening | Business k liye current account kaise khulwaye",
+   "channel": "Sunny Seth",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "KnZ7HM2d3Gk",
+   "title": "GST No. लेने के 6 बड़े फायदे और 2 नुकसान | GST updates Latest | #GST #GSTREGISTRATION #itr",
+   "channel": "Income Tax Wala: (Financial Expert) ",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "vhU3YJzf5sI",
+   "title": "After GST Registration Points to Take Care|| GST Number लेने के बाद ध्यान देने वाली 20 बातें || #gst",
+   "channel": "CA Sumit Sharma",
+   "duration_sec": 568,
+   "made_for_kids": false
+  }
+ ]
+}

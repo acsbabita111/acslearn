@@ -1,0 +1,57 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-497",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kcuxzeCCkZA",
+   "title": "How to improve Communication skills 🗣#rajshamani #rajshamanipodcast #zakirkhan #communication",
+   "channel": "Achieve Resilience",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "J9t0yQsVJk0",
+   "title": "5 Communication Skills to Win Any Conversation",
+   "channel": "Nihal Sachdeva",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "aBy4mocN4mw",
+   "title": "7 Tips to Improve Your Communication Skills | From Beginner to Pro",
+   "channel": "ReBorn Mindset",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "K6BjuXSVt-0",
+   "title": "Communication Skill Improve करने का रामबाण उपाय | How to talk to anyone in just 24 Hours | CoachBSR",
+   "channel": "CoachBSR",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "zAiEtEo27gU",
+   "title": "Master Communication Skills Before 2027 | The Power of Communication 🔥",
+   "channel": "Sumer Institute",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "FV9s3xdmOj8",
+   "title": "How to Develop Teaching Skills? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 392,
+   "made_for_kids": false
+  }
+ ]
+}

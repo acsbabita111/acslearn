@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-464",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tcXbh7VEKOc",
+   "title": "Outstanding Analysis in Tally Prime in Hindi | Receivable & Payable क्या है?",
+   "channel": "GURUACCOUNTS PRACTICE",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "F-KsYIcaTTM",
+   "title": "Bill Receivable & Bill Payable in Tally ERP.9 (सींखे हिंदी में)",
+   "channel": "CHANDRA FULARA ",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "maVyR-P1T0k",
+   "title": "Accounts Receivables and Accounts Payable in Tally Prime | Sundry Creditors Sundry Debtors in Tally",
+   "channel": "R S Working Accountant",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "X4m5T230X3Y",
+   "title": "Accounts Payable Kya Hota Hai? Accounts Payable Process Explained",
+   "channel": "Let's Go Digital",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "3EQYgjvnj38",
+   "title": "Bill Receivable and Bill Payable | Important topic",
+   "channel": "E-Life Institute of arts & commerce EIAC",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

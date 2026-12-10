@@ -1,0 +1,78 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-462",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nCRuDt-gRh0",
+   "title": "Break-even Point क्या होता है? | What is Break-even Point? | Break-even Point kya hota hai?",
+   "channel": "Baaten Business Ki by Abhishek Patel ",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "P2oZN62mlGg",
+   "title": "What is Break Even Analysis in hindi | break even point kya hota hai | Option Trading - Sunil Sahu",
+   "channel": "Sunil sahu",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "mzKzUUWUUUo",
+   "title": "What is Break Even Analysis? | Meaning of Break Even Points | What is Break Even Point In Hindi",
+   "channel": "Padhaku Log",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "_vGQgEsSEs0",
+   "title": "How to calculate break - even of a restaurant | Sanjay Jha | Restaurant Business",
+   "channel": "Sanjay Jha: Restaurant Manager Trainer",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "_226Vn_c12I",
+   "title": "What is Break Even Point & its Formula ? Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "qHe4LI6bP-8",
+   "title": "Break Even Point kya hota hai || What is Break Even Point",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rq20ssWo1oA",
+   "title": "What is Break Even Point In Hindi || P/V Ratio, Contributon,BEP, Fixed Cost",
+   "channel": "Commerce Wale Guruji",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "eDNbwAJQveE",
+   "title": " Break Even Analysis क्या है? Meaning, Utility & Benefits Explained",
+   "channel": "Commerce with swati",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "DGlr2Ga76aY",
+   "title": "Break-Even Point Explained in Hindi | Business Profit Kab Start Hota Hai?",
+   "channel": "RAHUL UNLOCKED",
+   "duration_sec": 495,
+   "made_for_kids": false
+  }
+ ]
+}

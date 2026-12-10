@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-020",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bthH0QxiU64",
+   "title": "Shopify Product Description with AI | ChatGPT se Professional Product Description Kaise Likhe (2026)",
+   "channel": "Gauraj World",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "5itOF8Xudp8",
+   "title": "How to Optimize Amazon Product Listings with ChatGPT in hindi",
+   "channel": " AJ DIGITECH ",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "SOiIJ9IU4WE",
+   "title": "Boost Your Etsy Sales with ChatGPT: How to Generate Etsy Keyword and Product Descriptions Using AI",
+   "channel": "Rohit Kumawat",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "ICef72LQ-is",
+   "title": "Meesho Product Listing with ChatGPT | Easily Create Title, Description & Tags for Meesho 2025",
+   "channel": "Update A2Z",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "RQ_PIjs7Iq0",
+   "title": "\"ChatGPT से Title, Tags & Description लेने पर Monetization होगा या नहीं? | Mohddilshad11 ",
+   "channel": "Mohd Dilshad1",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZyYTYODyE2Y",
+   "title": "How to write product title | How to find best product keywords | How to use chat GPT For Ecommerce",
+   "channel": "Success with Sumit",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gb-Qlk_U8x8",
+   "title": "Etsy Product DESCRIPTION कैसे लिखे। Get Orders | HOW TO WRITE ETSY PRODUCT DESCRIPTIONS in Hindi",
+   "channel": "Usman Ansari",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "9k-8m4eR2dA",
+   "title": "How to use chatgpt for Amazon, Flipkart & Meesho | How to make money with chatgpt #ecommerce",
+   "channel": "Konnection Business",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-036",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oJAwL5BL1BQ",
+   "title": "Business Whatsapp Mein Auto Reply Message Kaise Set Karen | WhatsApp Business Auto Reply Setting",
+   "channel": "Star X Info",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "W2A1aWZXEiM",
+   "title": "How To Use Away Message in WhatsApp Business || Greetings Message & Quick Replies",
+   "channel": "Technical Dilshad",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "ay22k8_sBe8",
+   "title": "How To Use Away Message in WhatsApp Business || Greetings Message & Quick Replies || Messaging Tools",
+   "channel": "SBS TECH",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "-eDs5dTwJ-o",
+   "title": "Whatsapp Business Quick Reply Setup All Details | Whatsapp Business Tutorial | Whatsapp For Business",
+   "channel": "Sandeep AiX 369",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "NMjrAv9S-04",
+   "title": "WhatsApp Business Auto-reply Setting 2025 || How To Use Away Message & Greetings Message ||",
+   "channel": "F tech solutions",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "vq0-LOFYqUM",
+   "title": "WhatsApp Business में Quick Reply कैसे Set करें ? | Digital Tech Yatri",
+   "channel": "Digital Tech Yatri",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "uEaetf5LOXs",
+   "title": "WhatsApp business me auto reply message kaise set kare||WhatsApp business auto reply setting",
+   "channel": "Technical Khalik",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "A1CH9wIEEGs",
+   "title": "WhatsApp Business Greeting Message Kaise Set Kare 2026 | Auto Reply Setup Hindi #Shorts",
+   "channel": "Indian Markets",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "ds-eharh6W0",
+   "title": "WhatsApp Business Auto Welcome Message Kaise Set Kare | Automatic Welcome Message 2026",
+   "channel": " TD2TECH ",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "m8EMuXTHyi0",
+   "title": "Whatsapp Business Greeting Message Not Working 😟 | Whatsapp For Business | Whatsapp Tricks",
+   "channel": "Sandeep AiX 369",
+   "duration_sec": 203,
+   "made_for_kids": false
+  }
+ ]
+}

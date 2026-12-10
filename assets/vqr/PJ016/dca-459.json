@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-459",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aX6c4O9JCX8",
+   "title": "Basic Accounting Terms | direct income and indirect income in hindi | Direct Income, Indirect Income",
+   "channel": "Learning Point Online",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "zsxhfSOWag0",
+   "title": "Idli Dosa Stall Income Reality 2026 😱 | Daily Profit, Expenses & Truth Revealed | Street Food India",
+   "channel": "Business Khojee",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "m7CLo69spXA",
+   "title": "अमीर बनाने वाली 5 High-Income Skills!🔥 | Finance With SKT #shorts",
+   "channel": "Finance with SKT",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "cEY4fu0rdzk",
+   "title": "What is an Income Statement? Income Statement Kya Hota Hai? Simple Hindi Explanation #TrueInvesting",
+   "channel": "True Investing Academy",
+   "duration_sec": 568,
+   "made_for_kids": false
+  },
+  {
+   "id": "pJ_C4uKrL_g",
+   "title": "🔴 Meaning of Revenue | Income | Profit | Gain | loss | Basic Accounting terms class 11",
+   "channel": "Mission Commerce by Ravi",
+   "duration_sec": 358,
+   "made_for_kids": false
+  }
+ ]
+}

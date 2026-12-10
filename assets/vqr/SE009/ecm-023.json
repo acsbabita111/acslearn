@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-023",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fc0_e1ulwSI",
+   "title": "Amazon Keyword Research Kaise Kare 2026 | Amazon Search Terms Guide for Sellers",
+   "channel": "Sellers School",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "hcq32U0t7p0",
+   "title": "Keywords Kya Hai? How to do Keyword Research for SEO &  Choose Right Keywords?",
+   "channel": "WsCube Tech",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "TEKVweiv1ME",
+   "title": "How to Find Keywords for Amazon Listing (Hindi) | Helium 10 Keyword Research Tutorial",
+   "channel": "Seller Bandhu",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "xepee80Vvkg",
+   "title": "Keyword Research Kaise Kare 2026 | Ahrefs Tutorial for Beginners (Hindi) – KD 2 Easy Keywords",
+   "channel": "meghendra dev sharma",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "UVyV68qpN18",
+   "title": "I Ranked My Product on Amazon in Just 7 Days with This ONE Simple Strategy",
+   "channel": "Mayank Mewade",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "nrPTQoe5owM",
+   "title": "Keyword Research Using Google Alert & Amazon - Keyword Research in Hindi - 2024  ✅",
+   "channel": "A2Z Internet Marketing",
+   "duration_sec": 579,
+   "made_for_kids": false
+  }
+ ]
+}

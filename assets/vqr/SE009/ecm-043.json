@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-043",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xX0GLBnVuZY",
+   "title": "Ek Whatsapp Business Do Mobile Me Kaise Chalaye !! 1 Whatsapp Business 2 Mobile Me Kaise Chalaye",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "mdlOdGopBy0",
+   "title": "1 Whatsapp Business 2 Mobile Me Kaise Chalaye !! Ek Whatsapp Business Do Mobile Me Kaise Chalaye",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "oARMDqhXIeo",
+   "title": "Business whatsapp hack hai ya nahi kaise pata kare | Whatsapp business hack hua hai kaise pata kare",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "gt2yy86JMXA",
+   "title": "How To Use Two Whatsapp Business Account On One Fone 2026|Same Whtsap Business Account Use in 2 Fone",
+   "channel": "Tech Vishvam ",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "GG8FjMaxgvI",
+   "title": "Link Devices | Reliable Business | Bulk WhatsApp Sender | Step-by-Step Hindi Demo",
+   "channel": "BWS",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "PB9QmrDDNSg",
+   "title": "How to Create WhatsApp Business Clone in Samsung | Easy Way to Clone WhatsApp Business on Samsung",
+   "channel": "Aman Techzone",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZDFHkTD_yAs",
+   "title": "How To Use Whatsapp In Two Phones Without Scan | Ek Whatsapp Do Mobile Me Kaise Chalaye Bina Scan Ke",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "aazwGqAJkLY",
+   "title": "how to transfer whatsapp chat to whatsapp business | whatsapp backup and restore",
+   "channel": "Fabing Tech",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "WfkyLB9ey3c",
+   "title": "ek whatsapp 2 mobile me kaise chalaye, 1 whatsapp 2 mobile, how to use same whatsapp in two phones",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "gqgFwh4Vlkw",
+   "title": "How to use same whatsapp in two phones, ek whatsapp 2 mobile me kaise chalaye,1 whatsapp 2 mobile",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 376,
+   "made_for_kids": false
+  }
+ ]
+}

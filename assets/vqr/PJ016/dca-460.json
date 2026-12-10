@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-460",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "E0r1K_GuB-g",
+   "title": "Fixed Cost VS Variable Cost | Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "GtAaIJmGhLI",
+   "title": "What is Fixed Cost & Variable Cost? Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "crYSExm9JAE",
+   "title": "TOTAL COST | FIXED COST | VARIABLE COST | Magray Academy | Kafeel Aslam | Economics in Urdu/ Hindi |",
+   "channel": "Magray Academy",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "d_T9ZTtGgU8",
+   "title": "FIXED COST VARIABLE COST TOTAL COST - HINDI / ENGLISH",
+   "channel": "Videos By Kunal Dua",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "P9ii7SyBL8M",
+   "title": "Fixed cost and Variable cost difference in hindi | स्थिर लागत एवं परिवर्तनशील लागत में अंतर",
+   "channel": "Learning Guru",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "03OkIrURjCs",
+   "title": "Cost: Fixed Cost vs Variable Cost in Hindi/Urdu",
+   "channel": "iLMA",
+   "duration_sec": 531,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rq20ssWo1oA",
+   "title": "What is Break Even Point In Hindi || P/V Ratio, Contributon,BEP, Fixed Cost",
+   "channel": "Commerce Wale Guruji",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "ylRuBygkGkM",
+   "title": "Difference between Fixed and Variable Cost | Definition | one shot | Entrepreneurship | my niftans",
+   "channel": "MY NIFTIANS ",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPjJB3lJgKw",
+   "title": "स्थिर लागत, परिवर्तनशील लागत, Fixed Cost, Variable Cost, sthir lagat, parivartnshil lagat, TFC, TVC",
+   "channel": "Techy Pawan Academy",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xyd107j-6QI",
+   "title": "what is fixed cost and variable cost?? HINDI (हिंदी में )",
+   "channel": "Economic Ka Basic Funda",
+   "duration_sec": 423,
+   "made_for_kids": false
+  }
+ ]
+}

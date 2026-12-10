@@ -1,0 +1,50 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-491",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J5EU4EzgggM",
+   "title": "TATA दे रहा है | FREE AI Courses + Certification | Learn High Demand Skills 🔥",
+   "channel": "Skillsiya",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "gWH7ElMYs8M",
+   "title": "AI Portfolio Website Generator 🤯 Create Stunning Portfolios with AI | Digital Dost",
+   "channel": "digitaldostsite",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "DnfftlGpS6w",
+   "title": "How to Build an Outstanding Freelance Portfolio without Clients? (for beginners) 2026 Tutorial",
+   "channel": "WsCube Tech",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "8PqMZEhdF64",
+   "title": "AI Se Apna Portfolio Website Kaise Banaye? | Coding Ke Bina Portfolio Banaye",
+   "channel": "AI Digital Marketing By Praveen Gosain",
+   "duration_sec": 519,
+   "made_for_kids": false
+  },
+  {
+   "id": "dPh712VwOlk",
+   "title": "63.Build Your AI Portfolio Free Complete Course 2026",
+   "channel": "Ai DLI LEARN 2026",
+   "duration_sec": 445,
+   "made_for_kids": false
+  }
+ ]
+}

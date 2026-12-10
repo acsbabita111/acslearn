@@ -1,0 +1,85 @@
+{
+ "course_id": "PJ016",
+ "lesson_id": "dca-475",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NBroInMU2NQ",
+   "title": "How to Open Individual Current Account 2026 | Current Account Without GST & Business Proof |",
+   "channel": "Bankers advise",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "j98lFMPSbds",
+   "title": "Current Account Kya Hai | Current Account Opening Required Documents | करंट अकाउंट कैसे खुलवाए 2026",
+   "channel": "Emitra Gyan",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "A5wPU339-4Y",
+   "title": "बिना GST का Current Account कैसे खुलवाये? Current Account Without GST Registration Business Account",
+   "channel": "Ajay Kumar Insights",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "aILW0Sg5wPY",
+   "title": "SBI Current अकाउंट कैसे खोलें । SBI Current Account Documents Required । How To Open SBI Current AC",
+   "channel": "Technical Cg Boy",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "4lN1Ve-wUCo",
+   "title": "सरकारी बैंक में करंट अकाउंट कितने रुपये से खुलता है | Current Account Hindi",
+   "channel": "NK ONLINE MITRA",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZheAQHUM7Tg",
+   "title": "Current Account Khulawane Ke Liye Kya Kya Documents Chahiye? | Documents For Current Account in Bank",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "AXX0IMPRozs",
+   "title": "बैंक में Current Account कैसे खुलवाते हैं? | How to open Current Account Step By Step Explained ",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "00M58DTOrSc",
+   "title": "Axis bank current account opening online | Current account kaise khole online | bina gst current ac",
+   "channel": "ISHAN MONITOR",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "SKPUP4Nq8zk",
+   "title": "Current Account क्या है? करंट अकाउंट के फायदे, प्रकार, चार्ज और कैसे खोलें | पूरी जानकारी",
+   "channel": "Dipti Raorane",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "c6er0DbvxhQ",
+   "title": "Sbi Current Account Opening Online | भारतीय स्टेट बैंक में करंट खाता कैसे खोले , बिना बैंक जाए ",
+   "channel": "Smart Point",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

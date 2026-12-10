@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-047",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kpWYE9KJxjo",
+   "title": "WhatsApp Business Account Kaise Banaye 2026 | Step by Step Full Guide (Hindi)",
+   "channel": "SPS Gaming Zone",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "H3_7GszUWfQ",
+   "title": "The Ultimate Guide to Bulk WhatsApp Messaging (Avoid Bans!)",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZBOtWyOuVgU",
+   "title": "WhatsApp Business Kya Hai? Explained in 5 Minutes | How To USE & Importance? 2024 in HINDI",
+   "channel": "WsCube Tech",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "6R2CEZEhaKk",
+   "title": "(Hindi) How to transfer whatsapp business from iphone to Samsung (android) free using smart switch",
+   "channel": "Technical Dilshad",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "I2EwGWcHeXA",
+   "title": "How to Do WhatsApp Marketing in 2026 🎯 WhatsApp Marketing Kaise Kare",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "Od5BTqjXgSc",
+   "title": "ऑनलाइन स्टोर खोले Whatsapp Business से catalogue making | online fruits and vegetables",
+   "channel": "Free Gyan Tv",
+   "duration_sec": 428,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-024",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BdeuQ26FzE4",
+   "title": "GST HSN code Finder, HSN code for GST invoice, From Jan 2023 HSN code mandatory on GST invoice #hsn",
+   "channel": "CA Puneet Jain",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "-qkG3VVkNbI",
+   "title": "New GST Rate List 2025 | HSN Code for GST | How to Check GST Rate by HSN Code",
+   "channel": "MyOnlineCA",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "FitiTRRwNvA",
+   "title": "Is Your HSN Code Wrong? | How to Fix HSN Details on GST Portal Easily",
+   "channel": "Neeraj Dubey AT",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "fT6NcMILYqE",
+   "title": "What is HSN Code | How To Know HSN Code | HSN Code Kya Hota hai | HSN Code",
+   "channel": "Aadarsh Learning",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "WWv05YLbRMk",
+   "title": "How to Modify HSN code after GST registration in hindi | How to Delete or Add Hsn or Sac Code",
+   "channel": "SAAN Creation",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "eywW1skDnv4",
+   "title": "New GST Rates List 2025 - New GST Rates Kaise Check Kare? HSN Code in GST Portal",
+   "channel": "Let's Go Digital",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "CtOJW4ONXKM",
+   "title": "GSTIN क्या होता है ? || HSN/ SAC Code क्या होता है ? ||GSTIN| HSN/ SAC Code || GST Terms in Hindi",
+   "channel": "Computer Gyan",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "u2F0pu3q438",
+   "title": "HSN/SAC Code Subtotal & Insort in Excel Sheet|| Full video Hindi हिन्दी में जाने।।",
+   "channel": "Even thinks",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZooZZua6Ygg",
+   "title": "Find hsn code in gst portal | hsn code for gst | hsn code kaise pata kare | HSN Code |business field",
+   "channel": "CA Puneet Jain",
+   "duration_sec": 470,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-028",
+ "language": "hi",
+ "checked_on": "2026-12-11",
+ "expires_on": "2027-01-10",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vs5SrvCaFkQ",
+   "title": "Chat GPT से भूलकर भी न पूछें ये 5 सवाल..हो सकती है बड़ी मुसीबत! #chatgpt #technews #viralshorts",
+   "channel": "IBC24",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZnDcLc8mWY",
+   "title": "Learn Prompt Engineering ✅ 02/100 Days of AI Basics⚡",
+   "channel": "AI Fiesta",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "H8TdxB4jcLY",
+   "title": "AI से सही जानकारी कैसे निकालें? 💡 (100% Working Smart Trick) #gemini #shorts",
+   "channel": "Aasan Tech & AI",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "wlRjQagrq5I",
+   "title": "😱 AI Channels Demonetized?🚨Youtube’s 5 Rules You MUST Know! ⚠️ AI  Video Monetized or Not",
+   "channel": "Learn AI with Ritika",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "TN3cM02unIQ",
+   "title": "Google Flow छोड़ो! 😱 ये FREE AI Tool Unlimited Long Video बनाता है | image to video ai free 🔥",
+   "channel": "Arvind zone",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "hnflxSfuEBM",
+   "title": "Ai Se Paise kaise kamaye 🤑 Facebook ? | Facebook Par Ai Video Monetize Policy ",
+   "channel": "Carry Techmind Support",
+   "duration_sec": 484,
+   "made_for_kids": false
+  }
+ ]
+}
