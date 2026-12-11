@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-129",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "osH-WLfQToU",
+   "title": "How to Run Amazon Deal of the day and Boost Your Sale!",
+   "channel": "Alok Vasani",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "fhNYYJMBFHQ",
+   "title": "How to Create Lightning Deals on Amazon Seller Central | Limited Time Deal Tag (Hindi)",
+   "channel": "Seller Bandhu",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oa4PFcgb9CY",
+   "title": "Amazon Prime deals | Amazon Loot Offers | Amazon Prime Day[Hindi]",
+   "channel": "Gizmo Gyan",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "k27kyBojVz8",
+   "title": "Intro to Coupons - Hindi",
+   "channel": "Sell on Amazon India",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "fkgX1PknOL4",
+   "title": "Offer Alert 🔔 Amazon prime day sale 2025 offer| offers 40% off Best deals #amazon #technews #shorts",
+   "channel": "Ankit tech duniya",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "cKHMS3JJ11k",
+   "title": "6 Cheap best Deals available on amazon hurry up! to buy 😮",
+   "channel": "Uvstar Tech",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "23C7otbrpRA",
+   "title": "Amazon Prime Day 2025 🔥 Full Details, Best Deals & Shopping Tips!",
+   "channel": "kooL Tech",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "sYTiRCSwqtA",
+   "title": "How To Create Lightning Deals On Amazon | Amazon Lightning Deals For Sellers | Amazon Lightning Deal",
+   "channel": "BusinessLegend",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "6F10L8et8H4",
+   "title": "Amazon Prime Day|| Prime Benefits|| Exclusive Deals|| And More Offer|| Cancel Anytime|| live proof.",
+   "channel": "Technical Support",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

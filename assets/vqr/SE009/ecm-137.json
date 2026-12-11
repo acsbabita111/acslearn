@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-137",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iLTeujuSLFs",
+   "title": "Amazon Account Health Assurance | Amazon New update | Amazon Seller Health Score",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "foChZ1-Mqcw",
+   "title": "Amazon Food & Product Safety Issues Explained | Seller Central Policy Guide (Hindi)",
+   "channel": "SS Digital India",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "bjFG1IR6dds",
+   "title": "4 Powerful Tools Every Amazon Seller Needs in 2026",
+   "channel": "Success with Sumit",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZwWuLbWdPnI",
+   "title": "1 JAN 2027 से Flipkart, Amazon और Meesho Sellers के लिए बदलेंगे ये 7 बड़े नियम‼️",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "x1oDoR-8fH0",
+   "title": "Amazon Return Authorization process | Amazon Buyers Return Policy | Amazon Customer Return",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 514,
+   "made_for_kids": false
+  }
+ ]
+}

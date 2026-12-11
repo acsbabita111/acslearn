@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-130",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6uAOlO4Wr3w",
+   "title": "Amazon Self Ship Order Ko Easy Ship Me Kaise Kare? 😱 | Self Ship to Easy Ship | Amazon Seller",
+   "channel": "TSPC ZONE",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "2SZFtMUPNZQ",
+   "title": "Amazon Self Ship vs Easy Ship | Commision And Fees | Best Way To Sell On Amazon India in 2026",
+   "channel": "Style4sure",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "iwiVqZULx7k",
+   "title": "How to Pack & Ship Amazon Self-Ship Order | Complete Step-By-Step Guide",
+   "channel": "Seller Bandhu",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "-OMJV_e1bwA",
+   "title": "How To Enable Easy Ship in Amazon Seller Central...                       ",
+   "channel": "Amazon Seller Support",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "x5CxAsedbhs",
+   "title": "How to enable easyship & selfship in amazon | Disable easyship and selfship | Opt in easyship",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "goVeoWIxEmY",
+   "title": "How to do Self Ship and Easy Ship both in one Amazon Seller Account | Amazon Shipping Settings |",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 531,
+   "made_for_kids": false
+  }
+ ]
+}

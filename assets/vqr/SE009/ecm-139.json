@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-139",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rHO_Hsx3gwc",
+   "title": "Settlement Reconciliation: Amazon payment का हर order मिलाइए, TCS/TDS भी | KashClick (हिंदी)",
+   "channel": "KashClick",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "8sk-XxT08Rc",
+   "title": "How to Download TDS & TCS Credit Received Report | TCS Reconciliation | GST Portal",
+   "channel": "Tax Seva India",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "IadipjQvUww",
+   "title": "TCS Credit Received not showing in Gst Portal | GST TCS Confusion Clear 100% | ECommerce Gst Filling",
+   "channel": "Tax Studio Associates",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "CIisAUFs5nc",
+   "title": "Flipkart GST Report Download | Which Reports to Send to CA? | GST Filing 2026 #flipkart #ecommerce",
+   "channel": "Ecom Guru AJ",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "-T5O7wgxlBA",
+   "title": "GST Reconciliation in 2 Minutes of TCS Credit Received",
+   "channel": "CA Guru Ji",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "5PIe2EscTCI",
+   "title": "Amazon Seller Tax & Reports Full Tutorial 2026 | GST Report, Settlement All  Report, TDS & TCS",
+   "channel": "E-com Guide ",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "_YVCUxRl59E",
+   "title": "GST TCS on E-Commerce Explained in Hindi|0.5% TCS,GSTR-8,Journal Entries & Settlement Reconciliation",
+   "channel": "Commerce-IQ",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "vd0eF5qYF_Y",
+   "title": "Meesho Tax & Reports Full Tutorial 2026 | GST Report Download | TCS, TDS, Settlement  in Hindi",
+   "channel": "E-com Guide ",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "XJfvdKntHUM",
+   "title": "New change in GST TDS & TCS Credit Received Return from May 2025",
+   "channel": "FinTaxPro",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "dkqmMU8HU0o",
+   "title": "Amazon Seller Payment Reconciliation Explained| Amazon Fees TDS TCS & Payment Breakdown in Hindi",
+   "channel": "Seller Sikho",
+   "duration_sec": 424,
+   "made_for_kids": false
+  }
+ ]
+}

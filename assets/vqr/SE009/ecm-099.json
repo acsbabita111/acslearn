@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-099",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qmuMcKty7fY",
+   "title": "How To Analyze Facebook Ads Metrics? Full Guide Hindi",
+   "channel": "Learnopedia Academy ( Learning Gupshup )",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "iFW2dylH-CY",
+   "title": "Meta Ads CPM & CPC Kam Kaise Karein? 🔥 3 Budget Friendly Hacks + Bonus Tip",
+   "channel": "NixsAgency",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "pAM9T16pV-o",
+   "title": "What Is CPM, CPC, CPA And  CTR | 4 C's Of Digital Marketing | All Explained In Hindi",
+   "channel": "Akash Deep Singh",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "u1YhR_obNGA",
+   "title": "Meta Ads Manager Metrics Kaise Samjhe? Complete Hindi Tutorial Meta Ads Metrics Explained Hindi",
+   "channel": "Learnopedia Academy ( Learning Gupshup )",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "5xBb9yXPGZY",
+   "title": "What is CTR, CPC, ACOS & TACOS | Amazon Ads Metrics Explained!",
+   "channel": "Alok Vasani",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "BT4yA4vuLVU",
+   "title": "PPC, CPM, CPC, CPA & CPV Kya hota hai ? | PPC vs CPC Explained | Digital Marketing Terms Simplified",
+   "channel": "Shishant Mahato | Lead Generation Expert",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "cQ7tbF3jWV0",
+   "title": "Digital Marketing Metrics Explained: CPM, CPC, CPA, CTR, and Conversion Ratio | Aptitude Questions",
+   "channel": "Rohit Saluunke | Ingenious Academy",
+   "duration_sec": 313,
+   "made_for_kids": false
+  }
+ ]
+}

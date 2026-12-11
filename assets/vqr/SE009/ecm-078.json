@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-078",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J03pi3gEPyY",
+   "title": "WhatsApp Business API Cost in India | Meta Charges Explained (Hindi)",
+   "channel": "LeminAi",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "BjYcAyE0wNQ",
+   "title": "🚨 WhatsApp API Pricing Update 2026 | Latest WhatsApp Business API Charges Explained | Whatsapp api",
+   "channel": "Software Singh",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "kbioHvLiIro",
+   "title": "WhatsApp API Pricing India 2026: Asli Kharcha Kitna Hai? | Wapikon",
+   "channel": "Wapikon™",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "8OEmqy_r534",
+   "title": "WhatsApp Business API Pricing | WhatsApp API Pricing | Send Bulk messages with Whatsapp Business API",
+   "channel": "Software Singh",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "NOsuTK0lr2k",
+   "title": "WhatsApp API Pricing Changed in 2025 — Per Message Charges Explained! | Rappid",
+   "channel": "Rappid | Rappid Technologies Software Development",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "N3c47gWYkAM",
+   "title": "😱 WhatsApp Business API New Pricing 2027 | Per Message Cost & New Charges in India!",
+   "channel": "GD Marketing",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "N7JhGu4C2gk",
+   "title": "Whatsapp Api Pricing in india | Whatsapp api pricing #marketingtools #api",
+   "channel": "A4e1 Marketing",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDTdjAEKSgw",
+   "title": "WhatsApp API Pricing 2027 🔥 India to India & International New Message Charges Explained",
+   "channel": "Viral Boost",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "HUfe6ivnT24",
+   "title": "WhatsApp Business API Pricing 2025 Explained | हिंदी + English | Complete Guide | WhatsApp Pricing",
+   "channel": "Techbuddy",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "2EUyVvPrZ4k",
+   "title": "WhatsApp API for Business | WhatsApp API Price in India | WhatsApp API to Send Message | Hindi 2024",
+   "channel": "Indian Franchise Solutions",
+   "duration_sec": 545,
+   "made_for_kids": false
+  }
+ ]
+}

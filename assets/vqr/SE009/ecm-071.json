@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-071",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GKmdraPJ7-k",
+   "title": "PM विश्वकर्मा योजना - UDYAM CERTIFICATE के फायदे | pm vishwakarma yojana",
+   "channel": "Anupendra SINGH",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "jDgjsXO5sCU",
+   "title": "🔥उद्यम रजिस्ट्रेशन  क्यों जरुरी है? 5 Benefits of udyam registration | Benefits of MSME Registration",
+   "channel": "SATYAM KIRTI BUSINESS IDEAS",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "dWIlso1UkkE",
+   "title": "PM Vishwakarma Yojana 2026-27 | बैंक लोन नहीं दे रहा तो | उद्यम सर्टिफिकेट कैसे डाउनलोड करें?",
+   "channel": "Education Village tech",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "u5zb7O60XdE",
+   "title": "Udyam registration | Udyam Registration Portal | benefits of Udyam registration | MSME Registration",
+   "channel": "SATYAM KIRTI BUSINESS IDEAS",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "JbUpNSVveTo",
+   "title": "PM Vishwakarma Yojana: सरकार दे रही कारीगरों को तोहफा, जानिए  PM विश्वकर्मा योजना का फायदा?",
+   "channel": "Dainik Jagran - दैनिक जागरण",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "zrLMmKfVnZ0",
+   "title": "Pm Vishwakarm Udyam Assist Certificate Kya hai || Udyam Assist Certificate Kaise Milega ?",
+   "channel": "Accepted Online",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "tNnH-M0F4yE",
+   "title": "Udyam Certificate Kya Hai | Udyam Registration ke Fayde | Udyam Registration Kya Hota Hai",
+   "channel": "MyOnlineCA",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "W0UG5JYmIGU",
+   "title": "Udyam Certificate के फायदे | pm vishwakarma yojana online apply | pm vishwakarma loan apply 2024",
+   "channel": "Yojana Mantri",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "KBI2mVpGpK4",
+   "title": "PM Vishwakarma Yojana Online Apply 2026 | How to Apply for PM Vishwakarma Yojana Online 2026 ✅",
+   "channel": "Tech For Earning 2.0 • 98K views • 1 day ago\n\n\n...",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "vfYQmWSNwuA",
+   "title": "उद्यम पंजीकरण प्रमाणपत्र - अर्थ और इसके लाभ  Udyam Registration Benefits",
+   "channel": "Sarkariyojana",
+   "duration_sec": 315,
+   "made_for_kids": false
+  }
+ ]
+}

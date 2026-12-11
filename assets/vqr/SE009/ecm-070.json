@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-070",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Bl6kYX4aq38",
+   "title": "🚨 Fake COD Order Scam! किसी ने भेजा फर्जी Parcel तो क्या करें? | Online Fraud Alert",
+   "channel": "Red Line 360",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "2qH6d9tBxJ4",
+   "title": "COD Parcel Scam 2026 | बिना Order किए Parcel  | Fake Delivery Scam से कैसे बचें? | Cyber Alert Hindi",
+   "channel": "Cyber Alert Hindi",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "5GDww3LlqTk",
+   "title": "COD Parcel Scam 2026 | बिना Order किए Parcel आने पर क्या करें? |  Cyber Alert Hindi",
+   "channel": "Cyber Alert Hindi",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "krAu_PToceo",
+   "title": "How to Cancel Fake Orders on Amazon & Flipkart with Zero Penalties! | E-commerce Online Business",
+   "channel": "Konnection Business",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "-8LEiqyd1Wg",
+   "title": "How to Spot Fake Orders on Meesho, Flipkart & Amazon! | Protect Your Business",
+   "channel": "Ecommeet",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "WLX8p8pBp-s",
+   "title": "Instagram Shopping Scam / Fraud होने पर क्या करे ? | Go Legal",
+   "channel": "GO LEGAL",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "wWheLb7uGzo",
+   "title": "IndiaMart Fraud Se Kaise Bache? इंडिया मार्ट पर होने वाले Scam Asli Kahani | @KonnectionBusiness",
+   "channel": "VibraTune Ecom",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

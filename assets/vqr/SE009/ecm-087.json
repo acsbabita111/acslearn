@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-087",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vKoivhb0i-g",
+   "title": "How to Create WhatsApp Catalog for Free in 2026 | WhatsApp Business Features | WhatsApp Marketing",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "TIC-Dsvy9Is",
+   "title": "How to Create a Facebook Product Catalogue | Step by Step Guide by Akshita Bhatt",
+   "channel": "Akshita Bhatt",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "NaiY9WJfPOQ",
+   "title": "Meta Commerce Manager Complete Tutorial 2026 | Catalog, Shop & Products (Hindi)",
+   "channel": "ai coursera",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "9bdN8UJIuPQ",
+   "title": "How to Create Meta Catalog for Facebook & Instagram Sales Ads 🔥 | in 5 Minutes Using AI",
+   "channel": "The Career Skool",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "vQeDEpUPyyM",
+   "title": "Commerce Manager in Meta Business Suite | Sell on Facebook & Instagram Like a Pro",
+   "channel": "Digital Growth Studio",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "mvlipfyH9Ng",
+   "title": "How to connect WooCommerce with Facebook Catalogue?",
+   "channel": "Digital Bikana",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-106",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qpvDhRXeLeE",
+   "title": "gemini me video kaise banaye | google gemini se video kaise banate hain | gemini video prompt",
+   "channel": "sonu tech official",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "HJ6LmvrMHe4",
+   "title": "23 दिन में ₹36,000 सिर्फ Phone और Gemini App से! | AI Side Hustle India",
+   "channel": "Desk 2 Dream",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "uXDyEUBhQMk",
+   "title": "Google Gemini से Online Seller क्या-क्या कर सकता है? | Amazon, Flipkart, Etsy Sellers Guide",
+   "channel": "SS Digital India",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "CTxaDmV3NGc",
+   "title": "Gemini Skills: Rules एक बार Save करो, हर Chat में लागू | Hindi Demo",
+   "channel": "AI Kaamshala",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "QSQeLAd_q00",
+   "title": "Gemini से WhatsApp Message कैसे लिखें? AI की गलतियों को पकड़ने का असली डेमो | Hindi Tutorial",
+   "channel": "AI Kaamshala",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "4wNGRyxyTek",
+   "title": "google gemini se long video kaise banaye | gemini me 10 se long video kaise banaen | google gemini ",
+   "channel": "sonu tech official",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "5hn7FkmZIS8",
+   "title": "Gemini se ai video kaise banaye | Gemini se video kaise banaen | Google gemini se video kaise banaen",
+   "channel": "Prajapati Tricks",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "I5wq-G9KPJI",
+   "title": "AI कैसे सीखें? ChatGPT और Gemini Beginners Guide in Hindi",
+   "channel": "KnowHow",
+   "duration_sec": 427,
+   "made_for_kids": false
+  }
+ ]
+}

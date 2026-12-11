@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-122",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "drIhJHqKpas",
+   "title": "Amazon Listing Title कैसे लिखें? | Rank on Page 1 🚀 Secret Amazon Title Formula 🔥 |",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "2zCrUTXsiPM",
+   "title": "How to Write an Amazon Product Title & Bullet Points using ChatGPT (Full Tutorial) - Hindi/Urdu",
+   "channel": "AliSpeaks",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "3ZfI5ALIDKw",
+   "title": "How to create Title|Bullet Points|Description |Keywords|#amazonselleraccount",
+   "channel": "HarShit@Vlogs",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "kBWWc-VF9so",
+   "title": "Amazon Listing Optimization Guide: Structure, Elements & A+ Content Explained - Hindi/Urdu",
+   "channel": "AliSpeaks",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "9mMYtHKEe_Y",
+   "title": "How to Add Keywords in Amazon Listings (Rank #1 Fast)",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "lE9lEjfYUD0",
+   "title": "How to Create Bullet Point For Amazon Listing | Amzon Seller Account Per Bullet Point Kaise Lagaye",
+   "channel": "Ecom With AMIT SONI",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "r8AwQbtrJeU",
+   "title": "Amazon पर Product title कैसे लिखे? || Amazon Product Title Guidelines 2026 || Sell on amazon",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "CUQuL-8N_HU",
+   "title": "Amazon Product Listing Kaise Kare 2026 | Professional Title & Description | Amazon Seller Course",
+   "channel": "Alram Academy",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "xWgoDSdqe3c",
+   "title": "Amazon Listing Edit Kaise Kare? Full Step-by-Step Guide For beginners | Amazon | ",
+   "channel": "Tarun Ecom",
+   "duration_sec": 385,
+   "made_for_kids": false
+  }
+ ]
+}

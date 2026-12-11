@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-108",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1xrpFbISEts",
+   "title": "Google Merchant Center Hindi Tutorial | Google Shopping Ads Hindi Tutorial | Dukaan Plugins",
+   "channel": "Dukaan",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "H4qpC52eHqE",
+   "title": "अपने Products Google Shopping पर Free में दिखाइए | MenuMate Hindi",
+   "channel": "Mountain.trail.Himalayas",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "nXN7yncxSO0",
+   "title": "How to list your Products on Google Shopping Tab for free | Add Products to Google Merchant Central",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZfdcCoaVX1w",
+   "title": "Google Merchant Center Full Guide 2026 | Free Listings + Shopping Ads Explained (Urdu)",
+   "channel": "Aizaz Ali Shah",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "FNCqnZIHjVA",
+   "title": "Google Merchant Center Products Listing with Google for WooCommerce | Complete Setup Urdu Tutorial",
+   "channel": "Nabeel Tech",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Ja6teUAKMQ",
+   "title": "Product Schema & Google Merchant Center (Hindi): Free Listings for Shopify & WooCommerce | EP 06",
+   "channel": "Anand Bajrangi",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "yZU6MGCGyPQ",
+   "title": "How to upload Product Feed into Google Merchant Center | Google ads Course | #83",
+   "channel": "Umar Tazkeer ",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "A8sErvmJgQc",
+   "title": "Google Shopping Feed Woocommerce | Google Shopping Free Product Listing Hindi Tutorial 2020",
+   "channel": "Techno Vedant",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "UZf1lpG3TVk",
+   "title": "Google Merchant Account Tutorial | How to Set up Google Product Free Listing Ads & Shopping Ads",
+   "channel": "Rahul Rana DM Expert",
+   "duration_sec": 429,
+   "made_for_kids": false
+  }
+ ]
+}

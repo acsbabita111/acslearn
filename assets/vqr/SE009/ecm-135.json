@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-135",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1FRxmy-KFIA",
+   "title": "🆓Using AI for Meesho Selling || Flipkart Amazon Meesho AI tool to Guide New Sellers 2026 #gemini ",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Cjhok25czI",
+   "title": "Claude AI Se Amazon Listing Kaise Optimize Karein? | How to optimize Amazon Listing | #shorts",
+   "channel": "Imran Ecom Academy",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "yPrZqwI2EF8",
+   "title": "Amazon Seller Assistant AI 🔥 | आपका Featured Offer क्यों नहीं आ रहा? | Buy Box का पूरा सच !!",
+   "channel": "SS Digital India",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "ysnvbSAA058",
+   "title": "Optimise Amazon Listings Using SECRET AI Tool || Pricing IQ & Listing IQ by Zikhara AI",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "bjFG1IR6dds",
+   "title": "4 Powerful Tools Every Amazon Seller Needs in 2026",
+   "channel": "Success with Sumit",
+   "duration_sec": 560,
+   "made_for_kids": false
+  }
+ ]
+}

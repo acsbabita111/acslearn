@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-109",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "L8hUmVbBKc4",
+   "title": "How to Generate Schema Markup using Plugin - Ecommerce Product Schema | SEO Course | #29",
+   "channel": "Umar Tazkeer ",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "HbvtAffPgik",
+   "title": "Practice Problems: NEW Schema Data Type For Educational Websites in Hindi",
+   "channel": "Amit Tiwari",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "1bsgq6_4URU",
+   "title": "How to generate Product Schema Data: Step-by-Step Guide | Latest SEO Course | 77",
+   "channel": "Luxmi Shanker",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "CvHZMtM0gqc",
+   "title": "Schema Markup Kya Hai, Kaise Check Kare, Aur Kaise Generate Kare",
+   "channel": "Amit Tiwari",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "-EUW1BHAs0E",
+   "title": "What Is Structured Data SEO In Hindi | Schema Markup",
+   "channel": "Ajay Kumar Insights",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "UFIKxcxfSzg",
+   "title": "How To Add Schema Data in Any Website Without Plugin | Kisi Website Me Schema Data Kaise Jode",
+   "channel": "Amit Tiwari",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Ja6teUAKMQ",
+   "title": "Product Schema & Google Merchant Center (Hindi): Free Listings for Shopify & WooCommerce | EP 06",
+   "channel": "Anand Bajrangi",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "UV35nQJAYfE",
+   "title": "Free Schema Markup Tool | Structured Data Kaise Generate Kare?🤫",
+   "channel": "WoonBicx",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "xjuWD4YW6Ow",
+   "title": "what is schema markup in seo in hindi | schema markup in seo | schema markup in hindi",
+   "channel": "Anaam Tiwary",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "iAdTs4hVK8E",
+   "title": "What is NoSQL database in Hindi",
+   "channel": "Perfect Computer Engineer",
+   "duration_sec": 302,
+   "made_for_kids": false
+  }
+ ]
+}

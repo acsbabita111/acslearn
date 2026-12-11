@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-094",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LlpVGma-V4Y",
+   "title": "Meta Pixel vs Conversion API Explained | Pixel vs CAPI for Facebook Ads Tracking (Hindi)",
+   "channel": "NixsAgency",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "VkD8o5bPlc0",
+   "title": "What is Conversion API? | Run Meta Ads Better | कन्वर्ज़न एपीआई क्या है? | मेटा एड्स बेहतर चलाएं |",
+   "channel": "OMINI FLOW",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "siF4gmYfC3c",
+   "title": "Meta Pixel vs Conversion API (CAPI) | Kya Dono Zaroori Hai? 🤔 | Meta Ads Tutorial 🚀",
+   "channel": "WoonBicx",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "guIUhAWb-iQ",
+   "title": "What is Meta Ads Pixel and How to Setup in Your Website Step by Step Tutorial 2026 | #metapixel",
+   "channel": "Marketing Fundas",
+   "duration_sec": 583,
+   "made_for_kids": false
+  },
+  {
+   "id": "qUmea5jwUrg",
+   "title": "What is the Meta Pixel? (And Why You NEED It in 2026)",
+   "channel": "My Online Master",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "rUjqx1nF3I0",
+   "title": "How to Connect Meta Pixel to Your Website (Step-by-Step 2026)",
+   "channel": "My Online Master",
+   "duration_sec": 488,
+   "made_for_kids": false
+  }
+ ]
+}

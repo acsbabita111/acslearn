@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-120",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "362pl0InzwI",
+   "title": "Sell Product Without GST Amazon .Com | Sanjay Solanki | eCommerce Expert",
+   "channel": "Sanjay Solanki E-commerce Expert",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "3qYT1jLycRM",
+   "title": "Sell on Amazon Without GST in 2026 | Full List of Tax-Exempt Products",
+   "channel": "Seller Bandhu",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "SWavxkLuFUc",
+   "title": "How to Sell on Amazon without a GST Number ? | Online Selling without GSTIN #amazonfba",
+   "channel": "Indiamaan",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "-kgeVZSh6fE",
+   "title": "Amazon Seller Account Kaise Banaye Without GST | How to Create Amazon Seller Account Without GST",
+   "channel": "Digi eCom ",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "SUj-SnjEoq8",
+   "title": "Without GST Amazon Seller Account Kaise Banaye | 2026 Step by Step Guide in Hindi",
+   "channel": "Ashish Goswami",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "_9TZF-8RlOk",
+   "title": "GST Free E-commerce Platforms for New Sellers in 2026 | E-commerce Business Without GST 💸",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "9nV9EXSwDw0",
+   "title": "How to Sell on Amazon Without GST in India | Step by Step Guide 2025✨",
+   "channel": "Sellers School",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "UK-63gf2kJs",
+   "title": "How to Create Amazon Seller Account 2026 🔥 | Sell on Amazon Without GST | Amazon Seller Registration",
+   "channel": "Sellers School",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "GcgtZ3ZpSls",
+   "title": "How to sell products on Amazon Without GST | GST Free products in India |",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "k1kPx4LTDGM",
+   "title": "How to Create Amazon Seller Account 2026 (Step by Step) | Amazon Seller Central | Sell on amazon",
+   "channel": "Konnection Business",
+   "duration_sec": 520,
+   "made_for_kids": false
+  }
+ ]
+}

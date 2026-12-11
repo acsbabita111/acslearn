@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-141",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "d3KxJB64RPM",
+   "title": "Amazon Listing Inactive? 😱 नया Secret तरीका जानिए | Fix Inactive Product Listing 2025 🔧 | #Amazon",
+   "channel": "Ajay Pal Digital",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "LC5CceffaMo",
+   "title": "\"Amazon External Product ID Error Fix | UPC, EAN, GTIN Full Guide 2025",
+   "channel": "Tarun Ecom",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "zMPszyWB0SU",
+   "title": "Amazon Generic Product Policy Explained in Hindi | Unbranded Products Listing Rules",
+   "channel": "SS Digital India",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "pr7Ns9zZQFI",
+   "title": "Amazon listing edit, delete and update in hindi | अमेज़न लिस्टिंग डिलीट, एडिट,और अपडेट कैसे करें",
+   "channel": "Accounting Software Solutions",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "gxmJpLq0Ngg",
+   "title": "Amazon fix price alerts | Amazon potential pricing error | Listing deactivation | Solution {Hindi}",
+   "channel": "How to Sell Online",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "gFYYb-vDjMs",
+   "title": "Amazon Account Banate Time Digital Signature Error Fix 🤚| Complete Process Hindi",
+   "channel": "1 Bar dekho",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "kBWWc-VF9so",
+   "title": "Amazon Listing Optimization Guide: Structure, Elements & A+ Content Explained - Hindi/Urdu",
+   "channel": "AliSpeaks",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "BCCZD_odiM4",
+   "title": "Amazon Listing Errors Explained in Hindi | Error 90057, 90220, 99001 Fix | Seller Guide 2026",
+   "channel": "SS Digital India",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "98igJhVtnAQ",
+   "title": "Amazon Possible Listing Errors | Amazon Listing Errors | Urdu/Hindi",
+   "channel": "Amazon Acumen",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "F9WdVGVEE1A",
+   "title": "Amazon Listing Pricing Error? | Inactive Listing Unblock कैसे करें | Fix Price Alerts Explained",
+   "channel": "SS Digital India",
+   "duration_sec": 387,
+   "made_for_kids": false
+  }
+ ]
+}

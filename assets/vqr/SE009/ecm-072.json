@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-072",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yEAqqTtiOy0",
+   "title": "Online Products Ka Exact Price Kaise Check Kare? 🔥 | Best Price Comparison Trick 2026",
+   "channel": "Ram Binay Yadav",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "bDiTa8pkPpA",
+   "title": "Which is lowest price Medicine App | India No.1 Medicine App | सबसे सस्ता दवाई ऐप",
+   "channel": "ROMAN DHAANISH ",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "ByvdT-CDfoE",
+   "title": "Best App to Book Cheapest flight tickets online",
+   "channel": "Dhruv Rathee",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "7OnqrLfyl9U",
+   "title": "Amazon-Flipkart Sale की 7 सबसे तगड़ी Deals, कौन सा Product खरीदना फायदे का सौदा?",
+   "channel": "The Lallantop",
+   "duration_sec": 373,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-116",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gp0HAi57MME",
+   "title": "How to Rank on Google My Business Fast | Local SEO 2025 MASTERCLASS 🚀",
+   "channel": "Damini Tripathi",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Hqpk9viQcM",
+   "title": "Regular Tasks for Google Business Profile | Daily, Weekly & Monthly GMB Checklist (Hindi) |",
+   "channel": "DIGITAL DKG",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "-NpydUAtQwg",
+   "title": "Google MY business SEO for Rank #1 | GMB SEO | 7 दिन 7 ट्रिक और  GMB लिस्टिंग रैंक #1",
+   "channel": "Pointersoft",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "VbI303LK1i0",
+   "title": "Google Business Profile Suspension Removal | How to Solve GMB Suspended Business| GMB Mastery course",
+   "channel": "Rajkamal ",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "IV6slwzzIJU",
+   "title": "Google Business Profile Phone Number Not Approved [100% Problem Solve] - Full Solution",
+   "channel": "WsCube Tech",
+   "duration_sec": 451,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-080",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wbV3_oieWnc",
+   "title": "Whatsapp ने बिजनेस के लिए लॉन्च किया Flows नाम का फीचर | Hindi Khabar TV",
+   "channel": "Hindi Khabar TV",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "7YSXWHEH87Y",
+   "title": "WhatsApp Flows Tutorial in Hindi | WhatsApp Form Kaise Banaye (AI + Google Sheet)",
+   "channel": "Kewal Kishan - Automate Business",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "o-k9EcoZGDY",
+   "title": "WhatsApp फ्लो में महारत हासिल करें | ऑटोचैट के नो कोड बिल्डर के साथ एडवांस चैटबॉट बनाएं",
+   "channel": "AutoChat Hindi",
+   "duration_sec": 499,
+   "made_for_kids": false
+  }
+ ]
+}

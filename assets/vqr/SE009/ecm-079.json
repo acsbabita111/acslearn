@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-079",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Z1SWJ_BV8aQ",
+   "title": "10 Minute Mein WhatsApp Chatbot Kaise Banaye | Full Guide in Hindi",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "yu2XJOM5-n0",
+   "title": "Create Your Own WhatsApp Chatbot (Super Easy Method)",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "yKWTeuYOLxE",
+   "title": "Free WhatsApp Chatbot Kaise Banaye? | No Coding Setup",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "cS7U0UJCoL0",
+   "title": "Create Your Own AI Chatbot on WhatsApp | No Coding Needed",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "IpppDzSMP38",
+   "title": "Bina Coding Ke Banayein Apna Khud Ka Smart AI Chatbot! 🚀",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 465,
+   "made_for_kids": false
+  }
+ ]
+}

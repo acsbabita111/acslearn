@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-064",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DYhlax14rIw",
+   "title": "Legal Metrology Registration for Manufacturers, Packers & Importers of Packaged Commodities. #LMPC",
+   "channel": "Bizpro Corporate Advisors",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "5TIy4YDoWDI",
+   "title": "How to apply legal metrology manufacturing licence and dealer licence || legal metrology licence",
+   "channel": "CS Piyush Goyal –   Custom & NCLT Litigation",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "mhHmhM0Jrpo",
+   "title": "Procedure to change MRP label as stated in packaging and labelling rules, 2011.",
+   "channel": "ELT Advisors",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "bPbMv3v7sLg",
+   "title": "What is Legal Metrology Act | Importance of Legal Metrology Act | Legal Rules In India",
+   "channel": "Sonisvision Legal",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "BJTSs_fJojU",
+   "title": "Legal Metrology Certificate | Legal Metrology Packaged Commodities Rules 2011 | Registration Online",
+   "channel": "Registration wala",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "-BcsMG9D7WQ",
+   "title": "NEW RULE FOR MRP ! एमआरपी का नया नियम आ गया है ! NEW RULE FOR UNIT PRICE DECLARATION !",
+   "channel": "KCD information",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "qqn8aUR6uEU",
+   "title": "Legal Metrology act update😳COO by meesho",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 365,
+   "made_for_kids": false
+  }
+ ]
+}

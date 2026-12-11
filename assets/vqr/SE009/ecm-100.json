@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-100",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TU-PXtRYArQ",
+   "title": "❌ Facebook Ads Rejected? Then Do This! | Facebook Ads Rejected Issue Solve by Digital Surjeet",
+   "channel": "Digital Surjeet (Surjeet Verma)",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "vxZHqbNJWVg",
+   "title": "facebook ad rejected problem | Meta Ads Rejected ?😱 How to Fix Facebook Ad Rejection|fb ad  rejected",
+   "channel": "Vishnu Pale",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZx6nxOyDzc",
+   "title": "Ad set error facebook | account spending limit facebook ads | ad set error kaise thik kare",
+   "channel": "Azad Kushwaha",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "32hIa5a09Pw",
+   "title": "❌ Facebook Ads Rejected? Then Do This!",
+   "channel": "I am Kshitij Thorat",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "jTpEJEqIFFs",
+   "title": "Facebook Ads Me Video Reject Ho Raha Hai? Ad Undeliverable Problem Solve | 2025 Latest Guide",
+   "channel": "Vishnu Pale",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "CeOwDkVHPDs",
+   "title": "Facebook Ads Reject Ho Rahe? Election & Social Videos Boost Ka Solution | 2025 Update\"",
+   "channel": "Youtube wale bhaiya ji",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "UIxaxk6Vu4w",
+   "title": "Meta ads rejected problem 2026 // colour trading ads reject problem solution 2026 // latest update//",
+   "channel": "Millionaire satish ",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "FLQGcqSz1Uc",
+   "title": "Facebook Ads Rejected? ये 10 गलतियां आपको भारी पड़ सकती हैं",
+   "channel": "Digital UK07",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "KzTjjiJE2iM",
+   "title": "Facebook Ads Error Solved ✅ Preparing / Draft / No Ads / Error  | Fix Meta Ads Problem",
+   "channel": "Digital Surjeet (Surjeet Verma)",
+   "duration_sec": 410,
+   "made_for_kids": false
+  }
+ ]
+}

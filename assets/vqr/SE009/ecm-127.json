@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-127",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G87Otj_UmeM",
+   "title": "Amazon A+ Content Tutorial in Hindi | Types of A+ Content & How to Upload A+ Content",
+   "channel": "TechLink Commerce",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "0R20qHlzGD0",
+   "title": "Amazon A+ Content Kyu Zaroori Hai? Full Guide 2026",
+   "channel": "Kismat Bazar",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "uKsZc6NjtnA",
+   "title": "Amazon A+ Content Kaise Banaye? | Step-by-Step A+ Content Design Tutorial in Seller Central (Hindi)",
+   "channel": "Seller Sikho",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "9vNWO9qKLrs",
+   "title": "Amazon A+ Content 🔥 [LIVE] Step By Step Tutorial of Amazon FBA Enhanced Brand Content EBC",
+   "channel": "AMAZING MARKETER",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "8yUF8QMkmmw",
+   "title": "How to Create Amazon A+ Premium Listing | Complete Step-By-Step Guide (Increase Sales)",
+   "channel": "Seller Bandhu",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "OT8nJ3RFdIw",
+   "title": "KDP A+ Content Tutorial 2026 | Copy A+ Content Across Amazon Marketplaces UK, CA, AU & More",
+   "channel": "Question It Right",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "vRWPsyLDKX0",
+   "title": "Boost Your Sales with Amazon A+ Enhanced Brand Content Strategy | Amazon Tips VVikram Singh",
+   "channel": "Vikram Singh Ecommerce Trainer",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

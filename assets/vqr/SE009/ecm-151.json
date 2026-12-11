@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-151",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CMkqc1sTyVA",
+   "title": "Flipkart Changed My Logistics Partner? Ekart to Delhivery | 3PL Explained",
+   "channel": "Tax Seva India",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "XtvWc-UTMrs",
+   "title": "How Flipkart Logistics Works for Sellers | Ekart Pickup & 3PL Delivery Explained",
+   "channel": "Sell on Flipkart",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "ey2QfpOg8fg",
+   "title": "Flipkart franchise business | Logistic Business 2026 | delivery franchise #business",
+   "channel": "Invest Kare",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "frqY3R6O3K4",
+   "title": "how to process Flipkart online order | Process Flipkart order",
+   "channel": "Tech World",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "8aUeAJ0I8Xg",
+   "title": "Flipkart  Logistics Franchise 2026 | Ekart  courier Delivery Franchise Details Investment, Profit",
+   "channel": "Invest Kare",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "EzaG7lm1x7Q",
+   "title": "Smart Fulfilment ke through apne products ko PAN India delivered kare | Flipkart Seller Hub",
+   "channel": "EcomOne",
+   "duration_sec": 472,
+   "made_for_kids": false
+  },
+  {
+   "id": "7TKCRk52T3w",
+   "title": "Flipkart Order Processing Guide for TBBD 2026 | How to Avoid Order Breaches",
+   "channel": "Sell on Flipkart",
+   "duration_sec": 364,
+   "made_for_kids": false
+  }
+ ]
+}

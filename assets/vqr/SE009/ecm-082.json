@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-082",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3Kdkj5BxYIU",
+   "title": "WhatsApp Ads Kaise Chalaye 2024 | How to Run WhatsApp Ads with Strategy (Full Guide)",
+   "channel": "WsCube Tech",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "VaPtzhpVPtA",
+   "title": "whatsapp business se ads kaise chalaye | create your first ad from ₹100/day | Wa ads kaise chalaye",
+   "channel": "Technical Dilshad",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "EcQKjduxeLg",
+   "title": "Click to WhatsApp Ads Kaise Chalaye | Hindi Tutorial | Wapikon",
+   "channel": "Wapikon™",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZIk7wOpMYK4",
+   "title": "WhatsApp Status Ads Kaise Chalaye? | Meta Ads 2025 Update | Instagram Story + WhatsApp Placement",
+   "channel": "Digital Praveen",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "UvSjWKiXD_o",
+   "title": "Facebook Ads Quality Leads | WhatsApp Status Ads Kaise Chalaye | Step-by-Step Tutorial",
+   "channel": "Soft Digital Agency",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "hgw2M4BVgLg",
+   "title": "✅ WhatsApp पर ADS कैसे चलाएं। - How to Run Ads on WhatsApp in Hindi | WhatsApp Ads Tutorial",
+   "channel": "Digital Surjeet (Surjeet Verma)",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "bzRFv2ikuxM",
+   "title": "Instagram Ads Kaise Lagaye 2026 | Instagram Par Ads Kaise Chalaye | Instagram Ads for Beginners",
+   "channel": "Verify idea",
+   "duration_sec": 395,
+   "made_for_kids": false
+  }
+ ]
+}

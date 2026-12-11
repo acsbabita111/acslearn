@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-062",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "becNeWuz12g",
+   "title": "कौन सा UPI App सबसे अच्छा है📲 PhonePe PayTM Google Pay Amazon Pay📱",
+   "channel": "FAX WORLD",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "NrfWgShnN7U",
+   "title": "Razorpay vs PhonePe Pricing | Features | Which One to Choose?",
+   "channel": "Helper Tech Tutorials ",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "o7ly5GPeu-Y",
+   "title": "razor pay vs paytm pg kaun sa best hai| razor pay vs paytm paymet gateway which is best",
+   "channel": "Prajapati Techno",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "KSfEhZAT7nw",
+   "title": "Phonepe Business Or Paytm Business which is Best कौनसा Use करना चाहिए और क्यों",
+   "channel": "hello technical baba",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "bdXCjWQ0PGc",
+   "title": "Phonepe business Account all charges / phonepe merchant account transaction charges explain",
+   "channel": "Tech Deep",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "GxvF2iGyRKw",
+   "title": "Best Payment Gateway 2022 | Paytm Payment Gateway vs Razorpay vs PayU",
+   "channel": "Technical Yogi",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "JVlQ_-eXU00",
+   "title": "Razorpay IPO: Paytm aur PhonePe Ko Milegi Takkar? 😱 | Business Model & Financials",
+   "channel": "Mahima",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "WbFBUYEXovg",
+   "title": "Top 6 Free Payment Gateways for Website in India (2025) | ₹0 Setup & No AMC",
+   "channel": "Gauraj World",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dc4UfRGGptA",
+   "title": "दुकान पर QR कोड से पेमेंट लेने वाले सावधान  business QR code payment Accept IMP Point UPI Payment",
+   "channel": "banking Zone बैंकिंग जोन",
+   "duration_sec": 531,
+   "made_for_kids": false
+  },
+  {
+   "id": "B8TXvJpP39w",
+   "title": "Paytm for business vs Bharat pe for merchant vs Google pay business  which one is best?",
+   "channel": "GB TECH STREET",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

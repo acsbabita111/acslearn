@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-121",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Hm6jl5t16Cg",
+   "title": "Amazon Seller Dashboard Full Tutorial 2025 🔥 | Step-by-Step Guide in Hindi 🚀 #amazonseller",
+   "channel": "Sellers School",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "VQ8OgbxsDuY",
+   "title": "Amazon Seller Central NEW Dashboard 2026 | Complete Tutorial for Sellers",
+   "channel": "Mohit Banduni",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "6a_FDSmkC_w",
+   "title": "Amazon Seller Dashboard Full Tour | Orders, Sales, Reports (Hindi)",
+   "channel": "Amazon_Reports",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "xWgoDSdqe3c",
+   "title": "Amazon Listing Edit Kaise Kare? Full Step-by-Step Guide For beginners | Amazon | ",
+   "channel": "Tarun Ecom",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "s6colgBIL78",
+   "title": "How Amazon Missions Can Help Sellers Grow | Complete Seller Central Guide | Sell on Amazon",
+   "channel": "Konnection Business",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "NX_X4ks81eY",
+   "title": "Amazon Order Processing Kaise Kare? | Amazon Seller Central Complete Guide 2026 | Hindi Tutorial",
+   "channel": "SELLER VILLA",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

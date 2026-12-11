@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-090",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3LK8oF52Hug",
+   "title": "AI से किसी भी Product का Video बनाएं सिर्फ 2 मिनट में 😱🔥 | AI Product Video Kaise Banaye#shorts",
+   "channel": "Dream Aura",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "1hz7n1ipTzE",
+   "title": "How To Add Product Link in Instagram Reels | Instagram Par Product Kaise Dale | Tag Product in Reel",
+   "channel": "All Time Star",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "QCEwvTNCufM",
+   "title": "Meesho UGC Video Kaise Banaye? 😍 AI Se Viral Product Reel | Full Step-by-Step Tutorial",
+   "channel": "The Curious Mind ",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "BWN9ZKJ2hFk",
+   "title": "How to sell on Instagram 2025 | Reel Ideas for Online Business | @tdsbyprakash",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "QwJ_IRoQkgY",
+   "title": "Meesho Ke Product Ki Instagram Reel Kaise Banaye | Meesho Product Reel Banakar Paise Kamaye 🔥",
+   "channel": "Dev Tech",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "XaffHwFOiRw",
+   "title": "How To Sell Products On Instagram Using Reels | Full Tutorial",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "QOPozudqav4",
+   "title": "Instagram Per Product Sell Kaise Kare | Instagram Add Product Details Kya Hai | Add Product Details ",
+   "channel": "Tech Guru Support",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "fR6EgmfmXjk",
+   "title": "Create AI Ads for FREE* 🤯 Turn Any Product Into a Video Ad 🔥 Google Flow CODES #ai #aivideo",
+   "channel": "Raj Photo Editing and Much More",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cs_Vrpv_MLo",
+   "title": "How to Create Meesho Product Ai Video For FREE 🔥 ( FULL PROCESS  )",
+   "channel": "TubeXp",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "KD4k60P_P00",
+   "title": "How to sell products through Instagram Reels | Instagram mein products tag kaise kare 2026",
+   "channel": "Barsha Trading",
+   "duration_sec": 328,
+   "made_for_kids": false
+  }
+ ]
+}

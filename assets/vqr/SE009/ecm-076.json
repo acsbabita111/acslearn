@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-076",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k_tt0yyu6Rs",
+   "title": "WhatsApp Coexistence Kya Hai? App + API Ek Number Par | Wapikon",
+   "channel": "Wapikon™",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "54yt0X_ddNc",
+   "title": "How to Get WhatsApp API Access (Step-by-Step). #aiautomation #aiworkflows  📝",
+   "channel": "Akshay W | AI Architect",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "XFD9Zwbjlds",
+   "title": "WhatsApp API Coexistence, Use the same numbers on WhatsApp Business App and the API | WiseSender",
+   "channel": "WiseSender",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "qjss5qO9zAo",
+   "title": "WhatsApp Business App + Cloud API on Same Number | Complete Coexistence Setup",
+   "channel": "Marketing Mastery",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "2zmewlnFhIM",
+   "title": "WhatsApp Coexistence: Use Same Number with WhatsApp Business App + Cloud API",
+   "channel": "Dev Whiz",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "V4jOnIjc3hs",
+   "title": "Meta WhatsApp Cloud API Step by Step Guide (Hindi) | How to Setup WhatsApp Cloud API (Free)",
+   "channel": "NoCode Automate Hindi ",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "LCAD_Yiggkg",
+   "title": "Connect New or Existing Number to WhatsApp Business API | Complete Setup & Coexistence",
+   "channel": "Smart Mind",
+   "duration_sec": 369,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-142",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zf9CRZLjSfc",
+   "title": "How to Add invite Multiple User to Access you Amazon Seller Account | Amazon User Permissions 2025",
+   "channel": "Ecommerce Online Helper",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "MCtIYDdp4aQ",
+   "title": "Flipkart seller user access kaise de? Best way to provide user Access in Flipkart seller dashboard",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "T5ZOCiGmkqc",
+   "title": "How to use Flipkart user Permission | Flipkart Seller account run in single Computer | 1 Time Login",
+   "channel": "Ecommerce Online Helper",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

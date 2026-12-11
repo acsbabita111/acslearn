@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-131",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bz9sxV1IgeM",
+   "title": "Amazon Seller Training in Hindi | Join 3 days Amazon India seller online training program",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "3qYT1jLycRM",
+   "title": "Sell on Amazon Without GST in 2026 | Full List of Tax-Exempt Products",
+   "channel": "Seller Bandhu",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "7D5pWNQ1jGo",
+   "title": "How to Sell Products on Amazon India 🔥 Amazon Seller Kaise Bane | Amazon Seller for Beginners Guide",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "BBUBuv5WI08",
+   "title": "amazon grocery category approval | Amazon Me Food Product Kaise Sell kare | Step By Step Process",
+   "channel": "Mphere",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "irtvVddhEnc",
+   "title": "Amazon Local Shop | Become Amazon Seller with Amazon local shop program",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "ngFddv6d1RQ",
+   "title": "Amazon Seller Partner Support Job 2026 | Work From Home Jobs For Freshers | ₹25,000-45,000 Salary",
+   "channel": "Jobs A To Z",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "oZCA_E5m-gE",
+   "title": "Amazon Ads Kaise Run Kare? Sponsored Products/Brands/Display Full Guide 2025",
+   "channel": "Sellers School",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "ae4WEpxcwzo",
+   "title": "Amazon Seller Brand Registry in India 2026 | Step-by-Step Complete Guide Documents, Fees & Benefits",
+   "channel": "Surazz Gupta",
+   "duration_sec": 377,
+   "made_for_kids": false
+  }
+ ]
+}

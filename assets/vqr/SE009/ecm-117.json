@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-117",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9mZifhzViTc",
+   "title": "google merchant center suspended misrepresentation | google merchant center misrepresentation",
+   "channel": "Anaam Tiwary",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "7q2EZ9bvzBM",
+   "title": "google merchant center suspended | how to fix google merchant center suspension",
+   "channel": "Anaam Tiwary",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "9g0umqFIZYQ",
+   "title": "google merchant center suspension issue fixing | how to fix merchant center suspension issue fixing",
+   "channel": "Anaam Tiwary",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "eNnjoY2R7mY",
+   "title": "अपना बिज़नेस गूगल पर कैसे डालें? | Create google my business account | Google map business profile",
+   "channel": "Tech by Lalit",
+   "duration_sec": 230,
+   "made_for_kids": false
+  },
+  {
+   "id": "qqEIY24gXak",
+   "title": "Merchant Account क्या होता है? | What is Merchant Account in Hindi? | Merchant Account Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "2VxsOSMQlP8",
+   "title": "Google Map par Business kaise dalen 2027 | गूगल पर अपना बिजनेस कैसे डालें #googlebusinesslisting",
+   "channel": "Vijay Solutions",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "oD3vJAljHOc",
+   "title": "google merchant center suspension issue fixing | how to fix google merchant center suspension issue",
+   "channel": "Anaam Tiwary",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "BEsih1E8vys",
+   "title": "How I Recovered My Google Merchant Center Account | Misrepresentation Suspension Fix",
+   "channel": "Anamika Sahu",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "EWZitqXjnlY",
+   "title": "Google अब आपके Marketing Emails पढ़ेगा? | Merchant Center New Update Explained !!",
+   "channel": "AI Study Zone",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZfdcCoaVX1w",
+   "title": "Google Merchant Center Full Guide 2026 | Free Listings + Shopping Ads Explained (Urdu)",
+   "channel": "Aizaz Ali Shah",
+   "duration_sec": 443,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-140",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sUS00T0KviM",
+   "title": "Amazon Brand Approval Kaise Le? (Step-by-Step Process 2026) | Brand Registration Guide #amazon ",
+   "channel": "Mukesh Amazonexpert",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "7u0hmc3KC3I",
+   "title": "Amazon Brand Registry Complete Process 🔥",
+   "channel": "Seller Story",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "sM2R0ZH0JaY",
+   "title": "How to Register Your Brand on Amazon in 2027 | Sell without Registered Trademark | Brand Registry",
+   "channel": "Konnection Business",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "ae4WEpxcwzo",
+   "title": "Amazon Seller Brand Registry in India 2026 | Step-by-Step Complete Guide Documents, Fees & Benefits",
+   "channel": "Surazz Gupta",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "h8jrpYSlQ0M",
+   "title": "Amazon Brand Approval vs Brand Registry | फ्री में Brand Registry कैसे करें? #BrandRegistry",
+   "channel": "Star Sellingz",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ea-XiBD8fLQ",
+   "title": "How to do Brand Registry for amazon seller in 2026? #brandregistry  Step by Step Guide in Hindi",
+   "channel": "Mphere",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "PvBRNb8J9Qg",
+   "title": "Amazon Brand Registration Complete Step by Step Process | Amazon Brand Registry",
+   "channel": "Alok Vasani",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "7GIlJOFin4Y",
+   "title": "How to Register Your Brand (Trademark) On Amazon India in 2020 | Brand Registry Process in hindi",
+   "channel": "Ecom Saarthi",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "tiPU8Y5YkJU",
+   "title": "Amazon Brand Registry Application Process पूरी जानकारी | Rejection से कैसे बचें | Image Requirements",
+   "channel": "SS Digital India Products",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "24ZVPMIQIyQ",
+   "title": "Amazon Listing Se Pehle Ye Video MUST WATCH! 😱 | Amazon Brand Name Approval vs Brand Registry 2026",
+   "channel": "eSelling Gyan",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

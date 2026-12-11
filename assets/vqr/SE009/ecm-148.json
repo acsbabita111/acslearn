@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-148",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "O7m_khFm2nA",
+   "title": "Meesho, Flipkart Photography AI Trick | ChatGPT Full Guide in Hindi\"",
+   "channel": "Ecom- Mann",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "b0QsJI3E9Ac",
+   "title": "Flipkart Image Guidelines | Flipkart Seller Image Guidelines | Image Guidelines For Flipkart",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "JJsQ8ZCKikA",
+   "title": "FREE AI TOOL 📷 Ecommerce Business Product Photography for Amazon, Flipkart & Meesho",
+   "channel": "Konnection Business",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hmk9SYwfNYc",
+   "title": "Flipkart Product Listing Kaise Kare | Easy Step-by-Step Guide | E-Com Wolf India",
+   "channel": "E-Com Wolf India",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "w91b8ZXzlyk",
+   "title": "How to Download Product Images in HD from Amazon, Flipkart, and Meesho? - Beware of Copyright!",
+   "channel": "eCommerce Guide India",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "2E-vVlUt96w",
+   "title": "FREE AI TOOL for Ecommerce Product Photography 📸 Amazon Flipkart & Meesho Seller Guide 2025 🚀",
+   "channel": "Sellers School",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "8rhypHthsIE",
+   "title": "AI Product Photography  📷 Create Free Ecommerce Product Images for Amazon Flipkart",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "AZRm46n3aDA",
+   "title": "Flipkart Listing NEW Process Explained Step by Step || How I List my Products on Flipkart in 2026?",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "RaEpWkyDowc",
+   "title": "How to Upload Video in Flipkart Listing | Flipkart Product Video | Flipkart New Update",
+   "channel": "Success with Sumit",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "15L7FQMqG3U",
+   "title": "BEST AI TOOL (FREE) 📷 Ecommerce Business Product Photography for Amazon, Flipkart & Meesho",
+   "channel": "Konnection Business",
+   "duration_sec": 570,
+   "made_for_kids": false
+  }
+ ]
+}

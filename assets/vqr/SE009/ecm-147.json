@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-147",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "05EjQKpVP-I",
+   "title": "📦 Flipkart पर New Product Listing कैसे करें? | Step-by-Step Flipkart Listing Tutorial 2025 | हिंदी",
+   "channel": "Digiwebengineers",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hmk9SYwfNYc",
+   "title": "Flipkart Product Listing Kaise Kare | Easy Step-by-Step Guide | E-Com Wolf India",
+   "channel": "E-Com Wolf India",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "AZRm46n3aDA",
+   "title": "Flipkart Listing NEW Process Explained Step by Step || How I List my Products on Flipkart in 2026?",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "J0YJXkW1VDk",
+   "title": "Flipkart Single Product Listing | Flipkart pe Listing Kaise Kare | How To List Products on Flipkart",
+   "channel": "Digi eCom ",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "vlP-6Dgnmrs",
+   "title": "Flipkart Product Listing Step by Step | Flipkart Seller Full Tutorial 2026",
+   "channel": "Bappa Self",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "_MmsqtcLAhg",
+   "title": "Flipkart Par Product List Kaise Kare ?Complete Step-by-Step Guide | How To List Product On Flipkart ",
+   "channel": "Alok Unfiltered vlogs",
+   "duration_sec": 372,
+   "made_for_kids": false
+  }
+ ]
+}

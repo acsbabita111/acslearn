@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-057",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kAVa3JA7RnM",
+   "title": "How to Setup DM Automation | Most Affordable DM Automation Tool for Instagram | Auto DM - INFLUISH",
+   "channel": "Influish - Home of Creators",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "eAVYOoND5r8",
+   "title": "₹1 Me Instagram Automation? 🤫 Claude AI Se Kaise Kare | Claude AI + SuperProfile",
+   "channel": "Digital Dedicator",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "wB1uqYAFeRU",
+   "title": "Meesho Auto DM Setup for Instagram Reels | Instagram Auto DM Meesho Product Link Kaise Lagaye",
+   "channel": "Dev Tech",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "tF6pMHxL144",
+   "title": "₹0 Instagram DM Automation That Replies to Every Comment | Implement ASAP 🔥",
+   "channel": "Damini Tripathi",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "X26ScKfOpoo",
+   "title": "How To Setup Instagram DM Automation 2026 | SuperProfile Auto DM Setup | Affordable DM Tool",
+   "channel": "Yt Smarty",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "LXjOaBrVGxc",
+   "title": "Instagram DM & Comment Automation for FREE | No ManyChat Needed! Meta Inbox Automation Tutorial",
+   "channel": "D2C Decoded By Nikhil",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "mvjHwfuR_18",
+   "title": "Instagram Comment Automation FREE 🔥 |  | instagram dm automation | superprofile autodm setup 2026",
+   "channel": "Smart Gyan",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "tE03f3QT2fI",
+   "title": "The FREE Instagram Automation Tool They Don't Want You to Know About",
+   "channel": "Aakash Dilliwar",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "BJZBJYvPSBE",
+   "title": "Claude AI Se Instagram Automation Kaise Karein? | 12 Skills Se Auto-Post,Full Tutorial Hindi",
+   "channel": "Skills Tutor  •   256M • 7days ago..",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "2SGeHGKIpeQ",
+   "title": "Superprofile Autodm Setup | Instagram Automation | Comment Automation 😍",
+   "channel": "Click Ankit",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}

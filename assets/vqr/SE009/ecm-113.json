@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-113",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gp0HAi57MME",
+   "title": "How to Rank on Google My Business Fast | Local SEO 2025 MASTERCLASS 🚀",
+   "channel": "Damini Tripathi",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "mSGIQtlmIlg",
+   "title": "Latest Google Review Policies | Local SEO Ranking Factors",
+   "channel": "Amit Tiwari",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "PlQWlhtVyUc",
+   "title": "Bolpur & Santiniketan Business को Google Top 3 पर कैसे लाएं? | Local SEO Guide (Hindi)",
+   "channel": "BLOG OF ANUP",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "dp0UwouUjqI",
+   "title": "Google My Business SEO Rank #1 | GMB SEO | 3 दिन 3 ट्रिक में GMB लिस्टिंग टॉप पर",
+   "channel": "Pointersoft",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "PBz8LJQvXro",
+   "title": "How to Rank #1 on Google Business Profile | Real Expert Strategy (Local SEO Guide) | GMB Ranking ",
+   "channel": "Ajay Pal Digital",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "P9An_mwCmI4",
+   "title": "15 Platforms for Local Listing of your Business || Local SEO || Online Directory in India | In Hindi",
+   "channel": "Social Seller Academy",
+   "duration_sec": 547,
+   "made_for_kids": false
+  }
+ ]
+}

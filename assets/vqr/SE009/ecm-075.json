@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-075",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NFHmsDgv6rA",
+   "title": "WhatsApp Profile Photo Hide Kaise Kare 😱 | WhatsApp DP Hide Kaise Kare | New Trick",
+   "channel": "TechGyan Mohit",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "NhxUBU9ErrY",
+   "title": "whatsapp group kaise banaye !! whatsapp per group kaise banaen",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZDemvCqT_ek",
+   "title": "ek whatsapp do mobile me kaise chalaye without scan",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "FfqGpWUN1So",
+   "title": "🔥 Ayushman Card WhatsApp से कैसे बनाएं 2026 | नया तरीका | Aayushman Sarthi से Online Apply करें",
+   "channel": "Hindi World",
+   "duration_sec": 381,
+   "made_for_kids": false
+  }
+ ]
+}

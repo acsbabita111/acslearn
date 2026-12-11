@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-146",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AlgyArrnjqs",
+   "title": "Flipkart Seller Kaise Bane 2026 | Flipkart Seller Account Kaise Banaye | Flipkart Me Product",
+   "channel": "AK Online Support",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "u3Gwjc4yySM",
+   "title": "Flipkart Seller New Dashboard Order Processing | Flipkart First Order Kaise Process Kare",
+   "channel": "Digi eCom ",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "VQZp3RYShzg",
+   "title": "Flipkart Me Seller Account Kaise Banaye",
+   "channel": "Ritik technical support",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "ADp0rtbH0Xg",
+   "title": "Flipkart seller kaise bane 2026 | Flipkart par seller account kaise banaye | Flipkart  ",
+   "channel": "AK Online Support",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "dmdjh83YPBU",
+   "title": "How to Process Your 1st Flipkart Order in 2025 | Step by Step",
+   "channel": "Alok Vasani",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "v5ywl8xK7-g",
+   "title": "Flipkart Seller Account kaise banaye | create flipkart seller account online",
+   "channel": "AJANTI BUBU TECH",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hmk9SYwfNYc",
+   "title": "Flipkart Product Listing Kaise Kare | Easy Step-by-Step Guide | E-Com Wolf India",
+   "channel": "E-Com Wolf India",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "ztk_-cqXgKg",
+   "title": "How to Create Flipkart Seller Account 2025 (Step by Step) | Flipkart Seller Registration",
+   "channel": "Konnection Business",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "eM2jW9_aI5w",
+   "title": "How To Sell On Flipkart | Flipkart Seller Account Kaise Banaye",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "IRWRreNs2J0",
+   "title": "Step-by-Step: Packing Your 1st Order | Flipkart Shipping & Packaging Process | sell on Flipkart",
+   "channel": "Seller Bandhu",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

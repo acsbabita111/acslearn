@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-088",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rRPqGpOwhYQ",
+   "title": "Facebook Shopping Affiliate Program Setup 2026 🔥 Step-by-Step Full Guide | Earn Money Online 💸",
+   "channel": "Abhinav Panday Tech",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ki9YgRC4tQ",
+   "title": "Facebook Page Ko Instagram Se Connect Kaise Kare? | Link Facebook Page With Instagram",
+   "channel": "Technical Simra",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "UjQz11UUK_Y",
+   "title": "🚨Facebook Payment Update 🔥 | Facebook Payout Account Setup | How To Setup Facebook Payout Account",
+   "channel": "Youtube Wale Baba",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "s4WOTxM8TGI",
+   "title": "How to Setup Facebook Pixel For Shopify Store (Step-by-Step)",
+   "channel": "Digital Shivam",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "p-_1d3UnyJA",
+   "title": "Facebook Monetization Setup | Facebook Payout Account Setup | How To Setup Facebook Payout Account",
+   "channel": "Youtube Wale Baba",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "gj8b_4Z9_3I",
+   "title": "Facebook Monetization Setup | Facebook Payout Account Setup | Payout Account Setup FB | tax info FB",
+   "channel": "Tech Waseem",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "HwWRuMFTHfQ",
+   "title": "Facebook me bank account kaise add kare |  Facebook Payout Account Setup | Facebook Monetization",
+   "channel": "Mobile Wala Zone",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "sTMufd960hI",
+   "title": "How to Create Facebook Account | Facebook id kaise banaye",
+   "channel": "Manish4u",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}

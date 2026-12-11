@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-138",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KRCWU8rdCjc",
+   "title": "Remove Negative Feedback on Amazon Seller Central | Amazon Feedback Removal Request | Criteria 2020",
+   "channel": "How to Sell Online",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZVDbG3xsiPA",
+   "title": "Difference Between Negative Reviews & Negative Feedback In Amazon In Urdu/Hindi | Hasnain Sarfraz",
+   "channel": "Hasnain Sarfraz HS",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "kHkmrDlhFzs",
+   "title": "Amazon Product Return Kaise Kare? Paisa Refund Kaise Milega | Amazon Return & Refund Process 2026",
+   "channel": "Manish4u",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xov-EIWeC7E",
+   "title": "Amazon   how to get negative feedback removed",
+   "channel": "TheSocialMediaCafeuk",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "yQdpxVjWwx0",
+   "title": "Amazon ODR क्या है? | Negative Feedback, A-to-z Claims & Chargebacks Explained",
+   "channel": "AI Study Zone",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "fZxtSzb8hfQ",
+   "title": "How To Manage Amazon A to Z Claims",
+   "channel": "Ecommerce Ideas",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "q-Bi5Tj9mYY",
+   "title": "Amazon Order Defect Rate | Amazon Seller Account Suspend | Amazon Seller Account Health Assurance",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 527,
+   "made_for_kids": false
+  }
+ ]
+}

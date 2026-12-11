@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-063",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FYA6JZJ6ZXM",
+   "title": "GST Registration for E-commerce business in 2hrs🥳 How to make gst certificate for online selling?",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "-e-g_2t18iY",
+   "title": "GST Rules for Ecommerce Business in India 🇮🇳 (Amazon, Flipkart, Meesho & Website)",
+   "channel": "Konnection Business",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "MKkrMC_AQjw",
+   "title": "GST के 6 नए नियम एक गलती और आपका GST Registration CANCEL, 2027 || Flipkart, Amazon, Meesho Sellers",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "tYz69tPsG4c",
+   "title": "GST ke Fayde aur Nuksan in Hindi | GST Number lene ke Fayde | GST Number लेने के फायदे और नुकसान",
+   "channel": "MyOnlineCA",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "_JIMKlWTP4c",
+   "title": "GST Return Filing for Ecommerce Sellers in 2026 | How to file Amazon, Flipkart, Meesho GST Return",
+   "channel": "MyOnlineCA",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "rYe8H-81tE4",
+   "title": "GST Registration कब जरूरी है?",
+   "channel": "ADARSH LEGAL WORLD",
+   "duration_sec": 390,
+   "made_for_kids": false
+  }
+ ]
+}

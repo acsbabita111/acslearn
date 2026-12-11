@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-136",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sxE1nLXF8eg",
+   "title": "How To Handel High Order Defect Rate (ODR) On Your Amazon Account, High Risk | Amazon Account Health",
+   "channel": "Amazon Seller",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "_BBDtqVgclI",
+   "title": "amazon order not delivered but showing delivered problem | amazon order not received problem solved",
+   "channel": "Tech nihaal",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "az8v0K7JwxY",
+   "title": "Amazon Order Performance Policy Explained | ODR, CR, LSR, VTR, OTDR in Hindi",
+   "channel": "SS Digital India",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "S-_k6f3Xwsc",
+   "title": "What Happened When Your Late Dispatch Order in Amazon Seller Central !!!",
+   "channel": "SS Digital India",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "q-Bi5Tj9mYY",
+   "title": "Amazon Order Defect Rate | Amazon Seller Account Suspend | Amazon Seller Account Health Assurance",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "DKC19Qz03t0",
+   "title": "How to check Amazon Account Health | Reason for Amazon Account Suspension | Hindi | Urdu",
+   "channel": "Umair Faheem",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "8p54j5VpFzg",
+   "title": "How To Maintain Amazon Account Health? For Amazon Seller.",
+   "channel": "Ecommerce Tech Knowledge",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "9bBUG2LHMvc",
+   "title": "suspend amazon seller account / How to Maintain Amazon Seller Account Health in Hindi",
+   "channel": "Online Sellers",
+   "duration_sec": 371,
+   "made_for_kids": false
+  }
+ ]
+}

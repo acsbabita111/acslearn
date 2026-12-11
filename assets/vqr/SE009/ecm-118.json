@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-118",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iXSUUQjDbVw",
+   "title": "🔥 Amazon USA Seller Account Kaise Banaye 2026 | Step-by-Step Complete Guide (Hindi)",
+   "channel": "Amjad Tech know ",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "7D5pWNQ1jGo",
+   "title": "How to Sell Products on Amazon India 🔥 Amazon Seller Kaise Bane | Amazon Seller for Beginners Guide",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "k1kPx4LTDGM",
+   "title": "How to Create Amazon Seller Account 2026 (Step by Step) | Amazon Seller Central | Sell on amazon",
+   "channel": "Konnection Business",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "2rJPeE11YcU",
+   "title": "Amazon Seller Account कैसे बनाएं? | Amazon Seller Registration l Step by Step",
+   "channel": "AJANTI BUBU TECH",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "SgnovpZAJYA",
+   "title": "Requirements For Amazon Seller Registration 🔥",
+   "channel": "Seller Story",
+   "duration_sec": 570,
+   "made_for_kids": false
+  }
+ ]
+}

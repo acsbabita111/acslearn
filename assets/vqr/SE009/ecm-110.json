@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-110",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vCN2xPhYeao",
+   "title": "How To Optimize Google Shopping Campaign 2023 in Hindi | Google Ads Course by Digital Buddy India",
+   "channel": "Digital Buddy India",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "UemphuTwmCk",
+   "title": "Google Shopping Ads Tutorial 2026 | How To Setup Google Ads for Ecommerce Website | #shoppingads",
+   "channel": "Marketing Fundas",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "n_ZDWQnPkYo",
+   "title": "Shopping Ads Campaign Google Ads Search Network | how to create shopping ads on google Ads",
+   "channel": "Digital Spy Rohit",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "skalOikB_jA",
+   "title": "Google Ads Kya Hai? | Google Ads Explained for 2026 | Everything You Need to Know!",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 486,
+   "made_for_kids": false
+  }
+ ]
+}

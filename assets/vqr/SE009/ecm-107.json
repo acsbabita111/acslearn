@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-107",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xm-PM0ulmlU",
+   "title": "नए Google Maps में Message और Reviews का Reply कैसे दे | Google My Business No Longer Available",
+   "channel": "Emt Solution",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "tupyDS0VZq4",
+   "title": "Responding to Google Reviews in Google My Business | How to Reply to Google Business Review & Why",
+   "channel": "Accunity",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q4xzvGR8TH8",
+   "title": "mail ka reply kaise de | how to reply mail in gmail | Email ka reply kaise kare | email",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "vpFxwVDV1GQ",
+   "title": "Google Reviews Reply New Rule 😱 Ranking पर पड़ेगा असर! DigiMatra",
+   "channel": "DigiMatra ",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "7j-TRe3pXeo",
+   "title": "How to Automatically Reply to Your Salons Business Reviews on Google My Business",
+   "channel": "Pabbly Hindi",
+   "duration_sec": 583,
+   "made_for_kids": false
+  }
+ ]
+}

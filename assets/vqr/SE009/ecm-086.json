@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-086",
+ "language": "hi",
+ "checked_on": "2026-12-12",
+ "expires_on": "2027-01-11",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "49sFOtYnh_Q",
+   "title": "🚀How to Create a Meta Business Account (2026)|Meta Business Account कैसे बनाएं? | step -2",
+   "channel": "Hindi Tech Zone 2.0",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "9UT-ANQ2TtI",
+   "title": "🔥Meta Business Suite Kya Hai Aur Kaise Use Kare?Meta Suite Guide| Complete Beginner Guide 2026🚀",
+   "channel": "Hindi Tech Zone 2.0",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ki9YgRC4tQ",
+   "title": "Facebook Page Ko Instagram Se Connect Kaise Kare? | Link Facebook Page With Instagram",
+   "channel": "Technical Simra",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "4bjGIg8M3A8",
+   "title": "Meta Business Suite | Meta Business Suite Tutorial |How to Use Meta Business Suite | Instagram",
+   "channel": "Upcoming World",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "MiJUasl-2-w",
+   "title": "Client का Meta Ads Setup कैसे करें? | Business Suite + Page & Ad Account Access | Complete Guide",
+   "channel": "Smart Marketing Zone | Digital Marketing",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "asgJCWi3Zgc",
+   "title": "How to Create Meta Business Manager & Meta Ad Account Step by Step | Beginner Tutorial #5",
+   "channel": "My Online Master",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "1LUv7mIwHDI",
+   "title": "Facebook Business Page और Instagram Professional Account कैसे बनाएँ? | Kotapride Episode 02",
+   "channel": "Business Ko Digital Karo",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "XCJW33uZrm8",
+   "title": "How To Create A Facebook Page In 2026 | Facebook Business Page Kaise Banaye",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "rf4py66N0tU",
+   "title": "How To Create Facebook Business Manager Account | Meta Business Account",
+   "channel": "HBA Services",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "saJjO5dTG2g",
+   "title": "Meta Ads Setup Explained | Business Portfolio, Ads Manager & Meta Business Suite",
+   "channel": "D2C Decoded By Nikhil",
+   "duration_sec": 310,
+   "made_for_kids": false
+  }
+ ]
+}
