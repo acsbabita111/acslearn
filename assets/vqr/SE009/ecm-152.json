@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-152",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KCVOW5PoPs8",
+   "title": "Flipkart par campaign kaise lgaye I Flipkart seller add kaise lgaye I ",
+   "channel": "Solution Hub 24",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "8iEkQmuiKR8",
+   "title": "Flipkart Ads Tutorial For Beginers | How to run Smart ROI Campaign On Flipkart | Sell on Flipkart",
+   "channel": "Desi seller gyan",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "sIa3m7qLQNw",
+   "title": "My Strategy to 30x ROI on Flipkart | flipkart smart roi campaign | how to run flipkart ads",
+   "channel": "Seller Bandhu",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "kxexjORPy8M",
+   "title": "Boost Your Sales with Flipkart Ads: A Step-by-Step Guide for Sellers!",
+   "channel": "Konnection Business",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "K9tQJUNManw",
+   "title": "Smart Rule Manager, Flipkart Ads With NEW Add Budget Rule Feature || Full step-by-step Tutorial",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "fVJcJdMD-m4",
+   "title": "How to Run Flipkart Ads Campaign | Sponsored ads Tutorial 2026 | Boost Visibility & Increase Orders",
+   "channel": "Reach2Globe",
+   "duration_sec": 308,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-159",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jhWtfg6dobA",
+   "title": "Flipkart Profit and Loss Report | How to Download Profit & Loss Report on Flipkart",
+   "channel": "Digi eCom ",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "uVy9KssOLP0",
+   "title": "Your Flipkart Selling Pricing is Wrong / How To Calculate Selling Price On Flipkart",
+   "channel": "Seller Bandhu",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "ntOheUSbyz4",
+   "title": "Flipkart NEW Price Calculator After Commission & Shipping Changes || Flipkart Selling",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "5pxiMEjftpg",
+   "title": "Amazon Profit Calculator | Flipkart Profit Calculator | Flipkart Seller Commission Calculator ",
+   "channel": "Technical Majumdar897k",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "GK84BxU7QuI",
+   "title": "Flipkart Seller बने और Profit निकालना सीखें | Real Charges, GST, Return Loss Explained in Hindi ",
+   "channel": "Ankit_vlog360",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "eo1JBrVOjDU",
+   "title": "How much Flipkart Sellers Earn on ₹100 tshirt | Profit Margin Explained Clearly | Flipkart Seller",
+   "channel": "Success with Sumit",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "JirT-XkhrGI",
+   "title": "Flipkart Settlement Calculation😳 How much Flipkart pays to Sellers on a Successful Sale? #flipkart",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "pgxSptXKfJ8",
+   "title": "Flipkart में Profit Kaise Check Kare?(2026) 📉 Flipkart Pricing Calculator Full Tutorial🤔",
+   "channel": "Seller Market ",
+   "duration_sec": 563,
+   "made_for_kids": false
+  }
+ ]
+}

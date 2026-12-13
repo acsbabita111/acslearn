@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-236",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GNnbTo7SoNA",
+   "title": "Website ke Liye Privacy Policy and Terms & Conditions Legal Pages Kaise Banaye | Vertual Hands",
+   "channel": "Vertual Hands ",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "7XLA4DFY8RQ",
+   "title": "Instagram New Notification Reminder Review Terms of Use & Privacy Policy Kya Hai | insta new update",
+   "channel": "Indian Tech Power ",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "-mGi59q701s",
+   "title": "Important Pages for Shopify Store😃| Shopify legal Pages Templates | How to add Terms of Service",
+   "channel": "Business Verse",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "nQAe6E19oac",
+   "title": "How to add Privacy Policy About Contact Page In Website Blog Footer",
+   "channel": "WEB & AI WITH PRAMOD ",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "G1Tlm0D5K_Y",
+   "title": "Refund and Return Policy in eCommerce | Website Return and Refund Policy drafting | Terms of Refund",
+   "channel": "Billionpreet International",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "O-JzFlEpfsY",
+   "title": "What is Privacy Policy  and Terms & Conditions? How to write Privacy Policy and Terms & Condition?",
+   "channel": "Digital Dhandha",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "NaOj5m2bWcw",
+   "title": "Privacy Policy, Terms & Conditions, and & Return Policy for Website | Local eCommerce Part 5",
+   "channel": "Syed Ahsan",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "jDWk_PpNQOw",
+   "title": "How to Create and Generate Privacy Policy, Terms Conditions for Blogger - SKP Technical [Hindi]",
+   "channel": "SKP Technical",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "mCHCffodd5I",
+   "title": "How to Add Return and Refund Option in WooCommerce Store (FREE Plugin)  WooCommerce Hindi 2024 #19",
+   "channel": "DSSD Digital Skills",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "xafcQdOAa9Q",
+   "title": "How to draft website terms and conditions ? | Bhavpreet Singh Soni",
+   "channel": "Sonisvision Legal",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

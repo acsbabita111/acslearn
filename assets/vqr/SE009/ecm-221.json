@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-221",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3NaUVcsj9rU",
+   "title": "How to Become IndiaMART Seller | How to Sell Products on IndiaMART | Step by Step Guide",
+   "channel": "VLE SOCIETY",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "GJr1Zzv6N4U",
+   "title": "Indiamart Product Listing Kaise Kare | How To Listing Products On Indiamart",
+   "channel": "Bahi Khata Business",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "MmNtJY30Phw",
+   "title": "Indiamart Me Sells Kaise Kare | How To Consume Leads On #Indiamart",
+   "channel": "PrintVila ",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y0jCFy_7jYg",
+   "title": "Indiamart Seller Kaise Bane 2026 | How to Become Indiamart Seller | Indiamart se Business Kaise Kare",
+   "channel": "DigiPhlox",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "qnccfbkLn0E",
+   "title": "How to Add Products in Indiamart for B2B Customers !!!",
+   "channel": "SS Digital India",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "WA_MkyfW_s4",
+   "title": "How to become India Mart Seller | How to sell Products on India Mart|",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "zD1AYUn2WjQ",
+   "title": "How to Sell on indiamart | Free Listing vs Paid Listing | India's Best B2B Platform",
+   "channel": "Seller Study",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "sRtlqIUU0Vo",
+   "title": "IndiaMART पर Product कैसे Upload करें? | Step-by-Step Complete Tutorial for Beginners 2026",
+   "channel": "iiknowsale ",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "-QDT6oGj3BA",
+   "title": "How to increase Indiamart inquiries And Leads ? How To Increase Indiamart product visibility ? B2B",
+   "channel": "PRO DIGITAL GUIDE",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "TyUY9Rzgk3g",
+   "title": "How To Do Product Listing In Indiamart/How To Become Seller In Indiamart/Manage Product In Indiamart",
+   "channel": "Kamlesh Prajapati",
+   "duration_sec": 595,
+   "made_for_kids": false
+  }
+ ]
+}

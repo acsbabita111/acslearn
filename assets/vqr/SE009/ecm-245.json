@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-245",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Qu0CB-DzAMQ",
+   "title": "How to Calculate Volumetric weight on Flipkart Amazon Meesho while packing Orders #ecommercetips",
+   "channel": "ONLINE BERI - Ecommerce Expert",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "xWyNQ10G054",
+   "title": "Dead vs Volumetric Weight – Courier Charge Ka Sach",
+   "channel": "Surazz Gupta",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "c66cZdeHXi0",
+   "title": "How to Calculate Volumetric Weight of Parcel | Surface, Air & International Courier | Complete Guide",
+   "channel": "courieradvice",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "rUEaV18Y7iI",
+   "title": "Shipping Charges Kaise Calculate hote hain?Volumetric Weight & Dead Weight Explained With Formula ! ",
+   "channel": "BOKF Spices",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "iA-lgSS7Fv0",
+   "title": "How to calculate Volumetric weight?क्या Volumetric Weight और CBM Same होते हैं?#export",
+   "channel": "Sandha Business Academy",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "voKWQn5huiA",
+   "title": "How to Calculate Volumetric Weight in Hindi in India to Avoid Extra Shipping | Volumetric Weight",
+   "channel": "Chandresh Kumar",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "7btXma-fJ2U",
+   "title": "Avoid These Volumetric Weight Mistakes on Amazon & Flipkart ✅",
+   "channel": "Konnection Business",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "hvB3V1PEwmk",
+   "title": "Correct Shipping Weight Calculation For eCommerce Website in Hindi",
+   "channel": "Shiven Lifestyle",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "FxBUunks3S4",
+   "title": "ACTUAL vs VOLUMETRIC Weight - Difference, Shipping Fees (FREE Calculator Tool)",
+   "channel": "eCommerce Guide India",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "rAeaJAn0zpM",
+   "title": "What Is Volumetric Weight In eCommerce? Why You Pay Extra Logistic Fees? Actual vs Volumetric Weight",
+   "channel": "eCommerce Guide India",
+   "duration_sec": 375,
+   "made_for_kids": false
+  }
+ ]
+}

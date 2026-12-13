@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-185",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VqWutmd1zK8",
+   "title": "How To Start Selling Products On Blinkit? | Blinkit Product Listing Process 2026",
+   "channel": "Satish K Videos EXTRA",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "d_wRGfvYDCs",
+   "title": "How to Sell on Zepto in 2026 | Step-by-Step Zepto Seller Registration",
+   "channel": "Scale With Ishan",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "3wPvqS-ZPoE",
+   "title": "How to Sell on Blinkit | Open a Dark Store for Blinkit & Zepto | Complete Step-by-Step Guide",
+   "channel": "BizBrain",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "esokRw8BQYY",
+   "title": "Swiggy Instamart: ₹895 करोड़ का नुकसान क्यों? | Quick Commerce Explained",
+   "channel": "Quillconomics Hindi",
+   "duration_sec": 385,
+   "made_for_kids": false
+  }
+ ]
+}

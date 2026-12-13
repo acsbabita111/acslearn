@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-210",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UbrkjUxra7o",
+   "title": "DAY 16 😳 ONDC Kya Hai? Amazon/Flipkart Ka Game Change! (Hindi) #business #startupindia #money ",
+   "channel": "The ShubhKaj Show",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "6J684up0cxU",
+   "title": "ONDC: Amazon और Flipkart का सामान यहां, लेकिन मिलेगा उससे भी सस्ता, जानिए ONDC क्या है",
+   "channel": "Aaj Tak",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "LIOLCvqoDvU",
+   "title": "How to Sell on ONDC | ONDC Seller Registration Process | Seller App ONDC Registration",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "FaCJwe0IPkA",
+   "title": "How to Register on Mystore + ONDC Network with GST | Complete Step-by-Step Guide",
+   "channel": "Mystore",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "ToXanii8j1A",
+   "title": "ONDC Seller Registration Process| Sell on ONDC with MyStore | How to Sell on ONDC",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tz77qFerwKE",
+   "title": "आखिर क्या है ONDC और इसके क्या फायदे हैं?",
+   "channel": "MoneyControl Hindi",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "A0KO-4db9LU",
+   "title": "ONDC क्रांति अभी ONDC Join करो! Online Selling का Future बदल रहा है [Sell Online Without Amazon]",
+   "channel": "onlinesellingindia",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "AhzR3VTeLD0",
+   "title": "ONDC Seller Registration | Sell on ONDC With EsellerX | Step-by-Step Guide",
+   "channel": "Effizent Seele Pvt Ltd",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "zfrmAA205Fc",
+   "title": "ONDC  Seller Registration | ONDC Seller Registration Step by Step | Jyoti Sharma Services",
+   "channel": "Jyoti Sharma",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z3u3xwlNvuQ",
+   "title": "ONDC Mystore.in Seller Fees and Settlement | Profit Calculation & ONDC Charges",
+   "channel": "Ecommerce With Sunil",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}

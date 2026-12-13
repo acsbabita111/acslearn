@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-229",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_TKvvOLlSOQ",
+   "title": "IndiaMart Success Story | Business Case Study | B2B Marketplace Model",
+   "channel": "Manas Pruthi",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "zyD5kJMtgi4",
+   "title": "How to Buy Product From Indiamart | Step By Step Process",
+   "channel": "Alok Vasani",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "vXlP3Eh5agM",
+   "title": "indiamart Kya Hai ? What is indiamart B2B Portal ? Full Explained Video Step by step in Hindi",
+   "channel": "PRO DIGITAL GUIDE",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "tAjAltJiEhY",
+   "title": "Raj Shamani Podcast with IndiaMART Founder – Full Hindi Summary | Startup Journey, B2B Growth",
+   "channel": "Podcast Summary Hindi",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "_SXu4ojLpMY",
+   "title": "IndiaMARR से first order कैसे करें | How to buy products from IndiaMART | IndiaMART product",
+   "channel": "Trust Me Raj",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

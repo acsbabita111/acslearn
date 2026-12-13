@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-234",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7BUoz0_A4JQ",
+   "title": "Razorpay Alternative 2026 🔥 Free UPI Payment Gateway | 0% Transaction Fees | YouPI PG",
+   "channel": "GYAN UPGRADE",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "wLrjBWzgKdE",
+   "title": "How To Make Own UPI Payment Gateway Website | UPI Payment Gateway Website Kaise Banaye",
+   "channel": "JMD CODER EDU™",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "WbFBUYEXovg",
+   "title": "Top 6 Free Payment Gateways for Website in India (2025) | ₹0 Setup & No AMC",
+   "channel": "Gauraj World",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "vMIr8GE7fnI",
+   "title": "Accept UPI/QR Payments on eCommerce Website | Pay 0% Commission | Accept UPI Payments Online",
+   "channel": "Saddam Kassim",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cw4Q_rTpzlw",
+   "title": "🚀 UPI Payment Gateway Without Merchant Account | Only UPI ID Required | Full Demo & Source Code",
+   "channel": "Aditya Loot ",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "NPAbHj3tZO8",
+   "title": "What is Payment Gateway? How Payment Gateway works? | Payment Gateway Complete Flow | Hindi",
+   "channel": "AI Technical",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "zdu3xUKt1EI",
+   "title": "Free Razorpay Payment Gateway | Accept Online Payments | Accept Online Payments on Website",
+   "channel": "Saddam Kassim",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "M0xoEluJKXk",
+   "title": "🚀 UPI Payment Gateway Without Merchant Account | Fast UPI + Personal & Business QR",
+   "channel": "Social Media Bazar",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "4vxqjZ3nsx8",
+   "title": "UPI Bypass Explained 😱 | How Hackers Trick Payment Systems",
+   "channel": "Mind of a Hacker ",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "n1fK8E7V_4U",
+   "title": "Best Payment Gateways for Ecommerce & Dropshipping in India (Hindi)",
+   "channel": "Nishkarsh Sharma",
+   "duration_sec": 436,
+   "made_for_kids": false
+  }
+ ]
+}

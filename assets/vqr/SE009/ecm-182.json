@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-182",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-Qp68ovBwMg",
+   "title": "FSSAI के नए Packaging Rules: खाने के पैकेट पर बदलेंगे ये बड़े नियम | Zee Business |",
+   "channel": "Zee Business",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y9_VGHxBME8",
+   "title": "FOOD BRAND बनाना हैं तो LABELLING जरुरी है | Food Packaging & Labelling Fssai | FSSAI New Guidelines",
+   "channel": "Toolsvilla-TV",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "6L_F-wJGsg4",
+   "title": "Food Label Rules :  फूड प्रोडक्ट्स पर Green और Brown रंग का क्या मतलब ? जानिए सभी नियम | वनइंडिया",
+   "channel": "Oneindia Hindi | वनइंडिया हिंदी",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "xMsK0ZG9Vvs",
+   "title": "Supreme Court ने Packaged Food पर Health Warning Label में देरी पर FSSAI को भयंकर सुनाया",
+   "channel": "The Lallantop",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "JGxn4PTZJyw",
+   "title": "FSSAI Food Licence 2026 | किन लोगों को Food Licence लेना अनिवार्य है? | Complete Guide in Hindi",
+   "channel": "The Startup Ideas",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "8FKlav_cy4Y",
+   "title": "FMCG कंपनियों पर FSSAI की भ्रामक दावों के खिलाफ कार्रवाई! | FSSAI action | Food Labeling rules",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "WYVjvHryEgE",
+   "title": "Food Warning Label: Packet Food पर Sugar-Salt Alert? सुप्रीम कोर्ट का FSSAI को निर्देश | Zee MPCG",
+   "channel": "Zee Madhya Pradesh Chhattisgarh",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "6_ph1h8xO5A",
+   "title": "FSSAI Food Labelling Rules 2020 | खाद्य लेबलिंग के जरूरी नियम",
+   "channel": "FOOD SAFETY WITH RAKESH ",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZVBAU8ktd7I",
+   "title": "Guidelines on labelling of food products | खाद्य पैकेजिंग में fssai के नियम  (HINDI/हिंदी)",
+   "channel": "FarmWithAj",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "heysV04wLUo",
+   "title": "FSSAI Packaging Rules: एक गलती और ₹5 लाख का जुर्माना ?",
+   "channel": "FOOD SAFETY WITH RAKESH ",
+   "duration_sec": 588,
+   "made_for_kids": false
+  }
+ ]
+}

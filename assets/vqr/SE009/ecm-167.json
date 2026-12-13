@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-167",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jRtDE7bUQg0",
+   "title": "How To Reduce Shipping Charges On Meesho 🚀| Meesho supplier shipping charges issue Solved",
+   "channel": "Kuldeep Trends",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "NI8TEr9kOYY",
+   "title": "💥 Cut Meesho Shipping Charges in Seconds!⚡📦",
+   "channel": "Jaysingh creator",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "JvE7EGSejos",
+   "title": "Meesho पर Shipping Charges कैसे कम करें? Meesho Seller Account में Shipping Charges ज्यादा आ रहे हैं",
+   "channel": "family choice ",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "t3MrAOcuPtE",
+   "title": "MEESHO DELIVERY CHARGE CALCULATOR || How Meesho calculates delivery fees?",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "7eUBjE4aess",
+   "title": "🔥Meesho Product Price Kaise Set Kare/GST + Profit Full Calculation 2026/Team Indraj digital ",
+   "channel": "Team Indraj Digital ",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "wp5-tAag79I",
+   "title": "Meesho Price Calculation for Beginners | How to Set Meesho Product Listing Price Step-by-Step",
+   "channel": "E-Com Wolf India",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "jmDRvYplBY8",
+   "title": "Meesho Return Charges Explained, ₹123 Product Par Kitna Loss Hoga? || Sell On Meesho 2026",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}

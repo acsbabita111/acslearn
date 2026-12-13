@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-213",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6J684up0cxU",
+   "title": "ONDC: Amazon और Flipkart का सामान यहां, लेकिन मिलेगा उससे भी सस्ता, जानिए ONDC क्या है",
+   "channel": "Aaj Tak",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "qWvwMibQeE8",
+   "title": "Section 25 Payment & Settlement Systems Act क्या है? | ECS/NACH Bounce Case Explained ",
+   "channel": "YOGESH TIWARI",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "eHtzlIlPiAo",
+   "title": "Payment & Settlement Systems Act 2007 की धारा 10A क्या है?",
+   "channel": "Today's Blueprint Hindi",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "E_eC1c13iCg",
+   "title": "New Labour Law: नौकरी छोड़ने के कितने दिनों बाद होगा Full and Final Settlement?, जानिए | NBT",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z3u3xwlNvuQ",
+   "title": "ONDC Mystore.in Seller Fees and Settlement | Profit Calculation & ONDC Charges",
+   "channel": "Ecommerce With Sunil",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tz77qFerwKE",
+   "title": "आखिर क्या है ONDC और इसके क्या फायदे हैं?",
+   "channel": "MoneyControl Hindi",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "b_R5gtm-eKY",
+   "title": "Payment and Settlement Systems Act 2007 Section 25 in Hindi | ECS bounce case in hindi | EMI Bounce",
+   "channel": "Adv Tulsi Ram Singh",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "VnglNA53-hg",
+   "title": "Section 25 Notice in Payment and Settlement Systems Act  | Legal Action Against Loan Defaulters",
+   "channel": "Sharma Debt Solutions",
+   "duration_sec": 440,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-191",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GYQdIiiDnCk",
+   "title": "Quick Commerce क्या है? | 10 मिनट डिलीवरी का सच | Blinkit, Zepto Explained Hindi",
+   "channel": "Azaz kaladiya",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "8jWoTy2N1VA",
+   "title": "Dark Store Operations in Quick Commerce Explained | How 10-Minute Grocery Delivery Really Works",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "r7nHeJu4j1k",
+   "title": "क्या DMart का बिज़नेस मॉडल फेल होने वाला है? | Quick Commerce Reality",
+   "channel": "StratOps",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "G4Gdv1omLEw",
+   "title": "ई-कॉमर्स क्या है? |E-Commerce in hindi | Type of E-commerce | What is E-commerce in hindi #Ecommerce",
+   "channel": "Study Point With KK",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "-zxMEyAKetE",
+   "title": "10 min Delivery Secret Business Model | The Economics of Quick Commerce",
+   "channel": "AK Raj Finance",
+   "duration_sec": 364,
+   "made_for_kids": false
+  }
+ ]
+}

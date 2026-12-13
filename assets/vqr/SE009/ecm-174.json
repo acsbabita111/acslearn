@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-174",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FhNfhkbjtu4",
+   "title": "QC Price Error Fix | Meesho Seller Panel Ka Price Problem Kaise Solve Kare #ecommerce",
+   "channel": "E-Commerce with SK ",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "GEhN6yGeYCI",
+   "title": "Meesho Par Product Block Ho Jaye to Kya Kare 🤔 | Meesho Block Listing ko Unblock Kaise Kare",
+   "channel": "Digi eCom ",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "_utAJH0ZW0E",
+   "title": "Meesho Me Block Listing Ko Active Kaise Kare | Full ProcessMeesho Listing Restricted Issue Fix and",
+   "channel": "डिजिटल बाजार Digital Bazar ",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "NCd3pzqaQ2g",
+   "title": "Meesho QC Error Fix! 100% Approval Trick | Stop Getting Listing Rejected |",
+   "channel": "E-Commerce with SK ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "qvUuwIM02rQ",
+   "title": "Meesho listing QC Error problem | meesho listing qc pass | meesho seller qc problem | meesho seller",
+   "channel": "Trust Me Raj",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "4uYHi3iAvSE",
+   "title": "Meesho Listing Blocked Reason & Solution || Why Meesho Block Supplier Catalog || Sell on Meesho",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 439,
+   "made_for_kids": false
+  }
+ ]
+}

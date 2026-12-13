@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-186",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eckkyjvKSAw",
+   "title": "Blinkit Ads Explained in Hindi | Complete Blinkit Ads Tutorial | How to Run Ads on Blinkit | 2026",
+   "channel": "TechLink Commerce",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "dZGSEYfAKjw",
+   "title": "Blinkit Story Ads Se Sales Kaise Badhayein 💰 | Complete Guide",
+   "channel": "Technical Vala",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "SrwIiks2gOg",
+   "title": "Blinkit app kaise use kare | Blinkit se order kaise kare | How to use blinkit app",
+   "channel": "Info Tube",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "RiGTPmRVM0M",
+   "title": "ब्लैंकेट पर डिलीवरी पार्टनर आईडी कैसे बनाएं || how to make id on blinkit #bilinkitpartner #short",
+   "channel": "Mittal Kumar",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "kyvcaoJ50dQ",
+   "title": "Blinkit Delivery में पहला Order कैसे Drop और Accept करें? | बिल्कुल आसान तरीका",
+   "channel": "Sanju Vlogs1218",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "AHAK0nDshfc",
+   "title": "How to Create First Product Recommendations Ad On Blinkit | How to sell On Blinkit in Hindi",
+   "channel": "Technical Vala",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y7qZ9gUeVWI",
+   "title": "Boost Sale on Blinkit Ads with Dashboard Explained 🔥 | Full Brand Central Tour (2026 Guide)",
+   "channel": "Technical Vala",
+   "duration_sec": 560,
+   "made_for_kids": false
+  }
+ ]
+}

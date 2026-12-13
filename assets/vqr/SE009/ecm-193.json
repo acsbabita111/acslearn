@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-193",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FLyWT-N6Syg",
+   "title": "Hindi | JioMart How to Become a Distributor partner | Jio mart से कैसे जुड़े | Dasguide",
+   "channel": "Das Guide",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "2DQ5BUWB7zY",
+   "title": "JioMart क्या है? | What is Jiomart in Hindi? | Jiomart Online Portal? | Jiomart Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "1THwz_NDlx8",
+   "title": "Jio mart की फ्रेंचाइजी कैसे लें? | how to start jio mart franchise | jio mart franchise registration",
+   "channel": "Great Help",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "6AZlmow2_us",
+   "title": "how to Jio mart Partner self onboarding in hindi | jio mart onboarding kaise kare in Hindi",
+   "channel": "Easy Way",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "xrlG69ZM7BI",
+   "title": "Jio mart pe sasta samaan | Kirana ki dukan k liye  sasta samaan  | Distributor से भी सस्ता सामान |",
+   "channel": "Ravi Kirana Business",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "4aSZ2Voxz5A",
+   "title": "जिओ मार्ट का पार्टनर बनें | Become partner of JioMart | jio mart |general store | grocery store|",
+   "channel": "rahulrajg20",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "1RdsgStB_I4",
+   "title": "how to register kirana store in jio mart jio mart partner  |",
+   "channel": "rahulrajg20",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hzt6di4teQc",
+   "title": "JioMart Partner Self Signup (Hindi)",
+   "channel": "JioMart Partner",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "R2Xb05Q6zY0",
+   "title": "JioMart Partner कैसे बनें 2026? | JioMart Partner की पूरी जानकारी | Apply Process & Business Model",
+   "channel": "LR SACHIN RAJ",
+   "duration_sec": 551,
+   "made_for_kids": false
+  },
+  {
+   "id": "hKAbJkgbvlg",
+   "title": "How to start a jio mart franchise business | jio mart franchise business idea |jio mart kirana store",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 395,
+   "made_for_kids": false
+  }
+ ]
+}

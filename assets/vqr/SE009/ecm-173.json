@@ -1,0 +1,36 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-173",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pCvyY8_iEkI",
+   "title": "Rs.5000 💰Investment Artificial Jewellery Business on Meesho: Complete Beginner Guide ❤️",
+   "channel": "Jewels Of Joy By Aishwarya ",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "z177arwrvl0",
+   "title": "Meesho CEO Reveals How to get Good Orders on Meesho in 2026 || Tricks to Boost Sales on Meesho",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "b6G6bKiHcUk",
+   "title": "Meesho pe product kaise upload kare 2025 | how to upload catalog in meesho | MasoomX",
+   "channel": "Masoom X",
+   "duration_sec": 538,
+   "made_for_kids": false
+  }
+ ]
+}

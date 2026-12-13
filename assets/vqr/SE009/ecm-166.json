@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-166",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1FRxmy-KFIA",
+   "title": "🆓Using AI for Meesho Selling || Flipkart Amazon Meesho AI tool to Guide New Sellers 2026 #gemini ",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "hx3oHWCBG78",
+   "title": "How to Reduce Meesho Shipping Charges Using Listify | Meesho Seller Tips",
+   "channel": "Lisstify",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "LKrdYhyjT1A",
+   "title": "Meesho Low Shipping Generator Tool Full Tutorial 2026 🔥",
+   "channel": "Ecom Krenil",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "jRtDE7bUQg0",
+   "title": "How To Reduce Shipping Charges On Meesho 🚀| Meesho supplier shipping charges issue Solved",
+   "channel": "Kuldeep Trends",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "RuSj3UQr-yI",
+   "title": "ChatGPT Se Amazon, Meesho & Flipkart Ke Liye Product Images Kaise Banaye? 😱 AI Trick",
+   "channel": "ECOM BOY",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "OCnxRMe7oXQ",
+   "title": "Meesho पर ज्यादा ऑर्डर कैसे लाएं? | Listing Optimization Step-by-Step",
+   "channel": "Seller Bandhu",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "z177arwrvl0",
+   "title": "Meesho CEO Reveals How to get Good Orders on Meesho in 2026 || Tricks to Boost Sales on Meesho",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "SYrZen2W_9w",
+   "title": "How To Use Meesho AutoFill AI Extension Meesho | Full Tutorial | Demo",
+   "channel": "Ecom Saksham",
+   "duration_sec": 473,
+   "made_for_kids": false
+  }
+ ]
+}

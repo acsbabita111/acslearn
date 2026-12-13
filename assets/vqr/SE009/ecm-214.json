@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-214",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4z1hIsaIQGU",
+   "title": "How to make online complaint ? RBI, SEBI, IRDA, NHB, Cyber police, Learn with Hanisha, Hany&tech",
+   "channel": "Corporate Saheli Hany&Tech",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "6HECIJEJ-74",
+   "title": "HIV और AIDS: रोकथाम, अधिकार और शिकायत निवारण तंत्र की जानकारी",
+   "channel": "Self Study On ",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "9sDndEqf44M",
+   "title": "शिकायतों की सुनवाई में देरी पर RBI सख्त | Customer Grievance | RBI Guideline | Zee Business",
+   "channel": "Zee Business",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "_eOCii6gdY4",
+   "title": "PMAY-U 2.0 Application Status कैसे चेक करें? | अगले कदम व शिकायत समाधान",
+   "channel": "RINSON BUSINESS",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "g1zDd2MwTsE",
+   "title": "Claim Rejection|क्लेम में दिक्कतें क्यों?| Health Insurance |IRDAI| बीमा शिकायतों का अंबार क्यों?",
+   "channel": "Money9",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "oxQ9QrBLTuE",
+   "title": "बैंक वालों की शिकायत कैसे करें ? #RBI #Ombudsman Scheme 2026 @Banking101Tips ",
+   "channel": "Banking 101 Tips",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-158",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "61LnHdIAG-k",
+   "title": "Flipkart Listing Errors Kya Hote Hain? | Common Problems & Solutions in Hindi",
+   "channel": "OnliFix",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "cvVKo3U8TT0",
+   "title": "How to Activate Inactive Listing on Flipkart Seller Account | Inactive Listing Active Kaise Kare",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "nbuzO3N9C4k",
+   "title": "FLIPKART Seller SPF Claim Rejected Problem | Flipkart Wrong Return Claim Rejected |Problem Kya kare?",
+   "channel": "Pawan Ecommerce",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "t_Df2oM1SeI",
+   "title": "Flipkart SPF Claim Reject क्यों होता है? 😡Wrong Item Return का पूरा Solution #flipkartseller #seller",
+   "channel": "#Online India",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "cKPKkroIrQg",
+   "title": "Flipkart Account Block Ko Unblock Kaise Kare | Flipkart Account Blocked Solution | New Process 🔥",
+   "channel": "Manish Advice",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "kI5Jmb1kmWs",
+   "title": "Flipkart Listing QC Fail Error Fix | Just Follow Simple Steps | Easily QC Pass Karne Ke Tricks! ",
+   "channel": "BOKF Spices",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "JADEjEJQc_k",
+   "title": "Flipkart Order Return Nahi Ho Raha | Flipkart Brand Service Centre Problem | All Device Issues Fix",
+   "channel": "Manish Advice",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "b0QsJI3E9Ac",
+   "title": "Flipkart Image Guidelines | Flipkart Seller Image Guidelines | Image Guidelines For Flipkart",
+   "channel": "Knowledge In Hindi",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "C_oa4dNkjE4",
+   "title": "Flipkart Reason For Return | How To Product Return | Flipkart Me Refund Aur Return Kaise Kare",
+   "channel": "Tech Likeu",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "XBo895wlHis",
+   "title": "Flipkart Wrong Return Claim Kaise Kare 2026 | How Sellers Can File Return Claims on Flipkart Easily✅",
+   "channel": "ONLINE BERI - Ecommerce Expert",
+   "duration_sec": 579,
+   "made_for_kids": false
+  }
+ ]
+}

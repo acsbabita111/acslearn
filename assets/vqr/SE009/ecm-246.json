@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-246",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AG9tSc7SIL8",
+   "title": "shipping label kaise print kare | delhivery shipping lable | lable kaise print kare #delhiveryone",
+   "channel": "Varsh Singh Tech",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "hdDD0nGsO-o",
+   "title": "Amazon order kaise nikale || Amazon label printing || Amazon Order kaise process kre",
+   "channel": "VIVEK TECHNICAL HELP",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "KRARwzo5P6Y",
+   "title": "How to reprint shipping label in amazon | amazon seller par dobara se label print kese kare #amazon",
+   "channel": "VIVEK TECHNICAL HELP",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "OOH2fUl6INo",
+   "title": "\"Amazon Shipping Label Process 2025 📦 | How to Download & Print\"",
+   "channel": "Ecom Spot",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "poilgAsIJwo",
+   "title": "How To Setup Automatic Crop Flipkart Seller label In thermal Printer And Customer Invoice",
+   "channel": "Cyber Baba",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "vWcrIxtEtcU",
+   "title": "🔥 Shipping Label लगाने का सही तरीका | Meesho, Flipkart & Amazon Shipping level ko print kaise karen",
+   "channel": "Team Indraj Digital ",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "WCMyhTSHNAw",
+   "title": "How to Schedule Pickup & Download Amazon Order Label In Bulk (HINDI) #amazon",
+   "channel": "Tech & Earn with Vivesh",
+   "duration_sec": 519,
+   "made_for_kids": false
+  },
+  {
+   "id": "kThtGFu4qoM",
+   "title": "How to Print Amazon Easyship Shipping Labels using Thermal Printer 🖨️ Step by Step full guide",
+   "channel": "Seller Study",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "jVaBEZgfmrE",
+   "title": "How to Ship Parcel Using Delhivery One Courier",
+   "channel": "Seller Story",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "IRWRreNs2J0",
+   "title": "Step-by-Step: Packing Your 1st Order | Flipkart Shipping & Packaging Process | sell on Flipkart",
+   "channel": "Seller Bandhu",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

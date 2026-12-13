@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-178",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_fg1bYtV-0E",
+   "title": "What is Dark Stores? | 15 Mins Delivery Model | \"Dark Store\" क्या है? #darkstore #hyperlocaldelivery",
+   "channel": "Godamwale",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "_9X7P_N4IRs",
+   "title": "#Decode | Delivery Apps के Dark Stores का काला सच | Sudhir Chaudhary | #Shorts",
+   "channel": "DD News",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "4xUMs6Nwzq0",
+   "title": "Dark Store Delivery Operations Explained in Hindi 10-20 Minute Delivery कैसे होती है? Quick Commerce",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "XDZg86NQuQo",
+   "title": "Quick Ecommerce में Inventory Management कैसे काम करता है? | Dark Store, WMS, AI और Fast Delivery",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "8jWoTy2N1VA",
+   "title": "Dark Store Operations in Quick Commerce Explained | How 10-Minute Grocery Delivery Really Works",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "6BwUAAyGA_Q",
+   "title": "10 मिनट में सामान कैसे? 🕒 Dark Store की Hidden दुनिया जानकर उड़ जाएंगे होश! 🛒🚪😱",
+   "channel": "GRT Business",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "vGdyc1WDBRM",
+   "title": "Quick Commerce Future AI Robots Drone Delivery और Smart Dark Stores कैसे बदलेंगे Delivery का भविष्य?",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "JqGQhyYAJqM",
+   "title": "Dark Store में Picking Operations कैसे होती हैं? | Quick Commerce Warehouse Process Explained",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "bQVCwrHbgt8",
+   "title": "Blinkit जैसा बिजनेस खोलकर कितनी कमाई होगी? 😱 | Dark Store Business का पूरा सच",
+   "channel": "Business Ki Kahani",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-171",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0PljFZyNX9U",
+   "title": "Meesho Listing Unblock Kaise Kare? Fix Poor Quality Score (100% Working) 🚀Meesho Catalog Blocked?",
+   "channel": "Dazen King",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "qB-2zpK42uw",
+   "title": "Meesho Pay Later Kya Hai | Meesho Pay Later Kaise Activate Kare | Full Review In Hindi",
+   "channel": "Bn Tech",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "6INLu3l7A7k",
+   "title": "Meesho catlog block , meesho quality score problem",
+   "channel": "veer di tube",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "wU58yjRopaM",
+   "title": "How To Increase Rating On Meesho 2026 | Meesho Quality Dashboard Meesho Quality Score Kaise Badhaye",
+   "channel": "Vikram Singh Ecommerce Trainer",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "O8EuYhG5w0w",
+   "title": "QUALITY SCORE Meesho Explained || Why Meesho Blocked Catalog? Meesho Supplier Algorithm Revealed",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "uOZybN7TIgc",
+   "title": "Don’t Start Meesho Dropshipping Without Watching This, Full Guide and My Experience.",
+   "channel": "Factopus",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "ioMOAWs-gjY",
+   "title": "😍 How to Earn Money with Meesho Affiliate Program in 2026 | MEESHO CREATOR CLUB",
+   "channel": "Click Ankit",
+   "duration_sec": 584,
+   "made_for_kids": false
+  }
+ ]
+}

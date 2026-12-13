@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-164",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "EZ5KOPk8084",
+   "title": "Meesho Seller Account Kaise Banaye (New Process) | Meesho Seller Registration Complete Tutorial ",
+   "channel": "TECHNO PJ",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "ISNr-Y7u5yI",
+   "title": "Meesho में Seller Account कैसे बनाएं? |  Meesho Seller Account Registration ",
+   "channel": "AJANTI BUBU TECH",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "o4nkQNVHIX8",
+   "title": "Meesho पर Product Listing कैसे करें? Complete Tutorial 2027 | Beginners Guide for Meesho Supplier",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "aOPwzQEB2JI",
+   "title": "🔥Meesho Seller App Kaise Download Kare| Meesho Supplier Registration | Meesho Seller Account Banaye",
+   "channel": "Madan alls",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "hNcPlN8GED0",
+   "title": "Meesho Par Seller Account Kaise Banaye | How To Make Meesho Supplier Account | Meesho Supplier Hub",
+   "channel": "Rock Gyan 2.0",
+   "duration_sec": 551,
+   "made_for_kids": false
+  },
+  {
+   "id": "Avt6ppYdEaE",
+   "title": "Meesho Seller Account Kaise Banaye | How To Make Meesho Supplier Account | Meesho Supplier Hub",
+   "channel": "Rock Gyan 2.0",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "af0KW2qW0lI",
+   "title": "How to create Meesho seller account in 5 minutes 😳 | Step by Step Registration Guide 2026",
+   "channel": "Ecommerce Doctor",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cp-3fFBNF5E",
+   "title": "How To Create Meesho Seller Account Without GST Number || Full Tutorial In Hindi",
+   "channel": "Digital Marketing Guruji",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "McqpYGEZFUs",
+   "title": "Meesho Seller Account Kaise Banaye 2026 | सिर्फ 10 मिनट में Complete Registration",
+   "channel": "Sellers School",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "ID4XzKa0icQ",
+   "title": "How to sell on Meesho | Meesho me Seller Account kaise create kre ?",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 325,
+   "made_for_kids": false
+  }
+ ]
+}

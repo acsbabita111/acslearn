@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-207",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "R-lwmbgdopM",
+   "title": "JioMart Promo Cash क्या है और कैसे इस्तेमाल करें? | JioMart Wallet Discount Offer Explained  ",
+   "channel": "Technical Branch",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "0a6zd9iFWwc",
+   "title": "How to use Jio mart promo cash or cash | JiO mart shopping offers #jiomartapp #offers #shopping #fyp",
+   "channel": "Amit Vlogs10",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "nK2xNx9abow",
+   "title": "JioMart Promo Cash कैसे पाएं 2026 में | Promo Cash kaise use kare | Step By Step पूरा तरीका",
+   "channel": "Tech New Boss",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "zpSoXSOUMH0",
+   "title": "Buy 1 Get 1 के नाम पर D-Mart & Jio Mart वाले लोगों को कैसे चुना लगा रहे हैं | ",
+   "channel": "Dx Fact World ",
+   "duration_sec": 560,
+   "made_for_kids": false
+  }
+ ]
+}

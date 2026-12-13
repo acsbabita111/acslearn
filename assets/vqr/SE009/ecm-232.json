@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-232",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GhxRdka-CF4",
+   "title": "How to Buy Domain Name Using UPI 🤔 | Step by Step Guide 2026 🔥|",
+   "channel": "Akib Ansari",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "eDmh_k07UEg",
+   "title": "Domain Buy & Sell Detailed Guide | How to Buy and Sell Domain | Domain Flipping Guide 2025",
+   "channel": "DomainRacer Hindi",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "k-f6uUPjWQI",
+   "title": "How to Get Free Domain | Free me Domain kaise kharide | Free Domain | How to buy free domain",
+   "channel": "Digital Vinay ",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "kUCYWC9EpVM",
+   "title": "Cheapest Domain Name कैसे खरीदें Using UPI 🤔 | Step By Step Guide (2025) 🔥",
+   "channel": "Kripesh Adwani",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "bVLjWYB2uoo",
+   "title": "Don't Buy Domains Without Watching This Video ❗",
+   "channel": "Damini Tripathi",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "i-2SuxPDYWI",
+   "title": "How to Buy a Domain & Hosting for Website? | Step-by-Step Process",
+   "channel": "WsCube Tech",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "X2j1D9tifI8",
+   "title": "Domain क्या होता है ? || Domain Buy करने से पहले इन बातो का ध्यान रखना || Computer Gyan",
+   "channel": "Computer Gyan",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "xtrgF1CuxlE",
+   "title": "How to Buy a Domain Name from Hostinger | Hostinger Domain Registration | Hostinger Domain Purchase",
+   "channel": "Tricky user ",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "a46vvE1BAJM",
+   "title": "Domain Name Kaise Buy Kare | Domain Name Registration Process | How to Register a domain",
+   "channel": "AB Digital Info",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "cR2zVVwSoAo",
+   "title": "How to Buy Domain from GoDaddy (2026) | Register Domain Name in GoDaddy Easily ✅",
+   "channel": "WebX Learner",
+   "duration_sec": 446,
+   "made_for_kids": false
+  }
+ ]
+}

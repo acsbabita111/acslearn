@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-192",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "onvTnT4tL1o",
+   "title": "How To Create JioMart Seller Account? // \"Jiomart Per Seller Account Kaise Banaye\" 2024",
+   "channel": "Chandresh Kumar",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "e68tddQc8-g",
+   "title": "How to Sell on JioMart | JioMart Seller Partner | JioMart Seller Registration Process Step by Step",
+   "channel": "PRO DIGITAL GUIDE",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "DPLnp6YWopM",
+   "title": "How to Sell on JioMart | JioMart Seller Commission Shipping fee Fixed Fee | JioMart Seller Payment",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "guunCUk-I2U",
+   "title": "Jio Mart Seller Registation | How to Sell Products on Jio Mart | Require Document for JioMart Seller",
+   "channel": "Ecommerce Talks",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "7o3BMc5nRBg",
+   "title": "Jio Mart Seller Registration Final Process in Hindi !!!",
+   "channel": "SS Digital India",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "ylKO-9CUr0g",
+   "title": "JioMart is Now Open for All Sellers | How to Register & Start Selling",
+   "channel": "JioMartSellerHub",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "2x7r0zZdRxs",
+   "title": "How To Add Brand In JioMart Seller Account? | JoiMart Brand Registration Process In Hindi",
+   "channel": "Chandresh Kumar",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "ApmT4zwzV1c",
+   "title": "Jiomart seller account kaise banaye ! Jiomart partner kaise bane ! Jiomart partner registration",
+   "channel": "Grow Info",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "ee3d78yb3Vw",
+   "title": "Jiomart Seller Registration Process in Hindi !!!",
+   "channel": "SS Digital India",
+   "duration_sec": 337,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-225",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qtW6fw210Kc",
+   "title": "What is B2B, B2C, C2C, D2C | B2B Vyapar Kya Hai | B2B Marketing | Mega Vyapar",
+   "channel": "Mohit Rahuja",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "llFQbSrFGas",
+   "title": "What is B2B & B2C Sales in GST || B2B & B2C Transaction in GST || B2B & B2C || B2C Large & B2C Small",
+   "channel": "Digital CA",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "h-uZrHZfio8",
+   "title": "B2B Sales vs B2C Sales Explained in Hindi. #sales #business #mohsinmirza",
+   "channel": "Fact and Fusion",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "mhMvHmJJfk8",
+   "title": "B2B vs B2C vs D2C | Business Models Explained in Hindi | Digital Marketing Course #4",
+   "channel": "PraMil Academy",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "lHW0jG-8hI4",
+   "title": "B2B और B2C Business में क्या अंतर है? आसान भाषा में समझें | Business Models Explained",
+   "channel": "COURSIQO - DreamForge Success",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "mBJ8VfzlIOQ",
+   "title": "What Is The Differences Between B2B and B2C Sales? | In Hindi | SaaS Sales | Pratik Pandey",
+   "channel": "Pratik Pandey",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "o5LpMlCtk9g",
+   "title": "What is B2B, B2C, C2C, D2C | B2B & B2C Business Kya Hai | Diffrence b/w B2B & B2C By Hitesh Narwal",
+   "channel": "QuantBulls",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "2eCEF3BWp2w",
+   "title": "What is B2B, B2G, B2C And C2C in Marketing, E-Commerce and Sales | Business Types in Hindi",
+   "channel": "Your Growth",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "3XB3G8Dr7zk",
+   "title": "💥Startup’s Best Business Model B2B vs B2C Vs D2C? Shark's Top Question! #BusinessModel #Startups",
+   "channel": "Campus to CEO",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

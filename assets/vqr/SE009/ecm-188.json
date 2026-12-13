@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-188",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mCkE2U5TRnQ",
+   "title": "Gem Par Catalogue Kaise Banaye 2027 | Gem Product Upload Without OEM | Gem Catalogue upload",
+   "channel": "Vijay Solutions",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "80Tc4MVTe84",
+   "title": "GeM Service Catalog Kaise Banaye? Full Process 2026 | Seller Guide",
+   "channel": "\n𝗔𝗻𝗸𝘂𝗿 𝗧𝗲𝗰𝗵𝗩𝗲𝗿𝘀𝗲",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wum7tDFsqlg",
+   "title": "GeM पर Product Listing और Catalogue Upload करना सीखें | Complete Tutorial",
+   "channel": "YMW COMPLIANCE SERVICES",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "wacK81O0PCw",
+   "title": "How to Activate Manpower Outsourcing Services-Minimum Wages Catalogue in GEM E-Market Palace 2021",
+   "channel": "Expert Solutions & Services Providers",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "n-TyDhUnDSU",
+   "title": "How to Add Catalogue on GeM Portal? | GeM Portal पर Catalogue कैसे Add करें?  Step by Step Guide",
+   "channel": "YMW COMPLIANCE SERVICES",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "owdyT4CfEfk",
+   "title": "GEM में Catalogue Pairing करके Product Upload कैसे करें? | Step by Step Complete Process | 2026",
+   "channel": "Abhay Bhatia",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

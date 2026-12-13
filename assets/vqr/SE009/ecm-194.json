@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-194",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eI1UkUxntrs",
+   "title": "Nykaa Seller Registration | Nykaa Seller Onboarding Complete Process in Hindi | How to Sell on Nykaa",
+   "channel": "Reach2Globe",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "FS_0N5g5idE",
+   "title": "Nykaa Seller Kaise Bane 2026 | Nykaa Me Product Sell Kaise Kare | Best Selling Products",
+   "channel": "Madan alls",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "gSb_PV7BtBk",
+   "title": "Nykaa Par New Listing kaise kare | Listings On Nykaa | Complete Process in Hindi | Catalogue",
+   "channel": "Sumanraj Enterprises",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "i9vwW2mi5EY",
+   "title": "Day 14/120 How to Create Shipping & Invoice Labels on Nykaa Seller Central Process Explained",
+   "channel": "GauravSarikaOfficial",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "8U-ELFYrHJg",
+   "title": "How to Sell on Nykaa | Sell on Nykaa Cosmetics and Nykaa Fashion |  Sell Products on Nykaa",
+   "channel": "MyOnlineCA",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "GrBabXTL8UA",
+   "title": "Nykaa पर Seller बनना है? 😱 ये Documents और Process जान लें | Complete Registration Guide",
+   "channel": "EcomSellerX",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "77-9bWywQe0",
+   "title": "How to Sell on Myntra | Myntra Seller Registration | How to Sell Products on Myntra",
+   "channel": "MyOnlineCA",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "RePRrgWun_E",
+   "title": "Flipkart Seller Account Kaise Banaye | Flipkart Seller Kaise Bane | Without GST Registration 2025",
+   "channel": "Manish Advice",
+   "duration_sec": 577,
+   "made_for_kids": false
+  }
+ ]
+}

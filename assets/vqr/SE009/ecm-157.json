@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-157",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "77-9bWywQe0",
+   "title": "How to Sell on Myntra | Myntra Seller Registration | How to Sell Products on Myntra",
+   "channel": "MyOnlineCA",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "f0kjsHp42RU",
+   "title": "AJIO Seller Registration | How to Sell on AJIO.COM : AJIO Business Registration Process Live",
+   "channel": "MyOnlineCA",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "015iCno2XSs",
+   "title": "How to Onboard on Myntra Seller Account (Step-by-Step Guide 2026)",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "VSeDiraCVTA",
+   "title": "How To Register On Myntra Seller Account (Step-by-Step 2026 Guide)",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "qfEwKBMNp6U",
+   "title": "AJIO Seller Registration Process | How to Sell on AJIO.COM : AJIO Business Registration Process",
+   "channel": "Reach2Globe",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Ou9EKdiqnk",
+   "title": "Ajio Seller Registration ! How to Sell on AJIO ! Ajio Seller Registration Complete Process vishal",
+   "channel": "VIRTUAL VISHAL",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "2z-_Y7eI0EE",
+   "title": "How to Sell on Myntra: Myntra Seller Account Approved! ✅ | Amazon, Flipkart, Meesho Se Kitna Alag? ",
+   "channel": "Artificial Jewellery Business Guru",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "ADb8AuHEjf4",
+   "title": "Myntra seller registration process ! Create Myntra Seller Account Process Step by step in Hindi 2022",
+   "channel": "VIRTUAL VISHAL",
+   "duration_sec": 563,
+   "made_for_kids": false
+  }
+ ]
+}

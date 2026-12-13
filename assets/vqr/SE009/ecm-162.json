@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-162",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aN3NLTmV89w",
+   "title": "How to apply Holiday Mark on Flipkart Seller | सभी doubt clear this video in hindi @SellerStudy",
+   "channel": "Seller Study",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "v5ywl8xK7-g",
+   "title": "Flipkart Seller Account kaise banaye | create flipkart seller account online",
+   "channel": "AJANTI BUBU TECH",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hmk9SYwfNYc",
+   "title": "Flipkart Product Listing Kaise Kare | Easy Step-by-Step Guide | E-Com Wolf India",
+   "channel": "E-Com Wolf India",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "yMyP4fuKCAc",
+   "title": "How to get Orders on Flipkart | 3 Tricks to Grow on Flipkart | Flipkart Seller",
+   "channel": "Success with Sumit",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "ztk_-cqXgKg",
+   "title": "How to Create Flipkart Seller Account 2025 (Step by Step) | Flipkart Seller Registration",
+   "channel": "Konnection Business",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "dmdjh83YPBU",
+   "title": "How to Process Your 1st Flipkart Order in 2025 | Step by Step",
+   "channel": "Alok Vasani",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

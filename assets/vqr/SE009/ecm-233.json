@@ -1,0 +1,71 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-233",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CfPMW3MedOw",
+   "title": "घर बैठे 🙇‍♂️ china से माल import करने की process और document 📦। #china",
+   "channel": "Life With Nilesh sarle !!",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "iys96fzahgw",
+   "title": "How To Buy From Alibaba Safely : Alibaba Import (Full information) Step By Step Guide in Hindi",
+   "channel": "Ecom Talk",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "X79tfS3JomI",
+   "title": "How to Import Products from China to India 🇨🇳🇮🇳 | Best Chinese Website | Documents and Shipping",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "THREiTs34ww",
+   "title": "How to Import from Alibaba website | Document and Payment Process | Import from china to India",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "bsXXKnapHdQ",
+   "title": "How to Find Chinese Suppliers 🇨🇳 | China Import Business | Sourcing AI 3.0",
+   "channel": "Niranjan China",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "eJwhsl0Q3S8",
+   "title": "How to Import Products in Shopify at Once (Bulk CSV Upload Tutorial)",
+   "channel": "Saurabh Web Studio",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "QjeQqAScUs0",
+   "title": "1688 vs Alibaba 🇨🇳 कौन सस्ता है? India से Import कैसे करें?",
+   "channel": "MITHOON MAHAJAN",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "gmrTwDel2c0",
+   "title": "How to Start Import Business from China to India? Complete Roadmap - Part 1",
+   "channel": "Ecom-Tech Ka Tadka",
+   "duration_sec": 501,
+   "made_for_kids": false
+  }
+ ]
+}

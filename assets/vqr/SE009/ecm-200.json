@@ -1,0 +1,78 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-200",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2zIetZUbxEY",
+   "title": "GeM Bid Security Declaration कैसे बनाएं? | Complete Guide in Hindi 2025",
+   "channel": "Super Bid",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "R11urHuBXyE",
+   "title": "RA Bid Me Participate Kaise Kare 2026 | GeM RA Participation #gem #gemexpert",
+   "channel": "Vijay Solutions",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "p6yjTJTWMWY",
+   "title": "GeM Portal पर Government Tender में Bid कैसे करें?",
+   "channel": "Leegal",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "iNIKCXdVM48",
+   "title": "How to participate in Reverse Auction on GEM|| RA Bid mai part kaise kare gem per|#viral #video #gem",
+   "channel": "Tender solutions",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "MmG3vYgJf9I",
+   "title": "How to Participate GeM BID? GeM में BID लगाने का सही तरीका क्या है ? ऐसे लगायें GeM में BID की बोली|",
+   "channel": "Sab Tech",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "GOiqc1p1eiU",
+   "title": "GeM BOQ Bid Kaise Bhare? 🔥 Step-by-Step Full Process | BOQ Upload & Submit Tutorial 2026",
+   "channel": "AIMA GLOBAL",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xea4pfUu3BE",
+   "title": "How to Publish BID on GeM Portal ? Bidding system on GeM Portal | Bid Kaise Lagate hai? GeM Tender |",
+   "channel": "Sab Tech",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "vZbPn9M_2Q4",
+   "title": "How to Submit/Participate Security Manpower Services Version 2.0 BID's / Tender's in GEM Portal Live",
+   "channel": "Expert Solutions & Services Providers",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "F8FcozHTgjQ",
+   "title": "How to create Service bid in Gem portal ",
+   "channel": "Anup Kumar Sen",
+   "duration_sec": 515,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-168",
+ "language": "hi",
+ "checked_on": "2026-12-13",
+ "expires_on": "2027-01-12",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uXbAQM9A-6A",
+   "title": "Meesho Seller Ads Kaise Chalaye 2026 | Zero Investment Full Guide 🔥",
+   "channel": "RJ E-commerce",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "jgEZSIHr790",
+   "title": "Meesho meh Free Mein Ads Kaise Chalaye? 😍 | Boost Sales Without Spending Money 💰📈",
+   "channel": "E-commerce With Shyam",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ge16ZkzxU70",
+   "title": "Meesho Par Ads Kaise Chalaye? 🔥Step-by-Step Complete Training | Meesho ROI advertisement full guide ",
+   "channel": "Ecom Coach Pankaj",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ae8rduxAJqk",
+   "title": "• 🔥 Meesho Pe Order Ki Baarish! 🤑 10X Zyaada Order Paane Ke Liye Yeh Advertisement Trick Apnao",
+   "channel": "Javed Ahmad",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "FCNA02xCQwU",
+   "title": "Meesho Ads Tutorial 2026 🔥 | Complete Course for Beginners in Hindi",
+   "channel": "Seller Bandhu",
+   "duration_sec": 566,
+   "made_for_kids": false
+  },
+  {
+   "id": "zf2olKE0fOk",
+   "title": "Meesho ROI Plus Ads Tutorial For Best ROI || How to Run Ads on Meesho for Beginners || Meesho Ads",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "dRIr3DKdVLo",
+   "title": "Meesho ROI Plus Kya Hai? Ads Setup Full Guide Hindi",
+   "channel": "Seller Dashboard",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "6uJuiwcZJuc",
+   "title": "Meesho all Ads Tutorial, CPO, CPC aur ROI Plus Explained #meeshoads",
+   "channel": "Rishi Ecommerce",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "RiEzC8xocx4",
+   "title": "Meesho Par Ads Kaise Chalaye Step by Step Guide (₹2500 Free Credit Use Kare)",
+   "channel": "Sellers School",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "K1kHEYk1oW4",
+   "title": "Secret Formula  100+ Orders Daily on Meesho / Meesho ROI Plus Campaign / Online Business 2026 Hindi",
+   "channel": "Seller Bandhu",
+   "duration_sec": 320,
+   "made_for_kids": false
+  }
+ ]
+}
