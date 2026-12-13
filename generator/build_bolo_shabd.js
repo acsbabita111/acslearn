@@ -5,6 +5,7 @@
    हर कार्ड: 🔊 सुनो + 🎙️ बोलो (assets/acs-bolo.js) · एक पंक्ति में 2 कार्ड · अकेला बीच में · 3D रंगीन. चलाओ: node generator/build_bolo_shabd.js [slug] */
 const fs = require("fs"), path = require("path"); const ROOT = path.join(__dirname, ".."); const VER = "1.0";
 const SEO = require("./lib_seo_meta.js"); /* 11-Nov-2026: title/description का एकमात्र घर */
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026: redirect-पर्ची के ऊपर कभी न लिखें (कालालिसुत → ग्रीनलैंडिक) */
 const TPL = fs.readFileSync(path.join(ROOT, "_TEMPLATE.html"), "utf8");
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 function loadMenu() { const src = fs.readFileSync(path.join(ROOT, "assets", "links.js"), "utf8"); const box = {}; new Function("window", src + "; window.__L = (typeof ACS_LINKS !== 'undefined') ? ACS_LINKS : null;")(box); return box.__L.menu; }
@@ -45,6 +46,7 @@ function page(L, mode) {
   p = p.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- ⚠️ generator से बना (build_bolo_shabd.js v" + VER + ") — हाथ से न बदलें। स्रोत: _TEMPLATE.html + assets/" + L.l1 + " + assets/" + L.l2 + " -->");
   const vis = h.replace(/<[^>]+>/g, " "); if (/[\[\]]/.test(vis)) throw new Error(out + ": square bracket");
   if ((p.match(/href="\/join\.html"/g) || []).length < 2) throw new Error(out + ": रजिस्ट्रेशन-अपील नहीं");
+  if (SLIP.isSlip(path.join(ROOT, out))) { console.log("↷ पर्ची है, छुआ नहीं → /" + out); return; }
   fs.mkdirSync(path.dirname(path.join(ROOT, out)), { recursive: true }); fs.writeFileSync(path.join(ROOT, out), p, "utf8");
 }
 module.exports = { langs };

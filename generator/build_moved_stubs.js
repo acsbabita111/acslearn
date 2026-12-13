@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* ============================================================
-   build_moved_stubs.js v1.1 (परत-4) · 27-Nov-2026 (पहला रूप 10-Nov-2026)
+   build_moved_stubs.js v1.2 (परत-4) · 13-Dec-2026 (v1.1 27-Nov-2026, पहला रूप 10-Nov-2026)
    काम: पुराने (Google को याद) पतों पर redirect-पर्ची बनाना, ताकि खोज से आया
    व्यक्ति 404 पर न गिरे और Google पुराने पते की ताक़त नए पते को दे।
    data: generator/data/moved_pages.js (एकमात्र घर)।
@@ -19,6 +19,10 @@
      (ङ) upgrade: पुरानी बनावट की पर्ची (जिस पर noindex था) को पर्ची v2 बनाना। पुरानी फ़ाइल तभी बदलती है,
          जब वह ख़ुद उसी लक्ष्य की पर्ची हो (meta-refresh का पता = हमारा लक्ष्य)। कोई असली पन्ना कभी नहीं मिटता।
      (च) --check: कुछ नहीं लिखता; कोई पर्ची बासी या ग़ायब हो, तो रुकता है।
+   v1.2 (13-Dec-2026, लावारिस-पन्ना सुधार):
+     (छ) canon: जुड़वाँ पन्ना → मुख्य पन्ना (पहली सूची: कालालिसुत → ग्रीनलैंडिक)।
+         पुराना असली पन्ना तभी पर्ची बनता है, जब उसका canonical पहले से ठीक इसी लक्ष्य पर हो।
+         canonical कहीं और हो (या न हो) = रुको, कुछ नहीं बदलता।
    चलाना: node generator/build_moved_stubs.js [--check]
    ============================================================ */
 "use strict";
@@ -78,6 +82,10 @@ for (const r of (M.upgrade || [])) jobs.push([r[0], r[1], /\/L\d+\.html$/.test(r
 
 /* (6) दोहरा पन्ना → पर्ची */
 for (const r of (M.duplicate || [])) jobs.push([r[0], r[1], "यह पाठ अब इसी पते पर है", "dup"]);
+/* (7) जुड़वाँ पन्ना → मुख्य पन्ना (v1.2) */
+for (const r of (M.canon || [])) jobs.push([r[0], r[1], "यह भाषा अब इस नाम से है", "canon"]);
+/* पुराने पन्ने का canonical पता (BASE हटाकर) */
+function canonOf(html) { const m = /<link rel="canonical" href="([^"]+)"/i.exec(html); return m ? m[1].replace(BASE, "") : null; }
 /* <main> का दिखने वाला पाठ (दोहरे पन्ने की पहचान के लिए) */
 function mainText(html) { const m = html.match(/<main\b[\s\S]*<\/main>/i); return (m ? m[0] : html).replace(/<script\b[\s\S]*?<\/script>/gi, " ").replace(/<style\b[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(); }
 
@@ -103,12 +111,14 @@ for (const [from, to, msg, mode] of jobs) {
         const a = mainText(old), b = mainText(fs.readFileSync(fileOf(to), "utf8"));
         /* कोर्स की पाठ-सूची वाली पट्टी में "(यही)" का निशान दोनों में अलग जगह होता है; बाक़ी पाठ हूबहू एक होना चाहिए */
         if (a.length < 500 || a !== b) throw new Error("दोहरा बताया पन्ना मुख्य पन्ने जैसा नहीं है, इसलिए नहीं बदला: " + from);
+      } else if (mode === "canon") {
+        if (canonOf(old) !== to) throw new Error("जुड़वाँ बताए पन्ने का canonical इस लक्ष्य पर नहीं है, इसलिए नहीं बदला: " + from + " (उसका canonical: " + canonOf(old) + ")");
       } else if (mode !== "up") throw new Error("असली पेज पहले से है, पर्ची नहीं लिखी: " + from);
       else if (refreshTo(old) !== to) throw new Error("पुरानी फ़ाइल इसी लक्ष्य की पर्ची नहीं है, इसलिए नहीं बदली: " + from + " (उसका लक्ष्य: " + refreshTo(old) + ")");
       if (mode === "up") upgraded++;
     }
     if (old.replace(/\r\n/g, "\n") === html) { same++; continue; }
-  } else if (mode === "up" || mode === "dup") throw new Error("upgrade-सूची का पता मौजूद ही नहीं: " + from);
+  } else if (mode === "up" || mode === "dup" || mode === "canon") throw new Error("upgrade-सूची का पता मौजूद ही नहीं: " + from);
   if (CHECK) { stale.push(from); continue; }
   fs.mkdirSync(path.dirname(f), { recursive: true });
   fs.writeFileSync(f, html, "utf8");

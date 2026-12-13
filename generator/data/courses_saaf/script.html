@@ -78,9 +78,9 @@ function renderHunar(){
     return cxCard(c.url, c.seal||'🎓', PG_EN?en:hi, PG_EN?'':en, '', '');
   }).join('');
 }
-/* दो बटन: पहले कुछ नहीं खुला; दबाने पर वही खंड */
+/* तीन बटन (13-Dec-2026: तीसरा "स्कूल की पढ़ाई", उसके कार्ड पन्ने में पहले से लिखे हैं): पहले कुछ नहीं खुला; दबाने पर वही खंड */
 window.goTab=function(n){
-  [0,6].forEach(function(i){
+  [0,6,7].forEach(function(i){
     var s=document.getElementById('sec'+i), t=document.getElementById('tab'+i);
     if(s) s.classList.toggle('active',i===n);
     if(t){ t.classList.toggle('active',i===n); t.setAttribute('aria-pressed',i===n?'true':'false'); }

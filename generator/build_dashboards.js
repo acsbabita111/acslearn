@@ -1,5 +1,8 @@
 /* ============================================================
    build_dashboards.js — dashboard-परिवार का generator (परत-4)
+   v2.23 · 13-Dec-2026 (लावारिस-सुधार क्रम-1; Founder 13-Dec "शुरू करो") : केंद्र के "👥 केंद्र की टीम" पैनल का id pnl-team → pnl-ctrteam
+     (pnl-team टीम-भूमिकाओं की TEAM_PANEL_IDS में है, इसलिए केंद्र के बाहरी boot पर यह पैनल काम-सूची से छँट जाता था);
+     "पूरी/live कोर्स-सूची" की दो कड़ियाँ पुराने पते /courses/ की जगह सीधे /courses/hi/।
    v2.22 · 29-Nov-2026 (खेप S-2 v1.1, live-समीक्षा) : referral की सीमा का पाठ server के नियम से मिलाया (Founder 29-Jul: बैज के पहले 3 सप्ताह, हर सप्ताह 1; स्वयंसेवक असीमित);
      "इस वर्ष:" की जगह "उपयोग:" (गिनती 3 सप्ताह की है, वर्ष की नहीं)।
    v2.21 · 28-Nov-2026 (खेप S-2 "सदस्यता ज़रूरी"; Founder, 27-Nov: "सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी", 28-Nov: "सब ठीक") : बैज-पैनलों में "वैकल्पिक / आपकी मर्ज़ी / बिना badge भी" की जगह सालाना सदस्यता ज़रूरी;
@@ -161,7 +164,7 @@ const P_COURSES = (
     '<div id="crsList"><span class="note">कोर्स-सूची यह पैनल खोलने पर आती है…</span></div>' +
     '<div class="ph" style="margin-top:14px">🏫 मेरे केंद्र के कोर्स</div>' +
     '<div id="crsCenter"><span class="note">…</span></div>' +
-    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px" href="/courses/">🌍 पूरी कोर्स-सूची देखें</a>' +
+    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px" href="/courses/hi/">🌍 पूरी कोर्स-सूची देखें</a>' +
     '</div>');
 
 /* (काम-9अ · 28-Jul-2026) 🏫 मेरा केंद्र — learner का नामांकन-द्वार (दरवाज़ा-1)।
@@ -504,7 +507,7 @@ const P_TCH_CONTENT = (
     'पुश्तैनी या हाथ के हुनर (सिलाई, मशीन-मरम्मत, काश्तकारी आदि) की हाथ-सिखाई का घर अलग है — उस्ताद।</div>' +
     '<div class="pd"><b>पहचान-नियम:</b> यहाँ आप अपने नाम से पढ़ाते और कमाते हैं। किसी केंद्र के भीतर, केंद्र के ' +
     'नाम से पढ़ाना = केंद्र-प्रशिक्षक — वह व्यवस्था केंद्र के डैशबोर्ड (Dashboard) से चलती है, उसका अलग login नहीं होता।</div>' +
-    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" href="/courses/">🌍 live कोर्स-सूची देखें</a> ' +
+    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" href="/courses/hi/">🌍 live कोर्स-सूची देखें</a> ' +
     '<span class="soon">कोर्स भेजने का इंजन अगले दौर में</span>' +
     '<div class="note">इंजन बनने तक अपना कोर्स-प्रस्ताव (विषय + छोटा ख़ाका) 🆘 सहायता-पैनल के WhatsApp/Email से भेज सकते हैं।</div>' +
     '</div>');
@@ -775,7 +778,7 @@ const P_INST_BADGE = (
 
 /* --- सिर्फ़ केंद्र (center) --- */
 const P_CTR_TEAM = (
-    '<div class="pcard panel" id="pnl-team" data-nav="👥 केंद्र की टीम" style="grid-column:1/-1">' +
+    '<div class="pcard panel" id="pnl-ctrteam" data-nav="👥 केंद्र की टीम" style="grid-column:1/-1">' +
     '<div class="ph">👥 केंद्र की टीम (अंदर का ढाँचा)</div>' +
     '<div class="pd">केंद्र-पैनल के भीतर चार जगहें: <b>Owner (मालिक)</b> — अंदर का mode, अलग login नहीं · ' +
     '<b>संचालक/Staff</b> — केंद्र चलाने वाले · <b>केंद्र-प्रशिक्षक</b> — केंद्र के नाम से पढ़ाते हैं ' +

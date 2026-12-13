@@ -69,7 +69,9 @@ const TOP = [
   ["farsi", "persian"], ["bangla", "bengali"], ["bangali", "bengali"], ["oriya", "odia"], ["filipino", "tagalog"], ["kiswahili", "swahili"],
   ["russian", "russian"], ["rusi", "russian"], ["spanish", "spanish"], ["french", "french"], ["nepal", "nepali"], ["nepali", "nepali"],
   ["tamil", "tamil"], ["telgu", "telugu"], ["kannad", "kannada"], ["marathi", "marathi"], ["urdu", "urdu"], ["gujrati", "gujarati"],
-  ["portugese", "portuguese"], ["italian", "italian"], ["hebrew", "hebrew"], ["israel", "hebrew"], ["thai", "thai"], ["turki", "turkish"]
+  ["portugese", "portuguese"], ["italian", "italian"], ["hebrew", "hebrew"], ["israel", "hebrew"], ["thai", "thai"], ["turki", "turkish"],
+  /* 13-Dec-2026: कालालिसुत के पुराने पन्ने अब ग्रीनलैंडिक की पर्ची हैं; खोज में भी यह नाम ग्रीनलैंडिक पर ले जाए */
+  ["Kalaallisut", "greenlandic"], ["kalaallisut", "greenlandic"], ["कालालिसुत", "greenlandic"], ["greenland", "greenlandic"]
 ];
 let topBad = 0;
 TOP.forEach(([q, sl]) => {
@@ -148,7 +150,8 @@ ok(iC > 0 && iC < iD && iD < iE && iE < iI, "script-क्रम (courses_data �
 ["bhKhoj", "bhashaSearch", "bhKhojOut", "bhKhojClear", "bhBrowse", "bhashaGroups", "bhGroupView", "tab0", "tab6", "sec0", "sec6"].forEach(id => ok((html.match(new RegExp('id="' + id + '"', "g")) || []).length === 1, "id=" + id + " ठीक एक बार नहीं"));
 ok(/id="bhashaSearch"[^>]*aria-label="[^"]+"/.test(html), "खोज-डिब्बे का नाम (aria-label) नहीं");
 ok(/id="bhashaSearch"[^>]*type="search"|type="search"[^>]*id="bhashaSearch"/.test(html), "खोज-डिब्बा type=search नहीं (मोबाइल पर खोज-बटन)");
-ok((html.match(/class="cx-big /g) || []).length === 2 && html.indexOf('onclick="goTab(0)"') > -1 && html.indexOf('onclick="goTab(6)"') > -1, "दो बड़े बटन (भाषा कोर्स, हुनर कोर्स) नहीं");
+/* 13-Dec-2026 (Founder: "तीसरा बड़ा बटन"): अब तीन बड़े बटन: भाषा कोर्स, हुनर कोर्स, स्कूल की पढ़ाई */
+ok((html.match(/class="cx-big /g) || []).length === 3 && html.indexOf('onclick="goTab(0)"') > -1 && html.indexOf('onclick="goTab(6)"') > -1 && html.indexOf('onclick="goTab(7)"') > -1, "तीन बड़े बटन (भाषा कोर्स, हुनर कोर्स, स्कूल की पढ़ाई) नहीं");
 ok(html.indexOf("🌍 सब 130") < 0 && html.indexOf("135 भाषाओं का पूरा कोर्स") < 0, "पुरानी गिनती (130/135) बची");
 /* v1.1: भाषा = कड़ी /courses/hi/bhasha/ के नीचे; कैथी और तिरहुता लिपि-कोर्स अलग (Founder: "अब 130 भाषा का कोई लॉजिक नहीं") */
 const langs = list.filter(c => /^\/courses\/hi\/bhasha\//.test(c.url || "")), lipiN = list.length - langs.length;

@@ -9,6 +9,7 @@
    नई भाषा जोड़ना = LIPI_LANGS में एक पंक्ति (+ उस लिपि का base/glyph, अगर नई लिपि हो)। */
 const fs = require("fs"), path = require("path");
 const SEO = require("./lib_seo_meta.js"); /* 11-Nov-2026: title/description का एकमात्र घर */
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026: redirect-पर्ची के ऊपर कभी न लिखें (कालालिसुत → ग्रीनलैंडिक) */
 const ROOT = path.join(__dirname, "..");
 const TPL = fs.readFileSync(path.join(ROOT, "_TEMPLATE.html"), "utf8");
 const VER = "2.0";
@@ -383,6 +384,7 @@ function build(L) {
   if (dh) page = page.replace("</body>", MENU_FALLBACK_JS + '\n<script src="/assets/acs-bolo.js" defer></scr' + 'ipt>\n<script src="/assets/acs-raay.js" defer></scr' + 'ipt>\n<script src="/assets/lipi-dhvani.js" defer></scr' + 'ipt>\n</body>');
   else page = page.replace("</body>", MENU_FALLBACK_JS + '\n<script>window.LIPI_TTS="' + L.tts + '";</scr' + 'ipt>\n<script src="/assets/lipi.js" defer></scr' + 'ipt>\n</body>');
   page = page.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + (dh ? GEN_NOTE.replace(")", " + lipi_dhvani.js v" + LD.VER + ")").replace("assets/kkb*_data.js", "generator/data/lipi/dhvani/" + L.code + ".js + assets/kkb*_data.js") : GEN_NOTE));
+  if (SLIP.isSlip(path.join(ROOT, out))) { console.log("↷ पर्ची है, छुआ नहीं → /" + out); return; }
   fs.mkdirSync(path.dirname(path.join(ROOT, out)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, out), page, "utf8");
   if (dh) console.log("✅ लिपि-परिचय (ध्वनि-कार्ड) → /" + out + " · कार्ड " + count + " · योजना " + R.days + " दिन");

@@ -7,6 +7,7 @@
    PDF: Chromium (playwright, python) — build-समय; repo में PDF output (generator-निर्मित, हाथ से नहीं)। नई भाषा = WB_LANGS में एक पंक्ति। */
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const SEO = require("./lib_seo_meta.js"); /* 11-Nov-2026: title/description का एकमात्र घर */
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026: redirect-पर्ची के ऊपर कभी न लिखें (कालालिसुत → ग्रीनलैंडिक) */
 const ROOT = path.join(__dirname, "..");
 const VER = "1.7";   /* v1.7 (24-Nov): शब्दकोश-सारणी पन्ने से बाहर नहीं जाती (लंबे शब्द का खाना टूटता है, मतलब नहीं कटता) · v1.6 (25-Oct): भाषा-नाम bhasha_register.json (ताज़ा स्प्रेडशीट) से */
 /* 02-Oct v1.4: WB_PAGES_ONLY=1 मोड — PDF न बनें (वे Releases पर हैं), सिर्फ़ download-पेज regen; आकार outDir की फ़ाइलों (असली या exact-नाप stub) से। */
@@ -186,6 +187,7 @@ function downloadPage(L, weeks, months, dictPdf, dictRows, missing) {
   const url = "https://acslearn.com" + pageBase;
   page = page.replace(/<title>[\s\S]*?<\/title>/, "<title>" + esc(title) + "</title>\n<meta name=\"description\" content=\"" + esc(desc) + "\">\n<meta name=\"robots\" content=\"index, follow\">\n<link rel=\"canonical\" href=\"" + url + "\">\n<meta property=\"og:title\" content=\"" + esc(title) + "\">\n<meta property=\"og:description\" content=\"" + esc(desc) + "\">\n<meta property=\"og:url\" content=\"" + url + "\">\n<meta property=\"og:image\" content=\"https://acslearn.com/logo.png\">\n<script type=\"application/ld+json\">" + JSON.stringify({ "@context": "https://schema.org", "@type": "LearningResource", "name": L.hi + " लिखो-workbook (" + L.en + " copy-practice workbook)", "description": desc, "inLanguage": "hi", "learningResourceType": "Workbook", "isAccessibleForFree": true, "url": url, "provider": { "@type": "Organization", "name": "Applied Computer School", "url": "https://acslearn.com/" } }) + "</scr" + "ipt>");
   page = page.replace("</head>", css + "\n</head>").replace('<div id="acsMenuList"></div>', '<div id="acsMenuList">\n' + MENU_HTML + "\n</div>").replace("</body>", MENU_FALLBACK_JS + "\n</body>").replace("<!DOCTYPE html>", "<!DOCTYPE html>\n<!-- ⚠️ generator से बना (build_workbook.js v" + VER + ") — हाथ से न बदलें -->");
+  if (SLIP.isSlip(path.join(ROOT, pageBase.slice(1), "index.html"))) { console.log("↷ पर्ची है, छुआ नहीं → " + pageBase); return; }
   fs.writeFileSync(path.join(ROOT, pageBase.slice(1), "index.html"), page, "utf8");
 }
 

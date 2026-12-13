@@ -1,5 +1,5 @@
 /* ============================================================
-   moved_pages.js v1.2 (02-Dec-2026; v1.1 27-Nov-2026; पहला रूप 10-Nov-2026) : परत-3 DATA
+   moved_pages.js v1.3 (13-Dec-2026; v1.2 02-Dec-2026; v1.1 27-Nov-2026; पहला रूप 10-Nov-2026) : परत-3 DATA
    पुराने पते → नया घर। generator: build_moved_stubs.js (हाथ से पर्ची कभी नहीं)।
    स्रोत: Google Search Console exports (10-Nov) : Not found (404) + Performance।
    नियम:
@@ -8,6 +8,7 @@
        इसलिए उसी कोर्स के नए घर पर (होमपेज पर अंधा redirect कभी नहीं)।
    (3) exact: एक पुराना पता → एक नया पता।
    (4) exact_gsc और (5) upgrade : नीचे, अपनी-अपनी टिप्पणी के साथ (v1.1)।
+   (7) canon : जुड़वाँ पन्ना → मुख्य पन्ना (v1.3, नीचे टिप्पणी)।
    v1.2 (02-Dec-2026): AIDM नया संस्करण, पुराने aidm-NNN-... पते नए SEO-पतों पर (देखें 4-ख)।
    10-Nov का फ़ैसला था कि /vc/ और पुराना AI-ecommerce कोर्स 404 ही रहें। 27-Nov-2026 को Founder के आदेश
    ("सभी सुधार लागू करना है") पर, Google को याद ऐसे हर पते पर अब पर्ची है, जिसका नज़दीकी जीवित पन्ना मौजूद है।
@@ -697,6 +698,19 @@ var MOVED_PAGES = {
     ["/hi/", "/"],
     ["/courses/", "/courses/hi/"],
     ["/contact/", "/contact/hi/"]
+  ],
+  /* (7) canon (v1.3, 13-Dec-2026): जुड़वाँ पन्ना → मुख्य पन्ना।
+     कालालिसुत ही ग्रीनलैंडिक भाषा का अपना नाम है (generator/data/seo_twins.js)। दोनों कोर्स 97-99% एक जैसे थे,
+     कालालिसुत के छहों पन्नों का canonical पहले से ग्रीनलैंडिक पर था, और कोई कड़ी इन पन्नों तक नहीं जाती थी (लावारिस)।
+     इसलिए अब ये छहों पन्ने पर्ची हैं: जो भी कालालिसुत का पता खोले, वह ग्रीनलैंडिक के उसी पन्ने पर पहुँचे।
+     यंत्र पुराना पन्ना तभी बदलता है, जब उसका canonical पहले से इसी लक्ष्य पर हो; वरना रुकता है। */
+  canon: [
+    ["/courses/hi/bhasha/kalaallisut/", "/courses/hi/bhasha/greenlandic/"],
+    ["/courses/hi/bhasha/kalaallisut/brief/", "/courses/hi/bhasha/greenlandic/brief/"],
+    ["/courses/hi/bhasha/kalaallisut/lipi/", "/courses/hi/bhasha/greenlandic/lipi/"],
+    ["/courses/hi/bhasha/kalaallisut/bolo-workbook/", "/courses/hi/bhasha/greenlandic/bolo-workbook/"],
+    ["/courses/hi/bhasha/kalaallisut/shabdkosh/", "/courses/hi/bhasha/greenlandic/shabdkosh/"],
+    ["/courses/hi/bhasha/kalaallisut/workbook/", "/courses/hi/bhasha/greenlandic/workbook/"]
   ]
 };
 if (typeof module !== "undefined") module.exports = MOVED_PAGES;

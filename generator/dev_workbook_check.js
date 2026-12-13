@@ -2,12 +2,15 @@
    जाँचें: 22 PDF मौजूद (18 सप्ताह + 3 महीना + शब्दकोश) · हर PDF >20 KB और %PDF-header · download-पेज generator-निशान/22 कड़ियाँ (download-attr)/[ ]/16px/मूल-भाषा/JSON-LD ·
    शब्दकोश-पूर्णता (missing-सूची "कोई नहीं") · बोलने-कोर्स पेज से कड़ी · sitemap में पेज */
 const fs = require("fs"), path = require("path"); const ROOT = path.join(__dirname, "..");
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026 */
 const src = fs.readFileSync(path.join(__dirname, "build_workbook.js"), "utf8");
 const langs = require("child_process").execSync("node " + JSON.stringify(path.join(__dirname, "build_workbook.js")) + " --list", { encoding: "utf8" }).trim().split(" ").map(x => x.split(":")[0]).map(code => { const src2 = fs.readFileSync(path.join(__dirname, "build_specials.js"), "utf8"); const m = src2.match(new RegExp('\\{ code: "' + code + '", slug: "([a-zA-Z\\-]+)", en_name: "([^"]+)", hi_name: "([^"]+)"')); return { code, slug: m[1], en: m[2], hi: m[3] }; }).filter(l => fs.existsSync(path.join(ROOT, "courses/hi/bhasha", l.slug, "workbook", "index.html")));
 let fail = 0; const ok = (c, m) => { console.log((c ? "  ✅ " : "  ❌ ") + m); if (!c) fail++; };
 const only = process.argv[2]; const sm = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8") + (fs.existsSync(path.join(ROOT, "sitemap-bhasha.xml")) ? fs.readFileSync(path.join(ROOT, "sitemap-bhasha.xml"), "utf8") : ""); /* v2.0: बँटे sitemap (09-Oct) */
 for (const L of langs.filter(l => !only || l.code === only)) {
   console.log("— " + L.code + " (" + L.hi + ") —");
+  /* 13-Dec-2026: जुड़वाँ भाषा (कालालिसुत) का पन्ना अब मुख्य भाषा की पर्ची है: सिर्फ़ पर्ची का सही लक्ष्य जाँचो */
+  { const t = SLIP.twinSlip(ROOT, L.slug, "workbook/"); if (t !== null) { ok(t === true, "जुड़वाँ की पर्ची मुख्य भाषा के workbook-पन्ने पर जाती है"); continue; } }
   const pageDir = path.join(ROOT, "courses/hi/bhasha", L.slug, "workbook"); const relDir = path.join(process.env.WB_OUT || path.join(ROOT, "..", "workbook-release"), L.slug);
   const relMode = !fs.existsSync(path.join(relDir, "week-01.pdf")) && !fs.existsSync(path.join(pageDir, "week-01.pdf")); /* v2.0: releases-युग — local PDF नहीं, कड़ी-जाँच से */
   const dir = fs.existsSync(path.join(relDir, "week-01.pdf")) ? relDir : pageDir; console.log("  PDF-घर: " + (dir === relDir ? "release-folder (repo के बाहर)" : "repo"));

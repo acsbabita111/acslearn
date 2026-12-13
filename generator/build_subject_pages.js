@@ -1,6 +1,6 @@
 /* ============================================================
    build_subject_pages.js — 95 विषय-placeholder-पेज (परत-4)
-   v1.0 · 01-Aug-2026 (Founder-आदेश: "सभी विषय-नाम हाइपरलिंक से जोड़ो")
+   v1.1 · 13-Dec-2026 (35 स्कूल-विषयों की सूची generator/data/school_subjects.js में) · v1.0 · 01-Aug-2026 (Founder-आदेश: "सभी विषय-नाम हाइपरलिंक से जोड़ो")
    ------------------------------------------------------------
    हर विषय का अपना पेज /courses/hi/subject/{slug}.html — build_specials.js
    के buildSpecial() इंजन से (root _TEMPLATE.html आधारित, हाथ से नहीं)।
@@ -19,17 +19,11 @@ const ROOT = path.join(__dirname, "..");
 const SUBJECT_SLUGS = require(path.join(ROOT, "assets", "subject_slugs.js"));
 
 /* स्कूल-स्तर विषय (कक्षा 6-12, NCERT-linkable) — academic_subjects.js के
-   middle+secondary+senior सेट से निकाला (31-Jul ऑडिट, 35 विषय) */
-const SCHOOL_LEVEL = new Set([
-  "अंग्रेज़ी","अर्थशास्त्र","इतिहास","इलेक्ट्रॉनिक्स एवं हार्डवेयर","उद्यमिता",
-  "कंप्यूटर एवं कृत्रिम बुद्धिमत्ता","कंप्यूटर विज्ञान","कला-शिक्षा","कृषि",
-  "गणित","गणित (उन्नत)","गणित (मानक)","गणित (वैकल्पिक)","गृह विज्ञान",
-  "चित्रकला","जीव विज्ञान","डिज़ाइन थिंकिंग एवं नवाचार","दर्शनशास्त्र",
-  "भू-परिवहन सहयोगी","भूगोल","भौतिक गतिविधि प्रशिक्षक","भौतिकी","मनोविज्ञान",
-  "रसायन विज्ञान","राजनीति विज्ञान","लेखाशास्त्र","विज्ञान","व्यवसाय अध्ययन",
-  "व्यावसायिक शिक्षा","शारीरिक शिक्षा","शारीरिक शिक्षा एवं कल्याण","संगीत",
-  "समाजशास्त्र","सामाजिक विज्ञान","सूचना प्रौद्योगिकी"
-]);
+   middle+secondary+senior सेट से निकाला (31-Jul ऑडिट, 35 विषय)।
+   v1.1 (13-Dec-2026): सूची का एकमात्र घर अब generator/data/school_subjects.js (कोर्स-पन्ने का तीसरा बटन भी वहीं से पढ़ता है) */
+const SCHOOL_LEVEL = new Set(require("./data/school_subjects.js").map(x => x.hi));
+if (SCHOOL_LEVEL.size !== 35) throw new Error("school_subjects.js में 35 अलग विषय नहीं: " + SCHOOL_LEVEL.size);
+{ const miss = [...SCHOOL_LEVEL].filter(h => !SUBJECT_SLUGS[h]); if (miss.length) throw new Error("school_subjects.js के इन विषयों का पता assets/subject_slugs.js में नहीं: " + miss.join(", ")); }
 
 /* buildSpecial व TPL आदि build_specials.js से साझा — यह स्क्रिप्ट उसके
    बाद, उसी Node-process में चले (नीचे README देखें) या अपनी स्वतंत्र प्रति। */

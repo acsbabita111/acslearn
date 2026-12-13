@@ -91,6 +91,7 @@
 "use strict";
 const fs = require("fs");
 const SEO_META = require("./lib_seo_meta.js"); /* 11-Nov-2026: भाषा-कोर्स title/description का एकमात्र घर */
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026: redirect-पर्ची के ऊपर कभी न लिखें (कालालिसुत → ग्रीनलैंडिक) */
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const TPL = fs.readFileSync(path.join(ROOT, "_TEMPLATE.html"), "utf8");
@@ -159,6 +160,7 @@ function langCheckStrict(name, html) {
 
 /* ---- एक विशेष पेज बनाना ---- */
 function buildSpecial(spec) {
+  if (SLIP.isSlip(path.join(ROOT, spec.out))) { console.log("↷ पर्ची है, छुआ नहीं → /" + spec.out); return; }
   check(spec.out, spec.content);
   if (spec.langStrict) langCheckStrict(spec.out, spec.content);
   const S = "<!-- PAGE-CONTENT-START -->", E = "<!-- PAGE-CONTENT-END -->";

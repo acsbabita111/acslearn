@@ -7,6 +7,7 @@
    [ ] शून्य · <16px शून्य · मूल-भाषा निशान · वर्णमाला-स्रोत पंक्ति (non-en) · JSON-LD · बोलने-कोर्स कड़ी · glyph सब · sitemap · कोर्स-पेज से /lipi/ कड़ी */
 const fs = require("fs"), path = require("path"); const ROOT = path.join(__dirname, "..");
 const ENG = require(path.join(__dirname, "build_lipi_pages.js"));
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026 */
 const langs = ENG.LIPI_LANGS;
 const only = process.argv[2]; let fail = 0; let pass = 0;
 /* 29-Oct: हर खाने/कार्ड/शब्द पर 🎙️ — साझा lipi.js जोड़ती है; 2-कार्ड पंक्ति lipi.css में */
@@ -30,6 +31,8 @@ for (const L of langs.filter(l => !only || l.code === only)) {
   const all = X.letters.concat(X.extras);
   const p = path.join(ROOT, "courses/hi/bhasha", L.slug, "lipi/index.html");
   ok(fs.existsSync(p), L.code + ": पेज मौजूद: " + path.relative(ROOT, p)); if (!fs.existsSync(p)) continue;
+  /* 13-Dec-2026: जुड़वाँ भाषा (कालालिसुत) का पन्ना अब मुख्य भाषा की पर्ची है: सिर्फ़ पर्ची का सही लक्ष्य जाँचो */
+  { const t = SLIP.twinSlip(ROOT, L.slug, "lipi/"); if (t !== null) { ok(t === true, L.code + ": जुड़वाँ की पर्ची मुख्य भाषा के लिपि-पन्ने पर नहीं"); continue; } }
   const s = fs.readFileSync(p, "utf8");
   ok(/generator से बना \(build_lipi_pages\.js/.test(s), L.code + ": generator-निशान");
   all.forEach(x => { ok(s.indexOf('id="l-' + x.u + '"') >= 0, L.code + ": कार्ड " + x.u); });

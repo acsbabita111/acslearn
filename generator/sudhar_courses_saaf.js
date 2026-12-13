@@ -14,6 +14,12 @@
    ⭐ लोकप्रिय भाषाएँ, गलियारा-बटन, डिप्लोमा-वाक्य, एकेडमिक/स्वरोजगार/नौकरी के पाँच टैब और उनके data-script।
    meta description का "एकेडमिक व नौकरी के कोर्स" हटा (वे अब इस पन्ने पर नहीं)।
    fail-closed: हर जगह ठीक एक बार मिले, वरना कुछ नहीं लिखा जाता। दोबारा चलाने पर बदलाव शून्य (निशान "courses-saaf v1.0")।
+   v1.1 (13-Dec-2026, Founder: "तीसरा बड़ा बटन"): तीसरा बटन "📖 स्कूल की पढ़ाई"; दबाने पर कक्षा 6-12 के 35 विषयों के कार्ड
+   (हर कार्ड उस विषय के पन्ने /courses/hi/subject/<slug>.html पर; वहाँ NCERT की आधिकारिक किताबों की कड़ी है)।
+   कार्ड main.html के <!--SCHOOL-CARDS--> की जगह यही यंत्र लिखता है: सूची generator/data/school_subjects.js से,
+   पता assets/subject_slugs.js से (दोनों एकमात्र घर)। ये कार्ड पन्ने में पहले से लिखे रहते हैं (JS के बिना भी दिखें, Google भी पढ़े)।
+   अब यह यंत्र दोबारा चलाने पर पन्ने के तीनों हिस्से (बीच का हिस्सा, नया CSS, नया script) data से फिर लिखता है:
+   data बदले, तो पन्ना भी बदलता है; data वही, तो एक भी byte नहीं बदलता। --check = कुछ नहीं लिखता, बासी हो तो FAIL।
    चलाएँ: node generator/sudhar_courses_saaf.js [--check]
    ============================================================ */
 "use strict";
@@ -22,20 +28,25 @@ const ROOT = path.join(__dirname, "..");
 const F = path.join(ROOT, "courses/hi/index.html");
 const D = path.join(__dirname, "data", "courses_saaf");
 const CHECK = process.argv.includes("--check");
-const MARK = "courses-saaf v1.0";
+const MARK_RE = /courses-saaf v1\.\d+/;   /* v1.0 या आगे का कोई भी रूप */
 
 let s = fs.readFileSync(F, "utf8");
 const crlf = /\r\n/.test(s); if (crlf) s = s.replace(/\r\n/g, "\n");
-const MAIN = fs.readFileSync(path.join(D, "main.html"), "utf8");
-const CSS = fs.readFileSync(path.join(D, "saaf.css"), "utf8");
-const JS = fs.readFileSync(path.join(D, "script.html"), "utf8");
-if (s.indexOf(MARK) > -1) {
-  /* दोबारा: तीनों टुकड़े पन्ने में हूबहू हों (data बदली हो, तो पन्ना बासी) */
-  const stale = [MAIN, CSS, JS].filter(x => s.indexOf(x.trim()) < 0).length;
-  if (stale) { console.log("⛔ courses/hi/index.html नए रूप में है पर generator/data/courses_saaf/ से मेल नहीं (" + stale + " टुकड़े)"); process.exit(1); }
-  console.log("पहले से: courses/hi/index.html साफ़ रूप में है (data से मेल)"); process.exit(0);
-}
-if (CHECK) { console.log("FAIL: courses/hi/index.html पुराने रूप में (यह यंत्र चलाएँ)"); process.exit(1); }
+const LF = t => t.replace(/\r\n/g, "\n");   /* v1.1: Windows की CRLF-प्रति भी वही गिनी जाए */
+const MAIN0 = LF(fs.readFileSync(path.join(D, "main.html"), "utf8"));
+/* v1.1: स्कूल-विषय के कार्ड (उसी बनावट के, जैसे script का cxCard बनाता है) */
+const SUBJ = require(path.join(ROOT, "assets", "subject_slugs.js")), SCHOOL = require("./data/school_subjects.js");
+const escH = t => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const CARDS = SCHOOL.map(x => {
+  const slug = SUBJ[x.hi]; if (!slug) throw new Error("assets/subject_slugs.js में इस विषय का पता नहीं: " + x.hi);
+  if (!fs.existsSync(path.join(ROOT, "courses/hi/subject", slug + ".html"))) throw new Error("विषय-पन्ना नहीं मिला: courses/hi/subject/" + slug + ".html");
+  return '<a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/' + slug + '.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">' + escH(x.hi) + '</span><span class="cx-tag">NCERT किताब</span></a>';
+}).join("");
+if ((MAIN0.match(/<!--SCHOOL-CARDS-->/g) || []).length !== 1) throw new Error("main.html में <!--SCHOOL-CARDS--> ठीक एक बार नहीं");
+const MAIN = MAIN0.replace("<!--SCHOOL-CARDS-->", () => CARDS);
+const CSS = LF(fs.readFileSync(path.join(D, "saaf.css"), "utf8"));
+const JS = LF(fs.readFileSync(path.join(D, "script.html"), "utf8"));
+const before = s, already = MARK_RE.test(s);
 
 let bad = 0;
 function cut(startStr, endStr, neu, name, keepEnd) {
@@ -49,17 +60,25 @@ function rep(a, b, name) {
   if (c !== 1) { console.log("FAIL " + name + ": ×" + c); bad++; return; }
   s = s.replace(a, () => b); console.log("✓ " + name);
 }
-/* 1) बीच का content: <div id="coursesApp"> से पहले <style> तक */
-cut('<div id="coursesApp">', "\n<style>\n/* courses content-CSS", MAIN.replace(/\n$/, "") + "\n", "बीच का हिस्सा (दो बटन + दो खंड)", true);
-/* 2) नया CSS: पुराने content-<style> के अंत में */
-rep(".toast.show{transform:translateX(-50%) translateY(0);opacity:1}\n</style>", ".toast.show{transform:translateX(-50%) translateY(0);opacity:1}\n" + CSS.replace(/\n$/, "") + "\n</style>", "नया रूप (CSS)");
-/* 3) data-script: सिर्फ़ भाषा/हुनर की तीन फ़ाइलें; पुराना inline script → नया */
-cut("<!-- data + render (4-tab", "\n\n  </main>",
-  "<!-- data: भाषा-समूह और हुनर (courses_data.js), भाषा-खोज (bhasha_khoj_data.js + bhasha-khoj.js) -->\n" +
+const DATA_JS = "<!-- data: भाषा-समूह और हुनर (courses_data.js), भाषा-खोज (bhasha_khoj_data.js + bhasha-khoj.js) -->\n" +
   '<script src="/assets/courses_data.js"></script>\n<script src="/assets/bhasha_khoj_data.js"></script>\n<script src="/assets/bhasha-khoj.js"></script>\n' +
-  JS.replace(/\n$/, ""), "data-script + नया script", true);
-/* 4) meta description: हटे टैब का ज़िक्र नहीं */
-rep("साथ में हुनर, एकेडमिक व नौकरी के कोर्स।", "साथ में हुनर के कोर्स।", "description");
+  JS.replace(/\n$/, "");
+/* 1) बीच का content: <div id="coursesApp"> से पहले <style> तक */
+cut('<div id="coursesApp">', "\n<style>\n/* courses content-CSS", MAIN.replace(/\n$/, "") + "\n", "बीच का हिस्सा (तीन बटन + तीन खंड)", true);
+if (!already) {
+  /* पहली बार (पुराना सात-टैब पन्ना) */
+  /* 2) नया CSS: पुराने content-<style> के अंत में */
+  rep(".toast.show{transform:translateX(-50%) translateY(0);opacity:1}\n</style>", ".toast.show{transform:translateX(-50%) translateY(0);opacity:1}\n" + CSS.replace(/\n$/, "") + "\n</style>", "नया रूप (CSS)");
+  /* 3) data-script: सिर्फ़ भाषा/हुनर की तीन फ़ाइलें; पुराना inline script → नया */
+  cut("<!-- data + render (4-tab", "\n\n  </main>", DATA_JS, "data-script + नया script", true);
+  /* 4) meta description: हटे टैब का ज़िक्र नहीं */
+  rep("साथ में हुनर, एकेडमिक व नौकरी के कोर्स।", "साथ में हुनर के कोर्स।", "description");
+} else {
+  /* दोबारा (v1.1): पन्ना पहले से साफ़ रूप में; नया CSS और नया script data से फिर लिखो */
+  const TOAST = ".toast.show{transform:translateX(-50%) translateY(0);opacity:1}\n";   /* नया CSS ठीक इस पंक्ति के बाद से </style> तक */
+  cut(TOAST, "\n</style>", TOAST + CSS.replace(/\n$/, ""), "नया रूप (CSS) data से", true);
+  cut("<!-- data: भाषा-समूह और हुनर (courses_data.js)", "\n\n  </main>", DATA_JS, "data-script data से", true);
+}
 if (bad) { console.log("कुछ नहीं लिखा।"); process.exit(1); }
 /* जाँच: हर inline script की syntax; पुराने टैब/भाषण के निशान शून्य */
 for (const sc of (s.match(/<script>[\s\S]*?<\/script>/g) || [])) {
@@ -68,5 +87,7 @@ for (const sc of (s.match(/<script>[\s\S]*?<\/script>/g) || [])) {
 }
 const gone = ["h130-num", "formula-strip", "tab-bar", "raah-row", 'id="sec5"', 'id="sec1"', "bhPopular", "bhCorridors", "khandA", "सफलता का सूत्र", "/assets/udyam_data.js"].filter(x => s.replace(/<style\b[\s\S]*?<\/style>/g, "").indexOf(x) > -1);   /* पुराना CSS (बेकार नियम) रह सकता है, markup/script नहीं */
 if (gone.length) { console.log("FAIL पुराने निशान बचे: " + gone.join(", ")); process.exit(1); }
+if (s === before) { console.log("पहले से: courses/hi/index.html साफ़ रूप में है (data से मेल)"); process.exit(0); }
+if (CHECK) { console.log("FAIL: courses/hi/index.html बासी है, data से मेल नहीं (node generator/sudhar_courses_saaf.js चलाएँ)"); process.exit(1); }
 if (crlf) s = s.replace(/\n/g, "\r\n");
-fs.writeFileSync(F, s); console.log("✅ लिखा: courses/hi/index.html (साफ़ रूप v1.0)");
+fs.writeFileSync(F, s); console.log("✅ लिखा: courses/hi/index.html (साफ़ रूप v1.1, तीन बटन)");

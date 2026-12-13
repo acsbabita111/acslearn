@@ -1,5 +1,6 @@
 /* dev_brief_check.js v1.0 · 14-Sep-2026 — कदम-1 (दूतावास-योग्यता) का check-robot: 130 brief-पेज + course-पेज पर Can-do/दूतावास/brief-कड़ी + kkb_cando asset-प्रति = generator/data */
 const fs = require("fs"), path = require("path"); const ROOT = path.join(__dirname, "..");
+const SLIP = require("./lib_slip_guard.js"); /* 13-Dec-2026 */
 const src = fs.readFileSync(path.join(__dirname, "build_specials.js"), "utf8");
 const slugs = [...src.matchAll(/\{ code: "([a-z]+)", slug: "([a-z\-]+)"/g)].map(m => m[2]);
 let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log("  ❌ " + m); } };
@@ -9,6 +10,8 @@ ok(CAN.weeks.length === 18 && CAN.weeks.every(w => w.can.length === 4 && w.can.e
 const sm = ["sitemap.xml", "sitemap-bhasha.xml"].map(f => fs.existsSync(path.join(ROOT, f)) ? fs.readFileSync(path.join(ROOT, f), "utf8") : "").join(" "); /* 29-Oct: 04-Oct से रूट sitemap.xml = index; brief-पते sitemap-bhasha.xml में */ let n = 0;
 for (const s of slugs) {
   const bp = path.join(ROOT, "courses/hi/bhasha", s, "brief/index.html"); if (!fs.existsSync(bp)) { ok(false, s + ": brief नहीं"); continue; } n++;
+  /* 13-Dec-2026: जुड़वाँ भाषा (कालालिसुत) के पन्ने अब मुख्य भाषा की पर्ची हैं: सिर्फ़ पर्ची का सही लक्ष्य जाँचो */
+  { const t1 = SLIP.twinSlip(ROOT, s, "brief/"), t2 = SLIP.twinSlip(ROOT, s, ""); if (t1 !== null || t2 !== null) { ok(t1 === true && t2 === true, s + ": जुड़वाँ की पर्ची (brief + मुखपृष्ठ) मुख्य भाषा के उसी पन्ने पर नहीं"); continue; } }
   const b = fs.readFileSync(bp, "utf8"); const vis = b.replace(/<svg[\s\S]*?<\/svg>|<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>|<[^>]+>/g, " ");
   ok(/id="bf-hi"/.test(b) && /id="bf-en"/.test(b), s + ": हिंदी+English दोनों नहीं");
   ok((b.match(/class="bf-sec"/g) || []).length === 10, s + ": 10 खंड नहीं");
