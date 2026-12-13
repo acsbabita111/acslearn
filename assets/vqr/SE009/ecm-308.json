@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-308",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ka2YSpd3E-U",
+   "title": "Etsy Policy 2026 🔥 4 बड़ी गलतियां जो हर Seller को Avoid करनी चाहिए | Listing Rules Explained",
+   "channel": "SS Digital India",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "WvJi1YKMQ3g",
+   "title": "How to List the products on Etsy | Variations Listings on Etsy #etsy #etsylistings",
+   "channel": "Usman Ansari",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "WyWvbmP9y3U",
+   "title": "Etsy vs eBay: Which Platform is Better for Sellers in 2024? Selling Globally",
+   "channel": "Akash Neelam",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "h9CiU7OnxaM",
+   "title": "How to Process Etsy First Order From India in Hindi | ETSY ORDER LABEL PRINT, DISPATCH , PACKING",
+   "channel": "Akash Neelam",
+   "duration_sec": 310,
+   "made_for_kids": false
+  }
+ ]
+}

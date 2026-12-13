@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-272",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RnIFLbm0Ews",
+   "title": "BBD SALE 2026⚡️The Only 15 Best Smartwatch Deals On Flipkart Big Billion Days⚡️1500, 2000, 5000, 10",
+   "channel": "Techarsh",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "KUj-Qty7U8A",
+   "title": "Flipkart Big Billion Day Sale 2026 🔥 Amazon Great Indian Festival Sale, Flipkart Discount Offer",
+   "channel": "Tech Offers Today",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "3KA0sEwF3jg",
+   "title": "Flipkart Big Billion Day 2026 Date ✅️ Amazon Great Indian Festival Sale 2026 ✅️ bbd sale 2026 date",
+   "channel": "Shopzilla",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "-_F9oHVDK5k",
+   "title": "Best Laptop under 50000 in Flipkart Sale 2026 | Big Billion Days",
+   "channel": "ABHISHEK K REVIEW",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "V0imxIMt9A4",
+   "title": "Samsung S25 Ultra Best Deal on Amazong Great Indian Festival Sale | Galaxy S25 Ultra Price ",
+   "channel": "The Smart Series",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "CrAKNr6YcJ0",
+   "title": "Reality of Big Billion Day Sales",
+   "channel": "Ravish Kumar Official",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "7OnqrLfyl9U",
+   "title": "Amazon-Flipkart Sale की 7 सबसे तगड़ी Deals, कौन सा Product खरीदना फायदे का सौदा?",
+   "channel": "The Lallantop",
+   "duration_sec": 373,
+   "made_for_kids": false
+  }
+ ]
+}

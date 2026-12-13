@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-274",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "h4--ZfJNUlw",
+   "title": "What is google analytics | Google analytics | Google analytics explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "ny2rBxwvxBY",
+   "title": "What is Google Analytics? | Explained for Beginners!",
+   "channel": "Create a Pro Website",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZdeFJF3glNY",
+   "title": "What is Google Analytics & How Does It Work? Beginners Introduction - Fully Explained",
+   "channel": "WsCube Tech",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "d76vosEw9lo",
+   "title": "Google Analytics Tutorial | Google Analytics Kaise Use Kare? | GA4 Dashboard Explained 🤫",
+   "channel": "WoonBicx",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "PPTVyRuWm6s",
+   "title": "How to Set Up Google Analytics Account | Connect Google Analytics to Your Website Easily",
+   "channel": "My Online Master",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "ayk4cPcCuh0",
+   "title": "Google Analytics Course Hindi | Dashboard Overview | World Website Man #course",
+   "channel": "Digital by Sabir",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nytr_JS5FdM",
+   "title": "What is Google Analytics 4(GA4) & How Does It Work? - Google Analytics 4 क्या है? [Hindi/Urdu] 🔥🔥🔥",
+   "channel": "WebShouters",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

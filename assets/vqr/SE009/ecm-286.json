@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-286",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BqR2JZvQxks",
+   "title": "Understanding POCSO| Project Sarthak | Plan India",
+   "channel": "PlanIndia",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "EEahJClH3P4",
+   "title": "Support Person की जिम्मेदारियाँ POCSO Act & Rules Explain in Hindi / Support Person का काम क्या है?",
+   "channel": "Child India",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "fO0T7ept8CY",
+   "title": "POCSO Act क्या है? बच्चों की सुरक्षा के लिए पूरी जानकारी",
+   "channel": "Nyaya Seva Kendra (Hindi)",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "_RFsozauYmk",
+   "title": "बाल संरक्षण कानून: POCSO | POCSO Act, 2012 | बच्चों के खिलाफ यौन अपराधों का कानून",
+   "channel": "Indian Law | Animated Videos (in Hindi)",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "zdP4Y8LdfQE",
+   "title": "Awareness on POCSO Act  2012 | DPO Mandi",
+   "channel": "DPO Mandi -WCD",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "3q5UuHnRECk",
+   "title": "सुरक्षित बचपन अभियान 2026 🔴 POCSO Act, बाल सुरक्षा, हेल्पलाइन 1098 | शिक्षकों के लिए संपूर्ण जानकारी",
+   "channel": "RK Shiksha Darpan",
+   "duration_sec": 443,
+   "made_for_kids": false
+  }
+ ]
+}

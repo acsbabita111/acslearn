@@ -1,0 +1,85 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-249",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4Ri70YEgQuU",
+   "title": "RTO Sarthi – India’s Best RTO Agent Software  || Best software for RTO Agents in India",
+   "channel": "SoftwareBytes",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "voCht5jpPh8",
+   "title": "Learning Driving License Test | License Test Hindi | RTO Computer Test | car licence exam | PART- 1",
+   "channel": "Mission Vidya",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "nZJGM11H90A",
+   "title": "How I Reduced My RTO from 60% to 25% in Indian Dropshipping",
+   "channel": "Ecom Mohit",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "_Y_HibOXPa8",
+   "title": "RTO se pareshan ? 😰 | Bas ek trick se meesho seller rto or returns karo kam 🤩 | WASEEM ECOMMERCE",
+   "channel": "Waseem Ecommerce",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "0FBmI5m45hg",
+   "title": "RTO Officer कैसे बने? [ हिन्दी में ] | RTO Officer Ke Liye Eligibility, Age Limit, Exam, Job, Salary",
+   "channel": "Career फोकस 2.0",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "-9lcKfAmjwk",
+   "title": "Meesho RTO & Returns Kaise Kam Kare? | Meesho Returns Reduce Karne Ki Full Strategy 2026",
+   "channel": "DUKHAN VLOGGER ",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "SL43_QFsCVU",
+   "title": "RTO कैसे काम करता है? | Driving Licence, Vehicle Registration, RC & Complete RTO System",
+   "channel": "India Decode",
+   "duration_sec": 472,
+   "made_for_kids": false
+  },
+  {
+   "id": "M-UDbUVKKDE",
+   "title": "NOC कैसे बनवाए ? | How to Apply for NOC in RTO Office | No Objection Certificate Apply Online 2026",
+   "channel": "Technical Alokji",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "6nLMwsmIwN0",
+   "title": "Vehicle RTO Information app login register kaise karte hain | How To Login / Register Vehicle RTO",
+   "channel": "Tech Technical sk",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "CcKORHfnRR0",
+   "title": "NOC for Vehicle Transfer Online 2025 | RTO Se Online NOC Kaise Nikale | No Objection Certificate RTO",
+   "channel": "Knowledge Gain",
+   "duration_sec": 554,
+   "made_for_kids": false
+  }
+ ]
+}

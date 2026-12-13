@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-01-04-dopahiya-udyog-ka-itihaas",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "z-DhU-z4JEs",
+   "title": "मोटरसाइकिल का आविष्कार कब और किसने किया ? Invention of the motorcycle मोटरसाइकिल की खोज किसने की थी?",
+   "channel": "The Biography Of Legends",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bo_2KzRz1FM",
+   "title": "Rajdoot Bike History in Hindi | 1960 से भारत की सड़कों तक का सफर",
+   "channel": "HORRORTALRS",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "iSrWIqBcJKE",
+   "title": "LML Freedom bike का इतिहास !! LML Freedom bike ka itihas !! old bike history hindi",
+   "channel": "The Historic भारत",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "irNoqP-lIgw",
+   "title": "Royal Enfield Bullet (बुलेट) History in Hindi | भारत की पहली मोटरसाइकिल Success Story | Clip App",
+   "channel": "Clip App",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "-LbnBVeyWWw",
+   "title": "Tvs Victor बाइक का इतिहास !! tvs victor bike ka itihas !! tvs victor bike history hindi !! old bike",
+   "channel": "The Historic भारत",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "UzgGsPyR9So",
+   "title": "कहानी दुनिया की सबसे पहेली मोटरसाइकिल की । History of Motorcycle | The Information",
+   "channel": "The Information",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "eI2RVxSxw8w",
+   "title": "Rajdoot Bike का शानदार इतिहास !! Rajdoot bike history hindi !! best old bike india",
+   "channel": "The Historic भारत",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "GNg8Ek5ozjE",
+   "title": "Rise & Fall of Rajdoot (राजदूत) Motorcycle 🏍 History | Best Old Bike in India | Live Hindi",
+   "channel": "Live Hindi",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "WlkxiuwnzdU",
+   "title": "Rise & Fall of Yamaha RX100 Motorcycle 🏍 History | Success Story | Live Hindi",
+   "channel": "Live Hindi",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "FVFpa2kgW3s",
+   "title": "Harley Davidson Success Story in Hindi | History | Motorcycle Manufacturer | Street 750",
+   "channel": "Live Hindi",
+   "duration_sec": 407,
+   "made_for_kids": false
+  }
+ ]
+}

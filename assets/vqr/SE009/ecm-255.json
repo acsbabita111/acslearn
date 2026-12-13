@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-255",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "w6bUpE7TEx8",
+   "title": "You Have A New Reply On Your Customer Support Ticket | Check The Customer Support Center For Details",
+   "channel": "FF Tech King",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "64Q7RmKQXTA",
+   "title": "Jio Customer Care Se Kaise Baat Kare | Jio Helpline Number | Jio Ka Customer Care Number 2026",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "KaEMLRdcLcE",
+   "title": "Amazon Customer Care se Kaise Baat Kare | Amazon Customer Care Number Kya Hai | Amazon Customer Care",
+   "channel": "TechTudex",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "MYm2WKONetE",
+   "title": "What is Customer Service❓How to Answer this Question in Interview ?  (for Hindi Audience)",
+   "channel": "Labha English Academy",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "vd4F5YI8uN8",
+   "title": "How to contact ebay customer service | ebay walon ko reply kaisay karen",
+   "channel": "Ecom & Elite Skills",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "BgL-gvLgsQg",
+   "title": "What are Customer Service Skills? Best Answer For Banking Aspirants | IPB India",
+   "channel": "Institute of Professional Banking",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "3f0hk2CCnNA",
+   "title": "How To Use Customer Service Free Fire | Free Fire Customer Service Reply | Customer Service Kya Hai",
+   "channel": "Fire Gaming Max",
+   "duration_sec": 548,
+   "made_for_kids": false
+  }
+ ]
+}

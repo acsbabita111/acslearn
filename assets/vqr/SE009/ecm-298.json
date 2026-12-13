@@ -1,0 +1,50 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-298",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2Kar1MfpAgI",
+   "title": "BIRTH & DEATH REGISTRATION | RECEIPT NO. PROBLEM SOLUTION ONLINE CRS PORTAL | रसीद क्रमांक",
+   "channel": "CscDetails",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "jQ67w0HNGY0",
+   "title": "Payment & Receipt Entry in Busy Accounting Software [Hindi] Step by Step | Buy 8076783949",
+   "channel": "Accounting Software Solutions",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "_57WvUUSwyU",
+   "title": "How to Download Road Tax Payment Receipt challan  Online | How to Reprint Road Tax Receipt Online",
+   "channel": "csquare Infotech ",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yoqx2liHIyg",
+   "title": "vehicle payment receipt : vehicle fees receipt : vehicle receipt | Vahicle Tax Receipt Download",
+   "channel": "ONLINE BY VIKRAM",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "ADjOC_UnInw",
+   "title": "जानिए क्या लिखा होता है LIC की रसीद में | LIC Premium Receipt Details | Lic Policy Receipt Slip",
+   "channel": "Insurance Guruji",
+   "duration_sec": 351,
+   "made_for_kids": false
+  }
+ ]
+}

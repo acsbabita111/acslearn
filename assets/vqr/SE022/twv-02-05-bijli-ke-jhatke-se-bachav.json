@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-05-bijli-ke-jhatke-se-bachav",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BmZIUpwnhKk",
+   "title": "Ghar Mein Earthing Kyu Zaroori Hai? | Electrical Safety ExplainedElectric Shock Se Bachav! Janiye",
+   "channel": "Waseem electric repair point",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "YXSQrdtPnko",
+   "title": "Geyser shock se bachne ka secret device #electrical #experiment #shorts",
+   "channel": "Electrician Moleram",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "crYzfzzRv-o",
+   "title": "Electrical Safety TBT | Shock Can Kill | Safety for Workers | Workplace Electrical Safety ",
+   "channel": "Ehs information",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "-Uvle05TT48",
+   "title": "High voltage protection device install #short #shorts @electricsciencetrick ￼",
+   "channel": "electric science trick short",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "A6FR_H1ybLE",
+   "title": "बिजली से बचाव के उपाय। करंट से झटका क्यों लगता है। electric shot circuit। electric Current 💡💡",
+   "channel": "Ajay learning hub",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "pDscAVc3iQw",
+   "title": "🎬 Day 8 – Electrical Safety Rules | Electric Shock से बचाव | ITI Electrician (Hindi)",
+   "channel": " ITI electrician hindi ",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "HOCfK7FXvk4",
+   "title": "Electrical Safety⚠️ विद्युत सुरक्षा | विद्युतीय दुर्घटनाओं से बचाव के 10 Rules / नियम - ?",
+   "channel": "Take Support",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lit-Nc299FY",
+   "title": "⚡ Electric Shock क्यों लगता है और इससे बचाव कैसे करें? | Full Masterclass in Hindi ⚡",
+   "channel": "Electrician Masterclass",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "5a-sFI45D8U",
+   "title": "First Aid for Electric Shock (Hindi) | बिजली का झटका लगने पर प्राथमिक उपचार",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "0n9Wfr_SVyo",
+   "title": "How to Make High Voltage Electric Self Defence Device at Home 🔥 | कुत्तों और बदमाशों से बचाव",
+   "channel": "Rajinder Electrical ",
+   "duration_sec": 380,
+   "made_for_kids": false
+  }
+ ]
+}

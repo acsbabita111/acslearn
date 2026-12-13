@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-01-09-5-kamai-pehle-rasta",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "16LfUNXWzK0",
+   "title": "बाइक रिपेयरिंग का बिजनेस कैसे करें? | Bike Repair Shop Business Plan | Bike Repairing Business Ideas",
+   "channel": "BUSINESS WALLAH",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "QaALQ87NvoA",
+   "title": "Kuwait bike Mechanic salary / Bike Mechanic jobs salary / Mechanic job in Kuwait",
+   "channel": "RV Prime",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "kSU0SSM6GYM",
+   "title": "Mechanic Job in Mumbai,Car Mechanic,Bike Mechanic, Salary, Requirements,2024_25",
+   "channel": "Jobs info career",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "sHw1zH0O-sA",
+   "title": "बाइक रिपेयरिंग बिज़नेस शुरू करें | Bike Repair Workshop | Two-wheeler Garage | Bike Servicing",
+   "channel": "Business With Rafiqe",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "PfatrTzsrRA",
+   "title": "कार रिपेयरिंग का बिजनेस कैसे शुरू करें ? 2026 | Car repair shop business | Car Repair Business Plan",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 368,
+   "made_for_kids": false
+  }
+ ]
+}

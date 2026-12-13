@@ -1,0 +1,29 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-300",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gQvijDcRz_s",
+   "title": "Retention money meaning in Hindi | Retention money ka matlab kya hota hai | English to hindi",
+   "channel": "Worldwide Spoken English By VS",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "bE1fJx2CCf8",
+   "title": "what is Retention/ retention strategies #ugcnet #hrm #hrmterm #viralvideo #shortvideo #drbarkha",
+   "channel": "Management Mantra by Dr Barkha Gupta",
+   "duration_sec": 165,
+   "made_for_kids": false
+  }
+ ]
+}

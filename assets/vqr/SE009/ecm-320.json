@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-320",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QseEHGCI1eM",
+   "title": "Fed's 2027 Rate Warning: How India's Currency, Gold Prices And Stock Markets Could React | News18",
+   "channel": "CNN-News18",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "PV2sIeVRRDQ",
+   "title": "OYO IPO: Should You Invest or Avoid? Anil Singhvi's Complete Risk-Reward Breakdown",
+   "channel": "Zee Business",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "_0VMDGFrWxM",
+   "title": "Gensys Intl Corp - Microcap With New Order | IT Stock in Focus #stockstowatch",
+   "channel": "Rohit Tripathi",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "a4jO_IhqmHU",
+   "title": "Fed Rate Decision: What's the Big Move? | US फेड का फैसला आज | US Interest Rates | Repo Rate",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "OkCirEC7in8",
+   "title": "US Fed Rate Decision: Will Gold Prices Crash or Rally? | सोने में क्या आएगा हड़कंप? | N18V",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "iFydrnLH9QY",
+   "title": "Gold Rate Today: Gold and Silver Prices Set for Big Move Tonight | US Fed Rate Decision | News18 J&K",
+   "channel": "News18 J&K",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "UXRvczEA_Qk",
+   "title": "अब UPI Payment करने से पहले 100 बार सोचना😨| RBI New Rules From Next Month 1 January 2027",
+   "channel": "Let's Learn Stock Market & Finance",
+   "duration_sec": 508,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-254",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G4Gdv1omLEw",
+   "title": "ई-कॉमर्स क्या है? |E-Commerce in hindi | Type of E-commerce | What is E-commerce in hindi #Ecommerce",
+   "channel": "Study Point With KK",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "hR030UODlQA",
+   "title": "First Mile, Middle Mile & Last Mile Logistics क्या है? | Complete Guide in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 568,
+   "made_for_kids": false
+  },
+  {
+   "id": "52VcoVTsVUY",
+   "title": "Supply Chain Management Explained in Hindi | Logistics & SCM Concept | KPI in Supply Chain Kya Hai",
+   "channel": "MBAfactory",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "WndsVju7r0E",
+   "title": "Best Delivery Partner for E-commerce Business  | iThink Logistics Full Tutorial | TDS3",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "jPsJ2GfwtEA",
+   "title": "Logistics Questions and Answers in Hindi | Logistics Interview Tips",
+   "channel": "Your Growth",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "OwjRf_JH_44",
+   "title": "कैसे पाए Logistics Executive Job इसमे करना क्या होता है ? Export Import Business | Mr. Kunal Dugar",
+   "channel": "JBS Academy Private Limited",
+   "duration_sec": 302,
+   "made_for_kids": false
+  }
+ ]
+}

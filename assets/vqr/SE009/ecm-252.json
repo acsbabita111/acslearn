@@ -1,0 +1,57 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-252",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "I2vkQEVInt4",
+   "title": "Service Level Agreement | SLA's | Procurement Management",
+   "channel": "Supply Chain Doctrine",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "52VcoVTsVUY",
+   "title": "Supply Chain Management Explained in Hindi | Logistics & SCM Concept | KPI in Supply Chain Kya Hai",
+   "channel": "MBAfactory",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "wUlB5FeAaPQ",
+   "title": "Amazon Seller Account Management Services - Scale Your Business Faster | SMEMinds Hindi",
+   "channel": "SMEMinds",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "XDZg86NQuQo",
+   "title": "Quick Ecommerce में Inventory Management कैसे काम करता है? | Dark Store, WMS, AI और Fast Delivery",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "Eaqfa3MtCjs",
+   "title": "How To Fulfil Orders On Shopify | Order Management, Draft Orders and Abandoned Checkout Explained.",
+   "channel": "Rawat Rohit",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "OwjRf_JH_44",
+   "title": "कैसे पाए Logistics Executive Job इसमे करना क्या होता है ? Export Import Business | Mr. Kunal Dugar",
+   "channel": "JBS Academy Private Limited",
+   "duration_sec": 302,
+   "made_for_kids": false
+  }
+ ]
+}

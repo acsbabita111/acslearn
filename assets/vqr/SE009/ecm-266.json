@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-266",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LZYeIqx9LtA",
+   "title": "The Truth About Green Soul After-Sales Service 😮 #shorts",
+   "channel": "Techy Pathshala",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "nSzZiG4GEcU",
+   "title": "1. “हमारे कस्टमर का रियल रिव्यू | Honest Customer Feedback 🔥”#trending #viralvideo #vlog",
+   "channel": "M bag Kolkata official",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "zgt75titnnE",
+   "title": "Swiggy Vs FoodPanda | Customer Service Review | Case Study",
+   "channel": "Sahil Khanna",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "u_6mryURubQ",
+   "title": "What is CRM - Customer Relationship Management | Kommo CRM Software | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 391,
+   "made_for_kids": false
+  }
+ ]
+}

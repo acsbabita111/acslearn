@@ -1,0 +1,64 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-293",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nkIUYsYaQak",
+   "title": "E-commerce Business Models in Hindi || Various Models of e commerce",
+   "channel": "Business Explainer",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "XqrsvB0fXAg",
+   "title": "Digital Business Models(Hindi)",
+   "channel": "Sachin Borse #learn japanese #thermodynamics",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "G4Gdv1omLEw",
+   "title": "ई-कॉमर्स क्या है? |E-Commerce in hindi | Type of E-commerce | What is E-commerce in hindi #Ecommerce",
+   "channel": "Study Point With KK",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "KCT_Z6r4IAI",
+   "title": "The SaaS Business Model EXPLAINED | How SaaS Founders Are Making Crores Monthly",
+   "channel": "Harshul Bagri",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "E9A7beF6PXA",
+   "title": "Amazon FBA Kya Hai ? FBA Business Model to Earn Money from Home 🔥",
+   "channel": "Seller Story",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "rR8ElGwdOhc",
+   "title": "B2c Model in E Commerce Business || E-Commerce Business Models in Hindi || Business Explainer",
+   "channel": "Business Explainer",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "wcUUJ9blwjg",
+   "title": "Business model of e-commerce in detail (Hindi) || BCA/BBA/B.tech || Akant 360",
+   "channel": "Unbeaten Learning",
+   "duration_sec": 517,
+   "made_for_kids": false
+  }
+ ]
+}

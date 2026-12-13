@@ -1,0 +1,43 @@
+{
+ "course_id": "SE009",
+ "lesson_id": "ecm-258",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xm-PM0ulmlU",
+   "title": "नए Google Maps में Message और Reviews का Reply कैसे दे | Google My Business No Longer Available",
+   "channel": "Emt Solution",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "-uXMHEK1C8g",
+   "title": "Reply 1994 Review - Better Than 1988 ? 🥸 ● Reply 1994 Kdrama ● New Kdrama In Hindi",
+   "channel": "चलो Review करें",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "K_g68DV_nGw",
+   "title": "Reply to 50 comments weekly challenge | Weekly Progress Facebook #shorts #short #weeklychallenge",
+   "channel": "Tech Amit Yadav ",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "B1su29VR1WE",
+   "title": "Facebook Comments का Reply करने का सही तरीका ✅ 2026 | How to Reply Facebook Comments",
+   "channel": "Digital Awadhesh",
+   "duration_sec": 454,
+   "made_for_kids": false
+  }
+ ]
+}

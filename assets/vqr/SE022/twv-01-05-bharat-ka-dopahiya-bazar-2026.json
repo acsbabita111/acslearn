@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-01-05-bharat-ka-dopahiya-bazar-2026",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "YIfuqnQdBpM",
+   "title": "BEST SCOOTER TO BUY IN 2026? 😱 | Top 5 Scooters in India | Don't Buy Before Watching!",
+   "channel": "Sanjay AutoZone",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "C66onfOxWWc",
+   "title": "RECORD❌ ! Top 10 Electric Scooter In NOVEMBER 2026 ! EV 2 Wheeler Sale NOV 2026🔥 ! Electric Scooter",
+   "channel": "Rupam Vlogs",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ith3NCIAG6E",
+   "title": "Top 3 Best Scooter in India 2026 | सबसे सस्ती स्कूटर 💥| ₹ 75,600 | Mileage, Features , On Road Price",
+   "channel": "Minute Jagmohan",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "BEA8JnwNYxQ",
+   "title": "upcoming bikes in india 2026 | best 125 cc bike | Upcoming Bikes 2026 | adventure Bikes 2026 ",
+   "channel": "Filmi Forever",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Q8bcFgHn88",
+   "title": "Top 6 Best Electric Bikes in India 2026 ⚡ | ₹1 Lakh to ₹3 Lakh+",
+   "channel": "ID Motorworld India",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "HvSEeP2uYLc",
+   "title": "Upcoming Cruiser Bikes in India 2026–27 | Don't Buy Before Watching! ⚡",
+   "channel": "Freaky Faizan ",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

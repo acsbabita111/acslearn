@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-07-auzaar-surakshit-tarike-se-pakadna",
+ "language": "hi",
+ "checked_on": "2026-12-14",
+ "expires_on": "2027-01-13",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BgHq8QD6YPo",
+   "title": "Basic Safety Rules for Hand Tools in Hindi | Safe Handling of Hand Tools | Hand Tools Safety",
+   "channel": "Fire Safety Academy",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ex-l7yx8Eio",
+   "title": "Basic Safety Rules for using Hand Tools",
+   "channel": "Safety and Health Study",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "YDNnvBK-etI",
+   "title": "Hand Tools Safety Training Video in Hindi | | हाथ के औजारों से होने वाली दुर्घटनाओं से कैसे बचें?",
+   "channel": "SheelTalks",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "hEwfJMlr7LM",
+   "title": "Tools & Tackles | tools and tackles safety | टूल्स एंड टैकल्स in Hindi",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "s7DwGvd5vO8",
+   "title": "Hand and Power Tool | Safety Training |  Workplace Safety Certification",
+   "channel": "OSHA Education School",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ny2PPTKzj40",
+   "title": "#hand tools safety do's and don ts in hindi",
+   "channel": "Mr. D.K Sahoo",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "M87Zuytc4ZI",
+   "title": "Hand Tools and Power Tools kya hota hai !! Hazard & precautions #safety #handtools #powertools  ",
+   "channel": "EHS vlogs",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "2LxcUFdNHxI",
+   "title": "Hand & Power Tools Safety in Hindi | Safety during using of tools | Safety Gurukul",
+   "channel": "Safety Gurukul",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "PAMUpy-yLkc",
+   "title": "Hand Tools & Power Tools Safety Video || Tool Box Talk || Safe Use Of Power Tools || TBT || #tbt",
+   "channel": "CM Vishal Patel",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "bJ7w_t47uMA",
+   "title": "Power tool Safety in Hindi || Power tool Hazards and Precautions || Toolbox talk meeting power tool",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 475,
+   "made_for_kids": false
+  }
+ ]
+}
