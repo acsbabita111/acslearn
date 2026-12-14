@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-06-11-rear-suspension-dual-shock-bnaam-mono-shock",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "l1pC9xv8LhI",
+   "title": "Mono Shock Absorber vs Dual Shock Absorber | कोनसा बहेतर है ?",
+   "channel": "Nila Auto",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "sTU8jdrgW0k",
+   "title": "Mono Shock Vs Dual Shock",
+   "channel": "Gagan Choudhary",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "q5hTRkeZO3k",
+   "title": "Mono Shock Suspension Vs Dual Shock Suspension - Which Is Better? | Motorcycle Suspension System",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "JbOq9OkDk-0",
+   "title": "Shock Absorbers - Mono vs Dual | Bike Suspension",
+   "channel": "PowerTrail",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "JSB3MlzxJvI",
+   "title": "Mono Shock Suspension vs Dual Shock Suspension 🤔 Which is best ? Bengali 👍",
+   "channel": "Kolkata Techie",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "b8Ypq-5Iszw",
+   "title": "Nitrox Suspension - How It Works? | Normal Shocker Vs Nitrox Shocker | Advantages | Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "oF80FVX3jVc",
+   "title": "Hydraulic (Normal) Suspension vs Nitrox Suspension comparison and specifications | Hindi",
+   "channel": "Tech N Motors",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

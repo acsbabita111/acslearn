@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-04-01-khraab-gunwatta-ka-kaam-sabse-aam-karan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "SLBUEJd_oJY",
+   "title": "90% Business Fail क्यों होते हैं? | असली कारण जो कोई नहीं बताता",
+   "channel": "Aarambh Business Consulting",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "2mm1N0SLOao",
+   "title": "क्यों ज्यादातर लोग बिजनेस शुरू करने में फेल हो जाते हैं ?  Business Failure Reasons | Business Tips",
+   "channel": "Ajmera Fashion - Synthetic Saree Manufacturer",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "aFjxArBum28",
+   "title": "90% लोग Business में क्यों Fail होते हैं? 😱 | Business Failure की असली वजह | Business Tips Hindi",
+   "channel": "Business With Ranjeet ",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "V7QAsUXlDzY",
+   "title": "90% बिजनेस फेल होने का असली कारण! | E-Myth Book Summary Hindi | Business Success Secrets",
+   "channel": "MoneySphere",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "I4aJ8tSj3L4",
+   "title": "छोटे बिजनेस को Fail होने से कैसे बचाएं | E-Myth Revisited Hindi Summary",
+   "channel": "ShodhSaar",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "8H75Y41QfRA",
+   "title": "Masala Packing Business kyu fail ho rha hai | मसाला पैकिंग बिजनेस क्यों फेल हो रहा है",
+   "channel": "YouBlog Business",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "NlWfPzMcL2A",
+   "title": "Small Business Fail  क्यों होते हैं। Small Business Fail  होने के 7 कारण औऱ उसका समाधान।",
+   "channel": "Business Ideas with Manoj ",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "OdTArdkI7Ag",
+   "title": "Business Fail Hone Ke Karan | लोग बिजनेस में फेल क्यों हो जाते हैं | Anil Sharma Sales Trainer",
+   "channel": "Anil Sharma Sales Trainer",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "PMGyHt1gzzk",
+   "title": "लोग बिज़नेस में फेल क्यों होते है 💸🤑|| Business Failed kyo hote hai",
+   "channel": "DS ZONE",
+   "duration_sec": 501,
+   "made_for_kids": false
+  }
+ ]
+}

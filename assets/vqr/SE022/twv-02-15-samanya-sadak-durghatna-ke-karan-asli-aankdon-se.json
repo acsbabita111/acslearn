@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-15-samanya-sadak-durghatna-ke-karan-asli-aankdon-se",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4ypsLi8Bwb8",
+   "title": "Jharkhand Road Accident: Ramgarh में हादसा, Bihar के Nalanda से आ रहे 13 श्रद्धालुओं ने गंवाई जान",
+   "channel": "Live Hindustan",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "L_qQ7BD8Nm8",
+   "title": "Khan Sir Accident: खान सर के साथ कैसे हुआ सड़क हादसा? जानिए एक्सीडेंट की पूरी कहानी |",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "aQkPISIuovk",
+   "title": "|| सड़क दुर्घटना में कितना क्लेम मिलता है,एक्सीडेंट करने वाली गाड़ी का बीमा ना हो, तो क्या होगा ||",
+   "channel": "Parameter of law",
+   "duration_sec": 324,
+   "made_for_kids": false
+  }
+ ]
+}

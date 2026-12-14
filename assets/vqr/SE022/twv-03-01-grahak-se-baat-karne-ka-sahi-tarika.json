@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-03-01-grahak-se-baat-karne-ka-sahi-tarika",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zcou2s2CUi0",
+   "title": "AIRTEL Customer Care Se Kaise Baat Kare 2026 | Airtel Customer Care New Number  | Customer Support",
+   "channel": "Mobile Wala Zone",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "gOJ_UsVi4Uk",
+   "title": "Vi customer care se baat kaise kare | vi customer care number 2025 | vi customer care direct call",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "u361saedzew",
+   "title": "Airtel customer se baat kaise karen 2025 | airtel customer care new number | Airtel Customer Se Baat",
+   "channel": "Tech Gyan New",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "m52gs4-AZ8Y",
+   "title": "jio customer care se kaise baat karen | how to call jio customer care | jio customer care number",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "BiftVbInx6k",
+   "title": "jio ka customer care number 2026, jio customer care se kaise baat kare, jio helpline number",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "REGNHlXxAkE",
+   "title": "airtel customer care number, airtel customer number 2026, airtel customer care se kaise baat kare",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "64Q7RmKQXTA",
+   "title": "Jio Customer Care Se Kaise Baat Kare | Jio Helpline Number | Jio Ka Customer Care Number 2026",
+   "channel": "Hindi Android Tips",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "vjL21R0U7ow",
+   "title": "नये Customer से कैसे बात करें। #HowToTalkWithNewCustomer || #howToSellLICpOlicy ||  #licpolicy",
+   "channel": "Bhawani Meena",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sx-7Xc1G_No",
+   "title": "फोन पर कस्टमर से कैसे बात करें | How to Talk to Customers in Call Center | Telecaller Job",
+   "channel": "Dheeru Talks",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "mRfKoMJEJr0",
+   "title": "5 Tips How to Talk to Customers in Telecalling in Hindi | Call Center Me Customer Se Kaise Baat Kare",
+   "channel": "Dheeru Talks",
+   "duration_sec": 349,
+   "made_for_kids": false
+  }
+ ]
+}

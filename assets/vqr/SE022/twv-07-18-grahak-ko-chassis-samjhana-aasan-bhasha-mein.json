@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-18-grahak-ko-chassis-samjhana-aasan-bhasha-mein",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4brPUpSpHiQ",
+   "title": "Honda customer care se kaise baat kare | Honda bike customer care se kaise baat kare |  Honda bike",
+   "channel": "FIROZ BADSHAH Art",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "d_kPqyQCKF0",
+   "title": "Balance banana sikhe | Bike chalana sikhe begginers |",
+   "channel": "Aakash Cars ",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "mRfKoMJEJr0",
+   "title": "5 Tips How to Talk to Customers in Telecalling in Hindi | Call Center Me Customer Se Kaise Baat Kare",
+   "channel": "Dheeru Talks",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "iRo-JLHaoeA",
+   "title": "Bike Spare Parts Shop Business Reality | बाइक पार्ट्स की दुकान खोलने से पहले सच्चाई जान लो",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "h_DGuvlij2Q",
+   "title": "How to find Customers | ग्राहकों को खोजने के 10 तरीके | Harshvardhan Jain",
+   "channel": "Harshvarrdhan Jain",
+   "duration_sec": 569,
+   "made_for_kids": false
+  }
+ ]
+}

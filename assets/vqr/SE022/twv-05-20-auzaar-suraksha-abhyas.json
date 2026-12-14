@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-20-auzaar-suraksha-abhyas",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hEwfJMlr7LM",
+   "title": "Tools & Tackles | tools and tackles safety | टूल्स एंड टैकल्स in Hindi",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "zfySrpRiUHM",
+   "title": "Power tools safety in hindi ।। power tools hazards & precautions ।। fire & safety",
+   "channel": "Safe to india",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "bJ7w_t47uMA",
+   "title": "Power tool Safety in Hindi || Power tool Hazards and Precautions || Toolbox talk meeting power tool",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "v94ie2SD70U",
+   "title": "@Toolbox Talk Safety training",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "RIZpZ3aO7Kk",
+   "title": "Electrical Safety in Hindi / Electrical Hazards and precautions /  Shock severity/HSE SAFETY",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "vyH8c6Tl7R4",
+   "title": "Safety and Precautions Top 20 MCQ in Hindi & English || सुरक्षा और स्वास्थ्य | Safety and Health",
+   "channel": "Objective Center",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSS0h9J54XE",
+   "title": "Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi",
+   "channel": "Safety Jankari",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "HOCfK7FXvk4",
+   "title": "Electrical Safety⚠️ विद्युत सुरक्षा | विद्युतीय दुर्घटनाओं से बचाव के 10 Rules / नियम - ?",
+   "channel": "Take Support",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wk6qix5ofzo",
+   "title": "Lifting tools and tackles safety in hindi ! Lifting tools and tackles inspection and testing !",
+   "channel": "Safety Professional Kashif",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "M87Zuytc4ZI",
+   "title": "Hand Tools and Power Tools kya hota hai !! Hazard & precautions #safety #handtools #powertools  ",
+   "channel": "EHS vlogs",
+   "duration_sec": 457,
+   "made_for_kids": false
+  }
+ ]
+}

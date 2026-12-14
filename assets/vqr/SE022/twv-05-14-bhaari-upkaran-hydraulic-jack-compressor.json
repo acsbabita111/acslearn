@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-14-bhaari-upkaran-hydraulic-jack-compressor",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bSiYSYTOM98",
+   "title": "Hydraulic Jack | Jack Repair | Bottle Jack | Trolley Jack | car Jack |",
+   "channel": "Tech Raaz",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "yDmpfm2mESw",
+   "title": "Hydraulic Jack Repairing Step by Step | Oil Seal Replacement | Full Repair Process | Heavy Duty Jack",
+   "channel": "Pappu Khura mechanic work 🛠️",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "MBV7TGL6zSU",
+   "title": "Car Owner के लिए 2 जरूरी Tools | 3 Ton Hydraulic Jack & Ratchet Wrench",
+   "channel": "Tanu Superstar",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "-P7dWVhdqtA",
+   "title": "50ton capacity hydraulic jack repairing and seal replacement",
+   "channel": "machine point",
+   "duration_sec": 356,
+   "made_for_kids": false
+  }
+ ]
+}

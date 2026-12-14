@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-12-abs-anti-lock-braking-system-2026-naya-niyam",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dVpFlyaMQTs",
+   "title": "ABS ब्रेकिंग सिस्टम कैसे काम करता है? How does the ABS braking system work? ABS क्या है? What is ABS",
+   "channel": "The Learning Express",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "eNkMjA5kGXw",
+   "title": "What is ABS || Hindi || ABS in car | ABS in bike || ABS kya hota hai || ABS working",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "v6sesZ-EElk",
+   "title": "New Honda Shine 125 ABS Launch होगी जल्दी नियम जानलो \"Upcoming ABS Bike In India 2025\"",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "TN4i8RlD8y8",
+   "title": "बाइक में एबीएस एंड नॉन एबीएस का क्या मतलब होता है ? Review For Abs !|",
+   "channel": "Rider zoon x",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "7Rlbtc5dd0o",
+   "title": "bike me abs ka matlab kya hota hai | इसके फायदा एवं नुकसान  जाने😱abs kaise kaam karta hai bike mein",
+   "channel": "Tech R 2.0",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "D-IaS2wpD7s",
+   "title": "बाइक में ABS क्यों होता है?",
+   "channel": "Azad Research ",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "FsoDwEGOz-w",
+   "title": "Single Channel ABS Vs Dual Channel ABS - Which Is Better? | How Motorcycle ABS Works? | Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "kkZkpNAk0pQ",
+   "title": "New Platina 110 ABS vs Non ABS : Live Brake Test || क्या सच मे सबसे दमदार है ?",
+   "channel": "rider VEER JI",
+   "duration_sec": 494,
+   "made_for_kids": false
+  },
+  {
+   "id": "vb21uisUG1Q",
+   "title": "What is ABS? Anti-lock Braking System Explained",
+   "channel": "Technical Guruji",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "Twga0R_9qrE",
+   "title": "Anti-lock Braking System (ABS) को समझना",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 444,
+   "made_for_kids": false
+  }
+ ]
+}

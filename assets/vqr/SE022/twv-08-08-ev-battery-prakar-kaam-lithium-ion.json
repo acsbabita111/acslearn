@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-08-ev-battery-prakar-kaam-lithium-ion",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WOb--ytM2X4",
+   "title": "🔋 Lithium vs 🪫Lead Acid Battery: में कौन सी बैटरी अच्छी है?Electric Scooter के लिए BEST? #battry ",
+   "channel": "@SAKIB ALI2626",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "-igb13xBvcs",
+   "title": "35000 ki scooty 🤑🤑 | lead acid battery or lithium-ion battery main farak | Electrifie Motors | EV",
+   "channel": "Shivam Agarwal",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "IFgSYOzARx4",
+   "title": "Graphene Battery Vs Lithium Battery for EV in India | Best Battery For EV 2025",
+   "channel": "Solarev Tech",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "MP3OJzzo-c8",
+   "title": "मोबाइल से EV तक हर जगह Lithium ही क्यों | हर इलेक्ट्रॉनिक चीज में Lithium-Ion Battery क्यों लगती है",
+   "channel": "KHAN SIR COPYRIGHT TEAM",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "ulC2KQAASeE",
+   "title": "Lithium Battery factory Delhi || ev स्कूटी लिथिम बैटरी सबसे सस्ती और अच्छी बैटरी",
+   "channel": "Faiz tour vlogs",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yb9abX76MJU",
+   "title": "1 चार्ज में 350KM 😱 Electric Scooter Lithium Battery Wholesale Price 🛵 electric scooter business",
+   "channel": "Mahatam Business idea",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "WQksEqDnGf8",
+   "title": "Best Electric Scooter Battery ? Lead Acid Vs Lithium ion 🔋 | All Electric scooty |#Battery",
+   "channel": "EV BABA ",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "M5IgPTA-qwo",
+   "title": "Lead acid vs Lithium Battery  | TIA E Bike | Bahadurgarh | #battery",
+   "channel": "Tia E Bike",
+   "duration_sec": 589,
+   "made_for_kids": false
+  }
+ ]
+}

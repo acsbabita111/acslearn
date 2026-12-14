@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-05-2-stroke-bnaam-4-stroke-fark",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kU5G20s4ILA",
+   "title": "[HINDI] 2 Stroke Engine Vs 4 Stroke Engine : Difference | Comparison | Opinion",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "SjxvDp8BfGA",
+   "title": "Difference Between 2 Stroke and 4 Stroke Engines in Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "o5-nihb6mHY",
+   "title": "Two stroke engine और Four stroke engine में क्या अंतर होता है || Hindi",
+   "channel": "LEARN AND TEACH",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "mTbqWhUz5sA",
+   "title": "Working Of 2 Stroke IC Engine In Hindi | How 2 Stroke Engine Works",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "C0ggbGzFdhc",
+   "title": "2 Stroke Vs 4 Stroke Engine Explained⚙️🔥l #shorts #pw #mechanicalengineering #engineerswallah",
+   "channel": "Engineers Wallah AE JE",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "54g9voxfIRc",
+   "title": "2 Stroke engine VS 4 Stroke Engine | 4 Stroke Engine VS 2 Stroke Engine in Hindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "a3Uin5SCyGE",
+   "title": "2 स्ट्रोक,4 स्ट्रोक इंजन में क्या अंतर है?/Difference Between 2 Stroke and 4 stroke engine/IC_Engine",
+   "channel": "M.S Study Classes",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "2QZnqm38Qjk",
+   "title": "2 Stroke vs 4 Stroke Engine Comparison | Automobile Engineering Hindi",
+   "channel": "सीखो और बढ़ो – Vishwajeet के संग",
+   "duration_sec": 566,
+   "made_for_kids": false
+  },
+  {
+   "id": "JlagAr8tnBw",
+   "title": "Two Stroke Engine Vs Four Stroke Engine || Difference Two Stroke Engine And Four Stroke Engine",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "vXUpB2uBfus",
+   "title": "2 Stroke vs 4 Stroke Engine in Hindi | 2 स्ट्रोक और 4 स्ट्रोक इंजन में अंतर | 2 stroke I 4 stroke ",
+   "channel": "The Mechtech Guide ",
+   "duration_sec": 411,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-04-05-jaldi-bada-karz-lena-panchwan-karan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "K5Fw3Ed8rds",
+   "title": "बैंक से लोन लेने के लिए जरूरी दस्तावेज | Loan lene ke liye Documents | Bank Loan Documents 2025",
+   "channel": "Money Guru ",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "gQNX2FXkopE",
+   "title": "Loan me Co-Applicant aur Guarantor mat bano | इसमें कितनी बड़ी risk छुपी होती है❓",
+   "channel": "Banking Jankari",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfCQJ0gsQbQ",
+   "title": "Loan लेकर बिजनेस करना - फायदा या नुकसान || Suresh Mansharamani - Business Coach",
+   "channel": "Suresh Mansharamani: Business Coach",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "PBTxhfr_Sl4",
+   "title": "Types of Bank Loans in India | By Ishan [Hindi]",
+   "channel": "ISHAN LLB",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "uPm8oyP20aw",
+   "title": "LOAN लो और अमीर  बनो । Take a Loan and Get Rich ?। CoachBSR",
+   "channel": "CoachBSR",
+   "duration_sec": 444,
+   "made_for_kids": false
+  }
+ ]
+}

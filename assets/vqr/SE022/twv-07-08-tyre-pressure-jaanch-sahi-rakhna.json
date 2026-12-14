@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-08-tyre-pressure-jaanch-sahi-rakhna",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "O-DePaMCIuw",
+   "title": "HF Deluxe tyre air pressure | right tyre air pressure | Two wheeler solution.",
+   "channel": "Two wheeler solution",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "vEvQV9Y4FqQ",
+   "title": "bike ke tyre mein hawa kitni honi chahiye ll tyre mein hawa kitni honi chahiye",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "UtiwBeoaHK0",
+   "title": "कार / बाइक / स्कूटर के टायर में कितना हवा भराये? | Tyre Air Pressure (PSI) Of Car / Bike / Scooter",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "8UOosfHztok",
+   "title": "Importance of Maintaining Tyre Pressure Bike - Hindi",
+   "channel": "Gyanchu",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "ybCOXMhAmAQ",
+   "title": "Bike Ke Tyre Mein Kitni Hawa Honi Chahiye | Best Mileage Tips | Praks Bikers Guide",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "_F3ddgd6S78",
+   "title": "bike ke tyre ka air pressure kitna hona chahiye |",
+   "channel": "Hunar Potli",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "bDSbMUOrRyw",
+   "title": "बाइक के आगे पीछे के टायर में हवा कितनी होती है | बाइक के आगे पीछे के टायरों में हवा कितनी रखे",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 332,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-03-cylinder-piston-buniyaadi-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JTZLM-M5CZA",
+   "title": "What is Piston | Piston किस धातु से बनता है | Piston Explain in Hindi |Automobile Education in Hindi",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "7GW9PlHNGHQ",
+   "title": "Piston क्या हैं। कितने प्रकार के होते हैं।",
+   "channel": "Mechanical govind",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "gEOEBxQzBMs",
+   "title": "पिस्टन क्या है और इंजन के अंदर कैसे काम करता है",
+   "channel": "ITI ki Pathshala ",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "3sp-BgiGvDI",
+   "title": "How Piston Rings Work? | Piston Rings Working in Hindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lw7VpDah73o",
+   "title": "पिस्टन क्या है /इंजन में पिस्टन का कार्य/How to piston (@techbabasultanpuria)",
+   "channel": "techbabasultanpuria",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "1TJ_S0BO6fg",
+   "title": "Piston in Hindi || What is Piston || Piston in Engine",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q08_TkR1lcA",
+   "title": "धुआ दे रही है🤯बाइक क्या बदलना सही रहेगा पिस्टन या पूरा ब्लॉक कीट😱|WHITE SMOKE PROBLEM🔥|",
+   "channel": "ARV Brothers",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "eOc-5Ywgutw",
+   "title": "RING PISTON FITTING COMPANY INSTALLATION | सभी गाड़ियो के रिंग पिस्टन ऐसे सेट करो सही तरीका देख लो 🔥",
+   "channel": "NSK Automobiles",
+   "duration_sec": 414,
+   "made_for_kids": false
+  }
+ ]
+}

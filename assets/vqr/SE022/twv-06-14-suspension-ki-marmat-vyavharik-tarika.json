@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-06-14-suspension-ki-marmat-vyavharik-tarika",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mwB_Bcc3ex8",
+   "title": "Ktm Rear Shock Absorber Repairing Full Video || Wazid Purnea ",
+   "channel": "Wazid Purnea",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "1p-M-M5H-Fs",
+   "title": "Motorcycle Rear Shocker Repair in Bhagalpur 🔥 | बाइक का शॉकर रिपेयर कैसे करें | QASIM AUTO ",
+   "channel": "QASIM AUTO",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "ERLaF9woEaE",
+   "title": "HERO Honda Rear Shocker Repair | splendor bike back shocker repair | rear shocker repairing bike",
+   "channel": "RJ Eating Time",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "-1muezO8Ep4",
+   "title": "Rear shocker repair complete guide in hindi at home !",
+   "channel": "your host amit",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "su_Ni6M-7Ws",
+   "title": "Shokar Repair kaise karen apache RTR 160 _ पीछे का शौकर रिपेयरिंग कैसे करें qasim auto",
+   "channel": "QASIM AUTO",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "FLFbNUBAldE",
+   "title": "✅किसी भी Bike के Shocker को घर पे बनाएं || Bike Shocker Repair In Home?",
+   "channel": "M s Technical oll in one",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

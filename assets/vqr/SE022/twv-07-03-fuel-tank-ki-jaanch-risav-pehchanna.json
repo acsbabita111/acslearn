@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-03-fuel-tank-ki-jaanch-risav-pehchanna",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bAvKmJZFtps",
+   "title": "how to bike petrol tank repair bike petrol tank leak Kaise band karna hai",
+   "channel": "Jakir Bike Repair",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "cRZaEAyQPLo",
+   "title": "बाइक के पेट्रोल टैंक ढक्कन की लीकेज कैसे ठीक करें? petrol tank dhakkan leakage problem solution",
+   "channel": "RS Bike Technical",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "g1vhmr2ihVY",
+   "title": "petrol tank leakage | bike petrol tank leak repair | bike petrol tank leakage problem",
+   "channel": "RJ Eating Time",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "DZhqmpLF0YA",
+   "title": "Bike Fuel Tank Leak Repair  |Bike-Tank Leak Repair At Home | MJR-BIKE",
+   "channel": "MJR-BIKE -TIPS",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "GVseuNTeiaA",
+   "title": "Bike Fuel Tank Leak Repair | Self Repair @ Home | INR 100 only | All details | हिंदी में",
+   "channel": "DIY Jugaadu",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "BZqoyxNy26w",
+   "title": "FUEL TANK FULL RESTORATION | फ्यूल टंकी को इस तरह ठीक करे |",
+   "channel": "ARV Brothers",
+   "duration_sec": 440,
+   "made_for_kids": false
+  },
+  {
+   "id": "pCGmL7mVlzc",
+   "title": "FUEL TANK LEAKAGE: HOW TO DETECT AND FIX IT SAFELY! ⛽️",
+   "channel": "AutoVerse",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fa9Pq7ZRbck",
+   "title": "लोहे को जोड़ने वाला पेस्ट😳|| Cold Weld Metal Repair Paste Adhesive Gel",
+   "channel": "Tanu Superstar",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0YxkU9TYtg",
+   "title": "How To Repair Genuine Fuel Tank || Pak Bike Repairing",
+   "channel": "Pak Bike Repairing",
+   "duration_sec": 305,
+   "made_for_kids": false
+  }
+ ]
+}

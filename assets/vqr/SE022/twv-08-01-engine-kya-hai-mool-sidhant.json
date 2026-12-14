@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-01-engine-kya-hai-mool-sidhant",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DnfYlgms7uk",
+   "title": "इंजन कैसे काम करता है ? How Engine Works ?",
+   "channel": "SwapnilNimbalkar",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "yCuUB7VJ6p8",
+   "title": "फोर स्ट्रोक डीजल इंजन की कार्यप्रणाली।4STROKE DIESEL ENGINE WORKING IN HINDI how diesel engine works",
+   "channel": "Satish Kumar Verma",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "LWx3PFTj2qQ",
+   "title": "How to Work a Car Engine in Hindi | Engine working animation video in Hindi",
+   "channel": "Engineering Premi",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "1-KwiWoOsxo",
+   "title": "How engine works? इंजन कैसे काम करता है ? Working of an Engine.",
+   "channel": "Mech-XYZ",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "i3MGYEtU0gc",
+   "title": "Motorcycle Engine कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "dTh_IoJn4xY",
+   "title": "Diesel Engine, कैसे काम करता है",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wn_xPjtflwI",
+   "title": "Diesel Engine  कैसे काम करता है ? 3D Animation",
+   "channel": "Techo Trust हिन्दी ",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "E6-j5YSAl9A",
+   "title": "Diesel Engine कैसे काम करता है? Diesel Engine working animation explanations in hindi.",
+   "channel": "Entropy of Mayank ",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ub9oLRXbntI",
+   "title": "how Diesel engine works? डीजल इंजन कैसे काम करता है? 3d animation",
+   "channel": "lifechanger",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Pp36h0yqwQ",
+   "title": "Car Engine Kaise Kaam Karta Hai? 🚗 | 3D Animation in Hindi",
+   "channel": "Machine Verse Hindi",
+   "duration_sec": 556,
+   "made_for_kids": false
+  }
+ ]
+}

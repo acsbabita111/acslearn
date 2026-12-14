@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-06-05-5-steering-bearing-cone-set-dheela-jaam-handle",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VQIb8_Z4u10",
+   "title": "How to Solve Activa Handle problem🧐 || Honda Activa steering Bearing Fitting🛵 || Sg Royal Work",
+   "channel": "SG Royal Work",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "SuCd6eeV4mI",
+   "title": "Handle Cone Set कैसे फिट होता है? | Steering Bearing Installation Hindi",
+   "channel": "Monu Sagar tips & tricks",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "tns_z3vmNgw",
+   "title": "noise problem from handle || bike steering bearing set || Ball racer set || Replacement in Pulsar",
+   "channel": "Rider P",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "CmWYh3NvRQw",
+   "title": "Hero Super Splendor Handle Cone Set Change | Hero Super Splendor Handle Cone Set Problem",
+   "channel": "Deva Auto Center",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "77dmRcIdx6A",
+   "title": "tvs jupiter steering cone set.tvs jupiter ka handle balesar kaise lgaye.handle #tecnicalbysandeep",
+   "channel": "Tecnical by Sandeep",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

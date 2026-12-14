@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-11-obd2-scanner-aadhunik-digital-jaanch-yantra",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZPbpczQTIpU",
+   "title": "Bike and car obd scanner , इतना सरल स्कैनर।।",
+   "channel": "GKN Workshop",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "K_fTOPqgMBM",
+   "title": "OBD V519 kaise chalayen | OBD V519 kaise use karen | obd chalne ka tarika | OBD kaise chalayen |",
+   "channel": "Bike Mechanic Rohit",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "WzSN4zYSTog",
+   "title": "T400 के कमांड से रिले चेक करें | Best Scanner For Bike Machanic | #t400 #obd #tools #testing #device",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "ISh76vXYNs4",
+   "title": "टैब वाला ओबीडी स्कैनर 🤩 हिंदी बोलने वाला 2026 Newly launch Digital Scanner #obd #tablet #testing",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "7V6ZvQVfeFo",
+   "title": "OBD V519 kaise chalayen | OBD V519 kaise use karen | obd scanner kaise chalayen | OBD kaise chalayen",
+   "channel": "Rohit bike expert",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "1sYqmDiB-R8",
+   "title": "OBD SCANNER FOR KTM DUKE | OBD II SCANNER FOR KTM BIKES | HOW TO CONNECT OBD SCANNER TO SPORT BIKE!!",
+   "channel": "UTSAVRAJSINH",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "t1YFnzH6P2A",
+   "title": "ओबीडी किंग 300 का उपयोग कैसे करें देखो tha obd king 300 us kase kare dekho ",
+   "channel": "sajir bike guru",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "6xoBgY3RD8Y",
+   "title": "Best OBD SCANNER Tool For BS6 BiKE//best obd scanner//Best fuel pressure gauge//tool lene ke liye ",
+   "channel": "Maurya auto repairs ",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qz51FNGntzA",
+   "title": "V311 OBD SCANNER _ kaise chalayen _ सेंसर चेक करने की प्रक्रिया ",
+   "channel": "QASIM AUTO",
+   "duration_sec": 532,
+   "made_for_kids": false
+  }
+ ]
+}

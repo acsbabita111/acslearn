@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-02-fuel-tank-banawat-suraksha",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VOFUQfEzA5s",
+   "title": "बाईक की टंकी में क्या होता है। motorcycle ke petrol tank me kya he. what is inside the fuel tank.",
+   "channel": "The Rising Ajmer",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "0ezyjfbjkzE",
+   "title": "Bike reserve on off right position kya hota hai fuel knob switch in splendor plus guide by animation",
+   "channel": "HEETSON ITI",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "bAvKmJZFtps",
+   "title": "how to bike petrol tank repair bike petrol tank leak Kaise band karna hai",
+   "channel": "Jakir Bike Repair",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "gtvoW4FMhhg",
+   "title": "splendor plus bs6 fi petrol tank kaise nikale || splendor bs6 Fi petrol tank capacity ||splendor bs6",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "cDk7odsgrfM",
+   "title": "Hero Passion pro petrol tank price || Fuel tank || हीरो पैशन प्रो पेट्रोल टंकी",
+   "channel": "Arjun Auto Center",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "TgRrUkcifrY",
+   "title": "how to clean all bike petrol tank! bariya bike junction",
+   "channel": "bariya bike junction",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "kDJzAdoPyC4",
+   "title": "TWO WHEELER BODY PARTS  & PETROL TANK MANUFACTURER IN DELHI | MBM AUTOMOTIVE @MarvIndia786 ",
+   "channel": "Marv India",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "GVseuNTeiaA",
+   "title": "Bike Fuel Tank Leak Repair | Self Repair @ Home | INR 100 only | All details | हिंदी में",
+   "channel": "DIY Jugaadu",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "yl17oNfhbJY",
+   "title": "चाबी गुम होने पर पेट्रोल टैंक कैसे ओपन करे | how to open bike petrol tank | how to open petro tank",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

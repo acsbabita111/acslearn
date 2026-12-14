@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-16-auzaron-ki-safai-rakhrakhav-umra-kaise-badhaen",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "SBTKGNqQ1_4",
+   "title": "OTIS Lift Service service tool knowledge Gen2 lift",
+   "channel": "Creative Manoj",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "g6FSCZ_DlDs",
+   "title": "TOOLS USED IN MAINTENANCE AND REPAIRING WORK  |  TOOL NAME IN HINDI",
+   "channel": "Electronics Buzz",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "wyXQuDpmhEY",
+   "title": "Electrical maintenance equipment का सामान्य परिचय #electrical #video #iti #tools ",
+   "channel": "SAPT NOTE",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "ufpnFpkC25I",
+   "title": "🔧 15 Power Tool Maintenance Tips हर बढ़ई को जरूर जाननी चाहिए! 😱 | Woodworking Tips in Hindi",
+   "channel": "Wood Master India",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "_l5rd6_qr3o",
+   "title": "Mould Maintenance Tools in Hindi",
+   "channel": "Global Inspire India ",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "d519fxsbYrI",
+   "title": "Hvac All Tools List |  Used In HVAC Maintenance and Hvac Work | Hvac Tools",
+   "channel": "Vijendra Guruji :- Learn Engineering",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "3mw_2cACt4A",
+   "title": "5 Best Free PC Repair & Maintenance Tools You Should Know!",
+   "channel": "Tech Revive Solutions",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "nJ47qjU5Tpo",
+   "title": "Bosch के ये Tools घर के काम के लिए कितने सही हैं? BOSCH RATCHET SOCKET SET & SCREWDRIVER SET",
+   "channel": "Tanu Superstar",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "itHWE4VTRF0",
+   "title": "MACHINE TOOL TECHNOLOGY & MAINTENANCE INTRODUCTION  IN HINDI",
+   "channel": "Education Candle - Anjali Sharma",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

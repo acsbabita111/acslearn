@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-10-brake-disc-bnaam-drum",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OCzr--L99TE",
+   "title": "Disk Brake VS Drum Brake Which System Is Best In Motorcycle",
+   "channel": "Rahul VS Mintu Bike",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "rx8WEkZS2jE",
+   "title": "Comparison between Drum Brake & Disc Brake  (Explain in hindi)",
+   "channel": "LEARN AND TEACH",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "_5Gi2FbjQuU",
+   "title": "Disc Brake और Drum Brake में से कौनसा है दमदार? डिस्क ब्रेक में छेद क्यों होते है?",
+   "channel": "Awesome Gyan",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "aoLS7Zk5ngs",
+   "title": "Disc Brake or Drum Brake ? क्या Disc Brake से accident होते हैं ? | Hindi | GearFliQ",
+   "channel": "Steerloq",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "asn2Js8Gjrg",
+   "title": "Disc vs Drum Brakes 2026 Explained | Which is Better for Indian Roads & Mileage?",
+   "channel": "BMM AutoX ",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "sOHJJq2uklo",
+   "title": "DISC BRAKE Vs DRUM BRAKE - Which Is Better? | डिस्क और ड्रम ब्रेक में कौन बेहतर हैं? | Motorcycle",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "M6q4_CcMBp0",
+   "title": "Difference: Drum Brake And Disc Brake | Brakes",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hzh3EGJTIEU",
+   "title": "जानें हर चीज़ |Drum vs Disc Brake| Difference|Car Engineer| Sumit Choudhary",
+   "channel": "Motorcar India",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "eXbyyYZdOl0",
+   "title": "DISC vs DRUM Brakes Which one is Better in TVS Jupiter ?",
+   "channel": "The Garhwal Biker",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "nq78skCzqAk",
+   "title": "Drum Brakes vs Disc Brakes system",
+   "channel": "ADP Unboxing",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

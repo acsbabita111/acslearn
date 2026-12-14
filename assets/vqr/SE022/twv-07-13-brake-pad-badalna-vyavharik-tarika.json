@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-13-brake-pad-badalna-vyavharik-tarika",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Rp3TpgfL30g",
+   "title": "Disc Pad Change Only /150 😱TVS Raider Disc pad Change at Home|| how to change Bikes disc pad",
+   "channel": "Gaurav's Life",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6df4vNd6DU",
+   "title": "Honda Shine Bs6💥Disc Brake Pad 😍Change | Ghar Me Kaise Fitting Kare ||",
+   "channel": "THE KHILADI RIDER.08",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "iCw_mvJ_Mf4",
+   "title": "How To Change Cycle Disc Brake Pads | Cycle Ka Disc Brake Pads Kaise Change Kare At Home.?",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "xLx7HaqkYiM",
+   "title": "Replace Front Brake Pad of Pulsar 150cc __",
+   "channel": "VNgardener",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "rfiv8iacex8",
+   "title": "how to replace brake pads",
+   "channel": "MasterMind Tech",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "muVf1J4QUBU",
+   "title": "cycle disc brake repair|how to change bicycle brake pads|cycle disc brake repair",
+   "channel": "The Gareeb Cyclist",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "D7PVE-QvsDA",
+   "title": "Pulsar Front Discpad Change|Disc Brake Problem|Bike का Discpad केसे change करते है",
+   "channel": "Your Mechanic Tv",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "vCU4M3uuiOg",
+   "title": "now Suzuki access disc brake pad change|disc brake pad dalne ka Sahi tarika| brake pad change",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "MSoGAfdMS5s",
+   "title": "How to change Dzire front disc brake pads | car front brake replacement | DIY",
+   "channel": "Auto Tales",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "6KJ-sdEIaeY",
+   "title": "Gaadi के break pad कब change करे ? brake shoe kab change kare brake pad thickness check",
+   "channel": "MotorCruz",
+   "duration_sec": 466,
+   "made_for_kids": false
+  }
+ ]
+}

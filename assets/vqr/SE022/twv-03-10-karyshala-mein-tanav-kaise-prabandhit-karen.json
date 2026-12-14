@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-03-10-karyshala-mein-tanav-kaise-prabandhit-karen",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "t5ID8iq1Y3E",
+   "title": "तनाव और चिंता कम कैसे करें? 🧘‍♂️ | Stress Relief Tips in Hindi | 7 आसान प्राकृतिक उपाय",
+   "channel": "ayurvediya bharat",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "8KxWDMSn0-I",
+   "title": "मानसिक तनाव से कैसे दूर रहें | How to overcome mental stress by Mahendra Dogney",
+   "channel": "Mahendra Dogney : Life coach",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "vvdibaxV-8k",
+   "title": "तनाव खत्म कैसे करें | #ytshorts #motivation #osho #hindishorts #oshomotivation",
+   "channel": "Epic Motivation ",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "C6DzzPsJUN8",
+   "title": "तनाव कम करने के आसान तरीके|तनाव कम कैसे करें? #stress Tanav kam Karen 100% #health talk Hindi",
+   "channel": "health talk hindi",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "nHc9PAFhQn8",
+   "title": "तनाव से छुटकारा कैसे पाएं? | Freedom from Stress | Sadhguru Hindi",
+   "channel": "Sadhguru Hindi",
+   "duration_sec": 337,
+   "made_for_kids": false
+  },
+  {
+   "id": "tH3eeteZWKg",
+   "title": "जीवन में तनाव कम कैसे करें? 🔥 Stress Management Tips in Hindi 2026 | मानसिक तनाव ",
+   "channel": "JoshPoint",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "sFo9oiZXuys",
+   "title": "तनाव दूर करने के उपाय | मानसिक तनाव कैसे कम करें | Stress Relief Tips in Hindi #Shorts",
+   "channel": "JAI BALAJEE AYURVED ",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "GqSzh28jWwA",
+   "title": "काम के तनाव को कैसे कम करें How to reduce work #stress #Mentalillness Mental Stress at work (Hindi)",
+   "channel": "EARTHSANATAN ",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "6xnKnySWz6E",
+   "title": "Mental Stress at work (Hindi) || काम से संबंधित तनाव को कैसे कम करें",
+   "channel": "MANSA Mental Health & Wellness",
+   "duration_sec": 475,
+   "made_for_kids": false
+  }
+ ]
+}

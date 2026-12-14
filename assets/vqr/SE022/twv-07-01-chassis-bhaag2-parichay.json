@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-01-chassis-bhaag2-parichay",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XltzrzXNE8o",
+   "title": "Hero Splendor Pro original chechis and body parts | Bike Restoration original parts 🏍️",
+   "channel": "SG Royal Work",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "MEM3ltr06l8",
+   "title": "Part-53 #vibewithvivek6 #suzuki #new #modification #dirtbike #series #restoration #old #bike #love",
+   "channel": "Vibe With Vivek",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "xrWhQm_uPec",
+   "title": "Hero का Original Parts No. से जाने किस Bike का होगा?",
+   "channel": "Rajdhani Auto Parts",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "wpaRNpWrWEU",
+   "title": "चेसिस नंबर से जाने गाड़ी कितनी पुरानी हैं? | Chassis Number will tell you the Vehicles Age |",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "d_PkUvzaWjI",
+   "title": "How To Paint Motorcycle Parts || Motorcycle All Parts Restoration",
+   "channel": "Pak Bike Repairing",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "rtmpeVWCNEs",
+   "title": "2026 बाइक स्पेयर पार्ट्स का बिजनेस कैसे शुरू करें ? | Bike Spare Parts Business ideas in Hindi",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 408,
+   "made_for_kids": false
+  }
+ ]
+}

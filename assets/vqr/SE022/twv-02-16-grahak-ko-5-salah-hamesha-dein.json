@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-16-grahak-ko-5-salah-hamesha-dein",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "U0ImBEoRlGE",
+   "title": "Bike के ये Safety Features आपको Accident से बचा सकते हैं 😱 | हर बाइक वाले को जानना चाहिए!",
+   "channel": "Auto Only",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "Zrqvl-YXJug",
+   "title": "14.9 Motorcycle Safety Tips Every Rider Should Know in Urdu/Hindi",
+   "channel": "SCIENCE SPEAKS",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "6JnyYhcNXI4",
+   "title": "Bike Safety Tips in Hindi | हेलमेट और सुरक्षित राइडिंग के जरूरी नियम! 🪖🏍️",
+   "channel": "bikelovers@786",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "yBqHDdfWecw",
+   "title": "🏍️ Bike Riding Safety Tips in Hindi | घर पर कोई आपका इंतजार कर रहा है! ❤️ | Ride Safe Stay Safe.",
+   "channel": "TravelTechnical",
+   "duration_sec": 318,
+   "made_for_kids": false
+  }
+ ]
+}

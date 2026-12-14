@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-14-brake-fluid-ki-jaanch-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "94xSyNhqhzA",
+   "title": "Bike Disc Brake Bleeding Process | Hydraulic Brake Se Air Kaise Nikale | Step by Step Guide in Hindi",
+   "channel": "Lazy Detailer’s Choice",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "i_mdNWjnD2M",
+   "title": "OLA S1 PRO Brake Fluid change/refilling at HOME!!",
+   "channel": "OLA INFINITY",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "lyZiEAraCV0",
+   "title": "How to Change Brake Oil Santro | Santro Brake Oil Flush process | saleem ki gali",
+   "channel": "saleem ki gali",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "LoYaueEONpE",
+   "title": "How To Bleed Motorcycle Brakes In Two Easy Ways | Bike Brake Bleeding Procedure & Importance",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "8hiD9zd8mx8",
+   "title": "Yamaha fzs v2 brake oil change | Yamaha fzs v2 disk brake oil price | Dot 4 brake fluid | #brakeoil",
+   "channel": "Utopian Days",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "3-HOEPh95pQ",
+   "title": "Car Brake Fluid Importance😳Brake oil क्यों जरुरी होता है?⚠️low Oil Symptoms🤔Alto CNG #sunnyforever",
+   "channel": "Sunny Forever",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "ONk4fv2cI0s",
+   "title": "When to change brake oil in car | car ka break oil kab change kare | Brake Fluid कब बदलना चाहिए ?",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "1hQuhdnLtrk",
+   "title": "🔧How to check and top up disc brake fluid in bike Royal enfield",
+   "channel": "Vivek jangra S",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

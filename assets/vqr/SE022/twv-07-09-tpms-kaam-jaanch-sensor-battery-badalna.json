@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-09-tpms-kaam-jaanch-sensor-battery-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FTqflw_pGGc",
+   "title": "🚙TPMS SENSOR Kahan Laga Hota hai, Kaise Kaam Karta Hai ??? Tyre Pressure Monitoring System Explain",
+   "channel": "Car Duniya",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "cCoHO8xGoMQ",
+   "title": "TPMS WARNING LIGHT GLOWING IN VICTORIS #B1A11 #B1A2C TPMS LEARNING PROCESS MARUTI SUZUKI ",
+   "channel": "Autoparts Info",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "uA3KBSupB-k",
+   "title": "HOW TPMS WORKS? TIRE PRESSURE MONITORING SYSTEM EXPLAINED",
+   "channel": "FREE EDUCATION ON AUTOMOBILE",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "838ZZUJTY5Y",
+   "title": "TPMS for Car India Under 3000 - Tyre Pressure Monitoring System for Car",
+   "channel": "My Motor Talks",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "i77T9KvOMH8",
+   "title": "TPMS FEATURE EXPLAINED IN MARUTI SUZUKI SMART PLAY PRO+ IN MARUTI SUZUKI NEW DAZZLING DZIRE",
+   "channel": "The MNP  Studio",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "qt503icV34s",
+   "title": "I installed external Car TPMS, is it worth or should you go with Internal TPMS?",
+   "channel": "Gogi Tech",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "k0rmJx5kNLc",
+   "title": "TPMS light glowing in cluster meter | tire pressure warning light blinking | लाइट क्यों आ रही है ?",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "gw9Yw9KdlxA",
+   "title": "JK Treel TPMS 2026 Unboxing and Installation | Best TPMS For Car 2026 | Internal TPMS",
+   "channel": "DiGi IndiA",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "UudxzaX9EnU",
+   "title": "Big Problem TPMS( Tire-pressure monitoring system) || No Warranty Claim || low Tyre pressure light",
+   "channel": "a2z car service",
+   "duration_sec": 570,
+   "made_for_kids": false
+  }
+ ]
+}

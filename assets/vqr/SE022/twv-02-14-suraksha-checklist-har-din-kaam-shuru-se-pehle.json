@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-14-suraksha-checklist-har-din-kaam-shuru-se-pehle",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NfdnZItdv80",
+   "title": "NEBOSH IGC l Best Safety Course l Job opportunity after NEBOSH l How to qualify NEBOSH IGC #safety",
+   "channel": "Reality&Dream",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "ouUVT1WHBvU",
+   "title": "Safety Officer Kaise Bane 2026? | Qualification, Course, Salary & Jobs Complete Guide",
+   "channel": "Safety with Sonu ",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "_mV_OnirK1M",
+   "title": "What Is a Fire Safety Course? | क्या फायर और सेफ्टी कोर्स करना चाहिए?",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "5eAh2sPomi0",
+   "title": "Welding Machine Inspection Checklist | Safety Officer Course | English + हिंदी | Arshad Jamil ",
+   "channel": "A.R Abroad Fire & Safety Institute ",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "q_rI1vBZWbM",
+   "title": "💡 HVAC Course (Chapter 3) | Tools और Safety की पूरी जानकारी #hvac #onlineclass ",
+   "channel": "Anshu Care Technical Institute",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "lx0e35czTOM",
+   "title": "How to Become a safety officer/ Qualification?/ Course?/ Skills?/ Salary? Safety officer कैसे बने?",
+   "channel": "EHS vlogs",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "tUWlNn7nHh0",
+   "title": "NEBOSH Course क्या है? 🔥 Fire & Safety में करियर कैसे बनाएं!",
+   "channel": "Growth Academy Pvt Ltd",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

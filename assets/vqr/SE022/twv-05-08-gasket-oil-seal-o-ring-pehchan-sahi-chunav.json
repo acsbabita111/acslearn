@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-08-gasket-oil-seal-o-ring-pehchan-sahi-chunav",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NNhonm6a7vk",
+   "title": "Piping Engineering : Making rubber gasket & o ring (Courtesy Raj & Co., Mob-8017543184, 9064368309)",
+   "channel": "GOURI SANKAR SAMANTA",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "wcDg_71yQm8",
+   "title": "Types of oil seal | Oil seal | Different types of oil seal | Type A,B,C,F oil seal | Gearbox Oilseal",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "YFUjPU2AARc",
+   "title": "How To Measure O-Ring Size । O-Ring का Size कैसे पता करें। O-Ring Size Calculation.",
+   "channel": "Industrial Solutions",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "RjyVzHBO11Q",
+   "title": "Types of Pipe Gasket in Hindi | Piping Supervisor Interview Questions | Gasket in Hindi | #Gasket",
+   "channel": "SoNu SiNgH Refinery",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

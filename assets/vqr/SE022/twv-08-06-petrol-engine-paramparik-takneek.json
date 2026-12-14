@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-06-petrol-engine-paramparik-takneek",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uQnu2pdv6oc",
+   "title": "[HINDI] 4 stroke Petrol Engine : Working | Animation | Construction | Components | Parts",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "-HPfyTm7tHA",
+   "title": "Petrol Engine Kaise Kaam Karta Hai? | 4 Stroke Petrol Engine Working in Hindi #petrolengine ",
+   "channel": "The Automobile Care ",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "V6I97ggzyPg",
+   "title": "How 4 Stroke Engine Works | Working of 4 Stroke IC Engine In Hindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fr38V9Za7iA",
+   "title": "Petrol Engine कैसे काम करता है, वीडियो में देखिए!!",
+   "channel": "Mohit Sagar",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Pp36h0yqwQ",
+   "title": "Car Engine Kaise Kaam Karta Hai? 🚗 | 3D Animation in Hindi",
+   "channel": "Machine Verse Hindi",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "w83sHjAlCKA",
+   "title": "पेट्रोल इंजन कैसे काम करता है",
+   "channel": "Project Work",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wn_xPjtflwI",
+   "title": "Diesel Engine  कैसे काम करता है ? 3D Animation",
+   "channel": "Techo Trust हिन्दी ",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "E6-j5YSAl9A",
+   "title": "Diesel Engine कैसे काम करता है? Diesel Engine working animation explanations in hindi.",
+   "channel": "Entropy of Mayank ",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "dTh_IoJn4xY",
+   "title": "Diesel Engine, कैसे काम करता है",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "pEuPwe2gcMI",
+   "title": "PETROL ENGINE 7 HP💥 INFORMATION K SATH💥FULL DETAILS VIDEO📞☎️9173703966☎️📞👑ROYAL MACHINERY👑 AHMEDABAD",
+   "channel": "ROYAL MACHINERY",
+   "duration_sec": 383,
+   "made_for_kids": false
+  }
+ ]
+}

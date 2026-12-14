@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-06-tyre-duniya-bhar-ke-prakar",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9MH0Wa7WXPE",
+   "title": "Which Bike Tyre is PERFECT for You? Zapper Y, Nylogrip Plus, MoGrip Meteor M Full Review (80/100-18)",
+   "channel": "Chanchal Tyre Guide ",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "4_Lcc9HnAyk",
+   "title": "best Rear tyre grip for bike //कौन सी ग्रीप का टायर ले // Rear tyre performance in hindi // rstyres",
+   "channel": "Rstyres Hindi",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Vut8l4JnAc",
+   "title": "कोनसा टायर अच्छा है बाइक के लिए | which is the best tyre for your bike | Best Tyre Front & Rear |",
+   "channel": "TYRE ALL THE BEST",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "jgSu1FlGg_I",
+   "title": "Splendor/HF Deluxe में कौनसा टायर लगवाएं? | Top Tyres for Best Mileage & Grip (2.75-18)",
+   "channel": "Automobile shiksha ",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "VgC1855tLxU",
+   "title": "गलती से भी MRF का ये गोटी टायर मत लगाना। MRF, Splendor Plus,Honda ,Yamaha ,Bajaj ,TVS etc",
+   "channel": "Mechanic Babu ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "5cYvAqyG4sY",
+   "title": "Best Bike Tyre Brand in India 2026| MRF vs JK Tyre vs CEAT vs Apollo | Bike Tyre comparison 2026",
+   "channel": "Smart Faisla",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "TzM_NU4TMg8",
+   "title": "Which Bike Tyres is Good For Indian Roads? - Normal Tyres VS OFF-Road Tyres",
+   "channel": "Bullet Guru",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "VpXFSZDTgy8",
+   "title": "BIKE  में किस Company के Tyres डालने चाहिए | Best bike Tyres for Indian Roads",
+   "channel": "TYRE ALL THE BEST",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "ED-IuLTJIGU",
+   "title": "Best Tyre For Bike कौन सा 🤔और कैसे चुने // MRF Mogrip 140/70 on 140/60 in Fz // Best OffRoading Tyre",
+   "channel": "Sheetal Rana Biker",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "js8lpMb_fNg",
+   "title": "Normal Tyre Vs Radial Tyre | कौनसे बेहतर ?",
+   "channel": "SR Motoworld",
+   "duration_sec": 437,
+   "made_for_kids": false
+  }
+ ]
+}

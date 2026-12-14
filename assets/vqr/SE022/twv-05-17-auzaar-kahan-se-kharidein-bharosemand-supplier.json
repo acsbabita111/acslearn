@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-17-auzaar-kahan-se-kharidein-bharosemand-supplier",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lGINq5VqazE",
+   "title": "Headware tools आपको इस दुकान में मिल जाएगा। वह भी कम दामों पर नया बिजनेस करना है तो देखो यह वीडियो",
+   "channel": "Dev smile and happy",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZOADFyIsJrw",
+   "title": "INGCO 152 PCS COMBO SET||CAR MECHANIC BIKE REPAIR के लिए BEST TOOL KIT ",
+   "channel": "Bhati Power tool",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "CxdOD4f1MUQ",
+   "title": "3 जबरदस्त Tool जो हर घर में होने चाहिए! 😱 | Bosch, Taparia & Stanley Tools Review",
+   "channel": "Tanu Superstar",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "og95EF1D37k",
+   "title": "ई-रिक्शा टोटो रिपेयरिंग टूल्स: हर मैकेनिक के लिए जरूरी, E-Rickshaw ToTo Repair Tools for Beginners",
+   "channel": "Arsh tools wala ",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "nJ47qjU5Tpo",
+   "title": "Bosch के ये Tools घर के काम के लिए कितने सही हैं? BOSCH RATCHET SOCKET SET & SCREWDRIVER SET",
+   "channel": "Tanu Superstar",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "-LGZ2TRjV8U",
+   "title": "AC Fridge Repair Me Kaun Kaun Se Tools Lagte Hain? | Complete Tools List With Price #actechnician ",
+   "channel": "Saurav technical service centre",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "T3HgRjKIKGA",
+   "title": "Bike all tools || new bike shop all tools  || Bike repair all Tools || best tools for bike repairing",
+   "channel": "Bunty Auto Repair",
+   "duration_sec": 354,
+   "made_for_kids": false
+  }
+ ]
+}

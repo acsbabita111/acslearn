@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-01-buniyaadi-haath-auzaar-suchi-pehchaan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J1gtvtJgRy4",
+   "title": "Special tools for motorcycle repair and maintenance | special purpose tools ( pulsar )",
+   "channel": "SAI REPAIR",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "oLRouxc6fRg",
+   "title": "AUTOMOBILE Bike servicing tools kit बाईक सर्विसिंग टुल्स किट I Tech Raaz",
+   "channel": "Tech Raaz",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "T3HgRjKIKGA",
+   "title": "Bike all tools || new bike shop all tools  || Bike repair all Tools || best tools for bike repairing",
+   "channel": "Bunty Auto Repair",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZOADFyIsJrw",
+   "title": "INGCO 152 PCS COMBO SET||CAR MECHANIC BIKE REPAIR के लिए BEST TOOL KIT ",
+   "channel": "Bhati Power tool",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "6GS9brQlNWY",
+   "title": "Bike 🏍️ New Workshop खोलने के लिए हमें कितना औजार खरीदना चाहिए , जाने इस वीडियो में",
+   "channel": "A S auto",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "HrsU1AzVNyk",
+   "title": "Tools की जानकारी हिंदी में",
+   "channel": "Satish Kumar Verma",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "pRR-_kLMlB4",
+   "title": "मोटरसाइकिल सर्विस के लिए कुछ जरूरी tool 🛠️",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "MXX86ilWEmI",
+   "title": "Cycle Repairing Tool Kit | Pura Cycle Kholne Wala Aujar Set..",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "JaZHBHeDDM4",
+   "title": "BS6 BIKE BEST TOOLS FOR MECHANIC 🏍️🔥🔥 | BS6 BIKE TOOLS AND PARTS VIDEO | FUEL PUMP TESTER ",
+   "channel": "SG Royal Work",
+   "duration_sec": 345,
+   "made_for_kids": false
+  }
+ ]
+}

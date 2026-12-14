@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-03-04-saathi-kaarigaron-se-vyavhar-team-bhavna",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ulLdi4va5Bs",
+   "title": "Improve Your Teamwork Skills In Hindi | Team के साथ Work करने की कला",
+   "channel": "Jeeto Success",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfExcFL5WT4",
+   "title": "Unique Technique to Build the Best Team in your Field Using the IDEA Formula | DEEPAK BAJAJ",
+   "channel": "DEEPAK BAJAJ",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vq7sPKRJ8Bs",
+   "title": "Personality or Team Work | अनदेखी अंजानी सी जाने वो कैसी होगी रे ! | Harshvardhan Jain",
+   "channel": "Harshvarrdhan Jain",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "ItaBIwqTWug",
+   "title": "New Power of teamwork/ पॉवर ऑफ टीम वर्क/Power of team work/Team Work",
+   "channel": "UNIQUE GURUKUL",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "-YqCGiluUuw",
+   "title": "How To Make World’s Most Successful Team | Gaur Gopal Das | Dr Vivek Bindra",
+   "channel": "Dr. Vivek Bindra: Motivational Speaker",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "prhP3L_Zcq4",
+   "title": "The Importance and Advantages of Teamwork (in Hindi) - By Dr. Manjusha Shrivastava | Lifeblyss",
+   "channel": "Lifeblyss Talent Training Academy",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "l_etwWhWZfc",
+   "title": "How to Build Great Team For Business With Full Information? - [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "oDzJIDGsqjE",
+   "title": "Team को टूटने से कैसे बचाये? Team Building in Network Marketing Business by Amit Dubey",
+   "channel": "Dr. Amit Dubey : Motivational Speaker",
+   "duration_sec": 588,
+   "made_for_kids": false
+  }
+ ]
+}

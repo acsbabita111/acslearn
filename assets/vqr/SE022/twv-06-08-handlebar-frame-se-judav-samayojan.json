@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-06-08-handlebar-frame-se-judav-samayojan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nsM2QsY2esM",
+   "title": "How to adjust bike Handle | Bike ka handle kaise adjust Kare | Discover, Splendor, Passion Pro etc .",
+   "channel": "Dear Car",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "MCG7NI62Hg4",
+   "title": "Apache RTR handle adjustment. आप सब लोग इन चक्करों में मत पढ़ना 😓😓",
+   "channel": "Gear Point 🏍️🏍️",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "UVVKtpuyE0E",
+   "title": "Hunter 350 Ka Handlebar Khud Se Kaise Adjust Kare | Saran Ka Chhora ",
+   "channel": "Saran Ka Chhora",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "becUKufjtV4",
+   "title": "bike ka handle sidha kaise kare 💯bike handle one side problem💯मोटरसाइकिल का हैंडल केसे सीधा करें",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6Z_1DTV9Os",
+   "title": "Kisi Bhi Bike Ka Handle Bar Sidha Kaise Kare Without Any Tool",
+   "channel": "Tuned Rider",
+   "duration_sec": 324,
+   "made_for_kids": false
+  }
+ ]
+}

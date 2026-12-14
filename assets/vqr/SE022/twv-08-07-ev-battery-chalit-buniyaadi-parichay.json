@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-07-ev-battery-chalit-buniyaadi-parichay",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0XcmfWtG3Iw",
+   "title": "Scooter  कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "3L272zUG_0Y",
+   "title": "How Power Transfers In Electric Scooter / Scooty Without An engine? | How Electric Scooter Works?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "G18rQVdLcUc",
+   "title": "Electric Scooter Controller Wiring Canection Details इनपुट आउटपुट को समझ लिया तो काम आसान #electric",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "_OqjU_0Yogs",
+   "title": "How Does an Electric Scooter Work? ⚡ 3D Animation Explained | Battery to Motor",
+   "channel": "How to work1",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "9mhbdBTHXyk",
+   "title": "Working Of Electric Scooter | How Electric Scooter works | In Hindi",
+   "channel": "How It Wok's",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "zOA3eQYmvb4",
+   "title": "Electric Scooter Technology: The Science Behind Electric Scooters | How Do Electric Scooters Work?",
+   "channel": "Autogineer",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "nfLw5SLvF_k",
+   "title": "Electric स्कूटी चलाना सीखो || How To Drive A Electric Scooty Step By Step For Beginners In Hindi",
+   "channel": "Bhanu Wag",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "tXYDaoNdSXU",
+   "title": "Electric स्कूटी चलाना सीखें|| Haw To Drive A Electric Scooty Step By Step For Beginners In Hindi ",
+   "channel": "Drive to learn all motors",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "fcl0AYQPSFg",
+   "title": "इलेक्ट्रिक स्कूटर कैसे काम करता है? पूरी टेक्नोलॉजी जानिए | How Electric Scooters Work",
+   "channel": "GLOBAL EV UPDATE",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "xEt7KfqZf4o",
+   "title": "5 मिनट में इलेक्ट्रिक स्कूटी चलाना सीखें | Scooty कैसे चलाएँ Step by Step | Excellent Vlog",
+   "channel": "Excellent News DK",
+   "duration_sec": 465,
+   "made_for_kids": false
+  }
+ ]
+}

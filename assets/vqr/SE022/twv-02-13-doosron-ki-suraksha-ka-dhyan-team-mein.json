@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-13-doosron-ki-suraksha-ka-dhyan-team-mein",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ce7RFAjqDB0",
+   "title": "Workplace Safety Tips in Hindi - What is Workplace Hazard ? / Workplace Safety Tips 2022",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "crYzfzzRv-o",
+   "title": "Electrical Safety TBT | Shock Can Kill | Safety for Workers | Workplace Electrical Safety ",
+   "channel": "Ehs information",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "fmwKgyqWUIk",
+   "title": "Housekeeping safety training || Benifits Of Good Housekeeping||Housekeeping at workplace|| TBT",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "ulLdi4va5Bs",
+   "title": "Improve Your Teamwork Skills In Hindi | Team के साथ Work करने की कला",
+   "channel": "Jeeto Success",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLEloPDGXQY",
+   "title": "Why Every Worker Must Attend Toolbox Talk (TBT)? | Workplace Safety",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSS0h9J54XE",
+   "title": "Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi",
+   "channel": "Safety Jankari",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "4iq8pRnecKs",
+   "title": "Workplace Safety in Hindi || Workplace Hazard and Safety || Safety Motivation #safetecheducation",
+   "channel": "Ajeet Yadav Defender",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "LO7TJbqEVsk",
+   "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "665-7NhmUyA",
+   "title": "अपने Team को Inspire करो Control नहीं | Business Strategy",
+   "channel": "Gurukul Business School ",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "0M3eQOCVAM0",
+   "title": "What is the 5s || What is 5s in hindi || 5s kya hai || Safety training about 5s || TBT conduct",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 332,
+   "made_for_kids": false
+  }
+ ]
+}

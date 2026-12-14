@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-04-engine-ke-prakar-single-twin-v-twin",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hmnSj4fozzo",
+   "title": "Different Types Of Motorcycle Engines - Which Is Better? | आपके बाइक में कौन सा इंजन हैं?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "ujribUlz380",
+   "title": "Good Looking V-Twin 300cc Motorcycle with Punch of Power | QJ SRV 300 in Hindi",
+   "channel": "King Indian",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "mgzKoflygQs",
+   "title": "single cylinder engine vs dual cylinder engine",
+   "channel": "A2Y motoride",
+   "duration_sec": 315,
+   "made_for_kids": false
+  }
+ ]
+}

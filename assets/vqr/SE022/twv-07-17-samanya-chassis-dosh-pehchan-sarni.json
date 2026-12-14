@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-07-17-samanya-chassis-dosh-pehchan-sarni",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pI2FFvBzcZ0",
+   "title": "bike chassis problem solve",
+   "channel": "Jakir Bike Repair",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "XvLHHrE_lhE",
+   "title": "How to Repair Splendor bike Chassis & All bike's /by Akram.modifications",
+   "channel": "AKROMO",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "becUKufjtV4",
+   "title": "bike ka handle sidha kaise kare 💯bike handle one side problem💯मोटरसाइकिल का हैंडल केसे सीधा करें",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "wl_mkmBUR40",
+   "title": "how to bike suspension bush replacement, bike rear suspension problem, bike वाइब्रेशन problem solved",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 469,
+   "made_for_kids": false
+  }
+ ]
+}

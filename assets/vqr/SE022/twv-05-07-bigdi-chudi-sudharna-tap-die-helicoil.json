@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-07-bigdi-chudi-sudharna-tap-die-helicoil",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FfkS4mwXleM",
+   "title": "नट बोल्ट के चूड़ी बनाना रिपेर करना सीखें | nut bolt thread repair | Nut bolt churi repair | Imtiyaz",
+   "channel": "Mechanical Technician",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "9n3I-OE52oc",
+   "title": "खराब थ्रेड को कैसे ठीक करें | thread repair bit | how to repair damaged bolt threads",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "zTdm-yOC1oU",
+   "title": "⚠️Tap Die Set M3-M12 Screw Thread | Threading Tap wrench | drilling and tapping holes | Diy Work⚠️",
+   "channel": "Online Tachnical Helper ",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "7Ew2UMJTjN8",
+   "title": "How to know Helicoil Tap | tap size & drill size | calculate taping feed in cnc machine #cnc_machine",
+   "channel": "Technical Rajib ",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "7SwVOLlzs-8",
+   "title": "TAP AND DIE IN HINDI ||Tapping Process|| Types of Taps #tapping #tap #fitter #iti #turner #machinist",
+   "channel": "Technical Shiksha",
+   "duration_sec": 501,
+   "made_for_kids": false
+  }
+ ]
+}

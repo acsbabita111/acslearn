@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-10-karyshala-safai-phislan-se-bachav",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "b0WzOeMqmg0",
+   "title": "What is 5S? | 5S Kya Hai & 5S Ke Bare Mein Poori Jankari | 5S Method Explained",
+   "channel": "Safety Course Gyan",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "7P2VRgncf9s",
+   "title": "5S Concept Explained in Hindi | 5S Concept Kya Hai (NIMI Book Based)| (ITI/Diploma)",
+   "channel": "Gangs of Fitter",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "I9FdrSw4YZo",
+   "title": "5S Kya Hai? | 5S Explained in Hindi | Sort, Set, Shine, Standardize, Sustain | Fire & Safety",
+   "channel": "Safety Nova",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q-SXyEF0VJg",
+   "title": "5S Training in Hindi 2026 | Workplace Smart Banane Ka Secret (ITI Students Must Watch)",
+   "channel": "Smart Skills Learning Hub",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q9ehkWcqUxc",
+   "title": "5S Method in Hindi | 5S के 5 Steps with Practical Workplace Example | Safety & Housekeeping",
+   "channel": "Easy Safety",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "gZH4vP1U60g",
+   "title": "5S kya hota hai || What is 5S",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gle9mHSSQ3w",
+   "title": "5S , What is 5S | 5S kya hota hai, 5S in hindi | 5S meaning",
+   "channel": "Grow with Tania Thakur",
+   "duration_sec": 388,
+   "made_for_kids": false
+  }
+ ]
+}

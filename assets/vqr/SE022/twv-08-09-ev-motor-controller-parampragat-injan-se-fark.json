@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-09-ev-motor-controller-parampragat-injan-se-fark",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G18rQVdLcUc",
+   "title": "Electric Scooter Controller Wiring Canection Details इनपुट आउटपुट को समझ लिया तो काम आसान #electric",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "ljFMfh1rvUE",
+   "title": "Hub Motor Controller full connection, 36v 350watts kit Motor full controller setup video",
+   "channel": "Myinnovation",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "TFUdvOMolZ4",
+   "title": "Unboxing 48v 1000W BLDC Controller || कंट्रोलर के सभी वायर को जाने || Best Controller For EV ||",
+   "channel": "Wasi Tech",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "FuTyrrfMFNo",
+   "title": "Powerful 1500 watt 12 inch hub motor kit for scooty",
+   "channel": "Game Changer",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "cV9kwG3PnIc",
+   "title": "10Inch 24V 350W Hub Motor Kit Unboxing & Testing | Best for Electric Scooter | ",
+   "channel": "GANG CYCLE KING",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "mGrr2RxdR-E",
+   "title": "48/60/72V 1000w. pure sine wave controller #sinewave #lithium #electric #scooty #wiring",
+   "channel": "Sagar Electro tech",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "YvZt8SZj3Ww",
+   "title": "BLDC explained in HINDI {Science Thursday}",
+   "channel": "science to technology",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "_K69IhL-zLA",
+   "title": "bldc /hub motor/ 1500w bldc controller/ electric motorcycle/ 48 volt hub motor/hindi/urdu",
+   "channel": "DN  solar energy ",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "T-zkquw3sOM",
+   "title": "how to rewind hub motor | क्या आप सीखना चाहेंगे कि बीएलडीसी मोटर को रिवाइंड कैसे करें? | #escooter",
+   "channel": "pspowers",
+   "duration_sec": 371,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-04-03-paise-ka-hisaab-na-rakhna-teesra-karan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9_d5qgVaQr4",
+   "title": "Dukhan Ka Hisab Kaise Rakhe | How to maintenance Day Book of Shop 🏬",
+   "channel": "Accounting Solutions",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "e8gUxTQ8d-w",
+   "title": "Daily Cash Book Excel में: दुकान का हिसाब 1 मिनट में! बॉस हैरान 😲",
+   "channel": "Excelwood",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "ylXul3ZlXoI",
+   "title": "काश! ये वीडियो हर दुकानदार देख लेता 😮 | दुकान का पूरा हिसाब-किताब सीखें | Business Guide Hindi",
+   "channel": "MindShift Hindi",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "PArNT_suuS4",
+   "title": "दुकान में हिसाब किताब कैसे किया जाता है किराना स्टोर में केलकुलेटर से GOVIND NAULEJ",
+   "channel": "GOVIND NAULEJ",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "APOlVWQweIM",
+   "title": "Dukan ka hisab kitab kaise rakhe||How to maintain shop register||Cosmetic business ideas||",
+   "channel": "Monaveer Lifestyle",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "ghIis0fw09Q",
+   "title": "दुकान का हिसाब करना सीखें | जीवन भर नहीं भूलेंगे | kilogram aasani se shikhe",
+   "channel": "Best Study In Hindi",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "OhbbK5Edm0A",
+   "title": "हिसाब चुटकी में | Tricky Calculation Easy Steps | KIRANA KING 👑",
+   "channel": "Kisse Kahaniya Vlogs",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "D7c3_2BR_Do",
+   "title": "मारवाड़ी व्यापारी का हिसाब-किताब सीख लो, दुकान का नुकसान कम हो जाएगा! 💰 | Marwadi Business Secrets",
+   "channel": "NITIN WEALTH CRAFT ",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "PTGqdBkfuO4",
+   "title": "किराना दुकान मे रोजाना अलग पैसे कैसे निकाले | How to saving dayli in kirana dukan",
+   "channel": "Aman vlog 755",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "_kN1wEnvGRg",
+   "title": "Daily Kharcha Ka Hisab Mobile Se Kaise Rakhe? 💰 Best Expense Tracker Apps 2026",
+   "channel": "BNR Universe",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

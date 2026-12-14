@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-03-09-apne-kaam-par-garv-peshewar-pehchaan",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jn8QVBAAkbY",
+   "title": "Automobile Mechanic Course Overview | Best Automobile Training in India | Car Mechanic Repair Course",
+   "channel": "Hi-Tech Automotive Skills Development Academy ",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "lAS1ltZlgC0",
+   "title": "ITI Mechanic Auto Electrical & Electronics से कैसे लें अच्छी जॉब और सैलरी? जानें ! Complete Guidance",
+   "channel": "ShramIN Shala",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "cohWpHaGPfA",
+   "title": "tractor mechanic kaise bane | iti tractor mechanic trade | ट्रेक्टर मैकेनिक कैसे बने",
+   "channel": "Prabhakar Life and Tips",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "f9azr-UH69Q",
+   "title": "ITI Mechanical Course Details in Hindi क्या है?  Fees, Job, Salary, Admission",
+   "channel": "STUDY POINT & CAREER-RAIPUR",
+   "duration_sec": 446,
+   "made_for_kids": false
+  }
+ ]
+}

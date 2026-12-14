@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-05-12-battery-tester-tyre-pressure-gauge",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GzLm_cGtj-c",
+   "title": "Onelap Tyrechek Tyre Pressure Gauge Review 2025 | Best Digital Gauge for Car & Bike in India",
+   "channel": "Pawan Kaimriwala",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "fJ3tftQeEfg",
+   "title": "OneLap Tyre Pressure Gauge Digital Meter – Honest Review and Testing!",
+   "channel": "Bike And Car Care",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "2M5eoNyhA2M",
+   "title": "AGARO Galaxy Cordless Tyre Inflator | Best Car & Bike Air Pump Review | up to 150 PSI",
+   "channel": "Tech On Trend",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "G5auBvTFLC4",
+   "title": "Manual vs Electric Tyre Inflator कौन सा है BEST? सच जानकर हैरान हो जाओगे!",
+   "channel": "Tanu Superstar",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "1gUYVvZ9JQw",
+   "title": "Best Tyre Pressure Gauge for Car & Bike in India 2025 | Digital Air Pressure Checker Explained",
+   "channel": "Auto officials india ",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "PTrZ8vLp7EU",
+   "title": "best digital tyre pressure gauge review | KeepCart Digital Tyre Pressure Gauge 150 PSI",
+   "channel": "Review King",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "LsVSBQe5iqI",
+   "title": "UN1QUE PT400 Tyre Inflator for Car || Portable Air Compressor with Digital Tyre Pressure Gauge",
+   "channel": "Tanu Superstar",
+   "duration_sec": 459,
+   "made_for_kids": false
+  }
+ ]
+}

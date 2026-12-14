@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-02-09-petrol-indhan-ke-paas-aag-se-bachav",
+ "language": "hi",
+ "checked_on": "2026-12-15",
+ "expires_on": "2027-01-14",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Vc7ZqtGNmTY",
+   "title": "😡Why DON'T YOU Learn to use Fire Extinguisher?",
+   "channel": "Professor Of How",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "YK2w4YmQ80g",
+   "title": "जानिए कितनी तरह के होते हैं आग बुझाने वाले सिलेंडर",
+   "channel": "AUV",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "kPzaCo0dMnI",
+   "title": "What is Fire Triangle in Hindi|अग्नि त्रिकोण हिंदी में | Scout camp tips",
+   "channel": "ALL ABOUT SCOUTING",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "sO1vtPwM9aY",
+   "title": "Triangle of Fire Explained in Hindi | Heat, Fuel, Oxygen Se Aag Kaise Control Kare?",
+   "channel": "National Fire Safety Institute Vadodara",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "ouO_euescDA",
+   "title": "फायर सिलेंडर (अग्निशामक यंत्र) से जुड़ी जानकारी || A B C D Fire Extinguisher works and uses",
+   "channel": "Electrical Dost",
+   "duration_sec": 499,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6kRtoP2K_I",
+   "title": "आग कितने प्रकार की होती है? | Types of Fire Explained in Hindi/#fire#safety #pksirfiresafety #fire",
+   "channel": "PK Sir Fire Safety (PKFSI Institute)",
+   "duration_sec": 383,
+   "made_for_kids": false
+  }
+ ]
+}
