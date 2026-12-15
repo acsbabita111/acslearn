@@ -28,8 +28,8 @@
    6) हर भूमिका का पूरा नियम-पाठ उसकी अपनी rules-consent-*.html फ़ाइल में — यहाँ सिर्फ़ फ़ाइल-नाम व Step-3 खाने।
 ===================================================================== */
 window.ACS_ROLES = {
-  version: "2.3",
-  updated: "18 July 2026",
+  version: "2.4",
+  updated: "15 December 2026",
 
   /* ---- Learner-समूह (login सिर्फ़ ID+Password) — फ़िलहाल 3, research से बदल सकता है ---- */
   learnerKeys: ("student jobseeker entrepreneur").split(" "),
@@ -77,6 +77,9 @@ window.ACS_ROLES = {
     F.docPhoto = { id:"doc_photo", accept:"image/*", required:true, hi:"आपका प्रोफ़ेशनल फ़ोटो (पासपोर्ट-साइज़)", en:"Your professional photo (passport-size)" };
     F.docGuardianConsent = { id:"doc_guardian_consent", accept:"image/*,.pdf", required:false, showWhenMinor:true,
       hi:"Guardian की लिखित सहमति (18 से कम उम्र पर)", en:"Guardian written consent (if below 18)" };
+    /* [GUARDIAN-15DEC] Founder 15-Dec-2026: 18 से कम हर भूमिका — अभिभावक के साथ लाइव संयुक्त सेल्फ़ी (समय की मुहर के साथ) */
+    F.docGuardianSelfie = { id:"doc_guardian_selfie", accept:"image/*", live:true, required:true, showWhenMinor:true,
+      hi:"आपकी और अभिभावक की साथ में लाइव सेल्फ़ी (अभी कैमरे से, 18 से कम उम्र पर अनिवार्य)", en:"Live selfie of you with your guardian, taken now (mandatory under 18)" };
     F.docLicense = { id:"doc_license", accept:"image/*,.pdf", required:true, hi:"eMigrate/RA लाइसेंस की प्रति", en:"Copy of eMigrate/RA license" };
     F.docPremisesPhoto = { id:"doc_premises_photo", accept:"image/*", required:true, hi:"केंद्र/वर्कशॉप के भवन का फ़ोटो", en:"Photo of Center/Workshop premises" };
     /* संस्था-सत्यापन दस्तावेज़ (Founder-आदेश 14-Jul-2026): मालिक के दस्तावेज़ + संस्था का अलग सत्यापन।
@@ -152,6 +155,7 @@ window.ACS_ROLES = {
         documents: [ F.docPhoto,
           { id:"doc_guardian_id", accept:"image/*,.pdf", required:true, showWhenMinor:true,
             hi:"अभिभावक (Guardian) का पहचान-पत्र — 18 से कम उम्र पर अनिवार्य", en:"Guardian's photo-ID — mandatory under 18" },
+          F.docGuardianSelfie,
           { id:"doc_photo_id1", accept:"image/*,.pdf", required:true, showWhenAdult:true,
             hi:"अपना फ़ोटो पहचान-पत्र (जैसे Aadhaar) — 18+ पर अनिवार्य", en:"Your photo-ID (e.g. Aadhaar) — mandatory 18+" } ]
       },
@@ -369,7 +373,7 @@ window.ACS_ROLES = {
           { id:"referring_officer", type:"text", required:true, hi:"संदर्भ-अधिकारी का नाम", en:"Referring Officer" },
           { id:"duration_months", type:"number", min:1, max:24, required:true, hi:"इंटर्नशिप-अवधि (महीने)", en:"Internship Duration (months)", hint_hi:"1 से 24 महीने" },
           F.address, F.emergencyContact1, F.emergencyContact2 ],
-        documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature, F.docGuardianConsent ]
+        documents: [ F.docPhoto, F.docPhotoId1, F.docPhotoId2, F.docMatric, F.docHighestEdu, F.docExperience, F.docSignature, F.docGuardianConsent, F.docGuardianSelfie ]
       }
     ];
   })(),

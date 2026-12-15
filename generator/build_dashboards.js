@@ -224,7 +224,7 @@ function P_PAY(extra){
     '<div class="ph">💳 मेरे भुगतान</div>' +
     '<div class="pd">paid सिर्फ़ ये 6 सेवाएँ: छपने-योग्य अभिरुचि-रिपोर्ट · offline प्रशिक्षण · workshop apprenticeship · ' +
     'counselor सलाह · विदेश-एजेंट connection · शिक्षक का online कोर्स (live या recorded)। बाक़ी सब हमेशा मुफ़्त: पढ़ना, जुड़ना, देखना।</div>' +
-    '<div class="pd"><b>सालाना सदस्यता:</b> इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ' +
+    '<div class="pd"><b>गोल्डन बैज:</b> इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ' +
     '₹100 का टेस्ट-चांस और ₹125 का प्रमाण पत्र या रिपोर्ट बिना सदस्यता भी मिलते हैं।</div>' +
     '<div class="pd">ACS के अपने online कोर्स हमेशा मुफ़्त हैं।</div>' +
     (extra || '') +
@@ -241,8 +241,8 @@ const P_COUNSEL = (
     'ज़रूर मिलती है — फिर booking। booking रद्द करने पर (1 घंटा पहले तक) 90 प्रतिशत वापसी — चाहे आप रद्द करें या counselor।</div>' +
     '<div class="note">counselor-सूची (नाम · fees) यहाँ तभी दिखेगी जब उनका RM भौतिक-सत्यापन व approval पूरा होगा — ' +
     'बिना सत्यापन कोई नाम portal पर नहीं दिखता (प्रदर्शन-नियम)।</div>' +
-    '<div class="pd" style="margin-top:14px"><b>🧭 अभिरुचि-परीक्षण:</b> बिना सक्रिय Golden Pass के पूरा परीक्षण ₹100 प्रति प्रयास; ' +
-    'सक्रिय Golden Pass के साथ पूरा अभिरुचि-परीक्षण 365 दिन असीमित मुफ़्त। ' +
+    '<div class="pd" style="margin-top:14px"><b>🧭 अभिरुचि-परीक्षण:</b> बिना सक्रिय गोल्डन बैज के पूरा परीक्षण ₹100 प्रति प्रयास; ' +
+    'सक्रिय गोल्डन बैज के साथ पूरा अभिरुचि-परीक्षण 365 दिन असीमित मुफ़्त। ' +
     'नतीजा मुफ़्त दिखता है और आपके फ़ोन में ही रहता है — कोई अलग शुल्क नहीं। चाहें तो छपने-योग्य अभिरुचि-रिपोर्ट (PDF: Print/WhatsApp) ₹125 में — हर नए नतीजे की अपनी ₹125 रिपोर्ट।</div>' +
     '<a class="abtn ok" style="display:inline-block;text-decoration:none;margin:6px 0" href="/aptitude-test.html" data-href-en="/en/aptitude-test.html">📝 अभिरुचि-परीक्षण शुरू/जारी करें</a>' +
     '<div id="apt-last-report-status" class="note">पिछली रिपोर्ट जाँची जा रही है…</div>' +
@@ -277,18 +277,18 @@ const P_JOBS = (
     'कुशल-स्तर से ऊपर बढ़ने पर दो दरवाज़े खुलते हैं — अपना काम शुरू करना (मालिक) या ACS-उस्ताद बनकर सिखाना।</div>' +
     '<div class="pd"><b>विदेश-रोजगार के पक्के नियम:</b> agent को आप कुछ नहीं देते — उसका commission नियोक्ता (employer) से आता है; ' +
     'आप सिर्फ़ ACS को platform-fee देते हैं। eMigrate पंजीकरण अनिवार्य। नियोक्ता से संपर्क सिर्फ़ dashboard से — बाहर के वादों पर भरोसा न करें।</div>' +
-    '<div class="pd">ℹ️ उम्र-नियम: job-तैयारी 16 साल से; असली job व joining 18 साल से (16 से 18 पर Guardian की सहमति ज़रूरी)।</div>' +
+    '<div class="pd">ℹ️ उम्र-नियम: सदस्यता और job-तैयारी 10 साल से; असली job व joining 18 साल से (18 से कम पर अभिभावक की सहमति ज़रूरी)।</div>' +
     '<div class="note">नियोक्ता की माँग-सूची (कौन-सा काम · कितने अवसर · देश-विदेश) approval-श्रृंखला चालू होने पर यहीं दिखेगी।</div>' +
     '<span class="soon">नौकरी-सूची इंजन अगले दौर में</span>' +
     '</div>');
 
 const P_BADGE = (
-    '<div class="pcard panel" id="pnl-badge" data-nav="✅ Green Tick badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ सालाना सदस्यता: Verified Badge (Green Tick)</div>' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 सालाना सदस्यता (गोल्डन बैज)" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 सालाना सदस्यता: एक गोल्डन बैज</div>' +
     '<div class="pd">रजिस्ट्रेशन मुफ़्त है। कोई सेवा लेने (जैसे job के लिए apply, offline प्रशिक्षण, सलाह) के लिए यह सालाना सदस्यता ज़रूरी है। ' +
-    '₹100 का टेस्ट-चांस और ₹125 की रिपोर्ट बिना सदस्यता भी मिलती है। न्यूनतम उम्र 18; कोई उम्र-जोड़ नहीं, सीधा रेट।</div>' +
+    '₹100 का टेस्ट-चांस और ₹125 की रिपोर्ट बिना सदस्यता भी मिलती है। 18 साल से कम उम्र पर हर कम साल के लिए 12 प्रतिशत छूट (10 साल पर सिर्फ़ 12 रुपये)। नौकरी-प्रशिक्षु और उद्यमी के लिए न्यूनतम उम्र 10 साल।</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
-    '<div class="note">वापसी-नियम: सत्यापन से पहले रद्द करें तो 90 प्रतिशत वापस (10 प्रतिशत processing); badge बनने के बाद = ' +
+    '<div class="note">वापसी-नियम (एक ही): हमारी गलती हो तो 100 प्रतिशत वापस; बाक़ी हर हाल में भुगतान-वापसी = ' +
     '(पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
@@ -307,7 +307,7 @@ const P_BADGE = (
     '<div id="badgePinRow" class="pd" style="display:none">📮 अपने घर का 6-अंकों का पिन कोड लिखें — RM की जाँच के लिए ज़रूरी: ' +
     '<input id="badgePin" inputmode="numeric" maxlength="6" placeholder="जैसे 851201" ' +
     'style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:150px;margin-left:6px"></div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">✅ बैज के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 
@@ -315,9 +315,9 @@ const P_BADGE = (
    RM-क़तार नहीं (भुगतान = तुरंत सक्रिय), रंग गोल्डन। id वही (साझा बैज-इंजन चले);
    पिन-row जान-बूझकर नहीं — Golden में क्षेत्र-भेद लागू नहीं। */
 const P_BADGE_GOLD = (
-    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 Golden Badge" style="grid-column:1/-1">' +
-    '<div class="ph">🏅 Student Golden Badge</div>' +
-    '<div class="pd">पढ़ना मुफ़्त है। कोई सेवा लेने (जैसे केंद्र या workshop में सीखना, सलाह) के लिए Golden Pass (Student Golden Badge) ज़रूरी है; यही विद्यार्थी की सालाना सदस्यता है। सक्रिय Golden Pass के साथ पूरा अभिरुचि-परीक्षण ' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 गोल्डन बैज" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 गोल्डन बैज</div>' +
+    '<div class="pd">पढ़ना मुफ़्त है। कोई सेवा लेने (जैसे केंद्र या workshop में सीखना, सलाह) के लिए गोल्डन बैज ज़रूरी है; यही विद्यार्थी की सालाना सदस्यता है। सक्रिय गोल्डन बैज के साथ पूरा अभिरुचि-परीक्षण ' +
     '365 दिन असीमित मुफ़्त — जितनी बार चाहें दें, नतीजा मुफ़्त देखें। छपने-योग्य अभिरुचि-रिपोर्ट (PDF) ₹125 में — मर्ज़ी हो तो लें।</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> सबके लिए सीधा 300 रुपये — गाँव/क़स्बा/महानगर का भेद नहीं। ' +
     '18 से कम उम्र पर छूट: हर कम-वर्ष पर 12 प्रतिशत — जैसे 10 वर्ष = 12 रुपये · 14 वर्ष = 156 रुपये · ' +
@@ -338,7 +338,7 @@ const P_BADGE_GOLD = (
     '<button class="abtn ok" id="refGiftBtn" type="button">🎁 भेजें</button></div>' +
     '<div id="refMsg" class="msg"></div>' +
     '<div id="badgeStatus" class="note">स्थिति जाँची जा रही है…</div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 Golden Badge के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 
@@ -347,8 +347,8 @@ const P_BADGE_GOLD = (
    RM की क़तार नहीं (server: enqueueBadgeRM में MEMBER_NOW_ROLES)। उद्यमी पर 18 से कम उम्र की छूट (विद्यार्थी वाला सूत्र, न्यूनतम 16)। */
 function P_MEMBER_NOW(kind){
   return (
-    '<div class="pcard panel" id="pnl-badge" data-nav="💳 सालाना सदस्यता" style="grid-column:1/-1">' +
-    '<div class="ph">💳 सालाना सदस्यता</div>' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 गोल्डन बैज" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 गोल्डन बैज</div>' +
     '<div class="pd">रजिस्ट्रेशन मुफ़्त है। कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है।</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
     (kind === "entrepreneur" ?
@@ -371,7 +371,7 @@ function P_MEMBER_NOW(kind){
     '<button class="abtn ok" id="refGiftBtn" type="button">🎁 भेजें</button></div>' +
     '<div id="refMsg" class="msg"></div>' +
     '<div id="badgeStatus" class="note">स्थिति जाँची जा रही है…</div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">💳 सदस्यता के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 }
@@ -456,14 +456,14 @@ const P_TU_EARN = (
     '</div>');
 
 const P_TU_BADGE = (
-    '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ सालाना सदस्यता: Verified Badge</div>' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 गोल्डन बैज" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 गोल्डन बैज</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर।</div>' +
     '<div class="pd"><b>ज़रूरी:</b> सेवा बेचने (पढ़ाना, सिखाना, सलाह) के लिए यह सालाना सदस्यता ज़रूरी है। हर उम्र पर यही दर, उम्र वाली फ़ीस नहीं। ' +
     'भुगतान के बाद RM जाँच करेंगे; जाँच पूरी होने पर सदस्यता चालू होगी और सत्यापित का निशान मिलेगा। ' +
     'नवीनीकरण हर साल 1 अप्रैल से 31 मार्च के हिसाब से; नवीनीकरण-खिड़की 1 से 25 मार्च।</div>' +
-    '<div class="note">वापसी-नियम: सत्यापन से पहले रद्द करें तो 90 प्रतिशत वापस (10 प्रतिशत processing); ' +
-    'badge बनने के बाद = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
+    '<div class="note">वापसी-नियम (एक ही): हमारी गलती हो तो 100 प्रतिशत वापस; बाक़ी हर हाल में ' +
+    'भुगतान-वापसी = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
     'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
@@ -481,7 +481,7 @@ const P_TU_BADGE = (
     '<div id="badgePinRow" class="pd" style="display:none">📮 अपने घर का 6-अंकों का पिन कोड लिखें — RM की जाँच के लिए ज़रूरी: ' +
     '<input id="badgePin" inputmode="numeric" maxlength="6" placeholder="जैसे 851201" ' +
     'style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:150px;margin-left:6px"></div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">✅ बैज के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 
@@ -748,13 +748,13 @@ function P_INST_VERIFY(extra, opts){
 }
 
 const P_INST_BADGE = (
-    '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ सालाना सदस्यता: Verified Badge (संस्था-स्तर)</div>' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 गोल्डन बैज" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 गोल्डन बैज (संस्था-स्तर)</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर। ' +
     'यह संस्था-स्तर की सदस्यता है, <b>उम्र-fee नहीं लगती</b>। सेवा बेचने (प्रशिक्षण, कोर्स की फीस) के लिए यह सालाना सदस्यता ज़रूरी है। ' +
     'भुगतान के बाद RM जाँच करेंगे; जाँच पूरी होने पर सदस्यता चालू होगी और सत्यापित का निशान मिलेगा।</div>' +
     '<div class="note">नवीनीकरण हर साल 1 अप्रैल से 31 मार्च के हिसाब से — खिड़की 1 से 25 मार्च। ' +
-    'वापसी: सत्यापन से पहले 90 प्रतिशत; badge बनने के बाद = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
+    'वापसी (एक ही नियम): हमारी गलती हो तो 100 प्रतिशत; बाक़ी हर हाल में भुगतान-वापसी = (पूरी फीस में से 30 प्रतिशत काटकर) × बचे दिन ÷ 365।</div>' +
     '<div class="ph" style="margin-top:14px">🤝 referral (जान-पहचान से जोड़ो, इनाम पाओ)</div>' +
     '<div class="pd">भुगतान से पहले नीचे referral-code भर सकते हैं (वैकल्पिक) — लाने वाले का ACS-नंबर। ' +
     'इनाम-सूत्र: दोनों के बैज-शुल्क में से कम वाले का एक-तिहाई। सीमा: बैज के पहले 3 सप्ताह में, हर सप्ताह 1 (स्वयंसेवक असीमित)।</div>' +
@@ -772,7 +772,7 @@ const P_INST_BADGE = (
     '<div id="badgePinRow" class="pd" style="display:none">📮 अपने घर का 6-अंकों का पिन कोड लिखें — RM की जाँच के लिए ज़रूरी: ' +
     '<input id="badgePin" inputmode="numeric" maxlength="6" placeholder="जैसे 851201" ' +
     'style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:150px;margin-left:6px"></div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">✅ बैज के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 
@@ -909,7 +909,7 @@ const P_EMP_FIND = (
     '<div class="pcard panel" id="pnl-find" data-nav="🧑‍🔧 worker खोज" style="grid-column:1/-1">' +
     '<div class="ph">🧑‍🔧 worker/job-seeker खोज</div>' +
     '<div class="pd">dashboard से जुड़े job-seekers खोजना। job के लिए apply वही job-seeker कर सकते हैं, ' +
-    'जिनकी सालाना सदस्यता (Green Tick) सक्रिय है।</div>' +
+    'जिनकी सालाना सदस्यता (गोल्डन बैज) सक्रिय है।</div>' +
     '<div class="pd"><b>पक्के नियम:</b> हर संपर्क सिर्फ़ dashboard के माध्यम से — बाहर के रास्ते नहीं। ' +
     'worker से आदरपूर्ण व सेवा-भाव का व्यवहार अनिवार्य है। worker/job-seeker की निजी जानकारी ' +
     'किसी बाहरी platform पर साझा करना मना है (DPDP)।</div>' +
@@ -919,7 +919,7 @@ const P_EMP_FIND = (
 const P_EMP_ZERO = (
     '<div class="pcard panel" id="pnl-zerofee" data-nav="🆓 शून्य-शुल्क नियम" style="grid-column:1/-1">' +
     '<div class="ph">🆓 शून्य-शुल्क नियम (अत्यंत महत्वपूर्ण)</div>' +
-    '<div class="pd">आपके लिए ACS पर रजिस्ट्रेशन पूरी तरह <b>मुफ़्त</b> है; कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (💳 सालाना सदस्यता पैनल)। और सबसे बड़ा नियम: ' +
+    '<div class="pd">आपके लिए ACS पर रजिस्ट्रेशन पूरी तरह <b>मुफ़्त</b> है; कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (🏅 गोल्डन बैज पैनल)। और सबसे बड़ा नियम: ' +
     '<b>worker या job-seeker से किसी भी प्रकार का शुल्क लेना पूरी तरह निषिद्ध है</b> — ' +
     'job दिलाने के बदले वसूली गंभीर नियम-उल्लंघन है।</div>' +
     '<div class="note">स्पष्टीकरण: job-seeker अपनी platform-उपयोग फ़ीस सीधे ACS को देता है — ' +
@@ -1075,8 +1075,8 @@ const P_VND_DEAL = (
 
 /* --- साझा: सादा Verified Badge (vendor · finance-mitra — v1.7/v1.9 दर्ज slab) --- */
 const P_SIMPLE_BADGE = (
-    '<div class="pcard panel" id="pnl-badge" data-nav="✅ Verified Badge" style="grid-column:1/-1">' +
-    '<div class="ph">✅ सालाना सदस्यता: Verified Badge</div>' +
+    '<div class="pcard panel" id="pnl-badge" data-nav="🏅 गोल्डन बैज" style="grid-column:1/-1">' +
+    '<div class="ph">🏅 गोल्डन बैज</div>' +
     '<div class="pd"><b>शुल्क (365 दिन):</b> 300 रुपये। हर जगह एक ही दर। ' +
     'सेवा देने या सामान बेचने के लिए यह सालाना सदस्यता ज़रूरी है।</div>' +
     '<div class="note">साफ़ समझ: आपका रजिस्ट्रेशन approve होने के लिए RM भौतिक-सत्यापन और approval-श्रृंखला अलग से ज़रूरी है। ' +
@@ -1098,7 +1098,7 @@ const P_SIMPLE_BADGE = (
     '<div id="badgePinRow" class="pd" style="display:none">📮 अपने घर का 6-अंकों का पिन कोड लिखें — RM की जाँच के लिए ज़रूरी: ' +
     '<input id="badgePin" inputmode="numeric" maxlength="6" placeholder="जैसे 851201" ' +
     'style="font-size:18px;padding:8px 12px;border:2px solid var(--blue);border-radius:10px;width:150px;margin-left:6px"></div>' +
-    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:var(--blue);display:none">✅ बैज के लिए भुगतान करें</button>' +
+    '<button class="abtn ok" id="badgeBuyBtn" data-act="badge-buy" style="background:#B8860B;display:none">🏅 गोल्डन बैज के लिए भुगतान करें</button>' +
     '<div id="badgeMsg" class="msg"></div>' +
     '</div>');
 
@@ -1323,7 +1323,7 @@ function rolePanels(key){
    data server-callable (listBadgeQueue) से; फ़ैसला decideBadge से। v2.1 क्रम की अमल। */
 const P_BADGE_QUEUE = (
     '<div class="pcard panel" id="pnl-badgeq" data-nav="🟢 बैज-सत्यापन" style="grid-column:1/-1">' +
-    '<div class="ph">🟢 बैज-सत्यापन क़तार (Verified Badge)</div>' +
+    '<div class="ph">🟢 बैज-सत्यापन क़तार (गोल्डन बैज)</div>' +
     '<div class="pd">जिन लोगों ने बैज का भुगतान कर दिया है, उनकी जाँच-सूची। आपके कार्य-क्षेत्र के record ही दिखते हैं। ' +
     'स्वीकृति = बैज 365 दिन के लिए सक्रिय। अस्वीकृति = कारण अनिवार्य; आवेदक को 70 प्रतिशत वापसी देय होगी ' +
     '(वापसी अभी office के Razorpay dashboard से) और 7 दिन की सुधार-खिड़की खुलेगी।</div>' +
@@ -1341,6 +1341,16 @@ const P_SEVA_QUEUE = (
     'बिना सत्यापन कोई नाम portal-सूची में नहीं दिखता (प्रदर्शन-नियम)।</div>' +
     '<div id="sevaqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div>' +
     '<div id="sevaqMsg" class="msg"></div>' +
+    '</div>');
+
+/* [GUARDIAN-15DEC] 18 से कम: RM अभिभावक को फ़ोन करके सहमति दर्ज करता है (Founder, 15-Dec-2026) */
+const P_GUARDIAN_Q = (
+    '<div class="pcard panel" id="pnl-gcq" data-nav="📞 अभिभावक को फ़ोन" style="grid-column:1/-1">' +
+    '<div class="ph">📞 अभिभावक की सहमति: फ़ोन करना बाक़ी</div>' +
+    '<div class="pd">18 से कम उम्र के हर आवेदन में अभिभावक का नाम, मोबाइल और बच्चे के साथ लाइव सेल्फ़ी आती है। ' +
+    'आप अभिभावक को फ़ोन करके पूछें और जवाब यहीं दर्ज करें। सहमति दर्ज होने तक भुगतान और स्वीकृति रुके रहते हैं।</div>' +
+    '<div id="gcqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div>' +
+    '<div id="gcqMsg" class="msg"></div>' +
     '</div>');
 
 /* (K-2b · 17-Nov-2026, Founder का फ़ैसला "अ") ⚖️ कक्षा की शिकायतें: केंद्र ने कहा "शिक्षक बिना सूचना आना बंद कर चुका है"
@@ -1397,10 +1407,10 @@ const P_LISTING_EDITS = (
     '<div id="nvqMsg" class="msg"></div>' +
     '</div>');
 const TEAM_EXTRAS = {
-  "/dashboard/founder/":  P_BADGE_QUEUE + P_SEVA_QUEUE + P_ABANDON_Q + P_OC_Q + P_EXAM_FACE + P_LISTING_EDITS,
-  "/dashboard/admin/":    P_BADGE_QUEUE + P_SEVA_QUEUE + P_ABANDON_Q + P_OC_Q + P_EXAM_FACE + P_LISTING_EDITS,
-  "/dashboard/zonal/":    P_BADGE_QUEUE + P_SEVA_QUEUE + P_LISTING_EDITS,
-  "/dashboard/regional/": P_BADGE_QUEUE + P_SEVA_QUEUE + P_LISTING_EDITS,
+  "/dashboard/founder/":  P_BADGE_QUEUE + P_SEVA_QUEUE + P_GUARDIAN_Q + P_ABANDON_Q + P_OC_Q + P_EXAM_FACE + P_LISTING_EDITS,
+  "/dashboard/admin/":    P_BADGE_QUEUE + P_SEVA_QUEUE + P_GUARDIAN_Q + P_ABANDON_Q + P_OC_Q + P_EXAM_FACE + P_LISTING_EDITS,
+  "/dashboard/zonal/":    P_BADGE_QUEUE + P_SEVA_QUEUE + P_GUARDIAN_Q + P_LISTING_EDITS,
+  "/dashboard/regional/": P_BADGE_QUEUE + P_SEVA_QUEUE + P_GUARDIAN_Q + P_LISTING_EDITS,
   "/dashboard/hq/examination/": P_EXAM_FACE,
 };
 

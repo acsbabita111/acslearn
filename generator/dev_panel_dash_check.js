@@ -819,7 +819,7 @@ async function ocChecks(pages) {
     ck("O6 विद्यार्थी: छोड़ना: पुष्टि, फिर server; वापसी का संदेश", !!wd && wd.data.courseId === "oc8" && /कोर्स छोड़ दिया/.test(txt(c, "olMsg")));
     click(c, q('#sideNav .si[data-go="pnl-pay"]')); await settle(c); await settle(c); const lg = txt(c, "ledgerList");
     ck("O7 खाता-बही: हर भुगतान अपने नाम से (online कोर्स, करियर टेस्ट का चांस, बैज); दोहरा भुगतान लौटाया दिखता है", /शिक्षक का online कोर्स/.test(lg) && /Spoken English/.test(lg) && /करियर टेस्ट का चांस/.test(lg)
-      && /दोहरा भुगतान: पूरी राशि वापस/.test(lg) && (lg.match(/Verified Badge/g) || []).length === 2, lg.slice(0, 400));
+      && /दोहरा भुगतान: पूरी राशि वापस/.test(lg) && (lg.match(/गोल्डन बैज/g) || []).length === 2, lg.slice(0, 400));
     c.dom.window.close(); }
   if (pg("student")) { const c = await openH(pg("student"), "en", "data", ["pnl-olearn"]);
     const L = clean(txt(c, "pnl-olearn")).match(/[\u0900-\u097F]+/g) || [];

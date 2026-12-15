@@ -530,8 +530,7 @@ function updateAcctNav(){
   const p=document.getElementById("pnl-status");
   if(!p || !p.querySelector("#pnl-badge")) return;
   let label="✅ खाता: कोई बैज नहीं";
-  if(BADGE_INFO && BADGE_INFO.kind==="gold") label="🏅 खाता: गोल्डन बैज";
-  else if(BADGE_INFO && BADGE_INFO.kind==="green") label="✅ खाता: ग्रीन बैज";
+  if(BADGE_INFO && (BADGE_INFO.kind==="gold" || BADGE_INFO.kind==="green" || BADGE_INFO.kind==="member")) label="🏅 खाता: गोल्डन बैज";
   p.setAttribute("data-nav",label);
   const b=document.querySelector('.side .si[data-go="pnl-status"]');
   if(b) b.textContent=label;
@@ -539,9 +538,7 @@ function updateAcctNav(){
 function applyBadgePerf(){
   if(!BADGE_INFO) return;
   const d = BADGE_INFO.till ? new Date(BADGE_INFO.till).toLocaleDateString("hi-IN") : "";
-  setTxt("perfBadge", BADGE_INFO.kind==="gold" ? ("Golden 🏅"+(d?(" · "+d):"")) :
-    BADGE_INFO.kind==="green" ? ("Green ✔"+(d?(" · "+d):"")) :
-    BADGE_INFO.kind==="member" ? ("सदस्य 💳"+(d?(" · "+d):"")) : "—");
+  setTxt("perfBadge", (BADGE_INFO.kind==="gold" || BADGE_INFO.kind==="green" || BADGE_INFO.kind==="member") ? ("गोल्डन बैज 🏅"+(d?(" · "+d):"")) : "—");
   updateAcctNav();   /* (सुधार-3) मेनू-नाम = बैज-स्थिति */
   const code = BADGE_INFO.code || window.ACS_REGNO || "";
   if(!code) return;
@@ -568,9 +565,7 @@ function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden
       if(im && fb && !wrap.contains(fb)) wrap.appendChild(fb);
     }
     wrap.style.cssText="position:relative;display:inline-block;padding:5px;border-radius:22px;"+
-      (gold==="blue" ? "background:linear-gradient(135deg,#90CAF9 0%,#1565C0 55%,#0B1F3A 100%);"
-       : gold ? "background:linear-gradient(135deg,#FACC15 0%,#F9A825 55%,#B8860B 100%);"
-            : "background:linear-gradient(135deg,#F9A825 0%,#2E7D32 55%,#0B1F3A 100%);")+
+      "background:linear-gradient(135deg,#FACC15 0%,#F9A825 55%,#B8860B 100%);"+
       "box-shadow:0 4px 14px rgba(11,31,58,.25);"+
       "height:fit-content;width:fit-content;line-height:0;align-self:flex-start";
     [im,fb].forEach(el=>{ if(!el) return;
@@ -593,10 +588,10 @@ function ensurePhotoDecor(verified, gold){ /* v4.8: gold=true ⇒ Student Golden
         t=document.createElement("span"); t.id="pubBadgeTick";
         wrap.appendChild(t);
       }
-      t.title = gold==="blue" ? "ACS सालाना सदस्य: सदस्यता सक्रिय" : gold ? "ACS Student Golden Badge — सक्रिय" : "ACS Verified Badge — सत्यापित (Green Tick)";
-      t.textContent = gold==="blue" ? "💳" : gold ? "🏅" : "✔";
+      t.title = "ACS गोल्डन बैज: सक्रिय";
+      t.textContent = "🏅";
       t.style.cssText="position:absolute;top:-10px;right:-10px;width:40px;height:40px;"+
-        "border-radius:50%;background:"+(gold==="blue"?"#1565C0":gold?"#F9A825":"#2E7D32")+";color:#fff;display:flex;align-items:center;"+
+        "border-radius:50%;background:#F9A825;color:#fff;display:flex;align-items:center;"+
         "justify-content:center;font-size:22px;font-weight:900;border:3px solid #fff;"+
         "box-shadow:0 2px 8px rgba(0,0,0,.4);z-index:5";
     } else if(t){ t.remove(); }
@@ -978,7 +973,7 @@ const CERT_REL_EN={father:"Father's name:", mother:"Mother's name:", guardian:"G
 let EXT_REG = null;   /* (काम-11+) बाहरी-boot का reg — बैज/खाता-बही इंजन के लिए (साझा-scope नियम) */
 let OM_OPEN = null;   /* (P-6b) "✉️ संदेश" की बातचीत खोलने का दरवाज़ा: om-block भरता है, oc-block और ol-block बुलाते हैं (साझा-scope नियम) */
 /* v4.3 dual-नियम: team-block के पाँच पैनल — external-boot पर काम-सूची से बाहर */
-const TEAM_PANEL_IDS = ["pnl-apps","pnl-exo","pnl-team","pnl-tasks","pnl-reports","pnl-badgeq","pnl-sevaq","pnl-abandon","pnl-ocq","pnl-ghar","pnl-xface","pnl-nvq"]; /* E1: nav-whitelist नियम — नया team-पैनल = id यहाँ भी */
+const TEAM_PANEL_IDS = ["pnl-apps","pnl-exo","pnl-team","pnl-tasks","pnl-reports","pnl-badgeq","pnl-sevaq","pnl-gcq","pnl-abandon","pnl-ocq","pnl-ghar","pnl-xface","pnl-nvq"]; /* E1: nav-whitelist नियम — नया team-पैनल = id यहाँ भी */
 /* (30-Jul सुधार-3) मिले-जुले पैनल: A खुले तो B के आलसी-इंजन भी चलें —
    B का panel-वर्ग गया पर id/इंजन जीवित (generator applyStudentMerges)। */
 const MERGED_LAZY = { "pnl-status": ["pnl-badge"], "pnl-pay": ["pnl-ledger"] };
@@ -2222,12 +2217,17 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       if(!el) return;
       el.style.display="block";
       if(TRAINEE_ROLE==="jobseeker"){
-        el.textContent = "ℹ️ आपकी उम्र "+age+" साल है — job-तैयारी 16 साल से चलती है, पर असली job व joining 18 साल से। 16 से 18 पर प्रशिक्षण-कैंप व भ्रमण Guardian (अभिभावक) की सहमति से।";
+        el.textContent = "ℹ️ आपकी उम्र "+age+" साल है: सदस्यता और job-तैयारी 10 साल से चलती है, पर असली job व joining 18 साल से। 18 से कम पर हर सेवा, प्रशिक्षण-कैंप व भ्रमण Guardian (अभिभावक) की सहमति से।";
       } else if(TRAINEE_ROLE==="entrepreneur"){
         el.textContent = "ℹ️ आपकी उम्र "+age+" साल है — 18 से पहले paid-सेवा, Industrial Tour व क़ानूनी काग़ज़ों पर Guardian (अभिभावक) की सहमति ज़रूरी है।";
       } else {
         el.textContent = "ℹ️ आपकी उम्र "+age+" साल है — paid-सेवा, workshop-कैंप व भ्रमण पर Guardian (अभिभावक) की सहमति ज़रूरी है (10-18 नियम)।";
       }
+      /* [GUARDIAN-15DEC] RM के फ़ोन से अभिभावक-सहमति की स्थिति */
+      const gst = String(((reg.guardianConsent||{}).status)||"");
+      el.textContent += gst==="agreed" ? "  ✅ अभिभावक की सहमति दर्ज है।"
+        : gst==="refused" ? "  ⛔ अभिभावक ने सहमति नहीं दी। कारण RM से पूछें।"
+        : "  ⏳ अभिभावक की सहमति बाक़ी है। RM अभिभावक को फ़ोन करेंगे। तब तक भुगतान नहीं हो सकेगा।";
     }catch(e){}
   };
 
@@ -3794,7 +3794,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
   const BADGE_ROLE = String(ALLOWED[0]||"").toLowerCase();
   const IS_GOLD = (BADGE_ROLE === "student");   /* v3.7 काम-5: Golden — पिन/tier/RM-क़तार लागू नहीं */
   const IS_NOW = (BADGE_ROLE === "employer" || BADGE_ROLE === "entrepreneur");   /* (v6.48.0, खेप S-2) सालाना सदस्यता भुगतान होते ही चालू; पिन और RM-क़तार नहीं (server: MEMBER_NOW_ROLES) */
-  const NO_PIN = IS_GOLD || IS_NOW;
+  const NO_PIN = true;   /* [FEE-ONE-15DEC] एक ही दर ₹300 — रक़म के लिए पिन अब नहीं चाहिए */
 
   function loadRazorpay(){
     return new Promise((res,rej)=>{
@@ -3882,8 +3882,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
         let till="";
         try{ const ex=latest.badgeExpiresAt&&latest.badgeExpiresAt.toDate?latest.badgeExpiresAt.toDate():null;
              if(ex) till=" ("+("0"+ex.getDate()).slice(-2)+"-"+("0"+(ex.getMonth()+1)).slice(-2)+"-"+ex.getFullYear()+" तक)"; }catch(e){}
-        st.textContent=(IS_GOLD?"🏅 आपका Student Golden Badge सक्रिय है":IS_NOW?"💳 आपकी सालाना सदस्यता सक्रिय है":"✅ इस भूमिका की आपकी सालाना सदस्यता सक्रिय है, सत्यापित")+till+"।";
-        st.style.color=IS_GOLD?"#8a5a00":IS_NOW?"#1565C0":"#1b4d20"; btn.style.display="none";
+        st.textContent=("🏅 आपका गोल्डन बैज सक्रिय है")+till+"।";
+        st.style.color="#8a5a00"; btn.style.display="none";
         /* v4.9 (Founder-टोक, 27-Jul): बैज सक्रिय ⇒ "RM जाँचेंगे/30%" वाला भुगतान-पूर्व
            नोट अब भ्रामक — छिपाओ (null-सुरक्षित; rejected/नए-आवेदक पर दिखा रहता है)। */
         { const rn=$("badgeRmNote"); if(rn) rn.style.display="none"; }
@@ -3906,7 +3906,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         st.style.color="#8a5a00"; btn.style.display="none"; clearAptGate(); return;
       }
       if(latest && latest.status==="paid"){
-        st.textContent=IS_GOLD?"⏳ भुगतान की पुष्टि हो रही है — कुछ पल में Golden Badge सक्रिय दिखेगा।"
+        st.textContent=IS_GOLD?"⏳ भुगतान की पुष्टि हो रही है — कुछ पल में गोल्डन बैज सक्रिय दिखेगा।"
                       :IS_NOW?"⏳ भुगतान की पुष्टि हो रही है। कुछ पल में सदस्यता सक्रिय दिखेगी।"
                               :"⏳ भुगतान हो चुका। RM की जाँच जारी है। जाँच पूरी होने पर सदस्यता सक्रिय हो जाएगी।";
         st.style.color="#8a5a00"; btn.style.display="none"; clearAptGate(); return;
@@ -3916,7 +3916,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         st.style.color="#B71C1C"; btn.style.display="inline-block"; clearAptGate(); return;
       }
       if(memberActive){   /* [SB3-WEB-08DEC] सदस्यता किसी दूसरी भूमिका से सक्रिय: यह भूमिका बिना नए शुल्क के */
-        st.textContent="💳 आपकी सालाना सदस्यता सक्रिय है। यह भूमिका बिना नए शुल्क के जुड़ेगी।"; st.style.color="#1565C0";
+        st.textContent="🏅 आपका गोल्डन बैज सक्रिय है। यह भूमिका बिना नए शुल्क के जुड़ेगी।"; st.style.color="#1565C0";
         { const rn=$("badgeRmNote"); if(rn) rn.style.display="none"; }
         btn.style.display="inline-block"; clearAptGate(); return;
       }
@@ -4098,7 +4098,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     try{ if(oid) httpsCallable(functions,"sb3ReleaseOrder")({ orderId:oid }).catch(function(){}); }catch(e){}
   }
   /* [SB3-WEB-08DEC] RM ने सदस्यता वाली भूमिका (जिससे सालाना शुल्क दिया था) अस्वीकार की हो और चुनाव बाक़ी हो:
-     Founder 08-Dec-2026 "व्यक्ति ख़ुद चुने": हर बैज-पैनल पर दो बटन: 70% पैसा वापस (सदस्यता ख़त्म), या सदस्यता रखें। */
+     Founder 08-Dec-2026 "व्यक्ति ख़ुद चुने": हर बैज-पैनल पर दो बटन: बचे दिनों के हिसाब से पैसा वापस (एक सूत्र, 15-Dec), या सदस्यता रखें। */
   function sb3ChoiceBox(p){
     const st=$("badgeStatus"); let bx=$("sb3Choice");
     if(!p){ if(bx) bx.remove(); return; }
@@ -4107,20 +4107,20 @@ if (MODE==="external" && ALLOWED.length>=1) {
     bx.style.cssText="border:2px solid #B71C1C;border-radius:10px;padding:10px 12px;margin:8px 0;background:#fff7f7";
     bx.innerHTML='<div style="font-weight:800;color:#B71C1C">'+esc("⚠️ RM ने आपकी सदस्यता वाली भूमिका अस्वीकार की है। आप चुनें:")+'</div>'
       +'<div class="r2" style="margin-top:4px"><span>'+esc("राशि:")+'</span> ₹'+Math.round((p.amount||0)/100)+'</div>'
-      +'<div style="margin-top:8px"><button class="abtn no" data-act="sb3-choice" data-ch="refund" data-oid="'+esc(p._id)+'">'+esc("💸 70% पैसा वापस लें (सदस्यता ख़त्म होगी)")+'</button></div>'
+      +'<div style="margin-top:8px"><button class="abtn no" data-act="sb3-choice" data-ch="refund" data-oid="'+esc(p._id)+'">'+esc("💸 बचे दिनों का पैसा वापस लें (सदस्यता ख़त्म होगी)")+'</button></div>'
       +'<div style="margin-top:8px"><button class="abtn ok" data-act="sb3-choice" data-ch="keep" data-oid="'+esc(p._id)+'">'+esc("🎫 सदस्यता रखें (365 दिन; बाक़ी भूमिकाएँ बिना शुल्क)")+'</button></div>';
   }
   async function sb3Choose(b){
     const ch=b.getAttribute("data-ch"), oid=b.getAttribute("data-oid"), msg=$("badgeMsg");
     if(!confirm(ch==="refund"
-      ? "पक्का? 70% पैसा वापस होगा और आपकी सालाना सदस्यता ख़त्म हो जाएगी। यह चुनाव बदला नहीं जा सकेगा।"
+      ? "पक्का? बचे दिनों के हिसाब से पैसा वापस होगा ((फीस − 30%) × बचे दिन ÷ 365) और आपकी सालाना सदस्यता ख़त्म हो जाएगी। यह चुनाव बदला नहीं जा सकेगा।"
       : "पक्का? पैसा वापस नहीं होगा। सदस्यता भुगतान के दिन से 365 दिन चलेगी। यह चुनाव बदला नहीं जा सकेगा।")) return;
     const all=document.querySelectorAll('[data-act="sb3-choice"]');
     all.forEach(function(x){ x.disabled=true; });
     if(msg){ msg.className="msg"; msg.textContent="server पर दर्ज हो रहा है…"; }
     try{
       await httpsCallable(functions,"sb3MemberChoice")({ orderId:oid, choice:ch });
-      if(msg){ msg.className="msg ok"; msg.textContent=(ch==="refund"?"✅ दर्ज हुआ: 70% पैसा वापस होगा (Razorpay से)।":"✅ दर्ज हुआ: आपकी सालाना सदस्यता बनी रहेगी।"); }
+      if(msg){ msg.className="msg ok"; msg.textContent=(ch==="refund"?"✅ दर्ज हुआ: बचे दिनों के हिसाब से पैसा वापस होगा (Razorpay से)।":"✅ दर्ज हुआ: आपकी सालाना सदस्यता बनी रहेगी।"); }
       setTimeout(loadBadgeStatus, 900);
     }catch(e){
       all.forEach(function(x){ x.disabled=false; });
@@ -4159,21 +4159,21 @@ if (MODE==="external" && ALLOWED.length>=1) {
       if(!o.ok||!o.orderId) throw new Error("order नहीं बना");
       const rupee=Math.round((o.amount||0)/100);
       let line="हर जगह एक ही दर"+" · शुल्क ₹"+rupee+" (365 दिन)।";
-      if(o.ageFee && o.ageFee>0){
-        line="हर जगह एक ही दर"+" · मूल शुल्क ₹"+Math.round(o.baseAmount/100)+
-             " + उम्र-fee ₹"+Math.round(o.ageFee/100)+" = कुल ₹"+rupee+" (365 दिन)।";
+      if(o.ageFee && o.ageFee<0){   /* [FEE-ONE-15DEC] 18 से कम: हर भूमिका पर एक ही छूट */
+        line="एक ही दर ₹"+Math.round(o.baseAmount/100)+" − 18 से कम उम्र की छूट ₹"+Math.round(-o.ageFee/100)+
+             " = कुल ₹"+rupee+" (365 दिन)।";
       }
       if(IS_GOLD){
-        line="🏅 Student Golden Badge · शुल्क ₹"+rupee+" (365 दिन)।";
+        line="🏅 गोल्डन बैज · शुल्क ₹"+rupee+" (365 दिन)।";
         if(o.ageFee && o.ageFee<0){
-          line="🏅 Student Golden Badge · मूल ₹"+Math.round(o.baseAmount/100)+
+          line="🏅 गोल्डन बैज · मूल ₹"+Math.round(o.baseAmount/100)+
                " − उम्र-छूट ₹"+Math.round(-o.ageFee/100)+" = ₹"+rupee+" (365 दिन)।";
         }
       }
       if(IS_NOW){
-        line="💳 सालाना सदस्यता · शुल्क ₹"+rupee+" (365 दिन)।";
+        line="🏅 गोल्डन बैज · शुल्क ₹"+rupee+" (365 दिन)।";
         if(o.ageFee && o.ageFee<0){
-          line="💳 सालाना सदस्यता · मूल ₹"+Math.round(o.baseAmount/100)+
+          line="🏅 गोल्डन बैज · मूल ₹"+Math.round(o.baseAmount/100)+
                " − उम्र-छूट ₹"+Math.round(-o.ageFee/100)+" = ₹"+rupee+" (365 दिन)।";
         }
       }
@@ -4181,13 +4181,13 @@ if (MODE==="external" && ALLOWED.length>=1) {
         ? "भुगतान होते ही सदस्यता तुरंत चालू, RM की क़तार नहीं।"+(BADGE_ROLE==="entrepreneur"?"\n18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।":"")+"\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
         : IS_GOLD
         ? "भुगतान होते ही Badge तुरंत सक्रिय — RM-जाँच नहीं। 18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
-        : "भुगतान के बाद RM आपकी जानकारी जाँचेंगे। सत्यापन असफल हुआ तो 30% जाँच-शुल्क कटेगा।\n\nभुगतान करें?"));
+        : "भुगतान के बाद RM आपकी जानकारी जाँचेंगे। सत्यापन असफल हुआ तो वापसी एक नियम से होगी: (फीस − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"));
       if(!go){ btn.disabled=false; if(msg) msg.textContent=""; sb3Release(o.orderId); return; }
       if(msg) msg.textContent="भुगतान-पृष्ठ खुल रहा है…";
       await loadRazorpay();
       const rzp=new window.Razorpay({
         key:o.keyId, order_id:o.orderId, amount:o.amount, currency:o.currency||"INR",
-        name:o.name||"Applied Computer School", description:RZT(IS_GOLD?"Student Golden Badge (365 दिन)":IS_NOW?"सालाना सदस्यता (365 दिन)":"Verified Badge (365 दिन)"),
+        name:o.name||"Applied Computer School", description:RZT("गोल्डन बैज (365 दिन)"),
         prefill:{ email:(auth.currentUser&&auth.currentUser.email)||"" },
         theme:{ color:"#0B1F3A" },
         handler: async function(r){
@@ -4197,7 +4197,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
               razorpay_order_id:r.razorpay_order_id,
               razorpay_payment_id:r.razorpay_payment_id,
               razorpay_signature:r.razorpay_signature });
-            if(msg){ msg.className="msg ok"; msg.textContent=IS_GOLD?"✅ भुगतान सफल — 🏅 Golden Badge सक्रिय!":IS_NOW?"✅ भुगतान सफल। 💳 सदस्यता सक्रिय!":"✅ भुगतान सफल — अब RM-सत्यापन होगा।"; }
+            if(msg){ msg.className="msg ok"; msg.textContent=IS_GOLD?"✅ भुगतान सफल। 🏅 गोल्डन बैज सक्रिय!":IS_NOW?"✅ भुगतान सफल। 🏅 गोल्डन बैज सक्रिय!":"✅ भुगतान सफल — अब RM-सत्यापन होगा।"; }
             loadBadgeStatus();
           }catch(e){
             if(msg){ msg.className="msg err"; msg.textContent="भुगतान हुआ पर पुष्टि अटकी — status थोड़ी देर में अपने-आप सुधरेगा।"; }
@@ -4297,8 +4297,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
     /* [SB3-WEB-08DEC] दूसरा सदस्यता-शुल्क (दो भुगतान एक साथ): पूरी वापसी देय; RM-अस्वीकृति के बाद व्यक्ति का चुनाव */
     if(p.refundReason==="duplicate-membership") return ["↩ दोहरा भुगतान: पूरी राशि वापस","#8a5a00"];
     if(p.status==="paid" && p.rmStatus==="rejected" && !p.coveredBy && p.memberChoice==="pending") return ["⚠️ सत्यापन असफल: आपका चुनाव बाक़ी है","#B71C1C"];
-    if(p.status==="paid" && p.rmStatus==="rejected" && !p.coveredBy && p.memberChoice==="keep") return ["💳 सदस्यता बनी है: यह भूमिका अस्वीकृत","#1565C0"];
-    if(p.status==="paid" && p.rmStatus==="approved" && p.badgeType==="member") return ["💳 सदस्यता सक्रिय","#1565C0"];   /* (v6.48.0) नियोक्ता, उद्यमी */
+    if(p.status==="paid" && p.rmStatus==="rejected" && !p.coveredBy && p.memberChoice==="keep") return ["🏅 गोल्डन बैज बना है: यह भूमिका अस्वीकृत","#8a5a00"];
+    if(p.status==="paid" && p.rmStatus==="approved" && p.badgeType==="member") return ["🏅 गोल्डन बैज सक्रिय","#8a5a00"];   /* (v6.48.0) नियोक्ता, उद्यमी */
     if(p.status==="paid" && p.rmStatus==="approved") return ["✅ बैज सक्रिय","#1b4d20"];
     if(p.status==="paid" && p.rmStatus==="rejected") return ["⚠️ सत्यापन असफल — वापसी नियम लागू","#B71C1C"];
     if(p.status==="paid") return ["⏳ भुगतान हुआ — RM-सत्यापन जारी","#8a5a00"];
@@ -4325,7 +4325,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
           +'<div class="r2" style="color:'+s2[1]+'"><span>'+s2[0]+'</span></div>';
         box.appendChild(row); continue;
       }
-      row.innerHTML='<div class="r1"><span class="nm">'+(p.badgeType==="member"?'💳 सालाना सदस्यता — ':'✅ Verified Badge — ')+roleHi+'</span></div>'
+      row.innerHTML='<div class="r1"><span class="nm">'+(p.badgeType==="member"||p.badgeType==="golden"?'🏅 गोल्डन बैज : ':'🏅 गोल्डन बैज : ')+roleHi+'</span></div>'
         +'<div class="r2">📅 '+dt+' · राशि: '+amt
         +((p.ageFee&&p.ageFee>0)?(' (मूल ₹'+Math.round(p.baseAmount/100)+' + उम्र-fee ₹'+Math.round(p.ageFee/100)+')'):'')+'</div>'
         +'<div class="r2" style="color:'+st[1]+'">'+st[0]+'</div>';
@@ -4431,7 +4431,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         + '<button class="abtn ok" data-bqact="approve" data-oid="'+it.orderId+'">✅ स्वीकृत — बैज दें (365 दिन)</button> '
         + '<button class="abtn no" data-bqact="rejopen" data-oid="'+it.orderId+'">❌ अस्वीकृत</button></div>'
         + '<div class="rejbox" id="bqrej-'+it.orderId+'"><textarea id="bqtx-'+it.orderId+'" rows="2" '
-        + 'placeholder="अस्वीकृति का कारण (अनिवार्य)। सदस्यता का शुल्क इसी भूमिका से दिया गया हो, तो व्यक्ति ख़ुद चुनेगा: 70% वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"></textarea>'
+        + 'placeholder="अस्वीकृति का कारण (अनिवार्य)। सदस्यता का शुल्क इसी भूमिका से दिया गया हो, तो व्यक्ति ख़ुद चुनेगा: बचे दिनों के हिसाब से वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"></textarea>'
         + '<button class="abtn no" style="margin-top:6px" data-bqact="reject" data-oid="'+it.orderId+'">कारण के साथ अस्वीकृत करें</button></div>'
         + '<div class="msg" id="bqmsg-'+it.orderId+'"></div>';
         box.appendChild(row);
@@ -4482,6 +4482,66 @@ if (MODE==="external" && ALLOWED.length>=1) {
     }
   }
   LAZY["pnl-sevaq"] = loadSevaQueue;
+
+  /* ═══ [GUARDIAN-15DEC] 18 से कम: अभिभावक को RM का फ़ोन — सहमति-क़तार ═══ */
+  let GCQ_NEXT="", GCQ_HTML="";
+  async function loadGuardianQueue(more){
+    const box=$("gcqList"); if(!box) return;
+    if(more!==true){ GCQ_NEXT=""; GCQ_HTML=""; }
+    if(more!==true) box.innerHTML='<span class="note">क़तार खुल रही है…</span>';
+    try{
+      const res=await httpsCallable(functions,"listGuardianQueue")(more===true&&GCQ_NEXT?{after:GCQ_NEXT}:{});
+      GCQ_NEXT=(res&&res.data&&res.data.next)||"";
+      const items=(res&&res.data&&res.data.items)||[];
+      if(!items.length && more!==true){ box.innerHTML='<span class="note">आपके दायरे में अभी किसी अभिभावक को फ़ोन करना बाक़ी नहीं है।</span>'; return; }
+      let h=(more===true?GCQ_HTML:"");   /* v1.5: keep the records already shown, add the next 50 below */
+      items.forEach(function(it){
+        const when=it.selfieAt?new Date(it.selfieAt).toLocaleString("hi-IN"):"—";
+        h+='<div class="pd" style="border:1px solid #dbe3ee;border-radius:10px;padding:10px;margin:8px 0">'+
+           '<b>'+US(it.name)+'</b> · '+esc(it.age==null?"":(it.age+" साल"))+' · <span>'+esc(cardPub(it.role)||it.role)+'</span>'+
+           '<br>Reg: '+esc(it.regNo)+' · '+GE(it.district||"—")+' / '+GE(it.state||"—")+
+           '<br>अभिभावक: <b>'+US(it.guardianName||"—")+'</b> · 📞 <a href="tel:'+esc(it.guardianMobile)+'">'+esc(it.guardianMobile||"—")+'</a>'+
+           '<br>सेल्फ़ी का समय: '+esc(when)+
+           (it.selfieUrl?' · <a href="'+esc(it.selfieUrl)+'" target="_blank" rel="noopener">🤳 सेल्फ़ी देखें</a>':'')+
+           '<div class="note" style="margin-top:6px">फ़ोन पर पूछें: आपके वार्ड ने इस सेवा के लिए आवेदन किया है, क्या आप सहमत हैं? बच्चा जहाँ भी जाएगा, क्या आप उसके साथ जाएँगे?</div>'+
+           '<div style="margin-top:6px">'+
+           '<button class="abtn ok" data-gcq="yes" data-reg="'+esc(it.regNo)+'">✅ अभिभावक सहमत हैं</button> '+
+           '<button class="abtn no" data-gcq="no" data-reg="'+esc(it.regNo)+'">⛔ सहमत नहीं</button>'+
+           '</div></div>';
+      });
+      GCQ_HTML=h;
+      if(GCQ_NEXT) h+='<div style="margin-top:8px"><button class="abtn ok" data-gcq="more">➡️ और देखें</button></div>';
+      box.innerHTML=h;
+    }catch(e){
+      box.innerHTML='<span class="note" style="color:#B71C1C">'+esc((e&&e.message)||"क़तार नहीं खुली")+'</span>';
+    }
+  }
+  LAZY["pnl-gcq"] = function(){ return loadGuardianQueue(false); };
+  document.addEventListener("click", async function(ev){
+    const b=ev.target.closest("[data-gcq]"); if(!b) return;
+    if(b.getAttribute("data-gcq")==="more"){ loadGuardianQueue(true); return; }
+    const yes=b.getAttribute("data-gcq")==="yes", regNo=b.getAttribute("data-reg");
+    const msg=$("gcqMsg");
+    try{
+      b.disabled=true;
+      let note="", spoke="";
+      if(yes){
+        if(!confirm("क्या आपने सेल्फ़ी देखी? बच्चा और अभिभावक एक साथ दिखते हैं?")){ b.disabled=false; return; }
+        spoke=(prompt("फ़ोन पर किससे बात हुई? नाम और रिश्ता लिखिए (अनिवार्य):","")||"").trim();
+        if(spoke.length<3){ if(msg){msg.className="msg err";msg.textContent="नाम और रिश्ता लिखना अनिवार्य है।";} b.disabled=false; return; }
+        if(!confirm("पक्का? अभिभावक सहमत हैं, और बच्चे के साथ जाएँगे?")){ b.disabled=false; return; }
+      }else{
+        note=(prompt("सहमति न मिलने का कारण (अनिवार्य):","")||"").trim();
+        if(!note){ if(msg){msg.className="msg err";msg.textContent="कारण लिखना अनिवार्य है।";} b.disabled=false; return; }
+      }
+      await httpsCallable(functions,"rmGuardianCall")({regNo:regNo, agreed:yes, note:note, spokeWith:spoke, selfieSeen:yes});
+      if(msg){msg.className="msg ok";msg.textContent=(yes?"✅ सहमति दर्ज: ":"⛔ असहमति दर्ज: ")+regNo;}
+      loadGuardianQueue(false);
+    }catch(e){
+      if(msg){msg.className="msg err";msg.textContent="नहीं हुआ: "+((e&&e.message)||e);}
+    }
+    b.disabled=false;
+  });
   document.addEventListener("click", async function(ev){
     const b=ev.target.closest("[data-sevaq]"); if(!b) return;
     const act=b.getAttribute("data-sevaq"), regNo=b.getAttribute("data-reg");
@@ -4521,12 +4581,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
       const tx=$("bqtx-"+oid); reason=String((tx&&tx.value)||"").trim();
       if(!reason){ if(msg){msg.className="msg err";msg.textContent="कारण लिखना अनिवार्य है।";} return; }
     }
-    if(act==="approve" && !confirm("इस आवेदक को Verified Badge दें? (365 दिन के लिए सक्रिय होगा)")) return;
+    if(act==="approve" && !confirm("इस आवेदक को गोल्डन बैज दें? (365 दिन के लिए सक्रिय होगा)")) return;
     b.disabled=true; if(msg){msg.className="msg";msg.textContent="server पर दर्ज हो रहा है…";}
     try{
       await httpsCallable(functions,"decideBadge")({ orderId:oid, action:(act==="reject"?"reject":"approve"), reason:reason });
       if(msg){msg.className="msg ok";msg.textContent = act==="reject"
-        ? "⚠️ अस्वीकृत दर्ज। सदस्यता का शुल्क इसी भूमिका से दिया गया था, तो व्यक्ति ख़ुद चुनेगा: 70% वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"
+        ? "⚠️ अस्वीकृत दर्ज। सदस्यता का शुल्क इसी भूमिका से दिया गया था, तो व्यक्ति ख़ुद चुनेगा: बचे दिनों के हिसाब से वापसी या सदस्यता रखना। 7-दिन सुधार-खिड़की।"
         : "✅ बैज सक्रिय — 365 दिन।";}
       setTimeout(loadQueue, 900);
     }catch(e){

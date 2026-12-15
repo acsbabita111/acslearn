@@ -218,8 +218,8 @@ const ACS_DESIGNATIONS = {
      ============================================================ */
   cards: [
     { key: "student",       collection: "students",       dashboard: "/dashboard/student/",       label: "कोचिंग-प्रशिक्षु",  min_age: 10, subtypes: [] },
-    { key: "jobseeker",     collection: "jobseekers",     dashboard: "/dashboard/jobseeker/",     label: "नौकरी-प्रशिक्षु",   min_age: 16, subtypes: [] },
-    { key: "entrepreneur",  collection: "entrepreneurs",  dashboard: "/dashboard/entrepreneur/",  label: "उद्योग-प्रशिक्षु",  min_age: 16, subtypes: [] },
+    { key: "jobseeker",     collection: "jobseekers",     dashboard: "/dashboard/jobseeker/",     label: "नौकरी-प्रशिक्षु",   min_age: 10, subtypes: [] },
+    { key: "entrepreneur",  collection: "entrepreneurs",  dashboard: "/dashboard/entrepreneur/",  label: "उद्योग-प्रशिक्षु",  min_age: 10, subtypes: [] },
     { key: "teacher",       collection: "teachers",       dashboard: "/dashboard/teacher/",       label: "शिक्षक",           min_age: 18,
       subtypes: [], children: ["teacher","ustad"],
       note: "v1.5: एकेडमिक शिक्षक — वर्ग-6 से PhD तक का पाठ्यक्रम (स्कूल/कॉलेज/University); Course Creator (7% royalty lifetime — v2.0-घ); केंद्र-प्रशिक्षक अलग login नहीं (v2 §18)" },
