@@ -4,7 +4,7 @@
    a = दूसरे नाम [हिंदी, English, U-नंबर] (दूसरे नाम का अपना नंबर नहीं) · k = पक्के सरकारी नंबर [प्रकार, नंबर] (सिर्फ़ दिखाने और खोजने के लिए)
    सेक्टर का नाम: assets/mg_names.js (यहाँ सिर्फ़ सेक्टर का कूट) · स्रोत: generator/data/udyam_serial_ledger.json · generator/data/suchi/ */
 window.ACS_SUCHI = {
- version:"2.0", date:"2026-11-29", ginti:{"kul":1171,"chhape":1171,"baki":0,"upnaam":88,"judwa":43,"kod":0},
+ version:"2.0", date:"2026-11-29", ginti:{"kul":1172,"chhape":1172,"baki":0,"upnaam":88,"judwa":43,"kod":0},
  c:[
   ["U0001","धान/चावल","Rice",1,"V","rice-cultivation-milling"],
   ["U0002","गेहूं","Wheat",1,"V","wheat-farming-flour-mill"],
@@ -1176,7 +1176,8 @@ window.ACS_SUCHI = {
   ["U1211","पानी-पूरी (गोलगप्पा, पुचका) ठेला","Pani Puri (Golgappa, Puchka) Cart",10,"D","pani-puri-cart"],
   ["U1212","माली (बाग़-बगीचा की रोज़ की देखभाल)","Gardener (Daily Garden Care)",1,"S","gardener-daily-garden-care"],
   ["U1213","नारियल पेड़ पर चढ़ने वाला (नारियल तोड़ना)","Coconut Tree Climber (Coconut Plucking)",1,"S","coconut-tree-climber"],
-  ["U1214","कीर्तन / भजन / क़व्वाली मंडली (भक्ति-गायन सेवा)","Kirtan / Bhajan / Qawwali Mandali (Devotional Singing Service)",21,"S","kirtan-bhajan-qawwali-mandali"]
+  ["U1214","कीर्तन / भजन / क़व्वाली मंडली (भक्ति-गायन सेवा)","Kirtan / Bhajan / Qawwali Mandali (Devotional Singing Service)",21,"S","kirtan-bhajan-qawwali-mandali"],
+  ["U1215","बाइक टैक्सी सेवा","Bike Taxi Service",8,"S","bike-taxi-service"]
  ],
  a:[
   ["फूल एवं नर्सरी पौधे (गेंदा/गुलाब/फलदार पौधे)","Flowers and Nursery Plants (Marigold, Rose, Fruit Saplings)","U0064"],
