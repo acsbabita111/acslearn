@@ -100,7 +100,7 @@ function block() {
     if (!L.length) stop("सेक्टर " + g + " में कोई उद्यम नहीं");
     out.push('      <details class="us-d"><summary>' + esc(MG[g].e) + " " + esc(MG[g].n) + ' <span class="us-c">' + L.length + " उद्यम</span></summary>");
     out.push('        <ul class="us-l">');
-    for (const s of L) out.push('          <li><a href="' + esc(s.intro) + '">' + esc(nm(s.name)) + "</a></li>");
+    for (const s of L) out.push('          <li><a href="' + esc(s.intro) + '">' + "U" + String(s.n).padStart(4, "0") + ": " + esc(nm(s.name)) + "</a></li>");   /* 15-Dec-2026 (Founder-नियम): सूची में हर नाम के साथ ACS कोड */
     out.push(noneLi(g, MG[g].n));
     out.push("        </ul>", "      </details>");
   }
