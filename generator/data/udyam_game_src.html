@@ -1,4 +1,10 @@
 <style>
+.acs-nav,.tab-bar{transition:transform .3s ease}
+body.kh-hide .acs-nav{transform:translateY(-100%)}
+body.kh-hide .tab-bar{transform:translateY(calc(-100% - var(--khh,90px)))}
+@media (prefers-reduced-motion:reduce){.acs-nav,.tab-bar{transition:none}}
+#khTop{position:fixed;left:14px;bottom:18px;z-index:300;width:52px;height:52px;border-radius:50%;border:2px solid #F9A825;background:#0B1F3A;color:#fff;font-size:26px;font-weight:900;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(11,31,58,.35);opacity:0;pointer-events:none;transition:opacity .25s}
+#khTop.on{opacity:1;pointer-events:auto}
 .acs-nav{background:linear-gradient(180deg,#ffc24d 0%,#F9A825 24%,#ffffff 42%,#ffffff 58%,#2fa04a 76%,#138808 100%)!important;color:#0B1F3A!important}
 .acs-nav .acs-brand,.acs-nav .acs-brand .name{color:#0B1F3A!important}
 .acs-nav .acs-bn{display:flex;flex-direction:column;min-width:0}
@@ -69,11 +75,20 @@
 <div class="dnote" id="dnote"><span class="dn1 l1">यह कोई खेल नहीं, वर्षों तक सतत सीखने की योजना है।</span><span class="dn1 l2">सिर्फ़ बोलने-सुनने में आसानी के लिए “गेम” शब्द का उपयोग किया गया है।</span><span class="dn1 l3">सफलता आपकी मेहनत पर निर्भर करती है। वेबसाइट कोई गारंटी नहीं लेती / देती है।</span></div></section>
 </main>
 <footer>Applied Computer School® · FFGPMTrust<br>यह सीखने की योजना है। सफलता की कोई गारंटी नहीं। जीवन-स्तर के आँकड़े शोध-स्रोतों से हैं; बिक्री और बचत अलग चीज़ें हैं।<br>Stanford, HBS, MIT, Oxford जैसे नाम सिर्फ़ सीखने के मॉडल के संदर्भ के लिए हैं। इन संस्थाओं से ACS का कोई औपचारिक संबंध नहीं है।<div class="fnote">* सपने के आँकड़ों के स्रोत: NFHS-5 (2019-21); HCES 2022-23 व 2023-24, MoSPI; आयकर विभाग, AY 2023-24; Hurun India Rich List 2025। अनुमान: बिक्री का 10 से 20% बचत मानें। असली बचत धंधे पर निर्भर है। गारंटी नहीं।</div></footer>
+<button id="khTop" type="button" aria-label="ऊपर जाएँ">↑</button>
 </div>
 <script>
 (function(){function khelStart(){
 function tabTop(){var h=document.querySelector('.acs-nav'),t=document.querySelector('.tab-bar');if(h&&t)t.style.top=h.offsetHeight+'px'}
 tabTop();window.addEventListener('resize',tabTop);window.addEventListener('load',tabTop);
+(function(){var last=window.pageYOffset||0,tk=false,b=document.body,top=document.getElementById('khTop');
+function hh(){var h=document.querySelector('.acs-nav');if(h)b.style.setProperty('--khh',h.offsetHeight+'px')}
+hh();window.addEventListener('resize',hh);
+function onS(){tk=false;var y=window.pageYOffset||0,d=y-last;
+if(y<80)b.classList.remove('kh-hide');else if(d>8)b.classList.add('kh-hide');else if(d<-8)b.classList.remove('kh-hide');
+if(top)top.classList.toggle('on',y>500);last=y}
+window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});
+if(top)top.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};})();
 window.ALL_SECTORS=(typeof ALL_SECTORS!=="undefined")?ALL_SECTORS:[];window.MG_NAMES={
   1:  { e:"🌾", n:"कृषि", en:"Agriculture" },
   2:  { e:"⛏️", n:"खनन", en:"Mining" },
