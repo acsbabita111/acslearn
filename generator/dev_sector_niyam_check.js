@@ -55,7 +55,7 @@ console.log("-- आ) सूची हर जगह एक जैसी");
       : page.indexOf('id="sectorCount">सभी ' + total + " उद्यम</div>") > -1 && page.indexOf("filtered.length===" + total + "?'सभी " + total + " उद्यम'") > -1;
     ck(file + ": कुल गिनती तीनों जगह असली (" + total + ")", c3);
   }
-  { /* हिंदी पन्ने की पूरी सूची: हर सेक्टर के नीचे ठीक एक «उपरोक्त में कोई नहीं», और 25वाँ ख़ाली कार्ड */
+  if (!rd("udyam/index.html").includes("UDYAM-GAME:START")) { /* हिंदी पन्ने की पूरी सूची (गेम वाले पन्ने पर सूची दिखती ही नहीं: 15-Dec-2026): हर सेक्टर के नीचे ठीक एक «उपरोक्त में कोई नहीं», और 25वाँ ख़ाली कार्ड */
     const page = rd("udyam/index.html"), a = page.indexOf("UDYAM-SUCHI:START"), b = page.indexOf("UDYAM-SUCHI:END"), blk = a > -1 && b > a ? page.slice(a, b) : "";
     const det = blk.split('<details class="us-d">').slice(1), i25 = blk.indexOf('<details class="us-d us-25">');
     const body = det.map((d, i) => (i === det.length - 1 && i25 > -1 ? d.slice(0, d.indexOf('<details class="us-d us-25">')) : d));

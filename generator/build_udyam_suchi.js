@@ -238,7 +238,11 @@ function rekhaDwar(nm2, txt) {
 const src = fs.readFileSync(PAGE, "utf8");
 const { html, n } = block();
 const kadi = K_START + "\n" + K_END + "\n";   /* 15-Dec-2026: बिज़नेस गेम वाले पन्ने पर 24-सेक्टर/पूरी-सूची की अलग कड़ियाँ नहीं */
-let next = place(src, START, END, html, ANCHOR, true);
+/* 15-Dec-2026 (Founder: «नीचे की अनावश्यक सूची लटक रही है, ख़त्म करो»): जिस पन्ने पर बिज़नेस गेम लगा है (UDYAM-GAME),
+   वहाँ पूरी सूची दिखती नहीं: सिर्फ़ ख़ाली START/END निशान रहते हैं। सूची बनने की सारी जाँचें (block() के भीतर) फिर भी चलती हैं।
+   उद्यमों के पन्नों तक कड़ियाँ: sitemap और हर पन्ने की «इसी सेक्टर के और उद्यम» सूची से। */
+const gameMode = src.includes("UDYAM-GAME:START");
+let next = place(src, START, END, gameMode ? START + "\n" + END + "\n" : html, ANCHOR, true);
 next = place(next, K_START, K_END, kadi, K_ANCHOR, false);
 next = placeCourseCall(counts(placeMg(next, "hi"), n, "hi"));
 /* ---------- English पन्ना ---------- */
