@@ -52,7 +52,7 @@ console.log("-- आ) सूची हर जगह एक जैसी");
     ck(file + ": कार्डों के नीचे «" + LIB.NONE_NAME + "» कार्ड लगाने वाला हिस्सा मौजूद", blk.indexOf("function udyNoneCard(mg)") > -1 && blk.indexOf("renderSectors=function(){r0();udyNoneFix();}") > -1 && blk.indexOf("name:'" + (lang === "en" ? N0.en : N0.name) + "'") > -1);
     const c3 = lang === "en"
       ? page.indexOf('<span class="hs-num">' + total + "</span>") > -1 && page.indexOf('id="sectorCount">All ' + total + " Enterprises</div>") > -1 && page.indexOf("filtered.length===" + total + "?'All " + total + " Enterprises'") > -1
-      : page.indexOf('<span class="hs-num">' + total + "</span>") > -1 && page.indexOf('id="sectorCount">सभी ' + total + " उद्यम</div>") > -1 && page.indexOf("filtered.length===" + total + "?'सभी " + total + " उद्यम'") > -1;
+      : page.indexOf('id="sectorCount">सभी ' + total + " उद्यम</div>") > -1 && page.indexOf("filtered.length===" + total + "?'सभी " + total + " उद्यम'") > -1;
     ck(file + ": कुल गिनती तीनों जगह असली (" + total + ")", c3);
   }
   { /* हिंदी पन्ने की पूरी सूची: हर सेक्टर के नीचे ठीक एक «उपरोक्त में कोई नहीं», और 25वाँ ख़ाली कार्ड */

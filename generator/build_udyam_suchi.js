@@ -215,13 +215,11 @@ function counts(src, n, lang) {
     [/(<title>Enterprises: )[\d,]+( Enterprise Opportunities \| )/g, "$1" + nf + "$2", 1],
     [/(Choose from )[\d,]+( enterprises below\.)/g, "$1" + nf + "$2", 1]
   ] : [
-    [/(<span class="hs-num">)[\d,]+(<\/span><div class="hs-lbl">उद्यम<\/div>)/g, "$1" + n + "$2", 1],
     [/(<div class="sector-count" id="sectorCount">सभी )[\d,]+( उद्यम<\/div>)/g, "$1" + n + "$2", 1],
     [/(filtered\.length===)\d+(\?'सभी )[\d,]+( उद्यम')/g, "$1" + n + "$2" + n + "$3", 1],
     [/(<title>उद्यम केंद्र: )[\d,]+( उद्यम, स्वरोजगार से सरकारी नौकरी तक \| )/g, "$1" + nf + "$2", 1],
     [/(<meta property="og:title" content="उद्यम केंद्र: )[\d,]+( उद्यम, स्वरोजगार से सरकारी नौकरी तक \| )/g, "$1" + nf + "$2", 1],
-    [/(content="ACS उद्यम केंद्र: )[\d,]+( उद्यम, 24 सेक्टर। )/g, "$1" + nf + "$2", 2],
-    [/(नीचे )[\d,]+( उद्यमों में से अपना चुनें।)/g, "$1" + nf + "$2", 1]
+    [/(content="ACS उद्यम केंद्र: )[\d,]+( उद्यम, 24 सेक्टर। )/g, "$1" + nf + "$2", 2]
   ];
   for (const [re, to, k] of R) { const m = src.match(re); if (!m || m.length !== k) stop("कुल गिनती की जगह ठीक " + k + " बार नहीं मिली (" + lang + "): " + re.source.slice(0, 60)); src = src.replace(re, to); }
   return src;
@@ -239,7 +237,7 @@ function rekhaDwar(nm2, txt) {
 /* ---------- हिंदी पन्ना ---------- */
 const src = fs.readFileSync(PAGE, "utf8");
 const { html, n } = block();
-const kadi = K_START + '\n    <p style="margin:0 0 10px;text-align:center"><a href="/sector.html" style="display:inline-block;padding:11px 16px;font-size:17px;font-weight:800;line-height:1.5;color:#0B1F3A;background:#FFF8E1;border:2px solid #F9A825;border-bottom:4px solid #c47f12;border-radius:12px;text-decoration:none">📊 24 सेक्टर: कोर्स और नेटवर्क एक नज़र में ›</a></p>' + '\n    <p style="margin:0 0 12px;text-align:center"><a href="#puri-suchi" style="display:inline-block;padding:11px 14px;font-size:17px;font-weight:700;line-height:1.5;color:var(--blue);background:#EEF4FF;border:1.5px solid #BBDEFB;border-radius:10px;text-decoration:none">📋 सभी ' + n + ' उद्यमों की पूरी सूची देखें (सेक्टर के अनुसार) ↓</a></p>\n' + K_END + "\n";
+const kadi = K_START + "\n" + K_END + "\n";   /* 15-Dec-2026: बिज़नेस गेम वाले पन्ने पर 24-सेक्टर/पूरी-सूची की अलग कड़ियाँ नहीं */
 let next = place(src, START, END, html, ANCHOR, true);
 next = place(next, K_START, K_END, kadi, K_ANCHOR, false);
 next = placeCourseCall(counts(placeMg(next, "hi"), n, "hi"));

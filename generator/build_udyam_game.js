@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/build_udyam_game.js v1.2 (15-Dec-2026, Founder: "गेम पेज को उद्यम वाले पते /udyam/ पर लाइव करो")
+   generator/build_udyam_game.js v1.3 (15-Dec-2026, Founder: "गेम पेज को उद्यम वाले पते /udyam/ पर लाइव करो")
    «सफलता के 15 दरवाज़े» का बिज़नेस गेम /udyam/ के «स्वरोजगार» हिस्से में लगाता है।
    स्रोत (परत-3): generator/data/udyam_game_src.html (स्कोप #khel; साइट के मेन्यू, फ़ुटर, तीन अन्य टैब अछूते)।
    पुरानी खोज-पट्टी, सेक्टर-बटन और कार्ड-ग्रिड छिपी रहती हैं (generator उन्हें अब भी ताज़ा रखता है;
@@ -59,6 +59,20 @@ if (src.includes(S)) {
             .replace(KS, "    </div>\n" + KS)
             .replace(CT, '    <div style="display:none" aria-hidden="true">\n' + CT)
             .replace(US, "    </div>\n" + US);
+}
+/* v1.3 (15-Dec-2026, Founder: «जो जगह, ऑब्जेक्ट, कंटेंट नवनिर्मित पेज पर नहीं था, सब हटाओ»):
+   पुराने हब का हीरो-डिब्बा (लोगो, «उद्यम केंद्र», गिनती-पट्टी) और «स्वरोजगार (Self-Employment)» शीर्षक व उपशीर्षक हटते हैं।
+   पन्ने पर रहता है: साइट का हेडर, पाँच टैब, खेल, उद्यमों की पूरी सूची, फ़ुटर। (idempotent) */
+{
+  const H0 = '<div id="udyamApp">\n', H1 = '<div class="tab-bar">';
+  if (next.includes('<div class="hero">') ) {
+    const a = next.indexOf(H0), b = next.indexOf(H1);
+    if (a < 0 || b < a) stop("हीरो-डिब्बे की जगह नहीं मिली");
+    if (next.slice(a + H0.length, b).indexOf('class="hero"') < 0) stop("हीरो-डिब्बा अपनी जगह पर नहीं");
+    next = next.slice(0, a + H0.length) + "\n" + next.slice(b);
+  }
+  next = next.replace(/ *<div class="sec-title">🏪 [^\n]*<\/div>\n/, "").replace(/ *<div class="sec-sub">₹0 से शुरू[^\n]*<\/div>\n/, "");
+  if (/class="hero(-inner|-title|")|class="sec-title">🏪|class="sec-sub">₹0/.test(next)) stop("हीरो या पुराना शीर्षक बचा रहा");
 }
 if (CHECK) {
   if (next !== src) stop("--check: udyam/index.html में खेल बासी है (generator चलाएँ)");
