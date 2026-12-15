@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-12-abhyas-battery-suraksha-bms-jaanch-suchi",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CFRi_rPHQps",
+   "title": "Electric Scooty Battery Care Tips 🔋 | बैटरी की लाइफ कैसे बढ़ाएँ",
+   "channel": "SMART INDIA ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "1dMTM2dqtSQ",
+   "title": "EV Battery Care Tips - कैसे बढ़ांए safety और battery life | Hindi | GearFliQ",
+   "channel": "Steerloq",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "IFgSYOzARx4",
+   "title": "Graphene Battery Vs Lithium Battery for EV in India | Best Battery For EV 2025",
+   "channel": "Solarev Tech",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "WOb--ytM2X4",
+   "title": "🔋 Lithium vs 🪫Lead Acid Battery: में कौन सी बैटरी अच्छी है?Electric Scooter के लिए BEST? #battry ",
+   "channel": "@SAKIB ALI2626",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "e0rGmNjaZrM",
+   "title": "⚠️ ये 5 गलतियाँ आपकी EV Battery बर्बाद कर रही हैं! | EV Scooter Charging Guide",
+   "channel": "Indraaj E Vehicles",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

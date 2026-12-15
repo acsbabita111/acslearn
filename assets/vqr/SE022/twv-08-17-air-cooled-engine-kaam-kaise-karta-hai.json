@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-17-air-cooled-engine-kaam-kaise-karta-hai",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-QZYxcOzFe0",
+   "title": "kirloskar 10 hp & 12 hp air cooled engine price ।। 10 hp engine price kirloskar ।। kirloskar engine",
+   "channel": "Dj prince mohwadiya",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "Za0eoYj12fA",
+   "title": "Difference Between Air Cooled, Liquid Cooled & Oil Cooled  Engine | Engine में अंतर समझिए ।",
+   "channel": "MOTO 89T",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "78M-PwW2EEg",
+   "title": "5 hp water pump diesel engine | air cooled engine @PowerUP61T@EngineGyan",
+   "channel": "Engine UP61",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "kN56r1dJ6bU",
+   "title": "Air Cooled Engine के Advantages और Disadvantages | लाभ एवं हानियां | Automobile Engineering #engine",
+   "channel": "Mechanicals Automobile ",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "Et2fbIPgwBg",
+   "title": "Air cooled Engine vs Water cooled Engine for Tractors",
+   "channel": "SUBHASH YADAV Technical Information",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "sQLqtvOvjcw",
+   "title": "kirloskar all type aircool diesel engine specification, price, model // TAF1, DAF8, CAF10, DAF10, //",
+   "channel": "Calcutta Machinery(Bappa Da) ",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "fzmdGIJ6vSo",
+   "title": "Cooling System In Automobile || Water Cooling System In Hindi || cooling system of engine & Types",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "zpmRmUr-Xng",
+   "title": "Why Every Engine Doesn't Use Liquid Cooling",
+   "channel": "Cars Explained",
+   "duration_sec": 552,
+   "made_for_kids": false
+  }
+ ]
+}

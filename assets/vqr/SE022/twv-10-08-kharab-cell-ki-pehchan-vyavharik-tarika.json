@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-08-kharab-cell-ki-pehchan-vyavharik-tarika",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qvoNK61Luho",
+   "title": "बैटरी के खराब सेल को कैसे चेक करें",
+   "channel": "my tech trials",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "nkJFrUwK7sE",
+   "title": "बैटरी के सेल खराब हैं कैसे चेक करें || इन्वर्टर बैटरी || 3aps Technical  || Sarvjeet  Subhas",
+   "channel": "3aps Tachnical",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "4_qxhrjOMGM",
+   "title": "खराब बैटरी की पहचान कैसे करें | Battery खराब है की ठीक कैसे जाने।",
+   "channel": "Technical Boy Shubham",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "-AhCBe7qxCQ",
+   "title": "Inverter battery Kharab Hai Ya Sahi kaise Pata Kare  #short #shorts",
+   "channel": "electric science trick short",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "UUOgRnN-Cts",
+   "title": "Mobile Ki Battery Kharab Hai Kaise Pata Kare? 🔋 Battery Replacement Signs (2026)",
+   "channel": "DeepakFix",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "cFBBU949sis",
+   "title": "Inverter Battery खराब हो गया ? कैसे पहचाने | How To Know Inverter Battery Dead Or Not ?",
+   "channel": "Technical Boy Shubham",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "vU7NDqYukOA",
+   "title": "ट्रेक्टर बैटरी, खराब है, की चार्ज नही है, पता कैसे करे, tractor battery problem",
+   "channel": "ANSHUL KURMI LUHARRA ",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "9OuPGxw8Xlw",
+   "title": "ख़राब इन्वर्टर बैटरी घर पर कैसे सही करें सिर्फ़ 5 रुपए में || inverter battery repair",
+   "channel": "Technical samay",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "hBKhnujlECY",
+   "title": "मोबाइल की ic कैसे खराब होती है | Mobile ic problem | Phone ic problem",
+   "channel": "My Easy Knowledge",
+   "duration_sec": 373,
+   "made_for_kids": false
+  }
+ ]
+}

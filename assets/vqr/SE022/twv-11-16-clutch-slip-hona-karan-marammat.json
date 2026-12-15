@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-16-clutch-slip-hona-karan-marammat",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iCyueL8WsIQ",
+   "title": "कैसे पता करें बाइक की क्लच प्लेट खराब है || How does the clutch plate of a bike get damaged?",
+   "channel": "ANSHUL KURMI LUHARRA ",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "qASyiCJFfCw",
+   "title": "How to adjust clutch at home in hindi | घर पर क्लच कैसे ठिक करे",
+   "channel": "Bikers Basic Knowledge",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rvm0gCimk_M",
+   "title": "How to check Check bike's Clutch Plates in 2 minutes",
+   "channel": "MasterMind Tech",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "OjmL611ttdo",
+   "title": "गियर लगाते ही झटका मारती है बाइक || TVS Apache bs6 क्लच प्रॉब्लम || bs6 bike repairing",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "NAZKk90fQ90",
+   "title": "बाइक का क्लच प्लेट बार-बार क्यों ख़राब हो जाता हैं? | Why bike's clutch plate malfunction frequently?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "nyIfm1gSRik",
+   "title": "Clutch Plate कैसे खराब होती है? | Clutch Slip के असली कारण | Bike Clutch Problem Hindi",
+   "channel": "GSS STUDY POINT ",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "4g-TdkAkvDc",
+   "title": "Hero super Splendor clutch problem || Glamour ke clutch kam na kare toh aise sahi Karo 🔧",
+   "channel": "SHIVAAY AP",
+   "duration_sec": 583,
+   "made_for_kids": false
+  },
+  {
+   "id": "EnPEa5zvw-g",
+   "title": "Tvs के कारण । हम सब बर्बाद हो रहे है । Clutch bar bar kharab hota hai apache RTR bike Qasim auto",
+   "channel": "QASIM AUTO",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "PEgGWFe1DGM",
+   "title": "Passion Plus bike kick slip problem। bike clutch packing। बाइक क्लच प्लेट।@Rakeshbikerepairing",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ggn-Om0P5GU",
+   "title": "Kick slip problem solve splendor || clutch plate change || clutch plate fitting in Splendor Plus",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

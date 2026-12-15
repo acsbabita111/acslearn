@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-09-brake-caliper-kaam-jaanch",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gMZiXCvptvI",
+   "title": "Information about BRAKE CALIPER in LHB Coach🚊 एलएचबी कोच के ब्रेक कैलिपर की संपूर्ण जानकारी। ",
+   "channel": "Rail InSight",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "OdrRSUV6voQ",
+   "title": "Vernier caliper | vernier Kailiper in Hindi  | How to read vernier caliper | बर्नियर कैलीपर",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "cWR6KFJdZjM",
+   "title": "How To Check Job With Vernier Caliper💥वर्नियर कैलीपर की Reading पढ़ना सीखें।",
+   "channel": "ITI TECHNICAL ZONE",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "ckXvIC7xJ6E",
+   "title": "How to use and take a reading with vernier caliper | How to read manual vernier caliper",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "OgdpqH4wwjw",
+   "title": "wagon r brake caliper noise | ब्रेक मारने पर आवाज आए तो कैसे ठीक करे घर पर ही",
+   "channel": "Pankaj Car Workshop",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "AlL6gcf8ydA",
+   "title": "Brake disc restoration",
+   "channel": "The mechaniker",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "jIGJre8FhPQ",
+   "title": "💊ऐसे फेल होता है ब्रेक|| Brake caliper not working properly",
+   "channel": "Technical Gyan",
+   "duration_sec": 572,
+   "made_for_kids": false
+  }
+ ]
+}

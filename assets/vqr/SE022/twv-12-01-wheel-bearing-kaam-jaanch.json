@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-01-wheel-bearing-kaam-jaanch",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "B43csUISbek",
+   "title": "Bearing check karne ka Sahi tarika ; bike ke bearing kharab hai ya Sahi Kaise Jane;; all bike?",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "K8bGg6EhmOM",
+   "title": "Hero Passion Pro Front Wheel Bearing Change | Hero Bike Front Wheel Bearing Change | Bearing Change",
+   "channel": "Agra Bike Mechanic",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "JKmUXR-rzZ0",
+   "title": "पहिया का बेयरिंग निकले आसान तरीके से🔥 bike wheel bairing open in 2 minuts",
+   "channel": "DEEPAK AUTO CENTER",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "2hRr9wS1m60",
+   "title": "Bajaj Discover 100 Front Wheel Bearing Change|बजाज व्हील बेअरिंग चेंज कैसे करें|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "tfmV6mNoatU",
+   "title": "When To Change Wheel Bearings Of Your Motorcycle ? Watch This ! Symptoms, causes & Solution RTR 200",
+   "channel": "KMperHR Vlogs",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "sWkYC2K84ZI",
+   "title": "DIY | How to check Wheel bearings and Cone set of your motorcycle",
+   "channel": "Raja Ranjith Reddy",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "vje-txly59M",
+   "title": "Hero Splendor A2Z Front Wheel Bearing Change|व्हील बेयरिंग बदले बिलकुल आसानी से|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "bCXGaNDLRAo",
+   "title": "how to check bike wheel bearings.how to tell if bike bearings are bad.",
+   "channel": "Shailesh singh Mechanic",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "0oV2ZUofwZ4",
+   "title": "बाइक लहराती क्यों है||Bike Wheel Bearing Problem||Bike Wheel Bearing Number||Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

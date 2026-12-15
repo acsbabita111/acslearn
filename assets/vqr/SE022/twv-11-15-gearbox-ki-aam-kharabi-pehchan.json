@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-15-gearbox-ki-aam-kharabi-pehchan",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "A7dcHit0fkQ",
+   "title": "If It is Difficult To Shift Gears While Riding The bike, Then You Should Check/ Replace Clutch Cable",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "VIwEPW9Fu7U",
+   "title": "HERO HONDA,,Gear Fasne ki Problem गियर लगने में बहुत ज्यादा परेशानी होती है",
+   "channel": "A S auto",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "3C5DN2qsgI0",
+   "title": "Bike Gear Stuck Problem | How To Solve Gear Stuck / Jam Problem Of Motorcycle | Clutch Free Play",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "YrzE5cA3kLQ",
+   "title": "Part 1 Tvs Raider Gear Sensor Error | सेल्फ काम नहीं करता | चुटकी में सॉल्यूशन देखें #gear #test",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "7LcMMnpk8sc",
+   "title": "बाइक चलाते समय गियर क्यों अटकता है | Bike gear shifting problem",
+   "channel": "sahu bike service ",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "39531XLpxhE",
+   "title": "Hf deluxe bike me gear nahi lag raha hai |Hf deluxe bs6 gear problem | Bs6 gear shift spring problem",
+   "channel": "SRD MECHANIC",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "PbyKe92IPDE",
+   "title": "क्या आपकी motorcycle कें गियर टाइट डलते है? 5 मिनट में करे सही👌/motorcycle gear shifting problem",
+   "channel": "Sau auto parts",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "LrXViaLilvA",
+   "title": "Bike Slow करते ही बंद हो जाती है || Gear Shifing Problem🤔 || Clutch Problem || How To Ride Bike ||",
+   "channel": "Ajayy 21",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "XyCAcmv9OwM",
+   "title": "Hero bike gear shifting problem।गेयर अटकने की प्रॉब्लम कैसे सही करें।टाइट पड़ने पर कैसे सही करें",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "HazQWS3NEKU",
+   "title": "गियर अटकता है तो यह एक काम कर लो | Bike gear problem",
+   "channel": "Hello Abhishek Auto",
+   "duration_sec": 410,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-25-kaun-sa-chunen-petrol-cng-ev-salah",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FP6wbI-m6fY",
+   "title": "EV vs Petrol vs CNG: Which 2 Wheeler Is Best for You in 2027?",
+   "channel": "Awesome Gyan",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6dbfVbq1ss",
+   "title": "Electric Bike vs Petrol Bike सच जान लो 2026 में क्या लेना सही रहेगा?",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "63KRQBfZ41s",
+   "title": "Electric vs Petrol Scooter सच जान लो 2026 में क्या लेना सही रहेगा?",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 588,
+   "made_for_kids": false
+  },
+  {
+   "id": "ta7xhZIMcG8",
+   "title": "2025 Electric Scooter Vs Petrol Scooter 💥| खरीदने से पहले जरूर देखे | Electric vs Petrol Scooter",
+   "channel": "Minute Jagmohan",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "O1NXpC5fU2c",
+   "title": "Electric Bike vs Petrol Bike | Which One To Buy? Full Comparison ⚡ Range, Price, Running Cost & More",
+   "channel": "Trakin Auto",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "-YErs9VcWz8",
+   "title": "ELECTRIC SCOOTER VS CNG SCOOTER🔥| दोनों में से कौनसा Scooter खरीदें #abhishekmoto",
+   "channel": "Abhishek Moto",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "LGPhzkMtRcY",
+   "title": "EV vs CNG vs Petrol Cars 2026 – Kaunsi Car Lena Best Hai? Running Cost Truth",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "geD9qu0a4ng",
+   "title": "EV vs Petrol Scooter: Truth After 5 Years?",
+   "channel": "Trakin Auto",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "TNG3u5aIz1s",
+   "title": "BAJAJ FREEDOM CNG vs HERO SPLENDOR + | CNG BIKE VS PETROL BIKE",
+   "channel": "Dil Toota Biker",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "jArq1Y3YPaY",
+   "title": "CNG BIKE VS ELECTRIC BIKE VS PETROL BIKE🔥 तीनों में से अब क्या खरीदें?Abhishek Moto",
+   "channel": "Abhishek Moto",
+   "duration_sec": 309,
+   "made_for_kids": false
+  }
+ ]
+}

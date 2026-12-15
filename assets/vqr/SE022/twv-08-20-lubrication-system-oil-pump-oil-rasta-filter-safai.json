@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-20-lubrication-system-oil-pump-oil-rasta-filter-safai",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "74hkMlm32OE",
+   "title": "इंजन ऑयल पंप कैसे काम करता है? 🔧 | Oil Pump Working in Hindi | Engine Lubrication System |⚙️Oil pump",
+   "channel": "Cars Mechanism Works ",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "H_OKi6FI-OE",
+   "title": "Lubrication System | Engine Lubrication System in Hindi | Lubrication in hindi | Need of Lubrication",
+   "channel": "Study ITI Skills",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "hqrVfDvs2T4",
+   "title": "Engine Lubrication System || Pressure Lubrication System कैसे काम करता है ? || Explain in Hindi🔥...",
+   "channel": "Mr. Starry Tech",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "zatW3vTDKqc",
+   "title": "Engine lubrication system | Care skills academy #carengine",
+   "channel": "Care Skills Academy ",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z01hX8lsCBo",
+   "title": "How Engine Lubrication System works in Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "zrkAcoyf5aw",
+   "title": "ESP & Oil Pump Working Explained 🫡 इंजन के अंदर का राज देखें #2026 #engine #esp #new #working",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "G24U8oX09BI",
+   "title": "Engine Oil Pump | Types of Oil Pumps | How an Engine Oil Pump works in hindi |",
+   "channel": "Study ITI Skills",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "G-qwO3HCr2s",
+   "title": "Lubrication System of Engine | Full information | ( Hindi )",
+   "channel": "ENGINEERING STUFF HINDI",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "1ST_TkjTHgY",
+   "title": "Oil Pump और Oil Filter क्या है? कैसे काम करते हैं? | Engine Lubrication System in Hindi",
+   "channel": "The Automobile Care ",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "tlzxqA1MrA4",
+   "title": "Turbine Oil System and Governing in Hindi, Jacking, Auxilary, Main Oil Pump",
+   "channel": "Top Test Series",
+   "duration_sec": 554,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-11-loto-lockout-tagout-ev-kholne-se-pehle",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Fwno9Fsxj1c",
+   "title": "LOTO Procedure | TBT in Hindi | Lockout Tagout Explained Step by Step | Electrical Safety",
+   "channel": "SAFE INDIA",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "xDIIW7r2Ig4",
+   "title": "LOTO क्या है? Complete Lockout Tagout Procedure in Hindi | Safety Officer Training",
+   "channel": "Rahul Safety Wala",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "9N7x-0rA8Jc",
+   "title": "#What is LOTO? | Complete LOTO Procedure Explained in Hindi | Lockout Tagout Safety",
+   "channel": "Safety Guidelines 85K",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "VR0ctkZOE2Y",
+   "title": "Lockout Tagout (LOTO) Explained | 6 Easy Steps | Electrical Safety in Hindi",
+   "channel": "Parthapriya Electrical",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "rcDy3jbx_fk",
+   "title": "LOTO & Positive Isolation Training | Tata Steel | Safety Rules | HSE Abhay",
+   "channel": "Hse Abhay ",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "4j0I6zH5uhw",
+   "title": "What is LOTO in Hindi | Lockout and Tagout in hindi",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "LsJWh7XQNoQ",
+   "title": "What is LOTO? | 6 Steps of Lockout Tagout Procedure Explained #loto",
+   "channel": "HSE Mitra",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "N2fUT6nrbuA",
+   "title": "# Lock out & Tag Out # OSHA LOTO# LOTO Training # Loto Procedure # Loto in hindi# Loto full form # ",
+   "channel": "BD Fire Academy, Narnaul",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "8nDbG6j_4Mo",
+   "title": "What is LOTO in Hindi| What is Lockout Tagout| LOTO 6 step safety procedure| LOTO safety procedure",
+   "channel": "SpeakSafe EHS",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "rc-KFV3XvtE",
+   "title": "LOTO safety video ! LOTO procedure ! what is LOTO ! safety officer interview",
+   "channel": "Safety Professional Kashif",
+   "duration_sec": 451,
+   "made_for_kids": false
+  }
+ ]
+}

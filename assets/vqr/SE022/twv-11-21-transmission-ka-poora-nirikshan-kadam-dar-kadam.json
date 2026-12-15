@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-21-transmission-ka-poora-nirikshan-kadam-dar-kadam",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cl9nDG1Tqv8",
+   "title": "Safety Belt (FBH) Checklist Form Kaise Bhare | Full Body Harness Inspection Step by Step |",
+   "channel": "Asfak Ali HSE",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "xhzDpcUFp2A",
+   "title": "Mobile Crane Checklist कैसे भरें | Safety Officer Guide | Mobile Crane Inspection Checklist Full",
+   "channel": "Asfak Ali HSE",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "jlOVwVr-o2M",
+   "title": "IQC, IPQC & Final Inspection Explained in Hindi | Quality Inspection Process | Quality Engineering",
+   "channel": "MechMind",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "b8J8nPbhAgc",
+   "title": "Automatic Transmission Fluid Inspection & Replacement in Hindi | Hyundai i20 automatic AT oil change",
+   "channel": "a2z car service",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "gBI_if3tFxw",
+   "title": "DG Set Safety Inspection | Step-by-Step | HSE HINDI",
+   "channel": "SAFETY EXPLAIN",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "iAiTao6jvUo",
+   "title": "Farana inspection in hindi at site | farana inspection kaise karte hai | farana inspection checklist",
+   "channel": "Safety Course Gyan",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "A1moIAKiqfQ",
+   "title": "Difference between Product Audit and Layout Inspection: IATF | HINDI | Bhavya Mangla | 10 Jan 2021",
+   "channel": "Bhavya Mangla",
+   "duration_sec": 415,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-07-puncture-theek-karna-vyavharik-abhyas",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WDALGlUqtfs",
+   "title": "tubeless tyre puncture repair",
+   "channel": "NTG garage",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "GeXQhe7RiMs",
+   "title": "bike ka tube kaise pakaye.पंचर पकाने वाली मशीन से पक्का पंचर।bike ka panchar kaise banaye#video",
+   "channel": "Rohit A to Z tyar service",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "9YSarufwzkk",
+   "title": "Hero Splendor Pro back Tyre puncture Repair || हीरो स्पलेंडर प्रो पीछे का टायर पंक्चर | Repairs Tyre",
+   "channel": "Smart Tyres",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "XPLKDqYQHvI",
+   "title": "How To Tubeless Tire Puncture repair|| Tubeless tyre puncture  kaise banaye",
+   "channel": "Aryan enterprise ",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "YSbpNd60eR0",
+   "title": "How to Make Panchar repairing!!! puncher pepair! पंचर कैसे बनाते है",
+   "channel": "tyre technical 313",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "NF3ebr3ueZo",
+   "title": "Bike ke tayer ka Pancher kese Banate hai बाइक के टायर का पंचर बनाना सीखें",
+   "channel": "HARSHITA AUTO",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "hJAWT4R_IXw",
+   "title": "how to make a bicycle puncture,मात्र ₹1 में साइकिल का पंचर खुद ही घर पर बनाएं",
+   "channel": "Shailesh singh Mechanic",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "ONQiKu_-E2w",
+   "title": "Splendor plus bike front tyre puncture repair",
+   "channel": "CHINAGUNDI SANJAY tyre works ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "FMsFbiinRjU",
+   "title": "मोटरसाइकिल ट्यूब पंचर रिपेयरिंग हिंदी how to bike puncture repairing",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "ePG6uOtosLA",
+   "title": "How to Bike Puncture Repairing? पंचर कैसे बनाते हैं? how to change bike tyre tube in hindi ???",
+   "channel": "Ambesh Mishra",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

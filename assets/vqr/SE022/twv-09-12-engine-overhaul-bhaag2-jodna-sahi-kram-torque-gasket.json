@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-12-engine-overhaul-bhaag2-jodna-sahi-kram-torque-gasket",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TK2rbCV8Oqs",
+   "title": "कितना खर्चा,Honda Dream Neo Half Engine Repair | How Much Does It Really Cost?",
+   "channel": "GOLDY A to Z ",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "APHRPl5RJgY",
+   "title": "tvs ntorq 125 genuine parts⚡️Full Service Process⚡️इंजन खुल गया आख़िर क्यों ?💥🛵",
+   "channel": "BIKE-ST-VLOG",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "hLwPrjvABiQ",
+   "title": "Nut Bolt को कितने Torque (Nm) पर टाइट करना चाहिए? | Bolt Grade & Torque Explained 🔧",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "0pcORxVq3js",
+   "title": "TVS Bike Engine Full Fitting Step By Step | Complete Engine Assembly Hindi | इंजन फिटिंग कैसे करें",
+   "channel": "Dinesh blogger 6 ",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "rbtZspspRI4",
+   "title": "हाफ इंजन खर्चा इतना कम Hero ओरिजिनल समान मे| Splendor bs6 half engine fitting // smoke problem",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

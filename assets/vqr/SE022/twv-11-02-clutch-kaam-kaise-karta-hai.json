@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-02-clutch-kaam-kaise-karta-hai",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0EezfVhgOI0",
+   "title": "बाइक में क्लच प्लेट कैसे काम करता है? | Bike Me Clutch Plate Kaise Kam Karta Hai",
+   "channel": "Tech Net India",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "7solIGTJRUY",
+   "title": "Clutch कैसे काम करता है? || Clutch दबाना ज़रूरी क्यो होता है? #khansir #khangs #khansirpatna",
+   "channel": "@Khan Sir Patna",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "iCyueL8WsIQ",
+   "title": "कैसे पता करें बाइक की क्लच प्लेट खराब है || How does the clutch plate of a bike get damaged?",
+   "channel": "ANSHUL KURMI LUHARRA ",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "YHWgsSEoxSg",
+   "title": "Motorcycle Clutch कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "KBS7efNnveE",
+   "title": "How Motorcycle Clutch Works ? मोटरसाइकिल के क्लच कैसे काम करता हैं ? By AutomotiveEngineHindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "IZM795WVmQ8",
+   "title": "Clutch, कैसे काम करता है?",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "7UOgYAhM2f4",
+   "title": "3D Animation | Bike Clutch Working Explained in Hindi | Motorcycle Engine Mechanism #automobile ",
+   "channel": "Jaipur Auto Garage",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "lMxZR-jcwmQ",
+   "title": "क्लच कैसे काम करता है | How Clutch works (Animation)",
+   "channel": "Engineering Gf",
+   "duration_sec": 539,
+   "made_for_kids": false
+  }
+ ]
+}

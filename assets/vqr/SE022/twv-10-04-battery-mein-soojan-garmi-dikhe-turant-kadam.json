@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-04-battery-mein-soojan-garmi-dikhe-turant-kadam",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mdzymd8Ysxg",
+   "title": "जियो फोन की बैटरी कैसे ठीक करे✔ how to repair swollen mobile battery 👌✔✔",
+   "channel": "Saurav ytr",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "omQl7lrjneQ",
+   "title": "Is it safe to use a swollen phone battery | why your phone battery swells | Phone battery swollen",
+   "channel": "Abhishek Anand-Learn And Earn",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "89zbZA6Wpco",
+   "title": "Powerbank Teardown ! Swollen Battery Fix ! बैटरी फूलने के बाद पावर बैंक को इस्तेमाल करना चाहिए ?",
+   "channel": "AjR Everything(Tech)",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "rEOkz9OsyEI",
+   "title": "how to repair swollen mobile battery",
+   "channel": "JustU Repair",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "ee4NWxqXhXM",
+   "title": "Battery क्यों फूल जाती है? 😡 | Mobile Battery Swelling Problem & Solution #shots",
+   "channel": "Nice Mobile Care",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "hEq8iSAjj9M",
+   "title": "How To रिपेयर Jio Phone Battery at Home | How To Repair Swollen Mobile Battery at Home | Battery",
+   "channel": "Technical ujjwal",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lc2umy1g7Ks",
+   "title": "Why Samsung Batteries are Blowing up? Swollen Battery Explained!",
+   "channel": "Utsav Techie",
+   "duration_sec": 541,
+   "made_for_kids": false
+  },
+  {
+   "id": "AA9DO_uDKNk",
+   "title": "Laptop की Battery क्यों फूल जाती है? 😱 Why Laptop Batteries Swell &How to Fix It😲Battery Safety Tips",
+   "channel": "NCL Computer",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "89F4MMKwPhg",
+   "title": "Electric Scooter Battery Swelling & Overheating Problem Explained in Hindi | बैटरी क्यों फूलती है?",
+   "channel": "Technical help mk",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "RDDzzhW3cIw",
+   "title": "Why Mobile Battery Swells | Fix Bulging & Swelling Battery | How to Prevent",
+   "channel": "TechInfoEdu",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

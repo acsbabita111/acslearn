@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-18-transmission-aawaz-se-kharabi-pehchanna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "7Aa-g91z61M",
+   "title": "TVS ntorq scooty gear box pinion problem ntorq scooty gearbox sound problem",
+   "channel": "Jakir Bike Repair",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "EzzlmYnspaY",
+   "title": "एक bearing change करके Gearbox का sound 5 मिनट में solve कर दिया",
+   "channel": "Sumit Mechanic",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "cIWbzYw-O_s",
+   "title": "ACTIVA 6g ENGINE CLASS NOISE PROBLEM SOLUTION 🛵 || ACTIVA BS6 GEARBOX SOUND KO KESE DHIK KARE 🔥🔥 ",
+   "channel": "SG Royal Work",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "z9cQkla40cw",
+   "title": "Gearbox Assembly In Hindi | Gearbox Maintenance",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "pygzm8cykys",
+   "title": "5 Different Engine Noise That Tell You Which Parts Of The Bike & Scooter Engine Are Damaged",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "BJu7I0c5rYQ",
+   "title": "3rd Gear Grinding Noise? Here’s the Real Problem & Complete Solution | Bike Gearbox Repair #viral ",
+   "channel": "Online Bike solution",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "CMw8IndF9oA",
+   "title": "🔧 Honda Activa BS6 Gearbox Noise Problem | Gear से आवाज़ आने का कारण और समाधान @gaonkamacanic",
+   "channel": "Vijay 🏆 ",
+   "duration_sec": 409,
+   "made_for_kids": false
+  }
+ ]
+}

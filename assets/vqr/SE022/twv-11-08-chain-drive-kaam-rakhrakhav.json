@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-08-chain-drive-kaam-rakhrakhav",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "SJ2D7n7rN2w",
+   "title": "Bike chain lube and clean | बाइक की चैन को कितने किलोमीटर बाद ळुब करे ??",
+   "channel": "CarCoupe",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "FoW8rZJB7Bc",
+   "title": "How To Clean and Lube Motorcycle Chain #shorts #shortsvideo",
+   "channel": "Biker NILADRI",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "lBXaddnftFQ",
+   "title": "Motorcycle / Bike Chain Cleaning & Lubrication Interval During Winter Season | Chain Maintenance",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "P9mGdpKQX0c",
+   "title": "Motorcycle Drive Chain Maintenance (Hindi)",
+   "channel": "Honda 2 Wheelers India",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "lb9Dg_H8G1U",
+   "title": "Bike / Motorcycle Chain Cleaning & Maintenance Tips | How To Increase Bike Chain & Sprocket Life",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "8pdSD5SbNKo",
+   "title": "Diesel as chain cleaner ? Sp125 2026 chain maintenance at home , bike chain cleaning and lube 😱",
+   "channel": "Dipanshu X vlogs ",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZDxwV0Z8zQ",
+   "title": "Is It Safe To Use Kerosene or Diesel To Clean Motorcycle Chain? | Best Bike Chain Cleaner Product",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "q396GVCsFxA",
+   "title": "Motorcycle Chain Cleaning & Lubrication Tutorial In Hindi | बाइक का चेन क्लीन और लुब्रिकेट करना सीखे",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "s28utwDUR3I",
+   "title": "Bajaj Avenger 160 BS6 Chain Cleaning | Easy Bike Maintenance Tips at Home in Hindi",
+   "channel": "The Nas Bless ",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "8cXF_2pGGiU",
+   "title": "महंगे Chain Cleaner की जरूरत है? | Budget Chain Maintenance",
+   "channel": "Life with Crossfire",
+   "duration_sec": 358,
+   "made_for_kids": false
+  }
+ ]
+}

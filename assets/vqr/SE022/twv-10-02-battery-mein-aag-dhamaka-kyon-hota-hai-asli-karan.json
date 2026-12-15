@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-02-battery-mein-aag-dhamaka-kyon-hota-hai-asli-karan",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IoacUzWN1Ko",
+   "title": "Electric Scooters में किस वजह से लग रही है आग, क्या है बचने के तरीके? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "BKCLksIF0oU",
+   "title": "LFP (LiFePO4) electric scooter battery disadvantages over NMC chemistry battery | FAQ & Buying guide",
+   "channel": "HarbaCore",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "WOb--ytM2X4",
+   "title": "🔋 Lithium vs 🪫Lead Acid Battery: में कौन सी बैटरी अच्छी है?Electric Scooter के लिए BEST? #battry ",
+   "channel": "@SAKIB ALI2626",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "i0VtZFERDeg",
+   "title": "Money9 JhatPat: Electric scooters में आग क्यों लग रही है? China battery क्यों है सवालों के घेरे में?",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "17wFVnAd1Vc",
+   "title": "स्कूटी बैटरी में आग कैसे लग जाती हैं | Why Are Electric Scooters Catching Fire?",
+   "channel": "Highflow",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "rXFa0gYibf8",
+   "title": "EV Scooter Problems Nobody Will Tell You - EV Scooter Ki Asliyat!",
+   "channel": "My Motor Talks",
+   "duration_sec": 528,
+   "made_for_kids": false
+  }
+ ]
+}

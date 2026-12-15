@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-06-cvt-continuously-variable-scooter-mein",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0XcmfWtG3Iw",
+   "title": "Scooter  कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "YNj6ubJGtCw",
+   "title": "स्कूटर कैसे चलता है? 🛵 | Scooter कैसे काम करता है | Engine, CVT और पूरी Working हिंदी में",
+   "channel": "Ai Documentary",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "AR9SpDmRTdo",
+   "title": "How CVT (Continuously Variable Transmission) Works? | Scooter Transmission Working With Animation",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "SfKSYb-VTZw",
+   "title": "How scooter Transmission Works || Centrifugal Clutch",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 486,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-03-aag-se-bachav-sahi-charging-aadaten",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CFRi_rPHQps",
+   "title": "Electric Scooty Battery Care Tips 🔋 | बैटरी की लाइफ कैसे बढ़ाएँ",
+   "channel": "SMART INDIA ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "LsbIWH4u5Qk",
+   "title": "Bajaj Chetak charging problem fixed! No earthing required🔥 अर्थिंग का देसी जुगाड़ 🔥",
+   "channel": "High Wheels",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "gXX78ciKAX8",
+   "title": "Electric Scooter Mein Charging Problem Kaise Fix Karen💯👍",
+   "channel": "Tech EV solutions ",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "_rUwrQoVcYs",
+   "title": "इलेक्ट्रिक स्कूटर चार्ज करने का सही तरीका. जो  99% लोग नहीं जानते /इलेक्ट्रिक स्कूटर /Awadhi Umang",
+   "channel": "Awadhi umang अवधी उमंग",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "e0rGmNjaZrM",
+   "title": "⚠️ ये 5 गलतियाँ आपकी EV Battery बर्बाद कर रही हैं! | EV Scooter Charging Guide",
+   "channel": "Indraaj E Vehicles",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "VakkMvTiGsA",
+   "title": "E - scooter / E - bike battery care tips | battery care | soul biker",
+   "channel": "Soul biker",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "06P50Ar9HY8",
+   "title": "Ather Rizta Charger Full Details || Should We Need MCB & Earthing For EV Charging ?🔋|| charging test",
+   "channel": "Sameer Kureshi",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "4pz0MXvtEYU",
+   "title": "New Ather Rizta Charging Guide | 2025 Ather Rizta Review",
+   "channel": "JAY CHOUDHARY",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "SXsUguGSTWk",
+   "title": "How To Maintain Electric Scooter - ATHER RIZTA || Ather Charger Problem || Anti Dust Charging Setup.",
+   "channel": "Sameer Kureshi",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "oH7SXR_a2VE",
+   "title": "GET THE MAXIMUM RANGE | TIPS YOU SHOULD NOT AVOID",
+   "channel": "EViewpoint",
+   "duration_sec": 403,
+   "made_for_kids": false
+  }
+ ]
+}

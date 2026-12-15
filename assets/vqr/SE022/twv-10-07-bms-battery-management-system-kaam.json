@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-07-bms-battery-management-system-kaam",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nqVKhSk_i3U",
+   "title": "BMS Course क्या है ll BMS Course Details In Hindi ll Admission , job,  salary, Scope, All Details ll",
+   "channel": "Career फोकस 2.0",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "FZviPUz7TMI",
+   "title": "Bms Course | Bms Kya Hota Hai Complete Details B.M.S Course Eligibility Admissions & Scope",
+   "channel": "Right Info Club",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y3Mo5OvCA5A",
+   "title": "What is BMS (Building Management System)? | BMS Basics, Working & Importance Explained",
+   "channel": "Vijendra Guruji :- Learn Engineering",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "ushLOI0YfMk",
+   "title": "BATTERY MANAGEMENT SYSTEM | WHAT IS A BMS ? | LITHIUM BATTERIES ?  | EXPLAINED IN HINDI |",
+   "channel": "DIY IN INDIA",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "In463y56NSE",
+   "title": "Zero से BMS Technician कैसे बने ? | Full Course Guide | ₹80,000 Salary | Gulf Training Institute ",
+   "channel": "Gulf Training Institute",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "-6dKowXmk4g",
+   "title": "BMS Circuit | BMS सर्किट कैसे काम करता है | Working of BMS Circuit | Battery Protection Circuit |",
+   "channel": "TECH FOR NEED",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "clLCNXjFMlw",
+   "title": "BMS क्या है? | Building Management System कैसे काम करता है? | BMS पूरी जानकारी हिंदी में",
+   "channel": "Utility & Facility",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "KZ6HdL9k8TM",
+   "title": "BMS Operator Work | BMS Technician Work | Building Management System",
+   "channel": "Electrical Help (Rakesh Hooda)",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "RSYCRoRLKdU",
+   "title": "BMS Operator | ऑफिस जॉब | आसान काम | White Collar Job | देश-विदेश में भारी डिमांड",
+   "channel": "Rashtriya Technical Institute",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "bxYwLIWRW7A",
+   "title": "BMS मैं technicianऔर operator  का क्या काम होता है",
+   "channel": "Skilled Hindustan Automation",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

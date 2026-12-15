@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-06-battery-surakshit-disposal-recycling-kanuni-dayitva",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iIQnsf8SPnA",
+   "title": "पुरानी सेल बैटरियों में बंद बेशकीमती माल [Recycling lithium-ion batteries]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "aOnsiA3B9ds",
+   "title": "Old Battery Recycling Business | Battery Scrap से Lead Recovery | Complete Factory Process",
+   "channel": "Vaishali consultancy  ",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "E7PL0C46dbE",
+   "title": "Lithium scrap  me konsa  scrap kya rs hai /nmc lfp lco /  scrap business kaise start kre  / recyle",
+   "channel": "anees business",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "yUMVr96uEx8",
+   "title": "50,000 महिने की कमाई! Battery Scrap से Lead Ingot Factory | 2026 का सबसे Powerful Recycling Business",
+   "channel": "Vaishali consultancy  ",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "OjoEwAN4uiA",
+   "title": "7-Minute Lithium Ion Battery Recycling Process Video for Beginners",
+   "channel": "Suny Group",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "ILi76yCeBVA",
+   "title": "Lithium-ion Battery Recycling Plant | Machinery, Benefits and Process",
+   "channel": "CorpSeed",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "zMg6yrncgr0",
+   "title": "Lithium-Ion Batteries Assembly Expert Shares Industry Secrets",
+   "channel": "Entrepreneur India TV",
+   "duration_sec": 424,
+   "made_for_kids": false
+  }
+ ]
+}

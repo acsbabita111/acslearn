@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-12-brake-shoe-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6Fv85IkORYI",
+   "title": "brake shoe कब बदलना चाहिए! time to change bike brake shoe ! ghar pe brake shoe change kaise karein!",
+   "channel": "My Mechanical Support",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "FTwRkknwQGg",
+   "title": "ब्रेक शु- कैसे डाले  ||how to insert break shoe in back side|| बार-बार break Sukh kharab Kyon Hota",
+   "channel": "RNT Car service",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "lXZ2adDwVTA",
+   "title": "Brake Shoe Kit Change |Brake Liner Kit Change |Bajaj Auto Rickshaw|2stroke 4stroke|Brake Spare part👇",
+   "channel": "Suresh Chandra Prajapati",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "k1tqB3u_olY",
+   "title": "bike me brake shoe kaise lagaye ll brake shoe change karne ka tarika",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "cmH0vkGDjg8",
+   "title": "ओवरहेड क्रेन ब्रेक शू चेंज करना सीखें | eot crane brake repair | overhead carne repair | imtiyaz",
+   "channel": "Mechanical Technician",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "t98WG7RivY4",
+   "title": "brake shoe change at home | hero passion pro ka front brake shoe change | bike brake shoe change |",
+   "channel": "My Mechanical Support",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "334969t3d9M",
+   "title": "Royal Enfield Standard 350 Rear Brake Shoe Change.",
+   "channel": "Mahadev Autoworks jammu",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "fcYCkl7gY1I",
+   "title": "How to replace rear brake shoes ? // ब्रेक शू लगाने का सबसे आसान तरीका . हिंदी...",
+   "channel": "Maruti Technical Education",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "9P3OKbBxKiU",
+   "title": "mahindra bolero brake shoe change#ASHADULAUTOSERVICE",
+   "channel": "ASHADUL AUTO SERVICE",
+   "duration_sec": 329,
+   "made_for_kids": false
+  }
+ ]
+}

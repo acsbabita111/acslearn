@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-03-wheel-alignment-sahi-seedh",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8DtfzRjPWi8",
+   "title": "Wheel Alignment For Bikes | My Mechanical Support | Abhishek Singh",
+   "channel": "My Mechanical Support",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "yzc_bAfMN-k",
+   "title": "Cycle Wheel Alignment In Hindi | साइकिल का चक्का एक्साइड हो गया है | bicycle wheel alignment near me",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "becUKufjtV4",
+   "title": "bike ka handle sidha kaise kare 💯bike handle one side problem💯मोटरसाइकिल का हैंडल केसे सीधा करें",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "92E4zIGNlKs",
+   "title": "Bike's पीछे से चेचिस बैंड कैसे सॉल्व करें प्रॉब्लम, Kaise pata Karen chachis band hai yah back frock",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "N9GKMUwK-7c",
+   "title": "Wheel Alignment कब करवाना चाहिए ?When We Should Go for Wheel Alignment ? MotoWheelz India",
+   "channel": "MotoWheelz India",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "2VxGmop_eh0",
+   "title": "How To Fix Cycle Wheel Alignment बिना टायर ट्यूब खोलें घर पर बनाएं Cycle छक्का टाल 100%guarantee✅️",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "9iy4ZtrVAK8",
+   "title": "Bike chain adjustment and motorcycle wheel alignment | Hindi | आसान तरीका 💥",
+   "channel": "Awesome Tech Rider",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "00aEB3TV1q0",
+   "title": "Car Wheel Alignment कैसे करते हैं  | Car Wheel Alignment | How To Do Alignment In Car | Alignment !!",
+   "channel": "Usha Ki Kiran",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "NPo6_Jtd-Ec",
+   "title": "Motorcycle Alloy Wheels Alignment, बाइक व्हील एलाइनमेंट केसे करे, bike alloy wheel Repair",
+   "channel": "Vishwakarma Ev Zone",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "CJS7RXWEQ9g",
+   "title": "Motorcycle Wheels Alignment and Chain Tension Adjustment - Bikes & More",
+   "channel": "Bikes & More",
+   "duration_sec": 435,
+   "made_for_kids": false
+  }
+ ]
+}

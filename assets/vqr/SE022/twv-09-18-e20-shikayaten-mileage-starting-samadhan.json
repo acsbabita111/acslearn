@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-18-e20-shikayaten-mileage-starting-samadhan",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LM7gGFNSP7M",
+   "title": "E20 पेट्रोल से अपनी Bike कैसे बचाएं ? जानिए आसान तरीके ! E20 Petrol से Engine Damage | HACKS",
+   "channel": "State Mirror Hindi",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "_3iZhqyIoaA",
+   "title": "E20 Petrol vs Power Petrol | क्या Power Petrol वाकई बेहतर है? #e20petrol #autolive",
+   "channel": "Auto LIVE",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "xks50hJPNuM",
+   "title": "Ethanol वाले Petrol से अगर कार हो रही खराब, तो ये Fuel additives टंकी में डालिए | E20",
+   "channel": "The Lallantop",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pvj5R6MQwpQ",
+   "title": "E20 Petrol Reality vs Myth #e20fuel #e20petrol #Ethanol20 #EthanolPetrol #ethanol  #shorts N18S",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "AwqkPd7OwJ4",
+   "title": "Petrol में Ethanol मिलाने से गाड़ी के माइलेज पर क्या असर पड़ता है? Explained (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "hwSuDKVzcI4",
+   "title": "E20 Petrol Problems vs Solution | How To Protect Your Bike / Scooter / Car From E20 Petrol",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "5fvr0L-Zmag",
+   "title": "E20 Petrol Mileage Problem: E20 पेट्रोल विवाद के बीच ड्राइवरों से मिले Arvind Kejriwal|Nitin Gadkari",
+   "channel": "Live Hindustan",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "foEIsFpVHmw",
+   "title": "E20 Petrol से Mileage कम होगी? Engine खराब होगा? जानिए Ethanol का पूरा सच | E20 Petrol Explained",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 423,
+   "made_for_kids": false
+  }
+ ]
+}

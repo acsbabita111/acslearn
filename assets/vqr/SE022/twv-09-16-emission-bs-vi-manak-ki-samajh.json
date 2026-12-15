@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-16-emission-bs-vi-manak-ki-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DTDhKahuMn4",
+   "title": "Difference Between BS4 and BS6 Engine | Zip of Knowledge",
+   "channel": "Zip of Knowledge",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "oO3h1coXZ7w",
+   "title": "अब सिर्फ BS4, BS6 गाड़ी ही क्यों लेना पड़ता है? | BS4 से नीचे की गाड़ी को क्यों कर दिया बैन?",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "SeX92odcweU",
+   "title": "बंद हो जाएंगी BS4 गाड़ियां? | Difference between bs4 and bs6 engine| BS4 vs BS6| BS6 Car and bikes",
+   "channel": "LokmatHindi",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "xb7SC5QP8qY",
+   "title": "BS6 vs BS7 | अब कौन ज्यादा बेहतर है? Autogyaan Hindi",
+   "channel": "Autogyaan hindi",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "2edVXHYcLaQ",
+   "title": "tata BS6 switch || tata bs6 button || halp button || डैशबोर्ड स्विच || ms electric tech hindi",
+   "channel": "Shahnawaz Auto Diagnosis",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "cDhqM6WJB1Q",
+   "title": "\"BS6 FI SYSTEM SCAM? | टेक्नोलॉजी का सबसे सस्ता धोखा!\"",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "fKvo9SMBvV0",
+   "title": "BS4 ENGINE VS BS6 ENGINE - better ?  | Motorcycle and Scooter Engine | @technicalsurgeon  channel",
+   "channel": "TECHNICAL SURGEON",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "sVm1oyQp4O4",
+   "title": "BS3 Engine Vs BS4 Engine Vs BS6 Engine - Which Is Strongest & Powerful Engine? | Bike/Scooter Engine",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 594,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-10-ev-charging-ghar-par-station-par",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5U35CRj48B0",
+   "title": "Electric Scooter को ऐसे CHARGE मत करना! 😱 Battery खराब हो जाएगी | TVS Orbiter V2 Charging ",
+   "channel": "SpTechnicalSonu. 3.9M views . 8 hours ago.",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "OWyMJsZ64ig",
+   "title": "Bajaj Chetak Ko Charge Kaise Kare? | Complete Charging Guide 2026 ⚡",
+   "channel": "YPS Bikers",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "CFRi_rPHQps",
+   "title": "Electric Scooty Battery Care Tips 🔋 | बैटरी की लाइफ कैसे बढ़ाएँ",
+   "channel": "SMART INDIA ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "1xyZDvntBVw",
+   "title": "Electric Scooty Charging Problem. इलेक्ट्रिक बाईक चार्ज नही हो रही। कम समय और सरलता से जाने कारण",
+   "channel": "Ok bike center ",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "gXX78ciKAX8",
+   "title": "Electric Scooter Mein Charging Problem Kaise Fix Karen💯👍",
+   "channel": "Tech EV solutions ",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "Enlmr5qXVG4",
+   "title": "3kW Solar से EV Scooter और Car दोनों Charge होंगे? | EV Charging with Solar",
+   "channel": "SolarSquare",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "kCNUzTjRamM",
+   "title": "Hero Vida VX2 Plus  Charging Process at Home | Real Experience After Usage! 🚀",
+   "channel": "Mr Auto",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "_rUwrQoVcYs",
+   "title": "इलेक्ट्रिक स्कूटर चार्ज करने का सही तरीका. जो  99% लोग नहीं जानते /इलेक्ट्रिक स्कूटर /Awadhi Umang",
+   "channel": "Awadhi umang अवधी उमंग",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "J-GNeThIXqU",
+   "title": "Bajaj chetak EV को Charge करने में kitna Bijli Electricity Bill आता है 😱| जनिये Video में",
+   "channel": "Himanshu Sharma",
+   "duration_sec": 472,
+   "made_for_kids": false
+  },
+  {
+   "id": "e0rGmNjaZrM",
+   "title": "⚠️ ये 5 गलतियाँ आपकी EV Battery बर्बाद कर रही हैं! | EV Scooter Charging Guide",
+   "channel": "Indraaj E Vehicles",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-01-spark-plug-kaam-jaanch-petrol-cng",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Y0PoC09zmOg",
+   "title": "How to check bike Spark plug | Bike ka spark plug kaise check Karen |",
+   "channel": "Dear Car",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "KQtu9qPNamw",
+   "title": "spark plug  कैसे चेक करें के खराब है या सही",
+   "channel": "bike technical danveer",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "WenxTBVPsc0",
+   "title": "how to check spark plug with multimeter//multimeter se spark plug kaise check karen",
+   "channel": "S R Baik Guru",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z5UoL08V74U",
+   "title": "Spark plug ko multimeter se kaise check kare||Ghar par spark plug kaise check kare #sparkplug",
+   "channel": "Technical Sumit",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "9_oinylFeqg",
+   "title": "How to check bad spark plug in car खराब स्पार्क प्लग की जांच कैसे करें देखो",
+   "channel": "Jamal khan car technology",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "TipGmmtw6Z4",
+   "title": "Multimeter se spark plug kaise check Karen/मल्टीमीटर से स्पार्क प्लग कैसे चेक करें",
+   "channel": "Ashvani Maurya (Omnipotent)",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "mJKPVk0Z4tQ",
+   "title": "Spark Plug कैसे बदले? | गाड़ी खुद बताएगी अपनी परेशानी। | AP carBHP",
+   "channel": "AP carBHP",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "uC608tjujww",
+   "title": "Splendor BS6 में स्पार्क प्लग में करंट नहीं आ रहा केसे चेक करे, 💯 Splendor BS6 Spark Curent Problem🔥",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "56ZJzXGNrw4",
+   "title": "स्पार्क प्लग ख़राब हो गया कैसे पता चलेगा? | Symptoms of Bad Spark Plug",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "X9k21jvuOvU",
+   "title": "bike ka spark plug kaise check kare ll bike ka plug kaise check kare",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 396,
+   "made_for_kids": false
+  }
+ ]
+}

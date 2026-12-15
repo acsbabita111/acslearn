@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-09-chain-mein-tel-dalna-kab-kaise",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "SJ2D7n7rN2w",
+   "title": "Bike chain lube and clean | बाइक की चैन को कितने किलोमीटर बाद ळुब करे ??",
+   "channel": "CarCoupe",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "zj96L8bG-SI",
+   "title": "Bike Chain Cleaning Mistake | How To Safely Clean & Lubricate Motorcycle Chain | Bike Chain Maintain",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "epan08AC41M",
+   "title": "chain lubricant on honda sp125//Honda SP125 में लुब्रिकेंट चेन में कैसे डाले@br34burner#chain#video",
+   "channel": "br34BURNER",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "hqfzpE-3vXc",
+   "title": "Best Chain Lube & Chain Cleaning full Process for All Motorcycle | How to Use Castrol gear Oil",
+   "channel": "Raja Sharma",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "7mpkCWynA48",
+   "title": "Castrol Chain Cleaning & Lubrication Kit | Best Chain Cear Kit for All Bike #castrol #oil #lubricant",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "q396GVCsFxA",
+   "title": "Motorcycle Chain Cleaning & Lubrication Tutorial In Hindi | बाइक का चेन क्लीन और लुब्रिकेट करना सीखे",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZDxwV0Z8zQ",
+   "title": "Is It Safe To Use Kerosene or Diesel To Clean Motorcycle Chain? | Best Bike Chain Cleaner Product",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "8iArUzkrvGU",
+   "title": "Bike Chain Lube With Diesel Cleaning + Motul C2 | Don't Waste Your Money | Best Result 😍",
+   "channel": "The JD Rider",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "zu6lOmpemqA",
+   "title": "Bike / Motorcycle Chain Lubrication Mistakes | Is It Safe To Use Grease To Lubricate Bike Chain Set?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "oMbz82u6FVk",
+   "title": "MIKANIX Bike Chain Lubricant And Cleaner Review | How To Lube And Clean The Bike Chain",
+   "channel": "Technical Braj",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}

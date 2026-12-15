@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-14-brake-bleeding-hawa-nikalne-ka-tarika",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_T60_7uh5oU",
+   "title": "ABS Brake Bleeding System With Launch Scanner A to Z // Brake Air कैसे निकाले Scanner से #ABS_Brake",
+   "channel": "car auto care",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "CDv-OgVbXec",
+   "title": "ABS की ब्रेक ब्लीडिंग कैसे करें xtool PS 70 pro के साथ  #carcareworld #xtool #abs",
+   "channel": "Car Care World",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "94xSyNhqhzA",
+   "title": "Bike Disc Brake Bleeding Process | Hydraulic Brake Se Air Kaise Nikale | Step by Step Guide in Hindi",
+   "channel": "Lazy Detailer’s Choice",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "9ZCJ9iHr4qw",
+   "title": "How to bleed disc brake | how to remove air from brake lines",
+   "channel": "Auto Tales",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "J8bksyo5HKQ",
+   "title": "बाईक का Brake oil चेंज कैसे करें !!",
+   "channel": "UncleJiRides",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "LoYaueEONpE",
+   "title": "How To Bleed Motorcycle Brakes In Two Easy Ways | Bike Brake Bleeding Procedure & Importance",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "1qGy2FoWMR8",
+   "title": "ABS Brake Bleeding कैसे करें? OBD Scanner से पूरी प्रक्रिया सीखें | Launch X431 Hindi",
+   "channel": "Lifeline Car Doctor",
+   "duration_sec": 337,
+   "made_for_kids": false
+  },
+  {
+   "id": "M2gwDnKN-WY",
+   "title": "बाइक डिस्क ब्रेक से एयर केसे निकाले 💯Disk Brake Se Air Kese Nikale🔥How To Remove Air From Disk Brake",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "JJVdjAhB08w",
+   "title": "How To Do Car Brake Bleeding At Home | How To Change Car Brake Oil At Home",
+   "channel": "MOTOVENOM 16",
+   "duration_sec": 406,
+   "made_for_kids": false
+  }
+ ]
+}

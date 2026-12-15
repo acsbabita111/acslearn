@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-15-mild-hybrid-scooter-nayi-takneek",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KWPNM7ajku4",
+   "title": "पेट्रोल भी + इलेक्ट्रिक भी 🚀। TVS iqube Haybrid Scooter | हाइब्रिड स्कूटर । 2025",
+   "channel": "lohar_boy78",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "L4otlCQgfZ8",
+   "title": "TVS iQube Hybrid Scooter 2026 | आक्यूब हाइब्रिड स्कूटर । पेट्रोल और इलेक्ट्रिक । ",
+   "channel": "lohar_boy78",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "kohZBHi2LJA",
+   "title": "🔥 पेट्रोल + इलेक्ट्रिक🔋दोनों से चलेगा । Yamaha Hybrid Scooter । Mileage देख होश उड़ जाएंगे !",
+   "channel": "lohar_boy78",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "ikZebewQnHM",
+   "title": "Mild hybrid vs strong hybrid 🤔 samjhe hindi me .",
+   "channel": "ADUPO NEWS",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "dOS6id3dEVw",
+   "title": "👌1st Hybrid scooter - Yamaha Fascino Hybrid || Battery🔋+ Petrol⛽",
+   "channel": "Matrix Auto Hub ",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "_bgejcH-D-4",
+   "title": "Yamaha Fascino Hybrid Scooter 😍 पेट्रोल और इलेक्ट्रिक दोनों की टेक्नोलॉजी! जानिए कीमत, माइलेज और फी.",
+   "channel": "Online Help In Hindi",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "aoIcosISh1w",
+   "title": "Smart Hybrid Engine Technology - The Future Of Driving",
+   "channel": "LifeAda",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "PNcqSBa0OE8",
+   "title": "Ye Hai All New 2026 Yamaha Ray ZR 125 | First Hybrid Scooter | Features Price Detailed Review ",
+   "channel": "Auto Bihar",
+   "duration_sec": 472,
+   "made_for_kids": false
+  }
+ ]
+}

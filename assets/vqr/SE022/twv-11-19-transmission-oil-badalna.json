@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-19-transmission-oil-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OycbUFNo-3E",
+   "title": "Gear oil replacement (Hindi) (हिन्दी)",
+   "channel": "SkillTrain",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "UxgVV93F1C8",
+   "title": "Honda Activa Gear Oil Change कब करें? | सही तरीका | कितने KM बाद गियर ऑयल बदलें | Activa Maintenance",
+   "channel": "Zahul bike care",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "WZ9eIyDCX6M",
+   "title": "putting Gear oil in engine splendor plus bs6",
+   "channel": "your host amit",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "5J338_CAfTo",
+   "title": "How To Change Jupiter Gear Oil at Home || Jupiter Gear Oil Change || Ashish Gusain",
+   "channel": "Ashish Gusain",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "0Q7J6bBHxKM",
+   "title": "Scooter / Scooty Gear Oil | How Often Should You Change Gear Oil On A Scooter? | Scooter Maintenance",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "_suy5ztumGI",
+   "title": "You Must Know & Follow Engine Oil Change Interval In Your Bike / Scooter As Per Running & Quality",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "3OMiVXsiJ_k",
+   "title": "splendor bs6 engine oil change || motorcycle ka mobile kaise change kare #ajaymechanic",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 378,
+   "made_for_kids": false
+  }
+ ]
+}

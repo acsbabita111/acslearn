@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-07-compression-test-vyavharik-tarika-natije-ki-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Qdh_AXBXFw8",
+   "title": "bike compressor chek, bs6 bike compressor problem, compressor tools, बाइक का कंप्रेसर कैसे चेक करें",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "B__8PrW5sQ4",
+   "title": "HOW TO TEST CAR COMPRESSION. ENGINE COMPRESSION TEST  || Maruti Suzuki BALENO/GLANZA",
+   "channel": "MONU SINGH CAR TECHNOLOGY",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "hF23tr9jHd4",
+   "title": "Compression Machine में CAM क्या है? और इसके कितने Type होते हैं ? कौन सा CAM कब और कैसे Use करें?",
+   "channel": "PHARMA ACQUAINTANCE",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "O5_HXZU3EaM",
+   "title": "DIESEL ENGINE COMPRESSOR KESE CHECK KRE ! इंजन कंप्रेसर की जांच कैसे करें ! engine back compressor",
+   "channel": "mechanic brother",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "alaVCkeQKSU",
+   "title": "compression testing display, load monitor, ni 2070 b ko kaise set karte hain! cube test compresar",
+   "channel": "pk power solution",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

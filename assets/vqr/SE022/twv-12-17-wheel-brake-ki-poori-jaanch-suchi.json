@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-17-wheel-brake-ki-poori-jaanch-suchi",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1zE6W4c_s80",
+   "title": "how to solution bike brake noise,how to solution brake drum sound,ब्रेक दबाने से चु चु आवाज आता है",
+   "channel": "Shailesh singh Mechanic",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "mYrj25m-ko4",
+   "title": "डिस्क ब्रेक प्रॉब्लम व्हील भी टाइट चल रहा है Bajaj Pulsar 125 bs6 | bs6 bike repairing | Pulsar 125",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "OCzr--L99TE",
+   "title": "Disk Brake VS Drum Brake Which System Is Best In Motorcycle",
+   "channel": "Rahul VS Mintu Bike",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "EAYIjsQPc38",
+   "title": "Hero Splendor Plus bike brake lever set,हीरो स्प्लेंडर प्लस बाइक का ब्रेक लीवर सेट कैसे लगाएं",
+   "channel": "Shailesh singh Mechanic",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "izWOS65iflo",
+   "title": "Honda Shine disc brake,कम लगने पर या बिल्कुल काम ना करने पर कैसे सही करें||all bike disc brake",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 393,
+   "made_for_kids": false
+  }
+ ]
+}

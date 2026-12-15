@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-19-cooling-system-ki-jaanch-rakhrakhav",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yZ2_D7pvlO8",
+   "title": "MT 15 V2 coolant changes, service yamaha￼￼￼",
+   "channel": "YAMAHA GURU",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "G0ISkQ3bQIk",
+   "title": "Jawa Coolant Change Full Information With Price 🔥🔥🤑  || Jawa parak 🏍️",
+   "channel": "SG Royal Work",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "y1OJdeQlbR4",
+   "title": "Hyundai Creta Coolant Replacement 1 Lakh KM 😱 Engine Bachana Hai To Dekho!👨‍🔧🚘",
+   "channel": "Hyundai Technical ",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "xtblfy0i7Do",
+   "title": "How To Clean And Flush Motorcycle Radiator | #dominar400 #shorts",
+   "channel": "bpl biker",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "qdY3g7l6ecY",
+   "title": "KTM RC 390 COOLANT CHANGE FULL TRICKS",
+   "channel": "bike repair masud",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "07W5TktG8zc",
+   "title": "How to Change Bike Coolant at Home | KTM DUKE 390 Coolant Change Step by Step",
+   "channel": "Farhan MAX",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "dAIjnQBBfK8",
+   "title": "How To Change COOLANT In R15 V3 & V4",
+   "channel": "DR PSYCHO",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "UhCqm9ovFqo",
+   "title": "How do I change the coolant in my bike?motorcycle bike coolant change kaise kare||Is RS 200 cooling",
+   "channel": "Moto Rebuild ",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "NG8W9ogNUQ0",
+   "title": "R15/MT-15 Engine Oil & Coolant Mixing Problem | इंजन ऑयल में कूलेंट | R15 water pump oil seal change",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "EZWCqo3_We8",
+   "title": "Honda CBR150R Engine Coolant Change🏍️ || How To Change Coolant Of Bikes In Home🏡",
+   "channel": "Aman Rider",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-11-chain-ka-tanav-sahi-samayojan",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LT9vsVP2obo",
+   "title": "Honda Shine Ki Chain Kaise Tight Karen | Bike Ki Chain Kaise Tight Karte Hain #ajaymechanic",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "wcduWev3Vrs",
+   "title": "Splendor Ki chain kaise tight kare ✅ || स्प्लेंडर की चैन कैसे टाइट करे #automobile #splendor",
+   "channel": "SAINI AUTO 99",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "yx-X-YEEkAY",
+   "title": "बाइक का चैन कैसे टाइट करें !! how to adjust chain slack of hero spl plus bs6!!",
+   "channel": "Rohit bike expert",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "BJ5s8KYu5Y4",
+   "title": "Passion Pro Bike Ki Chain Kaise Tight Kare | Bike Ki Chain Kaise Tight Kare #ajaymechanic",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "B2JFdHr8d0w",
+   "title": "Splendor Bs6 Ki Chain Tight Kaise Karen | Splendor Plus Ki Chain Tight Kaise Karte Hai",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "IMkGJttvYeA",
+   "title": "bike ki chain kaise tight kare || chain tight karne ka aasan tarika",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "n-oRT0_tHps",
+   "title": "DIY |  Steps to tight motorcycle chain | सरल व आसान #GaganGarage",
+   "channel": "Gagan Choudhary",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "10ZOZ9Qz1Yk",
+   "title": "How to tight/Adjust motorcycle chain at home ! pulsar 125 chain tight | my mechanical support",
+   "channel": "My Mechanical Support",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "6txjYFnMFA4",
+   "title": "Chain Adjustment of Pulsar 150cc l Motorcycle Chain Adjustment at Home l बाइक की चेन को एडजस्ट करें",
+   "channel": "VNgardener",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "lNaA0EqM_ng",
+   "title": "इस तरह करते है चेन की सेटिंग 🔥 | Complete details about chain set |",
+   "channel": "ARV Brothers",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-23-bhaag1-abhyas-vyavharik-parikshan-petrol-ev-cng",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "i3MGYEtU0gc",
+   "title": "Motorcycle Engine कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "xAhGd1I_Jn4",
+   "title": "मोटरसाइकिल इंजन का काम कराने के बाद किन चीजों का ध्यान रखना जरूरी होता हैं🔥Bike Engine Work Tips",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "mTbqWhUz5sA",
+   "title": "Working Of 2 Stroke IC Engine In Hindi | How 2 Stroke Engine Works",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "NAk-Ob9hcqs",
+   "title": "बाइक के इंजन मै कौन कौन से पार्ट्स होते है #MAIN PARTS OF ALL BIKE ENGINE#BASIC COMPONENT OF ENGINE",
+   "channel": "Practical Guru",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "CxDAExExv-A",
+   "title": "Bike And Scooter Engine Flush With Diesel | Is It Good or Bad To Flush Motorcycle Engine With Diesel",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "a3IXFgmpBjs",
+   "title": "Engine Braking & Rev Matching: Everything You Need To Know",
+   "channel": "Kabir Rides",
+   "duration_sec": 508,
+   "made_for_kids": false
+  }
+ ]
+}

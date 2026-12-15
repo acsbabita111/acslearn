@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-10-high-voltage-suraksha-class0-tools-1000v-dastane",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mG0nQCZ1DeI",
+   "title": "High voltage ⚡️ generator कैसे बनाये देखो | Make electric high voltage generators | full video",
+   "channel": "Deepak Vlog Enjoy",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "pUrIjXiawUY",
+   "title": "बारिश में 25,000 वोल्ट की बिजली वाली ट्रेन में यात्रियों को करंट क्यों नहीं लगता? #indianrailways",
+   "channel": "aiFACTORAA",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sz7Y_IWpzlc",
+   "title": "Capsitor से बनाओ High Voltage Generator😱🔥 | DIY High Voltage Generator from Mosquito Racket",
+   "channel": "MR. Shivang Experiment • 99k views • 4 day ago\n\n..",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "0n9Wfr_SVyo",
+   "title": "How to Make High Voltage Electric Self Defence Device at Home 🔥 | कुत्तों और बदमाशों से बचाव",
+   "channel": "Rajinder Electrical ",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "yhmH2viTXJM",
+   "title": "Extra High Voltage SF6 Circuit Breaker Technology",
+   "channel": "LifeAda",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "XtWvIEDQXLA",
+   "title": "Disconnecting High Voltage in Electric/Hybrid Vehicles",
+   "channel": "Garage Gurus",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

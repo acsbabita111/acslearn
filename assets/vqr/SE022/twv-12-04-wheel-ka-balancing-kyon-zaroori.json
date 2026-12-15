@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-04-wheel-ka-balancing-kyon-zaroori",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G9HGpyfoKUk",
+   "title": "Wheel Balancing क्या होता है? कैसे होता है? कब करवाए और कितना खर्चा होता है, Explained in Detail ||",
+   "channel": "Driving Hub",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "zUl98Hy4GOk",
+   "title": "Wheel Balancing क्या है ? || कैसे पता चलेगा और कैसे सही होगी  || what is wheel balancing in hindi",
+   "channel": "DDS",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "nTDVW0217Vg",
+   "title": "Wheel balancing explained | EDA | Tamil #automotive #motorcycle #wheelbalancing #bike",
+   "channel": "EDA",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "SuJFZHNxk4g",
+   "title": "Motorcycle & Car Wheel Balancing Weights | Why Wheel Balance Weights Are Used In Alloy/Steel Wheels?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "CJS7RXWEQ9g",
+   "title": "Motorcycle Wheels Alignment and Chain Tension Adjustment - Bikes & More",
+   "channel": "Bikes & More",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "cMCY6AvOTmk",
+   "title": "बाइक स्कूटी व्हील एलाइनमेंट वीडियो।  How to do wheel alignment of bike?",
+   "channel": "RS Bike Technical",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "4PT5V82ShfA",
+   "title": "What is Wheel Alignment & Wheel Balancing | कार में Wheel Alignment और Balancing कब करवानी चाहिए 🔥🔥🔥",
+   "channel": "Technical Lore",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "n3XxuHnvP3A",
+   "title": "Balancing Wheel Rim Spokes | Wheel Through Rim Alignment Process",
+   "channel": "Yahya Ali",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}

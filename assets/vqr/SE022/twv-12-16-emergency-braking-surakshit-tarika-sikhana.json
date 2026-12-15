@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-16-emergency-braking-surakshit-tarika-sikhana",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ozIchNItcGk",
+   "title": "इमरजेंसी लाल चेन खींचने से पूरी ट्रेन कैसे रुकती है? | Bhola Sahu",
+   "channel": "Bhola Sahu",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "zEOXkNU6QPY",
+   "title": "Emergency Braking in Motorcycle | Bike chalana sikhe ",
+   "channel": "Aakash Cars ",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "lVdl0iGhxeU",
+   "title": "How to Brake on a Motorcycle at High Speed | Emergency Braking in Bike | Bike Ko Kaise Roke",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "ScRklLROnLA",
+   "title": "Learn Emergency Braking. How to apply Emergency Brake? अचानक ब्रेक कैसे लगाएं? सीखो सही तरीका। ",
+   "channel": "Bike Seekho ",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "xhypC0xyf1s",
+   "title": "Emergency Braking Motorcycle in Hindi | Praks Bikers Guide",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 514,
+   "made_for_kids": false
+  },
+  {
+   "id": "LQ1a7AzwYqQ",
+   "title": "How to Brake on a Motorcycle at High Speed | How to Brake at 80-100kph",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "kuQgoUH9dfs",
+   "title": "Brake System in Train | Emergency Brake in Train | Air Brake in Train | चेन पुलिंग in Hindi",
+   "channel": "Khan GS Research Centre",
+   "duration_sec": 555,
+   "made_for_kids": false
+  }
+ ]
+}

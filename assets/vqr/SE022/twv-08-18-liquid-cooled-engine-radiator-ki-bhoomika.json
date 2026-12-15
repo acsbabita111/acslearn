@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-18-liquid-cooled-engine-radiator-ki-bhoomika",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hVAqp5VkStE",
+   "title": "What Is The Temperature Range Of A Liquid Cooled Engine To Turn On & Off Radiator Fan",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "xVvxVuvfIpI",
+   "title": "Yamaha XSR 155 Coolant Circulation￼🫣Radiator, &￼ Thermostat Valve Working #ect #coolant #heat",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "fzmdGIJ6vSo",
+   "title": "Cooling System In Automobile || Water Cooling System In Hindi || cooling system of engine & Types",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "l0tZnC5H_9o",
+   "title": "Oil Cooling System of TVS Raider 125 🤔 | Where is the Engine Cooling Radiator? 🧐",
+   "channel": "VenomRJ",
+   "duration_sec": 472,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-11-drum-brake-andar-ke-purje",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ApuBEn2zct8",
+   "title": "How do drum brakes work in cars and light vehicles. (3D animation)",
+   "channel": "No User Serviceable Parts",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "rjSCkWFaq4A",
+   "title": "Drum Brakes [हिन्दी] explained First imporession :SMARTDrive",
+   "channel": "SMARTDrive",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDzYsQn4rIE",
+   "title": "[HINDI] Hydraulic Brake System : Animation | Disc & Drum Brake | Working | Circuit",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "QBMFSP3SD9U",
+   "title": "How to Work  Drum Brake 【Hindi】",
+   "channel": "Gurdeep Singh",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "OCzr--L99TE",
+   "title": "Disk Brake VS Drum Brake Which System Is Best In Motorcycle",
+   "channel": "Rahul VS Mintu Bike",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "MoRrFK6Zzq8",
+   "title": "Drum Brake System in hindi || Mechanical Brake System in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "rvJMplwLH9Y",
+   "title": "ड्रम ब्रेक के सभी मुख्य पार्ट्स और उनके कार्य(Drum Brake Parts And Their Functions)",
+   "channel": "Automobile Basic Ideas हिंदी",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "U4Ako-2Wa5A",
+   "title": "Working of Drum Brake (Explain in Hindi with Animation)",
+   "channel": "LEARN AND TEACH",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "2JLxRf2cLG0",
+   "title": "1) DRUM BRAKE WORKING - HINDI ||CAR BRAKE WORKING ||AUTOMOBILE ENGINEERING ||",
+   "channel": "Defence and SSC Exam",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "yB7zXs6vK3U",
+   "title": "Drum brake full knowledge in hindi ब्रेक की फुल इन्फॉर्मेशन",
+   "channel": "mera youtube",
+   "duration_sec": 349,
+   "made_for_kids": false
+  }
+ ]
+}

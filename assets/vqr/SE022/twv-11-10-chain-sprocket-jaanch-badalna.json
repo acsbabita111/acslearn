@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-10-chain-sprocket-jaanch-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "R5O6RXojsag",
+   "title": "गाड़ी का Chain Sprocket खराब ✖️ है या सही ✅? 2 मिनट में पहचानें | Bike Chain Sprocket कब बदलना चाहिए",
+   "channel": "Bike Mechanic Rohit",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "H8Ii2Zwp-DI",
+   "title": "By Just Changing Teeth Numbers On Front & Rear Chain Sprocket Can Improve Bike Mileage, Speed Torque",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "JrFsTEsczv0",
+   "title": "चैन स्पोकिट जल्दी ख़राब होने का किया कारण है how to change chain spoket set",
+   "channel": "QASIM AUTO",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "6ZVbXncwxbw",
+   "title": "बाइक चेन कब बदले।WHEN BIKE CHAIN CHANGE।बाइक चेन क्यो बदले। BIKE CHAIN INFORMATION।",
+   "channel": "Bike Mechanic Rider",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "leveqxt9II0",
+   "title": "Bike Chain Sprocket Set Kab Change kare | बाइक की चैन कब चेंज करे | बाइक की चैन से कीट - कीट आवाज",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "glaChkziRPc",
+   "title": "मोटरसाइकिल का चैन सेट जल्दी खराब क्यों होता है। bike chain sprocket set maintenance tips#हिंदी",
+   "channel": "Maurya auto repairs ",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ig22Ofvk21g",
+   "title": "चैन स्पार्केट खराब है या नही ऐसे पता करें || How to check for chain sprocket || DK HP blogs",
+   "channel": "DK HP blogs",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "lNaA0EqM_ng",
+   "title": "इस तरह करते है चेन की सेटिंग 🔥 | Complete details about chain set |",
+   "channel": "ARV Brothers",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

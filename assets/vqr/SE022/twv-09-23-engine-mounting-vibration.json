@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-23-engine-mounting-vibration",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aoyvNyhRL4o",
+   "title": "स्टार्ट होने पर गाड़ी पूरी है धड़ धड़ करती Bajaj Pulsar 150 bs6 | Pulsar 150 bs6 vibration problem",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "m_Y33NbPipY",
+   "title": "VIBRATION PROBLEM : एक मिनट में होगा अब किसी भी बाइक का vibration दूर !",
+   "channel": "Ali bike care",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "fBLLm8DOfN8",
+   "title": "Bike Vibration Problem In High Speed !",
+   "channel": "Harsh Suthar ",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "NTexUhWMH-0",
+   "title": "मोटरसाइकिल वाइब्रेशन क्यों करती हैं?/ why motorcycle vibration on acceleration or at high speed",
+   "channel": "Sau auto parts",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "CBaj0eVPVXA",
+   "title": "Why Does Motorcycle Vibration Fix It? बाइक में वाइब्रेशन की समस्या",
+   "channel": "DEEPAK AUTO CENTER",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "pygzm8cykys",
+   "title": "5 Different Engine Noise That Tell You Which Parts Of The Bike & Scooter Engine Are Damaged",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "z-6KeKPXrD4",
+   "title": "Unicorn Pickup And Vibration Problem🤬||बाइक ज्यादा रेस देने पर इंजन आवाज करता है||technos bike vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

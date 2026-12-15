@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-13-cng-tank-dual-fuel-system-kaam-kaise-karta-hai",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "t_pG9eFaGI8",
+   "title": "Bajaj Freedom 125 CNG - आनरोड कीमत माइलेज फीचर्स | World's First CNG Petrol Bike | Bi Fuel Bike ",
+   "channel": "Usha Ki Kiran",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "TNG3u5aIz1s",
+   "title": "BAJAJ FREEDOM CNG vs HERO SPLENDOR + | CNG BIKE VS PETROL BIKE",
+   "channel": "Dil Toota Biker",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "v9TvPNxEm1Y",
+   "title": "Bajaj Freedom CNG Bike Full Review 🔥 Petrol + CNG Bike | Mileage Shock! #automobile #125ccbike ",
+   "channel": "Ayush motorpedia",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

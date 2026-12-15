@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-11-01-transmission-kya-hai-shakti-kaise-pahunchti-hai",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "T2qsXdZYY_M",
+   "title": "Understanding Motorcycle Transmission System",
+   "channel": "EMecha3D",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZSYjq2PsnIU",
+   "title": "मोटरसाइकिल ट्रांसमिशन कैसे काम करता है (एनिमेशन)||How a motorcycle transmission works (Animation)",
+   "channel": "Avinash aato service senter1",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "i3MGYEtU0gc",
+   "title": "Motorcycle Engine कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "ieKESDFr_vQ",
+   "title": "बाइक का गियर कैसे काम करता है? 😱 | How Motorcycle Gears Work? #shorts",
+   "channel": "DB AAYAM",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "ChWMX-UbACs",
+   "title": "Manual vs Automatic Transmission Oil – क्या फर्क होता है?",
+   "channel": "Innovative Iraada",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "jYCmm3XqBBY",
+   "title": "Motorcycle Gearbox कैसे काम करता है",
+   "channel": "TecknoMechanics Hindi",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "KBS7efNnveE",
+   "title": "How Motorcycle Clutch Works ? मोटरसाइकिल के क्लच कैसे काम करता हैं ? By AutomotiveEngineHindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "KcCr6VWVmhw",
+   "title": "Manual Transmission, यह कैसे काम करता है?",
+   "channel": "JAES Company हिन्दी",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "3wK5AwljWKk",
+   "title": "Manual vs Automatic Transmission | MT vs AT vs AMT vs CVT vs DCT vs IMT Explained",
+   "channel": "Cars Explained",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "IWEoXw7xKFk",
+   "title": "Manual Transmission vs Automatic Transmission ⚡ Manual Vs IMT vs AMT Vs DCT vs CVT जानिए सबकुछ",
+   "channel": "Trakin Auto",
+   "duration_sec": 513,
+   "made_for_kids": false
+  }
+ ]
+}

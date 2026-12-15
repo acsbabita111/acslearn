@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-10-01-li-ion-battery-ke-andar-kya-hota-hai-saral-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MP3OJzzo-c8",
+   "title": "मोबाइल से EV तक हर जगह Lithium ही क्यों | हर इलेक्ट्रॉनिक चीज में Lithium-Ion Battery क्यों लगती है",
+   "channel": "KHAN SIR COPYRIGHT TEAM",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "-tXEZHjLQaE",
+   "title": "How does Lead-Acid Battery work? | लेड एसिड बैटरी कैसे काम करता है? | 3D Animation 🔥🔥🔥",
+   "channel": "The SCIENCE news - हिन्दी",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rut5bLFPQDU",
+   "title": "Lithium-Ion Battery  | Mobile Battery कैसे बनती है? | Step by Step Manufacturing Process in Hindi",
+   "channel": "Sabka Math",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "K5uTwFk8zI0",
+   "title": "लेड एसिड बैटरी कैसे बनाया जाता है? | How are lead acid batteries made? | 3D Animation 🔥🔥🔥",
+   "channel": "The SCIENCE news - हिन्दी",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "024PcjavLLM",
+   "title": "बैटरी कैसे काम करती है? 200 साल का सफर | Lithium-Ion Battery Explained | #shorts #shortfeed #battery",
+   "channel": "NextInov",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sa5zlvtO5L4",
+   "title": "How do Lithium-ion Batteries Work? | लिथियम आयन बैटरियां कैसे काम करती हैं?",
+   "channel": "Branch Education Hindi",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "IAlZNieILNQ",
+   "title": "Working of Rechargeable Battery #vigyanrecharge",
+   "channel": "Vigyan Recharge",
+   "duration_sec": 592,
+   "made_for_kids": false
+  },
+  {
+   "id": "4Kd9PLglh18",
+   "title": "Lithium Battery Kaise Banaen | Lithium Battery Manufacturing | Lithium Battery Kaise Banti Hai",
+   "channel": "Engineer Bharat",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "-835FVQOJpk",
+   "title": "बैटरी कैसे कार्य करती है ? _ (How Battery Work?)",
+   "channel": "The Knowledge",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "qb9_2WdrrbM",
+   "title": "लिथियम आयन बैटरी बनाने में मटेरियल के कीमत की पूरी जानकारी।",
+   "channel": "FREE BUSINESS SCHOOL",
+   "duration_sec": 525,
+   "made_for_kids": false
+  }
+ ]
+}

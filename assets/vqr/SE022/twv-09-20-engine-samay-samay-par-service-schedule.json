@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-20-engine-samay-samay-par-service-schedule",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "W4Ei3RZgjwM",
+   "title": "बाइक की सर्विस कितने KM पर करानी चाहिए? | True Truth of Bike Servicing",
+   "channel": "Moto Jug",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "pEkhJsc73Rg",
+   "title": "Bike की सर्विस कितने किलोमीटर पर करानी चाहिए",
+   "channel": "Moto Jug",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "5vGnIV6QIyA",
+   "title": "Bike की Service कितने Kilometer चलने के बाद करवानी चाहिए ?",
+   "channel": "Harsh Suthar ",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "Msqo2X3bsMw",
+   "title": "स्पलेंडर बाइक की सर्विस कितने किलो मीटर पर करनी चाहिए",
+   "channel": "Moto Jug",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "icj1lXkBIu0",
+   "title": "बजाज बाईक की सर्विस कितने दिन बाद होती है 🔧",
+   "channel": "bike technical danveer",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "z6ad-hHYIEM",
+   "title": "बाइक सर्विस के दौरान क्या-क्या काम करना चाहिए // Splendor bs6 🔥 A S Auto",
+   "channel": "A S auto",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "rVBw6Z73RoI",
+   "title": "Bike Service Kab Karaye? Kitne KM Par Service Karni Chahiye? Bike Maintenance Guide in Hindi ",
+   "channel": "TBS Guru",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "y9E-8jqIb3Q",
+   "title": "बाइक की सर्विसिंग कितने किलोमीटर में करनी चाहिए? | In how many km should the bike be serviced?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "K4R2viASGZU",
+   "title": "Days or Km? | After How Many Days or Km, You Should Get Your Bike / Scooter / Scooty Serviced?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "w4WVyG-e1AE",
+   "title": "Best Service Interval For Less Running Bike | When Should A Less Running Bike or Scooter Be Serviced",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

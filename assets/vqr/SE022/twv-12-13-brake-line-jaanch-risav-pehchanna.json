@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-13-brake-line-jaanch-risav-pehchanna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qgmRNKuyOtU",
+   "title": "How to Stop Brake Fluid Leak | break fluid resevoir leak | How to find an oil leak |हिंदी में",
+   "channel": "OWN EXPERIENCE",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "hN3gY6ZUwSY",
+   "title": "How to Fix a Brake fluid Leak | leaking brake fluid",
+   "channel": "Er. Janak Bhardwaj",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wa1WRjfX94Q",
+   "title": "Brake Pipe Line System Number waise पाइप लाइन सिस्टम कलर नंबर से जाने केसे वर्क करता है",
+   "channel": "Mohammed Ali Machanic ",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "9ZCJ9iHr4qw",
+   "title": "How to bleed disc brake | how to remove air from brake lines",
+   "channel": "Auto Tales",
+   "duration_sec": 459,
+   "made_for_kids": false
+  }
+ ]
+}

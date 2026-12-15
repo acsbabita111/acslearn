@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-19-ev-mein-emission-jagah-battery-health",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1dMTM2dqtSQ",
+   "title": "EV Battery Care Tips - कैसे बढ़ांए safety और battery life | Hindi | GearFliQ",
+   "channel": "Steerloq",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "CFRi_rPHQps",
+   "title": "Electric Scooty Battery Care Tips 🔋 | बैटरी की लाइफ कैसे बढ़ाएँ",
+   "channel": "SMART INDIA ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "byyuL2lA5kk",
+   "title": "Electric Scooty Milage Calculation Using Battery voltage and AH",
+   "channel": "Help Box",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "DXDkcap6jFE",
+   "title": "Yakuza Electric Scooter Battery percent | Yakuza E Bike में बैटरी परसेंट कैसे पता करें?",
+   "channel": "Omdev EV",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "MeQyHjMlmCQ",
+   "title": "कितनी होती है इलेक्ट्रिक स्कूटर की बैटरी लाइफ? | Electric Scooter Battery Life | Electric Scooty",
+   "channel": "The Reporter Hindi ",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "R39a0QTGmko",
+   "title": "ola scooter battery health & maintenance | what is charging CYCLE | everything you need to know💥",
+   "channel": "Anuj chandak vlog",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "TD92SEd_8ho",
+   "title": "How to check Electric Scooter battery with multimeter, घर पर इलेक्ट्रिक गाड़ी का बैटरी कैसे चेक करे।",
+   "channel": "EVhicle Technical Guru Ji ",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "rXFa0gYibf8",
+   "title": "EV Scooter Problems Nobody Will Tell You - EV Scooter Ki Asliyat!",
+   "channel": "My Motor Talks",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "jdSNsBJDPz8",
+   "title": "Ola Electric Scooter | Cell Balancing ⚠ Charging Safety Tips #olaelectricscooter",
+   "channel": "Auto Wiser",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "knw9AtzmoAw",
+   "title": "Ather की Eight70 Warranty में नया क्या है ? | Battery Health कैसे पता चलती है ?",
+   "channel": "Dil Toota Biker",
+   "duration_sec": 482,
+   "made_for_kids": false
+  }
+ ]
+}

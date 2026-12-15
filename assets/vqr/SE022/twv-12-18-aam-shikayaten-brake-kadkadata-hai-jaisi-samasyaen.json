@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-18-aam-shikayaten-brake-kadkadata-hai-jaisi-samasyaen",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1zE6W4c_s80",
+   "title": "how to solution bike brake noise,how to solution brake drum sound,ब्रेक दबाने से चु चु आवाज आता है",
+   "channel": "Shailesh singh Mechanic",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "-qB_QHNgm5U",
+   "title": "Bike Brake Noise on entering water",
+   "channel": "your host amit",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "OLq1r7hzqxQ",
+   "title": "Royal Enfield Brake Noise Problem Solved 💯 || Meteor 350 Brake Sound || Parth Vlogs",
+   "channel": "Majdoor Diary",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "Px-Kh2q0La4",
+   "title": "Disc brake sound||pulsar 125 disc brake repair||disc break dabane par khat khat awaz aati hai",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "JA2BHoZFAQo",
+   "title": "होंडा एसपी 125 ब्रेक दबाते ही साउंड आने का प्रॉब्लम | Honda SP 125 brakes sound problem",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "9boaWeutXOM",
+   "title": "bike brake problem//bike drum kharab hone ka kya Karan hai//break lagane par awaaz karne ka Karan",
+   "channel": "Maurya auto repairs ",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "M226_aGNt6E",
+   "title": "new Bike ब्रेक दबाने पर साउंड आने का प्रॉब्लम | how to bike break sound problem",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "9cBPCtu9fuY",
+   "title": "BS6 Bike Brake Noise Problem & Solution #bs6splendor #bike",
+   "channel": "Satyam Auto Bike Clinic",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "1FL0-Noe17c",
+   "title": "Disc Breke Noise Problem | Cycle Disc Breke Noise Problem Solve At Home.",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "A6DKYeqt8w8",
+   "title": "hunter 350 rear brake issue | Royal Enfield Hunter 350 Bike Rear Disc Brake Noise Problem",
+   "channel": "Nilesh Auto Works",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

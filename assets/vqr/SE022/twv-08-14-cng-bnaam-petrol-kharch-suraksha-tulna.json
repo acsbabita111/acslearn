@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-08-14-cng-bnaam-petrol-kharch-suraksha-tulna",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TNG3u5aIz1s",
+   "title": "BAJAJ FREEDOM CNG vs HERO SPLENDOR + | CNG BIKE VS PETROL BIKE",
+   "channel": "Dil Toota Biker",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "FP6wbI-m6fY",
+   "title": "EV vs Petrol vs CNG: Which 2 Wheeler Is Best for You in 2027?",
+   "channel": "Awesome Gyan",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "jArq1Y3YPaY",
+   "title": "CNG BIKE VS ELECTRIC BIKE VS PETROL BIKE🔥 तीनों में से अब क्या खरीदें?Abhishek Moto",
+   "channel": "Abhishek Moto",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "C83oXaKjYXg",
+   "title": "Petrol vs CNG vs Electric — which two-wheeler is ACTUALLY the cheapest to own [ FOR 3 YESRS ]",
+   "channel": "K RAJAT KUMAR ",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6dbfVbq1ss",
+   "title": "Electric Bike vs Petrol Bike सच जान लो 2026 में क्या लेना सही रहेगा?",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 502,
+   "made_for_kids": false
+  }
+ ]
+}

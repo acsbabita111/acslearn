@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-06-tubeless-bnaam-tube-tyre",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JIcRRyORx6o",
+   "title": "ट्यूब और ट्यूबलेस टायर में क्या अंतर होता है | Difference between Tube Tire and Tubeless Tire",
+   "channel": "Rare Facts",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "0xsc4BPVOA8",
+   "title": "Difference Between Tubeless Tyre And Tube Tyre ट्यूबलेस टायर और ट्यूब टायर में अंतर",
+   "channel": "Awesome Gyan",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "FHWaSp650so",
+   "title": "क्या बाइक में ट्यूब टायर की जगह ट्यूबलेस टायर लगा सकते हैं? | Replace Tube Tyre With Tubeless Tyre?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZeLZqWtrJGA",
+   "title": "Tube Vs Tubeless Tyres | Which Tyre Is Better? | ट्यूब टायर और ट्यूबलेस टायर में कौन बेहतर हैं?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "-K_zOKJz6mU",
+   "title": "Tube Vs Tubeless Tyres Lifespan | Which Tyre Last Long? | Durability Of Tube Tyres & Tubeless Tyres",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "JgKo8ReYuFw",
+   "title": "MRF BIKE TYRE TUBE & TUBELESS  COMPARISON REVIEW llकौन सा टायर बेहतर है Tube vs Tubeless Tyre Which",
+   "channel": "Fk Review and information",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "oMKmO1uDxe8",
+   "title": "कैसे काम करते हैं Tubeless Tyres?  | Tube Vs Tubeless Tyres : Which Tyre Is Better?",
+   "channel": "The Mystica Land",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "srHAvtEUptk",
+   "title": "TUBELESS TYRE  VS TUBE TYRE II कौन सा टायर अच्छा होता है ट्यूबलेस या टायर ट्यूब// BEST TYRE FOR YOU",
+   "channel": "Practical Guru",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "7t7uHAvwgas",
+   "title": "Tubeless Tyre कैसे काम करते है? 3d animation से समझिए।",
+   "channel": "Gyan Vistaar",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

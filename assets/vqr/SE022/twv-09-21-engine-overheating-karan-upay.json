@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-09-21-engine-overheating-karan-upay",
+ "language": "hi",
+ "checked_on": "2026-12-16",
+ "expires_on": "2027-01-15",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ro3cJtju6Q8",
+   "title": "Bike Overheating Problem Solved🔥 इन कारणों की वजह से आपकी बाइक का ईंजन ज्यादा गर्म होता हैं 💯",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "F7GxTdKGltw",
+   "title": "bike ka engine garam kyu hota hai।। bike garam hone ka karan। @enambikeer",
+   "channel": "Enam bike er ",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "jnsdcKY7xlU",
+   "title": "इंजन ज्यादा गर्म होने के 5 कारण😱 | Bike Engine ज्यादा heat होने के 5 कारण | Bike Engine Heating",
+   "channel": "Ishu Kushwanshi ",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "xRFdD-tAS7M",
+   "title": "Bike ka engine garm kyon hota hai।। Bike garm hone ka Karan। #viral @Enambikeer ",
+   "channel": "Enam bike er ",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "JTvPUrZTgIQ",
+   "title": "Engine overheating problem solution",
+   "channel": "your host amit",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "iUMXFSSRghQ",
+   "title": "बाइक के इंजन में ओवरहीटिंग क्यों होता हैं? | Engine Overheating – Causes and Ways to Prevent it",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "OgIp7wHqhco",
+   "title": "Engine Garam? Mechanic Se Pehle Yeh Check Karo |  Real Fix Inside | इंजन ज़्यादा गर्म हो रहा है |",
+   "channel": "ARV Brothers",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "12wat1U6VSI",
+   "title": "बाइक इंजन ज्यादा गर्म होने के 5 कारण!😯| Bike engine over heating problem solution 🔥🔥🔥",
+   "channel": "vishunu bike vlog",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "IBcMk5qQ_Pg",
+   "title": "BIKE MAIN OVER HEAT PROBLEM SOLVE बाइक ओवर हीट हो तो कैसे सही करें",
+   "channel": "wonder mechanic",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "hnyQQNWYvKc",
+   "title": "Bike Engine Overheating Problem Solution | अब इंजन गर्म नही होगा",
+   "channel": "Mine Shubham",
+   "duration_sec": 306,
+   "made_for_kids": false
+  }
+ ]
+}
