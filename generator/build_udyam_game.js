@@ -1,5 +1,5 @@
 /* ============================================================
-   generator/build_udyam_game.js v1.3 (15-Dec-2026, Founder: "गेम पेज को उद्यम वाले पते /udyam/ पर लाइव करो")
+   generator/build_udyam_game.js v1.4 (15-Dec-2026, Founder: "गेम पेज को उद्यम वाले पते /udyam/ पर लाइव करो")
    «सफलता के 15 दरवाज़े» का बिज़नेस गेम /udyam/ के «स्वरोजगार» हिस्से में लगाता है।
    स्रोत (परत-3): generator/data/udyam_game_src.html (स्कोप #khel; साइट के मेन्यू, फ़ुटर, तीन अन्य टैब अछूते)।
    पुरानी खोज-पट्टी, सेक्टर-बटन और कार्ड-ग्रिड छिपी रहती हैं (generator उन्हें अब भी ताज़ा रखता है;
@@ -73,6 +73,19 @@ if (src.includes(S)) {
   }
   next = next.replace(/ *<div class="sec-title">🏪 [^\n]*<\/div>\n/, "").replace(/ *<div class="sec-sub">₹0 से शुरू[^\n]*<\/div>\n/, "");
   if (/class="hero(-inner|-title|")|class="sec-title">🏪|class="sec-sub">₹0/.test(next)) stop("हीरो या पुराना शीर्षक बचा रहा");
+}
+/* v1.4 (15-Dec-2026, Founder): ऊपर की पट्टी तिरंगी (CSS खेल-स्रोत में), उसके नीचे की अलग तिरंगी «freebar» पट्टी हटी;
+   «मूल भाषा» का निशान (v1.1 नियम) हेडर में नाम के नीचे सरकता है। सिर्फ़ इसी पन्ने पर (idempotent)। */
+{
+  const FB = /<div class="acs-freebar">[\s\S]*?<\/div>\n/;
+  if (FB.test(next)) next = next.replace(FB, "");
+  const NM = /(<span class="name" id="acsName">[^<]*<\/span>)/;
+  if (next.indexOf('id="acsOrigLang"') < 0) {
+    if (!NM.test(next)) stop("हेडर में नाम की जगह नहीं मिली");
+    next = next.replace(NM, '<span class="acs-bn">$1<small id="acsOrigLang">मूल भाषा: हिंदी</small></span>');
+  }
+  if (next.includes('class="acs-freebar"')) stop("freebar बची रही");
+  if (next.split('id="acsOrigLang"').length !== 2) stop("मूल-भाषा निशान ठीक एक बार नहीं");
 }
 if (CHECK) {
   if (next !== src) stop("--check: udyam/index.html में खेल बासी है (generator चलाएँ)");
