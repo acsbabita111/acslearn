@@ -7,6 +7,8 @@
 "use strict";
 module.exports = {
   EMPTY_OK: [" तक"],
+  /* (16-Dec-2026, हिंदी से English राह) नीति-पन्नों की कड़ियाँ English पन्नों पर */
+  LINKS: { "/refund.html": "/en/refund.html", "/privacy.html": "/en/privacy.html", "/terms.html": "/en/terms.html" },
   /* server का अपना संदेश हिंदी में आता है; English पन्ने पर हमेशा English वाक्य */
   SWAPS: [{ from: 'esc((e && e.message) || "The limit for checks has been reached. Please try again later.")', to: '"The limit for checks has been reached. Please try again later."' }],
   T: {

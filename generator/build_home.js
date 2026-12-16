@@ -1,5 +1,5 @@
 /* ============================================================
-   build_home.js v1.3 (परत-4, 12-Nov-2026) : होम-पेज (हिंदी / और English /en/) का हीरो, खोज-बॉक्स, "6 कदम"
+   build_home.js v1.4 (16-Dec-2026: हिंदी के सिवा हर होम की हिंदी-मात्र कड़ियाँ English पन्नों पर) · v1.3 (परत-4, 12-Nov-2026) : होम-पेज (हिंदी / और English /en/) का हीरो, खोज-बॉक्स, "6 कदम"
    क्या करता है (हर बार वही नतीजा; दोबारा चलाने पर कुछ नहीं बदलता):
    1) <main>…</main> का पूरा हिस्सा generator/data/home_strings.js के पाठ से बनाता है।
    2) <title>, meta description, og:title (हिंदी में og:description भी) वहीं के पाठ से।
@@ -118,6 +118,14 @@ function transformT(code, s, T) {
   const hay = (s.replace(/<script[\s\S]*?<\/script>/g, " ").replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ") + " " + T.title + " " + T.desc).toLowerCase().replace(/\s+/g, " ");
   const lost = (T.seoWords || []).filter(w => hay.indexOf(String(w).toLowerCase()) < 0);
   if (lost.length) throw new Error("build_home (" + code + "): SEO-शब्द पेज से ग़ायब: " + lost.join(" · "));
+  /* v1.4 (16-Dec-2026, Founder: "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर जाने के
+     लिए डायवर्ट करना होगा"): हिंदी के सिवा हर होम (English + 43 भाषा-होम) के तीन हिंदी-मात्र पन्ने English पन्नों पर:
+     भाषा-कोर्स और हुनर-कोर्स → /courses/en/, अपना उद्यम → /en/industries/। हिंदी होम पहले जैसा। */
+  if (code !== "hi") {
+    [['href="/bhasha.html"', 'href="/courses/en/"'], ['href="/hunar.html"', 'href="/courses/en/"'], ['href="/udyam-shuruat.html"', 'href="/en/industries/"']]
+      .forEach(([a, b]) => { s = s.split(a).join(b); });   /* दोबारा चलाने पर कड़ी पहले से बदली मिलती है: कुछ नहीं बदलता */
+    if (/href="\/(bhasha|hunar|udyam-shuruat)\.html"/.test(s)) throw new Error("build_home (" + code + "): हिंदी-मात्र कड़ी बची");
+  }
   return s;
 }
 function run(opt) {
@@ -129,5 +137,5 @@ module.exports = { run, hasMirror: c => !!MS[c], transformMirror: (code, s) => t
 if (require.main === module) {
   const chk = process.argv.includes("--check"), pend = run({ check: chk });
   if (chk) { if (pend.length) { console.log("❌ होम बासी है: " + pend.join(", ") + " : चलाएँ node generator/build_home.js"); process.exit(1); } console.log("🏁 होम-पेज generator से मेल खाते हैं"); }
-  else console.log("🏁 build_home v1.3 : " + Object.keys(S).length + " होम (" + (pend.length ? "बदले: " + pend.join(", ") : "कोई बदलाव नहीं") + ")");
+  else console.log("🏁 build_home v1.4 : " + Object.keys(S).length + " होम (" + (pend.length ? "बदले: " + pend.join(", ") : "कोई बदलाव नहीं") + ")");
 }

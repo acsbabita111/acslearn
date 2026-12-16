@@ -1,5 +1,5 @@
 /* ============================================================
-   lib_menu_lang.js v1.0 (परत-4 का साझा हिस्सा, 21-Nov-2026, खेप M-1)
+   lib_menu_lang.js v1.1 (परत-4 का साझा हिस्सा, 21-Nov-2026, खेप M-1; v1.1 16-Dec-2026: Refund, Privacy, Terms के English पन्ने, PAGES.hrefs)
    Founder का आदेश (21-Nov-2026): पैनल की चारों भाषाओं (हिंदी, English, कन्नड़, बांग्ला) में मेन्यू का हर
    आइटम उसी भाषा के पन्ने पर खुले। यह फ़ाइल बताती है: कौन-सा मेन्यू-पन्ना किस भाषा में कहाँ है।
    - पते का एकमात्र घर = assets/links.js (मेन्यू): href (हिंदी), href_en (English), href_lang.<कोड> (भाषा-घर)।
@@ -29,7 +29,14 @@ const PAGES = {
   verify:  { src: "verify/index.html",     make: ["en"], hiOwner: "build_specials.js" },   /* हिंदी पन्ना build_specials.js लिखता है */
   contact: { src: "contact/hi/index.html", make: ["en"] },
   network: { src: "hi/network.html",       make: ["en"] },
-  courses: { src: "courses/hi/index.html", make: ["en"] }
+  courses: { src: "courses/hi/index.html", make: ["en"] },
+  /* (v1.1, 16-Dec-2026, Founder: "हिंदी के अलावा कोई भाषा का पन्ना हिंदी पर आए, तो English पर डायवर्ट"; ChatGPT ऑडिट:
+     Refund, Privacy, Terms के English पन्ने): ये मेन्यू-आइटम नहीं, इसलिए पते यहीं (hrefs)। हिंदी पन्ना build_specials.js का,
+     उसे यह यंत्र नहीं छूता (hiCluster:false: हिंदी पन्ने में hreflang नहीं लिखा जाता)। English पन्ने पर साफ़ लिखा रहता है:
+     यह हिंदी मूल का अनुवाद है, फ़र्क़ हो तो हिंदी मूल मान्य। */
+  refund:  { src: "refund.html",  make: ["en"], hiOwner: "build_specials.js", hiCluster: false, hrefs: { hi: "/refund.html",  en: "/en/refund.html" } },
+  privacy: { src: "privacy.html", make: ["en"], hiOwner: "build_specials.js", hiCluster: false, hrefs: { hi: "/privacy.html", en: "/en/privacy.html" } },
+  terms:   { src: "terms.html",   make: ["en"], hiOwner: "build_specials.js", hiCluster: false, hrefs: { hi: "/terms.html",   en: "/en/terms.html" } }
 };
 
 function readLinks() {
@@ -42,6 +49,7 @@ function readLinks() {
 function item(L, key) { const m = L.menu.find(x => x.key === key); if (!m) throw new Error("links.js में मेन्यू-कुंजी नहीं: " + key); return m; }
 /* मेन्यू-आइटम का पता उस भाषा में (उस भाषा का अपना पन्ना न हो, तो null) */
 function hrefOf(L, key, lang) {
+  if (PAGES[key] && PAGES[key].hrefs) return PAGES[key].hrefs[lang] || null;   /* (v1.1) मेन्यू से बाहर के पन्ने */
   const m = item(L, key);
   if (lang === "hi") return m.href;
   if (lang === "en") return m.href_en || null;

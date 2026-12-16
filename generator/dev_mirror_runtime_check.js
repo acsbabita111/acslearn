@@ -1,4 +1,4 @@
-/* dev_mirror_runtime_check.js v1.3 (09-Dec-2026: देवनागरी वाली भाषा (मराठी) के labels में "हिंदी का निशान नहीं" की जाँच) · v1.2 (17-Nov-2026: links.js के "labels" की जाँच जुड़ी; जिस भाषा की शब्द-तालिका है, वहाँ नामों में English शब्द की रोक भी) · v1.1 — universal v2.2 नक़ली-DOM परीक्षा
+/* dev_mirror_runtime_check.js v1.4 (16-Dec-2026: नीति-कड़ियों के पते: हिंदी पर वही + data-href-en, बाक़ी भाषाओं पर /en/…) · v1.3 (09-Dec-2026: देवनागरी वाली भाषा (मराठी) के labels में "हिंदी का निशान नहीं" की जाँच) · v1.2 (17-Nov-2026: links.js के "labels" की जाँच जुड़ी; जिस भाषा की शब्द-तालिका है, वहाँ नामों में English शब्द की रोक भी) · v1.1 — universal v2.2 नक़ली-DOM परीक्षा
    चलाना: repo-रूट से  node generator/dev_mirror_runtime_check.js */
 "use strict";
 const fs = require("fs");
@@ -34,15 +34,19 @@ function A(c, m){ if(!c) throw new Error("FAIL: "+m); console.log("✅", m); }
 let e = boot("/");
 A(e.acsTagline.textContent === "हिं-TAG", "hi-boot भराई");
 A(e.__legal.innerHTML.indexOf("रिफंड") >= 0, "hi legal हिंदी");
+/* v1.4 (16-Dec-2026, हिंदी से English राह): हिंदी पन्ने पर पते वही (/refund.html …) + data-href-en (पैनल दूसरी भाषा में हो तो English पन्ना) */
+A((e.__legal.innerHTML.match(/href="\/(refund|privacy|terms)\.html" data-href-en="\/en\/\1\.html"/g) || []).length === 3, "hi legal: पते वही + data-href-en ×3");
 e = boot("/en/");
 A(e.acsTagline.textContent === "EN-TAG", "en-boot भराई");
 A(e.__legal.innerHTML.indexOf("Refund Policy") >= 0, "en legal English");
+A((e.__legal.innerHTML.match(/href="\/en\/(refund|privacy|terms)\.html"/g) || []).length === 3 && !/href="\/(refund|privacy|terms)\.html"/.test(e.__legal.innerHTML), "en legal: पते English पन्नों के (/en/…) ×3");
 e = boot("/zh/");
 ["acsTagline","acsWarn","acsAddr","acsBtnLang","acsOrigLang","acsFootTag"].forEach(id =>
   A(e[id].textContent === "BAKED_"+id, "mirror "+id+" अछूता"));
 A(e.acsLogin.innerHTML === "BAKED_acsLogin", "mirror login अछूता");
 A(e.acsMenuList.children[0].innerHTML.indexOf("Home") >= 0, "mirror menu en");
 A(e.__legal.innerHTML.indexOf("Refund Policy") >= 0, "mirror legal en");
+A((e.__legal.innerHTML.match(/href="\/en\/(refund|privacy|terms)\.html"/g) || []).length === 3 && !/href="\/(refund|privacy|terms)\.html"/.test(e.__legal.innerHTML), "mirror legal: पते English पन्नों के (/en/…) ×3");
 ["/ur/","/mr/","/te/"].forEach(p => { const x = boot(p);
   A(x.acsTagline.textContent === "BAKED_acsTagline", "mirror-boot "+p); });
 e = boot("/zhao/");
@@ -71,7 +75,7 @@ Object.keys(LB).forEach(function (lg) {
   const x = boot("/" + lg + "/career.html", true), dl = x.acsMenuList.children, fm = x.acsFooterMenu.children;
   A(dl.length === 10 && fm.length === 10 && KEYS.every((k, i) => dl[i].innerHTML.indexOf(o[k]) >= 0 && fm[i].innerHTML.indexOf(o[k]) >= 0), "/" + lg + "/: ऊपर और नीचे के मेन्यू के 10-10 नाम उसी भाषा में");
   A(dl[0].href === "/" + lg + "/" && fm[0].href === "/" + lg + "/" && dl[1].href === REAL_LINKS.menu[1].href_en, "/" + lg + "/: \"होम\" उसी भाषा के घर पर; बाक़ी पते पहले जैसे");
-  A(x.__legal.innerHTML.indexOf(o.refund) >= 0 && x.__legal.innerHTML.indexOf(o.privacy) >= 0 && x.__legal.innerHTML.indexOf(o.terms) >= 0 && !/Refund Policy|रिफंड/.test(x.__legal.innerHTML) && (x.__legal.innerHTML.match(/href="\/(refund|privacy|terms)\.html"/g) || []).length === 3, "/" + lg + "/: नीति की तीन कड़ियाँ उसी भाषा में, पते वही");
+  A(x.__legal.innerHTML.indexOf(o.refund) >= 0 && x.__legal.innerHTML.indexOf(o.privacy) >= 0 && x.__legal.innerHTML.indexOf(o.terms) >= 0 && !/Refund Policy|रिफंड/.test(x.__legal.innerHTML) && (x.__legal.innerHTML.match(/href="\/en\/(refund|privacy|terms)\.html"/g) || []).length === 3 && !/href="\/(refund|privacy|terms)\.html"/.test(x.__legal.innerHTML), "/" + lg + "/: नीति की तीन कड़ियाँ उसी भाषा में, पते English पन्नों के (/en/…, v1.4)");
   A(x.acsLogin.innerHTML === "BAKED_acsLogin" && x.acsTagline.textContent === "BAKED_acsTagline", "/" + lg + "/: पन्ने में लिखा अनुवाद (लॉगिन, टैगलाइन) अछूता");
   const want = ['[aria-label="Menu"] aria-label=' + o.menu, '[aria-label="Close"] aria-label=' + o.close, '[aria-label="Footer menu"] aria-label=' + o.footer, '[aria-label="Contact on WhatsApp"] aria-label=' + o.wa, 'img[alt="ACS logo"] alt=' + o.logo];
   A(want.every(w => (x.__set || []).indexOf(w) >= 0) && (x.__set || []).length === want.length, "/" + lg + "/: पहले से लिखे 5 English नाम (Menu, Close, Footer menu, WhatsApp, logo) इसी भाषा के नाम से बदले जाते हैं");

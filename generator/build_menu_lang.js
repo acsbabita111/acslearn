@@ -1,5 +1,5 @@
 /* ============================================================
-   build_menu_lang.js v1.1 (परत-4, 21-Nov-2026, खेप M-1; v1.1 = 22-Nov खेप N-1: कड़ी का पूरा पता (? समेत) भी अनुवाद-फ़ाइल की LINKS से बदल सकता है; translate/linkMap export, ताकि नेटवर्क के गहरे पन्नों का English ढाँचा इसी यंत्र से बने; बाक़ी व्यवहार वही) : मेन्यू के पन्ने दूसरी भाषा में
+   build_menu_lang.js v1.2 (परत-4, 21-Nov-2026, खेप M-1; v1.2 16-Dec-2026: hiCluster:false वाले पन्ने (Refund, Privacy, Terms) का हिंदी पन्ना नहीं छूता; v1.1 = 22-Nov खेप N-1: कड़ी का पूरा पता (? समेत) भी अनुवाद-फ़ाइल की LINKS से बदल सकता है; translate/linkMap export, ताकि नेटवर्क के गहरे पन्नों का English ढाँचा इसी यंत्र से बने; बाक़ी व्यवहार वही) : मेन्यू के पन्ने दूसरी भाषा में
    Founder का आदेश (21-Nov-2026): पैनल की चारों भाषाओं (हिंदी, English, कन्नड़, बांग्ला) में मेन्यू का हर
    आइटम उसी भाषा के पन्ने पर खुले, उसका पूरा पन्ना बने।
 
@@ -299,7 +299,8 @@ function buildOne(key, lang, L, stats) {
 function syncCluster(key, L, stats) {
   const P = M.PAGES[key], lines = M.hreflangLines(L, key);
   const files = [P.src];
-  if (P.hiOwner) {
+  if (P.hiCluster === false) files.length = 0;   /* (v1.2, 16-Dec-2026) Refund/Privacy/Terms: हिंदी पन्ना अछूता */
+  else if (P.hiOwner) {
     const s = fs.readFileSync(path.join(ROOT, P.src), "utf8");
     for (const l of lines) if (s.indexOf(l) < 0) throw new Error(key + ": हिंदी पन्ने में hreflang अधूरा: पहले " + P.hiOwner + " चलाएँ (" + l + ")");
     files.length = 0;
@@ -341,4 +342,4 @@ if (CHECK) {
   console.log("🏁 build_menu_lang --check: सब पन्ने generator से मेल खाते हैं (" + stats.same + ")"); process.exit(0);
 }
 stats.wrote.forEach(f => console.log("✅ लिखा: " + f));
-console.log("🏁 build_menu_lang v1.1 : लिखे " + stats.wrote.length + ", पहले जैसे " + stats.same);
+console.log("🏁 build_menu_lang v1.2 : लिखे " + stats.wrote.length + ", पहले जैसे " + stats.same);

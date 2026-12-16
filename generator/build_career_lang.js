@@ -1,4 +1,6 @@
-/* build_career_lang.js v1.8 (10-Dec-2026, Founder "जो सही होगा वही दिखेगा": each page shows the question count of the bank its test uses, + live server count) 
+/* build_career_lang.js v2.0 (16-Dec-2026, ChatGPT audit: step 7b2 also sends the refund-policy link to /en/refund.html)
+   v1.9 (16-Dec-2026, Founder: a language page never leads to a Hindi page; step 7b2: full test, panel links, course links -> English)
+   v1.8 (10-Dec-2026, Founder "जो सही होगा वही दिखेगा": each page shows the question count of the bank its test uses, + live server count)
    v1.7 (10-Dec-2026, panel audit v1.1: baked menu links never to Hindi pages; forbidden-word gate reads page text, not link addresses)
    v1.6 (17-Nov-2026, Kannada batch K-4; v1.5 13-Nov-2026)
    v1.6: META.requiredOwn (optional): for a language whose page writes the product words in its own script
@@ -204,6 +206,32 @@ for (const sw of (META.swaps || [])) {
   const need = sw.min || 1;
   if (c < need) { bad('swap "' + (sw.label || sw.from.slice(0, 30)) + '" \u00d7' + c + ' < ' + need); continue; }
   out = out.split(sw.from).join(sw.to); ok('swap: ' + (sw.label || sw.from.slice(0, 30)) + ' \u00d7' + c);
+}
+
+/* 7b2) v1.9 (16-Dec-2026, Founder: "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर
+   जाने के लिए डायवर्ट करना होगा"). A language page never sends the reader to a Hindi page, except the one link to the
+   Hindi original (/career.html, original-language rule):
+   (a) a language without its own career test: the full-test buttons go to the English full test (before: Hindi test page);
+   (b) panel links carry the language: the language's own panel (lib_panel_langs.js ORDER), else English (?lang=);
+   (c) the three Hindi-only course pages: language and skill courses -> /courses/en/, own enterprise -> /en/industries/. */
+{
+  const PANEL = require('./lib_panel_langs.js').ORDER;
+  const pl = PANEL.indexOf(code) >= 0 ? code : 'en';
+  if (count(out, 'href="/aptitude-test.html#apt-full"') > 0)
+    rew('href="/aptitude-test.html#apt-full"', 'href="/en/aptitude-test.html#apt-full"', 3, 'full test: English test page (16-Dec-2026)');
+  rew('href="/join.html"', 'href="/join.html?lang=' + pl + '"', 1, 'registration link ?lang=' + pl);
+  rew('href="/dashboard/"', 'href="/dashboard/?lang=' + pl + '"', 2, 'dashboard links ?lang=' + pl);
+  rew('class="acs-mitem" href="/registration-guide.html"', 'class="acs-mitem" href="/registration-guide.html?lang=' + pl + '"', 1, 'menu registration ?lang=' + pl);
+  rew('href="/bhasha.html"', 'href="/courses/en/"', 1, 'language courses: /courses/en/');
+  rew('href="/hunar.html"', 'href="/courses/en/"', 1, 'skill courses: /courses/en/');
+  rew('href="/udyam-shuruat.html"', 'href="/en/industries/"', 1, 'own enterprise: /en/industries/');
+  /* (v2.0, 16-Dec-2026, ChatGPT audit P1) the refund-policy link -> the English refund page (/en/refund.html, build_menu_lang.js) */
+  rew('href="/refund.html"', 'href="/en/refund.html"', 1, 'refund policy: /en/refund.html');
+  const left = ['href="/aptitude-test.html', 'href="/bhasha.html"', 'href="/hunar.html"', 'href="/udyam-shuruat.html"',
+                'href="/join.html"', 'href="/dashboard/"', 'href="/registration-guide.html"',
+                'href="/refund.html"', 'href="/privacy.html"', 'href="/terms.html"'].filter(n => count(out, n) > 0);
+  if (left.length === 0) ok('no link to a Hindi page left (except the Hindi original)');
+  else bad('link to a Hindi page left: ' + left.join(' '));
 }
 
 /* 7c) v1.8 (10-Dec-2026, Founder: "फिक्स को लाइव गिनती लगा दो। जो सही होगा वही दिखेगा"): question count of the bank this page's

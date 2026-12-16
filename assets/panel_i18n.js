@@ -1,5 +1,10 @@
 /* ════════════════════════════════════════════════════════════
    panel_i18n.js v1.8 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   • (v2.3, 16-Dec-2026, ChatGPT ऑडिट P1) पहले याद हिंदी (acs_dash_lang=hi) हाथ से नहीं चुनी थी और पिछला पन्ना दूसरी भाषा का हो, तो
+     पैनल हिंदी में नहीं: पैनल वाली भाषा का पन्ना = वही भाषा, बाक़ी = English। हाथ से चुनी हिंदी (पैनल की भाषा-पट्टी या 🌐:
+     acs_dash_lang_hand; पुराने यूजर की acs_lang_pick) हमेशा हिंदी। ?lang= सबसे पहले, पहले जैसा।
+   • (v2.2, 16-Dec-2026, Founder: भाषा का पन्ना हिंदी पर न ले जाए) pick(): जिस भाषा का पैनल नहीं, उसका संकेत (?lang=, चुनी भाषा,
+     पिछला पन्ना) मिले तो पैनल English में; पैनल वाली भाषा का संकेत पिछले पन्ने से भी पढ़ा जाता है। हिंदी सिर्फ़ बिना संकेत के।
    • (v2.0, 08-Dec-2026, उर्दू उ-0) छठी भाषा: उर्दू (ur), पहली दाएँ-से-बाएँ (RTL) भाषा। पैक में "rtl" खाना हो (generator
      lib_panel_langs.js के isRtl से लिखता है: {ff: font का नाम, gf: Google Fonts का नाम, lh: पंक्ति की ऊँचाई}), तो पन्ने पर
      <html dir="rtl" class="acs-rtl">, उस भाषा का font (एक बार), और /assets/panel_rtl.css (दिशा वाले नियम) लगते हैं।
@@ -70,7 +75,7 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="2.1";
+var VER="2.3";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
@@ -86,11 +91,38 @@ var ATTRS=["placeholder","title","aria-label","alt","label","data-h"];   /* (v1.
 var NAV_SEL=".acs-drawer a,.acs-fmenu a,#acsMenuList a,.acs-nav a";
 
 function known(c){ return c==="hi"||!!PACK[c]; }
+/* (16-Dec-2026, Founder: "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर जाने के लिए
+   डायवर्ट करना होगा"): जिस भाषा का पैनल अभी नहीं बना (अरबी, चीनी, स्पेनिश ...), उसका संकेत मिले तो पैनल English में;
+   हिंदी सिर्फ़ तब, जब हिंदी चुनी गई हो या कोई भाषा-संकेत न हो। संकेत का क्रम: ?lang= → चुनी हुई भाषा (acs_dash_lang)
+   → पिछला पन्ना (इसी साइट का document.referrer: /ar/career.html, /gu/rules-consent-center.html, /courses/en/ ...)।
+   browser की भाषा से अब भी कभी नहीं। "vc" साइट का एक folder है, भाषा नहीं। */
+function foreign(c){ return !!c && c!=="hi" && c!=="vc" && /^[a-z]{2,3}$/.test(c); }
+function refLang(){
+  try{
+    var r=document.referrer||""; if(!r) return "";
+    var u=new URL(r); if(u.host!==location.host) return "";
+    var s=u.pathname.split("/");
+    if(s[1]==="courses"||s[1]==="contact") return s[2]||"";
+    return (s.length>2) ? (s[1]||"") : "";
+  }catch(e){ return ""; }
+}
+function keep(c){ try{ localStorage.setItem(LSK,c); }catch(e){} return c; }
+/* (v2.3) हाथ से चुनी भाषा: पैनल की भाषा-पट्टी या साइट का 🌐 (HSK); पुराने यूजर के लिए 🌐/जगह-सवाल वाली acs_lang_pick */
+var HSK="acs_dash_lang_hand";
+function handHi(){ var h="", p=""; try{ h=localStorage.getItem(HSK)||""; p=localStorage.getItem("acs_lang_pick")||""; }catch(e){} return h ? h==="hi" : p==="hi"; }
 function pick(){
-  var m=(location.search||"").match(/[?&]lang=([a-z]{2,3})(?:&|$)/), v="";
-  if(m&&known(m[1])){ try{ localStorage.setItem(LSK,m[1]); }catch(e){} return m[1]; }
+  var m=(location.search||"").match(/[?&]lang=([a-z]{2,3})(?:&|$)/), v="", r="";
+  if(m&&known(m[1])) return keep(m[1]);
+  if(m&&foreign(m[1])) return keep("en");
   try{ v=localStorage.getItem(LSK)||""; }catch(e){}
+  r=refLang();
+  /* (v2.3, ChatGPT ऑडिट P1) याद हिंदी है पर हाथ से नहीं चुनी, और पिछला पन्ना दूसरी भाषा का: हिंदी पैनल नहीं।
+     पैनल वाली भाषा का पन्ना = वही भाषा; बाक़ी भाषा = English। हाथ से चुनी हिंदी हमेशा हिंदी। */
+  if(v==="hi"&&!handHi()&&r&&r!=="hi"){ if(known(r)) return keep(r); if(foreign(r)) return keep("en"); }
   if(known(v)) return v;
+  if(foreign(v)) return keep("en");
+  if(r!=="hi"&&known(r)) return keep(r);
+  if(foreign(r)) return keep("en");
   return "hi";
 }
 
@@ -496,7 +528,7 @@ function useLang(c, cb){
 }
 function set(c){
   if(!known(c)) return;
-  try{ localStorage.setItem(LSK,c); }catch(e){}
+  try{ localStorage.setItem(LSK,c); localStorage.setItem(HSK,c); }catch(e){}   /* (v2.3) हाथ से चुनी */
   useLang(c);
 }
 

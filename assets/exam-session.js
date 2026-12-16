@@ -424,7 +424,7 @@
         act = "<h2>🔑 परीक्षा के लिए बैज या ₹100</h2><p>विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज हो, तो परीक्षा मुफ़्त है।</p><p>बैज न हो, तो ₹100 देकर एक परीक्षा दे सकते हैं। यह चांस भुगतान के बाद 30 दिन तक चलता है, और किसी भी एक परीक्षा में लगता है (किसी कोर्स की परीक्षा या करियर टेस्ट)।</p>" +
           '<div class="xm-nav"><button class="xm-btn gold" id="xmPay" type="button">₹100 देकर एक चांस लें</button></div>' +
           '<p style="font-size:17px;font-weight:700" id="xmRefund">₹100 का चांस वापस नहीं होता। सिर्फ़ हमारी तकनीकी ग़लती हो, तो पूरा पैसा वापस मिलता है।</p>' +
-          '<p style="font-size:16px">पूरा नियम: <a href="/refund.html" target="_blank" rel="noopener">वापसी-नीति</a></p>';
+          '<p style="font-size:16px">पूरा नियम: <a href="/refund.html" data-href-en="/en/refund.html" target="_blank" rel="noopener">वापसी-नीति</a></p>';
       }
       if (APP && !appLock()) lockNote = '<div class="xm-card" id="xmAppOld"><p>📱 ACS EXAM ऐप का नया रूप आ गया है। उसमें परीक्षा पर ताला लगता है। नया ऐप acslearn.com/exam-app.html से लें।</p></div>';
       if (!appLock()) lockNote += webRuleHtml() + webFace;   /* (v1.5) वेबसाइट पर: 3 चेतावनी का नियम, और Android 10 या नए फ़ोन पर ऐप की सलाह; (v1.6) कैमरे का नियम */

@@ -1,5 +1,5 @@
 /* ============================================================
-   dev_auto_lang_check.js v1.1 (10-Dec-2026, पैनल-ऑडिट v1.2: ChatGPT-ऑडिट के दो दोष, English-पन्ना और ?…/#… साथ) · v1.0 (पैनल-ऑडिट v1.1) : अपने-आप भाषा (assets/acs-universal.js v3.1) का जाँच-यंत्र
+   dev_auto_lang_check.js v1.2 (16-Dec-2026: /refund.html का English पन्ना है, इसलिए /en/refund.html; "न अपनी, न English" अब /exam-app.html से) · v1.1 (10-Dec-2026, पैनल-ऑडिट v1.2: ChatGPT-ऑडिट के दो दोष, English-पन्ना और ?…/#… साथ) · v1.0 (पैनल-ऑडिट v1.1) : अपने-आप भाषा (assets/acs-universal.js v3.1) का जाँच-यंत्र
    असली फ़ाइल का v3.0 हिस्सा (और उसके साथी: ACS_LANG_HOMES, acsPathLang, acsLangHome, acsLangTargets) नक़ली ब्राउज़र में चलता है:
    मोबाइल की भाषा, समय-क्षेत्र, बाहर/भीतर से आना, चुनी भाषा, bot, जगह-सवाल (हाँ/English/मना/✕) : हर बार कहाँ गया, यह देखा जाता है।
    "उस भाषा का पन्ना है या नहीं" का जवाब repo की असली फ़ाइलों से। साथ में 25 शहरों की जगह → राज्य की भाषा (assets/geo/in_state_lang.js)।
@@ -102,7 +102,10 @@ const click = (st, cls) => st.banner && st.banner._q["." + cls] && st.banner._q[
   /* v3.1 (ChatGPT-ऑडिट दोष-1, English-पन्ना): और हालात */
   r = run({ langs: ["bn-IN"], path: "/hi/mission.html" }); await tick(); await tick(); await tick(); ok(r.st.to === "/en/mission.html", "bn मोबाइल, मिशन (बांग्ला नहीं) → /en/mission.html (मिला " + r.st.to + ")");
   r = run({ langs: ["hi"], ls: { acs_lang_pick: "ta" }, path: "/en/mission.html" }); await tick(); await tick(); await tick(); ok(!r.st.to, "चुनी ta, पन्ना पहले से English (तमिल नहीं) : वहीं (मिला " + r.st.to + ")");
-  r = run({ langs: ["hi"], ls: { acs_lang_pick: "kn" }, path: "/refund.html" }); await tick(); await tick(); await tick(); ok(!r.st.to, "चुनी kn, /refund.html (न कन्नड़, न English) : वहीं (मिला " + r.st.to + ")");
+  /* v1.2 (16-Dec-2026): /refund.html का English पन्ना बन गया (/en/refund.html), इसलिए अब वहीं जाना ही सही (v3.1 का नियम);
+     "न अपनी भाषा, न English" वाली हालत की जाँच अब /exam-app.html से (उसका कोई English पन्ना नहीं) */
+  r = run({ langs: ["hi"], ls: { acs_lang_pick: "kn" }, path: "/refund.html" }); await tick(); await tick(); await tick(); ok(r.st.to === "/en/refund.html", "चुनी kn, /refund.html (कन्नड़ नहीं, English है) → /en/refund.html (मिला " + r.st.to + ")");
+  r = run({ langs: ["hi"], ls: { acs_lang_pick: "kn" }, path: "/exam-app.html" }); await tick(); await tick(); await tick(); ok(!r.st.to, "चुनी kn, /exam-app.html (न कन्नड़, न English) : वहीं (मिला " + r.st.to + ")");
   r = run({ langs: ["en"], ls: { acs_lang_pick: "hi" }, path: "/courses/en/" }); await tick(); await tick(); await tick(); ok(r.st.to === "/courses/hi/", "चुनी hi, /courses/en/ → /courses/hi/ (English-पन्ना नहीं) (मिला " + r.st.to + ")");
   /* v3.1 (ChatGPT-ऑडिट दोष-2): पते के ?… और #… साथ जाएँ */
   r = run({ langs: ["kn-IN"], search: "?utm_source=campaign&ref=ABC" }); await tick(); await tick(); ok(r.st.to === "/kn/?utm_source=campaign&ref=ABC", "kn मोबाइल /?utm_source=campaign&ref=ABC → /kn/?utm_source=campaign&ref=ABC (मिला " + r.st.to + ")");
@@ -124,6 +127,6 @@ const click = (st, cls) => st.banner && st.banner._q["." + cls] && st.banner._q[
   const badC = C.filter(c => { const s = r0.ctx.acsStateOf(c[1], c[2]); return !s || s.l !== c[3]; }).map(c => c[0] + "→" + ((r0.ctx.acsStateOf(c[1], c[2]) || {}).l || "?") + " (चाहिए " + c[3] + ")");
   ok(badC.length === 0, "शहर → भाषा: " + badC.join(", "));
   ok(r0.ctx.acsStateOf(27.72, 85.32) === null && r0.ctx.acsStateOf(23.81, 90.41) === null && r0.ctx.acsStateOf(51.5, -0.12) === null, "भारत के बाहर (काठमांडू, ढाका, लंदन) : कोई राज्य नहीं");
-  console.log((fail ? "⛔" : "🏁") + " dev_auto_lang_check v1.1 : पास " + pass + " · FAIL " + fail);
+  console.log((fail ? "⛔" : "🏁") + " dev_auto_lang_check v1.2 : पास " + pass + " · FAIL " + fail);
   process.exit(fail ? 1 : 0);
 })();

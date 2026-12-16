@@ -74,7 +74,8 @@
   var SX = (LANG !== 'hi' && window.APT_SX && window.APT_SX[LANG]) || null;
   var TRX = (LANG !== 'hi' && window.APT_TR && window.APT_TR.lang === LANG) ? window.APT_TR : null;
   var DLOC = (SX && SX['@dateLocale']) || 'hi-IN';
-  function L(s) { return (SX && Object.prototype.hasOwnProperty.call(SX, s)) ? SX[s] : s; }
+  /* (16-Dec-2026, हिंदी से English राह) भाषा-पैक चलता हो, तो नीति-पन्नों की कड़ी English पन्ने पर (/en/refund.html आदि) */
+  function L(s) { return (SX && Object.prototype.hasOwnProperty.call(SX, s)) ? String(SX[s]).replace(/href="\/(refund|privacy|terms)\.html/g, 'href="/en/$1.html') : s; }
   function enOf(id) {
     var m = window.APT_EN; if (m && m[id] !== undefined) return m[id];
     if (TRX && TRX.q && TRX.q[id]) { var t = TRX.q[id]; return t.opts ? [t.text, t.opts] : t.text; }

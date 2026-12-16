@@ -1,5 +1,5 @@
 /* ============================================================
-   dev_menu_lang_check.js v1.1 (जाँच-यंत्र, 21-Nov-2026, खेप M-1; v1.1 10-Dec-2026: सब पैनल-भाषाएँ, links.js से)
+   dev_menu_lang_check.js v1.2 (जाँच-यंत्र, 21-Nov-2026, खेप M-1; v1.1 10-Dec-2026: सब पैनल-भाषाएँ, links.js से; v1.2 16-Dec-2026: Refund/Privacy/Terms का हिंदी पन्ना hreflang-जाँच से बाहर)
    Founder का आदेश (21-Nov-2026): पैनल की चारों भाषाओं (हिंदी, English, कन्नड़, बांग्ला) में मेन्यू का हर आइटम उसी
    भाषा के पन्ने पर खुले। यह यंत्र 4 × 10 की तालिका बनाता है: हर भाषा में हर मेन्यू-आइटम कहाँ खुलता है।
      ✅ = उसी भाषा का पन्ना · 🔄 = पन्ना पैनल की भाषा में अपने-आप बदलता है (रजिस्ट्रेशन गाइड)
@@ -47,6 +47,7 @@ for (const m of L.menu) {
 for (const k of Object.keys(M.PAGES)) {
   const lines = M.hreflangLines(L, k);
   for (const c of M.cluster(L, k)) {
+    if (c[0] === "hi" && M.PAGES[k].hiCluster === false) continue;   /* (v1.2) Refund/Privacy/Terms: हिंदी पन्ना अछूता, hreflang सिर्फ़ English पन्ने पर */
     const f = M.fileOf(c[1]), full = path.join(ROOT, f);
     if (!fs.existsSync(full)) { bad(k + ": गुच्छे का पन्ना नहीं: " + f); continue; }
     const s = fs.readFileSync(full, "utf8");
@@ -57,4 +58,4 @@ for (const k of Object.keys(M.PAGES)) {
 }
 console.log("बाक़ी (🟡/🔴): " + pend);
 if (fail || (STRICT && pend)) { console.log("⛔ dev_menu_lang_check: FAIL " + (fail || pend)); process.exit(1); }
-console.log("🏁 dev_menu_lang_check v1.1 : पास (" + LG.length + " भाषाएँ; बाक़ी काम " + pend + ")");
+console.log("🏁 dev_menu_lang_check v1.2 : पास (" + LG.length + " भाषाएँ; बाक़ी काम " + pend + ")");

@@ -1,5 +1,5 @@
 /* ============================================================
-   acs-universal.js v3.1 (10-Dec-2026, पैनल-ऑडिट v1.2: English-पन्ना और ?…/#… साथ) · v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा (फ़ाइल के अंत में): यूजर की चुनी भाषा, फिर मोबाइल की भाषा,
+   acs-universal.js v3.2 (16-Dec-2026, हिंदी से English राह: भाषा-पन्नों पर नीति-पन्नों की कड़ियाँ /en/…; 🌐 से चुनी भाषा "हाथ से चुनी" भी लिखी जाती है, acs_dash_lang_hand) · v3.1 (10-Dec-2026, पैनल-ऑडिट v1.2: English-पन्ना और ?…/#… साथ) · v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा (फ़ाइल के अंत में): यूजर की चुनी भाषा, फिर मोबाइल की भाषा,
        English मोबाइल वाले भारतीय से जगह पूछकर राज्य की भाषा, वरना English (Founder 10-Dec-2026)। 🌐 सूची से चुनी भाषा याद रहती है।
    acs-universal.js v2.11 (06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ):
    (क) पता ".../index.html" पर खुले, तो वही पन्ना साफ़ पते ".../" पर चला जाता है ("?" और "#" के बाद का हिस्सा साथ जाता है)।
@@ -108,11 +108,13 @@ function acsUniversalInit(){
     /* legal-पंक्ति (काम-11-पूर्व, 19-Jul-2026): Razorpay-अनुपालन — refund/privacy/terms हर पेज के footer से */
     if(fm){ var lgl=document.createElement("div"); lgl.className="acs-flegal";
       lgl.style.cssText="margin-top:10px;font-size:16px;line-height:1.8";
+      /* v3.2 (16-Dec-2026, Founder: भाषा का पन्ना हिंदी पर न ले जाए): हिंदी के सिवा हर भाषा में नीति-पन्ने English के (/en/…);
+         हिंदी पन्ने पर data-href-en: पैनल (लॉगिन-पन्ना) दूसरी भाषा में हो, तो पैनल-इंजन कड़ी English पन्ने पर बदल देता है */
       lgl.innerHTML = (lang==="hi")
-        ? '<a href="/refund.html">💳 रिफंड (Refund) नीति</a> · <a href="/privacy.html">🔒 निजता (Privacy) नीति</a> · <a href="/terms.html">📜 नियम व शर्तें (Terms)</a>'
+        ? '<a href="/refund.html" data-href-en="/en/refund.html">💳 रिफंड (Refund) नीति</a> · <a href="/privacy.html" data-href-en="/en/privacy.html">🔒 निजता (Privacy) नीति</a> · <a href="/terms.html" data-href-en="/en/terms.html">📜 नियम व शर्तें (Terms)</a>'
         : (OWNL && OWNL.refund && OWNL.privacy && OWNL.terms)
-        ? '<a href="/refund.html">💳 '+OWNL.refund+'</a> · <a href="/privacy.html">🔒 '+OWNL.privacy+'</a> · <a href="/terms.html">📜 '+OWNL.terms+'</a>'
-        : '<a href="/refund.html">💳 Refund Policy</a> · <a href="/privacy.html">🔒 Privacy Policy</a> · <a href="/terms.html">📜 Terms</a>';
+        ? '<a href="/en/refund.html">💳 '+OWNL.refund+'</a> · <a href="/en/privacy.html">🔒 '+OWNL.privacy+'</a> · <a href="/en/terms.html">📜 '+OWNL.terms+'</a>'
+        : '<a href="/en/refund.html">💳 Refund Policy</a> · <a href="/en/privacy.html">🔒 Privacy Policy</a> · <a href="/en/terms.html">📜 Terms</a>';
       fm.parentNode.insertBefore(lgl, fm.nextSibling); }
     var lg2=document.getElementById("acsLogin");
     if(lg2){ lg2.href=(login.href||"/dashboard/")+(lang==="en"?"?lang=en":(lang==="mirror"?"?lang="+(OWNL?seg0:"en"):""));
@@ -175,7 +177,7 @@ function acsLangTargets(c){
 }
 function acsLangGo(c, ev){
   if(ev&&ev.preventDefault) ev.preventDefault();
-  try{ localStorage.setItem("acs_lang", c); localStorage.setItem("acs_dash_lang", c); localStorage.setItem("acs_lang_pick", c); }catch(e){}   /* v3.0: यूजर की चुनी भाषा (अपने-आप भाषा इसी को मानती है) */
+  try{ localStorage.setItem("acs_lang", c); localStorage.setItem("acs_dash_lang", c); localStorage.setItem("acs_lang_pick", c); localStorage.setItem("acs_dash_lang_hand", c); }catch(e){}   /* v3.0: यूजर की चुनी भाषा (अपने-आप भाषा इसी को मानती है) */
   if(typeof ACS_PANEL_I18N!=="undefined" && ACS_PANEL_I18N && ACS_PANEL_I18N.has && ACS_PANEL_I18N.has(c)){
     ACS_PANEL_I18N.set(c);
     var pp=document.getElementById("acsTranslatePanel"); if(pp&&pp.classList) pp.classList.remove("open");
