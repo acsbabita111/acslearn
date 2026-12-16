@@ -4129,9 +4129,30 @@ if (MODE==="external" && ALLOWED.length>=1) {
     }
   }
 
+  /* 16-Dec-2026: तीनों सीखने वाली भूमिकाओं (विद्यार्थी, नौकरी-इच्छुक, उद्यमी) पर भुगतान से पहले पॉप-अप:
+     "18 साल हो गई है" या "18 से कम" (छूट + जन्मतिथि + ब्योरा + दो कैमरा-फ़ोटो)। रक़म फिर भी server तय करता है। */
+  const LEARNER3 = (BADGE_ROLE==="student"||BADGE_ROLE==="jobseeker"||BADGE_ROLE==="entrepreneur");
+  function loadBadgePopup(){
+    return new Promise(function(res,rej){
+      if(window.ACS_BADGE_POPUP) return res();
+      const sc=document.createElement("script"); sc.src="/assets/badge-popup.js?v=1";
+      sc.onload=function(){ res(); }; sc.onerror=function(){ rej(new Error("भुगतान का पन्ना नहीं खुल सका। नेटवर्क जाँचकर फिर कोशिश करें।")); };
+      document.head.appendChild(sc);
+    });
+  }
   async function buyBadge(){
     const btn=$("badgeBuyBtn"), msg=$("badgeMsg");
     if(!btn) return;
+    let popRes=null;
+    if(LEARNER3){
+      try{
+        await loadBadgePopup();
+        popRes=await window.ACS_BADGE_POPUP.open({
+          submit:function(data){ return httpsCallable(functions,"submitAgeEvidence")(data); }
+        });
+      }catch(e0){ if(msg){ msg.className="msg err"; msg.textContent=(e0&&e0.message)?e0.message:"भुगतान का पन्ना नहीं खुल सका।"; } return; }
+      if(!popRes){ if(msg){ msg.className="msg"; msg.textContent=""; } return; }   /* पॉप-अप बंद किया */
+    }
     /* पिन: पहले registration-पते से; न हो तो पैनल के पिन-खाने से (server भी यही क्रम मानता है) */
     let pin = NO_PIN ? "" : pinFromReg();
     if(!NO_PIN && !pin){
@@ -4148,7 +4169,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     try{
       let refCode=(($("refCode")||{}).value||"").trim();
       if(!refCode){ try{ refCode=(localStorage.getItem("acs_ref_code")||"").trim(); }catch(e){} }
-      const res=await httpsCallable(functions,"createBadgeOrder")({ role:BADGE_ROLE, pincode:pin, referralCode:refCode, coverOk:true });
+      const res=await httpsCallable(functions,"createBadgeOrder")(Object.assign({ role:BADGE_ROLE, pincode:pin, referralCode:refCode, coverOk:true }, popRes?{ adult: popRes.adult===true }:{}));
       const o=(res&&res.data)||{};
       /* [SB3-WEB-08DEC] एक व्यक्ति, एक सदस्यता (Founder 07-Dec-2026): सालाना सदस्यता पहले से सक्रिय हो, तो server नया शुल्क नहीं लेता
          और यह भूमिका उसी सदस्यता से जोड़ देता है (covered, ₹0)। यह सफलता है, गलती नहीं (ChatGPT अंतिम ऑडिट, 08-Dec-2026)। */
@@ -4178,7 +4199,9 @@ if (MODE==="external" && ALLOWED.length>=1) {
                " − उम्र-छूट ₹"+Math.round(-o.ageFee/100)+" = ₹"+rupee+" (365 दिन)।";
         }
       }
-      const go=confirm(line+"\n\n"+(IS_NOW
+      /* पॉप-अप में रक़म दिखाई जा चुकी: server की रक़म वही हो तो दोबारा पूछना नहीं */
+      const popFee = popRes ? (popRes.adult ? 300 : popRes.fee) : null;
+      const go=(popRes && (IS_GOLD||IS_NOW) && popFee===rupee) ? true : confirm(line+"\n\n"+(IS_NOW
         ? "भुगतान होते ही सदस्यता तुरंत चालू, RM की क़तार नहीं।"+(BADGE_ROLE==="entrepreneur"?"\n18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।":"")+"\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
         : IS_GOLD
         ? "भुगतान होते ही Badge तुरंत सक्रिय — RM-जाँच नहीं। 18 से कम उम्र पर भुगतान अभिभावक की सहमति/उपस्थिति में करें।\nवापसी-नियम: ACS-दोष = 100%; अन्यथा (पूरा − 30%) × बचे दिन ÷ 365।\n\nभुगतान करें?"
@@ -4852,7 +4875,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
       d.innerHTML=h; box.appendChild(d);
     });
   }
-  /* (29-Jul, Founder) 🧭 दरवाज़ा-इंजन: बैज > ₹100-चांस > झलक — पैनल अब अंधा नहीं।
+  /* (16-Dec-2026) करियर टेस्ट अब मुफ़्त: ₹100 का रास्ता ख़त्म। पुराने खरीदे चांस का रिकॉर्ड सुरक्षित, सिर्फ़ संदेश बदला।
+     (29-Jul, Founder) 🧭 दरवाज़ा-इंजन: बैज > ₹100-चांस > झलक — पैनल अब अंधा नहीं।
      नियम-मुहर: दोनों हों तो बैज जीते (365-दिन असीमित); unused चांस मरता नहीं —
      record में सुरक्षित, बैज-मियाद बाद काम आए (Founder 29-Jul)। */
   LAZY["pnl-aptitude"]=async function(){
@@ -4904,13 +4928,13 @@ if (MODE==="external" && ALLOWED.length>=1) {
         return;
       }
       if(chance){
-        draw('<div class="pd"><b>🎫 आपका ₹100 वाला 1 मौक़ा तैयार है</b> — पूरा अभिरुचि-परीक्षण खुला।</div>'+reportHTML()+goBtn);
+        draw('<div class="pd">🎟️ आपने पहले ₹100 का मौक़ा लिया था। वह रिकॉर्ड सुरक्षित है। अब फुल टेस्ट मुफ़्त है, दोबारा भुगतान नहीं करना है।</div>'+reportHTML()+goBtn);
         return;
       }
       draw(reportHTML()+
-        '<div class="pd">🎁 पहले मुफ़्त झलक लीजिए — 24 आसान प्रश्न, बीच में कहानियाँ।</div>'+
-        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 मुफ़्त झलक दें</a>'+
-        '<div class="note">🏅 सक्रिय Golden Pass पर पूरा अभिरुचि-परीक्षण साल-भर मुफ़्त · बिना Pass ₹100 प्रति प्रयास · छपने-योग्य रिपोर्ट-PDF ₹125 — आपकी मर्ज़ी।</div>');
+        '<div class="pd">🎁 वॉर्म-अप टेस्ट (24 प्रश्न) और फुल टेस्ट (120 प्रश्न), दोनों मुफ़्त हैं।</div>'+
+        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+
+        '<div class="note">📜 छपने-योग्य रिपोर्ट-PDF ₹125 की है और सिर्फ़ गोल्डन बैज वालों को मिलती है। लेना या न लेना आपकी मर्ज़ी।</div>');
     }catch(e){
       draw('<span class="note" style="color:#B71C1C">स्थिति नहीं खुली: '+esc((e&&e.message)||e)+'</span>');
     }

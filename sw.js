@@ -1,7 +1,7 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v971';  // 2026-12-15 बिज़नेस गेम बटन (तीनों प्रशिक्षु-पैनल)
+const CACHE_VERSION = 'v974';  // 2026-12-16 करियर टेस्ट मुफ़्त, गोल्डन बैज का पॉप-अप (उम्र-छूट), वॉर्म-अप/फुल टेस्ट नाम
 // पिछला 'v970'  // 2026-12-15 नया उद्यम-कार्ड 1215 बाइक टैक्सी सेवा
 // पिछला 'v969'  // 2026-12-15 नया उद्यम-कार्ड 1215 बाइक टैक्सी सेवा
 // पिछला 'v968'  // 2026-12-15 बाइक टैक्सी सेवा U1215: assets/udyam_data.js में नई पंक्ति (cache-first असेट)

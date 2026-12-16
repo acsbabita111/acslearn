@@ -306,7 +306,9 @@ const REFUND_CONTENT =
 '</div>' +
 
 '<div class="lg-card"><h2>2. परीक्षा का चांस (₹100)</h2>' +
-'<p>यह चांस करियर टेस्ट में भी चलता है और कोर्स की अंतिम परीक्षा में भी।</p>' +
+'<p>यह चांस कोर्स की अंतिम परीक्षा में चलता है।</p>' +
+'<p>करियर टेस्ट अब मुफ़्त है।</p>' +
+'<p>उसके लिए चांस नहीं चाहिए।</p>' +
 '<p>एक चांस से एक परीक्षा दी जा सकती है।</p>' +
 '<p>चांस भुगतान के बाद 30 दिन तक चलता है।</p>' +
 '<p>परीक्षा शुरू करते ही चांस इस्तेमाल हो जाता है।</p>' +
@@ -680,14 +682,14 @@ const APT_CONTENT =
 '<div class="apt-wrap"><div class="apl-hero"><h1>🧭 अभिरुचि-टेस्ट (Aptitude Test)</h1>' +
 '<p class="apl-big">मन की रुचि नापो — अपनी राह पाओ।</p>' +
 '<p>टेस्ट पूरे पर्दे पर खुलता है — एक समय एक प्रश्न।</p>' +
-'<div class="apl-btns"><a class="apl-btn green" href="#apt-start">🚀 मुफ़्त झलक (24 प्रश्न)</a><a class="apl-btn gold" href="#apt-full">🧭 पूरा टेस्ट (120 प्रश्न)</a></div>' +
+'<div class="apl-btns"><a class="apl-btn green" href="#apt-start">🚀 वॉर्म-अप टेस्ट (24 प्रश्न, मुफ़्त)</a><a class="apl-btn gold" href="#apt-full">🧭 फुल टेस्ट (120 प्रश्न)</a></div>' +
 '<p class="apl-small" style="margin-top:12px"><a href="/career.html" style="color:#F9A825;font-weight:800">📖 पूरी जानकारी, फीस और दुनिया के टॉप-10 टेस्ट की तुलना — करियर-पेज पर →</a></p></div>' +
-'<div class="apl-sec" id="apt-jhalak-sec"><h2 id="apt-start">🆓 मुफ़्त झलक — अभी, यहीं</h2>' +
+'<div class="apl-sec" id="apt-jhalak-sec"><h2 id="apt-start">🆓 वॉर्म-अप टेस्ट — अभी, यहीं</h2>' +
 '<p>कोई जवाब सही या ग़लत नहीं होता — बस अपनी पसंद बताइए।</p>' +
 '<p>24 प्रश्न हैं और बीच में दो कहानियाँ।</p>' +
 '<p>🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।</p></div>' +
 '<div id="apt-box" class="apt-card"><p>टेस्ट खुल रहा है…</p></div>' +
-'<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 पूरा टेस्ट — 120 प्रश्न, 3 खंड</h2></div>' +
+'<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2></div>' +
 '<div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>' +
 '<p class="apl-small" style="text-align:center;margin:18px 0 4px">🧪 यह टेस्ट रायसेक (RIASEC) रुचि-विज्ञान (1959) पर आधारित/प्रेरित है।</p>' +
 '<p class="apl-small" style="text-align:center;margin:4px 0 18px"><a href="/career.html" style="color:#1565C0;font-weight:800">📖 फीस, नमूना-रिपोर्ट और टॉप-10 तुलना — करियर-पेज पर →</a></p></div>';
@@ -696,7 +698,7 @@ buildSpecial({
   out: "aptitude-test.html", langStrict: true,
   /* v2.2 (09-Nov-2026, काम-अनुवाद-1): hi-en hreflang-जोड़ा + strings-table (apt_strings.js)।
      English दर्पण-पेज /en/aptitude-test.html इसी generated पन्ने से build_mirror_apt.js बनाता है। */
-  title: "अभिरुचि-टेस्ट दें — मुफ़्त झलक और पूरा 120-प्रश्न टेस्ट | अप्लाइड कंप्यूटर स्कूल",
+  title: "अभिरुचि-टेस्ट दें — वॉर्म-अप टेस्ट और फुल 120-प्रश्न टेस्ट, दोनों मुफ़्त | अप्लाइड कंप्यूटर स्कूल",
   desc: "पूरे पर्दे पर एक-एक प्रश्न। मुफ़्त झलक बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।",
   /* (14-Nov-2026, खेप 5-क) hreflang की पंक्तियाँ अब परीक्षा-भाषाओं के रजिस्टर से (generator/lib_apt_langs.js की LIVE सूची): नई भाषा जुड़े तो यहाँ कुछ न बदलना पड़े */
   head: ['<link rel="stylesheet" href="/assets/aptitude-test.css">'].concat(require("./lib_apt_langs.js").hreflangLines()),
@@ -862,8 +864,8 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
 <section class="section-container apt-wrap" style="max-width:760px;padding-top:0">
   <div class="notice-card" style="text-align:center">
     <div id="apt-full-info">
-    <h2 style="color:var(--navy);font-size:22px;margin:4px 0">🧭 पूरा टेस्ट — 120 प्रश्न, 3 खंड</h2>
-    <p style="color:var(--muted)">रजिस्ट्रेशन ज़रूरी है। बिना बैज (badge): ₹100 में 1 चांस। बैज (badge) वालों को मुफ़्त — 365 दिन, जितनी बार चाहें।</p>
+    <h2 style="color:var(--navy);font-size:22px;margin:4px 0">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2>
+    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, जितनी बार चाहें। प्रमाणपत्र ₹125 में, सिर्फ़ गोल्डन बैज वालों को।</p>
     </div>
     <div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>
   </div>
