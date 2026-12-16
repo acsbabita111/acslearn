@@ -1,5 +1,6 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.57.0 · 15-Dec-2026 (बिज़नेस गेम बटन): तीनों प्रशिक्षु-घरों में "🏔️ बिज़नेस गेम" पैनल (generator का P_GAME)। गोल्डन बैज चालू हो, तभी बटन खुलता है; बटन से खेल के सब नियम; नीचे चेक बॉक्स; टिक पर हाँ। खेल का इंजन अभी नहीं बना, इसलिए पैनल यह साफ़ लिखता है और हाँ अभी इसी फ़ोन में रहती है। LAZY["pnl-game"]। DASH_VER भी v6.57.0।
    v6.56.0 · 10-Dec-2026 (भुगतान-द्वार ऑडिट, 14 भाषाएँ): Razorpay की खिड़की को दिया नाम और विवरण (बैज, Golden Badge, सदस्यता,
      कोर्स-प्रमाणपत्र, प्रमाणपत्र की अवधि) अब पैनल की चुनी भाषा में (RZT)। पहले हिंदी पैनल के बाहर भी हिंदी जाता था। बाक़ी व्यवहार वही।
    v6.55.0 · 09-Dec-2026 (मराठी पैनल म-0; Founder 09-Dec: "मराठी को भी लाइव कर ही दो"): पहली देवनागरी लिपि वाली पैनल-भाषा
@@ -291,7 +292,7 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.56.0";
+const DASH_VER = "v6.57.0";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -4913,6 +4914,45 @@ if (MODE==="external" && ALLOWED.length>=1) {
     }catch(e){
       draw('<span class="note" style="color:#B71C1C">स्थिति नहीं खुली: '+esc((e&&e.message)||e)+'</span>');
     }
+  };
+  /* (15-Dec-2026, Founder-फ़ैसला) बिज़नेस गेम = ऐच्छिक add-on: गोल्डन बैज चालू → बटन खुले; बटन → खेल के नियम; टिक → हाँ।
+     ईमानदार-पैनल: खेल का इंजन (server) अभी नहीं बना, इसलिए हाँ अभी इसी फ़ोन में दर्ज होती है (अगले दौर में server पर)।
+     सारा पाठ generator (P_GAME) में है; यहाँ सिर्फ़ दिखाना-छिपाना। */
+  LAZY["pnl-game"]=async function(){
+    var gate=$("gameGateBox"); if(!gate) return;
+    var u=auth.currentUser, till=0;
+    try{
+      if(u){
+        var qs=await getDocs(query(collection(db,"payments"), where("uid","==",vu(u))));
+        qs.forEach(function(d){ var p=d.data()||{};
+          if(p.purpose==="badge"&&p.status==="paid"&&p.rmStatus==="approved"){
+            var ex=p.badgeExpiresAt&&p.badgeExpiresAt.toMillis?p.badgeExpiresAt.toMillis():0;
+            if(ex>Date.now()&&ex>till) till=ex; } });
+      }
+    }catch(e){}
+    function show(id,on){ var e=$(id); if(e) e.style.display=on?"":"none"; }
+    gate.style.display="none";
+    show("gameNoBadge", !till);
+    show("gameYesBox", !!till);
+    var gb=$("gameGoBadge"); if(gb) gb.onclick=function(){ navGo("pnl-badge"); };
+    if(!till) return;
+    var key="acs_game_yes_v1_"+(u?vu(u):"x");
+    var yes=null; try{ yes=JSON.parse(localStorage.getItem(key)||"null"); }catch(e){}
+    var cb=$("gameYesCb"), rb=$("gameRulesBtn"), box=$("gameRulesBox");
+    function paint(){
+      var on=!!(cb&&cb.checked&&yes);
+      show("gameYesDone", on);
+      var dt=$("gameYesDate"); if(dt&&yes&&yes.at){ try{ dt.textContent=new Date(yes.at).toLocaleDateString("hi-IN"); }catch(e){ dt.textContent=String(yes.at).slice(0,10); } }
+    }
+    if(cb) cb.checked=!!yes;
+    if(rb) rb.onclick=function(){ if(box) box.style.display=(box.style.display==="none"?"":"none"); };
+    if(cb) cb.onchange=function(){
+      if(cb.checked){ yes={at:new Date().toISOString()}; try{ localStorage.setItem(key,JSON.stringify(yes)); }catch(e){} }
+      else { yes=null; try{ localStorage.removeItem(key); }catch(e){} }
+      paint();
+    };
+    if(yes && box) box.style.display="";
+    paint();
   };
   LAZY["pnl-myctr"]=async function(){
     var box=$("mcList"); if(!box) return;
