@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-02-20-min-tayari-70-percent-monsoon-kharabi",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "O0v0QZV8qyE",
+   "title": "Motorcycle Maintenance Tips For Monsoon or Rainy Season July 2021 How To Maintain Bike In Monsoon",
+   "channel": "Prathamesh Nandivadekar",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "gqKTj4GlVhE",
+   "title": "Monsoon Bike Safe Riding Tips | You Should Check & Clean Tyres Of Bikes & Scooter During Monsoon",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "glb8LiKeUC0",
+   "title": "Motorcycle Maintenance Tips For Monsoon or Rainy Season 2021 | How To Maintain Bike In Monsoons?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ek1jHQGZixc",
+   "title": "How to maintain bike in monsoon ⛈️ | 5 useful tips",
+   "channel": "Harsh Bhatt",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "q6kqsOB1u-k",
+   "title": "Top Monsoon Tips | How To Ride Bike in Rain | #mtb Maintenance #cycle #rain  @about_MTB ​",
+   "channel": "about MTB",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "Totxfwh9K0g",
+   "title": "Monsoon Cycle Maintenance Tips | बारिश में साइकिल को जंग से कैसे बचाएं | monsoon cycle care ",
+   "channel": "RJ CYCLE WORLD ",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "iTUCZtgBv_E",
+   "title": "Motorcycle Tips for Monsoon.",
+   "channel": "A2Y motoride",
+   "duration_sec": 336,
+   "made_for_kids": false
+  }
+ ]
+}

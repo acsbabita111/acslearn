@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-15-08-towing-recovery-kab-bulayen-savdhani",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "i6HZHKSIwKQ",
+   "title": "How to Tow a Motorcycle || बाइक को टोचन मारना | Bike ka Petrol Khatam hojaye toh kya kare ||",
+   "channel": "MOHNISH iBN AZAM",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "3MhKpi1pJGM",
+   "title": "How to Tow a Motorcycle Safely | Complete Towing Guide | #SkillsMatter",
+   "channel": "ViaTerra Gear",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "r7hc22QnlqQ",
+   "title": "bike se scooty kaise tow kare",
+   "channel": "DINANATH TECH",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "E1Y1jzHIddE",
+   "title": "Towing Business कैसे शुरू करें? | Tow Truck Business in India | लाखों की कमाई वाला बिजनेस",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "6vt9r-eCLJA",
+   "title": "Car Towing methods in Hindi | 4×4 vehicle towing methods | How to Tow a car",
+   "channel": "Knowledge & Guidance",
+   "duration_sec": 568,
+   "made_for_kids": false
+  }
+ ]
+}

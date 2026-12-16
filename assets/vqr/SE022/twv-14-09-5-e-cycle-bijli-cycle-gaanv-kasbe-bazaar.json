@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-09-5-e-cycle-bijli-cycle-gaanv-kasbe-bazaar",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MK6kGN5-kg4",
+   "title": "Electric Cycle Hub motor repair / EV motor hall sensor replacement  / 250w BLDC hub motor repair ",
+   "channel": "Technical Buddy Rajesh",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "0CcFaoLugfs",
+   "title": "Electric Cycle 🚲 Repair,Throtal,Speed Controller by Power Motion",
+   "channel": "Power Motion",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "tcAl7OQPgy0",
+   "title": "Electric Cycle Controller Repair कैसे करें❓️Step By Step पूरी जानकारी😅",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "h92mOX1nJ-o",
+   "title": "Electric Cycle Throtal Kaise Theek Karen Ghar Per | Electric Bicycle Accelerator Problem?",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "6gvVc5yp7xo",
+   "title": "hero lectro kinza electric cycle ki battery change ho gyi",
+   "channel": "AJEET SHARMA",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "K1X9L7l1b1A",
+   "title": "Hero lectro kinza electric cycle service | electric cycle कि सर्विस पूरी जानकारी",
+   "channel": "AJEET SHARMA",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "73ToHt5IOYw",
+   "title": "36v Ecycle Battery Full Repair Motovolt Ecycle Battery Repair 6Ah to 9Ah Capacity change (Upgrade)",
+   "channel": "INFO HATKE🥇",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "lszoJ2duyDw",
+   "title": "Electric Cycle Not Working E Bike Cycle चलते-चलते बंद हो गया VIDEO आपके लिए है",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "EZdT9T4fJW4",
+   "title": "Hero lectro electric bicycle ki service kaise hoti hai | electric cycle battery remove",
+   "channel": "AJEET SHARMA",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "T6C-2DOKaSM",
+   "title": "HERO LECTRO ELECTRIC CYCLE | Electric bicycle | service electric cycle",
+   "channel": "AJEET SHARMA",
+   "duration_sec": 537,
+   "made_for_kids": false
+  }
+ ]
+}

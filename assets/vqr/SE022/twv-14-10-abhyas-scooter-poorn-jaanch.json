@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-10-abhyas-scooter-poorn-jaanch",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AIm7AuH0Fpc",
+   "title": "Honda Activa 125 FULL SERVICE 🔥 Fork Oil, Filters, Throttle Body Cleaning | Yewale Motors Pune 🏍️",
+   "channel": "YEWALE MOTORS",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "BX1wYq6pzJc",
+   "title": "New Bike PDI Checklist: Delivery Se Pehle Ye 7 Cheezein Check Karo! 🏍️",
+   "channel": "Mehto rider",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "hHc9OJxM36M",
+   "title": "10 Major Engine Issues You Must Know Before Doing Half or Full Engine Repair Work In Bike / Scooter",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "WUnsuhLlWZA",
+   "title": "Important things to check when going to buy a new scooter|| Activa 125 bs6",
+   "channel": "Anshul Bajpai",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "lwjHW3xt-JU",
+   "title": "7 Important Points That You Must Check & Consider While Buying New Bike & Scooter From Showroom",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 499,
+   "made_for_kids": false
+  }
+ ]
+}

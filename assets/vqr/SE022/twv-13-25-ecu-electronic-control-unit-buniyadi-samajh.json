@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-25-ecu-electronic-control-unit-buniyadi-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cMizsR4hC-4",
+   "title": "What is ECU in Bike? | Simple Explanation in Hindi | Two Lazy Engineers 🏍️ #electricquadricycle",
+   "channel": "Two Lazy Engineers",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "8pr3zWlseTI",
+   "title": "How the Engine ECU System Works EXPLAINED in हिंदी",
+   "channel": "FTechno",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "k2ATQXZnap0",
+   "title": "What is ECM & ECU ? || ECM & ECU कैसे काम करता है ? || Control Module Explain in hindi🔥...",
+   "channel": "Mr. Starry Tech",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "ETBYpd-ufcg",
+   "title": "What is ECU? ECU kya hota hai? Kaise kaam karta hai? Detail me. Training video",
+   "channel": "MASTER TECHNICIAN",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "enOmdPXChwY",
+   "title": "ECU केसे काम करता है | ECU KYA HOTA HAI | ECU WORKING IN HINDI | ECU WORK IN BIKE | ECU SENSOR WORK",
+   "channel": "NSK Automobiles",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "ucG34JIzXrI",
+   "title": "ECU change Bajaj Platina में कैसे करें | ECU kharab hone ke reason",
+   "channel": "bike technical danveer",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "6i52kO7QLAE",
+   "title": "New Ecu install कैसे करें, Bajaj bike Ecu not working",
+   "channel": "bike technical danveer",
+   "duration_sec": 366,
+   "made_for_kids": false
+  }
+ ]
+}

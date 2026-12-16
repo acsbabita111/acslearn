@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-16-06-sir-ki-chot-vishesh-savdhani",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kkSOpros3vI",
+   "title": "First Aid For Head Injury (Hindi) | सिर पर चोट में प्राथमिक उपचार",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "gLr47_kyzL8",
+   "title": "HOW TO TIE HEAD BANDAGE | सिर की पट्टी कैसे बांधे | FIRST AID | सिर के चोट का उपचार",
+   "channel": "DIGITAL SCOUTING",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "IZmrdVEl8pk",
+   "title": "Triangular Head Bandage | सिर की चोट पर पट्टी कैसे करें | Firstaid nursing ke notes",
+   "channel": "Dr Arun Kumar Jindal",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "5WlelNsnRqs",
+   "title": "चोट लगने पर प्राथमिक उपचार कैसे करेंगे?",
+   "channel": "Dr Naresh & Dr Sanket - Hindi",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "cVvDXdhoyhQ",
+   "title": "Back Head Bandage | सिर की पट्टी भाग-2 |First Aid | सिर के पीछे के चोट का पट्टी |Triangular Bandage",
+   "channel": "DIGITAL SCOUTING",
+   "duration_sec": 157,
+   "made_for_kids": false
+  }
+ ]
+}

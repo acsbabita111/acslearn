@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-16-07-ambulance-aane-tak-kya-karen",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cyuS2a3KMrs",
+   "title": "102 एम्बुलेंस की सम्पूर्ण जानकारी | 102 एम्बुलेंस कैसे, कब और किस प्रकार से वर्क करती है।",
+   "channel": "Vishal Rajpoot Updates",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "SrLCigg22xY",
+   "title": "108 एम्बुलेंस की सम्पूर्ण जानकारी | 108 एम्बुलेंस कैसे, कब और किस प्रकार से वर्क करती है।",
+   "channel": "Vishal Rajpoot Updates",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "qMAOBqgHqvk",
+   "title": "full knowledge of ambulance ||108,102 || एंबुलेंस की पूरी जानकारी अंदर से बाहर तक",
+   "channel": "G.D Study Friend",
+   "duration_sec": 346,
+   "made_for_kids": false
+  },
+  {
+   "id": "oi_OMhid6-U",
+   "title": "Hanif Ambulance Driver Short Movie 2| The Real Story Of Hanif",
+   "channel": "Gaming Correct",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "6wfmnfKwLG0",
+   "title": "Ambulance driver saving a 40 Days Old Baby | Shifting Mangalore To Bangalore Within 4 hours",
+   "channel": "A4 Abhinav",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-17-05-tvs-samanya-model-aam-samasyaen-sankshep",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "X04FjW-PZtM",
+   "title": "सेल्फ स्टार्टिंग प्रॉब्लम TVS Jupiter bs6 silent start | TVS Jupiter ZX starting problem | ds6 bike",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "-hpYaR7d9bU",
+   "title": "Jupiter BS4 करंट नहीं आ रहा है 💯 CDI को कैसे बाईपास करें बिना चेंज करें 🔥Jupiter BS4 Current Problem",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "KZs8Pc61VXM",
+   "title": "TVS Jupiter BS6 Mising problem solve स्लो चलाने पर सही चल रही है तेज चलाने पर झटका मार रही है",
+   "channel": "Chiranjeev Bike Point ",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "MHFdlVL8osQ",
+   "title": "New TVS Jupiter 110 लेने से पहले देखे ये Vedio ✅️| Jupiter 110 Pros & Cons | Jupiter 110 Problems❌️",
+   "channel": "Gaadi Start",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "uW_C965oTO8",
+   "title": "Carburetor over flow problems solve कार्बोरेटर से पेट्रोल गिरता रहता है तब कैसे ठीक करें#azhari",
+   "channel": "Azhar auto service ",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "hAy5XZbEns4",
+   "title": "नई गाड़ी में आ गई सेल्फ स्टार्ट की प्रॉब्लम | TVS Jupiter bs6 self start problem | TVS Jupiter bs6",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 485,
+   "made_for_kids": false
+  }
+ ]
+}

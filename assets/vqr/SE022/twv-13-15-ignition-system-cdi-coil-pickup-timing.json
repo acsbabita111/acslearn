@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-15-ignition-system-cdi-coil-pickup-timing",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KbPBHrfF_Ck",
+   "title": "Multimeter se ignition coil kaise check kre/full detail(in hindi)",
+   "channel": "Rana Auto",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gnfh_I4D9RU",
+   "title": "TVS Star city plus cdi ignition line full details/ regulator Cdi ignition coil check kaise Kare",
+   "channel": "sajir bike guru",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "eYm9ut6nsbQ",
+   "title": "Pulsar 150 कि cdi सही है कि खराब है कैसें पहचानें ! How to Pulsar 150 Current Problem ?",
+   "channel": "Home Bike Mechanic",
+   "duration_sec": 413,
+   "made_for_kids": false
+  },
+  {
+   "id": "_fiGMOXhGDk",
+   "title": "mahindra century bike ki cdi coil kharab ho or current na aye to hero bike ki cdi coil fit Karen",
+   "channel": "wonder mechanic",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "T1oWwXF6RpY",
+   "title": "Pulsar CDI Coil Problem How To Check CDI Coil In Hindi//@NaimadMec",
+   "channel": "Naimad Mec",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "EfQFVIyW584",
+   "title": "बाईक का पिकअप कोइल कैसे चेक करें / How to check pickup coil ! motorcycle pickup coil problem ?",
+   "channel": "Home Bike Mechanic",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "VkHJAtFT-nA",
+   "title": "Bike pick up coil fault full details.moon auto",
+   "channel": "moon auto",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "R2eGX2DzLEU",
+   "title": "TVS Apache RTR bike CDI coil kharab hai ya sahi hai kaise jaanch kare",
+   "channel": "sajir bike guru",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "PX-SGSu0DSA",
+   "title": "Honda livo Cdi armicher regulator ignition coil check होंडा लिवो आर्मिचर रेगुलेटर इग्निशन कायल चेक",
+   "channel": "sajir bike guru",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

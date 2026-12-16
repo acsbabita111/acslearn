@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-29-ev-ka-software-update-laptop-tab-se-kaise-karen",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1NiIJ1JkAWQ",
+   "title": "😱 Naye 2026 EV Scooter Mein Software Update Zaroori Hai Kya? 3D Sach! ⚡🛵",
+   "channel": " Muzammil e rickshaw",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "8kF5PGJBhL8",
+   "title": "Ather Rizta EV Software Update 🔥 | Must Watch Before Updating | New Features & Problems",
+   "channel": "vivek sharma vlogs",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "G18rQVdLcUc",
+   "title": "Electric Scooter Controller Wiring Canection Details इनपुट आउटपुट को समझ लिया तो काम आसान #electric",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q9KX9DbHAP0",
+   "title": "Electric Scooters के ये 7 एरर के बारे में देख लें Motor Controller Battery ECU Tharottal #electric",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fd5YVEELfYY",
+   "title": "Bajaj Chetak 3502 Software Update 🔧 Kaise Hota Hai? Kya Kya Badalta Hai Update Ke Baad!\"",
+   "channel": "Ev Take by Gourav",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "4nr_9Q00CJQ",
+   "title": "सिर्फ़ 2 मिनट्स में स्पीड अनलॉक करना सीखें Electric Scooter Speed lock Unlock #speed #lock #electric",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "dSwUAxbdD00",
+   "title": "How to Update OLA S1Pro Scooter",
+   "channel": "MasterMind Tech",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "7GYteL2OZKY",
+   "title": "Ola Electric New \"SERVICE\" UPDATE ! Service Anywhere ! Buy Parts ONLINE ! Electric Scooter ! Ola S1",
+   "channel": "Rupam Vlogs",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

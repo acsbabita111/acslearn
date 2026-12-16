@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-06-wiring-harness-taar-vyavastha-ki-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a6WIIsKo1dE",
+   "title": "गाड़ी की हार्नेस कैसे बनाई जाती है। #electrical #electricity",
+   "channel": "Technical Devender",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "NRnX2axI75w",
+   "title": "Wiring harness for tvs apache rtr 160 180 | order kare | tvs apache spare parts #tvs #apachertr160",
+   "channel": "Sona group of business",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "53v_8O45fT8",
+   "title": "Hero Splendor Plus Wiring Harness Replacement for Old Model🔥Complete Step-by-Step Guide in Hindi🙌",
+   "channel": "Manish Auto Garage",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "EqlyDDaasOQ",
+   "title": "Hero Splender में हेड लाईट की वायरिंग कैसे काम करती हैं💯Splendor Headlight Wiring Diagram( Part3)",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wx7c5l9QLeI",
+   "title": "Bike Wiring Harness Wholesale Shop // Two Wheeler Full Wiring Kit",
+   "channel": "Sudheer Kumar Official",
+   "duration_sec": 331,
+   "made_for_kids": false
+  }
+ ]
+}

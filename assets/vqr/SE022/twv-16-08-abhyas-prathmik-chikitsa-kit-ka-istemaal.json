@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-16-08-abhyas-prathmik-chikitsa-kit-ka-istemaal",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bELL6DOIl2M",
+   "title": "First aid kit medicine list || Itom list of first aid box",
+   "channel": "Aquib Wood",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "RWFk88_ynmI",
+   "title": "“First Aid Box Ki Full Guide – Hindi Mein!” ✅",
+   "channel": "R-Phoenix🐦‍🔥",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "5WlelNsnRqs",
+   "title": "चोट लगने पर प्राथमिक उपचार कैसे करेंगे?",
+   "channel": "Dr Naresh & Dr Sanket - Hindi",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "9PumeaB9Bu0",
+   "title": "First Aid (प्राथमिक उपचार) // What Is First Aid",
+   "channel": "Nursing Notes",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "_66s7zEb9Pc",
+   "title": "First Aid box (Hindi) I फर्स्ट एड बॉक्स",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "gUcNA19P6M0",
+   "title": "What is first Aid | Items of first aid box | CPR | How to given CPR | CPR steps | First Aid",
+   "channel": "HSE Tips",
+   "duration_sec": 477,
+   "made_for_kids": false
+  },
+  {
+   "id": "_RIGThyn-2Y",
+   "title": "First Aid Box Inspection Kaise Kare | How to Inspect First Aid Box | First Aid Kit Inspection",
+   "channel": "Safety Jankari",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "v6KBdRVbkbE",
+   "title": "first aid box आप के घर में ये दवाई होना जरूरी हैं| first aid kit | Medicine list | Prince Azeemuddin",
+   "channel": "Prince Azeemuddin",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-03-battery-ki-jaanch-charging",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "d7pt0_Cka6o",
+   "title": "Multimeter से Bike की Battery Health कैसे Check करें? | Battery Voltage & Leakage Test 🔋 ",
+   "channel": "QASIM AUTO",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "2WqraNfc_7g",
+   "title": "Battery Discharge ka 100% Solution 🤫मल्टीमीटर से ऐसे करें टेस्टिंग #battery #leakage #discharge",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "eZhPqWOBBQg",
+   "title": "बैटरी बदलवाने से पहले इसे चेक करें | Maestro/Activa Battery charging check | Rectifier Regulator",
+   "channel": "Repairing Gyaan",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "NIvyyeQCXPs",
+   "title": "Battery Charger Problem केसे पता करे Bike का Charger सही है या खराब",
+   "channel": "Your Mechanic Tv",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "q3i9MVCtinY",
+   "title": "बैटरी खराब है या सही है कैसे चेक करें 💯 Self Start Bike Battery Testing Details🔥",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "ojJT5E5e3_E",
+   "title": "How to check motorcycle battery with multimeter | good vs bad motorcycle battery comparison",
+   "channel": "SAI REPAIR",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "rG9R5E9gb9Y",
+   "title": "मोटर साइकिल बैटरी चार्जिग प्रॉब्लम🔥Hero Passion Battery Charging Problem(Solution)",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "HyI0xGhWXdY",
+   "title": "Super Splendor BS6 Battery Charging Problem🤦 बैटरी चार्ज नहीं हो रही कैसे चेक करें 💯",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "wceyzq43IN4",
+   "title": "Avenger bike ki battery🔋charge n ho to Kaise check Karen",
+   "channel": "wonder mechanic",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "zuymftTtZGY",
+   "title": "motorcycle battery charging system problem solution",
+   "channel": "MasterMind Tech",
+   "duration_sec": 585,
+   "made_for_kids": false
+  }
+ ]
+}

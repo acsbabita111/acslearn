@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-04-battery-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dXvjLppBaMQ",
+   "title": "Safe Technique Of Bike Battery Removal | Why Negative Terminal Of Battery Should Be Removed First?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "3fgs9r0VchY",
+   "title": "12V Dead Battery Repair | 12V की ख़राब बैटरी को ठीक करने का सही ✔️ तरीका |12V exide battery repair |",
+   "channel": "Latest Technology With Sandeep",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xa4NxyYQ9lk",
+   "title": "😲बाइक की बैटरी खराब हो जाए तो क्या करें & बाइक की बैटरी खराब होने पर क्या करें",
+   "channel": "Ganesh Gupta",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "IfTZGBJ4PtY",
+   "title": "2 दिनों में 2 बैटरी डाउन 😡 Pulsar BS6 Twin Disc RR यूनिट भी नया डाल दिया #battery #pulsar #2026",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "c-VjEcaOUN4",
+   "title": "12V ख़राब बैटरी घर पर ठीक करें | kharab battery kaise thik kare | battery repair |bike battery repair",
+   "channel": "Latest Technology With Sandeep",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "lLhqW9F1G6w",
+   "title": "बाइक की बैटरी कैसे चेंज करें|Bike New Battery Change|Motorcycle Battery Replace|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "lo8W6iuIPtg",
+   "title": "ख़राब bike battery को कैसे ठीक करें || How to repair dead bike battery at home || bike battery Repair",
+   "channel": "Technical Jugaad Hindi",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "lXG9Tkw8IxY",
+   "title": "बाइक क खराब बैटरी कैसे सही करें) kharab battery ko kaise repair Karen) पुरानी खराब बैटरी को सही करें",
+   "channel": "Ganesh Gupta",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "Staow415VoQ",
+   "title": "Easy Way To Replace Old / Bad Battery With A New Battery Under Warranty | Exide Battery Warranty",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "PwdgPnOA7AQ",
+   "title": "How to Change Battery in Activa 3G, 4G, 5G | एक्टिवा 3G, 4G, 5G गाड़ी की बैटरी कैसे बदले ? - Obbtek",
+   "channel": "Battery Near U",
+   "duration_sec": 414,
+   "made_for_kids": false
+  }
+ ]
+}

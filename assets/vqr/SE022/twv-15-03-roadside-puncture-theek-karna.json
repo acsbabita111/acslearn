@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-15-03-roadside-puncture-theek-karna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2hgChCwqN6A",
+   "title": "Tubeless Tyre Side Puncture Repair",
+   "channel": "tyre technical 313",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "0-n5q5Tcm20",
+   "title": "Garam Puncture || Tubeless टायर को गरम पन्चर तरिका से बनाए || टायर को पकाना सिखे || Tire Valcunize",
+   "channel": "Tyre Guru",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "iN7JPrhPifs",
+   "title": "Tyre puncture repair liquid solution permanent tyre puncture liquid tubeless tire puncture kit",
+   "channel": "Nitto Rai",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "XErwpxklAiI",
+   "title": "How to repair tubeless tyre puncture with feviquick | Easily fix tubeless tire puncture by fevikwik",
+   "channel": "Moner Putul",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "DV9YulDcokw",
+   "title": "Tubeless Tyre Puncture Repair Kit Tutorial | how to repair tyre puncture at home | tyre puncture kit",
+   "channel": "Nitto Rai",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-11-horn-jaanch-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TnJG8EDieCc",
+   "title": "Bike Horan not working होरन का वायर कैसे काम करता है",
+   "channel": "QASIM AUTO",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "_oH-h___QZQ",
+   "title": "Bike horn repairing at home | Bike horn tuning",
+   "channel": "My Mechanical Support",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "1mjMkbw9b_A",
+   "title": "Bike Horn Problem कैेसें ठीक करें ! How to Solve Bike Horn Problem ! bike horn repair😡",
+   "channel": "Home Bike Mechanic",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "4yENwwCPMyg",
+   "title": "होरन बटन problem solve ! होरन बटन को जोर से दबाते हैं तो होरन बजता है Hero bike horn switch problem?",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZSV-usuQo7I",
+   "title": "हारन नही बजता|Hero Splendor Horn Problem|वायरिंग ऐसे चेक करो तुरंत सही हो जायेगा|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "czCaSbMVu8k",
+   "title": "Bike horn repair at home🏡 | bike horn not working | hero bike horn repair | horn fix | bike horn fix",
+   "channel": "My Mechanical Support",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "rWqdHUXGkQk",
+   "title": "रिले चेक कैसे करें||Bike Horn Problem||Bike Horan Relay||Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "K7Unmx1A6Z4",
+   "title": "Bike horn repairing at home | horn full servicing | bike horn wireing | horn tuning | horn problam",
+   "channel": "My Mechanical Support",
+   "duration_sec": 342,
+   "made_for_kids": false
+  }
+ ]
+}

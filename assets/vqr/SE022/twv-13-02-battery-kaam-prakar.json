@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-02-battery-kaam-prakar",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nzt_GFwKCos",
+   "title": "AMARON 12V - 7AH , EXIDE 12V-12AH AND बाइक बैटरी  FULL   INFORMATION.....",
+   "channel": "ROYAL BATTERIES",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "LhMOPrOMCko",
+   "title": "Amaron Battery Different Manufacturers 😱 Which One Is Best? How to Identify #amaronbattery ",
+   "channel": "Easy Solutions Motorsports",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "XgbeYfZ1bRo",
+   "title": "Exide Bike Battery XLTZ4A Vs XLTZ4 Difference | XLTZ4A & XLTZ4 दोनों में क्या फर्क है ?",
+   "channel": "Nikhil Manke",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "WOb--ytM2X4",
+   "title": "🔋 Lithium vs 🪫Lead Acid Battery: में कौन सी बैटरी अच्छी है?Electric Scooter के लिए BEST? #battry ",
+   "channel": "@SAKIB ALI2626",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "Br4KGp8VieY",
+   "title": "Lithium-Ion Dry Battery Vs Lead-Acid Wet Battery - Which Is Better? | Motorcycle / Scooter | Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "WgDIFesn_sE",
+   "title": "Exide 4Lb Battery, Exide 5Lb battery,जानिए गलत size ka battery लगाने के नुकसान /",
+   "channel": "Mechanic Babu ",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "9yhwQXvluS4",
+   "title": "Exide vs Amaron Battery 🔋 कौन सी है बेहतर?",
+   "channel": "Mine Shubham",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "To7P35LBOwg",
+   "title": "कौन से BMS में कितना Battery लगेगा || li-ion Battery BMS Connection || Electronics Verma",
+   "channel": "Electronics Verma",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "M5IgPTA-qwo",
+   "title": "Lead acid vs Lithium Battery  | TIA E Bike | Bahadurgarh | #battery",
+   "channel": "Tia E Bike",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "lo8W6iuIPtg",
+   "title": "ख़राब bike battery को कैसे ठीक करें || How to repair dead bike battery at home || bike battery Repair",
+   "channel": "Technical Jugaad Hindi",
+   "duration_sec": 488,
+   "made_for_kids": false
+  }
+ ]
+}

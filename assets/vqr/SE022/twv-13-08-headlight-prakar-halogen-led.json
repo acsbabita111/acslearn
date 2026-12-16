@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-08-headlight-prakar-halogen-led",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MXFfby6GEow",
+   "title": "LED vs Halogen || detailed comparison",
+   "channel": "TheGyaanSutraa",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "zSrvslNhR6c",
+   "title": "Bike Mein Kaun Sa Bulb Lagana Sahi Hota Hai |  Complete Guide",
+   "channel": "FQ STORE ",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "sGDziA4b_Zg",
+   "title": "Philips vs Phoenix Halogen Head Lamp Comparison Best Headlight Bulb For All Bikes Real Auto Santosh",
+   "channel": "Real Auto Santosh   ",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "HT6HxxxgIME",
+   "title": "Halogen vs LED Light - Which Is Better For Bike & Scooter? | Is It Safe To Replace Halogen With LED?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "UZGPKcw4w0s",
+   "title": "क्या LED बल्ब बाइक में लगाना सही है? फायदे और नुक्सान जान लें! Halogen Bulb Vs LED Bulb for Bike",
+   "channel": "GOLDY A to Z ",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "hzTkLU8H6Ak",
+   "title": "Is Halogen Really WORSE Than LED for Bike Headlights? LED vs Halogen",
+   "channel": "Professional modification",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "IWPPT3BrAaI",
+   "title": "कौनसी बाइक में कौनसा बल्ब लगवाना चाहिए? HS1 Halogen vs LED Bulb Complete Guide 2026",
+   "channel": "FQ STORE ",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "zALyGfmGfzc",
+   "title": "Halogen Bulb vs LED Light Who is Best For Car's Bike's & Auto | Naveed Electration Technology",
+   "channel": "Naveed Electration Technology",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "OHMUWB9kmWE",
+   "title": "Pulsar Bike Headlight Upgrade | Halogen से LED Bulb Difference / कौन सा बेहतर हेलोजन या LED? 💯👀",
+   "channel": "Learn And Drive",
+   "duration_sec": 324,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-21-unnat-braking-combined-braking-system-cbs",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cX5HBrE-v50",
+   "title": "CBS kya hai? | What is CBS? | Combined Braking System Explained",
+   "channel": "Nila Auto",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "csNcj5feWKQ",
+   "title": "CBS,IBS,SBS,UBS और ASB में क्या अंतर है? -Automobile Gyan",
+   "channel": "Automobile Gyan",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "smI13OpVU8Q",
+   "title": "What is CBS? Combined Braking System Explained [Hindi]",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "n_ZcBv9SsWs",
+   "title": "CBS Brakes are Not Safe for Everyone || Combined Brake से हो सकता है Accident !",
+   "channel": "VEER JI Madness",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "-rco6KTnf20",
+   "title": "ABS और CBS में क्या है अंतर | which one is best for You ABS or CBS #125cc #braking",
+   "channel": "Vlogify ChetanX",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "uC0DLW8ItjY",
+   "title": "ABS vs CBS Braking System || Which Braking System is Right for You? | Explained in Hindi",
+   "channel": "Autogineer",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "cGgMgnass10",
+   "title": "Combined Braking System (CBS) in Disc Brakes | Detailed Explanation, Working | #AG | PR Moto Vlogs",
+   "channel": "PR Auto Vlogs",
+   "duration_sec": 488,
+   "made_for_kids": false
+  },
+  {
+   "id": "mecYM6d6MIM",
+   "title": "What is CBS or IBS or SBS? | Combi Brake System | Explained | Hindi",
+   "channel": "Rajendra Sahoo",
+   "duration_sec": 376,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-17-07-naye-ev-brand-ola-ather-simple-iqube",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vpuJsosD4q8",
+   "title": "SIMPLE ONE 5 KWH OWNERSHIP REVIEW | RANGE TEST ANSWERED ",
+   "channel": "Dil Toota Biker",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "FNbmsmJrCpY",
+   "title": "New Ather Konarc VS TVS iQube 😳 Kaunsa Electric Scooter Kharidna Chahiye? |     Detailed Comparison",
+   "channel": "Xtreme BHP",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "tc1Vbnb81_M",
+   "title": "India’s Best Ev Scooter!EXPOSED🤯! Range test",
+   "channel": "Master Wheels",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "MyAscuBN8io",
+   "title": "​Ather Konarc vs Simple Wave vs TVS iQube: कौन सा खरीदें? #konarc ​#SimpleWave ​#EVComparison #iqube",
+   "channel": "EV Buzz 🛵🛵",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "bLNf3NAVELo",
+   "title": "Konarc vs Simple Wave(3.7 kWh) कौनसा  फैमिली स्कूटर है सबसे बेस्ट? #Konarc #SimpleWave #EVComparison",
+   "channel": "EV Buzz 🛵🛵",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q-nnWRv3WBw",
+   "title": "TVS iQube vs Ather Rizta - Which is Better? Range, Price, Real Performance Comparison in Hindi",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 340,
+   "made_for_kids": false
+  }
+ ]
+}

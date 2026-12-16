@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-03-chain-rust-monsoon-mein-sabse-pehla-nishana-bachav",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "YCPYMCmFWVE",
+   "title": "Remove RUST From Bike CHAIN | Protect Chain from RUSTING | Chain Cleaning & Lubrication",
+   "channel": "Bullet Guru",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "FoW8rZJB7Bc",
+   "title": "How To Clean and Lube Motorcycle Chain #shorts #shortsvideo",
+   "channel": "Biker NILADRI",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "SJ2D7n7rN2w",
+   "title": "Bike chain lube and clean | बाइक की चैन को कितने किलोमीटर बाद ळुब करे ??",
+   "channel": "CarCoupe",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "kZDxwV0Z8zQ",
+   "title": "Is It Safe To Use Kerosene or Diesel To Clean Motorcycle Chain? | Best Bike Chain Cleaner Product",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "dehOHna8D8k",
+   "title": "Anti Rust Spray vs Chain Lube In Bike Chains | Tips To Maintain & Increase Motorcycle Chain Life",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "riznaqZTGjk",
+   "title": "How to clean cycle chain | how to clean cycle | how to clean cycle at home",
+   "channel": "VKD vlogs",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "dua5nt4W9-I",
+   "title": "How To Cycle Chain Cleaning Cycle Ka Chain Saaf Kaise Karen Chain Saaf Kaise Karen | bicycle chain",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tt4cRGNAWqk",
+   "title": "Hunter 350: Does WD-40 Really Remove Rust? Before & After Result! 🔥",
+   "channel": "Tripilogger",
+   "duration_sec": 561,
+   "made_for_kids": false
+  }
+ ]
+}

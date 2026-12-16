@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-16-starter-motor-kick-pranali-jaanch-marammat",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Hu6ciCU_1Io",
+   "title": "Bike self start problem /बाइक का सेल्फ ना चले तो कैसे ठीक करें /moon",
+   "channel": "moon auto",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "zHRDmy8ArfI",
+   "title": "Bike self start problem ! bike self start kyon nahi ho raha | self start problem in bike | bike",
+   "channel": "My Mechanical Support",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "tPrZCqKZM1Q",
+   "title": "self start missing problem solve_सेल्फ चलता है पर bike स्टार्ट नहीं होती self_self one way roller?",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "nDyN2bwmmhg",
+   "title": "Hero Splendor Pro Self Starting Problem Solve|सेल्फ स्टार्ट नही होती पूरी जानकारी|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZBSREvW6i7c",
+   "title": "(Splender) सेल्फ वायरिंग की पूरी जानकारी 🔥 Splendor HF Deluxe Self Not Working💯",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "PyjPBXYkM0I",
+   "title": "सेल्फ से बाइक स्टार्ट नहीं हो रही कट कट की आवाज आती है self starting problem solve #selfproblem",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "L-RW1Rl9nCw",
+   "title": "bike self start problem hindi",
+   "channel": "My Mechanical Support",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "LOK_kKXN-OQ",
+   "title": "Hero Splendor+self wiring problem/battery🔋problem/हीरो स्प्लेंडर+ सेल्फ वायरिंग प्रॉब्लम/self wiring",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "aWuJO6DZ0zo",
+   "title": "सेल्फ रिले में नई परेशानी जो आज तक आपने नहीं देखी होगी/ self relay big problem_ Hero hf deluxe?",
+   "channel": "Akbar Bike Doctor",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "XvsHW4kNQ0g",
+   "title": "Bike self start problem ! बाइक का सेल्फ ना चले तो कैसे ठीक करें 🤔",
+   "channel": "Home Bike Mechanic",
+   "duration_sec": 433,
+   "made_for_kids": false
+  }
+ ]
+}

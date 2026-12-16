@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14b-01-denting-painting-teesri-badi-kamai",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "AwnODNX0CKk",
+   "title": "Denting & Painting सीखें सिर्फ 2 महीने में 🚗 | Full Practical Training🔥 | Practical Repair Course",
+   "channel": "Hi-Tech Denting & Painting Training Center",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "yReiMSH8JBQ",
+   "title": "Swift Car Denting Painting Process In Hindi",
+   "channel": "The Sam Pawar",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "PmXCm1o_YOs",
+   "title": "कार डेंटिंग की दुकान कैसे खोलें | How to start a car dent removal business | car denting shop | ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "-BZcYg0_cek",
+   "title": "Car Denting And Painting Business Model in details (कार डेंटिंग और कार पेंटिंग व्यापार) #denting",
+   "channel": "Auto Machine India",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "kgGAHtxrP5Q",
+   "title": "How to start car denting painting business/Investment/Income/Investmaint/lisence A to Z Information",
+   "channel": "Kam khoj",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "6WRynFPAwJ8",
+   "title": "गाड़ी पेंट करने का काम कैसे शुरू करे | How to start paint business | how to paint a car | ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "pWzTAh75CL8",
+   "title": "कार डिटेलिंग स्टूडियो कैसे खोले | Car Detailing Studio Business In India | Automobile Business Ideas",
+   "channel": "Future Business Ideas",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "9tBL9yHDH6o",
+   "title": "गाड़ी कि पेंटिंग का बिज़नेस कैसे करें,how to start car bike painting business #businessideas",
+   "channel": "Businessman Bano",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "dCYigQpnzV8",
+   "title": "Dry Denting | Car Dent Removed Only Rs 250/- | No Paint Required",
+   "channel": "RaMoh",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-07-anti-rust-coating-april-mai-kyon-zaroori",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vvBqrMrKHi8",
+   "title": "Car Underbody Anti Rust Coating के बारे में Complete Guide! क्या कंपनी पहले से करके देती है?",
+   "channel": "Bike And Car Care",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "nGwybNOdFhI",
+   "title": "ANTIRUST COATING / MARUTI CAR UNDER BODY COATING / ANTI RUST COATING / CHASIS COATING /COLOUR UNDER",
+   "channel": "Auto Technology By RC",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "C4YMmXLMxsQ",
+   "title": "4 Best Technique To Protect Bike & Scooter From Rust | How To Protect Motorcycle/Scooty From Rusting",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "s8PZjUFKIhg",
+   "title": "Castrol ANTI RUST LUBRICANT SPRAY for Bikes and Cars Loosens Rust | Protects from Corrosion ",
+   "channel": "The Malik Studio",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "1t6KsEjn9bI",
+   "title": "How to avoid rusting in Honda CB350RS | Is WD-40 worth it?",
+   "channel": "The Red Rider",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "UkcGTCiclcI",
+   "title": "Reality of Anti-Rust Coating under the New Car | Good or Bad? | Nikit Sharma",
+   "channel": "Nikit Sharma",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-20-short-circuit-pehchan-suraksit-marammat",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Meq088xjZ4c",
+   "title": "Bike ka short circuit kaise nikale @short/moon auto work",
+   "channel": "moon auto",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "ndoPdHJk6sA",
+   "title": "NEW PLATINA SELF HORN INDICATOR HEAD LIGHT NOT WORKING | PLATINA SHORT CIRCUIT PROBLEM 100% SOLVED 🔥",
+   "channel": "NSK Automobiles",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "QdCDRPBO0_E",
+   "title": "Royal Enfield Wiring Harness Short Circuit | Short Circuit | Wiring Harness | Royal Enfield | 350",
+   "channel": "A2ZBullet",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "YvFnVORJn2A",
+   "title": "bike wiring short circuit problem solve/ अगर बार-बार फ्यूज गर्म होके उङ जाए तो ऐसे निकाले फॉल्ट",
+   "channel": "Sau auto parts",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "lvH0qSUVdZo",
+   "title": "Short circuit Problem total Loss my bike  | Headlight | Meter 🥺| new install and  price ?",
+   "channel": "Rk Vlogs 96",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "WtPL4HiSFwI",
+   "title": "Tvs Apache 160 BS6 Short Circuit Problem | फ्यूज बार-बार क्यों उड़ता है",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "q94uRuO2ZJU",
+   "title": "TVS Apache Headlight Short Circuit Problem Light नहीं जल रही थी Wiring Fault Repair Sajir Bike Guru",
+   "channel": "sajir bike guru",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "2k_rbeUGcug",
+   "title": "How to Find Short Circuit in Car,Short Circuit Kahan Hai?Car Ki Bettery Hatam,Morning Car Not Start",
+   "channel": "CAR MAINTENANCE BY FAISAL CHAUDHARY",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "OpW13n53tPA",
+   "title": "TVs Apache BS6 Bike ki ECM Sort circuit ईसीएम सॉर्ट सर्किट होने के कारण बाइक स्टार्ट नही ले रहहे",
+   "channel": "sajir bike guru",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

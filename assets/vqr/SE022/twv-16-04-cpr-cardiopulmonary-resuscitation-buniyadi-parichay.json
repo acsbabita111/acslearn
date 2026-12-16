@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-16-04-cpr-cardiopulmonary-resuscitation-buniyadi-parichay",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "p1Dea5XWQjU",
+   "title": "How to do CPR? | Heart Health | Cardiac Arrest | Fit Tak",
+   "channel": "Fit Tak",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZoWDehFqVo4",
+   "title": "CPR क्या होता हैं | CPR देना सही तरीका क्या होता है | Life Saving Skill You Should Learn",
+   "channel": "Apollo Hospitals Delhi",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "lE9qpZkka68",
+   "title": "सीपीआर क्या है? जीवन बचाने वाली कार्डियोपल्मोनरी रिससिटेशन के लिए सीपीआर प्रक्रिया सीखें। डॉ. निरंजन",
+   "channel": "Apollo Hospitals",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "_agpmkU2v2o",
+   "title": "#bls #als #life #lifesupport #cardiacdeath #cardiacarrest #cpr #drabhishekshukla #heart #lungs #as",
+   "channel": "Dr. Abhishek Shukla- Aastha Old Age Hospital",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "IvxLqu2MF5A",
+   "title": "How to do CPR in Hindi सीपीआर कैसे करें I cpr training in hindi I सीपीआर कैसे देते हैं",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "Iw2-ocOWwi8",
+   "title": "Heart Attack में सीने को दबाने का असली कारण | CPR कैसे लौटाता है जान.!",
+   "channel": "KHAN SIR COPYRIGHT TEAM",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "IPgb0j1S4Eo",
+   "title": "CPR क्या होता हैं ||  CPR कैसे दिया जाता है || How to give CPR || By Dr Ashar Khan",
+   "channel": "Dr Ashar Khan Interventional Cardiologist",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "YOXcd5F03vA",
+   "title": "देखिये क्या है सही तरीका सीपीआर देने का, बचाइये किसी की जान. CPR| Heart|Health|",
+   "channel": "Aaj Tak",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "9AUYQnCdfic",
+   "title": "कम उम्र में Heart Attack के मामले, जानिए CPR क्या है और कैसे देते हैं? | Khabron Ki Khabar",
+   "channel": "NDTV India",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "Eh4kjAyBTMY",
+   "title": "Cardio Pulmonary Resuscitation/Procedure/ Demonstration/ CPR demo/ All steps / Exams",
+   "channel": "Sweta Parikh nursing academy",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

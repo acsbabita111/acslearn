@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-07-electric-scooter-activa-ather-ola-baaten",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lepJM9nMu1Y",
+   "title": "Electric scooty ka converter kharab h ya nhi kaise pta kare 💯% fix solution!!",
+   "channel": "Tech EV solutions ",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "bfg7inkRLys",
+   "title": "Ev pcb Training Course | EV Repairing Course online | Online Electric Vehicle Course | Ev pcb Course",
+   "channel": "Rajkumar Kushwaha",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "wmwCT5nb6y4",
+   "title": "Electric🛵 Scooter की 5(पांच) PROBLEMS और SOLUTIONS|5 Maintenance Tips for EV(Scooters & BIKES)",
+   "channel": "GOLDY A to Z ",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "00rbX8hgTT4",
+   "title": "Electric Scooter Hub Motor Repair | Complete Step-by-Step Servicing Guide | amit official 1 ",
+   "channel": "amit official 1",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "mlHtXjpk31E",
+   "title": "Electric Scooter Hua jaam 🥵 🛵 || Wheel Bearing Kese Change Kare 🧐 || Full Details",
+   "channel": "SG Royal Work",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "_ceK-wgSADg",
+   "title": "Electric Scooter Motor Repair Full Complete Video | R.S Electrical Adviser",
+   "channel": "R.S Electrical Adviser",
+   "duration_sec": 350,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-10-abhyas-monsoon-poorv-poori-jaanch-suchi",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VN9FBNKNYmY",
+   "title": "Tips For Riding Two Wheeler's In Monsoon(Hindi)||  मानसून में दो पहियों की सवारी के लिए tips!!",
+   "channel": "Daily Digest",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "tDT5j1b1vvg",
+   "title": "Pre-Monsoon Bike Care | To do checklist | All bikes",
+   "channel": "Sumit Shinde",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "MEyGSnalYWI",
+   "title": "Monsoon🌧️Checklist बारीश में नुकसान से बचना है तो इस video को जरूर देख लो | Rainy⛈️ season Tips",
+   "channel": "S. S. Autoworld",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "q6kqsOB1u-k",
+   "title": "Top Monsoon Tips | How To Ride Bike in Rain | #mtb Maintenance #cycle #rain  @about_MTB ​",
+   "channel": "about MTB",
+   "duration_sec": 331,
+   "made_for_kids": false
+  }
+ ]
+}

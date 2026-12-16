@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-22-smart-digital-dashboard-nayi-takneek",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jfdWwx_u9vI",
+   "title": "digital meter for all bikes",
+   "channel": "your host amit",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "gm4WajocLM4",
+   "title": "Bike ka digital meter aur petrol meter kaam na] karen] बाइक का डिजीटल मीटर काम ना करें कैसे ठीक करें",
+   "channel": "Azhar auto service ",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "T1B2QdCzJqY",
+   "title": "Pulsar Meter Repair and Modify with Blue 💙 Red ♥️ Green 💚 White 🤍",
+   "channel": "Sharma Digital Meter Repair(SDMR)",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "-C96kZjzUC8",
+   "title": "बाइक का मीटर खराब समझकर फेंकना मत ✅ ऐसे करें ठीक | Pulsar digital meter repair | pulsar speedometer",
+   "channel": "Techno Mitra",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "aXhk57ji8S4",
+   "title": "Passion Pro मीटर में नमबर नही आते कैसे सही करें/All Bike moon auto",
+   "channel": "moon auto",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "96t4xXFMrNI",
+   "title": "2026 Hero Xtreme 160R Digital Meter all Settings explained Step by Step ! Clock , Date , Mileage !",
+   "channel": "Brooklyn Boy",
+   "duration_sec": 576,
+   "made_for_kids": false
+  },
+  {
+   "id": "fGgytxsW0lQ",
+   "title": "2026 New Pulsar NS 125 LCD Meter all Settings Explained Step by Step !! Bluetooth , 4 Modes , ABS !!",
+   "channel": "Brooklyn Boy",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "YAd7N4nNhWw",
+   "title": "New Splendor Plus Xtec 2.0 Review || New Hero Splendor Bike | Splendor Plus New Model 2027",
+   "channel": "Biker Mjk",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "6GGz2Lt-Q1c",
+   "title": "digital metre ना चले तो कैसे ठीक करें ! avenger bike digital meter not working",
+   "channel": "Home Bike Mechanic",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

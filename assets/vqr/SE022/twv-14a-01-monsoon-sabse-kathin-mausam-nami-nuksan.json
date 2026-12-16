@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-01-monsoon-sabse-kathin-mausam-nami-nuksan",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "psJlKaZRr-M",
+   "title": "बरसात में बाइक की देखभाल कैसे करें | Monsoon Bike Care Tips in Hindi | Desi GearUP",
+   "channel": "Desi GearUP",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "K_JATP_z7ec",
+   "title": "How To Protect Motorcycle & Scooter From Rusting In Monsoon or Rainy Season? | Bike Maintenance Tips",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "glb8LiKeUC0",
+   "title": "Motorcycle Maintenance Tips For Monsoon or Rainy Season 2021 | How To Maintain Bike In Monsoons?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "AMEsSgFVucY",
+   "title": "Every Biker Must Watch! Monsoon Bike Riding Guide 2026",
+   "channel": "Megh Bhardwaj",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "c4jeHxVgz7k",
+   "title": "6 Monsoon Maintenance & Safety Tips For BS6 Fuel Injected (FI) Phase 1 & Phase 2 Bikes & Scooters",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "zld3tMwbL68",
+   "title": "Top 5 Bike Polish in India 2026🔥 Ceramic vs Wax vs Liquid (Full Buying Guide)",
+   "channel": "Awara Biker",
+   "duration_sec": 561,
+   "made_for_kids": false
+  }
+ ]
+}

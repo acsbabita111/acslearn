@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-12-speedometer-odometer-kaam",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RCr2GyRp4vQ",
+   "title": "Speedometer, Tachometer And Odometer(हिन्दी )",
+   "channel": "Plotera | Jaipur Property",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "LqEJp-O9Bx4",
+   "title": "Bicycle Computer Setup & Installation | Bicycle Speedometer Odometer Installation and Setup in Hindi",
+   "channel": "Raise To Help",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "lsX4eJHbHsE",
+   "title": "Speedometer कैसे काम करता है?  |  How Speedometer works | Analog Speedometer vs Digital Speedometer",
+   "channel": "Nila Auto",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "_1j2DLzMa7o",
+   "title": "Skoda Rapid 2017-2021 Odometer explanation | Mileage Meter | Digital Speedometer | Cruise Control",
+   "channel": "Auto Addictionn by prdp",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "rWWBo9NF3wo",
+   "title": "How Does a Speedometer Works? (3D Animation)",
+   "channel": "3D Requiem",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "i4mPE2cLB38",
+   "title": "Digital speedometer connection कैसे करे odometer",
+   "channel": "Electronics Mera Junoon",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "aQY1612qkqM",
+   "title": "Do gps speedometer apps really work ? आपका मोबाइल बिना ओडोमीटर के सही स्पीड दिखायेगा 🛣️ 🏍️",
+   "channel": "Techwisdom Anurag",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "1FRtyJi38f8",
+   "title": "FREE Digital GPS Speedometer (Odometer) Speed Tracker App For Bikes & Scooters",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "d7VUdfZ4zqg",
+   "title": "गाडी की speed meter/odometer problem कैसे check करे || vehicle speed sensor checking process",
+   "channel": "a2z car service",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "CxddwcH2AOM",
+   "title": "Cycle में Speedometer लगाते ही मज़ा हुआ दोगुना !! Bicycle Computer Odometer Speedometer Testing",
+   "channel": "V4 VIDEOS",
+   "duration_sec": 483,
+   "made_for_kids": false
+  }
+ ]
+}

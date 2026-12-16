@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-23-traction-control-tcs-riding-modes",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "s1299FPky0c",
+   "title": "Traction control हमेशा चालू रखने से माइलेज कम होता है ? can we always on our car traction control ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "lF_X_CDUw8U",
+   "title": "GRAND VITARA 2023 | TRACTION CONTROL SYSTEM IN GRAND VITARA | HOW TRACTION CONTROL SYSTEM WORKS(TCS)",
+   "channel": "Tarun Kumar",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "pKmcyous63c",
+   "title": "Duke 200 with QuickShifter, Traction Control & Riding Modes",
+   "channel": "Solo Traveler",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "4PhuVuRbin4",
+   "title": "traction control kya hota hai | When to turn traction control on and off",
+   "channel": "All About cars ",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "YlsveyfDFEM",
+   "title": "किस काम आता है Traction Control : Hyundai Venue TRACTION CONTROL Practically Explained",
+   "channel": "Mayank Chaudhary",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "AksopzHQoH4",
+   "title": "ट्रैक्शन कंट्रोल सिस्टम क्या होता है?   What is TRACTION CONTROL System? (MTC)",
+   "channel": "ABHINAV KUMAWAT",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "VSpk5u7_E4s",
+   "title": "Ride review of Triumph speed 400 with traction on and off🔥😍|Comparison Video #triumphspeed400",
+   "channel": "Thrill & Throttle",
+   "duration_sec": 504,
+   "made_for_kids": false
+  }
+ ]
+}

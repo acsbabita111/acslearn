@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-08-scooter-ki-service-schedule-antar",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "seFthnO7ESk",
+   "title": "Honda Activa service 3g,4g,5g,125 /Full Detail #honda #activa #service #mechanic #garage",
+   "channel": "Kunal Auto",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "MwCiaO5l5Ig",
+   "title": "Ghar Par Hi Kar Lo Scooter Ki Service 😱 | Paise Bachao! | Aavej Mechanic ",
+   "channel": "Aavej Mechanic",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "IfcJD0Pkpgg",
+   "title": "TVS Jupiter Complete Service At Home",
+   "channel": "Pawan Kaimriwala",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "oBOOtJZDQWw",
+   "title": "10 Important Maintenance Works That You Should Do In Every Bike / Scooter Servicing For Good Mileage",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "XeuJRs_bPaY",
+   "title": "स्कूटर / स्कूटी का कौन सा पार्ट्स कब बदलना चाहिए? | Scooter / Scooty Parts And When To Replace Them",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}

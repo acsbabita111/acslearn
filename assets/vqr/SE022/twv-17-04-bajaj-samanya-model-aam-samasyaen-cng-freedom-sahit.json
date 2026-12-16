@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-17-04-bajaj-samanya-model-aam-samasyaen-cng-freedom-sahit",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TxLygcwV7lQ",
+   "title": "बाइक पेट्रोल में सही चले CNG में नहीं तो किया चेक करें Freedom 125 CNG #injector #driver #bajaj",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "fGz27G9T7HI",
+   "title": "Freedom CNG bike सीएनजी मोड में नहीं चल रही है कैसे ठीक करें | 50 की स्पीड में मिसिंग कर रही है ",
+   "channel": "bike technical danveer",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "hOqImEaIEM0",
+   "title": "Bajaj #freedom #125 #CNG #bike smoke problem ek mahine mein do bar engine khul gaya up se Delhi Aaye",
+   "channel": "Zahul bike care",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "yFuqnG30CP0",
+   "title": "सिर्फ 2342 की. मि. में ECU ख़राब 🤐 Bajaj Freedom CNG Error कल आएगी फाइनल वीडियो #cng #bajaj #isg",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "CUNJQ3xY_ms",
+   "title": "15 Problems You Should Know Before Buying Bajaj Freedom 125 CNG",
+   "channel": "Sumit Potdar",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "-_T4h2V-9mA",
+   "title": "Major Problem In Bajaj Freedom Cng Bike | Problem In Cng Bike | Bajaj Freedom Cng Bike Problem |",
+   "channel": "Ride With Fun",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cs10EDFgT9c",
+   "title": "bajaj cng bike/ bajaj freedom 125 cng problem / bajaj cng owner review",
+   "channel": "Saddam New Support",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "xOpEaPekg20",
+   "title": "Bajaj freedom CNG bike अगर सीएनजी मोड पर बंद हो रही है तो क्या करें | सीएनजी में आरपीएम नहीं रुक रहा",
+   "channel": "bike technical danveer",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "5UkPNux8EzI",
+   "title": "Bajaj Freedom 125 CNG में 2 महीने में 3 बार Engine Open 😱 फिर भी Engine Oil कम हो रहा है! #cngbike",
+   "channel": "CNG Bike Expert",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "mlJS4yJ6PlU",
+   "title": "Bajaj Freedom 125 CNG Bike 😱 | CNG Leakage Problem | Emergency में क्या करें? | जान बचाने के उपाय",
+   "channel": "Zahul bike care",
+   "duration_sec": 330,
+   "made_for_kids": false
+  }
+ ]
+}

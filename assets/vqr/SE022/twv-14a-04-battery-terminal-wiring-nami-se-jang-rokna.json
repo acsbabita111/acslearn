@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14a-04-battery-terminal-wiring-nami-se-jang-rokna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_28YAwCdE80",
+   "title": "Inverter battery पर जंग क्यू आता है और कैसे ठीक करे ?",
+   "channel": "Ankur Technical Knowledge ",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "qTyWntYgBXg",
+   "title": "Battery का कार्बन कैसे साफ करें?how to remove carbon of inverter batteries in 1 minutes✅",
+   "channel": "TECHNICAL SPL",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "SAe0dLZd70w",
+   "title": "Battery का कार्बन कैसे साफ करें (How to Clean Battery Terminal Corrosion)",
+   "channel": "Sukhdev Taneja",
+   "duration_sec": 210,
+   "made_for_kids": false
+  }
+ ]
+}

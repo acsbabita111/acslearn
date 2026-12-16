@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-28-can-bus-network-aadhunik-dopahiya-ki-nas-pranali",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gnt6C56r6pI",
+   "title": "CAN Bus & 120Ω Terminating Resistor Explained in Hindi",
+   "channel": "EV BATTERY ENGINEER ",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "2fYX9Hefrqg",
+   "title": "CAN Bus System Explained in Car | Mechanic Ke Liye Important Knowledge",
+   "channel": "Abuzar auto technician",
+   "duration_sec": 489,
+   "made_for_kids": false
+  },
+  {
+   "id": "sEw3f1Ar7ww",
+   "title": "How CAN Bus Works ? MCP2515 CAN Module Explained In Hindi",
+   "channel": "Electronics To Technology",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "5bkVNj6f2oM",
+   "title": "CAN BUS Diagnosis Training | SCANCARZ | #automobile #canbus #xtool #launchscanner #ecmrepair",
+   "channel": "SCANCARZ Technical Institute",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "91wvEHXkI5M",
+   "title": "🔥 CAN Bus With AI Kya Hai? | Modern Cars Mein Kaise Kaam Karta Hai? Complete Explanation Hindi",
+   "channel": "APM Electronics new tech.",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "nlVmt8ZJQzs",
+   "title": "What is CANBUS? Why is it required in Android car stereos? Woodman Hot Shots!",
+   "channel": "hiwoodman",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "yzIXvRn0PS0",
+   "title": "Canbus के नाम पर Car का बलात्कार...? 😭 || Nexon Fully loded Android Stereo CANBUS installation 🔌",
+   "channel": "Car Music Hub",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "Po4fRvN8ZJM",
+   "title": "What is CAN Bus? Explained in Hindi | How Cars Communicate!",
+   "channel": "NIXIX",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "jxNjkYd5qAc",
+   "title": "CAN Bus क्या है? 🚗 Car में CAN High और CAN Low कैसे काम करते हैं | Complete जानकारी हिंदी में",
+   "channel": "Scanzix",
+   "duration_sec": 346,
+   "made_for_kids": false
+  }
+ ]
+}

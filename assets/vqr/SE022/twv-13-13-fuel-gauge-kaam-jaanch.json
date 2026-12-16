@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-13-fuel-gauge-kaam-jaanch",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Efa59Kz3qKg",
+   "title": "Bs6 bike का फ्यूल मीटर काम ना करे तो | fuel metre not working Splendor plus bs6 | bs6 bike repairing",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pa05HVcnw4I",
+   "title": "bike ka fuel meter kaise thik kare। fuel meter not working in bike",
+   "channel": "Enam bike er ",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "bQp4L7NurI4",
+   "title": "Hero Splendor Plus फ्यूल मीटर काम नहीं कर रहा है / फ्यूल मीटर खराब हो तो कैसे ठीक करें",
+   "channel": "Sau auto parts",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "VbrGbaRUp9I",
+   "title": "Honda Activa Fuel Level Sensor Not Working इसे देखते ही प्रॉब्लम सॉल्व होगा #fuel #meter #2026",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "MnVzqiulWWA",
+   "title": "बाइक फ्यूल गेज कैसे चेक करे खराब है या सही हैं || bike fuel gej testing ||fuel gauge testing process",
+   "channel": "Bunty Auto Repair",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "2k-pQyymwfg",
+   "title": "Hero splendour plus BS6 Petrol meter work Na kare kaise Sahi Kare #splendorplusbs6 ￼￼",
+   "channel": "anand bike point",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "gm4WajocLM4",
+   "title": "Bike ka digital meter aur petrol meter kaam na] karen] बाइक का डिजीटल मीटर काम ना करें कैसे ठीक करें",
+   "channel": "Azhar auto service ",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "pjz1MRnMbPs",
+   "title": "फ्यूल मीटर काम नही करता है? / Hero splendor fuel meter not working/fuel gauge problem",
+   "channel": "Sau auto parts",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "p3FHkRYKAfI",
+   "title": "Hero Hf Deluxe Fuel Meter Problem Solution|बाइक का पेट्रोल मीटर नही चलता|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "U0NAAuhIpB8",
+   "title": "splendor bike ka fuel metre kaise theek karne not 🚫 warking (solved)",
+   "channel": "Shan_official101",
+   "duration_sec": 306,
+   "made_for_kids": false
+  }
+ ]
+}

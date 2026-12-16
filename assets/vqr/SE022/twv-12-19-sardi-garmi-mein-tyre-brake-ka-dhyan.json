@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-19-sardi-garmi-mein-tyre-brake-ka-dhyan",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "M2ODDj2g8Q4",
+   "title": "Correct Tyre Pressure In Winter and Summer Season | Correct Tyre Pressure for Car",
+   "channel": "Knowledge & Guidance",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "3yTmor8UWO4",
+   "title": "Is your car tyre ready for summer season' how to check your tyres for summer season(Hindi)",
+   "channel": "Classic Tyres",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "j32vXbe-JBk",
+   "title": "The benefit of winter tyres: summer vs. all season vs. winter",
+   "channel": "Bridgestone EMEA",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "GAoSkMLZx5Q",
+   "title": "What’s your TYRE telling : Tyre Wear Pattern & Causes | Tire Inspection | Tire Safety Tips in Hindi",
+   "channel": "Knowledge & Guidance",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "skXycQT4CjQ",
+   "title": "Nitrogen vs Air in Tyres : Which is Better? | टायर में नाइट्रोजन डालने से क्या-क्या फायदा होता हैं?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 496,
+   "made_for_kids": false
+  }
+ ]
+}

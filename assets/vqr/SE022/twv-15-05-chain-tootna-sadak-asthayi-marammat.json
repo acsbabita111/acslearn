@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-15-05-chain-tootna-sadak-asthayi-marammat",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IYrsuuwgwDA",
+   "title": "Bike Ki Chain Toot Gayi Kaise Thik Kare? Raste Me Chain Tut Jaye To Kya Kare",
+   "channel": "S MOTORS AWS",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "B_EQt2zNLTw",
+   "title": "साइकिल की चैन कैसे जोड़े || cycle ki chain kaise thik kre || repair of cycle chain at home || ankit",
+   "channel": "Dhamaal Ankit",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "L0u_S_o-Z2U",
+   "title": "Tuta Hua chane jodna sikhe | chain kaise jodte hain | how to break chain joint | चैन जोरना सूखे",
+   "channel": "Heat Treatment Maintenance",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZcDvhpYNI3s",
+   "title": "bike ka chain bar bar ku tut jata hy. Bari waja kia hy.",
+   "channel": "Naveed Auto Workshop",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "ysGV-e6y0Ao",
+   "title": "How To Solve Chain Set Continuous Noise Problem In Bike / Motorcycle | Bike Chain Maintenance Tips",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "5JZ8AM6qKkA",
+   "title": "cycle ki chain tut jay to kya  kare ???",
+   "channel": "bhopali bike guru",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "f80MFy4R4hI",
+   "title": "How To Cycle Chain Repair | Cycle Ka Tuta Hua Chain Kaise Jode घर पर🔥🔥 | bicycle chain | cycle chain",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 576,
+   "made_for_kids": false
+  },
+  {
+   "id": "PVQopGxTIgY",
+   "title": "गाड़ी की चैन की कट कट की आवाज़ केसे बंद करे 1 मिनट मे | BIKE CHAIN NOISE PROBLEM 100 % SOLVE 🔥🔥🔥",
+   "channel": "NSK Automobiles",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "sPz-3ME5pOE",
+   "title": "चैन लूज टाइट क्यों होती है||Motorcycle Chain Sprocket Problem||Chain Sprocket||Technos bike vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "lNaA0EqM_ng",
+   "title": "इस तरह करते है चेन की सेटिंग 🔥 | Complete details about chain set |",
+   "channel": "ARV Brothers",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

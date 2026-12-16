@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-19-bijli-ki-aam-kharabi-pehchan-saarni",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "VaxBlpaqvPE",
+   "title": "How to check current in Dream Yuga bike#How to fix starting problem in Dream Yuga bike#",
+   "channel": "Pawan bike technical 08",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ep5NuDN-Diw",
+   "title": "bike wireless controller ki jankari",
+   "channel": "sandeep e rickshaw",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "zzhBNBKG4xA",
+   "title": "मोटरसाइकिल की बैटरी केसे चार्ज होती हैं🔥Bike Battery Charging Problem💯 वायरिंग की पूरी जानकारी ",
+   "channel": "Tech Brothers Hindi",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "BzDYg-9hg4A",
+   "title": "Bike Headlight//Indicator wiring Diagram//Backlight Connection || hero",
+   "channel": "Working Concept",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "FvARlhLOIfU",
+   "title": "e bike Chalte Chalte Band Ho Gai metre bhi on Nahin ho raha",
+   "channel": "JITENDRA electrical",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "OPY3QUsEvkk",
+   "title": "Passion Pro Bike Mai || करंट की शिकायत  || Bike ka wiring kaise karen  | Qasim auto naraini",
+   "channel": "QASIM AUTO",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "0hKsQwT__fE",
+   "title": "मोटर जाम हो रही है कैसे ठीक करें e bike switch on karne par Jaam ho rahi hai kaise theek Karen",
+   "channel": "JITENDRA electrical",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "HllVFeef_80",
+   "title": "electric bike battery charge Nahin ho rahi bike battery 2 Kilometer Mein discharge ho rahi hai",
+   "channel": "JITENDRA electrical",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "_fiGMOXhGDk",
+   "title": "mahindra century bike ki cdi coil kharab ho or current na aye to hero bike ki cdi coil fit Karen",
+   "channel": "wonder mechanic",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "4YFk-4i700I",
+   "title": "Electric scooty pickup problem! how to solve it? Yo bike pickup not working| YO Scooty repairing 👍",
+   "channel": "Akash Electronics ",
+   "duration_sec": 600,
+   "made_for_kids": false
+  }
+ ]
+}

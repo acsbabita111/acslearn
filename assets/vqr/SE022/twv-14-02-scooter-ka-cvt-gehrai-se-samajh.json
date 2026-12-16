@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-02-scooter-ka-cvt-gehrai-se-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8TX9T_Gka2w",
+   "title": "Honda Activa 125 Pickup Problem Solution 🔥 | CVT Belt, Roller & Clutch Fitting Full Course Hindi",
+   "channel": "The Pahadi Mechanic",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nx2czM_OjTg",
+   "title": "How To Replace Honda Activa 3g Drive Belt | Hindi",
+   "channel": "rysonsgarage",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "AZwy8Z8wdqY",
+   "title": "Activa 6g || Face comp,roller,belt change @dayanandautomobile ",
+   "channel": "Dayanand Automobile",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "4uuTa3QbIfQ",
+   "title": "😱 Scooter में Clutch Belt बार-बार क्यों टूटती है? असली वजह जानिए! FULL MASTER CLASS ",
+   "channel": "S O AUTOMOBILE",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "hIryKsggajQ",
+   "title": "Tvs Jupiter Variator Roller Change Clutch Problem Low Pickup Handle Vibration CVT Service",
+   "channel": "Ashish Gusain",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "wLwej0j5u8U",
+   "title": "Activa 6G performance mod | racing clutch roller in Activa |",
+   "channel": "9ties demon",
+   "duration_sec": 384,
+   "made_for_kids": false
+  }
+ ]
+}

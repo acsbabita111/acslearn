@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-23-wheel-brake-dastavezikaran-record-rakhna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FMnPdr5Ugik",
+   "title": "Emitra New update || Job Card Service on Emitra full details in hindi by bbg emitra support",
+   "channel": "BBG Emitra Support",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "K42reDyUo1Q",
+   "title": "Garage Management Excel – Job Card, Bill with UPI QR & WhatsApp Service Reminder (Hindi)",
+   "channel": "SmartDigito",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "CHOXMvGKCdY",
+   "title": "How to check Joyride hero bike service history | Track Joyride vehicle service history on hero app",
+   "channel": "TEC KEY",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "m7y7xIdWrq0",
+   "title": "3 मिनट में जॉब कार्ड क्लोज करना सीखें all free service job card close only 3 minutes",
+   "channel": "IMA technical",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "-daRHOu-6z4",
+   "title": "🏍️ Hero Bike का Service Job Card कैसे Open करें? 🔧 | #HeroService #HeroBike #JobCard #BikeService",
+   "channel": "Creator Anoop",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "RFxKGjqtWvw",
+   "title": "how to check joyride hero bike service history,how to check the service record of a hero bike",
+   "channel": "Sarkar Tak",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "4u21OR1-z5g",
+   "title": "DMS Training for Service Advisor | How to Open Job Card in DMS | Automobile Dealership",
+   "channel": "AUTO CAREERS",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "cSYHPlI1424",
+   "title": "How to Create a Paid Service Jobcard in Hero DMS // @supportherodms",
+   "channel": "Support Hero DMS",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "FWaYUUfZcU4",
+   "title": "Tutorial 01 : Job card kaise banaye ?  #garageguru #automobile #jobcard #education #mechanic",
+   "channel": "garageguruapp",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "IF5S1sNSYh8",
+   "title": "Job card Service on Emitra | ab emitra per banenge job card | ईमित्र से जॉब कार्ड बनाएं",
+   "channel": "Jitendra Partner",
+   "duration_sec": 253,
+   "made_for_kids": false
+  }
+ ]
+}

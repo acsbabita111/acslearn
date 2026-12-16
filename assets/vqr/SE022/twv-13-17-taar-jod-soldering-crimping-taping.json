@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-17-taar-jod-soldering-crimping-taping",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "T4kOVTBHpKo",
+   "title": "How To Use Soldering Iron || अच्छे तरीके से Soldering करना सीखे || Soldering iron Use Kaise kare",
+   "channel": "Ideas In Electronics",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "3UPbXouEYHg",
+   "title": "दो तारो को जोड़ने का बढ़िया तरीका  mathod of proper wiring  joint  connection",
+   "channel": "Total hindi technical",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "-KmbrSe65O4",
+   "title": "Types of Electrical joint in Hindi | Twisted Joint| married Joint |T joint |Straight Joint हिंदी में",
+   "channel": "Electrical Guruji",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gguh9UnfpyA",
+   "title": "Proper Britannia joint and Western union joint | HT and LT overhead conductor joint",
+   "channel": "Electrical Guruji",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "F7JMRLpO4Ag",
+   "title": "Amazing Ideas with Soldering Iron using copper wire  || How to use Soldering Iron || Hindi",
+   "channel": "Mr. Kamal Creative",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

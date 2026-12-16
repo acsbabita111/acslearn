@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-12-24-gunvatta-jaanch-kaam-poora-hone-par",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "j_dLungZ3vE",
+   "title": "Hero Splendor Full Service | 5000 KM के बाद Bike Service कैसे करें (Complete Process)",
+   "channel": "Vikas Auto Parts & Accesories",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "z6ad-hHYIEM",
+   "title": "बाइक सर्विस के दौरान क्या-क्या काम करना चाहिए // Splendor bs6 🔥 A S Auto",
+   "channel": "A S auto",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "rVBw6Z73RoI",
+   "title": "Bike Service Kab Karaye? Kitne KM Par Service Karni Chahiye? Bike Maintenance Guide in Hindi ",
+   "channel": "TBS Guru",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "cfY-E7C247c",
+   "title": "Bike Ki Service Kaise Karen | सर्विस करने से पहले जरूर देखें कौन कौन से काम किए जाते है",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "zp7B488lkZI",
+   "title": "Bike SERVICE at Home 😍 Step By Step Process | Complete Guide  In Hindi",
+   "channel": "Awara Biker",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "w4WVyG-e1AE",
+   "title": "Best Service Interval For Less Running Bike | When Should A Less Running Bike or Scooter Be Serviced",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

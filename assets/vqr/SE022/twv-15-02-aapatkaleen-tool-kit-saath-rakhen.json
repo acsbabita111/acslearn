@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-15-02-aapatkaleen-tool-kit-saath-rakhen",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mtLzZmMThJE",
+   "title": "Emergency \"Tool kit\"यूज करना सीखें !  bikes tool kit #Tools kit",
+   "channel": "Bikes hacker",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "0LyoMbijFq4",
+   "title": "Car & Bike Dead Battery? 🔋 AGARO 3-in-1 Jump Starter Saves the Day! 😱",
+   "channel": "Tech On Trend",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "g0Rrgaf0Pog",
+   "title": "16 in 1 Multi Functional Bike Bicycle Repair Tool kit",
+   "channel": "your host amit",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZOADFyIsJrw",
+   "title": "INGCO 152 PCS COMBO SET||CAR MECHANIC BIKE REPAIR के लिए BEST TOOL KIT ",
+   "channel": "Bhati Power tool",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "hNmTq6mdH3A",
+   "title": "Tools box main kya hota hai open | emergency tools kit for bike ?",
+   "channel": "Rk service center",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "Epw8D3vCEdU",
+   "title": "TAPARIA 46 PCS TOOL KIT VS OTHER BABY TOOL KIT FULL DETAILS, QUALITY, PRICE, VALUE FOR MONEY?",
+   "channel": "Tools Gyani",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

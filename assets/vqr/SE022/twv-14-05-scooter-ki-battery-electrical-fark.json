@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-05-scooter-ki-battery-electrical-fark",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IoacUzWN1Ko",
+   "title": "Electric Scooters में किस वजह से लग रही है आग, क्या है बचने के तरीके? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "S4_Gp868csU",
+   "title": "Electric Scooter Battery Bike Fitting||Battery Series Connection In Scooter And Price Tips||",
+   "channel": "BATTERY WALLAH",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "BKCLksIF0oU",
+   "title": "LFP (LiFePO4) electric scooter battery disadvantages over NMC chemistry battery | FAQ & Buying guide",
+   "channel": "HarbaCore",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "BC588xHR0Xg",
+   "title": "How to change electric scooter battery in 2025 (Step-by-Step Guide) बिना मैकेनिक के",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "Uhm8tyJgiic",
+   "title": "2026 Tvs iQUBE (5.3kWH) Range, Battery Capacity | Latest On Road Price | Subsidy!? Downpayment Emi ?",
+   "channel": "Akash Verma",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "CvlmNS52mjI",
+   "title": "How To Reboot ELECTRIC Scooty Battery/इलेक्ट्रिक स्कूटी बैटरी को कितने टाइम के बाद चार्ज करना चाहिए।",
+   "channel": "Shree Balaji Auto",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "nfLw5SLvF_k",
+   "title": "Electric स्कूटी चलाना सीखो || How To Drive A Electric Scooty Step By Step For Beginners In Hindi",
+   "channel": "Bhanu Wag",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "rXFa0gYibf8",
+   "title": "EV Scooter Problems Nobody Will Tell You - EV Scooter Ki Asliyat!",
+   "channel": "My Motor Talks",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yb9abX76MJU",
+   "title": "1 चार्ज में 350KM 😱 Electric Scooter Lithium Battery Wholesale Price 🛵 electric scooter business",
+   "channel": "Mahatam Business idea",
+   "duration_sec": 316,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-24-ride-by-wire-quickshifter-kaam-jaanch",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LTfPnTHe9cI",
+   "title": "Ride By Wire Installation in Bike | Electronic Throttle Wiring & Setup Hindi",
+   "channel": "your host amit",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "rOiBzKWCR28",
+   "title": "Ride By Wire Technology Explained in Hindi | Praks Bikers Guide",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "KO2824VjayM",
+   "title": "Ride by Wire vs Ride by Cable: Which Throttle System Truly Delivers? (Full Comparison)  #ridebywire ",
+   "channel": "Rexon Porthur ",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "VZGMhAJenxo",
+   "title": "Hero Xtreme 125R Automatic Throttle body | Ride by wire | Cruise control #new #xtreme #125cc #e20",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "HmMyuaSzZ-8",
+   "title": "Hero Xtreme 125R Ride by Wire | Throttle Problem ￼स्टेप बाय स्टेप सलूशन देखें #hero #xtreme125r #e20",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "455tHx4TqLU",
+   "title": "Glamour X Ride by Wire Technology 😱 किया बिना बैट्री स्टार्ट होगी या नहीं 🤔 Cruise Control #battery",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "wDMlTY0eXlg",
+   "title": "Part 1 Ride by wire Technology | Xtreme 125R देखें पहली बार अंदर किया है #xtreme #hero #2026",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "R41Qe3gn-pw",
+   "title": "Hero Glamour X Ride by wire Technology 😱 बिना केबल के वर्किंग देखें No Accelerator Wire #ecu #bcm",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tcwu3-yTWy4",
+   "title": "ride by wire throttle explained in hindi",
+   "channel": "V TECH VLOG INDIA",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "tk-dmy6lVd8",
+   "title": "How to fix : ktm duke 390 accelerator problem | ride by wire throttle problem solved",
+   "channel": "Cranking Vlogs",
+   "duration_sec": 486,
+   "made_for_kids": false
+  }
+ ]
+}

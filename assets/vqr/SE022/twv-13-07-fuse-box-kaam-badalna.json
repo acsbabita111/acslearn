@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-13-07-fuse-box-kaam-badalna",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OA9DniR5aHc",
+   "title": "बार बार फ्यूज शॉर्ट होने का कारण क्या है Hero Bike Fuse shorting problem",
+   "channel": "QASIM AUTO",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "rGJk3Q0q444",
+   "title": "\"\"Hero i Smart bike ka battery fuse Kaise lagaen...",
+   "channel": "Arjun Mechanic Engineer",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "AmHLdXbIuJQ",
+   "title": "How to change a fuse of bike at home || At only 10 rupees|| 10amp or 15amp ???.",
+   "channel": "TECH YJ",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ibnXvboC0Y",
+   "title": "How to Activa fuse  sorting problem|फ़्यूज़ सॉर्टिंग समस्या को कैसे सक्रिय करें,fuse सॉर्टिंग समस्या",
+   "channel": "Rakesh bike repairing",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "-3M7h41LdQk",
+   "title": "How To Check If A Vehicle's Fuse Is Good or Blown | गाड़ी का फ्यूज उड़ (जल) गया हैं! ये कैसे पता करे?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "9inrjdLiQJ4",
+   "title": "Hero Glamour fuse problem solve",
+   "channel": "Jakir Bike Repair",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "4G0NIW6CMpM",
+   "title": "हर मिनट्स हो रहा है Splendor E20 Ka Fuse Short | Only 2 Minutes Solution | Rr Unit Bypass #wiring",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "jqF-hYYf1l8",
+   "title": "बैटरी फ्यूज उड़ जाता है||कैसे पता लगाएं क्यों उड़ता है|Hero Bike Meter Light Problem|Technos Bike Vlog",
+   "channel": "Technos Bike Vlog",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "fZ3Mc5HN7EE",
+   "title": "How to change fuse pulsar NS200 160 125 BS2 3 4❓Ns fuse Setting without anyone help❓@BLGRIDERSUBHAM",
+   "channel": "BLG RIDER SUBHAM ",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "NqHXVH4_5Tg",
+   "title": "Pulsar 125 बार-बार Fuse उड़ने का Problem 😱 | Self Starting बंद | Fuse क्यों कटता है?, Full Diagnosis",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 392,
+   "made_for_kids": false
+  }
+ ]
+}

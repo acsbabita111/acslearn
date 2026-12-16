@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-14-04-scooter-ka-starting-system-vishesh-banawat",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "w9OBPVBfb0s",
+   "title": "Honda activa self start problem!!!solve 3 Minutes //@moonauto",
+   "channel": "moon auto",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "almaCiC6NCQ",
+   "title": "स्कूटी स्टार्टिंग प्रॉब्लम कैसे ठीक करें / Scooty start nahin Ho Rahi Hai Kya Karen,",
+   "channel": "Ganesh Gupta",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "wcC0V991rwE",
+   "title": "activa self starting problem kaise check kre... moon auto",
+   "channel": "moon auto",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "U8hDi15KJKI",
+   "title": "How to solve activa self starting problem //एक्टिवा का सेल्फ ना चले तो कैसे ठीक करें",
+   "channel": "moon auto",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "D5IHqdXLYDA",
+   "title": "Scooty self start not working | स्कूटी का सेल्फ स्टार्ट ब्रेक दबा कर काम नहीं कर रहा |",
+   "channel": "Auto Tales",
+   "duration_sec": 551,
+   "made_for_kids": false
+  },
+  {
+   "id": "gPYvrF9C8Rg",
+   "title": "एक्टिवा स्कूटी में बैटरी, सेल्फ, रिले ठीक है फिर भी सेल्फ से नहीं हो रही स्टार्ट ll starting problem",
+   "channel": "Veer Singh Ustad Mechanic",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "qxaHczc5xVk",
+   "title": "Activa Long self problem का Solution -  2 मिनट में गाड़ी होगा Start |",
+   "channel": "Tapas Kumar Rout",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "wV03sZMM4Jw",
+   "title": "एक्टिवा का कंप्रेशर प्रोब्लम केसे सही करे || Activa Compressor Problem",
+   "channel": "Bike doctor uttam singh",
+   "duration_sec": 439,
+   "made_for_kids": false
+  }
+ ]
+}

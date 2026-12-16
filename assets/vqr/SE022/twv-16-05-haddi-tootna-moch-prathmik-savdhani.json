@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-16-05-haddi-tootna-moch-prathmik-savdhani",
+ "language": "hi",
+ "checked_on": "2026-12-17",
+ "expires_on": "2027-01-16",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GAdC0h1mLG8",
+   "title": "Haddi Tutne Par Turant Kya Kare? (Doctor ना हो तो ये करें) | Fracture First Aid",
+   "channel": "Dr. Abhishek Bansal",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "08QEm-i5mRs",
+   "title": "हड्डी टूटने पर क्या करें? प्राथमिक उपचार,कारण और इलाज | Bone Fracture Treatment | डॉ. अभिषेक मेदांता",
+   "channel": "Medanta",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "oBHpJcQn65M",
+   "title": "Haddi Tutne Ka ilaj - First Aid For Bone Fracture - Bone Injury First Aid - Bone Fracture Treatment",
+   "channel": "Sehat Mand - Health & Lifestyle",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "NeF4uUWf5W0",
+   "title": "🦴 हड्डी टूटने (Fracture) के 7 लक्षण 😱 | Bone Fracture के प्रकार, कारण, इलाज और सावधानियां | Hindi",
+   "channel": "Medical Health",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "hM-rRKe19mI",
+   "title": "फ्रैक्चर होने के बाद क्या करना चाइये | First Aid after Fracture by Dr. Jitesh Jain, Jaipur",
+   "channel": "Indian Medical Video Logs",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "ckiprhI5ZX4",
+   "title": "हड्डी टूट जाने का प्राथमिक उपचार | first aid in fracture | first aid steps | in hindi",
+   "channel": "MeditopTv",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "FPEszv1Fwts",
+   "title": "First aid for bone fracture/प्राथमिक चिकित्सा",
+   "channel": "RAVIKIRAN POL",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "P02sqBpf524",
+   "title": "हड्डी टूटने पर क्या करे।Fracture Management |हड्डी टूटने पर प्राथमिक उपचार क्या देना चाहिए।#fracture",
+   "channel": "Amarpiryaofficial ",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}
