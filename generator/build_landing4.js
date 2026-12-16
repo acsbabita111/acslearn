@@ -1,5 +1,7 @@
 /* ============================================================
    ACS build_landing4.js v1.1 (27-Oct-2026, Founder-आदेश) — 4 landing पेज
+   v1.13 (10-Dec-2026, Founder: "जो सही होगा वही दिखेगा"): career.html की प्रश्न-गिनती = हिंदी server-भंडार (apt_counts.json bank.hi)
+         + पन्ने पर live गिनती (assets/apt-live-count.js); उद्यम-गिनती सीधे udyam_data.js से।
    v1.12 (02-Dec-2026, Founder): hunar.html पर सिलाई के दोनों कोर्स प्रिंटर के नीचे और वेल्डिंग के ऊपर (क्रम-सूची में दो नाम, दोनों जगह);
          कोर्स-कार्ड अब ग्रिड में: लैपटॉप पर एक पंक्ति में 2 कार्ड, मोबाइल पर 1 (पहले हर कार्ड 620px चौड़ा, एक के नीचे एक)। hunar v1.9; बाक़ी 3 पेज वही।
    v1.11 (30-Nov-2026 रात, Founder ने udyam-shuruat.html का प्रिंट भेजा: "950+"): उद्यम-गिनती अब apt_counts.json से (1,115),
@@ -84,9 +86,22 @@ function loadCourseGlobals(){
 const CD=loadCourseGlobals();
 /* v1.7: बड़े आँकड़े मशीन-गिनती से (dev_count_claims.js) — hard-code निषिद्ध */
 const COUNTS=JSON.parse(fs.readFileSync(path.join(__dirname,"data","apt_counts.json"),"utf8"));
-if(!(COUNTS.question_total>18000&&COUNTS.udyam_total>900)) throw new Error("apt_counts.json संदिग्ध: "+JSON.stringify(COUNTS));
-const Q_TOTAL=COUNTS.question_total.toLocaleString("en-IN");
-const U_TOTAL=COUNTS.udyam_total.toLocaleString("en-IN");   /* v1.10: 1,115 जैसा, प्रश्न-गिनती की तरह अल्पविराम */
+/* v1.13 (10-Dec-2026, Founder: "फिक्स को लाइव गिनती लगा दो। जो सही होगा वही दिखेगा"):
+   (1) प्रश्न-गिनती = हिंदी server-भंडार (COUNTS.bank.hi, dev_count_claims v1.1 की मशीन-गिनती; आज 22,729)।
+       पन्ने पर assets/apt-live-count.js live server (aptGate bankInfo) की गिनती लगाता है; यह छपा अंक सिर्फ़ fallback है।
+   (2) उद्यम-गिनती build-समय सीधे assets/udyam_data.js से (json की पुरानी गिनती पर भरोसा नहीं)। */
+const BANKC=COUNTS.bank||{};
+if(!(BANKC.hi>18000)) throw new Error("apt_counts.json में bank.hi संदिग्ध: "+JSON.stringify(BANKC));
+function udyamCount(){
+  const usrc=fs.readFileSync(path.join(__dirname,"..","assets","udyam_data.js"),"utf8"), ubox={};
+  new Function("window","self",usrc+';window.__U=(typeof ALL_SECTORS!=="undefined")?ALL_SECTORS:null;')(ubox,ubox);
+  return Array.isArray(ubox.__U)?ubox.__U.length:0;
+}
+const U_N=udyamCount();
+if(!(U_N>900)) throw new Error("udyam_data.js की गिनती संदिग्ध: "+U_N);
+const Q_TOTAL=BANKC.hi.toLocaleString("en-IN");
+const U_TOTAL=U_N.toLocaleString("en-IN");   /* v1.10: 1,171 जैसा, प्रश्न-गिनती की तरह अल्पविराम */
+const LIVECOUNT='<script src="/assets/apt-live-count.js" data-apt-lang="hi" data-apt-baked="'+Q_TOTAL+'" defer></scr'+'ipt>';
 const { noDashHtml, dashesInReaderText } = require("./lib_nodash.js");   /* v1.11: रेखा-नियम का एक घर */
 const BH_COUNT=CD.all.filter(c=>c&&c.url&&String(c.url).indexOf("/bhasha/")>-1).length;
 if(!BH_COUNT) throw new Error("भाषा-गिनती 0 — courses_data जाँचो");
@@ -396,7 +411,7 @@ const WORLD_PASS='<details class="cz-worldpass"><summary>🌍 दुनिया
 const ISO_NOTE='<p style="font-size:17px;text-align:center;max-width:760px;margin:8px auto 0;color:#0B1F3A">नोट: FFGPMTrust का ISO 9001 प्रमाणन संस्था की कार्य-प्रणाली (Quality Management System) का है। यह इस टेस्ट का psychometric प्रमाणन नहीं है।</p>';
 
 const FABSCRIPT='<script>(function(){var t=0,h=0;function f(s){var L=[document.querySelector(".udy-float"),document.querySelector(".acs-wa")];for(var i=0;i<L.length;i++){var e=L[i];if(e){e.style.transition="opacity .25s";e.style.opacity=s?"":"0";e.style.pointerEvents=s?"":"none";}}}window.addEventListener("scroll",function(){var y=window.pageYOffset||document.documentElement.scrollTop||0;if(y>h+24){f(false);}else if(y<h-8){f(true);}h=y;clearTimeout(t);t=setTimeout(function(){f(true);},900);},{passive:true});})();</scr'+'ipt>';
-build({out:"career.html", ver:"v1.7.2", foot:[FABSCRIPT],
+build({out:"career.html", ver:"v1.7.2", foot:[FABSCRIPT,LIVECOUNT],
  title:"अपना करियर चुनें — 24 प्रश्न की मुफ़्त झलक + पूरा टेस्ट (Career Interest Test) | ACS",
  desc:"24 प्रश्न की मुफ़्त अभिरुचि-झलक (Career Interest Test): जानिए आपका मन किस काम में लगेगा। सही या ग़लत कुछ नहीं। पूरा 120-प्रश्न टेस्ट भी है। हिंदी में, अपने फ़ोन पर।",
  content:careerAudit_run(

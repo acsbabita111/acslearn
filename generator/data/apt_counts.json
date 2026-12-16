@@ -1,9 +1,25 @@
 {
  "question_base": 48,
- "question_shards": 22603,
- "question_total": 22651,
- "question_unique_ids": 22651,
+ "question_shards": 22729,
+ "question_total": 22777,
+ "question_unique_ids": 22777,
  "shard_files": 25,
- "udyam_total": 1115,
- "note": "मशीन-गिनती: dev_count_claims.js से; career-पेज के आँकड़े इसी json से भरते/जँचते हैं।"
+ "udyam_total": 1172,
+ "bank": {
+  "as": 22729,
+  "bn": 22729,
+  "en": 22729,
+  "gu": 3467,
+  "hi": 22729,
+  "kn": 22729,
+  "ml": 22729,
+  "mr": 22729,
+  "ne": 22729,
+  "or": 22729,
+  "pa": 22729,
+  "ta": 22729,
+  "te": 22729,
+  "ur": 22729
+ },
+ "note": "मशीन-गिनती: dev_count_claims.js से। bank = हर भाषा के server-भंडार के प्रश्न (करियर-पन्ना यही छापता है; पन्ने पर live गिनती assets/apt-live-count.js लगाता है)। question_total = झलक के 48 + हिंदी server-भंडार।"
 }

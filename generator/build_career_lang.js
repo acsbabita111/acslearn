@@ -1,4 +1,5 @@
-/* build_career_lang.js v1.7 (10-Dec-2026, panel audit v1.1: baked menu links never to Hindi pages; forbidden-word gate reads page text, not link addresses)
+/* build_career_lang.js v1.8 (10-Dec-2026, Founder "जो सही होगा वही दिखेगा": each page shows the question count of the bank its test uses, + live server count) 
+   v1.7 (10-Dec-2026, panel audit v1.1: baked menu links never to Hindi pages; forbidden-word gate reads page text, not link addresses)
    v1.6 (17-Nov-2026, Kannada batch K-4; v1.5 13-Nov-2026)
    v1.6: META.requiredOwn (optional): for a language whose page writes the product words in its own script
    (Founder order of 16-Nov-2026 for Kannada), the two required product phrases are checked in that form.
@@ -205,6 +206,24 @@ for (const sw of (META.swaps || [])) {
   out = out.split(sw.from).join(sw.to); ok('swap: ' + (sw.label || sw.from.slice(0, 30)) + ' \u00d7' + c);
 }
 
+/* 7c) v1.8 (10-Dec-2026, Founder: "फिक्स को लाइव गिनती लगा दो। जो सही होगा वही दिखेगा"): question count of the bank this page's
+   test really uses. Languages whose career test is live in their own language (lib_apt_langs.js LIVE) show their own server bank
+   (generator/data/apt_counts.json "bank"); every other language page leads to the English test and shows the English bank.
+   The live script (assets/apt-live-count.js) then puts the live server count on the page; the printed number is only the fallback. */
+const COUNTS = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'apt_counts.json'), 'utf8'));
+const BANKC = COUNTS.bank || {};
+const LIVE_LANGS = require('./lib_apt_langs.js').LIVE;
+const bankLang = (LIVE_LANGS.indexOf(code) >= 0 && BANKC[code] > 0) ? code : 'en';
+if (!(BANKC.hi > 0) || !(BANKC[bankLang] > 0)) bad('apt_counts.json bank: hi or ' + bankLang + ' missing');
+const hiBaked = (BANKC.hi || 0).toLocaleString('en-IN'), myBaked = (BANKC[bankLang] || 0).toLocaleString('en-IN');
+one('src="/assets/apt-live-count.js" data-apt-lang="hi" data-apt-baked="' + hiBaked + '"',
+    'src="/assets/apt-live-count.js" data-apt-lang="' + bankLang + '" data-apt-baked="' + myBaked + '"', 'live count: bank ' + bankLang + ' ' + myBaked);
+if (myBaked !== hiBaked) {
+  const nHi = count(hi, hiBaked) - 1, nOut = count(out, hiBaked);
+  if (nHi >= 2 && nOut === nHi) { out = out.split(hiBaked).join(myBaked); ok('question count ' + hiBaked + ' \u2192 ' + myBaked + ' \u00d7' + nOut); }
+  else bad('question count ' + hiBaked + ': page \u00d7' + nOut + ' \u2260 hi source \u00d7' + nHi);
+}
+
 /* 8) gates */
 /* mojibake gate: broken escapes in strings show up as U+FFFD or lone surrogates */
 if (out.indexOf('\uFFFD') === -1) ok('no replacement char \uFFFD');
@@ -231,7 +250,7 @@ if (META.scriptRe) {
   if (out.replace(/\s(?:href|src|action)="[^"]*"/g, '').indexOf(w) === -1) ok('forbidden absent: ' + w);
   else bad('forbidden present: ' + w);
 });
-['ACS GOLDEN PASS', 'RIASEC', '22,651', 'Golden Pass Included', 'Applied Computer School']
+['ACS GOLDEN PASS', 'RIASEC', myBaked, 'Golden Pass Included', 'Applied Computer School']
  .map(w => (META.requiredOwn && META.requiredOwn[w]) || w)   /* v1.6: a language that writes the product words in its own script names its own form here */
  .concat(META.required).forEach(w => {
   if (out.indexOf(w) !== -1) ok('required present: ' + w.slice(0, 40));

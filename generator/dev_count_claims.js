@@ -1,5 +1,5 @@
 /* ============================================================
-   dev_count_claims.js v1.0 (09-Nov-2026) — career-पेज के बड़े आँकड़ों
+   dev_count_claims.js v1.1 (10-Dec-2026: हर भाषा के भंडार की गिनती "bank"; v1.0 09-Nov-2026) — career-पेज के बड़े आँकड़ों
    की deterministic मशीन-गिनती (ChatGPT deep-audit #4/#5 का जवाब)।
    गिनता है:
      (1) प्रश्न-भंडार = aptitude_data.js का आधार + apt_sets/ के सब shards
@@ -57,6 +57,19 @@ new Function("window", "self", usrc + ';window.__U=(typeof ALL_SECTORS!=="undefi
 const udy = Array.isArray(uwin.__U) ? uwin.__U.length : 0;
 
 const total = baseQ + shardQ;
+/* v1.1 (10-Dec-2026, Founder: "फिक्स को लाइव गिनती लगा दो। जो सही होगा वही दिखेगा"): bank = हर भाषा के server-भंडार की
+   गिनती (apt_bank/<कोड>/ के सब folder: hi = APT_POOL, बाक़ी भाषाएँ = APT_EN)। करियर-पन्ने यही गिनती छापते हैं, और
+   assets/apt-live-count.js पन्ने पर live server की गिनती लगा देता है। जो भाषा-folder इस मशीन पर नहीं, उसकी पिछली गिनती
+   json से बनी रहती है। */
+let PREV = {}; try { PREV = JSON.parse(fs.readFileSync(path.join(__dirname, "data", "apt_counts.json"), "utf8")); } catch (e) {}
+const bankMap = Object.assign({}, PREV.bank || {});
+const BROOT = path.dirname(BANK);
+fs.readdirSync(BROOT).filter(d => /^[a-z]{2,3}$/.test(d) && fs.existsSync(path.join(BROOT, d, "broad.js"))).forEach(d => {
+  const w2 = { APT_POOL: [], APT_EN: {} };
+  fs.readdirSync(path.join(BROOT, d)).filter(f => /\.js$/.test(f)).sort().forEach(f => runJs(path.join(BROOT, d, f), w2));
+  bankMap[d] = d === "hi" ? w2.APT_POOL.length : Object.keys(w2.APT_EN).length;
+});
+const bank = {}; Object.keys(bankMap).sort().forEach(k => { bank[k] = bankMap[k]; });
 const out = {
   question_base: baseQ,
   question_shards: shardQ,
@@ -64,10 +77,12 @@ const out = {
   question_unique_ids: ids.size,
   shard_files: shardFiles.length,
   udyam_total: udy,
-  note: "मशीन-गिनती: dev_count_claims.js से; career-पेज के आँकड़े इसी json से भरते/जँचते हैं।"
+  bank: bank,
+  note: "मशीन-गिनती: dev_count_claims.js से। bank = हर भाषा के server-भंडार के प्रश्न (करियर-पन्ना यही छापता है; पन्ने पर live गिनती assets/apt-live-count.js लगाता है)। question_total = झलक के 48 + हिंदी server-भंडार।"
 };
 fs.mkdirSync(path.join(__dirname, "data"), { recursive: true });
 fs.writeFileSync(path.join(__dirname, "data", "apt_counts.json"), JSON.stringify(out, null, 1), "utf8");
 console.log("🏁 गिनती:", JSON.stringify(out));
+if (!(bank.hi > 0) || bank.hi !== shardQ) { console.log("⛔ bank.hi (" + bank.hi + ") हिंदी भंडार (" + shardQ + ") से अलग"); process.exit(1); }
 if (shardQ === 0 || udy === 0) { console.log("⛔ गिनती शून्य — ASSETS_DIR जाँचो"); process.exit(1); }
 if (ids.size !== total) { console.log("⛔ question ID duplicate/missing — total:", total, "unique:", ids.size); process.exit(1); }
