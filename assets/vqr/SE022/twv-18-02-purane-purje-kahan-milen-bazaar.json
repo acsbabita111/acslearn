@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-18-02-purane-purje-kahan-milen-bazaar",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oHEIFei22EM",
+   "title": "Royal Enfield Classic Parts सबसे अच्छे दामो में 😮 || Delhi , Karol Bagh || realspare ||",
+   "channel": "Real Spare | Jai Mali Auto Treders",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ovr9d4OzbN8",
+   "title": "यहां मिलेंगे YEZDI JAWA के PARTS || Ajay on Wheels",
+   "channel": "Ajay On Wheels",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "4_cOiNt3ToI",
+   "title": "RE Genuine Spare Parts ₹95/- | 100% Original, Warranty + Bill | 20% 15% 10% Discount | #RoyalEnfield",
+   "channel": "Top Bikes",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "joY7TwAFbPM",
+   "title": "Bike Spare Parts Shop kaise shuru Karen? | बाइक पार्ट्स की दुकान कैसे खोलें ? ",
+   "channel": "Kishan Patwa",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "NuXTEDLEpE0",
+   "title": "Company Genuine Used Parts For Sale 200/- | Rims,Alloys,BendPipe,SeatCover #royalenfieldaccessories",
+   "channel": "Top Bikes",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "1noTPlTAfn4",
+   "title": "BIKE GENUINE SPARE PARTS & MODIFICATION ITEMS WHOLESALE | AUTO PARTS MARKET NAIWALA KAROL BAGH",
+   "channel": "Marv India",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}

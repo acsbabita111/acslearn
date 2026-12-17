@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-17a-03-bijli-fitting-aux-light-usb-gps",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RzgzaxyvKSk",
+   "title": "Bike Me USB Charger Button Kaise Lagaye? पूरी Setting घर पे!",
+   "channel": "Hemant Machanik",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "ImKTUkkcDgQ",
+   "title": "LED Fog Light Wiring Connection कैसे करें? 🔥 ON/OFF Switch Full Connection | Bike Fog Light Fitting",
+   "channel": "Master Mechanical ",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qsdm0VhcVgs",
+   "title": "Don't Buy Harness ? | HJG Fog light with Harness | HJG Fog Lights | All About  Harness",
+   "channel": "Ride With Responsibility",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "B2UDox7gWbw",
+   "title": "bike mobile charger. bike phone charger bike phone fast charger. mobaile charger installation bike.",
+   "channel": "Ashish easy solution 1.3M views • 40 min ago...",
+   "duration_sec": 367,
+   "made_for_kids": false
+  }
+ ]
+}

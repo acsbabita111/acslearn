@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-16-3d-printing-purja-kaise-chapa-siddhant",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "x1qUgvWwh8A",
+   "title": "3D Printing Technology क्या है? | 3D Printing Kya Hoti Hai | 3D Printing Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "U94Qg0AIjcA",
+   "title": "Learn 3D Printing(Step by Step)(Hindi)",
+   "channel": "3DPrintingMonk",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "P3bVM3NfWF0",
+   "title": "3D Printing क्या है? | 3D Printer कैसे काम करता है? | पूरी जानकारी हिंदी में",
+   "channel": "Infomax Computer Academy",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "Olic7S0yQRY",
+   "title": "3D Printing Kaise Kare | 3D Printer Basics Explained | Designing to printing",
+   "channel": "Mech Ninja हिंदी ",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "kp1sqwWQK4g",
+   "title": "3D Printer kaise kam karta hai | 3D printer basics | Explained in Hindi",
+   "channel": "Mech Ninja हिंदी ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "fiMoXrTM0SQ",
+   "title": "How Does 3D Printing Works - 3D Animation",
+   "channel": "LifeAda",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "qZSwN4bTixE",
+   "title": "Why Most 3D Printing Businesses fails in India : Hindi",
+   "channel": "3Diest",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "B5wLL5PCZIY",
+   "title": "3D Printing kya hota hai ? | What is 3D Printing ? | Additive Manufacturing [IN HINDI]",
+   "channel": "Technical Sagar",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "ouiPrehipjI",
+   "title": "STOP 🤯 Best 3D Printer in India 2026🔥3D Statue Making Machine🔥3D Printers Under ₹15000 - ₹20000",
+   "channel": "TechRx Zone",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "4wUMaUKQ7JE",
+   "title": "3d Printed Replica, 3d statue with 3d printing & 3d scanning,Full body 3d scanning #3d #3dprinting",
+   "channel": "Rohan_3d",
+   "duration_sec": 375,
+   "made_for_kids": false
+  }
+ ]
+}

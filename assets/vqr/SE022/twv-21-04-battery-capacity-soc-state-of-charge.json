@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-21-04-battery-capacity-soc-state-of-charge",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fc4hM8_eVto",
+   "title": "How to set SOC percentage or Charging percentage of UTL Lithium Battery through SMART BMS #utl",
+   "channel": "Knowledge Blogs Center",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "43pX_c_UtE0",
+   "title": "-Rickshaw की No.1 Battery ⚡ 51V 105Ah Full Review हिंदी में",
+   "channel": "EXNON POWER ",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "cLD3JFMQdHc",
+   "title": "Lithium-ion Battery problem | BMS Reset | E Rickshaw Tech",
+   "channel": "E RICKSHAW TECH",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "33McNxuRMBI",
+   "title": "BATTERY SOC METER PROGRAMMING #diy #charger #voltage #battery",
+   "channel": "Sagar Electro tech",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfos1JyoCfM",
+   "title": "BATTERY SOC INDICATOR CANSOC Lithium Battery Connection A Simple and Safe Method  Full Details Hindi",
+   "channel": "Gopal Teach 4 U",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "oIxx9vlw8To",
+   "title": "AmiciSence Battery Capacity Meter For Lead Acid & lithium battery’s | How To Check Battery Capacity",
+   "channel": "Tanu Superstar",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "oWWWNd4b-pk",
+   "title": "EV Scooty में Battery Capacity Meter कैसे लगाएं?, LCD Battery Capacity Indicator Voltmeter EV Scooty",
+   "channel": "Bike Point Khajauli",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "SPxLkHItdMs",
+   "title": "C-Rating क्या होती है Battery और Cells में | What is C Rating in 18650 3.7 / LiPo Battery | Utsource",
+   "channel": "ScitiveX",
+   "duration_sec": 451,
+   "made_for_kids": false
+  }
+ ]
+}

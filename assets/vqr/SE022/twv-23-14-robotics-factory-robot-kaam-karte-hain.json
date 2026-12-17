@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-14-robotics-factory-robot-kaam-karte-hain",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CDgxnsihDxU",
+   "title": "रोबोट कैसे काम करता है रोबोट के प्रकारHow does the robot work typesof robots artificial intelligence",
+   "channel": "Share Market P To P ",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dj2EUTwHihU",
+   "title": "सफाई से फैक्ट्री तक: रोबोट कर रहे इंसानी काम [Robots That Look Human: Cleaning, Tidying, odd Jobs]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "V2nKAf82ZgM",
+   "title": "🤖 Factory Mein Robot Aur Crane Kaise Kaam Karte Hain? 🏭 | Company Kaise Chalti Hai? |Vigyan trix",
+   "channel": "Vigyan trix",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "9gCUbPF_kq4",
+   "title": "इंसान जैसा रोबोट कैसे बनता है? 🤖 पूरी फैक्ट्री देखकर हैरान रह जाएंगे! | Humanoid Robot Manufacturing",
+   "channel": "Twist Edits Shorts 1M Sub",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "kcqX_19mKw8",
+   "title": "Human Robot कैसे बनता है? 🤖 फैक्ट्री में बनने की पूरी प्रक्रिया | AI Humanoid Robot Explained",
+   "channel": "Sabka Math",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "P0pX3kOaO6Y",
+   "title": "रोबोट कैसे बनाए जाते है ? | How Robots Are Made | How Robots Work In Hindi",
+   "channel": "Prajapati News",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "SvkJ35mxAnc",
+   "title": "चीन का सबसे बड़ा आविष्कार: अब Robot देगा बच्चे को जन्म! | Artificial Womb Technology Explained",
+   "channel": "NDTV India",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "J8hKlDPGcCw",
+   "title": "How to Become a Robotics Engineer with Full Information – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "xO2wEp-qXVY",
+   "title": "CHINA ROBOT ARMY: हजारों Robots की Army बना चुका है चीन! |ABPLIVE",
+   "channel": "ABPLIVE",
+   "duration_sec": 317,
+   "made_for_kids": false
+  }
+ ]
+}

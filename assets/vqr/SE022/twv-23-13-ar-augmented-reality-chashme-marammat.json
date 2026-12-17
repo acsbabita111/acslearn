@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-13-ar-augmented-reality-chashme-marammat",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "K47Fj7mCT44",
+   "title": "चश्मा टेढ़ा हो गया है? सीधा करना सीखें | Fix Crooked Glasses Easy Optical Tips#ChashmaRepair ",
+   "channel": "𝐆 O 𝐔 𝐑 𝐀 𝐕 𝗼𝗽𝘁𝗶𝗰𝘢𝘭s",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "L1m7yLTU77Q",
+   "title": "Fix Smart Glasses Sound Coming Only from one Side (Audio from One Side) | Firebolt Glasses",
+   "channel": "Techsore",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "8dO1e-L7sIE",
+   "title": "How to remove Scratches from Glasses || Scratches ko kaise Nikale?",
+   "channel": "Optical world",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

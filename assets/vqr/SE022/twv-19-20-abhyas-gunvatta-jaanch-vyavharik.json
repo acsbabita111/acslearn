@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-20-abhyas-gunvatta-jaanch-vyavharik",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "H73kjjjF2RE",
+   "title": "Floor Tiles Installation & Quality Inspection | Complete Practical Site Training in Hindi",
+   "channel": "Umesh construction Academy ",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "CWcBbeO__GI",
+   "title": "🚘 Automobile Industry में Quality Inspection के लिए इस्तेमाल होने वाले 10  Measuring Instruments | ",
+   "channel": " Quality inspection GD &T",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "kkJFghICOvA",
+   "title": "Incoming Raw Material Inspection SOP | Raw Material Quality Check Process | QC Inspection in Hindi",
+   "channel": "sumit kumar",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "G0l8-0CS5-c",
+   "title": "Types of Inspection report in hindi",
+   "channel": "AQE trainings",
+   "duration_sec": 413,
+   "made_for_kids": false
+  },
+  {
+   "id": "SYQeVVuQVNE",
+   "title": "QUALITY CONTROL - WHAT IS LAYOUT INSPECTION, VERIFICATION & VALIDATION IN HINDI BY NEERAJ SHUKLA SIR",
+   "channel": "CNC & PLC TRAINING BY KRISHNA AUTOMATION",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "ahhlYIg1fp8",
+   "title": "पाइपिंग ट्रेनिंग कोर्स हिंदी में -15 of 30 पाइप का इंस्पेक्शन (Pipe Inspection)",
+   "channel": "HardHat Engineer हिंदी में",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "qeki_NuSLj8",
+   "title": "Manufacturing aur Quality inspection mein GD&T ka use हिंदी",
+   "channel": "Knowledge official",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "jlOVwVr-o2M",
+   "title": "IQC, IPQC & Final Inspection Explained in Hindi | Quality Inspection Process | Quality Engineering",
+   "channel": "MechMind",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "ES9EBI9yWjM",
+   "title": "🔍 AQL Formula & Chart Explained in Hindi | Garment Inspection Secrets Revealed!",
+   "channel": "Sharma-TextileGyan  ",
+   "duration_sec": 570,
+   "made_for_kids": false
+  },
+  {
+   "id": "GTP4zfudCN4",
+   "title": "Canada Export | Quality Control & Pre-Shipment Inspection in Hindi |  Part 15",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 525,
+   "made_for_kids": false
+  }
+ ]
+}

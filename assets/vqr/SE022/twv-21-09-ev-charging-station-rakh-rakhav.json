@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-21-09-ev-charging-station-rakh-rakhav",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Pal8E5d8gfo",
+   "title": "No Charger? No Problem! Here’s How I Charge Tiago EV Daily #tiagoev #tataev",
+   "channel": "Sunderdeep Singh",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "7GiSMEqycxI",
+   "title": "EV Charging Station Business in India | How to Start + Cost, Earnings & Future Opportunity (2026)",
+   "channel": "Entrepreneur India TV",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "bJ_8bqCUnOk",
+   "title": "EV Charging Station Kaise Khole 2026 | Full Legal Process & Business Setup Guide & Secrets Explained",
+   "channel": "Adv. Karan Bhanushali",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xr5FoGoVn94",
+   "title": "चलता फिरता Ev Car Charger!! Hopcharge!!कितने रूपएँ लगते है?",
+   "channel": "Master Wheels",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "bqlGskriofk",
+   "title": "How to Plan a Road Trip in an EV? | Charging Stations, Route Planning & Pro Tips ft. Tata Harrier EV",
+   "channel": "My Wheel Story",
+   "duration_sec": 521,
+   "made_for_kids": false
+  }
+ ]
+}

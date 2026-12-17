@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-18-06-abhyas-ek-purani-bike-ka-aakalan",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ve_ybeJwpC0",
+   "title": "Second Hand Bike Lene Se Pehle Yeh Galti Mat Karna | Old Bike Tips Hindi",
+   "channel": "Smart Knowledge guru",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "4gi2DYhusz8",
+   "title": "How to buy a old motorcycle || purani bike kharindne se pehle ye check kare #buyoldbike ",
+   "channel": "Bike Gyaan (हिंदी)",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "uxIO6eX1d-o",
+   "title": "How To Check Resale Value Of Any Old Bike, Scooter or Car? | Old Motorcycle / Scooty Buying Tips",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 388,
+   "made_for_kids": false
+  },
+  {
+   "id": "NAJNmyNF5tg",
+   "title": "पुरानी बाइक लेने से पहले ऐसे चेक करें || How to check old bike & motorcycle engine conditions",
+   "channel": "Jtech Update",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "2DVIxHvek7g",
+   "title": "10/15/20 Years Old Bike / Car & Other Vehicle Re-registration rule update | Old Vehicle Registration",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "gYOb_JS-za4",
+   "title": "Sell Your Old Bike or Scooty at the Best Price | Used Bike Selling Tips in Hindi",
+   "channel": "Mk Mototech",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "oC6y9fgj9cs",
+   "title": "1 April E20 Petrol लागू Old Bike में कितना नुकसान जान लो",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "23_4oV5uniU",
+   "title": "Before Selling Any Old Bike, Scooter or Car, You Should Prepare Sale Letter With Vehicle Details",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 404,
+   "made_for_kids": false
+  }
+ ]
+}

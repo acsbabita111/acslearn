@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-17-waranty-grahak-sahi-jaankari-dena",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4dbDJsBngf0",
+   "title": "You Must Know This Warranty Rule Of Your Bike, Car or Scooter | One Mistake & Warranty Finish",
+   "channel": "Adventure with Vinod",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "gYVKUUUIfhg",
+   "title": "🔴 Hero BS6 गाड़ी के ये पार्ट्स वारंटी में आते हैं||Hero 2W वारंटी विवरण",
+   "channel": "gkbikewala",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "n7iCdr03gIo",
+   "title": "होंडा कंपनी बाइक की वारंटी में क्या-क्या पार्ट देती है | Honda bike warranty 10 years | irfan TVS",
+   "channel": "Bs6 bike Repairing",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "udHOAOFnzWU",
+   "title": "Hero bike 5 year warenty ! Hero 2w warenty !hero 2w warranty claim ! hero 2w warranty parts list",
+   "channel": "Hira Bike Point  ",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "ngjDjFHCSik",
+   "title": "MRF Tyre Warranty Explained | Claim Process, Warranty Period & Claim Kaise Kare?",
+   "channel": "Chanchal Tyre Guide ",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "D8W6wpNn43w",
+   "title": "hero bike 5 year warranty  !!two wheeler warranty _ explained",
+   "channel": "Hero surajgarh official",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "dMez0KJBpQ0",
+   "title": "Two Wheeler Warranty 2022 इसका लाभ कैसे उठाये",
+   "channel": "Bike Point By Mintu&Rahul",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "QZB_OCZ5XSU",
+   "title": "Xtreme 125R warranty claim process  bike warranty claim bike owner reality EP 1",
+   "channel": "POPLA ON ROAD",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "N87NENGYTKc",
+   "title": "Bike Warranty Claim Kaise Kare? Ye Galti Ki To Warranty Nahi Milegi! ⚠️ Hero Xtreme 125r",
+   "channel": "POPLA ON ROAD",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "XS1ChqNac4s",
+   "title": "Bike & Scooter Warranty and Non-Warranty Parts | Which Parts Of Bike / Scooty Comes Under Warranty?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 529,
+   "made_for_kids": false
+  }
+ ]
+}

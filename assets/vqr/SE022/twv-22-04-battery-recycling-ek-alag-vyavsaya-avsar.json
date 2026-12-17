@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-22-04-battery-recycling-ek-alag-vyavsaya-avsar",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "K72h1yJ5eUk",
+   "title": "Battery Recycling Business | बैटरी रीसाइक्लिंग बिज़नेस |जीरो इन्वेस्टमेंट कमाए लाखों |",
+   "channel": "Satyam Energy and EV",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "iIQnsf8SPnA",
+   "title": "पुरानी सेल बैटरियों में बंद बेशकीमती माल [Recycling lithium-ion batteries]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "My9qi7qCyq0",
+   "title": "Recycle पुरानी बैटरी खरीदो और बेचो Business Idea  कैसे शुरू करें#oldbattery @AUTOMECHINEINDIA",
+   "channel": "Auto Machine India",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "rCnsbmBxrqo",
+   "title": "Scrap Battery Price Feb 2026 | Purani Battery ka Sahi Rate kaise nikale? | Battery Scrap Business",
+   "channel": "Nikhil Manke",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "32DFGFggHic",
+   "title": "Battery Se Business! 😱 #shorts #battery #business",
+   "channel": "Body Breakdown Hindi",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "oEo1e9K8pUE",
+   "title": "(Hindi Version) बॅटरी रिसायकलिंग व्यवसाय  || Battery Recycling Business",
+   "channel": "MiDi Udyog Vishwa",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "aOnsiA3B9ds",
+   "title": "Old Battery Recycling Business | Battery Scrap से Lead Recovery | Complete Factory Process",
+   "channel": "Vaishali consultancy  ",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "yUMVr96uEx8",
+   "title": "50,000 महिने की कमाई! Battery Scrap से Lead Ingot Factory | 2026 का सबसे Powerful Recycling Business",
+   "channel": "Vaishali consultancy  ",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "QsPm_gewlA0",
+   "title": "battery recycling business in india 2026 | how to start & earn from waste batteries",
+   "channel": "Listen & Learn Hub",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "DcFCGq-X9U8",
+   "title": "How to Start an E-Waste Recycling Business in India | Complete Business Plan | New Business Ideas",
+   "channel": "My Business Launchpad",
+   "duration_sec": 586,
+   "made_for_kids": false
+  }
+ ]
+}

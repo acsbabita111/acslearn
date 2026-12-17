@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-09-digital-twin-asli-vastu-pratilipi",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1R_jodjfdJo",
+   "title": "What is the meaning of Digital Twin in Hindi | Digital Twin ka matlab kya hota hai",
+   "channel": "What Is In Hindi",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "6Ha1qmr_O_w",
+   "title": "India’s First Digital Twin Port | Current Affairs | RAS Current Update | Drishti RAS",
+   "channel": "RAS by Drishti IAS",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "zhDNvgQ6FJo",
+   "title": "जानिए क्या है Digital Twin",
+   "channel": "Lalluram",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "U8TG_2Vk130",
+   "title": "Digital twin technology (in Hindi) | What is a digital twin | Digital twin in car",
+   "channel": "Plotera | Jaipur Property",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "K0LF7chIRPA",
+   "title": "👉AI अब ईंसानो का डिजीटल नकल बनाएगा। Digital Twin Explained In Hindi 🔥",
+   "channel": "Ranjan | AI & Tech Tips",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "_Pdg9PmzA7I",
+   "title": "Digital Twin Explained in Hindi | Kya AI Aapki Digital Copy Bana Sakta Hai?",
+   "channel": "HR EDU TECH",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "SflE2mshPbE",
+   "title": "Digital Twin Technology क्या है? 🤖 असली दुनिया की Digital Copy कैसे काम करती है? | TECHSTUDENTAI",
+   "channel": "TechStudent AI",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "suBWMRVtwgQ",
+   "title": "what is digital twin technology| what is digital twin |digital twin technology in hindi|digital twin",
+   "channel": "RAKTIM SINGH",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "vytCgSFyyH8",
+   "title": "WHAT IS DIGITAL TWIN? HOW DOES WORK IT? IN HINDI",
+   "channel": "SK G RAHAMAN",
+   "duration_sec": 304,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-22-2-hydrogen-fuel-cell-bijli-gaadi-siddhant",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZJ5C_8OCfmU",
+   "title": "Hydrogen Fuel Cell ⚡ How Does It Generate Electricity? | Complete Working Explained in Hindi",
+   "channel": "CAD WITH VANSH — ENGINEERING INSIDE",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "KZS485zeJb4",
+   "title": "भारत की पहली हाइड्रोजन ट्रेन कैसे चलती है? जानिए फ्यूल सेल टेक्नोलॉजी और इसकी खासियत",
+   "channel": "Business Today BAZAAR",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "kWlZHuV8JMI",
+   "title": "Hydrogen Fuel Cell Hindi | What is Hydrogen Fuel Cell | Future Fuel",
+   "channel": "Let's Grow Up हिन्दी",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "TYgsz8asIPQ",
+   "title": "Hydrogen Train कैसे काम करती है? | India की Future Train | Hydrogen Fuel Cell Train Explained",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "nJl7fNg_1Q8",
+   "title": "Hydrogen Fuel Cell कैसे काम करता है? | हाइड्रोजन से बिजली कैसे बनती है? | 3D Animation",
+   "channel": "3D ELECTRONIC TECH ",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "-sKpzPulP5Q",
+   "title": "How to Generate Electricity from Hydrogen Using a Fuel Cell! ⚡🔋",
+   "channel": "Dean Zylman",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bn6_fQGqiJQ",
+   "title": "What is Hydrogen Fuel with Full Information? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6wQC56eLUY",
+   "title": "Hydrogen Fuel Cell Vehicles || Hydrogen Car In India || Hydrogen Fuel Cell Cars How It Works Part -2",
+   "channel": "LifeAda",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "imcJzRmxc6c",
+   "title": "fuel cell | hydrogen fuel cell | fuel cell working | in hindi | electric vehicle | types |animation",
+   "channel": "Mind of Engineer ",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "4RGNMFUkX28",
+   "title": "Hydrogen Solar Panel  - Revolutionizing The Future Of Energy",
+   "channel": "LifeAda",
+   "duration_sec": 449,
+   "made_for_kids": false
+  }
+ ]
+}

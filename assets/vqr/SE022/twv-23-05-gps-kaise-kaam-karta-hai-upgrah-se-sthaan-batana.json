@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-05-gps-kaise-kaam-karta-hai-upgrah-se-sthaan-batana",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DAVEQ7mquCg",
+   "title": "GPS कैसे काम करता है?  | satellite location | gps kaise kam karta hi",
+   "channel": "Iqra-GyanHub",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "zEWYhoxz_2o",
+   "title": "How GPS works? #physics #gps #satellites #storywise #jee #neet #educational #coordinategeometry",
+   "channel": "Storywise",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "-IxOiILq3lQ",
+   "title": "Car Me GPS Lagwane Ke Kya Fayde Hai!! जीपीएस कैसे काम करता है!! GPS वीडिओ",
+   "channel": "The driving school ",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "Li2NpWKhluQ",
+   "title": "GPS कैसे काम करता है | GPS का पूरा सच |",
+   "channel": "SATENDRA Yadav",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "CtVK2WQ0oLA",
+   "title": "GPS कैसे काम करता है? How does GPS work?",
+   "channel": "The Mystica Land",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "ASpKj-eTxUo",
+   "title": "GPS क्या है? | Global Positioning System कैसे काम करता है | GPS Technology Explained",
+   "channel": "FM NEWS",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "n4H634ewGZo",
+   "title": "GPS Explained in Detail 🔥 Location Tracking  Kaise Kaam Karta Hai",
+   "channel": "PC Tech Talk",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "T4d9gyU_Ark",
+   "title": "GPS Kya Hai?  kam kaise karta hai? faide nuksan in Hindi",
+   "channel": "Technical Baazi",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "4M-ucKUynPA",
+   "title": "Google Maps का पूरा खेल, Traffic, GPS और AI कैसे काम करते हैं?",
+   "channel": "KADAK",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "SWhJTRmZ63w",
+   "title": "what is GPS ? GPS क्या है ओर कैसे काम कर्ता है ? [in hindi]",
+   "channel": "TECH.TEBO",
+   "duration_sec": 426,
+   "made_for_kids": false
+  }
+ ]
+}

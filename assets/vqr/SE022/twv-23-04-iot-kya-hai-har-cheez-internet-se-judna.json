@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-04-iot-kya-hai-har-cheez-internet-se-judna",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hjvf4r-0eZc",
+   "title": "Internet of Things (IoT) क्या है? 🤔 आसान भाषा में समझिए | IoT Explained in Hindi",
+   "channel": "Techno Stack",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "QuZVKrK4NFw",
+   "title": "IoT Kya Hota Hai? | Internet of Things Explained with Example #IoT #internetofthings",
+   "channel": "Helper Gogi",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "9tvnsvmqXSM",
+   "title": "🌐 What is IoT in Hindi | IoT Examples in Daily Life | How IoT Works? 🚀 #Shorts #IoT #IoTGyaan",
+   "channel": "IoTGyaan",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "q9l86y2y_-8",
+   "title": "What is Internet of Things in Hindi | Internet of things kya hai",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "peNkYXtjtKs",
+   "title": "What is IoT (Internet of Things)? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "pTn1uVbc0Vo",
+   "title": "Internet of Things (IOT) Explained in Hindi | What is IOT | IOT क्या होता है और कैसे काम करता है",
+   "channel": "Dr. Hemant Mahala Academy ",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "APH6Nrar27w",
+   "title": "Internet Of Things (IOT) Explained in Hindi",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "YJ7M_bG3fAc",
+   "title": "IoT की जानकारी (हिंदी में)| Internet of Things in Hindi| How IoT works?| IoT के उपयोग & Applications",
+   "channel": "RKCL",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "uFotfrJAdZA",
+   "title": "Introduction to Internet of Things in hindi | IoT Basics in Hindi",
+   "channel": "Rk CompuTech",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "lVVr0JYKFVk",
+   "title": "B.Tech in IoT vs IIoT – क्या फर्क है? Internet vs Industrial Internet of Things Deep Comparison",
+   "channel": "CollegeTpoint by Counselling guruji",
+   "duration_sec": 309,
+   "made_for_kids": false
+  }
+ ]
+}

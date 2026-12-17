@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-15-humanoid-robots-marammat-bhavishya-bhoomika",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UuOcLK0f6OQ",
+   "title": "AI Teachers: Kerala में लॉन्च हुई भारत की पहली AI Robot Teacher, जानें क्या हैं खासियतें? | Aaj Tak",
+   "channel": "Aaj Tak",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "dowW8kl9xos",
+   "title": "China Humanoid Robot: अब अकेले नहीं रहेंगे लोग, China का नया AI साथी आया | AI Robot | Latest",
+   "channel": "India News",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "egRepHQejPE",
+   "title": "China Humanoid Robots 2026 | इंसानों जैसे रोबोट कैसे काम करते हैं? | Future Technology Hindi",
+   "channel": "Jayanti Vlogs",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "nad2YQkUqkE",
+   "title": "AI Humanoid Robots को ट्रेन करने के लिए Tamil Nadu की फ़ैक्ट्री में ऐसे होता है काम | (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "fJ6PXOgfdt4",
+   "title": "India Military Robotics: क्या है TARA Robot का सच? भारत की नई Technology पर जानिए पूरी सच्चाई",
+   "channel": "IndoPak Media",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "hvme37qrqs0",
+   "title": "Humanoid Robots: क्या अब रोबोट इंसानों की जगह ले लेंगे? 😱 | Future of AI Robots | NeuroNova",
+   "channel": "NeuroNova",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "9W7KH6LOKkw",
+   "title": "How Robots Are Made || How Robots Work || What Is Robotics || What Is Robots",
+   "channel": "LifeAda",
+   "duration_sec": 531,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-23-yeh-jaanna-kyon-zaroori-asli-saksharta",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZqmSi-NrxHs",
+   "title": "AI का भविष्य 2030: क्या AI इंसानों की जगह लेगा? | Future of AI Explained in Hindi",
+   "channel": "MASTER IMAX",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "7dl1kNgPp4Y",
+   "title": "Top 10 Upcoming Future Technology in Hindi || Top 10 Future Technologies That Will Change Our World",
+   "channel": "Bharatpur Gyan TV",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "vue7P7WGBKE",
+   "title": "2030 की 6 Future Technologies जो दुनिया बदल देंगी | Brain Chip से उड़ती कार तक",
+   "channel": "Khoz X",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "ibspflw6Oro",
+   "title": "AC का युग खत्म? 😱 आ गई 2026 की नई Cooling Technology!",
+   "channel": "Reality Exposed",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "JlafHzI0V1w",
+   "title": "2070 में भारत कैसा होगा? | Future India 2070 Explained in Hindi",
+   "channel": "Digital Technology India ",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "K2bZEfoQLe8",
+   "title": "Tech Predictions For 2026 - 6G, AI, Robots, Neuralink and more...🔥🔥🔥",
+   "channel": "Technical Guruji",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "n2DcS_pACKM",
+   "title": "Top 10 FUTURISTIC Gadgets 2026 | Best Tech Devices & Future Inventions | Hindi",
+   "channel": "Helping Gadgets",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "fCD0xkdE0Ds",
+   "title": "2035 तक दुनिया कैसी होगी? | Future Prediction in Hindi | AI, Jobs, Technology & Life Explained",
+   "channel": "Earn with AI",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "ue7zA4B5PeY",
+   "title": "The Future of Transportation Technology | Amazing Technology Of the Future in hindi",
+   "channel": "Talk Site ",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "y-wqaflIia0",
+   "title": "AGI Explained in Hindi | AI vs Humans After 2026 | Future Technology Documentary",
+   "channel": "PCMBE Facts",
+   "duration_sec": 471,
+   "made_for_kids": false
+  }
+ ]
+}

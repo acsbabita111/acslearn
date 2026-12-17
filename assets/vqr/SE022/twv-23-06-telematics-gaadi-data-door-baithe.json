@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-06-telematics-gaadi-data-door-baithe",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "G5fuMZkmmxg",
+   "title": "Telematics | Telematics in hindi | Automobile Industry मैं Internet का परभाव",
+   "channel": "Technical Fact of India",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "62TqjfDXHfA",
+   "title": "What Is Telematics / How It Works Explained",
+   "channel": "Micro Mind",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "-G_RJkOyqVs",
+   "title": "Truck Top 5 GPS Devices: Fleet Control और Profit | Best Telematics Devices 2025 #truckdrivers",
+   "channel": "Truck Junction",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "_jdMeAAm6oo",
+   "title": "What is Telematics ? Telematics explained in 3 minutes.",
+   "channel": "AIQ Connect Private Limited",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ms0iqyEwUl8",
+   "title": "Free GPS device car insurance ke sath | ICICI | Telematics device | IL ASSIST | Installation | CarIQ",
+   "channel": "Rtx",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "-DCWz_Qn1OU",
+   "title": "What is Vehicle Telematics Technology?( In Hindi )",
+   "channel": "AllinOne",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "oT-NfG7jOGo",
+   "title": "Tata ka Fleetedge gps Telematics GPS Offline Problem GPS Location नहीं आ रही सही Solution Tata Truck",
+   "channel": "Ranjit Kumar Tech",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "gWeWz6K16jI",
+   "title": "Mahindra iMAXX Telematics — Your Partner in Prosperity.",
+   "channel": "Mahindra Truck and Bus",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "RXmjlFIknYc",
+   "title": "Tata Telematics Hindi film (mangorange productions)",
+   "channel": "Mangorange Productions",
+   "duration_sec": 365,
+   "made_for_kids": false
+  }
+ ]
+}

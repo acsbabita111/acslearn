@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-22-3-sodium-ion-solid-state-battery-agli-peedhi",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vYMVRLDsHoU",
+   "title": "सॉलिड स्टेट बैटरी इतनी दमदार क्यों है [Promising: the German wonder battery]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "024PcjavLLM",
+   "title": "बैटरी कैसे काम करती है? 200 साल का सफर | Lithium-Ion Battery Explained | #shorts #shortfeed #battery",
+   "channel": "NextInov",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "x2nL26pwSLk",
+   "title": "Kya Solid State Battery⚡Li-ion se Acchi hai? 🙄Kya Yeah future m Li-ion ko replace kardegi 🤔",
+   "channel": "Electric Motorcycle India",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gh3d7Y0j4eI",
+   "title": "BYD SHOCKED THE WORLD WITH Ev battery with 25 Yrs life 😱",
+   "channel": "EV Gyan",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xq_BrtVE8WI",
+   "title": "Lithium-Ion के बाद क्या? 🛑 Sodium-Ion vs Solid-State Battery का सच! | Future EV Technology 2026",
+   "channel": "Kumbhar Sir | Battery & EV Technology",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "RtO9Y0FyIY4",
+   "title": "Sodium Ion Battery Explained: Next EV Revolution? | Reliance, KPIT & Battery Stocks",
+   "channel": "Stock Market Education by Mukul Agrawal",
+   "duration_sec": 475,
+   "made_for_kids": false
+  },
+  {
+   "id": "DwH7ggYQ-O8",
+   "title": "Sodium Ion Battery Vs Lithium Battery | Sodium New Technology | Lithium old Technology |Best Battery",
+   "channel": "Microwave Nagal",
+   "duration_sec": 429,
+   "made_for_kids": false
+  }
+ ]
+}

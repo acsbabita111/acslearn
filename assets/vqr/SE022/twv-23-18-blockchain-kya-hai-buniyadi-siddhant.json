@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-18-blockchain-kya-hai-buniyadi-siddhant",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kKf1_RFi84o",
+   "title": "ब्लॉकचैन टेक्नोलॉजी क्या है? What is Blockchain Technology? Explained in Simple Words",
+   "channel": "Zee News",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "aEX8eA5lgZ4",
+   "title": "Blockchain क्या हैं | Crypto Investment | Sagar Sinha Clips | Sumit Gupta |",
+   "channel": "Sagar Sinha Podcast Clips",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "qBpBrgP02CM",
+   "title": "Blockchain क्या है और कैसे काम करता है? || Crypto Currency Block Chain || #bitcoin",
+   "channel": "Knowledge Sathi",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "lvymIh8rs5U",
+   "title": "Cryptocurrency, Digital Currency, Digital Wallet और Blockchain क्या हैं, हमसे कैसे जुड़ी हैं? (BBC)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "_dKvHE3CuYU",
+   "title": "Blockchain kya hai | How Blockchain works| What is Blockchain Explained in Hindi #blockchain ",
+   "channel": "Earn With Pawan ",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "lPnmCxdZQYQ",
+   "title": "ब्लॉकचेन क्या है? (Blockchain explained in Hindi)",
+   "channel": "Kalateet Kaushal",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "RaQKTgGyyyo",
+   "title": "What is Blockchain and How It Works? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "RRMzEhkULDM",
+   "title": "What is Blockchain ? - Most Powerful Technology (Explained)",
+   "channel": "Technical Sagar",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "YJyXfjbBmc8",
+   "title": "All about Blockchain | Simply Explained",
+   "channel": "Apna College",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "EKfQEz508DA",
+   "title": "What is Blockchain Technology in Hindi | Technology behind Bitcoin ?",
+   "channel": "Perfect Computer Engineer",
+   "duration_sec": 538,
+   "made_for_kids": false
+  }
+ ]
+}

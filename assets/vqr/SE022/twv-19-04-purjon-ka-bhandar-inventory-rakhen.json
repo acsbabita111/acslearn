@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-04-purjon-ka-bhandar-inventory-rakhen",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9SE529Zz9dU",
+   "title": "How to Maintain Inventory in Store. (जानिए )Auto spare parts Finding process .Inventory manegement .",
+   "channel": "Auto Machine India",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "w1NqLp0AbkE",
+   "title": "Auto Spare parts Inventory management in hindi। ऑटो स्पेयर पार्ट को कैसे अलग-अलग रखें जानिए।3Banefit",
+   "channel": "Auto Machine India",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "naGC8E4IB5A",
+   "title": "Hotel में Spare Parts का Stock कैसे Manage करें? 🔧 | Inventory Control & Management in Hindi",
+   "channel": "Dheeraj OP electrician744",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "KtDWplw8Z-k",
+   "title": "Auto spare parts software कैसे इस्तेमाल करें l मैं कौन सा सॉफ्टवेयर यूज़ करता हूं जानिए #Inventory",
+   "channel": "Auto Machine India",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "lav-tP9bLyI",
+   "title": "Stock Manage in Excel | Inventory Management Spreadsheet | How to manage stock",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "37UENyhQcec",
+   "title": "ट्रैक्टर के स्पेयर पार्ट्स की दुकान कैसे खोलें? | How To Start Tractor Spare Parts Shop Business",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "afMOEICjkhI",
+   "title": "Stock Management Sheet in Excel | एक्सेल में स्टॉक मेंटेन करना सीखे",
+   "channel": "Simple Tutorials",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "yTXye8t0K1Q",
+   "title": "Bike Parts Business- स्पेयर पार्ट्स कि दुकान कैसे खोलें 🤔 | Motorcycle Parts Wholesale Business |",
+   "channel": "Vishu Automotive",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "xaLO-WQ2VXw",
+   "title": "ट्रक के स्पेयर पार्ट्स की दुकान कैसे खोलें | How to Start Truck Spare Parts Business in India | ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "EuDtKzvGFGk",
+   "title": "ऑटोमोबाइल स्पेयर पार्ट्स शॉप कैसे खोलें ? | Automobile spare parts shop kaise kholen ",
+   "channel": "Kishan Patwa",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

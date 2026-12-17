@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-20-09-immobilizer-system-kaam-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IzsF72TkAzo",
+   "title": "Engine Immobilizer kya hota hai | Anti Theft Device | Engine immobilizer system in hindi",
+   "channel": "Plotera | Jaipur Property",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gp6RwMRhdtY",
+   "title": "Immobilizer issue, Starting problem Maruti Suzuki Ritz,wagon R, बिना scaning problam 5 mint में solf",
+   "channel": "Car AC Mechanic Faridabad Charan Singh",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "XuqdjldmpKI",
+   "title": "Immobiliser कैसे काम करता है ? | What to do if Car key is Lost | immobilizer programming Explained",
+   "channel": "Onroad with Sumit",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "To_gRnbdEBA",
+   "title": "Red Light Blinking In Car After Locking ~ Immobilizer In Car ~ In Hindi ~ @raviautotech",
+   "channel": "Auto Tech with Ravi",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "QKwiTOfZNTM",
+   "title": "What is Car Immobilizer System in Hindi",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "a73octdJYxA",
+   "title": "Immobilizer explained in hindi",
+   "channel": "BHOLA MechTech",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "3AuLp_Y_ebs",
+   "title": "Car key programming || immobilizer programming",
+   "channel": "MasterMind Tech",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "GhXN4xywcBE",
+   "title": "Toyota Innova Engine Starting Trouble | Immobilizer System Error Toyota Innova",
+   "channel": "Technical Auto tech",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "wPqzZcMGB8M",
+   "title": "Engine Immobilizer क्या होता है🤔| Brezza 2022 Anti Theft System😎|  Explain Engine immobilizer System",
+   "channel": "PRG VLOGS",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "fjHWD6WYymw",
+   "title": "Engine Immobilizer Kya Hota Hai ? || Anti Theft System Of Tiago || आखिर क्या काम है इसका",
+   "channel": "Shriyash Mohokar",
+   "duration_sec": 352,
+   "made_for_kids": false
+  }
+ ]
+}

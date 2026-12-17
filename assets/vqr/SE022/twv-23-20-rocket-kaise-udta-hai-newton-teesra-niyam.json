@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-20-rocket-kaise-udta-hai-newton-teesra-niyam",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Zh5ls2JKda4",
+   "title": "रॉकेट कैसे उड़ता है | rocket launch kaise hota hai | rocket kaise udta hai ~ Chandrayaan 3",
+   "channel": "Let's Play Science",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "gmu_HHND1QA",
+   "title": "Rocket कैसे उड़ता है यह कैसे काम करता है | Science & Technology",
+   "channel": "Daily Trending News",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "5ZnktRchoPE",
+   "title": "रॉकेट कैसे उड़ता है? 🚀 | पूरा साइंस आसान भाषा में | Rocket कैसे काम करता है? 🤯 3D में पूरा Explain ",
+   "channel": "aki catch",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "_zFy9YXL3vs",
+   "title": "जानिए पृथ्वी से रॉकेट और अंतरिक्ष यान अंतरिक्ष में कैसे जाता है? How Spacecraft Goes Earth To Space",
+   "channel": "Politics Hulchul",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "G-khVVh6cI8",
+   "title": "Rocket कैसे उड़ता है और काम कैसे करता है | Knowledge About Rocket",
+   "channel": "Politics Hulchul",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "MfLkTuZdSPw",
+   "title": "रॉकेट क्या होता है, यह कैसे उड़ता है और रॉकेट के उपयोग से संबंधित सवालों के जवाब जानेंगे ?#रॉकेट",
+   "channel": "Rahasya Tv Bharat ",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "OqUTe8l4CWM",
+   "title": "रॉकेट हवा में कैसे उड़ता है? 🚀 ऑर्बिट में जाकर क्या करता है | Rocket Science in Hindi",
+   "channel": "Vijayfactlab",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "ez4dVJk9i0U",
+   "title": "🚀 रॉकेट अंतरिक्ष में कैसे जाता है? पूरी Rocket Science समझिए | धरती से Space तक",
+   "channel": "👽 खुराफाती दुनिया 🤯",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "uLZUHpm_llg",
+   "title": "रॉकेट अंतरिक्ष में कैसे जाता है? 🚀 | Rocket कैसे उड़ता है? | Space Science for Kids in Hindi",
+   "channel": "मस्ती 3D Kids",
+   "duration_sec": 188,
+   "made_for_kids": true
+  },
+  {
+   "id": "CVrfu78icyo",
+   "title": "रॉकेट बिना पंखों के कैसे उड़ता है? 😱 इसकी  Speed जानकर हैरान रह जाओगे! 🚀 #shorts #shortsfeed",
+   "channel": "AI Gyan Explore\n\n",
+   "duration_sec": 131,
+   "made_for_kids": false
+  }
+ ]
+}

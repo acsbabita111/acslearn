@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-21-10-abhyas-advanced-battery-yantron-istemaal",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WzSN4zYSTog",
+   "title": "T400 के कमांड से रिले चेक करें | Best Scanner For Bike Machanic | #t400 #obd #tools #testing #device",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "tDU7X0GsUG4",
+   "title": "हर मैकेनिक कि पहली पसंद 👍 Battery Tester Working 6205896943 चार्जर बैटरी दोनों चेक #battery #tester",
+   "channel": "Ulfat Ansari Vlogs",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "2OAVWAaZaEI",
+   "title": "EV Diagnostic Tool की पूरी जानकारी | Best EV Scanner & Battery Diagnostic Machine 2026",
+   "channel": "Hi-Tech Automotive Skills Development Academy ",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZOWbU8uhgsA",
+   "title": "How to check BATTERY HEALTH of any EV car",
+   "channel": "Tech Mind",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tt_j4_tAvKQ",
+   "title": "EV High voltage Battery Testing Tool ",
+   "channel": "Garage guruji",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ruo0K9JDyCU",
+   "title": "|| TATA NEXON EV MAX || CONTROL UNIT AND BATTERY BANK || MOTOR & DC WIRING ||",
+   "channel": "Techno Perry",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "C1A3BSatipU",
+   "title": "EV High Voltage Battery (SOH) % Testing TATA On Autel ",
+   "channel": "Technical Auto tech",
+   "duration_sec": 534,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-08-drone-inspection-bade-karkhanon-istemaal",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gs6qVuMBkUk",
+   "title": "Drone in Mining | Total Station / DGPS Survey Vs Drone in Mining | Hindi | Video-2",
+   "channel": "The Drone Expert",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "AYvhtQdAajY",
+   "title": "Multi-Rotor Drones Explained in Hindi",
+   "channel": "Suraj Robo Labs Pvt. Ltd.",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "KFopvvHXv28",
+   "title": "ड्रोन कैसे बनता है? | Factory Stories with AI | How a Drone Is Made #howto",
+   "channel": "Factory Stories with AI",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "3MJYkhKWIVk",
+   "title": "EXPENSIVE DRONE VS CHEAP DRONE !",
+   "channel": "Onespot Tech",
+   "duration_sec": 552,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pf-QrLLLgGk",
+   "title": "स्विच यूएवी को क्या खास बनाता है? Switch UAV Hybrid Tactical Drone | VTOL Drone",
+   "channel": "Technical Astra",
+   "duration_sec": 329,
+   "made_for_kids": false
+  }
+ ]
+}

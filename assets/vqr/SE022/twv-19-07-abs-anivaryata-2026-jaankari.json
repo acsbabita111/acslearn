@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-07-abs-anivaryata-2026-jaankari",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "U1zpOOzTmAc",
+   "title": "1. Ab Har 100cc Bike & Scooty Mein ABS Aur 2 Helmets Compulsory? #shorts #facts",
+   "channel": "SecretScience",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "y1S2cLZfn_E",
+   "title": "Why Did Two-Wheeler Stocks Crash Today? New ABS & 2-Helmet Safety Rules | Anil Singhvi",
+   "channel": "Zee Business",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "0kkj8k5s5Ns",
+   "title": "Road Safety Rules: सरकार ने लिया अहम फैसला! टू व्हीलर में Anti Lock Braking System अनिवार्य | ABS",
+   "channel": "Dainik Jagran - दैनिक जागरण",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "QuRyVONX0cg",
+   "title": "सभी बाइक में ABS कब से मिलेगा - 2026 ABS Update All Bikes || New Bike Rules in India Explained!",
+   "channel": "Motoverse India",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "yOZv8BCTmbY",
+   "title": "No ABS, No Ride from 2026! | Govt of India’s New Two-Wheeler Safety Rules | Explained in Hindi",
+   "channel": "KnowSphere",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "XBz_4W97iOI",
+   "title": "अगर घर में बाइक-स्कूटी है तो हो जाएं सावधान 1 जुलाई 2026 से नए नियम |Traffic Rules 2026 | ",
+   "channel": "Marwad Update ",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}

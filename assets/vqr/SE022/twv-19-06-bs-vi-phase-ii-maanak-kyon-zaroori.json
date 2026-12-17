@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-06-bs-vi-phase-ii-maanak-kyon-zaroori",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8mqGBQtkV0c",
+   "title": "New TATA LPT 1616 FE | OBD2 BS6 PHASE 2 | Detailed Hindi Review #TataMotors",
+   "channel": "Usha Ki Kiran",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "f5BAJg7iFV0",
+   "title": "BS 6 PHASE 2 kya hai || RDE norms kya hai || New rules for car pollution || Gear institute",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "t6f49oeuMPI",
+   "title": "2023 Bajaj Pulsar 150cc Fi-Engine Bs6 Phase 2 OBD Engine -- Complete Detail 🤩 Loan, Price, Features🔥",
+   "channel": "Abhishek Automotive",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "VJSiN67TjXA",
+   "title": "New ECU कैसे डाले bajaj pulsar 125 bs6 में bajaj OBD scanner machine के माध्यम से l new ECU install.",
+   "channel": "Sk bike Technical...",
+   "duration_sec": 417,
+   "made_for_kids": true
+  },
+  {
+   "id": "-hHR035Jpd4",
+   "title": "Ashok Leyland Boss 1915 HB BS6 OBD 2 Full Details Hindi Review | Ashok Leyland New Boss Truck Series",
+   "channel": "Techman Suresh",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "N_9RwfRlvFw",
+   "title": "2023 New Model Hero Glamour Xtec Bs6 Phase 2 OBD With New Updated Features Details Review In Hindi",
+   "channel": "kumar Sangam",
+   "duration_sec": 421,
+   "made_for_kids": false
+  }
+ ]
+}

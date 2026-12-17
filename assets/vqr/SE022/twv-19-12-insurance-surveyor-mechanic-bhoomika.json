@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-12-insurance-surveyor-mechanic-bhoomika",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "KeWiK9B23Mc",
+   "title": "Insurance Claim के बाद Surveyor क्या करता है? | General Insurance",
+   "channel": "Insurance with Akash",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "SQnNbN9mLYY",
+   "title": "surveyor ने insurance claim मैं कौन कौन से पार्ट पास किए ! कैसे पता करें damage parts की list !",
+   "channel": "Tech & Insurance Informer",
+   "duration_sec": 541,
+   "made_for_kids": false
+  },
+  {
+   "id": "6OgeSzoJBA0",
+   "title": "Surveyor ने Motor Insurance Claim कम कर दिया? रिपोर्ट को चुनौती कैसे दें",
+   "channel": "Vidhan ka Gyan",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "bQTmwPGPgkU",
+   "title": "Surveyor और Inspector की Role क्या है?|Cargo Inspection & Survey Process|Shipping Logistics in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 504,
+   "made_for_kids": false
+  }
+ ]
+}

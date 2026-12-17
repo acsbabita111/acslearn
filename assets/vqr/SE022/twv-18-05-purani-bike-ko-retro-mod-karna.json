@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-18-05-purani-bike-ko-retro-mod-karna",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "na3seExkqjw",
+   "title": "2027 Yamaha Classic 125cc 🔥 Retro Look और शानदार Style! 😱 क्या Yamaha करेगी बड़ा धमाका?",
+   "channel": "Autos Circle",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "rY3C-O_TZ4w",
+   "title": "Upcoming Retro-Style Bikes FT: Kawasaki W230, Bonneville 400, Ronin Cafe Racer...",
+   "channel": "KSN TALKS",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "C-pT5CzaCxc",
+   "title": "Kawasaki W175 vs Royal Enfield Hunter 350 | Retro Bikes Ki Jung | Performance And Mileage Compared",
+   "channel": "BikeDekho",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "9DlqkZRfBh8",
+   "title": "7 Best NEO-RETRO Bikes",
+   "channel": "Bike Chronicles Of India",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "pFvfSXVLan4",
+   "title": "8 Upcoming Retro Bikes 2026 - Continental GT 450, Bonneville 400, Rebel 300, & More...",
+   "channel": "KSN TALKS",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z75TDogDGCc",
+   "title": "2026 Keeway SR125 पुरानी यादें ताजा कर देगी ये Bike On Road Price All Features Mileage Exhaust Sound",
+   "channel": "Universal Bike Knowledge",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "3LTjL7iq5Zo",
+   "title": "Retro Bike Keeway SR125 Latest Model Review Price Features Mileage Worth Buying Or Not ?",
+   "channel": "Universal Bike Knowledge",
+   "duration_sec": 381,
+   "made_for_kids": false
+  }
+ ]
+}

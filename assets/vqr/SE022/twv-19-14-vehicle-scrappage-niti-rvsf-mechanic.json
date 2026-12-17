@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-19-14-vehicle-scrappage-niti-rvsf-mechanic",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "p3jwnzX0rBc",
+   "title": "Car Scrapping Benefits: पुरानी कार को स्क्रैप कराने का कितना मिलेगा पैसा, जानें पूरी Scrap Policy",
+   "channel": "News Nation",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "NvjsLe2Dro0",
+   "title": "New Vehicle Scrapping Policy: कबाड़ गाड़ी से होगा फायदा, जानिए कैसे सस्ती मिलेगी नई कार?",
+   "channel": "NDTV India",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "8MWYcNPApQs",
+   "title": "Vehicle Scrappage Policy: जानिए इस नई स्क्रैपिंग पॉलिसी से जुड़ी खास बातें",
+   "channel": "Live Hindustan",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "UuqvUlN8SLg",
+   "title": "How to Apply Online for Vehicle Scrapping?",
+   "channel": "SRI RVSF",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "1xtMNnliVDc",
+   "title": "PM Modi ने लॉन्च की Vehicle Scrappage Policy, जानें क्या हैं इसके फायदे ? | वनइंडिया हिंदी",
+   "channel": "Oneindia Hindi | वनइंडिया हिंदी",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "8w3v0qLrweo",
+   "title": "CARS24 Scrapping My Experience | Pickup & Inspection Process Explained 🚗ये नहीं किया तो नुकसान होगा",
+   "channel": "Manish Auto Garage",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "AkLUpzT65us",
+   "title": "क्या है Vehicle Scrapping Policy ? पुरानी Car, Auto, Bike के लिए मिलेंगे पैसे, करना होगा ये काम  ?",
+   "channel": "LokmatHindi",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "l9l_ua-t6T8",
+   "title": "Old Cars banned in India | Scrappage Policy Benefits Explained in Hindi",
+   "channel": "EV Hindi",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "N245FZNQ9rA",
+   "title": "15/20 साल की गाड़ी घर बैठे Scrap कराओ! 🚗 पाओ Tax Benefit और बहुत सारे फायदे | Vehicle Scrappage 2026",
+   "channel": "Technical Alokji",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "sZrPp7-88LU",
+   "title": "New Vehicle Scrappage Policy Details | Benefits | Rules Explained | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

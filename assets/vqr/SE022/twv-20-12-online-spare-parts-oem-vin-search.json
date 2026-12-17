@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-20-12-online-spare-parts-oem-vin-search",
+ "language": "hi",
+ "checked_on": "2026-12-18",
+ "expires_on": "2027-01-17",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "equev9tNKSw",
+   "title": "I Bought Bike Parts from E-Auto – Worth It or Scam? 😱”",
+   "channel": "The Indian Workshop",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "-3-r_e1P4sw",
+   "title": "Bike parts business mein investment kaise karen! कितने पैसों से पार्ट्स की शॉप ओपन करें",
+   "channel": "Shri Mahadev Traders ",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "1j9lQNLAvwA",
+   "title": "Honda Genuine Parts Online | Part on Wheels | Reality Check | CB Shine 125 Original Parts Online",
+   "channel": "Sanjay Hindi Tech",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "kTEmtwSrBCQ",
+   "title": "bike all parts list || सभी बाइक के पार्ट्स कहा से खरीदे डिस्काउंट में || all Bike parts Buy",
+   "channel": "Bunty Auto Repair",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "5_5OfeKjoCI",
+   "title": "TVS Victor के Genuine Parts Official Website से कैसे ऑर्डर करें? | Full Guide 2025😎",
+   "channel": "Brainwave Tech",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "BGAndG4GWkc",
+   "title": "Bajaj genuine parts online in India | 99rpm say kaise order kare| Bajaj spare parts online shopping|",
+   "channel": "Technical Life",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "iRo-JLHaoeA",
+   "title": "Bike Spare Parts Shop Business Reality | बाइक पार्ट्स की दुकान खोलने से पहले सच्चाई जान लो",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "L3IkzHyn5lU",
+   "title": "Bike spare parts Karol Bagh, Delhi || Bike spare part wholesale market, Delhi ",
+   "channel": "INFINITY VLOGS",
+   "duration_sec": 595,
+   "made_for_kids": false
+  }
+ ]
+}
