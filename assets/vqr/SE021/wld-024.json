@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-024",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jdoiwtnLWg8",
+   "title": "Welding Tools And Accessories | Best Welding Ideas | Magnetic Clamp | Magnetic Welding Holder",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "lWkZppgL4fM",
+   "title": "Welding Earth clamp,Welding Earthing Cable Clamp / How to Make A Earth Clamp ‎@CreativeToolMistry",
+   "channel": "sewak al ss",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "kuwMUNh6Qgk",
+   "title": "Welding Cable/ Electrode Holder/ Earth Clamp Full Details  by Vijay sir | Make It Easy Skills",
+   "channel": "Make It Easy Skills-Best Platform (ITI)",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "BGaO1WZtqyw",
+   "title": "ground welding clamp assembly|earthing kaise banaye हिंदी में सीखें💯#cpnishad#groundweldingclamp#mek",
+   "channel": "Cpnishad Tig Arc Welding Tips",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "OmjYT2SOHZA",
+   "title": "Unboxing & Testing ESAB 200i Welding Machine | Best MAG, MMA And Gasless Welding Machine, ESAB",
+   "channel": "Creative Shivaji",
+   "duration_sec": 549,
+   "made_for_kids": false
+  }
+ ]
+}

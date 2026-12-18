@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-010",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wKNfZnmsP74",
+   "title": "First Aid in Hindi [Complete Guide] प्राथमिक चिकित्सा की पूरी जानकारी @ITIandcitsweldertrade",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "Pld0B9vJ08o",
+   "title": "Welding Safety In Hindi || Welding Hazards || Welding Precautions || What Is Welding || Safety Af",
+   "channel": "Khan Safety",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "22nyqAclWU0",
+   "title": "प्राथमिक उपचार in Hindi।First Aid. /Home training by the world of welding -chandan Kumar Laxkar",
+   "channel": "GTS Centre",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "CtITIq2kC6g",
+   "title": "First Aid tips\n(Video in Hindi)",
+   "channel": "KAMALJIT SINGH GILL",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "_RIGThyn-2Y",
+   "title": "First Aid Box Inspection Kaise Kare | How to Inspect First Aid Box | First Aid Kit Inspection",
+   "channel": "Safety Jankari",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

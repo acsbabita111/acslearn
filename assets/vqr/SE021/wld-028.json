@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-028",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LCn0TNu7puw",
+   "title": "एंगल ग्राइंडर सेफ्टी के नियम | Angle Grinder Safety in Hindi",
+   "channel": "Construction Safety Community",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "osnwLChWRFw",
+   "title": "Today Morning Safety Training | Grinder Machine RPM Inspection Checklist.",
+   "channel": "LIVE SAFETY 262",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "cWI8enz2ON4",
+   "title": "Grinding Work Safety: Essential Tips for a Secure Workspace",
+   "channel": "Safety Course Gyan",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "sBv2ErS3YX0",
+   "title": "Angle grinder, Chalane ka Sahi tarika all electrician and plumber #shorts #short",
+   "channel": "electric science trick short",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "pS0b5GF2WW8",
+   "title": "How to do Engle Grinder Safety Inspection? #grinder #aramco #powertools Copy from Safety with Junaid",
+   "channel": "Sabbir Bin Mostafa ",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "P-MyTynIs5A",
+   "title": "एंगल ग्राइंडर चलाना सीखे सुरक्षा के साथ | how to use angle grinder | Grinder Using Safety Tips",
+   "channel": "Technical Arora Ji ",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "bo1vYmiWQko",
+   "title": "Grinding Safety in Hindi | Grinding Machine Safety Inspection | Grinding  Hazard  and Precautions",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "RE2ILLvSCJs",
+   "title": "Professional Angle Grinder | Angle Grinder Tutorial | Best Angle Grinder In India",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "UjcQ-L38X38",
+   "title": "Angle Grinder Safety in Hindi | ग्राइंडर चलाते समय ये गलतियाँ न करें! #construction #site #safety ",
+   "channel": "Hse Biru Kumar",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xtio_iJp2rY",
+   "title": "एंगल ग्राइंडर का सही इस्तेमाल करना सीखें | angle grinder wheel type | angle grinder safety  | Inte",
+   "channel": "Mechanical Technician",
+   "duration_sec": 564,
+   "made_for_kids": false
+  }
+ ]
+}

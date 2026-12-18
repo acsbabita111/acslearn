@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-07-l11-l15-bada-karkhana-lambi-daud",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2Pxq3zq0l50",
+   "title": "सभी Bike के SpareParts ख़रीदे सीधा Factory से 🏍️ Two wheeler spare parts business | Bike indicator",
+   "channel": "Mahatam Business idea",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "xazuqODEsOY",
+   "title": "फ्री में शुरू करो ? रोज 3000-5000 कमाओ ? सिद्धा कंपनी लेके जाएगी माल? New Business Ideas 2027 !",
+   "channel": "The IndianS Tech",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "xaV0Y3fWLUs",
+   "title": "How to Start Electric Two Wheeler Manufacturing Business | Industrial Tour",
+   "channel": "Entrepreneur India TV",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "8Bc1xbNNG5A",
+   "title": "Vehicle Finance कैसे करें | 2 Wheeler 4 Wheeler | Company , AFC,Registration, Process & Ideas | CADS",
+   "channel": "CADeepankarSamaddar - Business Coach",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "uG-mb5tSqOQ",
+   "title": "Bike Bechkar Nahi, Isse Hota Hai Asli Profit | Two Wheeler Business Model 🏍️",
+   "channel": "Biz Formula",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "KqRK2AzXYhg",
+   "title": "E-scooty agency kaise open kare||e-scooter showroom|| Electric two wheeler Industry business||#ebike",
+   "channel": "Future Business Ideas",
+   "duration_sec": 549,
+   "made_for_kids": false
+  },
+  {
+   "id": "9dd1FsfHZdk",
+   "title": "Three Wheeler ऑटो पार्ट्स फैक्ट्री रेट पर⚡ E-Rickshaw Parts Wholesale Market Delhi🔥 बिजनेस शुरू करें",
+   "channel": "Mahatam Business idea",
+   "duration_sec": 422,
+   "made_for_kids": false
+  }
+ ]
+}

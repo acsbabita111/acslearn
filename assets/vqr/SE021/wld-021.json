@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-021",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WBpjfQqGhOc",
+   "title": "Difference Between Transformer And Rectifier Welding Machine #weldingmachine",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "sLZs_3U_iKs",
+   "title": "Inside an ARC Welder: How Stick Welders Work (Transformer vs Inverter Explained)",
+   "channel": "cagmito76 ",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "G8oslKvqglE",
+   "title": "IGBT Inverter Vs Mosfet Inverter कौन सबसे बेस्ट हैं सच जान लो 😊😊😱😱",
+   "channel": "Dubey Ji ka Battery Solar ",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "lpalZD2e9iM",
+   "title": "How To Fix An OC Light Inverter Welding Machine In Hindi/Urdu",
+   "channel": "Shine Transformers",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "FT8ogE_rnIE",
+   "title": "Welding Transformer Vs Invertor Welding Machine - Old Technology Vs New Technology |",
+   "channel": "Machine wala",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "QOPAwqDSUmU",
+   "title": "Welding Machine कौन सी लें || Copper vs Aluminium || Inverter या Transformer || पूरी जानकारी ||",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "EACIx8eXQDM",
+   "title": "₹3800 में 200 Amp Welding Machine! सच या झूठ? Shakti ARC 200N Welding Machine Real Test",
+   "channel": "Tanu Superstar",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "KSz8cLeLsnk",
+   "title": "Welding Transformer vs Rectifier vs Inverter 🔥 कौन सी Welding Machine सबसे Best है? | Ful Comparison",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "J2qemOkWtPo",
+   "title": "Make safe electric welding machine at home अब कुछ भी वेल्डिंग करें घर पे ही जुगाड़ वेल्डिंग का",
+   "channel": "Maha Experiments",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "LrBGMTN1CF8",
+   "title": "IGBT Tig Welding Machine | igbt mosfat kya hota hai",
+   "channel": "R hussain K",
+   "duration_sec": 450,
+   "made_for_kids": false
+  }
+ ]
+}

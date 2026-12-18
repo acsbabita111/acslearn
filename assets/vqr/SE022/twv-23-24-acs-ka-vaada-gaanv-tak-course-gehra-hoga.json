@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-23-24-acs-ka-vaada-gaanv-tak-course-gehra-hoga",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_oU8UHWoUVc",
+   "title": "EV Training, Bike Repair Training, टू व्हीलर पार्ट्स ओपन करे और फिट करे",
+   "channel": "JustAuto Solutions Pvt Ltd",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "wZXj5DQIPtI",
+   "title": "ITI Mechanic Two & Three Wheeler Trade Full Details 2026 | Course, Syllabus, Salary, Jobs & Career",
+   "channel": "Engineer X",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "WvdmSgEu-10",
+   "title": "Two Wheeler Mechanic: Shweta's Success Story: (Hindi) | टू व्हीलर मैकेनिक: श्वेता की सफलता की कहानी",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "FG5CIXgbvdA",
+   "title": "ITI Mechanic Two & Three Wheeler Trade 2026 🛵🏍️ | Course, Salary, Jobs & Career Guide |",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 397,
+   "made_for_kids": false
+  }
+ ]
+}

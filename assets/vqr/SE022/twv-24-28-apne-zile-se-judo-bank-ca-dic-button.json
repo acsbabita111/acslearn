@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-28-apne-zile-se-judo-bank-ca-dic-button",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hGShb5wFRFQ",
+   "title": "DIC - जिला उद्योग केंद्र  - District Industries Centre explained in hindi",
+   "channel": "Ajay Kumar Insights",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "ySbOphtkZ_g",
+   "title": "जिला उद्योग केंद्र से लोन कैसे ले | district industries centre loan scheme | jila udyog kendra | ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "s44-REIXCis",
+   "title": "The District Industries Centers (DICs) | Class 11 Business Studies Chapter 9 |",
+   "channel": "Magnet Brains",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "a3reAzaCWUY",
+   "title": "जिला उद्योग केंद्र से लोन कैसे ले | district industries centre loan scheme | jila udyog kendra",
+   "channel": "Kishan Patwa",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "D1CjBo56qEE",
+   "title": "अगर आपका PMEGP लोन KVIC or DIC पास नहीं कर रहे है तो ऐसे करे शिकायत और पास करवाए",
+   "channel": "EYENANCE",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "6RTKcqCwb1Y",
+   "title": "बेरोजगारों के लिए जिला उद्योग केंद्र में सरकारी योजनाएं क्या हैं? देखिए वीडियो",
+   "channel": "The Gazette News",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ZJaJIqweBQ",
+   "title": "जिला उद्योग केंद्र से लोन कैसे लें? | District Industries Centre Loan Scheme |Jila Udyog Kendra Loan",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "1HRzRRZ0Ah0",
+   "title": "All about District Industries Centre - DIC Registration | Jila Udyog Kendra Loan Scheme Benefits",
+   "channel": "MyOnlineCA",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "vGYcfUBE2Ug",
+   "title": "DIC (District Industry Centre) full detail in hindi",
+   "channel": "AK All Education",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "aSnclpWCq8A",
+   "title": "District Industries Center||DIC||Functions of DIC||DIC Explained in Hindi||Notes of DIC",
+   "channel": "PPC Learning",
+   "duration_sec": 357,
+   "made_for_kids": false
+  }
+ ]
+}

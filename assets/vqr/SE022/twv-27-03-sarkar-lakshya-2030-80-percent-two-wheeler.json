@@ -1,0 +1,29 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-27-03-sarkar-lakshya-2030-80-percent-two-wheeler",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "T5BdrVUQUX8",
+   "title": "EV Market India: 2030 तक इलेक्ट्रिक गाड़ियों का बड़ा लक्ष्य! पेट्रोल-डीजल को कितनी टक्कर दे रहे EV?",
+   "channel": "CNBC Awaaz.",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "WQ3G9X20VZc",
+   "title": "2030 Tak EV Battery Ki Demand Hogi 5X! ⚡ 2 Chemical Stocks Jo Bana Sakte Hain Bada Mauka!",
+   "channel": "Shiv Capital Insights",
+   "duration_sec": 148,
+   "made_for_kids": false
+  }
+ ]
+}

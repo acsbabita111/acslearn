@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-013",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "V5N9cBHiEdk",
+   "title": "Critical Lifting | What is critical lifting | How many types of lifting",
+   "channel": "Safety Course Gyan",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "41qJFOI1P4o",
+   "title": "🏗️ 3-3-3 Golden Rule of Lifting | Crane Safety||सेफ्टी ऑफिसर जरूर देखे - 3-3-3 लिफ्टिंग रूल || ",
+   "channel": "The Safety Academy",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "-9noxz-8mO8",
+   "title": "Basic rules of weightlifting in hindi | rules of weightlifting. Khelo India.",
+   "channel": "KHELO INDIA",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "1jqdPDC-oNI",
+   "title": "Types of Lifting in Hindi Training/ Simple Lift / Heavy Lift / Critical Lift / HSE SAFETY GURU",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "i7d46atuKOc",
+   "title": "Rigger job and lifting training || Tool box talk|| Safety training || TBT",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "SMR7XmbRjQk",
+   "title": "First Aid: Techniques of lifting and transportation (Hindi) | पीड़ित को उठाने और ले जाने की तकनीकें",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "7E-YyFelXQc",
+   "title": "TBT in Lifting Operations Work in hindi ।। Lifting tools & tackles safety ।। Lifting gears",
+   "channel": "Safe to india",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fdkn-tdB5QU",
+   "title": "HSE Lifting Operation Step by Step in Hindi | Rigging, Sling Angle, Load Chart & Signals #lifting ",
+   "channel": "Gulf Safety Hub ",
+   "duration_sec": 506,
+   "made_for_kids": false
+  }
+ ]
+}

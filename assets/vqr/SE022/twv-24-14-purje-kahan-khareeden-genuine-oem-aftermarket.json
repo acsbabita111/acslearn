@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-14-purje-kahan-khareeden-genuine-oem-aftermarket",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k1XR69t_jSI",
+   "title": "CAR original parts and OEM parts main kya difference hai",
+   "channel": "car parts in hisar Haryana",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "-g-U6Iz5-uM",
+   "title": "Company Fitted Alloys vs Aftermarket Alloys  का सच जो कोई नहीं बताता ",
+   "channel": "patelcardecor&carworld",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "T4rGUqtsHbA",
+   "title": "OES Parts vs OEM Parts vs Aftermarket Parts | Automobile Spare Parts Explained in Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "rbMzbi54xRY",
+   "title": "Genuine parts OES Parts vs OEM Parts vs Aftermarket Parts||Automobile Spare Parts Explained in Hindi",
+   "channel": "VANIJ AUTOTECH",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "uURpcLAVbBw",
+   "title": "OEM vs ODM kya hai? Manufacturing के ये राज आप जरूर जानें! #tech #manufacturing #OEM #ODM #brand",
+   "channel": "Praveen-MrKing ",
+   "duration_sec": 347,
+   "made_for_kids": false
+  }
+ ]
+}

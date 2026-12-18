@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-24-youtube-whatsapp-instagram-grahak-badhana",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oJAwL5BL1BQ",
+   "title": "Business Whatsapp Mein Auto Reply Message Kaise Set Karen | WhatsApp Business Auto Reply Setting",
+   "channel": "Star X Info",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "0NnCvjHceMg",
+   "title": "How to Manage Multiple Customers with Labels on WhatsApp Business (in Just a Minute) 😍",
+   "channel": "WsCube Tech",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "iAMz9aLiqKY",
+   "title": "WhatsApp Marketing kaise kare | WhatsApp Marketing Automation for Business",
+   "channel": "The Digital School by Prakash",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "C9QsEZYr2y8",
+   "title": "📱 WhatsApp Business से Travel Business कैसे बढ़ाएं? 🚀 | Tour & Travel Business Growth Tips 2026",
+   "channel": "Indian Travel Online",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "I2EwGWcHeXA",
+   "title": "How to Do WhatsApp Marketing in 2026 🎯 WhatsApp Marketing Kaise Kare",
+   "channel": "Zaayega Seller Gyan",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "5vYLT2aYw90",
+   "title": "WhatsApp Automation in HINDI | WhatsApp Business API | Social Seller Academy",
+   "channel": "Social Seller Academy",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "hwu3wq73Czw",
+   "title": "How to Enable Auto Reply on WhatsApp Messages | WhatsApp Business Tutorial",
+   "channel": "WsCube Tech",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

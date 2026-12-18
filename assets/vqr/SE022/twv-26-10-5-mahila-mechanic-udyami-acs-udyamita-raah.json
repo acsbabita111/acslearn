@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-26-10-5-mahila-mechanic-udyami-acs-udyamita-raah",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4BD5eLHHTa8",
+   "title": "This lady truck mechanic can teach men many lessons (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "mpZ4DS8pb3k",
+   "title": "बड़े बड़े हैंडपंप कैसे ठीक कर लेती है महिला मैकेनिक | Woman Mechanic of Mahoba | Womens Day Special",
+   "channel": "Shades of Rural India",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "w6q8B9PTrLQ",
+   "title": "Mechanic Garage Of Indore: इंदौर का ऐसा गैराज जिसे सिर्फ महिलाएं चलाती हैं",
+   "channel": "NavBharat Live",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "U259Hcl8xRA",
+   "title": "भारतीय Hero XPulse 200 खराब हुई, देसी मैकेनिक का हुनर देख यूरोपियन कपल बोला – I Can’t Believe This",
+   "channel": "The news Halachal",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "kdeSGgE12X4",
+   "title": "इंदौर में खोला गया देश का पहला महिला Mechanic Garage, Professional Mechanic बनी महिलाएं",
+   "channel": "News 24 MP & Chhattisgarh",
+   "duration_sec": 316,
+   "made_for_kids": false
+  }
+ ]
+}

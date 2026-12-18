@@ -1,0 +1,36 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-27-aamdani-kharch-hisaab-rakhna-varshik",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zsxhfSOWag0",
+   "title": "Idli Dosa Stall Income Reality 2026 😱 | Daily Profit, Expenses & Truth Revealed | Street Food India",
+   "channel": "Business Khojee",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "JNrEGN5HyI0",
+   "title": "Very Simple & Automated Income/Expense Tracker in Excel | Manage Your Finances Effortlessly",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "9TxpkkzEsjQ",
+   "title": "पैसों का हिसाब कैसे रखें? Daily Expense Tracker App से Income & Expenses Track करें!",
+   "channel": "AK Online Support",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

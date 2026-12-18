@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-018",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FoLqZIc0tjM",
+   "title": "Welding Machine Checklist Kaise Bharenge | Safety Officer Practical Guide hindi",
+   "channel": "Asfak Ali HSE",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ikxom1bEy8s",
+   "title": "welding machine inspection, it's Hazards & precautions ‼️💯 जानें हिंदी में!#hse #construction",
+   "channel": "HSE Mitra",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "RackKP2n_Lo",
+   "title": "How to Make Welding Machine Checklist | Important inspection points @SafetyandHealthStudy",
+   "channel": "Safety and Health Study",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "LO7TJbqEVsk",
+   "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "NyZ6ZZKMZyw",
+   "title": "Best Welding Machine 2027🔥Welding Machine for Home Use and Heavy Duty Use",
+   "channel": "TechRx 360",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "XkNeIAdq7JI",
+   "title": "ख़राब वेल्डिंग मशीन घर ठीक करें | dead welding machine repair | welding machine igbt repair ",
+   "channel": "Latest Technology With Sandeep",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "pe4EnDDnSkU",
+   "title": "वेल्डिंग मशीन 1घंटे में कितनी यूनिट बिजली खपत करता है | welding machine unit consumption | welding",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "EACIx8eXQDM",
+   "title": "₹3800 में 200 Amp Welding Machine! सच या झूठ? Shakti ARC 200N Welding Machine Real Test",
+   "channel": "Tanu Superstar",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "5mrHRb2o3eU",
+   "title": "इस वेल्डिंग मशीन से कोई अनजान भी बहुत अच्छी तरह से वेल्डिंग क्र सकता है || Welding Machine",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

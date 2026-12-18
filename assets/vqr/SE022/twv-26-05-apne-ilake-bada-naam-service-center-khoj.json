@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-26-05-apne-ilake-bada-naam-service-center-khoj",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kSU0SSM6GYM",
+   "title": "Mechanic Job in Mumbai,Car Mechanic,Bike Mechanic, Salary, Requirements,2024_25",
+   "channel": "Jobs info career",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "x_KOZ2ARbjQ",
+   "title": "HERO सर्विस सेंटर में क्या क्या होता है | Bike Servicing  #HeroMotocorp",
+   "channel": "Usha Ki Kiran",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "ikPaPRpLH3Q",
+   "title": "Bike ka kam sikhane Mein Kitna time lagta hai।। Bike ka kam jaldi Kaise sikhe। @enambikeer",
+   "channel": "Enam bike er ",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "QaALQ87NvoA",
+   "title": "Kuwait bike Mechanic salary / Bike Mechanic jobs salary / Mechanic job in Kuwait",
+   "channel": "RV Prime",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "5tb6FoWEDPI",
+   "title": "Job In Car & Bike Showroom | कार शोरूम में नौकरी कैसे पायें ? Salary, Qualification, Interview",
+   "channel": "askVIKAS",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "FFh5DplcV4c",
+   "title": "how to start a bike service centre | Bike service centre business plan | two wheeler service center",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "27wTraRzOyE",
+   "title": "बाइक रिपेयरिंग का बिजनेस कैसे करें? | Bike Repair Shop Business Plan | Bike Repairing Business Ideas",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "GaP7bu240Z0",
+   "title": "गैरेज वाले कितना कमाते हैं | Bike service center kaise khole | Two wheeler service center busines",
+   "channel": "Awdhesh Sahu",
+   "duration_sec": 388,
+   "made_for_kids": false
+  }
+ ]
+}

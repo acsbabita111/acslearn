@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-25-08-section-7-jokhim-va-samadhan",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uiVDG_X3CTI",
+   "title": "Risk Meaning, Risk in principles and practices of Insurance, risk examples, risk definition, dwivedi",
+   "channel": "DWIVEDI GUIDANCE",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "9GA67n1LepI",
+   "title": "TCS समेत इन Mega Cap Stocks को बड़ा झटका, Investors के लिए फिर Risk Alert जारी| Large Cap Stocks",
+   "channel": "The Economic Times Hindi",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "oIuZ11LI7eA",
+   "title": "Risks In Banking Sector - Explained In Hindi",
+   "channel": "XY- Axis Education",
+   "duration_sec": 494,
+   "made_for_kids": false
+  },
+  {
+   "id": "GTwPWEdIwsA",
+   "title": "Chapter 1 | business risks | Revision | Class 11",
+   "channel": "Rajat Arora",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "L8C-zOMygTw",
+   "title": "Risk Management l what is risk management l जोखिम प्रबंधन क्या है",
+   "channel": "EduPulse India ",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "-hOPg1OD6aI",
+   "title": "Business डूबने से कैसे बचाएं? Risk Management की पूरी जानकारी",
+   "channel": "PRINCE KUMAR",
+   "duration_sec": 531,
+   "made_for_kids": false
+  }
+ ]
+}

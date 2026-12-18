@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-04-l1-l15-nivesh-seedhi-kahan-shuru-karen",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_k1cz7sSuc4",
+   "title": "SIP यानी Systematic Investment Plan में आप कैसे Invest कर सकती हैं, इसमें कितना फ़ायदा? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "aalG7v1l1oA",
+   "title": "New Business Idea 2026 💰 | Paisa Kamane Ka Secret (Low Investment Business)",
+   "channel": "Shivam Malik",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "-dS7xgWuZyw",
+   "title": "2 व्यापार | अकेले करो, पैसा कमाओ | Start your Business Now | Dr Ujjwal Patni  #businessideas",
+   "channel": "Dr Ujjwal Patni Business coach",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "eQRsnQi088E",
+   "title": "3 Small Business Ideas in 2025 | Manufacturing Business Ideas | Start Business with Low Investment",
+   "channel": "My Business Launchpad",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "JzgU7W_Dcx0",
+   "title": "7 Manufacturing Machines That Can Make You Money in 2026 | Low Investment Business Ideas",
+   "channel": "Boss Wallah Daily Hindi",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "S5R1pr504TM",
+   "title": "SBI SIP Plan For 3+ Years ? | Sip Investment In Hindi |  sip plans for 2025",
+   "channel": "GMP Gain",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "u4xhCfSK7AA",
+   "title": "₹5 Lakh Mein 6 Profitable Business Ideas In Hindi | कम Investment में ज्यादा कमाई वाले Business | ",
+   "channel": "Amku Education",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-007",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Wynv01eTK2Y",
+   "title": "Construction Site पर Welding Work कैसे होता है? | Welding Safety in Hindi |UV Rays & #ppe #safety ",
+   "channel": "Hse Biru Kumar",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "deqMTqa9LTk",
+   "title": "Welding Safety Tips | वेल्डिंग सेफ्टी के ज़रूरी नियम | Site Training Video",
+   "channel": "Safety Documentary ",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "x-5L-M424-k",
+   "title": "Welding Safety | Hazards & Precautions Explained | Complete Welding Safety Guide in Hindi.",
+   "channel": "Mission safety ",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "3FyNHLLtIok",
+   "title": "Arc Welding Safety in Hindi 🔥 | Welding Safety Rules | ITI Welder Trade | Arc Welding Safety",
+   "channel": "crazy 4",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "DyGhxXhZ-Xo",
+   "title": "How to Properly Ventilate a Welding Shop and Control Fumes | Precision Welding Group",
+   "channel": "Precision Welding Group",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "7inFUuDL0AA",
+   "title": "Hot Work Safety in Hindi 🔥 | #welding #gas Cutting, #fire #prevention & #ppe #industrial  #safety",
+   "channel": "Hse Biru Kumar",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "CX0NgZsh-W4",
+   "title": "as Cutting, Welding & Grinding Safety | Hot Work Safety Training in Hindi    #gascutting",
+   "channel": "Safety first || सुरक्षा",
+   "duration_sec": 355,
+   "made_for_kids": false
+  }
+ ]
+}

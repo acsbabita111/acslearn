@@ -1,0 +1,85 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-27-05-nai-naukriyan-battery-charging-cng-tech",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lAS1ltZlgC0",
+   "title": "ITI Mechanic Auto Electrical & Electronics से कैसे लें अच्छी जॉब और सैलरी? जानें ! Complete Guidance",
+   "channel": "ShramIN Shala",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "i418cQcf-YM",
+   "title": "इलेक्ट्रॉनिक मैकेनिक क्या है व इस ट्रेंड का लाभ |इलेक्ट्रॉनिक मैकेनिक जॉब | Electronic Mechanic iti",
+   "channel": "Guideline hub",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "JqJUVfD0GAQ",
+   "title": "ITI Mechanic Electric Vehicle (MEV) | Training, Job, Salary, Scope & Career Growth की पूरी जानकारी ",
+   "channel": "Sunil Sir ITI",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "q3RwLUkY6N8",
+   "title": "Electronics Mechanic Trade क्या है? | 2 Year ITI Course | Salary | Scope | Jobs | Complete 2026",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLShtyRxJfE",
+   "title": "Best EV course for Mechanical & Electrical engineers| How to make Career in EV industry?",
+   "channel": "Gemba Gyan",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "z8fbDwDs6Wc",
+   "title": "Govt. की Free EV Training – DIPLOMA/ B.Tech. वालों के लिए Career बदलने का मौका!",
+   "channel": "Gemba Gyan",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "mHJJ_4U_aH8",
+   "title": "ITI Electronic Mechanic Trade 2026 | पूरी जानकारी हिंदी में | Admission, Syllabus, Salary, Jobs",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "8fN0wj2vwHk",
+   "title": "Mechanic Electric Vehicle MEV ITI Trade Complete Information | ITI MEV Trade क्या है? #iti",
+   "channel": "ShramIN Shala",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "vUTMbkoGNPg",
+   "title": "ITI Mechanic Electric Vehicle Full Details 2026 | Course | Syllabus | Salary | Jobs & Career Scope",
+   "channel": "Engineer X",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "6xCh8tSnj6w",
+   "title": "ITI Mechanic Electric Vehicle Trade Kya Hota Hai? Full Information ⚡",
+   "channel": "Study iti wala",
+   "duration_sec": 302,
+   "made_for_kids": false
+  }
+ ]
+}

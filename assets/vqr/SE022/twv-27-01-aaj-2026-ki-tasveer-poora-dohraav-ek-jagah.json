@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-27-01-aaj-2026-ki-tasveer-poora-dohraav-ek-jagah",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "y1S2cLZfn_E",
+   "title": "Why Did Two-Wheeler Stocks Crash Today? New ABS & 2-Helmet Safety Rules | Anil Singhvi",
+   "channel": "Zee Business",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "B4kqYB1wJ8c",
+   "title": "two wheeler insurance 2026 | bike insurance kaise kare online | scooty insurance online policybazar",
+   "channel": "Vijay Solutions",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fj0CGqROYws",
+   "title": "BIKE FINANCER समझ जाओ ! Bike Finance Age Limit Two Wheeler Finance !  750 above Civil क्यो चाहिए !",
+   "channel": "Singla Group NCR",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "FG5CIXgbvdA",
+   "title": "ITI Mechanic Two & Three Wheeler Trade 2026 🛵🏍️ | Course, Salary, Jobs & Career Guide |",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 397,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-011",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZKG3Daa9fNA",
+   "title": "Best Welding Ideas | How to make Magnetic Welding Earthing Ground Clamp",
+   "channel": "AK Creativity",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "KAkZzf05VTk",
+   "title": "welding machine connection | Welding Machine repair | वेल्डिंग मशीन में करंट क्यों आता है",
+   "channel": "MK TECHNICAL 01",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "J8Qi2LxImsw",
+   "title": "welding machine se current kyo nhi lagta/ वेल्डिंग मशीन का वोल्टेज कंट्रोल होता है या करंट",
+   "channel": "ITI  mastermind 💡",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "FJNgLJ-nkqo",
+   "title": "7018 electrode माइनस में जलाने से क्या होता है//arc welding with 7018 electrode",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "-Z55XJ1A3F0",
+   "title": "What is Single & Double Earthing and their Difference | सिंगल और डबल अर्थिंग में अंतर-ElectricalDost",
+   "channel": "Electrical Dost",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dk_UBv9AAWw",
+   "title": "Why we don't get Electric Shock from Welding Machine - electrical interview question",
+   "channel": "Electrical Dost",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "SeMLJvo-iIQ",
+   "title": "वेल्डिंग मशीन चालू है पर वेल्डिंग नहीं कर रही / how to check and repair inverter welding machine //",
+   "channel": "electric solution",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "2RSPMfJgtMI",
+   "title": "Electric welding machine kaise use Kare/इलेक्ट्रिक वेल्डिंग मशीन कैसे यूज़ करें",
+   "channel": "Ashvani Maurya (Omnipotent)",
+   "duration_sec": 346,
+   "made_for_kids": false
+  },
+  {
+   "id": "BGaO1WZtqyw",
+   "title": "ground welding clamp assembly|earthing kaise banaye हिंदी में सीखें💯#cpnishad#groundweldingclamp#mek",
+   "channel": "Cpnishad Tig Arc Welding Tips",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

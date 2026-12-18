@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-26-04-aage-kahan-jaayen-duniya-ke-10-sansthan",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jn8QVBAAkbY",
+   "title": "Automobile Mechanic Course Overview | Best Automobile Training in India | Car Mechanic Repair Course",
+   "channel": "Hi-Tech Automotive Skills Development Academy ",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "VGkkU7tI_54",
+   "title": "What is Automobile Engineering? | Full Course Detail, Salary & Career 2026 #automobileengineering",
+   "channel": "Shiksha Engineering",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "gD4VTKaqvoE",
+   "title": "Auto Body Repair Technician Course क्या होता है? | Complete Career Guide",
+   "channel": "Manzil Institute for Skill & Vocational Education",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "RRcm7JHDmFw",
+   "title": "🚘⚡ Best EV Car Repair Training in India 🇮🇳| EV Technician Course | Future of Automobile Industry",
+   "channel": "Dr. Prakash Vishwakarma",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "EAnQRZfOF2A",
+   "title": "Auto Electrician Course |Car,Bus,Truck Wiring & Electrical Work | India & Gulf Job + लोकल कमाई दोनों",
+   "channel": "Rashtriya Technical Institute",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "NTJRdCEkYEE",
+   "title": "India’s Best & Biggest Automobile Training for Startup’s / Internship / Skill Development",
+   "channel": "Baba Automobile Pvt Ltd",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "mRTR5P7YxzQ",
+   "title": "Bike Mechanic Training / INDIA'S BIGGEST TRAINING CENTER/Best Automobile Training in India #bs6 #yt",
+   "channel": "JustAuto Solutions Pvt Ltd",
+   "duration_sec": 481,
+   "made_for_kids": false
+  }
+ ]
+}

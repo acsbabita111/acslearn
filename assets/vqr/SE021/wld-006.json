@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-006",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NuvBj_TiI30",
+   "title": "Why welder don’t get shock while welding? #weldingmachineworking #electricshock #electronics #edu",
+   "channel": "Niket Shah Plus",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "0nt8IASKnwA",
+   "title": "Welding Safety || Welding Hazards And Their Control Measures in Hindi || HSE Paramount",
+   "channel": "HSE Paramount",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "H9mJd_Jj2_s",
+   "title": "Welding Safety in Hindi 🔥 | वेल्डिंग करते समय सुरक्षा के नियम |",
+   "channel": "Construction Safety Community",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "J8Qi2LxImsw",
+   "title": "welding machine se current kyo nhi lagta/ वेल्डिंग मशीन का वोल्टेज कंट्रोल होता है या करंट",
+   "channel": "ITI  mastermind 💡",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "RIZpZ3aO7Kk",
+   "title": "Electrical Safety in Hindi / Electrical Hazards and precautions /  Shock severity/HSE SAFETY",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "G7axAekbR5g",
+   "title": "Welding Safety Rules in Hindi | वेल्डिंग सुरक्षा नियम पूरी जानकारी | Welding PPE & Hazards",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "LO7TJbqEVsk",
+   "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dk_UBv9AAWw",
+   "title": "Why we don't get Electric Shock from Welding Machine - electrical interview question",
+   "channel": "Electrical Dost",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "noVlRYn3o_0",
+   "title": "TOOLBOX MEETING IN HINDI /Welding work hazard & precaution / वेल्डिंग वर्क में खतरा और बचाव के तरीका",
+   "channel": "Deepak Mohanta",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "lNvK4ois3YE",
+   "title": " ARC Welding Safety Precautions | आर्क वेल्डिंग में सुरक्षा सावधानियाँ",
+   "channel": "Rail Gyananjali",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

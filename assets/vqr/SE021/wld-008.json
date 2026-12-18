@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-008",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vyH8c6Tl7R4",
+   "title": "Safety and Precautions Top 20 MCQ in Hindi & English || सुरक्षा और स्वास्थ्य | Safety and Health",
+   "channel": "Objective Center",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "aWbKG9c6kWQ",
+   "title": "What Is Hot Work ! Hazard & Precaution ! Tool Box Talk ! TBT ! Safety Video !! Safety Officer Vishal",
+   "channel": "CM Vishal Patel",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSS0h9J54XE",
+   "title": "Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi",
+   "channel": "Safety Jankari",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "v94ie2SD70U",
+   "title": "@Toolbox Talk Safety training",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

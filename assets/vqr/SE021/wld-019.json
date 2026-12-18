@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-019",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LgSc32TyPB8",
+   "title": "Sefety signs and symbols | सुरक्षा संकेत एवं प्रकार | types of safety signs | trick for Sefety signs",
+   "channel": "ITI Tricks",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "sJE4xpoQXDM",
+   "title": "सड़क यातायात के चिन्ह का अर्थ क्या है? | यातायात संकेत Traffic Signs | Road Safety Symbols in hindi",
+   "channel": "SIKHO FREE  [ सीखो फ्री ]",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "xRQ732TSFhY",
+   "title": "Safety Signs Explained | 5 Minutes में पूरा समझो | ITI Electrician Hindi ",
+   "channel": "ElectricalGyaan ",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "JaMW-fDMaNs",
+   "title": "What is safety sign and symbol ।। in hindi ।। types of safety signs ।। safety signs examples",
+   "channel": "Safe to india",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "SId8jVjo6p4",
+   "title": "SAFETY SIGNS | सुरक्षा चिन्ह | safety Signs and symbols",
+   "channel": "Study ITI Skills",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "dG6OqTqJnzE",
+   "title": "Road signs and their meaning | Traffic signs meaning in Hindi and English",
+   "channel": "Englishji",
+   "duration_sec": 546,
+   "made_for_kids": false
+  },
+  {
+   "id": "8634ZpWjxkA",
+   "title": "L 6.0 SAFETY SIGNS | ITI ALL TRADE ( ITI MMV HINDI FULL COURSE ) सुरक्षात्मक चिन्ह",
+   "channel": "ORA",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cqf1S1SQQpo",
+   "title": "Safety Signs (सुरक्षा संकेत) | 4 प्रकार के Safety Signs | ITI Fitter 1st Year Theory | NIMI",
+   "channel": "ITI tricky",
+   "duration_sec": 470,
+   "made_for_kids": false
+  }
+ ]
+}

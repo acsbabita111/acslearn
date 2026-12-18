@@ -1,0 +1,50 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-26-12-khud-recruiter-banne-mechanic-parkhen-checklist",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OCwinSi6vko",
+   "title": "Bro Gref Skill Test Lubrication Oil ऐसे पहचाने आप ITI Mechanic Skill Test || Driver Skill Test",
+   "channel": "TOP STUDY success",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "JlQdUQkVVfY",
+   "title": "कार मैकेनिक इंटरव्यू में सफलता पाने के 5 Best Q & A || Interviewing for Car Mechanics Q & A in Hindi",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "o_0nN0QkM5c",
+   "title": "BRO VECHILE MECHANIC TRADE TEST, Detail में।",
+   "channel": "BRO Official Notifications",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "jn8QVBAAkbY",
+   "title": "Automobile Mechanic Course Overview | Best Automobile Training in India | Car Mechanic Repair Course",
+   "channel": "Hi-Tech Automotive Skills Development Academy ",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "3tdD7lQR8V0",
+   "title": "BRO GREF VEHICLE MECHANIC Skill Test/Trade Test Important Questions Sir विस्तार से बताएंगे",
+   "channel": "TOP STUDY success",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

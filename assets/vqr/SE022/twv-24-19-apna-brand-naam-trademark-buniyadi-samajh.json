@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-19-apna-brand-naam-trademark-buniyadi-samajh",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pFzk3CTCvDM",
+   "title": "Trademark Registration Process Explained in Hindi | ट्रेडमार्क रजिस्ट्रेशन शुरू से अंत तक",
+   "channel": "Dk law classes HC",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "lCjr4PEM1cE",
+   "title": "Trademark Registration से पहले ऐसे Search करें|How to search Trademark 2026|How to apply Trademark",
+   "channel": "CA Guru Ji",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "paoWH_-l1UU",
+   "title": "How to Check Trademark Availability | Trademark Kaise Check Kare | How to Search Trademark India",
+   "channel": "MyOnlineCA",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "IfR_JaL8UR0",
+   "title": "Trademark Registration Kaise Kare 2026 — Done In 5 Minutes | Brand Name Protect Karo",
+   "channel": "signyourdoc",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "sqhab2B0RYQ",
+   "title": "What Is Trademark | Trademark Registration Process In India | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "KYhYqK0d_JE",
+   "title": "How to register trademark online process in India 2026 | in Hindi",
+   "channel": "Adv. Karan Bhanushali",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "rBF1EpOzODc",
+   "title": "Brand Registration Kaise Kare | Brand Name Registration Online India | How to Register Brand Name",
+   "channel": "MyOnlineCA",
+   "duration_sec": 430,
+   "made_for_kids": false
+  }
+ ]
+}

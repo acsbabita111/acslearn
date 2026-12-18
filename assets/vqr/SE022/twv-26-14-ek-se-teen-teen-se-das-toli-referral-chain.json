@@ -1,0 +1,78 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-26-14-ek-se-teen-teen-se-das-toli-referral-chain",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zqsw9nDIxUE",
+   "title": "अपने बिज़नेस के लिए Team को कैसे रखे - Team ko kaise handle Kaise kare #Gurukul  #businessowner",
+   "channel": "Gurukul Business School ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "D2ww2nlS8B4",
+   "title": "WhatsApp Business Me Community Group Kaise Banaye|How To Create Community Group In WhatsApp Business",
+   "channel": "Technical Khalik",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "l_etwWhWZfc",
+   "title": "How to Build Great Team For Business With Full Information? - [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfExcFL5WT4",
+   "title": "Unique Technique to Build the Best Team in your Field Using the IDEA Formula | DEEPAK BAJAJ",
+   "channel": "DEEPAK BAJAJ",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "xgX8GxgEECY",
+   "title": "Team Building | लोगों में पूरे प्राणों से रुचि | Harshvardhan Jain",
+   "channel": "Harshvarrdhan Jain",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "QNbFd0tJONA",
+   "title": "Business Whatsapp Me Community Group Kaise Banaye? | How To Create Community In Whatsapp Business",
+   "channel": "Technical Dilshad",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rgo9x3L0HCc",
+   "title": "कर ले यह 5 काम Team दुगुनी रफ्तार से बढ़ेगी / How to grow team in network marketing / Team building",
+   "channel": "UNIQUE GURUKUL",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "H3Ep5lfZ4Sw",
+   "title": "How to Motivate a #NetworkMarketing team | Team Motivation Tips | 5 Great Techniques by DEEPAK BAJAJ",
+   "channel": "DEEPAK BAJAJ",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "-YqCGiluUuw",
+   "title": "How To Make World’s Most Successful Team | Gaur Gopal Das | Dr Vivek Bindra",
+   "channel": "Dr. Vivek Bindra: Motivational Speaker",
+   "duration_sec": 443,
+   "made_for_kids": false
+  }
+ ]
+}

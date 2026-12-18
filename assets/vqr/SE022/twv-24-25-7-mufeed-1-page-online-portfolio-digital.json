@@ -1,0 +1,43 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-25-7-mufeed-1-page-online-portfolio-digital",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OgektMJ1UXk",
+   "title": "Google par apna website Kaise bnaye | how to create free website or on blog Google |website maker",
+   "channel": "Digital Ravi",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "YRLOUdIdflw",
+   "title": "AI से Free Website कैसे बनाएं? 🚀 | Create Business Website with AI in 2 Mins (No Coding)",
+   "channel": "ms techno hub",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cs5_208-iYI",
+   "title": "How To Create Free Website In 5 Minutes 💻Free Domain & Free Hostinge | Free Website Kaise Banaye",
+   "channel": "Rahul Upmanyu",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "tWY6UKlDbFY",
+   "title": "How to Create Free Website in Wordpress | Wordpress Par Website Kaise Banaye Free Me",
+   "channel": "Rahul Upmanyu",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

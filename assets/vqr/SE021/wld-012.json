@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-012",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tIb7Ze1pJJQ",
+   "title": "How To Use Ear Muffs | Types of PPE in Hindi  | Ear Protection Safety Video",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "WMkIgKIS9B0",
+   "title": "Best & Worst Earphones For Ear Health - Complete Guide ",
+   "channel": "VATS ENT CENTRE",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "gD-RT9C1Suk",
+   "title": "What is Noise ।। noise protection ।। hindi",
+   "channel": "Safe to india",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "FU1ACkfm_AY",
+   "title": "How To Use Earplugs || Best Ear Plugs For Meditation || Ear Plugs Kaise Use Kare || Ear Plugs",
+   "channel": "Akash Bhardwaj",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "xvhOetHWZKw",
+   "title": "Ear Muffs and Earplugs for Noise Pollution in Industry l Earplugs in Industry l How to use Earplugs",
+   "channel": "JIFSA - Education & Training",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "URmK0R0_KOA",
+   "title": "Top 5 Best Earmuffs 2025 👂 Best Hunting Ear Protection 2025",
+   "channel": "Top Rated",
+   "duration_sec": 572,
+   "made_for_kids": false
+  }
+ ]
+}

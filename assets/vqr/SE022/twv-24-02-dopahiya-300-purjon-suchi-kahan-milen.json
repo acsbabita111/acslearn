@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-02-dopahiya-300-purjon-suchi-kahan-milen",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mgBjjH1-GxY",
+   "title": "Bike running parts list with price || Hero parts running parts || Hero parts price",
+   "channel": "Bunty Auto Repair",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "J9T6pqiXvDo",
+   "title": "Bike Spare Parts Daily Sale Item!! Tow Wheelar Top Running Parts!! #bikeparts ,#speedwheelauto",
+   "channel": "Shri Mahadev Traders ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "BmPYuyTwm9E",
+   "title": "Splendor Spare Parts Price List 2024 Hero Honda Splendor Plus स्प्लेंडर के बॉडी आइटम की प्राइस 2024",
+   "channel": "Ramdev Mechanic",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "lnfECuU58FU",
+   "title": "bike auto gerej running parts list auto gerej kese khole hindi me बाइक रिपेयर रनिंग ऑटो पार्ट्स",
+   "channel": "Advance bike India",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "iRo-JLHaoeA",
+   "title": "Bike Spare Parts Shop Business Reality | बाइक पार्ट्स की दुकान खोलने से पहले सच्चाई जान लो",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "L3IkzHyn5lU",
+   "title": "Bike spare parts Karol Bagh, Delhi || Bike spare part wholesale market, Delhi ",
+   "channel": "INFINITY VLOGS",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "KcZjNP4imbQ",
+   "title": "100 % असली Hero Honda Bajaj TVS Bike Spare Parts होलसेल में 30% से भी ज्यादा Discount पर Karol Bagh",
+   "channel": "The Official Vlogs",
+   "duration_sec": 364,
+   "made_for_kids": false
+  }
+ ]
+}

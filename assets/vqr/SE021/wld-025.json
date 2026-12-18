@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-025",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wvxJ6fLF1oQ",
+   "title": "होलसेल रेट में तांबे का best quality वेल्डिंग केबल पुणे और पूरे महाराष्ट्र में | 16\" se 90\" SQMM",
+   "channel": "Explore Market",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "RTiyOupGNFc",
+   "title": "This welding cable size is best for Heavy Welding Work for long term | No Heat issue.",
+   "channel": "Sahoo Fabrication",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "I6wME2b7PrY",
+   "title": "Welding Cable Connector कैसे लगाएं? पूरी गाइड हिंदी में ! Beginner Guide (How to Use & Connect)",
+   "channel": "FIREWELD INDUSTRIES",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "kuwMUNh6Qgk",
+   "title": "Welding Cable/ Electrode Holder/ Earth Clamp Full Details  by Vijay sir | Make It Easy Skills",
+   "channel": "Make It Easy Skills-Best Platform (ITI)",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "ErH3zbhBrSI",
+   "title": "How to pair welding cable/वेल्डिंग केबल के टुटने पर कैसे जोड़े कि ईश्पार्क न हो/#fabricationworkshop",
+   "channel": "Gyanchandra fabrication",
+   "duration_sec": 450,
+   "made_for_kids": false
+  },
+  {
+   "id": "GozFGS8BfHQ",
+   "title": "What is Sqmm in Cable & How to calculate - electrical interview question",
+   "channel": "Electrical Dost",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "whDEhbIlzrM",
+   "title": "Different types of Electrical Cable Lugs Sizes | Types of terminal lugs size | Cable Lugs Size |",
+   "channel": "KYAM ELECTRICAL",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

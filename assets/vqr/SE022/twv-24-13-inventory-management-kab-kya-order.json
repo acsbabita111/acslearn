@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-13-inventory-management-kab-kya-order",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ul0rnKeEvJQ",
+   "title": "What is Inventory Management ? Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "nxKACJ6RVSE",
+   "title": "What is Inventory? Inventory Kya Hoti Hai? Simple Explanation in Hindi #TrueInvesting",
+   "channel": "True Investing Academy",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "lav-tP9bLyI",
+   "title": "Stock Manage in Excel | Inventory Management Spreadsheet | How to manage stock",
+   "channel": "Technical Computer Classes",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "aYoG77HDUJI",
+   "title": "Stock [ Inventory ] Management in Excel - Stock Maintain in Excel ( Hindi ) - Stock Register | CTA",
+   "channel": "Computer Tech Academy",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "h7tlskwDSvs",
+   "title": "Inventory Management क्या है? | Complete Practical Guide in Hindi | Stock Management A to Z",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "afMOEICjkhI",
+   "title": "Stock Management Sheet in Excel | एक्सेल में स्टॉक मेंटेन करना सीखे",
+   "channel": "Simple Tutorials",
+   "duration_sec": 465,
+   "made_for_kids": false
+  }
+ ]
+}

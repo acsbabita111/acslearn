@@ -1,0 +1,64 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-27-04-petrol-ev-cng-hydrogen-2036-kaun-aage",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5TYRv1pkDs0",
+   "title": "🚗 Petrol vs CNG vs EV vs Hydrogen 😱 2040 में भारत की सड़कों पर किसका होगा राज?चौंकाने वाला सच! #car ",
+   "channel": "Kaam_Dhandhe_Ki_Baat(काम धंधे की बात)",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "OC7v-sMPk_A",
+   "title": "Petrol, Diesel, CNG, EV or Hybrid? The Biggest Car Buying Confusion Every Indian Faces in 2026",
+   "channel": "NewsInShorts",
+   "duration_sec": 145,
+   "made_for_kids": false
+  },
+  {
+   "id": "cZGA2DgWd60",
+   "title": "EV - Petrol - CNG - DIESEL, which fuel type is best for your usage ? #indiandriveguide",
+   "channel": "Indian Drive Guide",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "9MRD5SzXHCk",
+   "title": "🚨 EV CAR MAT LENA! 😱 But Kyu ?",
+   "channel": "EV Talks Exclusive",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "7wQ_r1PD8ak",
+   "title": "Petrol, Diesel, EV खत्म? ⚡ पानी से चलेगी Bus!? Hydrogen vs EV vs CNG Reality ",
+   "channel": "ACP 360 Science Hub",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "_Lj0HES-GG0",
+   "title": "Electric vs Hydrogen: क्या Hydrogen कारें इलेक्ट्रिक का खेल खत्म कर देंगी?",
+   "channel": "Steno India | Exams & Career",
+   "duration_sec": 595,
+   "made_for_kids": false
+  },
+  {
+   "id": "o1ueHjF1Vkc",
+   "title": "अब CNG कार मत लेना! 🛑 Petrol, CNG, EV या Hydrogen - 2026 में कौनसी कार लेनी चाहिए?",
+   "channel": "Fact & Focus with EZ",
+   "duration_sec": 565,
+   "made_for_kids": false
+  }
+ ]
+}

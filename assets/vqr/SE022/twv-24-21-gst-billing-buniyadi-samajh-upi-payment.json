@@ -1,0 +1,57 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-21-gst-billing-buniyadi-samajh-upi-payment",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Hz34Jy1Db30",
+   "title": "Gst bill kaise banaye|  calculation| Gst invoice |Gst Bill form kaise kare calculation  ke sath",
+   "channel": "information tube",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "EuPVzfPhhdY",
+   "title": "GST बिल बनाने का तरीका ।। How to make GST invoice।। Digital Guru।। Garments manufacturing।।",
+   "channel": "Digital Guru",
+   "duration_sec": 531,
+   "made_for_kids": false
+  },
+  {
+   "id": "gxmnLeHiqXk",
+   "title": "How to Create GST Sales Bill in Tally Prime | Tally Prime Me GST Bill Kaise Banaye",
+   "channel": "Computer Learning",
+   "duration_sec": 537,
+   "made_for_kids": false
+  },
+  {
+   "id": "3eotPsfp9q4",
+   "title": "GST Easy Explanation (Hindi)",
+   "channel": "Basic Gyaan",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "hr6Nnm59hoc",
+   "title": "Excel Me Bill Kaise Banaye In Hindi !! How To Create A GST Bill In Excel !! Aman Raja Official !",
+   "channel": "Skill With Aman",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "RQDJ7lebyzo",
+   "title": "E-invoicing Kya Hai in Hindi? GST E invoice Kaise Banaye 2025 - Time Limit & Penalty",
+   "channel": "Let's Go Digital",
+   "duration_sec": 372,
+   "made_for_kids": false
+  }
+ ]
+}

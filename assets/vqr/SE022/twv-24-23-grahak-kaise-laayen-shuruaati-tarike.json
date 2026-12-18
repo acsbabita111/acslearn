@@ -1,0 +1,71 @@
+{
+ "course_id": "SE022",
+ "lesson_id": "twv-24-23-grahak-kaise-laayen-shuruaati-tarike",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-87VlRbr7Wc",
+   "title": "How to Attract More Customers to Your Shop | कस्टमर कैसे आपकी शॉप की ओर खिंचा चला आएगा | OkCredit",
+   "channel": "OkCredit",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "P3xcu_8qpfc",
+   "title": "Dukan Me Grahak kaise Badaye | Dukan me customer kaise badhaye | Sales kaise badhaye",
+   "channel": "Rajkumar Sharma : Business Coach",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "k0MfYmmUSPA",
+   "title": "दुकान पर ग्राहक कैसे आते हैं? 😱 |  मनोवैज्ञानिक Secrets जो बिक्री बढ़ा देंगे!",
+   "channel": "P Biz ",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "h_DGuvlij2Q",
+   "title": "How to find Customers | ग्राहकों को खोजने के 10 तरीके | Harshvardhan Jain",
+   "channel": "Harshvarrdhan Jain",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "L49oDsW-OHA",
+   "title": "अपने दुकान को बड़ा कैसे बनाएं || Dukaan Chalaaane Ka Sahi Tarika || Small Shop Keeper ||",
+   "channel": "FAX INDIA",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "XPLxn1Me1Ns",
+   "title": "Cyber Cafe & CSC Center में Customer कैसे बढ़ाएं | 100% काम करने वाला तरीका",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "3xbQinl72JE",
+   "title": "दुकान चलेगी नहीं दौड़ेगी | कर लें नींबू का यह एक उपाय | Dukan Ke Liye Upay | @BhavishyaNakshatra",
+   "channel": "Bhavishya Nakshatra",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "KPKJ95PwE9E",
+   "title": "दुकान में ग्राहक कैसे बढ़ाएं? | 5 Powerful Tricks to Increase Shop Sales | Retail Business Tips",
+   "channel": "Nitya Stationery Business",
+   "duration_sec": 515,
+   "made_for_kids": false
+  }
+ ]
+}

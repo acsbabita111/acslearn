@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-026",
+ "language": "hi",
+ "checked_on": "2026-12-19",
+ "expires_on": "2027-01-18",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LUkYF-4I364",
+   "title": "Welding electrode Specifications | welding rods | वेल्डिंग रॉड",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "-CKm3QvP5x0",
+   "title": "Welding Rods Difference Explained | E6013 vs E7018 Hindi Me Samjho",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "wFQ0tH-76CY",
+   "title": "what do the numbers mean on a welding rod ||welding electrode code meaning",
+   "channel": "Deepak Yadav ",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "7XmakgSFO6Q",
+   "title": "वेल्डिंग रॉड कितने प्रकार की होती है || Welding Electrode Sizes in mm || Welding Electrodes",
+   "channel": "Technical shadab sir",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "iDFh5Y1DSmw",
+   "title": "Welding 101 Beginners Guide: Number 7 -What do the numbers on electrodes mean?",
+   "channel": " Trev Kongable",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "rw6LKOrQePk",
+   "title": "E6013 और E7018 में क्या अंतर है | welding electrodes details | welding rod ki jankari | welder tips",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "f11J_XDM8C8",
+   "title": "Welding Rod Code Specification and Designation || Welding Electrode Code  Meaning",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "xnOOb7q9ZJk",
+   "title": "Part-04 | Types of welding electrode | Which Electrod and Filler use for different Materials",
+   "channel": "SoNu SiNgH Refinery",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "noXAX87S8A4",
+   "title": "Welding electrode code meaning | welding electrode meaning | welding electrode symbol meaning |E6013",
+   "channel": "Mechanical Engineering Practices",
+   "duration_sec": 590,
+   "made_for_kids": false
+  }
+ ]
+}
