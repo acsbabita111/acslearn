@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.11 · 18-Dec-2026 (website v1.16, server zip v1.15; ChatGPT संयुक्त ऑडिट 19-Dec v2, S10): apt-session.js v2.27:
+   dev_fee_claims_check.js v1.12 · 18-Dec-2026 (website v1.17, server zip v1.16; ChatGPT ऑडिट 18-Dec v3, S12): apt-session.js v2.28:
+     आज की 2 परीक्षाएँ पूरी हों और aptGate में इसी खाते का पिछला नतीजा हो, तो "limit" इंजन: पिछला-नतीजा कार्ड + सीमा-संदेश, जन्म-साल
+     और "शुरू करें" नहीं (limitOrLast; सीमा-संदेश वही पुराना वाक्य, कोई नया वाक्य नहीं); apt-pay.js v2.16: showLimit को गिनती के साथ
+     पिछला नतीजा और पूरा जवाब। S10 वाली जाँच अब v2.27 से v2.29 मानती है।
+   पहले: dev_fee_claims_check.js v1.11 · 18-Dec-2026 (website v1.16, server zip v1.15; ChatGPT संयुक्त ऑडिट 19-Dec v2, S10): apt-session.js v2.27:
      जवाब खोने पर पन्ना दोबारा खुलने पर वही जवाब फिर (localSid ऐसा जमा प्रयास भी इसी फ़ोन का मानता है), "gone" = गिनी नहीं गई,
      "आपका पिछला नतीजा" कार्ड aptGate के last से (रिपोर्ट के अंक server वाले), निजता-पाठ सच (server नतीजा रखता है): पुराना ग़लत पाठ
      इंजन और 13 भाषा-पैकों में कहीं नहीं, नया पाठ हर पैक में।
@@ -190,9 +194,19 @@ ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no
 ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.2[6-9] /.test(A)
    && A.indexOf("L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।')") > -1,
    "(v1.10, S04) apt-session.js v2.26 : जवाब aptFinish के साथ server पर; परीक्षा पूरी न मानी गई = साफ़ संदेश, सेव नहीं");
+/* (v1.12, S12) apt-session.js v2.28 और apt-pay.js v2.16: आज की सीमा पर पिछला नतीजा */
+{ const A8 = rd("assets/apt-session.js"), P8 = rd("assets/apt-pay.js");
+  const LIMP = "L('<div class=\"apt-note\">⛔ आज आप 2 परीक्षाएँ दे चुके हैं। अगली परीक्षा कल रात 12 बजे (भारतीय समय) के बाद दे सकेंगे।</div>')";
+  ok(/\/assets\/apt-session\.js : v2\.2[89] /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
+     && A8.indexOf("var LS = (g && g.last) || (q && q.last);") > -1 && A8.indexOf("GATE = g || { last: LS, quota: q }; ACCESS_MODE = 'limit'; engineStarted = true;") > -1
+     && A8.indexOf("if (ACCESS_MODE === 'limit' && !(C && !C.locked && C.sid)) {") > -1 && A8.indexOf("if (!LAST) { renderGateCard('limit', GATE && GATE.quota); return; }") > -1
+     && A8.split(LIMP).length === 3,
+     "(v1.12, S12) apt-session.js v2.28 : आज की सीमा + पिछला नतीजा = कार्ड और सीमा-संदेश, शुरू करने का बटन नहीं; वही पुराना सीमा-वाक्य (दो जगह, नया वाक्य नहीं)");
+  ok(/\/assets\/apt-pay\.js : v2\.1[6-9] /.test(P8) && P8.indexOf("if (r.quota && !r.quota.canStart) { if (SESS.showLimit) SESS.showLimit(Object.assign({}, r.quota, { last: r.last || null }), r); return; }") > -1,
+     "(v1.12, S12) apt-pay.js v2.16 : आज की सीमा पर द्वार इंजन को गिनती के साथ पिछला नतीजा और aptGate का पूरा जवाब देता है"); }
 /* (v1.11, S10) apt-session.js v2.27 */
 { const A7 = rd("assets/apt-session.js");
-  ok(/\/assets\/apt-session\.js : v2\.27 /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
+  ok(/\/assets\/apt-session\.js : v2\.2[7-9] /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
      && A7.indexOf("if (err.code === 'gone') { finSet(sid, 'no'); return; }") > -1
      && A7.indexOf("C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish") > -1
      && A7.indexOf("tellFinish(C0.sid, 0, ansOut(C0.ans));") > -1 && A7.indexOf("if (!C.hooked) { C.hooked = 1;") > -1,
@@ -294,5 +308,5 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   ok(VF.indexOf('data-st="refunded-course"') > -1 && VF.indexOf("मदद के लिए सहायता से बात करें: WhatsApp") < 0 && VF.indexOf("26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।") > -1, "(v1.9) verify : पैसा-वापस प्रमाणपत्र अमान्य, मदद ईमेल से, मुफ़्त दौर");
   ok(VFe.indexOf('data-st="refunded-course"') > -1 && VFe.indexOf("Until 26 January 2027 the certificate is free.") > -1, "(v1.9) en/verify : वही (English)");
 }
-console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.11");
+console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.12");
 process.exit(fail ? 1 : 0);

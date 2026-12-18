@@ -1,4 +1,8 @@
-/* /assets/apt-pay.js : v2.15 (17-Dec-2026, server zip v1.11, ChatGPT संयुक्त ऑडिट v1.10 पर, कमी 04: "पुरानी रसीद" वाले जवाब के आते ही
+/* /assets/apt-pay.js : v2.16 (18-Dec-2026, website v1.17, server zip v1.16, ChatGPT ऑडिट 18-Dec v3 का S12): आज की 2 परीक्षाएँ पूरी हों,
+   तो द्वार इंजन को सिर्फ़ गिनती (quota) नहीं देता: गिनती के साथ इसी खाते का पिछला नतीजा (last) भी, और aptGate का पूरा
+   जवाब भी (showLimit({...quota, last}, r)), ताकि दूसरे फ़ोन पर भी
+   "आपका पिछला नतीजा" और रिपोर्ट सेव दिखे। बाक़ी सब वैसा ही।
+   पहले: /assets/apt-pay.js : v2.15 (17-Dec-2026, server zip v1.11, ChatGPT संयुक्त ऑडिट v1.10 पर, कमी 04: "पुरानी रसीद" वाले जवाब के आते ही
    यह फ़ाइल मान लेती थी कि संदेश दिख गया; बीच में दूसरी रिपोर्ट खुली, तो संदेश किसी स्क्रीन पर नहीं दिखा और लौटकर पहली बार
    दबाते ही नया ₹125 order बना। अब यह फ़ाइल कोई हामी याद नहीं रखती: saveReport का चौथा हिस्सा opt = { legacyOk, forUid } सिर्फ़
    रिपोर्ट-पन्ने (apt-session.js) के उस अलग बटन से आता है जो संदेश के नीचे दिखता है; legacyOk = उसी पुराने order का नंबर (server
@@ -209,7 +213,7 @@ function srvErr(e) {
       var loc = SESS.localSid ? SESS.localSid() : null;
       if (loc && (!r.openSid || r.openSid === loc)) { if (SESS.unlock) SESS.unlock("resume", r); return; }
       if (r.openSid) { if (SESS.showOpen) SESS.showOpen({ sid: r.openSid, exp: r.openExp }); return; }
-      if (r.quota && !r.quota.canStart) { if (SESS.showLimit) SESS.showLimit(r.quota); return; }
+      if (r.quota && !r.quota.canStart) { if (SESS.showLimit) SESS.showLimit(Object.assign({}, r.quota, { last: r.last || null }), r); return; }   /* (v2.16, S12) गिनती के साथ पिछला नतीजा ("last") भी, और पूरा जवाब */
       if (r.mode) { if (SESS.unlock) SESS.unlock(r.mode, r); return; }
       if (SESS.showBuy) {
         SESS.showBuy(); wireBuyButton();
