@@ -3,6 +3,7 @@
 # v2.0: 09-Nov की पुरानी-प्रति (LIVE) से तुलनाएँ हटीं — अब स्थायी नियम; जाँच लिपि (script) से,
 #       भाषा-नाम से नहीं (नेपाली = Deva भी पास); सब गिनतियाँ रजिस्टर से; sw = आधार v823 या नया।
 # v2.1: लिपि-सीमाएँ generator/lib_lang_registry.js v1.1 के बराबर (दोनों बदलें तो साथ बदलें)।
+# v2.3 (18-Dec-2026): भाषा-होम के बाक़ी 3 बटन अब English पन्नों पर (Founder का 16-Dec आदेश); पुरानी हिंदी कड़ियों की माँग हटी।
 # चलाना: repo-रूट से  python3 generator/dev_mirror_check.py
 import io, re, sys, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,7 +44,12 @@ ck("en: og:desc उद्यम-अवसर", "950+ enterprise opportunities." 
 # v2.0: 09-Nov की LIVE-प्रति से byte-तुलनाएँ हटीं (एक-बार की देय-जाँच थी, स्थायी नियम नहीं)
 en_hrefs = re.findall(r'class="btn[^"]*" href="([^"]+)"', en)
 # v1.3 (10-Nov, Founder-फ़ैसला): 🧭 बटन = उसी भाषा का career-पेज; बाक़ी 3 बटन साझा
-ck("en: 4 बटन-कड़ी", en_hrefs == ["/en/career.html","/bhasha.html","/hunar.html","/udyam-shuruat.html"])
+# v2.3 (18-Dec-2026): Founder का 16-Dec आदेश "हिन्दी के अलावे कोई भाषा का पेज हिन्दी पर न आए" (हिंदी से English राह v1.2, commit 4f0a2b24):
+#   भाषा-होम के बाक़ी 3 बटन अब English पन्नों पर: bhasha/hunar -> /courses/en/, udyam-shuruat -> /en/industries/।
+#   यह जाँच पुरानी हिंदी कड़ियाँ माँगती रही, इसलिए 16-Dec से हर push पर seo-gate लाल (FAIL 1) था। अब नई कड़ियाँ माँगती है।
+EN_BTN = ["/en/career.html", "/courses/en/", "/courses/en/", "/en/industries/"]
+ck("en: 4 बटन-कड़ी", en_hrefs == EN_BTN, " ".join(en_hrefs))
+ck("en: कोई बटन हिंदी पन्ने पर नहीं", not any(h in ("/bhasha.html", "/hunar.html", "/udyam-shuruat.html") for h in en_hrefs))
 
 dev = re.compile(u"[\u0900-\u0963\u0966-\u097F]")
 titles = set()
