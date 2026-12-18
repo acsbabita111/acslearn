@@ -1,6 +1,10 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
-   v6.66.0 · 18-Dec-2026 (फ़ीस-नियम, server zip v1.14; ChatGPT संयुक्त ऑडिट 19-Dec, S05/S06; Founder: शिक्षक की paid कक्षा पर भी 26 जनवरी 2027 तक रोक):
+   v6.67.0 · 18-Dec-2026 (website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4 का S14, साझा फ़ोन):
+            "🧭 रिपोर्ट के कोर्स" और करियर-पैनल की "📊 आपकी रिपोर्ट" अब इस फ़ोन का सिर्फ़ इसी खाते का करियर-नतीजा पढ़ती हैं
+            (apt-session v2.29 का डिब्बा 'acs_apt_sess_v1:' + uid, अंदर भी वही uid)। उसी फ़ोन पर दूसरे खाते से परीक्षा दी गई हो,
+            तो उसका नतीजा, सेक्टर और उद्यम यहाँ नहीं दिखते। पुराना साझा डिब्बा (मालिक लिखा नहीं) भी नहीं। बाक़ी सब वैसा ही।
+   पहले: v6.66.0 · 18-Dec-2026 (फ़ीस-नियम, server zip v1.14; ChatGPT संयुक्त ऑडिट 19-Dec, S05/S06; Founder: शिक्षक की paid कक्षा पर भी 26 जनवरी 2027 तक रोक):
             (1) S05: certList बताए कि इस प्रमाणपत्र के ₹125 की वापसी (refund) की जाँच चल रही है (checking), तो तालिका में "⏳ ..."
                 (न Download, न अवधि बढ़ाने का बटन) और दबाने पर साफ़ संदेश; server का "refund-check" जवाब बिना "त्रुटि"।
             (2) S06: अवधि बढ़ाने का भुगतान दर्ज हुआ पर server ने उसे रोका (held: ₹125 वापस या उसकी जाँच), तो साफ़ संदेश: भुगतान दर्ज है,
@@ -324,10 +328,12 @@ function httpsCallable(fns, name){
   }); };
 }
 function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: ताकि "u.uid → vu(u)" वाला नियम इसी पंक्ति को कभी न छुए */
+/* (v6.67.0, S14) इस फ़ोन में रखा करियर-नतीजा: सिर्फ़ इसी खाते का (apt-session v2.29 का डिब्बा 'acs_apt_sess_v1:' + uid, अंदर भी uid) */
+function aptMine(){ const id=vu(auth.currentUser); if(!id) return {}; try{ const o=JSON.parse(localStorage.getItem("acs_apt_sess_v1:"+id)||"null"); return (o&&typeof o==="object"&&o.uid===id)?o:{}; }catch(e){ return {}; } }
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.66.0";
+const DASH_VER = "v6.67.0";
 /* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
 const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
 let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
@@ -2524,7 +2530,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
   /* 🧭 रिपोर्ट के कोर्स — आख़िरी अभिरुचि-रिपोर्ट से */
   function crsReportFill(){
     const bx=$("crsReport"); if(!bx) return;
-    let ap={}; try{ ap=JSON.parse(localStorage.getItem("acs_apt_sess_v1")||"{}"); }catch(e){}
+    const ap=aptMine();
     const P=ap.prev;
     if(!P||!P.udy||!P.udy.length){ bx.innerHTML='<div class="pd">रिपोर्ट अभी नहीं बनी — 🧭 अभिरुचि-परीक्षण दीजिए, आपके मन के कोर्स यहीं दिखेंगे।</div>'; return; }
     let h='<div class="pd">⭐ '+P.mg.map(function(m2){return '<span class="chip appr">'+TT(esc(m2), mgEn(m2))+'</span>';}).join(' ')+'</div>';
@@ -5024,7 +5030,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
          ⭐ सेक्टर · 5+ उद्यम + सफलता-संभावना · 📚 कोर्स-कड़ी · 🎬 विशेषज्ञ-video ·
          🧑‍🏫 सलाहकार — पन्ने की पूरी उपयोगिता एक जगह। */
       function reportHTML(){
-        var ap={}; try{ ap=JSON.parse(localStorage.getItem("acs_apt_sess_v1")||"{}"); }catch(e){}
+        var ap=aptMine();   /* (v6.67.0, S14) सिर्फ़ इसी खाते का */
         var P=ap.prev;
         if(!P||!P.udy||!P.udy.length)
           return '<div class="pd">अभी आपकी कोई रिपोर्ट नहीं बनी — नीचे से टेस्ट दीजिए, रिपोर्ट यहीं दिखेगी।</div>';

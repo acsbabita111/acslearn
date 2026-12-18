@@ -1,5 +1,11 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.12 · 18-Dec-2026 (website v1.17, server zip v1.16; ChatGPT ऑडिट 18-Dec v3, S12): apt-session.js v2.28:
+   dev_fee_claims_check.js v1.13 · 18-Dec-2026 (website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4, S14 साझा फ़ोन): apt-session.js v2.29:
+     परीक्षा-सत्र और नतीजा खाते वाले डिब्बे में ('acs_apt_sess_v1:' + uid, अंदर भी uid; प्रश्न 'acs_apt_qs_v1:' + uid); "पिछला हिसाब",
+     resume (localSid(uid, जवाब)) और इंजन सिर्फ़ उसी डिब्बे से; पुराना साझा डिब्बा सिर्फ़ sessClaimOld में (server का openSid/last.sid
+     साबित करे तभी); "दूसरे फ़ोन" कार्ड पर सिर्फ़ अपना प्रश्न-डिब्बा हटता है। apt-pay.js v2.17: r.uid, localSid(who, r), showOpen में uid,
+     खाता बदले = पन्ना दोबारा। dashboard.js v6.67.0: करियर-रिपोर्ट सिर्फ़ aptMine() (इसी खाते का डिब्बा) से। assets में साझा डिब्बे को
+     पढ़ने वाली कोई और जगह नहीं। कोई नया वाक्य नहीं।
+   पहले: dev_fee_claims_check.js v1.12 · 18-Dec-2026 (website v1.17, server zip v1.16; ChatGPT ऑडिट 18-Dec v3, S12): apt-session.js v2.28:
      आज की 2 परीक्षाएँ पूरी हों और aptGate में इसी खाते का पिछला नतीजा हो, तो "limit" इंजन: पिछला-नतीजा कार्ड + सीमा-संदेश, जन्म-साल
      और "शुरू करें" नहीं (limitOrLast; सीमा-संदेश वही पुराना वाक्य, कोई नया वाक्य नहीं); apt-pay.js v2.16: showLimit को गिनती के साथ
      पिछला नतीजा और पूरा जवाब। S10 वाली जाँच अब v2.27 से v2.29 मानती है।
@@ -159,7 +165,7 @@ ok(/एक दिन में अधिकतम 2 परीक्षा दे
 ok(/if\(fc==="have"\)\{ alert\(String\(e\.message\|\|""\)\); await loadExamState\(\); crsMineFill\(\); return; \}/.test(D), "dashboard.js : प्रमाणपत्र-order पर \"have\" = संदेश + तालिका ताज़ा, कोई भुगतान नहीं");
 ok(/if\(fc==="check"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="check")') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"check\" (पिछले ₹125 की जाँच) = साफ़ संदेश, न भुगतान-खिड़की, न बैज वाला पैनल");   /* (v1.5) */
 ok(/if\(fc==="refunded"\|\|fc==="rzp-slow"\|\|fc==="rzp-down"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="refunded"') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"refunded\" और \"rzp-slow\" = साफ़ संदेश, न भुगतान-खिड़की न बैज-पैनल");
-ok(/const DASH_VER = "v6\.66\.0";/.test(D), "dashboard.js : DASH_VER v6.66.0");   /* (v1.10) server zip v1.14 */
+ok(/const DASH_VER = "v6\.67\.0";/.test(D), "dashboard.js : DASH_VER v6.67.0");   /* (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
 /* (v1.10, S05/S06, शिक्षक की कक्षा) */
 ok(/else if\(ci\.checking===true\) ct='<span class="lvmut">⏳ ₹125 की वापसी \(refund\) की जाँच चल रही है<\/span>';/.test(D)
    && /if\(ci\.checking===true\)\{ alert\("इस प्रमाणपत्र के ₹125 की वापसी \(refund\) की जाँच चल रही है। जाँच पूरी होने तक यह नहीं निकलता।"\); return; \}/.test(D),
@@ -204,6 +210,36 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
      "(v1.12, S12) apt-session.js v2.28 : आज की सीमा + पिछला नतीजा = कार्ड और सीमा-संदेश, शुरू करने का बटन नहीं; वही पुराना सीमा-वाक्य (दो जगह, नया वाक्य नहीं)");
   ok(/\/assets\/apt-pay\.js : v2\.1[6-9] /.test(P8) && P8.indexOf("if (r.quota && !r.quota.canStart) { if (SESS.showLimit) SESS.showLimit(Object.assign({}, r.quota, { last: r.last || null }), r); return; }") > -1,
      "(v1.12, S12) apt-pay.js v2.16 : आज की सीमा पर द्वार इंजन को गिनती के साथ पिछला नतीजा और aptGate का पूरा जवाब देता है"); }
+/* (v1.13, S14) साझा फ़ोन: करियर-नतीजा और परीक्षा-सत्र सिर्फ़ उसी खाते का */
+{ const A9 = rd("assets/apt-session.js"), P9 = rd("assets/apt-pay.js"), D9 = rd("assets/dashboard.js");
+  const A9c = A9.replace(/\/\*[\s\S]*?\*\//g, ""), P9c = P9.replace(/\/\*[\s\S]*?\*\//g, ""), D9c = D9.replace(/\/\*[\s\S]*?\*\//g, "");
+  ok(/\/assets\/apt-session\.js : v2\.29 /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
+     && A9c.indexOf("function qsKey(uid) { return uid ? 'acs_apt_qs_v1:' + uid : ''; }") > -1
+     && A9c.indexOf("return (o && typeof o === 'object' && o.uid === uid) ? o : {};") > -1
+     && A9c.indexOf("var P = sessRead(GATE && GATE.uid).prev || null;") > -1
+     && A9c.indexOf("localSid: function (uid, g) {") > -1 && A9c.indexOf("var c0 = sessRead(uid).cur;") > -1
+     && A9c.indexOf("var UID = (GATE && GATE.uid) || '';") > -1 && A9c.indexOf("var KEY = sessKey(UID);") > -1 && A9c.indexOf("var QKEY = qsKey(UID);") > -1
+     && A9c.indexOf("function load() { sessClaimOld(UID, GATE); return sessRead(UID); }") > -1
+     && A9c.indexOf("function save(S) { if (!KEY) return; try { S.uid = UID; localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }") > -1
+     && A9c.indexOf("if (info.uid) localStorage.removeItem(qsKey(info.uid));") > -1,
+     "(v1.13, S14) apt-session.js v2.29 : हर खाते का अपना डिब्बा (key और अंदर uid); पिछला हिसाब, resume और इंजन सिर्फ़ उसी से; uid न हो = कुछ नहीं");
+  const ci = A9c.indexOf("function sessClaimOld(uid, g) {"), ce = A9c.indexOf("\n  }\n", ci);
+  const outside = A9c.slice(0, ci) + A9c.slice(ce);
+  const claim = A9c.slice(ci, ce);
+  ok(ci > 0 && !/['"]acs_apt_sess_v1['"]/.test(outside) && !/['"]acs_apt_qs_v1['"]/.test(outside)
+     && claim.indexOf("var takeC = !!(c && c.sid && (c.sid === open || c.sid === last)), takeP = !!(p && p.sid && p.sid === last);") > -1 && claim.indexOf("if (!takeC && !takeP) return;") > -1,
+     "(v1.13, S14) apt-session.js : पुराना साझा डिब्बा सिर्फ़ sessClaimOld में, और सिर्फ़ server का openSid/last.sid साबित करे तो (बाक़ी जगह कभी नहीं)");
+  ok(/\/assets\/apt-pay\.js : v2\.1[7-9] /.test(P9) && P9c.indexOf("var who = auth.currentUser.uid;") > -1
+     && P9c.indexOf("if (!auth.currentUser || auth.currentUser.uid !== who) { location.reload(); return; }") > -1 && P9c.indexOf("r.uid = who;") > -1
+     && P9c.indexOf("var loc = SESS.localSid ? SESS.localSid(who, r) : null;") > -1 && P9c.indexOf("SESS.showOpen({ sid: r.openSid, exp: r.openExp, uid: who })") > -1
+     && P9c.indexOf("if (seenUid && (!user || user.uid !== seenUid)) { location.reload(); return; }") > -1,
+     "(v1.13, S14) apt-pay.js v2.17 : इंजन को खाता (uid); localSid उसी खाते का; खाता बदले या लॉगआउट = पन्ना दोबारा");
+  ok(/v6\.(6[7-9]|[7-9]\d)\.\d/.test(D9.slice(0, 600)) && D9c.indexOf('function aptMine(){ const id=vu(auth.currentUser); if(!id) return {};') > -1
+     && D9c.indexOf('return (o&&typeof o==="object"&&o.uid===id)?o:{};') > -1 && (D9c.match(/ap=aptMine\(\);/g) || []).length === 2 && !/["']acs_apt_sess_v1["']/.test(D9c),
+     "(v1.13, S14) dashboard.js v6.67.0 : करियर-रिपोर्ट (रिपोर्ट के कोर्स, करियर-पैनल) सिर्फ़ इसी खाते के डिब्बे से; साझा डिब्बा कहीं नहीं");
+  const others = fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /\.js$/.test(f) && f !== "apt-session.js")
+    .filter((f) => /["']acs_apt_sess_v1["']|["']acs_apt_qs_v1["']/.test(fs.readFileSync(path.join(ROOT, "assets", f), "utf8").replace(/\/\*[\s\S]*?\*\//g, "")));
+  ok(others.length === 0, "(v1.13, S14) assets : साझा डिब्बे ('acs_apt_sess_v1', 'acs_apt_qs_v1') को कोई और फ़ाइल नहीं पढ़ती", others.join(", ")); }
 /* (v1.11, S10) apt-session.js v2.27 */
 { const A7 = rd("assets/apt-session.js");
   ok(/\/assets\/apt-session\.js : v2\.2[7-9] /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
@@ -308,5 +344,5 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   ok(VF.indexOf('data-st="refunded-course"') > -1 && VF.indexOf("मदद के लिए सहायता से बात करें: WhatsApp") < 0 && VF.indexOf("26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।") > -1, "(v1.9) verify : पैसा-वापस प्रमाणपत्र अमान्य, मदद ईमेल से, मुफ़्त दौर");
   ok(VFe.indexOf('data-st="refunded-course"') > -1 && VFe.indexOf("Until 26 January 2027 the certificate is free.") > -1, "(v1.9) en/verify : वही (English)");
 }
-console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.12");
+console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.13");
 process.exit(fail ? 1 : 0);

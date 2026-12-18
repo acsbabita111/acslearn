@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 /* ============================================================
+   dev_panel_dash_check.js v4.4 (18-Dec-2026, website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4, S14 साझा फ़ोन): पैनलों का करियर-नतीजा
+     अब खाते वाले डिब्बे से ('acs_apt_sess_v1:u1', अंदर uid "u1", जैसा apt-session v2.29 रखता है)। नई जाँच: इसी फ़ोन पर दूसरे खाते (u2) का
+     डिब्बा, पुराना साझा डिब्बा (मालिक लिखा नहीं), या इस खाते की key में दूसरे खाते का डिब्बा: "🧭 रिपोर्ट के कोर्स" और करियर-पैनल में
+     उसका कुछ नहीं (सेक्टर, उद्यम, कड़ियाँ), "रिपोर्ट अभी नहीं बनी" वाला पाठ; हिंदी और English दोनों।
    dev_panel_dash_check.js v4.3 (18-Dec-2026, फ़ीस-नियम v1.15 / server zip v1.14: शिक्षक की paid कक्षा 26 जनवरी 2027 तक बंद (O6 दोनों दौर में:
      बिना ACS_PAY_START_MS = आज की तारीख़ = मुफ़्त दौर, बंद होने का संदेश; ACS_PAY_START_MS=1 = भुगतान वाला दौर, पुराना जुड़ने का रास्ता)
    v4.2 (17-Dec-2026, फ़ीस-नियम v1.4: नक़ली server का latestAptitudeReport अब असली server की तरह orderId भी लौटाता है,
@@ -509,7 +513,7 @@ async function startExamWithFace(e, onFace) {
 async function openH(file, lang, sc, navOnly, moreLs) {   /* navOnly (v1.7): सिर्फ़ ये पैनल खोलो (id की सूची); न हो तो सब */
   const info = pageInfo(file), data = fixture(info, sc || "data"), user = { uid: "u1", email: "ram@example.com" };
   hdataFix(data, info);
-  const ls = { acs_apt_sess_v1: APT_PREV, acs_learn_progress: JSON.stringify({ read: { "/courses/hi/two-wheeler/twv-001-parichay.html": 1 } }) }; if (lang && lang !== "hi") ls.acs_dash_lang = lang; Object.assign(ls, moreLs || {});
+  const ls = { "acs_apt_sess_v1:u1": APT_PREV, acs_learn_progress: JSON.stringify({ read: { "/courses/hi/two-wheeler/twv-001-parichay.html": 1 } }) }; if (lang && lang !== "hi") ls.acs_dash_lang = lang; Object.assign(ls, moreLs || {});
   const c = await openPage(file, { transform: dashTransform, urlPath: "/" + file.replace(/index\.html$/, ""), ls, expect: (lang && lang !== "hi") ? lang : undefined,
     handlers: Object.assign({}, HANDLERS, DOC_HANDLERS, H_HANDLERS, K1_HANDLERS, OC_HANDLERS, XF_HANDLERS, NVQ_HANDLERS), fb: makeFB(data, user) });
   if (navOnly) { await waitFor(c, () => !c.d.getElementById("appView").classList.contains("hidden"), 6000); await settle(c);
@@ -1533,7 +1537,7 @@ async function hdataChecks(pages, all) {
 }
 
 /* ════════ (v1.2, पैनल-4) काग़ज़ों की जाँच ════════ */
-const APT_PREV = JSON.stringify({ prev: { at: Date.UTC(2026, 10, 10), sec: [{ nm: "🌾 कृषि", sc: 4 }], mg: ["🌾 कृषि", "🏭 विनिर्माण"],
+const APT_PREV = JSON.stringify({ uid: "u1", prev: { at: Date.UTC(2026, 10, 10), sec: [{ nm: "🌾 कृषि", sc: 4 }], mg: ["🌾 कृषि", "🏭 विनिर्माण"],
   udy: [{ n: 1, nm: "धान/चावल (Rice)", c: "", s: 4.2 }, { n: 116, nm: "स्टील ढाँचा/वेल्डिंग (Steel Structures/Welding)", c: "/courses/hi/welding/", s: 3.1 }] } });
 const CERT1 = { certNo: "ACS-C-2026-0001", status: "valid", examOn: "2026-11-08", issuedOn: "2026-11-09", validUntil: "2031-11-09", extend: { due: 100000, credit: 0, newValid: "2036-11-09" } };
 const DOC_HANDLERS = {
@@ -1543,10 +1547,11 @@ const DOC_HANDLERS = {
   reportNumber: (d) => (d && d.orderId === "order_DOC1" ? { found: true, reportNo: "ACS-R-2026-0007", status: "valid", validUntil: "2031-11-12" } : { found: false }),   /* (v4.2) सिर्फ़ उसी रिपोर्ट का नंबर */
   checkAptitudeAttempt: () => ({ available: false })
 };
-async function openDoc(file, lang, mod, hx) {
+async function openDoc(file, lang, mod, hx, lsOver) {   /* lsOver (v4.4): फ़ोन के डिब्बे बदलना; undefined = वह डिब्बा नहीं */
   const info = pageInfo(file), data = fixture(info, "docs"), user = { uid: "u1", email: "ram@example.com" };
   if (mod) mod(data);
-  const ls = { acs_apt_sess_v1: APT_PREV, acs_learn_progress: JSON.stringify({ read: { "/courses/hi/two-wheeler/twv-001-parichay.html": 1 } }) }; if (lang && lang !== "hi") ls.acs_dash_lang = lang;
+  const ls = { "acs_apt_sess_v1:u1": APT_PREV, acs_learn_progress: JSON.stringify({ read: { "/courses/hi/two-wheeler/twv-001-parichay.html": 1 } }) }; if (lang && lang !== "hi") ls.acs_dash_lang = lang;
+  Object.keys(lsOver || {}).forEach(k => { if (lsOver[k] === undefined) delete ls[k]; else ls[k] = lsOver[k]; });
   const c = await openPage(file, { transform: dashTransform, urlPath: "/" + file.replace(/index\.html$/, ""), ls, expect: (lang && lang !== "hi") ? lang : undefined,
     handlers: Object.assign({}, HANDLERS, DOC_HANDLERS, hx || {}), fb: makeFB(data, user) });
   await openAll(c); await settle(c); await settle(c);
@@ -1737,6 +1742,25 @@ async function docChecks(pages) {
     click(e4, e4.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(e4, () => e4.w.ACS_PANEL_I18N.active, 3000); await settle(e4); await settle(e4);
     const again = docLinks(e4).map(a => a.getAttribute("href")), wantE = LE.map(a => a.getAttribute("href"));
     ck("कड़ियाँ (विद्यार्थी) : फिर English = फिर English वाली कड़ियाँ", again.length === wantE.length && again.every((x, i) => x === wantE[i]), again.filter((x, i) => x !== wantE[i]).slice(0, 2).map(decText).join(" ‖ ").slice(0, 300));
+    /* (v4.4, S14) साझा फ़ोन: दूसरे खाते का करियर-नतीजा इस खाते के पैनलों में कभी नहीं */
+    { const OP = { at: Date.UTC(2026, 10, 12), sec: [{ nm: "OTHER_ACCOUNT_SECTOR", sc: 9 }], mg: ["OTHER_ACCOUNT_MG"], udy: [{ n: 7, nm: "OTHER_ACCOUNT_UDYAM", c: "/courses/hi/other-account/", s: 4.5 }] };
+      const OTHER = JSON.stringify({ uid: "u2", prev: OP }), LEG = JSON.stringify({ prev: OP });
+      const vis = c => { const b = c.d.body.cloneNode(true); b.querySelectorAll("script,style,template").forEach(x => x.remove()); return b.innerHTML; };   /* दिखने वाला हिस्सा (पन्ने की script नहीं) */
+      const shown = c => { const t = vis(c), r = c.d.getElementById("crsReport"); return /OTHER_ACCOUNT|other-account/.test(t) || !!(r && r.querySelector(".lrow")) || /search_query=/.test(t); };   /* दूसरे खाते के निशान, रिपोर्ट-कोर्स की पंक्ति, या रिपोर्ट की YouTube-कड़ी */
+      for (const lg of ["hi", "en"]) {
+        const cS = await openDoc(f, lg, null, null, { "acs_apt_sess_v1:u1": undefined, "acs_apt_sess_v1:u2": OTHER, acs_apt_sess_v1: LEG });
+        const rep = cS.d.getElementById("crsReport"), body = cS.d.body.textContent;
+        ck("S14 (" + lg + ") : इसी फ़ोन पर दूसरे खाते (u2) का और पुराने साझा डिब्बे का करियर-नतीजा: इस खाते के पैनलों में कुछ नहीं (सेक्टर, उद्यम, कड़ियाँ)",
+          !shown(cS) && !!rep && !rep.querySelector(".lrow") && (lg !== "hi" || (body.indexOf("रिपोर्ट अभी नहीं बनी") > -1 && body.indexOf("अभी आपकी कोई रिपोर्ट नहीं बनी") > -1)),
+          (vis(cS).match(/.{0,60}(OTHER_ACCOUNT|other-account|search_query=).{0,40}/) || [""])[0]);
+        noErrDoc(cS, "S14 (" + lg + ")"); cS.dom.window.close();
+      }
+      const cC = await openDoc(f, "hi", null, null, { "acs_apt_sess_v1:u1": OTHER });
+      ck("S14 : इस खाते की key में दूसरे खाते (u2) का डिब्बा: नहीं दिखता", !shown(cC), (vis(cC).match(/.{0,60}(OTHER_ACCOUNT|search_query=).{0,40}/) || [""])[0]);
+      cC.dom.window.close();
+      const cM = await openDoc(f, "hi");
+      ck("S14 : इस खाते का अपना डिब्बा: अपनी रिपोर्ट दिखती है (रिपोर्ट के कोर्स, YouTube-कड़ी)", /search_query=/.test(vis(cM)) && !!cM.d.getElementById("crsReport").querySelector(".lrow"));
+      cM.dom.window.close(); }
     /* रिपोर्ट की छपाई */
     e4.printed.length = 0; click(e4, e4.d.getElementById("apt-old-print")); await settle(e4);
     h4.printed.length = 0; click(h4, h4.d.getElementById("apt-old-print")); await settle(h4);
@@ -2007,6 +2031,6 @@ if (require.main === module) (async function main() {
   if (!only && !process.env.ACS_ONLY_HI) ck("नियम-पत्र का पैनल 13 dashboard में, हर एक की कड़ी जाँची (" + RULE_PAGES + ")", RULE_PAGES === 13, String(RULE_PAGES));
   if (process.env.ACS_INV) fs.writeFileSync(process.env.ACS_INV, Array.from(INV.entries()).map(([k, v]) => v.length + "\t" + Array.from(new Set(v)).join(",") + "\t" + k).sort().join("\n") + "\n");
   console.log("\nजाँचें: पास " + pass + " · फेल " + fail + " · पन्ने " + pages.length + " · समय " + Math.round((Date.now() - t0) / 1000) + " सेकंड");
-  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.3 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
+  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.4 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
   process.exit(fail ? 1 : 0);
 })();

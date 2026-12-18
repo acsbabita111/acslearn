@@ -1,4 +1,9 @@
-/* /assets/apt-pay.js : v2.16 (18-Dec-2026, website v1.17, server zip v1.16, ChatGPT ऑडिट 18-Dec v3 का S12): आज की 2 परीक्षाएँ पूरी हों,
+/* /assets/apt-pay.js : v2.17 (18-Dec-2026, website v1.18, server zip v1.16, ChatGPT ऑडिट 18-Dec v4 का S14, साझा फ़ोन):
+   (1) द्वार इंजन को बताता है कि यह किस खाते का जवाब है (r.uid = वही खाता जिसके login से aptGate पूछा गया); इस फ़ोन की
+   परीक्षा (localSid) भी उसी खाते के डिब्बे से पूछी जाती है (localSid(uid, जवाब)); "दूसरे फ़ोन पर चलती परीक्षा" वाले कार्ड को
+   भी खाता मिलता है। जवाब आने तक खाता बदल गया हो, तो पन्ना दोबारा खुलता है। (2) पन्ना खुला रहते लॉगआउट हो या दूसरा खाता
+   login करे, तो पन्ना दोबारा खुलता है: पिछले खाते का नतीजा स्क्रीन पर नहीं रहता। बाक़ी सब वैसा ही।
+   पहले: /assets/apt-pay.js : v2.16 (18-Dec-2026, website v1.17, server zip v1.16, ChatGPT ऑडिट 18-Dec v3 का S12): आज की 2 परीक्षाएँ पूरी हों,
    तो द्वार इंजन को सिर्फ़ गिनती (quota) नहीं देता: गिनती के साथ इसी खाते का पिछला नतीजा (last) भी, और aptGate का पूरा
    जवाब भी (showLimit({...quota, last}, r)), ताकि दूसरे फ़ोन पर भी
    "आपका पिछला नतीजा" और रिपोर्ट सेव दिखे। बाक़ी सब वैसा ही।
@@ -206,13 +211,16 @@ function srvErr(e) {
     var SESS = window.ACS_APT_SESSION || {};
     if (!auth.currentUser) { if (SESS.showBuy) { SESS.showBuy(); wireBuyButton(); } return; }
     checking = true;
+    var who = auth.currentUser.uid;   /* (v2.17, S14) यह जवाब इसी खाते का है */
     call("aptGate", {}, function (err, r) {
       checking = false;
       if (err) { if (SESS.showError) SESS.showError(err); return; }
       if (!r.loggedIn) { if (SESS.showBuy) { SESS.showBuy(); wireBuyButton(); } return; }
-      var loc = SESS.localSid ? SESS.localSid() : null;
+      if (!auth.currentUser || auth.currentUser.uid !== who) { location.reload(); return; }   /* (v2.17, S14) बीच में खाता बदला */
+      r.uid = who;
+      var loc = SESS.localSid ? SESS.localSid(who, r) : null;   /* (v2.17, S14) सिर्फ़ इसी खाते के डिब्बे से */
       if (loc && (!r.openSid || r.openSid === loc)) { if (SESS.unlock) SESS.unlock("resume", r); return; }
-      if (r.openSid) { if (SESS.showOpen) SESS.showOpen({ sid: r.openSid, exp: r.openExp }); return; }
+      if (r.openSid) { if (SESS.showOpen) SESS.showOpen({ sid: r.openSid, exp: r.openExp, uid: who }); return; }
       if (r.quota && !r.quota.canStart) { if (SESS.showLimit) SESS.showLimit(Object.assign({}, r.quota, { last: r.last || null }), r); return; }   /* (v2.16, S12) गिनती के साथ पिछला नतीजा ("last") भी, और पूरा जवाब */
       if (r.mode) { if (SESS.unlock) SESS.unlock(r.mode, r); return; }
       if (SESS.showBuy) {
@@ -404,8 +412,11 @@ function srvErr(e) {
   };
 
   /* login की हालत पता चलते ही: झलक छिपाना या दिखाना, और द्वार की जाँच */
+  var seenUid = null;   /* (v2.17, S14) इस पन्ने पर जिस खाते का द्वार खुला */
   onAuthStateChanged(auth, function (user) {
     if (!user) { try { var po = document.getElementById("acs-print-only"); if (po && po.parentNode) po.parentNode.removeChild(po); } catch (eP) {} }   /* (v2.12) लॉगआउट: पिछली रिपोर्ट का छपाई-हिस्सा न रहे */
+    if (seenUid && (!user || user.uid !== seenUid)) { location.reload(); return; }   /* (v2.17, S14) लॉगआउट या दूसरा खाता: पिछले खाते का नतीजा पन्ने पर न रहे */
+    if (user) seenUid = user.uid;
     previewHide(!!user);
     if (user) { rulesFirst(function () { gate(false); retryPending(); }); }
     else if (window.ACS_APT_SESSION && window.ACS_APT_SESSION.showBuy) {

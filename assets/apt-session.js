@@ -1,5 +1,14 @@
 /* ============================================================
-   /assets/apt-session.js : v2.28 (18-Dec-2026, website v1.17, server zip v1.16, ChatGPT ऑडिट 18-Dec v3 का S12):
+   /assets/apt-session.js : v2.29 (18-Dec-2026, website v1.18, server zip v1.16, ChatGPT ऑडिट 18-Dec v4 का S14):
+   साझा फ़ोन की निजता। इस फ़ोन में रखा परीक्षा-सत्र (चलती परीक्षा, जवाब, जन्म-साल) और पिछला नतीजा अब उसी खाते का है जिसने
+   वह परीक्षा दी: हर खाते का अपना डिब्बा 'acs_apt_sess_v1:' + uid (अंदर भी uid लिखा), प्रश्न 'acs_apt_qs_v1:' + uid।
+   खाता apt-pay.js v2.17 बताता है (aptGate के जवाब में uid)। दूसरे खाते को उस डिब्बे का कुछ नहीं दिखता: न "पिछला हिसाब",
+   न अंक, न उद्यम, न उसकी चलती परीक्षा (वह उसी फ़ोन पर बची रहती है; पहला खाता लौटे तो वहीं से जारी)।
+   v2.28 तक का पुराना साझा डिब्बा 'acs_apt_sess_v1' (मालिक लिखा नहीं) किसी खाते को तभी मिलता है, जब server साबित करे कि
+   उसमें रखी परीक्षा उसी खाते की है: चलती परीक्षा (openSid) या पिछला नतीजा (last.sid)। जो हिस्सा साबित न हो, वह किसी को
+   नहीं दिखता और वहीं पड़ा रहता है। खाता पता न हो (पुराना apt-pay.js), तो फ़ोन का कुछ नहीं पढ़ा जाता। S12 (server का
+   "आपका पिछला नतीजा" किसी भी फ़ोन पर) वैसा ही। कोई नया वाक्य नहीं।
+   पहले: v2.28 (18-Dec-2026, website v1.17, server zip v1.16, ChatGPT ऑडिट 18-Dec v3 का S12):
    आज की 2 परीक्षाएँ पूरी हों और server के पास इसी खाते का पिछला नतीजा हो (aptGate का "last"), तो दूसरे फ़ोन या
    नए पन्ने पर भी सिर्फ़ "आज की सीमा" वाला संदेश नहीं आता: "आपका पिछला नतीजा" कार्ड और वहीं से रिपोर्ट सेव, और उसके
    नीचे वही सीमा-संदेश। नई परीक्षा का बटन नहीं दिखता (तीसरी परीक्षा server पर भी रुकी रहती है)। पिछला नतीजा न हो
@@ -209,7 +218,7 @@
       if (!P || !P.finish || !info || !info.sid) { regate(); return; }
       if (!confirm(L('पक्का वह परीक्षा छोड़नी है? वह आज की 2 परीक्षाओं में गिनी जाएगी।'))) return;
       dp.disabled = true; if (m) m.textContent = L('परीक्षा बंद की जा रही है…');
-      P.finish({ sid: info.sid, cancel: true }, function () { try { localStorage.removeItem('acs_apt_qs_v1'); } catch (e) {} regate(); });
+      P.finish({ sid: info.sid, cancel: true }, function () { try { if (info.uid) localStorage.removeItem(qsKey(info.uid)); } catch (e) {} regate(); });   /* (v2.29, S14) सिर्फ़ इसी खाते का प्रश्न-डिब्बा */
     };
   }
 
@@ -235,8 +244,7 @@
       }
       var sb = document.getElementById('apt-sess-box');
       if (sb && sb.parentNode && document.createElement && !document.getElementById('apt-hisab')) {
-        var P = null;
-        try { P = (JSON.parse(localStorage.getItem('acs_apt_sess_v1')) || {}).prev || null; } catch (e2) {}
+        var P = sessRead(GATE && GATE.uid).prev || null;   /* (v2.29, S14) सिर्फ़ इसी खाते का डिब्बा; दूसरे खाते का कभी नहीं */
         var LS = GATE && GATE.last && GATE.last.sid ? GATE.last : null;   /* (v2.27) server का पिछला नतीजा हो, तो वही कार्ड (इंजन में) */
         if (!LS && P && ((P.sec && P.sec.length) || (P.udy && P.udy.length))) {
           var cl = function (t) { return String(t == null ? '' : t).replace(/[<>]/g, ''); };
@@ -261,6 +269,39 @@
           sb.parentNode.insertBefore(hc, sb);
         }
       }
+    } catch (e) {}
+  }
+
+  /* (v2.29, S14) साझा फ़ोन: परीक्षा-सत्र और नतीजा सिर्फ़ उसी खाते का, जिसने वह परीक्षा दी। हर खाते का अपना डिब्बा
+     (key में भी uid, अंदर भी uid)। uid न हो = कुछ नहीं पढ़ा जाता। */
+  function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }
+  function qsKey(uid) { return uid ? 'acs_apt_qs_v1:' + uid : ''; }
+  function sessRead(uid) {
+    if (!uid) return {};
+    try { var o = JSON.parse(localStorage.getItem(sessKey(uid))); return (o && typeof o === 'object' && o.uid === uid) ? o : {}; } catch (e) { return {}; }
+  }
+  /* v2.28 तक का साझा डिब्बा (मालिक लिखा नहीं): उसका जो हिस्सा server इसी खाते का साबित करे, वही इस खाते के डिब्बे में जाता है:
+     चलती/जमा परीक्षा (cur) अगर उसका sid इस खाते का openSid या last.sid हो (साथ में उसका जन्म-साल, देखे प्रश्न, प्रयास-गिनती और
+     प्रश्न-डिब्बा); पिछला नतीजा (prev) अगर उसका sid इस खाते का last.sid हो। बाक़ी हिस्सा वहीं रहता है, किसी को दिखता नहीं। */
+  function sessClaimOld(uid, g) {
+    try {
+      if (!uid || !g) return;
+      var o = JSON.parse(localStorage.getItem('acs_apt_sess_v1') || 'null'); if (!o || typeof o !== 'object') return;
+      var open = g.openSid || '', last = (g.last && g.last.sid) || '', c = o.cur, p = o.prev;
+      var takeC = !!(c && c.sid && (c.sid === open || c.sid === last)), takeP = !!(p && p.sid && p.sid === last);
+      if (!takeC && !takeP) return;
+      var n = sessRead(uid); n.uid = uid;
+      if (takeC) {
+        if (!n.cur) { n.cur = c; if (o.birthYear && !n.birthYear) n.birthYear = o.birthYear; }
+        n.used = n.used || {}; for (var k in (o.used || {})) n.used[k] = 1;
+        if (!n.attempts && o.attempts) n.attempts = o.attempts;
+        delete o.cur; delete o.birthYear; delete o.used; delete o.attempts;
+        var q = JSON.parse(localStorage.getItem('acs_apt_qs_v1') || 'null');
+        if (q && q.sid === c.sid) { if (!localStorage.getItem(qsKey(uid))) localStorage.setItem(qsKey(uid), JSON.stringify(q)); localStorage.removeItem('acs_apt_qs_v1'); }
+      }
+      if (takeP) { if (!n.prev) n.prev = p; delete o.prev; }
+      localStorage.setItem(sessKey(uid), JSON.stringify(n));
+      if (o.cur || o.prev) localStorage.setItem('acs_apt_sess_v1', JSON.stringify(o)); else localStorage.removeItem('acs_apt_sess_v1');
     } catch (e) {}
   }
 
@@ -290,8 +331,9 @@
     showOpen: function (o) { gateSeen = true; if (!engineStarted) renderGateCard('open', o); },
     showError: function (e) { gateSeen = true; if (!engineStarted) renderGateCard('error', e); },
     /* इस फ़ोन में कोई अधूरी परीक्षा रखी है तो उसकी पहचान लौटाता है */
-    localSid: function () {
-      try { var s0 = JSON.parse(localStorage.getItem('acs_apt_sess_v1')) || {}, c0 = s0.cur; return (c0 && c0.sid && (!c0.locked || c0.fin === 'wait' || c0.fin === 'err')) ? c0.sid : null; } catch (e) { return null; }   /* (v2.27) जमा पर जवाब खोया: वह भी इसी फ़ोन का */
+    localSid: function (uid, g) {   /* (v2.29, S14) सिर्फ़ इसी खाते (uid) के डिब्बे से; uid न हो = null */
+      sessClaimOld(uid, g);
+      var c0 = sessRead(uid).cur; return (c0 && c0.sid && (!c0.locked || c0.fin === 'wait' || c0.fin === 'err')) ? c0.sid : null;   /* (v2.27) जमा पर जवाब खोया: वह भी इसी फ़ोन का */
     }
   };
 
@@ -302,7 +344,8 @@
   /* ==================== इंजन (द्वार खुलने पर ही चलता है) ==================== */
   function initEngine() {
 
-  var KEY = 'acs_apt_sess_v1';
+  var UID = (GATE && GATE.uid) || '';   /* (v2.29, S14) इस खाते का डिब्बा; uid न हो = फ़ोन में कुछ नहीं रखा/पढ़ा जाता */
+  var KEY = sessKey(UID);
   var TOTAL = 120, PER_KHAND = 40;
   var RULES = { minSetSec: 600, maxSetSec: 2400, pauseMinSec: 60, pauseMaxSec: 300 };   /* server के जवाब से ताज़ा होते हैं */
   var SKEW = 0;                                   /* server की घड़ी और फ़ोन की घड़ी का अंतर */
@@ -313,20 +356,20 @@
   }
   function PAYAPI() { return window.ACS_APT_PAY || {}; }
   /* server से आए प्रश्न इसी फ़ोन में रखे जाते हैं, ताकि पन्ना बंद होकर खुले तो परीक्षा वहीं से चले */
-  var QKEY = 'acs_apt_qs_v1';
-  function qsLoad(sid) { try { var o = JSON.parse(localStorage.getItem(QKEY) || 'null'); return (o && o.sid === sid && o.qs) ? o.qs : []; } catch (e) { return []; } }
+  var QKEY = qsKey(UID);
+  function qsLoad(sid) { if (!QKEY) return []; try { var o = JSON.parse(localStorage.getItem(QKEY) || 'null'); return (o && o.sid === sid && o.qs) ? o.qs : []; } catch (e) { return []; } }
   function qsPut(sid, list) {
     var seen = {}, out = [];
     qsLoad(sid).concat(list || []).forEach(function (q) { if (q && q.id && !seen[q.id]) { seen[q.id] = 1; out.push(q); } });
-    try { localStorage.setItem(QKEY, JSON.stringify({ sid: sid, qs: out })); } catch (e) {}
+    try { if (QKEY) localStorage.setItem(QKEY, JSON.stringify({ sid: sid, qs: out })); } catch (e) {}
     window.APT_POOL = out;
   }
-  function qsClear() { try { localStorage.removeItem(QKEY); } catch (e) {} window.APT_POOL = []; }
+  function qsClear() { try { if (QKEY) localStorage.removeItem(QKEY); } catch (e) {} window.APT_POOL = []; }
   var YEAR_NOW = new Date().getFullYear();
 
   /* ---------- भंडारण ---------- */
-  function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
-  function save(S) { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+  function load() { sessClaimOld(UID, GATE); return sessRead(UID); }
+  function save(S) { if (!KEY) return; try { S.uid = UID; localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
   var S = load();
   S.used = S.used || {}; S.attempts = S.attempts || [];
 
