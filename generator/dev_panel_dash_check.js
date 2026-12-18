@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 /* ============================================================
-   dev_panel_dash_check.js v4.1 (26-Nov-2026: "🧩 मेरे सेक्टर" पैनल की जाँचें S1 से S12, और "📚 मेरे विषय" का सुरक्षा-पहरा S13) · v4.0.1 (24-Nov-2026: प्रमाणपत्र के नारे का दर्ज क़र्ज़, ⚠️ के साथ; site का नारा बदला, प्रमाणपत्र अगले दौर में) · v4.0 (20-Nov-2026; v4.0 E-5b: वेबसाइट की परीक्षा में पहले चेहरे की जाँच, इसलिए परीक्षा-जाँच नक़ली कैमरे (एक चेहरा) से उस पन्ने से गुज़रती है, और वह पन्ना भी English में जाँचा जाता है; v3.9 E-5b: चेहरे की जाँच वाले पैनल में ऐप या वेबसाइट, वेबसाइट की चेतावनियाँ, "कैमरा बंद रहा" (O17); v3.8 E-4b: प्रमाणपत्र पर फ़ोटो (O16); v3.7 E-3b: परीक्षा में चेहरे की जाँच वाला पैनल (pnl-xface) data के साथ: झंडे, फ़ोटो, फ़ैसला (O15);
+   dev_panel_dash_check.js v4.3 (18-Dec-2026, फ़ीस-नियम v1.15 / server zip v1.14: शिक्षक की paid कक्षा 26 जनवरी 2027 तक बंद (O6 दोनों दौर में:
+     बिना ACS_PAY_START_MS = आज की तारीख़ = मुफ़्त दौर, बंद होने का संदेश; ACS_PAY_START_MS=1 = भुगतान वाला दौर, पुराना जुड़ने का रास्ता)
+   v4.2 (17-Dec-2026, फ़ीस-नियम v1.4: नक़ली server का latestAptitudeReport अब असली server की तरह orderId भी लौटाता है,
+     और reportNumber सिर्फ़ उसी orderId पर नंबर देता है; इससे जाँच होती है कि पैनल उसी रिपोर्ट का नंबर माँगता है)
+   v4.1 (26-Nov-2026: "🧩 मेरे सेक्टर" पैनल की जाँचें S1 से S12, और "📚 मेरे विषय" का सुरक्षा-पहरा S13) · v4.0.1 (24-Nov-2026: प्रमाणपत्र के नारे का दर्ज क़र्ज़, ⚠️ के साथ; site का नारा बदला, प्रमाणपत्र अगले दौर में) · v4.0 (20-Nov-2026; v4.0 E-5b: वेबसाइट की परीक्षा में पहले चेहरे की जाँच, इसलिए परीक्षा-जाँच नक़ली कैमरे (एक चेहरा) से उस पन्ने से गुज़रती है, और वह पन्ना भी English में जाँचा जाता है; v3.9 E-5b: चेहरे की जाँच वाले पैनल में ऐप या वेबसाइट, वेबसाइट की चेतावनियाँ, "कैमरा बंद रहा" (O17); v3.8 E-4b: प्रमाणपत्र पर फ़ोटो (O16); v3.7 E-3b: परीक्षा में चेहरे की जाँच वाला पैनल (pnl-xface) data के साथ: झंडे, फ़ोटो, फ़ैसला (O15);
    v3.6 (19-Nov-2026; v3.6 P-8b: भरपाई-कक्षा और रद्द-गिनती (O14); v3.5 P-7b: कक्षा-पट (O13); v3.4 N-2b: बैनर-नाम माँगना और ACS की जाँच (O12); v3.3 N-1b: बोर्ड और बैनर वाला नाम: पहचान-कार्ड, online कोर्स के कार्ड (O11); v3.2 P-6b: "✉️ संदेश" (बातचीत, भेजना, अभिभावक का email, शिकायत), शिक्षक की विद्यार्थी-सूची और विद्यार्थी के कार्ड से बातचीत, ACS की "🚩 शिकायतें" (O10); v3.1 P-5b: विद्यार्थी-सूची, कोर्स रद्द करना, ACS की "रद्द" सूची और "वापसी आगे बढ़ाएँ", अटकी वापसी, विद्यार्थी के कार्ड पर रद्द कोर्स (O9); v3.0 P-3b: विद्यार्थी का online-कोर्स पर्दा, ACS की वापसी-सूची, खाता-बही (O6-O8); v2.9 P-2b: कक्षाएँ और YouTube कड़ी की जाँचें (O4, O5); v2.8 P-1b: शिक्षक के paid online कोर्स की जाँचें (O1-O3); v2.7 design D-4: टीम के पैनलों की जाँचें (D4 …); v2.6 design D-3: केंद्र के "Enrollment" की जाँचें (D3 …); v2.5 design D-2: विद्यार्थी के "मेरा केंद्र" की जाँचें (D2 …); v2.4 design D-1: कक्षा-कार्ड का नया रूप और "मेरा रूप" की जाँचें (D1 …, R1 … R11); v2.3 K-5b: प्रगति और सूचना-पट की जाँचें (K5 …); v2.2 K-4b: "काम व अंक" की जाँचें (K4 …); v2.1 K-3b: हाज़िरी की जाँचें (K3 …); v2.0 Founder का देखने वाला मोड (nazarChecks): 13 बाहरी घर नमूना-रूप में, किसी खाते की नज़र से, लिखने वाले काम बंद, तीनों भाषाएँ; v1.9 K-2b: शिकायत वाले रास्ते की जाँचें (K2 …) और Founder/Admin का पैनल pnl-abandon; v1.8 कक्षा-परत K-1b: class_server.js के नक़ली जवाब (K1_HANDLERS), पर्दों की 23 अपनी जाँचें (k1Checks), और हर भाषा की जाँच में सूची, सौंपने का फ़ॉर्म और खोज भी खुलते हैं; v1.7 15-Nov-2026; v1.7 कन्नड़ क-1: openDash, openDoc, openH अब हर पैनल-भाषा के लिए, और बाहर भी मिलते हैं (dev_panel_lang_check.js के लिए); English की जाँचें वही; v1.6 प्रमाणपत्र: नाम पूछने का डिब्बा (पिता / माता / अभिभावक), server में एक बार सहेजना, और बहुत लंबा नाम किनारे के भीतर; v1.5 पैनल-5: नियम-पत्र की कड़ी English नियम-पत्र पर; v1.4 प्रमाणपत्र पर नाम की नई पंक्तियाँ; v1.0 पैनल-2; v1.1 पैनल-3: server के संदेश; v1.2 पैनल-4: काग़ज़; v1.3 पैनल-4ख: सहेजा हुआ हिंदी data): सब 31 dashboard का English पहरेदार
    (05-Dec-2026, Google Join v1.1.3): नक़ली Firebase में sessions/{uid} असली server (gjLogin) जैसा: activeSession "s-robot", otp:true,
    otpExp एक घंटा आगे, otpRoles (team + सब सेवा-भूमिकाएँ); localStorage में सिर्फ़ acs_sid (browser वाला OTP-निशान अब नहीं)।
@@ -191,7 +195,7 @@ async function runPage(file, sc) {
   const tag = file.replace(/^dashboard\//, "").replace(/\/index\.html$/, "") + (sc === "base" ? "" : " [" + sc + "]");
   ck(tag + " : dashboard खुला", up && !c.d.getElementById("appView").classList.contains("hidden"), "appView नहीं खुला");
   ck(tag + " : session पक्का (पर्दा नहीं, पारदर्शी परदा हटा)", !c.d.getElementById("ssCurtain") && !c.d.getElementById("ssBlock"), (c.d.getElementById("ssCurtain") || {}).textContent || "ssBlock बचा");   /* (Google Join v1.1.2) */
-  { const bt = k => ((c.d.querySelector('#acsPanelLangBar button[data-plang="' + k + '"]') || {}).textContent || "").trim();
+  { const bt = k => ((c.d.querySelector('#acsPanelLangBar option[data-plang="' + k + '"]') || {}).textContent || "").trim();
     if (sc === "base") ck(tag + " : भाषा-पट्टी tagline के नीचे, बटनों पर नाम तीनों रूप में (हिन्दी · Hindi, अंग्रेज़ी · English)", !!c.d.querySelector("#acsPanelLangSlot #acsPanelLangBar") && bt("hi") === "हिन्दी · Hindi" && bt("en") === "अंग्रेज़ी · English", bt("hi") + " | " + bt("en")); }
   const navs = Array.from(c.d.querySelectorAll("#sideNav .si"));
   for (const b of navs) { click(c, b); await settle(c); await settle(c); }
@@ -807,6 +811,15 @@ async function ocChecks(pages) {
     click(c, q('[data-ol="open"]')); await settle(c); await settle(c);
     const op = c.calls.filter(x => x.name === "openOnlineClass").pop();
     ck("O6 विद्यार्थी: कक्षा खोलना: server से कड़ी, फिर YouTube का बटन (नई खिड़की)", !!op && op.data.courseId === "oc4" && op.data.classNo === 3 && has(c, '#olMine a[target="_blank"][href*="youtube.com/watch"]') && /कड़ी तैयार है/.test(txt(c, "olMsg")));
+    /* (v4.3, 18-Dec-2026, server zip v1.14; Founder: "हाँ, उस पर भी 26 जनवरी तक रोक") भुगतान 26 जनवरी 2027 से पहले: शिक्षक की paid कक्षा में
+       जुड़ने पर न पुष्टि, न order, न Razorpay; साफ़ संदेश। भुगतान वाला दौर (ACS_PAY_START_MS=1 से चलाएँ) में नीचे का पुराना रास्ता। */
+    const PAY_ERA = /^[0-9]{1,15}$/.test(String(process.env.ACS_PAY_START_MS || "")) && Number(process.env.ACS_PAY_START_MS) <= Date.now();
+    if (!PAY_ERA) {
+      let rzN = 0; c.w.Razorpay = function () { rzN++; this.open = () => {}; };
+      const d0 = c.dialogs.length; c.confirmAnswer = true; click(c, q('[data-ol="buy"]')); await settle(c); await settle(c);
+      ck("O6 विद्यार्थी (मुफ़्त दौर, 26 जनवरी 2027 से पहले): paid कक्षा में जुड़ना बंद: संदेश, न पुष्टि, न order, न Razorpay",
+        !c.calls.some(x => x.name === "createOnlineCourseOrder") && rzN === 0 && /26 जनवरी 2027 से शुरू होगा/.test(txt(c, "olMsg")) && !c.dialogs.slice(d0).some(m => /90 प्रतिशत फ़ीस वापस/.test(m)), txt(c, "olMsg"));
+    } else {
     c.confirmAnswer = false; click(c, q('[data-ol="buy"]')); await settle(c);
     ck("O6 विद्यार्थी: जुड़ने से पहले वापसी-नियम की पुष्टि; \"नहीं\" तो कुछ नहीं", !c.calls.some(x => x.name === "createOnlineCourseOrder") && c.dialogs.some(m => /90 प्रतिशत फ़ीस वापस/.test(m)));
     let rzOpt = null; c.w.Razorpay = function (o) { rzOpt = o; this.open = () => { setTimeout(() => o.handler({ razorpay_order_id: o.order_id, razorpay_payment_id: "pay_X1", razorpay_signature: "sig_X1" }), 0); }; };
@@ -814,6 +827,7 @@ async function ocChecks(pages) {
     const co = c.calls.filter(x => x.name === "createOnlineCourseOrder").pop(), vv = c.calls.filter(x => x.name === "verifyOnlineCoursePayment").pop();
     ck("O6 विद्यार्थी: जुड़ना: order (रक़म browser नहीं भेजता), Razorpay, फिर हस्ताक्षर की जाँच", !!co && co.data.courseId === "oc9" && co.data.amount === undefined && co.data.fee === undefined && !!rzOpt && rzOpt.order_id === "order_OC1"
       && rzOpt.key === "rzp_test_x" && !!vv && vv.data.razorpay_payment_id === "pay_X1" && vv.data.razorpay_signature === "sig_X1" && /आप कोर्स से जुड़ गए/.test(txt(c, "olMsg")), JSON.stringify(co && co.data));
+    }
     c.confirmAnswer = true; click(c, q('[data-ol="leave"]')); await settle(c); await settle(c);
     const wd = c.calls.filter(x => x.name === "withdrawOnlineEnrollment").pop();
     ck("O6 विद्यार्थी: छोड़ना: पुष्टि, फिर server; वापसी का संदेश", !!wd && wd.data.courseId === "oc8" && /कोर्स छोड़ दिया/.test(txt(c, "olMsg")));
@@ -1525,8 +1539,8 @@ const CERT1 = { certNo: "ACS-C-2026-0001", status: "valid", examOn: "2026-11-08"
 const DOC_HANDLERS = {
   /* नाम पहले से सहेजा हुआ (माता: सीता देवी); नाम पूछने वाले डिब्बे की जाँचें अपना certList देती हैं (guardian: null) */
   certList: () => ({ certs: [CERT1], guardian: { rel: "mother", name: "सीता देवी" } }),
-  latestAptitudeReport: () => ({ found: true, paidAt: Date.UTC(2026, 10, 10), reportText: "REPORT-BODY-LINE" }),
-  reportNumber: () => ({ found: true, reportNo: "ACS-R-2026-0007", status: "valid", validUntil: "2031-11-12" }),
+  latestAptitudeReport: () => ({ found: true, orderId: "order_DOC1", paidAt: Date.UTC(2026, 10, 10), reportText: "REPORT-BODY-LINE" }),
+  reportNumber: (d) => (d && d.orderId === "order_DOC1" ? { found: true, reportNo: "ACS-R-2026-0007", status: "valid", validUntil: "2031-11-12" } : { found: false }),   /* (v4.2) सिर्फ़ उसी रिपोर्ट का नंबर */
   checkAptitudeAttempt: () => ({ available: false })
 };
 async function openDoc(file, lang, mod, hx) {
@@ -1586,7 +1600,7 @@ async function docChecks(pages) {
        ("Certificate in Motorcycle & Two-Wheeler Servicing & EV"), name_en से नहीं। पुरानी अपेक्षा बासी थी। */
     ck("प्रमाणपत्र : कोर्स का नाम कोर्स-सूची का प्रमाणपत्र वाला English नाम (cert_en); परीक्षा-तिथि, अंक और जारी/मान्य तिथि", /for Certificate in Motorcycle & Two-Wheeler Servicing & EV held on/.test(para) && /held on 8 November 2026, with/.test(para) && /72%/.test(para) && /Issued 09\.11\.2026 · Online verification valid till 09\.11\.2031 \(acslearn\.com\/verify\)/.test(para), para.slice(0, 300));
     /* हिंदी पर लौटकर वही बटन: हिंदी + English वाला पुराना रूप */
-    click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e); await settle(e);
+    click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e); await settle(e);
     await certClick(e); const tB = e.canvasText.filter(z => z.w === 1240).map(z => z.t);
     const h = await openDoc(f, "hi"); await certClick(h); const tH = h.canvasText.filter(z => z.w === 1240);
     const needH = ["अप्लाइड कंप्यूटर स्कूल®", "ऑनलाइन कोर्स-पूर्णता प्रमाणपत्र", "प्रमाणित किया जाता है कि", "हम इनके उज्ज्वल भविष्य की कामना करते हैं।", "प्रधान ट्रस्टी, FFGPMT", "130 भाषा में, गाँव से ग्लोबल साउथ तक!"];
@@ -1717,10 +1731,10 @@ async function docChecks(pages) {
     ck("कड़ियाँ (विद्यार्थी) : अभिरुचि-परीक्षण की कड़ी English में English पन्ने पर (" + apt.length + "), हिंदी में हिंदी पन्ने पर (" + aptH.length + ")", apt.length >= 2 && apt.every(a => a.getAttribute("href").indexOf("/en/aptitude-test.html") === 0) && aptH.length === apt.length && aptH.every(a => a.getAttribute("href").indexOf("/aptitude-test.html") === 0), apt.concat(aptH).map(a => a.getAttribute("href")).join(" | "));
     const hrefH = LH.map(a => a.getAttribute("href"));
     ck("कड़ियाँ (विद्यार्थी) : हिंदी पैनल में कड़ियाँ हिंदी में (" + hrefH.length + ")", hrefH.length === LE.length && hrefH.some(x => /मुझे यह कोर्स चाहिए: धान/.test(decText(x))) && hrefH.some(x => /रिपोर्ट नंबर: ACS-R-2026-0007/.test(decText(x))), hrefH.map(decText).join(" | ").slice(0, 300));
-    click(e4, e4.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e4); await settle(e4);
+    click(e4, e4.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e4); await settle(e4);
     const back = docLinks(e4).map(a => a.getAttribute("href"));
     ck("कड़ियाँ (विद्यार्थी) : English से हिंदी पर लौटते ही हर कड़ी हिंदी वाली", back.length === hrefH.length && back.every((x, i) => x === hrefH[i]), back.filter((x, i) => x !== hrefH[i]).slice(0, 2).map(decText).join(" ‖ ").slice(0, 300));
-    click(e4, e4.d.querySelector('#acsPanelLangBar button[data-plang="en"]')); await waitFor(e4, () => e4.w.ACS_PANEL_I18N.active, 3000); await settle(e4); await settle(e4);
+    click(e4, e4.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(e4, () => e4.w.ACS_PANEL_I18N.active, 3000); await settle(e4); await settle(e4);
     const again = docLinks(e4).map(a => a.getAttribute("href")), wantE = LE.map(a => a.getAttribute("href"));
     ck("कड़ियाँ (विद्यार्थी) : फिर English = फिर English वाली कड़ियाँ", again.length === wantE.length && again.every((x, i) => x === wantE[i]), again.filter((x, i) => x !== wantE[i]).slice(0, 2).map(decText).join(" ‖ ").slice(0, 300));
     /* रिपोर्ट की छपाई */
@@ -1732,7 +1746,7 @@ async function docChecks(pages) {
     /* इंजन v1.4: बाद में बनी कड़ी, और href दोबारा लिखी जाए */
     const a1 = e4.d.createElement("a"); a1.setAttribute("href", "/hi-1"); a1.setAttribute("data-href-en", "/en-1"); a1.textContent = "x"; e4.d.getElementById("appView").appendChild(a1); await settle(e4); await settle(e4);
     const s1 = a1.getAttribute("href"); a1.setAttribute("href", "/hi-2"); a1.setAttribute("data-href-en", "/en-2"); await settle(e4); await settle(e4);
-    const s2 = a1.getAttribute("href"); click(e4, e4.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e4); await settle(e4);
+    const s2 = a1.getAttribute("href"); click(e4, e4.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e4); await settle(e4);
     ck("इंजन v1.4 : बाद में बनी कड़ी भी English पते पर; href दोबारा लिखी जाए, तो नया हिंदी पता ही मूल", s1 === "/en-1" && s2 === "/en-2" && a1.getAttribute("href") === "/hi-2", s1 + " | " + s2 + " | " + a1.getAttribute("href"));
     const er = [e, h, e2, e3, e4, h4].reduce((a, x) => a.concat(x.errors), []); ck("काग़ज़ (विद्यार्थी) : JS-त्रुटि शून्य", er.length === 0, er.slice(0, 3).join(" ‖ "));
     [e, h, e2, e3, e4, h4].forEach(x => x.dom.window.close());
@@ -1753,7 +1767,7 @@ async function docChecks(pages) {
     const cE = await mk(e), cH = await mk(h);
     ck("परिचय-पत्र : English पैनल में कार्ड के पक्के शब्द English में, देवनागरी शून्य (" + cE.length + " पंक्तियाँ)", cE.length >= 8 && !cE.some(t => DEV.test(stripUser(t, USERV))) && cE.indexOf("Applied Computer School®") > -1 && cE.indexOf("👨‍🏫 Staff ID Card") > -1 && cE.indexOf("📅 Valid: 365 days from issue date") > -1, cE.filter(t => DEV.test(t)).join(" ‖ ") + " | " + cE.slice(0, 6).join(" | "));
     ck("परिचय-पत्र : हिंदी पैनल में कार्ड पहले जैसा", cH.indexOf("अप्लाइड कंप्यूटर स्कूल®") > -1 && cH.indexOf("👨‍🏫 Staff परिचय-पत्र") > -1 && cH.indexOf("📅 वैध: जारी-तिथि से 365 दिन") > -1 && cH.length === cE.length, cH.slice(0, 6).join(" | "));
-    e.canvasText.length = 0; click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e); await settle(e);
+    e.canvasText.length = 0; click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e); await settle(e);
     const cB = e.canvasText.map(z => z.t);
     ck("परिचय-पत्र : भाषा बदलते ही बना हुआ कार्ड नई भाषा में दोबारा बनता है", cB.length === cH.length && cB.every((t, i) => t === cH[i]), cB.slice(0, 5).join(" | "));
     const er = e.errors.concat(h.errors); ck("काग़ज़ (केंद्र) : JS-त्रुटि शून्य", er.length === 0, er.slice(0, 3).join(" ‖ "));
@@ -1962,7 +1976,7 @@ if (require.main === module) (async function main() {
       c.dialogs.length = 0; SM.forEach(m => c.w.alert("काम पूरा नहीं हुआ: " + fill(m)));
       const dl = c.dialogs.filter(x => DEV.test(x));
       ck(tag + " : server के संदेश संदेश-डिब्बे में English (" + c.dialogs.length + ")", c.dialogs.length === SM.length && dl.length === 0, dl.slice(0, 3).join(" ‖ "));
-      click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c); await settle(c);
+      click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c); await settle(c);
       const back = Array.from(box.children).map(p => p.textContent);
       ck(tag + " : हिंदी पर लौटने पर server के संदेश मूल हिंदी में", back.length === want.length && back.every((t, i) => t === want[i]), back.filter((t, i) => t !== want[i]).slice(0, 3).join(" ‖ "));
       c.dom.window.close();
@@ -1976,7 +1990,7 @@ if (require.main === module) (async function main() {
       const hB = await openDash(f, "data", "hi", true); await openAll(hB);
       ck(tag + " : हिंदी dashboard इंजन होने और न होने पर हूबहू (" + nA + " पैनल)", !hA.w.ACS_PANEL_I18N.active && bodyText(hA) === bodyText(hB) && hA.d.title === hB.d.title);
       const e = await openDash(f, "data", "en"); await openAll(e);
-      click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e); await settle(e);
+      click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e); await settle(e);
       const bE = bodyText(e), bH = bodyText(hA); let di = 0; while (di < bE.length && bE[di] === bH[di]) di++;
       ck(tag + " : English → हिंदी = बिल्कुल ताज़ा हिंदी", bE === bH && e.d.title === hA.d.title, "पहला फ़र्क़: …" + bE.slice(Math.max(0, di - 120), di + 160) + "…  ‖  …" + bH.slice(Math.max(0, di - 120), di + 160) + "…");
       [hA, hB, e].forEach(x => x.dom.window.close());
@@ -1993,6 +2007,6 @@ if (require.main === module) (async function main() {
   if (!only && !process.env.ACS_ONLY_HI) ck("नियम-पत्र का पैनल 13 dashboard में, हर एक की कड़ी जाँची (" + RULE_PAGES + ")", RULE_PAGES === 13, String(RULE_PAGES));
   if (process.env.ACS_INV) fs.writeFileSync(process.env.ACS_INV, Array.from(INV.entries()).map(([k, v]) => v.length + "\t" + Array.from(new Set(v)).join(",") + "\t" + k).sort().join("\n") + "\n");
   console.log("\nजाँचें: पास " + pass + " · फेल " + fail + " · पन्ने " + pages.length + " · समय " + Math.round((Date.now() - t0) / 1000) + " सेकंड");
-  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.1 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
+  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.3 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
   process.exit(fail ? 1 : 0);
 })();

@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 # generator/build_learner_consent_lang.py v3.2 (परत-4)
+# v3.7 (16-Dec-2026, फ़ीस-नियम v1.1; संस्करण 1.3 ही): नियम 3 और नियम 4 (उद्यमी) से "950" हटा ("उद्यमों की सूची"); नियम 6 में
+#   "सिर्फ़ 24-प्रश्न वाली वॉर्म-अप झलक बिना रजिस्ट्रेशन"। अनुवाद consent_learner_strings.py के _MUFT11 में (जोड़े ठीक एक बार मिलें)।
 # v3.6 (09-Dec-2026, नेपाली पैनल): ne जुड़ी (font Noto Sans Devanagari)। नेपाली देवनागरी में लिखी जाती है, इसलिए "देवनागरी बची?" की जगह
 #   हिंदी-पहचान की जाँच (lib_apt_langs.js की hindiMark, HINDI_MARKS.ne: एक चीज़ = एक जगह); LANGS['ne'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 20 पन्ने अक्षर-अक्षर वही।
 # v3.5 (09-Dec-2026, पंजाबी पैनल): pa जुड़ी (font Noto Sans Gurmukhi; पूर्ण-विराम "।" गुरमुखी का अपना: DANDA में पहले से); LANGS['pa'] पूरी तालिका (X_HI, X_EG समेत); बाक़ी 19 पन्ने अक्षर-अक्षर वही।
@@ -73,8 +75,8 @@ K=dict(
  H1='Rules, Rights &amp; Duties — Learner',
  SUB='Original language: Hindi · role: learner (Student · Job-seeker · Entrepreneur)',
  VER='<b>Version: 1.3</b> · Effective date: 28 November 2026',
- R6X='. '+'Final online exam of a course: free with an active badge (Golden Pass or Verified Badge), otherwise ₹100 per exam; one ₹100 chance is used for the career test or for one course exam and stays valid for 30 days from payment; at most 2 exams in a day, all exams together. Course certificate: ₹125 after passing the exam; its online check runs for 5 years from the issue date, and ₹1000 adds 5 more years (after the valid-till date a late fee is added: ₹500 up to 1 year late, ₹1000 beyond that). The saved career report can be checked online for 5 years',
- R7X='The ₹100 chance is not refunded, except for a technical fault of ACS (not even if it is unused within 30 days). The ₹125 fee (certificate or career report), the certificate validity extension fee and the late fee are not refunded; if a technical error debits the money twice or wrongly, it is corrected after a check (payment correction). The 75% rule for death/disaster covers running services only (training, workshop, course fee, badge); it does not cover the ₹100 chance, the ₹125 fee, the extension fee or the late fee. Full rule: acslearn.com/refund.html',
+ R6X='. '+'Final online exam of a course: free for everyone (registration by email is needed); the ₹100 chance has been closed since 16-Dec-2026; at most 2 exams in a day, all exams together. Course certificate: ₹125 after passing the exam, only with an active membership (Golden Pass); its online check runs for 5 years from the issue date, and ₹1000 adds 5 more years (after the valid-till date a late fee is added: ₹500 up to 1 year late, ₹1000 beyond that). The saved career report can be checked online for 5 years',
+ R7X='A ₹100 chance bought before 16-Dec-2026 is not refunded, except for a technical fault of ACS. The ₹125 fee (certificate or career report), the certificate validity extension fee and the late fee are not refunded; if a technical error debits the money twice or wrongly, it is corrected after a check (payment correction). The 75% rule for death/disaster covers running services only (training, workshop, course fee, badge); it does not cover old ₹100 chances, the ₹125 fee, the extension fee or the late fee. Full rule: acslearn.com/refund.html',
  TN='🌐 This is an English translation provided for convenience. In case of any difference in meaning, the <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">Hindi original</a> is the legally authoritative text.',
  IDH='👤 Your details', L1='Name — in your own language', P1='e.g. Rajesh Kumar',
  L2='Name — in ROMAN CAPITALS', L3='Who are you?', OPT_S='>Student<', OPT_J='>Job-seeker<', OPT_E='>Entrepreneur<',
@@ -86,10 +88,10 @@ K=dict(
  PD='Part D : Safety &amp; conduct', PE='Part E : Joining, Login &amp; Records', PF='Part F : Rule changes, disputes &amp; supremacy',
  R1="ACS's five foundation principles — the basis of every dealing with you — (1) <b>Learner first</b>, (2) <b>Integrity</b>, (3) <b>Privacy protection</b>, (4) <b>Fairness</b>, (5) <b>Non-discrimination</b>. These are based on the ACS Global South Charter (already in force).",
  R2B='Age rule:',
- R3='Even without login you can view, free of charge: all courses, the list of 950 enterprise opportunities, and tools/training information.',
+ R3='Even without login you can view, free of charge: all courses, the list of enterprise opportunities, and tools/training information.',
  R4B='Your main benefits:',
  R5='<b>Police verification (mandatory for Job-seekers only):</b> before contacting/applying to an employer for a real job, you must submit police verification. It will be verified by the HQ Legal Head. Until verification is complete, the employer-contact/apply facility will not be available.',
- R6A='Registration and viewing are always free; to buy or sell any service, a yearly membership of ₹300 is required (one rate everywhere; for a Student this is the Golden Pass); the ₹100 chance and the ₹125 certificate or report are available without membership;', R6Z='. Every fee will be clearly stated in advance.',
+ R6A='Registration and viewing are always free; to buy or sell any service, a yearly membership of ₹300 is required (one rate everywhere; for a Student this is the Golden Pass); all courses and every exam are free (an exam needs registration by email; only the 24-question warm-up needs no registration); the ₹125 certificate or report is given only with an active membership (Golden Pass);', R6Z='. Every fee will be clearly stated in advance.',
  R7B='Refund rules:', R8B='Risk disclaimer (must read):',
  R9='Child protection (POCSO) and protection of your personal data (DPDP) — both laws apply in full.',
  R10='Do not share your ID/Password with anyone; fill in only true and correct information at registration.',
@@ -118,11 +120,11 @@ K=dict(
  A_E='Entrepreneur — minimum age 16; for the Industrial Tour, notarized Guardian permission is mandatory for ages 16-17.',
  B_S='After registration — aptitude test, counselling, centre courses, content in your own language, certificate.',
  B_J='View job information/opportunities; at 18+ contact employers directly from the dashboard; the platform fee goes directly to ACS — never separately to any employer/agent.',
- B_E='Bank-finance-ready reports for 950 enterprises, market research, tools lists, courses, the investment ladder (L1-L15), Industrial Tour packages.',
- F_S='money is charged only for these services: printable interest report ₹125 — 24-question preview free; full 120-question test ₹100 per attempt; with an active Golden Pass (₹300; date-of-birth discount under 18) the full test is free, up to 2 times a day · offline training · workshop apprenticeship · counsellor advice · foreign-agent connection',
+ B_E='Bank-finance-ready reports for enterprises, market research, tools lists, courses, the investment ladder (L1-L15), Industrial Tour packages.',
+ F_S='money is charged only for these services: the yearly Golden Pass (₹300; date-of-birth discount under 18) · printable interest report or certificate ₹125 (only with an active Golden Pass); the 24-question preview and the full 120-question test are free · offline training · workshop apprenticeship · counsellor advice · foreign-agent connection',
  F_J='Yearly membership ₹300 (one rate everywhere · 365 days; after payment the RM checks, then the membership starts with the verified mark)',
  F_E='Entrepreneur yearly membership ₹300 (one rate everywhere · 365 days; date-of-birth discount under 18; active as soon as it is paid) · Industrial Tour (if you take one)',
- RF_S='Interest test: the 24-question preview is free for everyone; the full test is ₹100 per attempt (free with an active Golden Pass); the printable report is ₹125 — take it only if you wish. Counselling: cancel at least 1 hour before the session = 90% refund (whether the Learner or the Counselor cancels). In case of death/disaster = 75% refund.',
+ RF_S='Interest test: the 24-question preview and the full test are both free for everyone; the printable report is ₹125 — take it only if you wish (only with an active Golden Pass). Counselling: cancel at least 1 hour before the session = 90% refund (whether the Learner or the Counselor cancels). In case of death/disaster = 75% refund.',
  RF_J='Cancel before badge verification = 90% refund (10% processing); after the badge is issued = (full amount − 30%) × remaining days ÷ 365.',
  RF_E='Industrial Tour money stays in escrow; amounts already spent (visa/tickets/booking) are non-refundable, the rest is refunded.',
  RK_S='No course/training guarantees a job or income; a certificate is proof of ability, not an assurance of employment.',

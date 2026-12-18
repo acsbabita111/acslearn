@@ -1,5 +1,40 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.66.0 · 18-Dec-2026 (फ़ीस-नियम, server zip v1.14; ChatGPT संयुक्त ऑडिट 19-Dec, S05/S06; Founder: शिक्षक की paid कक्षा पर भी 26 जनवरी 2027 तक रोक):
+            (1) S05: certList बताए कि इस प्रमाणपत्र के ₹125 की वापसी (refund) की जाँच चल रही है (checking), तो तालिका में "⏳ ..."
+                (न Download, न अवधि बढ़ाने का बटन) और दबाने पर साफ़ संदेश; server का "refund-check" जवाब बिना "त्रुटि"।
+            (2) S06: अवधि बढ़ाने का भुगतान दर्ज हुआ पर server ने उसे रोका (held: ₹125 वापस या उसकी जाँच), तो साफ़ संदेश: भुगतान दर्ज है,
+                अवधि नहीं बढ़ी, रसीद के साथ info@ffgpmt.org पर ईमेल।
+            (3) शिक्षक की online कक्षा में जुड़ने का भुगतान 26 जनवरी 2027 से पहले नहीं: बटन दबाते ही साफ़ संदेश; server का
+                "pay-start" जवाब भी वैसा ही। DASH_VER v6.66.0।
+   v6.65.0 · 18-Dec-2026 (फ़ीस-नियम, server zip v1.13; Founder के फ़ैसले 18-Dec 01:34 और 01:47; ChatGPT संयुक्त ऑडिट 18-Dec, S01/S02):
+            (1) 26 जनवरी 2027 (रात 00:00, भारतीय समय) तक कोई भुगतान नहीं: कोर्स-प्रमाणपत्र का बटन "📜 मुफ़्त लें" (बिना बैज, बिना ₹125;
+                server को freeOk: 1), गोल्डन बैज का बटन दबाते ही साफ़ संदेश (पॉप-अप और फ़ोटो से पहले), अवधि बढ़ाने का बटन नहीं दिखता।
+                समय-सीमा PAY_FROM_MS (server की वही तारीख़); पक्का फ़ैसला हमेशा server का (certList का payOpen भी देखा जाता है)।
+            (2) D1: certList बताए कि download नहीं खुलता (dl: false), तो Download की जगह "🔒 ..." और दबाने पर साफ़ संदेश; दोबारा ₹125 नहीं।
+            (3) D5: जिस प्रमाणपत्र का ₹125 पूरा वापस हुआ (refunded), वह मान्य नहीं: तालिका में "↩️ ...", न Download न अवधि बढ़ाना।
+            (4) पैनल की सेव-रिपोर्ट: latestAptitudeReport({ v: 2 }); जवाब locked (बैज ख़त्म) = रिपोर्ट सेव है, खोलने के लिए बैज;
+                checking (भुगतान की स्थिति पक्की नहीं) = server का "जाँच चल रही है" वाला वाक्य और दोबारा कोशिश का बटन; दोनों में
+                न Print न WhatsApp। (5) server के pay-start / refunded वाले जवाब बिना "त्रुटि" के। DASH_VER भी v6.65.0।
+   v6.64.0 · 17-Dec-2026 (फ़ीस-नियम v1.9, ChatGPT ऑडिट v1.8 पर): कोर्स-प्रमाणपत्र: server कहे कि इस order का पैसा वापस (refund) हो चुका
+            (code refunded), या नया order बनाते समय Razorpay ने जवाब नहीं दिया (code rzp-slow), तो वही साफ़ संदेश दिखता है जो server भेजे,
+            बिना "त्रुटि"; न भुगतान-खिड़की, न बैज वाला पैनल; बटन फिर खुलता है। DASH_VER भी v6.64.0।
+   v6.63.0 · 17-Dec-2026 (फ़ीस-नियम v1.8, ChatGPT ऑडिट v1.7 पर): (1) कोर्स-प्रमाणपत्र: पिछले ₹125 की स्थिति पक्की न हो, तो server का
+            "check" साफ़ संदेश बनकर दिखता है ("दोबारा पैसा न दें"); न भुगतान-खिड़की, न बैज वाला पैनल। (2) "सलाह" पैनल का छपाई-हिस्सा
+            छपाई ख़त्म या रद्द होते ही, अगली छुअन पर, पैनल ताज़ा होने पर और लॉगआउट पर हटता है। DASH_VER भी v6.63.0।
+   v6.62.0 · 17-Dec-2026 (फ़ीस-नियम v1.7, ChatGPT ऑडिट v1.6 पर): "सलाह" पैनल का Print, फ़ोन पर छपाई की खिड़की न खुले तब भी
+            वही रिपोर्ट (सहेजा पाठ + नंबर-पंक्ति + QR) इसी पन्ने से छापता है; पहले कुछ नहीं होता था। DASH_VER भी v6.62.0।
+   v6.61.0 · 17-Dec-2026 (फ़ीस-नियम v1.6, ChatGPT ऑडिट v1.5 पर, होल 03): "सलाह" पैनल में सहेजी करियर-रिपोर्ट के Print और WhatsApp
+            तभी बनते हैं जब उसी order का नंबर, तारीख़ और स्थिति तीनों आएँ; न आएँ तो "रिपोर्ट-स्थिति नहीं जाँची जा सकी।" और
+            "🔄 दोबारा कोशिश करें" (पूरी जाँच दोहराता है; पुराने दौर का देर से आया जवाब छूट जाता है)। DASH_VER भी v6.61.0।
+   v6.60.0 · 17-Dec-2026 (फ़ीस-नियम v1.4, ChatGPT ऑडिट S05 का दूसरा हिस्सा): "सलाह" पैनल की सहेजी हुई करियर रिपोर्ट का नंबर
+     अब उसी order से माँगा जाता है (latestAptitudeReport का orderId → reportNumber({ orderId })); पहले बिना orderId, जिससे पाठ
+     एक रिपोर्ट का और नंबर दूसरी रिपोर्ट का हो सकता था। orderId न मिले (पुराना server), तो नंबर-पंक्ति नहीं दिखती।
+   v6.59.0 · 16-Dec-2026 (फ़ीस-नियम v1.1, ChatGPT ऑडिट के बाद): करियर टेस्ट पैनल से बेहिसाब-बार वाला पुराना दावा हटा;
+     तीनों हालत में नई पंक्ति "एक दिन में अधिकतम 2 परीक्षा"। प्रमाणपत्र-order पर server "have" (इस नतीजे का प्रमाणपत्र पहले से बना) =
+     संदेश, फिर "मेरे कोर्स" ताज़ा; दोबारा ₹125 नहीं। DASH_VER भी v6.59.0।
+   v6.58.0 · 16-Dec-2026 (Founder का नियम: हर परीक्षा मुफ़्त; ₹125 का प्रमाणपत्र सिर्फ़ सक्रिय गोल्डन बैज के साथ, 5 साल मान्य): प्रमाणपत्र से पहले की सूचना में यह नियम;
+     server "membership" लौटाए तो उसका संदेश दिखाकर बैज वाला पैनल खुलता है। DASH_VER भी v6.58.0।
    v6.57.0 · 15-Dec-2026 (बिज़नेस गेम बटन): तीनों प्रशिक्षु-घरों में "🏔️ बिज़नेस गेम" पैनल (generator का P_GAME)। गोल्डन बैज चालू हो, तभी बटन खुलता है; बटन से खेल के सब नियम; नीचे चेक बॉक्स; टिक पर हाँ। खेल का इंजन अभी नहीं बना, इसलिए पैनल यह साफ़ लिखता है और हाँ अभी इसी फ़ोन में रहती है। LAZY["pnl-game"]। DASH_VER भी v6.57.0।
    v6.56.0 · 10-Dec-2026 (भुगतान-द्वार ऑडिट, 14 भाषाएँ): Razorpay की खिड़की को दिया नाम और विवरण (बैज, Golden Badge, सदस्यता,
      कोर्स-प्रमाणपत्र, प्रमाणपत्र की अवधि) अब पैनल की चुनी भाषा में (RZT)। पहले हिंदी पैनल के बाहर भी हिंदी जाता था। बाक़ी व्यवहार वही।
@@ -292,7 +327,12 @@ function vu(u){ return VIEW ? VIEW.uid : (u ? u["uid"] : ""); }   /* u["uid"]: �
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.57.0";
+const DASH_VER = "v6.66.0";
+/* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
+const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
+let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
+function payOpenNow(){ return PAY_OPEN_SRV===true ? true : (PAY_OPEN_SRV===false ? false : Date.now()>=PAY_FROM_MS); }
+const PAY_START_HI = "भुगतान 26 जनवरी 2027 से शुरू होगा। तब तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।";
 try { const vp = document.createElement("div"); vp.id = "dashVer"; vp.style.cssText = "text-align:center;font-size:16px;color:#7a8aa0;padding:10px 0 18px";
   vp.textContent = "dashboard " + DASH_VER + " · " + (navigator.serviceWorker ? "sw ✔" : "sw ✖");
   if (document.body) document.body.appendChild(vp); else document.addEventListener("DOMContentLoaded", function () { document.body.appendChild(vp); }); } catch (e) {}
@@ -2170,7 +2210,8 @@ function startIdleTimer(){
   resetIdle();
 }
 
-window.doLogout = async ()=>{ try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); localStorage.removeItem("acs_otp_sid"); }catch(e){} location.href="/dashboard/index.html"; };
+window.doLogout = async ()=>{ try{ const po=document.getElementById("acs-print-only"); if(po) po.remove(); }catch(e){}   /* (v6.63.0) लॉगआउट: छपाई-हिस्सा न रहे */
+  try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); localStorage.removeItem("acs_otp_sid"); }catch(e){} location.href="/dashboard/index.html"; };
 
 /* ═══════════════════════════════════════════════════════════════
    v4.2 (काम-6 चरण-1+2) — प्रशिक्षु-इंजन: तीनों प्रशिक्षु-घरों पर जागे
@@ -2441,13 +2482,17 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
           const ci=CERT_INFO[cert.certNo]||null;
           const dl='<button class="lvbtn gold" type="button" data-certdl=\''+esc(JSON.stringify({certNo:cert.certNo,name:cert.name,courseName:cert.courseName,courseId:cert.courseId,pct:cert.pct}))+'\'>🖨️ Download</button>';
           if(!ci) ct=dl;
+          else if(ci.refunded===true) ct='<span class="lvmut">↩️ ₹125 वापस: यह प्रमाणपत्र मान्य नहीं</span>';   /* (v6.65.0, D5) */
+          else if(ci.checking===true) ct='<span class="lvmut">⏳ ₹125 की वापसी (refund) की जाँच चल रही है</span>';   /* (v6.66.0, S05) */
+          else if(ci.dl===false && ci.status!=="expired") ct='<button class="lvbtn gold" type="button" data-certdl=\''+esc(JSON.stringify({certNo:cert.certNo,name:cert.name,courseName:cert.courseName,courseId:cert.courseId,pct:cert.pct}))+'\'>🔒 दोबारा निकालने के लिए गोल्डन बैज चालू करें</button>';   /* (v6.65.0, D1) */
+          else if(!payOpenNow() && ci.status!=="expired") ct=dl+' <span class="lvmut">'+TT('मान्य: '+certDayNum(ci.validUntil)+' तक', 'Valid until '+certDayNum(ci.validUntil))+'</span>';   /* (v6.65.0) 26 जनवरी 2027 से पहले अवधि बढ़ाने का बटन नहीं */
           else { const due=Math.round(ci.extend.due/100), cr=Math.round((ci.extend.credit||0)/100);
             const lbl = cr>0 ? 'बाक़ी ₹'+due+' देकर 5 साल बढ़ाएँ (₹'+cr+' जमा है)' : (ci.status==="expired" ? '₹'+due+' देकर 5 साल बढ़ाएँ' : '5 साल बढ़ाएँ ₹'+due);
             if(ci.status==="expired") ct='<span class="lvmut">'+TT('⌛ online जाँच की अवधि '+certDayNum(ci.validUntil)+' को पूरी हुई', '⌛ Online verification period ended on '+certDayNum(ci.validUntil))+'</span> <button class="lvbtn green" type="button" data-certext="'+esc(ci.certNo)+'">'+lbl+'</button>';
             else ct=dl+' <span class="lvmut">'+TT('मान्य: '+certDayNum(ci.validUntil)+' तक', 'Valid until '+certDayNum(ci.validUntil))+'</span> <button class="lvbtn blue" type="button" data-certext="'+esc(ci.certNo)+'">'+lbl+'</button>'; }
         }
         else if(res && res.pass && res.face==="open") ct='<span class="lvmut">⏳ चेहरे की जाँच बाक़ी</span>';   /* (v6.42.0) जाँच के बाद प्रमाणपत्र */
-        else if(res && res.pass) ct='<button class="lvbtn green" type="button" data-cert="'+esc(res.id)+'">📜 लें ₹125</button>';
+        else if(res && res.pass) ct='<button class="lvbtn green" type="button" data-cert="'+esc(res.id)+'">'+(payOpenNow()?'📜 लें ₹125':'📜 मुफ़्त लें')+'</button>';   /* (v6.65.0) */
         else ct='<span class="lvmut">—</span>';
         const go = done ? '<span class="lvok">🏆 पूरा</span>'
           : '<a class="lvbtn blue" style="text-decoration:none" href="'+esc(m.c.url)+'">▶ जारी रखें</a>';
@@ -2518,6 +2563,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
   async function certInfoLoad(){
     CERT_INFO={};
     try{ const cl=await httpsCallable(functions,"certList")({}); ((cl.data||{}).certs||[]).forEach(function(c){ CERT_INFO[c.certNo]=c; });
+      if(typeof (cl.data||{}).payOpen==="boolean") PAY_OPEN_SRV=cl.data.payOpen;   /* (v6.65.0) server का फ़ैसला */
       const g=(cl.data||{}).guardian; CERT_GUARD=(g && CERT_REL_HI[g.rel] && g.name) ? {rel:g.rel, name:String(g.name)} : null; }catch(e){}
   }
   async function loadExamState(){
@@ -2866,7 +2912,19 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     const cb=ev.target.closest("[data-cert]");
     if(cb){ const rid=cb.getAttribute("data-cert");
       /* (v6.11.0, खेप 4 भाग 1; Founder का फ़ैसला 1-अ, 14-Nov-2026) भुगतान से पहले: ₹125 की फ़ीस वापस नहीं होती */
-      const CERT_NOREF="प्रमाण पत्र की फ़ीस ₹125 है।\n\nयह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।\nपूरा नियम: acslearn.com/refund.html\n\nआगे बढ़ें?";
+      const CERT_NOREF="प्रमाण पत्र की फ़ीस ₹125 है।\n\nप्रमाण पत्र सिर्फ़ सक्रिय गोल्डन बैज (सालाना सदस्यता) वालों को मिलता है, और 5 साल मान्य रहता है।\n\nयह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।\nपूरा नियम: acslearn.com/refund.html\n\nआगे बढ़ें?";
+      /* (v6.65.0, Founder 18-Dec: "26 जनवरी तक मुफ़्त") भुगतान खुलने से पहले: न बैज, न ₹125, न भुगतान-खिड़की; server freeOk: 1 पर सीधे प्रमाणपत्र बनाता है */
+      if(!payOpenNow()){
+        if(!confirm("26 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।\n\nप्रमाणपत्र बनाएँ?")) return;
+        cb.disabled=true;
+        try{ const f=await httpsCallable(functions,"createCourseCertOrder")({resultId:rid, freeOk:1}); const fd=f.data||{};
+          if(fd.free && fd.certNo){ alert("📜 प्रमाणपत्र बना! नंबर: "+fd.certNo); await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
+          if(fd.orderId){ PAY_OPEN_SRV=true; cb.disabled=false; alert("भुगतान अब खुल चुका है। बटन फिर दबाइए।"); await loadExamState(); crsMineFill(); return; }
+        }catch(e){ const fc0=e&&e.details&&e.details.code;
+          if(fc0==="membership"){ PAY_OPEN_SRV=true; }   /* server: भुगतान खुल चुका (घड़ी आगे-पीछे): अगली बार पैसे वाला रास्ता */
+          if(fc0==="have"||fc0==="faceHold"||fc0==="faceBad"){ alert(String(e.message||"")); await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
+          alert(String((e&&e.message)||e)); cb.disabled=false; return; }
+        cb.disabled=false; return; }
       if(!confirm(CERT_NOREF)) return;
       cb.disabled=true;
       try{ const o=await httpsCallable(functions,"createCourseCertOrder")({resultId:rid});
@@ -2882,12 +2940,25 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         rz.open();
       }catch(e){ const fc=e&&e.details&&e.details.code;   /* (v6.42.0) चेहरे की जाँच बाक़ी या गड़बड़: server का साफ़ संदेश, बिना "त्रुटि" */
         if(fc==="faceHold"||fc==="faceBad"){ alert(String(e.message||"")); await loadExamState(); crsMineFill(); return; }
+        /* (16-Dec-2026, Founder का नियम) ₹125 का प्रमाणपत्र सिर्फ़ सक्रिय गोल्डन बैज के साथ: server का साफ़ संदेश, फिर बैज वाला पैनल */
+        /* (v6.59.0, 16-Dec-2026) एक नतीजे का एक ही प्रमाणपत्र: पहले से बना हो, तो server "have" लौटाता है; दोबारा ₹125 नहीं */
+        if(fc==="have"){ alert(String(e.message||"")); await loadExamState(); crsMineFill(); return; }
+        /* (v6.63.0, ChatGPT ऑडिट v1.7 पर) पिछले ₹125 की स्थिति पक्की न हो (Razorpay चुप, या भुगतान अधूरा): server "check" कहता है।
+           साफ़ संदेश ("दोबारा पैसा न दें"), बिना "त्रुटि"; न भुगतान-खिड़की, न बैज वाला पैनल। बटन फिर खुला: थोड़ी देर बाद दोबारा दबा सकते हैं। */
+        if(fc==="check"){ alert(String(e.message||"")); cb.disabled=false; return; }
+        /* (v6.64.0, ChatGPT ऑडिट v1.8 पर) पैसा वापस हो चुका order (refunded), या Razorpay धीमा (rzp-slow): server का साफ़ संदेश, बिना "त्रुटि" */
+        if(fc==="refunded"||fc==="rzp-slow"||fc==="rzp-down"){ alert(String(e.message||"")); cb.disabled=false; return; }   /* (v6.65.0) rzp-down भी */
+        if(fc==="membership"){ alert(String(e.message||"")); cb.disabled=false; const ps=$("pnl-status");
+          if(ps && ps.querySelector("#pnl-badge")) navGo("pnl-status"); else if($("pnl-badge")) navGo("pnl-badge"); return; }
         alert("cert-order त्रुटि: "+((e&&e.message)||e)); cb.disabled=false; } return; }
     const db2=ev.target.closest("[data-certdl]");
     if(db2){ const c0=JSON.parse(db2.getAttribute("data-certdl"));
       if(!CERT_INFO[c0.certNo]) await certInfoLoad();
       const ci=CERT_INFO[c0.certNo];
       if(!ci){ alert("प्रमाणपत्र की तिथियाँ server से नहीं मिलीं। internet देखकर दोबारा दबाइए।"); return; }
+      if(ci.refunded===true){ alert("इस प्रमाणपत्र का ₹125 वापस (refund) हो चुका है, इसलिए यह मान्य नहीं है।"); return; }   /* (v6.65.0, D5) */
+      if(ci.checking===true){ alert("इस प्रमाणपत्र के ₹125 की वापसी (refund) की जाँच चल रही है। जाँच पूरी होने तक यह नहीं निकलता।"); return; }   /* (v6.66.0, S05) */
+      if(ci.dl===false){ alert("यह प्रमाणपत्र आपके खाते में है। इसे दोबारा निकालने के लिए गोल्डन बैज चालू होना चाहिए। दोबारा ₹125 नहीं लगेंगे।"); return; }   /* (v6.65.0, D1) */
       if(ci.status==="expired"){ alert("इस प्रमाणपत्र की online जाँच की अवधि "+certDayNum(ci.validUntil)+" को पूरी हो चुकी है। 5 साल बढ़ाने के बाद यह दोबारा निकलेगा।"); return; }
       /* (ऑडिट K3A-H03) परीक्षा की तिथि का रिकॉर्ड न मिले, तो जारी होने की तिथि को परीक्षा-तिथि बनाकर नहीं छापते: प्रमाणपत्र रुकता है */
       if(!ci.examOn){ alert("इस प्रमाणपत्र की परीक्षा-तिथि का रिकॉर्ड नहीं मिला, इसलिए यह अभी नहीं निकल सकता। कृपया ACS दफ़्तर को यह नंबर बताइए: "+c0.certNo); return; }
@@ -2899,6 +2970,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       certDraw(Object.assign({},c0,{examOn:ci.examOn,issuedOn:ci.issuedOn,validUntil:ci.validUntil,guardian:CERT_GUARD,photo:photo})); return; }
     const xb=ev.target.closest("[data-certext]");
     if(xb){ const no=xb.getAttribute("data-certext"), ci=CERT_INFO[no]; if(!ci) return;
+      if(!payOpenNow()){ alert(PAY_START_HI); return; }   /* (v6.65.0) 26 जनवरी 2027 से पहले कोई भुगतान नहीं */
       const amt=Math.round(ci.extend.due/100), cr=Math.round((ci.extend.credit||0)/100);
       /* (ऑडिट K3A-H04, Founder का फ़ैसला) भुगतान से पहले: यह फ़ीस वापस नहीं होती */
       const NOREF="\n\nयह फ़ीस और देर का शुल्क वापस नहीं होते। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।\nपूरा नियम: acslearn.com/refund.html";
@@ -2908,12 +2980,15 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
         + (cr>0 ? "\nआपके ₹"+cr+" पहले से जमा हैं।" : "") + "\nअभी देना है: ₹"+amt+"।" + NOREF + "\n\nआगे बढ़ें?";
       if(!confirm(msg)) return; xb.disabled=true;
       const after=async function(v){
+        /* (v6.66.0, S06) भुगतान दर्ज, पर server ने अवधि नहीं बढ़ाई (₹125 वापस, या उसकी जाँच चल रही) */
+        if(v && v.held==="refunded"){ alert("आपका भुगतान दर्ज है, पर इस प्रमाणपत्र का ₹125 वापस (refund) हो चुका है, इसलिए अवधि नहीं बढ़ी। मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।"); await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
+        if(v && v.held){ alert("आपका भुगतान दर्ज है, पर इस प्रमाणपत्र के ₹125 की वापसी (refund) की जाँच चल रही है, इसलिए अवधि अभी नहीं बढ़ी। मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।"); await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
         if(v && v.paid===false){ alert("भुगतान की पुष्टि अभी नहीं हुई। पैसा कट गया हो, तो कुछ देर बाद यह पन्ना दोबारा खोलिए: अवधि अपने-आप बढ़ जाएगी।"); }
         else if(v && v.applied===false){ alert("भुगतान मिल गया, पर इस बीच फ़ीस बढ़ गई है। आपका दिया हुआ पैसा जमा है। अवधि बढ़ाने के लिए ₹"+Math.round((v.due||0)/100)+" और देने होंगे।"); }
         else alert("✅ अवधि बढ़ गई। नई मान्य तिथि: "+certDayNum(v.validUntil));
         await loadExamState(); crsMineFill(); };
       try{ const o=await httpsCallable(functions,"certExtendOrder")({certNo:no});
-        if(o.data && o.data.nothingDue){ await after({applied:o.data.applied,validUntil:o.data.validUntil}); return; }
+        if(o.data && o.data.nothingDue){ await after({applied:o.data.applied,validUntil:o.data.validUntil,held:o.data.held}); return; }
         /* (ऑडिट K3A-H07) server ने जो रक़म या तिथि लौटाई, वह ऊपर दिखाई गई से अलग हो, तो भुगतान से पहले दोबारा पूछना */
         const od=o.data||{};
         if(Number(od.amount)!==Number(ci.extend.due) || String(od.newValid)!==String(ci.extend.newValid)){
@@ -2931,7 +3006,9 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
             }catch(e2){ alert("भुगतान की पुष्टि अभी नहीं हो पाई। पैसा कट गया हो, तो यह पन्ना दोबारा खोलिए: अवधि अपने-आप बढ़ जाएगी।"); xb.disabled=false; } },
           modal:{ ondismiss:function(){ xb.disabled=false; } } });
         rz.open();
-      }catch(e){ alert("काम पूरा नहीं हुआ: "+((e&&e.message)||e)); xb.disabled=false; } return; }
+      }catch(e){ const xc=e&&e.details&&e.details.code;   /* (v6.65.0) server का साफ़ संदेश, बिना "काम पूरा नहीं हुआ" */
+        if(xc==="pay-start"||xc==="refunded"||xc==="rzp-slow"||xc==="refund-check"){ alert(String(e.message||"")); xb.disabled=false; await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
+        alert("काम पूरा नहीं हुआ: "+((e&&e.message)||e)); xb.disabled=false; } return; }
   });
   /* होल-बंदी (31-Jul, Founder-screenshot "बहुत सुधार करना होगा"): पुराने प्रमाणपत्र में तीन असली दोष थे —
      (1) "Online" नंगा-Roman (लिपि-bracket नियम टूटा) (2) courseName में server का आंतरिक तंत्र-विवरण
@@ -4143,6 +4220,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
   async function buyBadge(){
     const btn=$("badgeBuyBtn"), msg=$("badgeMsg");
     if(!btn) return;
+    /* (v6.65.0, Founder 18-Dec) 26 जनवरी 2027 से पहले कोई भुगतान नहीं: पॉप-अप और फ़ोटो से पहले ही साफ़ संदेश (server भी यही कहता है: pay-start) */
+    if(!payOpenNow()){ if(msg){ msg.className="msg"; msg.textContent=PAY_START_HI; } return; }
     let popRes=null;
     if(LEARNER3){
       try{
@@ -4233,6 +4312,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
       rzp.open();
     }catch(e){
       btn.disabled=false;
+      if(e && e.details && e.details.code==="pay-start"){ if(msg){ msg.className="msg"; msg.textContent=String(e.message||PAY_START_HI); } return; }   /* (v6.65.0) */
       if(msg){ msg.className="msg err"; msg.textContent="नहीं हो पाया: "+(e&&e.message?e.message:e); }
     }
   }
@@ -4253,11 +4333,33 @@ if (MODE==="external" && ALLOWED.length>=1) {
 (function(){
   const st = document.getElementById("apt-last-report-status");
   if (!st) return;
-  (async () => {
+  /* (v6.61.0, ChatGPT ऑडिट v1.5 पर, होल 03) नंबर, तारीख़ या स्थिति न आए, तो Print और WhatsApp नहीं बनते; "🔄 दोबारा कोशिश करें"
+     पूरी जाँच दोहराता है। हर दौर का अपना क्रमांक: पुराने दौर का देर से आया जवाब छूट जाता है। */
+  let aptRun = 0;
+  const aptRetry = function (lead) {
+    st.innerHTML = (lead || "") + '<span id="apt-old-err">रिपोर्ट-स्थिति नहीं जाँची जा सकी।</span> <span>इंटरनेट देखकर दोबारा कोशिश करें।</span> ' +
+      '<button class="abtn ok" id="apt-old-retry" style="margin:4px 0 0">🔄 दोबारा कोशिश करें</button>';
+    const rb = document.getElementById("apt-old-retry"); if (rb) rb.onclick = function () { rb.disabled = true; aptLast(); };
+  };
+  const aptLast = async () => {
+    const me = ++aptRun;
+    try { const po = document.getElementById("acs-print-only"); if (po) po.remove(); } catch (eP) {}   /* (v6.63.0) पैनल ताज़ा: पिछली रिपोर्ट का छपाई-हिस्सा न रहे */
     try {
       const u = auth.currentUser; if (!u) { st.textContent = "लॉगिन-जाँच बाक़ी…"; return; }
-      const res = await httpsCallable(functions, "latestAptitudeReport")({});
+      const res = await httpsCallable(functions, "latestAptitudeReport")({ v: 2 });   /* (v6.65.0) नया पैनल: locked / checking भी समझता है */
+      if (me !== aptRun) return;
       const d = (res && res.data) || {};
+      if (d.found && d.locked === "badge") {   /* (v6.65.0, D1) बैज ख़त्म: रिपोर्ट सेव है, पर खुलती नहीं; दोबारा ₹125 नहीं */
+        const dtL = d.paidAt ? new Date(d.paidAt).toLocaleDateString("hi-IN") : "";
+        st.innerHTML = "✅ आपकी छपने-योग्य अभिरुचि-रिपोर्ट सेव है"+(dtL?" ("+esc(dtL)+")":"")+"। " + '<span id="apt-old-lock">यह रिपोर्ट आपके खाते में सेव है। इसे दोबारा खोलने के लिए गोल्डन बैज चालू होना चाहिए। दोबारा ₹125 नहीं लगेंगे।</span>';
+        return;
+      }
+      if (d.found && d.checking === true) {   /* (v6.65.0, ChatGPT ऑडिट 18-Dec S01/S02) भुगतान की स्थिति पक्की नहीं: न पाठ, न Print, न नया भुगतान */
+        st.innerHTML = '<span id="apt-old-check">आपके पिछले ₹125 के भुगतान की जाँच चल रही है। दोबारा पैसा न दें। एक मिनट बाद इसी बटन से भुगतान की स्थिति जाँचें। समस्या बनी रहे तो भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।</span> ' +
+          '<button class="abtn ok" id="apt-old-retry" style="margin:4px 0 0">🔄 दोबारा कोशिश करें</button>';
+        const rbC = document.getElementById("apt-old-retry"); if (rbC) rbC.onclick = function () { rbC.disabled = true; aptLast(); };
+        return;
+      }
       if (!d.found) {
         st.innerHTML = "अभी कोई छपने-योग्य रिपोर्ट नहीं — नतीजा मुफ़्त दिखता है; चाहें तो नतीजे पर छपने-योग्य अभिरुचि-रिपोर्ट ₹125 में।";
         return;
@@ -4265,7 +4367,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
       const dt = d.paidAt ? new Date(d.paidAt).toLocaleDateString("hi-IN") : "";
       /* (v6.10.0, खेप 3-ख भाग 1) सहेजी हुई रिपोर्ट का जाँच-नंबर और मान्य तिथि server से; छपाई में QR */
       let rn = null;
-      try { const r2 = await httpsCallable(functions, "reportNumber")({}); if (r2 && r2.data && r2.data.found && r2.data.reportNo) rn = r2.data; } catch (e2) {}
+      if (d.orderId) { try { const r2 = await httpsCallable(functions, "reportNumber")({ orderId: String(d.orderId) }); const x = r2 && r2.data;
+        if (x && x.found === true && typeof x.reportNo === "string" && x.reportNo && /^\d{4}-\d\d-\d\d$/.test(String(x.validUntil || "")) && (x.status === "valid" || x.status === "expired")) rn = x; } catch (e2) {} }   /* (v6.60.0) इसी रिपोर्ट का नंबर */
+      if (me !== aptRun) return;
+      /* (v6.61.0) नंबर, तारीख़ और स्थिति, तीनों न हों (कोई ग़लती, "नहीं मिला", या जवाब अधूरा), तो रिपोर्ट सेव दिखती है पर Print और
+         WhatsApp नहीं बनते; दोबारा कोशिश का बटन। पहले rn न होने पर भी दोनों बन जाते थे (बिना नंबर-पंक्ति)। */
+      if (!rn) { aptRetry("✅ आपकी छपने-योग्य अभिरुचि-रिपोर्ट सेव है"+(dt?" ("+esc(dt)+")":"")+"। "); return; }
       const dn = function (s) { const p = String(s || "").split("-"); return p.length === 3 ? p[2] + "." + p[1] + "." + p[0] : "—"; };
       const noLine = rn ? "रिपोर्ट नंबर: " + rn.reportNo + " · online जाँच: acslearn.com/verify · " + (rn.status === "expired" ? "जाँच की अवधि " + dn(rn.validUntil) + " को पूरी हुई" : "मान्य: " + dn(rn.validUntil) + " तक") : "";
       const full = (d.reportText || "") + (noLine ? "\n" + noLine : "");
@@ -4300,11 +4407,25 @@ if (MODE==="external" && ALLOWED.length>=1) {
       const pb = document.getElementById("apt-old-print");
       if (pb) pb.onclick = () => {
         const w = window.open("", "_blank"), o2 = ownLine();
-        if (w) { w.document.write("<pre style='font-size:16px;white-space:pre-wrap'>"+esc(o2 ? (d.reportText || "") + "\n" + o2 : (docEn() ? fullEn : full))+"</pre>"+(qr ? "<img src='"+qr+"' width='160' height='160' alt='QR'>" : "")); w.print(); }
+        const ph = "<pre style='font-size:16px;white-space:pre-wrap'>"+esc(o2 ? (d.reportText || "") + "\n" + o2 : (docEn() ? fullEn : full))+"</pre>"+(qr ? "<img src='"+qr+"' width='160' height='160' alt='QR'>" : "");
+        if (w) { w.document.write(ph); w.print(); }
+        else {   /* (v6.62.0, ChatGPT ऑडिट v1.6 पर) फ़ोन पर छपाई की खिड़की न खुले: इसी पन्ने में सिर्फ़ यही रिपोर्ट छपती है (पहले कुछ नहीं होता था) */
+          const old = document.getElementById("acs-print-only"); if (old) old.remove();
+          const pd = document.createElement("div"); pd.id = "acs-print-only";
+          pd.innerHTML = "<style>#acs-print-only{display:none}@media print{body>*:not(#acs-print-only){display:none!important}#acs-print-only{display:block!important}}</style>" + ph;
+          document.body.appendChild(pd);
+          /* (v6.63.0, ChatGPT ऑडिट v1.7 पर) छपाई ख़त्म या रद्द होते ही (afterprint), या पन्ने पर अगली छुअन पर, यह हिस्सा और उसकी शैली हटते हैं */
+          const EV = ["pointerdown", "keydown", "touchstart"];
+          const off = function () { try { window.removeEventListener("afterprint", off); } catch (e1) {} EV.forEach(function (n) { try { document.removeEventListener(n, off, true); } catch (e2) {} }); pd.remove(); };
+          try { window.addEventListener("afterprint", off); } catch (e3) {}
+          window.print();
+          setTimeout(function () { if (pd.isConnected) EV.forEach(function (n) { try { document.addEventListener(n, off, true); } catch (e4) {} }); }, 0);
+        }
       };
-      if (rn) { ownSync(); document.addEventListener("acs-panel-lang", ownSync); }
-    } catch(e) { st.textContent = "रिपोर्ट-स्थिति नहीं जाँची जा सकी।"; }
-  })();
+      if (rn) { ownSync(); document.addEventListener("acs-panel-lang", ownSync); }   /* (v6.61.0) सिर्फ़ सफल दौर यहाँ पहुँचता है, और सफल दौर के बाद दोबारा-बटन नहीं रहता: listener एक ही बार */
+    } catch(e) { if (me === aptRun) aptRetry(""); }
+  };
+  aptLast();
 })();
 
 /* ═══════════════════════════════════════════════════════════════
@@ -4896,6 +5017,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
       var chance=false;
       if(u){ try{ var cr=await httpsCallable(functions,"checkAptitudeAttempt")({});
         chance=!!(cr.data&&cr.data.available); }catch(e){} }
+      /* (v6.59.0, 16-Dec-2026, फ़ीस-नियम v1.1) "जितनी बार चाहें" का दावा हटा: हर परीक्षा मुफ़्त, पर दिन में अधिकतम 2 (server की गिनती) */
+      var DAY2='<div class="note">⏱️ एक दिन में अधिकतम 2 परीक्षा दे सकते हैं (करियर टेस्ट और कोर्स-परीक्षा मिलाकर)।</div>';
       var goBtn='<a class="abtn ok" style="display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>▶️ नया टेस्ट दें / जारी रखें</a>';
       /* (29-Jul, Founder — रोगी→रिपोर्ट→दवा→दुकान) आख़िरी टेस्ट की रिपोर्ट यहीं:
          ⭐ सेक्टर · 5+ उद्यम + सफलता-संभावना · 📚 कोर्स-कड़ी · 🎬 विशेषज्ञ-video ·
@@ -4922,18 +5045,18 @@ if (MODE==="external" && ALLOWED.length>=1) {
         return h;
       }
       if(badgeTill){
-        draw('<div class="pd"><b>🏅 आपका बैज चालू है ('+new Date(badgeTill).toLocaleDateString("hi-IN")+' तक)</b> — पूरा अभिरुचि-परीक्षण 365 दिन, जितनी बार चाहें, मुफ़्त।</div>'+
-          reportHTML()+goBtn+
+        draw('<div class="pd"><b>🏅 आपका बैज चालू है ('+new Date(badgeTill).toLocaleDateString("hi-IN")+' तक)</b> — फुल टेस्ट सबके लिए मुफ़्त है।</div>'+
+          reportHTML()+goBtn+DAY2+
           '<div class="note">📜 छपने-योग्य अभिरुचि-रिपोर्ट PDF ₹125 में — मर्ज़ी हो तो लें; नतीजा वैसे भी मुफ़्त दिखता है।</div>');
         return;
       }
       if(chance){
-        draw('<div class="pd">🎟️ आपने पहले ₹100 का मौक़ा लिया था। वह रिकॉर्ड सुरक्षित है। अब फुल टेस्ट मुफ़्त है, दोबारा भुगतान नहीं करना है।</div>'+reportHTML()+goBtn);
+        draw('<div class="pd">🎟️ आपने पहले ₹100 का मौक़ा लिया था। वह रिकॉर्ड सुरक्षित है। अब फुल टेस्ट मुफ़्त है, दोबारा भुगतान नहीं करना है।</div>'+reportHTML()+goBtn+DAY2);
         return;
       }
       draw(reportHTML()+
         '<div class="pd">🎁 वॉर्म-अप टेस्ट (24 प्रश्न) और फुल टेस्ट (120 प्रश्न), दोनों मुफ़्त हैं।</div>'+
-        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+
+        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+DAY2+
         '<div class="note">📜 छपने-योग्य रिपोर्ट-PDF ₹125 की है और सिर्फ़ गोल्डन बैज वालों को मिलती है। लेना या न लेना आपकी मर्ज़ी।</div>');
     }catch(e){
       draw('<span class="note" style="color:#B71C1C">स्थिति नहीं खुली: '+esc((e&&e.message)||e)+'</span>');
@@ -6222,6 +6345,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     var act=b.getAttribute("data-ol"), id=b.getAttribute("data-id")||"";
     try{
       if(act==="buy"){
+        if(!payOpenNow()){ say(false,"भुगतान 26 जनवरी 2027 से शुरू होगा। तब तक शिक्षक की paid कक्षा में जुड़ने का भुगतान नहीं होता।"); return; }   /* (v6.66.0) Founder: 26 जनवरी तक रोक */
         if(!confirm("पहली कक्षा शुरू होने से पहले कोर्स छोड़ें, तो 90 प्रतिशत फ़ीस वापस मिलती है। पहली कक्षा शुरू होने के बाद फ़ीस वापस नहीं होती। भुगतान करें?")) return;
         var ga=false;
         if(isMinor()){ if(!confirm("आपकी उम्र 18 साल से कम है। यह भुगतान अभिभावक की सहमति से ही हो सकता है। क्या आपके अभिभावक इस भुगतान से सहमत हैं?")) return; ga=true; }
@@ -6248,7 +6372,8 @@ if (MODE==="external" && ALLOWED.length>=1) {
         var w=((await call("withdrawOnlineEnrollment",{ courseId:id })).data)||{};
         await reload(); say(true, w.refundStatus==="refunded"?"↩ कोर्स छोड़ दिया। वापसी Razorpay से भेज दी गई है।":"↩ कोर्स छोड़ दिया। वापसी ACS का दफ़्तर भेजेगा।"); return;
       }
-    }catch(e){ b.disabled=false; say(false,"नहीं हुआ: "+((e&&e.message)||e)); }
+    }catch(e){ b.disabled=false; if(e&&e.details&&e.details.code==="pay-start"){ say(false,String(e.message||"")); return; }   /* (v6.66.0) */
+      say(false,"नहीं हुआ: "+((e&&e.message)||e)); }
   });
 })(); /* ol-block end */
 

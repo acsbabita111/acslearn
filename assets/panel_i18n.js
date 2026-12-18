@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    panel_i18n.js v1.8 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   • (v2.4, 17-Dec-2026, Founder: भाषा सिर्फ़ एक dropdown में) भाषा-पट्टी के सब बटन हटे; एक <select id="acsPanelLangSel">,
+     हर भाषा एक <option data-plang> (नाम वही तीन रूप में, names3)। बदलने पर वही set(): v2.2/v2.3 वाली भाषा-नीति (हाथ से चुनी
+     भाषा acs_dash_lang_hand, पिछले पन्ने की भाषा, बिना-पैनल भाषा = English) जस की तस। (join-login-bhasha v1.2 का dropdown,
+     उसकी पुरानी v2.1 वाली प्रति की जगह इसी v2.3 पर लगाया गया।)
    • (v2.3, 16-Dec-2026, ChatGPT ऑडिट P1) पहले याद हिंदी (acs_dash_lang=hi) हाथ से नहीं चुनी थी और पिछला पन्ना दूसरी भाषा का हो, तो
      पैनल हिंदी में नहीं: पैनल वाली भाषा का पन्ना = वही भाषा, बाक़ी = English। हाथ से चुनी हिंदी (पैनल की भाषा-पट्टी या 🌐:
      acs_dash_lang_hand; पुराने यूजर की acs_lang_pick) हमेशा हिंदी। ?lang= सबसे पहले, पहले जैसा।
@@ -75,7 +79,7 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="2.3";
+var VER="2.4";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
@@ -490,17 +494,19 @@ function bar(){
     var slot=document.getElementById("acsPanelLangSlot");
     if(slot) slot.appendChild(b); else document.body.insertBefore(b, document.body.firstChild);
   }
-  var h='<span style="font-weight:700">🌐 भाषा / Language:</span>', i;
+  /* (v2.4, 17-Dec-2026, Founder) भाषा सिर्फ़ एक dropdown में: सब बटन हटे। नाम वही तीन रूप में (देवनागरी · रोमन · अपनी लिपि) */
+  var h='<label for="acsPanelLangSel" style="font-weight:700">🌐 भाषा / Language:</label>'
+    +'<select id="acsPanelLangSel" aria-label="भाषा / Language" style="font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid #1565C0;background:#fff;color:#0B1F3A;max-width:100%;cursor:pointer">', i;
   for(i=0;i<LANGS.length;i++){
     var c=LANGS[i][0], on=(c===CUR);
-    h+='<button type="button" data-plang="'+c+'" aria-pressed="'+(on?"true":"false")+'" style="font:inherit;font-size:16px;font-weight:700;padding:6px 14px;border-radius:999px;cursor:pointer;border:2px solid #1565C0;'
-      +(on?'background:#1565C0;color:#fff':'background:#fff;color:#1565C0')+'">'+names3(LANGS[i])+'</button>';
+    h+='<option value="'+c+'" data-plang="'+c+'" aria-pressed="'+(on?"true":"false")+'"'+(on?' selected':'')+'>'+names3(LANGS[i])+'</option>';
   }
+  h+='</select>';
   /* (v1.6) AI-मसौदा की सूचना: पैक की भाषा में, पट्टी के नीचे पूरी चौड़ाई में */
   if(ACTIVE&&DRAFT) h+='<div id="acsPanelDraft" lang="'+CUR+'" dir="'+(RT?"rtl":"auto")+'" style="flex-basis:100%;text-align:center;font-size:16px;line-height:1.5;color:#5a4300;background:#FFF8E1;border:1px solid #F9A825;border-radius:8px;padding:6px 10px">ℹ️ '+String(DRAFT).replace(/&/g,"&amp;").replace(/</g,"&lt;")+'</div>';
   b.innerHTML=h;
-  var bs=b.querySelectorAll("button[data-plang]");
-  for(i=0;i<bs.length;i++) bs[i].onclick=function(){ set(this.getAttribute("data-plang")); };
+  var sl=document.getElementById("acsPanelLangSel");
+  if(sl) sl.onchange=function(){ set(this.value); };
 }
 var loading={};
 function load(c, cb){

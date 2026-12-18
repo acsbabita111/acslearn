@@ -1,0 +1,132 @@
+{
+ "पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।": {
+  "courses/hi/digital/ai-digital-master/index.html": 1,
+  "courses/hi/digital/dca/index.html": 1,
+  "courses/hi/digital/ecom/index.html": 1,
+  "courses/hi/digital-mitra-basic/index.html": 1,
+  "courses/hi/first-code/index.html": 1,
+  "courses/hi/mushroom-cultivation-marketing/index.html": 1,
+  "courses/hi/two-wheeler/index.html": 1,
+  "courses/hi/welding/index.html": 1,
+  "generator/build_course_pages.js": 1,
+  "generator/build_dca_pages.js": 1,
+  "generator/build_ecom_pages.js": 1,
+  "generator/build_aidm_pages.js": 1,
+  "generator/build_dmt_pages.js": 1,
+  "generator/build_mushroom_pages.js": 1,
+  "generator/pl0_landing.js": 1,
+  "generator/sudhar_twv_mitra.js": 1
+ },
+ "📝 120-प्रश्न online परीक्षा: बैज में मुफ़्त, नहीं तो ₹100": {
+  "courses/hi/digital/ai-digital-master/index.html": 1,
+  "courses/hi/digital/dca/index.html": 1,
+  "courses/hi/digital/ecom/index.html": 1,
+  "courses/hi/digital-mitra-basic/index.html": 1,
+  "courses/hi/mushroom-cultivation-marketing/index.html": 1,
+  "courses/hi/two-wheeler/index.html": 1,
+  "courses/hi/welding/index.html": 1,
+  "generator/build_course_pages.js": 1,
+  "generator/build_dca_pages.js": 1,
+  "generator/build_ecom_pages.js": 1,
+  "generator/build_aidm_pages.js": 1,
+  "generator/build_dmt_pages.js": 1,
+  "generator/build_mushroom_pages.js": 1,
+  "generator/sudhar_twv_mitra.js": 1
+ },
+ "📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो": {
+  "courses/hi/digital/ai-digital-master/index.html": 1,
+  "courses/hi/digital/dca/index.html": 1,
+  "courses/hi/digital/ecom/index.html": 1,
+  "courses/hi/digital-mitra-basic/index.html": 1,
+  "courses/hi/mushroom-cultivation-marketing/index.html": 1,
+  "courses/hi/silai-katai-dress-making/index.html": 1,
+  "courses/hi/silai-vyavsay-boutique/index.html": 1,
+  "courses/hi/two-wheeler/index.html": 1,
+  "courses/hi/welding/index.html": 1,
+  "generator/build_course_pages.js": 1,
+  "generator/build_dca_pages.js": 1,
+  "generator/build_ecom_pages.js": 1,
+  "generator/build_aidm_pages.js": 1,
+  "generator/build_dmt_pages.js": 1,
+  "generator/build_mushroom_pages.js": 1,
+  "generator/build_silai_pages.js": 1,
+  "generator/sudhar_twv_mitra.js": 1
+ },
+ "<b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा।": {
+  "courses/hi/digital/ai-digital-master/index.html": 1,
+  "courses/hi/digital/dca/index.html": 1,
+  "courses/hi/digital/ecom/index.html": 1,
+  "courses/hi/digital-mitra-basic/index.html": 1,
+  "courses/hi/first-code/index.html": 1,
+  "courses/hi/mushroom-cultivation-marketing/index.html": 1,
+  "courses/hi/two-wheeler/index.html": 1,
+  "courses/hi/welding/index.html": 1,
+  "generator/build_course_pages.js": 1,
+  "generator/build_dca_pages.js": 1,
+  "generator/build_ecom_pages.js": 1,
+  "generator/build_aidm_pages.js": 1,
+  "generator/build_dmt_pages.js": 1,
+  "generator/build_mushroom_pages.js": 1,
+  "generator/pl0_landing.js": 1,
+  "generator/sudhar_twv_mitra.js": 1
+ },
+ "<b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।": {
+  "courses/hi/digital/ai-digital-master/index.html": 1,
+  "courses/hi/digital/dca/index.html": 1,
+  "courses/hi/digital/ecom/index.html": 1,
+  "courses/hi/digital-mitra-basic/index.html": 1,
+  "courses/hi/first-code/index.html": 1,
+  "courses/hi/mushroom-cultivation-marketing/index.html": 1,
+  "courses/hi/silai-katai-dress-making/index.html": 1,
+  "courses/hi/silai-vyavsay-boutique/index.html": 1,
+  "courses/hi/two-wheeler/index.html": 1,
+  "courses/hi/welding/index.html": 1,
+  "generator/build_course_pages.js": 1,
+  "generator/build_dca_pages.js": 1,
+  "generator/build_ecom_pages.js": 1,
+  "generator/build_aidm_pages.js": 1,
+  "generator/build_dmt_pages.js": 1,
+  "generator/build_mushroom_pages.js": 1,
+  "generator/build_silai_pages.js": 1,
+  "generator/pl0_landing.js": 1,
+  "generator/sudhar_twv_mitra.js": 1
+ },
+ "ऑनलाइन परीक्षा बैज हो तो मुफ़्त है, बैज न हो तो ₹100 प्रति परीक्षा। प्रमाणपत्र-PDF ₹125 का है, मर्ज़ी हो तो लें।": {
+  "courses/hi/first-code/index.html": 2,
+  "generator/data/pl0_lessons_data.js": 1
+ },
+ "पैसा दो जगह लगता है: अंतिम परीक्षा में (बैज हो तो मुफ़्त, नहीं तो ₹100 प्रति परीक्षा) और प्रमाणपत्र में (₹125, मर्ज़ी से)।": {
+  "courses/hi/kaithi-lipi/index.html": 2,
+  "courses/hi/tirhuta-lipi/index.html": 2,
+  "generator/data/kaithi_lessons_data.js": 1,
+  "generator/data/tirhuta_lessons_data.js": 1
+ },
+ "पैसा दो जगह लगता है: अंतिम परीक्षा में (बैज हो तो मुफ़्त, नहीं तो ₹100 प्रति परीक्षा), और उस काग़ज़ में जो": {
+  "courses/hi/kaithi-lipi/kth-033-kaithi-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "courses/hi/tirhuta-lipi/tir-033-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "generator/data/kaithi_lessons_data.js": 1,
+  "generator/data/tirhuta_lessons_data.js": 1
+ },
+ "यानी प्रमाणपत्र (₹125)। दोनों आपकी मर्ज़ी से हैं:": {
+  "courses/hi/kaithi-lipi/kth-033-kaithi-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "courses/hi/tirhuta-lipi/tir-033-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "generator/data/kaithi_lessons_data.js": 1,
+  "generator/data/tirhuta_lessons_data.js": 1
+ },
+ "परीक्षा बैज वालों के लिए मुफ़्त है; बैज न हो तो ₹100 प्रति परीक्षा लगते हैं।": {
+  "courses/hi/kaithi-lipi/kth-033-kaithi-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "courses/hi/tirhuta-lipi/tir-033-pramanpatra-dwar-aage-ki-raah.html": 1,
+  "generator/data/kaithi_lessons_data.js": 1,
+  "generator/data/tirhuta_lessons_data.js": 1
+ },
+ "पैसा तीन जगह लगता है: वर्कशॉप की सेवा लेने पर, बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), और प्रमाणपत्र-PDF लेने पर (₹125)।": {
+  "courses/hi/silai-katai-dress-making/index.html": 1,
+  "courses/hi/silai-vyavsay-boutique/index.html": 1,
+  "generator/build_silai_pages.js": 1
+ },
+ "बैज हो तो ₹0 (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)। बैज न हो तो ₹100 प्रति परीक्षा।": {
+  "courses/hi/silai-katai-dress-making/index.html": 1,
+  "courses/hi/silai-vyavsay-boutique/index.html": 1,
+  "generator/build_silai_pages.js": 1
+ }
+}

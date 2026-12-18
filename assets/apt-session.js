@@ -1,5 +1,37 @@
 /* ============================================================
-   /assets/apt-session.js : v2.13 (26-Nov-2026, सेक्टर-नियम v1.2: नतीजे की कोर्स-कड़ी निकली सूची /assets/suchi_index.js से) · v2.12 (17-Nov-2026, कन्नड़ क-4: द्वार के "Login / Dashboard" बटन का नाम वाक्यांश-तालिका के "@login" से, जिस भाषा में वह दिया गया हो;
+   /assets/apt-session.js : v2.26 (18-Dec-2026, server zip v1.14, ChatGPT संयुक्त ऑडिट 19-Dec का S04; Founder: "जवाब server पर जाएँ,
+   अंक server गिने"): अंतिम जमा पर इस परीक्षा के जवाब (सिर्फ़ चुने विकल्पों के अंक-रूप v, v11, first, last) aptFinish के साथ server
+   पर जाते हैं; server उन्हीं से सेक्टर गिनता है और सिर्फ़ नतीजा (ऊपर के 5 सेक्टर) रखता है, जवाब नहीं। रिपोर्ट सेव का बटन server का
+   जवाब आने तक रुकता है; server कहे कि परीक्षा पूरी नहीं मानी गई (तीनों खंड, कम से कम 100 जवाब), तो साफ़ संदेश, सेव नहीं।
+   server के नए जवाब "no-test" और "report-mismatch" का संदेश वैसा ही दिखता है। गिनती में एक सुधार: जिस पैमाने वाले प्रश्न का
+   जवाब नहीं चुना गया (समय पूरा होने पर), वह अब किसी सेक्टर में नहीं जुड़ता (पहले अंक "NaN" बन सकते थे); server भी यही करता है।
+   पहले: v2.25 (18-Dec-2026, server zip v1.13, Founder 18-Dec: "26 जनवरी तक मुफ़्त"): 26 जनवरी 2027 (रात 00:00,
+   भारतीय समय) से पहले नतीजे के नीचे ₹125 और बैज वाली चार पंक्तियों की जगह एक पंक्ति (रिपोर्ट मुफ़्त सेव होती है) और बटन
+   "यह रिपोर्ट मुफ़्त सेव करें"। सेव का रास्ता वही (apt-pay.js): server उस दौर में बिना भुगतान "already" कहता है। तारीख़ server की
+   PAY_START_MS जैसी (window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए); पक्का फ़ैसला server का।
+   पहले: v2.24 (17-Dec-2026, server zip v1.11, ChatGPT संयुक्त ऑडिट v1.10 पर, कमी 04: "पुरानी रसीद" वाला संदेश
+   (old-receipt) अब अपने नीचे एक अलग बटन दिखाता है: "यह नई परीक्षा है, आगे बढ़ें"। सिर्फ़ यही बटन नया ₹125 order माँगता है (उसी पुराने
+   order के नंबर के साथ); ऊपर का "रिपोर्ट सेव करें" बटन कभी हामी नहीं भेजता (दबाने पर संदेश फिर दिखता है)। हामी इसी रिपोर्ट-पन्ने की है:
+   दूसरी रिपोर्ट खुलते ही, या लौटकर पन्ना दोबारा बनते ही, वह नहीं रहती; बीच में आया पुराना जवाब छोड़ दिया जाता है (कहीं याद नहीं रखा जाता))
+   पहले: v2.23 (17-Dec-2026, server zip v1.10, ChatGPT ऑडिट v1.9 पर: server का "पुरानी रसीद" वाला जवाब (old-receipt: पहले
+   का ₹125 रिपोर्ट-भुगतान बिना परीक्षा-पहचान के; वही रिपोर्ट हो तो दोबारा पैसा न दें; नई परीक्षा हो तो बटन फिर दबाएँ) भी वैसे ही दिखता है,
+   "नहीं हो पाया:" के बिना; बटन फिर खुला रहता है)
+   पहले: v2.22 (17-Dec-2026, server zip v1.9, ChatGPT ऑडिट v1.8 पर: रिपोर्ट सेव करते समय server के भुगतान-जाँच वाले
+   जवाब (check, wait, rzp-down: "एक मिनट बाद इसी बटन से"; refunded: पैसा वापस हो चुका; rzp-slow: Razorpay ने जवाब नहीं दिया, पैसा नहीं कटा)
+   अब वैसे ही दिखते हैं, आगे "नहीं हो पाया:" के बिना; बटन फिर खुला रहता है)
+   पहले: v2.21 (17-Dec-2026, server zip v1.8, ChatGPT ऑडिट v1.7 पर: दूसरी रिपोर्ट खुलने के बाद भी पहली रिपोर्ट का
+   छिपा छपाई-हिस्सा पन्ने में रहता था, तो ब्राउज़र के अपने Print से पुरानी रिपोर्ट छप सकती थी। अब वह हिस्सा और उसकी शैली छपाई ख़त्म या रद्द
+   होते ही, पन्ने पर अगली छुअन पर, दूसरी रिपोर्ट खुलते ही और लॉगआउट पर हटते हैं।)
+   पहले: v2.20 (17-Dec-2026, server zip v1.7, ChatGPT ऑडिट v1.6 पर: फ़ोन पर छपाई की खिड़की न खुले, तो नतीजे का
+   Print पूरा पन्ना भेजता था; अब उसी पन्ने में सिर्फ़ सहेजा पाठ + नंबर-पंक्ति छपती है।)
+   पहले: v2.19 (17-Dec-2026, server zip v1.6, ChatGPT ऑडिट v1.5 पर, होल 03: नंबर का जवाब न आए, "नहीं मिला"
+   कहे, या तारीख़/स्थिति न हो, तब भी Print और WhatsApp खुल जाते थे; अवधि पूरी होने पर भी "मान्य" लिखा जाता था। अब दोनों तभी खुलते
+   हैं जब इसी order का नंबर, तारीख़ और स्थिति तीनों आएँ; न आएँ तो "🔄 दोबारा" सिर्फ़ नंबर की जाँच दोहराता है (दोबारा भुगतान नहीं);
+   अवधि पूरी हो तो साफ़ "जाँच की अवधि पूरी हुई"; Print भी वही सहेजा पाठ छापता है जो WhatsApp में जाता है।)
+   पहले: v2.18 (17-Dec-2026, server zip v1.5, ChatGPT ऑडिट: (1) उसी परीक्षा की रिपोर्ट अगले दिन खोली, तो WhatsApp में नई तारीख़
+   का पाठ गया; (2) रिपोर्ट A का जवाब रिपोर्ट B खुलने के बाद आया, तो B के पन्ने पर A का पाठ और नंबर लग गया। अब Print और WhatsApp में
+   सिर्फ़ server में सेव मूल पाठ; हर रिपोर्ट-पन्ने का क्रमांक, पुराना जवाब छूट जाता है; पाठ, नंबर और तारीख़ें आने तक दोनों बटन बंद)
+   पहले: v2.17 (17-Dec-2026, server zip v1.4, ChatGPT ऑडिट S05 का दूसरा हिस्सा: रिपोर्ट-नंबर और मान्य तिथि उसी order की, जिस पर यह रिपोर्ट सेव हुई) · v2.16 (17-Dec-2026, server zip v1.3, ChatGPT ऑडिट S05: ₹125 रिपोर्ट-order के साथ इसी परीक्षा का sid जाता है) · v2.15 (16-Dec-2026, फ़ीस-नियम v1.2, ChatGPT ऑडिट W01: ₹125 वाले "रिपोर्ट सेव करें" बटन के ठीक ऊपर साफ़ लिखा कि सक्रिय गोल्डन बैज ज़रूरी है) · v2.14 (16-Dec-2026, फ़ीस-नियम v1.1: server का "reg" जवाब = रजिस्ट्रेशन वाला परदा + server का संदेश) · v2.13 (26-Nov-2026, सेक्टर-नियम v1.2: नतीजे की कोर्स-कड़ी निकली सूची /assets/suchi_index.js से) · v2.12 (17-Nov-2026, कन्नड़ क-4: द्वार के "Login / Dashboard" बटन का नाम वाक्यांश-तालिका के "@login" से, जिस भाषा में वह दिया गया हो;
    न हो तो पहले जैसा "Login / Dashboard"। हिंदी पन्ने पर कुछ नहीं बदला।) · v2.11 (14-Nov-2026; खेप 5-क: नई भाषाओं के लिए उद्यम-नामों की तालिका। जिस भाषा की वाक्यांश-तालिका में "@udyam" का पता है,
    उसके नतीजे पर 951 उद्यमों के नाम उसी भाषा की फ़ाइल /assets/apt_udyam_<भाषा>.js से आते हैं। हिंदी और English पन्नों पर कुछ नहीं बदला।) · v2.10 (14-Nov-2026; खेप 4 भाग 1: ₹125 के भुगतान से पहले "वापस नहीं होती" वाली पंक्ति) · v2.9 (14-Nov-2026; खेप 3-ख भाग 1: सहेजी हुई रिपोर्ट के नीचे जाँच-नंबर और मान्य तिथि) · पहले v2.8 (13-Nov-2026)
    v2.8 (13-Nov-2026, खेप 2 के ऑडिट K2-H03 और Founder का फ़ैसला): ₹100 के बटन के ऊपर लिखा है कि चांस वापस नहीं होता, सिवाय हमारी तकनीकी ग़लती के। बाक़ी सब v2.7 जैसा।
@@ -75,6 +107,8 @@
   var TRX = (LANG !== 'hi' && window.APT_TR && window.APT_TR.lang === LANG) ? window.APT_TR : null;
   var DLOC = (SX && SX['@dateLocale']) || 'hi-IN';
   /* (16-Dec-2026, हिंदी से English राह) भाषा-पैक चलता हो, तो नीति-पन्नों की कड़ी English पन्ने पर (/en/refund.html आदि) */
+  /* (v2.25) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से; उससे पहले रिपोर्ट मुफ़्त सेव (server का फ़ैसला पक्का) */
+  function aptPayOpen() { var f = (typeof window.ACS_PAY_START_MS === 'number' && window.ACS_PAY_START_MS > 0) ? window.ACS_PAY_START_MS : Date.UTC(2027, 0, 25, 18, 30, 0); return Date.now() >= f; }
   function L(s) { return (SX && Object.prototype.hasOwnProperty.call(SX, s)) ? String(SX[s]).replace(/href="\/(refund|privacy|terms)\.html/g, 'href="/en/$1.html') : s; }
   function enOf(id) {
     var m = window.APT_EN; if (m && m[id] !== undefined) return m[id];
@@ -324,6 +358,7 @@
         var sc;
         if (typeof a.v11 === 'number') sc = a.v11;
         else sc = (D.scoring.scale.faces)[a.v];
+        if (typeof sc !== 'number') return;     /* (v2.26) जवाब चुना ही नहीं गया: कहीं नहीं जुड़ता (server भी यही) */
         if (q.amb) return;                       /* हौसला-प्रश्न — mg-गिनती नहीं */
         if (sc === 0) { mgTags(q).forEach(function (m) { un[m] = (un[m] || 0) + 1; }); return; }
         add(mg, q.mg || [], sc); add(udy, q.udy || [], sc);
@@ -445,7 +480,12 @@
     appOff();
     var code = e && e.code;
     if (code === 'limit') { renderGateCard('limit'); return; }
-    if (code === 'pay' || code === 'login') { renderGateCard('buy'); if (PAYAPI().wireBuy) PAYAPI().wireBuy(); return; }
+    /* (v2.14, 16-Dec-2026, फ़ीस-नियम muft-pariksha-v1.1) "reg" = login है पर ईमेल-रजिस्ट्रेशन नहीं मिला (server aptStart v1.9):
+       वही "मुफ़्त है, पहले रजिस्ट्रेशन" वाला परदा, और नीचे server का साफ़ संदेश */
+    if (code === 'pay' || code === 'login' || code === 'reg') {
+      renderGateCard('buy');
+      if (code === 'reg') { var bm = document.getElementById('apt-buy-msg'); if (bm) bm.textContent = (e && e.message) || ''; }
+      if (PAYAPI().wireBuy) PAYAPI().wireBuy(); return; }
     if (code === 'open') { renderGateCard('open', e); return; }
     box.innerHTML = '<div class="apt-card"><p>⚠️ ' + esc((e && e.message) || L('server से जवाब नहीं मिला।')) + '</p>' +
       L('<p>net देखकर दोबारा दबाइए।</p><div class="apt-nav"><button class="apt-btn blue" id="apt-retry">🔄 दोबारा</button></div></div>');
@@ -756,15 +796,35 @@
     Object.keys(C.ans).forEach(function (id) { S.used[id] = 1; });
     S.attempts.push({ n: C.n, band: C.band, doneAt: new Date().toISOString().slice(0, 10), byClock: !!byClock });
     save(S);
-    tellFinish(C.sid, 0);       /* server को सिर्फ़ यह बताया जाता है कि परीक्षा पूरी हुई; कोई जवाब या नतीजा नहीं जाता */
+    C.fin = (C.sid && PAYAPI().finish) ? 'wait' : '';
+    tellFinish(C.sid, 0, ansOut(C.ans));   /* (v2.26, S04) जवाब server पर: server अंक गिनता है, सिर्फ़ नतीजा रखता है */
     renderResult(byClock);
   }
-  function tellFinish(sid, tries) {
+  /* (v2.26) server को सिर्फ़ चुने विकल्पों के अंक-रूप जाते हैं (प्रश्न का पाठ या कोई निजी बात नहीं) */
+  function ansOut(A) {
+    var o = {};
+    Object.keys(A || {}).forEach(function (id) {
+      var a = A[id] || {}, c = {}, n = 0;
+      ['v', 'v11', 'first', 'last'].forEach(function (k) { if (typeof a[k] === 'number') { c[k] = a[k]; n++; } });
+      if (n) o[id] = c;
+    });
+    return o;
+  }
+  /* (v2.26) server का जवाब: C.fin = 'done' (रिपोर्ट सेव हो सकती है) | 'no' (परीक्षा पूरी नहीं मानी गई) | 'err' (जवाब नहीं मिला) */
+  var FIN_WAIT = [];
+  function finSet(sid, st) {
+    var C = S.cur;
+    if (C && C.sid === sid) { C.fin = st; save(S); }
+    var w = FIN_WAIT; FIN_WAIT = []; w.forEach(function (f) { try { f(); } catch (e) {} });
+  }
+  function tellFinish(sid, tries, ans) {
     if (!sid || !PAYAPI().finish) return;
-    PAYAPI().finish({ sid: sid }, function (err) {
-      if (!err || tries >= 3) return;
-      if (err.code === 'early') { setTimeout(function () { tellFinish(sid, tries + 1); }, Math.min(60, (err.waitSec || 10)) * 1000 + 500); return; }
-      if (!err.code) setTimeout(function () { tellFinish(sid, tries + 1); }, 15000);
+    PAYAPI().finish({ sid: sid, ans: ans }, function (err, r) {
+      if (!err) { finSet(sid, r && r.done === true ? 'done' : 'no'); return; }
+      if (tries >= 3) { finSet(sid, 'err'); return; }
+      if (err.code === 'early') { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, Math.min(60, (err.waitSec || 10)) * 1000 + 500); return; }
+      if (!err.code) { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, 15000); return; }
+      finSet(sid, 'err');
     });
   }
   /* सेक्टर का स्कोर 0 से 100: औसत अंक (−5 से +5) को 100 के पैमाने पर रखा जाता है */
@@ -782,49 +842,154 @@
     lines.push(L('(यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।)'));
     return lines.join('\n');
   }
+  /* (v2.18, 17-Dec-2026, server zip v1.5, ChatGPT ऑडिट) हर नतीजा-पन्ने (रिपोर्ट) का अपना क्रमांक। बीच में दूसरी रिपोर्ट खुल जाए,
+     तो पुरानी रिपोर्ट का देर से आया जवाब (सेव या नंबर) नए पन्ने पर कुछ नहीं लिखता: छोड़ दिया जाता है। */
+  var REP_GEN = 0;
   function wireReportSave(mgR, picks, C) {
     var btn = document.getElementById('apt-report-save-btn');
     var msg = document.getElementById('apt-report-msg');
     if (!btn) return;
+    var my = ++REP_GEN;
+    printClear();   /* (v2.21) दूसरी रिपोर्ट खुली: पिछली रिपोर्ट का छपाई-हिस्सा हटे */
     var reportText = buildReportText(mgR, picks, C);
+    /* (v2.24) "पुरानी रसीद" वाले संदेश के नीचे का अलग बटन: हामी (उसी पुराने order का नंबर, उसी खाते की) सिर्फ़ इसी रिपोर्ट-पन्ने में */
+    var legacyPick = null;
+    var lgBox = function (h) { var lb = document.getElementById('apt-report-legacy'); if (lb) lb.innerHTML = h || ''; };
+    lgBox('');
     btn.onclick = function () {
+      if (my !== REP_GEN) return;
       if (!window.ACS_APT_PAY || !window.ACS_APT_PAY.saveReport) {
         if (msg) msg.textContent = L('⚠️ भुगतान-सुविधा अभी लोड नहीं हुई — पन्ना दोबारा खोलें।');
         return;
       }
+      legacyPick = null; lgBox('');   /* (v2.24) ऊपर का बटन कभी हामी नहीं भेजता */
+      /* (v2.26, S04) रिपोर्ट सिर्फ़ उस परीक्षा की जो server पर पूरी दर्ज है: पहले server का जवाब */
+      if (C && C.fin === 'wait') {
+        btn.disabled = true;
+        if (msg) msg.textContent = L('⏳ परीक्षा का नतीजा server पर दर्ज हो रहा है, रुकिए…');
+        FIN_WAIT.push(function () { if (my !== REP_GEN) return; btn.disabled = false; btn.onclick(); });
+        return;
+      }
+      if (C && C.fin === 'no') {
+        if (msg) msg.textContent = L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।');
+        btn.disabled = true;
+        return;
+      }
+      go(null);
+    };
+    function go(opt) {
       btn.disabled = true;
       if (msg) msg.textContent = L('भुगतान तैयार किया जा रहा है…');
-      window.ACS_APT_PAY.saveReport(reportText, function (err) {
+      window.ACS_APT_PAY.saveReport(reportText, function (err, info) {
+        if (my !== REP_GEN) return;   /* (v2.18) इस बीच दूसरी रिपोर्ट खुल गई: यह पुराना जवाब छोड़ दिया (v2.24: कोई हामी भी कहीं नहीं बची) */
         btn.disabled = false;
+        lgBox('');
+        if (err && err.code === 'busy') { if (msg) msg.textContent = L('⏳ रुकिए…'); return; }   /* (v2.18) पिछला सेव अभी चल रहा है: थोड़ी देर बाद फिर दबाएँ */
+        /* (v2.24) पुरानी रसीद (server बताए कि वह कौन-सा पुराना order है): संदेश, और उसके नीचे अलग बटन। सिर्फ़ वही बटन हामी भेजता है। */
+        if (err && String((err.details && err.details.code) || err.code || '') === 'old-receipt' && err.details && err.details.orderId) {
+          if (msg) msg.textContent = String(err.message || '');
+          legacyPick = { id: String(err.details.orderId), uid: String(err.details.forUid || '') };
+          lgBox('<button class="apt-btn green" id="apt-report-legacy-btn">' + L('यह नई परीक्षा है, आगे बढ़ें') + '</button>');
+          var nb = document.getElementById('apt-report-legacy-btn');
+          if (nb) nb.onclick = function () { if (my !== REP_GEN || !legacyPick) return; var pk = legacyPick; legacyPick = null; lgBox(''); go({ legacyOk: pk.id, forUid: pk.uid }); };
+          return;
+        }
+        if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }   /* (v2.23) old-receipt भी; (v2.26) no-test, report-mismatch भी */   /* (v2.22) भुगतान-जाँच का जवाब (server का code: details.code, या भाषा-पन्ने पर code): वैसे ही, "नहीं हो पाया" के बिना */
         if (err) { if (msg) msg.textContent = L('नहीं हो पाया: ') + (err.message || err); return; }
-        showSavedOptions(reportText);
-      });
-    };
+        showSavedOptions(info && info.reportText, info && info.orderId, my);
+      }, C && C.sid, opt);   /* (v2.16, S05) रिपोर्ट की पहचान = इसी परीक्षा का sid: इसी से ₹125 का order बँधता है; (v2.24) opt = अलग बटन की हामी */
+    }
   }
-  function showSavedOptions(reportText) {
+  /* (v2.17) orderId = वही order जिस पर यह रिपोर्ट सेव हुई। (v2.18) savedText = उसी order पर server में सेव मूल पाठ (पहली बार का,
+     उसकी अपनी तारीख़ के साथ), इस पन्ने पर अभी बना पाठ नहीं। Print और WhatsApp तब तक बंद, जब तक उसी order का पाठ, नंबर और
+     तारीख़ें एक साथ हाथ में न हों। server पाठ न बताए, तो दोनों बंद ही रहते हैं (रिपोर्ट "सलाह" पैनल से मिलती है)। */
+  function showSavedOptions(savedText, orderId, my) {
+    if (my !== REP_GEN) return;
     var wrap = document.getElementById('apt-report-save-wrap');
     var msg = document.getElementById('apt-report-msg');
     if (msg) { msg.textContent = L('✅ रिपोर्ट सेव हो गई।'); msg.className = 'msg ok'; }
-    if (wrap) {
-      wrap.innerHTML =
-        L('<button class="apt-btn blue" id="apt-report-print">🖨️ Print करें</button> ') +
-        '<a class="apt-btn green" id="apt-report-wa" target="_blank" rel="noopener" href="https://wa.me/?text=' +
-        encodeURIComponent(reportText) + L('">📲 WhatsApp करें</a>');
-      var pb = document.getElementById('apt-report-print');
-      if (pb) pb.onclick = function () { window.print(); };
-      /* (v2.9, खेप 3-ख भाग 1) सहेजी हुई रिपोर्ट का जाँच-नंबर और मान्य तिथि: पन्ने पर (ताकि छपे) और WhatsApp के पाठ में */
-      if (window.ACS_APT_PAY && window.ACS_APT_PAY.reportNumber) window.ACS_APT_PAY.reportNumber(function (err, d) {
-        if (err || !d || !d.found || !d.reportNo) return;
-        var dd = String(d.validUntil || '').split('-'), till = dd.length === 3 ? dd[2] + '.' + dd[1] + '.' + dd[0] : '';
-        var line = L('रिपोर्ट नंबर: ') + d.reportNo + L(' · online जाँच: acslearn.com/verify · मान्य: ') + till;
+    if (!wrap) return;
+    wrap.innerHTML =
+      L('<button class="apt-btn blue" id="apt-report-print">🖨️ Print करें</button> ') +
+      '<a class="apt-btn green" id="apt-report-wa" target="_blank" rel="noopener" href="https://wa.me/?text=' +
+      L('">📲 WhatsApp करें</a>');
+    var pb = document.getElementById('apt-report-print'), wa = document.getElementById('apt-report-wa');
+    var lock = function (on) {
+      if (pb) pb.disabled = on;
+      if (!wa) return;
+      if (on) { wa.removeAttribute('href'); wa.setAttribute('aria-disabled', 'true'); wa.style.opacity = '.5'; wa.style.pointerEvents = 'none'; }
+      else { wa.removeAttribute('aria-disabled'); wa.style.opacity = ''; wa.style.pointerEvents = ''; }
+    };
+    lock(true);
+    /* (v2.19, ChatGPT ऑडिट v1.5 पर) छपाई भी वही सहेजा पाठ + नंबर-पंक्ति छापती है जो WhatsApp में जाता है ("सलाह" पैनल जैसा);
+       full तभी भरता है जब इसी order का नंबर, तारीख़ और स्थिति, तीनों आ जाएँ। उससे पहले Print कुछ नहीं करता। */
+    var full = '';
+    if (pb) pb.onclick = function () { if (!pb.disabled && full) printSaved(full); };
+    if (typeof savedText !== 'string' || !savedText || !orderId || !window.ACS_APT_PAY || !window.ACS_APT_PAY.reportNumber) return;
+    var att = 0;
+    var drop = function (id) { var x = document.getElementById(id); if (x && x.parentNode) x.parentNode.removeChild(x); };
+    /* (v2.19) नंबर न मिले (कोई ग़लती, समय पूरा, "नहीं मिला", या तारीख़/स्थिति अधूरी): Print और WhatsApp बंद ही रहते हैं।
+       रिपोर्ट सेव है (ऊपर लिखा है), दोबारा भुगतान नहीं; "🔄 दोबारा" सिर्फ़ नंबर की जाँच दोहराता है। */
+    var fail = function () {
+      drop('apt-report-wait'); drop('apt-report-nonote');
+      var n = document.createElement('div'); n.id = 'apt-report-nonote'; n.className = 'apt-note';
+      n.innerHTML = '⚠️ ' + esc(L('server से जवाब नहीं मिला।')) + ' <button class="apt-btn blue" id="apt-report-retry">' + L('🔄 दोबारा') + '</button>';
+      wrap.appendChild(n);
+      var rb = document.getElementById('apt-report-retry'); if (rb) rb.onclick = function () { rb.disabled = true; ask(); };
+    };
+    var ask = function () {
+      var me = ++att;
+      drop('apt-report-nonote'); drop('apt-report-wait');
+      var wait = document.createElement('p'); wait.id = 'apt-report-wait'; wait.textContent = L('⏳ रुकिए…'); wrap.appendChild(wait);
+      /* (v2.9, खेप 3-ख भाग 1) सहेजी हुई रिपोर्ट का जाँच-नंबर और मान्य तिथि: पन्ने पर (ताकि छपे) और WhatsApp के संदेश में */
+      window.ACS_APT_PAY.reportNumber(function (err, d) {
+        if (my !== REP_GEN) return;   /* (v2.18) इस बीच दूसरी रिपोर्ट खुल गई: यह पुराना जवाब छोड़ दिया */
+        if (me !== att) return;       /* (v2.19) पुरानी कोशिश का जवाब */
+        drop('apt-report-wait');
+        var vu = d && typeof d.validUntil === 'string' ? d.validUntil : '', dd = vu.split('-');
+        if (err || !d || d.found !== true || typeof d.reportNo !== 'string' || !d.reportNo || !/^\d{4}-\d\d-\d\d$/.test(vu) || (d.status !== 'valid' && d.status !== 'expired')) { fail(); return; }
+        var till = dd[2] + '.' + dd[1] + '.' + dd[0];
+        /* (v2.19) जाँच की अवधि पूरी हो चुकी हो, तो साफ़ वही लिखा जाता है ("सलाह" पैनल जैसा), "मान्य" नहीं */
+        var line = L('रिपोर्ट नंबर: ') + d.reportNo + (d.status === 'valid' ? L(' · online जाँच: acslearn.com/verify · मान्य: ') : L(' · online जाँच: acslearn.com/verify · जाँच की अवधि पूरी हुई: ')) + till;
         var el = document.createElement('p'); el.id = 'apt-report-no'; el.style.cssText = 'font-size:17px;font-weight:700;margin:10px 0 0';
         el.textContent = line; wrap.appendChild(el);
-        var wa = document.getElementById('apt-report-wa'); if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(reportText + '\n' + line);
-      });
-    }
+        full = savedText + '\n' + line;
+        if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(full);
+        lock(false);
+      }, orderId);
+    };
+    ask();
+  }
+  /* (v2.19) सहेजा पाठ + नंबर-पंक्ति एक नई खिड़की में छापना.
+     (v2.20, ChatGPT ऑडिट v1.6 पर) खिड़की न खुले (फ़ोन पर pop-up रोक), तो पूरा पन्ना नहीं छपता: इसी पन्ने में सिर्फ़ यही पाठ
+     छपने लायक़ रखा जाता है (छपाई में बाक़ी पन्ना छिपा), फिर छपाई; छपाई का पूर्वावलोकन वही रिपोर्ट दिखाता है। */
+  function printSaved(t) {
+    var w = null; try { w = window.open('', '_blank'); } catch (eW) { w = null; }
+    if (w && w.document) { w.document.write('<pre dir="auto" style="font-size:16px;white-space:pre-wrap">' + esc(t) + '</pre>'); w.document.close(); w.print(); return; }
+    printHere('<pre dir="auto" style="font-size:16px;white-space:pre-wrap">' + esc(t) + '</pre>');
+  }
+  /* (v2.21, ChatGPT ऑडिट v1.7 पर) छपाई के लिए रखा हिस्सा (उसकी शैली इसी के भीतर है) छपाई के बाद पन्ने में नहीं रहता:
+     छपाई ख़त्म या रद्द होते ही (afterprint), पन्ने पर अगली छुअन या बटन पर, दूसरी रिपोर्ट खुलते ही (wireReportSave) और लॉगआउट पर
+     (apt-pay.js) हटता है। वरना ब्राउज़र के अपने Print से पिछली रिपोर्ट छप सकती थी। */
+  function printClear() { var o = document.getElementById('acs-print-only'); if (o && o.parentNode) o.parentNode.removeChild(o); }
+  function printHere(html) {
+    printClear();
+    var d = document.createElement('div'); d.id = 'acs-print-only';
+    d.innerHTML = '<style>#acs-print-only{display:none}@media print{body>*:not(#acs-print-only){display:none!important}#acs-print-only{display:block!important}}</style>' + html;
+    document.body.appendChild(d);
+    var EV = ['pointerdown', 'keydown', 'touchstart'];
+    var off = function () {
+      try { window.removeEventListener('afterprint', off); } catch (e1) {}
+      EV.forEach(function (n) { try { document.removeEventListener(n, off, true); } catch (e2) {} });
+      if (d.parentNode) d.parentNode.removeChild(d);
+    };
+    try { window.addEventListener('afterprint', off); } catch (e3) {}
+    window.print();
+    setTimeout(function () { if (d.parentNode) EV.forEach(function (n) { try { document.addEventListener(n, off, true); } catch (e4) {} }); }, 0);
   }
 
   function renderResult(byClock) {
+    printClear();   /* (v2.21) नया नतीजा: पिछली रिपोर्ट का छपाई-हिस्सा न रहे */
     var C = S.cur, qmap = byId(poolAll().concat(D.questions));
     var T = tally(qmap, C.ans);
     var mgR = rank(T.mg), udyR = rank(T.udy).filter(function (x) { return x.avg > 0; });
@@ -893,12 +1058,15 @@
         if (unMg.length) h += L('<div class="apt-note">🔍 अनजान क्षेत्र: ') + unMg.slice(0, 6).map(function (m) { return mgName(Number(m)); }).join(' · ') + L(' — इन्हें जानना भी एक राह है।</div>');
       }
       h += L('<div class="apt-note">📝 यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।</div>') +
+        (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :   /* (v2.25) */
         L('<div class="apt-note">📱 यह नतीजा सिर्फ़ इसी फ़ोन में है। server इसे बिना ₹125 के सेव नहीं करता, इसलिए फ़ोन बदलने पर यह वापस नहीं मिलेगा।</div>') +
         L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
       L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
+        L('<div class="apt-note">🏅 यह रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी है। बैज न हो, तो ₹125 का भुगतान नहीं खुलता।</div>')) +   /* (v2.15, ChatGPT ऑडिट W01) शर्त भुगतान-बटन के ठीक ऊपर */
         '<div id="apt-report-save-wrap" class="apt-nav">' +
-        L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट सेव करें (₹125)</button></div>') +
+        (aptPayOpen() ? L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट सेव करें (₹125)</button></div>') : L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट मुफ़्त सेव करें</button></div>')) +
         '<p id="apt-report-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
+        '<div id="apt-report-legacy" class="apt-nav"></div>' +   /* (v2.24) "पुरानी रसीद" के नीचे का अलग बटन यहीं */
         L('<div class="apt-nav"><button class="apt-btn green" id="apt-again">🆕 नया प्रयास (ताज़ा प्रश्न)</button></div>');
       box.innerHTML = '<div class="apt-card">' + h + '</div>';
       document.getElementById('apt-again').onclick = function () { S.cur = null; save(S); regate(); };

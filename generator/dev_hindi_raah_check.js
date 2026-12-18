@@ -1,4 +1,4 @@
-/* generator/dev_hindi_raah_check.js v1.1 (16-Dec-2026; v1.1 = ChatGPT ऑडिट के दो सुधार: याद हिंदी + दूसरी भाषा का पिछला पन्ना,
+/* generator/dev_hindi_raah_check.js v1.2 (16-Dec-2026, फ़ीस-नियम: परीक्षा मुफ़्त, इसलिए परीक्षा के परदे पर refund कड़ी न हो तो भी पास) · v1.1 (16-Dec-2026; v1.1 = ChatGPT ऑडिट के दो सुधार: याद हिंदी + दूसरी भाषा का पिछला पन्ना,
    और Refund/Privacy/Terms के English पन्ने; नीति-कड़ी अब चेतावनी नहीं, FAIL)
    v1.0 (16-Dec-2026)
    Founder का आदेश (16-Dec-2026): "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर
@@ -139,7 +139,11 @@ const uniOld = (UNI.match(/'<a href="\/refund\.html">💳 '\+OWNL|'<a href="\/re
 if (uniHi === 3 && uniEn === 2 && uniOld === 0 && /localStorage\.setItem\("acs_dash_lang_hand", c\)/.test(UNI)) ok('acs-universal.js: footer की नीति-कड़ियाँ + हाथ से चुनी भाषा');
 else bad('acs-universal.js: footer नीति-कड़ियाँ (हिंदी data-href-en ×' + uniHi + ', दूसरी भाषा /en/ ×' + uniEn + ', पुरानी ×' + uniOld + ')');
 const EXS = fs.readFileSync(path.join(ROOT, 'assets/exam-session.js'), 'utf8');
-if (/href="\/refund\.html" data-href-en="\/en\/refund\.html"/.test(EXS)) ok('exam-session.js: refund कड़ी पैनल-भाषा में English'); else bad('exam-session.js: refund कड़ी में data-href-en नहीं');
+/* (16-Dec-2026, फ़ीस-नियम muft-pariksha-v1) परीक्षा मुफ़्त: ₹100 वाला बटन और उसकी वापसी-नीति कड़ी परदे से हटी।
+   नियम अब: अगर कोई refund कड़ी है तो उसमें data-href-en हो; refund कड़ी न हो तो ठीक। */
+var exsNoC = EXS.replace(/\/\*[\s\S]*?\*\//g, ' ');
+if (!/href="\/refund\.html"/.test(exsNoC)) ok('exam-session.js: परदे पर refund कड़ी नहीं (परीक्षा मुफ़्त, 16-Dec-2026)');
+else if (/href="\/refund\.html" data-href-en="\/en\/refund\.html"/.test(exsNoC)) ok('exam-session.js: refund कड़ी पैनल-भाषा में English'); else bad('exam-session.js: refund कड़ी में data-href-en नहीं');
 { const APS = fs.readFileSync(path.join(ROOT, 'assets/apt-session.js'), 'utf8');
   const i = APS.indexOf('function L(s)'), j = APS.indexOf('\n', i), fn = APS.slice(i, j);
   const k1 = '<a href="/refund.html">x</a>', k2 = 'y';
@@ -149,5 +153,5 @@ if (/href="\/refund\.html" data-href-en="\/en\/refund\.html"/.test(EXS)) ok('exa
   else bad('apt-session.js L(): ' + JSON.stringify([outL, outH])); }
 console.log('(ग) English नीति-पन्ने और साझा JS: ' + (pass - pass2) + ' जाँच पास');
 console.log('\nजाँचें: पास ' + pass + ' · FAIL ' + fail + ' · चेतावनी ' + warn);
-if (fail) { console.log('⛔ dev_hindi_raah_check v1.1 : FAIL ' + fail); process.exit(1); }
-console.log('🏁 dev_hindi_raah_check v1.1 : भाषा-पन्ने हिंदी पर नहीं ले जाते, पैनल English/अपनी भाषा में खुलता है, नीति-पन्ने English में');
+if (fail) { console.log('⛔ dev_hindi_raah_check v1.2 : FAIL ' + fail); process.exit(1); }
+console.log('🏁 dev_hindi_raah_check v1.2 : भाषा-पन्ने हिंदी पर नहीं ले जाते, पैनल English/अपनी भाषा में खुलता है, नीति-पन्ने English में');

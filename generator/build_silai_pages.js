@@ -578,13 +578,13 @@ function feeTable(course){
     '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">क्या</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">फीस</th></tr>\n' +
     row("सभी " + PARTS[course.part].length + " पाठ online पढ़ना", "<b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी") + "\n" +
     row("उस्ताद की वर्कशॉप में प्रैक्टिकल", "Paid: राशि वर्कशॉप या केंद्र की सूचना से (ACS का न्यूनतम नियम लागू)") + "\n" +
-    row("ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)", "बैज हो तो ₹0 (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)। बैज न हो तो ₹100 प्रति परीक्षा। " +
+    row("ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)", "₹0: सबके लिए मुफ़्त। बस ईमेल से रजिस्ट्रेशन चाहिए। " +
         '(<a href="/dashboard/" style="color:#1565C0;font-weight:700;text-decoration:underline">ACS-ID से login</a> करके)') + "\n" +
     row("डिजिटल प्रमाणपत्र-PDF (QR-जाँच सहित), परीक्षा पास करने के बाद",
-        "<b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> " +
+        "<b>₹125</b>: मर्ज़ी हो तो लें। इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> " +
         '<a href="/join.html" style="display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;font-weight:700;border-radius:8px;padding:7px 14px;text-decoration:none">📝 यहाँ क्लिक / टच करें</a>') + "\n" +
     "</table>\n" +
-    '<p style="font-size:17px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: वर्कशॉप की सेवा लेने पर, बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), और प्रमाणपत्र-PDF लेने पर (₹125)।</p>\n';
+    '<p style="font-size:17px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा दो जगह लगता है: वर्कशॉप की सेवा लेने पर, और प्रमाणपत्र-PDF लेने पर (₹125; इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है)। परीक्षा मुफ़्त है, बस ईमेल से रजिस्ट्रेशन चाहिए।</p>\n';
 }
 function certSvg(course){
   const n = PARTS[course.part].length;
@@ -736,7 +736,7 @@ function buildIndex(course){
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(course.title) + "</h1>\n" +
     '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">' + esc(course.titleEn) + "</p>\n" +
     '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">' + esc(course.pitch) + "</p>\n" +
-    chip("📖 " + L.length + " पाठ: पढ़ाई पूरी तरह मुफ़्त") + chip("🛠️ प्रैक्टिकल उस्ताद की वर्कशॉप में") + chip("📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो") +
+    chip("📖 " + L.length + " पाठ: पढ़ाई पूरी तरह मुफ़्त") + chip("🛠️ प्रैक्टिकल उस्ताद की वर्कशॉप में") + chip("📜 प्रमाणपत्र ₹125: गोल्डन बैज के साथ") +
     chip("🌍 दुनिया के 10 नामी संस्थानों से मिलान: नीचे") + "\n" +
     '<p style="margin:18px 0 0">\n' +
     '<a href="' + fileName(L[0]) + '" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px;text-decoration:none;margin:0 10px 10px 0">🚀 पाठ 1 से पढ़ना शुरू करो</a>\n' +

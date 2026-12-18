@@ -14,7 +14,7 @@
         hero-चित्र (Founder ने 01-Dec को भेजा, 1200×675, 97 KB): नाप लिखा (width/height, पन्ना नीचे न कूदे),
         alt में चित्र का वर्णन, न खुले तो अपने-आप हटे। (DCA जैसा।)
         प्रमाणपत्र का नाम = courses_data.js का SE009 cert_hi/cert_en («ई-कॉमर्स में प्रमाणपत्र», पहले से t2 में यही)।
-        फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (DCA जैसी): पढ़ाई ₹0 · परीक्षा बैज हो तो ₹0, नहीं तो ₹100
+        फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (DCA जैसी): पढ़ाई ₹0 · परीक्षा ₹0 (16-Dec-2026 से सबके लिए, पहले बैज वालों को)
         (दिन में 2 तक) · प्रमाणपत्र-PDF ₹125 (मर्ज़ी से) · केंद्र की सेवा केंद्र की सूचना से। नमूने पर practical वाली पंक्ति नहीं।
         नए हिस्सों पर अपनी जाँच: लंबी रेखा नहीं, square bracket नहीं, कोई font 16px से छोटा नहीं; fail = index नहीं बनता।
      (छूकर-जवाब वाले 5 प्रश्न पहले से हैं: ecom-progress.js, /assets/ecom_quiz/ से। वीडियो-रोबोट की सूची
@@ -345,7 +345,7 @@ function heroBlock(firstFile){
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(HERO_TITLE) + '</h1>\n' +
     '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">E-Commerce Mastery</p>\n' +
     '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">WhatsApp से Amazon तक, गाँव की दुकान से विश्व-बाज़ार तक: अपना सामान online बेचना, या दुकानदारों का online-काम सँभालकर कमाना। फ़ोटो, लिस्टिंग, WhatsApp Business, Meesho, Flipkart, ONDC, पैसे का हिसाब और सुरक्षा, कक्षा-6 की हिंदी में।</p>\n' +
-    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("📝 120-प्रश्न online परीक्षा: बैज में मुफ़्त, नहीं तो ₹100") + chip("📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो") + "\n" +
+    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("📝 120-प्रश्न online परीक्षा: मुफ़्त (ईमेल से रजिस्ट्रेशन)") + chip("📜 प्रमाणपत्र ₹125: गोल्डन बैज के साथ") + "\n" +
     '<p style="margin:18px 0 0">\n' +
     '<a href="' + firstFile + '" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px;text-decoration:none;margin:0 10px 10px 0">🚀 पाठ-1 से पढ़ना शुरू करो</a>\n' +
     '<a href="#ecom-fees" style="display:inline-block;background:transparent;color:#fff;border:2px solid #fff;font-size:18px;border-radius:10px;padding:11px 18px;text-decoration:none;margin:0 0 10px">💰 फ़ीस चार्ट देखो</a></p>\n' +
@@ -385,13 +385,13 @@ function certFeeBlock(){
     '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
     '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">क्या</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">फ़ीस</th></tr>\n' +
     "<tr><td " + td + ">सभी " + C.totalLessons + " पाठ online पढ़ना + हर पाठ के 5 अभ्यास-सवाल</td><td " + td + "><b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी</td></tr>\n" +
-    "<tr><td " + td + ">ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)</td><td " + td + "><b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा। (" +
+    "<tr><td " + td + ">ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)</td><td " + td + "><b>₹0: सबके लिए मुफ़्त</b>। बस ईमेल से रजिस्ट्रेशन चाहिए। (" +
       '<a href="/dashboard/" style="color:#1565C0;font-weight:700;text-decoration:underline">ACS-ID से login</a> करके)</td></tr>\n' +
-    "<tr><td " + td + ">डिजिटल प्रमाणपत्र-PDF (" + CERT_HI + ", QR-जाँच सहित), परीक्षा पास करने के बाद</td><td " + td + "><b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए " +
+    "<tr><td " + td + ">डिजिटल प्रमाणपत्र-PDF (" + CERT_HI + ", QR-जाँच सहित), परीक्षा पास करने के बाद</td><td " + td + "><b>₹125</b>: मर्ज़ी हो तो लें। इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए " +
       '<a href="/join.html" style="display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;font-weight:700;border-radius:8px;padding:7px 14px;text-decoration:none">📝 यहाँ क्लिक / टच करें</a></td></tr>\n' +
     "<tr><td " + td + ">केंद्र पर offline प्रशिक्षण (practical)</td><td " + td + ">Paid: राशि केंद्र की सूचना से (ACS-न्यूनतम नियम लागू)</td></tr>\n" +
     "</table>\n" +
-    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।</p>\n' +
+    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा दो जगह लगता है: प्रमाणपत्र-PDF लेने पर (₹125; इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है), और केंद्र की सेवा लेने पर। परीक्षा मुफ़्त है, बस ईमेल से रजिस्ट्रेशन चाहिए।</p>\n' +
     "</section>\n\n";
 }
 /* नए हिस्सों की अपनी जाँच (fail = index नहीं बनता) */

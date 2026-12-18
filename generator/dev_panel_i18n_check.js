@@ -1,6 +1,10 @@
 #!/usr/bin/env node
 /* ================================================================
    dev_panel_i18n_check.js v1.9 (21-Nov-2026) : पैनल-1 का पहरेदार
+   (17-Dec-2026, join-login-bhasha v1.2 के साथ): join में विद्यार्थी / नौकरी-इच्छुक / उद्यमी चुनते ही पन्ना Google वाला हो जाता है
+     (Founder 06-Dec: इनका रजिस्ट्रेशन सिर्फ़ Google से)। इसलिए इन तीनों की ईमेल-फ़ॉर्म वाली दौड़ें (J[en]/J[hi]/JP) अब नहीं चलतीं;
+     उनकी जगह नई जाँच JL: हर भाषा में इन तीनों में से कोई भी चुनो, तो Google वाला पन्ना लौटे, भूमिका ख़ाली रहे, नियम-फ़ाइल न लदे।
+     बाक़ी सब भूमिकाओं की पूरी दौड़ पहले जैसी। भाषा-पट्टी अब dropdown (option[data-plang]); click() option पर change भेजता है।
    (05-Dec-2026, Google Join v1.1): नक़ली claimSession अब असली server की तरह sessionId लौटाता है (लॉगिन-पन्ना अब
      sessionId के बिना आगे नहीं बढ़ता, स्वतंत्र ऑडिट GJ-H03)।
    (05-Dec-2026, Google से जुड़ें): रजिस्ट्रेशन का पन्ना पहले Google वाला कार्ड दिखाता है; joinStep1 पहले "ईमेल वाले फ़ॉर्म" का बटन दबाता है (JG);
@@ -146,6 +150,7 @@ async function openPage(file, opt) {
     url: "https://acslearn.com" + urlPath + (opt.query || ""), runScripts: "dangerously", resources: new Loader(),
     pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
+      if (/^[0-9]{1,15}$/.test(String(process.env.ACS_PAY_START_MS || ""))) w.ACS_PAY_START_MS = Number(process.env.ACS_PAY_START_MS);   /* (18-Dec-2026, server zip v1.13) जाँच-robot: भुगतान कब से (dashboard.js v6.65.0 का PAY_FROM_MS) */
       const ls = opt.ls || {}; for (const k of Object.keys(ls)) w.localStorage.setItem(k, ls[k]);
       w.scrollTo = function () {}; w.Element.prototype.scrollIntoView = function () {};
       w.alert = m => { ctx.dialogs.push(String(m)); };
@@ -198,7 +203,7 @@ async function waitFor(ctx, cond, ms) { const t0 = Date.now(); while (Date.now()
 async function settle(ctx) { await sleep(25); await sleep(25); }
 function typeIn(ctx, el, v) { el.value = v; el.dispatchEvent(new ctx.w.Event("input", { bubbles: true })); el.dispatchEvent(new ctx.w.Event("change", { bubbles: true })); }
 function pick(ctx, el, v) { el.value = v; el.dispatchEvent(new ctx.w.Event("change", { bubbles: true })); }
-function click(ctx, el) { el.dispatchEvent(new ctx.w.MouseEvent("click", { bubbles: true, cancelable: true })); }
+function click(ctx, el) { if (el && el.tagName === "OPTION") { const sl = el.parentNode; sl.value = el.value; sl.dispatchEvent(new ctx.w.Event("change", { bubbles: true })); return; } el.dispatchEvent(new ctx.w.MouseEvent("click", { bubbles: true, cancelable: true })); }
 function rej(code, message, details) { const e = new Error(message || code || "err"); if (code) e.code = code; if (details) e.details = details; throw e; }
 
 /* दिखने वाला हर पाठ + attribute जिसमें हिंदी बची हो */
@@ -263,8 +268,8 @@ async function loginSuite() {
   let c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, H) });
   const $ = id => c.d.getElementById(id);
   ck("L0 English सक्रिय, html lang=en, body class en", c.w.ACS_PANEL_I18N.active && c.d.documentElement.getAttribute("lang") === "en" && c.d.body.classList.contains("en") && !c.d.body.classList.contains("hi"));
-  ck("L0 भाषा-पट्टी में हिंदी + English, English दबा हुआ", !!c.d.querySelector('#acsPanelLangBar button[data-plang="en"][aria-pressed="true"]') && !!c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]'));
-  { const bt = k => ((c.d.querySelector('#acsPanelLangBar button[data-plang="' + k + '"]') || {}).textContent || "").trim();
+  ck("L0 भाषा-पट्टी में हिंदी + English, English दबा हुआ", !!c.d.querySelector('#acsPanelLangBar option[data-plang="en"][aria-pressed="true"]') && !!c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]'));
+  { const bt = k => ((c.d.querySelector('#acsPanelLangBar option[data-plang="' + k + '"]') || {}).textContent || "").trim();
     ck("L0 भाषा-बटन पर नाम तीनों रूप में (Founder-नियम 15-Nov): हिन्दी · Hindi और अंग्रेज़ी · English", bt("hi") === "हिन्दी · Hindi" && bt("en") === "अंग्रेज़ी · English", bt("hi") + " | " + bt("en")); }
   clean(c, "L1 लॉगिन पहला दृश्य (सब चरण, छिपे भी)");
   /* L2 पुराना रास्ता कहीं नहीं */
@@ -381,10 +386,10 @@ async function loginSuite() {
   }
   /* LS भाषा बदलना: English → हिंदी = ताज़ा हिंदी */
   c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en" });
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
   ck("LS1 English → हिंदी: पन्ना बिल्कुल ताज़ा हिंदी जैसा", bodyText(c) === bodyText(hA) && c.d.title === hA.d.title, "");
   ck("LS2 हिंदी चुनना याद रहा", c.w.localStorage.getItem("acs_dash_lang") === "hi" && c.d.documentElement.getAttribute("lang") === "hi");
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="en"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.active); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.active); await settle(c);
   clean(c, "LS3 हिंदी → English दोबारा");
   c.dom.window.close(); hA.dom.window.close(); hB.dom.window.close();
   /* LB browser की भाषा से कभी नहीं */
@@ -640,6 +645,8 @@ async function joinExtra() {
     ck(tag + " : जमा-बटन सीधे दबाने पर भी server को कुछ नहीं गया; कारण English में लिखा आया", !c.calls.some(x => x.name === "submitRegistration") && !!eb && eb.style.display === "block" && /cannot be submitted without reading and accepting the rules/.test(eb.textContent) && !DEV.test(eb.textContent), eb && eb.textContent);
     clean(c, tag + " : पन्ना");
   };
+  /* (17-Dec-2026) J6 रिटायर: विद्यार्थी का ईमेल-रास्ता 06-Dec से बंद, join में विद्यार्थी चुनते ही Google-पन्ना खुलता है। यही जाँच J7 (सलाहकार) में बची है। */
+  if(false){
   let stale6 = true;
   const c4 = await openPage("join.html", { ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, HJ),
     rewrite: { "/en/rules-consent-learner.html": t => stale6 ? t.replace("<b>Version: 1.3</b>", "<b>Version: 1.2</b>") : t } });
@@ -654,6 +661,7 @@ async function joinExtra() {
   ck("J6 तब consent_language = en और संस्करण 1.3 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === "en" && sp.data.consent_rules_version === "1.3", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
   noErr(c4, "J6");
   c4.dom.window.close();
+  }
   /* J7 सलाहकार का English नियम-पत्र बासी (संस्करण अलग) या ग़ायब (404): वही रुकावट */
   {
     const c7 = await openPage("join.html", { ls: { acs_dash_lang: "en" }, expect: "en", handlers: Object.assign({}, HJ),
@@ -666,7 +674,7 @@ async function joinExtra() {
     await joinStep1(c8, {}); await joinOtp(c8); await joinRole(c8, { key: "counselor" }); await settle(c8);
     await blocked(c8, "J7b English नियम-पत्र ग़ायब (404)", "rules-consent-counselor.html");
     /* भाषा हिंदी कर दें: तब हिंदी नियम-पत्र सामान्य रूप से दिखता है */
-    click(c8, c8.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await waitFor(c8, () => c8.d.querySelectorAll("#rulesContainer .rule").length > 20); await settle(c8);
+    click(c8, c8.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await waitFor(c8, () => c8.d.querySelectorAll("#rulesContainer .rule").length > 20); await settle(c8);
     ck("J7b भाषा हिंदी करने पर हिंदी नियम सामान्य रूप से दिखे, रुकावट हटी", !c8.d.getElementById("rulesBlocked") && c8.d.querySelectorAll("#rulesContainer .rule").length > 20 && DEV.test(c8.d.querySelector("#rulesContainer .rules").textContent));
     noErr(c8, "J7b"); c8.dom.window.close();
   }
@@ -677,13 +685,13 @@ async function joinExtra() {
     const nHi = RC().querySelectorAll(".rule input[type=checkbox]:not(#bulkConsentChk)").length;
     RC().querySelectorAll(".rule input[type=checkbox]").forEach(b => { b.checked = true; b.dispatchEvent(new c9.w.Event("change")); }); await settle(c9);
     ck("J8 हिंदी में नियम लोड हुए और टिक लगे", DEV.test(RC().textContent) && nHi > 20 && !$("finalChk").disabled && !$("rulesLegalNote"));
-    click(c9, c9.d.querySelector('#acsPanelLangBar button[data-plang="en"]')); await waitFor(c9, () => !!$("rulesLegalNote")); await settle(c9); await settle(c9);
+    click(c9, c9.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(c9, () => !!$("rulesLegalNote")); await settle(c9); await settle(c9);
     ck("J8 हिंदी → English (चरण-2 पर): नियम English पत्र से दोबारा लोड, हिंदी नियम हटे, गिनती वही", !DEV.test(RC().textContent) && RC().querySelectorAll(".rule input[type=checkbox]:not(#bulkConsentChk)").length === nHi && c9.fetched.indexOf("/en/rules-consent-counselor.html") > -1);
     ck("J8 दोबारा लोड पर टिक हटे: अंतिम पुष्टि और आगे का बटन बंद", Array.from(RC().querySelectorAll(".rule input[type=checkbox]")).every(b => !b.checked) && $("finalChk").disabled && !$("finalChk").checked && $("toStep3Btn").disabled);
     clean(c9, "J8 हिंदी → English के बाद पन्ना");
     ck("J8 नियम स्वीकार → चरण-3", await joinRules(c9) && $("panel3").classList.contains("active"));
     /* चरण-3 पर भाषा बदलना: दर्ज सहमति (en) वैसी ही; चरण-2 पर लौटें, तो नियम नई भाषा (हिंदी) में और सहमति दोबारा */
-    click(c9, c9.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await waitFor(c9, () => !c9.w.ACS_PANEL_I18N.active); await settle(c9);
+    click(c9, c9.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await waitFor(c9, () => !c9.w.ACS_PANEL_I18N.active); await settle(c9);
     ck("J8 चरण-3 पर भाषा हिंदी की: चरण-2 के नियम नहीं छुए गए (सहमति दर्ज रही)", $("finalChk").checked && !!$("rulesLegalNote") && $("panel3").classList.contains("active"));
     click(c9, $("back2Btn")); await waitFor(c9, () => !$("rulesLegalNote") && RC().querySelectorAll(".rule").length > 20); await settle(c9);
     ck("J8 चरण-2 पर लौटे: नियम हिंदी में दोबारा लोड, सहमति दोबारा चाहिए", DEV.test(RC().querySelector(".rules").textContent) && !$("rulesLegalNote") && $("finalChk").disabled && !$("finalChk").checked && $("toStep3Btn").disabled);
@@ -713,7 +721,7 @@ async function joinSortSuite() {
   const bd = isSortedEn(Array.from(e.d.getElementById("rmDist1").options)), bs = isSortedEn(Array.from(e.d.getElementById("stateSel").options));
   ck("JS3 English में राज्य-सूची और जिला-सूची A से Z", !bd && !bs, bd + " | " + bs);
   ck("JS3 चुना जिला English क्रम के बाद भी वही", e.d.getElementById("rmDist1").value === DL[0] && e.d.getElementById("rmDist2").value === DL[1]);
-  click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e);
+  click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e);
   ck("JS4 English → हिंदी: जिला-सूची फिर मूल क्रम, चुना जिला वही", optOrder(e.d.getElementById("rmDist1")).join(",") === optOrder(h.d.getElementById("rmDist1")).join(",") && e.d.getElementById("rmDist1").value === DL[0]);
   noErr(e, "JS"); [h, e].forEach(x => x.dom.window.close());
 }
@@ -747,13 +755,13 @@ async function guideSuite() {
   const hA = await OPEN({}), hB = await OPEN({ transform: noEng });
   ck("G4 हिंदी गाइड इंजन होने न होने पर हूबहू", !hA.w.ACS_PANEL_I18N.active && bodyText(hA) === bodyText(hB) && hA.d.title === hB.d.title);
   c = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en" });
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
   ck("G5 गाइड English → हिंदी: बिल्कुल ताज़ा हिंदी जैसा (होम-कड़ी, सूचनाएँ भी)", bodyText(c) === bodyText(hA) && c.d.title === hA.d.title);
   /* खुला खंड (English नियम-पत्र वाली कड़ी समेत) हो तब हिंदी पर लौटना */
   const hO = await OPEN({}); click(hO, hO.d.querySelector("#acc-student .acc-head")); await settle(hO);
   const eO = await OPEN({ ls: { acs_dash_lang: "en" }, expect: "en" }); click(eO, eO.d.querySelector("#acc-student .acc-head")); await settle(eO); await settle(eO);
   ck("G6 खुले खंड में English नियम-पत्र की कड़ी", ruleA(eO, "student").getAttribute("href") === "/en/rules-consent-learner.html");
-  click(eO, eO.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(eO); await settle(eO);
+  click(eO, eO.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(eO); await settle(eO);
   a = ruleA(eO, "student");
   ck("G6 हिंदी पर लौटे: कड़ी हिंदी नियम-पत्र, सूचना छिपी, पन्ना ताज़ा हिंदी जैसा", a.getAttribute("href") === "/rules-consent-learner.html" && note(a).hasAttribute("hidden") && bodyText(eO) === bodyText(hO));
   noErr(eO, "G6");
@@ -791,7 +799,7 @@ async function joinHindiSame() {
   ck("JH2 हिंदी रजिस्ट्रेशन पन्ना हूबहू (इंजन होने न होने से कोई अंतर नहीं)", bodyText(a) === bodyText(b) && a.d.title === b.d.title);
   /* LS-J: English → हिंदी बिना पन्ना खोले */
   const c = await openPage("join.html", { ls: { acs_dash_lang: "en" }, expect: "en" });
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
   ck("JH3 रजिस्ट्रेशन English → हिंदी: पन्ना बिल्कुल ताज़ा हिंदी जैसा", bodyText(c) === bodyText(a) && c.d.title === a.d.title);
   [a, b, c].forEach(x => x.dom.window.close());
 }
@@ -919,6 +927,23 @@ async function joinPinSuite() {
     c.dom.window.close();
   }
 }
+async function joinLearnerGoogleOnly(rl, mode) {
+  /* (17-Dec-2026) ईमेल-फ़ॉर्म खोलकर (robot ख़ुद, जैसे joinStep1) सीखने वाली भूमिका चुनना: पन्ना Google वाला हो, भूमिका ख़ाली, नियम-फ़ाइल न लदे */
+  const c = await openPage("join.html", { ls: mode === "en" ? { acs_dash_lang: "en" } : {}, expect: mode, handlers: Object.assign({}, HJ) });
+  const tag = "JL[" + mode + "] " + rl.key;
+  await joinStep1(c, {});
+  await joinOtp(c);
+  if (!ck(tag + " : OTP के बाद चरण-2", c.d.getElementById("panel2").classList.contains("active"))) { c.dom.window.close(); return; }
+  const before = c.fetched.length;
+  const tops = MX.cards.filter(x => !x.parent), tiles = Array.from(c.d.querySelectorAll("#roleGrid .role-card"));
+  click(c, tiles[tops.findIndex(x => x.key === rl.key)]); await settle(c); await settle(c);
+  const rulesFetched = c.fetched.slice(before).some(p => /rules-consent/.test(p));
+  ck(tag + " : चुनते ही Google वाला पन्ना (gj-mode), भूमिका ख़ाली, नियम-फ़ाइल नहीं लदी",
+    c.d.body.classList.contains("gj-mode") && c.d.getElementById("roleSel").value === "" && !rulesFetched,
+    "gj-mode " + c.d.body.classList.contains("gj-mode") + ", role \"" + c.d.getElementById("roleSel").value + "\", rules " + rulesFetched);
+  noErr(c, tag);
+  c.dom.window.close();
+}
 async function joinSuite() {
   const ONLY = (process.env.ACS_ROLES || "").split(",").filter(Boolean);   /* जाँच तेज़ करने के लिए: ACS_ROLES=teacher,student */
   /* ACS_ROLES=- : भूमिका-दौड़ें छोड़कर सिर्फ़ अतिरिक्त जाँचें (J5 से J8); उल्टी जाँच तेज़ करने के लिए */
@@ -926,10 +951,13 @@ async function joinSuite() {
   if (ONLY[0] === "pin") { await joinPinSuite(); return; }   /* ACS_ROLES=pin : सिर्फ़ पिन-घर की जाँच */
   let roles = roleList();
   if (ONLY.length) roles = roles.filter(r => ONLY.indexOf(r.key) > -1);
+  /* (17-Dec-2026) विद्यार्थी / नौकरी-इच्छुक / उद्यमी: सिर्फ़ Google से (ईमेल-फ़ॉर्म पर चुनते ही Google वाला पन्ना) — JL जाँच */
+  const LEARN = roles.filter(r => /^(student|jobseeker|entrepreneur)$/.test(r.key));
+  roles = roles.filter(r => !/^(student|jobseeker|entrepreneur)$/.test(r.key));
+  for (const lr of LEARN) for (const md of ["en", "hi"]) await joinLearnerGoogleOnly(lr, md);
   /* ZM देश-प्रमुख (भारत के बाहर) का एक अतिरिक्त रास्ता */
   if (roles.some(r => r.key === "zm")) roles.push({ key: "zm", team: "zm", country: "np", state: "_country" });
   const runs = roles.map(r => ({ rl: r, extra: {} }));
-  if (!ONLY.length || ONLY.indexOf("student") > -1) runs.push({ rl: { key: "student" }, extra: { minor: true } });
   let first = true, holes = 0, same = 0;
   for (const run of runs) {
     const en = await joinFull(run.rl, "en", Object.assign({ first }, run.extra)); first = false;

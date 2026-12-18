@@ -1,5 +1,8 @@
 /* ============================================================
    build_specials.js — one-off विशेष पेजों का generator (परत-4)
+   v8.5 · 16-Dec-2026 (फ़ीस-नियम v1.1): सलाह-पन्ने (hi/salah.html) से "जितनी बार चाहें" हटा; "एक दिन में अधिकतम 2 परीक्षा"।
+   v8.4 · 16-Dec-2026 (Founder का नियम: पढ़ाई और हर परीक्षा मुफ़्त, सिर्फ़ ईमेल से रजिस्ट्रेशन; ₹125 का प्रमाणपत्र सिर्फ़ सक्रिय गोल्डन बैज के साथ, 5 साल मान्य):
+   refund के कार्ड 1, 2, 2-ग और 4; exam-app पन्ने की ₹100 वाली पंक्ति; भाषा-कोर्स के FAQ और संस्था-पर्चे की फ़ीस-पंक्ति।
    v8.3 · 28-Nov-2026 (खेप S-2, Founder: "सेवा ख़रीदने या बेचने के लिए ₹300 सालाना ज़रूरी"): refund.html और terms.html में सालाना सदस्यता;
    refund का कार्ड 1-ब अब "तुरंत चालू सदस्यता" (विद्यार्थी का गोल्डन पास, उद्यमी, नियोक्ता); ₹100 और ₹125 बिना सदस्यता भी। बाक़ी पन्ने अछूते।
    v8.2 · 21-Nov-2026 (खेप M-1, Founder: चारों भाषाओं में मेन्यू का हर पन्ना): /verify/ के head में hreflang का गुच्छा
@@ -288,12 +291,21 @@ const REFUND_CONTENT =
 '<p>पहली बार असफल होने पर आपको 7 दिन का सुधार-मौक़ा मिलता है।</p>' +
 '</div>' +
 
+'<div class="lg-card"><h2>🎁 26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त</h2>' +
+'<p>26 जनवरी 2027 तक कोर्स का प्रमाण पत्र और करियर टेस्ट की रिपोर्ट मुफ़्त हैं।</p>' +
+'<p>तब तक न गोल्डन बैज चाहिए, न ₹125।</p>' +
+'<p>भुगतान 26 जनवरी 2027 से शुरू होगा।</p>' +
+'<p>उस दिन से नीचे लिखे शुल्क लागू होंगे।</p>' +
+'<p>मुफ़्त बना प्रमाण पत्र भी 5 साल मान्य रहता है।</p>' +
+'</div>' +
+
 '<div class="lg-card"><h2>1. सालाना सदस्यता: एक गोल्डन बैज</h2>' +
 '<p>हर किसी के लिए एक ही बैज है और एक ही दर है।</p>' +
 '<p>शुल्क ₹300 है और बैज 365 दिन चलता है।</p>' +
 '<p>18 साल से कम उम्र वालों को हर कम साल पर 12% की छूट मिलती है।</p>' +
 '<p>जैसे 10 साल के बच्चे का शुल्क सिर्फ़ ₹12 है।</p>' +
-'<p>बैज में कोर्स, सलाह, करियर टेस्ट और कोर्स की परीक्षाएँ आती हैं।</p>' +
+'<p>पढ़ाई, करियर टेस्ट और कोर्स की परीक्षाएँ सबके लिए मुफ़्त हैं।</p>' +
+'<p>₹125 का प्रमाण पत्र सिर्फ़ सक्रिय बैज वालों को मिलता है।</p>' +
 '<p>बिज़नेस गेम बैज में शामिल नहीं है।</p>' +
 '<p>कुछ भूमिकाओं में भुगतान के बाद क्षेत्रीय अधिकारी (RM) जाँच करते हैं।</p>' +
 '<p>विद्यार्थी, उद्यमी और नियोक्ता की सदस्यता भुगतान होते ही चालू हो जाती है।</p>' +
@@ -305,21 +317,12 @@ const REFUND_CONTENT =
 '<p>ACS की टीम के सदस्यों पर यह शुल्क नहीं लगता।</p>' +
 '</div>' +
 
-'<div class="lg-card"><h2>2. परीक्षा का चांस (₹100)</h2>' +
-'<p>यह चांस कोर्स की अंतिम परीक्षा में चलता है।</p>' +
-'<p>करियर टेस्ट अब मुफ़्त है।</p>' +
-'<p>उसके लिए चांस नहीं चाहिए।</p>' +
-'<p>एक चांस से एक परीक्षा दी जा सकती है।</p>' +
-'<p>चांस भुगतान के बाद 30 दिन तक चलता है।</p>' +
-'<p>परीक्षा शुरू करते ही चांस इस्तेमाल हो जाता है।</p>' +
-'<p>₹100 का चांस वापस नहीं होता।</p>' +
-'<p>30 दिन में इस्तेमाल न हो, तब भी पैसा वापस नहीं होता।</p>' +
-'<p>सिर्फ़ हमारी तकनीकी गलती हो, तो पूरा पैसा वापस मिलता है।</p>' +
-'<p>जैसे पैसा दो बार कट जाए।</p>' +
-'<p>या हमारी गड़बड़ी से परीक्षा शुरू ही न हो पाए।</p>' +
-'<p>यह बात भुगतान से पहले परदे पर लिखी दिखती है।</p>' +
-'<p>जिनके पास सक्रिय बैज है, उनके लिए परीक्षा मुफ़्त है।</p>' +
-'<p>यह चांस सदस्यता के बिना भी मिलता है।</p>' +
+'<div class="lg-card"><h2>2. परीक्षाएँ मुफ़्त हैं</h2>' +
+'<p>कोर्स की अंतिम परीक्षा और करियर टेस्ट, दोनों सबके लिए मुफ़्त हैं।</p>' +
+'<p>परीक्षा के लिए सिर्फ़ ईमेल से रजिस्ट्रेशन ज़रूरी है।</p>' +
+'<p>₹100 का परीक्षा-चांस 16 दिसंबर 2026 से बंद है।</p>' +
+'<p>पहले ख़रीदे गए ₹100 के चांस का रिकॉर्ड सुरक्षित रहता है।</p>' +
+'<p>उन पर पुराना नियम ही लागू है: पैसा सिर्फ़ हमारी तकनीकी गलती पर वापस होता है।</p>' +
 '</div>' +
 
 '<div class="lg-card"><h2>2-ब. प्रमाण पत्र की जाँच-अवधि बढ़ाना</h2>' +
@@ -339,7 +342,12 @@ const REFUND_CONTENT =
 '<div class="lg-card"><h2>2-ग. प्रमाण पत्र और करियर रिपोर्ट की फ़ीस (₹125)</h2>' +
 '<p>कोर्स का प्रमाण पत्र परीक्षा पास होने पर ₹125 में मिलता है।</p>' +
 '<p>करियर टेस्ट की रिपोर्ट सहेजने की फ़ीस भी ₹125 है।</p>' +
-'<p>ये दोनों चीज़ें सदस्यता के बिना भी मिलती हैं।</p>' +
+'<p>ये दोनों चीज़ें सिर्फ़ सक्रिय गोल्डन बैज (सालाना सदस्यता) वालों को मिलती हैं।</p>' +
+'<p>प्रमाण पत्र 5 साल मान्य रहता है।</p>' +
+'<p>बाद में बैज की मियाद ख़त्म हो जाए, तब भी लिया हुआ प्रमाण पत्र 5 साल मान्य रहता है।</p>' +
+'<p>पर तब पहले लिया प्रमाण पत्र या रिपोर्ट दोबारा नहीं निकलता।</p>' +
+'<p>बैज फिर चालू करने पर वह बिना नए ₹125 के निकलता है।</p>' +
+'<p>जिस प्रमाण पत्र का ₹125 पूरा वापस हो जाए, वह प्रमाण पत्र मान्य नहीं रहता।</p>' +
 '<p>यह फ़ीस वापस नहीं होती।</p>' +
 '<p>प्रमाण पत्र बन जाने या रिपोर्ट सहेज लेने के बाद पैसा वापस नहीं होता।</p>' +
 '<p>मन बदल जाए, तब भी नहीं।</p>' +
@@ -370,7 +378,7 @@ const REFUND_CONTENT =
 '<p>विद्यार्थी की मृत्यु या बड़ी आपदा में चल रही सेवा की फ़ीस का 75% वापस होता है।</p>' +
 '<p>चल रही सेवा यानी प्रशिक्षण, वर्कशॉप, कोर्स की फ़ीस या बैज।</p>' +
 '<p>यह नियम नीचे लिखी फ़ीसों पर लागू नहीं है।</p>' +
-'<p>₹100 का परीक्षा-चांस।</p>' +
+'<p>पहले ख़रीदा गया ₹100 का परीक्षा-चांस।</p>' +
 '<p>₹125 की फ़ीस: प्रमाण पत्र और करियर रिपोर्ट।</p>' +
 '<p>प्रमाण पत्र की अवधि बढ़ाने की फ़ीस और देर का शुल्क।</p>' +
 '<p>इन फ़ीसों के अपने नियम ऊपर लिखे हैं: हिस्सा 2, 2-ब और 2-ग।</p>' +
@@ -389,18 +397,19 @@ const REFUND_CONTENT =
 '<p>कोई पैसा रोकना पड़े, तो 48 घंटे में सूचना मिलती है।</p>' +
 '<p>पैसा अधिकतम 60 दिन तक रुक सकता है।</p>' +
 '<p>सभी भुगतान अप्लाइड कंप्यूटर स्कूल को जाते हैं।</p>' +
+'<p>भुगतान में कोई भी परेशानी हो, तो भुगतान की रसीद (Transaction report) के साथ हमारे ईमेल-पते (info@ffgpmt.org) पर लिखें।</p>' +
 '<p>भुगतान Razorpay के ज़रिए होता है।</p>' +
 '<p>हमेशा आधिकारिक Razorpay लिंक से ही भुगतान करें।</p>' +
 '</div>' +
 
-'<p class="lg-updated">आख़िरी बदलाव: 15 दिसंबर 2026 (एक गोल्डन बैज, एक वापसी नियम)</p>' +
+'<p class="lg-updated">आख़िरी बदलाव: 18 दिसंबर 2026 (26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त)</p>' +
 '<div class="lg-links"><a href="/">🏠 होम</a><a href="/privacy.html">🔒 गोपनीयता</a><a href="/terms.html">📜 शर्तें</a></div>' +
 '</div>';
 
 buildSpecial({
   out: "refund.html", langStrict: true,
   title: "वापसी-नीति (Refund Policy) | अप्लाइड कंप्यूटर स्कूल",
-  desc: "ACS की वापसी-नीति: बैज, परीक्षा का चांस (₹100), प्रमाण पत्र की अवधि बढ़ाना, सलाह और भ्रमण की फ़ीस-वापसी के नियम सरल हिंदी में।",
+  desc: "ACS की वापसी-नीति: बैज, प्रमाण पत्र (₹125), प्रमाण पत्र की अवधि बढ़ाना, सलाह और भ्रमण की फ़ीस-वापसी के नियम सरल हिंदी में।",
   head: ['<link rel="stylesheet" href="/assets/legal.css">'],
   foot: [],
   content: REFUND_CONTENT
@@ -451,10 +460,13 @@ const VERIFY_CONTENT =
 '<p>तब नए 5 साल भुगतान के दिन से गिने जाते हैं।</p>' +
 '<p>यह फ़ीस और देर का शुल्क वापस नहीं होते।</p>' +
 '<p>यह काम विद्यार्थी अपने डैशबोर्ड (dashboard) से करता है।</p>' +
+'<p>यह भुगतान 26 जनवरी 2027 से होगा।</p>' +
 '</div>' +
 
 '<div class="lg-card"><h2>📥 अपना प्रमाण पत्र निकालना</h2>' +
-'<p>मान्य अवधि में प्रमाण पत्र डैशबोर्ड (dashboard) से मुफ़्त निकलता है।</p>' +
+'<p>26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।</p>' +
+'<p>उसके बाद पहले लिया प्रमाण पत्र दोबारा निकालने के लिए गोल्डन बैज चालू होना चाहिए।</p>' +
+'<p>तब दोबारा ₹125 नहीं लगते।</p>' +
 '<p>इसके लिए लॉगिन (login) करके अपने कोर्स की तालिका खोलें।</p>' +
 '<p><a href="/dashboard/" style="display:inline-block;font-size:18px;font-weight:800;padding:11px 18px;border-radius:12px;background:#2E7D32;color:#fff;text-decoration:none">🔑 डैशबोर्ड खोलें</a></p>' +
 '</div>' +
@@ -466,7 +478,7 @@ const VERIFY_CONTENT =
 '<p>इसका फ़ॉर्म इसी पन्ने पर जल्द जुड़ेगा।</p>' +
 '</div>' +
 
-'<p class="lg-updated">आख़िरी बदलाव: 14 नवंबर 2026</p>' +
+'<p class="lg-updated">आख़िरी बदलाव: 18 दिसंबर 2026</p>' +
 '<div class="lg-links"><a href="/">🏠 होम</a><a href="/refund.html">💰 वापसी</a><a href="/terms.html">📜 शर्तें</a></div>' +
 '</div>';
 
@@ -488,6 +500,8 @@ const VERIFY_JS =
 'function day(s) { var p = String(s || "").split("-"); return p.length === 3 ? p[2] + "." + p[1] + "." + p[0] : "-"; }\n' +
 'function box(color, html) { $("cvOut").innerHTML = \'<div id="cvRes" style="margin-top:12px;padding:14px;border-radius:12px;border:2px solid \' + color + \';background:#fff">\' + html + "</div>"; }\n' +
 'function row(k, v) { return \'<div style="display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #e3e8ef"><span style="flex:0 0 46%;color:#4a5a70">\' + k + \'</span><b style="flex:1;word-break:break-word">\' + v + "</b></div>"; }\n' +
+'/* (18-Dec-2026, server zip v1.14, S04) server के गिने सेक्टर कूट (k) में आते हैं: नाम /assets/mg_names.js से (सेक्टर के नाम का एकमात्र घर) */\n' +
+'function mgN(k) { var m = (window.MG_NAMES || {})[k]; return m ? m.n : String(k); }\n' +
 'var lastNo = "";\n' +
 'async function run() {\n' +
 '  var no = $("cvNo").value.toUpperCase().replace(/\\s+/g, ""); $("cvNo").value = no;\n' +
@@ -501,13 +515,17 @@ const VERIFY_JS =
 '    var d = (await certVerify(req)).data || {};\n' +
 '    if (d.bad) box("#B71C1C", \'<b data-st="bad">❌ यह नंबर सही रूप में नहीं है।</b><br>प्रमाण पत्र का नंबर ऐसा होता है: ACS-CC-2026-AB12CD<br>रिपोर्ट का नंबर ऐसा होता है: ACS-CR-2026-AB12CD\');\n' +
 '    else if (d.needPct) { $("cvPctWrap").style.display = "block"; box("#F9A825", \'<b data-st="needpct">यह पुराने रूप का नंबर है।</b><br>ऊपर प्रमाण पत्र पर छपा प्रतिशत लिखकर दोबारा जाँचें दबाएँ।\'); $("cvPct").focus(); }\n' +
+'    else if (d.refunded && d.kind === "course") box("#B71C1C", \'<b data-st="refunded-course">⛔ इस प्रमाण पत्र का ₹125 शुल्क वापस (refund) हो चुका है।</b><br>इसलिए यह प्रमाण पत्र अब ACS के रिकॉर्ड में मान्य नहीं है।<br>मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।\');\n' +
+'    else if (d.refunded) box("#B71C1C", \'<b data-st="refunded">⛔ इस रिपोर्ट का ₹125 शुल्क वापस (refund) हो चुका है।</b><br>इसलिए यह रिपोर्ट अब ACS के रिकॉर्ड में मान्य नहीं है।<br>मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।\');\n' +
+'    else if (d.status === "checking" && d.kind === "course") box("#F9A825", \'<b data-st="checking-course">⏳ इस प्रमाण पत्र के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।\');\n' +
+'    else if (d.status === "checking") box("#F9A825", \'<b data-st="checking-report">⏳ इस रिपोर्ट के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।\');\n' +
 '    else if (!d.found) box("#B71C1C", \'<b data-st="notfound">❌ इस जानकारी का कोई प्रमाण पत्र ACS के रिकॉर्ड में नहीं मिला।</b><br>नंबर\' + (req.pct ? " और प्रतिशत" : "") + " दोबारा देखकर लिखें।");\n' +
 '    else if (d.status === "expired" && d.kind === "report") box("#F9A825", \'<b data-st="expired-report">⌛ इस रिपोर्ट की ऑनलाइन जाँच की अवधि \' + day(d.validUntil) + " को पूरी हो चुकी है।</b><br>रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक ही होती है।");\n' +
 '    else if (d.kind === "report") box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
 '      row("रिपोर्ट का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("सहेजने की तिथि", day(d.savedOn)) + row("ऑनलाइन जाँच मान्य", day(d.validUntil) + " तक") +\n' +
 '      \'<div style="margin:10px 0 2px;font-weight:800">सबसे मज़बूत सेक्टर (स्कोर 100 में से)</div>\' +\n' +
-'      (d.top || []).map(function (x, i) { return row((i + 1) + ". " + esc(x.name), esc(x.score)); }).join("") +\n' +
-'      \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर विद्यार्थी के फ़ोन पर निकले थे; ACS ने रिपोर्ट इसी रूप में सहेजी है।</div>\');\n' +
+'      (d.top || []).map(function (x, i) { return row((i + 1) + ". " + esc(x.name || mgN(x.k)), esc(x.score)); }).join("") +\n' +
+'      (d.srv ? \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर और अंक ACS के server ने परीक्षा के जवाबों से गिने हैं।</div>\' : \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर विद्यार्थी के फ़ोन पर निकले थे; ACS ने रिपोर्ट इसी रूप में सहेजी है।</div>\'));\n' +
 '    else if (d.status === "expired") box("#F9A825", \'<b data-st="expired">⌛ इस प्रमाण पत्र की ऑनलाइन जाँच की अवधि \' + day(d.validUntil) + " को पूरी हो चुकी है।</b><br>इसका मतलब यह नहीं कि प्रमाण पत्र नक़ली है।<br>विद्यार्थी अपने डैशबोर्ड से यह अवधि 5 साल बढ़ा सकता है।<br>मान्य तिथि निकल चुकी है, इसलिए ₹1000 के साथ देर का शुल्क भी लगेगा।<br>देर का शुल्क: 1 साल तक की देर पर ₹500, उससे ज़्यादा देर पर ₹1000।<br>दफ़्तर से लिखित जाँच भी हो सकती है।");\n' +
 '    else box("#2E7D32", \'<b data-st="valid" style="color:#2E7D32;font-size:20px">✅ यह प्रमाण पत्र असली है।</b>\' +\n' +
 '      row("प्रमाण पत्र का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("कोर्स", esc(d.courseName)) + row("अंक", esc(d.pct) + "%") +\n' +
@@ -532,7 +550,7 @@ buildSpecial({
   desc: "ACS के प्रमाण पत्र या करियर टेस्ट की सहेजी हुई रिपोर्ट का नंबर लिखकर उसकी सच्चाई जाँचिए।",
 
   /* v8.2 (21-Nov-2026, खेप M-1): hreflang का गुच्छा (हिंदी + जिन भाषाओं में यह पन्ना है) lib_menu_lang.js से; भाषा-पन्ने build_menu_lang.js बनाता है */
-  head: ['<link rel="stylesheet" href="/assets/legal.css">', '<script src="/assets/appcheck-config.js"></scr' + 'ipt>'].concat(MENU_LANG.hreflangLines(MENU_LANG.readLinks(), "verify")),
+  head: ['<link rel="stylesheet" href="/assets/legal.css">', '<script src="/assets/appcheck-config.js"></scr' + 'ipt>', '<script src="/assets/mg_names.js"></scr' + 'ipt>'].concat(MENU_LANG.hreflangLines(MENU_LANG.readLinks(), "verify")),
   foot: [VERIFY_JS],
   content: VERIFY_CONTENT
 });
@@ -775,7 +793,7 @@ const EXAMAPP_CONTENT =
 '<p>परीक्षा के समय सूचनाएँ नहीं दिखेंगी।</p>' +
 '<p>परीक्षा के समय पर्दे की फ़ोटो भी नहीं खिंचेगी।</p>' +
 '<p>परीक्षा के बीच ऐप छोड़ा, पिन हटाया, पर्दा बाँटा या कॉल उठाई, तो परीक्षा वहीं ख़त्म हो जाएगी।</p>' +
-'<p>तब परीक्षा का ₹100 वाला चांस वापस नहीं मिलेगा।</p>' +
+'<p>तब कोई अंक दर्ज नहीं होगा।</p>' +
 '<p>पर्दा बंद होने पर परीक्षा नहीं रुकती।</p>' +
 '<p>शुरू करने से पहले फ़ोन चार्ज कर लें और अलार्म बंद कर दें।</p>' +
 '</div>' +
@@ -865,7 +883,7 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
   <div class="notice-card" style="text-align:center">
     <div id="apt-full-info">
     <h2 style="color:var(--navy);font-size:22px;margin:4px 0">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2>
-    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, जितनी बार चाहें। प्रमाणपत्र ₹125 में, सिर्फ़ गोल्डन बैज वालों को।</p>
+    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, पर एक दिन में अधिकतम 2 परीक्षा। प्रमाणपत्र ₹125 में, सिर्फ़ गोल्डन बैज वालों को।</p>
     </div>
     <div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>
   </div>
@@ -3543,7 +3561,7 @@ const KKB2_LANGS = [
 ];
 /* ===== 14-Sep (Founder: "परिचय पेज विश्व-स्तरीय") — app के नीचे स्थिर परिचय: 6 अंक · 4 कदम · यह भाषा क्यों (गलियारा-data) · विश्व-मानक · FAQ (FAQPage JSON-LD) · आगे ===== */
 const KKB_FAQ = [
-  ["क्या यह कोर्स सच में मुफ़्त है?", "पढ़ाई पूरी तरह मुफ़्त है: पढ़ना, सुनना, बोलना और साप्ताहिक परीक्षा, बिना login। पैसा दो जगह लगता है: 90 दिन बाद की अंतिम परीक्षा में (बैज हो तो मुफ़्त, नहीं तो ₹100 प्रति परीक्षा) और प्रमाणपत्र-PDF में (₹125, मर्ज़ी से)।"],
+  ["क्या यह कोर्स सच में मुफ़्त है?", "पढ़ाई पूरी तरह मुफ़्त है: पढ़ना, सुनना, बोलना और साप्ताहिक परीक्षा, बिना login। 90 दिन बाद की अंतिम परीक्षा भी मुफ़्त है, बस ईमेल से रजिस्ट्रेशन चाहिए। पैसा सिर्फ़ प्रमाणपत्र-PDF में लगता है (₹125, मर्ज़ी से): इसके लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है।"],
   ["मैं सिर्फ़ 5वीं पास हूँ, क्या कर पाऊँगा/पाऊँगी?", "हाँ। हर वाक्य देवनागरी में उच्चारण और हिंदी में अर्थ के साथ है। रोज़ 20–30 वाक्य सुनो और बोलो — बस।"],
   ["रोज़ कितना समय लगेगा और कुल कितने दिन?", "रोज़ 15–20 मिनट। 90 दिन में 2,150 वाक्य। छूट जाए तो जहाँ छोड़ा था वहीं से चलता है।"],
   ["प्रमाणपत्र किस काम आएगा?", "यह बोलने-तैयारी का ACS-प्रमाणपत्र है (FFGPMTrust, QR से जाँच)। यह सरकारी भाषा-परीक्षा या वीज़ा की गारंटी नहीं — उनकी तैयारी है; आगे की मान्य परीक्षा की कड़ी इसी पेज पर है।"],
@@ -3760,7 +3778,7 @@ function briefContent(c) {
     '<p class="bf-kicker">अप्लाइड कंप्यूटर स्कूल® · FFGPMTrust · ACS काम की भाषा</p>' +
     '<h1>' + esc(c.hi_name) + ' बोलने का प्रमाणपत्र कोर्स — एक-पन्ना परिचय (दूतावास, नियोक्ता व भर्ती-एजेंसी के लिए)</h1>' +
     '<div class="bf-actions"><a class="bf-btn" href="#bf-en">English version ↓</a><button type="button" class="bf-btn bf-btn2" onclick="window.print()">🖨️ छापें / PDF</button><a class="bf-btn bf-btn3" href="' + url + '">🗣️ कोर्स खोलें</a></div>' +
-    box('1. कोर्स एक नज़र में', '<table class="bf-t"><tr><td>भाषा</td><td>' + esc(c.hi_name) + ' (' + esc(c.en_name) + ')</td></tr><tr><td>माध्यम</td><td>हिंदी (देवनागरी उच्चारण + हिंदी अर्थ + असली लिपि)</td></tr><tr><td>स्तर</td><td>CEFR A1–A2 पर आधारित/प्रेरित (CEFR-प्रमाणित नहीं)</td></tr><tr><td>अवधि</td><td>90 दिन · 3 महीने · रोज़ 20–30 वाक्य</td></tr><tr><td>सामग्री</td><td>' + items.toLocaleString("en-IN") + ' वाक्य (स्तर-1: 500 · स्तर-2: 1,650), संवाद, साप्ताहिक शब्दकोश, हर वाक्य पर आवाज़</td></tr><tr><td>परीक्षा</td><td>ऑनलाइन: 40 सुनो + 40 बोलो + 40 पढ़ो (प्रश्न-बैंक लगभग 3,000; हर बार नए)</td></tr><tr><td>प्रमाणपत्र</td><td>FFGPMTrust द्वारा, unique नंबर + QR से दुनिया में कहीं से जाँच; कोर्स मुफ़्त; अंतिम परीक्षा बैज में मुफ़्त, नहीं तो ₹100; प्रमाणपत्र ₹125</td></tr><tr><td>पता</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
+    box('1. कोर्स एक नज़र में', '<table class="bf-t"><tr><td>भाषा</td><td>' + esc(c.hi_name) + ' (' + esc(c.en_name) + ')</td></tr><tr><td>माध्यम</td><td>हिंदी (देवनागरी उच्चारण + हिंदी अर्थ + असली लिपि)</td></tr><tr><td>स्तर</td><td>CEFR A1–A2 पर आधारित/प्रेरित (CEFR-प्रमाणित नहीं)</td></tr><tr><td>अवधि</td><td>90 दिन · 3 महीने · रोज़ 20–30 वाक्य</td></tr><tr><td>सामग्री</td><td>' + items.toLocaleString("en-IN") + ' वाक्य (स्तर-1: 500 · स्तर-2: 1,650), संवाद, साप्ताहिक शब्दकोश, हर वाक्य पर आवाज़</td></tr><tr><td>परीक्षा</td><td>ऑनलाइन: 40 सुनो + 40 बोलो + 40 पढ़ो (प्रश्न-बैंक लगभग 3,000; हर बार नए)</td></tr><tr><td>प्रमाणपत्र</td><td>FFGPMTrust द्वारा, unique नंबर + QR से दुनिया में कहीं से जाँच; कोर्स मुफ़्त; अंतिम परीक्षा मुफ़्त (ईमेल से रजिस्ट्रेशन); प्रमाणपत्र ₹125 (सक्रिय गोल्डन बैज के साथ, 5 साल मान्य)</td></tr><tr><td>पता</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
     box('2. कोर्स पूरा करने पर learner क्या कर सकेगा (' + canN + ' Can-do कथन)', '<ul class="bf-can">' + canList + '</ul>') +
     box('3. विषय-नक़्शा', '<p>स्तर-1 (दिन 1–25): पहली ज़रूरत · रोज़ की ज़िंदगी · काम की जगह · पैसा-यात्रा-सुरक्षा · नौकरी-फ़ोन-पेशा। स्तर-2 (दिन 26–90): परिवार-घर · दिनचर्या · पड़ोस · आदतें-समय · मेरा काम-हुनर · पैसा-दोस्त-तरक्की · काम की जगहें-ठिकाना-हक़ · इंटरव्यू-रिपोर्ट · बाज़ार · बस-ट्रेन-सफ़र · वीज़ा-हवाई-अड्डा · आराम-ख़ुशी · जीवन-रक्षा-आवाज़-हक़ (सुरक्षा व शोषण-बचाव परिशिष्ट)।</p>') +
     box('4. आगे की मान्य परीक्षा (ACS कोर्स = तैयारी; वही परीक्षा नहीं)', '<p>' + esc(nextTxt).split("\u0001").map(x => x.trim()).join('<br>') + '</p>') +
@@ -3770,7 +3788,7 @@ function briefContent(c) {
   let en = '<article class="bf-wrap bf-en" id="bf-en" lang="en">' +
     '<p class="bf-kicker">Applied Computer School® · FFGPMTrust · ACS Language for Work</p>' +
     '<h1>ACS Certificate in Spoken ' + esc(c.en_name) + ' — one-page brief (for embassies, employers, recruiters)</h1>' +
-    box('1. At a glance', '<table class="bf-t"><tr><td>Language</td><td>' + esc(c.en_name) + ' (' + esc(c.hi_name) + ')</td></tr><tr><td>Medium of instruction</td><td>Hindi (Devanagari pronunciation + Hindi meaning + native script)</td></tr><tr><td>Level</td><td>Based on / inspired by CEFR A1–A2 (not CEFR-certified)</td></tr><tr><td>Duration</td><td>90 days · 3 months · 20–30 sentences a day</td></tr><tr><td>Content</td><td>' + items.toLocaleString("en-IN") + ' sentences (Level 1: 500 · Level 2: 1,650), dialogues, weekly word lists, audio for every sentence</td></tr><tr><td>Assessment</td><td>Online exam: 40 listening + 40 speaking + 40 reading (bank of about 3,000 items, randomised)</td></tr><tr><td>Certificate</td><td>Issued by FFGPMTrust; unique number + QR, verifiable worldwide; course free; final exam free with a learner badge, otherwise ₹100; certificate ₹125</td></tr><tr><td>URL</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
+    box('1. At a glance', '<table class="bf-t"><tr><td>Language</td><td>' + esc(c.en_name) + ' (' + esc(c.hi_name) + ')</td></tr><tr><td>Medium of instruction</td><td>Hindi (Devanagari pronunciation + Hindi meaning + native script)</td></tr><tr><td>Level</td><td>Based on / inspired by CEFR A1–A2 (not CEFR-certified)</td></tr><tr><td>Duration</td><td>90 days · 3 months · 20–30 sentences a day</td></tr><tr><td>Content</td><td>' + items.toLocaleString("en-IN") + ' sentences (Level 1: 500 · Level 2: 1,650), dialogues, weekly word lists, audio for every sentence</td></tr><tr><td>Assessment</td><td>Online exam: 40 listening + 40 speaking + 40 reading (bank of about 3,000 items, randomised)</td></tr><tr><td>Certificate</td><td>Issued by FFGPMTrust; unique number + QR, verifiable worldwide; course free; final exam free (email registration needed); certificate ₹125 (needs an active Golden Badge, valid 5 years)</td></tr><tr><td>URL</td><td><a href="' + url + '">' + esc(url) + '</a></td></tr></table>') +
     box('2. Learner outcomes', '<p>' + canN + ' Can-do statements (A1: weeks 1–5 · A2: weeks 6–18) covering first needs, daily life, workplace instructions, money and banking, safety, job interviews, phone calls, family, habits, markets, travel, visa and airport, and workers\' rights. Full list in the Hindi section above.</p>') +
     box('3. Employment corridors and Indian Missions', corEn + '<p class="bf-note">Safety links: <a href="https://emigrate.gov.in" target="_blank" rel="noopener">eMigrate</a> · <a href="https://www.madad.gov.in" target="_blank" rel="noopener">MADAD</a> · <a href="https://www.mea.gov.in" target="_blank" rel="noopener">MEA</a>. Verified: September 2026 — external sites, please re-verify.</p>') +
     box('4. Institution', '<p>Applied Computer School® (acslearn.com), a project of FFGPMTrust (ffgpmt.org, ISO 9001:2015). ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar 851201, India · +91-9431210092 · info@ffgpmt.org. The course is free for all, works offline, no login needed to study.</p><p class="bf-note">Honesty line: this course prepares learners to speak; it does not guarantee any government language test, visa or job. Original language: Hindi — this section is a translation.</p>') +

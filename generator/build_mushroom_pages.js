@@ -13,7 +13,7 @@
                4. कोर्स-परिचय (index) डिजिटल मित्र जैसा: ऊपर hero (नीली पट्टी, नाम, 3 छोटे संदेश, 2 बटन, 4 गिनती-खाने;
                   img/msh-hero.webp हो तो उसकी तस्वीर भी), "किसके लिए" (लंबी रेखा के बिना), प्रमाणपत्र का नमूना और
                   फ़ीस-चार्ट, फिर 12 खंड dropdown में। प्रमाणपत्र का नाम = courses_data.js का SE023 cert_hi/cert_en।
-                  फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (पढ़ाई ₹0 · परीक्षा बैज हो तो ₹0, नहीं तो ₹100 · PDF ₹125 मर्ज़ी से ·
+                  फ़ीस-पंक्तियाँ Founder के 13-Nov नियमों से (पढ़ाई ₹0 · परीक्षा ₹0 (16-Dec-2026 से सबके लिए, पहले बैज वालों को) · PDF ₹125 मर्ज़ी से ·
                   केंद्र/वर्कशॉप की सेवा केंद्र की सूचना से)। नमूने पर practical वाली पंक्ति नहीं (17-Nov नियम)।
                   नए हिस्सों पर अपनी जाँच: लंबी रेखा नहीं, square bracket नहीं, font 16px से छोटा नहीं; fail = index नहीं बनता।
    v1.0-ब · 01-Dec-2026 (Founder: "सब बीमारी को खतम करना है"): कोर्स-घर के खंड-dropdown में "पाठ 1-39" खुलने पर
@@ -574,7 +574,7 @@ function heroBlock(firstFile){
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(C.title) + '</h1>\n' +
     '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">' + esc(CERT.name_en) + '</p>\n' +
     '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">घर के एक कमरे से अपने मशरूम-धंधे तक: पहला चक्र, बेड और बीज, उत्पादन, साफ़-सफ़ाई और सुरक्षा, तुड़ाई के बाद की देखभाल, गाँव का हब, ऑनलाइन बिक्री और पैसे का पूरा हिसाब, कक्षा-6 की हिंदी में।</p>\n' +
-    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("📝 120-प्रश्न online परीक्षा: बैज में मुफ़्त, नहीं तो ₹100") + chip("📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो") + "\n" +
+    chip("📖 " + C.totalLessons + " पाठ: पूरी तरह मुफ़्त") + chip("📝 120-प्रश्न online परीक्षा: मुफ़्त (ईमेल से रजिस्ट्रेशन)") + chip("📜 प्रमाणपत्र ₹125: गोल्डन बैज के साथ") + "\n" +
     '<p style="margin:18px 0 0">\n' +
     '<a href="' + firstFile + '" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px;text-decoration:none;margin:0 10px 10px 0">🚀 पाठ-1 से पढ़ना शुरू करो</a>\n' +
     '<a href="#msh-fees" style="display:inline-block;background:transparent;color:#fff;border:2px solid #fff;font-size:18px;border-radius:10px;padding:11px 18px;text-decoration:none;margin:0 0 10px">💰 फ़ीस चार्ट देखो</a></p>\n' +
@@ -623,13 +623,13 @@ function certFeeBlock(){
     '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
     '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">क्या</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">फ़ीस</th></tr>\n' +
     "<tr><td " + td + ">सभी " + T + " पाठ online पढ़ना + हर पाठ के 5 अभ्यास-सवाल</td><td " + td + "><b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी</td></tr>\n" +
-    "<tr><td " + td + ">ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)</td><td " + td + "><b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा। (" +
+    "<tr><td " + td + ">ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)</td><td " + td + "><b>₹0: सबके लिए मुफ़्त</b>। बस ईमेल से रजिस्ट्रेशन चाहिए। (" +
       '<a href="/dashboard/" style="color:#1565C0;font-weight:700;text-decoration:underline">ACS-ID से login</a> करके)</td></tr>\n' +
-    "<tr><td " + td + ">डिजिटल प्रमाणपत्र-PDF (" + esc(CERT_HI) + ", QR-जाँच सहित), परीक्षा पास करने के बाद</td><td " + td + "><b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए " +
+    "<tr><td " + td + ">डिजिटल प्रमाणपत्र-PDF (" + esc(CERT_HI) + ", QR-जाँच सहित), परीक्षा पास करने के बाद</td><td " + td + "><b>₹125</b>: मर्ज़ी हो तो लें। इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए " +
       '<a href="/join.html" style="display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;font-weight:700;border-radius:8px;padding:7px 14px;text-decoration:none">📝 यहाँ क्लिक / टच करें</a></td></tr>\n' +
     "<tr><td " + td + ">केंद्र या वर्कशॉप पर offline प्रशिक्षण (practical)</td><td " + td + ">Paid: राशि केंद्र की सूचना से (ACS-न्यूनतम नियम लागू)</td></tr>\n" +
     "</table>\n" +
-    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।</p>\n' +
+    '<p style="font-size:16px">नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा दो जगह लगता है: प्रमाणपत्र-PDF लेने पर (₹125; इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है), और केंद्र की सेवा लेने पर। परीक्षा मुफ़्त है, बस ईमेल से रजिस्ट्रेशन चाहिए।</p>\n' +
     "</section>\n\n";
 }
 /* v1.2 (01-Dec-2026 रात): "कमाई के सात रास्ते" + दूसरी किस्में — data (C.raste/C.saajha/C.kisme) से।

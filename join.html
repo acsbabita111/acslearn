@@ -45,7 +45,7 @@
   .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
   .head h1{font-size:22px;line-height:1.5}
   .head .sub{font-size:16px;color:#cfd8e3;margin-top:4px}
-  .steps{display:flex;justify-content:center;gap:6px;margin-bottom:14px;font-size:16px;color:#888;flex-wrap:wrap}
+  .steps{display:flex;justify-content:center;gap:6px;margin-bottom:14px;font-size:16px;color:#4b5563;flex-wrap:wrap}
   .steps span{padding:4px 10px;border-radius:20px;background:#e3e9f2}
   .steps span.active{background:var(--blue);color:#fff;font-weight:700}
   .steps span.done{background:var(--green);color:#fff}
@@ -63,7 +63,7 @@
   @media(min-width:700px){ .roleGrid{grid-template-columns:1fr 1fr 1fr} }
   .row{margin-bottom:14px}
   .row label{display:block;font-size:16px;color:#444;font-weight:700;margin-bottom:5px}
-  .row .hint{font-size:16px;color:#888;font-weight:400;margin-top:3px}
+  .row .hint{font-size:16px;color:#4b5563;font-weight:400;margin-top:3px}
   input, select{width:100%;font:inherit;font-size:19px;padding:11px 12px;border:1.5px solid #cfd8e3;border-radius:9px;background:#fff}
   input#nameRoman{text-transform:uppercase;font-family:'Inter',sans-serif;letter-spacing:.5px}
   .badrow{display:none;color:var(--red);font-size:16px;margin-top:5px;font-weight:700}
@@ -72,7 +72,7 @@
   .pwdwrap input{padding-right:46px}
   .eyeBtn{position:absolute;right:6px;top:6px;bottom:6px;width:36px;border:none;background:#eef1f6;border-radius:7px;font-size:18px;cursor:pointer}
   .checklist{background:var(--off);border-radius:9px;padding:8px 12px;margin-top:8px;font-size:16px}
-  .checklist div{padding:3px 0;color:#999}
+  .checklist div{padding:3px 0;color:#556}
   .checklist div.ok{color:var(--green);font-weight:700}
   .matchbox{display:none;border-radius:9px;padding:8px 12px;margin-top:8px;font-size:16px;font-weight:700}
   .matchbox.show{display:block}
@@ -80,9 +80,9 @@
   .matchbox.bad{background:#FBEAEA;color:#7a1f1f;border:1.5px solid var(--red)}
   .otpBoxWrap{display:none}
   .otpBoxWrap.show{display:block}
-  .otpDigits{display:flex;gap:8px;justify-content:center;margin:14px 0}
-  .otpDigits input{width:46px;height:56px;text-align:center;font-size:26px;font-weight:800;padding:0}
-  .otpTimer{text-align:center;color:#888;font-size:16px;margin-bottom:8px}
+  .otpDigits{display:flex;gap:6px;justify-content:center;margin:14px 0}
+  .otpDigits input{flex:1 1 0;min-width:0;max-width:46px;width:auto;height:56px;text-align:center;font-size:26px;font-weight:800;padding:0}
+  .otpTimer{text-align:center;color:#4b5563;font-size:16px;margin-bottom:8px}
   button.big{width:100%;border:none;border-radius:11px;padding:15px;font:inherit;font-size:20px;font-weight:800;cursor:pointer;margin-top:6px}
   .btn-off{background:#c7cfda;color:#6b7686;cursor:not-allowed}
   .btn-on{background:var(--green);color:#fff;box-shadow:0 4px 14px rgba(46,125,50,.35)}
@@ -91,7 +91,7 @@
   .cascade.show{display:block}
   .fixedoffice{background:#EAF3EC;border:1.5px solid var(--green);border-radius:9px;padding:10px 12px;font-size:17px;color:#1b4d20;font-weight:700;display:none}
   .fixedoffice.show{display:block}
-  .rulesLoadMsg{text-align:center;color:#888;padding:20px;font-size:16px}
+  .rulesLoadMsg{text-align:center;color:#4b5563;padding:20px;font-size:16px}
   #rulesContainer .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
   #rulesContainer .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
   #rulesContainer .rule:last-child{border-bottom:none}
@@ -109,14 +109,14 @@
   .successCard h2{color:var(--green);font-size:22px;margin:8px 0}
   .regno{background:var(--off);border:1.5px dashed var(--navy);border-radius:10px;padding:12px;font-size:20px;font-weight:800;color:var(--navy);letter-spacing:1px;margin:14px 0}
   .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
-  .uploadRow{border:2px dashed #cfd8e3;border-radius:10px;padding:16px;text-align:center;color:#888;font-size:16px}
+  .uploadRow{border:2px dashed #cfd8e3;border-radius:10px;padding:16px;text-align:center;color:#4b5563;font-size:16px}
   .docBox{border:2px dashed #cfd8e3;border-radius:12px;padding:16px;margin-bottom:14px;text-align:center;cursor:pointer;transition:.2s;background:#fff}
   .docBox:hover{border-color:var(--blue);background:#F5F9FF}
   .docBox.filled{border-color:var(--green);border-style:solid;background:#EAF3EC;cursor:default}
   .docBox.filled:hover{background:#EAF3EC}
   .docBox .docIcon{font-size:32px;margin-bottom:6px}
   .docBox .docLabel{font-size:16px;font-weight:700;color:var(--navy)}
-  .docBox .docHint{font-size:16px;color:#888;margin-top:4px}
+  .docBox .docHint{font-size:16px;color:#4b5563;margin-top:4px}
   .docBox input[type=file]{display:none}
   .docPreviewWrap{display:flex;align-items:center;gap:12px;text-align:left}
   .docPreviewWrap img{width:56px;height:56px;object-fit:cover;border-radius:8px;border:1.5px solid var(--green)}
@@ -213,6 +213,11 @@
     var r=(location.search.match(/[?&]role=([a-z_\-]+)/)||[])[1]||'';
     var ok=(r===''||/^(student|jobseeker|entrepreneur)$/.test(r));
     if(ok) document.body.classList.add('gj-mode');
+    if(ok){
+      /* (17-Dec-2026) Google-बटन तेज़: Firebase के हिस्से और Google के सर्वर से जुड़ाव बटन दबने से पहले ही तैयार */
+      ['https://www.gstatic.com','https://accounts.google.com','https://apis.google.com','https://acslearn-platform.firebaseapp.com','https://us-central1-acslearn-platform.cloudfunctions.net'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
+      ['app','auth','functions'].forEach(function(m){ var l=document.createElement('link'); l.rel='modulepreload'; l.href='https://www.gstatic.com/firebasejs/10.12.2/firebase-'+m+'.js'; document.head.appendChild(l); });
+    }
   }catch(e){} })();
   </script>
   <div class="gjCard" id="gjCard">
@@ -291,7 +296,7 @@
       </div>
       <div class="row">
         <label>जन्मतिथि (Date of Birth)</label>
-        <input type="date" id="dob">
+        <input type="date" id="dob" autocomplete="bday">
         <div class="badrow" id="dobBad">⚠️ जन्मतिथि भरें — इससे उम्र तय होती है।</div>
       </div>
       <div class="row" id="guardianRow" style="display:none">
@@ -309,7 +314,7 @@
       </div>
       <div class="row">
         <label>पासवर्ड (Password) बनाएँ</label>
-        <div class="pwdwrap"><input type="password" id="pwd" placeholder="पासवर्ड लिखें"><button type="button" class="eyeBtn" id="eyePwd">👁️</button></div>
+        <div class="pwdwrap"><input type="password" id="pwd" placeholder="पासवर्ड लिखें"><button type="button" class="eyeBtn" id="eyePwd" aria-label="पासवर्ड दिखाएँ या छिपाएँ">👁️</button></div>
         <div class="checklist" id="pwdChecklist">
           <div id="c_len">◻ कम-से-कम 12 अक्षर</div>
           <div id="c_cap">◻ एक बड़ा अक्षर (A-Z)</div>
@@ -320,7 +325,7 @@
       </div>
       <div class="row">
         <label>पासवर्ड (Password) दोबारा भरें</label>
-        <div class="pwdwrap"><input type="password" id="pwd2" placeholder="पासवर्ड दोबारा लिखें"><button type="button" class="eyeBtn" id="eyePwd2">👁️</button></div>
+        <div class="pwdwrap"><input type="password" id="pwd2" placeholder="पासवर्ड दोबारा लिखें"><button type="button" class="eyeBtn" id="eyePwd2" aria-label="पासवर्ड दिखाएँ या छिपाएँ">👁️</button></div>
         <div class="matchbox" id="matchBox"></div>
       </div>
 
@@ -445,11 +450,11 @@
     <div class="card">
       <h3>4️⃣ एक बार जाँच लें</h3>
       <div id="reviewBox" style="font-size:17px;line-height:2"></div>
-      <div style="display:flex;gap:10px;margin-top:14px">
-        <button class="big btn-secondary" id="editBtn" type="button">✏️ बदलाव करें</button>
-        <button class="big btn-on" id="submitBtn" type="button">✅ Final Submit करें</button>
-      <button class="big btn-secondary" id="back3Btn" type="button" style="margin-top:8px">← पिछला — फ़ॉर्म में बदलाव</button>
+      <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+        <button class="big btn-secondary" id="editBtn" type="button" style="flex:1 1 140px;width:auto">✏️ बदलाव करें</button>
+        <button class="big btn-on" id="submitBtn" type="button" style="flex:1 1 180px;width:auto">✅ Final Submit करें</button>
       </div>
+      <button class="big btn-secondary" id="back3Btn" type="button" style="margin-top:8px">← पिछला — फ़ॉर्म में बदलाव</button>
     </div>
   </div>
 
@@ -558,6 +563,7 @@
     /* (14-Jul-2026, Founder) registration-guide से आया हो तो कार्ड पहले से चुना मिले */
     try {
       var pre = new URLSearchParams(location.search).get('role');
+      if(document.body.classList.contains('gj-mode')) pre = null;   /* (17-Dec) Google-पन्ने पर पुराने रोल-कार्ड/नियम-फ़ाइल नहीं चलते */
       if(pre && tileByKey[pre]){ tileByKey[pre].click(); }
       else if(pre){
         /* v2.0: child-role (ustad/workshop) — पहले parent खोलो, फिर child चुनो */
@@ -792,14 +798,25 @@
   var dobEl=document.getElementById('dob'), dobBad=document.getElementById('dobBad');
   var guardianRow=document.getElementById('guardianRow'), guardianMobile=document.getElementById('guardianMobile'), guardianBad=document.getElementById('guardianBad');
 
+  function parseDob(s){
+    var p=String(s||'').split('-'); if(p.length!==3) return null;
+    var y=+p[0], mo=+p[1], d=+p[2]; if(!y||!mo||!d) return null;
+    var b=new Date(y,mo-1,d); if(b.getFullYear()!==y||b.getMonth()!==mo-1||b.getDate()!==d) return null;
+    return b;
+  }
   function computeAge(dobStr){
     if(!dobStr) return null;
-    var b=new Date(dobStr), t=new Date();
+    var b=parseDob(dobStr); if(!b) return null;
+    var t=new Date();
     var age=t.getFullYear()-b.getFullYear();
     var m=t.getMonth()-b.getMonth();
     if(m<0 || (m===0 && t.getDate()<b.getDate())) age--;
     return age;
   }
+  function dobValid(){ if(!dobEl.value) return false; var a=computeAge(dobEl.value); return a!==null && a>=0 && a<=110; }
+  (function(){ var t=new Date(), p2=function(n){return (n<10?'0':'')+n;};
+    dobEl.max=t.getFullYear()+'-'+p2(t.getMonth()+1)+'-'+p2(t.getDate());
+    dobEl.min=(t.getFullYear()-110)+'-01-01'; })();
   function isMinorNow(){ var a=computeAge(dobEl.value); return a!==null && a>=0 && a<18; }
   function updateGuardianVisibility(){
     var minor = isMinorNow();
@@ -812,7 +829,8 @@
     if(nameRoman.value && !romanValid(nameRoman.value)) nameBad.classList.add('show'); else nameBad.classList.remove('show');
     if(mobile.value && !mobileValid(mobile.value)) mobileBad.classList.add('show'); else mobileBad.classList.remove('show');
     if(email.value && !emailValid(email.value)) emailBad.classList.add('show'); else emailBad.classList.remove('show');
-    if(dobEl.value){ dobBad.classList.remove('show'); } else { dobBad.classList.remove('show'); }
+    if(dobEl.value && !dobValid()){ dobEl.value=''; dobBad.classList.add('show'); }   /* आगे की/नामुमकिन तारीख़ मिटे, वही पुराना संदेश */
+    else dobBad.classList.remove('show');
     var minor = isMinorNow();
     if(minor && guardianMobile.value && !mobileValid(guardianMobile.value)) guardianBad.classList.add('show'); else guardianBad.classList.remove('show');
     var guardianOk = !minor || mobileValid(guardianMobile.value);
@@ -831,7 +849,7 @@
       nameOk = nameLocal.value.trim().length>0 && devOk && romanValid(nameRoman.value);
     }
     var ok = nameOk && mobileValid(mobile.value)
-      && emailValid(email.value) && !!dobEl.value && guardianOk
+      && emailValid(email.value) && dobValid() && guardianOk
       && pwdAllOk() && pwd.value===pwd2.value && pwd.value.length>0;
     sendOtpBtn.className = 'big ' + (ok?'btn-on':'btn-off'); sendOtpBtn.disabled = !ok;
   }
@@ -876,6 +894,8 @@
   function showOtpError(msg){ otpErrorBox.textContent = '⚠️ ' + msg; otpErrorBox.style.display='block'; }
   function clearOtpError(){ otpErrorBox.style.display='none'; }
 
+  /* (17-Dec-2026, join-सुधार) बाहरी/यूज़र पाठ को innerHTML में जाने से पहले सुरक्षित बनाना */
+  function escHtml(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
   function firebaseReady(){ return typeof firebase!=='undefined' && firebase.apps && firebase.apps.length>0 && firebase.functions; }
   /* (15-Nov-2026, पैनल-6) OTP का email उसी भाषा में, जिसमें पैनल है: server को पैनल की भाषा बताई जाती है ('hi', 'en', 'kn' ...)।
      (16-Nov-2026, कन्नड़ क-2ख) server तय करता है: उस भाषा का email बना है तो उसी में, वरना English में (हिंदी के बाद हिंदी कहीं नहीं)। */
@@ -883,7 +903,7 @@
   function callOtpFn(fnName, payload){
     if(!firebaseReady()) return Promise.reject(new Error('Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।'));
     /* OTP की माँग में सिर्फ़ email और भाषा जाती है: पासवर्ड, नाम, मोबाइल, जन्मतिथि यहाँ नहीं भेजे जाते (server को यहाँ उनकी ज़रूरत नहीं) */
-    if(fnName === 'requestRegisterOtp') payload = { email: (payload && payload.email) || '', lang: otpMailLang() };
+    if(fnName === 'requestRegisterOtp'){ var _p0 = payload || {}; payload = { email: _p0.email || '', lang: otpMailLang() }; if(_p0.resend) payload.resend = true; }
     return firebase.functions().httpsCallable(fnName)(payload).then(function(res){ return res.data; });
   }
 
@@ -930,6 +950,13 @@
   }
 
   otpInputs.forEach(function(inp, idx){
+    inp.setAttribute('aria-label','6 अंकों का OTP');   /* (17-Dec) हिंदी में, ताकि पैनल-भाषा में अनुवाद हो (पैक में यह वाक्य पहले से है) */ inp.setAttribute('autocomplete', idx===0 ? 'one-time-code' : 'off');
+    inp.addEventListener('paste', function(e){
+      var tx = ((e.clipboardData||window.clipboardData).getData('text')||'').replace(/[^0-9]/g,'').slice(0,6);
+      if(!tx) return; e.preventDefault();
+      for(var k=0;k<6;k++){ otpInputs[k].value = tx.charAt(k)||''; }
+      otpInputs[Math.min(tx.length,5)].focus(); checkOtpComplete();
+    });
     inp.addEventListener('input', function(){
       this.value = this.value.replace(/[^0-9]/g,'');
       if(this.value && idx<5) otpInputs[idx+1].focus();
@@ -987,22 +1014,23 @@
     card.id = 'existAppCard';
     card.style.cssText = 'border:2px solid var(--gold);border-radius:12px;padding:16px;margin:14px 0;background:#FFF8E1;font-size:18px;line-height:1.8';
     var roleCard = R.byKey(res.role);
-    var roleLabel = roleCard ? (roleCard.hi + (roleCard.en && roleCard.en!==roleCard.hi ? ' ('+roleCard.en+')' : '')) : res.role;
-    var scope = [res.country, res.state].filter(Boolean).join(' · ') +
-      (res.rm_districts && res.rm_districts.length ? ' · जिला: ' + res.rm_districts.join(', ') : '');
+    var roleLabel = escHtml(roleCard ? (roleCard.hi + (roleCard.en && roleCard.en!==roleCard.hi ? ' ('+roleCard.en+')' : '')) : res.role);
+    var scope = escHtml([res.country, res.state].filter(Boolean).join(' · ') +
+      (res.rm_districts && res.rm_districts.length ? ' · जिला: ' + res.rm_districts.join(', ') : ''));
+    var regNoH = escHtml(res.regNo);
     if(res.status === 'approved'){
       card.style.background = '#E8F5E9'; card.style.borderColor = 'var(--green)';
       card.innerHTML =
         '<b>✅ आपको "'+roleLabel+'" जॉब-रोल के लिए approve किया जा चुका है।</b><br>'+
-        'Registration No: <b>'+res.regNo+'</b><br>'+
-        '<a href="/" class="big btn-on" style="display:inline-block;text-decoration:none;margin-top:10px;padding:12px 18px;border-radius:10px">🔑 अपने Dashboard पर जाने के लिए यहाँ क्लिक करें (Login)</a>';
+        'Registration No: <b>'+regNoH+'</b><br>'+
+        '<a href="/dashboard/" class="big btn-on" style="display:inline-block;text-decoration:none;margin-top:10px;padding:12px 18px;border-radius:10px">🔑 अपने Dashboard पर जाने के लिए यहाँ क्लिक करें (Login)</a>';
       verifyOtpBtn.style.display='none';
       verifyOtpBtn.parentElement.appendChild(card);
       return;
     }
     card.innerHTML =
       '<b>ℹ️ आपका फ़ॉर्म पहले से सफलतापूर्वक दर्ज है।</b><br>'+
-      'Registration No: <b>'+res.regNo+'</b><br>'+
+      'Registration No: <b>'+regNoH+'</b><br>'+
       'जॉब-रोल: <b>'+roleLabel+'</b>'+(scope? '<br>कार्य-क्षेत्र: '+scope : '')+'<br>'+
       'आपके आवेदन की आंतरिक जाँच प्रक्रियाधीन है।<br>'+
       '<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">'+
@@ -1020,7 +1048,7 @@
       b.disabled = true; b.textContent = '⏳ निरस्त हो रहा है…';
       callOtpFn('cancelApplication', { email: email.value, regNo: res.regNo }).then(function(){
         card.style.background='#FFEBEE';
-        card.innerHTML = '<b>🗑️ आवेदन '+res.regNo+' निरस्त हुआ।</b><br>अब आप नया फ़ॉर्म भर सकते हैं।'+
+        card.innerHTML = '<b>🗑️ आवेदन '+regNoH+' निरस्त हुआ।</b><br>अब आप नया फ़ॉर्म भर सकते हैं।'+
           '<div style="margin-top:12px"><button type="button" id="existFreshBtn" class="big btn-on">📝 नया फ़ॉर्म भरें</button></div>';
         document.getElementById('existFreshBtn').addEventListener('click', function(){ card.remove(); goToStep(2); });
       }).catch(function(err){
@@ -1037,6 +1065,7 @@
     verifyOtpBtn.disabled = true; verifyOtpBtn.textContent = '⏳ जाँचा जा रहा है…';
     callOtpFn('verifyRegisterOtp', { email: email.value, code: code }).then(function(){
       window.startOtpValidity();   /* (14-Jul) 30-मिनट मियाद-घड़ी शुरू */
+      window._otpVerifiedEmail = String(email.value||'').trim().toLowerCase();   /* (17-Dec) ईमेल बदला तो नया OTP ज़रूरी */
       clearInterval(otpCountdown); clearInterval(resendCountdown);
       /* (10-Jul-2026, Founder-नियम) दोहरा-registration रोक:
          OTP सही होते ही पूछो — क्या इस email का आवेदन पहले से है? */
@@ -1049,7 +1078,10 @@
       console.error('verifyRegisterOtp त्रुटि:', err);
       showOtpError(otpFriendlyError(err) || 'OTP ग़लत है — कृपया दोबारा जाँचें।');
       verifyOtpBtn.disabled=false; verifyOtpBtn.className='big btn-on'; verifyOtpBtn.textContent='✅ OTP verify करें';
-      otpInputs.forEach(function(inp){ inp.value=''; }); otpInputs[0].focus();
+      var _ec = (err && err.code) || '';
+      if(_ec!=='unavailable' && _ec!=='deadline-exceeded' && !/network|internet/i.test((err&&err.message)||'')){
+        otpInputs.forEach(function(inp){ inp.value=''; }); otpInputs[0].focus();   /* सिर्फ़ ग़लत कोड पर ख़ाली; नेटवर्क-चूक पर कोड बचा रहे */
+      }
     });
   });
 
@@ -1064,7 +1096,10 @@
       hint.textContent='ध्यान: Email बदला हो तो नया OTP लेना होगा — server पुराने OTP पर आगे नहीं बढ़ने देगा।';
       var host=document.getElementById('verifyOtpBtn').parentElement;
       host.appendChild(rb); host.appendChild(hint);
-      rb.addEventListener('click', function(){ goToStep(2); });
+      rb.addEventListener('click', function(){
+        if(String(email.value||'').trim().toLowerCase() !== window._otpVerifiedEmail){ showOtpError('ध्यान: Email बदला हो तो नया OTP लेना होगा — server पुराने OTP पर आगे नहीं बढ़ने देगा।'); return; }
+        goToStep(2);
+      });
     }
     rb.style.display='';
   });
@@ -1095,7 +1130,7 @@
     if(n===3){
       /* v2.1 (14-Jul, blunder-सुधार): role वही हो तो form दोबारा न बने — भरा data/upload सुरक्षित;
          role बदला हो तभी पुनर्निर्माण */
-      var curRole = document.getElementById('roleSel').value;
+      var curRole = document.getElementById('roleSel').value + '|' + [countrySel.value, stateSel.value, stateTyped.value, rmDist1.value, rmDist2.value, rmDist3.value, staffLevelSel.value].join('|');
       if(window._step3Role !== curRole){
         window._toggleMinor=null; buildStep3Fields(); buildStep3Documents();
         if(window._toggleMinor) window._toggleMinor();
@@ -1143,7 +1178,7 @@
     /* ZM-संदर्भ में, भारत छोड़ बाक़ी देशों पर "पूरा देश (Country Head)" का विकल्प —
        Constitution: ZM = State Head / Country Head (जैसे केन्या का ZM पूरा केन्या) */
     if(isZmContext() && cc!=='in') html += '<option value="_country">🌍 पूरा देश (Country Head)</option>';
-    html += list.map(function(s){ return '<option value="'+s.v+'">'+s.name+'</option>'; }).join('');
+    html += list.map(function(s){ return '<option value="'+escHtml(s.v)+'">'+escHtml(s.name)+'</option>'; }).join('');
     stateSel.innerHTML = html;
     stateSel.style.display=''; stateTyped.style.display='none'; stateTypedHint.style.display='none';
   }
@@ -1282,6 +1317,11 @@
   }
 
   function onRoleChange(){
+    /* (17-Dec-2026) विद्यार्थी / नौकरी-इच्छुक / उद्यमी का आवेदन सिर्फ़ Google से — यहाँ से बाहर का रास्ता बंद */
+    if(/^(student|jobseeker|entrepreneur)$/.test(roleSel.value||'')){
+      document.body.classList.add('gj-mode'); roleSel.value=''; try{ goToStep(1); window.scrollTo(0,0); }catch(_e){}
+      return;
+    }
     resetCascade();
     applyNameFieldMode();   /* (31-Jul) Learner-roles पर हिंदी-नाम हटाकर पिता/माता-नाम दिखाना */
     var r = roleSel.value;
@@ -1379,6 +1419,8 @@
     rulesContainer.innerHTML = '<div class="rulesLoadMsg">📜 नियम लोड हो रहे हैं…</div>';
     var file = R.ruleFileFor(role);
     if(!file){ rulesContainer.innerHTML = '<div class="rulesLoadMsg" style="color:#B23A3A">⚠️ इस रोल की rules-फ़ाइल roles.js में दर्ज नहीं है।</div>'; return; }
+    /* (17-Dec-2026) सिर्फ़ अपनी साइट की rules-consent फ़ाइल ही लोड/चलेगी */
+    if(!/^\/?(en\/)?rules-consent-[a-z0-9-]+\.html$/.test(file)){ rulesContainer.innerHTML = '<div class="rulesLoadMsg" style="color:#B23A3A">⚠️ इस रोल की rules-फ़ाइल roles.js में दर्ज नहीं है।</div>'; return; }
     /* (15-Nov-2026, पैनल-1; 16-Nov-2026 क-1 v1.3) दूसरी भाषा में पहले /<भाषा>/<फ़ाइल>, फिर English का पत्र। दोनों न मिलें या बासी हों, तो हिंदी नियम पन्ने के भीतर नहीं दिखते (नीचे rulesBlocked): सूचना + हिंदी नियम-पत्र की अलग कड़ी। हिंदी क़ानूनी मूल है। */
     var I18 = window.ACS_PANEL_I18N, ULANG = (I18 && I18.active && I18.lang) ? I18.lang() : 'hi', rulesLang = 'hi';
     rulesLoadedLang = ULANG;
@@ -1459,6 +1501,7 @@
         var innerNameRoman = rulesContainer.querySelector('#nameRoman');
         if(innerNameRoman){
           innerNameRoman.addEventListener('input', function(){ this.value = this.value.toUpperCase().replace(/[^A-Z ]/g,''); });
+          innerNameRoman.id = 'nameRomanRules';   /* (17-Dec) एक पन्ने पर दो एक-जैसे id नहीं */
         }
       }
       parts.forEach(function(el){ var pc = el.cloneNode(true); if(ULANG !== 'hi') pc.setAttribute('data-i18n-skip', '1'); rulesContainer.appendChild(pc); });
@@ -1478,7 +1521,7 @@
     }).catch(function(err){
       if(loadSeq !== rulesLoadSeq) return;
       rulesLoadedFor = null;
-      rulesContainer.innerHTML = '<div class="rulesLoadMsg" style="color:#B23A3A">⚠️ नियम लोड नहीं हो सके ('+err.message+')। कृपया सुनिश्चित करें कि '+file+' इसी फ़ोल्डर में मौजूद है।</div>';
+      rulesContainer.innerHTML = '<div class="rulesLoadMsg" style="color:#B23A3A">⚠️ नियम लोड नहीं हो सके ('+escHtml(err.message)+')। कृपया सुनिश्चित करें कि '+file+' इसी फ़ोल्डर में मौजूद है।</div>';
     });
   }
 
@@ -1950,7 +1993,7 @@
     box.style.cssText = 'background:#FFF8E1;border:1.5px solid var(--gold);border-radius:9px;padding:10px';
     if(locked){
       box.innerHTML = '<label>🎯 वांछित कार्य-क्षेत्र — जिस जगह के लिए आवेदन कर रहे हैं</label>'+
-        '<div style="font-weight:700;color:#1b4d20;font-size:17px" id="desiredLockedTxt">'+locked+'</div>'+
+        '<div style="font-weight:700;color:#1b4d20;font-size:17px" id="desiredLockedTxt">'+escHtml(locked)+'</div>'+
         '<div class="hint">यह आपके ऊपर (चरण-2) के चुनाव से अपने-आप लिया गया है।</div>';
     } else {
       /* (v2 — Founder-होल 12-Jul शाम) राज्य/जिला भी सूची से — geo-फ़ाइलें माँग-पर;
@@ -1989,7 +2032,7 @@
     function fillStates(cc){
       var list = window.ACS_GEO_STATES[cc] || [];
       if(!list.length){ stateTypedMode(); return; }
-      dSS.innerHTML = '<option value="">— चुनें —</option>' + list.map(function(x){ return '<option value="'+x.v+'">'+x.name+'</option>'; }).join('');
+      dSS.innerHTML = '<option value="">— चुनें —</option>' + list.map(function(x){ return '<option value="'+escHtml(x.v)+'">'+escHtml(x.name)+'</option>'; }).join('');
       dSS.style.display=''; dST.style.display='none'; dSH.style.display='none';
       validateStep3();
     }
@@ -1997,7 +2040,7 @@
     function fillDists(key){
       var list = window.ACS_GEO_DISTRICTS[key] || [];
       if(!list.length){ distTypedMode(); return; }
-      dDS.innerHTML = '<option value="">— चुनें —</option>' + list.map(function(d){ return '<option value="'+d+'">'+d+'</option>'; }).join('');
+      dDS.innerHTML = '<option value="">— चुनें —</option>' + list.map(function(d){ return '<option value="'+escHtml(d)+'">'+escHtml(d)+'</option>'; }).join('');
       dDS.style.display=''; dDT.style.display='none'; dDH.style.display='none';
       validateStep3();
     }
@@ -2166,7 +2209,7 @@
       box.innerHTML =
         '<div class="docPreviewWrap">'+
           previewHtml+
-          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+file.name+'</span> · '+fileSizeText(isImage ? Math.round((String(dataUrl).length - String(dataUrl).indexOf(',') - 1) * 3 / 4) : file.size)+'</div>'+
+          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+escHtml(file.name)+'</span> · '+fileSizeText(isImage ? Math.round((String(dataUrl).length - String(dataUrl).indexOf(',') - 1) * 3 / 4) : file.size)+'</div>'+
           '<button type="button" class="docRemoveBtn">हटाएँ</button>'+
         '</div>';
       box.querySelector('.docRemoveBtn').addEventListener('click', function(e){
@@ -2201,7 +2244,7 @@
             }
             resolve(canvas.toDataURL('image/jpeg', quality));
           };
-          img.onerror = function(){ resolve(e.target.result); }; /* संकुचन विफल हो तो मूल ही इस्तेमाल हो */
+          img.onerror = function(){ resolve(stamp ? null : e.target.result); }; /* संकुचन विफल: सेल्फ़ी की मुहर बिना फ़ोटो नहीं चलेगी, बाक़ी फ़ोटो मूल ही */
           img.src = e.target.result;
         };
         reader.readAsDataURL(file);
@@ -2226,6 +2269,7 @@
       if(isImg){
         /* फ़ोटो को 1200px + JPEG-70% पर संकुचित करना — PDF/ईमेल हल्की रहे, पढ़ने-योग्यता बरक़रार */
         compressImage(file, 1200, 0.7, !!doc.live).then(function(dataUrl){
+          if(!dataUrl){ showBadMsg('गलत फ़ाइल-प्रकार। सिर्फ़ '+acceptToExtHint(doc.accept)+' स्वीकार होगा।'); return; }
           var cBytes = Math.round((String(dataUrl).length - String(dataUrl).indexOf(',') - 1) * 3 / 4);
           if(cBytes > MAX_DOC_MB*1024*1024){ showBadMsg('फ़ाइल बहुत बड़ी है — अधिकतम '+MAX_DOC_MB+'MB।'); return; }
           docFiles[doc.id] = { file:file, dataUrl:dataUrl, isImage:true };
@@ -2273,11 +2317,11 @@
         var f = docFiles[doc.id];
         var previewHtml = f.isImage ? '<img src="'+f.dataUrl+'" alt="preview">' : '<div class="fileIcon">'+docIconFor(f.file.name)+'</div>';
         box.innerHTML = '<div class="docPreviewWrap">'+previewHtml+
-          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+f.file.name+'</span> · '+fileSizeText(f.isImage ? Math.round((String(f.dataUrl).length - String(f.dataUrl).indexOf(',') - 1) * 3 / 4) : f.file.size)+'</div>'+
+          '<div class="docMeta"><b>✅ '+doc.hi+'</b><span data-i18n-skip>'+escHtml(f.file.name)+'</span> · '+fileSizeText(f.isImage ? Math.round((String(f.dataUrl).length - String(f.dataUrl).indexOf(',') - 1) * 3 / 4) : f.file.size)+'</div>'+
           '<button type="button" class="docRemoveBtn">हटाएँ</button></div>';
         box.querySelector('.docRemoveBtn').addEventListener('click', function(e){
           e.stopPropagation(); delete docFiles[doc.id];
-          container.innerHTML=''; buildStep3Documents(); validateStep3();
+          container.innerHTML=''; buildStep3Documents(); if(window._toggleMinor) window._toggleMinor(); validateStep3();   /* (18-Dec-2026, दूसरा ऑडिट) उम्र वाला नियम (_toggleMinor) सिर्फ़ चरण-3 के खाने बनाते समय बनता है; उसे यहाँ मिटाने से फ़ाइल हटाने के बाद 18 से कम / 18+ वाले डिब्बे ग़लत दिखते थे */
         });
       }
       container.appendChild(box);
@@ -2289,21 +2333,21 @@
     var box = document.getElementById('reviewBox');
     var roleLabel = roleSel.options[roleSel.selectedIndex] ? roleSel.options[roleSel.selectedIndex].text : '—';
     var nameRows = isLearnerRomanOnly()
-      ? '<div><b>उम्मीदवार का नाम / Candidate Name:</b> '+ (nameRoman.value||'—') +'</div>'+
-        "<div><b>पिता/माता का नाम / Father's/Mother's Name:</b> "+ (fatherNameRoman.value||'—') +"</div>"
-      : '<div><b>नाम (हिंदी):</b> <span data-i18n-skip>'+ (nameLocal.value||'—') +'</span></div>'+
-        '<div><b>Name (Roman):</b> '+ (nameRoman.value||'—') +'</div>';
+      ? '<div><b>उम्मीदवार का नाम / Candidate Name:</b> '+ escHtml(nameRoman.value||'—') +'</div>'+
+        "<div><b>पिता/माता का नाम / Father's/Mother's Name:</b> "+ escHtml(fatherNameRoman.value||'—') +"</div>"
+      : '<div><b>नाम (हिंदी):</b> <span data-i18n-skip>'+ escHtml(nameLocal.value||'—') +'</span></div>'+
+        '<div><b>Name (Roman):</b> '+ escHtml(nameRoman.value||'—') +'</div>';
     var html =
       nameRows+
-      '<div><b>मोबाइल:</b> '+ (mobile.value||'—') +'</div>'+
-      '<div><b>जन्मतिथि:</b> '+ (dobEl.value||'—') +'</div>'+
-      (isMinorNow() ? '<div><b>Guardian मोबाइल:</b> '+ (guardianMobile.value||'—') +'</div>' : '')+
-      '<div><b>ईमेल:</b> '+ (email.value||'—') +'</div>'+
+      '<div><b>मोबाइल:</b> '+ escHtml(mobile.value||'—') +'</div>'+
+      '<div><b>जन्मतिथि:</b> '+ escHtml(dobEl.value||'—') +'</div>'+
+      (isMinorNow() ? '<div><b>Guardian मोबाइल:</b> '+ escHtml(guardianMobile.value||'—') +'</div>' : '')+
+      '<div><b>ईमेल:</b> '+ escHtml(email.value||'—') +'</div>'+
       /* (v-fix 09-Jul-2026) रोल की पुष्टि उभरे रूप में — ग़लत चुनाव यहीं पकड़ में आए */
       '<div style="background:#FFF8E1;border:1.5px solid var(--gold);border-radius:8px;padding:8px;margin:6px 0">'+
-        '<div><b>आपने चुना — रोल:</b> '+ roleLabel +'</div>'+
-        (officeSummaryText() ? '<div><b>कार्य-क्षेत्र:</b> '+ officeSummaryText() +'</div>' : '')+
-        (function(){ var d = desiredAreaData(); return (d.mode==='typed' && d.text) ? '<div><b>🎯 वांछित कार्य-क्षेत्र:</b> '+d.text+'</div>' : ''; })()+
+        '<div><b>आपने चुना — रोल:</b> '+ escHtml(roleLabel) +'</div>'+
+        (officeSummaryText() ? '<div><b>कार्य-क्षेत्र:</b> '+ escHtml(officeSummaryText()) +'</div>' : '')+
+        (function(){ var d = desiredAreaData(); return (d.mode==='typed' && d.text) ? '<div><b>🎯 वांछित कार्य-क्षेत्र:</b> '+escHtml(d.text)+'</div>' : ''; })()+
       '</div>';
     var card = R.byKey(roleSel.value);
     if(card){
@@ -2321,7 +2365,7 @@
           val = window.ACS_SUCHI4.reviewHtml(val, window.ACS_SUCHI);
         } else {
           /* (15-Nov-2026, पैनल-1) आवेदक का अपना लिखा पाठ: अनुवाद-इंजन इसे कभी न छुए */
-          val = '<span data-i18n-skip>' + val + '</span>';
+          val = '<span data-i18n-skip>' + escHtml(val) + '</span>';
         }
         html += '<div><b>'+f.hi+':</b> '+val+'</div>';
       });
@@ -2329,7 +2373,7 @@
         var box = docBoxEls[d.id];
         if(box && box.style.display==='none') return; /* Guardian-दस्तावेज़ जो अभी लागू नहीं */
         if(docFiles[d.id]){
-          html += '<div>📎 <b>'+d.hi+':</b> ✅ <span data-i18n-skip>'+docFiles[d.id].file.name+'</span></div>';
+          html += '<div>📎 <b>'+d.hi+':</b> ✅ <span data-i18n-skip>'+escHtml(docFiles[d.id].file.name)+'</span></div>';
         } else if(d.required){
           var bx = docBoxEls[d.id];
           if(!((d.showWhenMinor || d.showWhenAdult) && bx && bx.style.display==='none')){
@@ -2365,7 +2409,7 @@
       mobile: mobile.value, dob: dobEl.value, guardian_mobile: guardianMobile.value,
       password: pwd.value, resend: true
     }).then(function(){
-      b.disabled = false; b.textContent = '📩 OTP दोबारा भेजें';
+      b.disabled = true; b.textContent = '📩 OTP दोबारा भेजें'; setTimeout(function(){ b.disabled = false; }, 30000);
       document.getElementById('reOtpRow').style.display = ''; 
       reOtpSay('✅ OTP आपके email पर गया — 5 मिनट के अंदर भरें।');
     }).catch(function(e){ b.disabled = false; b.textContent = '📩 नया OTP भेजें'; reOtpSay('⚠️ ' + (e.message || 'भेज नहीं पाए — फिर कोशिश करें')); });
@@ -2393,7 +2437,7 @@
     vDeadline = Date.now() + 30*60*1000;
     document.getElementById('vBarLive').style.display = '';
     document.getElementById('vBarDead').style.display = 'none';
-    vBar.style.display = 'block';
+    vBar.style.display = 'block'; document.body.style.paddingBottom = '90px';
     if(vTick) clearInterval(vTick);
     vTick = setInterval(function(){
       var left = vDeadline - Date.now();
@@ -2409,7 +2453,7 @@
       c.style.color = left < 5*60*1000 ? '#FF6B6B' : '#F9A825';   /* आख़िरी 5 मिनट लाल */
     }, 1000);
   };
-  window.stopOtpValidity = function(){ if(vTick){ clearInterval(vTick); vTick = null; } vBar.style.display = 'none'; };
+  window.stopOtpValidity = function(){ if(vTick){ clearInterval(vTick); vTick = null; } vBar.style.display = 'none'; document.body.style.paddingBottom = ''; };
   document.getElementById('vBarSend').addEventListener('click', function(){
     var b = this; b.disabled = true; b.textContent = '⏳…'; vBarSay('');
     callOtpFn('requestRegisterOtp', {
@@ -2417,7 +2461,7 @@
       mobile: mobile.value, dob: dobEl.value, guardian_mobile: guardianMobile.value,
       password: pwd.value, resend: true
     }).then(function(){
-      b.disabled = false; b.textContent = '📩 OTP दोबारा भेजें';
+      b.disabled = true; b.textContent = '📩 OTP दोबारा भेजें'; setTimeout(function(){ b.disabled = false; }, 30000);
       document.getElementById('vBarRow').style.display = ''; vBarSay('✅ OTP email पर गया — 5 मिनट में भरें।');
     }).catch(function(e){ b.disabled = false; b.textContent = '📩 दोबारा OTP प्राप्त करें'; vBarSay('⚠️ ' + (e.message || 'भेज नहीं पाए')); });
   });
@@ -2459,6 +2503,7 @@
     }
     return out;
   }
+  function docsTotalBytes(){ var s=0; Object.keys(docFiles).forEach(function(id){ var u=String(docFiles[id].dataUrl||''); s += Math.max(0,u.length-u.indexOf(',')-1); }); return s; }
   function gatherDocsBase64(){
     var out = {};
     Object.keys(docFiles).forEach(function(id){
@@ -2471,6 +2516,10 @@
   document.getElementById('submitBtn').addEventListener('click', function(){
     submitErrorBox.style.display = 'none';
     reOtpBox.style.display = 'none';
+    if(docsTotalBytes() > 9*1024*1024){
+      submitErrorBox.textContent = '⚠️ फ़ाइल बहुत बड़ी है — अधिकतम '+MAX_DOC_MB+'MB।';
+      submitErrorBox.style.display = 'block'; return;
+    }
     /* (क-1 v1.3) पहरा: जो नियम-पत्र दिखा ही नहीं या जिस पर अंतिम पुष्टि नहीं, उसके बिना आवेदन server को नहीं जाता */
     if(!rulesShownLang || !finalChk.checked){
       submitErrorBox.textContent = '⚠️ नियम पढ़े और स्वीकार किए बिना आवेदन जमा नहीं होता। चरण-2 पर लौटकर नियम स्वीकार करें।';
@@ -2534,8 +2583,8 @@
       var roleLabelS = roleSel.options[roleSel.selectedIndex] ? roleSel.options[roleSel.selectedIndex].text : '—';
       var osS = officeSummaryText();
       var dS = desiredAreaData();
-      document.getElementById('chosenBox').innerHTML = '<b>आपने चुना:</b> ' + roleLabelS + (osS ? '<br>' + osS : '')
-        + ((dS.mode==='typed' && dS.text) ? '<br>🎯 वांछित कार्य-क्षेत्र: ' + dS.text : '')
+      document.getElementById('chosenBox').innerHTML = '<b>आपने चुना:</b> ' + escHtml(roleLabelS) + (osS ? '<br>' + escHtml(osS) : '')
+        + ((dS.mode==='typed' && dS.text) ? '<br>🎯 वांछित कार्य-क्षेत्र: ' + escHtml(dS.text) : '')
         + (res.updated ? '<br><span style="color:var(--blue)">ℹ️ आपका पुराना आवेदन इसी Registration No पर अद्यतन (update) हुआ है।</span>' : '');
       for(var i=1;i<=4;i++){ document.getElementById('panel'+i).classList.remove('active'); document.getElementById('stepTab'+i).classList.add('done'); }
       document.getElementById('panelSuccess').classList.add('active');
@@ -2579,6 +2628,7 @@
       .then(function(res){
         var d = res.data || {};
         lastPdfUrl = d.pdfUrl || '';
+        if(!lastPdfUrl) throw new Error('फिर कोशिश करें');
         dlBtn.disabled = false; dlBtn.textContent = '⬇️ एग्रीमेंट PDF डाउनलोड करें';
         if(d.mailNote === 'sent') setPdfStatus('✅ PDF तैयार — आपकी email पर भी भेज दी गई है।', '#2E7D32');
         else setPdfStatus('✅ PDF तैयार — नीचे बटन से download करें (email इस बार नहीं जा सकी)।', '#7a5200');
@@ -2596,7 +2646,7 @@
   }
 
   dlBtn.addEventListener('click', function(){
-    if(lastPdfUrl){ window.open(lastPdfUrl, '_blank'); return; }   /* Storage वाली स्थायी PDF */
+    if(lastPdfUrl){ window.open(lastPdfUrl, '_blank', 'noopener,noreferrer'); return; }   /* Storage वाली स्थायी PDF */
     if(!lastRegNo){ alert('पहले registration पूरा करें।'); return; }
     startServerPdf();   /* नाकामी/देर पर उसी बटन से दोबारा — server उसी path पर बनाता है */
   });
@@ -2607,7 +2657,7 @@
   /* ═══════ (v1.5) सब text-fields Roman CAPITAL — छूट: देवनागरी-नाम, email, password, OTP ═══════ */
   document.addEventListener('input', function(e){
     var el = e.target;
-    if(!el || !el.matches) return;
+    if(!el || !el.matches || e.isComposing) return;
     if(!el.matches('input[type="text"], textarea')) return;
     if(el.id === 'nameLocal' || el.id === 'pwd' || el.id === 'pwd2') return;   /* पासवर्ड eye-icon से type='text' बने तब भी सुरक्षित */
     if(el.closest && el.closest('.otpDigits')) return;
@@ -2625,7 +2675,7 @@
     {key:/\bpan\b|पैन/i, test:function(v){ return /^[A-Z]{5}[0-9]{4}[A-Z]$/.test(v.replace(/\s/g,'')); }, name:'PAN'},
     {key:/epic|voter|मतदाता|वोटर/i, test:function(v){ return /^[A-Z]{3}[0-9]{7}$/.test(v.replace(/\s/g,'')); }, name:'Voter-EPIC'},
     {key:/ifsc/i, test:function(v){ return /^[A-Z]{4}0[A-Z0-9]{6}$/.test(v.replace(/\s/g,'')); }, name:'IFSC'},
-    {key:/driving|licence|license|लाइसेंस|\bdl\b/i, test:function(v){ return /^[A-Z]{2}[0-9]{2}[ -]?[0-9]{11}$/.test(v.replace(/\s/g,'')); }, name:'Driving Licence'},
+    {key:/driving|licence|license|लाइसेंस|\bdl\b/i, test:function(v){ return /^[A-Z]{2}[0-9]{11,13}$/.test(v.replace(/[\s-]/g,'')); }, name:'Driving Licence'},
     {key:/account|खाता|acct/i, test:function(v){ return /^[0-9]{9,18}$/.test(v.replace(/\s/g,'')); }, name:'खाता-संख्या'}
   ];
   document.addEventListener('input', function(e){
@@ -2647,6 +2697,7 @@
 </script>
 <script>/* (30-Jul LearnVern-2) referral-link से आए तो code याद रहे */
 try{var r=new URLSearchParams(location.search).get("ref");
-if(r) localStorage.setItem("acs_ref_code", r.toUpperCase());}catch(e){}</script>
+r = r ? r.toUpperCase().trim() : "";
+if(/^[A-Z0-9-]{4,24}$/.test(r)) localStorage.setItem("acs_ref_code", r);}catch(e){}</script>
 </body>
 </html>

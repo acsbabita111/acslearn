@@ -1,12 +1,14 @@
 #!/usr/bin/env node
 /* ============================================================================
-   dev_vqr_player_check.js v3.7 · 02-Dec-2026 (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
+   dev_vqr_player_check.js v3.8 · 16-Dec-2026 (v3.7 · 02-Dec-2026) (v2.0 · 25-Nov-2026) · डिजिटल मित्र वीडियो-player (VQR) + बाईं पाठ-सूची की जाँच
    असली Chromium (playwright) में असली पाठ-पन्ने खोलकर। अपना छोटा server, बाहर कुछ नहीं:
    - सूची (assets/vqr/SE026/*.json), YouTube का iframe_api, i.ytimg चित्र और wa.me
      सब नक़ली (route से)। असली YouTube यहाँ नहीं चलता: यह सच्ची सीमा है।
    - service worker बंद (route उसके पीछे न छिपे)।
    चलाना:  node generator/dev_vqr_player_check.js [--shots <folder>]
    आख़िरी पंक्ति: 🏁 PASS · N पास, 0 fail   (कोई fail = exit 1)
+   v3.8 (Founder, 16-Dec-2026 फ़ीस-नियम): मशरूम और एआई डिजिटल मास्टर के कोर्स-घर पर परीक्षा ₹0 सबके लिए,
+        ₹100 कहीं नहीं, प्रमाणपत्र ₹125 सक्रिय गोल्डन बैज के साथ और 5 साल मान्य।
    v1.1: ChatGPT-ऑडिट P2 (आख़िरी वीडियो रिपोर्ट से छिपे, तब भी "वापस दिखाएँ") की 5 जाँचें।
    v2.0 (Founder, 25-Nov): वीडियो-हिस्सा टेस्ट से पहले (सब 109 पाठ, सूची हो या न हो) · वीडियो पाठ
         के बीच में (हर वीडियो का अपना डिब्बा; पहले दो पाठ के बीच, आख़िरी वीडियो-हिस्से में) ·
@@ -1324,10 +1326,10 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const msC = msIdx.slice(msIdx.indexOf("<!-- PAGE-CONTENT-START -->"), msIdx.indexOf("<!-- PAGE-CONTENT-END -->"));
     const msV = msC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
     const msDrops = (msIdx.match(/<details class="ci-drop" data-from="(\d+)" data-to="(\d+)">/g) || []).map(x => x.match(/\d+/g).join("-"));
-    t("मशरूम कोर्स-घर: h1 एक; प्रमाणपत्र-नमूना (नाम courses_data के SE023 cert_hi/cert_en से: " + msCert[0] + "), फ़ीस-सारणी; practical वाली पंक्ति नहीं; \"यह कोर्स क्यों\" की कड़ी; ₹100 परीक्षा और ₹125 प्रमाणपत्र",
+    t("मशरूम कोर्स-घर: h1 एक; प्रमाणपत्र-नमूना (नाम courses_data के SE023 cert_hi/cert_en से: " + msCert[0] + "), फ़ीस-सारणी; practical वाली पंक्ति नहीं; \"यह कोर्स क्यों\" की कड़ी; परीक्षा ₹0 सबके लिए (₹100 कहीं नहीं), ₹125 प्रमाणपत्र सक्रिय गोल्डन बैज के साथ, 5 साल मान्य",
       msCert.length === 2 && msIdx.indexOf(msCert[0]) >= 0 && msIdx.indexOf(msCert[1].replace(/&/g, "&amp;")) >= 0 && (msIdx.match(/<h1[ >]/g) || []).length === 1 &&
       msIdx.indexOf('id="msh-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(msIdx) && msIdx.indexOf("अभी तक प्रैक्टिकल") < 0 &&
-      msIdx.indexOf('<a class="lsn-toolbtn" href="kyon.html">💛 पहले यह पढ़ें: यह कोर्स क्यों</a>') >= 0 && /बैज न हो तो ₹100/.test(msIdx) && /<b>₹125<\/b>/.test(msIdx), msCert.join(" | "));
+      msIdx.indexOf('<a class="lsn-toolbtn" href="kyon.html">💛 पहले यह पढ़ें: यह कोर्स क्यों</a>') >= 0 && /<b>₹0: सबके लिए /.test(msIdx) && !/₹\s*100\b/.test(msIdx) && msIdx.indexOf("सक्रिय गोल्डन बैज") >= 0 && /5 साल/.test(msIdx) && /<b>₹125<\/b>/.test(msIdx), msCert.join(" | "));
     t("मशरूम कोर्स-घर: 12 खंड dropdown में, 627 पाठ-कड़ियाँ, गिनती तीर से बाहर; msh-progress.js; दिखने वाले पाठ में लंबी रेखा नहीं (पाठों के अपने नाम और site का नीचे वाला हिस्सा छोड़कर)",
       msDrops.join() === "1-39,40-73,74-123,124-177,178-233,234-293,294-359,360-413,414-461,462-493,494-559,560-627" && (msIdx.match(/<a class="msh-lsn" data-num="\d+" href="msh-/g) || []).length === 627 &&
       (msIdx.match(/<span class="ci-rng">पाठ \d+-\d+ <span class="ci-arrow">▼<\/span><\/span>/g) || []).length === 12 && msIdx.indexOf('<script src="/assets/msh-progress.js" defer></script>') >= 0 &&
@@ -1457,10 +1459,10 @@ const labs = s => s.slots.filter(x => x.labShown).map(x => (x.lab.match(/वी�
     const adCert = (fs.readFileSync(path.join(ROOT, "assets/courses_data.js"), "utf8").match(/"id": "PJ017"[^}]*?"cert_hi": "([^"]+)", "cert_en": "([^"]+)"/) || []).slice(1);
     const adC = adIdx.slice(adIdx.indexOf("<!-- PAGE-CONTENT-START -->"), adIdx.indexOf("<!-- PAGE-CONTENT-END -->"));
     const adV = adC.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<svg[\s\S]*?<\/svg>/g, " ").replace(/<li class="ci-item">[\s\S]*?<\/li>/g, " ").replace(/<[^>]+>/g, "\n").split("\n").map(x => x.trim()).filter(Boolean);
-    t("एआई डिजिटल मास्टर कोर्स-घर: h1 एक; बैनर img/aidm-hero.webp (1200×675 नाप लिखा, alt में वर्णन); प्रमाणपत्र-नमूना (नाम courses_data के PJ017 cert_hi/cert_en से: " + adCert[0] + "); फ़ीस-चार्ट (बैज न हो तो ₹100, प्रमाणपत्र ₹125); practical वाली पंक्ति नहीं; 150 पाठ-कड़ियाँ; दिखने वाले पाठ में लंबी रेखा नहीं",
+    t("एआई डिजिटल मास्टर कोर्स-घर: h1 एक; बैनर img/aidm-hero.webp (1200×675 नाप लिखा, alt में वर्णन); प्रमाणपत्र-नमूना (नाम courses_data के PJ017 cert_hi/cert_en से: " + adCert[0] + "); फ़ीस-चार्ट (परीक्षा ₹0 सबके लिए, ₹100 कहीं नहीं; प्रमाणपत्र ₹125 सक्रिय गोल्डन बैज के साथ, 5 साल मान्य); practical वाली पंक्ति नहीं; 150 पाठ-कड़ियाँ; दिखने वाले पाठ में लंबी रेखा नहीं",
       adCert.length === 2 && adCert[0] === "एआई डिजिटल मास्टर में प्रमाणपत्र" && adIdx.indexOf(adCert[0]) >= 0 && adIdx.indexOf(adCert[1]) >= 0 && (adIdx.match(/<h1[ >]/g) || []).length === 1 &&
         /<img src="img\/aidm-hero\.webp" width="1200" height="675" alt="[^"]{40,}"/.test(adIdx) && adIdx.indexOf('id="aidm-fees"') >= 0 && /<svg[^>]*>[\s\S]*?नमूना[\s\S]*?<\/svg>/.test(adIdx) &&
-        adIdx.indexOf("अभी तक प्रैक्टिकल") < 0 && /बैज न हो तो ₹100/.test(adIdx) && /<b>₹125<\/b>/.test(adIdx) &&
+        adIdx.indexOf("अभी तक प्रैक्टिकल") < 0 && /<b>₹0: सबके लिए /.test(adIdx) && !/₹\s*100\b/.test(adIdx) && adIdx.indexOf("सक्रिय गोल्डन बैज") >= 0 && /5 साल/.test(adIdx) && /<b>₹125<\/b>/.test(adIdx) &&
         AP.LESSONS.every(l => adIdx.indexOf('href="' + l.file + '"') >= 0) && adV.filter(x => /[—–]/.test(x)).length === 0, adCert.join(" | ") + " " + adV.filter(x => /[—–]/.test(x)).slice(0, 2).join(" | "));
     const ahero = fs.readFileSync(path.join(adDir, "img/aidm-hero.webp"));
     t("एआई डिजिटल मास्टर बैनर: असली WEBP, 1200×675, 200 KB से कम", ahero.slice(0, 4).toString() === "RIFF" && ahero.slice(8, 12).toString() === "WEBP" && ahero.length < 200 * 1024, ahero.length + " bytes");

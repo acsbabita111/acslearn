@@ -1,6 +1,14 @@
 #!/usr/bin/env node
 /* ============================================================
-   dev_pay_lang_check.js v1.0 (10-Dec-2026) : पैनल का भुगतान-द्वार, सब 14 भाषाओं में
+   dev_pay_lang_check.js v1.2 (18-Dec-2026; v1.1 16-Dec-2026; v1.0 10-Dec-2026) : पैनल का भुगतान-द्वार, सब 14 भाषाओं में
+   v1.2 (server zip v1.13; Founder के फ़ैसले 18-Dec 01:34 और 01:47): B1 से O1 भुगतान वाले दौर में चलते हैं (ACS_PAY_START_MS = 1,
+        dashboard.js v6.65.0 का PAY_FROM_MS)। नए: F1 मुफ़्त दौर में बैज का बटन (कोई order नहीं, Razorpay नहीं, संदेश उसी भाषा में);
+        F2 मुफ़्त दौर में कोर्स-प्रमाणपत्र ("मुफ़्त लें": freeOk: 1, Razorpay नहीं, नंबर उसी भाषा के संदेश में; अवधि-विस्तार का बटन नहीं);
+        D1 बैज ख़त्म (certList dl: false): Download नहीं, "🔒" और संदेश उसी भाषा में; D5 पैसा-वापस (refunded): "↩️", कोई बटन नहीं।
+        पुराना होल बंद: उम्र-प्रमाण के पॉप-अप (badge-popup.js) के आने के बाद B1 से B8 हर भाषा में FAIL थे (robot पॉप-अप में रुक जाता था)।
+        अब पॉप-अप का नतीजा नक़ली है; पॉप-अप की अपनी जाँच अलग robot में।
+   v1.1 (Founder, 16-Dec-2026 फ़ीस-नियम: हर परीक्षा मुफ़्त): परीक्षा के ₹100 चांस की Razorpay खिड़की (exam-session.js)
+        हटी, इसलिए स्थिर जाँच में खिड़कियाँ कम से कम 6 (पहले 7)। बाक़ी जाँचें वैसी ही।
    Founder का आदेश (10-Dec-2026): "सभी 14 भाषा पेमेंट गेट सही है ? सभी को चेक करो।"
    असली पन्ने jsdom में, असली assets/dashboard.js (नक़ली Firebase, नक़ली server, नक़ली Razorpay)।
    हर भाषा में हर भुगतान का पूरा रास्ता चलता है:
@@ -24,6 +32,8 @@ const PL = require("./lib_panel_langs.js"), APTL = require("./lib_apt_langs.js")
 const ALL = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "mr", "te", "ml", "as", "pa", "ne"];
 const ARGS = process.argv.slice(2).filter(a => ALL.indexOf(a) > -1), LANGS = ARGS.length ? ARGS : ALL;
 let pass = 0, fail = 0; const t0 = Date.now(), FAILS = {};
+const PAY_OPEN = "1", PAY_LATER = String(Date.now() + 20 * 86400000);   /* (v1.2) भुगतान वाला दौर / मुफ़्त दौर */
+process.env.ACS_PAY_START_MS = PAY_OPEN;
 function ck(lg, name, ok, info) { if (ok) pass++; else { fail++; FAILS[lg] = (FAILS[lg] || 0) + 1; console.log("❌ [" + lg + "] " + name + (info ? "\n     " + String(info).slice(0, 700) : "")); } return !!ok; }
 let JSDOM_RACE = 0;
 process.on("uncaughtException", function (e) {
@@ -71,12 +81,16 @@ async function badgeCase(lg, tag, page, orderRes, mode, verifyRes) {
     c.handlers.createBadgeOrder = typeof orderRes === "function" ? orderRes : () => orderRes;
     c.handlers.verifyBadgePayment = verifyRes || (() => ({ ok: true }));
     c.handlers.sb3ReleaseOrder = () => ({ ok: true });
+    /* (v1.2) विद्यार्थी, नौकरी-इच्छुक, उद्यमी: बैज से पहले उम्र-प्रमाण का पॉप-अप (badge-popup.js) खुलता है; उसकी अपनी जाँच अलग है।
+       यहाँ भुगतान-द्वार की जाँच है, इसलिए पॉप-अप का "आगे बढ़ें" नक़ली (adult: true)। यही कारण था कि v1.1 में B1 से B8 पुराने पेड़ पर भी FAIL थे। */
+    c.w.ACS_BADGE_POPUP = { open: () => Promise.resolve({ adult: true }) };
     const btn = await goPanelWith(c, "#badgeBuyBtn");
     if (!ck(lg, tag + " : बैज का बटन मिला (" + page.split("/")[1] + ")", !!btn)) return;
     c.dialogs.length = 0; c.calls.length = 0; fakeRz(c, mode); c.confirmAnswer = true;
     /* पता में पिन न हो (नौकरी-इच्छुक, शिक्षक): पहले पिन माँगा जाता है; वह संदेश भी इसी भाषा में */
     const pinIn = c.d.getElementById("badgePin");
-    if (pinIn && !/^(student|entrepreneur|employer)$/.test(page.split("/")[1])) {
+    const pinRow = c.d.getElementById("badgePinRow");   /* (v1.2) पिन registration में हो तो पिन-खाना छिपा रहता है: तब पिन माँगना ग़लत होता */
+    if (pinIn && pinRow && pinRow.style.display === "block" && !/^(student|entrepreneur|employer)$/.test(page.split("/")[1])) {
       click(c, btn); await settle(c); await settle(c);
       const pm = txt(c, "badgeMsg"), H = lg === "hi" ? (() => false) : hindiTest(lg);
       ck(lg, tag + " : पिन न हो तो पिन माँगा गया, order नहीं बना, संदेश इसी भाषा में", callsOf(c, "createBadgeOrder").length === 0 && pm.length > 0 && !H(pm), pm);
@@ -129,6 +143,67 @@ async function extCase(lg) {
     ck(lg, tag + " : JS-त्रुटि शून्य", c.errors.length === 0, c.errors.slice(0, 3).join(" ‖ "));
   } finally { c.dom.window.close(); }
 }
+/* ---------- (v1.2) मुफ़्त दौर: F1 बैज, F2 कोर्स-प्रमाणपत्र ---------- */
+async function freeBadgeCase(lg) {
+  const tag = "F1 मुफ़्त दौर: बैज";
+  process.env.ACS_PAY_START_MS = PAY_LATER;
+  const c = await P2.openDoc("dashboard/jobseeker/index.html", lg, data => { delete data.payments; }, {});
+  process.env.ACS_PAY_START_MS = PAY_OPEN;
+  try {
+    c.handlers.createBadgeOrder = () => OK;
+    const btn = await goPanelWith(c, "#badgeBuyBtn");
+    if (!ck(lg, tag + " : बैज का बटन मिला", !!btn)) return;
+    c.dialogs.length = 0; c.calls.length = 0; fakeRz(c, "pay");
+    const pinIn = c.d.getElementById("badgePin"); if (pinIn) P1.typeIn(c, pinIn, "851201");
+    click(c, btn); for (let i = 0; i < 4; i++) await settle(c);
+    const msg = txt(c, "badgeMsg"), H = lg === "hi" ? (() => false) : hindiTest(lg);
+    ck(lg, tag + " : कोई order नहीं, Razorpay नहीं, पॉप-अप नहीं", callsOf(c, "createBadgeOrder").length === 0 && c.rz.length === 0 && callsOf(c, "submitAgeEvidence").length === 0, JSON.stringify(c.calls.map(x => x.name)));
+    ck(lg, tag + " : संदेश में 26 जनवरी 2027 (उसी भाषा में)", msg.length > 0 && /2027/.test(msg) && /26/.test(msg) && !H(msg), msg);
+    ck(lg, tag + " : JS-त्रुटि शून्य", c.errors.length === 0, c.errors.slice(0, 3).join(" ‖ "));
+  } finally { c.dom.window.close(); }
+}
+async function freeCertCase(lg) {
+  const tag = "F2 मुफ़्त दौर: कोर्स-प्रमाणपत्र";
+  process.env.ACS_PAY_START_MS = PAY_LATER;
+  const c = await P2.openDoc("dashboard/student/index.html", lg, data => { delete data.certificates; }, { certList: () => ({ certs: [], guardian: null, payOpen: false }) });
+  process.env.ACS_PAY_START_MS = PAY_OPEN;
+  try {
+    c.handlers.createCourseCertOrder = () => ({ ok: true, free: true, certNo: "ACS-CC-2026-F7KQ2M", name: "x", courseName: "y", pct: 80, payFrom: "2027-01-26" });
+    const btn = c.d.querySelector("[data-cert]") || await goPanelWith(c, "[data-cert]");
+    if (!ck(lg, tag + " : \"मुफ़्त लें\" का बटन मिला", !!btn && !/125/.test(btn.textContent), btn && btn.textContent)) return;
+    const H = lg === "hi" ? (() => false) : hindiTest(lg);
+    ck(lg, tag + " : बटन का नाम उसी भाषा में", !H(btn.textContent), btn.textContent);
+    c.dialogs.length = 0; c.calls.length = 0; fakeRz(c, "pay"); c.confirmAnswer = true;
+    click(c, btn); for (let i = 0; i < 6; i++) await settle(c);
+    const co = callsOf(c, "createCourseCertOrder").pop();
+    ck(lg, tag + " : पुष्टि → freeOk: 1 → नंबर, Razorpay नहीं", !!co && co.data.freeOk === 1 && c.rz.length === 0 && c.dialogs.length >= 2 && c.dialogs.some(d => d.indexOf("ACS-CC-2026-F7KQ2M") > -1) && !callsOf(c, "verifyCourseCertPayment").length, c.dialogs.join(" | "));
+    const L = leakAll(lg, c, []); ck(lg, tag + " : हिंदी शून्य", L.length === 0, L.join("  ‖  "));
+    ck(lg, tag + " : JS-त्रुटि शून्य", c.errors.length === 0, c.errors.slice(0, 3).join(" ‖ "));
+  } finally { c.dom.window.close(); }
+}
+/* ---------- (v1.2) D1 बैज ख़त्म: Download बंद; D5 पैसा-वापस: अमान्य ---------- */
+async function lockCase(lg) {
+  const tag = "D1/D5 प्रमाणपत्र: बैज ख़त्म, पैसा-वापस";
+  const certs = [Object.assign({}, CERT1, { dl: false })];
+  const c = await P2.openDoc("dashboard/student/index.html", lg, null, { certList: () => ({ certs: certs, guardian: { rel: "mother", name: "सीता देवी" }, payOpen: true, canDl: false }) });
+  try {
+    const btn = c.d.querySelector("[data-certdl]") || await goPanelWith(c, "[data-certdl]");
+    if (!ck(lg, tag + " : D1 बटन मिला", !!btn)) return;
+    const H = lg === "hi" ? (() => false) : hindiTest(lg);
+    ck(lg, tag + " : D1 बटन पर \"🔒\" (Download नहीं), उसी भाषा में", btn.textContent.indexOf("🔒") > -1 && !/Download/.test(btn.textContent) && !H(btn.textContent), btn.textContent);
+    c.dialogs.length = 0; c.calls.length = 0; click(c, btn); for (let i = 0; i < 4; i++) await settle(c);
+    ck(lg, tag + " : D1 दबाने पर संदेश (₹125 दोबारा नहीं), प्रमाणपत्र नहीं बना", c.dialogs.length === 1 && /125/.test(c.dialogs[0]) && !H(c.dialogs[0]) && !callsOf(c, "examCertPhoto").length, c.dialogs.join(" | "));
+    ck(lg, tag + " : JS-त्रुटि शून्य", c.errors.length === 0, c.errors.slice(0, 3).join(" ‖ "));
+  } finally { c.dom.window.close(); }
+  const c2 = await P2.openDoc("dashboard/student/index.html", lg, null, { certList: () => ({ certs: [Object.assign({}, CERT1, { refunded: true, dl: false })], guardian: null, payOpen: true }) });
+  try {
+    await goPanelWith(c2, ".lvtrow"); for (let i = 0; i < 3; i++) await settle(c2);
+    const cell = Array.from(c2.d.querySelectorAll(".lvmut")).map(x => x.textContent).join(" | ");
+    const H = lg === "hi" ? (() => false) : hindiTest(lg);
+    ck(lg, tag + " : D5 तालिका में \"↩️\" या \"↪️\", न Download न अवधि बढ़ाना, उसी भाषा में", /↩️|↪️/.test(cell) && !c2.d.querySelector("[data-certdl]") && !c2.d.querySelector("[data-certext]") && !H(cell), cell.slice(0, 200));
+    ck(lg, tag + " : D5 JS-त्रुटि शून्य", c2.errors.length === 0, c2.errors.slice(0, 3).join(" ‖ "));
+  } finally { c2.dom.window.close(); }
+}
 /* ---------- शिक्षक का online कोर्स (O1) ---------- */
 async function olCase(lg) {
   const tag = "O1 online कोर्स से जुड़ना";
@@ -161,7 +236,7 @@ function staticSuite() {
       }
     }
   }
-  ck("स्थिर", "Razorpay की हर खिड़की (" + n + ") का नाम और विवरण भाषा-परत (RZT, rzT, L) से, या brand/उपयोगकर्ता का data", n >= 7 && bad.length === 0, bad.join("  ‖  "));
+  ck("स्थिर", "Razorpay की हर खिड़की (" + n + ") का नाम और विवरण भाषा-परत (RZT, rzT, L) से, या brand/उपयोगकर्ता का data", n >= 6 && bad.length === 0, bad.join("  ‖  "));
 }
 
 (async function main() {
@@ -178,13 +253,14 @@ function staticSuite() {
       () => badgeCase(lg, "B6 Razorpay की खिड़की बंद", "dashboard/jobseeker/index.html", OK, "dismiss"),
       () => badgeCase(lg, "B7 पुष्टि अटकी", "dashboard/jobseeker/index.html", OK, "pay", rej("unavailable", "x")),
       () => badgeCase(lg, "B8 order नहीं बना (server का संदेश)", "dashboard/jobseeker/index.html", rej("failed-precondition", serverMsg), "none"),
-      () => certCase(lg), () => extCase(lg), () => olCase(lg)
+      () => certCase(lg), () => extCase(lg), () => olCase(lg),
+      () => freeBadgeCase(lg), () => freeCertCase(lg), () => lockCase(lg)   /* (v1.2) */
     ];
     for (const f of cases) { try { await f(); } catch (e) { ck(lg, "robot चला", false, String(e && e.stack || e).slice(0, 500)); } }
     console.log("· " + lg + " : " + Math.round((Date.now() - s0) / 1000) + " सेकंड" + (FAILS[lg] ? " · FAIL " + FAILS[lg] : " · पास"));
   }
   console.log("\nजाँचें: पास " + pass + " · FAIL " + fail + " · समय " + Math.round((Date.now() - t0) / 1000) + " सेकंड" + (JSDOM_RACE ? " · jsdom-दौड़ " + JSDOM_RACE : ""));
-  if (fail) { console.log("⛔ dev_pay_lang_check v1.0 : FAIL (" + Object.keys(FAILS).map(k => k + " " + FAILS[k]).join(", ") + ")"); process.exit(1); }
-  console.log("🏁 dev_pay_lang_check v1.0 : भुगतान-द्वार " + LANGS.length + " भाषाओं में पास");
+  if (fail) { console.log("⛔ dev_pay_lang_check v1.2 : FAIL (" + Object.keys(FAILS).map(k => k + " " + FAILS[k]).join(", ") + ")"); process.exit(1); }
+  console.log("🏁 dev_pay_lang_check v1.2 : भुगतान-द्वार " + LANGS.length + " भाषाओं में पास");
   process.exit(0);
 })();

@@ -10,7 +10,9 @@ module.exports = {
   /* (16-Dec-2026, हिंदी से English राह) नीति-पन्नों की कड़ियाँ English पन्नों पर */
   LINKS: { "/refund.html": "/en/refund.html", "/privacy.html": "/en/privacy.html", "/terms.html": "/en/terms.html" },
   /* server का अपना संदेश हिंदी में आता है; English पन्ने पर हमेशा English वाक्य */
-  SWAPS: [{ from: 'esc((e && e.message) || "The limit for checks has been reached. Please try again later.")', to: '"The limit for checks has been reached. Please try again later."' }],
+  SWAPS: [{ from: 'esc((e && e.message) || "The limit for checks has been reached. Please try again later.")', to: '"The limit for checks has been reached. Please try again later."' },
+    /* (18-Dec-2026, server zip v1.14) sector names from their code: the English name from /assets/mg_names.js */
+    { from: 'return m ? m.n : String(k);', to: 'return m ? m.en : String(k);' }],
   T: {
     "प्रमाण पत्र की जाँच (Certificate Verification) | अप्लाइड कंप्यूटर स्कूल": "Certificate Verification | Applied Computer School (ACS)",
     "ACS के प्रमाण पत्र या करियर टेस्ट की सहेजी हुई रिपोर्ट का नंबर लिखकर उसकी सच्चाई जाँचिए।": "Type the number of an ACS certificate or a saved career test report to check whether it is genuine.",
@@ -41,6 +43,7 @@ module.exports = {
     "रिपोर्ट के सेक्टर विद्यार्थी के फ़ोन पर निकलते हैं।": "The sectors in the report are worked out on the student’s own phone.",
     "यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं है।": "It is a report of interests, not a proof of ability.",
     "⏳ 5 साल और बढ़ाना": "⏳ Extending by 5 more years",
+    "यह भुगतान 26 जनवरी 2027 से होगा।": "This payment will be possible from 26 January 2027.",
     "विद्यार्थी ₹1000 देकर जाँच की अवधि 5 साल बढ़ा सकता है।": "The student can extend the checking period by 5 years by paying ₹1000.",
     "मान्य तिथि से पहले दें, तो नए 5 साल पुरानी तिथि के आगे जुड़ते हैं।": "If paid before the valid-until date, the new 5 years are added after the old date.",
     "मान्य तिथि के बाद दें, तो देर का शुल्क अलग से लगता है।": "If paid after the valid-until date, a late fee is charged separately.",
@@ -49,7 +52,9 @@ module.exports = {
     "यह फ़ीस और देर का शुल्क वापस नहीं होते।": "This fee and the late fee are not refunded.",
     "यह काम विद्यार्थी अपने डैशबोर्ड (dashboard) से करता है।": "The student does this from their own dashboard.",
     "📥 अपना प्रमाण पत्र निकालना": "📥 Getting your own certificate",
-    "मान्य अवधि में प्रमाण पत्र डैशबोर्ड (dashboard) से मुफ़्त निकलता है।": "Within the valid period, the certificate can be downloaded free from the dashboard.",
+    "26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।": "Until 26 January 2027 the certificate is free.",
+    "उसके बाद पहले लिया प्रमाण पत्र दोबारा निकालने के लिए गोल्डन बैज चालू होना चाहिए।": "After that, to download a certificate taken earlier again, the golden badge must be active.",
+    "तब दोबारा ₹125 नहीं लगते।": "Then ₹125 is not charged again.",
     "इसके लिए लॉगिन (login) करके अपने कोर्स की तालिका खोलें।": "For this, log in and open your course table.",
     "🔑 डैशबोर्ड खोलें": "🔑 Open dashboard",
     "📮 दफ़्तर से लिखित जाँच": "📮 Written check from the office",
@@ -57,7 +62,7 @@ module.exports = {
     "इसकी फ़ीस हर अनुरोध पर ₹2000 है।": "The fee is ₹2000 for each request.",
     "यह मान्य तिथि के बाद भी हो सकती है।": "It can be done even after the valid-until date.",
     "इसका फ़ॉर्म इसी पन्ने पर जल्द जुड़ेगा।": "Its form will be added to this page soon.",
-    "आख़िरी बदलाव: 14 नवंबर 2026": "Last updated: 14 November 2026",
+    "आख़िरी बदलाव: 18 दिसंबर 2026": "Last updated: 18 December 2026",
     "🏠 होम": "🏠 Home",
     "💰 वापसी": "💰 Refunds",
     "📜 शर्तें": "📜 Terms",
@@ -80,6 +85,8 @@ module.exports = {
     "<b data-st=\"bad\">❌ यह नंबर सही रूप में नहीं है।</b><br>प्रमाण पत्र का नंबर ऐसा होता है: ACS-CC-2026-AB12CD<br>रिपोर्ट का नंबर ऐसा होता है: ACS-CR-2026-AB12CD": "<b data-st=\"bad\">❌ This number is not in the right form.</b><br>A certificate number looks like this: ACS-CC-2026-AB12CD<br>A report number looks like this: ACS-CR-2026-AB12CD",
     "<b data-st=\"needpct\">यह पुराने रूप का नंबर है।</b><br>ऊपर प्रमाण पत्र पर छपा प्रतिशत लिखकर दोबारा जाँचें दबाएँ।": "<b data-st=\"needpct\">This is an older type of number.</b><br>Type the percentage printed on the certificate above, then press Check again.",
     "<b data-st=\"notfound\">❌ इस जानकारी का कोई प्रमाण पत्र ACS के रिकॉर्ड में नहीं मिला।</b><br>नंबर": "<b data-st=\"notfound\">❌ No certificate with these details was found in the ACS records.</b><br>Check the number",
+    "<b data-st=\"refunded\">⛔ इस रिपोर्ट का ₹125 शुल्क वापस (refund) हो चुका है।</b><br>इसलिए यह रिपोर्ट अब ACS के रिकॉर्ड में मान्य नहीं है।<br>मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।": "<b data-st=\"refunded\">⛔ The ₹125 fee of this report has been refunded.</b><br>So this report is no longer valid in the ACS records.<br>For help, email info@ffgpmt.org with the payment receipt (transaction details).",
+    "<b data-st=\"refunded-course\">⛔ इस प्रमाण पत्र का ₹125 शुल्क वापस (refund) हो चुका है।</b><br>इसलिए यह प्रमाण पत्र अब ACS के रिकॉर्ड में मान्य नहीं है।<br>मदद के लिए भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल करें।": "<b data-st=\"refunded-course\">⛔ The ₹125 fee of this certificate has been refunded.</b><br>So this certificate is no longer valid in the ACS records.<br>For help, email info@ffgpmt.org with the payment receipt (transaction details).",
     " और प्रतिशत": " and the percentage",
     " दोबारा देखकर लिखें।": " and type again.",
     "<b data-st=\"expired-report\">⌛ इस रिपोर्ट की ऑनलाइन जाँच की अवधि ": "<b data-st=\"expired-report\">⌛ The online checking period of this report ended on ",
@@ -92,6 +99,10 @@ module.exports = {
     " तक": "",
     "<div style=\"margin:10px 0 2px;font-weight:800\">सबसे मज़बूत सेक्टर (स्कोर 100 में से)</div>": "<div style=\"margin:10px 0 2px;font-weight:800\">Strongest sectors (score out of 100)</div>",
     "<div style=\"margin-top:10px;color:#4a5a70\">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर विद्यार्थी के फ़ोन पर निकले थे; ACS ने रिपोर्ट इसी रूप में सहेजी है।</div>": "<div style=\"margin-top:10px;color:#4a5a70\">It is a report of interests, not a proof of ability.<br>These sectors were worked out on the student’s phone; ACS saved the report in this form.</div>",
+    /* (18-Dec-2026, server zip v1.14, ChatGPT joint audit of 19-Dec: S04 server scores, S05 a refund being checked) */
+    "<div style=\"margin-top:10px;color:#4a5a70\">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर और अंक ACS के server ने परीक्षा के जवाबों से गिने हैं।</div>": "<div style=\"margin-top:10px;color:#4a5a70\">This is a report of interests, not a proof of ability.<br>These sectors and scores were counted by the ACS server from the answers of the test.</div>",
+    "<b data-st=\"checking-course\">⏳ इस प्रमाण पत्र के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।": "<b data-st=\"checking-course\">⏳ A refund of the Rs 125 fee of this certificate is being checked.</b><br>Until the check is complete, it is not shown as valid. Please check again in a few days.",
+    "<b data-st=\"checking-report\">⏳ इस रिपोर्ट के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।": "<b data-st=\"checking-report\">⏳ A refund of the Rs 125 fee of this report is being checked.</b><br>Until the check is complete, it is not shown as valid. Please check again in a few days.",
     "<b data-st=\"expired\">⌛ इस प्रमाण पत्र की ऑनलाइन जाँच की अवधि ": "<b data-st=\"expired\">⌛ The online checking period of this certificate ended on ",
     " को पूरी हो चुकी है।</b><br>इसका मतलब यह नहीं कि प्रमाण पत्र नक़ली है।<br>विद्यार्थी अपने डैशबोर्ड से यह अवधि 5 साल बढ़ा सकता है।<br>मान्य तिथि निकल चुकी है, इसलिए ₹1000 के साथ देर का शुल्क भी लगेगा।<br>देर का शुल्क: 1 साल तक की देर पर ₹500, उससे ज़्यादा देर पर ₹1000।<br>दफ़्तर से लिखित जाँच भी हो सकती है।": ".</b><br>This does not mean the certificate is fake.<br>The student can extend this period by 5 years from their dashboard.<br>The valid-until date has passed, so a late fee is charged along with ₹1000.<br>Late fee: ₹500 for a delay of up to 1 year, ₹1000 for a longer delay.<br>A written check from the office is also possible.",
     "<b data-st=\"valid\" style=\"color:#2E7D32;font-size:20px\">✅ यह प्रमाण पत्र असली है।</b>": "<b data-st=\"valid\" style=\"color:#2E7D32;font-size:20px\">✅ This certificate is genuine.</b>",

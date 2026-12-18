@@ -143,7 +143,7 @@ function heroBlock() {
     '<h1 style="color:#fff;margin:0 0 6px;line-height:1.35">' + esc(HERO_TITLE) + '</h1>\n' +
     '<p style="font-size:17px;color:#cfe0f5;margin:0 0 10px">' + esc(HERO_EN) + '</p>\n' +
     '<p style="font-size:19px;color:#eaf2fc;margin:0 0 12px">' + N("पंक्चर से इंजन तक, पेट्रोल बाइक से EV तक: मोटरसाइकिल और स्कूटर की मरम्मत व सर्विसिंग सीखकर कमाना, फिर अपना वर्कशॉप खोलना। सुरक्षा, औज़ार, इंजन, क्लच-गियर, ब्रेक, बिजली, EV बैटरी, ग्राहक से बात और धंधे का हिसाब, कक्षा-6 की हिंदी में।") + '</p>\n' +
-    chip("📖 " + TOTAL + N(" पाठ: पूरी तरह मुफ़्त")) + chip(N("📝 120-प्रश्न online परीक्षा: बैज में मुफ़्त, नहीं तो ₹100")) + chip(N("📜 प्रमाणपत्र ₹125: मर्ज़ी हो तो")) + "\n" +
+    chip("📖 " + TOTAL + N(" पाठ: पूरी तरह मुफ़्त")) + chip(N("📝 120-प्रश्न online परीक्षा: मुफ़्त (ईमेल से रजिस्ट्रेशन)")) + chip(N("📜 प्रमाणपत्र ₹125: गोल्डन बैज के साथ")) + "\n" +
     '<p style="margin:18px 0 0">\n' +
     '<a href="' + FIRST + '" style="display:inline-block;background:#F9A825;color:#0B1F3A;font-weight:bold;font-size:20px;border-radius:10px;padding:13px 22px;text-decoration:none;margin:0 10px 10px 0">' + N("🚀 पाठ-1 से पढ़ना शुरू करो") + '</a>\n' +
     '<a href="#twv-fees" style="display:inline-block;background:transparent;color:#fff;border:2px solid #fff;font-size:18px;border-radius:10px;padding:11px 18px;text-decoration:none;margin:0 0 10px">' + N("💰 फ़ीस चार्ट देखो") + '</a></p>\n' +
@@ -191,13 +191,13 @@ function certFeeBlock() {
     '<table style="width:100%;border-collapse:collapse;font-size:17px">\n' +
     '<tr style="background:#0B1F3A;color:#fff"><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">' + N("क्या") + '</th><th style="padding:10px;border:1px solid #c9d4e4;text-align:left">' + N("फ़ीस") + '</th></tr>\n' +
     "<tr><td " + td + ">" + N("सभी " + TOTAL + " पाठ online पढ़ना + हर पाठ के 5 अभ्यास-सवाल") + "</td><td " + td + ">" + N("<b>₹0: पूरी तरह मुफ़्त</b>, बिना login भी") + "</td></tr>\n" +
-    "<tr><td " + td + ">" + N("ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)") + "</td><td " + td + ">" + N("<b>बैज हो तो ₹0</b> (विद्यार्थी का गोल्डन बैज या नौकरी-इच्छुक का हरा बैज)।<br><b>बैज न हो तो ₹100</b> प्रति परीक्षा। (") +
+    "<tr><td " + td + ">" + N("ऑनलाइन परीक्षा (120 प्रश्न; एक दिन में 2 परीक्षाएँ तक)") + "</td><td " + td + ">" + N("<b>₹0: सबके लिए मुफ़्त</b>। बस ईमेल से रजिस्ट्रेशन चाहिए। (") +
       '<a href="/dashboard/" style="color:#1565C0;font-weight:700;text-decoration:underline">' + N("ACS-ID से login") + "</a>" + N(" करके)") + "</td></tr>\n" +
-    "<tr><td " + td + ">" + N("डिजिटल प्रमाणपत्र-PDF (") + esc(CERT_HI) + N(", QR-जाँच सहित), परीक्षा पास करने के बाद") + "</td><td " + td + ">" + N("<b>₹125</b>: मर्ज़ी हो तो लें। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए ") +
+    "<tr><td " + td + ">" + N("डिजिटल प्रमाणपत्र-PDF (") + esc(CERT_HI) + N(", QR-जाँच सहित), परीक्षा पास करने के बाद") + "</td><td " + td + ">" + N("<b>₹125</b>: मर्ज़ी हो तो लें। इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है। न लें, तो भी पढ़ाई मुफ़्त रहती है।<br><b>रजिस्ट्रेशन ज़रूरी है।</b> रजिस्ट्रेशन के लिए ") +
       '<a href="/join.html" style="display:inline-block;margin-top:6px;background:#2E7D32;color:#fff;font-weight:700;border-radius:8px;padding:7px 14px;text-decoration:none">' + N("📝 यहाँ क्लिक / टच करें") + "</a></td></tr>\n" +
     "<tr><td " + td + ">" + N("केंद्र पर offline प्रशिक्षण (practical)") + "</td><td " + td + ">" + N("Paid: राशि केंद्र की सूचना से (ACS-न्यूनतम नियम लागू)") + "</td></tr>\n" +
     "</table>\n" +
-    '<p style="font-size:16px">' + N("नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा तीन जगह लगता है: बिना बैज परीक्षा देने पर (₹100 प्रति परीक्षा), प्रमाणपत्र-PDF लेने पर (₹125), और केंद्र की सेवा लेने पर।") + "</p>\n" +
+    '<p style="font-size:16px">' + N("नियम सीधा है: <b>पढ़ना सबके लिए मुफ़्त</b>। पैसा दो जगह लगता है: प्रमाणपत्र-PDF लेने पर (₹125; इसके लिए सक्रिय गोल्डन बैज चाहिए, और प्रमाणपत्र 5 साल मान्य रहता है), और केंद्र की सेवा लेने पर। परीक्षा मुफ़्त है, बस ईमेल से रजिस्ट्रेशन चाहिए।") + "</p>\n" +
     "</section>\n\n";
 }
 /* नए हिस्सों की अपनी जाँच (fail = कुछ नहीं लिखा जाता) */

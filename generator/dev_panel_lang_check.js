@@ -1,5 +1,9 @@
 #!/usr/bin/env node
 /* ============================================================
+   (17-Dec-2026, join-login-bhasha v1.2 के साथ): join में विद्यार्थी / नौकरी-इच्छुक / उद्यमी चुनते ही पन्ना Google वाला हो जाता है
+     (Founder 06-Dec: इनका रजिस्ट्रेशन सिर्फ़ Google से)। इसलिए इन तीनों की ईमेल-फ़ॉर्म वाली दौड़ें नहीं चलतीं; नई जाँच JL
+     (इस भाषा और English में: चुनते ही Google वाला पन्ना, भूमिका ख़ाली, नियम-फ़ाइल नहीं)। JF (ख) और (घ) अब विद्यार्थी की
+     जगह शिक्षक से; JF (ख-2) (विद्यार्थी का अपनी-भाषा वाला नियम-पत्र join में) अब join में हो ही नहीं सकता, इसलिए बंद।
    (09-Dec-2026, नेपाली ने-5): देवनागरी भाषा में "हिंदी नाम बचा?" का निशान पूरा हिंदी नाम "धान/चावल" है, अकेला "धान" नहीं
      (नेपाली में "धान" अपना शब्द है: उद्यम 1 = "धान/चामल")। बाक़ी भाषाओं में अक्षर-अक्षर पहले जैसा।
    (09-Dec-2026, मराठी म-6): पहली देवनागरी लिपि वाली पैनल-भाषा (मराठी)। उसमें "देवनागरी बची?" की हर जाँच का अर्थ "हिंदी बची?"
@@ -249,9 +253,9 @@ async function loginSuite() {
   let c = await OPEN({ ls: LS(), expect: LG, handlers: Object.assign({}, H) });
   const $ = id => c.d.getElementById(id);
   ck("L0 " + LG + " सक्रिय, html lang=" + LG + ", body class " + LG, c.w.ACS_PANEL_I18N.active && c.w.ACS_PANEL_I18N.lang() === LG && c.d.documentElement.getAttribute("lang") === LG && c.d.body.classList.contains(LG) && !c.d.body.classList.contains("hi"));
-  { const bt = k => ((c.d.querySelector('#acsPanelLangBar button[data-plang="' + k + '"]') || {}).textContent || "").trim();
+  { const bt = k => ((c.d.querySelector('#acsPanelLangBar option[data-plang="' + k + '"]') || {}).textContent || "").trim();
     const nm = c.w.ACS_PANEL_I18N.langs.find(x => x[0] === LG);
-    ck("L0 भाषा-पट्टी: हिंदी, English और " + LG + " के बटन; " + LG + " दबा हुआ; नाम तीनों रूप में", !!c.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"][aria-pressed="true"]') && bt("hi") === "हिन्दी · Hindi" && bt("en") === "अंग्रेज़ी · English" && bt(LG) === nm.slice(1).filter((x, i, A) => A.indexOf(x) === i).join(" · "), bt("hi") + " | " + bt("en") + " | " + bt(LG));
+    ck("L0 भाषा-पट्टी: हिंदी, English और " + LG + " के बटन; " + LG + " दबा हुआ; नाम तीनों रूप में", !!c.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"][aria-pressed="true"]') && bt("hi") === "हिन्दी · Hindi" && bt("en") === "अंग्रेज़ी · English" && bt(LG) === nm.slice(1).filter((x, i, A) => A.indexOf(x) === i).join(" · "), bt("hi") + " | " + bt("en") + " | " + bt(LG));
     const dn = c.d.getElementById("acsPanelDraft");
     ck("L0 भाषा-पट्टी के नीचे AI-मसौदा की सूचना, उसी भाषा में", !!dn && own(dn.textContent) && !DEV.test(dn.textContent), dn && dn.textContent); }
   clean(c, "L1 लॉगिन पहला दृश्य (सब चरण, छिपे भी)");
@@ -353,23 +357,23 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   ck("L10 menu: होम की कड़ी इस भाषा के अपने होम पर (" + (OWNP["/en/"] || "पन्ना नहीं") + ")", !OWNP["/en/"] || (homes.length > 0 && homes.every(a => a.getAttribute("href") === OWNP["/en/"])), homes.map(a => a.getAttribute("href")).join(","));
   { const bad = Object.keys(OWNP).filter(k => !/^\/en\//.test(k) || OWNP[k].indexOf("/" + LG + "/") !== 0 || !fs.existsSync(path.join(ROOT, OWNP[k].replace(/\/$/, "/index.html"))));
     ck("L10 पैक का \"अपने पन्ने\" खाना: हर पता /en/ से /" + LG + "/ पर, और वह पन्ना repo में मौजूद (" + Object.keys(OWNP).length + ")", bad.length === 0, bad.join(",")); }
-  { click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  { click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
     ck("L10 हिंदी पर लौटने पर menu की कड़ियाँ मूल पते पर", mis.every(a => !/^\/en\//.test(a.getAttribute("href"))) && homes.every(a => a.getAttribute("href") === "/"), mis.concat(homes).map(a => a.getAttribute("href")).join(",")); }
   c.dom.window.close();
   /* LS भाषा बदलना */
   const hA = await OPEN({});
   c = await OPEN({ ls: LS(), expect: LG });
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
   ck("LS1 " + LG + " → हिंदी: पन्ना बिल्कुल ताज़ा हिंदी जैसा", bodyText(c) === bodyText(hA) && c.d.title === hA.d.title && !c.d.getElementById("acsPanelDraft"));
   ck("LS2 हिंदी चुनना याद रहा", c.w.localStorage.getItem("acs_dash_lang") === "hi" && c.d.documentElement.getAttribute("lang") === "hi" && c.d.body.classList.contains("hi") && !c.d.body.classList.contains(LG));
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.active); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.active); await settle(c);
   clean(c, "LS3 हिंदी → " + LG + " दोबारा");
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="en"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === "en"); await settle(c); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === "en"); await settle(c); await settle(c);
   { const L = leaks(c); ck("LS4 " + LG + " → English: देवनागरी शून्य, इस भाषा की लिपि का एक भी अक्षर नहीं बचा, AI-मसौदा की सूचना हटी", L.length === 0 && !(DVL ? /[\u0900-\u097F]/.test(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "")) : own(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, ""))) && !c.d.getElementById("acsPanelDraft") && c.d.body.classList.contains("en") && !c.d.body.classList.contains(LG), L.slice(0, 4).join(" ‖ ") + " · " + ((bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "").match(/.{0,60}[\u0900-\u097F].{0,40}/) || [""])[0]) + " · draft=" + !!c.d.getElementById("acsPanelDraft") + " cls=" + c.d.body.className); }
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === LG); await settle(c); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === LG); await settle(c); await settle(c);
   clean(c, "LS5 English → " + LG);
   ck("LS5 English → " + LG + ": body class और html lang ठीक, सूचना वापस", c.d.body.classList.contains(LG) && !c.d.body.classList.contains("en") && c.d.documentElement.getAttribute("lang") === LG && !!c.d.getElementById("acsPanelDraft"));
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c);
   ck("LS6 तीन भाषाओं से घूमकर हिंदी पर: बिल्कुल ताज़ा हिंदी", bodyText(c) === bodyText(hA) && c.d.title === hA.d.title);
   noErr(c, "LS"); c.dom.window.close(); hA.dom.window.close();
   /* LU साइट का 🌐 बटन, LQ ?lang= */
@@ -405,7 +409,7 @@ async function guideSuite() {
   ck("G2 आवेदन-बटन की कड़ी वही (भाषा रजिस्ट्रेशन में अपने-आप)", c.d.querySelector("#acc-teacher a.applyBtn").getAttribute("href") === "/join.html?role=teacher");
   noErr(c, "G1-G2");
   const hA = await OPEN({});
-  click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c); await settle(c);
+  click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c); await settle(c);
   const hO = await OPEN({}); for (const k of MX.cards.map(x => x.key)) { click(hO, hO.d.querySelector("#acc-" + k + " .acc-head")); await settle(hO); } click(hO, hO.d.querySelector("#acc-student .acc-head")); await settle(hO); await settle(hO);
   ck("G3 गाइड " + LG + " → हिंदी: बिल्कुल ताज़ा हिंदी जैसा (खुले खंड, कड़ियाँ, सूचनाएँ)", bodyText(c) === bodyText(hO) && c.d.title === hA.d.title);
   [c, hA, hO].forEach(x => x.dom.window.close());
@@ -491,9 +495,25 @@ async function joinFull(rl, mode, extra) {
 async function joinSuite() {
   const PICK = (process.env.ACS_ROLES || "").split(",").filter(Boolean);
   let roles = roleList(); if (PICK.length) roles = roles.filter(r => PICK.indexOf(r.key) > -1);
+  /* (17-Dec-2026) सीखने वाली तीन भूमिकाएँ: सिर्फ़ Google से (JL) */
+  const LEARN = roles.filter(r => /^(student|jobseeker|entrepreneur)$/.test(r.key));
+  roles = roles.filter(r => !/^(student|jobseeker|entrepreneur)$/.test(r.key));
+  for (const lr of LEARN) for (const md of [LG, "en"]) {
+    const c = await openPage("join.html", { ls: md === "en" ? { acs_dash_lang: "en" } : LS(), expect: md, handlers: Object.assign({}, HJ) });
+    const tg = "JL[" + md + "] " + lr.key;
+    await joinStep1(c, {}); await joinOtp(c);
+    if (ck(tg + " : OTP के बाद चरण-2", c.d.getElementById("panel2").classList.contains("active"))) {
+      const before = c.fetched.length, tops = MX.cards.filter(x => !x.parent), tiles = Array.from(c.d.querySelectorAll("#roleGrid .role-card"));
+      click(c, tiles[tops.findIndex(x => x.key === lr.key)]); await settle(c); await settle(c);
+      const rf = c.fetched.slice(before).some(x => /rules-consent/.test(x));
+      ck(tg + " : चुनते ही Google वाला पन्ना (gj-mode), भूमिका ख़ाली, नियम-फ़ाइल नहीं लदी", c.d.body.classList.contains("gj-mode") && c.d.getElementById("roleSel").value === "" && !rf,
+        "gj-mode " + c.d.body.classList.contains("gj-mode") + ", role \"" + c.d.getElementById("roleSel").value + "\", rules " + rf);
+      if (md === LG) clean(c, tg + " : Google वाला पन्ना");
+    }
+    noErr(c, tg); c.dom.window.close();
+  }
   if (roles.some(r => r.key === "zm")) roles.push({ key: "zm", team: "zm", country: "np", state: "_country" });
   const runs = roles.map(r => ({ rl: r, extra: {} }));
-  if (!PICK.length || PICK.indexOf("student") > -1) runs.push({ rl: { key: "student" }, extra: { minor: true } });
   let first = true, same = 0;
   for (const run of runs) {
     const a = await joinFull(run.rl, LG, Object.assign({ first }, run.extra)); first = false;
@@ -517,9 +537,9 @@ async function joinSuite() {
     noErr(c, "JE"); c.dom.window.close();
     /* भाषा बदलना: भरा फ़ॉर्म सुरक्षित, हिंदी पर लौटना = ताज़ा हिंदी */
     const h = await openPage("join.html", {}), k = await openPage("join.html", { ls: LS(), expect: LG });
-    click(k, k.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(k);
+    click(k, k.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(k);
     ck("JH रजिस्ट्रेशन " + LG + " → हिंदी: पन्ना बिल्कुल ताज़ा हिंदी जैसा", bodyText(k) === bodyText(h) && k.d.title === h.d.title);
-    typeIn(k, k.d.getElementById("nameRoman"), "RAM KUMAR"); click(k, k.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(k, () => k.w.ACS_PANEL_I18N.active); await settle(k);
+    typeIn(k, k.d.getElementById("nameRoman"), "RAM KUMAR"); click(k, k.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(k, () => k.w.ACS_PANEL_I18N.active); await settle(k);
     ck("JH भाषा बदलने पर भरा हुआ खाना सुरक्षित", k.d.getElementById("nameRoman").value === "RAM KUMAR"); clean(k, "JH हिंदी → " + LG);
     [h, k].forEach(x => x.dom.window.close());
     /* JF (v1.3, ऑडिट की शर्त 16-Nov-2026) इस भाषा का और English का नियम-पत्र, दोनों न मिलें या बासी हों: हिंदी नियम पन्ने के भीतर नहीं दिखते।
@@ -552,20 +572,22 @@ async function joinSuite() {
       ck("JF दोबारा कोशिश, फ़ाइल अब भी नहीं: रुकावट बनी रही, हिंदी नहीं आई", !!k0.d.getElementById("rulesBlocked") && k0.d.querySelectorAll("#rulesContainer .rule").length === 0 && !DEV.test(k0.d.getElementById("rulesContainer").textContent) && k0.fetched.filter(p => p === "/en/rules-consent-counselor.html").length === 2);
       noErr(k0, "JF (क)"); k0.dom.window.close();
       /* (ख) अनुवाद वाले नियम-पत्र बासी; दोबारा कोशिश पर ठीक → इस भाषा का नियम-पत्र (वह न बना हो, तो English का), consent_language वही */
+      /* (17-Dec-2026) विद्यार्थी अब join में नहीं (सिर्फ़ Google): यही जाँच शिक्षक के नियम-पत्र से */
+      const TRL = roleList().find(r => r.key === "teacher") || { key: "teacher" }, TF = R.ruleFileFor("teacher");
       k0 = await openPage("join.html", { ls: LS(), expect: LG, handlers: Object.assign({}, HJ),
-        rewrite: RMISS(LF).reduce((m, p) => (m[p] = t => bad ? STALE(t) : t, m), {}) });
-      await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, { key: "student" }); await settle(k0);
-      await blocked(k0, "JF अनुवाद वाले learner-नियम पुराने संस्करण के", "rules-consent-learner.html");
+        rewrite: RMISS(TF).reduce((m, p) => (m[p] = t => bad ? t.replace(/<b>Version: [0-9.]+/, "<b>Version: 0.9") : t, m), {}) });   /* शिक्षक-पत्र का संस्करण जो भी हो, उससे पुराना */
+      await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, TRL); await settle(k0);
+      await blocked(k0, "JF अनुवाद वाले शिक्षक-नियम पुराने संस्करण के", TF);
       bad = false; click(k0, k0.d.getElementById("rulesRetryBtn")); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 15); await settle(k0);
-      ck("JF दोबारा कोशिश (अब फ़ाइल ठीक): " + (OWNR(LF) ? "इस भाषा का" : "English") + " नियम-पत्र दिखा, रुकावट हटी, ऊपर क़ानूनी पंक्ति", !k0.d.getElementById("rulesBlocked") && k0.d.querySelectorAll("#rulesContainer .rule").length > 15 && !!k0.d.getElementById("rulesLegalNote") &&
-        TOPOK(k0, LF) && !DEV.test(k0.d.getElementById("rulesContainer").textContent));
+      ck("JF दोबारा कोशिश (अब फ़ाइल ठीक): " + (OWNR(TF) ? "इस भाषा का" : "English") + " नियम-पत्र दिखा, रुकावट हटी, ऊपर क़ानूनी पंक्ति", !k0.d.getElementById("rulesBlocked") && k0.d.querySelectorAll("#rulesContainer .rule").length > 15 && !!k0.d.getElementById("rulesLegalNote") &&
+        TOPOK(k0, TF) && !DEV.test(k0.d.getElementById("rulesContainer").textContent));
       ck("JF उसके बाद सब नियम स्वीकार → चरण-3", await joinRules(k0) && k0.d.getElementById("panel3").classList.contains("active"));
-      await joinStep3(k0, { key: "student" }, false); click(k0, k0.d.getElementById("toStep4Btn")); await settle(k0);
+      await joinStep3(k0, TRL, false); click(k0, k0.d.getElementById("toStep4Btn")); await settle(k0);
       click(k0, k0.d.getElementById("submitBtn")); await waitFor(k0, () => k0.calls.some(x => x.name === "submitRegistration")); await settle(k0);
       const sp = k0.calls.filter(x => x.name === "submitRegistration").pop();
-      ck("JF तब consent_language = " + RLG(LF) + " और संस्करण 1.3 (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === RLG(LF) && sp.data.consent_rules_version === "1.3", JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
+      ck("JF तब consent_language = " + RLG(TF) + " और संस्करण (जो पत्र सचमुच दिखा)", !!sp && sp.data.consent_language === RLG(TF) && sp.data.consent_rules_version === ((/<b>Version: ([0-9.]+)/.exec(rd(TF)) || [])[1] || "1.3"), JSON.stringify(sp && { l: sp.data.consent_language, v: sp.data.consent_rules_version }));
       noErr(k0, "JF (ख)"); k0.dom.window.close();
-      if (OWNR(LF)) for (const [tg, o] of [["ग़ायब (404)", { missing: ["/" + LG + "/" + LF] }], ["पुराने संस्करण का", { rewrite: { ["/" + LG + "/" + LF]: STALE } }]]) {
+      if (false && OWNR(LF)) for (const [tg, o] of   /* (17-Dec-2026) बंद: विद्यार्थी का अपनी-भाषा वाला नियम-पत्र join में अब नहीं खुलता (सिर्फ़ Google) */ [["ग़ायब (404)", { missing: ["/" + LG + "/" + LF] }], ["पुराने संस्करण का", { rewrite: { ["/" + LG + "/" + LF]: STALE } }]]) {
         /* (ख-2, v1.4) सिर्फ़ इस भाषा का पत्र न मिले या बासी हो, English का ठीक हो: English नियम-पत्र + इसी भाषा में सूचना; consent_language = en (सच: English पत्र दिखा) */
         k0 = await openPage("join.html", Object.assign({ ls: LS(), expect: LG, handlers: Object.assign({}, HJ) }, o));
         await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, { key: "student" }); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 15); await settle(k0);
@@ -581,15 +603,15 @@ async function joinSuite() {
       /* (ग) रुकावट में भाषा हिंदी कर दें: हिंदी नियम सामान्य रूप से; वापस इस भाषा में: फिर रुकावट (हिंदी नहीं) */
       k0 = await openPage("join.html", { ls: LS(), expect: LG, handlers: Object.assign({}, HJ), missing: RMISS("rules-consent-counselor.html") });
       await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, { key: "counselor" }); await settle(k0);
-      click(k0, k0.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 20); await settle(k0);
+      click(k0, k0.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 20); await settle(k0);
       ck("JF रुकावट से हिंदी पर: हिंदी नियम सामान्य रूप से दिखे", !k0.d.getElementById("rulesBlocked") && k0.d.querySelectorAll("#rulesContainer .rule").length > 20);
-      click(k0, k0.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(k0, () => !!k0.d.getElementById("rulesBlocked")); await settle(k0); await settle(k0);
+      click(k0, k0.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(k0, () => !!k0.d.getElementById("rulesBlocked")); await settle(k0); await settle(k0);
       ck("JF वापस " + LG + " पर: फिर रुकावट, हिंदी नियम हट गए", !!k0.d.getElementById("rulesBlocked") && k0.d.querySelectorAll("#rulesContainer .rule").length === 0 && !DEV.test(k0.d.getElementById("rulesContainer").textContent));
       clean(k0, "JF वापस " + LG + " पर : पूरा पन्ना");
       noErr(k0, "JF (ग)"); k0.dom.window.close();
       /* (घ) एक भूमिका के नियम स्वीकार कर चुके हों, फिर ऐसी भूमिका चुनें जिसका पत्र नहीं खुलता: पुरानी सहमति साथ नहीं आती */
       k0 = await openPage("join.html", { ls: LS(), expect: LG, handlers: Object.assign({}, HJ), missing: RMISS("rules-consent-counselor.html") });
-      await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, { key: "student" }); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 15); await settle(k0);
+      await joinStep1(k0, {}); await joinOtp(k0); await joinRole(k0, roleList().find(r => r.key === "teacher") || { key: "teacher" }); await waitFor(k0, () => k0.d.querySelectorAll("#rulesContainer .rule").length > 15); await settle(k0);
       { const $ = id => k0.d.getElementById(id), bulk = $("bulkConsentChk");
         if (bulk) { bulk.checked = true; bulk.dispatchEvent(new k0.w.Event("change")); } else k0.d.querySelectorAll("#rulesContainer .rule input[type=checkbox]").forEach(b => { b.checked = true; b.dispatchEvent(new k0.w.Event("change")); });
         await settle(k0); if (!$("finalChk").checked) { $("finalChk").checked = true; $("finalChk").dispatchEvent(new k0.w.Event("change")); } await settle(k0);
@@ -602,7 +624,7 @@ async function joinSuite() {
     }
     /* JL (v1.3) चरण-2 पर भाषा बदलना: हिंदी में लोड हुए नियम इस भाषा के पैनल में पन्ने के भीतर नहीं रहते (English पत्र से दोबारा लोड, टिक हटते हैं) */
     { const k9 = await openPage("join.html", { handlers: Object.assign({}, HJ) }), $ = id => k9.d.getElementById(id), RC = () => $("rulesContainer");
-      const BTN = l => k9.d.querySelector('#acsPanelLangBar button[data-plang="' + l + '"]');
+      const BTN = l => k9.d.querySelector('#acsPanelLangBar option[data-plang="' + l + '"]');
       await joinStep1(k9, {}); await joinOtp(k9); await joinRole(k9, { key: "counselor" }); await waitFor(k9, () => RC().querySelectorAll(".rule").length > 20); await settle(k9);
       const nHi = RC().querySelectorAll(".rule input[type=checkbox]:not(#bulkConsentChk)").length;
       RC().querySelectorAll(".rule input[type=checkbox]").forEach(b => { b.checked = true; b.dispatchEvent(new k9.w.Event("change")); }); await settle(k9);
@@ -805,7 +827,7 @@ async function dashSuite() {
       ck("D student : करियर टेस्ट की कड़ियाँ (" + ap.length + ") इसी भाषा के टेस्ट-पन्ने पर (" + (want || "पन्ना नहीं: English") + "), लौटने का पता साथ", ap.length > 0 && ap.every(x => x.indexOf(want || "/en/aptitude-test.html") === 0) && ap.some(x => /\?back=/.test(x)), ap.join(" , "));
       const rest = x => x.filter(y => !/wa\.me|aptitude-test\.html/.test(y));
       ck("D student : बाक़ी काग़ज़-कड़ियाँ ठीक वही जो English पैनल में", JSON.stringify(rest(hk)) === JSON.stringify(rest(hh)), firstDiff(rest(hk), rest(hh)));
-      click(k, k.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(k); await settle(k);
+      click(k, k.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(k); await settle(k);
       { const back = docLinks(k).map(a => a.getAttribute("href")), h0 = await openDoc(f, "hi"), hi0 = docLinks(h0).map(a => a.getAttribute("href")); h0.dom.window.close();
         ck("D student : हिंदी पर लौटने पर सब काग़ज़-कड़ियाँ हिंदी वाली (सीधे हिंदी में खोले पन्ने जैसी)", JSON.stringify(back) === JSON.stringify(hi0), firstDiff(back, hi0)); }
       if (DC) { /* (v1.5) हिंदी पर लौटने पर: रिपोर्ट की पंक्ति, छपाई और प्रमाणपत्र फिर हिंदी वाले */
@@ -813,7 +835,7 @@ async function dashSuite() {
         const okC = await certClick(k), tB = k.canvasText.map(z => z.t);
         ck("D student : हिंदी पर लौटने पर रिपोर्ट की पंक्ति, छपाई और प्रमाणपत्र फिर हिंदी वाले (इस भाषा का अक्षर नहीं)", !!noEl && /रिपोर्ट नंबर: ACS-R-2026-0007/.test(noEl.textContent) && !ownL(noEl.textContent) && k.printed.length === 1 && /रिपोर्ट नंबर: ACS-R-2026-0007/.test(k.printed[0]) && !ownL(k.printed[0]) &&
           okC && tB.indexOf("प्रमाणित किया जाता है कि") > -1 && !tB.some(ownL), (noEl && noEl.textContent) + " | " + (k.printed[0] || "").slice(0, 80) + " | " + tB.filter(ownL).slice(0, 2).join(","));
-        click(k, k.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(k, () => k.w.ACS_PANEL_I18N.active && k.w.ACS_PANEL_I18N.lang() === LG, 3000); await settle(k); await settle(k);
+        click(k, k.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(k, () => k.w.ACS_PANEL_I18N.active && k.w.ACS_PANEL_I18N.lang() === LG, 3000); await settle(k); await settle(k);
         const noEl2 = k.d.getElementById("apt-old-no");
         ck("D student : फिर इस भाषा पर: रिपोर्ट की पंक्ति फिर इसी भाषा में", !!noEl2 && own(noEl2.textContent) && !DEV.test(noEl2.textContent), noEl2 && noEl2.textContent);
         /* server का जवाब देर से आए: तब रिपोर्ट का खाना भाषा चालू होने के बाद बनता है (असली फ़ोन पर यही आम क्रम है)। पंक्ति तब भी इसी भाषा में; अवधि पूरी हो चुकी हो, तो उसी का साँचा */
@@ -834,7 +856,7 @@ async function dashSuite() {
       const c = await openDash(f, "base", LG); await openAll(c);
       const as = Array.from(c.d.querySelectorAll('a[data-href-en*="rules-consent"]'));
       ck("D " + f.split("/")[1] + " : नियम-पत्र की कड़ी इस भाषा के पत्र पर (वह न बना हो, तो English पत्र पर) (" + as.length + ")", as.length > 0 && as.every(a => { const m = /^\/en\/(rules-consent-[a-z-]+\.html)$/.exec(a.getAttribute("data-href-en") || ""); return !!m && a.getAttribute("href") === "/" + RLG(m[1]) + "/" + m[1]; }), as.map(a => a.getAttribute("href")).join(","));
-      click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c); await settle(c);
+      click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c); await settle(c);
       ck("D " + f.split("/")[1] + " : हिंदी पर लौटने पर नियम-पत्र की कड़ी हिंदी पत्र पर", as.length > 0 && as.every(a => /^\/rules-consent-/.test(a.getAttribute("href"))), as.map(a => a.getAttribute("href")).join(","));
       c.dom.window.close();
     } catch (e) { ck(f + " : नियम-कड़ी जाँच चली", false, String(e && e.stack || e).slice(0, 300)); }
@@ -864,7 +886,7 @@ async function dashSuite() {
       c.dialogs.length = 0; SM.forEach(m => c.w.alert("काम पूरा नहीं हुआ: " + fill(m)));
       const dl = c.dialogs.filter(x => DEV.test(x));
       ck(tag + " : server के संदेश संदेश-डिब्बे में " + LG + " (" + c.dialogs.length + ")", c.dialogs.length === SM.length && dl.length === 0, dl.slice(0, 3).join(" ‖ "));
-      click(c, c.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(c); await settle(c);
+      click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(c); await settle(c);
       const back = Array.from(box.children).map(p => p.textContent);
       ck(tag + " : हिंदी पर लौटने पर server के संदेश मूल हिंदी में", back.length === want.length && back.every((t, i) => t === want[i]), back.filter((t, i) => t !== want[i]).slice(0, 3).join(" ‖ "));
       c.dom.window.close();
@@ -876,13 +898,13 @@ async function dashSuite() {
       const tag = "D " + f.split("/")[1];
       const hA = await openDash(f, "data", "hi"); await openAll(hA);
       const e = await openDash(f, "data", LG); await openAll(e);
-      click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="en"]')); await waitFor(e, () => e.w.ACS_PANEL_I18N.lang() === "en"); await settle(e); await settle(e); await settle(e);
+      click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(e, () => e.w.ACS_PANEL_I18N.lang() === "en"); await settle(e); await settle(e); await settle(e);
       [NAME_HI, "सीता देवी"].forEach(v => { e.userVals.add(v); e.userVals.add(v.trim()[0]); });
       [HU.bnr, HU.cls, HU.bnrNew, HU.bnrWhy].forEach(v => e.userVals.add(v));
       { const L = leaks(e); ck(tag + " : " + LG + " → English: देवनागरी शून्य", L.length === 0, L.slice(0, 5).join(" ‖ ")); }
-      click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="' + LG + '"]')); await waitFor(e, () => e.w.ACS_PANEL_I18N.lang() === LG); await settle(e); await settle(e); await settle(e);
+      click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(e, () => e.w.ACS_PANEL_I18N.lang() === LG); await settle(e); await settle(e); await settle(e);
       clean(e, tag + " : English → " + LG);
-      click(e, e.d.querySelector('#acsPanelLangBar button[data-plang="hi"]')); await settle(e); await settle(e);
+      click(e, e.d.querySelector('#acsPanelLangBar option[data-plang="hi"]')); await settle(e); await settle(e);
       const bE = bodyText(e), bH = bodyText(hA); let di = 0; while (di < bE.length && bE[di] === bH[di]) di++;
       ck(tag + " : " + LG + " → English → " + LG + " → हिंदी = बिल्कुल ताज़ा हिंदी", bE === bH && e.d.title === hA.d.title, "पहला फ़र्क़: …" + bE.slice(Math.max(0, di - 120), di + 160) + "…  ‖  …" + bH.slice(Math.max(0, di - 120), di + 160) + "…");
       [hA, e].forEach(x => x.dom.window.close());

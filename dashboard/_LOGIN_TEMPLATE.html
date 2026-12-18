@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
+<script>/* (17-Dec-2026) Google से लौटने पर तेज़: server और Firebase से जुड़ाव पहले ही तैयार */
+try{ if(/[?&]go=1/.test(location.search)){ ['https://www.gstatic.com','https://us-central1-acslearn-platform.cloudfunctions.net','https://identitytoolkit.googleapis.com','https://securetoken.googleapis.com'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
+  ['/assets/google-join.js','/assets/rules-gate.js'].forEach(function(h){ var l=document.createElement('link'); l.rel='modulepreload'; l.href=h; document.head.appendChild(l); }); } }catch(e){}
+</script>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title id="pg-title">ACS Login — Applied Computer School</title>
@@ -626,7 +630,7 @@ async function finishLogin(role,email,errBox,code){
       }
     }catch(e){}
   }
-  setTimeout(()=>{ location.href = url; }, 1200);
+  location.href = url;   /* (17-Dec-2026) 1.2 सेकंड का तय इंतज़ार हटा: लॉगिन होते ही सीधे पैनल */
 }
 </script>
 

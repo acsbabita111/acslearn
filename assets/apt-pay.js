@@ -1,4 +1,26 @@
-/* /assets/apt-pay.js : v2.8 (10-Dec-2026, पैनल-ऑडिट v1.1; Founder: "जितने भी त्रुटि पकड़ा चुका है, उसको खतम करने का फूल प्रूफ पैकेज"):
+/* /assets/apt-pay.js : v2.15 (17-Dec-2026, server zip v1.11, ChatGPT संयुक्त ऑडिट v1.10 पर, कमी 04: "पुरानी रसीद" वाले जवाब के आते ही
+   यह फ़ाइल मान लेती थी कि संदेश दिख गया; बीच में दूसरी रिपोर्ट खुली, तो संदेश किसी स्क्रीन पर नहीं दिखा और लौटकर पहली बार
+   दबाते ही नया ₹125 order बना। अब यह फ़ाइल कोई हामी याद नहीं रखती: saveReport का चौथा हिस्सा opt = { legacyOk, forUid } सिर्फ़
+   रिपोर्ट-पन्ने (apt-session.js) के उस अलग बटन से आता है जो संदेश के नीचे दिखता है; legacyOk = उसी पुराने order का नंबर (server
+   इसी को मानता है), और सिर्फ़ उसी खाते (forUid) में भेजा जाता है। "पुरानी रसीद" के जवाब में बस यह जुड़ता है कि संदेश किस खाते का है।)
+   पहले: v2.14 (17-Dec-2026, server zip v1.10, ChatGPT ऑडिट v1.9 पर: (1) order माँगते समय ही server कहे कि उस order का पैसा
+   वापस (refund) हो चुका (code refunded, details.orderId), तो इस फ़ोन में रखी उसी order और इसी खाते की प्रति तुरंत हटती है (पहले सिर्फ़
+   इंटरनेट लौटने पर भेजी गई पुष्टि से हटती थी); बाक़ी रिपोर्टें सुरक्षित। (2) server कहे कि इस खाते में पहले का कोई ₹125 रिपोर्ट-भुगतान
+   बिना परीक्षा-पहचान के है (code old-receipt), तो उसका संदेश दिखता है (दोबारा पैसा न दें, रसीद के साथ सहायता लें); उसी परीक्षा पर बटन
+   फिर दबाने पर पन्ना legacyOk भेजता है और नया order बनता है। पाठ मिलाकर कुछ नहीं जोड़ा जाता)
+   पहले: v2.13 (17-Dec-2026, server zip v1.9, ChatGPT ऑडिट v1.8 पर: server कहे कि इस order का पैसा वापस (refund) हो चुका
+   (code refunded), तो इस फ़ोन में रखा उस order का पाठ हटता है: उस order पर रिपोर्ट कभी सेव नहीं होगी, इसलिए उसे दोबारा भेजना बेकार है।
+   "जाँच" (wait, rzp-down) और Razorpay धीमा (rzp-slow) के संदेश server से आते हैं और इस भाषा में दिखते हैं (apt_srv पैक); उनमें अब
+   "अपने-आप दोबारा कोशिश" का कोई वादा नहीं: "एक मिनट बाद इसी बटन से")
+   पहले: v2.12 (17-Dec-2026, server zip v1.8, ChatGPT ऑडिट v1.7 पर: (1) लॉगआउट होते ही पिछली रिपोर्ट का छिपा छपाई-हिस्सा
+   पन्ने से हटता है; (2) करियर-रिपोर्ट की भुगतान-खिड़की में पंजीकृत नाम "Applied Computer School®" (server भी यही भेजता है))
+   पहले: v2.11 (17-Dec-2026, server zip v1.5, ChatGPT ऑडिट: उसी परीक्षा की रिपोर्ट अगले दिन खोली, तो WhatsApp में नई तारीख़ का पाठ गया):
+   रिपोर्ट सेव होने पर server वही पाठ लौटाता है जो उस order पर सचमुच सेव है (पहली बार का मूल पाठ); saveReport वही पाठ और orderId देता है।
+   एक सेव चल रहा हो और दूसरा दबे, तो चुपचाप रुकता नहीं: code "busy" लौटता है, पन्ना "रुकिए" दिखाता है और बटन फिर खुल जाता है।
+   पहले: v2.10 (17-Dec-2026, server zip v1.4, ChatGPT ऑडिट S05 का दूसरा हिस्सा: रिपोर्ट सेव होने पर उसी order का orderId लौटता है;
+   रिपोर्ट-नंबर सिर्फ़ उसी order के लिए माँगा जाता है, कभी "सबसे नई रिपोर्ट" का नहीं)
+   पहले: v2.9 (17-Dec-2026, server zip v1.3, ChatGPT ऑडिट S05: ₹125 order एक परीक्षा की रिपोर्ट से बँधा, rk)
+   पहले: v2.8 (10-Dec-2026, पैनल-ऑडिट v1.1; Founder: "जितने भी त्रुटि पकड़ा चुका है, उसको खतम करने का फूल प्रूफ पैकेज"):
    ग़ैर-हिंदी करियर टेस्ट के पन्ने पर server का त्रुटि-संदेश और "नियम-पत्र की जाँच नहीं हो पाई" वाला परदा अब उसी भाषा में।
    अनुवाद /assets/i18n/apt_srv_<भाषा>.js से (generator/build_apt_srv.js, पैनल की json से बनी); फ़ाइल सिर्फ़ ज़रूरत पड़ने पर आती है।
    server का संदेश सूची में न मिले, तो उसी भाषा का आम वाक्य दिखता है (हिंदी संदेश नहीं)। हिंदी पन्ने का बर्ताव अक्षर-अक्षर वही।
@@ -260,14 +282,21 @@ function srvErr(e) {
   function pendPut(list) { try { if (list.length) localStorage.setItem(PEND, JSON.stringify(list)); else localStorage.removeItem(PEND); } catch (e) {} }
   function pendUpsert(rec) { var l = pendAll().filter(function (x) { return x && x.o !== rec.o; }); l.push(rec); pendPut(l); }
   function pendDrop(o) { pendPut(pendAll().filter(function (x) { return x && x.o !== o; })); }
+  /* (v2.14) सिर्फ़ इसी order और इसी खाते की प्रति हटाओ */
+  function pendDropMine(o, uid) { pendPut(pendAll().filter(function (x) { return !(x && x.o === o && x.u === uid); })); }
   function sendReport(p, cb) {
     httpsCallable(functions, "verifyAptitudeReportPayment")({
-      razorpay_order_id: p.o, razorpay_payment_id: p.p || "", razorpay_signature: p.s || "", reportText: p.t
+      razorpay_order_id: p.o, razorpay_payment_id: p.p || "", razorpay_signature: p.s || "", reportText: p.t, rk: p.rk || ""
     }).then(function (res) {
       var d = (res && res.data) || {};
-      if (d.ok && d.saved !== false) { pendDrop(p.o); cb(null); }
+      /* (v2.10) किस order पर सेव हुई; (v2.11) और उस order पर सचमुच सेव पाठ (server से; न आए तो null: तब Print और WhatsApp नहीं खुलते) */
+      if (d.ok && d.saved !== false) { pendDrop(p.o); cb(null, { orderId: p.o, reportText: (typeof d.reportText === "string" && d.reportText) ? d.reportText : null }); }
       else cb(new Error(L("भुगतान दर्ज हो गया है, पर रिपोर्ट अभी सेव नहीं हो पाई। पन्ना दोबारा खोलने पर यह अपने-आप सेव हो जाएगी।")));
-    }).catch(function (e) { cb(e); });   /* यहाँ कुछ नहीं मिटाया जाता: फ़ोन का पाठ सिर्फ़ ऊपर, "saved" मिलने पर हटता है */
+    }).catch(function (e) {
+      /* (v2.9) server कहे कि यह order किसी दूसरी रिपोर्ट का है (code other), तो यह रिकॉर्ड कभी सेव नहीं होगा: हटता है */
+      if (e && e.details && (e.details.code === "other" || e.details.code === "refunded")) pendDrop(p.o);   /* (v2.13) पैसा वापस हो चुका order: कभी सेव नहीं होगा */
+      cb(e);
+    });   /* बाक़ी हर हाल में कुछ नहीं मिटता: फ़ोन का पाठ सिर्फ़ ऊपर, "saved" मिलने पर हटता है */
   }
   function due(p, now) {
     if (p.p && p.s) return true;
@@ -283,21 +312,29 @@ function srvErr(e) {
     });
   }
   try { window.addEventListener("online", retryPending); } catch (e) {}
-  function saveReport(reportText, onDone) {
-    if (savingReport) return;
+  /* (v2.9, 17-Dec-2026, server zip v1.3, ChatGPT ऑडिट S05) हर ₹125 order एक ही परीक्षा की रिपोर्ट से बँधा: rk = उस परीक्षा की
+     पहचान (sid)। एक रिपोर्ट = एक order; दूसरी परीक्षा की रिपोर्ट = अपना अलग order। उसी रिपोर्ट का भुगतान पहले हो चुका हो
+     (server कहे already), तो दोबारा भुगतान नहीं खुलता: सिर्फ़ रिपोर्ट सेव होती है। */
+  function saveReport(reportText, onDone, rk, opt) {
+    if (savingReport) { var be = new Error("busy"); be.code = "busy"; onDone(be); return; }   /* (v2.11) पिछला सेव अभी चल रहा है: पन्ना "रुकिए" दिखाता है, बटन फिर खुलता है */
     var u = auth.currentUser, made = false;
     if (!u) { onDone(new Error(L("पहले लॉगिन करें।"))); return; }
     savingReport = true;
-    httpsCallable(functions, "createAptitudeReportOrder")({ v: 2 }).then(function (res) {
+    var orderReq = { v: 3, rk: String(rk || "") };
+    /* (v2.15) हामी सिर्फ़ संदेश के नीचे वाले अलग बटन से (opt), उसी पुराने order का नंबर, और सिर्फ़ उसी खाते में; यहाँ कुछ याद नहीं रखा जाता */
+    if (opt && typeof opt.legacyOk === "string" && opt.legacyOk && opt.forUid === u.uid) orderReq.legacyOk = opt.legacyOk;
+    httpsCallable(functions, "createAptitudeReportOrder")(orderReq).then(function (res) {
       var o = (res && res.data) || {};
       if (!o.ok || !o.orderId) throw new Error(L("order नहीं बना"));
       made = true;
-      pendUpsert({ o: o.orderId, t: reportText, u: u.uid, at: Date.now() });
+      var old = pendAll().filter(function (x) { return x && x.o === o.orderId; })[0];
+      pendUpsert({ o: o.orderId, t: reportText, u: u.uid, rk: String(rk || ""), at: Date.now(), p: old && old.p, s: old && old.s });
+      if (o.already) return { razorpay_order_id: o.orderId, razorpay_payment_id: "", razorpay_signature: "" };   /* इसी रिपोर्ट का भुगतान हो चुका */
       return loadRazorpay().then(function () {
         return new Promise(function (resolve, reject) {
           var rzp = new window.Razorpay({
             key: o.keyId, order_id: o.orderId, amount: o.amount, currency: o.currency || "INR",
-            name: o.name || "Applied Computer School",
+            name: o.name || "Applied Computer School®",
             description: L("अभिरुचि-रिपोर्ट सेव (₹125)"),
             prefill: { email: (auth.currentUser && auth.currentUser.email) || "" },
             theme: { color: "#0B1F3A" },
@@ -308,13 +345,17 @@ function srvErr(e) {
         });
       });
     }).then(function (r) {
-      var p = pendAll().filter(function (x) { return x && x.o === r.razorpay_order_id; })[0] || { o: r.razorpay_order_id, t: reportText, u: u.uid, at: Date.now() };
-      p.p = r.razorpay_payment_id; p.s = r.razorpay_signature; pendUpsert(p);
-      return new Promise(function (resolve, reject) { sendReport(p, function (err) { if (err) reject(err); else resolve(); }); });
-    }).then(function () {
-      savingReport = false; onDone(null);
+      var p = pendAll().filter(function (x) { return x && x.o === r.razorpay_order_id; })[0] || { o: r.razorpay_order_id, t: reportText, u: u.uid, rk: String(rk || ""), at: Date.now() };
+      if (r.razorpay_payment_id) { p.p = r.razorpay_payment_id; p.s = r.razorpay_signature; }
+      pendUpsert(p);
+      return new Promise(function (resolve, reject) { sendReport(p, function (err, info) { if (err) reject(err); else resolve(info); }); });
+    }).then(function (info) {
+      savingReport = false; onDone(null, info || {});
     }).catch(function (e) {
       savingReport = false;
+      var dc = e && e.details && e.details.code;
+      if (dc === "refunded" && e.details.orderId) pendDropMine(String(e.details.orderId), u.uid);   /* (v2.14) order माँगते समय ही refunded: उसी order और इसी खाते की प्रति तुरंत हटती है */
+      if (dc === "old-receipt" && e.details) e.details.forUid = u.uid;   /* (v2.15) संदेश किस खाते का है (हामी नहीं: वह सिर्फ़ अलग बटन से) */
       if (!made && e && /invalid-argument/.test(String(e.code || ""))) {   /* server अभी पुराने रूप में है */
         onDone(new Error(L("रिपोर्ट सेव करने की सुविधा कुछ ही देर में चालू होगी। थोड़ी देर बाद दोबारा दबाइए।"))); return;
       }
@@ -343,8 +384,11 @@ function srvErr(e) {
     saveReport: saveReport,
     fetchLatestReport: fetchLatestReport,
     /* (v2.5, खेप 3-ख भाग 1) सहेजी हुई रिपोर्ट का जाँच-नंबर और मान्य तिथि, server से */
-    reportNumber: function (cb) {
-      httpsCallable(functions, "reportNumber")({}).then(function (res) { cb(null, (res && res.data) || {}); }, function (e) {
+    /* (v2.10) सिर्फ़ उसी order की रिपोर्ट का नंबर: orderId के बिना माँगा ही नहीं जाता (बिना orderId server सबसे नई रिपोर्ट देता है,
+       जो किसी दूसरी परीक्षा की हो सकती है; ChatGPT ऑडिट S05 का दूसरा हिस्सा) */
+    reportNumber: function (cb, orderId) {
+      if (!orderId) { cb(new Error("no order")); return; }
+      httpsCallable(functions, "reportNumber")({ orderId: String(orderId) }).then(function (res) { cb(null, (res && res.data) || {}); }, function (e) {
         if (APT_SRV_ON && e) { srvLoad().then(function () { cb(srvErr(e)); }); return; }
         cb(e || new Error("fail"));
       });
@@ -357,6 +401,7 @@ function srvErr(e) {
 
   /* login की हालत पता चलते ही: झलक छिपाना या दिखाना, और द्वार की जाँच */
   onAuthStateChanged(auth, function (user) {
+    if (!user) { try { var po = document.getElementById("acs-print-only"); if (po && po.parentNode) po.parentNode.removeChild(po); } catch (eP) {} }   /* (v2.12) लॉगआउट: पिछली रिपोर्ट का छपाई-हिस्सा न रहे */
     previewHide(!!user);
     if (user) { rulesFirst(function () { gate(false); retryPending(); }); }
     else if (window.ACS_APT_SESSION && window.ACS_APT_SESSION.showBuy) {

@@ -96,13 +96,17 @@ module.exports = {
     ["सबसे मज़बूत सेक्टर (स्कोर 100 में से):","Strongest sectors (score out of 100):"],
     ["सुझाए कोर्स","Suggested courses:"],
     ["योग्यता का प्रमाण","(This shows the direction of your interest. It is not proof of ability.)"],
+    ["⏳ परीक्षा का नतीजा server पर दर्ज हो रहा है, रुकिए…", "⏳ The test result is being recorded on the server, please wait…"],   /* (18-Dec-2026, apt-session v2.26, server zip v1.14, S04) */
+    ["यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।", "This test was not counted as complete (all three parts and answers to at least 100 questions are needed). So its report cannot be saved. You can see the result on this page."],   /* (18-Dec-2026, apt-session v2.26, server zip v1.14, S04) */
     ["भुगतान तैयार","Preparing the payment…"],
+    ["यह नई परीक्षा है","This is a new test, continue"],   /* (17-Dec-2026, apt-session v2.24) "पुरानी रसीद" के नीचे का अलग बटन */
     ["नहीं हो पाया","Could not complete: "],
     ["रिपोर्ट सेव हो गई","✅ Report saved."],
     ["Print करें","<button class=\"apt-btn blue\" id=\"apt-report-print\">🖨️ Print</button> "],
     ["WhatsApp करें","\">📲 Send on WhatsApp</a>"],
     ["रिपोर्ट नंबर","Report number: "],
     ["online जाँच"," · online verification: acslearn.com/verify · valid till: "],
+    ["अवधि पूरी हुई"," · online verification: acslearn.com/verify · verification period ended: "],   /* (17-Dec-2026, apt-session v2.19) */
     ["नतीजा बन रहा","<div class=\"apt-card\"><p>Preparing your result…</p></div>"],
     ["समय पूरा हो गया","<div class=\"apt-note\">⏱ Time is over. The result was made from the answers received.</div>"],
     ["बुला रही","🌟 This world is calling you!"],
@@ -121,10 +125,13 @@ module.exports = {
     ["अनजान क्षेत्र","<div class=\"apt-note\">🔍 Unfamiliar areas: "],
     ["एक राह",". Getting to know these is also a path.</div>"],
     ["योग्यता का प्रमाण","<div class=\"apt-note\">📝 This shows the direction of your interest. It is not proof of ability.</div>"],
+    ["26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त", "<div class=\"apt-note\">🎁 Until 26 January 2027 this report is saved free: you need neither the Golden Badge nor ₹125. When it is saved, the Print and WhatsApp options will open.</div>"],   /* (18-Dec-2026, apt-session v2.25, server zip v1.13) 26 जनवरी 2027 तक रिपोर्ट मुफ़्त */
     ["यह नतीजा सिर्फ़ इसी फ़ोन में","<div class=\"apt-note\">📱 This result is only on this phone. The server does not save it without ₹125, so if you change your phone you will not get it back.</div>"],
     ["यह रिपोर्ट सेव हो जाएगी","<div class=\"apt-note\">📄 If you pay ₹125, this report will be saved, and the Print and WhatsApp options will open. The report of each new test is saved for a separate ₹125.</div>"],
     ["₹125 की यह फ़ीस वापस नहीं होती","<div class=\"apt-note\">This ₹125 fee is not refunded. If a technical error debits the money twice or wrongly, that is corrected separately.</div>"],
+    ["सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी","<div class=\"apt-note\">🏅 To save this report, you need an active Golden Badge (yearly membership). Without the badge, the ₹125 payment does not open.</div>"],   /* (16-Dec-2026, फ़ीस-नियम v1.2, ChatGPT ऑडिट W01) */
     ["रिपोर्ट सेव करें","<button class=\"apt-btn gold\" id=\"apt-report-save-btn\">📄 Save this report (₹125)</button></div>"],
+    ["यह रिपोर्ट मुफ़्त सेव करें", "<button class=\"apt-btn gold\" id=\"apt-report-save-btn\">📄 Save this report free</button></div>"],   /* (18-Dec-2026, apt-session v2.25, server zip v1.13) 26 जनवरी 2027 तक रिपोर्ट मुफ़्त */
     ["ताज़ा प्रश्न","<div class=\"apt-nav\"><button class=\"apt-btn green\" id=\"apt-again\">🆕 New attempt (fresh questions)</button></div>"]
   ],
   payPairs: [
