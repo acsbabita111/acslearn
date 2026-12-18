@@ -1,5 +1,14 @@
 /* ============================================================
-   /assets/apt-session.js : v2.26 (18-Dec-2026, server zip v1.14, ChatGPT संयुक्त ऑडिट 19-Dec का S04; Founder: "जवाब server पर जाएँ,
+   /assets/apt-session.js : v2.27 (18-Dec-2026, website v1.16, server zip v1.15, ChatGPT संयुक्त ऑडिट 19-Dec v2 का S10):
+   1. अंतिम जमा का जवाब (aptFinish) फ़ोन तक न पहुँचे ('wait' या 'err'), तो पन्ना दोबारा खुलने पर वह जमा प्रयास फेंका नहीं जाता:
+      उसी परीक्षा के वही जवाब फिर भेजे जाते हैं (server v1.15 पहले से दर्ज नतीजा फिर देता है) और नतीजा-पन्ना फिर दिखता है
+      (7 दिन तक)। इसके लिए द्वार (localSid) ऐसा जमा प्रयास भी इसी फ़ोन का मानता है। server "gone" कहे = परीक्षा गिनी नहीं गई।
+   2. दूसरे फ़ोन पर (या पन्ना दोबारा खुलने पर) "आपका पिछला नतीजा" वाला कार्ड: aptGate का "last" (server के गिने 5 सेक्टर और
+      अंक, पिछले 30 दिन), और वहीं से रिपोर्ट सेव (वही रास्ता, उसी परीक्षा का sid; रिपोर्ट के अंक server वाले)।
+   3. निजता-पाठ ठीक किया: v2.26 से जवाब server पर जाते हैं और server नतीजा (5 सेक्टर और अंक) रखता है; पुराना पाठ कहता था कि
+      नतीजा सिर्फ़ इसी फ़ोन में है। नतीजे के नीचे की "📱" पंक्ति भी।
+   4. विश्लेषण-गिनती (hook) एक प्रयास पर एक ही बार (नतीजा-पन्ना दोबारा खुलने पर दोबारा नहीं)।
+   पहले: v2.26 (18-Dec-2026, server zip v1.14, ChatGPT संयुक्त ऑडिट 19-Dec का S04; Founder: "जवाब server पर जाएँ,
    अंक server गिने"): अंतिम जमा पर इस परीक्षा के जवाब (सिर्फ़ चुने विकल्पों के अंक-रूप v, v11, first, last) aptFinish के साथ server
    पर जाते हैं; server उन्हीं से सेक्टर गिनता है और सिर्फ़ नतीजा (ऊपर के 5 सेक्टर) रखता है, जवाब नहीं। रिपोर्ट सेव का बटन server का
    जवाब आने तक रुकता है; server कहे कि परीक्षा पूरी नहीं मानी गई (तीनों खंड, कम से कम 100 जवाब), तो साफ़ संदेश, सेव नहीं।
@@ -223,7 +232,8 @@
       if (sb && sb.parentNode && document.createElement && !document.getElementById('apt-hisab')) {
         var P = null;
         try { P = (JSON.parse(localStorage.getItem('acs_apt_sess_v1')) || {}).prev || null; } catch (e2) {}
-        if (P && ((P.sec && P.sec.length) || (P.udy && P.udy.length))) {
+        var LS = GATE && GATE.last && GATE.last.sid ? GATE.last : null;   /* (v2.27) server का पिछला नतीजा हो, तो वही कार्ड (इंजन में) */
+        if (!LS && P && ((P.sec && P.sec.length) || (P.udy && P.udy.length))) {
           var cl = function (t) { return String(t == null ? '' : t).replace(/[<>]/g, ''); };
           var hc = document.createElement('div'); hc.id = 'apt-hisab'; hc.className = 'apt-card';
           var hh = L('<p class="apt-q">📊 पिछला हिसाब (') + new Date(P.at).toLocaleDateString(DLOC) + ')</p>';
@@ -264,7 +274,7 @@
     showError: function (e) { gateSeen = true; if (!engineStarted) renderGateCard('error', e); },
     /* इस फ़ोन में कोई अधूरी परीक्षा रखी है तो उसकी पहचान लौटाता है */
     localSid: function () {
-      try { var s0 = JSON.parse(localStorage.getItem('acs_apt_sess_v1')) || {}; return (s0.cur && !s0.cur.locked && s0.cur.sid) ? s0.cur.sid : null; } catch (e) { return null; }
+      try { var s0 = JSON.parse(localStorage.getItem('acs_apt_sess_v1')) || {}, c0 = s0.cur; return (c0 && c0.sid && (!c0.locked || c0.fin === 'wait' || c0.fin === 'err')) ? c0.sid : null; } catch (e) { return null; }   /* (v2.27) जमा पर जवाब खोया: वह भी इसी फ़ोन का */
     }
   };
 
@@ -442,10 +452,12 @@
       html += L('<p>पहले अपना जन्म का साल चुनिए (सिर्फ़ आपके फ़ोन में रहेगा):</p>') +
         '<div class="apt-nav"><select id="apt-yob" class="apt-sel">' + yearOpts() + '</select> ' +
         L('<button class="apt-btn green" id="apt-go">🚀 शुरू करें</button></div>') +
-        L('<div class="apt-note">🔒 आपके जवाब, अंक और जन्म का साल इसी फ़ोन में रहते हैं, और नतीजा भी इसी फ़ोन में बनता है। server आपके जवाब और अंक नहीं रखता। परीक्षा चलाने के लिए वह कुछ समय तक परीक्षा का रिकॉर्ड रखता है। उस रिकॉर्ड में यह भी रहता है कि आपके अगले खंड किन सेक्टरों से बने।<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:700">server को क्या जाता है और वह क्या रखता है (पूरा ब्योरा)</summary><p>प्रश्न चुनने के लिए फ़ोन server को तीन बातें बताता है: आपका उम्र-वर्ग, आपकी रुचि के ऊपर के सेक्टरों और उद्यमों के नंबर, और इस फ़ोन पर पहले आ चुके प्रश्नों के नंबर।</p><p>उम्र-वर्ग, उद्यमों के नंबर और पहले आ चुके प्रश्नों की सूची को server अलग से सेव नहीं करता। पर ऊपर के सेक्टर परीक्षा के दौरान रिकॉर्ड में रहते हैं: खंड 2 और 3 के प्रश्न जिन सेक्टर-समूहों से चुने गए, उन सेक्टर-समूहों के नाम server रखता है, ताकि वही खंड दोबारा माँगने पर ठीक वही प्रश्न मिलें। खंड 2 और 3 के प्रश्न आपकी रुचि के सेक्टरों और उद्यमों से चुने जाते हैं। इसलिए सेक्टर-समूहों के नाम और दिए गए प्रश्नों के नंबर से आपकी रुचि की दिशा का अंदाज़ा लग सकता है।</p><p>परीक्षा के दौरान server यह रिकॉर्ड रखता है: आपके खाते की पहचान, परीक्षा की भाषा, परीक्षा का रास्ता, प्रश्न चुनने का एक बेतरतीब नंबर, हर खंड के शुरू और पूरा होने का समय और समय-सीमाएँ, आपको दिए गए प्रश्नों के नंबर, और उनके सेक्टर-समूहों के नाम। आज आपने कितनी परीक्षाएँ शुरू और पूरी कीं, इसकी गिनती भी रहती है।</p><p>परीक्षा पूरी होने, छोड़ने या समय निकलने पर परीक्षा का रिकॉर्ड मिटा दिया जाता है। गिनती आपकी आख़िरी परीक्षा के 48 घंटे बाद मिटती है। भुगतान का रिकॉर्ड हिसाब के लिए रहता है।</p><p>नतीजा server पर तभी जाता है जब आप ₹125 देकर रिपोर्ट सेव करें।</p></details></div>');
+        L('<div class="apt-note">🔒 आपका जन्म का साल इसी फ़ोन में रहता है। परीक्षा के अंत में आपके चुने हुए विकल्प (सिर्फ़ अंक-रूप) server पर जाते हैं। server उनसे अंक गिनता है और आपके खाते में सिर्फ़ नतीजा रखता है: सबसे मज़बूत 5 सेक्टर और उनके अंक। आपके जवाब server पर सेव नहीं होते। परीक्षा चलाने के लिए server कुछ समय तक परीक्षा का रिकॉर्ड भी रखता है। उस रिकॉर्ड में यह भी रहता है कि आपके अगले खंड किन सेक्टरों से बने।<details style="margin-top:8px"><summary style="cursor:pointer;font-weight:700">server को क्या जाता है और वह क्या रखता है (पूरा ब्योरा)</summary><p>प्रश्न चुनने के लिए फ़ोन server को तीन बातें बताता है: आपका उम्र-वर्ग, आपकी रुचि के ऊपर के सेक्टरों और उद्यमों के नंबर, और इस फ़ोन पर पहले आ चुके प्रश्नों के नंबर।</p><p>उम्र-वर्ग, उद्यमों के नंबर और पहले आ चुके प्रश्नों की सूची को server अलग से सेव नहीं करता। पर ऊपर के सेक्टर परीक्षा के दौरान रिकॉर्ड में रहते हैं: खंड 2 और 3 के प्रश्न जिन सेक्टर-समूहों से चुने गए, उन सेक्टर-समूहों के नाम server रखता है, ताकि वही खंड दोबारा माँगने पर ठीक वही प्रश्न मिलें। खंड 2 और 3 के प्रश्न आपकी रुचि के सेक्टरों और उद्यमों से चुने जाते हैं। इसलिए सेक्टर-समूहों के नाम और दिए गए प्रश्नों के नंबर से आपकी रुचि की दिशा का अंदाज़ा लग सकता है।</p><p>परीक्षा के दौरान server यह रिकॉर्ड रखता है: आपके खाते की पहचान, परीक्षा की भाषा, परीक्षा का रास्ता, प्रश्न चुनने का एक बेतरतीब नंबर, हर खंड के शुरू और पूरा होने का समय और समय-सीमाएँ, आपको दिए गए प्रश्नों के नंबर, और उनके सेक्टर-समूहों के नाम। आज आपने कितनी परीक्षाएँ शुरू और पूरी कीं, इसकी गिनती भी रहती है।</p><p>परीक्षा पूरी होने, छोड़ने या समय निकलने पर परीक्षा का रिकॉर्ड मिटा दिया जाता है। गिनती आपकी आख़िरी परीक्षा के 48 घंटे बाद मिटती है। भुगतान का रिकॉर्ड हिसाब के लिए रहता है।</p><p>परीक्षा पूरी होने पर server आपके खाते में सिर्फ़ नतीजा रखता है: 5 सेक्टर, उनके अंक और परीक्षा का समय। इसी से रिपोर्ट सेव होती है, और नतीजा दूसरे फ़ोन पर भी दिखता है (पिछले 30 दिन का)। आपके जवाब नहीं रखे जाते।</p></details></div>');
     }
     html += '</div>';
-    box.innerHTML = html;
+    var LAST = lastCard(C);
+    box.innerHTML = (LAST ? LAST.html : '') + html;
+    if (LAST) wireReportSave(LAST.mgR, LAST.picks, { sid: LAST.sid, fin: 'done' });   /* रिपोर्ट के अंक = server के अंक */
     var g = document.getElementById('apt-go');
     if (g) g.onclick = function () {
       var y = Number(document.getElementById('apt-yob').value);
@@ -791,7 +803,7 @@
   }
   function finish(byClock) {
     var C = S.cur; if (!C || C.locked) return;
-    C.locked = true; delete C.pause;
+    C.locked = true; delete C.pause; C.lockedAt = Date.now();   /* (v2.27) जवाब खोने पर 7 दिन तक दोबारा भेजने के लिए */
     if (pauseTimer) { clearInterval(pauseTimer); pauseTimer = null; }
     Object.keys(C.ans).forEach(function (id) { S.used[id] = 1; });
     S.attempts.push({ n: C.n, band: C.band, doneAt: new Date().toISOString().slice(0, 10), byClock: !!byClock });
@@ -824,6 +836,7 @@
       if (tries >= 3) { finSet(sid, 'err'); return; }
       if (err.code === 'early') { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, Math.min(60, (err.waitSec || 10)) * 1000 + 500); return; }
       if (!err.code) { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, 15000); return; }
+      if (err.code === 'gone') { finSet(sid, 'no'); return; }   /* (v2.27) server पर न परीक्षा, न नतीजा: परीक्षा गिनी नहीं गई */
       finSet(sid, 'err');
     });
   }
@@ -993,7 +1006,7 @@
     var C = S.cur, qmap = byId(poolAll().concat(D.questions));
     var T = tally(qmap, C.ans);
     var mgR = rank(T.mg), udyR = rank(T.udy).filter(function (x) { return x.avg > 0; });
-    hook({ band: C.band, top: mgR.slice(0, 4).map(function (x) { return x.k; }), m: new Date().getMonth() + 1 });
+    if (!C.hooked) { C.hooked = 1; hook({ band: C.band, top: mgR.slice(0, 4).map(function (x) { return x.k; }), m: new Date().getMonth() + 1 }); }   /* (v2.27) एक प्रयास पर एक बार */
     appOn();
     box.innerHTML = L('<div class="apt-card"><p>नतीजा बन रहा है…</p></div>');
     /* v2.13 (26-Nov-2026, सेक्टर-नियम v1.2): किस उद्यम का कोर्स बना है, यह अब निकली सूची /assets/suchi_index.js से
@@ -1008,7 +1021,7 @@
       picks.sort(function (a, b) { return (b.u.course ? 1 : 0) - (a.u.course ? 1 : 0) || b.score - a.score; });
       var top5 = mgR.slice(0, 5);
       /* पिछला रुझान सिर्फ़ इसी फ़ोन में रखा जाता है (server पर कुछ नहीं जाता) */
-      S.prev = { at: Date.now(),
+      S.prev = { at: Date.now(), sid: C.sid || '',   /* (v2.27) server के "पिछले नतीजे" से मिलाने के लिए */
         sec: top5.map(function (x) { return { nm: mgName(x.k), sc: secScore(x) }; }),
         mg: mgR.slice(0, 4).map(function (x) { return mgName(x.k); }),
         udy: picks.slice(0, 8).map(function (p) {
@@ -1059,7 +1072,7 @@
       }
       h += L('<div class="apt-note">📝 यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।</div>') +
         (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :   /* (v2.25) */
-        L('<div class="apt-note">📱 यह नतीजा सिर्फ़ इसी फ़ोन में है। server इसे बिना ₹125 के सेव नहीं करता, इसलिए फ़ोन बदलने पर यह वापस नहीं मिलेगा।</div>') +
+        L('<div class="apt-note">📱 यह नतीजा (5 सेक्टर और अंक) आपके खाते में दर्ज है, और 30 दिन तक दूसरे फ़ोन पर भी दिखता है। Print, WhatsApp और जाँच-नंबर वाली रिपोर्ट ₹125 देकर सेव करने पर ही बनती है।</div>') +
         L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
       L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
         L('<div class="apt-note">🏅 यह रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी है। बैज न हो, तो ₹125 का भुगतान नहीं खुलता।</div>')) +   /* (v2.15, ChatGPT ऑडिट W01) शर्त भुगतान-बटन के ठीक ऊपर */
@@ -1075,11 +1088,58 @@
     }
   }
 
+  /* (v2.27, S10) "आपका पिछला नतीजा": aptGate का "last" (इसी खाते का, server के गिने 5 सेक्टर और अंक, पिछले 30 दिन)। किसी भी फ़ोन पर।
+     चलती (अधूरी) परीक्षा के समय नहीं दिखता। उद्यमों की सूची सिर्फ़ तब, जब वही परीक्षा इसी फ़ोन पर दी गई हो (S.prev.sid)। */
+  function lastCard(C) {
+    var LS = GATE && GATE.last;
+    if (!LS || !LS.sid || !Array.isArray(LS.top) || !LS.top.length || (C && !C.locked && C.sid)) return null;
+    var top = LS.top.slice(0, 5).filter(function (t) { return t && MG[Number(t.k)] && typeof t.score === 'number'; });
+    if (!top.length || top.length !== Math.min(5, LS.top.length)) return null;   /* एक भी अनजान सेक्टर = कार्ड नहीं (पाठ server से न मिलता) */
+    var P = (S.prev && S.prev.sid === LS.sid) ? S.prev : null, dd = String(LS.finishDay || '').split('-');
+    var h = '<div class="apt-card" id="apt-last">' + L('<p class="apt-q">📊 आपका पिछला नतीजा</p>') +
+      L('<p class="apt-hint">यह नतीजा server पर आपके खाते में दर्ज है, इसलिए यह किसी भी फ़ोन पर दिखता है (पिछले 30 दिन का)। परीक्षा का दिन: ') +
+      (dd.length === 3 ? esc(dd[2] + '.' + dd[1] + '.' + dd[0]) : '') + '</p>' +
+      L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts" style="text-align:left">';
+    top.forEach(function (t, i) { h += '<div class="apt-row">' + (i + 1) + '. ' + esc(mgName(Number(t.k))) + ' <span class="apt-chip">' + esc(t.score) + '</span></div>'; });
+    h += '</div>';
+    var picks = [];
+    if (P && P.udy && P.udy.length) {
+      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">');
+      P.udy.slice(0, 5).forEach(function (u, i) {
+        var c = String(u.c || ''); if (c.charAt(0) !== '/') c = '';
+        h += '<div class="apt-row">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(u.nm) + '</a>' : esc(u.nm)) + '</div>';
+        picks.push({ u: { name: String(u.nm || ''), n: u.n } });
+      });
+      h += '</div>';
+    }
+    h += (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :
+        L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
+        L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
+        L('<div class="apt-note">🏅 यह रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी है। बैज न हो, तो ₹125 का भुगतान नहीं खुलता।</div>')) +
+      '<div id="apt-report-save-wrap" class="apt-nav">' +
+      (aptPayOpen() ? L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट सेव करें (₹125)</button></div>') : L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट मुफ़्त सेव करें</button></div>')) +
+      '<p id="apt-report-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
+      '<div id="apt-report-legacy" class="apt-nav"></div></div>';
+    /* secScore({avg}) = score: रिपोर्ट-पाठ के अंक हूबहू server के */
+    return { html: h, sid: LS.sid, picks: picks, mgR: top.map(function (t) { return { k: Number(t.k), avg: Number(t.score) / 10 - 5 }; }) };
+  }
   /* ---- शुरुआत ---- */
   sync(GATE);
-  var C0 = S.cur;
-  if (C0 && (C0.locked || !C0.sid)) { S.cur = null; save(S); }   /* बंद हो चुका, या पुराने इंजन का अधूरा प्रयास */
-  renderStart();
+  var C0 = S.cur, RESEND_MS = 7 * 86400000;
+  /* (v2.27, S10) जमा हो चुका प्रयास, जिसका जवाब फ़ोन तक नहीं पहुँचा: वही जवाब फिर भेजे जाते हैं (7 दिन तक), नतीजा फिर दिखता है */
+  if (C0 && C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish && (Date.now() - (C0.lockedAt || (C0.lockedAt = Date.now()))) < RESEND_MS) {
+    C0.fin = 'wait'; save(S);
+    var qs0 = qsLoad(C0.sid);
+    tellFinish(C0.sid, 0, ansOut(C0.ans));
+    if (qs0.length) { window.APT_POOL = qs0; renderResult(false); }
+    else {   /* प्रश्न इस फ़ोन में नहीं बचे: server का जवाब आते ही पन्ना फिर खुलता है ("आपका पिछला नतीजा" कार्ड) */
+      box.innerHTML = '<div class="apt-card"><p>' + L('⏳ परीक्षा का नतीजा server पर दर्ज हो रहा है, रुकिए…') + '</p></div>';
+      FIN_WAIT.push(function () { S.cur = null; save(S); regate(); });
+    }
+  } else {
+    if (C0 && (C0.locked || !C0.sid)) { S.cur = null; save(S); }   /* बंद हो चुका, या पुराने इंजन का अधूरा प्रयास */
+    renderStart();
+  }
 
   } /* ==== initEngine() समाप्त ==== */
 })();

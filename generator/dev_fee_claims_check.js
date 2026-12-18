@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.10 · 18-Dec-2026 (server zip v1.14; ChatGPT संयुक्त ऑडिट 19-Dec S04 से S07; Founder 18-Dec: "जवाब server पर
+   dev_fee_claims_check.js v1.11 · 18-Dec-2026 (website v1.16, server zip v1.15; ChatGPT संयुक्त ऑडिट 19-Dec v2, S10): apt-session.js v2.27:
+     जवाब खोने पर पन्ना दोबारा खुलने पर वही जवाब फिर (localSid ऐसा जमा प्रयास भी इसी फ़ोन का मानता है), "gone" = गिनी नहीं गई,
+     "आपका पिछला नतीजा" कार्ड aptGate के last से (रिपोर्ट के अंक server वाले), निजता-पाठ सच (server नतीजा रखता है): पुराना ग़लत पाठ
+     इंजन और 13 भाषा-पैकों में कहीं नहीं, नया पाठ हर पैक में।
+   पहले: v1.10 · 18-Dec-2026 (server zip v1.14; ChatGPT संयुक्त ऑडिट 19-Dec S04 से S07; Founder 18-Dec: "जवाब server पर
      जाएँ, अंक server गिने" और शिक्षक की paid कक्षा पर भी 26 जनवरी 2027 तक रोक): (1) apt-session.js v2.26: जवाब aptFinish के साथ, रिपोर्ट
      सेव server के नतीजे के बाद, no-test और report-mismatch के संदेश; (2) dashboard.js v6.66.0: checking (न Download, न अवधि),
      held का संदेश, refund-check, शिक्षक की कक्षा का pay-start; (3) 4 नए server-संदेश सूची, 13 पैनल-पैक और 13 apt_srv पैक में;
@@ -183,9 +187,35 @@ const A = rd("assets/apt-session.js");
 }
 ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }") > -1, "apt-session.js : रिपोर्ट सेव पर भुगतान-जाँच के जवाब (check, wait, rzp-down, refunded, rzp-slow) और (v1.10) no-test, report-mismatch वैसे ही दिखते हैं");
 /* (v1.10, S04) करियर टेस्ट के जवाब server पर; रिपोर्ट सेव server के नतीजे के बाद */
-ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.26 /.test(A)
+ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.2[6-9] /.test(A)
    && A.indexOf("L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।')") > -1,
    "(v1.10, S04) apt-session.js v2.26 : जवाब aptFinish के साथ server पर; परीक्षा पूरी न मानी गई = साफ़ संदेश, सेव नहीं");
+/* (v1.11, S10) apt-session.js v2.27 */
+{ const A7 = rd("assets/apt-session.js");
+  ok(/\/assets\/apt-session\.js : v2\.27 /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
+     && A7.indexOf("if (err.code === 'gone') { finSet(sid, 'no'); return; }") > -1
+     && A7.indexOf("C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish") > -1
+     && A7.indexOf("tellFinish(C0.sid, 0, ansOut(C0.ans));") > -1 && A7.indexOf("if (!C.hooked) { C.hooked = 1;") > -1,
+     "(v1.11, S10) apt-session.js v2.27 : जमा का जवाब खोया = पन्ना दोबारा खुलने पर वही जवाब फिर; gone = गिनी नहीं गई; विश्लेषण एक बार");
+  ok(A7.indexOf("var LS = GATE && GATE.last;") > -1 && A7.indexOf("wireReportSave(LAST.mgR, LAST.picks, { sid: LAST.sid, fin: 'done' });") > -1
+     && A7.indexOf("avg: Number(t.score) / 10 - 5") > -1 && A7.indexOf("top.length !== Math.min(5, LS.top.length)") > -1,
+     "(v1.11, S10) \"आपका पिछला नतीजा\": aptGate का last, रिपोर्ट उसी sid पर, अंक server वाले, अनजान सेक्टर पर कार्ड नहीं");
+  const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
+  ok(BAD.every(function (b) { return A7.indexOf(b) < 0; }) && A7.indexOf("server उनसे अंक गिनता है और आपके खाते में सिर्फ़ नतीजा रखता है") > -1,
+     "(v1.11) निजता-पाठ: पुराना ग़लत पाठ इंजन में नहीं, नया सच्चा पाठ है");
+  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne"], bad = [];
+  PK.forEach(function (l) {
+    const t = rd("assets/apt_session_" + l + ".js"), m = /window\.APT_SX\.[a-z]+=(\{[\s\S]*\});\s*$/.exec(t), X = m ? JSON.parse(m[1]) : {};
+    const K39 = Object.keys(X).filter(function (k) { return k.indexOf("🔒 आपका जन्म का साल इसी फ़ोन में रहता है") > -1; })[0];
+    const K114 = Object.keys(X).filter(function (k) { return k.indexOf("📱 यह नतीजा (5 सेक्टर और अंक)") > -1; })[0];
+    const KN = Object.keys(X).filter(function (k) { return k.indexOf("📊 आपका पिछला नतीजा") > -1 || k.indexOf("यह नतीजा server पर आपके खाते में दर्ज है") > -1; });
+    if (!K39 || !K114 || KN.length !== 2) bad.push(l + ": a new phrase is missing");
+    if (Object.keys(X).some(function (k) { return BAD.some(function (b) { return k.indexOf(b) > -1; }); })) bad.push(l + ": an old phrase is still there");
+    if (K39 && (/[\u0900-\u0963\u0966-\u097F]/.test(X[K39]) && l !== "mr" && l !== "ne")) bad.push(l + ": Devanagari in 39");   /* the danda (U+0964/0965) is shared by bn, or, as, pa */
+    if (K39 && X[K39] === K39) bad.push(l + ": 39 not translated");
+  });
+  ok(!bad.length, "(v1.11) 13 भाषा-पैक: नया निजता-पाठ, नई \"📱\" पंक्ति और कार्ड के दो वाक्य हर पैक में; पुराना ग़लत पाठ किसी में नहीं", bad.join("; "));
+}
 /* (v1.10, S04/S05) जाँच-पन्ना (हिंदी और English) */
 { const VH = rd("verify/index.html"), VE = rd("en/verify/index.html");
   ok(/<script src="\/assets\/mg_names\.js"><\/script>/.test(VH) && /<script src="\/assets\/mg_names\.js"><\/script>/.test(VE)
@@ -264,5 +294,5 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   ok(VF.indexOf('data-st="refunded-course"') > -1 && VF.indexOf("मदद के लिए सहायता से बात करें: WhatsApp") < 0 && VF.indexOf("26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।") > -1, "(v1.9) verify : पैसा-वापस प्रमाणपत्र अमान्य, मदद ईमेल से, मुफ़्त दौर");
   ok(VFe.indexOf('data-st="refunded-course"') > -1 && VFe.indexOf("Until 26 January 2027 the certificate is free.") > -1, "(v1.9) en/verify : वही (English)");
 }
-console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.10");
+console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.11");
 process.exit(fail ? 1 : 0);
