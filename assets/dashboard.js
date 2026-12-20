@@ -1,5 +1,9 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.74.0 · 21-Dec-2026 (Founder 21-Dec 01:54: "ऊपर वाले जगह पर मेरी भूमिका वाले बटन को सेट करो"): "मेरी भूमिका" का dropdown
+     अब ऊपर की सफ़ेद पट्टी के भीतर (1100px से बड़ी स्क्रीन, जहाँ जगह हो); छोटी स्क्रीन पर पट्टी के ठीक नीचे एक पतली सफ़ेद पंक्ति। पीली पट्टी हटी।
+     सहमति का वाक्य और नियम-पत्र की कड़ी अब नई भूमिका चुनने पर खुलने वाले छोटे डिब्बे में ("आगे बढ़ें" / "रद्द करें");
+     server को बुलावा सिर्फ़ "आगे बढ़ें" पर, और बुलावा अक्षरशः वही (googleSetRole, consent, ui "panel", sid)। नया वाक्य कोई नहीं।
    v6.73.0 · 20-Dec-2026 (Founder 20-Dec 21:37 "हाँ", भाषा-जुड़ाव ऑडिट होल 1 और 2): सलाहकार-पन्ना और कोर्स-पेज की कड़ी पर
      data-href-en (/en/counseling.html, /courses/en/) — हिंदी के सिवा हर भाषा में English या उस भाषा का अपना पन्ना। तर्क अछूता।
    v6.72.0 · 20-Dec-2026 (नया डैशबोर्ड-रूप, तीनों होल भरे; Founder 20-Dec 12:57 "इसको भी फाइनल कर लेते हैं"): टीम-पैनल के पुराने
@@ -355,7 +359,7 @@ function aptMine(){ const id=vu(auth.currentUser); if(!id) return {}; try{ const
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.73.0";
+const DASH_VER = "v6.74.0";
 /* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
 const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
 let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
@@ -1272,7 +1276,8 @@ const RB_T = {
   closed: "इस भूमिका का आपका पुराना रजिस्ट्रेशन बंद है। ACS से संपर्क करें।",
   mism: "आपके रजिस्ट्रेशन में गड़बड़ी है। ACS से संपर्क करें।",
   cons: "नई भूमिका चुनने का अर्थ है कि आप ACS का नियम-पत्र मानते हैं।",
-  rules: "📜 नियम-पत्र पढ़ें"
+  rules: "📜 नियम-पत्र पढ़ें",
+  yes: "आगे बढ़ें", no: "रद्द करें", ok: "ठीक है, बंद करें"
 };
 const RB_LEARN = ["student","jobseeker","entrepreneur"];
 function rbCurrent(){
@@ -1303,11 +1308,21 @@ function addRoleBar(user){
     const tb=document.querySelector(".topbar"); if(!tb) return;
     if(!document.getElementById("rbCss")){
       const st=document.createElement("style"); st.id="rbCss";
-      st.textContent=".rbBar{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;background:#FFF8E1;border-bottom:2px solid var(--gold,#F9A825);padding:8px 12px;font-size:16px}"
-        +".rbBar label{font-weight:800;color:var(--navy,#0B1F3A)}"
-        +".rbBar select{font:inherit;font-size:17px;padding:7px 10px;border:2px solid var(--blue,#1565C0);border-radius:9px;background:#fff;max-width:100%}"
-        +".rbCons{width:100%;text-align:center;font-size:16px;line-height:1.6;color:var(--navy,#0B1F3A)}.rbCons a{color:var(--blue,#1565C0);font-weight:700}"
-        +".rbMsg{display:none;width:100%;text-align:center;font-weight:700;line-height:1.6}.rbMsg.ok{color:var(--green,#2E7D32)}.rbMsg.bad{color:#B71C1C}";
+      st.textContent=".rbBar{display:flex;align-items:center;justify-content:center;gap:8px;font-size:16px;min-width:0}"
+        +".rbBar label{font-weight:800;color:var(--navy,#0B1F3A);white-space:nowrap}"
+        +".rbBar select{font:inherit;font-size:16px;min-height:44px;padding:4px 8px;border:2px solid var(--blue,#1565C0);border-radius:10px;background:#fff;color:var(--navy,#0B1F3A);min-width:0;max-width:100%}"
+        +".rbBar.rbIn{flex:0 1 auto}.rbBar.rbIn select{flex:0 1 auto;max-width:230px}"
+        +".topbar.rbHas .brand{flex-shrink:0}.topbar.rbHas .tbwho{flex:0 6 auto;min-width:0}.topbar.rbHas .nxlang::before{flex-shrink:0}"
+        +".rbBar.rbRow{flex-wrap:wrap;background:#fff;border-bottom:1px solid var(--border,#D9E1EC);padding:6px 10px}.rbBar.rbRow select{flex:0 1 auto}"
+        +".rbBox{display:none;background:#FFF8E1;border-bottom:2px solid var(--gold,#F9A825);padding:10px 12px;text-align:center;font-size:16px;line-height:1.6;color:var(--navy,#0B1F3A)}"
+        +".rbBar.rbIn .rbBox{position:absolute;top:100%;left:0;right:0;box-shadow:0 8px 18px rgba(11,31,58,.14)}"
+        +".rbBar.rbRow .rbBox{flex:0 0 100%;margin:6px -10px -6px;border-top:1px solid var(--gold,#F9A825)}"
+        +".rbCons a{color:var(--blue,#1565C0);font-weight:700}"
+        +".rbAct{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}.rbMsg+.rbAct{margin-top:8px}"
+        +".rbAct button{font:inherit;font-size:17px;font-weight:800;min-height:44px;padding:6px 18px;border-radius:10px;cursor:pointer}"
+        +".rbYes{background:var(--green,#2E7D32);color:#fff;border:2px solid var(--green,#2E7D32)}.rbNo{background:#fff;color:var(--navy,#0B1F3A);border:2px solid var(--navy,#0B1F3A)}"
+        +".rbAct button:disabled{opacity:.6;cursor:default}"
+        +".rbMsg{display:none;margin-top:6px;font-weight:700;line-height:1.6}.rbCons+.rbAct{margin-top:8px}.rbMsg.ok{color:var(--green,#2E7D32)}.rbMsg.bad{color:#B71C1C}";
       document.head.appendChild(st);
     }
     const bar=document.createElement("div"); bar.id="rbBar"; bar.className="rbBar";
@@ -1326,11 +1341,41 @@ function addRoleBar(user){
     const cur=rbCurrent();
     if(cur && sel.querySelector('option[value="'+cur+'"]')) sel.value=cur;
     else { const o=document.createElement("option"); o.value=""; o.textContent="भूमिका चुनें"; sel.insertBefore(o, sel.firstChild); sel.value=""; }
+    /* (v6.74.0, 21-Dec-2026; Founder 21-Dec: "ऊपर वाले जगह पर मेरी भूमिका वाले बटन को सेट करो") पीली पट्टी हटी।
+       बड़ी स्क्रीन (1100px से, जहाँ जगह हो): dropdown ऊपर की सफ़ेद पट्टी के भीतर, नाम और भाषा के बीच की ख़ाली जगह में।
+       छोटी स्क्रीन: पट्टी के ठीक नीचे एक पतली सफ़ेद पंक्ति (पट्टी में जगह नहीं; यह पंक्ति पन्ने के साथ ऊपर खिसक जाती है)।
+       सहमति की पंक्ति हमेशा नहीं दिखती: नई भूमिका चुनते ही छोटा डिब्बा खुलता है (सहमति का वाक्य, नियम-पत्र की कड़ी,
+       "आगे बढ़ें" और "रद्द करें")। server को बुलावा सिर्फ़ "आगे बढ़ें" दबाने पर; पहले जैसा ही बुलावा, वही सहमति। */
+    const box=document.createElement("div"); box.id="rbBox"; box.className="rbBox";
+    const cons=document.createElement("div"); cons.className="rbCons";
+    const ct=document.createElement("span"); ct.textContent=RB_T.cons;
+    const ca=document.createElement("a"); ca.href="/rules-consent-learner.html"; ca.setAttribute("data-href-en","/en/rules-consent-learner.html");
+    ca.target="_blank"; ca.rel="noopener"; ca.textContent=RB_T.rules;
+    cons.appendChild(ct); cons.appendChild(document.createTextNode(" ")); cons.appendChild(ca);
+    const act=document.createElement("div"); act.className="rbAct";
+    const yes=document.createElement("button"); yes.type="button"; yes.id="rbYes"; yes.className="rbYes"; yes.textContent=RB_T.yes;
+    const no=document.createElement("button"); no.type="button"; no.id="rbNo"; no.className="rbNo"; no.textContent=RB_T.no;
+    const ok=document.createElement("button"); ok.type="button"; ok.id="rbOk"; ok.className="rbNo"; ok.textContent=RB_T.ok; ok.style.display="none";
+    act.appendChild(yes); act.appendChild(no);
+    const act2=document.createElement("div"); act2.className="rbAct"; act2.style.display="none"; act2.appendChild(ok);
+    box.appendChild(cons); box.appendChild(act); box.appendChild(msg); box.appendChild(act2);
+    let want="";
     function say(t,ok){ msg.textContent=t||""; msg.className="rbMsg"+(t?(ok?" ok":" bad"):""); msg.style.display=t?"block":"none"; }
-    sel.onchange=async function(){
+    function back(){ want=""; sel.value=(cur && sel.querySelector('option[value="'+cur+'"]'))?cur:""; }
+    let rbPlace=null;
+    function shut(){ back(); say(""); box.style.display="none"; if(rbPlace) rbPlace(); }
+    sel.onchange=function(){
       const role=String(sel.value||"");   /* बदलते समय की भूमिका */
+      if(!role || role===cur){ shut(); return; }
+      want=role; say(""); yes.disabled=false; no.disabled=false; cons.style.display=""; act.style.display=""; act2.style.display="none"; ok.style.display="none"; box.style.display="block";
+    };
+    no.onclick=function(){ shut(); try{ sel.focus(); }catch(_e){} };
+    ok.onclick=function(){ shut(); try{ sel.focus(); }catch(_e){} };
+    bar.addEventListener("keydown", function(ev){ if(ev && ev.key==="Escape" && box.style.display==="block" && !sel.disabled){ shut(); try{ sel.focus(); }catch(_e){} } });
+    yes.onclick=async function(){
+      const role=want;
       if(!role || role===cur) return;
-      sel.disabled=true; say(RB_T.save,true);
+      sel.disabled=true; yes.disabled=true; no.disabled=true; say(RB_T.save,true);
       try{
         let sid=""; try{ sid=localStorage.getItem("acs_sid")||""; }catch(_e){}
         const r=await fbCallable(functions,"googleSetRole")({ role: role, consent: true, ui: "panel", sid: sid });
@@ -1338,18 +1383,57 @@ function addRoleBar(user){
         if(d.apply){ say(RB_T.apply,true); location.href="/join.html?role="+encodeURIComponent(role); return; }
         rbGo(d.role||role);
       }catch(e){
+        /* ग़लती: सिर्फ़ संदेश और "ठीक है, बंद करें" (डिब्बा पन्ने के ऊपर है, इसलिए बंद करने का बटन ज़रूरी) */
+        back(); cons.style.display="none"; act.style.display="none"; act2.style.display=""; ok.style.display="";
         say(rbErr(e),false);
-        if(cur) sel.value=cur;
         sel.disabled=false;
       }
     };
-    const cons=document.createElement("div"); cons.className="rbCons";
-    const ct=document.createElement("span"); ct.textContent=RB_T.cons;
-    const ca=document.createElement("a"); ca.href="/rules-consent-learner.html"; ca.setAttribute("data-href-en","/en/rules-consent-learner.html");
-    ca.target="_blank"; ca.rel="noopener"; ca.textContent=RB_T.rules;
-    cons.appendChild(ct); cons.appendChild(document.createTextNode(" ")); cons.appendChild(ca);
-    bar.appendChild(lb); bar.appendChild(sel); bar.appendChild(cons); bar.appendChild(msg);
-    tb.parentNode.insertBefore(bar, tb.nextSibling);
+    bar.appendChild(lb); bar.appendChild(sel); bar.appendChild(box);
+    /* जगह: बड़ी स्क्रीन पर पट्टी के भीतर (नाम के बाद, दोनों ओर ख़ाली जगह बराबर); छोटी पर पट्टी के ठीक नीचे।
+       बड़ी स्क्रीन पर भी नाप कर देखते हैं: dropdown या नाम वाला खाना बहुत सिकुड़ जाए (लंबे शब्दों वाली भाषा, कम चौड़ी स्क्रीन),
+       तो पट्टी के नीचे वाली पंक्ति। */
+    const sp2=document.createElement("div"); sp2.className="sp rbSp";
+    const mq=(typeof window.matchMedia==="function") ? window.matchMedia("(min-width:1100px)") : null;
+    function fits(){
+      if(!tb.clientWidth) return true;   /* नाप उपलब्ध नहीं (जाँच वाला ब्राउज़र) */
+      if(tb.scrollWidth>tb.clientWidth+1) return false;
+      if(sel.offsetWidth && sel.offsetWidth<170) return false;
+      const who=tb.querySelector(".tbwho");
+      if(who && who.offsetWidth && who.offsetWidth<100 && who.scrollWidth>who.offsetWidth+1) return false;
+      return true;
+    }
+    function setRow(){
+      if(sp2.parentNode) sp2.parentNode.removeChild(sp2);
+      tb.classList.remove("rbHas");
+      if(bar.parentNode===tb.parentNode && bar.previousElementSibling===tb && bar.className==="rbBar rbRow") return;
+      bar.className="rbBar rbRow"; tb.parentNode.insertBefore(bar, tb.nextSibling);
+    }
+    function place(moved){   /* moved===true: स्क्रीन का आकार बदला (तब ब्राउज़र खुला dropdown ख़ुद बंद कर चुका होता है) */
+      try{
+        const wide=mq ? mq.matches : (window.innerWidth>=1100);
+        const br=tb.querySelector(".brand"), sp=tb.querySelector(".sp:not(.rbSp)");
+        const isIn=(bar.parentNode===tb && bar.className==="rbBar rbIn");
+        if(wide && br && sp){
+          /* नीचे की पंक्ति में हो और dropdown या डिब्बा काम में हो, तो ऊपर ले जाकर नापने की कोशिश नहीं (हिलने से खुला dropdown बंद होता है) */
+          if(!isIn && (box.style.display==="block" || sel.disabled || (moved!==true && document.activeElement===sel))) return;
+          tb.classList.add("rbHas");
+          if(!isIn){ bar.className="rbBar rbIn"; tb.insertBefore(sp2, sp); tb.insertBefore(bar, sp); }
+          if(fits()) return;
+        }
+        setRow();
+      }catch(_e){}
+    }
+    rbPlace=place;
+    if(bar.parentNode==null){ bar.className="rbBar rbRow"; tb.parentNode.insertBefore(bar, tb.nextSibling); }
+    place();
+    const placeNow=function(){ place(true); };
+    if(mq){ if(mq.addEventListener) mq.addEventListener("change", placeNow); else if(mq.addListener) mq.addListener(placeNow); }
+    let rt=0; const later=function(ms){ setTimeout(place, ms); };
+    window.addEventListener("resize", function(){ clearTimeout(rt); rt=setTimeout(placeNow, 120); });
+    document.addEventListener("change", function(ev){ if(ev && ev.target && ev.target.id==="acsPanelLangSel"){ later(250); later(1500); } });
+    later(400); later(2000);
+    try{ if(document.fonts && document.fonts.ready && document.fonts.ready.then) document.fonts.ready.then(place); }catch(_e){}
   }catch(e){}
 }
 

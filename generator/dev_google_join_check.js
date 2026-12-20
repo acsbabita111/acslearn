@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 /* dev_google_join_check.js v1.2.0 (06-Dec-2026) : "Google से आगे बढ़ें" (एक बटन से पैनल) का पहरेदार (स्थिर जाँच)
+   (21-Dec-2026, dashboard.js v6.74.0) "मेरी भूमिका" का dropdown ऊपर की पट्टी में; बुलावा अब "आगे बढ़ें" के बटन से (वही रूप)। G6 की गिनती 18, G16 की पिन।
+     पूरी जाँच नए robot dev_role_switch_check.js में।
    v1.2.0 (Founder, 06-Dec-2026: "लॉगिन की पुरानी व्यवस्था ख़त्म"): G8 और G17 अब उलटी बात पर पहरा देते हैं:
      लॉगिन पन्ने पर भूमिका के कार्ड, ईमेल-पासवर्ड का फ़ॉर्म, "पासवर्ड भूल गए", ?email=1 और ?gj=1 कहीं नहीं;
      join पन्ने पर विद्यार्थी, नौकरी-इच्छुक, उद्यमी के लिए ईमेल वाले फ़ॉर्म का कोई बटन नहीं; google-join.js में launchOpen और EMAIL_WAY नहीं।
@@ -82,7 +84,7 @@ ck("G5 google-join.js के code में कोई हिंदी वाक�
 /* G6 */
 const spans = Array.from(new Set(Array.from((J + L).matchAll(/<span data-k="[a-zA-Z_]+">([^<]+)<\/span>/g)).map(x => x[1].trim())));
 const RBT = Array.from(((D.match(/const RB_T = \{([\s\S]*?)\};/) || ["", ""])[1]).matchAll(/:\s*"([^"]+)"/g)).map(x => x[1]);
-ck("G6 dashboard.js: भूमिका-पट्टी के सब वाक्य एक तालिका (RB_T) में", RBT.length === 15, RBT.length);
+ck("G6 dashboard.js: भूमिका-पट्टी के सब वाक्य एक तालिका (RB_T) में", RBT.length === 18, RBT.length);   /* (21-Dec-2026) 15 + 3: "आगे बढ़ें", "रद्द करें", "ठीक है, बंद करें" (तीनों पैकों में पहले से) */
 ck("G6 dashboard.js: session-पर्दे के वाक्य (SS_T) 4", (((D.match(/const SS_T = \{([\s\S]*?)\};/) || ["", ""])[1]).match(/:\s*"/g) || []).length === 4);
 const SST = Array.from(((D.match(/const SS_T = \{([\s\S]*?)\};/) || ["", ""])[1]).matchAll(/:\s*"([^"]+)"/g)).map(x => x[1]);
 const cardTxt = ["अपने पैनल में जाएँ", "Google से आगे बढ़ें", "भूमिका चुनें", "ईमेल-पासवर्ड से लॉगिन करें", "ईमेल वाले फ़ॉर्म से रजिस्ट्रेशन करें", "सबसे आसान रास्ता: एक बटन से अपने पैनल में" ].concat(RBT, SST);
@@ -135,7 +137,7 @@ ck("G15 लॉगिन: OTP की ग़लती पर OTP-कार्ड �
 ck("G15 browser वाला OTP-निशान (acs_otp_sid) कहीं बनता नहीं; मिले तो हटता है", !/setItem\("acs_otp_sid"/.test(L) && !/setItem\("acs_otp_sid"/.test(D) && /localStorage\.removeItem\("acs_otp_sid"\)/.test(L) && /localStorage\.removeItem\("acs_otp_sid"\)/.test(D) && !/getItem\("acs_otp_sid"\)/.test(D));
 /* G16 */
 ck("G16 पैनल: बूट में पहले session की पुष्टि (SS_READY), फिर पढ़ना/दिखाना; render में session-watch दोबारा नहीं", /startSessionWatch\(user\);\n  await SS_READY;\n  acctMark\(user\);[^\n]*\n  try\{/.test(D) /* (चरण-2) session पक्का होते ही, कुछ पढ़ने-दिखाने से पहले, सिर्फ़ खाते का निशान */ && (D.match(/startSessionWatch\(user\)/g) || []).length === 3 && /const VIEW_OWN  = \{ claimSession:1, gjLogin:1 \};/.test(D));
-ck("G16 dashboard.js v6.73.0", /const DASH_VER = "v6\.73\.0";/.test(D));   /* (20-Dec-2026, नया डैशबोर्ड-रूप चरण-4: v6.70.0 → v6.71.0) (20-Dec-2026, नया डैशबोर्ड-रूप चरण-3: v6.69.0 → v6.70.0) (19-Dec-2026, नया डैशबोर्ड-रूप चरण-2: v6.68.0 → v6.69.0) (19-Dec-2026, नया डैशबोर्ड-रूप चरण-1: v6.67.0 → v6.68.0) (18-Dec-2026, website v1.18, S14: v6.66.0 → v6.67.0) (18-Dec-2026, server zip v1.14) */   /* (18-Dec-2026, फ़ीस-नियम server zip v1.13: v6.64.0 → v6.65.0) (17-Dec-2026, फ़ीस-नियम v1.9: v6.63.0 → v6.64.0; फ़ीस-नियम v1.8: v6.62.0 → v6.63.0) (17-Dec-2026, फ़ीस-नियम v1.7: v6.61.0 → v6.62.0) (17-Dec-2026, फ़ीस-नियम v1.6: v6.60.0 → v6.61.0) (17-Dec-2026) फ़ीस-नियम v1.4, सहेजी रिपोर्ट का नंबर उसी order से: v6.59.0 → v6.60.0; (09-Dec-2026) मराठी पैनल म-0: v6.54.0 → v6.55.0; (10-Dec-2026) पैनल-ऑडिट, Razorpay का पाठ पैनल की भाषा में: v6.56.0; (15-Dec-2026) बिज़नेस गेम बटन: v6.57.0 ; (16-Dec-2026) फ़ीस-नियम muft-pariksha-v1: v6.57.0 → v6.58.0 ; (16-Dec-2026) फ़ीस-नियम v1.1: v6.59.0 */
+ck("G16 dashboard.js v6.74.0", /const DASH_VER = "v6\.74\.0";/.test(D));   /* (21-Dec-2026, "मेरी भूमिका" ऊपर की पट्टी में: v6.73.0 → v6.74.0) (20-Dec-2026, नया डैशबोर्ड-रूप चरण-4: v6.70.0 → v6.71.0) (20-Dec-2026, नया डैशबोर्ड-रूप चरण-3: v6.69.0 → v6.70.0) (19-Dec-2026, नया डैशबोर्ड-रूप चरण-2: v6.68.0 → v6.69.0) (19-Dec-2026, नया डैशबोर्ड-रूप चरण-1: v6.67.0 → v6.68.0) (18-Dec-2026, website v1.18, S14: v6.66.0 → v6.67.0) (18-Dec-2026, server zip v1.14) */   /* (18-Dec-2026, फ़ीस-नियम server zip v1.13: v6.64.0 → v6.65.0) (17-Dec-2026, फ़ीस-नियम v1.9: v6.63.0 → v6.64.0; फ़ीस-नियम v1.8: v6.62.0 → v6.63.0) (17-Dec-2026, फ़ीस-नियम v1.7: v6.61.0 → v6.62.0) (17-Dec-2026, फ़ीस-नियम v1.6: v6.60.0 → v6.61.0) (17-Dec-2026) फ़ीस-नियम v1.4, सहेजी रिपोर्ट का नंबर उसी order से: v6.59.0 → v6.60.0; (09-Dec-2026) मराठी पैनल म-0: v6.54.0 → v6.55.0; (10-Dec-2026) पैनल-ऑडिट, Razorpay का पाठ पैनल की भाषा में: v6.56.0; (15-Dec-2026) बिज़नेस गेम बटन: v6.57.0 ; (16-Dec-2026) फ़ीस-नियम muft-pariksha-v1: v6.57.0 → v6.58.0 ; (16-Dec-2026) फ़ीस-नियम v1.1: v6.59.0 */
 /* G17 */
 ck("G17 Google वाला रास्ता बंद हो: सिर्फ़ संदेश (notOpen/notReady), पन्ना server से पहले कुछ नहीं पूछता", !/launchOpen|probe: "gj-build"/.test(GJ.replace(/\/\*[\s\S]*?\*\//g, "")) && /if\(!GJ_GO\)\{ setTimeout\(window\.__gjPreload,300\); return; \}/.test(L) && /notOpen: "e_notReady", notReady: "e_notReady"/.test(GJ));
 /* G11 */
