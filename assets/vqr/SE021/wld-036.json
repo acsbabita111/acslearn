@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-036",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6nbUZeCf-MA",
+   "title": "TYPES OF FLAME IN GAS WELDING IN HINDI",
+   "channel": "NITEENS PEDIA",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPmjX49iw_o",
+   "title": "gas welding में oxygen और acetylene की supply कम, ज्यादा करने पर क्या होता है",
+   "channel": "MechTech stuff",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "XQ2MfUwvLGg",
+   "title": "Types of Flames in Welding Hindi | Neutral Flame | Oxidizing Flame | Carbonizing Flame",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 509,
+   "made_for_kids": false
+  },
+  {
+   "id": "bSj3M96CzmI",
+   "title": "Types of Gas Welding Flames in हिन्दी | Gas welding Flames | #mechanical @RoyalMechnoz",
+   "channel": "Royal Mechnoz",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "NB2u07nJGHQ",
+   "title": "Gas Welding in hindi || Oxy Acetylene welding in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "mdHbMEYbUOs",
+   "title": "TYPES OF OXY-ACETYLENE FLAMES|WELDING ALL TIPS",
+   "channel": "WELDING ALL TIPS",
+   "duration_sec": 337,
+   "made_for_kids": false
+  },
+  {
+   "id": "D0OqOaqC4d4",
+   "title": "( हिन्दी ) GAS WELDING -TYPES OF WELDING TORCH - ANUNIVERSE 22",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "QPwDlO9HKo8",
+   "title": "लो प्रेशर हाई प्रेशर गैस वेल्डिंग/Low pressure and high pressure gas welding",
+   "channel": "Weld Tech ",
+   "duration_sec": 380,
+   "made_for_kids": false
+  },
+  {
+   "id": "TDJWQgub8vs",
+   "title": "Gas Welding क्या है? 🔥 3 Types of Flames, Tools & Working Process | ITI Welder Complete Chapter",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "N30MfdFgu84",
+   "title": "Types Of Welding Flames(हिन्दी )",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 552,
+   "made_for_kids": false
+  }
+ ]
+}

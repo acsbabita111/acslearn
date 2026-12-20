@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-031",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iWs9PjOqI4o",
+   "title": "Top 3 Welding Helmets With Price and High Quality ( वेल्डिंग हेलमेट) @automachineindia",
+   "channel": "Auto Machine India",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "4LMQlq9pqXw",
+   "title": "Best Welding helmet | Auto Darking Welding Helmet | वेल्डर का हेलमेट",
+   "channel": "Shami Experiment",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "vvSfqOxw-bU",
+   "title": "Auto Darkening Welding Helmet ये है आंखों का रक्षा कवच | Automatic welding helmet with sensor",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "xvh1Ou8vzoQ",
+   "title": "Auto darkening welding helmet | best welding helmet for beginners | welding helmet settings",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "OctuoEzJ3Jk",
+   "title": "User Guide of Auto Darkening Helmet | UNBOXING & Review | सही तरीके से इस्तेमाल",
+   "channel": "GYAN Support for Everything",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "aHzWWB4aDBI",
+   "title": "Ibell AUTO-DARKENING Welding Helmet- Unboxing & Review | क्या यह वेल्डिंग की यूवी रेस से बचा पाएगा ?",
+   "channel": "AMAR K VLOGS",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "DB3Ql4nUzr0",
+   "title": "वेल्डिंग करते ही Glass काला! 😱 INGCO Auto Darkening Goggles Review",
+   "channel": "Tanu Superstar",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "mCMg8W6Wu9s",
+   "title": "IBELL Welding helmet IBL420S review and rating",
+   "channel": "G K Science",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "tkGbMAj_wBQ",
+   "title": "Auto Darkening Welding Helmet || How to Set & Use With Explanation",
+   "channel": "TechTools By ZeroLab",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "ON3keXZkOLE",
+   "title": "Auto Darkening Welding Helmet Review 🔥| Best Budget Welding Helmet | @maazprojects",
+   "channel": "Maaz Projects",
+   "duration_sec": 569,
+   "made_for_kids": false
+  }
+ ]
+}

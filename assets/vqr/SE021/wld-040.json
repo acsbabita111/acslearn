@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-040",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ByGLPyy9meU",
+   "title": "MIG vs TIG Welding 🔥 5 बड़े अंतर  || Difference between Mig Welding and Tig Welding",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "XI2C0Edr2XY",
+   "title": "Different of mig and mag welding||मिग और मैग वेल्डिंग मे क्या अंतर है।",
+   "channel": "Weld Tech ",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "YEQyYAyKxuI",
+   "title": "mig welding interview in Hindi,CO2 weldar interview,GMAW and MAG welding",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "5i96Nd42znE",
+   "title": "Why Mig welding is better Than Arc welding ? #TECHNICAL_MACHINE",
+   "channel": "Up 52 Technical",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "AUA96oKcDCQ",
+   "title": "3 वैल्डिंग मशीन का काम एक ही करेगी Gasless MIG || MIG MAG ARC ESAB Handyarc MIG",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "OdcLShmC2Hk",
+   "title": "MIG vs TIG Welding – Complete Guide | Kaunsa Welding Process Use Karein",
+   "channel": "Brain lifter",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "5CDm5iq-7h8",
+   "title": "MIG and MAG welding difference||#GMAW Kya hai",
+   "channel": "Weld Tech ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "P9I2tBVFtwY",
+   "title": "Difference Between TIG & MIG Welding (Hindi) | Tungsten Inert Gas & Metal Inert Gas (Differences)",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 544,
+   "made_for_kids": false
+  },
+  {
+   "id": "Db3PQq2KFZ0",
+   "title": "MIG vs TIG vs ARC Welding 🔥 कौन सी Welding सबसे Best है? | Complete Comparison in Hindi",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "nz-ySP_B-kk",
+   "title": "TIG Vs MIG | Similarities And Differences Between TIG And MIG Welding | हिंदी में |Partha Technozone",
+   "channel": "Partha Technozone",
+   "duration_sec": 438,
+   "made_for_kids": false
+  }
+ ]
+}

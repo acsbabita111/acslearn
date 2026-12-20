@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-033",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Y8bQgUASL2Q",
+   "title": "Welding Ka Full Guide 🔥 Machine Kitne Prakar Ki Hoti Hai? AC/DC Current, Price & Safety Tips 2026",
+   "channel": "Llzb0 ",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "xfwcg5_yB0o",
+   "title": "AC से चलने वाला डिवाइस DC में क्यों नहीं चलता है? जानिए इसका कारण @Viral_Khan_Sir",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "WBpjfQqGhOc",
+   "title": "Difference Between Transformer And Rectifier Welding Machine #weldingmachine",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "DZ6B8Ed2FLg",
+   "title": "AC welding and DC welding Difference (हिन्दी में)",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "1svk4ImXthI",
+   "title": "ACऔर DC वैल्डिंग के बीच क्या - क्या अंतर होता है  | Difference Between AC & DC Welding (Hindi)",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "yvtOYPpdjSw",
+   "title": "AC welding and DC welding difference || Lecture notes",
+   "channel": "Prithvi Study Point",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "WhepocHUBek",
+   "title": "Difference between AC Welding and DC Welding || AC Welding vs DC Welding",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "NsnOUgGZId4",
+   "title": "Difference Between AC and DC current in Hindi | एसी और डीसी करंट में क्या अंतर होता है | ac & dc",
+   "channel": "Electrical Dost",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "qSiQzxFPQHk",
+   "title": "AC ज्यादा तेज करेंट मारता है की DC? || बिजली का काम करते वक्त भूलकर भी न करे ये गलती",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 599,
+   "made_for_kids": false
+  },
+  {
+   "id": "cBauBr5FigA",
+   "title": "Straight and Reverse Polarity in Welding Hindi || Polarity in Welding | Gear institute",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 481,
+   "made_for_kids": false
+  }
+ ]
+}

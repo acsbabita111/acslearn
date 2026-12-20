@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-038",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vhFUsfpiGj8",
+   "title": "What is MIG..? mig वेल्डिंग क्या होता है..?#fabrication #industrial #welding",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "G3D5Wrz4qAE",
+   "title": "[Hindi/Urdu] MIG Welding - Practical",
+   "channel": "Welding and NDT",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "YEQyYAyKxuI",
+   "title": "mig welding interview in Hindi,CO2 weldar interview,GMAW and MAG welding",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "JY9Rh-t7OzA",
+   "title": "MIG क्या है ? what is mig welding ?",
+   "channel": "Up 52 Technical",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "kXiDRqw6ZtI",
+   "title": "mig welder interview question and answer in hindi 📚 वेल्डर की फुल जानकारी 📚",
+   "channel": "GULF-Tech",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "BZCd8-oy9jg",
+   "title": "मिग वेल्डिंग मशीन के सारे बटनों की जानकारी | co2 welding machine settings | mig welding machine",
+   "channel": "Mig Welding how to learning",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "VtWTjmIzUgw",
+   "title": "types of welding || mig welding machine kaise set karen | मिग वेल्डिंग मशीन || में क्या-क्या लगता है",
+   "channel": "Welding How to learning ",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "vIjqu_QS69s",
+   "title": "MIG / GMAW / Co2 Arc Welding Demo || Straight Line Bead ||MIG Welding || Trainees First Time.😎",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "j4lCfSxUio4",
+   "title": "mig welder interview in hindi || mig welder ka interview kaise hota hai || @UmarIndiaPvtLtd",
+   "channel": "Gulf Interview ",
+   "duration_sec": 551,
+   "made_for_kids": false
+  }
+ ]
+}

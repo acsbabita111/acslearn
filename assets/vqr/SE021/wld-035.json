@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-035",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0DXaU0QD-dc",
+   "title": "Pressure Gauge in Hindi || Pressure Gauges in Fluid Mechanics || Pressure Gauges",
+   "channel": "Think and Achieve",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "bk9c5LQk7Xg",
+   "title": "LPG REGULATOR. Tips bago ka bumili SAFE ito! | Video Zone TV",
+   "channel": "Ron Moto Official ",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "qzB0tjgXG50",
+   "title": "How To Read A Pressure Gauge | How to read a pressure gauge?",
+   "channel": "Aayansh Technical Gyan",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "Guh4RM910hg",
+   "title": "Vlog7 - Introduction to Gas Pressure Regulator Part 1 | गैस प्रेशर रेगुलेटर से संबंधित जानकारी भाग 1",
+   "channel": "Messer Cutting Systems India",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "LwLaS_oUhhc",
+   "title": "Gas Safety Device | Benefits | How To Use Demo | Hindi | Mr.Growth 🔥",
+   "channel": "mr growth",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "sb8EhlV6Fwk",
+   "title": "जानिए प्रेशर गेज के बारे मे..क्या होता है kpa, psi, kg/cm2, और bar.... एक bar मे कितना psi होता है",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "lIu845x9tFE",
+   "title": "गैस रेगुलेटर खोलने का सबसे आसान तरीका ये है | gas regulator repairing at home",
+   "channel": "Shivam Electric Jugad",
+   "duration_sec": 382,
+   "made_for_kids": false
+  }
+ ]
+}

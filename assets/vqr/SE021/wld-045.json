@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-045",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gKeiS5RjNhM",
+   "title": "वेल्डिंग हस्त औजार पूरी जानकारी 🔥 Welding Hand Tools Full Details in Hindi",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "nLYm6dtZg1M",
+   "title": "Arc Welding Tools & Equipment | आर्क वेल्डिंग के सभी Tools के नाम और उपयोग | ITI Welder",
+   "channel": "crazy 4",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "R2c2iJQl9Rs",
+   "title": "Arc Welding {Hindi} || Tools & Equipments Used In Arc Welding || Arc Welding Principle.",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "TOrGHlcTUYw",
+   "title": "Welding Tools List: प्रैक्टिकल और थ्योरी के लिए सबसे जरूरी",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "i19G7aLuplI",
+   "title": "Tools Name in English and Hindi With Pictures nad Pdf |  सभी औजारो के नाम हिन्दी और अंग्रेजी में |",
+   "channel": "Early Vocabulary Hub",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "3FOnzKHmGOA",
+   "title": "Pm vishwakarma yojana tool kit #devstechnical #pmvishwakarma #welding",
+   "channel": "Dev S Technical",
+   "duration_sec": 324,
+   "made_for_kids": false
+  },
+  {
+   "id": "LO7TJbqEVsk",
+   "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "Zb-5gd9Ynec",
+   "title": "2800 Only welding Machines | Best ARC welding machines in wholesale | Power Tools in India ",
+   "channel": "Mandeep Tools",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

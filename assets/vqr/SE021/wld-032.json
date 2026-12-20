@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-032",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Z_grFc2tKnc",
+   "title": "वेल्डिंग करंट और वोल्टेज केसे सेट करे, #welding how to set correct current N voltage welding machine",
+   "channel": "engineering notification",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "fVrstPVV8oY",
+   "title": "AC Arc वेल्डिंग में करेंट सेट करने का फ़ार्मूला ? How to set current and voltage in Arc Welding?",
+   "channel": "Knowledge Boosting",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "L-kCGBh8xP8",
+   "title": "Mig welding current and wire settings all machine (चार्ट)",
+   "channel": "Up 52 Technical",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "nOWA1nf3qJY",
+   "title": "WELDING MACHINE REPAIR/CURRENT AND VOLTAGE PROBLEM/ करेंट, वोल्टेज प्रॉब्लम@TechnicalSamal",
+   "channel": "Technical Samal",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "MxeFFh8yr1A",
+   "title": "कम करंट में वेल्डिंग मरने से क्या होता है और ज्यादा करंट में वेल्डिंग मरने से क्या होता है/ER-7018",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "J8Qi2LxImsw",
+   "title": "welding machine se current kyo nhi lagta/ वेल्डिंग मशीन का वोल्टेज कंट्रोल होता है या करंट",
+   "channel": "ITI  mastermind 💡",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZiY4voOZu-4",
+   "title": "Mig/मिग वेल्डिंग मशीन करंट वोल्टेज कैसे सेट करें!| mig welding ka current kaise set karen |mig/co2",
+   "channel": "Welding How to learning ",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "AFW0X5yDsiQ",
+   "title": "Welding Machine Full review/ İBELL M220-76 Inverter-hindi",
+   "channel": "Pakuar Vlog ",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "SY2FbGtXMZg",
+   "title": "Welding में कितने Ampere रखें? 🔥 सही Current Setting सीखें | ITI Welder हिंदी में",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

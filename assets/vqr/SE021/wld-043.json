@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-043",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ba7q0tsaC-8",
+   "title": "वैल्डिंग मशीन के केन्डेंसर फटने रीज़न | How to check and repair dead ARC-200 Welding machine ||",
+   "channel": "electric solution",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "yFenNTJl7JE",
+   "title": "Welding Machine में Output Voltage सही है लेकिन Spark नहीं हो रहा है | welding machine no output",
+   "channel": "Techno Mitra",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "SeMLJvo-iIQ",
+   "title": "वेल्डिंग मशीन चालू है पर वेल्डिंग नहीं कर रही / how to check and repair inverter welding machine //",
+   "channel": "electric solution",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "cLLMjWtduy0",
+   "title": "बन्द वैल्डिंग मशीन कैसे चैक और ठीक करें | How to check and repair dead inverter welding machine ||",
+   "channel": "electric solution",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "0FYb9cc50OQ",
+   "title": "वैल्डिंग मशीन में OC LED प्रॉब्लम कैसे चैक और ठीक करें | How to repair three card welding machine ||",
+   "channel": "electric solution",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "UMlenCGzSGQ",
+   "title": "डिस्प्ले आ रहा है पर वेल्डिंग नहीं कर रही मशीन / How to check and repair inverter welding machine //",
+   "channel": "electric solution",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "cRxDuTE0VoE",
+   "title": "वेल्डिंग मशीन फाल्ट के बाद 🤔 चालू नहीं हो रही / How to check and repair inverter welding machine //",
+   "channel": "electric solution",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "w6Y8etZabtE",
+   "title": "Dead Welding Machine Repairing | Inverter welding machine repairing | How to repair welding machine",
+   "channel": "Techno Mitra",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "XkNeIAdq7JI",
+   "title": "ख़राब वेल्डिंग मशीन घर ठीक करें | dead welding machine repair | welding machine igbt repair ",
+   "channel": "Latest Technology With Sandeep",
+   "duration_sec": 506,
+   "made_for_kids": false
+  }
+ ]
+}

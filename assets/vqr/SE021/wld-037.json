@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-037",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uMW_dgtwLKc",
+   "title": "gas cutting|two pipe gas cutting torch|gas cutting torch|three pipe gas cutting torch|heyisi|welder",
+   "channel": "Safety Power Tool Master Studio",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gsy9uPj3ciQ",
+   "title": "Unboxing  Gas Cutting Torch | कैसे इस्तेमाल करे जानिए और कितनी कीमत है @AUTOMECHINEINDIA  .",
+   "channel": "Auto Machine India",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "drtOH6RtsZg",
+   "title": "Gas cutting में Oxygen के साथ LPG और Acetylene  में कौन सा Gas बेहतर है ? Gas welding , Gas cutting",
+   "channel": "Study Job & Analysis",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "t5pyfNQxKS8",
+   "title": "Unboxing of Gas Cutting Torch |( गैस कटिंग टॉर्च) Price-1975 How it's Use @AUTOMECHINEINDIA",
+   "channel": "Auto Machine India",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "btc2QZPhoPk",
+   "title": "gas welding setup , LPG oxygen cylinder torch set review and function.#viralvideo#2026",
+   "channel": "Amaan technical",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "P9sZDT9x9D8",
+   "title": "गैस कटिंग कैसे करें, gas cutting kaise karen,गैस कटिंग करना सीखे, gas cutting,",
+   "channel": "Pramod king98",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "sYMvTOOuK3k",
+   "title": "Cutting Torch nozzle Size | Cutting Torch nozzle | Gas Cutting Torch nozzle Size selection",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "U6IFaHVz_wA",
+   "title": "गैस कटिंग टॉर्च से फ्लेम बनाना सीखे Gas cutting.गैस कटिंग टॉर्च चलाना सीखे।",
+   "channel": "Welding Technology",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "s_XG2GsRW9I",
+   "title": "गैस कटिंग का सेटअप कैसे करे || Oxy-Fuel Cutting  Complete Setup & Safety||",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "Urc73IvwP18",
+   "title": "Gas cutter kaise chalate - 2  | gas cutting kaise karte hain | gas cutter",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 561,
+   "made_for_kids": false
+  }
+ ]
+}

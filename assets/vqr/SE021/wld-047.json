@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-047",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "b2-biAZF9-4",
+   "title": "Welding के लिये कितने Kva का जनरेटर लगेगा 🤔 5kva | 7.5kva | 10kva | 12kva Best Generator For Welding",
+   "channel": "Dj Rock",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "pwsXdpzBQSs",
+   "title": "Portable Generator Welding Testing || Welding Machine Working || Is The Perfect Generator ||",
+   "channel": "Calcutta Machinery(Bappa Da) ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "QmD7GQf5MsA",
+   "title": "Best Generator for Welding  बेल्डिंग के लिए कोनसा जनरेटर लें",
+   "channel": "Techवाला",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nz0LgaIpsV8",
+   "title": "वेल्डिंग मशीन के लिए जनरेटर | Generator for welding machine | Best generator for welding machine",
+   "channel": "Techवाला",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "Aj1EACzbdmc",
+   "title": "वेल्डिंग मशीन के लिए कितने KVA का जनरेटर ले | Welding machine load calculation | DG for welder",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "J2qemOkWtPo",
+   "title": "Make safe electric welding machine at home अब कुछ भी वेल्डिंग करें घर पे ही जुगाड़ वेल्डिंग का",
+   "channel": "Maha Experiments",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "mx6yy4kCn-4",
+   "title": "6kva Welding Generator. Diesel generator of 300amp welding current of Prakash Generator.",
+   "channel": "DESI VYAPAR",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "NyZ6ZZKMZyw",
+   "title": "Best Welding Machine 2027🔥Welding Machine for Home Use and Heavy Duty Use",
+   "channel": "TechRx 360",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "pe4EnDDnSkU",
+   "title": "वेल्डिंग मशीन 1घंटे में कितनी यूनिट बिजली खपत करता है | welding machine unit consumption | welding",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 439,
+   "made_for_kids": false
+  }
+ ]
+}

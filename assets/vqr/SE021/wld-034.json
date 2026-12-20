@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-034",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RPmjX49iw_o",
+   "title": "gas welding में oxygen और acetylene की supply कम, ज्यादा करने पर क्या होता है",
+   "channel": "MechTech stuff",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "NB2u07nJGHQ",
+   "title": "Gas Welding in hindi || Oxy Acetylene welding in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "ROmbEefxGzo",
+   "title": "Gas welding karna sikhe/ गैस वेल्डिंग करना सिखे",
+   "channel": "Shashi bike repair",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "TbaYc82fnoE",
+   "title": "GAS WELDING Set Up work || गैस वेल्डिंग करने से पहले ये करना है जरूर || स्टेप बाई स्टेप पूरा देखो ||",
+   "channel": "TECHNICAL SG",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "SlhdPNiB1Dw",
+   "title": "Gas Welding से जुड़ी सभी जानकारी | एक ही जगह",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "VtWTjmIzUgw",
+   "title": "types of welding || mig welding machine kaise set karen | मिग वेल्डिंग मशीन || में क्या-क्या लगता है",
+   "channel": "Welding How to learning ",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "zNsiTcn18Q4",
+   "title": "गैस वेल्डिंग करके कितना पैसा कमाया जा सकता है#gas welding पूरा सेटअप कितने का आता है? BIGBOS YouTube",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "nEchT7gtF1Y",
+   "title": "एल्युमीनियम ,पीतल ,लोहा स्टील ,प्लास्टिक को वैल्डिंग  करने वाली मशीन जाने कीमत और फीचर || welding",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "ihXIrEIHq7o",
+   "title": "छोटे सिलेंडर से पीतल का वेल्डिंग करना सीखें//lpg gas welding gun #gaswelding",
+   "channel": "Electrician House",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

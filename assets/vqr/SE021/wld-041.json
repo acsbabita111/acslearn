@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-041",
+ "language": "hi",
+ "checked_on": "2026-12-20",
+ "expires_on": "2027-01-19",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RackKP2n_Lo",
+   "title": "How to Make Welding Machine Checklist | Important inspection points @SafetyandHealthStudy",
+   "channel": "Safety and Health Study",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "cLLMjWtduy0",
+   "title": "बन्द वैल्डिंग मशीन कैसे चैक और ठीक करें | How to check and repair dead inverter welding machine ||",
+   "channel": "electric solution",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "5eAh2sPomi0",
+   "title": "Welding Machine Inspection Checklist | Safety Officer Course | English + हिंदी | Arshad Jamil ",
+   "channel": "A.R Abroad Fire & Safety Institute ",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "7pKwh-6L0uE",
+   "title": "टिप में वायर फंसने की MIG Welding समस्या? इन 5 गलतियों से बचें!| MIG वेल्डिंग में टिप में वायर क्यों",
+   "channel": "Welding How to learning ",
+   "duration_sec": 576,
+   "made_for_kids": false
+  },
+  {
+   "id": "XPUWXLkROdc",
+   "title": "arc welding karna sikhe | welding karna sikhe | वेल्डिंग करना सीखें | welding for beginners | inte",
+   "channel": "Heat Treatment Maintenance",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "zj-0d2ypKk8",
+   "title": "Robotic Welding Machine !  Robotics #Ranjan Mechanizer",
+   "channel": "Ranjan Mechanizer",
+   "duration_sec": 434,
+   "made_for_kids": false
+  }
+ ]
+}
