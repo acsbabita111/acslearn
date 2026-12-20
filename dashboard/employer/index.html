@@ -34,23 +34,21 @@
 <!-- (15-Nov-2026, पैनल-2) पैनल का भाषा-इंजन: हिंदी मूल, ऊपर की पट्टी से English (पता वही) -->
 <script src="/assets/panel_i18n.js"></script>
 </head>
-<body>
+<body class="nx">
 <div class="wrap">
 
-  <!-- [T1] topbar — v4.0: होम-रूप ब्रांड (logo /logo.png + "ACS" text-fallback — गूँगा-fallback निषेध) -->
-  <div class="topbar">
-    <a class="brand" href="/" title="ACS होम">
+  <div class="topbar nxtop">
+    <button class="nxib nxburger side-toggle" type="button" onclick="toggleSide()" title="☰ काम-सूची" aria-label="☰ काम-सूची">☰</button>
+    <a class="brand" href="/" data-href-en="/en/" title="ACS होम">
       <span class="mark"><img src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"/></span>
       <span class="tt"><strong>अप्लाइड कंप्यूटर स्कूल®</strong><span id="tbRole">नियोक्ता Dashboard</span></span>
     </a>
     <div class="sp"></div>
+    <div id="acsPanelLangSlot" class="nxlang"></div>
     <div class="tbwho" id="tbWho"></div>
-    <button class="btn-out side-toggle" onclick="toggleSide()">☰ काम-सूची</button>
-    <button class="btn-out" id="tbRoop" onclick="openRoop()" style="display:none">🎨 रूप बदलें</button>
-    <button class="btn-out" onclick="doLogout()">बाहर निकलें (Logout)</button>
+    <button class="nxib" id="tbRoop" type="button" onclick="openRoop()" style="display:none" title="🎨 रूप बदलें" aria-label="🎨 रूप बदलें"><span class="nxi">🎨</span><span class="nxt">🎨 रूप बदलें</span></button>
+    <button class="nxib nxout" type="button" onclick="doLogout()" title="बाहर निकलें (Logout)" aria-label="बाहर निकलें (Logout)"><span class="nxi">🚪</span><span class="nxt">बाहर निकलें (Logout)</span></button>
   </div>
-  <div class="tagline"><b>अपनी भाषा में, गाँव से ग्लोबल साउथ तक!</b></div>
-  <div id="acsPanelLangSlot"></div>
 
   <!-- [T2] hold-पट्टी -->
   <div class="holdbar" id="holdBar"></div>
@@ -133,11 +131,11 @@
 
       <h2 style="margin-top:18px">📎 मेरे दस्तावेज़</h2>
       <div class="docwrap" id="docWrap"><span class="note" id="docNote">दस्तावेज़ लाए जा रहे हैं…</span></div>
-      <div class="note">दस्तावेज़ दोबारा भेजना (re-upload) — चरण-3 में चालू होगा। भविष्य में यहीं police-verification व passbook/cheque की जगह भी बनेगी।</div>
+      <div class="note">दस्तावेज़ दोबारा भेजने की सुविधा जल्द आएगी। आगे यहीं पुलिस-सत्यापन और बैंक पासबुक या चेक की जगह भी बनेगी।</div>
 
       <h2 style="margin-top:18px">🛤️ मेरा approval-सफ़र</h2>
       <div class="tl" id="tlWrap"></div>
-      <div class="note" id="tlNote">चौकी-दर-चौकी की live स्थिति चरण-3 (server-approval) से जुड़ेगी।</div>
+      <div class="note" id="tlNote">हर चौकी की ताज़ा स्थिति यहाँ जल्द दिखेगी।</div>
     </div>
 
     <!-- [T5] पैनल-जाल — team-mode के 4 पैनल + पदेन-पट्टी -->

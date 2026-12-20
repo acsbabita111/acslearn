@@ -1,5 +1,22 @@
 /* ============================================================
    build_dashboards.js — dashboard-परिवार का generator (परत-4)
+   v2.26 · 19-Dec-2026 (नया डैशबोर्ड-रूप, चरण-2; Founder 19-Dec 20:35: "चरण 2 का काम शुरू किया जाए") : सीखने वालों के
+          3 घरों में दो नए पैनल: P_MYUDY ("🛒 मेरी उद्यम सूची") और P_EARN ("💰 मेरी कमाई की डायरी"). दोनों का data
+          इसी फ़ोन में, हर खाते का अलग डिब्बा (assets/dashboard.js); server पर कुछ नहीं. बाक़ी 28 घर अछूते.
+   v2.29 · 20-Dec-2026 (Founder 20-Dec 21:37 "हाँ", भाषा-जुड़ाव ऑडिट होल 1 और 2): हिंदी पन्ने वाली जिन कड़ियों का
+     English पन्ना बना है, उन पर data-href-en (चरण-3 के बटन nx_charan3 के "en" से; कोर्स-सूची, उद्यम-सूची, पढ़ना जारी रखें)।
+     हिंदी में पता वही; बाक़ी भाषाओं में पैनल-इंजन English या उस भाषा का अपना पन्ना खोलता है। जाँच: dev_dash_lang_link_check.js
+   v2.28 · 20-Dec-2026 (नया डैशबोर्ड-रूप, चरण-4; Founder 20-Dec 06:43 "हां"): नया रूप अब सब 31 घरों में (applyNx हर घर पर):
+     पतली पट्टी, समूह वाली काम-सूची, कार्ड-नियम। पते वही, पुराना रूप कहीं नहीं बचता (Founder 19-Dec 20:27: डबल पेज नहीं)।
+   v2.27 · 20-Dec-2026 (नया डैशबोर्ड-रूप, चरण-3; Founder 20-Dec 03:23 "चरण 3 का कंटेंट तैयार करो"): बाक़ी नए बटन,
+     content generator/data/nx_charan3.js से (p3Panel/p3For)। विद्यार्थी और नौकरी-इच्छुक में भी Industrial Tour (P_TOUR, वही पाठ)।
+   v2.26-ख · 19-Dec-2026: P_PROGRESS अब पन्ना खुलते ही नहीं बनता। window.acsProgDraw, जिसे dashboard.js खाता पक्का होने (acctMark)
+     और server से हिसाब आने (syncLearnProgress) के बाद चलाता है: साझा फ़ोन पर पिछले खाते का हिसाब कभी न दिखे। पाठ सच के अनुसार
+     (हिसाब खाते में भी जाता है; पहले "कोई server पर नहीं जाता" लिखा था, जो syncLearnProgress के बाद सच नहीं था)।
+   v2.25 · 19-Dec-2026 (नया डैशबोर्ड-रूप, चरण-1; Founder 19-Dec: "हाँ") : सीखने वालों के 3 घर (विद्यार्थी, नौकरी-इच्छुक,
+     उद्यमी) में v63-रूप: applyNx() टेम्पलेट का NX_TOPBAR खंड (पतली पट्टी, भाषा-dropdown भीतर, tagline नहीं) लगाता है और
+     <body class="nx"> करता है; समूह वाला मेनू, कार्ड-नियम और रंग dashboard.js/dashboard.css के .nx हिस्से में।
+     बाक़ी 28 घरों में NX_TOPBAR खंड सिर्फ़ हटता है: उनका पन्ना byte-दर-byte पहले जैसा (dev_dash_gen_check)।
    v2.24 · 16-Dec-2026 (फ़ीस-नियम v1.1): P_COUNSEL और P_BADGE_GOLD से "जितनी बार चाहें / 365 दिन असीमित" हटा; दिन में अधिकतम 2 परीक्षा लिखा।
    v2.23 · 13-Dec-2026 (लावारिस-सुधार क्रम-1; Founder 13-Dec "शुरू करो") : केंद्र के "👥 केंद्र की टीम" पैनल का id pnl-team → pnl-ctrteam
      (pnl-team टीम-भूमिकाओं की TEAM_PANEL_IDS में है, इसलिए केंद्र के बाहरी boot पर यह पैनल काम-सूची से छँट जाता था);
@@ -113,7 +130,7 @@ function p1Note(allowedKeys){
     return "आपके दायरे के आवेदन (अंतिम मुहर आपकी: RM-स्तर के सभी + ZM-office के कर्मी)। approve/reject बटन नीचे।";
   if(allowedKeys[0]==="founder")
     return "सभी आवेदन (अंतिम मुहर आपकी: ZM/Continental · सातों Heads · System Security · Admin)। approve/reject बटन नीचे।";
-  return "आपके दायरे के आवेदन — आपकी चौकी-मुहर व दायरा-छँटाई अगले दौर (rules-विस्तार) में; अभी पूरी सूची सिर्फ़ Founder/Admin को दिखती है।";
+  return "आपके दायरे के आवेदन। अपनी चौकी की मुहर और दायरे के हिसाब से छँटाई जल्द आएगी; अभी पूरी सूची सिर्फ़ Founder और Admin को दिखती है।";
 }
 
 /* ---------- external status-कार्ड (टेम्पलेट v4.1 का STATUS_PANEL-खाना) ----------
@@ -124,8 +141,8 @@ function statusPanel(key){
   if(NO_GATEWAY.includes(key)) return (
     '<div class="pcard panel" id="pnl-status" data-nav="✅ खाता-स्थिति" style="grid-column:1/-1">' +
     '<div class="ph">✅ खाता-स्थिति</div>' +
-    '<div class="pd">आपका खाता सीधा चालू है ✅ — आपकी भूमिका के लिए कोई approval ज़रूरी नहीं (नियम v1.3)। ' +
-    'जुड़ना व पढ़ना हमेशा मुफ़्त; पैसा सिर्फ़ तब, जब आप कोई paid-सेवा लें।</div>' +
+    '<div class="pd">आपका खाता सीधा चालू है ✅ आपकी भूमिका के लिए किसी मंज़ूरी की ज़रूरत नहीं। ' +
+    'जुड़ना और पढ़ना हमेशा मुफ़्त है; पैसा सिर्फ़ तब लगता है, जब आप कोई पैसे वाली सेवा लें।</div>' +
     '<div class="note" id="stGuard" style="display:none"></div>' +
     '</div>');
   return (
@@ -165,7 +182,7 @@ const P_COURSES = (
     '<div id="crsList"><span class="note">कोर्स-सूची यह पैनल खोलने पर आती है…</span></div>' +
     '<div class="ph" style="margin-top:14px">🏫 मेरे केंद्र के कोर्स</div>' +
     '<div id="crsCenter"><span class="note">…</span></div>' +
-    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px" href="/courses/hi/">🌍 पूरी कोर्स-सूची देखें</a>' +
+    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px" href="/courses/hi/" data-href-en="/courses/en/">🌍 पूरी कोर्स-सूची देखें</a>' +
     '</div>');
 
 /* (काम-9अ · 28-Jul-2026) 🏫 मेरा केंद्र — learner का नामांकन-द्वार (दरवाज़ा-1)।
@@ -390,7 +407,7 @@ const P_UDYAM = (
     '<div class="ph">🌍 950 से ज़्यादा उद्यमों की सूची</div>' +
     '<div class="pd">24 सेक्टर में बँटे 950 से ज़्यादा उद्यम — हर उद्यम पर निवेश-रेंज, बाज़ार-जानकारी और bank-finance-ready ' +
     'project report की तैयारी। अपनी रुचि व जेब के हिसाब से उद्यम चुनें; कोर्स का Module-8 आपकी अपनी project report बनवाता है।</div>' +
-    '<a class="abtn ok" style="display:inline-block;text-decoration:none" href="/udyam/">🌍 उद्यम-सूची खोलें</a>' +
+    '<a class="abtn ok" style="display:inline-block;text-decoration:none" href="/udyam/" data-href-en="/en/industries/">🌍 उद्यम-सूची खोलें</a>' +
     '</div>');
 
 const P_ECOSYS = (
@@ -511,7 +528,7 @@ const P_TCH_CONTENT = (
     'पुश्तैनी या हाथ के हुनर (सिलाई, मशीन-मरम्मत, काश्तकारी आदि) की हाथ-सिखाई का घर अलग है — उस्ताद।</div>' +
     '<div class="pd"><b>पहचान-नियम:</b> यहाँ आप अपने नाम से पढ़ाते और कमाते हैं। किसी केंद्र के भीतर, केंद्र के ' +
     'नाम से पढ़ाना = केंद्र-प्रशिक्षक — वह व्यवस्था केंद्र के डैशबोर्ड (Dashboard) से चलती है, उसका अलग login नहीं होता।</div>' +
-    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" href="/courses/hi/">🌍 live कोर्स-सूची देखें</a> ' +
+    '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" href="/courses/hi/" data-href-en="/courses/en/">🌍 live कोर्स-सूची देखें</a> ' +
     '<span class="soon">कोर्स भेजने का इंजन अगले दौर में</span>' +
     '<div class="note">इंजन बनने तक अपना कोर्स-प्रस्ताव (विषय + छोटा ख़ाका) 🆘 सहायता-पैनल के WhatsApp/Email से भेज सकते हैं।</div>' +
     '</div>');
@@ -1159,12 +1176,32 @@ const P_CAREER = (
     '<div class="ph">💼 करियर-किट — नौकरी की तैयारी</div>' +
     '<div class="pd">नौकरी के तीन औज़ार एक जगह: अपना <b>रिज़्यूमे</b> बनाएँ · <b>इंटरव्यू की तैयारी</b> करें · ' +
     '<b>मॉक-अभ्यास</b> करें। सब आपके अपने फ़ोन में सुरक्षित रहता है (कोई server पर नहीं — निजता सुरक्षित)।</div>' +
+    '<div class="pd">🔒 डैशबोर्ड में login रहते हुए बना रिज़्यूमे सिर्फ़ आपके खाते के डिब्बे में रहता है। इसी फ़ोन पर दूसरा खाता उसे नहीं देखता।</div>' +
     '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none;margin:4px 6px 0 0" href="/career-kit.html">💼 करियर-किट खोलें</a>' +
     '<div class="note">✍️ अभी उपलब्ध: रिज़्यूमे-बिल्डर · इंटरव्यू-सवाल व सुझाव · मॉक-अभ्यास (सवाल + समय + आवाज़)। ' +
     'आवाज़/वीडियो-रिकॉर्डिंग व AI-आधारित जाँच अगले दौर में।</div>' +
     '</div>');
 
-const P_PROGRESS = "<div class=\"pcard panel\" id=\"pnl-progress\" data-nav=\"📈 मेरी प्रगति\" style=\"grid-column:1/-1\"><div class=\"ph\">📈 मेरी प्रगति (इसी फ़ोन में)</div><div class=\"pd\">यह हिसाब आपके अपने फ़ोन में सुरक्षित रहता है — कोई server पर नहीं जाता (निजता सुरक्षित)। दूसरे फ़ोन पर हिसाब जोड़ने की सुविधा नामांकन-खाते के साथ अगले दौर में आएगी।</div><div id=\"acsProgBox\"><span class=\"note\">पढ़ाई का हिसाब यहाँ दिखेगा…</span></div><a class=\"abtn ok\" style=\"background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px\" href=\"/courses/\">📖 पढ़ना जारी रखें</a><script>(function(){try{var d;try{d=JSON.parse(localStorage.getItem(\"acs_learn_progress\")||\"{}\");}catch(e){d={};}var n=0,k;if(d.read){for(k in d.read){if(d.read.hasOwnProperty(k))n++;}}var read=n,xp=n*10;var days=[];if(d.days){for(k in d.days){if(d.days.hasOwnProperty(k))days.push(k);}days.sort();}function ds(dt){return dt.getFullYear()+\"-\"+(\"0\"+(dt.getMonth()+1)).slice(-2)+\"-\"+(\"0\"+dt.getDate()).slice(-2);}var best=0,run=0,prev=null,i,pp,t;for(i=0;i<days.length;i++){pp=days[i].split(\"-\");t=new Date(pp[0],pp[1]-1,pp[2]);if(prev&&Math.round((t-prev)/86400000)===1){run++;}else{run=1;}if(run>best)best=run;prev=t;}var cur=0;if(days.length){var td=new Date();var yd=new Date(Date.now()-86400000);var last=days[days.length-1];cur=(last===ds(td)||last===ds(yd))?run:0;}var ms=[[300,\"🏅 पारंगत\"],[100,\"🥇 स्वर्ण\"],[50,\"🥈 रजत\"],[10,\"🥉 कांस्य\"],[1,\"🌱 शुरुआत\"]];var curM=\"—\",nextN=1,nextName=\"🌱 शुरुआत\",j;for(j=ms.length-1;j>=0;j--){if(read>=ms[j][0])curM=ms[j][1];}for(j=ms.length-1;j>=0;j--){if(read<ms[j][0]){nextN=ms[j][0];nextName=ms[j][1];break;}}var box=document.getElementById(\"acsProgBox\");if(!box)return;if(read===0){box.innerHTML='<div class=\"pd\">अभी आपने कोई पाठ पूरा नहीं पढ़ा। नीचे पढ़ना-जारी-रखें बटन दबाकर शुरू करें — हर पाठ पर यहीं अंक व मील-पत्थर अपने-आप जुड़ते जाएँगे। 🌱</div>';return;}var toNext=(read<300)?(\"अगले मील-पत्थर (\"+nextName+\") तक \"+(nextN-read)+\" पाठ और।\"):(\"आप सबसे ऊँचे मील-पत्थर पर हैं — बहुत बढ़िया!\");var streakLine=cur>0?(\"🔥 सीखने का सिलसिला: \"+cur+\" दिन लगातार\"):(\"आज एक पाठ पढ़कर नया सिलसिला शुरू करें 🌱\");box.innerHTML='<div class=\"pd\"><b>कुल अंक:</b> '+xp+' &nbsp; <b>पाठ पढ़े:</b> '+read+'</div>'+'<div class=\"pd\"><b>मौजूदा मील-पत्थर:</b> '+curM+' &nbsp; <b>सबसे लंबा सिलसिला:</b> '+best+' दिन</div>'+'<div class=\"pd\">'+streakLine+'</div>'+'<div class=\"note\">'+toNext+'</div>';}catch(e){}})();</script></div>";
+/* (v2.26, 19-Dec-2026, नया डैशबोर्ड-रूप चरण-2) फ़ोन पर चलने वाले दो औज़ार, हर खाते का अलग डिब्बा
+   (assets/dashboard.js: myUdyOpen, earnOpen). data सिर्फ़ इसी फ़ोन में; server पर कुछ नहीं। */
+const P_MYUDY = (
+    '<div class="pcard panel" id="pnl-myudy" data-nav="🛒 मेरी उद्यम सूची" style="grid-column:1/-1">' +
+    '<div class="ph">🛒 मेरी उद्यम सूची</div>' +
+    '<div class="pd">आप कौन-सी सेवा या वस्तु ख़रीदते हैं और कौन-सी बेचते हैं, यहाँ चुनकर रखें।</div>' +
+    '<div class="pd">हर डिब्बे में 5 उद्यम। कुल 20।</div>' +
+    '<div class="note">🔒 यह सूची इसी फ़ोन में, सिर्फ़ आपके खाते के डिब्बे में रहती है। अभी यह ACS तक नहीं जाती।</div>' +
+    '<div id="muBox"><div class="note">सूची खुल रही है…</div></div>' +
+    '</div>');
+const P_EARN = (
+    '<div class="pcard panel" id="pnl-earn" data-nav="💰 मेरी कमाई की डायरी" style="grid-column:1/-1">' +
+    '<div class="ph">💰 मेरी कमाई की डायरी</div>' +
+    '<div class="pd">अपनी हर कमाई और ख़र्च यहाँ लिखें। महीने और साल का जोड़ अपने-आप बनेगा।</div>' +
+    '<div class="note">🔒 यह डायरी इसी फ़ोन में, सिर्फ़ आपके खाते के डिब्बे में रहती है। यह ACS तक नहीं जाती।</div>' +
+    '<div class="note">इसमें टैक्स का हिसाब नहीं है।</div>' +
+    '<div id="eaBox"><div class="note">डायरी खुल रही है…</div></div>' +
+    '</div>');
+
+const P_PROGRESS = "<div class=\"pcard panel\" id=\"pnl-progress\" data-nav=\"📈 मेरी प्रगति\" style=\"grid-column:1/-1\"><div class=\"ph\">📈 मेरी प्रगति</div><div class=\"pd\">पढ़े हुए पाठ का हिसाब इस फ़ोन में और आपके खाते में रहता है।</div><div class=\"pd\">इसी फ़ोन पर कोई दूसरा व्यक्ति अपने खाते से खोले, तो उसका हिसाब अलग रहता है।</div><div id=\"acsProgBox\"><span class=\"note\">पढ़ाई का हिसाब यहाँ दिखेगा…</span></div><a class=\"abtn ok\" style=\"background:var(--blue);display:inline-block;text-decoration:none;margin-top:10px\" href=\"/courses/\" data-href-en=\"/courses/en/\">📖 पढ़ना जारी रखें</a><script>window.acsProgDraw=function(){try{var d;try{d=JSON.parse(localStorage.getItem(\"acs_learn_progress\")||\"{}\");}catch(e){d={};}var n=0,k;if(d.read){for(k in d.read){if(d.read.hasOwnProperty(k))n++;}}var read=n,xp=n*10;var days=[];if(d.days){for(k in d.days){if(d.days.hasOwnProperty(k))days.push(k);}days.sort();}function ds(dt){return dt.getFullYear()+\"-\"+(\"0\"+(dt.getMonth()+1)).slice(-2)+\"-\"+(\"0\"+dt.getDate()).slice(-2);}var best=0,run=0,prev=null,i,pp,t;for(i=0;i<days.length;i++){pp=days[i].split(\"-\");t=new Date(pp[0],pp[1]-1,pp[2]);if(prev&&Math.round((t-prev)/86400000)===1){run++;}else{run=1;}if(run>best)best=run;prev=t;}var cur=0;if(days.length){var td=new Date();var yd=new Date(Date.now()-86400000);var last=days[days.length-1];cur=(last===ds(td)||last===ds(yd))?run:0;}var ms=[[300,\"🏅 पारंगत\"],[100,\"🥇 स्वर्ण\"],[50,\"🥈 रजत\"],[10,\"🥉 कांस्य\"],[1,\"🌱 शुरुआत\"]];var curM=\"—\",nextN=1,nextName=\"🌱 शुरुआत\",j;for(j=ms.length-1;j>=0;j--){if(read>=ms[j][0])curM=ms[j][1];}for(j=ms.length-1;j>=0;j--){if(read<ms[j][0]){nextN=ms[j][0];nextName=ms[j][1];break;}}var box=document.getElementById(\"acsProgBox\");if(!box)return;if(read===0){box.innerHTML='<div class=\"pd\">अभी आपने कोई पाठ पूरा नहीं पढ़ा। नीचे पढ़ना-जारी-रखें बटन दबाकर शुरू करें — हर पाठ पर यहीं अंक व मील-पत्थर अपने-आप जुड़ते जाएँगे। 🌱</div>';return;}var toNext=(read<300)?(\"अगले मील-पत्थर (\"+nextName+\") तक \"+(nextN-read)+\" पाठ और।\"):(\"आप सबसे ऊँचे मील-पत्थर पर हैं — बहुत बढ़िया!\");var streakLine=cur>0?(\"🔥 सीखने का सिलसिला: \"+cur+\" दिन लगातार\"):(\"आज एक पाठ पढ़कर नया सिलसिला शुरू करें 🌱\");box.innerHTML='<div class=\"pd\"><b>कुल अंक:</b> '+xp+' &nbsp; <b>पाठ पढ़े:</b> '+read+'</div>'+'<div class=\"pd\"><b>मौजूदा मील-पत्थर:</b> '+curM+' &nbsp; <b>सबसे लंबा सिलसिला:</b> '+best+' दिन</div>'+'<div class=\"pd\">'+streakLine+'</div>'+'<div class=\"note\">'+toNext+'</div>';}catch(e){}};</script></div>";
 
 /* --- तीनों घरों की रचना --- */
 /* (P-3b · 18-Nov-2026) विद्यार्थी, नौकरी-इच्छुक और उद्यमी: शिक्षकों के paid online कोर्स: खुले कोर्स, फ़ीस देकर जुड़ना,
@@ -1326,17 +1363,44 @@ const P_GAME = (
     '</div>' +
     '</div>');
 
+/* ── (v2.27 · 20-Dec-2026, नया डैशबोर्ड-रूप चरण-3) बाक़ी नए बटन: content का एक घर generator/data/nx_charan3.js ──
+   हर पैनल उसी ढाँचे में: नाम, पंक्तियाँ, जानकारी-कार्ड, सीढ़ी, बटन-कार्ड (उसी पन्ने का पैनल या असली कड़ी), कोर्स-कार्ड
+   (dashboard.js courses_data से बनाता है), "⏳ जल्द" पंक्ति। कार्ड-नियम dashboard.css खंड 6 में। */
+const NX3 = require(path.join(__dirname, "data", "nx_charan3.js"));
+function p3Esc(t){ return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function p3Act(a){
+  const inner = '<span class="p3i">' + a.i + '</span><span class="p3t">' + p3Esc(a.t) + '</span>';
+  if (a.go) return '<button type="button" class="p3card" data-p3go="' + a.go + '">' + inner + '</button>';
+  return '<a class="p3card" href="' + p3Esc(a.href) + '"' + (a.en ? ' data-href-en="' + p3Esc(a.en) + '"' : '') + (a.ext ? ' target="_blank" rel="noopener"' : '') + '>' + inner + (a.ext ? '<span class="p3x">↗</span>' : '') + '</a>';
+}
+function p3Panel(p){
+  const L = (arr, cls) => (arr || []).map(t => '<div class="' + cls + '">' + p3Esc(t) + '</div>').join("");
+  let h = '<div class="pcard panel p3" id="' + p.id + '" data-nav="' + p.ico + ' ' + p3Esc(p.t) + '" style="grid-column:1/-1">' +
+          '<div class="ph">' + p.ico + ' ' + p3Esc(p.t) + '</div>' + L(p.pd, "pd");
+  if (p.info) h += '<div class="p3grid">' + p.info.map(x => '<div class="p3info"><div class="p3ih"><span>' + x[0] + '</span> <span>' + p3Esc(x[1]) + '</span></div>' + L(x[2], "p3il") + '</div>').join("") + '</div>';
+  if (p.steps) h += '<div class="p3grid p3steps">' + p.steps.map((x, i) => '<div class="p3step"><b>' + (i + 1) + '</b><span>' + p3Esc(x) + '</span></div>').join("") + '</div>';
+  if (p.warn) h += '<div class="note p3warn">' + p3Esc(p.warn) + '</div>';
+  if (p.note) h += '<div class="note">' + p3Esc(p.note) + '</div>';
+  if (p.acts) h += '<div class="p3grid">' + p.acts.map(p3Act).join("") + '</div>';
+  h += L(p.pd2, "pd");
+  if (p.course) h += '<div class="p3grid p3crs" data-p3crs="' + p.course.join(",") + '"><div class="note">कोर्स खुल रहे हैं…</div></div>';
+  if (p.tail) h += '<div class="note">' + p3Esc(p.tail) + '</div>';
+  if (p.soon) h += '<div class="p3soon"><span class="soon">⏳ जल्द</span> <span>' + p3Esc(p.soon) + '</span></div>';
+  return h + '</div>';
+}
+function p3For(home){ return NX3.PANELS.filter(p => p.homes.indexOf(home) > -1).map(p3Panel).join(""); }
+
 function studentPanels(){
-  return P_BADGE_GOLD + P_GAME + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_CAREER + P_EXAMS + P_PROOF + P_CERTS + P_PAY() + P_COUNSEL + P_WORKSHOP_ST
-       + P_RULES_LINK("rules-consent-learner.html","विद्यार्थी (Student)") + P_LEDGER + P_HELP;
+  return P_BADGE_GOLD + P_GAME + P_MYUDY + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_CAREER + P_EXAMS + P_PROOF + P_CERTS + P_PAY() + P_EARN + P_COUNSEL + P_WORKSHOP_ST
+       + P_RULES_LINK("rules-consent-learner.html","विद्यार्थी (Student)") + P_LEDGER + P_HELP + P_TOUR + p3For("student");
 }
 function jobseekerPanels(){
-  return P_JOBS + P_BADGE + P_GAME + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_CAREER + P_EXAMS + P_PROOF + P_CERTS + P_PAY(P_PAY_JOBSEEKER_EXTRA) + P_COUNSEL
-       + P_RULES_LINK("rules-consent-learner.html","नौकरी-इच्छुक (Job-seeker)") + P_LEDGER + P_HELP;
+  return P_JOBS + P_BADGE + P_GAME + P_MYUDY + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_CAREER + P_EXAMS + P_PROOF + P_CERTS + P_PAY(P_PAY_JOBSEEKER_EXTRA) + P_EARN + P_COUNSEL
+       + P_RULES_LINK("rules-consent-learner.html","नौकरी-इच्छुक (Job-seeker)") + P_LEDGER + P_HELP + P_TOUR + p3For("jobseeker");
 }
 function entrepreneurPanels(){
-  return P_UDYAM + P_MEMBER_NOW("entrepreneur") + P_GAME + P_ECOSYS + P_PARTNERS + P_TOUR + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_EXAMCERT_ENT + P_PAY() + P_COUNSEL
-       + P_RULES_LINK("rules-consent-learner.html","उद्यमी (Entrepreneur)") + P_LEDGER + P_HELP;
+  return P_UDYAM + P_MEMBER_NOW("entrepreneur") + P_GAME + P_MYUDY + P_ECOSYS + P_PARTNERS + P_TOUR + P_APTITUDE + P_COURSES + P_OLEARN + P_OMSG + P_MYCTR + P_PROGRESS + P_EXAMCERT_ENT + P_PAY() + P_EARN + P_COUNSEL
+       + P_RULES_LINK("rules-consent-learner.html","उद्यमी (Entrepreneur)") + P_LEDGER + P_HELP + p3For("entrepreneur");
 }
 /* v2.0-सुधार (Founder 18-Jul-2026): online-पढ़ाई कमाई 90/100 — सिर्फ़ teacher
    (उस्ताद की पढ़ाई-fee का बँटवारा दर्ज नहीं — खुला सवाल)। साझा P_TU_EARN से व्युत्पन्न। */
@@ -1458,7 +1522,7 @@ const P_BADGE_QUEUE = (
    कदम-2 अंतिम मुहर = उसी राज्य का ZM या Founder (server रोकता है)। */
 const P_SEVA_QUEUE = (
     '<div class="pcard panel" id="pnl-sevaq" data-nav="🏷️ सेवा-आवेदन सत्यापन" style="grid-column:1/-1">' +
-    '<div class="ph">🏷️ सेवा-भूमिका आवेदन — 2-कदम चौकी (E1)</div>' +
+    '<div class="ph">🏷️ सेवा-भूमिका आवेदन: 2 कदम की जाँच</div>' +
     '<div class="pd">शिक्षक · उस्ताद · सलाहकार · केंद्र · वर्कशॉप · नियोक्ता · विदेश-एजेंट · वित्त-मित्र · विक्रेता — ' +
     'कदम-1: RM भौतिक-सत्यापन (अपने दायरे में) · कदम-2: अंतिम स्वीकृति सिर्फ़ उसी राज्य के ZM या Founder से। ' +
     'बिना सत्यापन कोई नाम portal-सूची में नहीं दिखता (प्रदर्शन-नियम)।</div>' +
@@ -1648,6 +1712,26 @@ for(const c of MX.cards){
     '</div>');
 }
 
+/* ---------- 2ग) (v2.25 · 19-Dec-2026; v2.28 · 20-Dec-2026 चरण-4) नया डैशबोर्ड-रूप: अब सब 31 घर ----------
+   टेम्पलेट के NX_TOPBAR खंड (HTML-टिप्पणी) से पतली पट्टी निकालकर पुराने [T1] topbar + tagline + भाषा-slot की जगह लगाना,
+   और <body class="nx">। चरण-1 से 3 में सिर्फ़ सीखने वालों के 3 घर थे; चरण-4 (Founder 20-Dec "हां") से हर घर। हर क़दम गिनती से जाँचा जाता है। */
+const NX_HOMES = Array.from(homes.keys());
+const NX_RE = /\n<!--NX_TOPBAR\n([\s\S]*?)\nNX_TOPBAR-->/;
+const NX_OLD_A = "  <!-- [T1] topbar", NX_OLD_B = '  <div id="acsPanelLangSlot"></div>';
+function applyNx(html, home){
+  const m = html.match(NX_RE);
+  if(!m || html.split("<!--NX_TOPBAR").length !== 2){ console.error("❌ NX_TOPBAR खंड ठीक एक बार नहीं मिला →", home); process.exit(1); }
+  let out = html.replace(NX_RE, "");
+  if(NX_HOMES.indexOf(home) < 0) return out;
+  const markup = m[1].split("\n").filter((l) => !/^\s*NOTE:/.test(l)).join("\n");
+  const a = out.indexOf(NX_OLD_A), b = out.indexOf(NX_OLD_B);
+  if(a < 0 || b < a || out.split(NX_OLD_A).length !== 2 || out.split(NX_OLD_B).length !== 2 || out.split("<body>").length !== 2){
+    console.error("❌ नया रूप: पुरानी पट्टी या <body> ठीक एक बार नहीं मिली →", home); process.exit(1);
+  }
+  out = out.slice(0, a) + markup + out.slice(b + NX_OLD_B.length);
+  return out.replace("<body>", '<body class="nx">');
+}
+
 /* ---------- 3) बनाना ---------- */
 let made = [];
 for(const [home, h] of homes){
@@ -1685,6 +1769,9 @@ for(const [home, h] of homes){
   } else if(!isTeam){
     final = final.replace(/<!--TEAM_ONLY_START-->[\s\S]*?<!--TEAM_ONLY_END-->/,"");
   }
+
+  /* (v2.25; v2.28 चरण-4) नया डैशबोर्ड-रूप: अब हर घर में पतली पट्टी */
+  final = applyNx(final, home);
 
   /* जाँच: कोई placeholder बचा तो fail (check-robot भावना) */
   const left = final.match(/\{\{[A-Z_]+\}\}/);

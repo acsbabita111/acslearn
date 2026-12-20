@@ -1,5 +1,11 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.13 · 18-Dec-2026 (website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4, S14 साझा फ़ोन): apt-session.js v2.29:
+   dev_fee_claims_check.js v1.19 · 20-Dec-2026 (भाषा-जुड़ाव ऑडिट होल 1 और 2): सिर्फ़ DASH_VER की पिन v6.73.0।
+   dev_fee_claims_check.js v1.18 · 20-Dec-2026 (नया डैशबोर्ड-रूप, तीनों होल भरे): सिर्फ़ DASH_VER की पिन v6.72.0। बाक़ी जाँचें वही।
+   dev_fee_claims_check.js v1.17 · 20-Dec-2026 (नया डैशबोर्ड-रूप चरण-4): सिर्फ़ DASH_VER की पिन v6.71.0।
+   dev_fee_claims_check.js v1.16 · 20-Dec-2026 (नया डैशबोर्ड-रूप चरण-3): सिर्फ़ DASH_VER की पिन v6.70.0।
+   v1.15 · 19-Dec-2026 (नया डैशबोर्ड-रूप चरण-2): सिर्फ़ DASH_VER की पिन v6.69.0।
+   v1.14 · 19-Dec-2026 (नया डैशबोर्ड-रूप चरण-1): सिर्फ़ DASH_VER की पिन v6.68.0 (dashboard.js में फ़ीस का कोई वाक्य नहीं बदला)।
+   पहले: dev_fee_claims_check.js v1.13 · 18-Dec-2026 (website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4, S14 साझा फ़ोन): apt-session.js v2.29:
      परीक्षा-सत्र और नतीजा खाते वाले डिब्बे में ('acs_apt_sess_v1:' + uid, अंदर भी uid; प्रश्न 'acs_apt_qs_v1:' + uid); "पिछला हिसाब",
      resume (localSid(uid, जवाब)) और इंजन सिर्फ़ उसी डिब्बे से; पुराना साझा डिब्बा सिर्फ़ sessClaimOld में (server का openSid/last.sid
      साबित करे तभी); "दूसरे फ़ोन" कार्ड पर सिर्फ़ अपना प्रश्न-डिब्बा हटता है। apt-pay.js v2.17: r.uid, localSid(who, r), showOpen में uid,
@@ -165,7 +171,7 @@ ok(/एक दिन में अधिकतम 2 परीक्षा दे
 ok(/if\(fc==="have"\)\{ alert\(String\(e\.message\|\|""\)\); await loadExamState\(\); crsMineFill\(\); return; \}/.test(D), "dashboard.js : प्रमाणपत्र-order पर \"have\" = संदेश + तालिका ताज़ा, कोई भुगतान नहीं");
 ok(/if\(fc==="check"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="check")') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"check\" (पिछले ₹125 की जाँच) = साफ़ संदेश, न भुगतान-खिड़की, न बैज वाला पैनल");   /* (v1.5) */
 ok(/if\(fc==="refunded"\|\|fc==="rzp-slow"\|\|fc==="rzp-down"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="refunded"') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"refunded\" और \"rzp-slow\" = साफ़ संदेश, न भुगतान-खिड़की न बैज-पैनल");
-ok(/const DASH_VER = "v6\.67\.0";/.test(D), "dashboard.js : DASH_VER v6.67.0");   /* (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
+ok(/const DASH_VER = "v6\.73\.0";/.test(D), "dashboard.js : DASH_VER v6.73.0");   /* (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
 /* (v1.10, S05/S06, शिक्षक की कक्षा) */
 ok(/else if\(ci\.checking===true\) ct='<span class="lvmut">⏳ ₹125 की वापसी \(refund\) की जाँच चल रही है<\/span>';/.test(D)
    && /if\(ci\.checking===true\)\{ alert\("इस प्रमाणपत्र के ₹125 की वापसी \(refund\) की जाँच चल रही है। जाँच पूरी होने तक यह नहीं निकलता।"\); return; \}/.test(D),

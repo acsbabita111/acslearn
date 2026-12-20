@@ -3,7 +3,7 @@
  "lang": "ne",
  "script": "\\u0900-\\u097F",
  "block": "0900",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

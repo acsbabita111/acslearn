@@ -3,7 +3,7 @@
  "lang": "ta",
  "script": "\\u0B80-\\u0BFF",
  "block": "0B80",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

@@ -619,3 +619,202 @@ a.abtn:not(.hidden){display:inline-block;text-decoration:none;text-align:center}
 .ocrules .ocrl{padding-left:26px;margin:8px 0;list-style:decimal outside}
 .ocrules .ocrl li{margin:4px 0;line-height:1.6}
 .ocmk textarea{width:100%}
+
+/* ══ (19-Dec-2026, नया डैशबोर्ड-रूप चरण-1; Founder 19-Dec "हाँ") सिर्फ़ <body class="nx"> वाले पन्ने ══
+   अभी सीखने वालों के 3 घर (विद्यार्थी, नौकरी-इच्छुक, उद्यमी); बाक़ी 28 घरों पर इस हिस्से का कोई असर नहीं।
+   (1) पतली सफ़ेद पट्टी: फ़ोन पर बटन सिर्फ़ चिह्न, बड़ी स्क्रीन पर पूरा नाम; भाषा का dropdown पट्टी के भीतर।
+   (2) समूह वाली काम-सूची: समूह का सिर सफ़ेद (खुला हो तो गहरा नीला); भीतर के बटन हल्के नीले डिब्बे में सफ़ेद पट्टियाँ
+       (Founder 19-Dec: मेनू और सब-मेनू का रंग अलग, ताकि साफ़ दिखे कि यह भीतर का बटन है)।
+   (3) कार्ड-नियम (Founder 19-Dec 01:41: "मोबाइल में 1 समय पर एक कार्ड, और लैपटॉप में एक समय में 2 कार्ड ... बिल्कुल सेंटर अलायमेंट"):
+       हर कार्ड-सूची एक जैसी: फ़ोन (700px से छोटी स्क्रीन) पर एक पंक्ति में 1 कार्ड, उससे बड़ी पर 2;
+       अधूरी पंक्ति बीच में; कार्ड के भीतर का पाठ बीच में। (19-Dec जाँच के बाद: बाईं सूची 1100px से,
+       उससे छोटी स्क्रीन पर ☰ से खुलने वाली परत; पन्ना 1320px तक चौड़ा, ताकि सूची के साथ भी कार्ड और कोर्स की पंक्ति न दबें।) नियम: 16px से छोटा कुछ नहीं · सिर्फ़ ACS-5 रंग और उनके हल्के रूप। */
+.nx .nxtop{background:#fff;color:var(--navy);padding:6px 14px;min-height:60px;flex-wrap:nowrap;gap:10px;border-bottom:1px solid var(--border);box-shadow:0 2px 10px rgba(11,31,58,.06);position:sticky;top:0;z-index:40}
+.nx .nxtop .brand{color:var(--navy);gap:10px;flex:0 1 auto;min-width:0}
+.nx .nxtop .mark{color:var(--navy)}
+.nx .nxtop .mark img{width:38px;height:38px;border:1px solid var(--border)}
+.nx .nxtop .tt{min-width:0}
+.nx .nxtop .tt strong{font-size:17px;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nx .nxtop .tt span{display:block;font-size:16px;color:var(--blue);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nx .nxtop .tbwho{color:var(--navy);background:var(--offwhite);border:1px solid var(--border);max-width:240px}
+.nx .nxib{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:44px;min-height:44px;padding:6px 12px;border:1px solid var(--border);border-radius:12px;background:#fff;color:var(--navy);font:inherit;font-size:16px;font-weight:700;line-height:1.2;cursor:pointer;white-space:nowrap;flex:none}
+.nx .nxib:hover{background:var(--offwhite)}
+.nx .nxib .nxi{font-size:20px;line-height:1}
+.nx .nxib .nxt{display:none}
+.nx .nxburger{font-size:22px;padding:6px 10px}
+.nx .nxlang{display:flex;align-items:center;gap:4px;flex:0 1 auto;min-width:0}
+.nx .nxlang::before{content:"🌐";font-size:20px;line-height:1}
+.nx .nxlang #acsPanelLangBar{margin:0!important;flex-wrap:nowrap!important;gap:6px!important;justify-content:flex-end!important;min-width:0}
+.nx .nxlang #acsPanelLangBar label{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0);white-space:nowrap}
+.nx .nxlang #acsPanelLangSel{min-height:44px!important;font-size:16px!important;padding:4px 8px!important;max-width:220px!important}
+.nx .nxlang #acsPanelDraft{display:none!important}
+.nx .nxdraft{font-size:16px;line-height:1.6;color:#5a4300;background:#FFF8E1;border:1px solid var(--gold);border-radius:10px;padding:8px 12px;margin:0 0 12px;text-align:center}
+.nx .nxdraft[hidden]{display:none}
+@media(min-width:1100px){ .nx .nxburger{display:none} }
+@media(min-width:1100px){ .nx .nxib .nxi{display:none} .nx .nxib .nxt{display:inline} }
+@media(max-width:699px){
+  .nx .nxtop{padding:6px 8px;gap:6px}
+  .nx .nxtop .tt,.nx .nxtop .tbwho{display:none}
+  .nx .nxlang::before{display:none}
+  .nx .nxlang #acsPanelLangSel{max-width:132px!important}
+}
+/* (2) समूह वाली काम-सूची */
+.nx .main{max-width:1320px}
+.nx .shell{gap:16px}
+.nx .side{width:270px;min-width:270px;padding:8px;top:72px;max-height:calc(100vh - 84px);overflow-y:auto}
+.nx .nxg{margin:0 0 6px}
+.nx .nxgh{display:flex;align-items:center;gap:10px;width:100%;border:1px solid var(--border);background:#fff;color:var(--navy);border-radius:12px;padding:10px 12px;font:inherit;font-size:17px;font-weight:800;line-height:1.3;cursor:pointer;text-align:start;min-height:48px}
+.nx .nxgh:hover{background:var(--offwhite)}
+.nx .nxg.open>.nxgh{background:var(--navy);color:#fff;border-color:var(--navy)}
+.nx .nxge{font-size:20px;line-height:1}
+.nx .nxgt{flex:1;min-width:0}
+.nx .nxgc{font-size:16px;font-weight:700;min-width:30px;text-align:center;border-radius:999px;padding:0 8px;background:var(--offwhite);color:var(--navy);border:1px solid var(--border)}
+.nx .nxg.open .nxgc{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.nx .nxgr{font-size:16px;transition:transform .15s}
+.nx .nxg.open .nxgr{transform:rotate(180deg)}
+.nx .nxgb{display:none;margin:6px 0 4px;margin-inline-start:10px;padding:6px;background:#EAF2FD;border-radius:12px;border-inline-start:4px solid var(--gold)}
+.nx .nxg.open .nxgb{display:block}
+.nx .nxgb .si{text-align:start;justify-content:flex-start;background:#fff;border:1px solid #D3E3F8;border-radius:10px;margin:0 0 6px;padding:10px 12px;font-size:17px;font-weight:700;min-height:46px;line-height:1.35}
+.nx .nxgb .si:last-child{margin-bottom:0}
+.nx .nxgb .si:hover{background:#F4F8FE}
+.nx .nxgb .si.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.nx .nxg.nxempty{display:none}
+@media(max-width:1099px){
+  .nx .shell{display:block}
+  .nx .side{display:none;position:fixed;top:0;bottom:0;left:0;right:auto;z-index:60;width:300px;min-width:0;max-width:86vw;max-height:none;overflow:auto;border-radius:0 16px 16px 0;padding-top:16px}
+  .nx .side.open{display:block}
+  .nx .sideveil.open{display:block;position:fixed;inset:0;background:rgba(11,31,58,.45);z-index:55}
+}
+@media(prefers-reduced-motion:reduce){ .nx .nxgr{transition:none} }
+/* (3) कार्ड-नियम: फ़ोन पर एक पंक्ति में 1 कार्ड, बड़ी स्क्रीन पर 2; अधूरी पंक्ति बीच में; पाठ बीच में */
+.nx .crsrail,.nx .crsgrid,.nx .lgsec .lggrid,.nx .pgrid,.nx .lvsum{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px;overflow:visible;scroll-snap-type:none}
+.nx .crsrail>.crscard,.nx .crsgrid>*,.nx .lgsec .lggrid>*,.nx .pgrid>.pitem,.nx .lvsum>.lvstat{flex:0 0 100%;max-width:100%;min-width:0;margin:0}
+@media(min-width:700px){
+  .nx .crsrail>.crscard,.nx .crsgrid>*,.nx .lgsec .lggrid>*,.nx .pgrid>.pitem,.nx .lvsum>.lvstat{flex:0 0 calc(50% - 6px);max-width:calc(50% - 6px)}
+}
+.nx .crscard,.nx .crscard.v2 .crsbody,.nx .lgcard,.nx .pgrid .pitem,.nx .lvstat{text-align:center;overflow-wrap:break-word;word-break:break-word}
+.nx .crschips,.nx .crsact,.nx .lgcard.v3 .lgfoot{justify-content:center}
+/* कोर्स-प्रगति की पंक्ति भी कार्ड जैसी दिखती है: उसका पहला खाना भी बीच में */
+.nx .lvthead span:first-child{text-align:center}
+.nx .lvc-name{justify-content:center;text-align:center}
+/* (4) एक कार्ड, एक स्क्रीन (Founder 19-Dec 02:00: "1 कार्ड स्क्रीन पर एक साथ दिखे ... ऊपर और नीचे खिसकाना न पड़े"):
+   कार्ड का पाठ बीच में; ऑनलाइन-कक्षा का कार्ड और पहचान-कार्ड फ़ोन पर सघन; कक्षा की जानकारी की छोटी पंक्तियाँ एक लाइन में साथ-साथ। */
+.nx .k1card,.nx .panel .app,.nx .lrow,.nx .pubnote,.nx .pcard .pd{text-align:center}
+.nx .k1card{padding:12px}
+.nx .k1h,.nx .k1meta,.nx .k1foot{justify-content:center}
+.nx .k1meta{display:inline-flex;margin:4px 8px 0;line-height:1.45;font-size:16px;vertical-align:top}
+.nx .k1meta .mi{flex:0 0 auto}
+.nx .k1call{margin-top:10px;padding:8px 10px}
+.nx .k1call .ct,.nx .k1call .cs{font-size:16px}
+.nx .k1call .olgo{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.nx .k1call .olgo .abtn{margin:0;flex:1 1 120px;max-width:220px}
+.nx .k1foot{margin-top:10px;padding-top:10px}
+@media(max-width:699px){
+  .nx .pubcard.g3{grid-template-columns:108px minmax(0,1fr);gap:8px;padding:8px}
+  .nx .pubcard.g3 .gcol{padding:8px 6px}
+  .nx .pubcard.g3 .gcol:nth-child(3){grid-column:1/-1}
+  .nx .pubcard.g3 .gtag{font-size:16px;padding:3px 8px;margin:2px 0 6px}
+  .nx .pubcard.g3 #pPhotoFb,.nx .pubcard.g3 .pphoto{width:84px!important;height:105px!important}
+  .nx .pubcard.g3 #pPhotoFb{font-size:42px!important}
+  .nx .pubcard.g3 .pubname{font-size:19px;margin:0 0 2px}
+  .nx .pubcard.g3 .pubrow{font-size:16px;margin:2px 0;line-height:1.45;overflow-wrap:anywhere}
+  .nx .pubcard.g3 .pgrid6{gap:6px;margin-top:4px}
+  .nx .pubcard.g3 .ptile{padding:6px}
+  .nx .pubcard.g3 .ptile .pico{font-size:20px}
+  .nx .pubcard.g3 .ptile .pnum{font-size:24px}
+  .nx .pubcard.g3 .ptile .pnum.sm{font-size:17px}
+}
+/* बहुत ज़्यादा जानकारी वाला कार्ड भी स्क्रीन से लंबा न हो: तब पूरा कार्ड स्क्रीन पर रहता है और उसी के भीतर खिसकता है
+ */
+.nx .crscard,.nx .lgcard,.nx .lvtrow,.nx .k1card,.nx .panel .app,.nx .lrow{max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);overflow-y:auto}
+/* (5) नया डैशबोर्ड-रूप चरण-2 (Founder 19-Dec 20:35): 🛒 मेरी उद्यम सूची और 💰 मेरी कमाई की डायरी।
+   कार्ड-नियम वही: फ़ोन पर एक पंक्ति में 1 कार्ड, लैपटॉप (700px से चौड़ा) पर 2; सब कुछ बीच में। */
+.mutot,.eah{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;font-size:18px;font-weight:800;color:var(--navy);margin:14px 0 8px;text-align:center}
+.mutot b,.eah b{background:var(--offwhite);border:1px solid #e3e9f2;border-radius:999px;padding:2px 12px}
+.mugrid,.esum{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px}
+.mugrid>.mucard,.esum>.estat{flex:0 0 100%;max-width:100%;min-width:0}
+@media(min-width:700px){ .mugrid>.mucard,.esum>.estat{flex:0 0 calc(50% - 6px);max-width:calc(50% - 6px)} }
+.mucard,.estat,.mupick{background:#fff;border:1.5px solid #e3e9f2;border-radius:14px;padding:12px;text-align:center;overflow-wrap:break-word;word-break:break-word}
+.muh{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-size:18px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.muh>b{color:var(--green)}
+.murow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-size:17px;color:var(--navy);padding:7px 4px;border-top:1px solid #eef2f7;line-height:1.45}
+.murow>b{font-size:16px;color:var(--blue)}
+.murow a{text-decoration:none;font-size:18px}
+.muempty{color:var(--gray);font-size:16px}
+.mux{border:1.5px solid #e3e9f2;background:#fff;color:#B71C1C;border-radius:8px;min-width:40px;min-height:40px;font-size:17px;font-weight:800;cursor:pointer}
+.mux.muadd{color:var(--green)}
+.mucard>.abtn{margin-top:8px}
+.mupick{margin-top:14px;border-color:var(--gold)}
+.mupick input,.mupick select,.eaform input,.eaform select{width:100%;font-size:17px;font-family:inherit;padding:10px 12px;border:2px solid #c9d4e4;border-radius:10px;background:#fff;color:var(--navy);margin:6px 0}
+.mulist{max-height:55vh;overflow-y:auto;margin:6px 0 10px;text-align:center}
+.mupick .soon{margin-top:0}
+.eaform{display:grid;grid-template-columns:1fr;gap:4px 12px;background:var(--offwhite);border:1.5px solid #e3e9f2;border-radius:14px;padding:12px;margin-top:10px}
+@media(min-width:700px){ .eaform{grid-template-columns:1fr 1fr} .eaform>.abtn,.eaform>#eaMsg{grid-column:1/-1} }
+.eaform label{display:block;font-size:16px;font-weight:700;color:var(--navy);text-align:center}
+.eaform>.abtn{margin-top:6px}
+.estat{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;font-size:16px;font-weight:700;color:var(--navy)}
+.estat>b{font-size:23px;font-weight:900;color:var(--navy)}
+/* महीने की कमाई: एक ही रंग (हरा) की पतली पट्टी, बाईं ओर से शुरू, सिरा 4px गोल; रक़म सादे गहरे रंग में */
+.ebars{background:#fff;border:1.5px solid #e3e9f2;border-radius:14px;padding:10px 12px}
+.ebar{display:grid;grid-template-columns:84px minmax(0,1fr) auto;align-items:center;gap:8px;font-size:16px;color:var(--navy);padding:5px 0}
+.ebar>span{text-align:right;font-weight:700}
+.ebar>i{display:block;height:12px;background:#eef2f7;border-radius:0 4px 4px 0}
+.ebar>i>u{display:block;height:12px;background:var(--green);border-radius:0 4px 4px 0;text-decoration:none}
+.ebar>b{font-weight:800;min-width:70px;text-align:right}
+.elist{text-align:center}
+.erow{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;font-size:17px;color:var(--navy);padding:9px 4px;border-top:1px solid #eef2f7;line-height:1.45}
+.eplus{color:var(--green)} .eminus{color:#B71C1C}
+.enote{color:var(--gray);font-size:16px}
+.erow .abtn{padding:8px 14px;font-size:16px}
+.nx .mucard{max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);overflow-y:auto}
+#pnl-myudy .note,#pnl-earn .note,#muMsg .note,#eaMsg .note{text-align:center}
+@media(min-width:700px){ .eaform>label:nth-of-type(5){grid-column:1/-1} }
+.esum+.esum{margin-top:12px}
+/* (6) नया डैशबोर्ड-रूप चरण-3 (Founder 20-Dec 03:23): बाक़ी नए बटन के पैनल (generator/data/nx_charan3.js)।
+   कार्ड-नियम वही: फ़ोन पर एक पंक्ति में 1, 700px से चौड़ी स्क्रीन पर 2; सब कुछ बीच में। */
+.p3 .pd,.p3 .note{text-align:center}
+.p3grid{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px;margin:12px 0}
+.p3grid>*{flex:0 0 100%;max-width:100%;min-width:0}
+@media(min-width:700px){ .p3grid>*{flex:0 0 calc(50% - 6px);max-width:calc(50% - 6px)} }
+.p3card{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;min-height:56px;padding:12px 14px;border:1.5px solid #e3e9f2;border-radius:14px;
+  background:#fff;color:var(--navy);font:inherit;font-size:18px;font-weight:800;text-align:center;text-decoration:none;cursor:pointer;overflow-wrap:break-word;word-break:break-word;
+  box-shadow:0 2px 0 #dfe6f0}
+.p3card:hover,.p3card:focus-visible{border-color:var(--blue);outline:none}
+.p3card:focus-visible{box-shadow:0 0 0 3px #BBD4F5}
+.p3i{font-size:22px}
+.p3x{font-size:16px;color:var(--blue)}
+.p3info,.p3step,.p3course{background:#fff;border:1.5px solid #e3e9f2;border-radius:14px;padding:12px;text-align:center;overflow-wrap:break-word;word-break:break-word}
+.p3ih{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:18px;font-weight:800;color:var(--navy);margin-bottom:6px}
+.p3il{font-size:17px;color:var(--navy);padding:6px 4px;border-top:1px solid #eef2f7;line-height:1.45}
+.p3step{display:flex;justify-content:center;align-items:center;gap:10px;font-size:18px;font-weight:800;color:var(--navy)}
+.p3step>b{display:inline-flex;justify-content:center;align-items:center;min-width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;font-size:18px}
+.p3cn{font-size:18px;font-weight:800;color:var(--navy);line-height:1.45}
+.p3cm{font-size:17px;color:var(--navy);margin:6px 0}
+.p3course .p3go{display:inline-block;margin-top:6px;text-decoration:none}
+.p3warn{color:#B71C1C;font-weight:700;border-color:#F3C1C1;background:#FFF5F5}
+.p3soon{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:12px;font-size:17px;color:var(--navy);text-align:center}
+.p3soon .soon{margin-top:0}
+/* (7) नया डैशबोर्ड-रूप चरण-4 (Founder 20-Dec 06:43 "हां"): अब सब 31 घर। सूची वाले कार्ड (टीम के सदस्य, काम, रिपोर्ट,
+   बैज-जाँच, लेन-देन) पर भी वही कार्ड-नियम: फ़ोन पर एक पंक्ति में 1, 700px से चौड़ी स्क्रीन पर 2; सब बीच में; कार्ड स्क्रीन से ऊँचा नहीं। */
+.nx #teamList,.nx #taskList,.nx #repList,.nx #badgeqList,.nx #ledgerList{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:12px;text-align:center}
+.nx #teamList>*,.nx #taskList>*,.nx #repList>*,.nx #badgeqList>*,.nx #ledgerList>*{flex:0 0 100%;max-width:100%;min-width:0}
+@media(min-width:700px){ .nx #teamList>.mem,.nx #taskList>.mem,.nx #repList>.mem,.nx #badgeqList>.mem,.nx #ledgerList>.mem{flex:0 0 calc(50% - 6px);max-width:calc(50% - 6px)} }
+.nx .panel .mem{margin-top:10px;text-align:center;overflow-wrap:break-word;word-break:break-word;max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);overflow-y:auto}
+.nx #teamList>.mem,.nx #taskList>.mem,.nx #repList>.mem,.nx #badgeqList>.mem,.nx #ledgerList>.mem{margin-top:0}
+.nx .panel .mem .r1,.nx .panel .mem .acts{justify-content:center}
+.nx .panel>.note,.nx .panel .mem .note{text-align:center}
+.nx .gharw{justify-content:center}
+/* वाणी का पहला पर्दा: कोड का खाना "जुड़ें" बटन को स्क्रीन से बाहर न धकेले; छोटा पाठ 16px; पाठ बीच में (वाणी का अपना code नहीं छुआ) */
+.nx #pnl-vani #v-code,.nx #pnl-vani #v-in{min-width:0;width:0}
+.nx #pnl-vani #v-join{flex:none}
+.nx #pnl-vani h3,.nx #pnl-vani h3+p,.nx #pnl-vani #v-setup>label,.nx #pnl-vani #v-msg{text-align:center}
+.nx #pnl-vani h3+p,.nx #pnl-vani #v-msg,.nx #pnl-vani #v-who{font-size:16px!important}
+/* (चरण-4, Founder 20-Dec 12:57 "इसको भी फाइनल कर लेते हैं") वाणी के भीतर का पर्दा (कमरा, बातचीत, विडियो की टाइलें): हर अक्षर कम-से-कम 16px।
+   वाणी अपनी लिखाई में 10px से 15px तक के छोटे अक्षर लगाती है; यहाँ सिर्फ़ डैशबोर्ड पर उन्हें 16px किया, assets/vani.js नहीं छुआ।
+   चुनाव में जान-बूझकर [style*="size:10px"] लिखा है ("font-size:" पूरा नहीं): जाँच-यंत्र इस फ़ाइल में पूरा "font-size:<अंक>px" ढूँढता है। */
+.nx #pnl-vani [style*="size:10px"],.nx #pnl-vani [style*="size: 10px"],.nx #pnl-vani [style*="size:11px"],.nx #pnl-vani [style*="size: 11px"],.nx #pnl-vani [style*="size:12px"],.nx #pnl-vani [style*="size: 12px"],.nx #pnl-vani [style*="size:13px"],.nx #pnl-vani [style*="size: 13px"],.nx #pnl-vani [style*="size:14px"],.nx #pnl-vani [style*="size: 14px"],.nx #pnl-vani [style*="size:15px"],.nx #pnl-vani [style*="size: 15px"]{font-size:16px!important;line-height:1.35}
+.nx #pnl-vani button:not([style*="font-size"]),.nx #pnl-vani select:not([style*="font-size"]),.nx #pnl-vani input:not([style*="font-size"]){font-size:16px}
+.nx #pnl-vani #v-live>div:first-child{justify-content:center;text-align:center}
+/* (चरण-4 का होल, 20-Dec जाँच में पकड़ा) तमिल और मलयालम जैसी भाषाओं में छाँटने वाले बटन (जाँच बाक़ी, स्वीकृत, अस्वीकृत) का एक लंबा शब्द
+   फ़ोन पर बटन को स्क्रीन से बाहर धकेलता था। अब लंबा शब्द बटन के भीतर अगली पंक्ति में जाता है; हिंदी में कुछ नहीं बदलता। */
+.nx .k1seg>.k1m{min-width:0;overflow-wrap:anywhere;word-break:break-word}

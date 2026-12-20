@@ -3,7 +3,7 @@
  "lang": "bn",
  "script": "\\u0980-\\u09FF",
  "block": "0980",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

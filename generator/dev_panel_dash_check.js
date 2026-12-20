@@ -1,5 +1,15 @@
 #!/usr/bin/env node
 /* ============================================================
+   dev_panel_dash_check.js v4.8 (20-Dec-2026, नया डैशबोर्ड-रूप चरण-4): NX1 से NX6 अब सब 31 घरों पर (पहले सिर्फ़ सीखने वालों के 3);
+     NX8 उल्टा: कोई घर पुराने रूप में नहीं बचा (पुरानी पट्टी, tagline, बिना समूह का बटन नहीं); NX7 में शिक्षक और Founder के घर के समूह-नाम भी;
+     NX10: हर घर के हर पैनल का बटन समूह-सूची में लिखा है।
+   dev_panel_dash_check.js v4.7 (20-Dec-2026, नया डैशबोर्ड-रूप चरण-3): नई जाँचें TH0 से TH8: बाक़ी नए बटन के पैनल, असली कड़ियाँ,
+     कोर्स-कार्ड, मरा बटन नहीं, नया शुल्क नहीं, English, कार्ड-नियम।
+   v4.6 (19-Dec-2026, नया डैशबोर्ड-रूप चरण-2): नई जाँचें NT0 से NT15: उद्यम सूची, कमाई की डायरी, हर खाते का
+     अलग डिब्बा, खुले खाते का निशान, पढ़ाई-प्रगति का मालिक, करियर-किट का खाता-डिब्बा।
+   v4.5 (19-Dec-2026, नया डैशबोर्ड-रूप चरण-1): नई जाँचें NX0 से NX9: सीखने वालों के 3 घरों में पतली पट्टी, काम-सूची 7 समूहों में
+     (हर पैनल ठीक एक समूह में, एक समय में एक खुला, खुले पैनल का समूह खुला), "AI-मसौदा" सूचना ऊपर, English में समूह-नाम, बाक़ी घर पुराने रूप में,
+     कार्ड-नियम (फ़ोन 1, बड़ी स्क्रीन 2, बीच में), एक कार्ड एक स्क्रीन, समूह और भीतर के बटन अलग रंग।
    dev_panel_dash_check.js v4.4 (18-Dec-2026, website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4, S14 साझा फ़ोन): पैनलों का करियर-नतीजा
      अब खाते वाले डिब्बे से ('acs_apt_sess_v1:u1', अंदर uid "u1", जैसा apt-session v2.29 रखता है)। नई जाँच: इसी फ़ोन पर दूसरे खाते (u2) का
      डिब्बा, पुराना साझा डिब्बा (मालिक लिखा नहीं), या इस खाते की key में दूसरे खाते का डिब्बा: "🧭 रिपोर्ट के कोर्स" और करियर-पैनल में
@@ -1547,6 +1557,215 @@ const DOC_HANDLERS = {
   reportNumber: (d) => (d && d.orderId === "order_DOC1" ? { found: true, reportNo: "ACS-R-2026-0007", status: "valid", validUntil: "2031-11-12" } : { found: false }),   /* (v4.2) सिर्फ़ उसी रिपोर्ट का नंबर */
   checkAptitudeAttempt: () => ({ available: false })
 };
+/* (v4.5, 19-Dec-2026) नया डैशबोर्ड-रूप, चरण-1: सीखने वालों के 3 घर; (v4.8, 20-Dec-2026, चरण-4) अब सब 31 घर */
+async function nxChecks(pages) {
+  const pg = n => pages.find(f => f === "dashboard/" + n + "/index.html");
+  const css = rd("assets/dashboard.css"), js = rd("assets/dashboard.js");
+  const gm = js.match(/const NX_GROUPS = \[([\s\S]*?)\n\];/), gids = gm ? (gm[1].match(/"pnl-[a-z0-9-]+"/g) || []).map(x => x.slice(1, -1)) : [];
+  ck("NX0 समूह-सूची में हर पैनल एक ही बार", gids.length > 60 && new Set(gids).size === gids.length, String(gids.length));
+  const allH = pages.map(f => f.replace(/^dashboard\//, "").replace(/\/index\.html$/, ""));
+  ck("NX0 जाँच में सब 31 घर", allH.length === 31 || !!process.argv[2], String(allH.length));
+  for (const h of allH) {
+    if (!pg(h)) continue;
+    const c = await openH(pg(h), "hi", "base", ["pnl-profile"]), q = s2 => c.d.querySelector(s2), qa = s2 => Array.from(c.d.querySelectorAll(s2));
+    const panels = qa(".panel").map(p => p.id), si = qa("#sideNav .si").map(b => b.getAttribute("data-go"));
+    ck("NX1 " + h + ": पतली पट्टी, भाषा-सूची पट्टी के भीतर, पुराना tagline नहीं", c.d.body.classList.contains("nx") && !!q(".topbar.nxtop #acsPanelLangSlot #acsPanelLangBar") && qa("#acsPanelLangSlot").length === 1 && !q(".tagline") && !!q(".nxtop .nxburger") && !!q(".nxtop .nxout"));
+    const inGroups = qa("#sideNav .nxg .nxgb .si").map(b => b.getAttribute("data-go"));
+    /* (v4.8) स्वयंसेवक का घर दोहरा है (टीम + बाहरी): काम-सूची boot के हिसाब से छनती है, इसलिए वहाँ बटन पैनलों से कम; बाक़ी हर घर में बराबर */
+    const dual = h === "volunteer", shown = dual ? panels.filter(id => si.indexOf(id) > -1) : panels;
+    ck("NX2 " + h + ": हर पैनल का बटन ठीक एक समूह में (कोई पैनल खोया नहीं)", si.length === shown.length && (!dual || si.length >= 8) && new Set(si).size === si.length && inGroups.length === si.length && shown.every(id => inGroups.indexOf(id) > -1) && !qa("#sideNav > .si").length, si.length + "/" + panels.length + "/" + inGroups.length);
+    ck("NX2 " + h + ": हर पैनल समूह-सूची में लिखा है (पहले समूह में अपने-आप जुड़ने की नौबत नहीं)", panels.every(id => gids.indexOf(id) > -1), panels.filter(id => gids.indexOf(id) === -1).join(","));
+    const counts = qa("#sideNav .nxg").every(g => g.querySelector(".nxgc").textContent === String(g.querySelectorAll(".si").length));
+    ck("NX3 " + h + ": हर समूह के सिर पर सही गिनती; खुला पैनल (प्रोफ़ाइल) का समूह खुला, बाक़ी बंद", counts && qa("#sideNav .nxg.open").length === 1 && !!q('#sideNav .nxg.open .si[data-go="pnl-profile"]') && q("#sideNav .nxg.open .nxgh").getAttribute("aria-expanded") === "true");
+    const g2 = qa("#sideNav .nxg")[1]; click(c, g2.querySelector(".nxgh")); await settle(c);
+    ck("NX4 " + h + ": दूसरा समूह दबाया: वही खुला, पहला बंद", g2.classList.contains("open") && qa("#sideNav .nxg.open").length === 1);
+    click(c, g2.querySelector(".nxgh")); await settle(c);
+    ck("NX4 " + h + ": खुला समूह दोबारा दबाया: बंद", qa("#sideNav .nxg.open").length === 0);
+    const last = qa("#sideNav .nxg").slice(-1)[0], lb = last.querySelector(".si"); click(c, lb); await settle(c); await settle(c);
+    ck("NX5 " + h + ": भीतर का बटन दबाया: उसका पैनल खुला, उसका समूह खुला", q("#" + lb.getAttribute("data-go")).classList.contains("on") && last.classList.contains("open") && lb.classList.contains("on"));
+    ck("NX6 " + h + ": \"AI-मसौदा\" सूचना का डिब्बा पन्ने के ऊपर (हिंदी में छिपा)", !!q("#appView .content > #nxDraft[data-i18n-skip]") && q("#nxDraft").hidden === true);
+    ck("NX " + h + ": कोई त्रुटि नहीं", c.errors.length === 0, c.errors.join(" | "));
+    c.dom.window.close();
+  }
+  if (pg("student")) { const c = await openH(pg("student"), "en", "base", ["pnl-profile"]), qa = s2 => Array.from(c.d.querySelectorAll(s2));
+    const names = qa("#sideNav .nxgt").map(x => x.textContent);
+    ck("NX7 English में समूहों के नाम English (English पैक पर \"AI-मसौदा\" सूचना नहीं, इसलिए डिब्बा छिपा)", names.length >= 5 && names.every(t => !DEV.test(t)) && names.indexOf("My account") > -1 && c.d.getElementById("nxDraft").hidden === true, names.join(" | "));
+    c.dom.window.close();
+    const k = await openH(pg("student"), "kn", "base", ["pnl-profile"]), kd = k.d.getElementById("nxDraft"), src = k.d.getElementById("acsPanelDraft"), kn = Array.from(k.d.querySelectorAll("#sideNav .nxgt")).map(x => x.textContent);
+    ck("NX7 कन्नड़ में समूहों के नाम कन्नड़; \"AI-मसौदा\" सूचना पन्ने के ऊपर, पट्टी वाली सूचना जैसी", kn.length >= 5 && kn.every(t => !DEV.test(t) && /[\u0C80-\u0CFF]/.test(t)) && !!src && !kd.hidden && kd.textContent === src.textContent.trim() && /[\u0C80-\u0CFF]/.test(kd.textContent), kn.join(" | ") + " ‖ " + (kd && kd.textContent));
+    k.dom.window.close(); }
+  for (const h of ["teacher", "founder"]) { if (!pg(h)) continue;
+    const c = await openH(pg(h), "en", "base", ["pnl-profile"]), names = Array.from(c.d.querySelectorAll("#sideNav .nxgt")).map(x => x.textContent);
+    const want = h === "teacher" ? ["My account", "My work", "Rules and safety"] : ["My account", "Team work", "Checks and verification"];
+    ck("NX7 " + h + ": English में समूहों के नाम English (नए समूह भी)", names.length >= 3 && names.every(t => !DEV.test(t)) && want.every(w => names.indexOf(w) > -1), names.join(" | "));
+    c.dom.window.close(); }
+  /* NX8 (v4.8, चरण-4): कोई घर पुराने रूप में नहीं बचा: बने हर पन्ने में नई पट्टी, पुराना tagline और पुराना ☰ बटन नहीं */
+  for (const f of pages) { const t = rd(f);
+    ck("NX8 " + f + ": पुराना रूप नहीं बचा (नई पट्टी, tagline नहीं)", t.split('<body class="nx">').length === 2 && t.indexOf('class="tagline"') < 0 && t.indexOf('class="btn-out side-toggle"') < 0 && t.indexOf('class="topbar nxtop"') > 0 && t.indexOf("<!--NX_TOPBAR") < 0); }
+  /* NX10 (v4.8): हर घर के हर पैनल का बटन समूह-सूची में लिखा (बने पन्नों से सीधे) */
+  { const miss = [];
+    for (const f of pages) { const t = rd(f), re = /<div class="pcard panel[^"]*" id="(pnl-[a-z0-9-]+)"/g; let m;
+      while ((m = re.exec(t))) if (gids.indexOf(m[1]) < 0) miss.push(f.split("/").slice(1, -1).join("/") + ":" + m[1]); }
+    ck("NX10 सब 31 घरों का हर पैनल किसी समूह में लिखा", miss.length === 0, miss.slice(0, 12).join(", ")); }
+  ck("NX9 कार्ड-नियम (Founder 19-Dec 01:41): फ़ोन पर एक पंक्ति में 1 कार्ड, 700px से बड़ी स्क्रीन पर 2, अधूरी पंक्ति बीच में, पाठ बीच में (कोर्स, भाषा, प्रोफ़ाइल, गिनती के डिब्बे)", /\.nx \.crsrail,\s*\.nx \.crsgrid,\s*\.nx \.lgsec \.lggrid,\s*\.nx \.pgrid[,{][^}]*justify-content:center/.test(css) && /\.lvstat\{flex:0 0 100%;max-width:100%/.test(css) && /@media ?\(min-width:700px\) ?\{[^@]*\.nx [^{]*\{[^}]*calc\(50% - 6px\)/.test(css) && !/calc\(25%/.test(css.slice(Math.max(0, css.indexOf(".nx .nxtop{")))) && /\.nx \.pgrid,\.nx \.lvsum\{/.test(css) && /\.nx \.main\{max-width:1320px\}/.test(css) && /\.nx [^{]*\{[^}]*text-align:center/.test(css));
+  ck("NX9 एक कार्ड, एक स्क्रीन (Founder 19-Dec 02:00): कार्ड स्क्रीन से ऊँचा नहीं (भीतर खिसकता), ऑनलाइन-कक्षा और पहचान-कार्ड फ़ोन पर सघन, पाठ बीच में", /\.nx \.crscard,\.nx \.lgcard,\.nx \.lvtrow,\.nx \.k1card,\.nx \.panel \.app,\.nx \.lrow\{max-height:calc\(100vh - 96px\);max-height:calc\(100dvh - 96px\);overflow-y:auto\}/.test(css) && /\.nx \.k1card,\.nx \.panel \.app,\.nx \.lrow,\.nx \.pubnote,\.nx \.pcard \.pd\{text-align:center\}/.test(css) && /\.nx \.pubcard\.g3\{grid-template-columns:108px minmax\(0,1fr\)/.test(css));
+  ck("NX9 समूह का सिर और भीतर के बटन अलग रंग", /\.nx \.nxgb\{[^}]*background:#EAF2FD/.test(css) && /\.nx \.nxg\.open ?> ?\.nxgh\{[^}]*background:var\(--navy\)/.test(css));
+  const small = (css.slice(Math.max(0, css.indexOf(".nx .nxtop{"))).match(/font-size:\s*(\d+(?:\.\d+)?)px/g) || []).map(x => +x.match(/(\d+(?:\.\d+)?)/)[1]).filter(n => n < 16);
+  ck("NX9 नए हिस्से में कोई अक्षर 16px से छोटा नहीं", small.length === 0, small.join(","));
+}
+/* (v4.6, 19-Dec-2026, नया डैशबोर्ड-रूप चरण-2) NT: 🛒 मेरी उद्यम सूची, 💰 मेरी कमाई की डायरी, हर खाते का अलग डिब्बा,
+   इस फ़ोन पर खुले खाते का निशान (acs_cur_acct), पढ़ाई-प्रगति का मालिक (acs_learn_owner), करियर-किट का खाता-डिब्बा */
+async function toolChecks(pages) {
+  const pg = n => pages.find(f => f === "dashboard/" + n + "/index.html");
+  const js = rd("assets/dashboard.js"), css = rd("assets/dashboard.css");
+  const gm = js.match(/const NX_GROUPS = \[([\s\S]*?)\n\];/), G = gm ? gm[1] : "";
+  ck("NT0 समूह-सूची: उद्यम सूची 'अपना काम और बाजार' में, कमाई की डायरी 'कमाई और भुगतान' में", /\["biz"[^\n]*"pnl-myudy"/.test(G) && /\["pay"[^\n]*"pnl-earn"/.test(G));
+  const KIND = (() => { const w = {}; new Function("window", rd("assets/udyam_kind.js"))(w); return w.UDY_KIND || {}; })();
+  const AS = (() => { const m = rd("assets/udyam_data.js").match(/const ALL_SECTORS\s*=\s*(\[[\s\S]*?\]);/); return m ? new Function("return " + m[1])() : []; })();
+  ck("NT0 सेवा/वस्तु की फ़ाइल हर उद्यम को जानती है (कोई कमी नहीं, कोई फ़ालतू नहीं)", AS.length > 1000 && AS.every(x => /^[svb]$/.test(KIND[x.n] || "")) && Object.keys(KIND).length === AS.length, AS.length + " / " + Object.keys(KIND).length);
+  for (const h of ["student", "jobseeker", "entrepreneur"]) {
+    if (!pg(h)) continue;
+    const html = rd(pg(h));
+    ck("NT1 " + h + ": दोनों नए पैनल मौजूद", /id="pnl-myudy"/.test(html) && /id="pnl-earn"/.test(html));
+    ck("NT1 " + h + ": प्रगति-पैनल पन्ना खुलते ही नहीं बनता (पहले खाता पक्का हो)", /window\.acsProgDraw=function\(\)\{/.test(html) && !/acsProgBox[\s\S]{0,200}<script>\(function\(\)\{try\{var d;/.test(html) && !/कोई server पर नहीं जाता/.test(html));
+  }
+  if (pg("student")) {
+    /* ख़ाली फ़ोन: चार डिब्बे, 20 ख़ाली जगह, जोड़ने पर अपना डिब्बा uid के साथ; दूसरे खाते का डिब्बा कभी नहीं */
+    const other = { "acs_my_udy_v1:u2": JSON.stringify({ uid: "u2", b: { "sell:s": [1028] } }), "acs_my_udy_v1:u1": JSON.stringify({ uid: "u2", b: { "sell:s": [1034] } }) };
+    const c = await openH(pg("student"), "hi", "base", ["pnl-myudy"], other), q = s => c.d.querySelector(s), qa = s => Array.from(c.d.querySelectorAll(s)), LS = c.w.localStorage;
+    for (let i = 0; i < 4; i++) await settle(c);
+    ck("NT2 उद्यम सूची: चार डिब्बे, 20 ख़ाली जगह, कुल 0/20", qa("#muBox .mucard").length === 4 && qa("#muBox .muempty").length === 20 && /0\/20/.test(q(".mutot").textContent));
+    ck("NT3 उद्यम सूची: इसी फ़ोन के दूसरे खाते का डिब्बा नहीं दिखता (चाबी में uid मेल न खाए तब भी नहीं)", !/U1034|U1028/.test(q("#muBox").textContent) && LS.getItem("acs_my_udy_v1:u2") === other["acs_my_udy_v1:u2"]);
+    click(c, q('[data-mu="add"][data-b="buy:s"]')); await settle(c);
+    const sRows = qa('#muPick [data-mu="pick"]').map(b => KIND[b.getAttribute("data-n")]);
+    ck("NT4 सेवा वाले डिब्बे में सिर्फ़ सेवा या दोनों तरह के उद्यम, 30 एक बार में, 'और देखें'", sRows.length === 30 && sRows.every(k => k === "s" || k === "b") && !!q('[data-mu="more"]'));
+    const n1 = q('#muPick [data-mu="pick"]').getAttribute("data-n");
+    click(c, q('#muPick [data-mu="pick"]')); await settle(c);
+    let box = {}; try { box = JSON.parse(LS.getItem("acs_my_udy_v1:u1") || "{}"); } catch (e) {}
+    ck("NT5 जोड़ने पर अपना डिब्बा (चाबी और भीतर दोनों में uid), संदेश दिखा", box.uid === "u1" && (box.b["buy:s"] || []).map(String).indexOf(n1) > -1 && /सूची में जुड़ गया/.test(q("#muMsg").textContent));
+    click(c, q('#muPick [data-mu="pick"][data-n="' + n1 + '"]') || q('#muPick [data-mu="pick"]')); await settle(c);
+    ck("NT5 उसी उद्यम को दोबारा जोड़ने का बटन नहीं (✔ दिखता है)", !q('#muPick [data-mu="pick"][data-n="' + n1 + '"]'));
+    typeIn(c, q("#muQ"), "वेल्डिंग"); await new Promise(r => setTimeout(r, 400)); await settle(c);
+    ck("NT6 खोज: 'वेल्डिंग' पर मिलते-जुलते नाम (वेल्डर) और साफ़ सूचना", /मिलते-जुलते नाम/.test(q("#muPick").textContent) && !!q('#muPick [data-n="1028"]'));
+    click(c, q('[data-mu="close"]')); await settle(c);
+    click(c, q('[data-mu="add"][data-b="sell:v"]')); await settle(c);
+    const vRows = qa('#muPick [data-mu="pick"]').map(b => KIND[b.getAttribute("data-n")]);
+    ck("NT4 वस्तु वाले डिब्बे में सिर्फ़ वस्तु या दोनों तरह के", vRows.length > 0 && vRows.every(k => k === "v" || k === "b"));
+    c.dom.window.close();
+    const full = { "acs_my_udy_v1:u1": JSON.stringify({ uid: "u1", b: { "sell:s": [1028, 1034, 1039, 1040, 1045] } }) };
+    const d = await openH(pg("student"), "hi", "base", ["pnl-myudy"], full), dq = s => d.d.querySelector(s);
+    for (let i = 0; i < 4; i++) await settle(d);
+    click(d, dq('[data-mu="add"][data-b="sell:s"]')); await settle(d);
+    click(d, dq('#muPick [data-mu="pick"]')); await settle(d);
+    ck("NT5 एक डिब्बे में 5 से ज़्यादा नहीं: सूचना, डिब्बा वैसा ही", /5 ही उद्यम/.test(dq("#muMsg").textContent) && JSON.parse(d.w.localStorage.getItem("acs_my_udy_v1:u1")).b["sell:s"].length === 5);
+    click(d, dq('[data-mu="rm"][data-n="1028"]')); await settle(d);
+    ck("NT5 ✕ से हटाना", JSON.parse(d.w.localStorage.getItem("acs_my_udy_v1:u1")).b["sell:s"].indexOf(1028) === -1);
+    d.dom.window.close();
+  }
+  if (pg("jobseeker")) {
+    const other = { "acs_earn_v1:u2": JSON.stringify({ uid: "u2", rows: [{ id: 1, d: "2026-12-01", s: "jb", a: 9999, x: 0, t: "" }] }),
+      "acs_earn_v1:u1": JSON.stringify({ uid: "u2", rows: [{ id: 2, d: "2026-12-01", s: "jb", a: 8888, x: 0, t: "" }] }),
+      acs_learn_owner: "u2", acs_my_courses: JSON.stringify({ X1: { at: 1 } }), acs_time_srv: "{}", acs_time_sent: "{}" };
+    const c = await openH(pg("jobseeker"), "hi", "base", ["pnl-earn"], other), q = s => c.d.querySelector(s), qa = s => Array.from(c.d.querySelectorAll(s)), LS = c.w.localStorage;
+    for (let i = 0; i < 4; i++) await settle(c);
+    let mark = {}; try { mark = JSON.parse(LS.getItem("acs_cur_acct") || "{}"); } catch (e) {}
+    ck("NT8 खुले खाते का निशान: uid और इसी फ़ोन का session-नंबर", mark.uid === "u1" && !!mark.sid && mark.sid === LS.getItem("acs_sid"));
+    ck("NT8 पढ़ाई-प्रगति: दूसरे खाते का डिब्बा इस खाते में नहीं गया (फ़ोन से हटा), अब मालिक यही खाता", LS.getItem("acs_learn_owner") === "u1" && LS.getItem("acs_my_courses") === null && !c.calls.some(x => x.name === "syncLearnProgress" && JSON.stringify(x.data).indexOf("X1") > -1));
+    ck("NT7 कमाई की डायरी: दूसरे खाते की लाइनें नहीं दिखतीं, डायरी ख़ाली से शुरू (कोई बनावटी आँकड़ा नहीं)", !/9,999|8,888/.test(q("#eaBox").textContent) && /डायरी ख़ाली है/.test(q("#eaBox").textContent) && /₹0/.test(q(".esum").textContent));
+    q("#eaA").value = "1500"; q("#eaX").value = "200"; q("#eaT").value = "मेरा <b>नोट</b>";
+    click(c, q('[data-ea="add"]')); await settle(c);
+    let D = {}; try { D = JSON.parse(LS.getItem("acs_earn_v1:u1") || "{}"); } catch (e) {}
+    ck("NT9 जोड़ना: अपना डिब्बा uid के साथ, कुल कमाई / ख़र्च / बचत सही", D.uid === "u1" && (D.rows || []).length === 1 && /₹1,500/.test(q(".esum").textContent) && /₹200/.test(q(".esum").textContent) && /₹1,300/.test(q(".esum").textContent));
+    const nt = q(".enote");
+    ck("NT9 अपना लिखा नोट जैसा है वैसा (HTML नहीं बनता, भाषा-इंजन नहीं छूता)", !!nt && nt.hasAttribute("data-i18n-skip") && nt.textContent === "मेरा <b>नोट</b>" && !nt.querySelector("b"));
+    q("#eaA").value = "-5"; click(c, q('[data-ea="add"]')); await settle(c);
+    const bad1 = /बिना दशमलव/.test(q("#eaMsg").textContent);
+    q("#eaA").value = ""; q("#eaX").value = ""; click(c, q('[data-ea="add"]')); await settle(c);
+    const bad2 = /रक़म लिखें/.test(q("#eaMsg").textContent);
+    q("#eaA").value = "10"; q("#eaD").value = "2099-01-01"; click(c, q('[data-ea="add"]')); await settle(c);
+    const bad3 = /तारीख़ सही नहीं/.test(q("#eaMsg").textContent);
+    ck("NT10 ग़लत रक़म, ख़ाली रक़म, आगे की तारीख़: तीनों रुकीं", bad1 && bad2 && bad3 && JSON.parse(LS.getItem("acs_earn_v1:u1")).rows.length === 1);
+    click(c, q('[data-ea="del"]')); await settle(c);
+    const two = !!q('[data-ea="delyes"]') && JSON.parse(LS.getItem("acs_earn_v1:u1")).rows.length === 1;
+    click(c, q('[data-ea="delyes"]')); await settle(c);
+    ck("NT10 हटाना दो कदम में (पक्का हटाएँ)", two && JSON.parse(LS.getItem("acs_earn_v1:u1")).rows.length === 0);
+    ck("NT11 टैक्स का हिसाब नहीं: पैनल साफ़ कहता है", /टैक्स का हिसाब नहीं/.test(q("#pnl-earn").textContent));
+    c.dom.window.close();
+    const e = await openH(pg("jobseeker"), "en", "base", ["pnl-earn"], { "acs_earn_v1:u1": JSON.stringify({ uid: "u1", rows: [{ id: 3, d: "2026-12-02", s: "on", a: 700, x: 0, t: "मेरा नोट" }] }) });
+    for (let i = 0; i < 4; i++) await settle(e);
+    const tx = Array.from(e.d.querySelectorAll("#pnl-earn *")).filter(n => !n.closest("[data-i18n-skip]")).map(n => Array.from(n.childNodes).filter(x => x.nodeType === 3).map(x => x.nodeValue).join("")).join(" ");
+    ck("NT12 English में डायरी पर कोई देवनागरी नहीं (अपने लिखे नोट को छोड़कर)", !DEV.test(tx) && /Total income/.test(tx), (tx.match(/[ऀ-ॿ][^ ]*/g) || []).slice(0, 5).join(","));
+    e.dom.window.close();
+  }
+  ck("NT13 बाहर निकलने पर खाते का निशान हटता है", /window\.doLogout = [\s\S]{0,400}removeItem\("acs_cur_acct"\)/.test(js));
+  ck("NT14 कार्ड-नियम चरण-2 पर भी: फ़ोन 1, लैपटॉप 2, बीच में", /\.mugrid>\.mucard,\.esum>\.estat\{flex:0 0 100%;max-width:100%/.test(css) && /@media\(min-width:700px\)\{ \.mugrid>\.mucard,\.esum>\.estat\{flex:0 0 calc\(50% - 6px\)/.test(css) && /\.mucard,\.estat,\.mupick\{[^}]*text-align:center/.test(css));
+  const small = (css.slice(Math.max(0, css.indexOf("/* (5) नया डैशबोर्ड-रूप चरण-2"))).match(/font-size:\s*(\d+(?:\.\d+)?)px/g) || []).map(x => +x.match(/(\d+(?:\.\d+)?)/)[1]).filter(n => n < 16);
+  ck("NT14 चरण-2 के हिस्से में कोई अक्षर 16px से छोटा नहीं", small.length === 0, small.join(","));
+  /* करियर-किट (खुला पन्ना): खाते का डिब्बा, बासी निशान = बिना खाता, साझा डिब्बा अपने-आप किसी खाते में नहीं */
+  const { JSDOM } = require(process.env.ACS_JSDOM || "jsdom");
+  const ckRun = (ls, act) => {
+    const html = rd("career-kit.html").replace(/<script[\s\S]*?<\/script>/g, "");
+    const dom = new JSDOM(html, { runScripts: "outside-only", url: "https://acslearn.com/career-kit.html" }), w = dom.window;
+    Object.keys(ls).forEach(k => w.localStorage.setItem(k, ls[k])); w.alert = m => (w.__al = m); w.confirm = () => true;
+    w.eval(rd("assets/career-kit.js")); const d = w.document, o = { name: d.getElementById("ck_name").value, note: (d.getElementById("ck-acct") || {}).textContent || "" };
+    if (act === "claim") { w.ckClaim(); o.name2 = d.getElementById("ck_name").value; o.g = w.localStorage.getItem("acs_resume"); o.a = w.localStorage.getItem("acs_resume:A"); }
+    if (act === "save") { d.getElementById("ck_name").value = "बी"; w.ckSave(); o.b = w.localStorage.getItem("acs_resume:B"); o.a = w.localStorage.getItem("acs_resume:A"); }
+    dom.window.close(); return o; };
+  const GR = JSON.stringify({ name: "गेस्ट" }), M = (u, s) => JSON.stringify({ uid: u, sid: s });
+  const r1 = ckRun({ acs_resume: GR });
+  ck("NT15 करियर-किट बिना खाते: साझा डिब्बा, साफ़ सूचना", r1.name === "गेस्ट" && /खाते से नहीं जुड़े/.test(r1.note));
+  const r2 = ckRun({ acs_resume: GR, acs_sid: "S1", acs_cur_acct: M("A", "S1") }, "claim");
+  ck("NT15 करियर-किट खाते में: साझा रिज़्यूमे अपने-आप नहीं आता, बटन से ही आता है और साझा डिब्बा ख़ाली होता है", r2.name === "" && /इसे मेरे खाते में लाएँ/.test(r2.note) && r2.name2 === "गेस्ट" && r2.g === null && JSON.parse(r2.a).uid === "A");
+  const r3 = ckRun({ acs_resume: GR, acs_sid: "S2", acs_cur_acct: M("A", "S1") });
+  ck("NT15 करियर-किट: बासी निशान (दूसरा session) = बिना खाता", /खाते से नहीं जुड़े/.test(r3.note) && r3.name === "गेस्ट");
+  const r4 = ckRun({ "acs_resume:A": JSON.stringify({ uid: "A", name: "ए" }), "acs_resume:B": JSON.stringify({ uid: "A", name: "नकली" }), acs_sid: "S3", acs_cur_acct: M("B", "S3") }, "save");
+  ck("NT15 करियर-किट: दूसरे खाते का रिज़्यूमे नहीं दिखता, अपना अलग सहेजा जाता है", r4.name === "" && JSON.parse(r4.b).uid === "B" && JSON.parse(r4.b).name === "बी" && JSON.parse(r4.a).name === "ए");
+}
+/* (v4.7, 20-Dec-2026, नया डैशबोर्ड-रूप चरण-3) TH: बाक़ी नए बटन (generator/data/nx_charan3.js) */
+async function p3Checks(pages) {
+  const pg = n => pages.find(f => f === "dashboard/" + n + "/index.html");
+  const js = rd("assets/dashboard.js"), css = rd("assets/dashboard.css");
+  const { PANELS } = require(path.join(ROOT, "generator", "data", "nx_charan3.js"));
+  const gm = js.match(/const NX_GROUPS = \[([\s\S]*?)\n\];/), gids = gm ? (gm[1].match(/"pnl-[a-z0-9-]+"/g) || []).map(x => x.slice(1, -1)) : [];
+  ck("TH0 चरण-3 के हर पैनल का समूह-सूची में घर", PANELS.length >= 20 && PANELS.every(p => gids.indexOf(p.id) > -1), PANELS.filter(p => gids.indexOf(p.id) < 0).map(p => p.id).join(","));
+  const hrefs = []; PANELS.forEach(p => (p.acts || []).forEach(a => a.href && hrefs.push(a)));
+  const badInt = hrefs.filter(a => !a.ext).filter(a => { const f = a.href.replace(/^\//, "").replace(/\/$/, "/index.html"); return !fs.existsSync(path.join(ROOT, f)); });
+  const EXT_OK = ["https://ffgpmt.org", "https://ncert.nic.in/textbook.php", "https://www.jansamarth.in/"];
+  const badExt = hrefs.filter(a => a.ext && EXT_OK.indexOf(a.href) < 0);
+  ck("TH1 हर कड़ी असली: साइट की कड़ी का पन्ना repo में है, बाहरी कड़ी सिर्फ़ जाँची हुई सूची से (नई खिड़की में)", !badInt.length && !badExt.length && hrefs.filter(a => a.ext).length === hrefs.filter(a => /^https:/.test(a.href)).length, badInt.concat(badExt).map(a => a.href).join(","));
+  const CD = rd("assets/courses_data.js"), cids = []; PANELS.forEach(p => (p.course || []).forEach(x => cids.push(x)));
+  ck("TH2 कोर्स-कार्ड के कोर्स courses_data.js में (url समेत)", cids.length >= 3 && cids.every(id => new RegExp('"id": "' + id + '"[^{}]*"url":').test(CD)), cids.join(","));
+  const allTxt = JSON.stringify(PANELS);
+  ck("TH3 कोई नया शुल्क या रक़म नहीं लिखी, हर पैनल पर ⏳ जल्द की सादी पंक्ति", !/₹|\d+\s*रुपये/.test(allTxt) && PANELS.every(p => !!p.soon));
+  for (const h of ["student", "jobseeker", "entrepreneur"]) {
+    if (!pg(h)) continue;
+    const want = PANELS.filter(p => p.homes.indexOf(h) > -1).map(p => p.id);
+    const c = await openH(pg(h), "hi", "base", ["pnl-opp"]), q = s => c.d.querySelector(s), qa = s => Array.from(c.d.querySelectorAll(s));
+    for (let i = 0; i < 3; i++) await settle(c);
+    const have = qa(".panel.p3").map(p => p.id);
+    ck("TH4 " + h + ": चरण-3 के पैनल वही जो data में इस घर के लिए लिखे हैं", have.length === want.length && want.every(id => have.indexOf(id) > -1), have.length + "/" + want.length);
+    const dead = qa("[data-p3go]").filter(b => !c.d.getElementById(b.getAttribute("data-p3go")));
+    ck("TH5 " + h + ": कोई मरा बटन नहीं (जिस पैनल का घर इस पन्ने पर नहीं, उसका कार्ड हटा)", qa("[data-p3go]").length > 5 && !dead.length);
+    const b = q('#pnl-opp [data-p3go="pnl-courses"]'); if (b) { click(c, b); await settle(c); }
+    ck("TH5 " + h + ": कार्ड दबाने पर वही पैनल खुला", !!b && q("#pnl-courses").classList.contains("on"));
+    click(c, q('#sideNav .si[data-go="pnl-aarthi"]')); await settle(c); await settle(c); await settle(c);
+    ck("TH6 " + h + ": ACSAARTHI में दो कोर्स-कार्ड, data से (पाठ और कड़ी)", qa("#pnl-aarthi .p3course").length === 2 && qa("#pnl-aarthi .p3course a[href*='/courses/hi/']").length === 2);
+    ck("TH " + h + ": कोई त्रुटि नहीं", c.errors.length === 0, c.errors.join(" | "));
+    c.dom.window.close();
+  }
+  if (pg("jobseeker")) {
+    const e = await openH(pg("jobseeker"), "en", "base", ["pnl-opp"]);
+    for (let i = 0; i < 3; i++) await settle(e);
+    for (const id of ["pnl-aidm", "pnl-aarthi"]) { const nb = e.d.querySelector('#sideNav .si[data-go="' + id + '"]'); click(e, nb); await settle(e); await settle(e); await settle(e); }
+    const tx = Array.from(e.d.querySelectorAll(".panel.p3 *")).filter(n => !n.closest("[data-i18n-skip]")).map(n => Array.from(n.childNodes).filter(x => x.nodeType === 3).map(x => x.nodeValue).join("")).join(" ");
+    const navTx = Array.from(e.d.querySelectorAll("#sideNav .nxgt, #sideNav .si")).map(n => n.textContent).join(" ");
+    ck("TH7 English में चरण-3 के पैनल, बटन और समूह-नाम पर कोई देवनागरी नहीं", !DEV.test(tx) && !DEV.test(navTx) && /My welfare/.test(navTx) && /Digital skills/.test(navTx), ((tx + " " + navTx).match(/[ऀ-ॿ][^ ]*/g) || []).slice(0, 5).join(","));
+    e.dom.window.close();
+  }
+  ck("TH8 कार्ड-नियम चरण-3 पर भी: फ़ोन 1, लैपटॉप 2, बीच में", /\.p3grid>\*\{flex:0 0 100%;max-width:100%/.test(css) && /@media\(min-width:700px\)\{ \.p3grid>\*\{flex:0 0 calc\(50% - 6px\)/.test(css) && /\.p3grid\{[^}]*justify-content:center/.test(css));
+  const small = (css.slice(Math.max(0, css.indexOf("/* (6) नया डैशबोर्ड-रूप चरण-3"))).match(/font-size:\s*(\d+(?:\.\d+)?)px/g) || []).map(x => +x.match(/(\d+(?:\.\d+)?)/)[1]).filter(n => n < 16);
+  ck("TH8 चरण-3 के हिस्से में कोई अक्षर 16px से छोटा नहीं", small.length === 0, small.join(","));
+}
 async function openDoc(file, lang, mod, hx, lsOver) {   /* lsOver (v4.4): फ़ोन के डिब्बे बदलना; undefined = वह डिब्बा नहीं */
   const info = pageInfo(file), data = fixture(info, "docs"), user = { uid: "u1", email: "ram@example.com" };
   if (mod) mod(data);
@@ -2028,9 +2247,12 @@ if (require.main === module) (async function main() {
   await ocChecks(pages);   /* (v2.8) शिक्षक का paid online कोर्स (P-1b) */
   await secChecks(pages);   /* (v4.1) "मेरे सेक्टर" पैनल, और "मेरे विषय" का सुरक्षा-पहरा */
   await pinChecks(pages);   /* (v4.2) बैज के पिन-खाने में पिन की जगह (पिन-घर) */
+  await nxChecks(pages);   /* (v4.5) नया डैशबोर्ड-रूप, चरण-1; (v4.8) चरण-4 से सब 31 घर */
+  if (!only || /student|jobseeker|entrepreneur/.test(only)) await toolChecks(pages);   /* (v4.6) चरण-2: फ़ोन वाले औज़ार */
+  if (!only || /student|jobseeker|entrepreneur/.test(only)) await p3Checks(pages);   /* (v4.7) चरण-3: बाक़ी नए बटन */
   if (!only && !process.env.ACS_ONLY_HI) ck("नियम-पत्र का पैनल 13 dashboard में, हर एक की कड़ी जाँची (" + RULE_PAGES + ")", RULE_PAGES === 13, String(RULE_PAGES));
   if (process.env.ACS_INV) fs.writeFileSync(process.env.ACS_INV, Array.from(INV.entries()).map(([k, v]) => v.length + "\t" + Array.from(new Set(v)).join(",") + "\t" + k).sort().join("\n") + "\n");
   console.log("\nजाँचें: पास " + pass + " · फेल " + fail + " · पन्ने " + pages.length + " · समय " + Math.round((Date.now() - t0) / 1000) + " सेकंड");
-  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.4 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
+  console.log(fail ? "⛔ dev_panel_dash_check रुका" : "🏁 dev_panel_dash_check v4.8 : सब dashboard, काग़ज़ और सहेजा हुआ data English पास");
   process.exit(fail ? 1 : 0);
 })();

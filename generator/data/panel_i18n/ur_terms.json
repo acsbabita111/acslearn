@@ -3,7 +3,7 @@
  "lang": "ur",
  "script": "\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF",
  "block": "0600",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

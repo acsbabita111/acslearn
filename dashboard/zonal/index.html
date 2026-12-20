@@ -34,23 +34,21 @@
 <!-- (15-Nov-2026, पैनल-2) पैनल का भाषा-इंजन: हिंदी मूल, ऊपर की पट्टी से English (पता वही) -->
 <script src="/assets/panel_i18n.js"></script>
 </head>
-<body>
+<body class="nx">
 <div class="wrap">
 
-  <!-- [T1] topbar — v4.0: होम-रूप ब्रांड (logo /logo.png + "ACS" text-fallback — गूँगा-fallback निषेध) -->
-  <div class="topbar">
-    <a class="brand" href="/" title="ACS होम">
+  <div class="topbar nxtop">
+    <button class="nxib nxburger side-toggle" type="button" onclick="toggleSide()" title="☰ काम-सूची" aria-label="☰ काम-सूची">☰</button>
+    <a class="brand" href="/" data-href-en="/en/" title="ACS होम">
       <span class="mark"><img src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"/></span>
       <span class="tt"><strong>अप्लाइड कंप्यूटर स्कूल®</strong><span id="tbRole">ZM (State / Country Head) Dashboard</span></span>
     </a>
     <div class="sp"></div>
+    <div id="acsPanelLangSlot" class="nxlang"></div>
     <div class="tbwho" id="tbWho"></div>
-    <button class="btn-out side-toggle" onclick="toggleSide()">☰ काम-सूची</button>
-    <button class="btn-out" id="tbRoop" onclick="openRoop()" style="display:none">🎨 रूप बदलें</button>
-    <button class="btn-out" onclick="doLogout()">बाहर निकलें (Logout)</button>
+    <button class="nxib" id="tbRoop" type="button" onclick="openRoop()" style="display:none" title="🎨 रूप बदलें" aria-label="🎨 रूप बदलें"><span class="nxi">🎨</span><span class="nxt">🎨 रूप बदलें</span></button>
+    <button class="nxib nxout" type="button" onclick="doLogout()" title="बाहर निकलें (Logout)" aria-label="बाहर निकलें (Logout)"><span class="nxi">🚪</span><span class="nxt">बाहर निकलें (Logout)</span></button>
   </div>
-  <div class="tagline"><b>अपनी भाषा में, गाँव से ग्लोबल साउथ तक!</b></div>
-  <div id="acsPanelLangSlot"></div>
 
   <!-- [T2] hold-पट्टी -->
   <div class="holdbar" id="holdBar"></div>
@@ -133,11 +131,11 @@
 
       <h2 style="margin-top:18px">📎 मेरे दस्तावेज़</h2>
       <div class="docwrap" id="docWrap"><span class="note" id="docNote">दस्तावेज़ लाए जा रहे हैं…</span></div>
-      <div class="note">दस्तावेज़ दोबारा भेजना (re-upload) — चरण-3 में चालू होगा। भविष्य में यहीं police-verification व passbook/cheque की जगह भी बनेगी।</div>
+      <div class="note">दस्तावेज़ दोबारा भेजने की सुविधा जल्द आएगी। आगे यहीं पुलिस-सत्यापन और बैंक पासबुक या चेक की जगह भी बनेगी।</div>
 
       <h2 style="margin-top:18px">🛤️ मेरा approval-सफ़र</h2>
       <div class="tl" id="tlWrap"></div>
-      <div class="note" id="tlNote">चौकी-दर-चौकी की live स्थिति चरण-3 (server-approval) से जुड़ेगी।</div>
+      <div class="note" id="tlNote">हर चौकी की ताज़ा स्थिति यहाँ जल्द दिखेगी।</div>
     </div>
 
     <!-- [T5] पैनल-जाल — team-mode के 4 पैनल + पदेन-पट्टी -->
@@ -145,7 +143,7 @@
     <div class="pnl">
       <div class="pcard panel" id="pnl-apps" data-nav="📥 आवेदन-पैनल" style="grid-column:1/-1">
         <div class="ph">📥 आवेदन-पैनल</div>
-        <div class="pd">आपके दायरे के आवेदन — आपकी चौकी-मुहर व दायरा-छँटाई अगले दौर (rules-विस्तार) में; अभी पूरी सूची सिर्फ़ Founder/Admin को दिखती है।</div>
+        <div class="pd">आपके दायरे के आवेदन। अपनी चौकी की मुहर और दायरे के हिसाब से छँटाई जल्द आएगी; अभी पूरी सूची सिर्फ़ Founder और Admin को दिखती है।</div>
         <div class="ftabs" id="ftabs">
           <button class="ftab on" data-f="all">सब</button>
           <button class="ftab" data-f="provisional">⏳ जाँच में</button>
@@ -162,10 +160,10 @@
       </div>
       <div class="pcard panel" id="pnl-team" data-nav="👥 टीम-पैनल" style="grid-column:1/-1">
         <div class="ph">👥 टीम-पैनल</div>
-        <div class="pd">दायरे के सदस्य — hold-बटन v1.4 नियम से (कारण अनिवार्य; un-hold ऊपर वाले का हक़)। 🔁 Transfer व 🏖️ छुट्टी-प्रतिनिधि — v1.4 इंजन (काम-4) से चालू।</div>
+        <div class="pd">आपके दायरे के सदस्य। रोक लगाने पर कारण लिखना ज़रूरी है; रोक हटाने का हक़ ऊपर वाले का है। 🔁 Transfer और 🏖️ छुट्टी-प्रतिनिधि चालू हैं।</div>
         <div class="mem" id="leaveBox">
           <div class="r1"><span class="nm">🏖️ मेरी छुट्टी — काम-प्रतिनिधि</span><span class="chip lvl" id="lvStatus">कोई प्रतिनिधि नहीं</span></div>
-          <div class="r2">v1.4 नियम: प्रतिनिधि सिर्फ़ समकक्ष या ठीक एक step ऊपर वाला — नीचे वाले को कभी नहीं। मियाद ख़त्म = अधिकार अपने-आप वापस।</div>
+          <div class="r2">नियम: प्रतिनिधि सिर्फ़ बराबर के पद वाला या ठीक एक सीढ़ी ऊपर वाला हो सकता है, नीचे वाला कभी नहीं। समय पूरा होने पर अधिकार अपने-आप वापस आ जाते हैं।</div>
           <div style="margin-top:8px">
             <select id="lvMem" style="font-size:17px;padding:10px;border:1px solid var(--border);border-radius:9px;max-width:100%"></select>
             <input id="lvUntil" type="date" style="font-size:17px;padding:9px;border:1px solid var(--border);border-radius:9px;margin-top:8px"/>
@@ -204,7 +202,7 @@
         <div id="repList" class="note" style="margin-top:10px">रिपोर्टें लाई जा रही हैं…</div>
       </div>
     </div>
-      <div class="pcard panel" id="pnl-badgeq" data-nav="🟢 बैज-सत्यापन" style="grid-column:1/-1"><div class="ph">🟢 बैज-सत्यापन क़तार (गोल्डन बैज)</div><div class="pd">जिन लोगों ने बैज का भुगतान कर दिया है, उनकी जाँच-सूची। आपके कार्य-क्षेत्र के record ही दिखते हैं। स्वीकृति = बैज 365 दिन के लिए सक्रिय। अस्वीकृति = कारण अनिवार्य; आवेदक को 70 प्रतिशत वापसी देय होगी (वापसी अभी office के Razorpay dashboard से) और 7 दिन की सुधार-खिड़की खुलेगी।</div><div id="badgeqList"><span class="note">सूची यह पैनल खोलने पर आती है…</span></div></div><div class="pcard panel" id="pnl-sevaq" data-nav="🏷️ सेवा-आवेदन सत्यापन" style="grid-column:1/-1"><div class="ph">🏷️ सेवा-भूमिका आवेदन — 2-कदम चौकी (E1)</div><div class="pd">शिक्षक · उस्ताद · सलाहकार · केंद्र · वर्कशॉप · नियोक्ता · विदेश-एजेंट · वित्त-मित्र · विक्रेता — कदम-1: RM भौतिक-सत्यापन (अपने दायरे में) · कदम-2: अंतिम स्वीकृति सिर्फ़ उसी राज्य के ZM या Founder से। बिना सत्यापन कोई नाम portal-सूची में नहीं दिखता (प्रदर्शन-नियम)।</div><div id="sevaqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div><div id="sevaqMsg" class="msg"></div></div><div class="pcard panel" id="pnl-gcq" data-nav="📞 अभिभावक को फ़ोन" style="grid-column:1/-1"><div class="ph">📞 अभिभावक की सहमति: फ़ोन करना बाक़ी</div><div class="pd">18 से कम उम्र के हर आवेदन में अभिभावक का नाम, मोबाइल और बच्चे के साथ लाइव सेल्फ़ी आती है। आप अभिभावक को फ़ोन करके पूछें और जवाब यहीं दर्ज करें। सहमति दर्ज होने तक भुगतान और स्वीकृति रुके रहते हैं।</div><div id="gcqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div><div id="gcqMsg" class="msg"></div></div><div class="pcard panel" id="pnl-nvq" data-nav="📝 सूची-सुधार निवेदन" style="grid-column:1/-1"><div class="ph">📝 सूची-सुधार निवेदन (नेटवर्क)</div><div class="pd">नेटवर्क की सूची के किसी नाम में सुधार, या नया फ़र्म जोड़ने के निवेदन यहाँ आते हैं। भेजने वाला रजिस्टर्ड यूज़र है, और OTP से पुष्टि कर चुका है।</div><div class="pd">आपके कार्य-क्षेत्र के निवेदन ही दिखते हैं: RM को अपने ज़िले के, ZM को अपने राज्य के, Admin और Founder को सब।</div><div class="pd">फ़ोटो और काग़ज़ देखकर फ़ैसला करें। अस्वीकार करें, तो कारण लिखें। फ़ाइल की कड़ी 15 मिनट तक चलती है।</div><div class="pd">उद्यम प्रमाणपत्र सिर्फ़ जाँच के लिए है। उसे कहीं साझा न करें। स्वीकृत सुधार website पर अगली छपाई में दिखता है।</div><div id="nvqList"><span class="note">सूची यह पैनल खोलने पर आती है…</span></div><div id="nvqMsg" class="msg"></div></div>
+      <div class="pcard panel" id="pnl-badgeq" data-nav="🟢 बैज-सत्यापन" style="grid-column:1/-1"><div class="ph">🟢 बैज-सत्यापन क़तार (गोल्डन बैज)</div><div class="pd">जिन लोगों ने बैज का भुगतान कर दिया है, उनकी जाँच-सूची। आपके कार्य-क्षेत्र के record ही दिखते हैं। स्वीकृति = बैज 365 दिन के लिए सक्रिय। अस्वीकृति = कारण अनिवार्य; आवेदक को 70 प्रतिशत वापसी देय होगी (वापसी अभी office के Razorpay dashboard से) और 7 दिन की सुधार-खिड़की खुलेगी।</div><div id="badgeqList"><span class="note">सूची यह पैनल खोलने पर आती है…</span></div></div><div class="pcard panel" id="pnl-sevaq" data-nav="🏷️ सेवा-आवेदन सत्यापन" style="grid-column:1/-1"><div class="ph">🏷️ सेवा-भूमिका आवेदन: 2 कदम की जाँच</div><div class="pd">शिक्षक · उस्ताद · सलाहकार · केंद्र · वर्कशॉप · नियोक्ता · विदेश-एजेंट · वित्त-मित्र · विक्रेता — कदम-1: RM भौतिक-सत्यापन (अपने दायरे में) · कदम-2: अंतिम स्वीकृति सिर्फ़ उसी राज्य के ZM या Founder से। बिना सत्यापन कोई नाम portal-सूची में नहीं दिखता (प्रदर्शन-नियम)।</div><div id="sevaqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div><div id="sevaqMsg" class="msg"></div></div><div class="pcard panel" id="pnl-gcq" data-nav="📞 अभिभावक को फ़ोन" style="grid-column:1/-1"><div class="ph">📞 अभिभावक की सहमति: फ़ोन करना बाक़ी</div><div class="pd">18 से कम उम्र के हर आवेदन में अभिभावक का नाम, मोबाइल और बच्चे के साथ लाइव सेल्फ़ी आती है। आप अभिभावक को फ़ोन करके पूछें और जवाब यहीं दर्ज करें। सहमति दर्ज होने तक भुगतान और स्वीकृति रुके रहते हैं।</div><div id="gcqList"><span class="note">क़तार यह पैनल खोलने पर आती है…</span></div><div id="gcqMsg" class="msg"></div></div><div class="pcard panel" id="pnl-nvq" data-nav="📝 सूची-सुधार निवेदन" style="grid-column:1/-1"><div class="ph">📝 सूची-सुधार निवेदन (नेटवर्क)</div><div class="pd">नेटवर्क की सूची के किसी नाम में सुधार, या नया फ़र्म जोड़ने के निवेदन यहाँ आते हैं। भेजने वाला रजिस्टर्ड यूज़र है, और OTP से पुष्टि कर चुका है।</div><div class="pd">आपके कार्य-क्षेत्र के निवेदन ही दिखते हैं: RM को अपने ज़िले के, ZM को अपने राज्य के, Admin और Founder को सब।</div><div class="pd">फ़ोटो और काग़ज़ देखकर फ़ैसला करें। अस्वीकार करें, तो कारण लिखें। फ़ाइल की कड़ी 15 मिनट तक चलती है।</div><div class="pd">उद्यम प्रमाणपत्र सिर्फ़ जाँच के लिए है। उसे कहीं साझा न करें। स्वीकृत सुधार website पर अगली छपाई में दिखता है।</div><div id="nvqList"><span class="note">सूची यह पैनल खोलने पर आती है…</span></div><div id="nvqMsg" class="msg"></div></div>
     <!--TEAM_ONLY_END-->
 
     

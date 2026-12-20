@@ -3,7 +3,7 @@
  "lang": "ml",
  "script": "\\u0D00-\\u0D7F",
  "block": "0D00",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

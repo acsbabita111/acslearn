@@ -1,10 +1,30 @@
 /* ACS career-kit.js — करियर-किट पेज का साझा तर्क (परत-1 असेट)।
    client-side, device-local (localStorage), शून्य-server, ES5 (Android-8)।
    सब functions ck-namespaced। फ़ोटो browser में ही छोटी होकर फ़ोन में रहती है —
-   कहीं नहीं भेजी जाती (DPDP)। */
+   कहीं नहीं भेजी जाती (DPDP)।
+   (19-Dec-2026, नया डैशबोर्ड-रूप चरण-2) हर खाते का अलग डिब्बा: डैशबोर्ड login पर acs_cur_acct = {uid, sid} लिखता है।
+   sid फ़ोन के acs_sid से मिले, तभी चाबी "acs_resume:"+uid (डिब्बे के अंदर भी uid)। बाहर निकलने पर निशान हटता है,
+   तब पुराना साझा डिब्बा "acs_resume" (बिना खाते वाला)। साझा डिब्बा किसी खाते में अपने-आप नहीं जाता: बटन दबाकर ही। */
 "use strict";
 (function () {
-  var RKEY = "acs_resume";
+  var GKEY = "acs_resume";
+  function ckUid() {
+    try {
+      var a = JSON.parse(localStorage.getItem("acs_cur_acct") || "null"), sid = localStorage.getItem("acs_sid") || "";
+      return (a && a.uid && a.sid && sid && a.sid === sid) ? String(a.uid) : "";
+    } catch (e) { return ""; }
+  }
+  var UID = ckUid(), RKEY = UID ? GKEY + ":" + UID : GKEY;
+  function boxGet(key, uid) {
+    try {
+      var d = JSON.parse(localStorage.getItem(key) || "null");
+      if (!d || typeof d !== "object") return null;
+      if (uid && d.uid !== uid) return null;
+      return d;
+    } catch (e) { return null; }
+  }
+  function boxPut(d) { if (UID) d.uid = UID; localStorage.setItem(RKEY, JSON.stringify(d)); }
+  function hasData(d) { var i; if (!d) return false; if (d.photo) return true; for (i = 0; i < FIELDS.length; i++) if (d[FIELDS[i]]) return true; return false; }
   var FIELDS = ["name", "phone", "email", "place", "obj", "skills", "edu", "cert", "exp", "lang", "hobby"];
   var ckPhoto = "";
 
@@ -58,7 +78,7 @@
   };
 
   window.ckSave = function () {
-    try { localStorage.setItem(RKEY, JSON.stringify(collect())); alert("आपका रिज़्यूमे इसी फ़ोन में सहेज लिया गया।"); }
+    try { boxPut(collect()); ckAcctNote(); alert(UID ? "आपका रिज़्यूमे इसी फ़ोन में, आपके खाते के डिब्बे में सहेज लिया गया।" : "आपका रिज़्यूमे इसी फ़ोन में सहेज लिया गया।"); }
     catch (e) { alert("सहेजा नहीं जा सका — फ़ोटो बहुत बड़ी हो सकती है, छोटी फ़ोटो चुनें।"); }
   };
   window.ckClear = function () {
@@ -66,10 +86,40 @@
     var i; for (i = 0; i < FIELDS.length; i++) { var el = $("ck_" + FIELDS[i]); if (el) el.value = ""; }
     ckPhoto = ""; renderPhoto(); var pin = $("ck_photo"); if (pin) pin.value = "";
     try { localStorage.removeItem(RKEY); } catch (e) {}
+    ckAcctNote();
+  };
+  function ckFill(d) {
+    var i;
+    for (i = 0; i < FIELDS.length; i++) { var el = $("ck_" + FIELDS[i]); if (el) el.value = d[FIELDS[i]] || ""; }
+    ckPhoto = d.photo || ""; renderPhoto();
+  }
+  /* खाते की जानकारी की पंक्ति, रिज़्यूमे-डिब्बे के पहले पैराग्राफ़ के नीचे (पन्ना वही, सिर्फ़ यह असेट) */
+  function ckAcctNote() {
+    var sec = document.querySelector("#ck-sec-resume .ck-card"), n = $("ck-acct"), h, g;
+    if (!sec) return;
+    if (!n) { n = document.createElement("div"); n.id = "ck-acct"; n.className = "ck-note"; var p = sec.querySelector("p"); if (p && p.nextSibling) sec.insertBefore(n, p.nextSibling); else sec.appendChild(n); }
+    if (UID) {
+      h = "<div>🔒 आप अपने खाते से जुड़े हैं। यह रिज़्यूमे इसी फ़ोन में, सिर्फ़ आपके खाते के डिब्बे में सहेजा जाएगा।</div>";
+      g = boxGet(GKEY, "");
+      if (hasData(g) && !hasData(boxGet(RKEY, UID))) h += '<div style="margin-top:8px">इस फ़ोन में बिना खाते वाला एक रिज़्यूमे पड़ा है। अगर वह आपका है, तो उसे अपने खाते में ला सकते हैं।</div>' +
+        '<button type="button" class="ck-btn gold" style="margin-top:8px" onclick="ckClaim()">📥 इसे मेरे खाते में लाएँ</button>';
+    } else {
+      h = '<div>ℹ️ आप अभी खाते से नहीं जुड़े हैं। यह रिज़्यूमे इस फ़ोन के साझा डिब्बे में रहेगा।</div>' +
+        '<div style="margin-top:6px">अपना अलग डिब्बा चाहिए, तो पहले <a href="/dashboard/index.html">डैशबोर्ड में login करें</a>।</div>';
+    }
+    n.innerHTML = h;
+  }
+  window.ckClaim = function () {
+    var g = boxGet(GKEY, "");
+    if (!UID || !hasData(g)) { ckAcctNote(); return; }
+    if (!confirm("बिना खाते वाला रिज़्यूमे आपके खाते के डिब्बे में चला जाएगा। आगे बढ़ें?")) return;
+    try { boxPut(g); localStorage.removeItem(GKEY); } catch (e) { alert("सहेजा नहीं जा सका — फ़ोटो बहुत बड़ी हो सकती है, छोटी फ़ोटो चुनें।"); return; }
+    ckFill(g); ckAcctNote();
   };
   function ckLoad() {
+    ckAcctNote();
     try {
-      var d = JSON.parse(localStorage.getItem(RKEY) || "{}"), i;
+      var d = boxGet(RKEY, UID) || {}, i;
       for (i = 0; i < FIELDS.length; i++) { var el = $("ck_" + FIELDS[i]); if (el && d[FIELDS[i]]) el.value = d[FIELDS[i]]; }
       if (d.photo) { ckPhoto = d.photo; renderPhoto(); }
     } catch (e) {}
@@ -78,7 +128,7 @@
   window.ckMake = function () {
     var d = collect();
     if (!d.name) { alert("कम-से-कम अपना नाम ज़रूर भरें।"); return; }
-    try { localStorage.setItem(RKEY, JSON.stringify(d)); } catch (e) {}
+    try { boxPut(d); } catch (e) {}
     var contact = [];
     if (d.phone) contact.push("📞 " + esc(d.phone));
     if (d.email) contact.push("✉️ " + esc(d.email));

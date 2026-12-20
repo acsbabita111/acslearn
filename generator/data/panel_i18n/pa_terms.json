@@ -3,7 +3,7 @@
  "lang": "pa",
  "script": "\\u0A00-\\u0A7F",
  "block": "0A00",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",

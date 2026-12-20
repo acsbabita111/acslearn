@@ -1,5 +1,27 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.73.0 · 20-Dec-2026 (Founder 20-Dec 21:37 "हाँ", भाषा-जुड़ाव ऑडिट होल 1 और 2): सलाहकार-पन्ना और कोर्स-पेज की कड़ी पर
+     data-href-en (/en/counseling.html, /courses/en/) — हिंदी के सिवा हर भाषा में English या उस भाषा का अपना पन्ना। तर्क अछूता।
+   v6.72.0 · 20-Dec-2026 (नया डैशबोर्ड-रूप, तीनों होल भरे; Founder 20-Dec 12:57 "इसको भी फाइनल कर लेते हैं"): टीम-पैनल के पुराने
+            वाक्य सादी भाषा में (भीतरी नाम जैसे नियम-नंबर और काम-नंबर हटे); स्थिति-नक़्शे की छोटी पंक्ति "जाँच में"।
+            चरण 2 और 3 के वाक्य अब 13 भाषाओं में (भाषा-पैक); वाणी का भीतरी पर्दा 16px (dashboard.css)।
+   v6.71.0 · 20-Dec-2026 (नया डैशबोर्ड-रूप, चरण-4; Founder 20-Dec 06:43 "हां"): नया रूप सब 31 घरों में। NX_GROUPS में 13 समूह
+            (नए: टीम का काम, जाँच और सत्यापन, मेरा काम, नियम और सुरक्षा); शिक्षक, केंद्र, टीम आदि का हर पैनल किसी समूह में।
+   v6.70.0 · 20-Dec-2026 (नया डैशबोर्ड-रूप, चरण-3; Founder 20-Dec 03:23 "चरण 3 का कंटेंट तैयार करो"): NX_GROUPS में 9 समूह
+            (नए: डिजिटल हुनर, मेरा कल्याण) और चरण-3 के पैनल; p3Boot: बटन-कार्ड उसी पन्ने का पैनल खोले (पैनल न हो तो कार्ड हटे),
+            p3Courses: कोर्स-कार्ड courses_data.js से। DASH_VER भी v6.70.0।
+   v6.69.0 · 19-Dec-2026 (नया डैशबोर्ड-रूप, चरण-2; Founder 19-Dec 20:35 "चरण 2 का काम शुरू किया जाए"): सीखने वालों के 3 घरों में
+            🛒 मेरी उद्यम सूची (pnl-myudy: ख़रीद/बिक्री × सेवा/वस्तु, हर डिब्बे में 5) और 💰 मेरी कमाई की डायरी (pnl-earn: तारीख़,
+            कहाँ से, कमाई, ख़र्च; साल 1 अप्रैल से 31 मार्च; टैक्स नहीं; बनावटी आँकड़े नहीं)। दोनों का data सिर्फ़ इसी फ़ोन में,
+            हर खाते का अलग डिब्बा (चाबी में और भीतर uid)। SS_READY के ठीक बाद acctMark: acs_cur_acct = {uid, sid} (करियर-किट
+            इसी से खाते का डिब्बा चुनता है; doLogout हटाता है) और lpOwnerCheck (पढ़ाई-प्रगति का डिब्बा किसी दूसरे खाते का हो
+            तो इस खाते में न जुड़े)। 📈 प्रगति-पैनल acsProgDraw से, खाता पक्का होने और server-हिसाब आने के बाद। DASH_VER भी v6.69.0।
+   v6.68.0 · 19-Dec-2026 (नया डैशबोर्ड-रूप, चरण-1; Founder 19-Dec "हाँ"): जिन पन्नों पर <body class="nx"> है (अभी सिर्फ़
+            विद्यार्थी, नौकरी-इच्छुक, उद्यमी), वहाँ बाईं काम-सूची समूहों में (NX_GROUPS: 7 समूह)। एक समय में एक समूह खुला;
+            आख़िरी दबाया समूह खुला रहता है; जो पैनल खुले, उसका समूह अपने-आप खुलता है। समूह के भीतर के बटन (.si) वही पुराने
+            हैं, इसलिए "मेरा रूप" का छिपाना, ऊपर की पट्टी और हर इंजन पहले जैसे। समूह-सूची में न लिखा पैनल पहले समूह के
+            आख़िर में जुड़ता है (कोई पैनल कभी न खोए)। पट्टी के भीतर की भाषा-सूचना ("AI-मसौदा") पन्ने के ऊपर दिखती है (nxDraft)।
+            बाक़ी 28 घरों में काम-सूची पहले जैसी (सपाट)। DASH_VER भी v6.68.0।
    v6.67.0 · 18-Dec-2026 (website v1.18, server zip v1.16; ChatGPT ऑडिट 18-Dec v4 का S14, साझा फ़ोन):
             "🧭 रिपोर्ट के कोर्स" और करियर-पैनल की "📊 आपकी रिपोर्ट" अब इस फ़ोन का सिर्फ़ इसी खाते का करियर-नतीजा पढ़ती हैं
             (apt-session v2.29 का डिब्बा 'acs_apt_sess_v1:' + uid, अंदर भी वही uid)। उसी फ़ोन पर दूसरे खाते से परीक्षा दी गई हो,
@@ -333,7 +355,7 @@ function aptMine(){ const id=vu(auth.currentUser); if(!id) return {}; try{ const
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.67.0";
+const DASH_VER = "v6.73.0";
 /* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
 const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
 let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
@@ -932,6 +954,7 @@ function syncLearnProgress(){
         const nr={},nd={}; x.read.forEach(u=>{nr[u]=1;}); (x.days||[]).forEach(u=>{nd[u]=1;});
         const out={read:nr,days:nd,time:TL};   /* (v5.8) घड़ी-योग मिटे नहीं */
         try{ localStorage.setItem("acs_learn_progress",JSON.stringify(out)); }catch(e){}
+        try{ if(window.acsProgDraw) window.acsProgDraw(); }catch(e){}   /* (v6.69.0) 📈 प्रगति-पैनल खाते के ताज़ा हिसाब से */
         /* (v5.8) खाते का समय-योग + भेजा-बहीखाता */
         if(x.time && typeof x.time==="object" && !Array.isArray(x.time)){
           try{ localStorage.setItem("acs_time_srv",JSON.stringify(x.time)); }catch(e){}
@@ -1026,8 +1049,82 @@ const TEAM_PANEL_IDS = ["pnl-apps","pnl-exo","pnl-team","pnl-tasks","pnl-reports
 const MERGED_LAZY = { "pnl-status": ["pnl-badge"], "pnl-pay": ["pnl-ledger"] };
 /* ⚠️ nav-whitelist नियम (19-Jul सीख): नया team-पैनल जोड़ो तो उसका id ऊपर की सूची में भी —
    वरना पेज में होते हुए भी काम-सूची से छँट जाएगा (badgeq-प्रकरण, Founder ने Notepad से पकड़ा)। */
+/* (v6.68.0 · 19-Dec-2026, नया डैशबोर्ड-रूप चरण-1; v6.71.0 चरण-4) समूह वाली काम-सूची: <body class="nx"> वाले पन्ने (चरण-4 से सब 31 घर)।
+   हर समूह: [कुंजी, चिह्न, नाम, पैनल-id क्रम से]। नाम पैनल-भाषा-पैक से बदलते हैं (build_panel_i18n.js इन्हें यहीं से पढ़ता है)।
+   नया पैनल जुड़े तो उसका id यहाँ किसी समूह में लिखें; न लिखा पैनल पहले समूह के आख़िर में जुड़ता है (dev_nx_shell_check पकड़ता है)। */
+const NX_ON = !!(document.body && document.body.classList.contains("nx"));
+const NX_GROUPS = [
+  ["acc",   "👤", "मेरा खाता",               ["pnl-profile","pnl-opp","pnl-status","pnl-roles","pnl-mysubj","pnl-mysec","pnl-badge","pnl-rules","pnl-privacy","pnl-brands","pnl-roop"]],
+  ["team",  "🏢", "टीम का काम",               ["pnl-apps","pnl-team","pnl-exo","pnl-tasks","pnl-reports","pnl-ghar"]],
+  ["check", "✅", "जाँच और सत्यापन",           ["pnl-badgeq","pnl-sevaq","pnl-gcq","pnl-nvq","pnl-ocq","pnl-xface","pnl-abandon"]],
+  ["work",  "🛠️", "मेरा काम",                ["pnl-content","pnl-myclass","pnl-online","pnl-skill","pnl-certify","pnl-mentor","pnl-train","pnl-enroll","pnl-class","pnl-idcard","pnl-ctrteam","pnl-ustads","pnl-offer","pnl-service","pnl-aptlink","pnl-demand","pnl-find","pnl-bridge","pnl-fawork","pnl-fajs","pnl-goods","pnl-seva","pnl-volpath","pnl-promo"]],
+  ["study", "📚", "मेरी पढ़ाई",               ["pnl-courses","pnl-olearn","pnl-school","pnl-lang","pnl-aptitude","pnl-exams","pnl-certs","pnl-examcert","pnl-progress","pnl-skillpass"]],
+  ["hand",  "🔧", "हाथ से सीखना",             ["pnl-myctr","pnl-workshop","pnl-ustad"]],
+  ["job",   "💼", "नौकरी और करियर",           ["pnl-jobs","pnl-apply","pnl-ladder","pnl-career","pnl-aarthi"]],
+  ["biz",   "🏪", "अपना काम और बाजार",        ["pnl-game","pnl-myudy","pnl-market","pnl-udyam","pnl-ecosys","pnl-partners","pnl-research","pnl-tour"]],
+  ["pay",   "💰", "मेरी कमाई और भुगतान",       ["pnl-proof","pnl-pay","pnl-ledger","pnl-earn","pnl-finance"]],
+  ["rule",  "⚖️", "नियम और सुरक्षा",           ["pnl-safety","pnl-certflow","pnl-verify","pnl-zerofee","pnl-hire","pnl-auth","pnl-license","pnl-deal"]],
+  ["digi",  "🤖", "डिजिटल हुनर",              ["pnl-aidm","pnl-aimitra"]],
+  ["talk",  "💬", "बातचीत, सलाह और नेटवर्क",   ["pnl-omsg","pnl-vani","pnl-counsel","pnl-network","pnl-help"]],
+  ["care",  "🤝", "मेरा कल्याण",              ["pnl-kmanch","pnl-manch","pnl-vote","pnl-plan4","pnl-wsup","pnl-club","pnl-careworld"]]
+];
+function nxBuild(nav, items){
+  const byId={}, used={};
+  items.forEach(it=>{ byId[it.id]=it.b; });
+  const groups=NX_GROUPS.map(g=>({ k:g[0], e:g[1], t:g[2], ids:g[3].filter(id=>byId[id]) }));
+  groups.forEach(g=>g.ids.forEach(id=>{ used[id]=1; }));
+  items.forEach(it=>{ if(!used[it.id]) groups[0].ids.push(it.id); });   /* कोई पैनल कभी न खोए */
+  groups.forEach(g=>{
+    if(!g.ids.length) return;
+    const box=document.createElement("div"); box.className="nxg"; box.setAttribute("data-g",g.k);
+    const h=document.createElement("button"); h.type="button"; h.className="nxgh"; h.setAttribute("aria-expanded","false");
+    const e=document.createElement("span"); e.className="nxge"; e.textContent=g.e;
+    const t=document.createElement("span"); t.className="nxgt"; t.textContent=g.t;
+    const c=document.createElement("span"); c.className="nxgc"; c.textContent=String(g.ids.length);
+    const r=document.createElement("span"); r.className="nxgr"; r.textContent="▾";
+    h.appendChild(e); h.appendChild(t); h.appendChild(c); h.appendChild(r);
+    const body=document.createElement("div"); body.className="nxgb";
+    g.ids.forEach(id=>body.appendChild(byId[id]));
+    h.addEventListener("click",()=>{ const was=box.classList.contains("open"); nxOpen(was?null:box); });
+    box.appendChild(h); box.appendChild(body); nav.appendChild(box);
+  });
+}
+/* एक समय में एक समूह खुला (v63 नमूने जैसा); खुले पैनल का समूह अपने-आप खुलता है */
+function nxOpen(box){
+  document.querySelectorAll("#sideNav .nxg").forEach(x=>{ const on=(x===box); x.classList.toggle("open",on); const h=x.querySelector(".nxgh"); if(h) h.setAttribute("aria-expanded",on?"true":"false"); });
+}
+function nxOpenFor(id){
+  if(!NX_ON) return;
+  const b=document.querySelector('#sideNav .si[data-go="'+id+'"]'), g=b&&b.closest(".nxg");
+  if(g && !g.classList.contains("open")) nxOpen(g);
+}
+/* "मेरा रूप" से छिपे बटन गिनती में नहीं; जिस समूह के सब बटन छिपे, वह समूह भी नहीं दिखता */
+function nxRecount(){
+  if(!NX_ON) return;
+  document.querySelectorAll("#sideNav .nxg").forEach(g=>{
+    const n=g.querySelectorAll(".si:not(.rhide)").length, c=g.querySelector(".nxgc");
+    if(c) c.textContent=String(n);
+    g.classList.toggle("nxempty", n===0);
+  });
+}
+/* भाषा-पट्टी अब ऊपर की पतली पट्टी के भीतर है; उसकी "AI-मसौदा" सूचना वहाँ छिपती है और पन्ने के ऊपर यहाँ दिखती है */
+function nxDraftBoot(){
+  if(!NX_ON) return;
+  const content=document.querySelector("#appView .content"), slot=$("acsPanelLangSlot");
+  if(!content || !slot) return;
+  let box=$("nxDraft");
+  if(!box){ box=document.createElement("div"); box.id="nxDraft"; box.className="nxdraft"; box.setAttribute("data-i18n-skip",""); box.hidden=true; content.insertBefore(box, content.firstChild); }
+  const sync=()=>{ const d=$("acsPanelDraft"), t=d?String(d.textContent||"").trim():"";
+    if(t){ if(box.textContent!==t) box.textContent=t; box.hidden=false; } else if(!box.hidden){ box.hidden=true; box.textContent=""; }
+    const dd=t&&d.getAttribute("dir"); if(dd) box.setAttribute("dir",dd); else box.removeAttribute("dir"); };   /* हिंदी पर लौटने पर कोई निशान न बचे */
+  sync();
+  try{ new MutationObserver(sync).observe(slot,{childList:true,subtree:true,characterData:true}); }catch(e){}
+  document.addEventListener("acs-panel-lang", sync);
+}
+nxDraftBoot();
 function initNav(boot){
   const nav=$("sideNav"); nav.innerHTML="";
+  const items=[];
   document.querySelectorAll(".panel").forEach(p=>{
     /* वाणी सार्वभौम — किसी भी boot में कभी न छँटे */
     if(p.id!=="pnl-vani" && p.id!=="pnl-roop"){
@@ -1038,14 +1135,16 @@ function initNav(boot){
     b.className="si"; b.textContent=p.getAttribute("data-nav")||p.id;
     b.setAttribute("data-go",p.id);
     b.addEventListener("click",()=>navGo(p.id));
-    nav.appendChild(b);
+    if(NX_ON) items.push({ id:p.id, b:b }); else nav.appendChild(b);
   });
+  if(NX_ON) nxBuild(nav, items);
   roopBoot();
   navGo("pnl-profile");
 }
 function navGo(id){
   document.querySelectorAll(".panel").forEach(p=>p.classList.toggle("on",p.id===id));
   document.querySelectorAll(".side .si").forEach(b=>b.classList.toggle("on",b.getAttribute("data-go")===id));
+  nxOpenFor(id);
   const nv=$("sideNav"); if(nv.classList.contains("open")) window.toggleSide();
   window.scrollTo(0,0);
   const fn=LAZY[id]; if(typeof fn==="function") fn();
@@ -1087,6 +1186,7 @@ function roopApply(){
   if(bc.k) st.setProperty("--blue",bc.c); else st.removeProperty("--blue");
   if(bz.k){ st.setProperty("--bfs",bz.f); st.setProperty("--bh",bz.h); } else { st.removeProperty("--bfs"); st.removeProperty("--bh"); }
   document.querySelectorAll("#sideNav .si").forEach(b=>{ const id=b.getAttribute("data-go"); b.classList.toggle("rhide", r.hide.indexOf(id)>-1 && !ROOP_LOCK[id]); });
+  nxRecount();
   const bar=$("roopBar"), ids=roopNavIds();
   if(bar){ bar.innerHTML="";
     r.pins.filter(id=>ids.indexOf(id)>-1).slice(0,ROOP_MAXPIN).forEach(id=>{
@@ -1146,6 +1246,7 @@ onAuthStateChanged(auth, async (user)=>{
   /* (v6.53.0) session पहले: पुष्टि होने तक न कुछ पढ़ा जाता है, न दिखता है (पर्दा/परदा startSessionWatch में) */
   startSessionWatch(user);
   await SS_READY;
+  acctMark(user);   /* (v6.69.0) इस फ़ोन पर खुला खाता + पढ़ाई-प्रगति का मालिक */
   try{
     if(MODE==="external"){ await guardExternal(user); return; }
     await guardTeam(user);
@@ -1393,6 +1494,303 @@ function fillMySubjects(saved){
   paint();
 }
 
+/* ═══ (v6.70.0, 20-Dec-2026) नया डैशबोर्ड-रूप चरण-3: बाक़ी नए बटन ═══
+   Founder 20-Dec 03:23: "चरण 3 का कंटेंट तैयार करो"। पैनल generator/data/nx_charan3.js से बनते हैं (build_dashboards.js p3Panel)।
+   यहाँ सिर्फ़ तीन काम: (1) पैनल का बटन-कार्ड [data-p3go] उसी पन्ने के पैनल को खोले; वह पैनल पन्ने पर न हो तो कार्ड हटे
+   (मरा बटन नहीं)। (2) [data-p3crs] वाले डिब्बे में कोर्स-कार्ड courses_data.js से (नाम, पाठ, कड़ी data से), पैनल पहली बार
+   खुलने पर। (3) कोई server-काम नहीं, कुछ सहेजा नहीं जाता। */
+function p3Course(id){
+  const L=[(typeof SELF_EMP_COURSES!=="undefined")?SELF_EMP_COURSES:[], (typeof PRIVATE_JOB_COURSES!=="undefined")?PRIVATE_JOB_COURSES:[],
+           (typeof LOCAL_JOB_COURSES!=="undefined")?LOCAL_JOB_COURSES:[], (typeof GOVT_JOB_COURSES!=="undefined")?GOVT_JOB_COURSES:[]];
+  for(const g of L){ for(const c of (g||[])){ if(c && c.id===id) return c; } }
+  return null;
+}
+function p3Courses(){
+  const boxes=Array.from(document.querySelectorAll(".panel [data-p3crs]")).filter(b=>!b.getAttribute("data-done"));
+  if(!boxes.length) return;
+  ensureCoursesData(function(ok){
+    boxes.forEach(function(box){
+      const ids=String(box.getAttribute("data-p3crs")||"").split(",").filter(Boolean);
+      const cs=ok ? ids.map(p3Course).filter(c=>c && c.url) : [];
+      if(!cs.length){ box.innerHTML='<div class="note">कोर्स की जानकारी नहीं खुली। इंटरनेट जाँचकर पैनल दोबारा खोलें।</div>'; return; }
+      box.setAttribute("data-done","1");
+      box.innerHTML=cs.map(function(c){
+        return '<div class="p3course"><div class="p3cn">'+TT(esc(String(c.name_hi||c.name_en||"")), c.name_en)+'</div>'+
+          (Number(c.lessons)>0 ? '<div class="p3cm"><b>'+Number(c.lessons)+'</b> <span>पाठ</span></div>' : '')+
+          '<a class="abtn ok p3go" href="'+esc(c.url)+'">▶ पढ़ें — मुफ़्त</a></div>';
+      }).join("");
+    });
+  });
+}
+function p3Boot(){
+  document.querySelectorAll("[data-p3go]").forEach(b=>{ if(!document.getElementById(b.getAttribute("data-p3go"))) b.remove(); });
+  document.addEventListener("click", function(ev){
+    const b=ev.target && ev.target.closest ? ev.target.closest("[data-p3go]") : null; if(!b) return;
+    const id=b.getAttribute("data-p3go"); if(document.getElementById(id)) navGo(id);
+  });
+  document.querySelectorAll(".panel [data-p3crs]").forEach(box=>{ const pn=box.closest(".panel"); if(pn && !LAZY[pn.id]) LAZY[pn.id]=p3Courses; });
+}
+p3Boot();
+
+/* ═══ (v6.69.0, 19-Dec-2026) नया डैशबोर्ड-रूप चरण-2: फ़ोन वाले औज़ार, हर खाते का अलग डिब्बा ═══
+   Founder 19-Dec 20:35: "चरण 2 का काम शुरू किया जाए"। सीखने वालों के 3 घर: 🛒 मेरी उद्यम सूची (pnl-myudy) और
+   💰 मेरी कमाई की डायरी (pnl-earn)। data सिर्फ़ इसी फ़ोन में; server पर कुछ नहीं जाता।
+   साझा फ़ोन (S14 जैसा): डिब्बे की चाबी में uid ("नाम:"+uid) और डिब्बे के अंदर भी uid; मेल न खाए = ख़ाली डिब्बा।
+   साथ में: acctMark (इस फ़ोन पर अभी कौन-सा खाता खुला है, करियर-किट जैसे खुले पन्नों के लिए) और
+   lpOwnerCheck (पढ़ाई की प्रगति का डिब्बा किसी दूसरे खाते का हो, तो इस खाते में न जुड़े)। */
+function acctUid(){ try{ return (auth && auth.currentUser && auth.currentUser.uid) || ""; }catch(e){ return ""; } }
+function boxRead(name){
+  const u=acctUid(); if(!u) return null;
+  try{ const o=JSON.parse(localStorage.getItem(name+":"+u)||"null"); return (o && typeof o==="object" && o.uid===u) ? o : null; }catch(e){ return null; }
+}
+function boxWrite(name, o){
+  const u=acctUid(); if(!u) return false; o.uid=u;
+  try{ localStorage.setItem(name+":"+u, JSON.stringify(o)); return true; }catch(e){ return false; }
+}
+/* निशान {uid, sid}: खुले पन्ने इसे तभी मानते हैं, जब sid फ़ोन के acs_sid से मिले (दूसरा login = नया sid = निशान बेकार)।
+   बाहर निकलने पर doLogout इसे हटाता है। */
+function acctMark(user){
+  try{ const sid=localStorage.getItem("acs_sid")||""; if(user && user.uid && sid) localStorage.setItem("acs_cur_acct", JSON.stringify({ uid:user.uid, sid:sid })); }catch(e){}
+  lpOwnerCheck(user && user.uid);
+  try{ if(window.acsProgDraw) window.acsProgDraw(); }catch(e){}   /* 📈 प्रगति: मालिक-जाँच के बाद ही पहली बार बने */
+}
+/* पढ़ाई की प्रगति (acs_learn_progress और साथी चाबियाँ) का मालिक-निशान acs_learn_owner।
+   निशान किसी दूसरे खाते का = वह डिब्बा उसी का था: इस खाते में न भेजा जाए, फ़ोन से हटे (उसका हिसाब उसके खाते में server पर है)।
+   निशान न हो (बिना login पढ़ा) = पहले जैसा: पहला खुलने वाला खाता उसे अपने में जोड़ता है। */
+const LP_KEYS = ["acs_learn_progress","acs_my_courses","acs_time_srv","acs_time_sent"];
+function lpOwnerCheck(uid){
+  if(!uid) return;
+  try{
+    const ow=localStorage.getItem("acs_learn_owner")||"";
+    if(ow && ow!==uid) LP_KEYS.forEach(function(k){ localStorage.removeItem(k); });
+    localStorage.setItem("acs_learn_owner", uid);
+  }catch(e){}
+}
+const TOOL_JS = {};
+function loadScriptOnce(src, ready){
+  if(ready()) return Promise.resolve(true);
+  if(TOOL_JS[src]) return TOOL_JS[src];
+  TOOL_JS[src] = new Promise(function(res){
+    const sc=document.createElement("script"); sc.src=src;
+    sc.onload=function(){ res(!!ready()); };
+    sc.onerror=function(){ delete TOOL_JS[src]; res(false); };
+    document.body.appendChild(sc);
+  });
+  return TOOL_JS[src];
+}
+function rsFmt(n){ n=Math.round(Number(n)||0); return "₹"+Math.abs(n).toLocaleString("en-IN"); }
+
+/* ── 🛒 मेरी उद्यम सूची ── चार डिब्बे, हर डिब्बे में 5 उद्यम (कुल 20)। उद्यम: assets/udyam_data.js;
+   सेवा/वस्तु: assets/udyam_kind.js (generator/build_udyam_kind.js; स्रोत बिज़नेस गेम का UDY_KIND);
+   सेक्टर के नाम: assets/mg_names.js। हिंदी के अलावा भाषा में उद्यम और सेक्टर का English नाम (data-tr-en)। */
+const MU_B = [["buy:s","🛒","मेरी ख़रीद · सेवा"],["buy:v","🛒","मेरी ख़रीद · वस्तु"],["sell:s","🏷️","मेरी बिक्री · सेवा"],["sell:v","🏷️","मेरी बिक्री · वस्तु"]];
+const MU_MAX = 5, MU_BOX = "acs_my_udy_v1";
+const MU = { U:null, byN:null, sel:"", sec:0, q:"", n:30, msg:"", ok:true, bound:false };
+function muSplit(name){ name=String(name||""); const i=name.indexOf(" ["); return i>0 ? [name.slice(0,i), name.slice(i+2).replace(/\]\s*$/,"")] : [name, ""]; }
+function muCode(n){ n=String(n); while(n.length<4) n="0"+n; return "U"+n; }
+function muData(){
+  return Promise.all([
+    loadScriptOnce("/assets/udyam_data.js", function(){ return typeof ALL_SECTORS!=="undefined"; }),
+    loadScriptOnce("/assets/udyam_kind.js", function(){ return !!window.UDY_KIND; }),
+    mySecNamesLoad()
+  ]).then(function(r){
+    if(!r[0] || !r[1]) return false;
+    if(!MU.U){
+      const K=window.UDY_KIND||{};
+      MU.U = ALL_SECTORS.map(function(x){ const p=muSplit(x.name); return { n:x.n, h:p[0], e:p[1], mg:x.mg, u:x.intro||"", k:K[x.n]||"b" }; });
+      MU.byN = {}; MU.U.forEach(function(x){ MU.byN[x.n]=x; });
+    }
+    return true;
+  });
+}
+function muBoxGet(){
+  const o = boxRead(MU_BOX) || { b:{} };
+  if(!o.b || typeof o.b!=="object") o.b={};
+  MU_B.forEach(function(x){ const a=Array.isArray(o.b[x[0]]) ? o.b[x[0]] : []; o.b[x[0]] = a.filter(function(n){ return MU.byN && MU.byN[n]; }).slice(0, MU_MAX); });
+  return o;
+}
+function muName(x){ return '<span data-tr-en="'+esc(x.e||x.h)+'">'+esc(x.h)+'</span>'; }
+function muSecName(k){ const g=(window.MG_NAMES||{})[k]; return g ? '<span data-tr-en="'+esc((g.e||"")+" "+(g.en||g.n))+'">'+esc((g.e||"")+" "+g.n)+'</span>' : ""; }
+function muBasketHead(b){ return '<span>'+b[1]+'</span> <span>'+esc(b[2])+'</span>'; }
+function muDraw(){
+  const box=$("muBox"); if(!box) return;
+  const o=muBoxGet(); let tot=0; MU_B.forEach(function(b){ tot+=o.b[b[0]].length; });
+  let h='<div class="mutot"><span>कुल चुने</span> <b>'+tot+'/20</b></div><div class="mugrid">';
+  MU_B.forEach(function(b){
+    const a=o.b[b[0]];
+    h+='<div class="mucard"><div class="muh">'+muBasketHead(b)+' <b>'+a.length+'/'+MU_MAX+'</b></div>';
+    for(let i=0;i<MU_MAX;i++){
+      const x=a[i]!==undefined ? MU.byN[a[i]] : null;
+      if(x) h+='<div class="murow"><b>'+muCode(x.n)+'</b> '+muName(x)+(x.u?' <a href="'+esc(x.u)+'" target="_blank" rel="noopener" title="परिचय" aria-label="परिचय">📖</a>':'')+
+              ' <button type="button" class="mux" data-mu="rm" data-b="'+b[0]+'" data-n="'+x.n+'" title="हटाएँ" aria-label="हटाएँ">✕</button></div>';
+      else h+='<div class="murow muempty"><span>ख़ाली जगह</span></div>';
+    }
+    h+='<button type="button" class="abtn" data-mu="add" data-b="'+b[0]+'">➕ जोड़ें</button></div>';
+  });
+  h+='</div>'+(MU.sel ? '' : '<div id="muMsg"></div>')+'<div id="muPick"></div>';   /* चुनने का डिब्बा खुला हो, तो संदेश उसी के अंदर (वहीं नज़र रहती है) */
+  box.innerHTML=h;
+  muPickDraw(); muMsgShow();
+}
+function muMsgShow(){
+  const m=$("muMsg"); if(!m) return;
+  m.innerHTML = MU.msg ? '<div class="note" style="color:'+(MU.ok?'#2E7D32':'#B71C1C')+'">'+esc(MU.msg)+'</div>' : "";
+}
+/* खोज: नुक़्ता हटाकर मिलान (ज़/ज)। पूरा शब्द न मिले, तो आख़िर से एक-एक अक्षर घटाकर (कम से कम 3) मिलते-जुलते नाम
+   (जैसे "वेल्डिंग" → "वेल्ड" → वेल्डर); तब ऊपर साफ़ लिखा आता है कि ये मिलते-जुलते नाम हैं। */
+function muNorm(t){ return String(t||"").toLowerCase().replace(/\u093C/g,"").replace(/\s+/g," ").trim(); }
+function muMatches(){
+  const kind=MU.sel.split(":")[1], q0=muNorm(MU.q);
+  const base=MU.U.filter(function(x){ return (x.k===kind || x.k==="b") && (!MU.sec || x.mg===MU.sec); });
+  MU.near=false;
+  if(!q0) return base;
+  const hay=function(x){ if(x.s===undefined) x.s=muNorm(x.h+" "+x.e+" "+muCode(x.n)); return x.s; };
+  let q=q0, L=base.filter(function(x){ return hay(x).indexOf(q)>-1; });
+  while(!L.length && Array.from(q).length>3){ q=Array.from(q).slice(0,-1).join("").trim(); L=base.filter(function(x){ return hay(x).indexOf(q)>-1; }); if(L.length) MU.near=true; }
+  return L;
+}
+function muPickDraw(){
+  const p=$("muPick"); if(!p) return;
+  if(!MU.sel){ p.innerHTML=""; return; }
+  const b=MU_B.filter(function(x){ return x[0]===MU.sel; })[0]; if(!b){ p.innerHTML=""; return; }
+  const have=(muBoxGet().b[b[0]])||[];
+  let opts='<option value="_all">सब सेक्टर</option>';   /* _all: दूसरी भाषा में क्रम बदलते समय यह ऊपर ही रहे */
+  for(let k=1;k<=24;k++){ const g=(window.MG_NAMES||{})[k]; if(g) opts+='<option value="'+k+'"'+(MU.sec===k?' selected':'')+' data-tr-en="'+esc((g.e||"")+" "+(g.en||g.n))+'">'+esc((g.e||"")+" "+g.n)+'</option>'; }
+  const L=muMatches();
+  let h='<div class="mupick"><div class="muh"><span>किस डिब्बे में जोड़ना है:</span> <b>'+muBasketHead(b)+'</b></div>'+
+        '<div id="muMsg"></div><input id="muQ" type="search" autocomplete="off" placeholder="उद्यम का नाम लिखें" value="'+esc(MU.q)+'">'+
+        '<select id="muSec">'+opts+'</select><div class="mulist">';
+  if(!L.length) h+='<div class="note">कुछ नहीं मिला।</div>';
+  else if(MU.near) h+='<div class="note">पूरा नाम नहीं मिला। मिलते-जुलते नाम:</div>';
+  L.slice(0, MU.n).forEach(function(x){
+    const inB=have.indexOf(x.n)>-1;
+    h+='<div class="murow"><b>'+muCode(x.n)+'</b> '+muName(x)+' '+(inB ? '<span class="soon">✔</span>' :
+       '<button type="button" class="mux muadd" data-mu="pick" data-n="'+x.n+'" title="जोड़ें" aria-label="जोड़ें">➕</button>')+'</div>';
+  });
+  h+='</div>';
+  if(L.length>MU.n) h+='<button type="button" class="abtn" data-mu="more">और देखें</button> ';
+  h+='<button type="button" class="abtn" data-mu="close">बंद करें</button></div>';
+  p.innerHTML=h;
+}
+function muSave(o){ const ok=boxWrite(MU_BOX, o); if(!ok){ MU.msg="फ़ोन में सहेजा नहीं जा सका।"; MU.ok=false; } return ok; }
+function muBind(){
+  if(MU.bound) return; MU.bound=true;
+  document.addEventListener("click", function(ev){
+    const t=ev.target && ev.target.closest ? ev.target.closest("[data-mu]") : null; if(!t || !$("muBox") || !$("muBox").contains(t)) return;
+    const act=t.getAttribute("data-mu");
+    if(act==="add"){ MU.sel=t.getAttribute("data-b")||""; MU.q=""; MU.sec=0; MU.n=30; MU.msg=""; muDraw();
+      /* चुनने का डिब्बा चारों डिब्बों के नीचे बनता है: फ़ोन पर उसी तक ले जाएँ, ताकि दिखे */
+      const pk=$("muPick"); if(pk && pk.scrollIntoView){ try{ pk.scrollIntoView({ block:"start" }); }catch(e){} }
+      const q=$("muQ"); if(q){ try{ q.focus({ preventScroll:true }); }catch(e){} } return; }
+    if(act==="close"){ const was=MU.sel; MU.sel=""; MU.msg=""; muDraw();
+      const bk=document.querySelector('#muBox [data-mu="add"][data-b="'+was+'"]'); if(bk && bk.scrollIntoView){ try{ bk.scrollIntoView({ block:"center" }); }catch(e){} } return; }
+    if(act==="more"){ MU.n+=30; muPickDraw(); return; }
+    const o=muBoxGet();
+    if(act==="rm"){ const b=t.getAttribute("data-b"), n=Number(t.getAttribute("data-n")); if(o.b[b]){ o.b[b]=o.b[b].filter(function(y){ return y!==n; }); if(muSave(o)){ MU.msg=""; } } muDraw(); return; }
+    if(act==="pick"){
+      const n=Number(t.getAttribute("data-n")), a=o.b[MU.sel]; if(!a) return;
+      if(a.indexOf(n)>-1){ MU.msg="यह उद्यम इस डिब्बे में पहले से है।"; MU.ok=false; }
+      else if(a.length>=MU_MAX){ MU.msg="एक डिब्बे में 5 ही उद्यम रख सकते हैं।"; MU.ok=false; }
+      else { a.push(n); if(muSave(o)){ MU.msg="सूची में जुड़ गया।"; MU.ok=true; } }
+      muDraw(); return; }
+  });
+  document.addEventListener("input", function(ev){ if(ev.target && ev.target.id==="muQ"){ MU.q=ev.target.value; MU.n=30;
+    clearTimeout(MU.t); MU.t=setTimeout(function(){ const pos=ev.target.selectionStart; muPickDraw(); const q=$("muQ"); if(q){ try{ q.focus(); q.setSelectionRange(pos,pos); }catch(e){} } }, 250); } });
+  document.addEventListener("change", function(ev){ if(ev.target && ev.target.id==="muSec"){ MU.sec=Number(ev.target.value)||0; MU.n=30; muPickDraw(); } });
+}
+async function myUdyOpen(){
+  const box=$("muBox"); if(!box) return;
+  muBind();
+  const ok=await muData();
+  if(!ok){ box.innerHTML='<div class="note" style="color:#B71C1C">सूची नहीं खुली। इंटरनेट जाँचकर पैनल दोबारा खोलें।</div>'; return; }
+  muDraw();
+}
+LAZY["pnl-myudy"] = myUdyOpen;
+
+/* ── 💰 मेरी कमाई की डायरी ── साल = 1 अप्रैल से 31 मार्च। टैक्स का हिसाब नहीं (Founder की मंज़ूरी और असली नियम की जाँच बाक़ी)।
+   बनावटी (demo) आँकड़े नहीं: डायरी ख़ाली से शुरू। लाइन: {id, d:"YYYY-MM-DD", s, a:कमाई, x:ख़र्च, t:नोट}। */
+const EA_SRC = [["bz","🏪","अपना धंधा"],["jb","💼","नौकरी"],["on","💻","ऑनलाइन काम"],["ot","🪙","दूसरी कमाई"]];
+const EA_MON = ["अप्रैल","मई","जून","जुलाई","अगस्त","सितंबर","अक्टूबर","नवंबर","दिसंबर","जनवरी","फ़रवरी","मार्च"];
+const EA_BOX = "acs_earn_v1", EA_MAXR = 3000, EA_MAXA = 100000000;
+const EA = { n:30, del:"", msg:"", ok:true, bound:false };
+function eaP2(n){ return ("0"+n).slice(-2); }
+function eaToday(){ const d=new Date(); return d.getFullYear()+"-"+eaP2(d.getMonth()+1)+"-"+eaP2(d.getDate()); }
+function eaFy(){ const d=new Date(), y=(d.getMonth()>=3) ? d.getFullYear() : d.getFullYear()-1; return { a:y+"-04-01", b:(y+1)+"-03-31", lbl:y+"-"+String(y+1).slice(-2) }; }
+function eaYm(off){ const d=new Date(); d.setDate(1); d.setMonth(d.getMonth()+off); return d.getFullYear()+"-"+eaP2(d.getMonth()+1); }
+function eaShowD(s){ const p=String(s).split("-"); return p.length===3 ? p[2]+"-"+p[1]+"-"+p[0] : esc(s); }
+function eaBoxGet(){ const o=boxRead(EA_BOX)||{ rows:[] }; if(!Array.isArray(o.rows)) o.rows=[]; return o; }
+function eaSrc(c){ return EA_SRC.filter(function(x){ return x[0]===c; })[0] || EA_SRC[3]; }
+function eaStat(lbl, v, col){ return '<div class="estat"><span>'+esc(lbl)+'</span><b'+(col?' style="color:'+col+'"':'')+'>'+v+'</b></div>'; }
+function eaDraw(){
+  const box=$("eaBox"); if(!box) return;
+  const o=eaBoxGet(), fy=eaFy(), rows=o.rows.slice().sort(function(p,q){ return p.d<q.d ? 1 : (p.d>q.d ? -1 : (q.id||0)-(p.id||0)); });
+  let inc=0, exp=0; const bySrc={}, mon=[0,0,0,0,0,0,0,0,0,0,0,0]; EA_SRC.forEach(function(s){ bySrc[s[0]]=0; });
+  const ymNow=eaYm(0), ymPrev=eaYm(-1); let cur=0, prev=0;
+  o.rows.forEach(function(r){
+    const a=Number(r.a)||0, x=Number(r.x)||0, ym=String(r.d).slice(0,7);
+    if(ym===ymNow) cur+=a; if(ym===ymPrev) prev+=a;
+    if(r.d>=fy.a && r.d<=fy.b){ inc+=a; exp+=x; if(bySrc[r.s]!==undefined) bySrc[r.s]+=a; else bySrc.ot+=a; mon[(Number(String(r.d).slice(5,7))+8)%12]+=a; }
+  });
+  let opt=""; EA_SRC.forEach(function(s){ opt+='<option value="'+s[0]+'">'+s[1]+' '+esc(s[2])+'</option>'; });
+  let h='<div class="eaform">'+
+    '<label><span>तारीख़</span><input id="eaD" type="date" value="'+eaToday()+'" max="'+eaToday()+'"></label>'+
+    '<label><span>कहाँ से</span><select id="eaS">'+opt+'</select></label>'+
+    '<label><span>कमाई (₹)</span><input id="eaA" type="number" min="0" step="1" inputmode="numeric"></label>'+
+    '<label><span>ख़र्च (₹)</span><input id="eaX" type="number" min="0" step="1" inputmode="numeric"></label>'+
+    '<label><span>नोट (मर्ज़ी से)</span><input id="eaT" type="text" maxlength="60" autocomplete="off"></label>'+
+    '<button type="button" class="abtn ok" data-ea="add">➕ डायरी में जोड़ें</button><div id="eaMsg"></div></div>';
+  h+='<div class="eah"><span>इस साल (1 अप्रैल से 31 मार्च)</span> <b>'+fy.lbl+'</b></div><div class="esum">'+
+     eaStat("कुल कमाई", rsFmt(inc))+eaStat("कुल ख़र्च", rsFmt(exp))+eaStat("बचत", (inc-exp<0?"-":"")+rsFmt(inc-exp), inc-exp<0?"#B71C1C":"#2E7D32")+'</div>';
+  h+='<div class="esum">'+eaStat("इस महीने", rsFmt(cur))+eaStat("पिछले महीने", rsFmt(prev))+'</div>';
+  h+='<div class="eah"><span>कमाई कहाँ से आई</span></div><div class="esum">';
+  EA_SRC.forEach(function(s){ h+='<div class="estat"><span>'+s[1]+'</span> <span>'+esc(s[2])+'</span><b>'+rsFmt(bySrc[s[0]])+'</b></div>'; });
+  h+='</div><div class="eah"><span>महीने के हिसाब से कमाई</span></div><div class="ebars">';
+  const mx=Math.max.apply(null, mon.concat([1]));
+  EA_MON.forEach(function(m,i){ h+='<div class="ebar"><span>'+esc(m)+'</span><i><u style="width:'+Math.round(mon[i]/mx*100)+'%"></u></i><b>'+rsFmt(mon[i])+'</b></div>'; });
+  h+='</div><div class="eah"><span>मेरी लिखी कमाई</span></div><div class="elist">';
+  if(!rows.length) h+='<div class="note">अभी डायरी ख़ाली है। ऊपर से पहली कमाई जोड़ें।</div>';
+  rows.slice(0, EA.n).forEach(function(r){
+    const s=eaSrc(r.s), id=String(r.id);
+    h+='<div class="erow"><span>'+eaShowD(r.d)+'</span> <span>'+s[1]+'</span> <span>'+esc(s[2])+'</span> <b class="eplus">+'+rsFmt(r.a)+'</b>'+
+       (Number(r.x)>0 ? ' <b class="eminus">-'+rsFmt(r.x)+'</b>' : '')+(r.t ? ' <span class="enote" data-i18n-skip>'+esc(r.t)+'</span>' : '')+
+       (EA.del===id ? ' <button type="button" class="abtn" data-ea="delyes" data-id="'+esc(id)+'">पक्का हटाएँ</button> <button type="button" class="abtn" data-ea="delno">रहने दें</button>'
+                    : ' <button type="button" class="mux" data-ea="del" data-id="'+esc(id)+'" title="हटाएँ" aria-label="हटाएँ">✕</button>')+'</div>';
+  });
+  h+='</div>';
+  if(rows.length>EA.n) h+='<button type="button" class="abtn" data-ea="more">और देखें</button>';
+  box.innerHTML=h;
+  eaMsgShow();
+}
+function eaMsgShow(){ const m=$("eaMsg"); if(m) m.innerHTML = EA.msg ? '<div class="note" style="color:'+(EA.ok?'#2E7D32':'#B71C1C')+'">'+esc(EA.msg)+'</div>' : ""; }
+function eaNum(id){ const el=$(id); const v=el ? String(el.value).trim() : ""; if(v==="") return 0; const n=Number(v); return (isFinite(n) && n>=0 && n<=EA_MAXA && Math.floor(n)===n) ? n : NaN; }
+function eaAdd(){
+  const d=($("eaD")||{}).value||"", s=($("eaS")||{}).value||"ot", t=String(($("eaT")||{}).value||"").trim().slice(0,60);
+  const a=eaNum("eaA"), x=eaNum("eaX");
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d) || d>eaToday()){ EA.msg="तारीख़ सही नहीं।"; EA.ok=false; eaMsgShow(); return; }
+  if(isNaN(a) || isNaN(x)){ EA.msg="रक़म 0 से 10,00,00,000 के बीच, बिना दशमलव लिखें।"; EA.ok=false; eaMsgShow(); return; }
+  if(!(a>0 || x>0)){ EA.msg="कमाई या ख़र्च की रक़म लिखें।"; EA.ok=false; eaMsgShow(); return; }
+  const o=eaBoxGet();
+  if(o.rows.length>=EA_MAXR){ EA.msg="डायरी भर गई है। कुछ पुरानी लाइनें हटाएँ।"; EA.ok=false; eaMsgShow(); return; }
+  const id=Date.now(); o.rows.push({ id:id, d:d, s:eaSrc(s)[0], a:a, x:x, t:t });
+  if(boxWrite(EA_BOX, o)){ EA.msg="डायरी में जुड़ गया।"; EA.ok=true; } else { EA.msg="फ़ोन में सहेजा नहीं जा सका।"; EA.ok=false; }
+  EA.del=""; eaDraw();
+}
+function eaBind(){
+  if(EA.bound) return; EA.bound=true;
+  document.addEventListener("click", function(ev){
+    const t=ev.target && ev.target.closest ? ev.target.closest("[data-ea]") : null; if(!t || !$("eaBox") || !$("eaBox").contains(t)) return;
+    const act=t.getAttribute("data-ea");
+    if(act==="add"){ eaAdd(); return; }
+    if(act==="more"){ EA.n+=30; eaDraw(); return; }
+    if(act==="del"){ EA.del=t.getAttribute("data-id")||""; EA.msg=""; eaDraw(); return; }
+    if(act==="delno"){ EA.del=""; eaDraw(); return; }
+    if(act==="delyes"){ const id=t.getAttribute("data-id")||"", o=eaBoxGet(); o.rows=o.rows.filter(function(r){ return String(r.id)!==id; });
+      if(boxWrite(EA_BOX, o)){ EA.msg=""; } else { EA.msg="फ़ोन में सहेजा नहीं जा सका।"; EA.ok=false; }
+      EA.del=""; eaDraw(); return; }
+  });
+}
+function earnOpen(){ if(!$("eaBox")) return; eaBind(); eaDraw(); }
+LAZY["pnl-earn"] = earnOpen;
+
 /* ═══ मेरे-सेक्टर (v6.45.0 · 26-Nov-2026, सेक्टर-नियम v1.3) ═══
    किन घरों में: generator का MYSEC_ROLES (शिक्षक, उस्ताद, सलाहकार, केंद्र, वर्कशॉप, नियोक्ता, विक्रेता)।
    नाम का घर assets/mg_names.js (MG_NAMES 1 से 24, MG_NONE 25); यहाँ कोई नाम लिखा नहीं है।
@@ -1565,7 +1963,7 @@ function drawTimeline(desigKey, reg){
       st.innerHTML='<div class="dot"><i></i><em></em></div><div class="lbl">'+sp.w+'<small>'+(approvedX?"पूर्ण ✅":"जाँच में")+sp.t+'</small></div>';
       wrapX.appendChild(st);
     });
-    $("tlNote").textContent = approvedX ? "आपका approval पूर्ण है — पूरा functioning चालू।" : "बाहरी roles की चौकी-दर-चौकी live स्थिति (g2) अगले दौर में जुड़ेगी — यह सरल नक़्शा है।";
+    $("tlNote").textContent = approvedX ? "आपकी मंज़ूरी पूरी है। सब काम चालू हैं।" : "यह सरल नक़्शा है। हर कदम की ताज़ा स्थिति यहाँ जल्द दिखेगी।";
     return;
   }
   const me = desigKey || (ALLOWED[0]||"");
@@ -1582,10 +1980,10 @@ function drawTimeline(desigKey, reg){
     st.className = "step " + (approved ? "done" : (i===0 ? "now" : ""));
     const who = (k==="founder") ? "Founder" : (mxPub(k)||mxLabel(k));   /* v3.4: कूट-नाम नहीं */
     const tag = (i===chain.length-1) ? " — अंतिम मुहर" : (i>=3 ? " — विभागीय चौकी" : " — चौकी");
-    st.innerHTML = '<div class="dot"><i></i><em></em></div><div class="lbl">'+who+'<small>'+ (approved?"पूर्ण ✅":"स्थिति चरण-3 से live होगी") + tag +'</small></div>';
+    st.innerHTML = '<div class="dot"><i></i><em></em></div><div class="lbl">'+who+'<small>'+ (approved?"पूर्ण ✅":"जाँच में") + tag +'</small></div>';
     wrap.appendChild(st);
   });
-  $("tlNote").textContent = approved ? "आपका approval पूर्ण है — पूरा functioning चालू।" : "चौकी-दर-चौकी की live स्थिति चरण-3 (server-approval) से जुड़ेगी।";
+  $("tlNote").textContent = approved ? "आपकी मंज़ूरी पूरी है। सब काम चालू हैं।" : "हर चौकी की ताज़ा स्थिति यहाँ जल्द दिखेगी।";
 }
 
 if (MODE==="team") { /* ═ team-engines (runtime-gate v4.0) ═ */
@@ -1636,7 +2034,7 @@ function drawApps(){
     let rejInfo = "";
     if(a.rejection && a.rejection.reason){
       rejInfo = '<div class="mrow"><b>अस्वीकृति-कारण:</b> '+US(a.rejection.reason)+'</div>'
-              + '<div class="mrow"><b>सुधार-समय:</b> '+fmtDate(a.rejection.correction_deadline)+' तक (1 सप्ताह — v1.4 नियम)</div>';
+              + '<div class="mrow"><b>सुधार-समय:</b> '+fmtDate(a.rejection.correction_deadline)+' तक (1 सप्ताह)</div>';
     }
     const canAct = CAN_FINAL && (st==="provisional" || st==="rejected");
     const rn = a.regNo || a._id;
@@ -1672,7 +2070,7 @@ function drawApps(){
     mb.addEventListener("click", async ()=>{ mb.disabled=true; await loadApplications(true); });
     box.appendChild(mb);
     const nt=document.createElement("div"); nt.className="note";
-    nt.textContent="अभी "+APPS.length+" आवेदन दिखे — बाक़ी खेप-दर-खेप (500+ के लिए हल्का रास्ता)।";
+    nt.textContent="अभी "+APPS.length+" आवेदन दिखे। बाक़ी आवेदन थोड़े-थोड़े करके खुलते हैं।";
     box.appendChild(nt);
   }
 }
@@ -1717,7 +2115,7 @@ async function loadTeamPanel(myDesig){
     const qs = await getDocs(collection(db,"teams"));
     qs.forEach(d=>{ const t=d.data(); t._uid=d.id; members.push(t); });
   }catch(e){
-    listEl.textContent = "टीम-सूची नहीं खुली — rules v3 deploy जाँचें। ("+(e.code||"")+")";
+    listEl.textContent = "टीम-सूची नहीं खुली। थोड़ी देर बाद दोबारा खोलें। ("+(e.code||"")+")";
     exoEl.textContent = "—"; return;
   }
   const activeDesigs = {};
@@ -1751,7 +2149,7 @@ async function loadTeamPanel(myDesig){
           + '<button class="abtn ok" data-hact="tropen" data-uid="'+m._uid+'" style="background:var(--blue)">🔁 Transfer</button></div>'
           + '<div class="rejbox" id="hbx-'+m._uid+'"><textarea id="htx-'+m._uid+'" placeholder="hold का कारण (अनिवार्य)"></textarea>'
           + '<button class="abtn no" style="margin-top:6px" data-hact="send" data-uid="'+m._uid+'">कारण के साथ hold लगाएँ</button></div>'
-          + '<div class="rejbox" id="tbx-'+m._uid+'"><div class="note" style="margin-bottom:6px">🔁 Transfer (v1.4-ख): इस सदस्य का काम/permission किसे मिले?</div>'
+          + '<div class="rejbox" id="tbx-'+m._uid+'"><div class="note" style="margin-bottom:6px">🔁 Transfer: इस सदस्य का काम और अधिकार किसे मिले?</div>'
           + '<select id="tsl-'+m._uid+'" style="font-size:17px;padding:10px;border:1px solid var(--border);border-radius:9px;max-width:100%"></select>'
           + '<textarea id="ttx-'+m._uid+'" style="margin-top:6px" placeholder="Transfer का कारण (अनिवार्य)"></textarea>'
           + '<button class="abtn ok" style="margin-top:6px;background:var(--blue)" data-hact="trsend" data-uid="'+m._uid+'">🔁 Transfer करें</button></div>';
@@ -1849,7 +2247,7 @@ async function loadTasks(){
         + (t.detail?'<div class="r2">'+US(t.detail)+'</div>':'')
         + btns + '<div class="msg" id="tmsg-'+t._id+'"></div></div>';
     }).join("");
-  }catch(e){ el.textContent="काम-सूची नहीं खुली — rules v4 deploy जाँचें। ("+(e.code||"")+")"; }
+  }catch(e){ el.textContent="काम-सूची नहीं खुली। थोड़ी देर बाद दोबारा खोलें। ("+(e.code||"")+")"; }
 }
 async function loadReports(){
   const el = $("repList"); if(!el) return;
@@ -1862,7 +2260,7 @@ async function loadReports(){
       '<div class="mem"><div class="r1"><span class="pill">'+(CYCLE_HI[t.cycle]||t.cycle)+'</span>'
       +'<span class="rg">'+fmtDate(t.at)+' · '+mxLabel(String(t.by_designation||"").toLowerCase())+'</span></div>'
       +'<div class="r2">'+US(t.text||"")+'</div></div>').join("");
-  }catch(e){ el.textContent="रिपोर्टें नहीं खुलीं — rules v4 deploy जाँचें। ("+(e.code||"")+")"; }
+  }catch(e){ el.textContent="रिपोर्टें नहीं खुलीं। थोड़ी देर बाद दोबारा खोलें। ("+(e.code||"")+")"; }
 }
 document.addEventListener("click", async (ev)=>{
   const tb = ev.target.closest("[data-tact]");
@@ -2217,7 +2615,7 @@ function startIdleTimer(){
 }
 
 window.doLogout = async ()=>{ try{ const po=document.getElementById("acs-print-only"); if(po) po.remove(); }catch(e){}   /* (v6.63.0) लॉगआउट: छपाई-हिस्सा न रहे */
-  try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); localStorage.removeItem("acs_otp_sid"); }catch(e){} location.href="/dashboard/index.html"; };
+  try{ await signOut(auth); }catch(e){} try{ localStorage.removeItem("acs_sid"); localStorage.removeItem("acs_otp_sid"); localStorage.removeItem("acs_cur_acct"); }catch(e){} location.href="/dashboard/index.html"; };
 
 /* ═══════════════════════════════════════════════════════════════
    v4.2 (काम-6 चरण-1+2) — प्रशिक्षु-इंजन: तीनों प्रशिक्षु-घरों पर जागे
@@ -2409,7 +2807,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       (nL1?'<div class="crssec"><div class="ph">🌍 काम की भाषा — 5-सप्ताह शुरुआती <span class="crscount">'+nL1+'</span></div>'+
         '<div class="crssub">500 वाक्य, 35 दिन — विदेश/दूसरे राज्य में पहले दिन से काम-चलाऊ बोली। नाम दबाओ, कोर्स खुले।</div>'+
         '<input class="bhsearch" id="bhSearch" type="search" placeholder="🔍 भाषा खोजें — जैसे जापानी, तमिल, स्वाहिली" autocomplete="off">'+langHtml+'</div>':"") +
-      (soon?'<div class="crssec"><div class="ph">🔜 जल्द आने वाले</div><div class="crssub">'+soon+' और कोर्स सूची में हैं — पाठ बनते ही यहीं खुलेंगे। पूरी सूची: <a href="/courses/hi/" style="color:var(--blue);font-weight:800">🌐 कोर्स-पेज</a></div></div>':"");
+      (soon?'<div class="crssec"><div class="ph">🔜 जल्द आने वाले</div><div class="crssub">'+soon+' और कोर्स सूची में हैं — पाठ बनते ही यहीं खुलेंगे। पूरी सूची: <a href="/courses/hi/" data-href-en="/courses/en/" style="color:var(--blue);font-weight:800">🌐 कोर्स-पेज</a></div></div>':"");
     const si=$("bhSearch");
     if(si) si.addEventListener("input", function(){
       const q=si.value.trim().toLowerCase(); const chips=box.querySelectorAll(".bhchip"); const grps=box.querySelectorAll(".bhgrp");
@@ -5047,7 +5445,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
             '<a class="abtn" style="text-decoration:none" target="_blank" rel="noopener" '+HREF2('https://www.youtube.com/results?search_query='+
             encodeURIComponent(u2.nm+" expert documentary"), 'https://www.youtube.com/results?search_query='+encodeURIComponent((parenEn(u2.nm)||u2.nm)+" expert documentary"))+'>🎬 दुनिया के उस्ताद देखें</a></div>';
         });
-        h+='<div class="pd">🧑‍🏫 राह पर बात करनी हो — <a href="/hi/salah.html" style="font-weight:800">सलाहकार-पन्ना खोलें</a></div>';
+        h+='<div class="pd">🧑‍🏫 राह पर बात करनी हो — <a href="/hi/salah.html" data-href-en="/en/counseling.html" style="font-weight:800">सलाहकार-पन्ना खोलें</a></div>';
         return h;
       }
       if(badgeTill){

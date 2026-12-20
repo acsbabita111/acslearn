@@ -1,5 +1,10 @@
 /* ============================================================
    dev_runtime_check.js — dashboard.js का runtime-परीक्षा-यंत्र (dev-tool)
+   v1.4 · 20-Dec-2026 (ऑडिट 20-Dec रात, Founder 23:25 "कुछ गड़बड़ मिलता है तो सही कर लो"): यह यंत्र dashboard.js v6.53.0
+          (session पहले) के बाद से एक भी जाँच चलाए बिना चुपचाप "पास" लौटा रहा था (नक़ली onSnapshot जवाब नहीं देता था,
+          15 सेकंड बाद node बंद, exit 0)। अब: (1) नक़ली sessions/{uid} server जैसा जवाब देता है; (2) fail-closed:
+          आख़िरी पंक्ति तक न पहुँचे, या 28 से कम जाँचें चलें, तो FAIL (exit 1)। dashboard.js नहीं छुआ।
+          (3) हर boot के बाद रुकना 20ms की जगह 80ms (धीमे लैपटॉप पर झूठा फेल न आए)।
    v1.2 · 16-Jul-2026 (काम-6 चरण-6) — + नक़ली पैनल-DOM व dual-घर (volunteer)
           की दोनों-दिशा परीक्षाएँ: ext-boot में team-पैनल छिपें, team-boot में सेवा-पैनल
    v1.1 · 16-Jul-2026 (काम-6 चरण-2) — + jobseeker व entrepreneur boot-परीक्षाएँ
@@ -65,7 +70,7 @@ function freshSandbox(cfg, fakes){
     console, setTimeout, clearTimeout,
     document: doc,
     alert:()=>{}, confirm:()=>true,
-    localStorage:{ getItem:()=>null, setItem:()=>{}, removeItem:()=>{} },
+    localStorage:{ getItem:(k)=>(k==="acs_sid" ? "sid-test" : null), setItem:()=>{}, removeItem:()=>{} },
     location:{ href:"" },
     /* नक़ली firebase */
     initializeApp:()=>({}),
@@ -77,7 +82,12 @@ function freshSandbox(cfg, fakes){
     getDocs:async(q)=>{ const rows=(fakes.lists||{})[q._col]||[]; return { forEach:(f)=>rows.forEach(r=>f({ id:r._id||"x", data:()=>r })) }; },
     collection:(db,col)=>({_col:col}),
     query:(c)=>({_col:c._col}), where:()=>({}), orderBy:()=>({}), limit:()=>({}), startAfter:()=>({}),
-    onSnapshot:()=>(()=>{}),
+    /* (v1.4) dashboard.js v6.53.0 से session पहले: sessions/{uid} की server वाली पक्की बात आए, तभी आगे पढ़ता है (SS_READY)।
+       पुराना नक़ली onSnapshot कभी जवाब नहीं देता था: यंत्र 15 सेकंड बाद बिना एक भी जाँच के चुपचाप "पास" लौटाता था। */
+    onSnapshot:(ref, a, b)=>{ const cb = (typeof a==="function") ? a : b;
+      if(ref && ref._col==="sessions" && typeof cb==="function") setTimeout(()=>cb({ metadata:{ fromCache:false, hasPendingWrites:false }, exists:()=>true,
+        data:()=>({ activeSession:"sid-test", otp:true, otpExp:Date.now()+3600000, otpRoles:(fakes.otpRoles||["team"]) }) }), 0);
+      return ()=>{}; },
     getFunctions:()=>({}),
     httpsCallable:()=>(async()=>({data:{sessionId:"sid-test"}})),
     fbCallable:()=>(async()=>({data:{sessionId:"sid-test"}})),   /* (v6.23.0) dashboard.js अब firebase के httpsCallable को fbCallable नाम से लेता है */
@@ -98,8 +108,11 @@ function freshSandbox(cfg, fakes){
 }
 
 const sleep = (ms)=>new Promise(r=>setTimeout(r,ms));
-let fails = 0;
-function check(name, ok){ console.log((ok?"✅":"❌")+" "+name); if(!ok) fails++; }
+let fails = 0, ran = 0, FINISHED = false;
+const MIN_CHECKS = 28;
+function check(name, ok){ ran++; console.log((ok?"✅":"❌")+" "+name); if(!ok) fails++; }
+/* (v1.4) fail-closed: यंत्र बीच में चुपचाप बंद हो (कोई await कभी पूरा न हो), तो "पास" नहीं */
+process.on("exit", (code)=>{ if(!FINISHED && code===0){ console.error("❌ runtime-परीक्षा अधूरी: यंत्र आख़िरी पंक्ति तक नहीं पहुँचा ("+ran+" जाँचें चलीं)। नक़ली browser को dashboard.js के हिसाब से ठीक करें।"); process.exitCode = 1; } });
 const E = (id)=>doc.getElementById(id);
 
 (async ()=>{
@@ -112,7 +125,7 @@ const E = (id)=>doc.getElementById(id);
           country:"India", state:"Bihar", district:"Khagaria", email:"t@x", documents:{} }] } }
     );
     await t.fire({ uid:"u1", email:"t@x" });
-    await sleep(20);
+    await sleep(80);
     check("student: appView खुला", !E("appView")._cls["hidden"]);
     check("student: provisional-पर्दा नहीं (v1.3 नियम)", !E("provBar")._cls["on"]);
     check("student: pill में 'अस्थायी' नहीं", E("desigPill").textContent.indexOf("अस्थायी")===-1);
@@ -132,7 +145,7 @@ const E = (id)=>doc.getElementById(id);
           createdAt:null, documents:{} }] } }
     );
     await t.fire({ uid:"u2", email:"a@x" });
-    await sleep(20);
+    await sleep(80);
     check("admin: appView खुला (जाँच-अटकाव नहीं)", !E("appView")._cls["hidden"]);
     check("admin: pill में 'अस्थायी' नहीं (active)", E("desigPill").textContent.indexOf("अस्थायी")===-1);
     check("admin: teams का country/state/region पढ़ा", (E("pArea").textContent||"").indexOf("Khagaria")>-1);
@@ -147,7 +160,7 @@ const E = (id)=>doc.getElementById(id);
           country:"India", state:"Bihar", email:"j@x", documents:{} }] } }
     );
     await t.fire({ uid:"u4", email:"j@x" });
-    await sleep(20);
+    await sleep(80);
     check("jobseeker: appView खुला", !E("appView")._cls["hidden"]);
     check("jobseeker: provisional-पर्दा नहीं", !E("provBar")._cls["on"]);
     check("jobseeker: Guardian-नोट में 18-नियम", (E("stGuard").textContent||"").indexOf("18 साल से")>-1);
@@ -162,7 +175,7 @@ const E = (id)=>doc.getElementById(id);
           country:"India", state:"Bihar", email:"e@x", documents:{} }] } }
     );
     await t.fire({ uid:"u5", email:"e@x" });
-    await sleep(20);
+    await sleep(80);
     check("entrepreneur: appView खुला", !E("appView")._cls["hidden"]);
     check("entrepreneur: provisional-पर्दा नहीं", !E("provBar")._cls["on"]);
     check("entrepreneur: Guardian-नोट में Tour-नियम", (E("stGuard").textContent||"").indexOf("Industrial Tour")>-1);
@@ -176,7 +189,7 @@ const E = (id)=>doc.getElementById(id);
           name_local:"टेस्ट विक्रेता", regNo:"ACS-T-003", email:"v@x", documents:{} }] } }
     );
     await t.fire({ uid:"u3", email:"v@x" });
-    await sleep(20);
+    await sleep(80);
     check("vendor: appView खुला", !E("appView")._cls["hidden"]);
     check("vendor: provisional-पर्दा है (g2 यथावत)", !!E("provBar")._cls["on"]);
     check("vendor: pill में 'अस्थायी' है (g2 यथावत)", E("desigPill").textContent.indexOf("अस्थायी")>-1);
@@ -199,7 +212,7 @@ const E = (id)=>doc.getElementById(id);
           email:"vo@x", documents:{} }] } }  /* teams-doc अनुपस्थित → external-fallback */
     );
     await t.fire({ uid:"u6", email:"vo@x" });
-    await sleep(20);
+    await sleep(80);
     const navTexts = E("sideNav").children.map(c=>c.textContent);
     check("volunteer-ext: appView खुला (dual fallback)", !E("appView")._cls["hidden"]);
     check("volunteer-ext: provisional-पर्दा है (g2)", !!E("provBar")._cls["on"]);
@@ -217,7 +230,7 @@ const E = (id)=>doc.getElementById(id);
           regNo:"ACS-T-007", documents:{} }] } }
     );
     await t.fire({ uid:"u7", email:"vt@x" });
-    await sleep(20);
+    await sleep(80);
     const navTexts = E("sideNav").children.map(c=>c.textContent);
     check("volunteer-team: appView खुला", !E("appView")._cls["hidden"]);
     check("volunteer-team: pill में 'अस्थायी' नहीं (active)", E("desigPill").textContent.indexOf("अस्थायी")===-1);
@@ -254,6 +267,8 @@ const E = (id)=>doc.getElementById(id);
   console.log("✅ nav-whitelist जाँच: team-extra पैनल "+[...need].join(",")+" सूची में मौजूद");
 })();
 
-  console.log(fails===0 ? "\n🏁 runtime-परीक्षा: सब पास ✅" : "\n🏁 runtime-परीक्षा: "+fails+" विफल ❌");
+  if(ran < MIN_CHECKS){ console.error("❌ runtime-परीक्षा: सिर्फ़ "+ran+" जाँचें चलीं ("+MIN_CHECKS+" चाहिए)"); fails++; }
+  FINISHED = true;
+  console.log(fails===0 ? "\n🏁 runtime-परीक्षा: सब पास ✅ ("+ran+" जाँचें)" : "\n❌ runtime-परीक्षा: "+fails+" विफल");
   process.exit(fails===0?0:1);
 })().catch(e=>{ console.error("❌ यंत्र-त्रुटि:", e); process.exit(1); });

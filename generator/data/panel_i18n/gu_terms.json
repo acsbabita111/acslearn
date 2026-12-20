@@ -3,7 +3,7 @@
  "lang": "gu",
  "script": "\\u0A80-\\u0AFF",
  "block": "0A80",
- "keep": [
+ "keep": ["ACSAARTHI", "ACSLearnGlobalClub", "CareWorld", "JCB", 
   "ACS",
   "FFGPMTrust",
   "FFGPM",
