@@ -2,7 +2,7 @@
    generator/build_udyam_kind.js v1.0 (19-Dec-2026, नया डैशबोर्ड-रूप चरण-2)
    हर उद्यम "सेवा" है, "वस्तु" है, या "दोनों" (s / v / b) — यह जानकारी पैनल की
    "🛒 मेरी उद्यम सूची" को चाहिए।
-   एकमात्र घर (स्रोत): generator/data/udyam_game_src.html का window.UDY_KIND (बिज़नेस गेम वाला)।
+   एकमात्र घर (स्रोत): generator/data/udyam_game_src.html का window.UDY_KIND (उद्यम यात्रा वाला)।
    यह generator उसी से /assets/udyam_kind.js बनाता है। assets/udyam_kind.js को हाथ से न बदलें।
    जाँच: assets/udyam_data.js के हर उद्यम (ALL_SECTORS) का प्रकार s, v या b हो; सूची से बाहर का कोई कूट न हो।
    चलाना: node generator/build_udyam_kind.js          (लिखता है)

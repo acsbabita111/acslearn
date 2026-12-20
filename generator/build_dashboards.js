@@ -1244,8 +1244,8 @@ const P_OLEARN = (
     '<div id="olMsg" class="msg"></div>' +
     '</div>');
 
-/* (15-Dec-2026, Founder-फ़ैसला) बिज़नेस गेम = ऐच्छिक add-on (ACS-Fee-Final-Niyam: "गेम" खंड)।
-   1. गोल्डन बैज चालू हो, तभी "बिज़नेस गेम" बटन खुले, किसी भी भूमिका पर (विद्यार्थी, नौकरी-इच्छुक, उद्यमी)।
+/* (15-Dec-2026, Founder-फ़ैसला) उद्यम यात्रा = ऐच्छिक add-on (ACS-Fee-Final-Niyam: "गेम" खंड)।
+   1. गोल्डन बैज चालू हो, तभी "उद्यम यात्रा" बटन खुले, किसी भी भूमिका पर (विद्यार्थी, नौकरी-इच्छुक, उद्यमी)।
    2. बटन दबाने पर खेल के सब नियम; नीचे एक चेक बॉक्स; टिक करने पर ही हाँ दर्ज।
    3. टिक न करने वाले को सिर्फ़ बटन दिखता रहे; ज़बरदस्ती add नहीं। रजिस्ट्रेशन पर गेम का कुछ नहीं।
    4. ईमानदार-पैनल: खेल का इंजन (server) अभी नहीं बना; इसलिए पैनल साफ़ लिखता है कि प्रवेश अभी खुला नहीं
@@ -1337,19 +1337,19 @@ function gameRulesHTML(){
   return h;
 }
 const P_GAME = (
-    '<div class="pcard panel" id="pnl-game" data-nav="🏔️ बिज़नेस गेम" style="grid-column:1/-1">' +
-    '<div class="ph">🏔️ बिज़नेस गेम: सफलता के 15 दरवाज़े</div>' +
+    '<div class="pcard panel" id="pnl-game" data-nav="🏔️ उद्यम यात्रा" style="grid-column:1/-1">' +
+    '<div class="ph">🏔️ उद्यम यात्रा: सफलता के 15 दरवाज़े</div>' +
     '<div class="pd">अपना धंधा ₹0 से शुरू करो और ₹250 करोड़ की सालाना बिक्री तक पहुँचो।</div>' +
     '<div class="pd">यह खेल आपकी मर्ज़ी से जुड़ता है। इसे जोड़ना ज़रूरी नहीं है।</div>' +
     '<div class="note">यह कमाई का खेल नहीं है। इसमें आपकी अपनी सत्यापित बिक्री का सबूत जमा होता है।</div>' +
     '<div id="gameGateBox"><span class="note">आपकी बैज-स्थिति देखी जा रही है…</span></div>' +
     '<div id="gameNoBadge" style="display:none">' +
-      '<div class="pd">बिज़नेस गेम का बटन गोल्डन बैज चालू होने पर ही खुलता है।</div>' +
-      '<div class="pd">गोल्डन बैज ACS की अलग सेवा है। गेम का शुल्क उसमें शामिल नहीं है।</div>' +
+      '<div class="pd">उद्यम यात्रा का बटन गोल्डन बैज चालू होने पर ही खुलता है।</div>' +
+      '<div class="pd">गोल्डन बैज ACS की अलग सेवा है। उद्यम यात्रा का शुल्क उसमें शामिल नहीं है।</div>' +
       '<button class="abtn ok" id="gameGoBadge" type="button">🏅 गोल्डन बैज देखें</button>' +
     '</div>' +
     '<div id="gameYesBox" style="display:none">' +
-      '<div class="pd">🏅 आपका गोल्डन बैज चालू है। आप चाहें तो बिज़नेस गेम जोड़ सकते हैं।</div>' +
+      '<div class="pd">🏅 आपका गोल्डन बैज चालू है। आप चाहें तो उद्यम यात्रा जोड़ सकते हैं।</div>' +
       '<button class="abtn ok" id="gameRulesBtn" type="button">📜 खेल के सब नियम पढ़ें</button>' +
       '<div id="gameRulesBox" style="display:none;margin-top:12px">' +
         '<div class="ph">📜 खेल के नियम</div>' +

@@ -1,5 +1,6 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.20 · 21-Dec-2026 ("मेरी भूमिका" का dropdown ऊपर की पट्टी में): सिर्फ़ DASH_VER की पिन v6.74.0।
+   dev_fee_claims_check.js v1.21 · 21-Dec-2026 (नाम «उद्यम यात्रा»): सिर्फ़ DASH_VER की पिन v6.75.0।
+   v1.20 · 21-Dec-2026 ("मेरी भूमिका" का dropdown ऊपर की पट्टी में): सिर्फ़ DASH_VER की पिन v6.74.0।
    dev_fee_claims_check.js v1.19 · 20-Dec-2026 (भाषा-जुड़ाव ऑडिट होल 1 और 2): सिर्फ़ DASH_VER की पिन v6.73.0।
    dev_fee_claims_check.js v1.18 · 20-Dec-2026 (नया डैशबोर्ड-रूप, तीनों होल भरे): सिर्फ़ DASH_VER की पिन v6.72.0। बाक़ी जाँचें वही।
    dev_fee_claims_check.js v1.17 · 20-Dec-2026 (नया डैशबोर्ड-रूप चरण-4): सिर्फ़ DASH_VER की पिन v6.71.0।
@@ -172,7 +173,7 @@ ok(/एक दिन में अधिकतम 2 परीक्षा दे
 ok(/if\(fc==="have"\)\{ alert\(String\(e\.message\|\|""\)\); await loadExamState\(\); crsMineFill\(\); return; \}/.test(D), "dashboard.js : प्रमाणपत्र-order पर \"have\" = संदेश + तालिका ताज़ा, कोई भुगतान नहीं");
 ok(/if\(fc==="check"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="check")') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"check\" (पिछले ₹125 की जाँच) = साफ़ संदेश, न भुगतान-खिड़की, न बैज वाला पैनल");   /* (v1.5) */
 ok(/if\(fc==="refunded"\|\|fc==="rzp-slow"\|\|fc==="rzp-down"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="refunded"') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"refunded\" और \"rzp-slow\" = साफ़ संदेश, न भुगतान-खिड़की न बैज-पैनल");
-ok(/const DASH_VER = "v6\.74\.0";/.test(D), "dashboard.js : DASH_VER v6.74.0");   /* (v1.20) 21-Dec "मेरी भूमिका" ऊपर की पट्टी में · (v1.19) 20-Dec भाषा-जुड़ाव होल 1-2 · (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
+ok(/const DASH_VER = "v6\.75\.0";/.test(D), "dashboard.js : DASH_VER v6.75.0");   /* (v1.21) 21-Dec नाम «उद्यम यात्रा» · (v1.20) 21-Dec "मेरी भूमिका" ऊपर की पट्टी में · (v1.19) 20-Dec भाषा-जुड़ाव होल 1-2 · (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
 /* (v1.10, S05/S06, शिक्षक की कक्षा) */
 ok(/else if\(ci\.checking===true\) ct='<span class="lvmut">⏳ ₹125 की वापसी \(refund\) की जाँच चल रही है<\/span>';/.test(D)
    && /if\(ci\.checking===true\)\{ alert\("इस प्रमाणपत्र के ₹125 की वापसी \(refund\) की जाँच चल रही है। जाँच पूरी होने तक यह नहीं निकलता।"\); return; \}/.test(D),

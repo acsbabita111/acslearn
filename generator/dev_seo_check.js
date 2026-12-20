@@ -283,12 +283,12 @@ console.log("जाँच-5 उल्टी जाँच: खोज-योग्
   console.log("जाँच-15 सेक्टर-नियम: " + (r ? (r.checks.length - r.fail) + "/" + r.checks.length + " पास · सेक्टर " + r.stats.sectors + " · उद्यम-कार्ड " + r.stats.cards + " · कोर्स " + r.stats.courses + " (चालू " + r.stats.live + ")" : "नहीं चली"));
 }
 
-/* जाँच-16 (15-Dec-2026, ऑडिट-सुधार 3): बिज़नेस गेम /udyam/ में ताज़ा हो, और हर उद्यम का वस्तु/सेवा प्रकार व उप-समूह खेल में पहुँचे।
+/* जाँच-16 (15-Dec-2026, ऑडिट-सुधार 3): उद्यम यात्रा /udyam/ में ताज़ा हो, और हर उद्यम का वस्तु/सेवा प्रकार व उप-समूह खेल में पहुँचे।
    नया उद्यम सूची में जुड़े और खेल के स्रोत में न जुड़े, तो यही जाँच GitHub पर लाल करती है। */
 {
   const r = require("child_process").spawnSync(process.execPath, [path.join(__dirname, "build_udyam_game.js"), "--check"], { encoding: "utf8" });
-  if (r.status !== 0) FAIL("बिज़नेस गेम: " + String(r.stderr || r.stdout).trim().split("\n").pop());
-  else console.log("जाँच-16 बिज़नेस गेम: ताज़ा; हर उद्यम का प्रकार व उप-समूह जुड़ा");
+  if (r.status !== 0) FAIL("उद्यम यात्रा: " + String(r.stderr || r.stdout).trim().split("\n").pop());
+  else console.log("जाँच-16 उद्यम यात्रा: ताज़ा; हर उद्यम का प्रकार व उप-समूह जुड़ा");
 }
 
 if (fails) { console.log("\n❌ कुल विफल: " + fails + " — upload निषिद्ध"); process.exit(1); }

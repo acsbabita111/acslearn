@@ -42,7 +42,7 @@ module.exports = {
     "जैसे 10 साल के बच्चे का शुल्क सिर्फ़ ₹12 है।": "For example, the fee for a 10-year-old child is only ₹12.",
     "पढ़ाई, करियर टेस्ट और कोर्स की परीक्षाएँ सबके लिए मुफ़्त हैं।": "Learning, the career test and the course exams are free for everyone.",
     "₹125 का प्रमाण पत्र सिर्फ़ सक्रिय बैज वालों को मिलता है।": "The ₹125 certificate is given only to holders of an active badge.",
-    "बिज़नेस गेम बैज में शामिल नहीं है।": "The business game is not included in the badge.",
+    "उद्यम यात्रा बैज में शामिल नहीं है।": "The Enterprise Journey is not included in the badge.",
     "कुछ भूमिकाओं में भुगतान के बाद क्षेत्रीय अधिकारी (RM) जाँच करते हैं।": "For some roles, the regional officer (RM) checks after payment.",
     "विद्यार्थी, उद्यमी और नियोक्ता की सदस्यता भुगतान होते ही चालू हो जाती है।": "The membership of a student, an entrepreneur or an employer starts as soon as the payment is made.",
     "हमारी तकनीकी गलती से भुगतान हुआ, तो पूरा पैसा वापस।": "If a payment was made because of our technical error, the full amount is refunded.",

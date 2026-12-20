@@ -1,6 +1,6 @@
 /* ============================================================
    dev_game_panel_check.js v1.1 · 16-Dec-2026 (dev-tool, browser पर कभी नहीं जाती)
-   बिज़नेस गेम पैनल (P_GAME + LAZY["pnl-game"]) की जाँच, नक़ली DOM पर:
+   उद्यम यात्रा पैनल (P_GAME + LAZY["pnl-game"]) की जाँच, नक़ली DOM पर:
    G1 बैज नहीं → "बैज चाहिए" वाला हिस्सा; G2 बैज चालू → बटन-वाला हिस्सा;
    G3 बैज की तारीख़ निकल चुकी → बैज चाहिए; G4 RM-स्वीकृति बाक़ी (rmStatus) → बैज चाहिए;
    G5 टिक → हाँ फ़ोन में दर्ज, तारीख़ दिखे; G6 दोबारा खुलने पर हाँ याद; G7 टिक हटे → हाँ मिटे;
@@ -124,5 +124,5 @@ const GOOD = { purpose:"badge", status:"paid", rmStatus:"approved", badgeExpires
   ck("G13 कोई मरा बटन नहीं: हर <button>/<a> का id या href है", (P.match(/<button[^>]*>/g)||[]).every(b => /id="/.test(b)) );
   console.log("\nजाँचें: पास " + pass + " · फेल " + fail);
   if(fail){ console.log("⛔ dev_game_panel_check v1.1 फेल"); process.exit(1); }
-  console.log("🏁 dev_game_panel_check v1.1 : बिज़नेस गेम पैनल पास");
+  console.log("🏁 dev_game_panel_check v1.1 : उद्यम यात्रा पैनल पास");
 })();
