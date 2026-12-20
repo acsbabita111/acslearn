@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-123",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "m-OUnitcNS8",
+   "title": "4G ओवरहेड welding 1G Flat बहुत आसान है करना आप लोग सोच रहे है कैसे आसान है बस आप ये विडिओ देख लो",
+   "channel": "Welding smart class ",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "1vhz1Ag2cao",
+   "title": "Welding Position 1F, 2F, 3F, 4F | Welding Position 1g, 2g, 3g, 4g | Plate welding position | weld",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gdm23KLTEW0",
+   "title": "Stick Welding Tips for a 4g Overhead Weld Test",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "UWwDu7k4N5A",
+   "title": "overhead 4G MIG welding test GMAW Root GMAW Gas metal arc welding,FCAW flux core arc welding camping",
+   "channel": "Technical Welding",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "N-ndHYyKBeE",
+   "title": "4g Overhead Welding Dual shield Flux Core Test",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 341,
+   "made_for_kids": false
+  }
+ ]
+}

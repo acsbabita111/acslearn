@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-096",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "S0eo9U3iu88",
+   "title": "2F Welding Full Practical | Horizontal Fillet Weld कैसे करें |",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "CT8FE-uqGGQ",
+   "title": "Horizontal Position Arc Welding Techniques | #tigandarcwelding1",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "BFvhrsaql7M",
+   "title": "Welding 7018 | The 2G Horizontal Weld Test",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "5OVsQv0wtwg",
+   "title": "2G position पाइप ज्वाइंट में रूट किस तरह से मारा जाता है/horizontal position tig welding",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "NBiZCO7FV28",
+   "title": "जाने MIG welding Process में 2G और 3G welding/#migwelding #welder",
+   "channel": "Weld Tech ",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "PtwpLF4udH8",
+   "title": "Vertical up 6013 techniques 👍 secret tips for welding👍 व्हर्टिकल उप सिखीये आसानी से👍",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "8T6GyyWhnlI",
+   "title": "4 position arc welding trips and tricks/imaging arc welding trips/arc welding किस तरहसे माना जाता है",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "1vhz1Ag2cao",
+   "title": "Welding Position 1F, 2F, 3F, 4F | Welding Position 1g, 2g, 3g, 4g | Plate welding position | weld",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "GE6zEhIKa1k",
+   "title": "Tig welding hindi /Argon welding hindistainless pipe/5G Horizontal Root Keyhole Technique सीखें",
+   "channel": "K R piping welding",
+   "duration_sec": 503,
+   "made_for_kids": false
+  }
+ ]
+}

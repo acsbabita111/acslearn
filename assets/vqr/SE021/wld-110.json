@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-110",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "p5hooOwdrsE",
+   "title": "6011 vs 6013 / Which Rod Should You Use?",
+   "channel": "Ferrous Phoenix",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "5f_UUo9i7IY",
+   "title": "6011 Welding Rods - 5 Tips for Vertical Up",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "HIVj-IYUNGA",
+   "title": "6011 Weld Rod Uses",
+   "channel": "Weldmonger Store Welding Tips&Tricks",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "vddJ1buiX5Y",
+   "title": "Why use 6010 and whats the difference from other stick welding electrodes",
+   "channel": "Mark Prosser Welds",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "7RLMw9d0rqE",
+   "title": "Arc Welding with 6010 - Till the Cows come home",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 430,
+   "made_for_kids": false
+  },
+  {
+   "id": "pXDuDCLxkU4",
+   "title": "6g Pipe Welding Test 6010 Root Pass",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 447,
+   "made_for_kids": false
+  }
+ ]
+}

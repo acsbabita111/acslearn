@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-074",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lJ5p4sVTNsM",
+   "title": "सरिए का वजन मोबाइल से निकाले | steel weight calculation | Steel bar | सरिए का वजन",
+   "channel": "Civil Engineer Anjani Kumar",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZU92wxhjw0c",
+   "title": "MS/SS Square Pipe Weight Calculate | Square Hollow Pipe Weight Formula | पाइप का वजन निकालना सीखें",
+   "channel": "Steel Ka Gyaan",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "gIkGkJGT-iM",
+   "title": "सरिये का वजन कैसे निकाले kg ओर feet में !! how to calculate weight of steel in kg/feet.in hindi",
+   "channel": "My Engineering Support",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "sxkkBJ8m3VA",
+   "title": "Steel Weight Kaise Nikale? 🔥 | Easy TMT Bar Weight Calculation Trick",
+   "channel": "OriginX",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "inNWvWvaaTg",
+   "title": "MS Plate Weight Calculation || प्लेट का वजन निकाले ||",
+   "channel": "Raj best study & knowledge",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "C_aWNZjfaJk",
+   "title": "#weigh calculation of steel rod #steelrod #civil #civilnotes #formula #sariya ka weight kaise ptakre",
+   "channel": "@ERabhaykushwaha",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "ayFVJLD-nbY",
+   "title": "✅Calculate The Weight Of A Stainless Steel Pipe #viralshorts",
+   "channel": "YAHYA SIR - PRODUCTIVE TALK",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "wBcN-Wzm25c",
+   "title": "How to Calculate Rolling Margin of steel || Check Steel Unit Weight || What is Rolling Margin ?",
+   "channel": "Civil Engineer Shubham Gupta",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "AnttsU6VIjU",
+   "title": "How to calculate weight mill steel plate // plate ka weight kaise nikale / loha plate ka ojan nikale",
+   "channel": "Live Fabrication",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "tvVmp0yuGqA",
+   "title": "Calculate the weight of Steel bar | बिना तोले निकालें सरिया का वजन | steel weight calculation in kg",
+   "channel": "R.K CONSTRUCTION",
+   "duration_sec": 407,
+   "made_for_kids": false
+  }
+ ]
+}

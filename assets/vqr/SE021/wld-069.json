@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-069",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4sMssKgbV5Y",
+   "title": "Fabrication Material name| Fabrication| Angle, channel, Beam, plate, Pipe. @GokulEngineer",
+   "channel": "Sahu Classes ",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "rcAltYcyW4w",
+   "title": "Fabrication Wholesale in Lucknow | Angle Ms Square Pipe Price Ms Pipe Weight Length Rate All Ms Rate",
+   "channel": "Lucknow Boy Ayushman",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "5jeloBPX4mM",
+   "title": "Difference between H & I-beam || Usage of Beams in fabrication industry",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "lmiDWB2nnVw",
+   "title": "How to calculate MS ANGLE weight | Ms Angle weight formula | Angle weight Calculation",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "hGPA664be74",
+   "title": "Degree cutting formula Plates/Angle/Beam/Channel(live fabrication)Miter cutting engal formula Hindi",
+   "channel": "Live Fabrication",
+   "duration_sec": 457,
+   "made_for_kids": false
+  }
+ ]
+}

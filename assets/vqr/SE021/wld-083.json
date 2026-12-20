@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-083",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NYLOncFLXng",
+   "title": "Arc Welding || Small Demo || Straight line Bead || Practice by  trainees || NSTI Ludhiana",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yuo-29N-TvU",
+   "title": "TIG welding Process & Explanation, TIG Welding Beginners Guide | आसान हिंदी में सीखें TIG Weld   को",
+   "channel": "Fab Bridge",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "QtWTq1H8tXI",
+   "title": "how to do start straight bead arc welding in flat position",
+   "channel": "TECHNICAL ACADEMY WELDER",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "vIjqu_QS69s",
+   "title": "MIG / GMAW / Co2 Arc Welding Demo || Straight Line Bead ||MIG Welding || Trainees First Time.😎",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

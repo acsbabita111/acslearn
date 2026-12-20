@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-117",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "inh-f5z03YE",
+   "title": "Fillet Weld Size Calculation !! वेल्डिंग साइज कैसे पता करें...!!",
+   "channel": "Raj best study & knowledge",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "VxOdOyPjNEc",
+   "title": "Welding Size Calculation !! वेल्डिंग का साइज कैसे निकाले !! Fillet welding !!",
+   "channel": "Raj best study & knowledge",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "1vhz1Ag2cao",
+   "title": "Welding Position 1F, 2F, 3F, 4F | Welding Position 1g, 2g, 3g, 4g | Plate welding position | weld",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 449,
+   "made_for_kids": false
+  }
+ ]
+}

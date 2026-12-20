@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-108",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-CKm3QvP5x0",
+   "title": "Welding Rods Difference Explained | E6013 vs E7018 Hindi Me Samjho",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "FJNgLJ-nkqo",
+   "title": "7018 electrode माइनस में जलाने से क्या होता है//arc welding with 7018 electrode",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "ISM4Zr7S7I0",
+   "title": "6013 vs 7018 vs 8018 Electrode |E6013, E7018, E8018 क्या है? Uses, Strength & Difference Explained",
+   "channel": "Indian Metro Construction 🚇",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "rw6LKOrQePk",
+   "title": "E6013 और E7018 में क्या अंतर है | welding electrodes details | welding rod ki jankari | welder tips",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "PtwpLF4udH8",
+   "title": "Vertical up 6013 techniques 👍 secret tips for welding👍 व्हर्टिकल उप सिखीये आसानी से👍",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "M7Q2IQchQ7A",
+   "title": "Welding Electrode 6013 Vs 7018 | E6013 | E7018 #welding",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "jFR6lwlF3T8",
+   "title": "What is Electrode E6013 | Full Explain in Hindi | Welding Rod 6013 Uses |",
+   "channel": "IndiaWelds Edutech",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "gFunVmBiAjo",
+   "title": "कौन-सी Welding Rod किस काम आती है? 😱 6013, 7018, 6010 की पूरी जानकारी हिन्दी में || Fabrication ",
+   "channel": "Mr Welder AK",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "7XmakgSFO6Q",
+   "title": "वेल्डिंग रॉड कितने प्रकार की होती है || Welding Electrode Sizes in mm || Welding Electrodes",
+   "channel": "Technical shadab sir",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "7Tg-NANbt5E",
+   "title": "WHAT IS WELDING ELECTRODE  E 6013 , ELECTRODE SPECIFICATION ( IN HINDI ).",
+   "channel": "MECHANICAL ENGINEERING SKILLS",
+   "duration_sec": 505,
+   "made_for_kids": false
+  }
+ ]
+}

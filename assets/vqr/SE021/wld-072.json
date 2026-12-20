@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-072",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2TxLFULFhZM",
+   "title": "लोहा से सस्ता स्टील का ग्रिल 4×4 Ss Grill Weight वजन And Price Full Details",
+   "channel": "Nasim Steel",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "MRfInquWdVo",
+   "title": "वेल्डिंग इंटरव्यू में पूछे जाने वाले कॉमन सवाल | welding interview questions Hindi | welding",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDcl_lamC2g",
+   "title": "Stainless Steel railing and Ms Metal Grill Weight & Price 2023 | स्टील रेलिंग बनाने की कितनी लेबर ?",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "5mrHRb2o3eU",
+   "title": "इस वेल्डिंग मशीन से कोई अनजान भी बहुत अच्छी तरह से वेल्डिंग क्र सकता है || Welding Machine",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "XPUWXLkROdc",
+   "title": "arc welding karna sikhe | welding karna sikhe | वेल्डिंग करना सीखें | welding for beginners | inte",
+   "channel": "Heat Treatment Maintenance",
+   "duration_sec": 370,
+   "made_for_kids": false
+  },
+  {
+   "id": "1D_YZeSK9Gk",
+   "title": "लोहे की खिड़की बनाने मे 2025 मे कितना खर्च आएगा | window grill price 2025 | window grill price per kg",
+   "channel": "Construction Zone",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "AFW0X5yDsiQ",
+   "title": "Welding Machine Full review/ İBELL M220-76 Inverter-hindi",
+   "channel": "Pakuar Vlog ",
+   "duration_sec": 559,
+   "made_for_kids": false
+  }
+ ]
+}

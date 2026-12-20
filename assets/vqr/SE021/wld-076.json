@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-076",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "62vByI4S50o",
+   "title": "सरिया/Reinforcement को RUST/CORROSION से बचाने का आसान तरीका || How to protect STEEL BARS from RUST",
+   "channel": "NIT Civil Engineer",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "LQ_3nZDlNrs",
+   "title": "जंग से बचाने के लिए सबसे बेस्ट सरिया | Best Steel for Rust Resistance | 100 साल तक जंग नहीं लगेगा",
+   "channel": "Civil Engineer Deepak Kumar",
+   "duration_sec": 557,
+   "made_for_kids": false
+  },
+  {
+   "id": "vt0GZTUdRI0",
+   "title": "अब पुराने टीन का जमाना खत्म।।New Technology That Protects Steel Sheets from Rust!",
+   "channel": "TOP NEWS 96",
+   "duration_sec": 554,
+   "made_for_kids": false
+  }
+ ]
+}

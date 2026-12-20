@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-111",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "do4lAatsj7s",
+   "title": "How to Read a Welding Electrode Number E-7024",
+   "channel": "Think and Achieve",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "cx55FoR7L5g",
+   "title": "Stick Welding with 7024 Welding Rods",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "SP_OIgT0l6Y",
+   "title": "7024 & HOW/WHEN TO WELD WITH IT!!!",
+   "channel": "Official Welding & Farming Archive",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

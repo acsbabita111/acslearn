@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-054",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "a8iGF1EVZpA",
+   "title": "TOP 5 WAYS TO REMOVE RUST। जंक साफ करने की 5 आसान विधियां।",
+   "channel": "Dear Car",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "oJDQg_LPzOU",
+   "title": "सरिया (लोहे) से जंग हटाने वाला Liquid 😱 Rust Remover Liquid Review | क्या सच में जंग साफ होती है?",
+   "channel": "VIJAY TECH IDEAS",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "amCyM7mTZbg",
+   "title": "How to remove rust from bike silencer at home | exhaust rust cleaning tips 100% working ",
+   "channel": "Nanu vlogs",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "HRsESvRw5uc",
+   "title": "RUST REMOVE | RUST REMOVE  WITH ENO | REMOVE RUST | CLEAN WITH ENO | RUST REMOVER | MRSHA | ENO HACK",
+   "channel": "MR SHA",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "mPKVkqUiwK0",
+   "title": "पेंट भी फेल 😲 लेकिन ये Spray नहीं | लोहे की जंग हटाने का सबसे सस्ता तरीका",
+   "channel": "Guruji Sengar",
+   "duration_sec": 147,
+   "made_for_kids": false
+  },
+  {
+   "id": "-b29DEBxC5s",
+   "title": "लोहे की जंग हटाने के 5 घरेलु उपाय  lohe se jang utarne ka tarika (Rust Removal)",
+   "channel": "Let's Play Science",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "gcNISkegEIk",
+   "title": "पुराना लोहा करो नए जैसा 😳|| Pidilite WD 40 Rust & Stain Remover Spray || Rust Cleaner Spray || Rust",
+   "channel": "Faizu Ki Tips",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "fvO03g6Rohs",
+   "title": "How to remove rust motorcycle all steel parts on Harpic (100%) work",
+   "channel": "Pak Bike Repairing",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "L7-YVYHFGfY",
+   "title": "How to Clean Rust from Steel Bar? सरिया से जंग कैसे साफ़ करना है? Jang saaf karne ka 3 tarika",
+   "channel": "Civil Engineer Deepak Kumar",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "1pn5eB_ZY7Q",
+   "title": "How To Remove Rust from Bicycle | साइकिल का जंग कैसे निकले",
+   "channel": "RAJU CYCLE MECHANIC ",
+   "duration_sec": 400,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-086",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Z_grFc2tKnc",
+   "title": "वेल्डिंग करंट और वोल्टेज केसे सेट करे, #welding how to set correct current N voltage welding machine",
+   "channel": "engineering notification",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "AFW0X5yDsiQ",
+   "title": "Welding Machine Full review/ İBELL M220-76 Inverter-hindi",
+   "channel": "Pakuar Vlog ",
+   "duration_sec": 559,
+   "made_for_kids": false
+  }
+ ]
+}

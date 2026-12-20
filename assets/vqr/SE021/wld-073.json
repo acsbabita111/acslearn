@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-073",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "d6DOlNgNY1Q",
+   "title": "आज IRON Scrap कितने में बिक रहा है? Live Scrap Rate  #video",
+   "channel": "All Pricess",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "beJWO96rcx8",
+   "title": "Mumbai Scrap Metal Price Today | तांबा और पीतल का रेट क्या है?",
+   "channel": "B2B Businesses",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "LFP1U1cw9kM",
+   "title": "Steel Scrap Rate देखे बिना सौदा मत करो | #steel | #scrapbusiness",
+   "channel": "Metal Price daily updates",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "SmJ8QdGOGmc",
+   "title": "Scrap Rate बढ़ा अब क्या होगा ? Metal Market में बड़ा बदलाव ! #livescraprate",
+   "channel": "All Pricess",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "lWQvHVE22I0",
+   "title": "Scrap Business कैसे शुरू करें? A to Z पूरी जानकारी | Investment, Profit और पूरा तरीका ? #video",
+   "channel": "All Pricess",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "t9d7rc_ypvg",
+   "title": "How to Import Scrap in India step by step Process, Import Export Business.",
+   "channel": "Paresh Solanki-International Export Import Trainer",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "N8sw6df9hXI",
+   "title": "India में Aluminium Scrap Business कैसे करे 2025 में ! #aluminium  New business Idea 💡",
+   "channel": "All Pricess",
+   "duration_sec": 445,
+   "made_for_kids": false
+  }
+ ]
+}

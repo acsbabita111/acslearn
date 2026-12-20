@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-109",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FJNgLJ-nkqo",
+   "title": "7018 electrode माइनस में जलाने से क्या होता है//arc welding with 7018 electrode",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "-CKm3QvP5x0",
+   "title": "Welding Rods Difference Explained | E6013 vs E7018 Hindi Me Samjho",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 280,
+   "made_for_kids": false
+  },
+  {
+   "id": "rw6LKOrQePk",
+   "title": "E6013 और E7018 में क्या अंतर है | welding electrodes details | welding rod ki jankari | welder tips",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "M7Q2IQchQ7A",
+   "title": "Welding Electrode 6013 Vs 7018 | E6013 | E7018 #welding",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "aw2UOPyp5oQ",
+   "title": "7018 3.15 mm  welding rood current setting अगर आप रोड के हिसाब से करंट सेटिंग करना नहीं जानते तो",
+   "channel": "Welding smart class ",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "t6kmDDiZ8Yo",
+   "title": "7018 इलेक्ट्रोड से रूट पाइप में कैसे मारे//today my job 7018 electrode arc welding with pipeline",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ov_IqYihjLo",
+   "title": "ELECTRODE E - 7018  SPECIFICATION ( IN HINDI )",
+   "channel": "MECHANICAL ENGINEERING SKILLS",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "5WhlRKWsHjs",
+   "title": "Arc welding electrode E7018 बार-बार चिपक रहा है क्या करें इलेक्ट्रोड प्रोसिटी क्यों उठता है",
+   "channel": "K R piping welding",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "aS5u7yrpxJg",
+   "title": "3g 7018 weld test | We Tested the CHEAPEST WELDING RODS on Aliexpress",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "pJftoXztuyI",
+   "title": "7018 इलेक्ट्रोड पाइपलाइन welding मैं starting points aur melting point किस तरह से किया जाता",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 547,
+   "made_for_kids": false
+  }
+ ]
+}

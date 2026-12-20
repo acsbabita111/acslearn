@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-057",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aFqvkCm2IaY",
+   "title": "cast iron Welding Method of Pakistani welder",
+   "channel": "Stick Welding Tips And Tricks",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "056SIsce1Rw",
+   "title": "How to weld cast iron | कास्ट आयर्न वेल्डिंग | CI crack repair | | hindi",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "cKfir3qoauo",
+   "title": "Welding of cast iron by gas welding part 03 ( हिंदी में)",
+   "channel": "gain knowledge technical",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "htHTX5skRZo",
+   "title": "आओ जाने कास्ट आयरन को वेल्डिंग करना",
+   "channel": "gain knowledge technical",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "lRqvm7IQdJM",
+   "title": "माचिस से वैल्डिंग😳OMG || Low Temperature Universal Welding Rod, Aluminum Welding Rods",
+   "channel": "Tanu Superstar",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "L0AuzOftBBM",
+   "title": "कास्टिंग वेल्डिंग मशीनिंग कैसे करें// how to casting welding machining",
+   "channel": "@Technical Billu",
+   "duration_sec": 523,
+   "made_for_kids": false
+  }
+ ]
+}

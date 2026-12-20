@@ -1,0 +1,29 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-071",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xDF2tgjmF2c",
+   "title": "Steel 24 Gauge Pipe Welding tricks ~ Steel ke Patale Pipe  Pe Welding very easy idea",
+   "channel": "Malik Bhai official",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "9Cg6H30twAg",
+   "title": "5 मिनट में सीखें MIG वेल्डिंग से पतले मटेरियल को वेल्ड करना! (आसान है) || mig welding kaise hota hai",
+   "channel": "Welding How to learning ",
+   "duration_sec": 545,
+   "made_for_kids": false
+  }
+ ]
+}

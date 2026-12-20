@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-085",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "M7Q2IQchQ7A",
+   "title": "Welding Electrode 6013 Vs 7018 | E6013 | E7018 #welding",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "rw6LKOrQePk",
+   "title": "E6013 और E7018 में क्या अंतर है | welding electrodes details | welding rod ki jankari | welder tips",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ybPn7wiTmk",
+   "title": "वेल्डिंग मरते टाइम रोड क्यू चिपक जाता है क्या प्रॉब्लम होता है WELDING RODS PROBLEM ये TRICK BEST",
+   "channel": "Welding smart class ",
+   "duration_sec": 496,
+   "made_for_kids": false
+  }
+ ]
+}

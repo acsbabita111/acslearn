@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-059",
+ "language": "hi",
+ "checked_on": "2026-12-21",
+ "expires_on": "2027-01-20",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "p7LLaQwhQ_E",
+   "title": "Difference between Copper,Bronze and brass {Hindi}",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "nzBavHP83IQ",
+   "title": "How To Invest in Copper?",
+   "channel": "Pushkar Raj Thakur: Stock Market Educator 📈",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "5HU-a26XmkY",
+   "title": "￼ brass & copper के बर्तनों में कलई bohot जरूरी है #indianfood #utensils #brass ￼",
+   "channel": "Virtual Banjara®",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "E_JM2OBpxjo",
+   "title": "कॉपर स्क्रैप का बिज़नेस कैसे शुरू करें ? Step by step guide #business #copper",
+   "channel": "Rizwan Saifi",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "4QQ5BkFtV4A",
+   "title": "Copper Scrap Recycling Business | कचरा नहीं खजाना | Full Process, Cost & Profit | हिंदी",
+   "channel": "Vaishali consultancy  ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "yE6r5uwekaY",
+   "title": "Ferrous vs Non-Ferrous Metals क्या होते हैं? | MS, SS, Aluminium, Brass Explained in Hindi | Day 9",
+   "channel": "Tutorials Matrix",
+   "duration_sec": 415,
+   "made_for_kids": false
+  }
+ ]
+}
