@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-193",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QKWS5kyhDFo",
+   "title": "Back feeding,back fire,flesh back arrester बैक फिडिंग||फ्लैश बैक || बैक फायर",
+   "channel": "Weld Tech ",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "d_5MiQgBy8c",
+   "title": "Flashback Arrester a safety device||gas welding,gas cutting #itiwelder",
+   "channel": "Weld Tech ",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "mLNk-SzG6D8",
+   "title": "Gas Cutting Safety - Flashback fire से कैसे बचे ? #safety #gascutting #viral",
+   "channel": "Nitin Patel",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "N9tjTP6w_Pg",
+   "title": "Flashback Arrester vs NRV 🔥 | Difference क्या है? | Welding Safety का सबसे ज़रूरी Device Explained",
+   "channel": "HSE Mitra",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "zRVT1zKfXlQ",
+   "title": "Vlog 10 - Information Related to Flashback Arrester | फ्लैशबैक अरेस्टर से संबंधित जानकारी",
+   "channel": "Messer Cutting Systems India",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "8IBycO-Ul3A",
+   "title": "What Is Difference Between Flash Back Arrestor & Nrv ll Flash Back Arrestor और Nrv मे क्या अन्तर है",
+   "channel": " Hse Shaurabh Yadav",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "n7MJns-6AL8",
+   "title": "Back feeding kya hai|| gas welding||flashback arrestor",
+   "channel": "Weld Tech ",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "3UoiXWVM1jY",
+   "title": "What is backfire?|What is Flash back?|What is Non- Return valve?|What is  Flash Back Arrestor?|",
+   "channel": "EHS STUDY POINT BY SK",
+   "duration_sec": 417,
+   "made_for_kids": false
+  }
+ ]
+}

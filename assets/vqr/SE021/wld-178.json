@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-178",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6eH_3Eo623k",
+   "title": "Measurement Conversion कैसे करें? 😱 mm से Meter, Inch से cm तक | आसान ट्रिक हिंदी में",
+   "channel": "M.M.technical point",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "sVMOkTghBKA",
+   "title": "How to convert feet to meters cm mm inches in Hindi (MALHAR INTERIORS)",
+   "channel": "Rahul More",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "ETyk1kfc51Y",
+   "title": "Inch को mm में कैसे बदलें (How to convert Inch to mm) @TechVishalLab",
+   "channel": "Tech Vishal Lab",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "j0pZsxjWaAw",
+   "title": "इंच को mm में कैसे बदले | How to convert inch to mm | Inch to mm Conversion",
+   "channel": "Study Better Job Skills ",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "4BRZ7WqDcL0",
+   "title": "Length Measurement Conversion in Hindi | Conversion Trick | Units of Length🙏",
+   "channel": "Learn with me Raj sharma",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "pszMMI_kEso",
+   "title": "इंच को मिलीमीटर में कैसे बदलें | How to convert inch to mm | Inch to mm conversion",
+   "channel": "Study Better Job Skills ",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "b2piA_Wc_Gc",
+   "title": "Inch को cm में कैसे बदलें | How to Convert Inch to cm | Inches to cm conversion",
+   "channel": "Study Better Job Skills ",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "xX2CPC6JSso",
+   "title": "Convert AutoCAD drawigs from MM to Inch, AutoCad drawings ko MM se Inches me Badle-HINDI",
+   "channel": "CADtoCorrect",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "DFRlGbeJeh8",
+   "title": "INCH TO MM CONVERSION CHART जाने हिन्दी मे MILLWRIGHT MECH TECH",
+   "channel": "MILLWRIGHT MECHANICAL TECHNICIAN",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "BsIbuje4MsQ",
+   "title": "mm को इंच में कैसे कन्वर्ट करते हैं || how to reading measurement tape in Hindi",
+   "channel": "SMART ALUMINIUM ",
+   "duration_sec": 519,
+   "made_for_kids": false
+  }
+ ]
+}

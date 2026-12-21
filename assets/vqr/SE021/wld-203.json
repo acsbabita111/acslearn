@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-203",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ucjaHuuCeFA",
+   "title": "Parfect ब्रेजिंग करें Ms Pipe to Copper पाइप | How To Brazing Ms Pipe to Copper Pipe | NS Electric",
+   "channel": "NS Electric",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "PjX50X3BacM",
+   "title": "Method of brazing copper and aluminium pipe joints | Copper aur silver Ka  pipe journey ka tarika",
+   "channel": "Cooling allrounder",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "V-M1tn5p6ks",
+   "title": "How To Brazing Aluminium To Copper Pipe | एलुमिनियम और कॉपर पाइप ड्रेसिंग कैसे करें | NS Electric",
+   "channel": "NS Electric",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "1wbiyMt8sR8",
+   "title": "how to brazing copper pipe in hindi || ac fridge ke pipe ko welding kaise karen || @Rishi maurya",
+   "channel": "Rishi Maurya",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "OP_xB-xlzWw",
+   "title": "Brazing Process With Dry Nitrogen Purging | Hindi",
+   "channel": "Yogesh Technical",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "OuqPx-4GtaA",
+   "title": "एलुमिनियम और कॉपर पाइप ड्रेसिंग कैसे करें | How to Brazing Aluminium to Cooper Pipe in Refrigerator",
+   "channel": "NS Electric",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "1YpG_MnrRvw",
+   "title": "how to brazing copper pipe leak repair with brazing set how many type gas use for brazing tips trick",
+   "channel": "ASR Service center",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "yHtiBUmyPQw",
+   "title": "How To Brazing Copper pipe in hindi || Copper pipe ko Brazing karna sikhe",
+   "channel": "Mr Ac Hai9",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "VoZ89CHu-aU",
+   "title": "How to use brazing torch how to use oxy acetylene torch for brazing  set nosle how change Learn Now",
+   "channel": "ASR Service center",
+   "duration_sec": 319,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-174",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4204v3idkEg",
+   "title": "Weld2K AutoCAD Plugin: Setting The Symbol Preferences",
+   "channel": "softdraft",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "a_EZeyiqnrY",
+   "title": "Simbol Las Welding Symbol",
+   "channel": "Erwin Engineering",
+   "duration_sec": 256,
+   "made_for_kids": false
+  }
+ ]
+}

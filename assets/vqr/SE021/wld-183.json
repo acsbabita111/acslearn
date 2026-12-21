@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-183",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CqYXbUwVyZ4",
+   "title": "today my job P91 tig welding//पाइप लाइनें मैं आर्गन वेल्डिंग कैसे किया जाता p91",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "LP1n9vrzYas",
+   "title": "welding visual क्या होता है और आप इसको किस तरह तड़ा से कर पाएंगे",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "ClKDBQGbRSs",
+   "title": "Pipeline Welding Process in Hindi | Bevel Preparation, Fit-up, Root Pass & Welding Inspection.",
+   "channel": "Oil & Gas Technical Hindi with Dinesh",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPB_RvfaSnE",
+   "title": "Tank Fitup and welding kaise hota hai?  टैंक Fitup एंड वेल्डिंग कैसे होता है",
+   "channel": "RAJ SINTU KUMAR",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "LO7TJbqEVsk",
+   "title": "Welding Safety in Hindi/Welding work area Inspection / Welding Hazards & precautions | Toolbox Talk",
+   "channel": "HSE SAFETY GURU ",
+   "duration_sec": 433,
+   "made_for_kids": false
+  },
+  {
+   "id": "TbaYc82fnoE",
+   "title": "GAS WELDING Set Up work || गैस वेल्डिंग करने से पहले ये करना है जरूर || स्टेप बाई स्टेप पूरा देखो ||",
+   "channel": "TECHNICAL SG",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "ROmbEefxGzo",
+   "title": "Gas welding karna sikhe/ गैस वेल्डिंग करना सिखे",
+   "channel": "Shashi bike repair",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

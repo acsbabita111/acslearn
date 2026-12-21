@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-170",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "inh-f5z03YE",
+   "title": "Fillet Weld Size Calculation !! वेल्डिंग साइज कैसे पता करें...!!",
+   "channel": "Raj best study & knowledge",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "LQyd8yOvIq0",
+   "title": "WELDING SYMBOLS EXPLAINED IN HINDI",
+   "channel": "Padhopadao India",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "YOEC3HBm22w",
+   "title": "Welding Symbols | Engineering Drawing l Sanket Kathiwale l Mech Robust l #reels #shorts ",
+   "channel": "​Mech Robust | Design & CAD",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "V_9cCauQtnM",
+   "title": "Welding Symbols",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "VxOdOyPjNEc",
+   "title": "Welding Size Calculation !! वेल्डिंग का साइज कैसे निकाले !! Fillet welding !!",
+   "channel": "Raj best study & knowledge",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "DUnEEgTChV8",
+   "title": "welding joint connection | Hindi Fillet weld joint numerical | design welding joint in Hindi",
+   "channel": "My Civil Teacher",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "FbWo3QRJepI",
+   "title": "Welding Symbol in Hindi ( वेल्डिंग सिंबल हिंदी में)",
+   "channel": "Welding Inspection",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "at-ZYXIwrVI",
+   "title": "हिंदी -फिलेट वेल्डिंग सिंबल साइज एंड दिमेंशनिंग (Fillet Welding Size and Dimensioning)",
+   "channel": "Welding Inspection",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "tK2nhMdTZuk",
+   "title": "Welding Drawing Kaise Padhe? | Fillet Weld Symbol, a6 a8 Ka Matlab | QC Wala Engineer*",
+   "channel": "Qc Wala Engineer ",
+   "duration_sec": 340,
+   "made_for_kids": false
+  },
+  {
+   "id": "z_pXn2HpteU",
+   "title": "Welding Symbols Explained in Hindi | All Welding Symbols & Their Meaning | Padhopadao India",
+   "channel": "Padhopadao India",
+   "duration_sec": 362,
+   "made_for_kids": false
+  }
+ ]
+}

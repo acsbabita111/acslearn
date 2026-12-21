@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-199",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "etHXKL7RuYM",
+   "title": "Leftward and Rightward welding Techniques",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "flQE4WbSUBE",
+   "title": "Gas Welding Methods  | Forehand & Backhand Welding #gaswelding #iti #itiexam #ncvt @sunilsiriti",
+   "channel": "Sunil Sir ITI",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "5MOe6I0WEGM",
+   "title": "GAS WELDING TECHNIQUE PRAT 2||WELDING ALL TIPS||",
+   "channel": "WELDING ALL TIPS",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "fFAn1KJGggA",
+   "title": "{ वेल्डिंग टेक्निक्स } Welding Techniques हिंदी | Leftward welding | Rightward Welding | Welding Pro",
+   "channel": "Study Central",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "arQX5Gom_mE",
+   "title": "GAS WELDING TECHNIQUE | LEFTWARDS | RIGHTWARDS  | @wgs_platform",
+   "channel": "Arjun Technical Classes ",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "6-tljEhn0F0",
+   "title": "Welding Technique (हिंदी में ) | Leftward Welding | Rightward Welding",
+   "channel": "Mechanical Nexus",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "MPmrR3BnCUA",
+   "title": "GAS WELDING TECHNIQUE(PART 1) || WELDING ALL TIPS",
+   "channel": "WELDING ALL TIPS",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "SpkfQhBX3XM",
+   "title": "Welding Techniques ~ Leftward Technique (fore hand)  ~ Rightward Technique (back hand)",
+   "channel": "Pragya Niketan",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "YBebuarDdwg",
+   "title": "Welding techniques in hindi",
+   "channel": "AK All Education",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ycio-JmaeI4",
+   "title": "WELDING METHOD | LEFTWARD METHOD| RIGHTWARD METHOD| BACK AND FORE HAND WELDING",
+   "channel": "Ashok jaga",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

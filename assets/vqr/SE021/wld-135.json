@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-135",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XwfdavcwIJE",
+   "title": "plate ko diagonal kaise karte hain..? #industrialfabrication #fabrication",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "3FGfk3q8YNU",
+   "title": "विकर्ण का मान कैसे निकालें ॥ diagonal ka man kaise nikale ॥ aayat ka vikarn kaise nikale ",
+   "channel": "Best Study In Hindi",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "bHaBC5TqzO0",
+   "title": "How to find the (diagonal) of a square",
+   "channel": "Construction Technology & civil Work",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "uWEJIkXa4NA",
+   "title": "Frame ka diagonal kaise banaye aur milaye? | Step by step aasan tarika",
+   "channel": "Steel Fitter fabrication gyan",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "NMisNKwwR_o",
+   "title": "प्लेट को Diagonal करना सीखें एकदम आसान तरीके से 👍Diagonal of Rectangle.Plate ... #industrial",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "ippsX9eA7jM",
+   "title": "डायगोनल निकालने का सबसे आसान फार्मूला | Diagonal kaise nikale | Plate ka Diagonal kaise check kare",
+   "channel": "Sunil mechanical Information ",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "mggVMwnCbM4",
+   "title": "Diagonal method || finding square by diagonal method || diagonal method se square kaise nikale",
+   "channel": "APNA SCHOOL 247",
+   "duration_sec": 419,
+   "made_for_kids": false
+  }
+ ]
+}

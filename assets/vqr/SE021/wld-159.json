@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-159",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "t8bdqW_DBvc",
+   "title": "[Hindi] Shielded metal arc welding - Practical (प्रैक्टिकल )",
+   "channel": "Welding and NDT",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "LNhBXbvax-k",
+   "title": "Welder interview Mein Puche jaane wale common Sawal // welder interview in Hindi // #welding",
+   "channel": "Online Amit ara",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z2u-y13TbAU",
+   "title": "Aluminum रॉड को कैसे चलाये?? PROCEDURE◆CRACK REPAIR◆TECHNIQUES● Stick welding guide #aluminium",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "SY2FbGtXMZg",
+   "title": "Welding में कितने Ampere रखें? 🔥 सही Current Setting सीखें | ITI Welder हिंदी में",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "kg7Q-qG9o6Q",
+   "title": "barc welder skill test /वेल्डर स्किल टेस्ट/ welder skill test / welder ka skill test kaise hota hai",
+   "channel": "FITT iTi",
+   "duration_sec": 398,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-196",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hxBXk20EODY",
+   "title": "GAS WELDING NOZZLE SIZE/NOZZLE SIZE KESE PATA KARE/gas welding karte samay nozzle size kaise decide",
+   "channel": "technical video Lucky",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "uIvFEeGp2Hc",
+   "title": "Gas Nozzle size | select | kitna mota metal ke liye kitna mm ka nozzle lagega | gas cutter nozzle",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "tJgjLPJaJMc",
+   "title": "Gas cutting torch || cutting nozzle || gas cutting nozzle",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "sYMvTOOuK3k",
+   "title": "Cutting Torch nozzle Size | Cutting Torch nozzle | Gas Cutting Torch nozzle Size selection",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "DAB-RCOBaSQ",
+   "title": "Gas Cutter training in Hindi Gas Cutting Nozzle Size chart  interview Gas Cutter",
+   "channel": "Mechanical Fabricator 770",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "sMOPFkk-L_0",
+   "title": "{{hindi} Gas cutting & There types || Cutting Nozzles,Cutting torch Nozzle Size",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

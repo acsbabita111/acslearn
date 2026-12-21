@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-184",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Axx3FqSxGbo",
+   "title": "Scriber | Scriber Tool | Scriber in Hindi | Scriber Tool in Hindi",
+   "channel": "Study ITI Skills",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "xl2diWR48fs",
+   "title": "SCRIBER | TYPE OF SCRIBER | MARKING TOOLS | SCRIBER क्या है | What is SCRIBER | Trade Theory Hindi.",
+   "channel": "Instructor Neeraj Sir",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Z0RsYMq0zA",
+   "title": "Scriber क्या है? Scriber के क्या उपयोग है | What is Scriber in hindi | Types of Scriber #iti",
+   "channel": "Tentointer",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "2PxLN4CIUCg",
+   "title": "Marking tool - scriber",
+   "channel": "Ravi Koumar Verma",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "FI8Gde9L7vo",
+   "title": "Surface Gauge | Marking Block | Scribing Block | Surface Gauge in Hindi",
+   "channel": "Study ITI Skills",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "W8Vr_nnbDW0",
+   "title": "PUNCH (हिंदी में) | TYPE OF PUNCH  | PRICK PUNCH | DOT PUNCH | CENTER PUNCH",
+   "channel": "Mechanical Nexus",
+   "duration_sec": 569,
+   "made_for_kids": false
+  },
+  {
+   "id": "TH1EtNYgyf8",
+   "title": "Use of Marking Tools Complete Video With Practical #markingtools",
+   "channel": "MECHANICAL ENGINEERING SKILLS",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "tK8utUwuyCk",
+   "title": "Marking And Marking Tools In Hindi  मार्किंग एवम् मार्किंग टूल",
+   "channel": "Entertainment Fun And Masti (E.F.M.)",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "PnoNNSeQAo0",
+   "title": "SCRIBER (MARKING TOOL)  ITI FITTER THEORY(.EX-1.2.12) 1ST SEM NSQF LEVEL-5 NIMI.ITI FITTER AIM.",
+   "channel": "ITI FITTER AIM",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "lDEzJHoA29s",
+   "title": "Marking tools in workshop, Layout off Marking Tools, मार्किंग करने के टूल, how to use marking tools",
+   "channel": "RC YADAV CLASS",
+   "duration_sec": 568,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-161",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NDnoXRLEsv8",
+   "title": "Gtaw,SMAW का फुल फॉर्म क्या होता है#wps,LTCS का फुल फॉर्म क्या होता है#present by BIGBOS,,",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "YEQyYAyKxuI",
+   "title": "mig welding interview in Hindi,CO2 weldar interview,GMAW and MAG welding",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "SOUicpslbgM",
+   "title": "[HINDI] SHIELDED METAL ARC WELDING & GAS METAL ARC WELDING|METAL INERT GAS WELDING|CO2 & TIG WELDING",
+   "channel": "Let's Crack GATE & ESE - ME",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "5CDm5iq-7h8",
+   "title": "MIG and MAG welding difference||#GMAW Kya hai",
+   "channel": "Weld Tech ",
+   "duration_sec": 311,
+   "made_for_kids": false
+  }
+ ]
+}

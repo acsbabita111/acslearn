@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-179",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cArXbfz3-HQ",
+   "title": "Micrometre Reading (Hindi) बिल्कुल आसान तरीके से पढ़ें और सीखें।",
+   "channel": "ITI TECHNICAL ZONE",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "OdrRSUV6voQ",
+   "title": "Vernier caliper | vernier Kailiper in Hindi  | How to read vernier caliper | बर्नियर कैलीपर",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "ckXvIC7xJ6E",
+   "title": "How to use and take a reading with vernier caliper | How to read manual vernier caliper",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "cWR6KFJdZjM",
+   "title": "How To Check Job With Vernier Caliper💥वर्नियर कैलीपर की Reading पढ़ना सीखें।",
+   "channel": "ITI TECHNICAL ZONE",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "hcI7K3BCEqc",
+   "title": "Micrometer Reading Hindi | Micrometer Screw Gauge Class 11 Physics Practical",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "CbYUMH5PZTE",
+   "title": "Vernier Caliper || How to use Vernier Caliper? || 3D Animation",
+   "channel": "Creative Surface",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "EH3zCYWW4Yw",
+   "title": "VERNIER MICROMETER (READ EASILY)! हिन्दी",
+   "channel": "TechUpJourney | Career Coach",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "ybHDfnwSULg",
+   "title": "वर्नियर और माइक्रोमीटर में क्या अंतर हैं ||Vernier Caliper || Vernier Kya Hai || Micrometer Kya Hai",
+   "channel": "My e Classes",
+   "duration_sec": 433,
+   "made_for_kids": false
+  }
+ ]
+}

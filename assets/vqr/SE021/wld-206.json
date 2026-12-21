@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-206",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "drtOH6RtsZg",
+   "title": "Gas cutting में Oxygen के साथ LPG और Acetylene  में कौन सा Gas बेहतर है ? Gas welding , Gas cutting",
+   "channel": "Study Job & Analysis",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "F-ziBb2H1Xw",
+   "title": "Aluminium sheet weld by oxy acetylene gas welding",
+   "channel": "Welding Technology India  Govt & Best Private Jobs",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "EB-wQTKUYTU",
+   "title": "GAS CUTTING | OXY FUEL CUTTING | OXYGEN ACETYLENE CUTTING | CUTTING TORCH & NOZZLE",
+   "channel": "Mechanical Nexus",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "NgTGrMdJoks",
+   "title": "Oxy-Fuel Cutting (हिन्दी )",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "NB2u07nJGHQ",
+   "title": "Gas Welding in hindi || Oxy Acetylene welding in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 574,
+   "made_for_kids": false
+  }
+ ]
+}

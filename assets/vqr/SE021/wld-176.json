@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-176",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Sh2F4nLoLgE",
+   "title": "Assembly Drawing vs Part Drawing | Difference Explained in Hindi | Engineering Drawing",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "vek4no2pNHI",
+   "title": "Drawing padhna sikhen || How to read drawing #industrial #fabrication",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "9tNQkVb5F2M",
+   "title": "Storage Tank Drawing. #construction #fabrication",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 432,
+   "made_for_kids": false
+  },
+  {
+   "id": "GFcsc-RodVo",
+   "title": "New Vessel Drawing #fabrication ",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 525,
+   "made_for_kids": false
+  },
+  {
+   "id": "4w27lJKRSm4",
+   "title": "Panel fabrication drawing in hindi. panel board,panel process, panel drawing, panel body fabrication",
+   "channel": "vishal fabrication work ",
+   "duration_sec": 443,
+   "made_for_kids": false
+  },
+  {
+   "id": "7-NkvIsmekQ",
+   "title": "How to open fabrication shop||फेब्रिकेशन का व्यापार कैसे शुरू करें",
+   "channel": "A To Z Hardware World",
+   "duration_sec": 488,
+   "made_for_kids": false
+  }
+ ]
+}

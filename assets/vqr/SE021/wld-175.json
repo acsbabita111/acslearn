@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-175",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nlF9h_SsCD8",
+   "title": "Welding Symbols in Hindi | Basic Weld Symbols",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "FbWo3QRJepI",
+   "title": "Welding Symbol in Hindi ( वेल्डिंग सिंबल हिंदी में)",
+   "channel": "Welding Inspection",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "7OBLF41uTSg",
+   "title": "How to Read Welding Drawing | How to Read Welding Symbols | Welded Connection | Steel Structure",
+   "channel": "SOLITUDE EDUCATION ",
+   "duration_sec": 519,
+   "made_for_kids": false
+  },
+  {
+   "id": "PPrYS8A7csU",
+   "title": "How to Read Welding Symbol in Drawing? Welding Symbol Kaise Read Kare",
+   "channel": "Vikash Chaurasiya 88",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "W3MHgVdrnL0",
+   "title": "Symbols Used for WELDING, BRAZING & SOLDERING JOINTS  in Engineering Drawing//Symbols//ITI 1st Year",
+   "channel": "Online ITI Mantra",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "wrELocvhIXE",
+   "title": "Pipe Fitter Training Day 5 | Welding Basics, Joint Types, Weld Symbols & 5G 6G | Hindi ",
+   "channel": "Vinay Mechanical Academy",
+   "duration_sec": 374,
+   "made_for_kids": false
+  }
+ ]
+}

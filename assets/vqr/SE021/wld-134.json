@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-134",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lroqQGh8UYQ",
+   "title": "How to cut Angle in 45 Degree👉  एंगल को 45 डिग्री मे कैसे कटिंग करें, एकदम आसान तरीका #industrial",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "2bG40GwtNZw",
+   "title": "45° 1 cut pipe Elbow miter formula #global Chauhan tv",
+   "channel": "GLOBAL CHAUHAN TV",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "lUHGyHpv_bg",
+   "title": "चैनल या बिम का डिग्री कटिंग | Steel channel miter cutting formula | channel or beam cut formula",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "yvRrR_fboB0",
+   "title": "चैनल एंगल बिम डिग्री मे कटिंग फार्मूला  channel and beam any degree maiter cutting formula",
+   "channel": "Pipe Fitter Junction",
+   "duration_sec": 529,
+   "made_for_kids": false
+  }
+ ]
+}

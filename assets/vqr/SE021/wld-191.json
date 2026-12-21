@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-191",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TgYTYCp4qss",
+   "title": "GAS WELDING NEW SET-UP |गैस वैल्डिंग केसे काम करती है |Welding Tips and Tricks|Oxy-Acetylene Welding",
+   "channel": "TECHNICAL SG",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Hlxd-SCSPI",
+   "title": "{ऑक्सी एसिटिलीन} Oxy-Acetylene Gas Welding in हिंदी | Oxy Acetylene welding | Oxyacetylene welding",
+   "channel": "Study Central",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPmjX49iw_o",
+   "title": "gas welding में oxygen और acetylene की supply कम, ज्यादा करने पर क्या होता है",
+   "channel": "MechTech stuff",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "drtOH6RtsZg",
+   "title": "Gas cutting में Oxygen के साथ LPG और Acetylene  में कौन सा Gas बेहतर है ? Gas welding , Gas cutting",
+   "channel": "Study Job & Analysis",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "4zP23rXxss8",
+   "title": "Physical Inspection of Gas Cutting Set in Hindi",
+   "channel": "HSE INFORMATION",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "NB2u07nJGHQ",
+   "title": "Gas Welding in hindi || Oxy Acetylene welding in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "VoZ89CHu-aU",
+   "title": "How to use brazing torch how to use oxy acetylene torch for brazing  set nosle how change Learn Now",
+   "channel": "ASR Service center",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "6C0xNKYIJF4",
+   "title": "How to use gas brazing welding set gas pressure setting learn in Hindi open this video",
+   "channel": "ASR Service center",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "TbaYc82fnoE",
+   "title": "GAS WELDING Set Up work || गैस वेल्डिंग करने से पहले ये करना है जरूर || स्टेप बाई स्टेप पूरा देखो ||",
+   "channel": "TECHNICAL SG",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "mZhDVWZ_EQQ",
+   "title": "गैस से लोहे को कैसे काटते है/OXY FUEL CUTTING /OXYGEN ACETYLENE CUTTING/CUTTING TORCH & NOZZLE",
+   "channel": "Class Room DaDa",
+   "duration_sec": 444,
+   "made_for_kids": false
+  }
+ ]
+}

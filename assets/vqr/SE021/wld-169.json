@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-169",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5qCJ_7YWj94",
+   "title": "Welding Symbols | Position of Welding | Welding Symbols According to Reference Line",
+   "channel": "Make It Easy Skills-Best Platform (ITI)",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "ePDDhgHxP3A",
+   "title": "fyaler bevel Groove PRACTICAL WELDING DRAWING AND SYMBOLS AND ARROW SIDE OTHER SIDE BOTH SIDES",
+   "channel": "Welding smart class ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "m47B3YQRSWE",
+   "title": "PART-II ,AWS WELDING SYMBOL EXPLAINED (HINDI LANGUAGE)",
+   "channel": "ENGINEERING SPIRIT",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "FbWo3QRJepI",
+   "title": "Welding Symbol in Hindi ( वेल्डिंग सिंबल हिंदी में)",
+   "channel": "Welding Inspection",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "SnTj3A445y4",
+   "title": "j grove welding symbol क्या है drawing में अगर आप वेल्डिंग ड्राइंग सिख लो कही फ़ैल नहीं हो सकते",
+   "channel": "Welding smart class ",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "jLU_lKlM9zQ",
+   "title": "WELDING SYMBOLS SQUARE AND ARROW AND OTHER SIDE WELDING ARROW देख कर क्या आपको पत्ता है ARROW का",
+   "channel": "Welding smart class ",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y4CkbvxE1dU",
+   "title": "WELDING V GROOVE और उसके symbol  क्या होता DRAWING में ARROW का क्या मतलब SECRET METHOD",
+   "channel": "Welding smart class ",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "FXFD3loCN4Q",
+   "title": "PART-I, WELDING SYMBOL & DIFFERENCE BETWEEN AWS AND ISO WELDING SYMBOLS (HINDI LANGUAGE)",
+   "channel": "ENGINEERING SPIRIT",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "T_e1tLyflSM",
+   "title": "SINGLE BEVEL GROOVE SECRET TIPS वेल्डिंग ड्राइंग कैसे समझे कैसे पड़े सिम्बल्स का क्या मतलब",
+   "channel": "Welding smart class ",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "nlF9h_SsCD8",
+   "title": "Welding Symbols in Hindi | Basic Weld Symbols",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 553,
+   "made_for_kids": false
+  }
+ ]
+}

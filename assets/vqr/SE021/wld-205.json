@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-205",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qN4vBORQQQ8",
+   "title": "Soldering, Brazing और Welding में क्या अंतर है? | Metal Joining Techniques Explained ",
+   "channel": "ITI tricky",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "uwPFDX5AW_M",
+   "title": "Difference between Soldering and Brazing Process || Soldering vs Brazing",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "alQuoOySkEI",
+   "title": "Soldering Brazing and Welding Difference || Difference between soldering brazing and welding",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 599,
+   "made_for_kids": false
+  },
+  {
+   "id": "LxzdzTzt1Pw",
+   "title": "7) SOLDERING || BRAZING || SOLDERING VS BRAZING || HINDI",
+   "channel": "Defence and SSC Exam",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "oXR66E-x0Ro",
+   "title": "brazing VS soldering I difference between brazing and soldering in Hindi ( हिंदी)",
+   "channel": "RK TECHNICAL CLASSES",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "6SyZ7El0GMQ",
+   "title": "[HINDI] SOLDERING & BRAZING | DIFFERENCE BETWEEN SOLDERING & BRAZING |ALL ESSENTIAL DETAILS",
+   "channel": "Let's Crack GATE & ESE - ME",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "g7A6HNVj7cY",
+   "title": "soldering brazing difference | difference between soldering and brazing in hindi | soldering | weld",
+   "channel": "Easy Concept Education",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "b-GMwB1DF9o",
+   "title": "Soldering vs Brazing 🔥 पूरा अंतर समझें | Working, Tools, Types & Uses | ITI Welder",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "g0sW9GlILxk",
+   "title": "Soldering and Brazing | सोल्डरिंग और ब्रेजिंग | Soldering MCQ in Hindi | #uppcl_tg2 #drdo_mcq",
+   "channel": "S.K TECHENICIAL CLASSES ",
+   "duration_sec": 541,
+   "made_for_kids": false
+  },
+  {
+   "id": "0oExGWO_8TE",
+   "title": "Brazing Vs Soldering | Difference between Brazing & Soldering explained with example (हिंदी)",
+   "channel": "Technical HUB India",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

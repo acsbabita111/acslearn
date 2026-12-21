@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-172",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0EOi3-qg3ds",
+   "title": "Staggered Intermittent Fillet Weld Layout",
+   "channel": "Brian Barnes",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6zYMFODdyI",
+   "title": "Chain Intermittent Fillet Weld Layout",
+   "channel": "Brian Barnes",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "y6i-jTnY_ws",
+   "title": "2nd Video On Advance Welding Symbols",
+   "channel": "Er. Raushan",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dr7oHOQXc34",
+   "title": "INTERMITTENT WELD KYA HOTA HAI? INTERMITTENT WELD के लिए SPACING कितनी होनी चाहिए ?",
+   "channel": "Make It Easy: Best Platform for Mechanical",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "KbCxMjX6-5U",
+   "title": "Fillet Weld symbols",
+   "channel": "IMAT ",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "0qDSFPzxWXM",
+   "title": "Dimension of the fillet weld :Weld Joints and Welding symbols: Part 5",
+   "channel": "Welding Inspection",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "FbWo3QRJepI",
+   "title": "Welding Symbol in Hindi ( वेल्डिंग सिंबल हिंदी में)",
+   "channel": "Welding Inspection",
+   "duration_sec": 554,
+   "made_for_kids": false
+  }
+ ]
+}

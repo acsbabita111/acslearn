@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-185",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "L_P_aOoy3_8",
+   "title": "Welding Root Gap || Welding Penetration in Hindi || Technical shadab sir",
+   "channel": "Technical shadab sir",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "395iFC3ObFw",
+   "title": "Weld Joint Preparations | What is root gap,root face and groove angle| Top most important |",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Q6q7nxV59A",
+   "title": "The Complete Guide to Fit-Up Inspection | Root Gap, Hi-Low, and More",
+   "channel": "Ravi Refinery Academy ",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "VYLZPPA6xvg",
+   "title": "welding terms and definitions, what is Root gap and Root Face||",
+   "channel": "Weld Tech ",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "U0GDjQLukOI",
+   "title": "Root Gap and Root Face में क्या अंतर है? हर Welder और QA/QC Engineer को पता होना चाहिए!",
+   "channel": "NDT Mechanical Tech",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "ClKDBQGbRSs",
+   "title": "Pipeline Welding Process in Hindi | Bevel Preparation, Fit-up, Root Pass & Welding Inspection.",
+   "channel": "Oil & Gas Technical Hindi with Dinesh",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "93pr0fzP1wA",
+   "title": "welding terminology for welding Inspector| Types of Welding and Types of weld joints @wwndtis",
+   "channel": "World Wide NDT Institute",
+   "duration_sec": 413,
+   "made_for_kids": false
+  }
+ ]
+}

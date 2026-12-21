@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-146",
+ "language": "hi",
+ "checked_on": "2026-12-22",
+ "expires_on": "2027-01-21",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LP1n9vrzYas",
+   "title": "welding visual क्या होता है और आप इसको किस तरह तड़ा से कर पाएंगे",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "WdW9WgReaYs",
+   "title": "Weld visual inspection or checking in welded piping joints in हिंदी|@vickeypaswan-980 ",
+   "channel": "Technical Sanjay Refinery",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "BlAN5RuVYfg",
+   "title": "[Hindi] Visual inspection requirements",
+   "channel": "Welding and NDT",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "paz7Ujwnds0",
+   "title": "Weld Visual Inspection Kaise Karte Hain? 🛠️ | Har Defect Pehchanne ka Tarika (Practical Guide)",
+   "channel": "Aurohindustani ",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "9sEOfbHK-7g",
+   "title": "Weld visual inspection in welded piping joints explain in हिंदी|@vickeypaswan-980 ",
+   "channel": "Technical Sanjay Refinery",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "h05aTHUxhKg",
+   "title": "VT Level 2 Quiz 9: Discontinuities Two: Welds and Weld Inspection | 10 Questions (English + Hindi)",
+   "channel": "Welding NDT GURU",
+   "duration_sec": 549,
+   "made_for_kids": false
+  }
+ ]
+}
