@@ -1,5 +1,26 @@
 /* ============================================================
-   /assets/apt-session.js : v2.29 (18-Dec-2026, website v1.18, server zip v1.16, ChatGPT ऑडिट 18-Dec v4 का S14):
+   /assets/apt-session.js : v2.31 (22-Dec-2026, Founder 22-Dec 05:02: "सभी होल को एक साथ बंद करो"; 04:35: "रिपोर्ट में सेक्टर का नाम नहीं;
+   5 उद्यम, और हर उद्यम किस सेक्टर से है"):
+     1. उद्यम अब server गिनता है (server zip v1.17: aptFinish और aptGate.last के जवाब में "udy": [{n, m, s}])। जवाब में "udy" हो, तो
+        नतीजे, रिपोर्ट और "पिछला नतीजा" कार्ड में वही उद्यम (किसी भी फ़ोन पर), और रिपोर्ट का पाठ नए रूप में: सिर्फ़ उद्यम
+        ("1) नाम (सेक्टर: …)"), सेक्टर के अंकों की सूची नहीं। जवाब में "udy" न हो (पुराना server, या zip v1.16 के समय पूरी हुई परीक्षा),
+        तो पहले जैसा (v2.30): उद्यम फ़ोन के गिने, और पाठ में सेक्टर के अंक भी (पुराना server उन्हीं से जाँचता है)।
+     2. नतीजे के पन्ने से "सभी 24 सेक्टर के स्कोर" की सूची और "अनजान क्षेत्र" की पंक्ति हटी: नतीजे में अब सिर्फ़ उद्यम, हर एक के नीचे
+        उसका सेक्टर। "पिछला नतीजा" और "पिछला हिसाब" कार्ड: उद्यम हों, तो सिर्फ़ उद्यम (सेक्टर के अंक नहीं)।
+     3. "यह नतीजा (5 सेक्टर और अंक) आपके खाते में दर्ज है" -> "(उद्यमों के नाम)"।
+   v2.30 (22-Dec-2026, Founder 22-Dec 04:14: "टेस्ट रिपोर्ट 5 सेक्टर का नाम नहीं, 5 उद्यम का नाम बताए:
+   पहले उद्यम का नाम, और साथ में यह सूचना कि यह उद्यम किस सेक्टर में आता है"; 20-Dec का नया कोर्स-फ़ॉर्मेट नियम, चरण 1):
+   1. नतीजे के पन्ने पर सबसे ऊपर "आपके लिए उद्यम" (रुचि के घटते क्रम में, अधिकतम 5); हर उद्यम के नीचे "सेक्टर: (नाम)"।
+      "सबसे मज़बूत 5 सेक्टर" वाला डिब्बा नतीजे के पन्ने से हटा; सभी 24 सेक्टरों के अंक की सूची उद्यमों के नीचे पहले जैसी है।
+   2. उद्यमों का क्रम अब सिर्फ़ रुचि के अंक से (पहले: जिस उद्यम का कोर्स बना है, वह ऊपर चला जाता था)। कोर्स बना हो तो उसका बटन पहले जैसा।
+   3. सेव होने वाली रिपोर्ट का पाठ: पहले उद्यम ("1) नाम (सेक्टर: …)"), फिर सेक्टर के अंक। सेक्टर-पंक्तियाँ ("1. नाम: अंक") रहती हैं,
+      क्योंकि server (zip v1.16, reportTopCheck) रिपोर्ट सेव करते समय इन्हीं को अपने गिने 5 सेक्टरों से मिलाता है। उद्यम-पंक्ति में
+      अंक के बाद ")" है और पंक्ति ")" पर ख़त्म होती है, इसलिए server उसे सेक्टर-पंक्ति नहीं समझता। server का कोई बदलाव नहीं।
+   4. "आपका पिछला नतीजा" कार्ड: इसी फ़ोन की परीक्षा हो तो पहले उद्यम (सेक्टर के साथ), फिर server के गिने सेक्टर। दूसरे फ़ोन पर
+      पहले जैसा (सिर्फ़ सेक्टर: server अभी उद्यम नहीं रखता; उसके लिए server zip चाहिए)।
+   5. इस फ़ोन में रखे नतीजे (prev.udy) में हर उद्यम का सेक्टर-अंक "m" भी।
+   नया वाक्य 1 ("सेक्टर: "); 2 वाक्य हटे ("आपके लिए कोर्स (घटते क्रम)", "सुझाए कोर्स:")। गिनती, अंक, server से बातचीत, भुगतान: सब पहले जैसे।
+   पहले: v2.29 (18-Dec-2026, website v1.18, server zip v1.16, ChatGPT ऑडिट 18-Dec v4 का S14):
    साझा फ़ोन की निजता। इस फ़ोन में रखा परीक्षा-सत्र (चलती परीक्षा, जवाब, जन्म-साल) और पिछला नतीजा अब उसी खाते का है जिसने
    वह परीक्षा दी: हर खाते का अपना डिब्बा 'acs_apt_sess_v1:' + uid (अंदर भी uid लिखा), प्रश्न 'acs_apt_qs_v1:' + uid।
    खाता apt-pay.js v2.17 बताता है (aptGate के जवाब में uid)। दूसरे खाते को उस डिब्बे का कुछ नहीं दिखता: न "पिछला हिसाब",
@@ -250,7 +271,7 @@
           var cl = function (t) { return String(t == null ? '' : t).replace(/[<>]/g, ''); };
           var hc = document.createElement('div'); hc.id = 'apt-hisab'; hc.className = 'apt-card';
           var hh = L('<p class="apt-q">📊 पिछला हिसाब (') + new Date(P.at).toLocaleDateString(DLOC) + ')</p>';
-          if (P.sec && P.sec.length) {
+          if (P.sec && P.sec.length && !(P.udy && P.udy.length)) {   /* (v2.31) उद्यम हों, तो सेक्टर के अंक नहीं */
             hh += L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts" style="text-align:left">';
             P.sec.forEach(function (x, i) { hh += '<div class="apt-row">' + (i + 1) + '. ' + cl(x.nm) + ' <span class="apt-chip">' + cl(x.sc) + '</span></div>'; });
             hh += '</div>';
@@ -259,8 +280,10 @@
             hh += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">');
             P.udy.forEach(function (u, i) {
               var c = String(u.c || ''); if (c.charAt(0) !== '/') c = '';
-              hh += '<div class="apt-row">' + (i + 1) + '. ' +
-                (c ? '<a href="' + c + '" style="color:inherit;text-decoration:underline">' + cl(u.nm) + '</a>' : cl(u.nm)) + '</div>';
+              var um = Number(u.m), usn = (um >= 1 && um <= 24 && MG[um]) ? ((MG[um].e ? MG[um].e + ' ' : '') + MGN(um, MG[um].n)) : '';   /* (v2.31) इंजन शुरू होने से पहले का कार्ड: mgName यहाँ नहीं पहुँचता */
+              hh += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' +
+                (c ? '<a href="' + c + '" style="color:inherit;text-decoration:underline">' + cl(u.nm) + '</a>' : cl(u.nm)) + '</span>' +
+                (usn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + cl(usn) + '</span>' : '') + '</div>';
             });
             hh += '</div>';
           }
@@ -522,7 +545,7 @@
     }
     html += '</div>';
     box.innerHTML = (LAST ? LAST.html : '') + html;
-    if (LAST) wireReportSave(LAST.mgR, LAST.picks, { sid: LAST.sid, fin: 'done' });   /* रिपोर्ट के अंक = server के अंक */
+    if (LAST) { wireReportSave(LAST.mgR, LAST.picks, LAST.udyS ? { sid: LAST.sid, fin: 'done', udyS: LAST.udyS } : { sid: LAST.sid, fin: 'done' }, LAST.ready); if (LAST.fill) LAST.fill(); }   /* रिपोर्ट = server का नतीजा; (v2.31) उद्यम भी */
     var g = document.getElementById('apt-go');
     if (g) g.onclick = function () {
       var y = Number(document.getElementById('apt-yob').value);
@@ -889,15 +912,25 @@
   }
   /* (v2.26) server का जवाब: C.fin = 'done' (रिपोर्ट सेव हो सकती है) | 'no' (परीक्षा पूरी नहीं मानी गई) | 'err' (जवाब नहीं मिला) */
   var FIN_WAIT = [];
-  function finSet(sid, st) {
+  /* (v2.31) server के गिने उद्यम: [{n, m, s}] (n उद्यम का नंबर, m सेक्टर 1 से 24, s औसत अंक)। ग़लत रूप की पंक्ति छोड़ दी जाती है। */
+  function udyClean(a) {
+    if (!Array.isArray(a)) return null;
+    var out = [];
+    a.slice(0, 5).forEach(function (u) {
+      var n = u && Number(u.n), m = u && Number(u.m);
+      if (n >= 1 && n === Math.floor(n) && m >= 1 && m <= 24 && m === Math.floor(m)) out.push({ n: n, m: m, s: Number(u.s) || 0 });
+    });
+    return out.length === Math.min(5, a.length) ? out : null;   /* एक भी ग़लत पंक्ति = server की सूची नहीं मानी जाती (पुराना रूप) */
+  }
+  function finSet(sid, st, r) {
     var C = S.cur;
-    if (C && C.sid === sid) { C.fin = st; save(S); }
+    if (C && C.sid === sid) { C.fin = st; var us = st === 'done' && r ? udyClean(r.udy) : null; if (us) C.udyS = us; save(S); }
     var w = FIN_WAIT; FIN_WAIT = []; w.forEach(function (f) { try { f(); } catch (e) {} });
   }
   function tellFinish(sid, tries, ans) {
     if (!sid || !PAYAPI().finish) return;
     PAYAPI().finish({ sid: sid, ans: ans }, function (err, r) {
-      if (!err) { finSet(sid, r && r.done === true ? 'done' : 'no'); return; }
+      if (!err) { finSet(sid, r && r.done === true ? 'done' : 'no', r); return; }   /* (v2.31) r.udy: server के गिने उद्यम */
       if (tries >= 3) { finSet(sid, 'err'); return; }
       if (err.code === 'early') { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, Math.min(60, (err.waitSec || 10)) * 1000 + 500); return; }
       if (!err.code) { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, 15000); return; }
@@ -908,14 +941,24 @@
   /* सेक्टर का स्कोर 0 से 100: औसत अंक (−5 से +5) को 100 के पैमाने पर रखा जाता है */
   function secScore(x) { return Math.max(0, Math.min(100, Math.round((x.avg + 5) * 10))); }
 
+  /* (v2.30) उद्यम का सेक्टर: उद्यम-सूची (/assets/udyam_data.js) के "mg" से, नाम इसी भाषा में (mgName)। सेक्टर न मिले = ख़ाली। */
+  function udySec(u) { var m = u ? Number(u.mg) : 0; return (m >= 1 && m <= 24 && MG[m]) ? mgName(m) : ''; }
+  /* (v2.30) शीर्षक "🏭 आपके लिए उद्यम:" का सादा पाठ (रिपोर्ट के लिए): उसी वाक्य से, जो पन्ने पर लिखा जाता है (हर भाषा में वही) */
+  function udyHead() { return L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">').replace(/<[^>]+>/g, '').replace(/^\s+|\s+$/g, ''); }
+  /* (v2.30) रिपोर्ट का पाठ: पहले उद्यम (हर एक के साथ उसका सेक्टर), फिर सेक्टर के अंक।
+     उद्यम-पंक्ति "1) नाम (सेक्टर: …)" है: अंक के बाद ")" और अंत में ")"। server की जाँच (index.js parseTopI: "1. नाम: अंक" वाली
+     पहली सूची) इसलिए सिर्फ़ नीचे की सेक्टर-पंक्तियाँ पढ़ती है; वे पहले जैसी हैं। */
   function buildReportText(mgR, picks, C) {
-    var lines = [];
+    var lines = [], nw = !!(C && Array.isArray(C.udyS));   /* (v2.31) nw: इस परीक्षा के उद्यम server ने गिने हैं = नया रूप */
     lines.push(L('ACS अभिरुचि-टेस्ट रिपोर्ट — ') + new Date().toLocaleDateString(DLOC));
-    lines.push(L('सबसे मज़बूत सेक्टर (स्कोर 100 में से):'));
-    mgR.slice(0, 5).forEach(function (x, i) { lines.push((i + 1) + '. ' + mgName(x.k) + ': ' + secScore(x)); });
     if (picks && picks.length) {
-      lines.push(L('सुझाए कोर्स:'));
-      picks.forEach(function (p, i) { lines.push((i + 1) + '. ' + UN(p.u.name, p.u.n)); });
+      lines.push(udyHead());
+      picks.forEach(function (p, i) { var sn = udySec(p.u); lines.push((i + 1) + ') ' + UN(p.u.name, p.u.n) + (sn ? ' (' + L('सेक्टर: ') + sn + ')' : '')); });
+    }
+    /* (v2.31) नया रूप: सेक्टर के अंकों की सूची नहीं (server zip v1.17 उद्यमों से जाँचता है)। पुराना रूप: पहले जैसी सूची */
+    if (!nw) {
+      lines.push(L('सबसे मज़बूत सेक्टर (स्कोर 100 में से):'));
+      mgR.slice(0, 5).forEach(function (x, i) { lines.push((i + 1) + '. ' + mgName(x.k) + ': ' + secScore(x)); });
     }
     lines.push(L('(यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।)'));
     return lines.join('\n');
@@ -923,13 +966,13 @@
   /* (v2.18, 17-Dec-2026, server zip v1.5, ChatGPT ऑडिट) हर नतीजा-पन्ने (रिपोर्ट) का अपना क्रमांक। बीच में दूसरी रिपोर्ट खुल जाए,
      तो पुरानी रिपोर्ट का देर से आया जवाब (सेव या नंबर) नए पन्ने पर कुछ नहीं लिखता: छोड़ दिया जाता है। */
   var REP_GEN = 0;
-  function wireReportSave(mgR, picks, C) {
+  function wireReportSave(mgR, picks, C, ready) {
     var btn = document.getElementById('apt-report-save-btn');
     var msg = document.getElementById('apt-report-msg');
     if (!btn) return;
     var my = ++REP_GEN;
     printClear();   /* (v2.21) दूसरी रिपोर्ट खुली: पिछली रिपोर्ट का छपाई-हिस्सा हटे */
-    var reportText = buildReportText(mgR, picks, C);
+    /* (v2.31) पाठ सेव करते समय बनता है (server का जवाब तब तक आ चुका होता है); ready(): उद्यमों की सूची तैयार हो तो true */
     /* (v2.24) "पुरानी रसीद" वाले संदेश के नीचे का अलग बटन: हामी (उसी पुराने order का नंबर, उसी खाते की) सिर्फ़ इसी रिपोर्ट-पन्ने में */
     var legacyPick = null;
     var lgBox = function (h) { var lb = document.getElementById('apt-report-legacy'); if (lb) lb.innerHTML = h || ''; };
@@ -956,6 +999,8 @@
       go(null);
     };
     function go(opt) {
+      if (ready && !ready()) { if (msg) msg.textContent = L('⏳ रुकिए…'); return; }
+      var reportText = buildReportText(mgR, picks, C);
       btn.disabled = true;
       if (msg) msg.textContent = L('भुगतान तैयार किया जा रहा है…');
       window.ACS_APT_PAY.saveReport(reportText, function (err, info) {
@@ -1029,7 +1074,9 @@
         var till = dd[2] + '.' + dd[1] + '.' + dd[0];
         /* (v2.19) जाँच की अवधि पूरी हो चुकी हो, तो साफ़ वही लिखा जाता है ("सलाह" पैनल जैसा), "मान्य" नहीं */
         var line = L('रिपोर्ट नंबर: ') + d.reportNo + (d.status === 'valid' ? L(' · online जाँच: acslearn.com/verify · मान्य: ') : L(' · online जाँच: acslearn.com/verify · जाँच की अवधि पूरी हुई: ')) + till;
-        var el = document.createElement('p'); el.id = 'apt-report-no'; el.style.cssText = 'font-size:17px;font-weight:700;margin:10px 0 0';
+        /* (v2.30) नंबर की पंक्ति बटनों के नीचे अपनी पूरी पंक्ति में: छोटे फ़ोन पर यह दाईं ओर कट जाती थी */
+        wrap.style.flexWrap = 'wrap';
+        var el = document.createElement('p'); el.id = 'apt-report-no'; el.style.cssText = 'font-size:17px;font-weight:700;margin:10px 0 0;flex:1 1 100%;min-width:0;overflow-wrap:anywhere;text-align:center';
         el.textContent = line; wrap.appendChild(el);
         full = savedText + '\n' + line;
         if (wa) wa.href = 'https://wa.me/?text=' + encodeURIComponent(full);
@@ -1082,62 +1129,65 @@
       var SEC = (window.ALL_SECTORS || (typeof ALL_SECTORS !== 'undefined' ? ALL_SECTORS : []));
       try { if (window.ACS_SUCHI && window.ACS_SUCHI.lagao) window.ACS_SUCHI.lagao(SEC); } catch (eS) {}
       var byN = {}; SEC.forEach(function (u) { byN[u.n] = u; });
-      var picks = udyR.slice(0, 12).map(function (x) { return { u: byN[x.k], score: x.avg }; }).filter(function (p) { return p.u; });
-      picks.sort(function (a, b) { return (b.u.course ? 1 : 0) - (a.u.course ? 1 : 0) || b.score - a.score; });
+      /* (v2.30) क्रम सिर्फ़ रुचि के अंक से (udyR पहले से घटते क्रम में है); कोर्स बना हो या न बना हो, जगह नहीं बदलती */
+      var picks = udyR.slice(0, 12).map(function (x) { return { u: byN[x.k], score: x.avg }; }).filter(function (p) { return p.u; }).slice(0, 5);
       var top5 = mgR.slice(0, 5);
-      /* पिछला रुझान सिर्फ़ इसी फ़ोन में रखा जाता है (server पर कुछ नहीं जाता) */
-      S.prev = { at: Date.now(), sid: C.sid || '',   /* (v2.27) server के "पिछले नतीजे" से मिलाने के लिए */
-        sec: top5.map(function (x) { return { nm: mgName(x.k), sc: secScore(x) }; }),
-        mg: mgR.slice(0, 4).map(function (x) { return mgName(x.k); }),
-        udy: picks.slice(0, 8).map(function (p) {
-          return { n: p.u.n, nm: UN(p.u.name, p.u.n), c: p.u.course || '', s: Math.round((p.score || 0) * 10) / 10 }; }) };
-      save(S);
-      picks = picks.slice(0, 5);
+      /* (v2.31) server के गिने उद्यम (C.udyS) आ चुके हों, तो वही: नाम और कोर्स की कड़ी उद्यम-सूची से, सेक्टर server का */
+      function srvPicks() {
+        if (!Array.isArray(C.udyS)) return null;
+        return C.udyS.map(function (u) { var m0 = byN[u.n] || { n: u.n, name: '#' + u.n }; return { u: { n: u.n, name: m0.name, mg: u.m, course: m0.course || '' }, score: u.s }; });
+      }
+      /* पिछला रुझान इसी फ़ोन में भी रखा जाता है ("पिछला हिसाब" और डैशबोर्ड के कार्ड इसे पढ़ते हैं) */
+      function keepPrev() {
+        S.prev = { at: Date.now(), sid: C.sid || '',   /* (v2.27) server के "पिछले नतीजे" से मिलाने के लिए */
+          sec: top5.map(function (x) { return { nm: mgName(x.k), sc: secScore(x) }; }),
+          mg: mgR.slice(0, 4).map(function (x) { return mgName(x.k); }),
+          udy: picks.slice(0, 5).map(function (p) {
+            return { n: p.u.n, nm: UN(p.u.name, p.u.n), c: p.u.course || '', s: Math.round((p.score || 0) * 10) / 10, m: Number(p.u.mg) || 0 }; }) };   /* (v2.30) m: सेक्टर */
+        save(S);
+      }
+      function udyRows() {
+        var r = '';
+        if (!picks.length) r += L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
+        picks.forEach(function (p, i) {
+          var nm = UN(p.u.name, p.u.n), sn = udySec(p.u);
+          var nmHtml = p.u.course ? ('<a href="' + p.u.course + '" style="color:inherit;text-decoration:underline">' + esc(nm) + '</a>') : esc(nm);
+          r += '<div class="apt-row apt-course apt-udy"><span class="nm">' + (i + 1) + '. ' + (i === 0 ? '<b>' + nmHtml + '</b>' : nmHtml) + '</span> ';
+          if (p.u.course) r += '<a class="apt-btn apt-mini" href="' + p.u.course + L('">📚 पढ़ें — कोर्स उपलब्ध ✅</a>');
+          else r += L('<span class="apt-hint">पाठ जल्द जुड़ेंगे</span> <a class="apt-btn2 apt-mini" href="https://wa.me/919431210092?text=') +
+            encodeURIComponent(L('मुझे यह कोर्स चाहिए: ') + nm + L(' (उद्यम ') + p.u.n + ')') + L('">📲 यह कोर्स माँगें</a>');
+          if (sn) r += '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>';
+          r += '</div>';
+        });
+        return r;
+      }
+      /* server की सूची एक बार लगती है: जवाब नतीजे के बाद आए, तो पंक्तियाँ उसी से दोबारा बनती हैं। रिपोर्ट सेव करने से ठीक पहले भी (ready) */
+      var srvOn = false;
+      function applySrv() {
+        if (srvOn || !S.cur || S.cur.sid !== C.sid) return true;
+        var sp = srvPicks(); if (!sp) return true;
+        srvOn = true; picks.length = 0; sp.forEach(function (x) { picks.push(x); });
+        keepPrev();
+        var bx = document.getElementById('apt-udy-rows'); if (bx) bx.innerHTML = udyRows();
+        return true;
+      }
+      var sp0 = srvPicks(); if (sp0) { srvOn = true; picks = sp0; }
+      keepPrev();
       var h = '';
       if (byClock) h += L('<div class="apt-note">⏱ समय पूरा हो गया। जितने जवाब मिले, उन्हीं से नतीजा बना।</div>');
       h += '<p class="apt-q">' + (C.band === 1 ? L('🌟 यह दुनिया तुम्हें बुला रही है!') : L('🏆 आपकी रुचि की दिशा')) + '</p>';
       if (!picks.length && !mgR.length) {
         h += L('<p>जवाब बहुत कम मिले — नतीजा नहीं बन पाया। नया प्रयास कीजिए।</p>');
       } else {
-        if (top5.length) {
-          h += L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts">';
-          top5.forEach(function (x, i) {
-            h += '<div class="apt-row apt-course"><span class="nm">' + (i + 1) + '. ' + (i === 0 ? '<b>' + mgName(x.k) + '</b>' : mgName(x.k)) +
-              '</span> <span class="apt-chip">' + secScore(x) + '</span></div>';
-          });
-          h += '</div>';
-          /* v2.3: करियर-पेज का वादा है कि पूरे 24 सेक्टरों के अंक घटते क्रम में मिलते हैं; इसलिए ऊपर के 5 के नीचे पूरी सूची भी */
-          h += L('<p class="apt-q" style="font-size:19px">📊 सभी 24 सेक्टर के स्कोर (घटते क्रम में):</p>') + '<div class="apt-opts" id="apt-all24" style="text-align:left">';
-          var gotMg = {}, ROW24 = 'display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 2px;border-bottom:1px solid #E3E7EE';
-          mgR.forEach(function (x) {
-            if (!(x.k >= 1 && x.k <= 24)) return;
-            gotMg[x.k] = 1;
-            h += '<div class="apt-row" style="' + ROW24 + '"><span class="nm">' + mgName(x.k) + '</span> <span class="apt-chip">' + secScore(x) + '</span></div>';
-          });
-          for (var mm = 1; mm <= 24; mm++) {
-            if (!gotMg[mm]) h += '<div class="apt-row" style="' + ROW24 + '"><span class="nm">' + mgName(mm) + '</span> <span class="apt-hint">' + L('इसका प्रश्न नहीं आया') + '</span></div>';
-          }
-          h += '</div>';
-        }
-        h += L('<p class="apt-q" style="font-size:19px">📚 आपके लिए कोर्स (घटते क्रम):</p>');
-        if (!picks.length) h += L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
-        h += '<div class="apt-opts">';
-        picks.forEach(function (p, i) {
-          var nm = UN(p.u.name, p.u.n);
-          var nmHtml = p.u.course ? ('<a href="' + p.u.course + '" style="color:inherit;text-decoration:underline">' + esc(nm) + '</a>') : esc(nm);
-          h += '<div class="apt-row apt-course"><span class="nm">' + (i + 1) + '. ' + nmHtml + '</span> ';
-          if (p.u.course) h += '<a class="apt-btn apt-mini" href="' + p.u.course + L('">📚 पढ़ें — कोर्स उपलब्ध ✅</a>');
-          else h += L('<span class="apt-hint">पाठ जल्द जुड़ेंगे</span> <a class="apt-btn2 apt-mini" href="https://wa.me/919431210092?text=') +
-            encodeURIComponent(L('मुझे यह कोर्स चाहिए: ') + nm + L(' (उद्यम ') + p.u.n + ')') + L('">📲 यह कोर्स माँगें</a>');
-          h += '</div>';
-        });
+        /* (v2.30) सबसे ऊपर उद्यम: पहले उद्यम का नाम, उसके नीचे उसका सेक्टर। (v2.31) पंक्तियों का डिब्बा (apt-udy-rows) दो खानों वाली
+           जाली .apt-opts का बच्चा है: grid-column:1/-1 से वह पूरी चौड़ाई लेता है (वरना पंक्तियाँ आधी चौड़ाई में सिमट जातीं) */
+        h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-udy-rows" style="grid-column:1/-1">' + udyRows() + '</div>';
         h += L('</div><p>इनमें से किसी 1 से शुरुआत कीजिए — बाक़ी बाद में।</p>');
-        var unMg = Object.keys(T.un);
-        if (unMg.length) h += L('<div class="apt-note">🔍 अनजान क्षेत्र: ') + unMg.slice(0, 6).map(function (m) { return mgName(Number(m)); }).join(' · ') + L(' — इन्हें जानना भी एक राह है।</div>');
+        /* (v2.31, Founder 22-Dec: "रिपोर्ट में सेक्टर का नाम नहीं") यहाँ पहले सभी 24 सेक्टरों के अंक और "अनजान क्षेत्र" की पंक्ति थी: दोनों हटीं */
       }
       h += L('<div class="apt-note">📝 यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।</div>') +
         (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :   /* (v2.25) */
-        L('<div class="apt-note">📱 यह नतीजा (5 सेक्टर और अंक) आपके खाते में दर्ज है, और 30 दिन तक दूसरे फ़ोन पर भी दिखता है। Print, WhatsApp और जाँच-नंबर वाली रिपोर्ट ₹125 देकर सेव करने पर ही बनती है।</div>') +
+        L('<div class="apt-note">📱 यह नतीजा (उद्यमों के नाम) आपके खाते में दर्ज है, और 30 दिन तक दूसरे फ़ोन पर भी दिखता है। Print, WhatsApp और जाँच-नंबर वाली रिपोर्ट ₹125 देकर सेव करने पर ही बनती है।</div>') +
         L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
       L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
         L('<div class="apt-note">🏅 यह रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी है। बैज न हो, तो ₹125 का भुगतान नहीं खुलता।</div>')) +   /* (v2.15, ChatGPT ऑडिट W01) शर्त भुगतान-बटन के ठीक ऊपर */
@@ -1148,7 +1198,8 @@
         L('<div class="apt-nav"><button class="apt-btn green" id="apt-again">🆕 नया प्रयास (ताज़ा प्रश्न)</button></div>');
       box.innerHTML = '<div class="apt-card">' + h + '</div>';
       document.getElementById('apt-again').onclick = function () { S.cur = null; save(S); regate(); };
-      wireReportSave(mgR, picks, C);
+      wireReportSave(mgR, picks, C, applySrv);
+      if (C.fin === 'wait') FIN_WAIT.push(function () { applySrv(); });   /* (v2.31) server का जवाब आते ही उसकी सूची */
       toTop();
     }
   }
@@ -1163,18 +1214,49 @@
     var P = (S.prev && S.prev.sid === LS.sid) ? S.prev : null, dd = String(LS.finishDay || '').split('-');
     var h = '<div class="apt-card" id="apt-last">' + L('<p class="apt-q">📊 आपका पिछला नतीजा</p>') +
       L('<p class="apt-hint">यह नतीजा server पर आपके खाते में दर्ज है, इसलिए यह किसी भी फ़ोन पर दिखता है (पिछले 30 दिन का)। परीक्षा का दिन: ') +
-      (dd.length === 3 ? esc(dd[2] + '.' + dd[1] + '.' + dd[0]) : '') + '</p>' +
-      L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts" style="text-align:left">';
-    top.forEach(function (t, i) { h += '<div class="apt-row">' + (i + 1) + '. ' + esc(mgName(Number(t.k))) + ' <span class="apt-chip">' + esc(t.score) + '</span></div>'; });
-    h += '</div>';
-    var picks = [];
-    if (P && P.udy && P.udy.length) {
+      (dd.length === 3 ? esc(dd[2] + '.' + dd[1] + '.' + dd[0]) : '') + '</p>';
+    /* (v2.30) पहले उद्यम (हर एक के नीचे उसका सेक्टर), फिर server के गिने सेक्टर। उद्यम इसी फ़ोन की परीक्षा के हों, तभी (server उद्यम नहीं रखता) */
+    var picks = [], srvU = udyClean(LS.udy), ready = null, fill = null;
+    if (srvU) {
+      /* (v2.31) server के गिने उद्यम (किसी भी फ़ोन पर): नाम और कोर्स की कड़ी उद्यम-सूची से, जो अभी उतरती है। सेक्टर के अंक नहीं दिखते */
+      var loaded = false;
+      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-last-udy" style="grid-column:1/-1"><p>' + L('⏳ रुकिए…') + '</p></div></div>';
+      ready = function () { return loaded; };
+      fill = function () {
+        var go2 = function () { loadMany(['/assets/udyam_data.js'].concat(UDN_URL ? [UDN_URL] : []), done2); };
+        function done2() {
+          var SEC = (window.ALL_SECTORS || (typeof ALL_SECTORS !== 'undefined' ? ALL_SECTORS : [])), byN = {}, rows = '';
+          try { if (window.ACS_SUCHI && window.ACS_SUCHI.lagao) window.ACS_SUCHI.lagao(SEC); } catch (eS) {}
+          SEC.forEach(function (u) { byN[u.n] = u; });
+          picks.length = 0;
+          srvU.forEach(function (u, i) {
+            var m0 = byN[u.n] || { n: u.n, name: '#' + u.n }, nm = UN(m0.name, u.n), sn = udySec({ mg: u.m });
+            var c = String(m0.course || ''); if (c.charAt(0) !== '/') c = '';
+            rows += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(nm) + '</a>' : esc(nm)) + '</span>' +
+              (sn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>' : '') + '</div>';
+            picks.push({ u: { name: m0.name, n: u.n, mg: u.m } });
+          });
+          if (!srvU.length) rows = L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
+          var bx = document.getElementById('apt-last-udy'); if (bx) bx.innerHTML = rows;
+          loaded = true;
+        }
+        loadScript('/assets/suchi_index.js', go2, go2);
+      };
+    } else if (P && P.udy && P.udy.length) {
       h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">');
       P.udy.slice(0, 5).forEach(function (u, i) {
         var c = String(u.c || ''); if (c.charAt(0) !== '/') c = '';
-        h += '<div class="apt-row">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(u.nm) + '</a>' : esc(u.nm)) + '</div>';
-        picks.push({ u: { name: String(u.nm || ''), n: u.n } });
+        var sn = udySec({ mg: u.m });
+        h += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(u.nm) + '</a>' : esc(u.nm)) + '</span>' +
+          (sn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>' : '') + '</div>';
+        picks.push({ u: { name: String(u.nm || ''), n: u.n, mg: Number(u.m) || 0 } });
       });
+      h += '</div>';
+    }
+    /* (v2.31) सेक्टर के अंक सिर्फ़ पुरानी परीक्षा में (जिसके उद्यम server ने नहीं गिने): उसकी रिपोर्ट पुराने रूप की ही बनती है */
+    if (!srvU) {
+      h += L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts" style="text-align:left">';
+      top.forEach(function (t, i) { h += '<div class="apt-row">' + (i + 1) + '. ' + esc(mgName(Number(t.k))) + ' <span class="apt-chip">' + esc(t.score) + '</span></div>'; });
       h += '</div>';
     }
     h += (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :
@@ -1186,7 +1268,7 @@
       '<p id="apt-report-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
       '<div id="apt-report-legacy" class="apt-nav"></div></div>';
     /* secScore({avg}) = score: रिपोर्ट-पाठ के अंक हूबहू server के */
-    return { html: h, sid: LS.sid, picks: picks, mgR: top.map(function (t) { return { k: Number(t.k), avg: Number(t.score) / 10 - 5 }; }) };
+    return { html: h, sid: LS.sid, picks: picks, mgR: top.map(function (t) { return { k: Number(t.k), avg: Number(t.score) / 10 - 5 }; }), udyS: srvU, ready: ready, fill: fill };
   }
   /* ---- शुरुआत ---- */
   sync(GATE);

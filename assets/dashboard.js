@@ -1,5 +1,8 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.76.0 · 22-Dec-2026 (Founder 22-Dec 04:35 और 05:02: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम, और हर उद्यम किस सेक्टर से है;
+     सभी होल बंद"): "मेरे कोर्स" और "सलाह" पैनल के रिपोर्ट-कार्ड में ऊपर की सेक्टर-पट्टी हटी; हर उद्यम के नीचे उसका सेक्टर
+     (udySecLine: फ़ोन में रखे नतीजे का m); "सलाह" के कार्ड में भी 5 उद्यम (पहले 6)। कोई नया वाक्य नहीं ("सेक्टर" और 24 नाम पैक में पहले से)।
    v6.75.0 · 21-Dec-2026 (Founder 21-Dec 03:43: पुराने नाम की जगह हर जगह «उद्यम यात्रा»): नाम बदला, तर्क अछूता।
      पैनल के छह वाक्य generator (P_GAME) और 13 भाषा-पैक में बदले; इस फ़ाइल में सिर्फ़ टिप्पणियों का नाम और DASH_VER बदला।
    v6.74.0 · 21-Dec-2026 (Founder 21-Dec 01:54: "ऊपर वाले जगह पर मेरी भूमिका वाले बटन को सेट करो"): "मेरी भूमिका" का dropdown
@@ -361,7 +364,7 @@ function aptMine(){ const id=vu(auth.currentUser); if(!id) return {}; try{ const
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.75.0";
+const DASH_VER = "v6.76.0";
 /* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
 const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
 let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
@@ -563,6 +566,10 @@ document.addEventListener("acs-panel-lang", function(){ if(!panelOther()) return
 const MG_EN = {"कृषि":"Agriculture","खनन":"Mining","विनिर्माण":"Manufacturing","निर्माण":"Construction","वस्त्र":"Textiles","स्वास्थ्य":"Health","प्रौद्योगिकी":"Technology","परिवहन":"Transport",
   "व्यापार":"Trade","सेवाएं":"Services","शिक्षा":"Education","हस्तशिल्प":"Handicrafts","रसायन":"Chemicals","वैश्विक":"Global","भविष्य":"Future","विधिक":"Legal",
   "सरकार":"Government","डेटा":"Data","रोबोटिक्स":"Robotics","जलवायु":"Climate","धार्मिक":"Religious","खेल":"Sports","डिजिटल वित्त":"Digital Finance","सुरक्षा":"Security"};
+/* (v6.76.0, Founder 22-Dec-2026: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम, और हर उद्यम किस सेक्टर से है") उद्यम के नीचे उसका सेक्टर।
+   m = फ़ोन में रखे नतीजे में उद्यम का सेक्टर (1 से 24; apt-session v2.30 से)। नाम MG_EN के क्रम से (1 = कृषि ... 24 = सुरक्षा)। m न हो
+   (पुराना रखा नतीजा), तो पंक्ति नहीं बनती। */
+function udySecLine(m){ const n=Object.keys(MG_EN)[Number(m)-1]; return n ? '<div class="r2" style="flex-basis:100%;color:#1565C0;font-weight:700">'+TT('सेक्टर','Sector')+': '+TT(esc(n), MG_EN[n])+'</div>' : ''; }
 function mgEn(t){ t=String(t||""); const i=t.indexOf(" "), e=(i>0 && !/[\u0900-\u097F]/.test(t.slice(0,i)))?t.slice(0,i+1):"", n=e?t.slice(i+1):t;
   return Object.prototype.hasOwnProperty.call(MG_EN,n) ? e+MG_EN[n] : ""; }
 
@@ -3017,12 +3024,12 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     const ap=aptMine();
     const P=ap.prev;
     if(!P||!P.udy||!P.udy.length){ bx.innerHTML='<div class="pd">रिपोर्ट अभी नहीं बनी — 🧭 अभिरुचि-परीक्षण दीजिए, आपके मन के कोर्स यहीं दिखेंगे।</div>'; return; }
-    let h='<div class="pd">⭐ '+P.mg.map(function(m2){return '<span class="chip appr">'+TT(esc(m2), mgEn(m2))+'</span>';}).join(' ')+'</div>';
+    let h='';   /* (v6.76.0) ऊपर सेक्टर के नामों की पट्टी नहीं: सिर्फ़ उद्यम, हर एक के नीचे उसका सेक्टर */
     P.udy.slice(0,5).forEach(function(u,i){
       h+='<div class="lrow"><span class="nm">'+(i+1)+'. '+TT(esc(u.nm), parenEn(u.nm))+'</span> '+
         (u.c?'<a class="abtn ok" style="text-decoration:none" href="'+esc(u.c)+'">📚 पढ़ें</a>'
             :'<a class="abtn2" style="text-decoration:none" target="_blank" rel="noopener" '+HREF2('https://wa.me/919431210092?text='+
-             encodeURIComponent('मुझे यह कोर्स चाहिए: '+u.nm), 'https://wa.me/919431210092?text='+encodeURIComponent(DE('मुझे यह कोर्स चाहिए: ')+(parenEn(u.nm)||u.nm)))+'>📲 कोर्स माँगें</a>')+'</div>';
+             encodeURIComponent('मुझे यह कोर्स चाहिए: '+u.nm), 'https://wa.me/919431210092?text='+encodeURIComponent(DE('मुझे यह कोर्स चाहिए: ')+(parenEn(u.nm)||u.nm)))+'>📲 कोर्स माँगें</a>')+udySecLine(u.m)+'</div>';
     });
     bx.innerHTML=h;
   }
@@ -5519,13 +5526,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
         if(!P||!P.udy||!P.udy.length)
           return '<div class="pd">अभी आपकी कोई रिपोर्ट नहीं बनी — नीचे से टेस्ट दीजिए, रिपोर्ट यहीं दिखेगी।</div>';
         var h='<div class="pd"><b>📊 आपकी रिपोर्ट ('+new Date(P.at).toLocaleDateString("hi-IN")+')</b></div>'+
-          '<div class="pd">⭐ आपका मन इन क्षेत्रों में लगता है: '+P.mg.map(function(m){return '<span class="chip appr">'+TT(esc(m), mgEn(m))+'</span>';}).join(' ')+'</div>'+
-          '<div class="pd"><b>🏭 इन कामों में आगे बढ़ सकते हैं:</b></div>';
-        P.udy.slice(0,6).forEach(function(u2,i){
+          '<div class="pd"><b>🏭 इन कामों में आगे बढ़ सकते हैं:</b></div>';   /* (v6.76.0) सेक्टर के नामों की पट्टी नहीं; हर उद्यम के नीचे उसका सेक्टर */
+        P.udy.slice(0,5).forEach(function(u2,i){
           var sLine=(typeof u2.s==="number")
             ? (u2.s>=4?"मन बहुत गहरा लगा — शुरुआत के लिए सबसे अच्छा":(u2.s>=2?"मन अच्छा लगा — सफल होने की अच्छी उम्मीद":"मन लगा — आज़माने लायक़"))
             : "आपकी रुचि यहाँ दिखी";
-          h+='<div class="lrow"><div class="r1"><span class="nm">'+(i+1)+'. '+TT(esc(u2.nm), parenEn(u2.nm))+'</span></div>'+
+          h+='<div class="lrow"><div class="r1"><span class="nm">'+(i+1)+'. '+TT(esc(u2.nm), parenEn(u2.nm))+'</span></div>'+udySecLine(u2.m)+
             '<div class="r2">💡 '+sLine+' <span class="note">(यह अनुमान है)</span></div>'+
             (u2.c?'<a class="abtn ok" style="text-decoration:none" href="'+esc(u2.c)+'">📚 कोर्स पढ़ें</a> ':'')+
             '<a class="abtn" style="text-decoration:none" target="_blank" rel="noopener" '+HREF2('https://www.youtube.com/results?search_query='+

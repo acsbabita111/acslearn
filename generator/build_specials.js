@@ -448,7 +448,8 @@ const VERIFY_CONTENT =
 '<div class="lg-card"><h2>📄 करियर टेस्ट की रिपोर्ट</h2>' +
 '<p>करियर टेस्ट की सहेजी हुई रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक होती है।</p>' +
 '<p>जाँच यह बताती है कि वही रिपोर्ट ACS के रिकॉर्ड में सहेजी गई है।</p>' +
-'<p>रिपोर्ट के सेक्टर विद्यार्थी के फ़ोन पर निकलते हैं।</p>' +
+'<p>रिपोर्ट में 5 उद्यमों तक के नाम होते हैं, और हर उद्यम के साथ उसका सेक्टर।</p>' +
+'<p>ये उद्यम ACS का सर्वर (server) परीक्षा के जवाबों से गिनता है।</p>' +
 '<p>यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं है।</p>' +
 '</div>' +
 
@@ -502,6 +503,26 @@ const VERIFY_JS =
 'function row(k, v) { return \'<div style="display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #e3e8ef"><span style="flex:0 0 46%;color:#4a5a70">\' + k + \'</span><b style="flex:1;word-break:break-word">\' + v + "</b></div>"; }\n' +
 '/* (18-Dec-2026, server zip v1.14, S04) server के गिने सेक्टर कूट (k) में आते हैं: नाम /assets/mg_names.js से (सेक्टर के नाम का एकमात्र घर) */\n' +
 'function mgN(k) { var m = (window.MG_NAMES || {})[k]; return m ? m.n : String(k); }\n' +
+'/* (22-Dec-2026, server zip v1.17; Founder: "रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम, और हर उद्यम किस सेक्टर से है") server उद्यम का नंबर (n)\n' +
+'   और सेक्टर (m) देता है। नाम उद्यम-सूची (/assets/udyam_data.js) से, जो तभी उतरती है; तब तक "उद्यम (नंबर)" लिखा रहता है। */\n' +
+'function mgE(k) { var m = (window.MG_NAMES || {})[k]; return m ? ((m.e ? m.e + " " : "") + mgN(k)) : String(k); }\n' +
+'function udyName(u) { return String(u.name || "").replace(/\\[/g, "(").replace(/\\]/g, ")"); }\n' +
+'function udyBox(list) {\n' +
+'  if (!list.length) return \'<div style="margin:6px 0">इस रिपोर्ट में कोई उद्यम नहीं उभरा।</div>\';\n' +
+'  return list.slice(0, 5).map(function (u, i) {\n' +
+'    return \'<div class="cv-udy" style="padding:8px 0;border-bottom:1px solid #E3E7EE"><div style="font-weight:700">\' + (i + 1) + \'. <span data-udy="\' + Number(u.n) + \'">\' + "उद्यम " + Number(u.n) + "</span></div>" +\n' +
+'      \'<div class="cv-sec" style="color:#1565C0;font-weight:700">\' + "सेक्टर: " + esc(mgE(Number(u.m))) + "</div></div>";\n' +
+'  }).join("");\n' +
+'}\n' +
+'function udyFill() {\n' +
+'  var s = document.createElement("script"); s.src = "/assets/udyam_data.js";\n' +
+'  s.onload = function () {\n' +
+'    var A = window.ALL_SECTORS || (typeof ALL_SECTORS !== "undefined" ? ALL_SECTORS : []), by = {};\n' +
+'    A.forEach(function (u) { by[u.n] = u; });\n' +
+'    Array.prototype.forEach.call(document.querySelectorAll("#cvRes [data-udy]"), function (el) { var u = by[Number(el.getAttribute("data-udy"))]; if (u) el.textContent = udyName(u); });\n' +
+'  };\n' +
+'  document.head.appendChild(s);\n' +
+'}\n' +
 'var lastNo = "";\n' +
 'async function run() {\n' +
 '  var no = $("cvNo").value.toUpperCase().replace(/\\s+/g, ""); $("cvNo").value = no;\n' +
@@ -521,6 +542,10 @@ const VERIFY_JS =
 '    else if (d.status === "checking") box("#F9A825", \'<b data-st="checking-report">⏳ इस रिपोर्ट के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।\');\n' +
 '    else if (!d.found) box("#B71C1C", \'<b data-st="notfound">❌ इस जानकारी का कोई प्रमाण पत्र ACS के रिकॉर्ड में नहीं मिला।</b><br>नंबर\' + (req.pct ? " और प्रतिशत" : "") + " दोबारा देखकर लिखें।");\n' +
 '    else if (d.status === "expired" && d.kind === "report") box("#F9A825", \'<b data-st="expired-report">⌛ इस रिपोर्ट की ऑनलाइन जाँच की अवधि \' + day(d.validUntil) + " को पूरी हो चुकी है।</b><br>रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक ही होती है।");\n' +
+'    else if (d.kind === "report" && Array.isArray(d.udy)) { box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
+'      row("रिपोर्ट का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("सहेजने की तिथि", day(d.savedOn)) + row("ऑनलाइन जाँच मान्य", day(d.validUntil) + " तक") +\n' +
+'      \'<div style="margin:10px 0 2px;font-weight:800">इस रिपोर्ट के उद्यम (रुचि के क्रम में)</div>\' + udyBox(d.udy) +\n' +
+'      \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये उद्यम ACS के server ने परीक्षा के जवाबों से गिने हैं।</div>\'); if (d.udy.length) udyFill(); }\n' +
 '    else if (d.kind === "report") box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
 '      row("रिपोर्ट का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("सहेजने की तिथि", day(d.savedOn)) + row("ऑनलाइन जाँच मान्य", day(d.validUntil) + " तक") +\n' +
 '      \'<div style="margin:10px 0 2px;font-weight:800">सबसे मज़बूत सेक्टर (स्कोर 100 में से)</div>\' +\n' +
@@ -717,7 +742,7 @@ buildSpecial({
   /* v2.2 (09-Nov-2026, काम-अनुवाद-1): hi-en hreflang-जोड़ा + strings-table (apt_strings.js)।
      English दर्पण-पेज /en/aptitude-test.html इसी generated पन्ने से build_mirror_apt.js बनाता है। */
   title: "अभिरुचि-टेस्ट दें — वॉर्म-अप टेस्ट और फुल 120-प्रश्न टेस्ट, दोनों मुफ़्त | अप्लाइड कंप्यूटर स्कूल",
-  desc: "पूरे पर्दे पर एक-एक प्रश्न। मुफ़्त झलक बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।",
+  desc: "पूरे पर्दे पर एक-एक प्रश्न। वॉर्म-अप टेस्ट बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।",
   /* (14-Nov-2026, खेप 5-क) hreflang की पंक्तियाँ अब परीक्षा-भाषाओं के रजिस्टर से (generator/lib_apt_langs.js की LIVE सूची): नई भाषा जुड़े तो यहाँ कुछ न बदलना पड़े */
   head: ['<link rel="stylesheet" href="/assets/aptitude-test.css">'].concat(require("./lib_apt_langs.js").hreflangLines()),
   foot: [
@@ -874,7 +899,7 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
       यह कोई पास/फेल परीक्षा नहीं — सिर्फ़ <b>रुचि</b> जानने का तरीक़ा।
     </p>
     <div class="apt-note">🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।</div>
-    <div class="apt-note" id="apt-dummy-notice" style="background:var(--gold-bg);font-weight:700">⚠️ यह डमी/झलक-टेस्ट है — असली पूरे 120-प्रश्न टेस्ट के लिए रजिस्ट्रेशन ज़रूरी है।</div>
+    <div class="apt-note" id="apt-dummy-notice" style="background:var(--gold-bg);font-weight:700">⚠️ यह वॉर्म-अप टेस्ट है — असली पूरे 120-प्रश्न टेस्ट के लिए रजिस्ट्रेशन ज़रूरी है।</div>
     <div id="apt-box" class="apt-card"><p>टेस्ट खुल रहा है…</p></div>
   </div>
 </section>

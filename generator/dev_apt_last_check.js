@@ -320,7 +320,7 @@ const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as",
     const P = await openPage("hi", { [KR]: RAMBOX }); const d = P.w.document;
     P.w.ACS_APT_SESSION.unlock("free", GATE(null, RAM)); await wait(300);
     const hc = d.getElementById("apt-hisab");
-    ok(!!hc && /RAM_SECTOR_PRIVATE/.test(hc.textContent) && /RAM_UDYAM_PRIVATE/.test(hc.textContent) && d.getElementById("apt-yob").value === "2001", "Ram again: his own \"previous\" card (sectors, enterprises) and his birth year", hc ? hc.textContent.slice(0, 120) : "no card");
+    ok(!!hc && !/RAM_SECTOR_PRIVATE/.test(hc.textContent) && /RAM_UDYAM_PRIVATE/.test(hc.textContent) && d.getElementById("apt-yob").value === "2001", "Ram again: his own \"previous\" card (his enterprises; since v2.31 no sector scores when enterprises are there) and his birth year", hc ? hc.textContent.slice(0, 120) : "no card");
     P.close(); }
   { /* Ram's running test: Shyam cannot resume it; Ram resumes it where he left */
     const P = await openPage("hi", { [KR]: RAMRUN, [KRQ]: RAMQS }); const w = P.w, d = w.document;

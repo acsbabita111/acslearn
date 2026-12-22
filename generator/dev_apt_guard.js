@@ -114,9 +114,11 @@ var allCareer = ["career.html"].concat(langDirs.map(function (d) { return d + "/
 allCareer.forEach(function (f) { var t = rd(f); if (/QR|career-report-sample/.test(t)) claim.push(f); });
 ok(allCareer.length === 45 && claim.length === 0, "45 करियर-पेजों पर QR, जाँच-नंबर या नमूना-रिपोर्ट का दावा नहीं (ये खेप 3 में प्रमाणपत्र के साथ लौटेंगे): " + claim.join(","));
 ok(!/unique नंबर|Unique नंबर|फ़ोन बदलने पर भी|नतीजा-सार \(login पर\)/.test(hiC) && !/unique number|survives a phone change|Full-test result summary/.test(enC), "करियर-पेज पर \"नतीजा अपने-आप server पर सेव\" और \"unique नंबर\" वाली पंक्तियाँ नहीं");
-ok(/id="apt-all24"/.test(eng), "नतीजे में सभी 24 सेक्टरों के स्कोर की सूची है (करियर-पेज यही कहता है)");
+ok(!/id="apt-all24"/.test(code) && code.indexOf("सभी 24 सेक्टर के स्कोर") < 0, "(22-Dec-2026, Founder: रिपोर्ट में सेक्टर के नाम नहीं) नतीजे में 24 सेक्टरों के स्कोर की सूची नहीं; सिर्फ़ उद्यम, हर एक के साथ उसका सेक्टर");
 var prevJs = noComments(rd("assets/aptitude-test.js"));
-ok(/idsOK\(ST\.ids\) \? ST\.ids/.test(prevJs) && !/i < D\.questions\.length && i < 24/.test(prevJs), "झलक के अंक चुने हुए 24 प्रश्नों (ST.ids) से जुड़ते हैं, \"पहले 24\" से नहीं");
+/* (22-Dec-2026, aptitude-test.js v2.4; Founder: "करियर रिपोर्ट में सेक्टर के नाम नहीं") वॉर्म-अप टेस्ट अब सिर्फ़ अभ्यास है: अंत में कोई गिनती, कोई सेक्टर, कोई अंक नहीं */
+ok(!/function compute\(/.test(prevJs) && !/apt-row/.test(prevJs) && !/S\("res(Strong|Next|24|Head)"\)/.test(prevJs) && /id="apt-warm-done"/.test(prevJs) && /S\("doneP1"\)/.test(prevJs) && /S\("doneP2"\)/.test(prevJs), "वॉर्म-अप टेस्ट के अंत में सेक्टर की सूची और अंक नहीं; सिर्फ़ \"पूरा हुआ\" का पन्ना");
+(function () { var H = fs.readFileSync(path.join(ROOT, "assets/apt_strings.js"), "utf8"); ok(!/res(Strong|Next|24|Head): |unk[HP]: |note1: /.test(H) && /doneHead: "✅ वॉर्म-अप टेस्ट पूरा हुआ \("/.test(H) && /doneP2: "120 प्रश्नों के फुल टेस्ट के बाद आपको 5 उद्यमों तक के नाम मिलते हैं। हर उद्यम के साथ उसका सेक्टर लिखा होता है।"/.test(H), "हिंदी वाक्य-तालिका: सेक्टर वाले नतीजे की कुंजियाँ हटीं, \"पूरा हुआ\" के वाक्य जुड़े"); ["en","as","bn","gu","kn","ml","mr","ne","or","pa","ta","te","ur"].forEach(function (c) { var P = fs.readFileSync(path.join(ROOT, "assets/apt_" + c + ".js"), "utf8"); ok(!/"res(Strong|Next|24|Head)"|"unk[HP]"|"note1"/.test(P) && /"doneHead"/.test(P) && /"doneP1"/.test(P) && /"doneP2"/.test(P), "पैक " + c + ": वही कुंजियाँ (सेक्टर वाला नतीजा नहीं)"); }); })();
 
 var consent = ["rules-consent-learner.html"].concat(fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/rules-consent-learner.html"); }).map(function (d) { return d + "/rules-consent-learner.html"; })), cbad = [];
 consent.forEach(function (f) { if (/असीमित|unlimited|ilimitad|illimit|সীমাহীন|безлимит|tanpa batas|لامحدود|غير محدودة|unbegrenzt|無制限|无限次|अमर्याद|అపరిమిత|ಅಪರಿಮಿತ|ಅನಿಯಮಿತ|ಮಿತಿಯಿಲ್ಲ|ଅସୀମିତ|ଅସୀମ|ସୀମାହୀନ|અમર્યાદિત|અસીમિત|અનલિમિટેડ|வரம்பற்ற|எல்லையற்ற|அளவற்ற|പരിധിയില്ലാ|അപരിമിത|അൺലിമിറ്റഡ്|অসীম|আনলিমিটেড|ਅਸੀਮਤ|ਅਸੀਮਿਤ|ਬੇਅੰਤ|ਅਨਲਿਮਿਟਿਡ|ਅਣਗਿਣਤ|अनलिमिटेड|अनगिन्ती|बेहिसाब/.test(rd(f))) cbad.push(f); });
@@ -147,7 +149,7 @@ ok(/var REP_GEN = 0;/.test(code) && /var my = \+\+REP_GEN;/.test(code) && (code.
 /* (v1.21, 18-Dec-2026, server zip v1.14, ChatGPT संयुक्त ऑडिट 19-Dec S04; Founder: "जवाब server पर जाएँ, अंक server गिने") */
 var finJs = code.slice(code.indexOf("function finish(byClock)"), code.indexOf("function secScore("));
 ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\)/.test(finJs) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(finJs)
-   && /\['v', 'v11', 'first', 'last'\]\.forEach/.test(finJs) && /finSet\(sid, r && r\.done === true \? 'done' : 'no'\)/.test(finJs),
+   && /\['v', 'v11', 'first', 'last'\]\.forEach/.test(finJs) && /finSet\(sid, r && r\.done === true \? 'done' : 'no', r\)/.test(finJs),   /* (v2.31) r: server के गिने उद्यम भी */
    "(v1.21, S04) अंतिम जमा पर इसी परीक्षा के जवाब (सिर्फ़ अंक-रूप v, v11, first, last) aptFinish के साथ server पर; server का done / नहीं याद रहता");
 var wrsJs = code.slice(code.indexOf("function wireReportSave("), code.indexOf("function showSavedOptions("));
 ok(/if \(C && C\.fin === 'wait'\)/.test(wrsJs) && /if \(C && C\.fin === 'no'\)/.test(wrsJs) && /FIN_WAIT\.push\(/.test(wrsJs)

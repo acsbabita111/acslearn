@@ -26,11 +26,11 @@ module.exports = {
 
     /* ---- title + meta + og (title ×1, og:title ×1; desc ×1, og:desc ×1) ---- */
     ['<title>अभिरुचि-टेस्ट दें — मुफ़्त झलक और पूरा 120-प्रश्न टेस्ट | अप्लाइड कंप्यूटर स्कूल</title>',
-     '<title>Take the Aptitude Test: Free Preview and Full 120-Question Test | Applied Computer School</title>', 1],
+     '<title>Take the Aptitude Test: Warm-up Test and Full 120-Question Test | Applied Computer School</title>', 1],
     ['content="अभिरुचि-टेस्ट दें — मुफ़्त झलक और पूरा 120-प्रश्न टेस्ट | अप्लाइड कंप्यूटर स्कूल"',
-     'content="Take the Aptitude Test: Free Preview and Full 120-Question Test | Applied Computer School"', 1],
+     'content="Take the Aptitude Test: Warm-up Test and Full 120-Question Test | Applied Computer School"', 1],
     ['content="पूरे पर्दे पर एक-एक प्रश्न। मुफ़्त झलक बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।"',
-     'content="One question at a time, full screen. Free preview without an account: your answers stay on your phone. Based on RIASEC interest science."', 2],
+     'content="One question at a time, full screen. Warm-up Test without an account: your answers stay on your phone. Based on RIASEC interest science."', 2],
 
     /* ---- shell (reused:true : /en/index.html की शब्दावली byte-हूबहू) ---- */
     ['>अप्लाइड कंप्यूटर स्कूल®<', '>Applied Computer School®<', 3],
@@ -68,11 +68,11 @@ module.exports = {
     ['🧭 अभिरुचि-टेस्ट (Aptitude Test)', '🧭 Aptitude Test', 1],
     ['मन की रुचि नापो — अपनी राह पाओ।', 'Measure your interests: find your path.', 1],
     ['टेस्ट पूरे पर्दे पर खुलता है — एक समय एक प्रश्न।', 'The test opens full screen, one question at a time.', 1],
-    ['🚀 मुफ़्त झलक (24 प्रश्न)', '🚀 Free preview (24 questions)', 1],
+    ['🚀 मुफ़्त झलक (24 प्रश्न)', '🚀 Warm-up Test (24 questions)', 1],
     ['🧭 पूरा टेस्ट (120 प्रश्न)', '🧭 Full test (120 questions)', 1],
     ['📖 पूरी जानकारी, फीस और दुनिया के टॉप-10 टेस्ट की तुलना — करियर-पेज पर →',
      '📖 Full details, fees and the world top-10 comparison: on the Career page →', 1],
-    ['🆓 मुफ़्त झलक — अभी, यहीं', '🆓 Free preview: right here, right now', 1],
+    ['🆓 मुफ़्त झलक — अभी, यहीं', '🆓 Warm-up Test: right here, right now', 1],
     ['कोई जवाब सही या ग़लत नहीं होता — बस अपनी पसंद बताइए।', 'No answer is right or wrong: just tell us what you like.', 1],
     ['24 प्रश्न हैं और बीच में दो कहानियाँ।', 'There are 24 questions and two short stories in between.', 1],
     ['🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।',

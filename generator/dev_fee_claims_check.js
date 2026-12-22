@@ -1,5 +1,7 @@
 /* ════════════════════════════════════════════════════════════
-   dev_fee_claims_check.js v1.21 · 21-Dec-2026 (नाम «उद्यम यात्रा»): सिर्फ़ DASH_VER की पिन v6.75.0।
+   dev_fee_claims_check.js v1.23 · 22-Dec-2026 (सभी होल बंद: apt-session.js v2.31): अंक की पिनें v2.31 भी मानती हैं; "पिछला नतीजा" की रिपोर्ट-पंक्ति और "📱" वाक्य नए रूप में।
+   v1.22 · 22-Dec-2026 (करियर रिपोर्ट में 5 उद्यम, हर एक के साथ उसका सेक्टर): apt-session.js के अंक की पिनें v2.30 भी मानती हैं (S04, S10, S12, S14)।
+   v1.21 · 21-Dec-2026 (नाम «उद्यम यात्रा»): सिर्फ़ DASH_VER की पिन v6.75.0।
    v1.20 · 21-Dec-2026 ("मेरी भूमिका" का dropdown ऊपर की पट्टी में): सिर्फ़ DASH_VER की पिन v6.74.0।
    dev_fee_claims_check.js v1.19 · 20-Dec-2026 (भाषा-जुड़ाव ऑडिट होल 1 और 2): सिर्फ़ DASH_VER की पिन v6.73.0।
    dev_fee_claims_check.js v1.18 · 20-Dec-2026 (नया डैशबोर्ड-रूप, तीनों होल भरे): सिर्फ़ DASH_VER की पिन v6.72.0। बाक़ी जाँचें वही।
@@ -173,7 +175,12 @@ ok(/एक दिन में अधिकतम 2 परीक्षा दे
 ok(/if\(fc==="have"\)\{ alert\(String\(e\.message\|\|""\)\); await loadExamState\(\); crsMineFill\(\); return; \}/.test(D), "dashboard.js : प्रमाणपत्र-order पर \"have\" = संदेश + तालिका ताज़ा, कोई भुगतान नहीं");
 ok(/if\(fc==="check"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="check")') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"check\" (पिछले ₹125 की जाँच) = साफ़ संदेश, न भुगतान-खिड़की, न बैज वाला पैनल");   /* (v1.5) */
 ok(/if\(fc==="refunded"\|\|fc==="rzp-slow"\|\|fc==="rzp-down"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="refunded"') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"refunded\" और \"rzp-slow\" = साफ़ संदेश, न भुगतान-खिड़की न बैज-पैनल");
-ok(/const DASH_VER = "v6\.75\.0";/.test(D), "dashboard.js : DASH_VER v6.75.0");   /* (v1.21) 21-Dec नाम «उद्यम यात्रा» · (v1.20) 21-Dec "मेरी भूमिका" ऊपर की पट्टी में · (v1.19) 20-Dec भाषा-जुड़ाव होल 1-2 · (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
+ok(/const DASH_VER = "v6\.76\.0";/.test(D), "dashboard.js : DASH_VER v6.76.0");
+/* (v1.23, Founder 22-Dec: रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम और हर उद्यम का सेक्टर) डैशबोर्ड के दोनों रिपोर्ट-कार्ड */
+ok(!/P\.mg\.map/.test(D) && !/आपका मन इन क्षेत्रों में लगता है/.test(D), "dashboard.js : रिपोर्ट-कार्ड में ऊपर की सेक्टर-पट्टी नहीं");
+ok((D.match(/udySecLine\(u2?\.m\)/g) || []).length === 2 && /function udySecLine\(m\)\{ const n=Object\.keys\(MG_EN\)\[Number\(m\)-1\];/.test(D), "dashboard.js : दोनों रिपोर्ट-कार्ड में हर उद्यम के नीचे उसका सेक्टर");
+ok(/P\.udy\.slice\(0,5\)\.forEach\(function\(u2,i\)/.test(D) && !/P\.udy\.slice\(0,6\)/.test(D), "dashboard.js : सलाह के कार्ड में भी 5 उद्यम");
+(function () { try { var W = {}; new Function("window", fs.readFileSync(path.join(ROOT, "assets/mg_names.js"), "utf8"))(W); var M = /const MG_EN = (\{[\s\S]*?\});/.exec(D); var E = M ? Object.keys(eval("(" + M[1] + ")")) : []; var bad = 0; for (var k = 1; k <= 24; k++) if (!W.MG_NAMES[k] || W.MG_NAMES[k].n !== E[k - 1]) bad++; ok(E.length === 24 && bad === 0, "dashboard.js : MG_EN का क्रम mg_names.js के 1 से 24 जैसा (सेक्टर का नाम नंबर से सही निकले)"); } catch (e) { ok(false, "dashboard.js : MG_EN का क्रम जाँचा नहीं जा सका: " + e.message); } })();   /* (v1.23) 22-Dec रिपोर्ट-कार्ड: उद्यम के नीचे सेक्टर */   /* (v1.21) 21-Dec नाम «उद्यम यात्रा» · (v1.20) 21-Dec "मेरी भूमिका" ऊपर की पट्टी में · (v1.19) 20-Dec भाषा-जुड़ाव होल 1-2 · (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
 /* (v1.10, S05/S06, शिक्षक की कक्षा) */
 ok(/else if\(ci\.checking===true\) ct='<span class="lvmut">⏳ ₹125 की वापसी \(refund\) की जाँच चल रही है<\/span>';/.test(D)
    && /if\(ci\.checking===true\)\{ alert\("इस प्रमाणपत्र के ₹125 की वापसी \(refund\) की जाँच चल रही है। जाँच पूरी होने तक यह नहीं निकलता।"\); return; \}/.test(D),
@@ -205,13 +212,13 @@ const A = rd("assets/apt-session.js");
 }
 ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }") > -1, "apt-session.js : रिपोर्ट सेव पर भुगतान-जाँच के जवाब (check, wait, rzp-down, refunded, rzp-slow) और (v1.10) no-test, report-mismatch वैसे ही दिखते हैं");
 /* (v1.10, S04) करियर टेस्ट के जवाब server पर; रिपोर्ट सेव server के नतीजे के बाद */
-ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.2[6-9] /.test(A)
+ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.(?:2[6-9]|3[01]) /.test(A)
    && A.indexOf("L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।')") > -1,
    "(v1.10, S04) apt-session.js v2.26 : जवाब aptFinish के साथ server पर; परीक्षा पूरी न मानी गई = साफ़ संदेश, सेव नहीं");
 /* (v1.12, S12) apt-session.js v2.28 और apt-pay.js v2.16: आज की सीमा पर पिछला नतीजा */
 { const A8 = rd("assets/apt-session.js"), P8 = rd("assets/apt-pay.js");
   const LIMP = "L('<div class=\"apt-note\">⛔ आज आप 2 परीक्षाएँ दे चुके हैं। अगली परीक्षा कल रात 12 बजे (भारतीय समय) के बाद दे सकेंगे।</div>')";
-  ok(/\/assets\/apt-session\.js : v2\.2[89] /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[89]|3[01]) /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
      && A8.indexOf("var LS = (g && g.last) || (q && q.last);") > -1 && A8.indexOf("GATE = g || { last: LS, quota: q }; ACCESS_MODE = 'limit'; engineStarted = true;") > -1
      && A8.indexOf("if (ACCESS_MODE === 'limit' && !(C && !C.locked && C.sid)) {") > -1 && A8.indexOf("if (!LAST) { renderGateCard('limit', GATE && GATE.quota); return; }") > -1
      && A8.split(LIMP).length === 3,
@@ -221,7 +228,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
 /* (v1.13, S14) साझा फ़ोन: करियर-नतीजा और परीक्षा-सत्र सिर्फ़ उसी खाते का */
 { const A9 = rd("assets/apt-session.js"), P9 = rd("assets/apt-pay.js"), D9 = rd("assets/dashboard.js");
   const A9c = A9.replace(/\/\*[\s\S]*?\*\//g, ""), P9c = P9.replace(/\/\*[\s\S]*?\*\//g, ""), D9c = D9.replace(/\/\*[\s\S]*?\*\//g, "");
-  ok(/\/assets\/apt-session\.js : v2\.29 /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:29|3[01]) /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
      && A9c.indexOf("function qsKey(uid) { return uid ? 'acs_apt_qs_v1:' + uid : ''; }") > -1
      && A9c.indexOf("return (o && typeof o === 'object' && o.uid === uid) ? o : {};") > -1
      && A9c.indexOf("var P = sessRead(GATE && GATE.uid).prev || null;") > -1
@@ -250,12 +257,12 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   ok(others.length === 0, "(v1.13, S14) assets : साझा डिब्बे ('acs_apt_sess_v1', 'acs_apt_qs_v1') को कोई और फ़ाइल नहीं पढ़ती", others.join(", ")); }
 /* (v1.11, S10) apt-session.js v2.27 */
 { const A7 = rd("assets/apt-session.js");
-  ok(/\/assets\/apt-session\.js : v2\.2[7-9] /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[7-9]|3[01]) /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
      && A7.indexOf("if (err.code === 'gone') { finSet(sid, 'no'); return; }") > -1
      && A7.indexOf("C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish") > -1
      && A7.indexOf("tellFinish(C0.sid, 0, ansOut(C0.ans));") > -1 && A7.indexOf("if (!C.hooked) { C.hooked = 1;") > -1,
      "(v1.11, S10) apt-session.js v2.27 : जमा का जवाब खोया = पन्ना दोबारा खुलने पर वही जवाब फिर; gone = गिनी नहीं गई; विश्लेषण एक बार");
-  ok(A7.indexOf("var LS = GATE && GATE.last;") > -1 && A7.indexOf("wireReportSave(LAST.mgR, LAST.picks, { sid: LAST.sid, fin: 'done' });") > -1
+  ok(A7.indexOf("var LS = GATE && GATE.last;") > -1 && A7.indexOf("wireReportSave(LAST.mgR, LAST.picks, LAST.udyS ? { sid: LAST.sid, fin: 'done', udyS: LAST.udyS } : { sid: LAST.sid, fin: 'done' }, LAST.ready);") > -1
      && A7.indexOf("avg: Number(t.score) / 10 - 5") > -1 && A7.indexOf("top.length !== Math.min(5, LS.top.length)") > -1,
      "(v1.11, S10) \"आपका पिछला नतीजा\": aptGate का last, रिपोर्ट उसी sid पर, अंक server वाले, अनजान सेक्टर पर कार्ड नहीं");
   const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
@@ -265,7 +272,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   PK.forEach(function (l) {
     const t = rd("assets/apt_session_" + l + ".js"), m = /window\.APT_SX\.[a-z]+=(\{[\s\S]*\});\s*$/.exec(t), X = m ? JSON.parse(m[1]) : {};
     const K39 = Object.keys(X).filter(function (k) { return k.indexOf("🔒 आपका जन्म का साल इसी फ़ोन में रहता है") > -1; })[0];
-    const K114 = Object.keys(X).filter(function (k) { return k.indexOf("📱 यह नतीजा (5 सेक्टर और अंक)") > -1; })[0];
+    const K114 = Object.keys(X).filter(function (k) { return k.indexOf("📱 यह नतीजा (उद्यमों के नाम)") > -1; })[0];   /* (v1.23) वाक्य 22-Dec को बदला: अब "(उद्यमों के नाम)" */
     const KN = Object.keys(X).filter(function (k) { return k.indexOf("📊 आपका पिछला नतीजा") > -1 || k.indexOf("यह नतीजा server पर आपके खाते में दर्ज है") > -1; });
     if (!K39 || !K114 || KN.length !== 2) bad.push(l + ": a new phrase is missing");
     if (Object.keys(X).some(function (k) { return BAD.some(function (b) { return k.indexOf(b) > -1; }); })) bad.push(l + ": an old phrase is still there");

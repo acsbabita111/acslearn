@@ -12,7 +12,9 @@ module.exports = {
   /* server का अपना संदेश हिंदी में आता है; English पन्ने पर हमेशा English वाक्य */
   SWAPS: [{ from: 'esc((e && e.message) || "The limit for checks has been reached. Please try again later.")', to: '"The limit for checks has been reached. Please try again later."' },
     /* (18-Dec-2026, server zip v1.14) sector names from their code: the English name from /assets/mg_names.js */
-    { from: 'return m ? m.n : String(k);', to: 'return m ? m.en : String(k);' }],
+    { from: 'return m ? m.n : String(k);', to: 'return m ? m.en : String(k);' },
+    /* (22-Dec-2026, server zip v1.17) the English name of an enterprise is the part in brackets of its list name ("धान/चावल [Rice]") */
+    { from: 'function udyName(u) { return String(u.name || "").replace(/\\[/g, "(").replace(/\\]/g, ")"); }', to: 'function udyName(u) { var s = String(u.name || ""), m = /\\[([^\\]]+)\\]\\s*$/.exec(s); return m ? m[1] : s.replace(/\\[/g, "(").replace(/\\]/g, ")"); }' }],
   T: {
     "प्रमाण पत्र की जाँच (Certificate Verification) | अप्लाइड कंप्यूटर स्कूल": "Certificate Verification | Applied Computer School (ACS)",
     "ACS के प्रमाण पत्र या करियर टेस्ट की सहेजी हुई रिपोर्ट का नंबर लिखकर उसकी सच्चाई जाँचिए।": "Type the number of an ACS certificate or a saved career test report to check whether it is genuine.",
@@ -40,7 +42,6 @@ module.exports = {
     "📄 करियर टेस्ट की रिपोर्ट": "📄 Career test report",
     "करियर टेस्ट की सहेजी हुई रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक होती है।": "A saved career test report can be checked online for 5 years from the day it was saved.",
     "जाँच यह बताती है कि वही रिपोर्ट ACS के रिकॉर्ड में सहेजी गई है।": "The check shows that this same report is saved in the ACS records.",
-    "रिपोर्ट के सेक्टर विद्यार्थी के फ़ोन पर निकलते हैं।": "The sectors in the report are worked out on the student’s own phone.",
     "यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं है।": "It is a report of interests, not a proof of ability.",
     "⏳ 5 साल और बढ़ाना": "⏳ Extending by 5 more years",
     "यह भुगतान 26 जनवरी 2027 से होगा।": "This payment will be possible from 26 January 2027.",
@@ -97,6 +98,14 @@ module.exports = {
     "सहेजने की तिथि": "Saved on",
     "ऑनलाइन जाँच मान्य": "Online check valid till",
     " तक": "",
+    /* (22-Dec-2026, server zip v1.17; Founder: the report names enterprises, each with its sector) */
+    "<div style=\"margin:10px 0 2px;font-weight:800\">इस रिपोर्ट के उद्यम (रुचि के क्रम में)</div>": "<div style=\"margin:10px 0 2px;font-weight:800\">Enterprises of this report (in order of interest)</div>",
+    "<div style=\"margin-top:10px;color:#4a5a70\">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये उद्यम ACS के server ने परीक्षा के जवाबों से गिने हैं।</div>": "<div style=\"margin-top:10px;color:#4a5a70\">This is a report of interests, not a proof of ability.<br>These enterprises were counted by the ACS server from the answers of the test.</div>",
+    "<div style=\"margin:6px 0\">इस रिपोर्ट में कोई उद्यम नहीं उभरा।</div>": "<div style=\"margin:6px 0\">No enterprise stood out in this report.</div>",
+    "उद्यम ": "Enterprise ",
+    "सेक्टर: ": "Sector: ",
+    "रिपोर्ट में 5 उद्यमों तक के नाम होते हैं, और हर उद्यम के साथ उसका सेक्टर।": "The report names up to 5 enterprises, and with each enterprise its sector.",
+    "ये उद्यम ACS का सर्वर (server) परीक्षा के जवाबों से गिनता है।": "The ACS server counts these enterprises from the answers of the test.",
     "<div style=\"margin:10px 0 2px;font-weight:800\">सबसे मज़बूत सेक्टर (स्कोर 100 में से)</div>": "<div style=\"margin:10px 0 2px;font-weight:800\">Strongest sectors (score out of 100)</div>",
     "<div style=\"margin-top:10px;color:#4a5a70\">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये सेक्टर विद्यार्थी के फ़ोन पर निकले थे; ACS ने रिपोर्ट इसी रूप में सहेजी है।</div>": "<div style=\"margin-top:10px;color:#4a5a70\">It is a report of interests, not a proof of ability.<br>These sectors were worked out on the student’s phone; ACS saved the report in this form.</div>",
     /* (18-Dec-2026, server zip v1.14, ChatGPT joint audit of 19-Dec: S04 server scores, S05 a refund being checked) */

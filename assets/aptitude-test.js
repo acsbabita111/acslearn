@@ -4,7 +4,8 @@
    Founder के 13-Nov-2026 के नियम: झलक के 24 प्रश्न अब 48 के नमूना-सेट में से हर बार बेतरतीब चुने जाते हैं,
    और चुनाव ऐसा होता है कि 24 में से कोई सेक्टर न छूटे। login किए हुए व्यक्ति को झलक नहीं दिखती। */
 /* ============================================================
-   /assets/aptitude-test.js — v2.2 (अभिरुचि-टेस्ट इंजन · मुफ़्त-झलक 24 प्रश्न)
+   /assets/aptitude-test.js — v2.4 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
+   v2.4 · 22-Dec-2026 (Founder 05:02): अंत में सेक्टर की सूची और अंक नहीं; सिर्फ़ "वॉर्म-अप टेस्ट पूरा हुआ" का पन्ना।
    v2.1 · 09-Nov-2026: H1 strings-table — दिखने वाली हर UI-पंक्ति अब
    /assets/apt_strings.js (hi मास्टर) से S() द्वारा; दूसरी भाषा = overlay
    (window.APT_LANG + /assets/apt_<कोड>.js: APT_STR.<कोड> UI + APT_TR
@@ -321,35 +322,7 @@
     }
   }
 
-  /* ---- गिनती (पूरा गणित — AI नहीं) ---- */
-  function compute() {
-    var sc = {}, unknown = {}, m, byId = {};
-    for (m = 1; m <= 24; m++) sc[m] = 0;
-    D.questions.forEach(function (x) { byId[x.id] = x; });
-    function add(list, pts) { for (var x = 0; x < list.length; x++) sc[list[x]] += pts; }
-    /* v2.2: अंक ठीक उन्हीं 24 प्रश्नों से जुड़ते हैं जो इस बार चुने गए (ST.ids), 48 में वे कहीं भी हों।
-       पहले यहाँ "पहले 24 प्रश्न" गिने जाते थे, जिससे 25 से 48 तक के प्रश्नों के जवाब नतीजे में नहीं आते थे। */
-    var ids = idsOK(ST.ids) ? ST.ids : D.questions.slice(0, 24).map(function (x) { return x.id; });
-    var i, q, a;
-    for (i = 0; i < ids.length; i++) {
-      q = byId[ids[i]]; if (!q) continue;
-      a = ST.ans[q.id];
-      if (!a) continue;
-      if (q.type === "scale") {
-        add(q.mg, D.scoring.scale.faces[a.v]);
-        if (a.v === 2) for (var u = 0; u < q.mg.length; u++) unknown[q.mg[u]] = 1;
-      } else if (q.type === "pick") {
-        if (a.first != null) add(q.opts[a.first].mg, D.scoring.pick.first);
-        if (a.last != null) add(q.opts[a.last].mg, D.scoring.pick.last);
-      } else if (q.type === "pair") {
-        add(q.opts[a.v].mg, D.scoring.pair.pick);
-      } else if (q.type === "story") {
-        add(q.opts[a.v].mg, q.opts[a.v].pts || D.scoring.story.defaultPts);
-      }
-    }
-    return { sc: sc, unknown: unknown };
-  }
-
+  /* (v2.4, 22-Dec-2026) यहाँ पहले सेक्टर के अंक गिने जाते थे (compute)। वॉर्म-अप टेस्ट अब सिर्फ़ अभ्यास है: कोई गिनती नहीं होती। */
   function finish() {
     appOff();
     ST.done = true; ST.doneAt = new Date().toLocaleDateString(S("dateLocale") || "hi-IN");
@@ -358,36 +331,11 @@
 
   function renderResult() {
     appOff();
-    var r = compute(), rows = [], m;
-    for (m = 1; m <= 24; m++) rows.push({ m: m, s: r.sc[m] });
-    rows.sort(function (a, b) { return b.s - a.s; });
-    var max = Math.max(rows[0].s, 1);
-    var html = '<div class="apt-top"><span class="apt-prog">' + S("resHead") + esc(ST.doneAt || "") + ')</span>' +
+    /* (v2.4, Founder 22-Dec-2026: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम और हर उद्यम का सेक्टर") वॉर्म-अप टेस्ट के 48 प्रश्नों पर
+       उद्यम का ठप्पा नहीं है, इसलिए यहाँ उद्यम नहीं निकल सकते। अंत में सिर्फ़ "पूरा हुआ" का पन्ना: कोई सेक्टर नहीं, कोई अंक नहीं। */
+    var html = '<div class="apt-top"><span class="apt-prog">' + S("doneHead") + esc(ST.doneAt || "") + ')</span>' +
       '<a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a></div>';
-
-    html += '<div class="apt-res-top"><h3>' + S("resStrong") + MG[rows[0].m].e + " " + esc(mgN(rows[0].m)) + "</h3>";
-    html += "<p>" + S("resNext");
-    for (m = 1; m <= 3; m++) html += MG[rows[m].m].e + " " + esc(mgN(rows[m].m)) + (m < 3 ? " · " : "");
-    html += "</p></div>";
-
-    html += '<div class="apt-card"><h3 style="font-size:20px;margin:0 0 8px">' + S("res24") + '</h3>';
-    for (m = 0; m < rows.length; m++) {
-      var w = rows[m].s > 0 ? Math.round(rows[m].s * 100 / max) : 0;
-      html += '<div class="apt-row"><span class="nm">' + MG[rows[m].m].e + " " + esc(mgN(rows[m].m)) + '</span>' +
-        '<span class="tr"><i style="width:' + w + '%"></i></span><span class="sc">' + rows[m].s + "</span></div>";
-    }
-    html += "</div>";
-
-    var uk = [], k2;
-    for (k2 in r.unknown) uk.push(MG[k2].e + " " + mgN(k2));
-    if (uk.length) {
-      html += '<div class="apt-card"><h3 style="font-size:20px;margin:0 0 8px">' + S("unkH") + '</h3>' +
-        "<p>" + S("unkP") + "</p><p>";
-      for (m = 0; m < uk.length; m++) html += '<span class="apt-chip">' + esc(uk[m]) + "</span>";
-      html += "</p></div>";
-    }
-
-    html += '<div class="apt-note">' + S("note1") + '</div>';
+    html += '<div class="apt-res-top" id="apt-warm-done"><p>' + S("doneP1") + '</p><p>' + S("doneP2") + '</p></div>';
     html += '<div class="apt-note">' + S("note2") + '</div>';
     html += '<div class="apt-note">' + S("note3") + '</div>';
     html += '<div class="apt-nav"><button type="button" class="apt-btn blue" id="apt-again">' + S("btnAgain") + '</button>' +
