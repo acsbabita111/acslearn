@@ -1,4 +1,5 @@
-/* build_career_lang.js v2.0 (16-Dec-2026, ChatGPT audit: step 7b2 also sends the refund-policy link to /en/refund.html)
+/* build_career_lang.js v2.1 (22-Dec-2026, website zip V3: the hero cross-link anchor is found by its new text "24-question Warm-up Test in English")
+   v2.0 (16-Dec-2026, ChatGPT audit: step 7b2 also sends the refund-policy link to /en/refund.html)
    v1.9 (16-Dec-2026, Founder: a language page never leads to a Hindi page; step 7b2: full test, panel links, course links -> English)
    v1.8 (10-Dec-2026, Founder "जो सही होगा वही दिखेगा": each page shows the question count of the bank its test uses, + live server count)
    v1.7 (10-Dec-2026, panel audit v1.1: baked menu links never to Hindi pages; forbidden-word gate reads page text, not link addresses)
@@ -95,7 +96,8 @@ if (fails) { console.log('\u26d4 stop.'); process.exit(1); }
 let out = hi;
 
 /* 3) hero cross-link anchor (Latin, exact once in hi source) */
-const oldA = 'href="/en/aptitude-test.html" style="color:#F9A825;font-weight:800">Free 24-question preview in English \u2192';
+/* (v2.1, 22-Dec-2026, website zip V3, UDV2-06) the Hindi page's English link now carries the new product name */
+const oldA = 'href="/en/aptitude-test.html" style="color:#F9A825;font-weight:800">24-question Warm-up Test in English \u2192';
 if (count(out, oldA) === 1) { out = out.split(oldA).join(META.crossAnchor); ok('hero cross-link set'); }
 else bad('hero cross-link anchor \u00d7' + count(out, oldA));
 

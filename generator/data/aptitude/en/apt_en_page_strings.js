@@ -25,11 +25,11 @@ module.exports = {
      '<meta property="og:locale" content="en_US">', 1],
 
     /* ---- title + meta + og (title ×1, og:title ×1; desc ×1, og:desc ×1) ---- */
-    ['<title>अभिरुचि-टेस्ट दें — मुफ़्त झलक और पूरा 120-प्रश्न टेस्ट | अप्लाइड कंप्यूटर स्कूल</title>',
+    ['<title>अभिरुचि-टेस्ट दें — वॉर्म-अप टेस्ट और फुल 120-प्रश्न टेस्ट, दोनों मुफ़्त | अप्लाइड कंप्यूटर स्कूल</title>',
      '<title>Take the Aptitude Test: Warm-up Test and Full 120-Question Test | Applied Computer School</title>', 1],
-    ['content="अभिरुचि-टेस्ट दें — मुफ़्त झलक और पूरा 120-प्रश्न टेस्ट | अप्लाइड कंप्यूटर स्कूल"',
+    ['content="अभिरुचि-टेस्ट दें — वॉर्म-अप टेस्ट और फुल 120-प्रश्न टेस्ट, दोनों मुफ़्त | अप्लाइड कंप्यूटर स्कूल"',
      'content="Take the Aptitude Test: Warm-up Test and Full 120-Question Test | Applied Computer School"', 1],
-    ['content="पूरे पर्दे पर एक-एक प्रश्न। मुफ़्त झलक बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।"',
+    ['content="पूरे पर्दे पर एक-एक प्रश्न। वॉर्म-अप टेस्ट बिना खाते के — जवाब आपके फ़ोन में। पूरी जानकारी और टॉप-10 तुलना करियर-पेज पर।"',
      'content="One question at a time, full screen. Warm-up Test without an account: your answers stay on your phone. Based on RIASEC interest science."', 2],
 
     /* ---- shell (reused:true : /en/index.html की शब्दावली byte-हूबहू) ---- */
@@ -68,15 +68,20 @@ module.exports = {
     ['🧭 अभिरुचि-टेस्ट (Aptitude Test)', '🧭 Aptitude Test', 1],
     ['मन की रुचि नापो — अपनी राह पाओ।', 'Measure your interests: find your path.', 1],
     ['टेस्ट पूरे पर्दे पर खुलता है — एक समय एक प्रश्न।', 'The test opens full screen, one question at a time.', 1],
-    ['🚀 मुफ़्त झलक (24 प्रश्न)', '🚀 Warm-up Test (24 questions)', 1],
-    ['🧭 पूरा टेस्ट (120 प्रश्न)', '🧭 Full test (120 questions)', 1],
+    ['🚀 वॉर्म-अप टेस्ट (24 प्रश्न, मुफ़्त)', '🚀 Warm-up Test (24 questions)', 1],
+    ['🧭 फुल टेस्ट (120 प्रश्न)', '🧭 Full test (120 questions)', 1],
     ['📖 पूरी जानकारी, फीस और दुनिया के टॉप-10 टेस्ट की तुलना — करियर-पेज पर →',
      '📖 Full details, fees and the world top-10 comparison: on the Career page →', 1],
-    ['🆓 मुफ़्त झलक — अभी, यहीं', '🆓 Warm-up Test: right here, right now', 1],
+    ['🆓 वॉर्म-अप टेस्ट — अभी, यहीं', '🆓 Warm-up Test: right here, right now', 1],
     ['कोई जवाब सही या ग़लत नहीं होता — बस अपनी पसंद बताइए।', 'No answer is right or wrong: just tell us what you like.', 1],
     ['24 प्रश्न हैं और बीच में दो कहानियाँ।', 'There are 24 questions and two short stories in between.', 1],
-    ['🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।',
-     '🔒 Your answers stay only on your phone. Nothing is sent anywhere.', 1],
+    /* (22-Dec-2026, V3, UDV2-05) the warm-up line names the Warm-up Test; the Full Test has its own privacy line */
+    ['🔒 वॉर्म-अप टेस्ट के जवाब आपके फ़ोन में रहते हैं।',
+     '🔒 Your Warm-up Test answers stay on your phone.', 1],
+    ['>फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के सर्वर (server) को जाते हैं।<',
+     '>Your Full Test answers go to the ACS server when you finish the test.<', 1],
+    ['>सर्वर उनसे नतीजा गिनता है और जवाब सहेजता नहीं।<',
+     '>The server counts your result from them and does not save the answers.<', 1],
     ['<p>टेस्ट खुल रहा है…</p>', '<p>The test is opening…</p>', 1],
     ['🧪 यह टेस्ट रायसेक (RIASEC) रुचि-विज्ञान (1959) पर आधारित/प्रेरित है।',
      '🧪 This test is based on and inspired by RIASEC interest science (1959).', 1],
@@ -90,8 +95,9 @@ module.exports = {
        इंजन (apt-session.js v1.4) में भाषा-परत है; प्रश्न-पाठ /assets/apt_sets_en/ से (जाँचा हुआ English पुल-बैंक:
        mg01..mg24 के 18,443 + broad 452 = 18,895; झलक-पूल के 48 /assets/apt_en.js में; कुल 18,943)।
        पहले यहाँ "अभी सिर्फ़ हिंदी में" वाला ईमानदार कार्ड था (v1.0); अब वही डिब्बा (apt-sess-box) जो हिंदी पन्ने पर है। */
-    ['<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 पूरा टेस्ट — 120 प्रश्न, 3 खंड</h2></div><div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>',
-     '<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 Full test: 120 questions, 3 sections</h2></div><div id="apt-sess-box" class="apt-card"><p>The full test is opening…</p></div>', 1],
+    ['<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2></div>',
+     '<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 Full test: 120 questions, 3 sections</h2></div>', 1],
+    ['<div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>', '<div id="apt-sess-box" class="apt-card"><p>The full test is opening…</p></div>', 1],
 
     /* ---- scripts: भाषा-निशान + English की तालिकाएँ (इंजन से पहले) + वही इंजन और भुगतान-फ़ाइल जो हिंदी पन्ने पर ---- */
     ['<script src="/assets/apt_strings.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',

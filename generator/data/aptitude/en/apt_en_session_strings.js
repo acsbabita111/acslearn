@@ -34,6 +34,7 @@ module.exports = {
     ["पिछला हिसाब (","<p class=\"apt-q\">📊 Last result ("],
     ["<p class=\"apt-q\" style=\"font-size:19px\">⭐ आपके सबसे मज़बूत सेक्टर","<p class=\"apt-q\" style=\"font-size:19px\">⭐ Your strongest sectors (score out of 100):</p>"],
     ["आपके लिए उद्यम","<p class=\"apt-q\" style=\"font-size:19px\">🏭 Enterprises for you:</p><div class=\"apt-opts\" style=\"text-align:left\">"],
+    ["ACS कोड","ACS code "],   /* (22-Dec-2026, apt-session v2.32, website zip V3) */
     ["सेक्टर: ","Sector: "],   /* (22-Dec-2026, apt-session v2.30) हर उद्यम के नीचे उसका सेक्टर */
     ["सिर्फ़ इसी फ़ोन में रखा","<p class=\"apt-hint\">This summary is kept only on this phone. A new test starts from below.</p>"],
     ["प्रश्न-फ़ाइल","<div class=\"apt-card\"><p>⚠️ The question file did not download (network).</p>"],
@@ -98,6 +99,7 @@ module.exports = {
     ["योग्यता का प्रमाण","(This shows the direction of your interest. It is not proof of ability.)"],
     ["⏳ परीक्षा का नतीजा server पर दर्ज हो रहा है, रुकिए…", "⏳ The test result is being recorded on the server, please wait…"],   /* (18-Dec-2026, apt-session v2.26, server zip v1.14, S04) */
     ["यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।", "This test was not counted as complete (all three parts and answers to at least 100 questions are needed). So its report cannot be saved. You can see the result on this page."],   /* (18-Dec-2026, apt-session v2.26, server zip v1.14, S04) */
+    ["किसी उद्यम में साफ़ रुचि नहीं","This test did not show a clear interest in any enterprise. You can take the test again."],   /* (22-Dec-2026, apt-session v2.32, website zip V3) */
     ["भुगतान तैयार","Preparing the payment…"],
     ["यह नई परीक्षा है","This is a new test, continue"],   /* (17-Dec-2026, apt-session v2.24) "पुरानी रसीद" के नीचे का अलग बटन */
     ["नहीं हो पाया","Could not complete: "],
@@ -114,13 +116,14 @@ module.exports = {
     ["कोर्स चाहिए","I want this course: "],
     ["उद्यम "," (enterprise "],
     ["कोर्स माँगें","\">📲 Ask for this course</a>"],
+    ["इतने उद्यमों में","Enterprises in which this test showed a clear interest: "],   /* (22-Dec-2026, apt-session v2.32, website zip V3) */
     ["समय पूरा हो गया","<div class=\"apt-note\">⏱ Time is over. The result was made from the answers received.</div>"],
     ["बुला रही","🌟 This world is calling you!"],
     ["रुचि की दिशा","🏆 The direction of your interest"],
     ["बहुत कम मिले","<p>Too few answers were given, so the result could not be made. Please make a new attempt.</p>"],
     ["किसी 1 से","</div><p>Start with any 1 of these. The rest can come later.</p>"],
     ["योग्यता का प्रमाण","<div class=\"apt-note\">📝 This shows the direction of your interest. It is not proof of ability.</div>"],
-    ["26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त", "<div class=\"apt-note\">🎁 Until 26 January 2027 this report is saved free: you need neither the Golden Badge nor ₹125. When it is saved, the Print and WhatsApp options will open.</div>"],   /* (18-Dec-2026, apt-session v2.25, server zip v1.13) 26 जनवरी 2027 तक रिपोर्ट मुफ़्त */
+    ["25 जनवरी 2027 तक यह रिपोर्ट मुफ़्त", "<div class=\"apt-note\">🎁 Until 25 January 2027 this report is saved free: you need neither the Golden Badge nor ₹125. When it is saved, the Print and WhatsApp options will open.</div>"],   /* (18-Dec-2026, apt-session v2.25, server zip v1.13) 26 जनवरी 2027 तक रिपोर्ट मुफ़्त */
     ["यह नतीजा (उद्यमों के नाम)", "<div class=\"apt-note\">📱 This result (the names of the enterprises) is recorded in your account, and for 30 days it also shows on another phone. The report with Print, WhatsApp and a check number is made only when you pay ₹125 to save it.</div>"],   /* (22-Dec-2026, apt-session v2.31) नतीजे में अब उद्यमों के नाम */
     ["यह रिपोर्ट सेव हो जाएगी","<div class=\"apt-note\">📄 If you pay ₹125, this report will be saved, and the Print and WhatsApp options will open. The report of each new test is saved for a separate ₹125.</div>"],
     ["₹125 की यह फ़ीस वापस नहीं होती","<div class=\"apt-note\">This ₹125 fee is not refunded. If a technical error debits the money twice or wrongly, that is corrected separately.</div>"],
@@ -129,7 +132,7 @@ module.exports = {
     ["यह रिपोर्ट मुफ़्त सेव करें", "<button class=\"apt-btn gold\" id=\"apt-report-save-btn\">📄 Save this report free</button></div>"],   /* (18-Dec-2026, apt-session v2.25, server zip v1.13) 26 जनवरी 2027 तक रिपोर्ट मुफ़्त */
     ["ताज़ा प्रश्न","<div class=\"apt-nav\"><button class=\"apt-btn green\" id=\"apt-again\">🆕 New attempt (fresh questions)</button></div>"],
     ["आपका पिछला नतीजा", "<p class=\"apt-q\">📊 Your last result</p>"],   /* (18-Dec-2026, apt-session v2.27, server zip v1.15, S10) */
-    ["यह नतीजा server पर आपके खाते में दर्ज है", "<p class=\"apt-hint\">This result is recorded on the server in your account, so it shows on any phone (for the last 30 days). Test day: "],   /* (18-Dec-2026, apt-session v2.27, server zip v1.15, S10) */
+    ["यह नतीजा server पर आपके खाते में दर्ज है", "<p class=\"apt-hint\">This result is recorded on the server in your account, so it shows on any phone (for the last 30 days). Test day: "]   /* (18-Dec-2026, apt-session v2.27, server zip v1.15, S10) */
   ],
   payPairs: [
     ["भुगतान-पृष्ठ नहीं खुला","The payment page did not open. Check your network."],

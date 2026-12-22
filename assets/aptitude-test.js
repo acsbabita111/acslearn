@@ -4,7 +4,10 @@
    Founder के 13-Nov-2026 के नियम: झलक के 24 प्रश्न अब 48 के नमूना-सेट में से हर बार बेतरतीब चुने जाते हैं,
    और चुनाव ऐसा होता है कि 24 में से कोई सेक्टर न छूटे। login किए हुए व्यक्ति को झलक नहीं दिखती। */
 /* ============================================================
-   /assets/aptitude-test.js — v2.4 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
+   /assets/aptitude-test.js — v2.5 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
+   v2.5 · 22-Dec-2026 (website zip V3; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04 और UDV2-07): अंत के पन्ने पर फीस की पंक्ति तारीख़ से
+     (26 जनवरी 2027 से पहले: करियर रिपोर्ट मुफ़्त; उसके बाद: सक्रिय गोल्डन बैज और ₹125), शब्द "करियर रिपोर्ट"; सबसे पहले बटन
+     "फुल टेस्ट शुरू करें" (इसी पन्ने का हिस्सा #apt-full); आख़िरी प्रश्न का बटन "वॉर्म-अप पूरा करें"; "950" वाला बटन अब बिना संख्या।
    v2.4 · 22-Dec-2026 (Founder 05:02): अंत में सेक्टर की सूची और अंक नहीं; सिर्फ़ "वॉर्म-अप टेस्ट पूरा हुआ" का पन्ना।
    v2.1 · 09-Nov-2026: H1 strings-table — दिखने वाली हर UI-पंक्ति अब
    /assets/apt_strings.js (hi मास्टर) से S() द्वारा; दूसरी भाषा = overlay
@@ -329,6 +332,8 @@
     saveState(); renderResult();
   }
 
+  /* (v2.5) भुगतान का दौर: 26 जनवरी 2027 00:00 भारतीय समय से (server यही समय बताए तो वही: window.ACS_PAY_START_MS) */
+  function payOpenW() { var f = (typeof window.ACS_PAY_START_MS === "number" && window.ACS_PAY_START_MS > 0) ? window.ACS_PAY_START_MS : Date.UTC(2027, 0, 25, 18, 30, 0); return Date.now() >= f; }
   function renderResult() {
     appOff();
     /* (v2.4, Founder 22-Dec-2026: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम और हर उद्यम का सेक्टर") वॉर्म-अप टेस्ट के 48 प्रश्नों पर
@@ -337,7 +342,11 @@
       '<a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a></div>';
     html += '<div class="apt-res-top" id="apt-warm-done"><p>' + S("doneP1") + '</p><p>' + S("doneP2") + '</p></div>';
     html += '<div class="apt-note">' + S("note2") + '</div>';
-    html += '<div class="apt-note">' + S("note3") + '</div>';
+    /* (v2.5, V3, ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04) फीस की पंक्ति तारीख़ से: 26 जनवरी 2027 00:00 (भारतीय समय) से पहले करियर रिपोर्ट
+       मुफ़्त है (न बैज, न ₹125); उसके बाद सक्रिय गोल्डन बैज और ₹125। शब्द "करियर रिपोर्ट" (प्रमाणपत्र नहीं)। नियम वही, जो server का है। */
+    html += '<div class="apt-note" id="apt-warm-fee" data-era="' + (payOpenW() ? "paid" : "free") + '">' + (payOpenW() ? S("note3p") : S("note3")) + '</div>';
+    /* (v2.5, UDV2-07) सबसे पहले अगला कदम: फुल टेस्ट (इसी पन्ने का हिस्सा #apt-full: login और रजिस्ट्रेशन का द्वार वहीं है, कोई छूट नहीं) */
+    html += '<div class="apt-nav"><a class="apt-btn gold" id="apt-go-full" style="text-align:center;text-decoration:none" href="#apt-full">' + S("btnFull") + '</a></div>';
     html += '<div class="apt-nav"><button type="button" class="apt-btn blue" id="apt-again">' + S("btnAgain") + '</button>' +
       '<a class="apt-btn ghost" style="text-align:center;text-decoration:none" href="/udyam/">' + S("btnUdyam") + '</a></div>';
     box.innerHTML = html;

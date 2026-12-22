@@ -1,4 +1,6 @@
 /* ════════════════════════════════════════════════════════════
+   v1.24 · 22-Dec-2026 (website zip V3; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04, 08): DASH_VER की पिन v6.77.0; डैशबोर्ड के कार्ड server के पिछले नतीजे से, ACS कोड के साथ;
+     करियर रिपोर्ट की फीस की पंक्ति तारीख़ से (aptFeeNote); इंजन v2.32 (no-signal, report-data; "पिछला नतीजा" server के रूप से)। कोई फीस-नियम नहीं बदला।
    dev_fee_claims_check.js v1.23 · 22-Dec-2026 (सभी होल बंद: apt-session.js v2.31): अंक की पिनें v2.31 भी मानती हैं; "पिछला नतीजा" की रिपोर्ट-पंक्ति और "📱" वाक्य नए रूप में।
    v1.22 · 22-Dec-2026 (करियर रिपोर्ट में 5 उद्यम, हर एक के साथ उसका सेक्टर): apt-session.js के अंक की पिनें v2.30 भी मानती हैं (S04, S10, S12, S14)।
    v1.21 · 21-Dec-2026 (नाम «उद्यम यात्रा»): सिर्फ़ DASH_VER की पिन v6.75.0।
@@ -110,7 +112,7 @@ const PAYMSG = ["आपके खाते में पहले का एक 
   "Razorpay से अभी जवाब नहीं मिला। भुगतान-खिड़की नहीं खुली, इसलिए कोई पैसा नहीं कटा। थोड़ी देर बाद फिर दबाइए।",
   "आज बहुत सारे भुगतान अधूरे छोड़े गए हैं। कल फिर कोशिश करें।", "इस नतीजे का भुगतान-order अभी बन रहा है। कुछ सेकंड बाद फिर दबाइए।",
   "यह भुगतान किसी दूसरी रिपोर्ट पर लग चुका है। इस रिपोर्ट को सेव करने के लिए बटन फिर दबाइए।", "रिपोर्ट का भुगतान-order अभी बन रहा है। कुछ सेकंड बाद फिर दबाइए।"];
-PAYMSG.push("इस प्रमाणपत्र का ₹125 वापस (refund) हो चुका है, इसलिए यह मान्य नहीं है और इसकी अवधि नहीं बढ़ती।", "प्रमाणपत्र बन गया। 26 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है। उसे \"मेरे कोर्स\" की तालिका से निकालिए।", "भुगतान 26 जनवरी 2027 से शुरू होगा। तब तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।", "यह रिपोर्ट आपके खाते में सेव है। इसे दोबारा खोलने के लिए गोल्डन बैज चालू होना चाहिए। दोबारा ₹125 नहीं लगेंगे।");   /* (v1.9) server zip v1.13 */
+PAYMSG.push("इस प्रमाणपत्र का ₹125 वापस (refund) हो चुका है, इसलिए यह मान्य नहीं है और इसकी अवधि नहीं बढ़ती।", "प्रमाणपत्र बन गया। 25 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है। उसे \"मेरे कोर्स\" की तालिका से निकालिए।", "प्रमाणपत्र बन गया। 26 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है। उसे \"मेरे कोर्स\" की तालिका से निकालिए।", "भुगतान 26 जनवरी 2027 से शुरू होगा। तब तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।", "यह रिपोर्ट आपके खाते में सेव है। इसे दोबारा खोलने के लिए गोल्डन बैज चालू होना चाहिए। दोबारा ₹125 नहीं लगेंगे।");   /* (v1.9) server zip v1.13 */
 const OLD_WA = ["आपके पिछले ₹125 के भुगतान की जाँच चल रही है। दोबारा पैसा न दें। एक मिनट बाद इसी बटन से भुगतान की स्थिति जाँचें। समस्या बनी रहे तो रसीद के साथ सहायता लें: WhatsApp +91 9431210092।", "इस ₹125 order का पैसा वापस (refund) हो चुका है, इसलिए इस पर रिपोर्ट या प्रमाणपत्र नहीं बनता। मदद के लिए रसीद के साथ सहायता लें: WhatsApp +91 9431210092।", "आपके खाते में पहले का एक ₹125 रिपोर्ट-भुगतान है, जो किसी परीक्षा-पहचान से नहीं जुड़ा। अगर यह वही रिपोर्ट है, तो दोबारा पैसा न दें: अपनी पुरानी रसीद के साथ सहायता लें, WhatsApp +91 9431210092। अगर यह नई परीक्षा की रिपोर्ट है, तो नीचे का बटन “यह नई परीक्षा है, आगे बढ़ें” दबाइए।"];   /* (v1.9) WhatsApp वाले पुराने रूप: कहीं नहीं */
 const OLD_RETRY = "भुगतान की स्थिति अभी नहीं पूछी जा सकी। थोड़ी देर बाद अपने-आप दोबारा कोशिश होगी।";
 const MARKS = ["₹125", "WhatsApp +91 9431210092", "info@ffgpmt.org", "Razorpay", "(refund)", "2027"];   /* (v1.9) ईमेल और तारीख़ भी */
@@ -175,11 +177,14 @@ ok(/एक दिन में अधिकतम 2 परीक्षा दे
 ok(/if\(fc==="have"\)\{ alert\(String\(e\.message\|\|""\)\); await loadExamState\(\); crsMineFill\(\); return; \}/.test(D), "dashboard.js : प्रमाणपत्र-order पर \"have\" = संदेश + तालिका ताज़ा, कोई भुगतान नहीं");
 ok(/if\(fc==="check"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="check")') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"check\" (पिछले ₹125 की जाँच) = साफ़ संदेश, न भुगतान-खिड़की, न बैज वाला पैनल");   /* (v1.5) */
 ok(/if\(fc==="refunded"\|\|fc==="rzp-slow"\|\|fc==="rzp-down"\)\{ alert\(String\(e\.message\|\|""\)\); cb\.disabled=false; return; \}/.test(D) && D.indexOf('if(fc==="refunded"') < D.indexOf('if(fc==="membership")'), "dashboard.js : प्रमाणपत्र-order पर \"refunded\" और \"rzp-slow\" = साफ़ संदेश, न भुगतान-खिड़की न बैज-पैनल");
-ok(/const DASH_VER = "v6\.76\.0";/.test(D), "dashboard.js : DASH_VER v6.76.0");
+ok(/const DASH_VER = "v6\.79\.0";/.test(D), "dashboard.js : DASH_VER v6.79.0");
 /* (v1.23, Founder 22-Dec: रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम और हर उद्यम का सेक्टर) डैशबोर्ड के दोनों रिपोर्ट-कार्ड */
 ok(!/P\.mg\.map/.test(D) && !/आपका मन इन क्षेत्रों में लगता है/.test(D), "dashboard.js : रिपोर्ट-कार्ड में ऊपर की सेक्टर-पट्टी नहीं");
-ok((D.match(/udySecLine\(u2?\.m\)/g) || []).length === 2 && /function udySecLine\(m\)\{ const n=Object\.keys\(MG_EN\)\[Number\(m\)-1\];/.test(D), "dashboard.js : दोनों रिपोर्ट-कार्ड में हर उद्यम के नीचे उसका सेक्टर");
-ok(/P\.udy\.slice\(0,5\)\.forEach\(function\(u2,i\)/.test(D) && !/P\.udy\.slice\(0,6\)/.test(D), "dashboard.js : सलाह के कार्ड में भी 5 उद्यम");
+ok((D.match(/udyCodeHtml\(u2?\)\+udySecHtml\(u2?\)/g) || []).length === 2 && /function udySecLine\(m\)\{ const n=Object\.keys\(MG_EN\)\[Number\(m\)-1\];/.test(D) && /function udySecHtml\(u\)\{ return u\.sn \? udySecText\(u\.sn\) : udySecLine\(u\.m\); \}/.test(D), "dashboard.js : दोनों रिपोर्ट-कार्ड में हर उद्यम के नीचे उसका ACS कोड और सेक्टर");
+/* (v1.24, website zip V3, UDV2-08, UDV2-04) कार्ड server के पिछले नतीजे से (aptGate का last.rep); कोड \"U\" + चार अंक; फीस की पंक्ति तारीख़ से */
+ok(/httpsCallable\(functions,"aptGate"\)\(\{\}\)/.test(D) && /x\.code!==udyCode\(n\)/.test(D) && /if\(L\.rv!==2 \|\| !rp \|\| rp\.rv!==2/.test(D) && !/udyCoursePath\(own\)/.test(D) && /cd:udyKnown\(u\.n\)===true\?udyCode\(u\.n\):""/.test(D) && (D.replace(/\/\*[\s\S]*?\*\//g, "").match(/aptRowsFor\(/g) || []).length === 3 && /function udyCode\(n\)\{ n=String\(Number\(n\)\|\|0\); while\(n\.length<4\) n="0"\+n; return "U"\+n; \}/.test(D), "dashboard.js : दोनों कार्ड server के पिछले नतीजे से (किसी भी फ़ोन पर वही); server का रूप तभी, जब कोड सही हो; वरना इसी फ़ोन का नतीजा");
+ok(/function aptFeeNote\(\)\{ return payOpenNow\(\) \? /.test(D) && (D.match(/aptFeeNote\(\)/g) || []).length === 4 && D.indexOf("छपने-योग्य अभिरुचि-रिपोर्ट PDF ₹125 में") < 0 && D.indexOf("छपने-योग्य रिपोर्ट-PDF ₹125 की है") < 0 && D.indexOf("चाहें तो नतीजे पर छपने-योग्य अभिरुचि-रिपोर्ट ₹125 में") < 0, "dashboard.js : करियर रिपोर्ट की फीस की पंक्ति तारीख़ से (26 जनवरी 2027 से पहले मुफ़्त); बिना तारीख़ वाले पुराने तीन वाक्य नहीं");
+ok(/P\.rows\.forEach\(function\(u2,i\)/.test(D) && /rows:P\.udy\.slice\(0,5\)\.map\(/.test(D) && /rp\.rows\.length>5/.test(D) && !/P\.udy\.slice\(0,6\)/.test(D), "dashboard.js : सलाह के कार्ड में भी 5 उद्यम (server के रूप में 5 से ज़्यादा हों तो वह रूप माना ही नहीं जाता)");
 (function () { try { var W = {}; new Function("window", fs.readFileSync(path.join(ROOT, "assets/mg_names.js"), "utf8"))(W); var M = /const MG_EN = (\{[\s\S]*?\});/.exec(D); var E = M ? Object.keys(eval("(" + M[1] + ")")) : []; var bad = 0; for (var k = 1; k <= 24; k++) if (!W.MG_NAMES[k] || W.MG_NAMES[k].n !== E[k - 1]) bad++; ok(E.length === 24 && bad === 0, "dashboard.js : MG_EN का क्रम mg_names.js के 1 से 24 जैसा (सेक्टर का नाम नंबर से सही निकले)"); } catch (e) { ok(false, "dashboard.js : MG_EN का क्रम जाँचा नहीं जा सका: " + e.message); } })();   /* (v1.23) 22-Dec रिपोर्ट-कार्ड: उद्यम के नीचे सेक्टर */   /* (v1.21) 21-Dec नाम «उद्यम यात्रा» · (v1.20) 21-Dec "मेरी भूमिका" ऊपर की पट्टी में · (v1.19) 20-Dec भाषा-जुड़ाव होल 1-2 · (v1.17) 20-Dec नया डैशबोर्ड-रूप चरण-4 · (v1.16) 20-Dec नया डैशबोर्ड-रूप चरण-3 · (v1.15) 19-Dec नया डैशबोर्ड-रूप चरण-2 · (v1.14) 19-Dec नया डैशबोर्ड-रूप चरण-1 · (v1.13) website v1.18, S14 · (v1.10) server zip v1.14 */
 /* (v1.10, S05/S06, शिक्षक की कक्षा) */
 ok(/else if\(ci\.checking===true\) ct='<span class="lvmut">⏳ ₹125 की वापसी \(refund\) की जाँच चल रही है<\/span>';/.test(D)
@@ -210,15 +215,15 @@ const A = rd("assets/apt-session.js");
      && /legacyPick = null; lgBox\(''\);[\s\S]{0,1600}?go\(null\);/.test(Ac)   /* (v1.10) बीच में server के नतीजे की प्रतीक्षा */ && (Ac.match(/legacyOk:/g) || []).length === 1 && /'<div id="apt-report-legacy" class="apt-nav"><\/div>'/.test(Ac),
      "(v1.8) apt-session.js : \"पुरानी रसीद\" के नीचे अलग बटन; सिर्फ़ वही हामी भेजता है (उसी पुराने order का नंबर); ऊपर का बटन कभी नहीं");
 }
-ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }") > -1, "apt-session.js : रिपोर्ट सेव पर भुगतान-जाँच के जवाब (check, wait, rzp-down, refunded, rzp-slow) और (v1.10) no-test, report-mismatch वैसे ही दिखते हैं");
+ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch|no-signal|no-signal-paid|report-data)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }") > -1, "apt-session.js : रिपोर्ट सेव पर भुगतान-जाँच के जवाब (check, wait, rzp-down, refunded, rzp-slow), (v1.10) no-test, report-mismatch, और (V3) no-signal, report-data वैसे ही दिखते हैं");
 /* (v1.10, S04) करियर टेस्ट के जवाब server पर; रिपोर्ट सेव server के नतीजे के बाद */
-ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.(?:2[6-9]|3[01]) /.test(A)
+ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.(?:2[6-9]|3[0-4]) /.test(A)
    && A.indexOf("L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।')") > -1,
    "(v1.10, S04) apt-session.js v2.26 : जवाब aptFinish के साथ server पर; परीक्षा पूरी न मानी गई = साफ़ संदेश, सेव नहीं");
 /* (v1.12, S12) apt-session.js v2.28 और apt-pay.js v2.16: आज की सीमा पर पिछला नतीजा */
 { const A8 = rd("assets/apt-session.js"), P8 = rd("assets/apt-pay.js");
   const LIMP = "L('<div class=\"apt-note\">⛔ आज आप 2 परीक्षाएँ दे चुके हैं। अगली परीक्षा कल रात 12 बजे (भारतीय समय) के बाद दे सकेंगे।</div>')";
-  ok(/\/assets\/apt-session\.js : v2\.(?:2[89]|3[01]) /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[89]|3[0-4]) /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
      && A8.indexOf("var LS = (g && g.last) || (q && q.last);") > -1 && A8.indexOf("GATE = g || { last: LS, quota: q }; ACCESS_MODE = 'limit'; engineStarted = true;") > -1
      && A8.indexOf("if (ACCESS_MODE === 'limit' && !(C && !C.locked && C.sid)) {") > -1 && A8.indexOf("if (!LAST) { renderGateCard('limit', GATE && GATE.quota); return; }") > -1
      && A8.split(LIMP).length === 3,
@@ -228,7 +233,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
 /* (v1.13, S14) साझा फ़ोन: करियर-नतीजा और परीक्षा-सत्र सिर्फ़ उसी खाते का */
 { const A9 = rd("assets/apt-session.js"), P9 = rd("assets/apt-pay.js"), D9 = rd("assets/dashboard.js");
   const A9c = A9.replace(/\/\*[\s\S]*?\*\//g, ""), P9c = P9.replace(/\/\*[\s\S]*?\*\//g, ""), D9c = D9.replace(/\/\*[\s\S]*?\*\//g, "");
-  ok(/\/assets\/apt-session\.js : v2\.(?:29|3[01]) /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:29|3[0-4]) /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
      && A9c.indexOf("function qsKey(uid) { return uid ? 'acs_apt_qs_v1:' + uid : ''; }") > -1
      && A9c.indexOf("return (o && typeof o === 'object' && o.uid === uid) ? o : {};") > -1
      && A9c.indexOf("var P = sessRead(GATE && GATE.uid).prev || null;") > -1
@@ -250,19 +255,19 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
      && P9c.indexOf("if (seenUid && (!user || user.uid !== seenUid)) { location.reload(); return; }") > -1,
      "(v1.13, S14) apt-pay.js v2.17 : इंजन को खाता (uid); localSid उसी खाते का; खाता बदले या लॉगआउट = पन्ना दोबारा");
   ok(/v6\.(6[7-9]|[7-9]\d)\.\d/.test(D9.slice(0, 600)) && D9c.indexOf('function aptMine(){ const id=vu(auth.currentUser); if(!id) return {};') > -1
-     && D9c.indexOf('return (o&&typeof o==="object"&&o.uid===id)?o:{};') > -1 && (D9c.match(/ap=aptMine\(\);/g) || []).length === 2 && !/["']acs_apt_sess_v1["']/.test(D9c),
+     && D9c.indexOf('return (o&&typeof o==="object"&&o.uid===id)?o:{};') > -1 && (D9c.match(/aptMine\(\)/g) || []).length === 2 && D9c.indexOf("P=aptMine().prev;") > -1 && !/["']acs_apt_sess_v1["']/.test(D9c),
      "(v1.13, S14) dashboard.js v6.67.0 : करियर-रिपोर्ट (रिपोर्ट के कोर्स, करियर-पैनल) सिर्फ़ इसी खाते के डिब्बे से; साझा डिब्बा कहीं नहीं");
   const others = fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /\.js$/.test(f) && f !== "apt-session.js")
     .filter((f) => /["']acs_apt_sess_v1["']|["']acs_apt_qs_v1["']/.test(fs.readFileSync(path.join(ROOT, "assets", f), "utf8").replace(/\/\*[\s\S]*?\*\//g, "")));
   ok(others.length === 0, "(v1.13, S14) assets : साझा डिब्बे ('acs_apt_sess_v1', 'acs_apt_qs_v1') को कोई और फ़ाइल नहीं पढ़ती", others.join(", ")); }
 /* (v1.11, S10) apt-session.js v2.27 */
 { const A7 = rd("assets/apt-session.js");
-  ok(/\/assets\/apt-session\.js : v2\.(?:2[7-9]|3[01]) /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[7-9]|3[0-4]) /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
      && A7.indexOf("if (err.code === 'gone') { finSet(sid, 'no'); return; }") > -1
      && A7.indexOf("C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish") > -1
      && A7.indexOf("tellFinish(C0.sid, 0, ansOut(C0.ans));") > -1 && A7.indexOf("if (!C.hooked) { C.hooked = 1;") > -1,
      "(v1.11, S10) apt-session.js v2.27 : जमा का जवाब खोया = पन्ना दोबारा खुलने पर वही जवाब फिर; gone = गिनी नहीं गई; विश्लेषण एक बार");
-  ok(A7.indexOf("var LS = GATE && GATE.last;") > -1 && A7.indexOf("wireReportSave(LAST.mgR, LAST.picks, LAST.udyS ? { sid: LAST.sid, fin: 'done', udyS: LAST.udyS } : { sid: LAST.sid, fin: 'done' }, LAST.ready);") > -1
+  ok(A7.indexOf("var LS = GATE && GATE.last;") > -1 && A7.indexOf("wireReportSave(LAST.mgR, LAST.picks, LAST.repS ? { sid: LAST.sid, fin: 'done', repS: LAST.repS, udyS: repUdy(LAST.repS), topS: LAST.topS } : { sid: LAST.sid, fin: 'done' }, LAST.ready);") > -1
      && A7.indexOf("avg: Number(t.score) / 10 - 5") > -1 && A7.indexOf("top.length !== Math.min(5, LS.top.length)") > -1,
      "(v1.11, S10) \"आपका पिछला नतीजा\": aptGate का last, रिपोर्ट उसी sid पर, अंक server वाले, अनजान सेक्टर पर कार्ड नहीं");
   const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
@@ -295,9 +300,9 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   const car = fs2.readdirSync(path2.join(__dirname)).filter(f => /^career_[a-z]+_strings\.js$/.test(f)).map(f => f.replace(/^career_|_strings\.js$/g, ""));
   const ex = (p) => fs2.existsSync(path2.join(ROOT2, p));
   const careerFree = ["career.html"].concat(car.map(L => L + "/career.html")).filter(ex);
-  const cNo = careerFree.filter(p => !/2027/.test(rd(p)));
-  ok(rd("career.html").indexOf("26 जनवरी 2027 तक प्रमाणपत्र और छपने-लायक़ रिपोर्ट भी मुफ़्त हैं: न Golden Pass चाहिए, न ₹125। उसके बाद ऊपर लिखी फ़ीस लागू होगी।") > -1
-     && careerFree.length >= 45 && !cNo.length, "(v1.10) करियर-पन्ने (" + careerFree.length + "): 26 जनवरी 2027 तक मुफ़्त की पंक्ति" + (cNo.length ? " · नहीं मिली: " + cNo.join(", ") : ""));
+  const cNo = careerFree.filter(p => { const s = rd(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<\/?bdi[^>]*>/g, ""); return !/2027/.test(s) || !/(^|\D)25(?=\D[^<]{0,40}2027)|2027[^<]{0,14}25/.test(s) || !/(^|\D)26(?=\D[^<]{0,40}2027)|2027[^<]{0,14}26/.test(s); })   /* (V3.2, UDV3-07) हर पन्ने पर दोनों तारीख़ें: 25 तक मुफ़्त, 26 से फीस */;
+  ok(rd("career.html").indexOf("25 जनवरी 2027 तक प्रमाणपत्र और छपने-लायक़ रिपोर्ट भी मुफ़्त हैं: न Golden Pass चाहिए, न ₹125। उसके बाद ऊपर लिखी फ़ीस लागू होगी।") > -1
+     && careerFree.length >= 45 && !cNo.length, "(v1.10) करियर-पन्ने (" + careerFree.length + "): 25 जनवरी 2027 तक मुफ़्त और 26 जनवरी 2027 से फीस, दोनों पंक्तियाँ" + (cNo.length ? " · नहीं मिली: " + cNo.join(", ") : ""));
   const RL = ["rules-consent-learner.html"].concat("or de en gu ne pa ja es ru bn fr kn te id ml pt mr ur as ta zh ar".split(" ").map(L => L + "/rules-consent-learner.html")).filter(ex);
   const rNo = RL.filter(p => { const t = rd(p), i = t.indexOf('<span id="ruleFee"'); return i < 0 || !/2027/.test(t.slice(Math.max(0, i - 420), i)) || !/<div class="ver">(<bdi dir="ltr">)?<b>[^<]*(<bdi dir="ltr">)?1\.3(<\/bdi>)?<\/b>/.test(t); });
   ok(RL.length === 23 && !rNo.length, "(v1.10) नियम-पत्र (" + RL.length + ", version 1.3 ही): नियम 6 में 26 जनवरी 2027 तक मुफ़्त वाली पंक्ति" + (rNo.length ? " · नहीं मिली: " + rNo.join(", ") : ""));
@@ -351,13 +356,13 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   ok(D.indexOf("PAY_START_HI = \"" + PAYMSG.find(x => x.indexOf("भुगतान 26 जनवरी 2027 से") === 0) + "\"") > -1, "(v1.9) dashboard.js : भुगतान-तारीख़ का वाक्य server जैसा हूबहू (पैक उसी से अनुवाद करते हैं)");
   const Ac2 = A.replace(/\/\*[\s\S]*?\*\//g, "");
   ok(/function aptPayOpen\(\) \{[^}]*Date\.UTC\(2027, 0, 25, 18, 30, 0\)/.test(Ac2), "(v1.9) apt-session.js : भुगतान की तारीख़ server जैसी");
-  const iF = Ac2.indexOf("🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है"), iB = Ac2.indexOf("📄 यह रिपोर्ट मुफ़्त सेव करें");
+  const iF = Ac2.indexOf("🎁 25 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है"), iB = Ac2.indexOf("📄 यह रिपोर्ट मुफ़्त सेव करें");
   ok(iF > 0 && iB > iF && Ac2.slice(iF, iB).indexOf("₹125 जमा करें") > -1 && Ac2.slice(iF, iB).indexOf("apt-report-save-wrap") > -1, "(v1.9) apt-session.js : मुफ़्त दौर की पंक्ति और \"मुफ़्त सेव\" बटन (वरना पुरानी चार पंक्तियाँ और ₹125 बटन)");
   const RF = rd("refund.html"), RFe = rd("en/refund.html"), VF = rd("verify/index.html"), VFe = rd("en/verify/index.html");
-  ok(RF.indexOf("26 जनवरी 2027 तक कोर्स का प्रमाण पत्र और करियर टेस्ट की रिपोर्ट मुफ़्त हैं।") > -1 && RF.indexOf("भुगतान 26 जनवरी 2027 से शुरू होगा।") > -1 && RF.indexOf("info@ffgpmt.org") > -1 && RF.indexOf("पर तब पहले लिया प्रमाण पत्र या रिपोर्ट दोबारा नहीं निकलता।") > -1 && RF.indexOf("वह प्रमाण पत्र मान्य नहीं रहता।") > -1, "(v1.9) refund.html : मुफ़्त दौर, दोबारा निकालने का बैज-नियम, पैसा-वापस अमान्य, ईमेल");
+  ok(RF.indexOf("25 जनवरी 2027 तक कोर्स का प्रमाण पत्र और करियर टेस्ट की रिपोर्ट मुफ़्त हैं।") > -1 && RF.indexOf("भुगतान 26 जनवरी 2027 से शुरू होगा।") > -1 && RF.indexOf("info@ffgpmt.org") > -1 && RF.indexOf("पर तब पहले लिया प्रमाण पत्र या रिपोर्ट दोबारा नहीं निकलता।") > -1 && RF.indexOf("वह प्रमाण पत्र मान्य नहीं रहता।") > -1, "(v1.9) refund.html : मुफ़्त दौर, दोबारा निकालने का बैज-नियम, पैसा-वापस अमान्य, ईमेल");
   ok(RFe.indexOf("Payments will start on 26 January 2027.") > -1 && RFe.indexOf("info@ffgpmt.org") > -1, "(v1.9) en/refund.html : वही (English)");
-  ok(VF.indexOf('data-st="refunded-course"') > -1 && VF.indexOf("मदद के लिए सहायता से बात करें: WhatsApp") < 0 && VF.indexOf("26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।") > -1, "(v1.9) verify : पैसा-वापस प्रमाणपत्र अमान्य, मदद ईमेल से, मुफ़्त दौर");
-  ok(VFe.indexOf('data-st="refunded-course"') > -1 && VFe.indexOf("Until 26 January 2027 the certificate is free.") > -1, "(v1.9) en/verify : वही (English)");
+  ok(VF.indexOf('data-st="refunded-course"') > -1 && VF.indexOf("मदद के लिए सहायता से बात करें: WhatsApp") < 0 && VF.indexOf("25 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।") > -1, "(v1.9) verify : पैसा-वापस प्रमाणपत्र अमान्य, मदद ईमेल से, मुफ़्त दौर");
+  ok(VFe.indexOf('data-st="refunded-course"') > -1 && VFe.indexOf("Until 25 January 2027 the certificate is free.") > -1, "(v1.9) en/verify : वही (English)");
 }
 console.log(fail ? "⛔ dev_fee_claims_check: " + fail + " जाँच फ़ेल (" + pass + " पास)" : "🏁 ALL PASS (" + pass + " checks) dev_fee_claims_check v1.13");
 process.exit(fail ? 1 : 0);

@@ -1,5 +1,21 @@
 /* ============================================================
-   /assets/apt-session.js : v2.31 (22-Dec-2026, Founder 22-Dec 05:02: "सभी होल को एक साथ बंद करो"; 04:35: "रिपोर्ट में सेक्टर का नाम नहीं;
+   /assets/apt-session.js : v2.34 (23-Dec-2026, website zip V3.3, server zip v1.20; ChatGPT तीसरा ऑडिट 23-Dec, UDV4-01 से 03):
+     (1) फ़ोन में रखे नतीजे ("पिछला हिसाब" और पुराना "पिछला नतीजा") में ACS कोड और कोर्स की कड़ी सिर्फ़ website की मास्टर-सूची से: सूची न उतरे या नंबर
+     अनजान हो, तो न कोड, न कड़ी; (2) नतीजे का "rv" ठीक 2 (अंक) ही; rv न हो पर रूप हो = टूटा; (3) 0 उद्यम वाली परीक्षा का पैसा पहले कट चुका हो,
+     तो "सेव" का बटन दिखता है और server साफ़ बताता है कि भुगतान दर्ज है (code no-signal-paid)।
+   v2.33 (23-Dec-2026, website zip V3.2; ChatGPT पुनः ऑडिट 23-Dec, UDV3-03, 04, 07): (1) नई परीक्षा का पक्का रूप server से
+     न आए या टूटा हो, तो फ़ोन की अपनी सूची नतीजा नहीं बनती और "सेव" नहीं दिखता; (2) पुराने नतीजे में भी हर जाने हुए उद्यम के साथ उसका ACS कोड;
+     (3) कोई उद्यम न निकले तो "इनमें से किसी 1 से शुरुआत" नहीं लिखा जाता; (4) मुफ़्त का आख़िरी दिन साफ़: "25 जनवरी 2027 तक"।
+   v2.32 (22-Dec-2026, website zip V3; ChatGPT संयुक्त ऑडिट 22-Dec-2026, UDV2-01, 02, 07, 08, 09):
+     1. रिपोर्ट का मालिक server है (server zip v1.18)। aptFinish और aptGate.last अब server का पक्का रूप "rep" देते हैं: हर उद्यम का
+        नंबर, ACS कोड (जैसे U1215), नाम (परीक्षा की भाषा में) और सेक्टर। नतीजा, "पिछला नतीजा" और "पिछला हिसाब" वही दिखाते हैं;
+        नाम फ़ोन ख़ुद नहीं बनाता। हर उद्यम के साथ उसका ACS कोड दिखता है। (v2.31 का कच्चा "udy" अब नहीं आता।)
+     2. फ़ोन रिपोर्ट का पाठ नहीं बनाता: सेव के समय वह सिर्फ़ "मेल वाला पाठ" (compatText: server के अपने सेक्टर-अंक, पुराने रूप में)
+        भेजता है। नया server उसे पढ़ता ही नहीं (अपना पाठ और रिकॉर्ड सेव करता है); पुराना server (zip v1.16, अगर कभी वापस लाना पड़े)
+        उसे पहले की तरह जाँचकर सेव करता है, इसलिए रिपोर्ट कभी रुकती नहीं। Print और WhatsApp पहले की तरह server का सेव पाठ ही लगाते हैं।
+     3. 5 से कम उद्यम: जितने सच में निकले उतने ही, संख्या साफ़ लिखी जाती है। कोई उद्यम न निकले: साफ़ संदेश, सेव का बटन नहीं।
+     4. पुराना server (जवाब में "rep" नहीं): v2.30/v2.31 जैसा (उद्यम फ़ोन के गिने, पाठ में सेक्टर के अंक)।
+   v2.31 (22-Dec-2026, live नहीं हुआ; Founder 22-Dec 05:02: "सभी होल को एक साथ बंद करो"; 04:35: "रिपोर्ट में सेक्टर का नाम नहीं;
    5 उद्यम, और हर उद्यम किस सेक्टर से है"):
      1. उद्यम अब server गिनता है (server zip v1.17: aptFinish और aptGate.last के जवाब में "udy": [{n, m, s}])। जवाब में "udy" हो, तो
         नतीजे, रिपोर्ट और "पिछला नतीजा" कार्ड में वही उद्यम (किसी भी फ़ोन पर), और रिपोर्ट का पाठ नए रूप में: सिर्फ़ उद्यम
@@ -200,6 +216,28 @@
   /* ---- द्वार (v2.0): server तय करता है कि परीक्षा खुलेगी या नहीं; apt-pay.js उससे पूछता है ---- */
   var ACCESS_MODE = null;
   var engineStarted = false, gateSeen = false, GATE = null;
+  /* (v2.34, UDV4-02, 03) website की मास्टर-सूची: has = कौन-से नंबर हैं (null = सूची नहीं उतरी); by = नंबर -> कोर्स का पता (null = नहीं पता) */
+  function coursePath(c) { c = String(c || ''); return (/^\/courses\/[A-Za-z0-9_\/-]+(?:\.html)?$/.test(c) && c.indexOf('//') < 0) ? c : ''; }
+  function numOk(n) { return typeof n === 'number' && n >= 1 && n === Math.floor(n); }
+  function udyIndex(cb) {
+    var left = 2;
+    function one(url, ready) {
+      var fin = false, end = function () { if (fin) return; fin = true; clearTimeout(tm); if (!--left) done(); }, tm = null;
+      if (ready()) { end(); return; }
+      var sc = document.createElement('script'); tm = setTimeout(end, 25000);
+      sc.onload = sc.onerror = end; sc.src = url; document.head.appendChild(sc);
+    }
+    function done() {
+      var S0 = typeof ALL_SECTORS !== 'undefined' ? ALL_SECTORS : window.ALL_SECTORS, has = null, by = null;
+      if (Array.isArray(S0) && S0.length) {
+        has = {}; S0.forEach(function (u) { has[u.n] = 1; });
+        try { if (window.ACS_SUCHI && window.ACS_SUCHI.lagao) { by = {}; window.ACS_SUCHI.lagao(S0.map(function (u) { return { n: u.n, course: u.course }; })).forEach(function (u) { var c = coursePath(u.course); if (c) by[u.n] = c; }); } } catch (e) { by = null; }
+      }
+      cb({ has: has, by: by });
+    }
+    one('/assets/udyam_data.js', function () { return typeof ALL_SECTORS !== 'undefined' || !!window.ALL_SECTORS; });
+    one('/assets/suchi_index.js', function () { return !!(window.ACS_SUCHI && window.ACS_SUCHI.lagao); });
+  }
   function escT(t) { return String(t == null ? '' : t).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
   function regate() { try { if (location.hash !== '#apt-full') location.hash = '#apt-full'; } catch (e) {} location.reload(); }
   function renderGateCard(kind, info) {
@@ -277,19 +315,26 @@
             hh += '</div>';
           }
           if (P.udy && P.udy.length) {
-            hh += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">');
-            P.udy.forEach(function (u, i) {
-              var c = String(u.c || ''); if (c.charAt(0) !== '/') c = '';
-              var um = Number(u.m), usn = (um >= 1 && um <= 24 && MG[um]) ? ((MG[um].e ? MG[um].e + ' ' : '') + MGN(um, MG[um].n)) : '';   /* (v2.31) इंजन शुरू होने से पहले का कार्ड: mgName यहाँ नहीं पहुँचता */
+            hh += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-hisab-udy" style="grid-column:1/-1"></div>';
+            var hisabRows = function (IX) { var hh = ''; P.udy.slice(0, 5).forEach(function (u, i) {
+              /* (v2.34, UDV4-02, 03) कोड और कड़ी सिर्फ़ मास्टर-सूची से; फ़ोन में रखा कोड या पता नहीं */
+              var ok = !!(IX && IX.has && numOk(u.n) && IX.has[u.n]), c = (ok && IX.by && IX.by[u.n]) || '';
+              var um = Number(u.m), usn = (typeof u.sn === 'string' && u.sn) ? u.sn : ((um >= 1 && um <= 24 && MG[um]) ? ((MG[um].e ? MG[um].e + ' ' : '') + MGN(um, MG[um].n)) : '');   /* (v2.31) इंजन शुरू होने से पहले का कार्ड: mgName यहाँ नहीं पहुँचता; (v2.32) sn: server का भेजा सेक्टर-नाम */
+              var ucd = ok ? ('U' + ('000' + u.n).slice(-Math.max(4, String(u.n).length))) : '';   /* (v2.32, UDV2-08) ACS कोड */
               hh += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' +
                 (c ? '<a href="' + c + '" style="color:inherit;text-decoration:underline">' + cl(u.nm) + '</a>' : cl(u.nm)) + '</span>' +
+                (ucd ? '<span class="apt-code" style="flex-basis:100%;font-size:17px;font-weight:700;color:#0B1F3A">' + cl(L('ACS कोड ')) + cl(ucd) + '</span>' : '') +
                 (usn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + cl(usn) + '</span>' : '') + '</div>';
-            });
+            }); return hh; };
             hh += '</div>';
           }
           hh += L('<p class="apt-hint">यह हिसाब सिर्फ़ इसी फ़ोन में रखा है। नई परीक्षा नीचे से शुरू होगी।</p>');
           hc.innerHTML = hh;
           sb.parentNode.insertBefore(hc, sb);
+          if (P.udy && P.udy.length) {
+            var hu = document.getElementById('apt-hisab-udy'); if (hu) hu.innerHTML = hisabRows(null);
+            udyIndex(function (IX) { var h2 = document.getElementById('apt-hisab-udy'); if (h2) h2.innerHTML = hisabRows(IX); });
+          }
         }
       }
     } catch (e) {}
@@ -545,7 +590,7 @@
     }
     html += '</div>';
     box.innerHTML = (LAST ? LAST.html : '') + html;
-    if (LAST) { wireReportSave(LAST.mgR, LAST.picks, LAST.udyS ? { sid: LAST.sid, fin: 'done', udyS: LAST.udyS } : { sid: LAST.sid, fin: 'done' }, LAST.ready); if (LAST.fill) LAST.fill(); }   /* रिपोर्ट = server का नतीजा; (v2.31) उद्यम भी */
+    if (LAST) { wireReportSave(LAST.mgR, LAST.picks, LAST.repS ? { sid: LAST.sid, fin: 'done', repS: LAST.repS, udyS: repUdy(LAST.repS), topS: LAST.topS } : { sid: LAST.sid, fin: 'done' }, LAST.ready); if (LAST.fill) LAST.fill(); }   /* रिपोर्ट = server का नतीजा; (v2.32) उसका पक्का रूप भी */
     var g = document.getElementById('apt-go');
     if (g) g.onclick = function () {
       var y = Number(document.getElementById('apt-yob').value);
@@ -912,25 +957,55 @@
   }
   /* (v2.26) server का जवाब: C.fin = 'done' (रिपोर्ट सेव हो सकती है) | 'no' (परीक्षा पूरी नहीं मानी गई) | 'err' (जवाब नहीं मिला) */
   var FIN_WAIT = [];
-  /* (v2.31) server के गिने उद्यम: [{n, m, s}] (n उद्यम का नंबर, m सेक्टर 1 से 24, s औसत अंक)। ग़लत रूप की पंक्ति छोड़ दी जाती है। */
-  function udyClean(a) {
-    if (!Array.isArray(a)) return null;
-    var out = [];
-    a.slice(0, 5).forEach(function (u) {
-      var n = u && Number(u.n), m = u && Number(u.m);
-      if (n >= 1 && n === Math.floor(n) && m >= 1 && m <= 24 && m === Math.floor(m)) out.push({ n: n, m: m, s: Number(u.s) || 0 });
+  /* (v2.32, server zip v1.18; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-01 और UDV2-08) रिपोर्ट का मालिक server है। server हर नई परीक्षा का
+     पक्का रूप "rep" देता है: rows = [{n उद्यम का नंबर, code उसका ACS कोड (U + चार अंक), name नाम (परीक्षा की भाषा में), m सेक्टर 1 से 24,
+     e सेक्टर का चिह्न, sec सेक्टर का नाम}]। फ़ोन नाम ख़ुद नहीं बनाता; वह वही दिखाता है जो server ने भेजा। एक भी ग़लत पंक्ति हो, तो पूरा
+     रूप नहीं माना जाता (null)। */
+  function ucode(n) { n = String(n); while (n.length < 4) n = '0' + n; return 'U' + n; }
+  /* (v2.34) पुराने समय की परीक्षा = न rv, न रूप (server का "नहीं है" यहाँ null बनकर आता है)। rv न हो पर रूप हो = टूटा */
+  function oldForm(r) { return (r.rv === undefined || r.rv === null) && (r.rep === undefined || r.rep === null); }
+  function repClean(r) {
+    if (!r || r.rv !== 2 || !Array.isArray(r.rows) || r.rows.length > 5) return null;
+    var out = [], bad = false, seen = {};
+    r.rows.forEach(function (x) {
+      var n = x && x.n, m = x && x.m;
+      if (!(typeof n === 'number' && typeof m === 'number' && n >= 1 && n === Math.floor(n) && m >= 1 && m <= 24 && m === Math.floor(m) && !seen[n] && typeof x.name === 'string' && x.name && x.code === ucode(n) && typeof x.sec === 'string' && x.sec)) { bad = true; return; }
+      seen[n] = 1; out.push({ n: n, m: m, code: x.code, name: x.name, e: typeof x.e === 'string' ? x.e : '', sec: x.sec });
     });
-    return out.length === Math.min(5, a.length) ? out : null;   /* एक भी ग़लत पंक्ति = server की सूची नहीं मानी जाती (पुराना रूप) */
+    return bad ? null : { rows: out, none: out.length === 0 };
   }
+  /* server के गिने सेक्टर (कूट k 1 से 24, अंक 0 से 100): पुराने server के लिए बनने वाले पाठ में यही अंक जाते हैं */
+  function topClean(t) {
+    if (!Array.isArray(t) || !t.length) return null;
+    var out = [];
+    t.slice(0, 5).forEach(function (x) { var k = x && Number(x.k), sc = x && Number(x.score); if (k >= 1 && k <= 24 && k === Math.floor(k) && sc >= 0 && sc <= 100 && sc === Math.floor(sc)) out.push({ k: k, score: sc }); });
+    return out.length === Math.min(5, t.length) ? out : null;
+  }
+  /* (v2.34, UDV4-01) इसी परीक्षा का पैसा इसी फ़ोन से कट चुका है और रिपोर्ट बाक़ी है (apt-pay.js की अपनी सूची में भुगतान का सबूत)। तब 0 उद्यम पर भी
+     बटन रहता है: दबाने पर server बताता है कि भुगतान दर्ज है और सहायता कहाँ से लें (no-signal-paid)। नया पैसा नहीं माँगा जाता। */
+  function paidWait(C) {
+    try { return JSON.parse(localStorage.getItem('acs_apt_rep_pend_v2') || '[]').some(function (x) { return !!(x && x.p && x.s && x.u === UID && C && x.rk === C.sid); }); } catch (e) { return false; }
+  }
+  function repUdy(rp) { return rp.rows.map(function (x) { return { n: x.n, m: x.m, s: 0 }; }); }
   function finSet(sid, st, r) {
     var C = S.cur;
-    if (C && C.sid === sid) { C.fin = st; var us = st === 'done' && r ? udyClean(r.udy) : null; if (us) C.udyS = us; save(S); }
+    if (C && C.sid === sid) {
+      C.fin = st;
+      var rp = st === 'done' && r ? repClean(r.rep) : null, tp = st === 'done' && r ? topClean(r.top) : null;
+      if (rp && r.rv !== 2) rp = null;
+      if (rp) { C.repS = rp; C.udyS = repUdy(rp); }   /* नया server (zip v1.18): उसका पक्का रूप */
+      if (tp) C.topS = tp;
+      /* (v2.33, UDV3-03) server कहे कि यह नई परीक्षा है (rv), पर पक्का रूप न आए या ठीक न हो: फ़ोन अपनी सूची को नतीजा नहीं बताता */
+      C.repBad = (st === 'done' && r && !oldForm(r) && !rp) ? 1 : 0;
+      if (C.repBad) { delete C.repS; delete C.udyS; }
+      save(S);
+    }
     var w = FIN_WAIT; FIN_WAIT = []; w.forEach(function (f) { try { f(); } catch (e) {} });
   }
   function tellFinish(sid, tries, ans) {
     if (!sid || !PAYAPI().finish) return;
     PAYAPI().finish({ sid: sid, ans: ans }, function (err, r) {
-      if (!err) { finSet(sid, r && r.done === true ? 'done' : 'no', r); return; }   /* (v2.31) r.udy: server के गिने उद्यम */
+      if (!err) { finSet(sid, r && r.done === true ? 'done' : 'no', r); return; }   /* (v2.32) r.rep: server का पक्का रूप (उद्यम, कोड, सेक्टर) */
       if (tries >= 3) { finSet(sid, 'err'); return; }
       if (err.code === 'early') { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, Math.min(60, (err.waitSec || 10)) * 1000 + 500); return; }
       if (!err.code) { setTimeout(function () { tellFinish(sid, tries + 1, ans); }, 15000); return; }
@@ -948,18 +1023,28 @@
   /* (v2.30) रिपोर्ट का पाठ: पहले उद्यम (हर एक के साथ उसका सेक्टर), फिर सेक्टर के अंक।
      उद्यम-पंक्ति "1) नाम (सेक्टर: …)" है: अंक के बाद ")" और अंत में ")"। server की जाँच (index.js parseTopI: "1. नाम: अंक" वाली
      पहली सूची) इसलिए सिर्फ़ नीचे की सेक्टर-पंक्तियाँ पढ़ती है; वे पहले जैसी हैं। */
+  /* (v2.32, UDV2-01, UDV2-09) नए server (zip v1.18) पर रिपोर्ट का पाठ server ख़ुद बनाता और सेव करता है; फ़ोन का भेजा पाठ वहाँ पढ़ा ही नहीं
+     जाता। इसलिए फ़ोन अब सिर्फ़ "मेल वाला पाठ" (compatText) भेजता है: server के अपने गिने सेक्टर-अंक, पुराने रूप में। नया server इसे
+     अनदेखा करता है। अगर server को कभी पीछे (zip v1.16) करना पड़े, तो पुराना server इसी पाठ को पहले की तरह जाँचकर सेव कर लेता है:
+     रिपोर्ट रुकती नहीं। उद्यमों के नाम इस पाठ में फ़ोन की ओर से नहीं लिखे जाते। */
+  function compatText(top) {
+    var lines = [L('ACS अभिरुचि-टेस्ट रिपोर्ट — ') + new Date().toLocaleDateString(DLOC), L('सबसे मज़बूत सेक्टर (स्कोर 100 में से):')];
+    top.forEach(function (x, i) { lines.push((i + 1) + '. ' + mgName(x.k) + ': ' + x.score); });
+    lines.push(L('(यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।)'));
+    return lines.join('\n');
+  }
   function buildReportText(mgR, picks, C) {
-    var lines = [], nw = !!(C && Array.isArray(C.udyS));   /* (v2.31) nw: इस परीक्षा के उद्यम server ने गिने हैं = नया रूप */
+    var lines = [], nw = !!(C && C.repS);   /* (v2.32) nw: इस परीक्षा का पक्का रूप server ने दिया है (नया server) */
+    if (nw) return compatText((C.topS && C.topS.length) ? C.topS : mgR.slice(0, 5).map(function (x) { return { k: x.k, score: secScore(x) }; }));
     lines.push(L('ACS अभिरुचि-टेस्ट रिपोर्ट — ') + new Date().toLocaleDateString(DLOC));
     if (picks && picks.length) {
       lines.push(udyHead());
-      picks.forEach(function (p, i) { var sn = udySec(p.u); lines.push((i + 1) + ') ' + UN(p.u.name, p.u.n) + (sn ? ' (' + L('सेक्टर: ') + sn + ')' : '')); });
+      /* (v2.33, UDV3-04) नाम के बाद उसका ACS कोड; सिर्फ़ उस उद्यम का, जो उद्यम-सूची में है (p.u.known) */
+      picks.forEach(function (p, i) { var sn = udySec(p.u), cd = p.u.known ? ucode(p.u.n) : ''; lines.push((i + 1) + ') ' + UN(p.u.name, p.u.n) + (cd ? ' \u00B7 ' + L('ACS कोड ') + cd : '') + (sn ? ' (' + L('सेक्टर: ') + sn + ')' : '')); });
     }
-    /* (v2.31) नया रूप: सेक्टर के अंकों की सूची नहीं (server zip v1.17 उद्यमों से जाँचता है)। पुराना रूप: पहले जैसी सूची */
-    if (!nw) {
-      lines.push(L('सबसे मज़बूत सेक्टर (स्कोर 100 में से):'));
-      mgR.slice(0, 5).forEach(function (x, i) { lines.push((i + 1) + '. ' + mgName(x.k) + ': ' + secScore(x)); });
-    }
+    /* पुराना server (zip v1.16; उसने पक्का रूप नहीं दिया): पहले जैसा पाठ, सेक्टर के अंकों की सूची के साथ */
+    lines.push(L('सबसे मज़बूत सेक्टर (स्कोर 100 में से):'));
+    mgR.slice(0, 5).forEach(function (x, i) { lines.push((i + 1) + '. ' + mgName(x.k) + ': ' + secScore(x)); });
     lines.push(L('(यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।)'));
     return lines.join('\n');
   }
@@ -1000,6 +1085,9 @@
     };
     function go(opt) {
       if (ready && !ready()) { if (msg) msg.textContent = L('⏳ रुकिए…'); return; }
+      /* (v2.32, UDV2-07) server ने कोई उद्यम नहीं गिना: रिपोर्ट नहीं बनती (server भी मना करता है: no-signal)। पैसा नहीं माँगा जाता। */
+      if (C && C.repBad) { if (msg) msg.textContent = L('server से जवाब नहीं मिला।'); btn.disabled = true; return; }   /* (v2.33) */
+      if (C && C.repS && C.repS.none && !paidWait(C)) { if (msg) msg.textContent = L('इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।'); btn.disabled = true; return; }
       var reportText = buildReportText(mgR, picks, C);
       btn.disabled = true;
       if (msg) msg.textContent = L('भुगतान तैयार किया जा रहा है…');
@@ -1017,7 +1105,7 @@
           if (nb) nb.onclick = function () { if (my !== REP_GEN || !legacyPick) return; var pk = legacyPick; legacyPick = null; lgBox(''); go({ legacyOk: pk.id, forUid: pk.uid }); };
           return;
         }
-        if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }   /* (v2.23) old-receipt भी; (v2.26) no-test, report-mismatch भी */   /* (v2.22) भुगतान-जाँच का जवाब (server का code: details.code, या भाषा-पन्ने पर code): वैसे ही, "नहीं हो पाया" के बिना */
+        if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch|no-signal|no-signal-paid|report-data)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }   /* (v2.23) old-receipt भी; (v2.26) no-test, report-mismatch भी */   /* (v2.22) भुगतान-जाँच का जवाब (server का code: details.code, या भाषा-पन्ने पर code): वैसे ही, "नहीं हो पाया" के बिना */
         if (err) { if (msg) msg.textContent = L('नहीं हो पाया: ') + (err.message || err); return; }
         showSavedOptions(info && info.reportText, info && info.orderId, my);
       }, C && C.sid, opt);   /* (v2.16, S05) रिपोर्ट की पहचान = इसी परीक्षा का sid: इसी से ₹125 का order बँधता है; (v2.24) opt = अलग बटन की हामी */
@@ -1131,52 +1219,66 @@
       var byN = {}; SEC.forEach(function (u) { byN[u.n] = u; });
       /* (v2.30) क्रम सिर्फ़ रुचि के अंक से (udyR पहले से घटते क्रम में है); कोर्स बना हो या न बना हो, जगह नहीं बदलती */
       var picks = udyR.slice(0, 12).map(function (x) { return { u: byN[x.k], score: x.avg }; }).filter(function (p) { return p.u; }).slice(0, 5);
+      picks.forEach(function (p) { p.u.known = 1; });   /* (v2.33) उद्यम-सूची में है: कोड लिखा जा सकता है */
       var top5 = mgR.slice(0, 5);
       /* (v2.31) server के गिने उद्यम (C.udyS) आ चुके हों, तो वही: नाम और कोर्स की कड़ी उद्यम-सूची से, सेक्टर server का */
       function srvPicks() {
-        if (!Array.isArray(C.udyS)) return null;
-        return C.udyS.map(function (u) { var m0 = byN[u.n] || { n: u.n, name: '#' + u.n }; return { u: { n: u.n, name: m0.name, mg: u.m, course: m0.course || '' }, score: u.s }; });
+        if (!C.repS) return null;
+        /* (v2.32) नाम, कोड और सेक्टर server के भेजे हुए; उद्यम-सूची से सिर्फ़ कोर्स की कड़ी */
+        return C.repS.rows.map(function (x) { var m0 = byN[x.n] || {}; return { u: { n: x.n, name: x.name, mg: x.m, course: m0.course || '', code: x.code, secS: (x.e ? x.e + ' ' : '') + x.sec, srv: 1 }, score: 0 }; });
       }
       /* पिछला रुझान इसी फ़ोन में भी रखा जाता है ("पिछला हिसाब" और डैशबोर्ड के कार्ड इसे पढ़ते हैं) */
       function keepPrev() {
-        S.prev = { at: Date.now(), sid: C.sid || '',   /* (v2.27) server के "पिछले नतीजे" से मिलाने के लिए */
+        S.prev = { at: Date.now(), sid: C.sid || '', bad: C.repBad ? 1 : 0,   /* (v2.27) server के "पिछले नतीजे" से मिलाने के लिए */
           sec: top5.map(function (x) { return { nm: mgName(x.k), sc: secScore(x) }; }),
           mg: mgR.slice(0, 4).map(function (x) { return mgName(x.k); }),
           udy: picks.slice(0, 5).map(function (p) {
-            return { n: p.u.n, nm: UN(p.u.name, p.u.n), c: p.u.course || '', s: Math.round((p.score || 0) * 10) / 10, m: Number(p.u.mg) || 0 }; }) };   /* (v2.30) m: सेक्टर */
+            return { n: p.u.n, nm: p.u.srv ? p.u.name : UN(p.u.name, p.u.n), c: p.u.course || '', s: Math.round((p.score || 0) * 10) / 10, m: Number(p.u.mg) || 0,
+              cd: p.u.code || ucode(p.u.n), sn: p.u.srv ? p.u.secS : udySec(p.u), srv: p.u.srv ? 1 : 0 }; }) };   /* (v2.30) m: सेक्टर; (v2.32) cd: ACS कोड, sn: सेक्टर का नाम, srv: server का रूप */
         save(S);
       }
       function udyRows() {
         var r = '';
-        if (!picks.length) r += L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
+        if (C.repBad) return '<p class="apt-state">\u26A0\uFE0F ' + esc(L('server से जवाब नहीं मिला।')) + '</p>';   /* (v2.33, UDV3-03) */
+        if (!picks.length) r += (C.repS && C.repS.none) ? ('<p>' + esc(L('इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।')) + '</p>') : L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
         picks.forEach(function (p, i) {
-          var nm = UN(p.u.name, p.u.n), sn = udySec(p.u);
+          var nm = p.u.srv ? p.u.name : UN(p.u.name, p.u.n), sn = p.u.srv ? p.u.secS : udySec(p.u), cd = p.u.code || ucode(p.u.n);   /* (v2.32) server का नाम, कोड, सेक्टर */
           var nmHtml = p.u.course ? ('<a href="' + p.u.course + '" style="color:inherit;text-decoration:underline">' + esc(nm) + '</a>') : esc(nm);
           r += '<div class="apt-row apt-course apt-udy"><span class="nm">' + (i + 1) + '. ' + (i === 0 ? '<b>' + nmHtml + '</b>' : nmHtml) + '</span> ';
           if (p.u.course) r += '<a class="apt-btn apt-mini" href="' + p.u.course + L('">📚 पढ़ें — कोर्स उपलब्ध ✅</a>');
           else r += L('<span class="apt-hint">पाठ जल्द जुड़ेंगे</span> <a class="apt-btn2 apt-mini" href="https://wa.me/919431210092?text=') +
             encodeURIComponent(L('मुझे यह कोर्स चाहिए: ') + nm + L(' (उद्यम ') + p.u.n + ')') + L('">📲 यह कोर्स माँगें</a>');
+          r += '<span class="apt-code" style="flex-basis:100%;font-size:17px;font-weight:700;color:#0B1F3A">' + esc(L('ACS कोड ')) + esc(cd) + '</span>';   /* (v2.32, UDV2-08) हर उद्यम के साथ उसका ACS कोड */
           if (sn) r += '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>';
           r += '</div>';
         });
+        /* (v2.32, UDV2-07) 5 से कम उद्यम: जितने सच में निकले, उतने ही; संख्या साफ़ लिखी जाती है (कोई उद्यम गढ़ा नहीं जाता) */
+        if (C.repS && picks.length && picks.length < 5) r += '<p class="apt-hint" id="apt-udy-count">' + esc(L('इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ')) + picks.length + '</p>';
         return r;
       }
       /* server की सूची एक बार लगती है: जवाब नतीजे के बाद आए, तो पंक्तियाँ उसी से दोबारा बनती हैं। रिपोर्ट सेव करने से ठीक पहले भी (ready) */
       var srvOn = false;
       function applySrv() {
         if (srvOn || !S.cur || S.cur.sid !== C.sid) return true;
+        if (C.repBad) { picks.length = 0; keepPrev(); var bz = document.getElementById('apt-udy-rows'); if (bz) bz.innerHTML = udyRows(); noneOff(); return true; }
         var sp = srvPicks(); if (!sp) return true;
         srvOn = true; picks.length = 0; sp.forEach(function (x) { picks.push(x); });
         keepPrev();
         var bx = document.getElementById('apt-udy-rows'); if (bx) bx.innerHTML = udyRows();
+        noneOff();
         return true;
       }
+      /* (v2.32, UDV2-07) server ने कोई उद्यम नहीं गिना: सेव का बटन बंद (रिपोर्ट नहीं बनती) */
+      /* (v2.33, UDV3-07) सूची ख़ाली हो, तो "इनमें से किसी 1 से शुरुआत कीजिए" वाली पंक्ति भी नहीं */
+      function startLine() { var rb = document.getElementById('apt-udy-rows'), pl = rb && rb.parentNode ? rb.parentNode.nextElementSibling : null; if (pl && pl.tagName === 'P') pl.style.display = picks.length ? '' : 'none'; }
+      function noneOff() { startLine(); if (!(C.repS && C.repS.none && !paidWait(C)) && !C.repBad) return; var sb = document.getElementById('apt-report-save-btn'); if (sb) { sb.disabled = true; sb.style.display = 'none'; } }
       var sp0 = srvPicks(); if (sp0) { srvOn = true; picks = sp0; }
+      if (C.repBad) picks = [];
       keepPrev();
       var h = '';
       if (byClock) h += L('<div class="apt-note">⏱ समय पूरा हो गया। जितने जवाब मिले, उन्हीं से नतीजा बना।</div>');
       h += '<p class="apt-q">' + (C.band === 1 ? L('🌟 यह दुनिया तुम्हें बुला रही है!') : L('🏆 आपकी रुचि की दिशा')) + '</p>';
-      if (!picks.length && !mgR.length) {
+      if (!picks.length && !mgR.length && !C.repBad) {
         h += L('<p>जवाब बहुत कम मिले — नतीजा नहीं बन पाया। नया प्रयास कीजिए।</p>');
       } else {
         /* (v2.30) सबसे ऊपर उद्यम: पहले उद्यम का नाम, उसके नीचे उसका सेक्टर। (v2.31) पंक्तियों का डिब्बा (apt-udy-rows) दो खानों वाली
@@ -1186,7 +1288,7 @@
         /* (v2.31, Founder 22-Dec: "रिपोर्ट में सेक्टर का नाम नहीं") यहाँ पहले सभी 24 सेक्टरों के अंक और "अनजान क्षेत्र" की पंक्ति थी: दोनों हटीं */
       }
       h += L('<div class="apt-note">📝 यह रुचि की दिशा है — योग्यता का प्रमाण नहीं।</div>') +
-        (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :   /* (v2.25) */
+        (!aptPayOpen() ? L('<div class="apt-note">🎁 25 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :   /* (v2.25) */
         L('<div class="apt-note">📱 यह नतीजा (उद्यमों के नाम) आपके खाते में दर्ज है, और 30 दिन तक दूसरे फ़ोन पर भी दिखता है। Print, WhatsApp और जाँच-नंबर वाली रिपोर्ट ₹125 देकर सेव करने पर ही बनती है।</div>') +
         L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
       L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
@@ -1199,6 +1301,7 @@
       box.innerHTML = '<div class="apt-card">' + h + '</div>';
       document.getElementById('apt-again').onclick = function () { S.cur = null; save(S); regate(); };
       wireReportSave(mgR, picks, C, applySrv);
+      noneOff();
       if (C.fin === 'wait') FIN_WAIT.push(function () { applySrv(); });   /* (v2.31) server का जवाब आते ही उसकी सूची */
       toTop();
     }
@@ -1216,59 +1319,81 @@
       L('<p class="apt-hint">यह नतीजा server पर आपके खाते में दर्ज है, इसलिए यह किसी भी फ़ोन पर दिखता है (पिछले 30 दिन का)। परीक्षा का दिन: ') +
       (dd.length === 3 ? esc(dd[2] + '.' + dd[1] + '.' + dd[0]) : '') + '</p>';
     /* (v2.30) पहले उद्यम (हर एक के नीचे उसका सेक्टर), फिर server के गिने सेक्टर। उद्यम इसी फ़ोन की परीक्षा के हों, तभी (server उद्यम नहीं रखता) */
-    var picks = [], srvU = udyClean(LS.udy), ready = null, fill = null;
-    if (srvU) {
-      /* (v2.31) server के गिने उद्यम (किसी भी फ़ोन पर): नाम और कोर्स की कड़ी उद्यम-सूची से, जो अभी उतरती है। सेक्टर के अंक नहीं दिखते */
-      var loaded = false;
-      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-last-udy" style="grid-column:1/-1"><p>' + L('⏳ रुकिए…') + '</p></div></div>';
-      ready = function () { return loaded; };
+    var picks = [], srvRep = LS.rv === 2 ? repClean(LS.rep) : null, newNoRep = !oldForm(LS) && !srvRep, ready = null, fill = null;
+    if (srvRep) {
+      /* (v2.32, UDV2-08) server का पक्का रूप (किसी भी फ़ोन पर वही): नाम, ACS कोड और सेक्टर server के; उद्यम-सूची से सिर्फ़ कोर्स की कड़ी
+         (वह बाद में उतरकर जुड़ती है)। सेक्टर के अंक नहीं दिखते। */
+      var rowsOf = function (byN) {
+        var rows = '';
+        srvRep.rows.forEach(function (x, i) {
+          var c = coursePath(byN && byN[x.n] && byN[x.n].course);
+          rows += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(x.name) + '</a>' : esc(x.name)) + '</span>' +
+            '<span class="apt-code" style="flex-basis:100%;font-size:17px;font-weight:700;color:#0B1F3A">' + esc(L('ACS कोड ')) + esc(x.code) + '</span>' +
+            '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc((x.e ? x.e + ' ' : '') + x.sec) + '</span></div>';
+        });
+        if (srvRep.none) rows = '<p>' + esc(L('इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।')) + '</p>';
+        else if (srvRep.rows.length < 5) rows += '<p class="apt-hint">' + esc(L('इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ')) + srvRep.rows.length + '</p>';
+        return rows;
+      };
+      srvRep.rows.forEach(function (x) { picks.push({ u: { name: x.name, n: x.n, mg: x.m, code: x.code, secS: (x.e ? x.e + ' ' : '') + x.sec, srv: 1 } }); });
+      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-last-udy" style="grid-column:1/-1">' + rowsOf(null) + '</div></div>';
+      ready = function () { return true; };
       fill = function () {
-        var go2 = function () { loadMany(['/assets/udyam_data.js'].concat(UDN_URL ? [UDN_URL] : []), done2); };
+        var go2 = function () { loadMany(['/assets/udyam_data.js'], done2); };
         function done2() {
-          var SEC = (window.ALL_SECTORS || (typeof ALL_SECTORS !== 'undefined' ? ALL_SECTORS : [])), byN = {}, rows = '';
+          var SEC = (window.ALL_SECTORS || (typeof ALL_SECTORS !== 'undefined' ? ALL_SECTORS : [])), byN = {};
           try { if (window.ACS_SUCHI && window.ACS_SUCHI.lagao) window.ACS_SUCHI.lagao(SEC); } catch (eS) {}
           SEC.forEach(function (u) { byN[u.n] = u; });
-          picks.length = 0;
-          srvU.forEach(function (u, i) {
-            var m0 = byN[u.n] || { n: u.n, name: '#' + u.n }, nm = UN(m0.name, u.n), sn = udySec({ mg: u.m });
-            var c = String(m0.course || ''); if (c.charAt(0) !== '/') c = '';
-            rows += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(nm) + '</a>' : esc(nm)) + '</span>' +
-              (sn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>' : '') + '</div>';
-            picks.push({ u: { name: m0.name, n: u.n, mg: u.m } });
-          });
-          if (!srvU.length) rows = L('<p>अभी कोई कोर्स-दिशा साफ़ नहीं उभरी — नए प्रयास में और जवाब दीजिए।</p>');
-          var bx = document.getElementById('apt-last-udy'); if (bx) bx.innerHTML = rows;
-          loaded = true;
+          var bx = document.getElementById('apt-last-udy'); if (bx) bx.innerHTML = rowsOf(byN);
         }
         loadScript('/assets/suchi_index.js', go2, go2);
       };
-    } else if (P && P.udy && P.udy.length) {
-      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">');
-      P.udy.slice(0, 5).forEach(function (u, i) {
-        var c = String(u.c || ''); if (c.charAt(0) !== '/') c = '';
-        var sn = udySec({ mg: u.m });
-        h += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(u.nm) + '</a>' : esc(u.nm)) + '</span>' +
-          (sn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>' : '') + '</div>';
-        picks.push({ u: { name: String(u.nm || ''), n: u.n, mg: Number(u.m) || 0 } });
-      });
-      h += '</div>';
+    } else if (newNoRep) {
+      /* नई परीक्षा, पर server का रूप नहीं आया (या ठीक नहीं आया): कुछ गढ़ा नहीं जाता */
+      h += '<div class="apt-note">⚠️ ' + esc(L('server से जवाब नहीं मिला।')) + '</div>';
+    } else if (P && P.udy && P.udy.length && !P.bad) {
+      /* पुराने समय की परीक्षा, इसी फ़ोन पर दी हुई। (v2.33, UDV3-04) उद्यम-सूची उतरने पर हर जाने हुए उद्यम के साथ उसका ACS कोड; सूची में न हो,
+         तो कोड नहीं गढ़ा जाता। नाम, क्रम और पहले से सेव रिपोर्ट का पाठ नहीं बदलता। */
+      var known = null, byO = null, oldRows = function () {
+        var rw = '';
+        P.udy.slice(0, 5).forEach(function (u, i) {
+          var sn = udySec({ mg: u.m }), nk = known && numOk(u.n) && known[u.n], c = (nk && byO && byO[u.n]) || '';   /* (v2.34, UDV4-02) कड़ी भी सिर्फ़ मास्टर-सूची से */
+          rw += '<div class="apt-row" style="flex-wrap:wrap"><span style="flex-basis:100%">' + (i + 1) + '. ' + (c ? '<a href="' + esc(c) + '" style="color:inherit;text-decoration:underline">' + esc(u.nm) + '</a>' : esc(u.nm)) + '</span>' +
+            (nk ? '<span class="apt-code" style="flex-basis:100%;font-size:17px;font-weight:700;color:#0B1F3A">' + esc(L('ACS कोड ')) + esc(ucode(Number(u.n))) + '</span>' : '') +
+            (sn ? '<span class="apt-sec" style="flex-basis:100%;font-size:17px;font-weight:700;color:#1565C0">' + L('सेक्टर: ') + esc(sn) + '</span>' : '') + '</div>';
+        });
+        return rw;
+      };
+      P.udy.slice(0, 5).forEach(function (u) { picks.push({ u: { name: String(u.nm || ''), n: u.n, mg: Number(u.m) || 0 } }); });
+      h += L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') + '<div id="apt-last-old" style="grid-column:1/-1">' + oldRows() + '</div></div>';
+      var tried = false;
+      ready = function () { return tried; };   /* सेव करने से पहले सूची उतर चुकी हो (या न उतर सकी हो) */
+      fill = function () {
+        udyIndex(function (IX) {
+          tried = true; known = IX.has || {}; byO = IX.by;
+          picks.forEach(function (p) { if (Number.isInteger ? Number.isInteger(p.u.n) && known[p.u.n] : known[p.u.n]) p.u.known = 1; });
+          var bo = document.getElementById('apt-last-old'); if (bo) bo.innerHTML = oldRows();
+        });
+      };
     }
     /* (v2.31) सेक्टर के अंक सिर्फ़ पुरानी परीक्षा में (जिसके उद्यम server ने नहीं गिने): उसकी रिपोर्ट पुराने रूप की ही बनती है */
-    if (!srvU) {
+    if (!srvRep && !newNoRep) {
       h += L('<p class="apt-q" style="font-size:19px">⭐ आपके सबसे मज़बूत सेक्टर (स्कोर 100 में से):</p>') + '<div class="apt-opts" style="text-align:left">';
       top.forEach(function (t, i) { h += '<div class="apt-row">' + (i + 1) + '. ' + esc(mgName(Number(t.k))) + ' <span class="apt-chip">' + esc(t.score) + '</span></div>'; });
       h += '</div>';
     }
-    h += (!aptPayOpen() ? L('<div class="apt-note">🎁 26 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :
+    /* (v2.32, UDV2-07) कोई उद्यम नहीं, या server का रूप नहीं आया: सेव का बटन नहीं (रिपोर्ट नहीं बनती) */
+    if (!((srvRep && srvRep.none && !paidWait(LS)) || newNoRep)) h += (!aptPayOpen() ? L('<div class="apt-note">🎁 25 जनवरी 2027 तक यह रिपोर्ट मुफ़्त सेव होती है: न गोल्डन बैज चाहिए, न ₹125। सेव होने पर Print और WhatsApp के विकल्प खुल जाएँगे।</div>') :
         L('<div class="apt-note">📄 ₹125 जमा करें तो यह रिपोर्ट सेव हो जाएगी, और Print तथा WhatsApp के विकल्प खुल जाएँगे। हर नई परीक्षा की रिपोर्ट अलग ₹125 में सेव होती है।</div>') +
         L('<div class="apt-note">₹125 की यह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।</div>') +
         L('<div class="apt-note">🏅 यह रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज (सालाना सदस्यता) ज़रूरी है। बैज न हो, तो ₹125 का भुगतान नहीं खुलता।</div>')) +
       '<div id="apt-report-save-wrap" class="apt-nav">' +
       (aptPayOpen() ? L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट सेव करें (₹125)</button></div>') : L('<button class="apt-btn gold" id="apt-report-save-btn">📄 यह रिपोर्ट मुफ़्त सेव करें</button></div>')) +
       '<p id="apt-report-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
-      '<div id="apt-report-legacy" class="apt-nav"></div></div>';
+      '<div id="apt-report-legacy" class="apt-nav"></div>';
+    h += '</div>';
     /* secScore({avg}) = score: रिपोर्ट-पाठ के अंक हूबहू server के */
-    return { html: h, sid: LS.sid, picks: picks, mgR: top.map(function (t) { return { k: Number(t.k), avg: Number(t.score) / 10 - 5 }; }), udyS: srvU, ready: ready, fill: fill };
+    return { html: h, sid: LS.sid, picks: picks, mgR: top.map(function (t) { return { k: Number(t.k), avg: Number(t.score) / 10 - 5 }; }), repS: srvRep, topS: top.map(function (t) { return { k: Number(t.k), score: Number(t.score) }; }), ready: ready, fill: fill };
   }
   /* ---- शुरुआत ---- */
   sync(GATE);

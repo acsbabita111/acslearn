@@ -44,6 +44,8 @@
 .apt-btn{flex:1;font-size:20px;font-weight:800;padding:14px;border-radius:14px;border:none;cursor:pointer;font-family:inherit}
 .apt-btn.green{background:#2E7D32;color:#fff}
 .apt-btn.blue{background:#1565C0;color:#fff}
+/* (22-Dec-2026, V3) सुनहरा बटन: इंजन यह नाम पहले से लिखता था, पर रंग का नियम यहाँ नहीं था, इसलिए बटन सादा दिखता था। */
+.apt-btn.gold{background:#F9A825;color:#0B1F3A}
 .apt-btn.ghost{background:#fff;color:#0B1F3A;border:2px solid #0B1F3A55}
 .apt-btn:disabled{opacity:.4;cursor:not-allowed}
 .apt-note{background:#F5F7FA;border:2px dashed #1565C066;border-radius:12px;padding:10px 14px;font-size:17px;margin:12px 0}

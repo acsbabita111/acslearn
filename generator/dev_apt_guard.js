@@ -98,11 +98,18 @@ ok(/समय 3 × 40 मिनट का है/.test(hiC) && hiC.split("दि
 ok(!/90 minutes|Unlimited times|as many times as you like|unlimited for pass holders|chances are unlimited|currently in Hindi/.test(enC), "English करियर-पेज पर पुराना दावा नहीं");
 ok(/The time is 3 × 40 minutes/.test(enC) && enC.split("p to 2 times a day").length - 1 === 2 && enC.indexOf("The full 120-question test is also free") > -1 && !/₹ ?100(?!\d)|100 rupees/.test(enC) && enC.split('href="/en/aptitude-test.html#apt-full"').length - 1 === 3, "English करियर-पेज: 3 × 40 मिनट, पूरा टेस्ट मुफ़्त, \"up to 2 times a day\" दोनों जगह, ₹100 कहीं नहीं, और पूरी परीक्षा की तीनों कड़ियाँ English पेज पर");
 var langDirs = fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/career.html"); }), stale = [];
+/* (v1.24, 22-Dec-2026, website zip V3) तालिका की जगहें अब हिंदी करियर-पन्ने से निकलती हैं (पक्के नंबर नहीं): पन्ने में पंक्ति जुड़े, तो जाँच ख़ुद सही जगह देखे */
+var hiCarN = (function () { var h = rd("career.html"), re = />([^<>]*[\u0900-\u097F][^<>]*)</g, m, seen = {}, o = []; while ((m = re.exec(h))) { if (m[1].trim() && !seen[m[1]]) { seen[m[1]] = 1; o.push(m[1]); } } return o; })();
+function hiAt(start) { for (var i = 0; i < hiCarN.length; i++) if (hiCarN[i].indexOf(start) === 0) return i; return -1; }
+var IX_FULL = hiAt("इसमें 120 सवाल हैं।"), IX_CMP = hiAt("यहाँ: वॉर्म-अप टेस्ट और फुल टेस्ट, दोनों मुफ़्त"), IX_CERT = hiAt("📜 ₹125 का प्रमाणपत्र"), IX_PRIV = hiAt("फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के server को जाते हैं।"), IX_FEE = hiAt("यहाँ: करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त");
+ok(IX_FULL > 0 && IX_CMP > 0 && IX_CERT > 0 && IX_PRIV > 0 && IX_FEE > 0 && hiCarN.length === 265, "हिंदी करियर-पन्ने की पाँच पंक्तियाँ मिलीं (पूरा टेस्ट, तुलना, ₹125, निजता, फीस की तारीख़); कुल 265 खंड", [IX_FULL, IX_CMP, IX_CERT, IX_PRIV, IX_FEE, hiCarN.length].join(","));
 langDirs.forEach(function (d) {
   var src = path.join(ROOT, "generator", "career_" + d + "_strings.js");
   if (!fs.existsSync(src)) { stale.push(d + ":तालिका नहीं"); return; }
   var S = require(src), T = S.T || S.EN, pg = rd(d + "/career.html");
-  if (!T || !/(^|\D)2(\D|$)/.test(T[89]) || !/3 × 40/.test(T[89]) || /(^|\D)90(\D|$)/.test(T[89]) || !/(^|\D)2(\D|$)/.test(T[222]) || !/125/.test(T[99]) || /₹ ?100(?!\d)/.test(T.join("\n")) || T.length !== 261) { stale.push(d + ":तालिका पुरानी"); return; }
+  if (!T || !/(^|\D)2(\D|$)/.test(T[IX_FULL]) || !/3 × 40/.test(T[IX_FULL]) || /(^|\D)90(\D|$)/.test(T[IX_FULL]) || !/(^|\D)2(\D|$)/.test(T[IX_CMP]) || !/125/.test(T[IX_CERT]) || /₹ ?100(?!\d)/.test(T.join("\n")) || T.length !== hiCarN.length) { stale.push(d + ":तालिका पुरानी"); return; }
+  /* (v1.24, UDV2-04, UDV2-05; V3.2, UDV3-07) फीस की पंक्ति में मुफ़्त का आख़िरी दिन (25, 2027, 125) और निजता की पंक्ति हर भाषा की तालिका में */
+  if (!/25/.test(String(T[IX_FEE]).replace(/125/g, "")) || /26/.test(T[IX_FEE]) || !/2027/.test(T[IX_FEE]) || !/125/.test(T[IX_FEE]) || !T[IX_PRIV] || T[IX_PRIV].length < 30) { stale.push(d + ":फीस या निजता की पंक्ति"); return; }
   /* v1.10: जिस भाषा का पन्ना उत्पाद का नाम अपनी लिपि में लिखता है (तालिका का META.requiredOwn; Founder का आदेश 16-Nov-2026, कन्नड़), वहाँ वही रूप देखा जाता है */
   var gp = (S.META && S.META.requiredOwn && S.META.requiredOwn["ACS GOLDEN PASS"]) ? String(S.META.requiredOwn["ACS GOLDEN PASS"]).replace(/^ACS\s+/, "") : "Golden Pass";
   if (!gp || pg.indexOf(gp) < 0) stale.push(d + ":पेज");

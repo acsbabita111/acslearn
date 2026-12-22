@@ -291,8 +291,8 @@ const REFUND_CONTENT =
 '<p>पहली बार असफल होने पर आपको 7 दिन का सुधार-मौक़ा मिलता है।</p>' +
 '</div>' +
 
-'<div class="lg-card"><h2>🎁 26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त</h2>' +
-'<p>26 जनवरी 2027 तक कोर्स का प्रमाण पत्र और करियर टेस्ट की रिपोर्ट मुफ़्त हैं।</p>' +
+'<div class="lg-card"><h2>🎁 25 जनवरी 2027 तक प्रमाण पत्र मुफ़्त</h2>' +
+'<p>25 जनवरी 2027 तक कोर्स का प्रमाण पत्र और करियर टेस्ट की रिपोर्ट मुफ़्त हैं।</p>' +
 '<p>तब तक न गोल्डन बैज चाहिए, न ₹125।</p>' +
 '<p>भुगतान 26 जनवरी 2027 से शुरू होगा।</p>' +
 '<p>उस दिन से नीचे लिखे शुल्क लागू होंगे।</p>' +
@@ -402,7 +402,7 @@ const REFUND_CONTENT =
 '<p>हमेशा आधिकारिक Razorpay लिंक से ही भुगतान करें।</p>' +
 '</div>' +
 
-'<p class="lg-updated">आख़िरी बदलाव: 18 दिसंबर 2026 (26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त)</p>' +
+'<p class="lg-updated">आख़िरी बदलाव: 18 दिसंबर 2026 (25 जनवरी 2027 तक प्रमाण पत्र मुफ़्त)</p>' +
 '<div class="lg-links"><a href="/">🏠 होम</a><a href="/privacy.html">🔒 गोपनीयता</a><a href="/terms.html">📜 शर्तें</a></div>' +
 '</div>';
 
@@ -448,7 +448,7 @@ const VERIFY_CONTENT =
 '<div class="lg-card"><h2>📄 करियर टेस्ट की रिपोर्ट</h2>' +
 '<p>करियर टेस्ट की सहेजी हुई रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक होती है।</p>' +
 '<p>जाँच यह बताती है कि वही रिपोर्ट ACS के रिकॉर्ड में सहेजी गई है।</p>' +
-'<p>रिपोर्ट में 5 उद्यमों तक के नाम होते हैं, और हर उद्यम के साथ उसका सेक्टर।</p>' +
+'<p>रिपोर्ट में 5 उद्यमों तक के नाम होते हैं, और हर उद्यम के साथ उसका ACS कोड और सेक्टर।</p>' +
 '<p>ये उद्यम ACS का सर्वर (server) परीक्षा के जवाबों से गिनता है।</p>' +
 '<p>यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं है।</p>' +
 '</div>' +
@@ -465,7 +465,7 @@ const VERIFY_CONTENT =
 '</div>' +
 
 '<div class="lg-card"><h2>📥 अपना प्रमाण पत्र निकालना</h2>' +
-'<p>26 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।</p>' +
+'<p>25 जनवरी 2027 तक प्रमाण पत्र मुफ़्त है।</p>' +
 '<p>उसके बाद पहले लिया प्रमाण पत्र दोबारा निकालने के लिए गोल्डन बैज चालू होना चाहिए।</p>' +
 '<p>तब दोबारा ₹125 नहीं लगते।</p>' +
 '<p>इसके लिए लॉगिन (login) करके अपने कोर्स की तालिका खोलें।</p>' +
@@ -503,25 +503,17 @@ const VERIFY_JS =
 'function row(k, v) { return \'<div style="display:flex;gap:10px;padding:6px 0;border-bottom:1px solid #e3e8ef"><span style="flex:0 0 46%;color:#4a5a70">\' + k + \'</span><b style="flex:1;word-break:break-word">\' + v + "</b></div>"; }\n' +
 '/* (18-Dec-2026, server zip v1.14, S04) server के गिने सेक्टर कूट (k) में आते हैं: नाम /assets/mg_names.js से (सेक्टर के नाम का एकमात्र घर) */\n' +
 'function mgN(k) { var m = (window.MG_NAMES || {})[k]; return m ? m.n : String(k); }\n' +
-'/* (22-Dec-2026, server zip v1.17; Founder: "रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम, और हर उद्यम किस सेक्टर से है") server उद्यम का नंबर (n)\n' +
-'   और सेक्टर (m) देता है। नाम उद्यम-सूची (/assets/udyam_data.js) से, जो तभी उतरती है; तब तक "उद्यम (नंबर)" लिखा रहता है। */\n' +
-'function mgE(k) { var m = (window.MG_NAMES || {})[k]; return m ? ((m.e ? m.e + " " : "") + mgN(k)) : String(k); }\n' +
-'function udyName(u) { return String(u.name || "").replace(/\\[/g, "(").replace(/\\]/g, ")"); }\n' +
-'function udyBox(list) {\n' +
-'  if (!list.length) return \'<div style="margin:6px 0">इस रिपोर्ट में कोई उद्यम नहीं उभरा।</div>\';\n' +
-'  return list.slice(0, 5).map(function (u, i) {\n' +
-'    return \'<div class="cv-udy" style="padding:8px 0;border-bottom:1px solid #E3E7EE"><div style="font-weight:700">\' + (i + 1) + \'. <span data-udy="\' + Number(u.n) + \'">\' + "उद्यम " + Number(u.n) + "</span></div>" +\n' +
-'      \'<div class="cv-sec" style="color:#1565C0;font-weight:700">\' + "सेक्टर: " + esc(mgE(Number(u.m))) + "</div></div>";\n' +
+'/* (22-Dec-2026, website zip V3, server zip v1.18; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-01, 07, 08) नए रूप की रिपोर्ट में server अपना सेव\n' +
+'   रिकॉर्ड "rep" देता है: हर उद्यम का नाम, ACS कोड और सेक्टर (वही जो रिपोर्ट के पाठ, Print और WhatsApp में है)। यह पन्ना वही दिखाता है;\n' +
+'   नाम ख़ुद नहीं बनाता, कोई सूची नहीं उतारता। */\n' +
+'function repBox(rep) {\n' +
+'  var rows = (rep && Array.isArray(rep.rows)) ? rep.rows.slice(0, 5) : [];\n' +
+'  if (!rows.length) return \'<div data-st="report-none" style="margin:6px 0">इस रिपोर्ट में कोई उद्यम नहीं है। परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी थी।</div>\';\n' +
+'  return rows.map(function (u, i) {\n' +
+'    return \'<div class="cv-udy" style="padding:8px 0;border-bottom:1px solid #E3E7EE"><div style="font-weight:700">\' + (i + 1) + ". " + esc(u.name) + "</div>" +\n' +
+'      \'<div class="cv-code" style="color:#0B1F3A;font-weight:700">\' + "ACS कोड: " + esc(u.code) + "</div>" +\n' +
+'      \'<div class="cv-sec" style="color:#1565C0;font-weight:700">\' + "सेक्टर: " + esc((u.e ? u.e + " " : "") + u.sec) + "</div></div>";\n' +
 '  }).join("");\n' +
-'}\n' +
-'function udyFill() {\n' +
-'  var s = document.createElement("script"); s.src = "/assets/udyam_data.js";\n' +
-'  s.onload = function () {\n' +
-'    var A = window.ALL_SECTORS || (typeof ALL_SECTORS !== "undefined" ? ALL_SECTORS : []), by = {};\n' +
-'    A.forEach(function (u) { by[u.n] = u; });\n' +
-'    Array.prototype.forEach.call(document.querySelectorAll("#cvRes [data-udy]"), function (el) { var u = by[Number(el.getAttribute("data-udy"))]; if (u) el.textContent = udyName(u); });\n' +
-'  };\n' +
-'  document.head.appendChild(s);\n' +
 '}\n' +
 'var lastNo = "";\n' +
 'async function run() {\n' +
@@ -542,10 +534,10 @@ const VERIFY_JS =
 '    else if (d.status === "checking") box("#F9A825", \'<b data-st="checking-report">⏳ इस रिपोर्ट के ₹125 शुल्क की वापसी (refund) की जाँच चल रही है।</b><br>जाँच पूरी होने तक इसे मान्य नहीं दिखाया जाता। कुछ दिन बाद फिर जाँचें।\');\n' +
 '    else if (!d.found) box("#B71C1C", \'<b data-st="notfound">❌ इस जानकारी का कोई प्रमाण पत्र ACS के रिकॉर्ड में नहीं मिला।</b><br>नंबर\' + (req.pct ? " और प्रतिशत" : "") + " दोबारा देखकर लिखें।");\n' +
 '    else if (d.status === "expired" && d.kind === "report") box("#F9A825", \'<b data-st="expired-report">⌛ इस रिपोर्ट की ऑनलाइन जाँच की अवधि \' + day(d.validUntil) + " को पूरी हो चुकी है।</b><br>रिपोर्ट की ऑनलाइन जाँच सहेजने से 5 साल तक ही होती है।");\n' +
-'    else if (d.kind === "report" && Array.isArray(d.udy)) { box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
+'    else if (d.kind === "report" && d.rep && Array.isArray(d.rep.rows)) box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
 '      row("रिपोर्ट का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("सहेजने की तिथि", day(d.savedOn)) + row("ऑनलाइन जाँच मान्य", day(d.validUntil) + " तक") +\n' +
-'      \'<div style="margin:10px 0 2px;font-weight:800">इस रिपोर्ट के उद्यम (रुचि के क्रम में)</div>\' + udyBox(d.udy) +\n' +
-'      \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये उद्यम ACS के server ने परीक्षा के जवाबों से गिने हैं।</div>\'); if (d.udy.length) udyFill(); }\n' +
+'      \'<div style="margin:10px 0 2px;font-weight:800">इस रिपोर्ट के उद्यम (रुचि के क्रम में)</div>\' + repBox(d.rep) +\n' +
+'      \'<div style="margin-top:10px;color:#4a5a70">यह रुझान की रिपोर्ट है, योग्यता का प्रमाण नहीं।<br>ये उद्यम, इनके ACS कोड और सेक्टर ACS के server ने परीक्षा के जवाबों से गिनकर सहेजे हैं।</div>\');\n' +
 '    else if (d.kind === "report") box("#2E7D32", \'<b data-st="report" style="color:#2E7D32;font-size:20px">✅ यह रिपोर्ट ACS के रिकॉर्ड में इसी रूप में सहेजी गई है।</b>\' +\n' +
 '      row("रिपोर्ट का नंबर", esc(d.certNo)) + row("नाम", esc(d.name)) + row("सहेजने की तिथि", day(d.savedOn)) + row("ऑनलाइन जाँच मान्य", day(d.validUntil) + " तक") +\n' +
 '      \'<div style="margin:10px 0 2px;font-weight:800">सबसे मज़बूत सेक्टर (स्कोर 100 में से)</div>\' +\n' +
@@ -606,6 +598,17 @@ const PRIVACY_CONTENT =
 '<p>यह जानकारी कहीं बाहर नहीं भेजी जाती।</p>' +
 '</div>' +
 
+/* (22-Dec-2026, website zip V3; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-05) करियर टेस्ट के जवाब कहाँ जाते हैं: वही बात जो करियर-पन्ने की निजता-तालिका में है */
+'<div class="lg-card" id="pv-career"><h2>करियर टेस्ट के जवाब</h2>' +
+'<p>वॉर्म-अप टेस्ट के जवाब आपके फ़ोन में ही रहते हैं।</p>' +
+'<p>फुल टेस्ट के जवाब टेस्ट पूरा होने पर हमारे सर्वर को जाते हैं।</p>' +
+'<p>सर्वर उनसे नतीजा गिनता है।</p>' +
+'<p>सर्वर आपके जवाब सहेजता नहीं।</p>' +
+'<p>सर्वर पर सिर्फ़ नतीजा रहता है।</p>' +
+'<p>नतीजे में खाते की पहचान, टेस्ट का नंबर और भाषा होती है।</p>' +
+'<p>उसमें जवाबों की गिनती, सेक्टर, उद्यम और समय भी होता है।</p>' +
+'</div>' +
+
 '<div class="lg-card"><h2>भुगतान की जानकारी</h2>' +
 '<p>भुगतान की जानकारी Razorpay संभालता है।</p>' +
 '<p>हम आपका कार्ड-नंबर कभी नहीं रखते।</p>' +
@@ -633,7 +636,7 @@ const PRIVACY_CONTENT =
 '<p>पता और फ़ोन नीचे फुटर में दिया है।</p>' +
 '</div>' +
 
-'<p class="lg-updated">आख़िरी बदलाव: 18 जुलाई 2026</p>' +
+'<p class="lg-updated">आख़िरी बदलाव: 22 दिसंबर 2026</p>' +
 '<div class="lg-links"><a href="/">🏠 होम</a><a href="/refund.html">💰 वापसी</a><a href="/terms.html">📜 शर्तें</a></div>' +
 '</div>';
 
@@ -730,9 +733,12 @@ const APT_CONTENT =
 '<div class="apl-sec" id="apt-jhalak-sec"><h2 id="apt-start">🆓 वॉर्म-अप टेस्ट — अभी, यहीं</h2>' +
 '<p>कोई जवाब सही या ग़लत नहीं होता — बस अपनी पसंद बताइए।</p>' +
 '<p>24 प्रश्न हैं और बीच में दो कहानियाँ।</p>' +
-'<p>🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।</p></div>' +
+'<p>🔒 वॉर्म-अप टेस्ट के जवाब आपके फ़ोन में रहते हैं।</p></div>' +   /* (22-Dec-2026, V3, UDV2-05) यह बात सिर्फ़ वॉर्म-अप टेस्ट की है */
 '<div id="apt-box" class="apt-card"><p>टेस्ट खुल रहा है…</p></div>' +
 '<div id="apt-full-info"><h2 id="apt-full" style="font-size:24px;margin:26px 0 6px">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2></div>' +
+/* (22-Dec-2026, V3, UDV2-05) फुल टेस्ट की निजता: जवाब अंत में सर्वर को जाते हैं, सर्वर गिनता है, सहेजता नहीं (करियर-पन्ने की निजता-तालिका वाली ही बात) */
+'<p class="apl-small" id="apt-full-priv" style="text-align:center;margin:0 0 2px">फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के सर्वर (server) को जाते हैं।</p>' +
+'<p class="apl-small" style="text-align:center;margin:0 0 10px">सर्वर उनसे नतीजा गिनता है और जवाब सहेजता नहीं।</p>' +
 '<div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>' +
 '<p class="apl-small" style="text-align:center;margin:18px 0 4px">🧪 यह टेस्ट रायसेक (RIASEC) रुचि-विज्ञान (1959) पर आधारित/प्रेरित है।</p>' +
 '<p class="apl-small" style="text-align:center;margin:4px 0 18px"><a href="/career.html" style="color:#1565C0;font-weight:800">📖 फीस, नमूना-रिपोर्ट और टॉप-10 तुलना — करियर-पेज पर →</a></p></div>';
@@ -898,7 +904,7 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
     <p style="color:var(--muted);margin:0 auto;max-width:600px">
       यह कोई पास/फेल परीक्षा नहीं — सिर्फ़ <b>रुचि</b> जानने का तरीक़ा।
     </p>
-    <div class="apt-note">🔒 आपके जवाब सिर्फ़ आपके फ़ोन में रहते हैं — कहीं भेजे नहीं जाते।</div>
+    <div class="apt-note">🔒 वॉर्म-अप टेस्ट के जवाब आपके फ़ोन में रहते हैं।</div>
     <div class="apt-note" id="apt-dummy-notice" style="background:var(--gold-bg);font-weight:700">⚠️ यह वॉर्म-अप टेस्ट है — असली पूरे 120-प्रश्न टेस्ट के लिए रजिस्ट्रेशन ज़रूरी है।</div>
     <div id="apt-box" class="apt-card"><p>टेस्ट खुल रहा है…</p></div>
   </div>
@@ -908,7 +914,9 @@ const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) �
   <div class="notice-card" style="text-align:center">
     <div id="apt-full-info">
     <h2 style="color:var(--navy);font-size:22px;margin:4px 0">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2>
-    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, पर एक दिन में अधिकतम 2 परीक्षा। प्रमाणपत्र ₹125 में, सिर्फ़ गोल्डन बैज वालों को।</p>
+    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, पर एक दिन में अधिकतम 2 परीक्षा। करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त सेव होती है। उसके बाद ₹125, सिर्फ़ सक्रिय गोल्डन बैज वालों को।</p>
+    <p style="color:var(--muted)">फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के सर्वर (server) को जाते हैं।</p>
+    <p style="color:var(--muted)">सर्वर उनसे नतीजा गिनता है और जवाब सहेजता नहीं।</p>
     </div>
     <div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>
   </div>

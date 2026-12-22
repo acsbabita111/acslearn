@@ -1,5 +1,15 @@
 /* ════════════════════════════════════════════════════════════
    dashboard.js — 31-dashboard परिवार का एकमात्र साझा JS (परत-1) · ES-module
+   v6.79.0 · 23-Dec-2026 (website zip V3.3, server zip v1.20; ChatGPT तीसरा ऑडिट 23-Dec, UDV4-02, 03): करियर रिपोर्ट के कोर्स की कड़ी और (फ़ोन में रखे
+     नतीजे का) ACS कोड सिर्फ़ website की मास्टर-सूची से। सूची न उतरे = कोई कड़ी नहीं, "कोर्स की जानकारी अभी नहीं मिली"; अनजान नंबर = कोई कोड नहीं।
+     नतीजे का "rv" ठीक 2 (अंक) ही माना जाता है; rv न हो पर रूप हो = टूटा।
+   v6.78.0 · 23-Dec-2026 (website zip V3.2, server zip v1.19; ChatGPT पुनः ऑडिट 23-Dec, UDV3-01, 02, 06, 07): "मेरे कोर्स" और "सलाह" पैनल का
+            पिछला नतीजा हर बार ताज़ा (पैनल खुलने और पन्ने पर लौटने पर); नया नतीजा अधूरा मिले तो पुराना नहीं दिखता, "दोबारा कोशिश करें" आता है;
+            फ़ोन में रखा नतीजा "इस फ़ोन में रखा" लिखकर; कोर्स की कड़ी website की सूची से, दूसरे फ़ोन पर भी; मुफ़्त का आख़िरी दिन "25 जनवरी 2027 तक"।
+   v6.77.0 · 22-Dec-2026 (website zip V3, server zip v1.18; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-08): "मेरे कोर्स" और "सलाह" पैनल के
+     रिपोर्ट-कार्ड अब server के पिछले नतीजे से बनते हैं (aptGate का last.rep: नाम, ACS कोड, सेक्टर), इसलिए दूसरे फ़ोन पर भी वही
+     दिखता है; server से न मिले तो इसी फ़ोन का नतीजा (सिर्फ़ इसी खाते का)। हर उद्यम के साथ ACS कोड। जिस परीक्षा में कोई उद्यम
+     नहीं उभरा, वहाँ साफ़ वाक्य। कोई फीस-नियम नहीं बदला।
    v6.76.0 · 22-Dec-2026 (Founder 22-Dec 04:35 और 05:02: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम, और हर उद्यम किस सेक्टर से है;
      सभी होल बंद"): "मेरे कोर्स" और "सलाह" पैनल के रिपोर्ट-कार्ड में ऊपर की सेक्टर-पट्टी हटी; हर उद्यम के नीचे उसका सेक्टर
      (udySecLine: फ़ोन में रखे नतीजे का m); "सलाह" के कार्ड में भी 5 उद्यम (पहले 6)। कोई नया वाक्य नहीं ("सेक्टर" और 24 नाम पैक में पहले से)।
@@ -364,7 +374,7 @@ function aptMine(){ const id=vu(auth.currentUser); if(!id) return {}; try{ const
 let NZ = null; try{ NZ = new URLSearchParams(location.search).get("nazar"); }catch(e){}
 /* (02-Sep) संस्करण-पट्टी: पन्ने के नीचे "dashboard v…" — cache-पुराना है या नया, Founder एक नज़र में देख सके
    (आज की सीख: live पर v6.6.1 था, फ़ोन पुराना v6.6 दिखा रहा था — sw cache-first)। नियम: हर dashboard.js बदलाव पर DASH_VER बढ़े। */
-const DASH_VER = "v6.76.0";
+const DASH_VER = "v6.79.0";
 /* (v6.65.0) भुगतान 26 जनवरी 2027 00:00 (भारतीय समय) से: server की PAY_START_MS जैसी ही तारीख़। window.ACS_PAY_START_MS सिर्फ़ जाँच-robot के लिए। */
 const PAY_FROM_MS = (typeof window!=="undefined" && typeof window.ACS_PAY_START_MS==="number" && window.ACS_PAY_START_MS>0) ? window.ACS_PAY_START_MS : Date.UTC(2027,0,25,18,30,0);
 let PAY_OPEN_SRV = null;   /* certList का payOpen (server का फ़ैसला); न मिले तो फ़ोन की घड़ी */
@@ -570,6 +580,104 @@ const MG_EN = {"कृषि":"Agriculture","खनन":"Mining","विनि�
    m = फ़ोन में रखे नतीजे में उद्यम का सेक्टर (1 से 24; apt-session v2.30 से)। नाम MG_EN के क्रम से (1 = कृषि ... 24 = सुरक्षा)। m न हो
    (पुराना रखा नतीजा), तो पंक्ति नहीं बनती। */
 function udySecLine(m){ const n=Object.keys(MG_EN)[Number(m)-1]; return n ? '<div class="r2" style="flex-basis:100%;color:#1565C0;font-weight:700">'+TT('सेक्टर','Sector')+': '+TT(esc(n), MG_EN[n])+'</div>' : ''; }
+/* (v6.77.0, website zip V3, server zip v1.18; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-08) करियर टेस्ट का पिछला नतीजा अब server से
+   (aptGate का "last": इसी खाते का, पिछले 30 दिन का; उसका पक्का रूप "rep": हर उद्यम का नाम, ACS कोड, सेक्टर)। इसलिए दूसरे फ़ोन पर
+   भी वही दिखता है। इसी फ़ोन में रखा नतीजा कब दिखता है: नीचे aptRowsFor; और सिर्फ़ इसी खाते का (aptMine)।
+   हर उद्यम के साथ उसका ACS कोड ("U" + चार अंक) दिखता है। */
+/* (v6.77.0, UDV2-04) करियर रिपोर्ट की फीस की पंक्ति तारीख़ से: 26 जनवरी 2027 से पहले मुफ़्त; उसके बाद सक्रिय गोल्डन बैज और ₹125 (वही वाक्य, जो वॉर्म-अप के अंत में है) */
+function aptFeeNote(){ return payOpenNow() ? '📄 फुल टेस्ट की करियर रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज और ₹125 चाहिए। रिपोर्ट लेना या न लेना आपकी मर्ज़ी है।' : '📄 फुल टेस्ट की करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त सेव होती है। न गोल्डन बैज चाहिए, न ₹125।'; }
+function udyCode(n){ n=String(Number(n)||0); while(n.length<4) n="0"+n; return "U"+n; }
+function udyCodeLine(cd){ return cd ? '<div class="r2 apt-code" style="flex-basis:100%;color:#0B1F3A;font-weight:700">'+TT('ACS कोड','ACS code')+': '+esc(cd)+'</div>' : ''; }
+function udySecText(sn){ return sn ? '<div class="r2" style="flex-basis:100%;color:#1565C0;font-weight:700">'+TT('सेक्टर','Sector')+': '+esc(sn)+'</div>' : ''; }
+/* (v6.78.0, website zip V3.2; ChatGPT पुनः ऑडिट 23-Dec, UDV3-01, 02, 06) पिछला नतीजा हर बार ताज़ा पूछा जाता है: पैनल खुलने पर, और टेस्ट के पन्ने से
+   (या दूसरी खिड़की से) लौटने पर। एक ही समय की दो पूछ मिलकर एक पूछ बनती हैं; जवाब आते ही वह पूछ भूल दी जाती है (नया नतीजा रुका नहीं रहता)।
+   जवाब की हालत (st) अलग-अलग है, ताकि नया नतीजा अधूरा मिले तो पुराना उसकी जगह न दिखे:
+     "ok"   नई परीक्षा, server का पूरा रूप (0 से 5 उद्यम)      "bad"  नई परीक्षा, पर उसका रूप नहीं आया या ठीक नहीं: कोई सूची नहीं, "फिर कोशिश करें"
+     "old"  पुराने समय की परीक्षा (server उसके उद्यम नहीं रखता)  "none" पिछले 30 दिन में कोई नतीजा नहीं      "net"  server से जवाब नहीं मिला
+     "away" पूछने के बाद खाता बदल गया: यह जवाब किसी को नहीं दिखता */
+let APT_LAST_REQ=null, APT_ASKED_AT=0;
+function aptLastRead(L){   /* aptGate का "last" -> ऊपर की हालत */
+  if(!L || !L.sid) return { st:"none" };
+  const out={ sid:String(L.sid), at:Number(L.endAtMs)||0 };
+  /* (v6.79.0) server का "नहीं है" यहाँ null बनकर आता है। rv भी न हो और रूप भी न हो = पुरानी परीक्षा; rv न हो पर रूप हो = टूटा (bad) */
+  if((L.rv===undefined || L.rv===null) && (L.rep===undefined || L.rep===null)){ out.st="old"; return out; }
+  const rp=L.rep, seen={}; out.st="bad";
+  if(L.rv!==2 || !rp || rp.rv!==2 || !Array.isArray(rp.rows) || rp.rows.length>5) return out;
+  const rows=[]; let bad=false;
+  rp.rows.forEach(function(x){ const n=x&&x.n; if(typeof n!=="number" || !(n>=1) || n!==Math.floor(n) || seen[n] || typeof x.name!=="string" || !x.name || x.code!==udyCode(n) || typeof x.sec!=="string" || !x.sec){ bad=true; return; }
+    seen[n]=1; rows.push({ n:n, nm:x.name, cd:x.code, sn:(x.e?String(x.e)+" ":"")+x.sec }); });
+  if(bad) return out;
+  out.st="ok"; out.rows=rows; return out;
+}
+function aptLastServer(){
+  const id=vu(auth.currentUser); if(!id) return Promise.resolve({ st:"none" });
+  if(APT_LAST_REQ && APT_LAST_REQ.id===id) return APT_LAST_REQ.p;
+  const q={ id:id, p:null }; APT_LAST_REQ=q; APT_ASKED_AT=Date.now();
+  const done=function(r){ if(APT_LAST_REQ===q) APT_LAST_REQ=null; return vu(auth.currentUser)===id ? r : { st:"away" }; };
+  q.p=(async function(){ const r=await httpsCallable(functions,"aptGate")({}); return aptLastRead(r&&r.data&&r.data.last); })()
+    .then(done, function(){ return done({ st:"net" }); });
+  return q.p;
+}
+/* (UDV3-06) उद्यम का नंबर -> उसके कोर्स का पता, website की अपनी सूची से (/assets/udyam_data.js और /assets/suchi_index.js: वही, जिनसे टेस्ट का पन्ना कड़ी
+   बनाता है)। इसलिए दूसरे फ़ोन पर भी वही "कोर्स पढ़ें"। पता सिर्फ़ इसी site के /courses/ का माना जाता है। सूची न उतरे = null (कड़ी का अंदाज़ा नहीं) */
+let UDY_CRS=null;
+async function udyCourses(){
+  if(UDY_CRS) return UDY_CRS;
+  try{
+    const g=await Promise.all([ loadScriptOnce("/assets/udyam_data.js", function(){ return typeof ALL_SECTORS!=="undefined"; }), loadScriptOnce("/assets/suchi_index.js", function(){ return !!(window.ACS_SUCHI && window.ACS_SUCHI.lagao); }) ]);
+    if(!g[0] || !g[1]) return null;
+    const by={}; window.ACS_SUCHI.lagao(ALL_SECTORS.map(function(u){ return { n:u.n, course:u.course }; })).forEach(function(u){ const c=udyCoursePath(u.course); if(c) by[u.n]=c; });
+    UDY_CRS=by; return by;
+  }catch(e){ return null; }
+}
+/* (v6.79.0, UDV4-03) यह नंबर website की मास्टर-सूची में है? true / false; null = सूची अभी नहीं उतरी। कोर्स है या नहीं, यह अलग बात है (ऊपर) */
+let UDY_HAS=null;
+function udyKnown(n){
+  if(!UDY_HAS){ if(typeof ALL_SECTORS==="undefined" || !Array.isArray(ALL_SECTORS) || !ALL_SECTORS.length) return null; UDY_HAS={}; ALL_SECTORS.forEach(function(u){ UDY_HAS[u.n]=1; }); }
+  return typeof n==="number" && n>=1 && n===Math.floor(n) && UDY_HAS[n]===1;
+}
+/* उद्यम-सूची या कोर्स-सूची न उतरी हो: कड़ी की जगह साफ़ पंक्ति और "दोबारा कोशिश करें" */
+function aptIdxHtml(R){ return R.noIdx && R.rows.length ? '<div class="pd apt-noidx">📚 कोर्स की जानकारी अभी नहीं मिली।</div> <button type="button" class="abtn2" data-aptretry="1">🔄 दोबारा कोशिश करें</button>' : ""; }
+function udyCodeHtml(u){ return u.cd ? udyCodeLine(u.cd) : '<div class="r2 apt-code apt-nocode" style="flex-basis:100%;color:#0B1F3A;font-weight:700">ACS कोड अभी उपलब्ध नहीं है।</div>'; }
+function udyCoursePath(c){ c=String(c||""); return (/^\/courses\/[A-Za-z0-9_\/-]+(?:\.html)?$/.test(c) && c.indexOf("//")<0) ? c : ""; }
+/* (v6.79.0, UDV4-03) फ़ोन में रखे नतीजे का कोड उसके रखे कोड से नहीं, मास्टर-सूची के नंबर से बनता है: सही नंबर = सही कोड (रखा कोड ग़लत हो, तब भी);
+   अनजान, अधूरा या बिना नंबर = कोई कोड नहीं। पहले से सेव रिपोर्ट नहीं बदलती। */
+/* दिखाने लायक़ रूप। srv = aptLastServer का जवाब, by = udyCourses का जवाब।
+   server का नया नतीजा हो तो सिर्फ़ वही (0 उद्यम भी नतीजा है)। अधूरा हो (bad) तो कोई सूची नहीं। इसी फ़ोन में रखा नतीजा सिर्फ़ तब: वह उसी पुरानी
+   परीक्षा का हो (old), या server पर कुछ न हो (none), या जवाब न आया हो (net); और हर बार "इस फ़ोन में रखा" लिखकर (loc) */
+function aptRowsFor(srv, by){
+  const st=(srv&&srv.st)||"net", P=aptMine().prev;
+  /* (v6.79.0, UDV4-02) कोर्स की कड़ी सिर्फ़ website की सूची से। सूची न हो (by=null) तो कोई कड़ी नहीं: फ़ोन में रखी पुरानी कड़ी किसी दूसरे कोर्स की हो सकती है */
+  const crs=function(n){ return (by && typeof n==="number" && Object.prototype.hasOwnProperty.call(by,n)) ? by[n] : ""; };
+  if(st==="ok"){
+    return { st:st, at:srv.at, none:srv.rows.length===0, loc:false, noIdx:!by, rows:srv.rows.map(function(x){ return { n:x.n, nm:x.nm, cd:x.cd, sn:x.sn, c:crs(x.n), srv:1 }; }) };
+  }
+  if(st==="bad" || st==="away") return { st:st, rows:[] };
+  if(!P || !P.udy || !P.udy.length || P.bad || (st==="old" && P.sid!==srv.sid)) return { st:st, rows:[] };
+  return { st:st, at:P.at, none:false, loc:true, noIdx:!by, rows:P.udy.slice(0,5).map(function(u){ return { n:u.n, nm:u.nm, cd:udyKnown(u.n)===true?udyCode(u.n):"", unk:udyKnown(u.n)===false, sn:(typeof u.sn==="string"?u.sn:""), m:u.m, c:udyKnown(u.n)===true?crs(u.n):"", s:u.s, srv:0 }; }) };
+}
+/* सूची की जगह दिखने वाला संदेश ("" = सूची है या कोई नतीजा ही नहीं)। बटन [data-aptretry] उसी पैनल को फिर खोलता है */
+function aptStateHtml(R){
+  const again=' <button type="button" class="abtn2" data-aptretry="1">🔄 दोबारा कोशिश करें</button>';
+  if(R.st==="bad") return '<div class="pd apt-state">⚠️ आपका नया नतीजा server पर दर्ज है, पर उसकी सूची अभी नहीं मिली। थोड़ी देर बाद फिर कोशिश करें।</div>'+again;
+  if(R.rows.length || R.none) return "";
+  if(R.st==="net") return '<div class="pd apt-state">⚠️ server से जवाब नहीं मिला। इंटरनेट देखकर फिर कोशिश करें।</div>'+again;
+  if(R.st==="old") return '<div class="pd apt-state">📊 आपका पिछला नतीजा server पर दर्ज है। उसे करियर टेस्ट के पन्ने पर देखिए।</div>';
+  return "";
+}
+function aptLocalHtml(R){ return R.loc ? '<div class="note apt-loc">📱 यह नतीजा इस फ़ोन में रखा हुआ है। यह पुराना हो सकता है।</div>' : ""; }
+/* टेस्ट के पन्ने या दूसरी खिड़की से लौटने पर: खुला पैनल फिर पूछता है (20 सेकंड में एक बार से ज़्यादा नहीं) */
+function aptBack(){
+  if(document.visibilityState==="hidden" || Date.now()-APT_ASKED_AT<20000) return;
+  const a=$("aptGateBox"), c=$("crsReport");
+  if(a && a.closest(".panel.on")) LAZY["pnl-aptitude"]();
+  if(c && c.closest(".panel.on") && LAZY["pnl-courses"]) LAZY["pnl-courses"]();
+}
+if(window.addEventListener){ window.addEventListener("focus", aptBack); window.addEventListener("pageshow", aptBack); }
+document.addEventListener("visibilitychange", aptBack);
+document.addEventListener("click", function(ev){ const b=ev.target&&ev.target.closest?ev.target.closest("[data-aptretry]"):null; if(!b) return; b.disabled=true; if(b.closest("#aptGateBox")) LAZY["pnl-aptitude"](); else if(LAZY["pnl-courses"]) LAZY["pnl-courses"](); });
+function udyNameHtml(u){ return u.srv ? esc(u.nm) : TT(esc(u.nm), parenEn(u.nm)); }
+function udySecHtml(u){ return u.sn ? udySecText(u.sn) : udySecLine(u.m); }
 function mgEn(t){ t=String(t||""); const i=t.indexOf(" "), e=(i>0 && !/[\u0900-\u097F]/.test(t.slice(0,i)))?t.slice(0,i+1):"", n=e?t.slice(i+1):t;
   return Object.prototype.hasOwnProperty.call(MG_EN,n) ? e+MG_EN[n] : ""; }
 
@@ -3019,19 +3127,23 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     draw(sp.d, sp.srv?"cloud":"local");                 /* चरण-2: अंतिम */
   }
   /* 🧭 रिपोर्ट के कोर्स — आख़िरी अभिरुचि-रिपोर्ट से */
-  function crsReportFill(){
+  let CRS_REP_GEN=0;
+  async function crsReportFill(){
     const bx=$("crsReport"); if(!bx) return;
-    const ap=aptMine();
-    const P=ap.prev;
-    if(!P||!P.udy||!P.udy.length){ bx.innerHTML='<div class="pd">रिपोर्ट अभी नहीं बनी — 🧭 अभिरुचि-परीक्षण दीजिए, आपके मन के कोर्स यहीं दिखेंगे।</div>'; return; }
-    let h='';   /* (v6.76.0) ऊपर सेक्टर के नामों की पट्टी नहीं: सिर्फ़ उद्यम, हर एक के नीचे उसका सेक्टर */
-    P.udy.slice(0,5).forEach(function(u,i){
-      h+='<div class="lrow"><span class="nm">'+(i+1)+'. '+TT(esc(u.nm), parenEn(u.nm))+'</span> '+
+    const my=++CRS_REP_GEN, got=await Promise.all([aptLastServer(), udyCourses()]);   /* (v6.77.0, UDV2-08) पहले server का नतीजा; (v6.78.0) हर बार ताज़ा, कोर्स की कड़ी सूची से */
+    if(my!==CRS_REP_GEN || got[0].st==="away") return;   /* इस बीच नई पूछ चली, या खाता बदला */
+    const R=aptRowsFor(got[0], got[1]), sh=aptStateHtml(R);
+    if(sh){ bx.innerHTML=sh; return; }
+    if(R.none){ bx.innerHTML='<div class="pd">इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।</div>'; return; }
+    if(!R.rows.length){ bx.innerHTML='<div class="pd">रिपोर्ट अभी नहीं बनी — 🧭 अभिरुचि-परीक्षण दीजिए, आपके मन के कोर्स यहीं दिखेंगे।</div>'; return; }
+    let h=aptLocalHtml(R)+(R.loc&&R.at?'<div class="note">📅 '+new Date(R.at).toLocaleDateString("hi-IN")+'</div>':'');   /* (v6.76.0) ऊपर सेक्टर के नामों की पट्टी नहीं: सिर्फ़ उद्यम, हर एक के नीचे उसका सेक्टर */
+    R.rows.forEach(function(u,i){
+      h+='<div class="lrow"><span class="nm">'+(i+1)+'. '+udyNameHtml(u)+'</span> '+
         (u.c?'<a class="abtn ok" style="text-decoration:none" href="'+esc(u.c)+'">📚 पढ़ें</a>'
             :'<a class="abtn2" style="text-decoration:none" target="_blank" rel="noopener" '+HREF2('https://wa.me/919431210092?text='+
-             encodeURIComponent('मुझे यह कोर्स चाहिए: '+u.nm), 'https://wa.me/919431210092?text='+encodeURIComponent(DE('मुझे यह कोर्स चाहिए: ')+(parenEn(u.nm)||u.nm)))+'>📲 कोर्स माँगें</a>')+udySecLine(u.m)+'</div>';
+             encodeURIComponent('मुझे यह कोर्स चाहिए: '+u.nm), 'https://wa.me/919431210092?text='+encodeURIComponent(DE('मुझे यह कोर्स चाहिए: ')+(parenEn(u.nm)||u.nm)))+'>📲 कोर्स माँगें</a>')+udyCodeHtml(u)+udySecHtml(u)+'</div>';
     });
-    bx.innerHTML=h;
+    bx.innerHTML=h+aptIdxHtml(R);
   }
   /* 🏫 मेरे केंद्र के कोर्स — नामांकन-खाते से झलक; पूरा ब्योरा "मेरा केंद्र" में */
   async function crsCenterFill(){
@@ -3412,7 +3524,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
       const CERT_NOREF="प्रमाण पत्र की फ़ीस ₹125 है।\n\nप्रमाण पत्र सिर्फ़ सक्रिय गोल्डन बैज (सालाना सदस्यता) वालों को मिलता है, और 5 साल मान्य रहता है।\n\nयह फ़ीस वापस नहीं होती। तकनीकी ग़लती से पैसा दो बार या ग़लत कट जाए, तो वह अलग से ठीक किया जाता है।\nपूरा नियम: acslearn.com/refund.html\n\nआगे बढ़ें?";
       /* (v6.65.0, Founder 18-Dec: "26 जनवरी तक मुफ़्त") भुगतान खुलने से पहले: न बैज, न ₹125, न भुगतान-खिड़की; server freeOk: 1 पर सीधे प्रमाणपत्र बनाता है */
       if(!payOpenNow()){
-        if(!confirm("26 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।\n\nप्रमाणपत्र बनाएँ?")) return;
+        if(!confirm("25 जनवरी 2027 तक प्रमाणपत्र मुफ़्त है: न गोल्डन बैज चाहिए, न ₹125।\n\nप्रमाणपत्र बनाएँ?")) return;
         cb.disabled=true;
         try{ const f=await httpsCallable(functions,"createCourseCertOrder")({resultId:rid, freeOk:1}); const fd=f.data||{};
           if(fd.free && fd.certNo){ alert("📜 प्रमाणपत्र बना! नंबर: "+fd.certNo); await certInfoLoad(); await loadExamState(); crsMineFill(); return; }
@@ -4341,7 +4453,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     }
   }
   LAZY["pnl-courses"] = function(){
-    if(CRS_LOADED) return; CRS_LOADED=true;
+    if(CRS_LOADED){ crsReportFill(); return; } CRS_LOADED=true;   /* (v6.78.0, UDV3-01) पैनल फिर खुला: रिपोर्ट के कोर्स ताज़ा */
     const box=$("crsList"); if(box) box.innerHTML='<span class="note">कोर्स-सूची आ रही है…</span>';
     /* (30-Jul) एक-दरवाज़ा loader — दो script-tag का const-crash बंद */
     ensureCoursesData(function(okLoad){
@@ -4858,7 +4970,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         return;
       }
       if (!d.found) {
-        st.innerHTML = "अभी कोई छपने-योग्य रिपोर्ट नहीं — नतीजा मुफ़्त दिखता है; चाहें तो नतीजे पर छपने-योग्य अभिरुचि-रिपोर्ट ₹125 में।";
+        st.innerHTML = '<span id="apt-old-none">अभी कोई सेव की हुई करियर रिपोर्ट नहीं है।</span> <span class="apt-fee-note">'+aptFeeNote()+'</span>';   /* (v6.77.0, UDV2-04) फीस की पंक्ति तारीख़ से */
         return;
       }
       const dt = d.paidAt ? new Date(d.paidAt).toLocaleDateString("hi-IN") : "";
@@ -5497,11 +5609,12 @@ if (MODE==="external" && ALLOWED.length>=1) {
      (29-Jul, Founder) 🧭 दरवाज़ा-इंजन: बैज > ₹100-चांस > झलक — पैनल अब अंधा नहीं।
      नियम-मुहर: दोनों हों तो बैज जीते (365-दिन असीमित); unused चांस मरता नहीं —
      record में सुरक्षित, बैज-मियाद बाद काम आए (Founder 29-Jul)। */
+  var APT_GEN=0;
   LAZY["pnl-aptitude"]=async function(){
     var box=$("aptGateBox"); if(!box) return;
     var back=encodeURIComponent(location.pathname);
-    var u=auth.currentUser;
-    function draw(h){ box.innerHTML=h; }
+    var u=auth.currentUser, my=++APT_GEN, uid0=vu(u);
+    function draw(h){ if(my!==APT_GEN || vu(auth.currentUser)!==uid0) return; box.innerHTML=h; }   /* (v6.78.0) देर से आया पुराना जवाब, या बदला खाता: कुछ नहीं लिखा जाता */
     try{
       var badgeTill=0;
       if(u){
@@ -5520,30 +5633,34 @@ if (MODE==="external" && ALLOWED.length>=1) {
       /* (29-Jul, Founder — रोगी→रिपोर्ट→दवा→दुकान) आख़िरी टेस्ट की रिपोर्ट यहीं:
          ⭐ सेक्टर · 5+ उद्यम + सफलता-संभावना · 📚 कोर्स-कड़ी · 🎬 विशेषज्ञ-video ·
          🧑‍🏫 सलाहकार — पन्ने की पूरी उपयोगिता एक जगह। */
+      var RGOT=await Promise.all([aptLastServer(), udyCourses()]), RSRV=RGOT[0];   /* (v6.77.0, UDV2-08) पहले server का नतीजा (किसी भी फ़ोन पर वही) */
       function reportHTML(){
-        var ap=aptMine();   /* (v6.67.0, S14) सिर्फ़ इसी खाते का */
-        var P=ap.prev;
-        if(!P||!P.udy||!P.udy.length)
+        var P=aptRowsFor(RSRV, RGOT[1]), sh=aptStateHtml(P);   /* server का नतीजा; न मिले तो इसी फ़ोन का, सिर्फ़ इसी खाते का (v6.67.0, S14) */
+        if(sh) return sh;
+        if(P.none)
+          return '<div class="pd">इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।</div>';
+        if(!P.rows.length)
           return '<div class="pd">अभी आपकी कोई रिपोर्ट नहीं बनी — नीचे से टेस्ट दीजिए, रिपोर्ट यहीं दिखेगी।</div>';
-        var h='<div class="pd"><b>📊 आपकी रिपोर्ट ('+new Date(P.at).toLocaleDateString("hi-IN")+')</b></div>'+
+        var h='<div class="pd"><b>📊 आपकी रिपोर्ट ('+new Date(P.at).toLocaleDateString("hi-IN")+')</b></div>'+aptLocalHtml(P)+
           '<div class="pd"><b>🏭 इन कामों में आगे बढ़ सकते हैं:</b></div>';   /* (v6.76.0) सेक्टर के नामों की पट्टी नहीं; हर उद्यम के नीचे उसका सेक्टर */
-        P.udy.slice(0,5).forEach(function(u2,i){
+        P.rows.forEach(function(u2,i){
           var sLine=(typeof u2.s==="number")
             ? (u2.s>=4?"मन बहुत गहरा लगा — शुरुआत के लिए सबसे अच्छा":(u2.s>=2?"मन अच्छा लगा — सफल होने की अच्छी उम्मीद":"मन लगा — आज़माने लायक़"))
             : "आपकी रुचि यहाँ दिखी";
-          h+='<div class="lrow"><div class="r1"><span class="nm">'+(i+1)+'. '+TT(esc(u2.nm), parenEn(u2.nm))+'</span></div>'+udySecLine(u2.m)+
+          h+='<div class="lrow"><div class="r1"><span class="nm">'+(i+1)+'. '+udyNameHtml(u2)+'</span></div>'+udyCodeHtml(u2)+udySecHtml(u2)+
             '<div class="r2">💡 '+sLine+' <span class="note">(यह अनुमान है)</span></div>'+
-            (u2.c?'<a class="abtn ok" style="text-decoration:none" href="'+esc(u2.c)+'">📚 कोर्स पढ़ें</a> ':'')+
+            (u2.c?'<a class="abtn ok" style="text-decoration:none" href="'+esc(u2.c)+'">📚 कोर्स पढ़ें</a> ':(P.noIdx||u2.unk?'':'<span class="note apt-nocrs">पाठ जल्द जुड़ेंगे</span> '))+
             '<a class="abtn" style="text-decoration:none" target="_blank" rel="noopener" '+HREF2('https://www.youtube.com/results?search_query='+
             encodeURIComponent(u2.nm+" expert documentary"), 'https://www.youtube.com/results?search_query='+encodeURIComponent((parenEn(u2.nm)||u2.nm)+" expert documentary"))+'>🎬 दुनिया के उस्ताद देखें</a></div>';
         });
+        h+=aptIdxHtml(P);
         h+='<div class="pd">🧑‍🏫 राह पर बात करनी हो — <a href="/hi/salah.html" data-href-en="/en/counseling.html" style="font-weight:800">सलाहकार-पन्ना खोलें</a></div>';
         return h;
       }
       if(badgeTill){
         draw('<div class="pd"><b>🏅 आपका बैज चालू है ('+new Date(badgeTill).toLocaleDateString("hi-IN")+' तक)</b> — फुल टेस्ट सबके लिए मुफ़्त है।</div>'+
           reportHTML()+goBtn+DAY2+
-          '<div class="note">📜 छपने-योग्य अभिरुचि-रिपोर्ट PDF ₹125 में — मर्ज़ी हो तो लें; नतीजा वैसे भी मुफ़्त दिखता है।</div>');
+          '<div class="note apt-fee-note">'+aptFeeNote()+'</div>');   /* (v6.77.0, UDV2-04) */
         return;
       }
       if(chance){
@@ -5553,7 +5670,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
       draw(reportHTML()+
         '<div class="pd">🎁 वॉर्म-अप टेस्ट (24 प्रश्न) और फुल टेस्ट (120 प्रश्न), दोनों मुफ़्त हैं।</div>'+
         '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+DAY2+
-        '<div class="note">📜 छपने-योग्य रिपोर्ट-PDF ₹125 की है और सिर्फ़ गोल्डन बैज वालों को मिलती है। लेना या न लेना आपकी मर्ज़ी।</div>');
+        '<div class="note apt-fee-note">'+aptFeeNote()+'</div>');   /* (v6.77.0, UDV2-04) */
     }catch(e){
       draw('<span class="note" style="color:#B71C1C">स्थिति नहीं खुली: '+esc((e&&e.message)||e)+'</span>');
     }

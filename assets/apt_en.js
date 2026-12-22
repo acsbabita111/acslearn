@@ -32,15 +32,17 @@ window.APT_STR.en = {
  "tagFirst": "First",
  "tagLast": "Least",
  "btnBack": "← Back",
- "btnFinish": "🏁 See my result",
+ "btnFinish": "🏁 Finish the warm-up",
  "btnNext": "Next →",
  "doneHead": "✅ Warm-up Test finished (",
  "doneP1": "You have finished the 24 questions of the Warm-up Test. It was practice, so it gives no result.",
  "doneP2": "After the Full Test of 120 questions you get the names of up to 5 enterprises. Each enterprise comes with its sector.",
  "note2": "🎁 The Full Test has 120 questions. It is free too: just register and log in.",
- "note3": "📄 The Full Test certificate costs ₹125 and is given only to Golden Badge holders. Taking it or not is your choice.",
+ "note3": "📄 The Career Interest Report of the Full Test is saved free until 25 January 2027. No Golden Badge and no ₹125 are needed.",
+ "note3p": "📄 To save the Career Interest Report of the Full Test you need an active Golden Badge and ₹125. Taking the report or not is your choice.",
+ "btnFull": "🧭 Start the Full Test of 120 questions",
  "btnAgain": "🔄 Take the test again",
- "btnUdyam": "🌍 Explore 950 enterprise opportunities",
+ "btnUdyam": "🌍 See the list of enterprises",
  "backDash": "↩ Dashboard"
 };
 window.APT_TR = {
