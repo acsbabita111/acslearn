@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-302",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZhGy1oB7HNQ",
+   "title": "#tigwelding #tigwelder टंगस्टन INCLUSION क्या हैं? क्यूँ आता है? CUASES AND REMEDIES I हिंदी में",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "MGnqHOaiq60",
+   "title": "🔥HOW TO SELECT TUNGSTEN FOR TIG WELDING?😱 #tigwelding #fabrication #welding #weldingtips #gtaw #weld",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "cwCV34jGpso",
+   "title": "Problems with WOBBLY Tig Welds?",
+   "channel": "Pacific Arc Tig Welding",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "tsCkENwRF_c",
+   "title": "Common TIG welding mistakes/DEFECTS | क्या आप tig वेल्डर हो? तो आपको ये व्हिडीओ आपको देखना ही होगा",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mq56RIQ7Yx4",
+   "title": "4 Aluminum TIG Welding Mistakes You Didn't Realize You Make | Everlast Welders",
+   "channel": "Everlast Welders",
+   "duration_sec": 460,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-277",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yJI9DbsrDwI",
+   "title": "TIG Tungsten Electrodes Explained | All 10 Types, Colour Codes, Sizes & Tip Prep#welding#tigwelding ",
+   "channel": "Welding",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "TVsXBI10XIw",
+   "title": "YESWELDER TIG Welding Tungsten Electrode 2 Ceriated The Budget Choice You Need?",
+   "channel": "Next-Level Tech",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "dZj1jeK8-Xc",
+   "title": "TIG Welding - How to Bend Tungsten for Hard To Reach Places",
+   "channel": "6061",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "mfNsD8S7ROk",
+   "title": "How SHOULD you prep your tungsten? How to tig weld 🔥",
+   "channel": "Pacific Arc Tig Welding",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "MGnqHOaiq60",
+   "title": "🔥HOW TO SELECT TUNGSTEN FOR TIG WELDING?😱 #tigwelding #fabrication #welding #weldingtips #gtaw #weld",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "-IgM6VldRYw",
+   "title": "TIG tungsten explained: types, tips, grinding & contamination—weld smarter today!",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "t-QKxaJU2hI",
+   "title": "How to choose the correct Tungsten for TIG Welding",
+   "channel": "Baker's Gas",
+   "duration_sec": 508,
+   "made_for_kids": false
+  }
+ ]
+}

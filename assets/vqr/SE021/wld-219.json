@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-219",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "w7kqe_KBsys",
+   "title": "F2100 B CNC Controller Tutorial Part-1 in Hindi",
+   "channel": "Newtech Welding",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZHEL4AF8xXQ",
+   "title": "CNC Plasma Cutting Machine By TL PATHAK GROUP",
+   "channel": "TL Pathak Group - Machines For Future ",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "zWjVUCypLgk",
+   "title": "प्लाज्मा मशीन को शुरू करने से Chlana Seek Lo || plasma Macheen Chlana Seek Lo || How to Use C.N.C",
+   "channel": "Indraj Vlog Youtube",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "TVeDIF0h1Qs",
+   "title": "made in India CNC Plasma Cutting Machine Full Detail in हिंदी | hand plasma source MIG welding RDS",
+   "channel": "Vishavkarma Dirba",
+   "duration_sec": 521,
+   "made_for_kids": false
+  },
+  {
+   "id": "MTvIyTslDxE",
+   "title": "Plasma macheen kee nojal kese set kare || all seting nijal plasma || plasma nojal seting",
+   "channel": "Indraj Vlog Youtube",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "LtMp9MA1Td4",
+   "title": "Plasma Arc Cutting (Basic Principle)(हिन्दी )",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "YeAF1LjmgzU",
+   "title": "Plasma Cutting Machine Cut-60 Review & Testing | RDS Electromec Plasma Cutting Machines |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "uhv31qH-8uM",
+   "title": "C.N.C plasma controller kese kam karta he | plasma controller ki jankari | plasma controller keya he",
+   "channel": "Indraj Vlog Youtube",
+   "duration_sec": 542,
+   "made_for_kids": false
+  },
+  {
+   "id": "ApgpjqbXfiY",
+   "title": "Plasma Cutting Machine - How it Works ?🔥🔥 | #Machine 7 |",
+   "channel": "Ultra Laser Lab",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "auKl--7GHUw",
+   "title": "X. Y. Angle Starting Se sik lo || plasma ka angle ise le || plasma me angle kese lete he || 2025  🙏",
+   "channel": "Indraj Vlog Youtube",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

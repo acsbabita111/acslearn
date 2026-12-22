@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-266",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cT-pbVyG1Zs",
+   "title": "Mig #Welding se 3G #Position me #Root kaise Niklega ll ER 70S-6 ll GMAW ( gas metal ) @tecnomig3g4g",
+   "channel": "Tecno Mig 3G,4G",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "LrHPbitGMeQ",
+   "title": "MIG Welding 3g Vertical Open Root Plate Test",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "C-F4ApHDRWg",
+   "title": "Mig Welding 3g Vertical Position Cupping Palet Test||😱Global Welding Training Center Gorakhpur",
+   "channel": "Cpnishad Tig Arc Welding Tips",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "1uwCCgYw1v4",
+   "title": "Vertical 3G MIG welding test Root  Uphill Penetration GMAW, FCAW flux core arc welding",
+   "channel": "Technical Welding",
+   "duration_sec": 457,
+   "made_for_kids": false
+  }
+ ]
+}

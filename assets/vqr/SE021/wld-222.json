@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-222",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sPEVR3E3tTQ",
+   "title": "LPG Gas Connection Name Transfer Process 2026 | गैस कनेक्शन ट्रांसफर के लिए जरूरी दस्तावेज़",
+   "channel": "Help In hindi",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "RrDDPBze23s",
+   "title": "गैस कनेक्शन ट्रांसफर कैसे करें 2026 | How to Transfer Gas Connection Online | HP/ Indane/ Bharat Gas",
+   "channel": "Help In hindi",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "v03whhTBaYg",
+   "title": "एक Cylinder से दूसरे Cylinder में LPG Gas Transfer | चोर ऐसे ही करते हैं चोरी | सावधान रहें",
+   "channel": "Sher Singh Vlogs",
+   "duration_sec": 359,
+   "made_for_kids": false
+  }
+ ]
+}

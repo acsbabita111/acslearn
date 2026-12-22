@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-282",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tvBoW4v6K7o",
+   "title": "How to set up a European market ARCCAPTAIN TIG welder foot pedal to control current || RotarySMP",
+   "channel": "RotarySMP",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "rDCMScK6TvE",
+   "title": "How To Set Up & Use A UNIMIG TIG Foot Pedal",
+   "channel": "UNIMIG Support",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "dGTiRrYjXSg",
+   "title": "TIG-AMPERAGE-5356-KIT CONTROLLERS",
+   "channel": "HOTLIGHTS WELDING",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "GBvKKVQnNX4",
+   "title": "Modifying a YesWelder TIG-205DS for foot pedal adjustable amperage control",
+   "channel": "Jarrett P",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ir3RLMOxkZU",
+   "title": "CK WORLDWIDE TORCH AMPERAGE CONTROLS",
+   "channel": "Andy Doe",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "nh_5myYUTeE",
+   "title": "FINGER PEDAL - New 6061 TIG Welding Amperage Controller",
+   "channel": "6061",
+   "duration_sec": 321,
+   "made_for_kids": false
+  },
+  {
+   "id": "4ElnO5_t62I",
+   "title": "Miller Tig Welder Wireless Foot Pedal Amperage Control for TIG",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "oJ7fQgrq6PI",
+   "title": "Tig Welding Aluminum with Remote Fingertip Amperage Control",
+   "channel": "weldingtipsandtricks",
+   "duration_sec": 537,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-293",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aFDdHc4frus",
+   "title": "Different Ways To Clean Aluminum Before Welding",
+   "channel": "Osweld Services",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "WqsLebU3Cm8",
+   "title": "How do YOU Clean Aluminum for TIG Welding?",
+   "channel": "Weldmonger Store Welding Tips&Tricks",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mq56RIQ7Yx4",
+   "title": "4 Aluminum TIG Welding Mistakes You Didn't Realize You Make | Everlast Welders",
+   "channel": "Everlast Welders",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "dQtKlbSsrsk",
+   "title": "Prepping Aluminum for Welding",
+   "channel": "Everlast Welders",
+   "duration_sec": 458,
+   "made_for_kids": false
+  }
+ ]
+}

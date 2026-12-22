@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-249",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Myf1dnJ0My0",
+   "title": "Mig welding without Gas ? Co2 Gas vs Gasless #TECHNICAL_MACHINE",
+   "channel": "Up 52 Technical",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "vhFUsfpiGj8",
+   "title": "What is MIG..? mig वेल्डिंग क्या होता है..?#fabrication #industrial #welding",
+   "channel": "Fabrication knowledge",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "ByGLPyy9meU",
+   "title": "MIG vs TIG Welding 🔥 5 बड़े अंतर  || Difference between Mig Welding and Tig Welding",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "ny2eXiNZMOc",
+   "title": "TIG WELDING Gasless Hota Hai Ya Nhi | Argon Welding Try Without Gas",
+   "channel": "Nasim Steel",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "AUA96oKcDCQ",
+   "title": "3 वैल्डिंग मशीन का काम एक ही करेगी Gasless MIG || MIG MAG ARC ESAB Handyarc MIG",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "UUbzdq9LkbY",
+   "title": "How to Weld using iBELL Multi Welder Welding Machine MMA - ARC + MAG - Gasless MIG Welding Machine",
+   "channel": "TechTools By ZeroLab",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

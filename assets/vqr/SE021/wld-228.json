@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-228",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "40F_Yy9223c",
+   "title": "Mig welding me argon gas ka upyog kyu kiya jata hai।। Mig welding",
+   "channel": "Deepak Yadav ",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "YEQyYAyKxuI",
+   "title": "mig welding interview in Hindi,CO2 weldar interview,GMAW and MAG welding",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "uLbE5vQnbEI",
+   "title": "MIG वेल्डिंग (CO2 वेल्डिंग) कैसे सीखें!| CO2 welding kaise sikhe!| Mig welding kaise sikhe",
+   "channel": "Welding How to learning ",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "RBsstZKKkZQ",
+   "title": "co 2 Gas को MiG welding में कैसे लगाए? ये जानकारी कोई नहीं देगा",
+   "channel": "Up 52 Technical",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "g2eSPR59j2g",
+   "title": "GMAW/MIG/MAG/CO2 वैल्डिंग #arc welding||Mig welding kya hai",
+   "channel": "Weld Tech ",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fg_Gw5syouo",
+   "title": "MIG welder interview questions | CO2 welder interview questions | MAG welder interview questions |🔥🔥",
+   "channel": "technical video Lucky",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "js8VBDnpdns",
+   "title": "CO2 वेल्डिंग क्या है? उपकरण, प्रक्रिया और फायदे | CO2 (MIG/MAG) ",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "OXQfwn5MSXI",
+   "title": "Mig welding se stainless steel me welding 🫨 / co2 se ss Welding / #rhussaink #migwelding #co2",
+   "channel": "R hussain K",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  },
+  {
+   "id": "fLr31uvO74Y",
+   "title": "CO2 welding । CO2 Welding Kya Hai | CO2 Welding Full Detail in Hindi | ITI Fitter Welding Class",
+   "channel": "FITTER FRIENDS",
+   "duration_sec": 554,
+   "made_for_kids": false
+  }
+ ]
+}

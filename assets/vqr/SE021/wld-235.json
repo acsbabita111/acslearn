@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-235",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "0UyVDAxEXLs",
+   "title": "MIG Welding Transfer Modes Explained — Short Circuit, Spray, Globular, & Pulsed",
+   "channel": "Your Welding Coach",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "NotCao7HDIA",
+   "title": "Mig Welding Metal Transfer Modes: Globular vs Short-Circuit vs Spray (हिंदी में)",
+   "channel": "ITI tricky",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "4oLXIrCwkc4",
+   "title": "Metal Transfer Modes, Welding Transfer modes Methods | short circuit, globular and spray #welding",
+   "channel": "Fab Bridge",
+   "duration_sec": 526,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Gmhnhy9niI",
+   "title": "GMAW Metal Transfer Modes Explained | Short Circuit, Globular, Spray & Pulsed Spray | Episode 16",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "qSvxPtA23eo",
+   "title": "Welding Pulse Mig/Spray Transfer/Short Circuit",
+   "channel": "Chiasson Smoke",
+   "duration_sec": 405,
+   "made_for_kids": false
+  }
+ ]
+}

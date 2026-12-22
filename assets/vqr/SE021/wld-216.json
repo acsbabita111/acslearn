@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-216",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "c8hkeBhPDP0",
+   "title": "Plasma Cutter Machine Cut 100I | How to use Plasma Cutter | Plasma Cutter Complete Detail",
+   "channel": "Mudassar Writes",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "t1LEvJsxLr0",
+   "title": "Home Axis Karne Ka Sahi Tarika || Cnc Plasma Cutting Machine मैं  || #cncplasmacutting1 ",
+   "channel": "Kamal Plasma Tech",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "VMSNeXVD8Hk",
+   "title": "CNC Plasma Cutting ||  मशीन क्या है और कैसे काम करती है? || How  Plasma Does Cutting Work?",
+   "channel": "Kamal Plasma Tech",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "QlO8OHvR9RM",
+   "title": "CUT-100 Plasma Cutter (Inbuilt Compressor) + MMA Welding Machine || How to use plasma cutter?",
+   "channel": "AH Global Solutions",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "LtMp9MA1Td4",
+   "title": "Plasma Arc Cutting (Basic Principle)(हिन्दी )",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "NeFi2hoVcJ4",
+   "title": "प्लाज्मा कटिंग सेटअप | SETUP OF PLASMA CUTTING |  TEMPERATURE  | PLASMA ARC IN HINDI @WGS_PLATFORM",
+   "channel": "Arjun Technical Classes ",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "tU0ZOjp07jw",
+   "title": "Shakti Technology Air Plasma Cut Machine Cut-100I (Cutting Capacity 0-35mm)",
+   "channel": "shakti technology",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "YeAF1LjmgzU",
+   "title": "Plasma Cutting Machine Cut-60 Review & Testing | RDS Electromec Plasma Cutting Machines |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "zWjVUCypLgk",
+   "title": "प्लाज्मा मशीन को शुरू करने से Chlana Seek Lo || plasma Macheen Chlana Seek Lo || How to Use C.N.C",
+   "channel": "Indraj Vlog Youtube",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "ApgpjqbXfiY",
+   "title": "Plasma Cutting Machine - How it Works ?🔥🔥 | #Machine 7 |",
+   "channel": "Ultra Laser Lab",
+   "duration_sec": 445,
+   "made_for_kids": false
+  }
+ ]
+}

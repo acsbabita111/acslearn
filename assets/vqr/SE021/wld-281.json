@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-281",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rTe85-o5YR0",
+   "title": "ep.68 TIG welding technique |Torch movement tips #welding | GTAW | HINDI",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "uCKpuIZinWk",
+   "title": "TIG welding simple tips | TIG welding | GTAW  guide | Hindi",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "UlciVml-GBg",
+   "title": "Tig Welding Karne Ka Sahi Tarika | How To weld TIG Welding Tips",
+   "channel": "Nasim Steel",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qyjt3ndOOZc",
+   "title": "the FIRST thing you should learn tig welding",
+   "channel": "Pacific Arc Tig Welding",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "TnQphcBPmeo",
+   "title": "What is TIG welding? | Graphics 3D | Hindi Audio |Torch assembly set up & Design",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "DjgQRTeOmeI",
+   "title": "TIG WELDING में POROSITY क्यू आता है अगर आता है तो POROSITY का PROBLEM ख़तम कैसे होगा POROSITY आने",
+   "channel": "Welding smart class ",
+   "duration_sec": 456,
+   "made_for_kids": false
+  }
+ ]
+}

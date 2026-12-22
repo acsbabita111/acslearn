@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-229",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "YEQyYAyKxuI",
+   "title": "mig welding interview in Hindi,CO2 weldar interview,GMAW and MAG welding",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "40F_Yy9223c",
+   "title": "Mig welding me argon gas ka upyog kyu kiya jata hai।। Mig welding",
+   "channel": "Deepak Yadav ",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "PDCtwNvoaHE",
+   "title": "Argon/CO2 Mix Vs. 100% CO2 Gas | MIG Welding Gasses | Gas Metal Arc Welding",
+   "channel": "MEZ WELDZ",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "j4lCfSxUio4",
+   "title": "mig welder interview in hindi || mig welder ka interview kaise hota hai || @UmarIndiaPvtLtd",
+   "channel": "Gulf Interview ",
+   "duration_sec": 551,
+   "made_for_kids": false
+  },
+  {
+   "id": "9QEPdih4JYs",
+   "title": "Argon Welding Me Kon Sa Gas Lagta Hai | Tig Welding Me Kon Sa Gas Lagta Hai",
+   "channel": "R hussain K",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "1uh0WoIPg5M",
+   "title": "Argon Welding Me Gas Kitna Rakhna Chahiye |Tig Welding Me Gas Kaise Milaye",
+   "channel": "R hussain K",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "AUA96oKcDCQ",
+   "title": "3 वैल्डिंग मशीन का काम एक ही करेगी Gasless MIG || MIG MAG ARC ESAB Handyarc MIG",
+   "channel": "mr sewak mechanical",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "kXiDRqw6ZtI",
+   "title": "mig welder interview question and answer in hindi 📚 वेल्डर की फुल जानकारी 📚",
+   "channel": "GULF-Tech",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "P6n2iIyLIJ8",
+   "title": "वेल्डिंग करना कैसे सीखे!| mig welding kaise sikhe || co2 welding kaise sikhe || मिग वेल्डिंग मशीन",
+   "channel": "Welding How to learning ",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

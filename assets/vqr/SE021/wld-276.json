@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-276",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5-sAzAGq8Cs",
+   "title": "Republish | TIG welding torch assembly set up | हिंदी मैं",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vpdbc0wlkYA",
+   "title": "Tig torch assembly | parts name | tig welding | in hindi",
+   "channel": "weld tech Ab",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "JcwuZlMfGls",
+   "title": "Parts of TIG TORCH? and What Tig Torch is used for?🔥💯 Must Watch info.#TigTorch #tigwelding #GTAW",
+   "channel": "KuyaKen TV",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "K_AlCT6FlEI",
+   "title": "TIG TOURCH MOVE करना सीखे tig टौर्च मूव कैसे किया जाता है ये TRICK SUPER है मूव करने का",
+   "channel": "Welding smart class ",
+   "duration_sec": 283,
+   "made_for_kids": false
+  },
+  {
+   "id": "6aqe98ho8GY",
+   "title": "Tig Welding Machine Torch Direct | Argon Welding Machine Direct Ho Gaya Kaise Thik Kare",
+   "channel": "R hussain K",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "ll06Nj6CCBY",
+   "title": "tig welding torch setup tig welding torch me kya kya lga hota hai tig welding torch ki puri jankari",
+   "channel": "Mishra technical Gopalganj",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "mN05lhqsXlQ",
+   "title": "Tig welding torch kya hai|| parts details",
+   "channel": "Weld Tech ",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "IvOm3L88Zbc",
+   "title": "TIG torch assembly set up  || Parts of TIG Torch || TIG welding torch",
+   "channel": "ME IGNITER",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "7r5BDjemIRA",
+   "title": "How to Tig Welding Torch Assembly? tig torch me keya lagaye हिंदी में सीखें😱#Tigtorch#असेंबली",
+   "channel": "Cpnishad Tig Arc Welding Tips",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z2-exGRIFyE",
+   "title": "[Hindi] TIG Welding - Practical setup (प्रैक्टिकल सेटअप)",
+   "channel": "Welding and NDT",
+   "duration_sec": 313,
+   "made_for_kids": false
+  }
+ ]
+}

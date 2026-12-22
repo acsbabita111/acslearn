@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-252",
+ "language": "hi",
+ "checked_on": "2026-12-23",
+ "expires_on": "2027-01-22",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8vUwcRUux4g",
+   "title": "Flux Cored Welding Wire Production Line(E71T-1，E71T-8，E71T-11，E71T-GS……）",
+   "channel": "Lucky Welder",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "R5C16AGblV4",
+   "title": "WelderElite 2-Pack 0.030\" Flux Core Welding Wire – E71T-GS Gasless MIG Wire | Honest Review",
+   "channel": "Joshua Powell Amazon Reviews",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "eOmsDTyRULA",
+   "title": "E71T-11 | Gasless MIG/MAG Welding Machine | Yamatec MIG160 by Goldtown Industrial Sales Corp",
+   "channel": "Laagan nga Welder (jovenWeldingTv)",
+   "duration_sec": 287,
+   "made_for_kids": false
+  }
+ ]
+}
