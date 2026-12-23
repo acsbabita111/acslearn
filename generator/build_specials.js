@@ -756,6 +756,7 @@ buildSpecial({
     '<script src="/assets/aptitude_art.js"></scr' + 'ipt>',
     '<script src="/assets/aptitude_data.js"></scr' + 'ipt>',
     '<script src="/assets/apt_strings.js"></scr' + 'ipt>',
+    '<script src="/assets/apt-ui.js" defer></scr' + 'ipt>',   /* (23-Dec-2026) साझा पर्दा और आवाज़: दोनों इंजनों से पहले */
     '<script src="/assets/aptitude-test.js" defer></scr' + 'ipt>',
     '<script src="/assets/apt-session.js" defer></scr' + 'ipt>',
     '<script type="module" src="/assets/apt-pay.js"></scr' + 'ipt>'
@@ -1032,6 +1033,7 @@ buildSpecial({
     '<script src="/assets/aptitude_art.js"></scr' + 'ipt>',
     '<script src="/assets/aptitude_data.js"></scr' + 'ipt>',
     '<script src="/assets/apt_strings.js"></scr' + 'ipt>',
+    '<script src="/assets/apt-ui.js" defer></scr' + 'ipt>',   /* (23-Dec-2026) साझा पर्दा और आवाज़: दोनों इंजनों से पहले */
     '<script src="/assets/aptitude-test.js" defer></scr' + 'ipt>',
     '<script src="/assets/apt-session.js" defer></scr' + 'ipt>',
     '<script type="module" src="/assets/apt-pay.js"></scr' + 'ipt>'

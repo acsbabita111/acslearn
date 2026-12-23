@@ -41,7 +41,7 @@ const NEWKEY = "सेक्टर: ", HEADKEY = '<p class="apt-q" style="font-s
 
 /* ---------- S. सीधी जाँचें ---------- */
 const ENG = rd("assets/apt-session.js");
-ok(/\/assets\/apt-session\.js : v2\.34 /.test(ENG), "S1 apt-session.js का अंक v2.34");
+ok(/\/assets\/apt-session\.js : v2\.35 /.test(ENG), "S1 apt-session.js का अंक v2.35");
 ok(ENG.indexOf("L('सुझाए कोर्स:')") < 0 && ENG.indexOf("📚 आपके लिए कोर्स (घटते क्रम):</p>')") < 0, "S2 पुराने वाक्य (\"सुझाए कोर्स:\", \"आपके लिए कोर्स (घटते क्रम)\") इंजन के code में नहीं");
 ok(!/picks\.sort\(/.test(ENG) && !/u\.course \? 1 : 0/.test(ENG), "S3 उद्यमों का क्रम कोर्स के होने से नहीं बदलता (picks.sort नहीं)");
 {

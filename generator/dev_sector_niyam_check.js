@@ -108,7 +108,7 @@ console.log("-- आ-2) एक ही भाषा, अपने-आप अपड
     (h3 === "skip" || (h3.indexOf("बाक़ी") > -1 && h3.indexOf("(U") === -1)) && h4 === "" && !/font-size:1[0-5]px/.test(h1), h1.slice(0, 200));
   const uni = rd("assets/acs-universal.js"), apt = rd("assets/apt-session.js");
   ck("कोर्स-घर की पट्टी का hook acs-universal.js में ठीक एक बार; अभिरुचि का नतीजा भी निकली सूची पढ़ता है (न उतरे तो भी नतीजा बनता है)",
-    uni.split("s.src = '/assets/suchi_index.js'").length === 2 && uni.split("ACS_SUCHI.patti").length === 3 && apt.split("loadScript('/assets/suchi_index.js', aptGo, aptGo)").length === 2 && apt.split("ACS_SUCHI.lagao(SEC)").length === 2);
+    uni.split("s.src = '/assets/suchi_index.js'").length === 2 && uni.split("ACS_SUCHI.patti").length === 3 && apt.split("loadScript('/assets/suchi_index.js', aptGo, aptGo)").length === 2 && apt.split("ACS_SUCHI.lagao(SEC)").length === 3);
   const noUni = live.filter((c, i, a) => a.findIndex((x) => x.url === c.url) === i).filter((c) => { let p = c.url; if (/\/$/.test(p)) p += "index.html"; return rd(p.replace(/^\//, "")).indexOf("/assets/acs-universal.js") === -1; }).map((c) => c.id);
   ck("कोर्स-घर: acs-universal.js वाले पन्नों पर पट्टी अपने-आप (बिना universal के पुराने घर: " + noUni.length + ", क़र्ज़-सूची से ज़्यादा नहीं)", noUni.length <= 2 && noUni.every((id) => ["SE017", "PJ017"].indexOf(id) > -1), noUni.join(", "));
   /* कोर्स-सूची का पन्ना: हाथ की सूची नहीं */

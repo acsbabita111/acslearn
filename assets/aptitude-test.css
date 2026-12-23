@@ -156,3 +156,102 @@ body.apt-app{overflow:hidden}
 .apt-gate{background:linear-gradient(180deg,#fff,#eef4ff);border:2px solid #1565C0;border-radius:16px;
   padding:18px 16px;text-align:center;box-shadow:0 2px 0 #0B1F3A,0 6px 0 #1565C0,0 12px 22px rgba(11,31,58,.22),inset 0 2px 0 #fff}
 .apt-gate p{font-size:18px;margin:8px 0}
+
+/* ===== v2.0 (23-Dec-2026, Founder): प्रश्न का पर्दा =====
+   प्रश्न पूरे पर्दे पर · हर डिब्बे की नाप पर्दे से (प्रश्न की लंबाई से नहीं) · अक्षर डिब्बे में समाने वाले सबसे बड़े · लुढ़काना नहीं पड़ता।
+   .aq = टेस्ट का डिब्बा (assets/apt-ui.js लगाता है)। */
+.apt-live.aq{padding:0 !important;display:grid;align-items:stretch;justify-items:stretch;--qh:27vh;grid-template-rows:auto auto var(--qh) minmax(0,1fr) auto;gap:0;overflow:hidden;background:#F5F7FA;color:#0B1F3A;
+  height:100vh;height:100dvh;font-family:inherit;-webkit-tap-highlight-color:transparent}
+.apt-live.aq>*{width:100%;min-width:0;min-height:0}
+.aq button{font-family:inherit;cursor:pointer;margin:0}
+.aq-top{grid-row:1;display:flex;align-items:center;gap:12px;background:#0B1F3A;color:#fff;padding:8px 12px}
+.aq-x{flex:0 0 48px;height:48px;border-radius:50%;border:2px solid #ffffff66;background:none;color:#fff;font-size:22px;font-weight:800;padding:0}
+.aq-top .aq-ear{flex:0 0 60px;height:60px;border-radius:50%;border:0;background:#F9A825;color:#0B1F3A;padding:11px}
+.aq-top .aq-ear svg{width:100%;height:100%;display:block}
+.aq-ear.on{animation:aqp 1s infinite}
+@keyframes aqp{0%{box-shadow:0 0 0 0 #F9A825cc}100%{box-shadow:0 0 0 16px #F9A82500}}
+.aq-pr{flex:1;min-width:0}
+.aq-num{display:flex;justify-content:space-between;gap:8px;font-size:18px;font-weight:800;line-height:1.5;white-space:nowrap}
+.aq-bar{height:12px;border-radius:8px;background:#ffffff33;overflow:hidden}
+.aq-bar i{display:block;height:100%;background:#F9A825;border-radius:8px}
+.aq-novoice{grid-row:2;background:#F9A825;color:#0B1F3A;text-align:center;font-size:17px;font-weight:700;padding:6px 12px;line-height:1.5}
+.aq-q{grid-row:3;background:#0B1F3A;color:#fff;padding:4px 16px 14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.aq-q>*{max-width:100%}
+.apt-live.aq .aq-q p{margin:0;width:100%;text-align:center !important;font-weight:800;line-height:1.38;color:#fff;overflow-wrap:break-word}
+.aq-q.aq-say{background:#1565C0}
+.aq-img{display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;overflow:hidden}
+.aq-img svg{width:100%;height:100%;display:block}
+.apt-live.aq>.aq-img{grid-row:4;padding:8px;background:#fff;margin-bottom:0}
+/* पसंद / पता नहीं / पसंद नहीं */
+.aq-ans{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:10px 12px 4px;height:22vh;min-height:104px;max-height:250px}
+.aq-b{border:0;border-radius:22px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:8px 4px;position:relative;transition:transform .12s}
+.aq-ans .aq-b{min-height:0}
+.aq-b svg{flex:1 1 0;min-height:0;width:72%;max-height:110px}
+.aq-w{font-size:clamp(19px,2.6vh + 2px,32px);font-weight:800;line-height:1.3;text-align:center}
+.aq-b.yes{background:#2E7D32}.aq-b.no{background:#1565C0}.aq-b.dk{background:#F9A825;color:#0B1F3A}
+.aq-b:active,.aq-o:active{transform:scale(.96)}
+.aq-b.on{box-shadow:0 0 0 5px #fff,0 0 0 10px #0B1F3A}
+.apt-live.aq.aq-3{grid-template-rows:auto auto var(--qh) minmax(0,1fr) auto auto}
+.aq-ans{grid-row:5}
+.aq-nav{grid-row:-2/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));min-height:64px}
+.aq-n{min-height:48px;border-radius:14px;border:2px solid #0B1F3A55;background:#fff;color:#0B1F3A;font-size:18px;font-weight:800;padding:6px 18px}
+.aq-n.go{background:#2E7D32;border-color:#2E7D32;color:#fff}
+.aq-nav.one{justify-content:center}
+.aq-n.big{width:100%;max-width:560px;min-height:68px;font-size:26px}
+/* चित्र वाले विकल्प */
+.aq-opts{grid-row:4;display:grid;gap:10px;padding:10px 12px 0;grid-template-columns:1fr 1fr}
+.aq-opts.n4{grid-template-rows:1fr 1fr}.aq-opts.n3{grid-template-rows:1fr 1fr}
+.aq-opts.wi{grid-template-rows:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr)}
+.aq-opts.wi>.aq-img{grid-column:1/-1;background:#fff;border-radius:18px}
+.aq-o{border:4px solid #1565C0;border-radius:22px;background:#fff;color:#0B1F3A;padding:6px;display:flex;flex-direction:column;min-height:0;min-width:0;position:relative;overflow:hidden;transition:transform .12s}
+.aq-pic{flex:1;min-height:0;display:block;width:100%}
+.aq-pic svg{width:100%;height:100%;display:block}
+.aq-lb{flex:0 0 34%;display:flex;align-items:center;justify-content:center;width:100%;overflow:hidden}
+.aq-tall .aq-lb{flex-basis:56%}
+.aq-opts.wi.aq-tall{grid-template-rows:minmax(0,.45fr) minmax(0,1fr) minmax(0,1fr)}
+.aq-o.txt .aq-lb{flex:1}
+.aq-lab{display:block;width:100%;font-weight:800;line-height:1.25;text-align:center;overflow-wrap:break-word}
+.aq-o.on,.aq-o.first{border-color:#2E7D32;background:#2E7D3222}
+.aq-o.last{border-color:#0B1F3A;background:#0B1F3A22}
+.aq-o.first::after,.aq-o.last::after,.aq-o.on::after{position:absolute;top:6px;right:8px;width:44px;height:44px;line-height:44px;border-radius:50%;text-align:center;font-size:24px;font-weight:900;color:#fff;background:#2E7D32;content:"✔"}
+.aq-o.first::after{content:"👍"}.aq-o.last::after{content:"👎";background:#0B1F3A}
+.aq-o.aq-say{border-color:#F9A825;box-shadow:0 0 0 4px #F9A825}
+/* जवाब कैसे देना है */
+.aq-how{grid-row:4;display:grid;grid-template-rows:repeat(3,1fr);gap:10px;padding:12px}
+.aq-hr{display:flex;align-items:center;gap:16px;background:#fff;border:4px solid transparent;border-radius:22px;padding:8px 14px;min-height:0}
+.aq-hr .aq-b{flex:0 0 84px;height:100%;max-height:120px}
+.aq-hr b{font-size:clamp(18px,2.7vh,34px);line-height:1.3;flex:1;min-width:0;overflow-wrap:break-word}
+.aq-hr.aq-say{border-color:#F9A825}
+/* कहानी */
+.aq-st{grid-row:3/5;display:grid;grid-template-rows:minmax(0,2fr) minmax(0,3fr);background:#fff}
+.aq-st .aq-img{padding:10px}
+.aq-stx{padding:4px 18px;overflow:auto;display:flex;align-items:center}
+.aq-stx>div{width:100%;text-align:center;line-height:1.5;font-weight:600}
+/* लैपटॉप और लेटा हुआ फ़ोन: प्रश्न ऊपर पूरी चौड़ाई में, नीचे चित्र बाईं ओर और जवाब दाईं ओर */
+@media (min-aspect-ratio:1/1){
+  .apt-live.aq.aq-3{grid-template-columns:42% 1fr;grid-template-rows:auto auto var(--qh) minmax(0,1fr) auto}
+  .aq-top,.aq-novoice,.aq-q,.aq-nav{grid-column:1/-1}
+  .apt-live.aq>.aq-img{grid-column:1;padding:16px}
+  .aq-ans{grid-column:2;grid-row:4;height:auto;max-height:none;min-height:0;padding:16px 20px 6px 16px;gap:16px}
+  .aq-b svg{max-height:190px}.aq-w{font-size:clamp(18px,4.4vh,40px)}
+  .aq-opts.n4{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr}.aq-opts.n3{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr}
+  .aq-opts.wi{grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:1fr 1fr}
+  .aq-opts.wi>.aq-img{grid-column:1;grid-row:1/3}
+  .aq-opts.wi.aq-tall{grid-template-rows:1fr 1fr;grid-template-columns:.7fr 1fr 1fr}
+  .aq-how{grid-template-rows:1fr;grid-template-columns:repeat(3,1fr)}
+  .aq-hr{flex-direction:column;justify-content:center;text-align:center}.aq-hr .aq-b{flex:1 1 auto;width:60%;max-height:200px}
+  .aq-st{grid-template-rows:1fr;grid-template-columns:42% 1fr}
+}
+@media (max-height:600px){.aq-st{grid-template-rows:minmax(0,1fr) minmax(0,3fr)}.aq-stx>div{line-height:1.4}.aq-lb{flex-basis:52%}.aq-tall .aq-lb{flex-basis:68%}.aq-opts{gap:7px;padding:7px 8px 0}.aq-o{padding:3px;border-width:3px}.aq-top{padding:5px 10px}.aq-top .aq-ear{flex-basis:50px;height:50px;padding:9px}.aq-nav{min-height:54px;padding-top:5px;padding-bottom:5px}.aq-n{min-height:42px}}
+@media (max-height:480px){.aq-top{padding:4px 10px}.aq-top .aq-ear{flex-basis:46px;height:46px;padding:8px}.aq-x{flex-basis:40px;height:40px}.aq-nav{min-height:50px;padding:4px 12px}.aq-n{min-height:42px}}
+@media (prefers-reduced-motion:reduce){.aq-ear.on{animation:none;box-shadow:0 0 0 6px #F9A82566}}
+/* शुरू करने वाला कार्ड: चित्र और बड़ा बटन */
+.apt-gimg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 6px}
+.apt-gimg svg{width:100%;height:auto;display:block;background:#fff;border-radius:14px}
+.apt-ear2{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px auto;border:0;background:#F9A825;color:#0B1F3A;border-radius:999px;padding:10px 24px;font-size:22px;font-weight:800;font-family:inherit;cursor:pointer}
+.apt-ear2 svg{width:34px;height:34px}
+.apt-ear2.on{animation:aqp 1s infinite}
+.apt-gpic .apt-btn{font-size:26px;padding:20px 14px}
+.apt-udy.aq-say{border-color:#F9A825;box-shadow:0 0 0 4px #F9A825}
+.apt-live .apt-card p{font-size:21px;line-height:1.6}
+.apt-live .apt-udy .nm{font-size:23px}

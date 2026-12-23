@@ -1,5 +1,8 @@
 /* ============================================================
-   /assets/apt-session.js : v2.34 (23-Dec-2026, website zip V3.3, server zip v1.20; ChatGPT तीसरा ऑडिट 23-Dec, UDV4-01 से 03):
+   /assets/apt-session.js : v2.35 (23-Dec-2026, Founder 18:12 और 20:46: "करियर टेस्ट को भी आवाज सहित इमेज फॉर्मेट में बदल दो"):
+     प्रश्न का पर्दा और आवाज़ अब साझा फ़ाइल assets/apt-ui.js से (पूरा पर्दा, पक्की जगह, बड़े अक्षर, प्रश्न अपने-आप बोला जाता है, जवाब दबाते ही अगला
+     प्रश्न)। विराम, जमा और नतीजे के पन्ने भी बोलते हैं। जवाब की गिनती, समय, server से बातचीत और रिपोर्ट के नियम नहीं बदले।
+   v2.34 (23-Dec-2026, website zip V3.3, server zip v1.20; ChatGPT तीसरा ऑडिट 23-Dec, UDV4-01 से 03):
      (1) फ़ोन में रखे नतीजे ("पिछला हिसाब" और पुराना "पिछला नतीजा") में ACS कोड और कोर्स की कड़ी सिर्फ़ website की मास्टर-सूची से: सूची न उतरे या नंबर
      अनजान हो, तो न कोड, न कड़ी; (2) नतीजे का "rv" ठीक 2 (अंक) ही; rv न हो पर रूप हो = टूटा; (3) 0 उद्यम वाली परीक्षा का पैसा पहले कट चुका हो,
      तो "सेव" का बटन दिखता है और server साफ़ बताता है कि भुगतान दर्ज है (code no-signal-paid)।
@@ -199,8 +202,10 @@
     return String(svg).replace(/>([^<]*[\u0900-\u097F][^<]*)</g, function (all, t) { var k = t.replace(/^\s+|\s+$/g, ''); return '>' + ((SX && SX['@art:' + k]) || '') + '<'; });
   }
   /* ---- v1.3 app-mode (O*NET-शैली) ---- */
-  function appOn() { try { document.body.classList.add('apt-app'); box.classList.add('apt-live'); } catch (e) {} }
+  function appOn() { try { if (UI) UI.plain(box); document.body.classList.add('apt-app'); box.classList.add('apt-live'); } catch (e) {} }
+  var UI = window.ACS_APT_UI;   /* (v2.35) साझा पर्दा और आवाज़: assets/apt-ui.js */
   function appOff() {
+    if (UI) { UI.stop(); UI.plain(box); }
     try {
       box.classList.remove('apt-live');
       if (!document.querySelector('.apt-live')) document.body.classList.remove('apt-app');
@@ -532,7 +537,7 @@
     var t = Math.max(0, Math.ceil(ms / 1000)), m = Math.floor(t / 60), sec = t % 60;
     return m + L(' मिनट ') + (sec < 10 ? '0' : '') + sec + L(' सेकंड');
   }
-  function clockText(C) { return L('⏱ इस खंड का बचा समय: ') + mmss(setDeadline(C) - srvNow()); }
+  function clockText(C) { return '⏱ ' + mmss(setDeadline(C) - srvNow()); }
   function startClock() {
     if (tick) return;
     tick = setInterval(function () {
@@ -697,10 +702,10 @@
       L('<p class="apt-q">☕ विराम: खंड ') + (setNo - 1) + L(' पूरा हुआ</p>') +
       L('<p>कम से कम 1 मिनट रुकिए। 5 मिनट बाद अगला खंड अपने-आप शुरू हो जाएगा।</p>') +
       (st ? art(st.img) + '<p class="apt-q">📖 ' + esc(ST(st, 'title')) + '</p><p>' + esc(ST(st, 'text')) + '</p>' : '') +
-      '<p class="apt-prog" id="apt-pause-left"></p>' +
+      UI.earBtn() + '<p class="apt-prog" id="apt-pause-left"></p>' +
       '<p id="apt-pause-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
       '<div class="apt-nav"><button class="apt-btn blue" id="apt-next" disabled>' + L('⏳ रुकिए…') + '</button></div></div>';
-    toTop();
+    toTop(); UI.sayBox(box);
     function setMsg(t) { var m = document.getElementById('apt-pause-msg'); if (m) m.textContent = t; }
     function stop() { if (pauseTimer) { clearInterval(pauseTimer); pauseTimer = null; } }
     function ask() {
@@ -761,6 +766,7 @@
       save(S); renderStep();
     };
     var cb = document.getElementById('apt-cancel'); if (cb) cb.onclick = cancelAttempt;
+    UI.sayBox(box);
   }
 
   function seq() { var C = S.cur; return C.ids.k1.concat(C.ids.k2, C.ids.k3); }
@@ -803,19 +809,21 @@
     var q = qmap[qid];
     if (!q) { C.queue.shift(); save(S); renderStep(); return; }
     var globalDone = (C.phase - 1) * PER_KHAND + C.doneOrder.length;
-    var head = L('<div class="apt-top"><span class="apt-prog">खंड ') + C.phase + L(' · प्रश्न ') + (globalDone + 1) + ' / ' + TOTAL + '</span>' +
-      '<span class="apt-prog" id="apt-clock">' + clockText(C) + '</span>' +
-      L('<button class="apt-btn ghost apt-mini" id="apt-cancel" style="margin-left:8px">❌ परीक्षा छोड़ें</button></div>');
-    var body = '<p class="apt-q apt-qt">' + esc(QT(q)) + '</p>';
-    var a = C.ans[q.id] || {};
-    if (q.type === 'scale') body += scaleUI(q, a);
-    else if (q.type === 'pick') body += pickUI(q, a);
-    else body += optUI(q, a);
-    body += art(q.img);
-    var nav = '<div class="apt-nav">' +
-      (C.doneOrder.length > 0 ? L('<button class="apt-btn ghost" id="apt-prev">← पिछला</button> ') : '') +
-      '<button class="apt-btn blue" id="apt-skiporgo">' + (answered(q, a) ? L('आगे ➜') : L('⏭ अभी छोड़ें (यह प्रश्न फिर आएगा)')) + '</button></div>';
-    box.innerHTML = '<div class="apt-card">' + head + body + nav + '</div>';
+    if (!C.how && C.phase === 1 && !globalDone) {   /* पहले प्रश्न से पहले एक बार: जवाब कैसे देना है, बोलकर */
+      UI.screen(box, UI.howTo({ count: '1 / ' + TOTAL, pct: 0, clock: clockText(C), closeId: 'apt-cancel', closeText: L('❌ परीक्षा छोड़ें'), goId: 'apt-how-go' }));
+      UI.say(UI.howSpeech());
+      document.getElementById('apt-how-go').onclick = function () { C.how = 1; save(S); renderStep(); };
+      document.getElementById('apt-cancel').onclick = cancelAttempt; return;
+    }
+    /* (v2.35, 23-Dec-2026, Founder: प्रश्न पूरे पर्दे पर, जगह पक्की, अक्षर बड़े, आवाज़ अपने-आप) पर्दा assets/apt-ui.js बनाता है; जवाब की गिनती वही है */
+    var a = C.ans[q.id] || {}, dn = answered(q, a);
+    var o = { type: q.type, text: QT(q), img: q.img && ART[q.img] ? AX(ART[q.img]) : '', a: { s: a.v11, v: a.v, first: a.first, last: a.last },
+      opts: (q.opts || []).map(function (x, k) { return { t: OT(q, k, x), img: x.img && ART[x.img] ? AX(ART[x.img]) : '' }; }),
+      count: (globalDone + 1) + ' / ' + TOTAL, pct: globalDone * 100 / TOTAL, clock: clockText(C), closeId: 'apt-cancel', closeText: L('❌ परीक्षा छोड़ें'),
+      prev: C.doneOrder.length > 0 ? { id: 'apt-prev', text: L('← पिछला') } : null,
+      next: { id: 'apt-skiporgo', go: dn, text: dn ? L('आगे ➜') : L('⏭ अभी छोड़ें (यह प्रश्न फिर आएगा)').replace(/\s*\([^)]*\)\s*$/, '') } };
+    UI.screen(box, UI.question(o));
+    UI.say(UI.speech(o));
     bind(q);
     var pv = document.getElementById('apt-prev');
     if (pv) pv.onclick = function () {
@@ -853,58 +861,21 @@
     if (q.type === 'pick') return typeof a.first === 'number' && typeof a.last === 'number';
     return typeof a.v === 'number' || typeof a.v11 === 'number';
   }
-  function scaleUI(q, a) {
-    /* (28-Jul, Founder-मुहर — विकल्प 2+4 मिश्रण) देहाती-सरल: तीन बटन + नीचे सीधी
-       हिंदी — सब उम्र पर। गिनती 11-बिंदु नक़्शे के तीन बिंदु (−5/0/+5) — v3.8 भीतरी-
-       गणित अटल; 😐=0 की "जानता नहीं" क़ीमत यथावत। पुरानी −5…+5 पट्टी निरस्त। */
-    var F = [ { v: -5, e: '👎', t: L('पसंद नहीं') }, { v: 0, e: '😐', t: L('पता नहीं') }, { v: 5, e: '👍', t: L('पसंद है') } ];
-    var h = '<div class="apt-faces">', i;
-    for (i = 0; i < 3; i++) {
-      h += '<button class="apt-face' + (a.v11 === F[i].v ? ' on' : '') + '" data-v11="' + F[i].v + '" style="min-width:96px">' +
-        F[i].e + '<small style="display:block;font-size:16px;font-weight:700">' + F[i].t + '</small></button>';
-    }
-    return h + L('</div><p class="apt-hint">😐 पता नहीं — यह भी ठीक जवाब है; ऐसे काम आगे खोजने लायक़ गिने जाते हैं।</p>');
-  }
-  function pickUI(q, a) {
-    var h = L('<p class="apt-hint">पहला दबाव = ⭐ सबसे पहले · दूसरा दबाव = 🚫 सबसे कम</p><div class="apt-opts">');
-    q.opts.forEach(function (o, i) {
-      var cls = a.first === i ? ' first' : (a.last === i ? ' last' : '');
-      var tag = a.first === i ? L('<span class="apt-tag">⭐ सबसे पहले</span>') : (a.last === i ? L('<span class="apt-tag">🚫 सबसे कम</span>') : '');
-      h += '<button class="apt-opt' + cls + '" data-i="' + i + '">' + (o.img && ART[o.img] ? AX(ART[o.img]) : '') + esc(OT(q, i, o)) + tag + '</button>';
-    });
-    return h + '</div>';
-  }
-  function optUI(q, a) {
-    var h = '<div class="apt-opts' + (q.type === 'story' ? ' apt-story' : '') + '">';
-    q.opts.forEach(function (o, i) {
-      h += '<button class="apt-opt' + (a.v === i ? ' on' : '') + '" data-i="' + i + '">' + esc(OT(q, i, o)) + '</button>';
-    });
-    return h + '</div>';
-  }
+  /* (v2.35) पसंद नहीं / पता नहीं / पसंद है = -5 / 0 / +5 (गिनती नहीं बदली); जवाब दबाते ही निशान, फिर अगला प्रश्न अपने-आप */
   function bind(q) {
     var C = S.cur, a = C.ans[q.id] = C.ans[q.id] || {};
-    var inApp = (document.body && document.body.classList && document.body.classList.contains('apt-app'));
-    var keep = inApp ? box.scrollTop : window.scrollY;
-    function done() {
-      save(S); var y = keep; renderStep();
-      if (inApp) box.scrollTop = y; else window.scrollTo(0, y);
-    }
-    Array.prototype.forEach.call(box.querySelectorAll('[data-v]'), function (b) {
-      b.onclick = function () { a.v = Number(b.getAttribute('data-v')); advance(); done(); };
+    function go(b) { advance(); save(S); UI.press(b, function () { if (S.cur === C && !C.locked && !C.pause) renderStep(); }); }
+    Array.prototype.forEach.call(box.querySelectorAll('[data-s]'), function (b) {
+      b.onclick = function () { a.v11 = Number(b.getAttribute('data-s')); go(b); };
     });
-    Array.prototype.forEach.call(box.querySelectorAll('[data-v11]'), function (b) {
-      b.onclick = function () { a.v11 = Number(b.getAttribute('data-v11')); advance(); done(); };
-    });
-    Array.prototype.forEach.call(box.querySelectorAll('[data-i]'), function (b) {
+    Array.prototype.forEach.call(box.querySelectorAll('.aq-o'), function (b) {
       b.onclick = function () {
         var i = Number(b.getAttribute('data-i'));
-        if (q.type === 'pick') {
-          if (typeof a.first !== 'number') a.first = i;
-          else if (a.first === i) { delete a.first; delete a.last; }
-          else { a.last = i; }
-          if (typeof a.first === 'number' && typeof a.last === 'number') advance();
-        } else { a.v = i; advance(); }
-        done();
+        if (q.type !== 'pick') { a.v = i; go(b); return; }
+        if (typeof a.first !== 'number') a.first = i;
+        else if (a.first === i) { delete a.first; delete a.last; }
+        else { a.last = i; b.classList.add('last'); go(b); return; }
+        save(S); renderStep();
       };
     });
   }
@@ -931,6 +902,7 @@
     document.getElementById('apt-lock').onclick = function () {
       if (confirm(L('पक्का जमा करें? इसके बाद यह प्रयास बदलेगा नहीं।'))) finish(false);
     };
+    UI.sayBox(box);
     var cb2 = document.getElementById('apt-cancel');
     if (cb2) cb2.onclick = cancelAttempt;
   }
@@ -1256,6 +1228,13 @@
         if (C.repS && picks.length && picks.length < 5) r += '<p class="apt-hint" id="apt-udy-count">' + esc(L('इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ')) + picks.length + '</p>';
         return r;
       }
+      /* (v2.35) नतीजा बोलकर: उद्यमों के नाम एक-एक करके, बोलते समय वही पंक्ति चमकती है */
+      function tell() {
+        var p = [{ t: L('<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">') }], rw = box.querySelectorAll('.apt-udy'), k;
+        if (!rw.length) { UI.sayBox(box); return; }
+        picks.forEach(function (x, i) { rw[i].className += ' aq-r' + i; p.push({ t: x.u.srv ? x.u.name : UN(x.u.name, x.u.n), el: '.aq-r' + i }); });
+        UI.say(p);
+      }
       /* server की सूची एक बार लगती है: जवाब नतीजे के बाद आए, तो पंक्तियाँ उसी से दोबारा बनती हैं। रिपोर्ट सेव करने से ठीक पहले भी (ready) */
       var srvOn = false;
       function applySrv() {
@@ -1264,7 +1243,7 @@
         var sp = srvPicks(); if (!sp) return true;
         srvOn = true; picks.length = 0; sp.forEach(function (x) { picks.push(x); });
         keepPrev();
-        var bx = document.getElementById('apt-udy-rows'); if (bx) bx.innerHTML = udyRows();
+        var bx = document.getElementById('apt-udy-rows'); if (bx) { bx.innerHTML = udyRows(); tell(); }
         noneOff();
         return true;
       }
@@ -1298,7 +1277,7 @@
         '<p id="apt-report-msg" style="color:var(--muted,#666);font-size:16px"></p>' +
         '<div id="apt-report-legacy" class="apt-nav"></div>' +   /* (v2.24) "पुरानी रसीद" के नीचे का अलग बटन यहीं */
         L('<div class="apt-nav"><button class="apt-btn green" id="apt-again">🆕 नया प्रयास (ताज़ा प्रश्न)</button></div>');
-      box.innerHTML = '<div class="apt-card">' + h + '</div>';
+      box.innerHTML = '<div class="apt-card">' + UI.earBtn() + h + '</div>'; tell();
       document.getElementById('apt-again').onclick = function () { S.cur = null; save(S); regate(); };
       wireReportSave(mgR, picks, C, applySrv);
       noneOff();

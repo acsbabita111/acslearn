@@ -4,7 +4,9 @@
    Founder के 13-Nov-2026 के नियम: झलक के 24 प्रश्न अब 48 के नमूना-सेट में से हर बार बेतरतीब चुने जाते हैं,
    और चुनाव ऐसा होता है कि 24 में से कोई सेक्टर न छूटे। login किए हुए व्यक्ति को झलक नहीं दिखती। */
 /* ============================================================
-   /assets/aptitude-test.js — v2.5 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
+   /assets/aptitude-test.js — v3.0 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
+   v3.0 · 23-Dec-2026 (Founder 18:12 और 20:46): प्रश्न का पर्दा और आवाज़ साझा फ़ाइल assets/apt-ui.js से; पहले एक पन्ना "जवाब कैसे देना है"; जवाब
+     दबाते ही अगला प्रश्न। जवाब की गिनती और फ़ोन में रखने का तरीक़ा नहीं बदला।
    v2.5 · 22-Dec-2026 (website zip V3; ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04 और UDV2-07): अंत के पन्ने पर फीस की पंक्ति तारीख़ से
      (26 जनवरी 2027 से पहले: करियर रिपोर्ट मुफ़्त; उसके बाद: सक्रिय गोल्डन बैज और ₹125), शब्द "करियर रिपोर्ट"; सबसे पहले बटन
      "फुल टेस्ट शुरू करें" (इसी पन्ने का हिस्सा #apt-full); आख़िरी प्रश्न का बटन "वॉर्म-अप पूरा करें"; "950" वाला बटन अब बिना संख्या।
@@ -83,9 +85,9 @@
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
   var D = window.APT_DATA, ART = window.APT_ART, MG = window.MG_NAMES;
-  var box = $("apt-box");
+  var box = $("apt-box"), UI = window.ACS_APT_UI;
   if (!box) return;
-  if (!D || !ART || !MG || !STRH) {
+  if (!D || !ART || !MG || !STRH || !UI) {
     box.innerHTML = '<div class="apt-note">⚠️ टेस्ट की फ़ाइलें नहीं खुल पाईं। पन्ना दोबारा खोलें या बाद में आएँ।</div>';
     return;
   }
@@ -166,6 +168,7 @@
   function appOn() { try { document.body.classList.add("apt-app"); box.classList.add("apt-live"); } catch (e) {} }
   function appOff() {
     try {
+      UI.stop(); UI.plain(box);
       box.classList.remove("apt-live");
       if (!document.querySelector(".apt-live")) document.body.classList.remove("apt-app");
     } catch (e) {}
@@ -174,7 +177,7 @@
   function renderGate() {
     appOff();
     var started = (ST.pos > 0 || (ST.ans && Object.keys(ST.ans).length > 0));
-    box.innerHTML = '<div class="apt-gate">' +
+    box.innerHTML = '<div class="apt-gate apt-gpic">' + '<div class="apt-gimg">' + (AX(ART.make_alone) || "") + (AX(ART.sewing_machine) || "") + (AX(ART.cycle_fix) || "") + "</div>" +
       '<p class="apt-q">' + S("gateTitle") + '</p>' +
       '<p>' + S("gateL1") + '</p>' +
       '<p>' + S("gateL2") + '</p>' +
@@ -196,133 +199,64 @@
     if (ST.done) { renderResult(); return; }
     if (ST.pos >= flow.length) { finish(); return; }
     appOn();
-    var step = flow[ST.pos], html = "";
-    var qn = qIndexAt(ST.pos);
-    html += '<div class="apt-top"><span class="apt-prog">' + S("progQ") + qn + ' / ' + TOTAL_Q + '</span>' +
-      '<span><a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a> ' +
-      '<button class="apt-x" id="apt-close" type="button">' + S("btnClose") + '</button></span></div>';
-    html += '<div class="apt-bar"><i style="width:' + Math.round((qn - 1) * 100 / TOTAL_Q) + '%"></i></div>';
-
+    var step = flow[ST.pos], qn = qIndexAt(ST.pos), html;
+    var base = { count: qn + " / " + TOTAL_Q, pct: (qn - 1) * 100 / TOTAL_Q, closeId: "apt-close", closeText: S("btnClose"), prev: ST.pos > 0 ? { id: "apt-back", text: S("btnBack") } : null };
+    /* (v3.0) सबसे पहले एक बार: जवाब कैसे देना है, बोलकर */
+    if (!HOW && ST.pos === 0 && !answeredAny()) {
+      base.goId = "apt-how-go"; UI.screen(box, UI.howTo(base)); UI.say(UI.howSpeech());
+      $("apt-how-go").onclick = function () { HOW = true; render(); }; wireClose(); return;
+    }
     if (step.kind === "k") {
       var k = step.k;
-      html += '<div class="apt-katha">' + art(k.img) +
-        "<h3>📖 " + esc(kTitle(k)) + "</h3><p>" + esc(kText(k)) + "</p></div>";
-      html += navBtns(true);
-      box.innerHTML = html; wireNav(true);
-      var xk = $("apt-close");
-      if (xk) xk.onclick = function () { appOff(); renderGate(); };
-      if (!keep) focusBox();
-      return;
+      base.img = AX(ART[k.img]) || ""; base.title = kTitle(k); base.text = kText(k); base.next = { id: "apt-next", text: S("btnNext") };
+      UI.screen(box, UI.story(base)); UI.say([{ t: base.title }, { t: base.text }]);
+      wireNav(); wireClose(); return;
     }
-
-    var q = step.q, a = ST.ans[q.id];
-    if (q.type === "scale") {
-      html += '<div class="apt-q apt-qt">' + esc(qTxt(q)) + "</div>" + art(q.img);
-      /* (28-Jul, Founder — विकल्प 2+4): तीन बटन; index 0/2/4 रखने से
-         गिनती-नक़्शा (−5/0/+5) व 😐=0 की जाँच बिना बदले सही रहती है। */
-      var F3 = [ { f: 0, e: "👎", t: S("fNo") }, { f: 2, e: "😐", t: S("fDk") }, { f: 4, e: "👍", t: S("fYes") } ];
-      html += '<div class="apt-faces">';
-      for (var f = 0; f < 3; f++) {
-        html += '<button type="button" class="apt-face' + (a && a.v === F3[f].f ? " on" : "") + '" data-f="' + F3[f].f + '" style="min-width:96px">' +
-          F3[f].e + '<small style="display:block;font-size:16px;font-weight:700">' + F3[f].t + "</small></button>";
-      }
-      html += "</div>";
-    } else if (q.type === "pick") {
-      html += '<div class="apt-q apt-qt">' + esc(qTxt(q)) + "</div>";
-      html += '<div class="apt-hint" id="apt-hint">' + pickHint(a) + "</div>";
-      html += '<div class="apt-opts">';
-      for (var i = 0; i < q.opts.length; i++) {
-        var o = q.opts[i], cls = "";
-        if (a && a.first === i) cls = " first"; else if (a && a.last === i) cls = " last";
-        html += '<button type="button" class="apt-opt' + cls + '" data-i="' + i + '">' +
-          (o.img && ART[o.img] ? AX(ART[o.img]) : "") + esc(optTxt(q, i)) + pickTag(a, i) + "</button>";
-      }
-      html += "</div>";
-    } else if (q.type === "pair") {
-      html += '<div class="apt-q apt-qt">' + esc(qTxt(q)) + "</div>";
-      html += '<div class="apt-opts">';
-      for (var j = 0; j < q.opts.length; j++) {
-        var p = q.opts[j];
-        html += '<button type="button" class="apt-opt' + (a && a.v === j ? " on" : "") + '" data-i="' + j + '">' +
-          (p.img && ART[p.img] ? AX(ART[p.img]) : "") + esc(optTxt(q, j)) + "</button>";
-      }
-      html += "</div>";
-    } else if (q.type === "story") {
-      html += '<div class="apt-q apt-qt">' + esc(qTxt(q)) + "</div>" + art(q.img);
-      html += '<div class="apt-opts apt-story" style="grid-template-columns:1fr">';
-      for (var s = 0; s < q.opts.length; s++) {
-        html += '<button type="button" class="apt-opt' + (a && a.v === s ? " on" : "") + '" data-i="' + s + '">' +
-          esc(optTxt(q, s)) + "</button>";
-      }
-      html += "</div>";
-    }
-    html += navBtns(answered(q));
-    box.innerHTML = html;
-    wireQ(q); wireNav(false);
-    var xc = $("apt-close");
-    if (xc) xc.onclick = function () { appOff(); renderGate(); };
-    if (!keep) focusBox();
+    var q = step.q, o = view(q, base);
+    html = UI.question(o);
+    UI.screen(box, html);
+    if (!keep || q.type === "pick") UI.say(UI.speech(o));
+    wireQ(q); wireNav(); wireClose();
   }
-
-  function pickHint(a) {
-    if (!a || a.first == null) return S("hint1");
-    if (a.last == null) return S("hint2");
-    return S("hint3");
+  /* प्रश्न को साझा पर्दे (assets/apt-ui.js) के रूप में: जवाब की गिनती वही पुरानी (scale: 0/2/4 = पसंद नहीं / पता नहीं / पसंद है) */
+  var SV = { 0: -5, 2: 0, 4: 5 }, HOW = false;
+  function view(q, o) {
+    var a = ST.ans[q.id] || {}, i;
+    o.type = q.type; o.text = qTxt(q); o.img = q.img && ART[q.img] ? AX(ART[q.img]) : "";
+    o.opts = []; for (i = 0; q.opts && i < q.opts.length; i++) o.opts.push({ t: optTxt(q, i), img: q.opts[i].img && ART[q.opts[i].img] ? AX(ART[q.opts[i].img]) : "" });
+    o.a = q.type === "scale" ? { s: a.v == null ? null : SV[a.v] } : { v: a.v, first: a.first == null ? undefined : a.first, last: a.last == null ? undefined : a.last };
+    o.next = answered(q) ? { id: "apt-next", go: 1, text: ST.pos >= flow.length - 1 ? S("btnFinish") : S("btnNext") } : null;
+    return o;
   }
-  function pickTag(a, i) {
-    if (a && a.first === i) return '<span class="apt-tag">' + S("tagFirst") + '</span>';
-    if (a && a.last === i) return '<span class="apt-tag">' + S("tagLast") + '</span>';
-    return "";
-  }
+  function answeredAny() { return !!(ST.ans && Object.keys(ST.ans).length); }
+  function wireClose() { var x = $("apt-close"); if (x) x.onclick = function () { appOff(); renderGate(); }; }
   function answered(q) {
     var a = ST.ans[q.id];
     if (!a) return false;
     if (q.type === "pick") return a.first != null && a.last != null;
     return a.v != null;
   }
-
-  function navBtns(ok) {
-    return '<div class="apt-nav">' +
-      (ST.pos > 0 ? '<button type="button" class="apt-btn ghost" id="apt-back">' + S("btnBack") + '</button>' : "") +
-      '<button type="button" class="apt-btn green" id="apt-next"' + (ok ? "" : " disabled") + ">" +
-      (ST.pos >= flow.length - 1 ? S("btnFinish") : S("btnNext")) + "</button></div>";
-  }
-
+  function goNext() { ST.pos++; if (ST.pos >= flow.length) finish(); else { saveState(); render(); } }
   function wireNav() {
     var b = $("apt-back"), n = $("apt-next");
     if (b) b.onclick = function () { ST.pos--; saveState(); render(); };
-    if (n) n.onclick = function () {
-      if (n.disabled) return;
-      ST.pos++;
-      if (ST.pos >= flow.length) { finish(); } else { saveState(); render(); }
-    };
+    if (n) n.onclick = goNext;
   }
-
+  /* जवाब दबाते ही निशान दिखता है और अगला प्रश्न अपने-आप आता है (कम पढ़े आदमी को "अगला" ढूँढना न पड़े)। ग़लती हो तो "पिछला"। */
   function wireQ(q) {
-    var i, els;
-    if (q.type === "scale") {
-      els = box.getElementsByClassName("apt-face");
-      for (i = 0; i < els.length; i++) els[i].onclick = function () {
-        ST.ans[q.id] = { v: parseInt(this.getAttribute("data-f"), 10) };
-        saveState(); render(true);
-      };
-    } else if (q.type === "pick") {
-      els = box.getElementsByClassName("apt-opt");
-      for (i = 0; i < els.length; i++) els[i].onclick = function () {
-        var idx = parseInt(this.getAttribute("data-i"), 10);
-        var a = ST.ans[q.id] || { first: null, last: null };
-        if (a.first == null) a.first = idx;
-        else if (a.last == null && idx !== a.first) a.last = idx;
-        else { a.first = idx; a.last = null; }
-        ST.ans[q.id] = a; saveState(); render(true);
-      };
-    } else {
-      els = box.getElementsByClassName("apt-opt");
-      for (i = 0; i < els.length; i++) els[i].onclick = function () {
-        ST.ans[q.id] = { v: parseInt(this.getAttribute("data-i"), 10) };
-        saveState(); render(true);
-      };
-    }
+    var i, els = box.querySelectorAll(q.type === "scale" ? ".aq-b[data-s]" : ".aq-o");
+    for (i = 0; i < els.length; i++) els[i].onclick = function () {
+      var el = this;
+      if (q.type === "scale") { ST.ans[q.id] = { v: { "-5": 0, "0": 2, "5": 4 }[el.getAttribute("data-s")] }; saveState(); UI.press(el, goNext); return; }
+      var idx = parseInt(el.getAttribute("data-i"), 10);
+      if (q.type !== "pick") { ST.ans[q.id] = { v: idx }; saveState(); UI.press(el, goNext); return; }
+      var a = ST.ans[q.id] || { first: null, last: null };
+      if (a.first == null || a.last != null) a = { first: idx, last: null };
+      else if (idx === a.first) a = { first: null, last: null };
+      else a.last = idx;
+      ST.ans[q.id] = a; saveState(); render(true);
+      if (a.last != null) UI.press(box.querySelector('.aq-o[data-i="' + idx + '"]'), goNext);
+    };
   }
 
   /* (v2.4, 22-Dec-2026) यहाँ पहले सेक्टर के अंक गिने जाते थे (compute)। वॉर्म-अप टेस्ट अब सिर्फ़ अभ्यास है: कोई गिनती नहीं होती। */
@@ -340,7 +274,7 @@
        उद्यम का ठप्पा नहीं है, इसलिए यहाँ उद्यम नहीं निकल सकते। अंत में सिर्फ़ "पूरा हुआ" का पन्ना: कोई सेक्टर नहीं, कोई अंक नहीं। */
     var html = '<div class="apt-top"><span class="apt-prog">' + S("doneHead") + esc(ST.doneAt || "") + ')</span>' +
       '<a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a></div>';
-    html += '<div class="apt-res-top" id="apt-warm-done"><p>' + S("doneP1") + '</p><p>' + S("doneP2") + '</p></div>';
+    html += UI.earBtn() + '<div class="apt-res-top" id="apt-warm-done"><p>' + S("doneP1") + '</p><p>' + S("doneP2") + '</p></div>';
     html += '<div class="apt-note">' + S("note2") + '</div>';
     /* (v2.5, V3, ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04) फीस की पंक्ति तारीख़ से: 26 जनवरी 2027 00:00 (भारतीय समय) से पहले करियर रिपोर्ट
        मुफ़्त है (न बैज, न ₹125); उसके बाद सक्रिय गोल्डन बैज और ₹125। शब्द "करियर रिपोर्ट" (प्रमाणपत्र नहीं)। नियम वही, जो server का है। */
@@ -356,6 +290,7 @@
       saveState(); render();
     };
     focusBox();
+    UI.say([{ t: S("warmEnd") }, { t: S("doneP2") }]);
   }
 
   /* ---- शुरुआत: नतीजा बना हो तो वही; वरना द्वार-कार्ड (v2.0) ---- */

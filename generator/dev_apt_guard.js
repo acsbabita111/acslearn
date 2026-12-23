@@ -214,7 +214,7 @@ fs.readdirSync(path.join(ROOT, "assets")).forEach(function (n) { if (/\.js$/.tes
 ok(shardLike.length === 0, "assets की किसी फ़ाइल में किसी भाषा का प्रश्न-टुकड़ा नहीं: " + shardLike.join(","));
 ok(!ex("generator/apt_lang_bank.js") && !ex("generator/build_apt_bank.js"), "भंडार के औज़ार repo में नहीं (वे server-पैकेज में रहते हैं)");
 ok(/function UN\(name, n\)/.test(code) && (code.match(/UN\(p\.u\.name, p\.u\.n\)/g) || []).length === 3 && /UDN_URL \? \[UDN_URL\] : \[\]/.test(code) && !/@sets/.test(code), "इंजन: नतीजे की तीनों जगह उद्यम का नाम भाषा की तालिका से; repo के टुकड़ों का पता नहीं");
-ok(/function AX\(svg\)/.test(prevJs) && (prevJs.match(/AX\(ART\[/g) || []).length === 3 && !/[^(]ART\[[a-z.]+\] \+ "<\/div>"/.test(prevJs), "झलक-इंजन: तीनों जगह चित्र के भीतर का हिंदी अक्षर इस भाषा के अक्षर से बदला जाता है");
+ok(/function AX\(svg\)/.test(prevJs) && (prevJs.match(/AX\(ART\[/g) || []).length === 4 && !/[^(]ART\[[a-z.]+\] \+ "<\/div>"/.test(prevJs), "वॉर्म-अप इंजन: हर जगह चित्र के भीतर का हिंदी अक्षर इस भाषा के अक्षर से बदला जाता है");
 var HL = LANGS.hreflangLines().join("\n");
 function hlOf(f) { return (rd(f).match(/<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g) || []).join("\n"); }
 var hlBad = ["aptitude-test.html", "en/aptitude-test.html"].concat(NEWL.map(function (c) { return c + "/aptitude-test.html"; })).filter(function (f) { return !ex(f) || hlOf(f) !== HL; });

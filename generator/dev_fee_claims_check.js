@@ -217,13 +217,13 @@ const A = rd("assets/apt-session.js");
 }
 ok(A.indexOf("if (err && /^(check|wait|rzp-down|refunded|rzp-slow|old-receipt|no-test|report-mismatch|no-signal|no-signal-paid|report-data)$/.test(String((err.details && err.details.code) || err.code || ''))) { if (msg) msg.textContent = String(err.message || ''); return; }") > -1, "apt-session.js : रिपोर्ट सेव पर भुगतान-जाँच के जवाब (check, wait, rzp-down, refunded, rzp-slow), (v1.10) no-test, report-mismatch, और (V3) no-signal, report-data वैसे ही दिखते हैं");
 /* (v1.10, S04) करियर टेस्ट के जवाब server पर; रिपोर्ट सेव server के नतीजे के बाद */
-ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.(?:2[6-9]|3[0-4]) /.test(A)
+ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(\{ sid: sid, ans: ans \}/.test(A) && /\/assets\/apt-session\.js : v2\.(?:2[6-9]|3[0-5]) /.test(A)
    && A.indexOf("L('यह परीक्षा पूरी नहीं मानी गई (तीनों खंड और कम से कम 100 प्रश्नों के जवाब ज़रूरी हैं)। इसलिए इसकी रिपोर्ट सेव नहीं होती। नतीजा इसी पन्ने पर देख सकते हैं।')") > -1,
    "(v1.10, S04) apt-session.js v2.26 : जवाब aptFinish के साथ server पर; परीक्षा पूरी न मानी गई = साफ़ संदेश, सेव नहीं");
 /* (v1.12, S12) apt-session.js v2.28 और apt-pay.js v2.16: आज की सीमा पर पिछला नतीजा */
 { const A8 = rd("assets/apt-session.js"), P8 = rd("assets/apt-pay.js");
   const LIMP = "L('<div class=\"apt-note\">⛔ आज आप 2 परीक्षाएँ दे चुके हैं। अगली परीक्षा कल रात 12 बजे (भारतीय समय) के बाद दे सकेंगे।</div>')";
-  ok(/\/assets\/apt-session\.js : v2\.(?:2[89]|3[0-4]) /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[89]|3[0-5]) /.test(A8) && A8.indexOf("showLimit: function (q) { gateSeen = true; if (!engineStarted) limitOrLast(q, arguments[1]); },") > -1
      && A8.indexOf("var LS = (g && g.last) || (q && q.last);") > -1 && A8.indexOf("GATE = g || { last: LS, quota: q }; ACCESS_MODE = 'limit'; engineStarted = true;") > -1
      && A8.indexOf("if (ACCESS_MODE === 'limit' && !(C && !C.locked && C.sid)) {") > -1 && A8.indexOf("if (!LAST) { renderGateCard('limit', GATE && GATE.quota); return; }") > -1
      && A8.split(LIMP).length === 3,
@@ -233,7 +233,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
 /* (v1.13, S14) साझा फ़ोन: करियर-नतीजा और परीक्षा-सत्र सिर्फ़ उसी खाते का */
 { const A9 = rd("assets/apt-session.js"), P9 = rd("assets/apt-pay.js"), D9 = rd("assets/dashboard.js");
   const A9c = A9.replace(/\/\*[\s\S]*?\*\//g, ""), P9c = P9.replace(/\/\*[\s\S]*?\*\//g, ""), D9c = D9.replace(/\/\*[\s\S]*?\*\//g, "");
-  ok(/\/assets\/apt-session\.js : v2\.(?:29|3[0-4]) /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:29|3[0-5]) /.test(A9) && A9c.indexOf("function sessKey(uid) { return uid ? 'acs_apt_sess_v1:' + uid : ''; }") > -1
      && A9c.indexOf("function qsKey(uid) { return uid ? 'acs_apt_qs_v1:' + uid : ''; }") > -1
      && A9c.indexOf("return (o && typeof o === 'object' && o.uid === uid) ? o : {};") > -1
      && A9c.indexOf("var P = sessRead(GATE && GATE.uid).prev || null;") > -1
@@ -262,7 +262,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   ok(others.length === 0, "(v1.13, S14) assets : साझा डिब्बे ('acs_apt_sess_v1', 'acs_apt_qs_v1') को कोई और फ़ाइल नहीं पढ़ती", others.join(", ")); }
 /* (v1.11, S10) apt-session.js v2.27 */
 { const A7 = rd("assets/apt-session.js");
-  ok(/\/assets\/apt-session\.js : v2\.(?:2[7-9]|3[0-4]) /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
+  ok(/\/assets\/apt-session\.js : v2\.(?:2[7-9]|3[0-5]) /.test(A7) && A7.indexOf("(!c0.locked || c0.fin === 'wait' || c0.fin === 'err')") > -1
      && A7.indexOf("if (err.code === 'gone') { finSet(sid, 'no'); return; }") > -1
      && A7.indexOf("C0.locked && C0.sid && C0.ans && (C0.fin === 'wait' || C0.fin === 'err') && PAYAPI().finish") > -1
      && A7.indexOf("tellFinish(C0.sid, 0, ansOut(C0.ans));") > -1 && A7.indexOf("if (!C.hooked) { C.hooked = 1;") > -1,

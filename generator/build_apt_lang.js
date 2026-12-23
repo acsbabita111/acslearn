@@ -230,8 +230,8 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
   require("./lib_menu_lang.js").readLinks().menu.forEach(function (m) {
     if (m.key === "home") return; var to = (m.href_lang && m.href_lang[code]) || m.href_en; if (!to || to === m.href) return;
     one('class="acs-mitem" href="' + m.href + '"', 'class="acs-mitem" href="' + to + '"', "मेन्यू-कड़ी " + m.key); });
-  one('<script src="/assets/apt_strings.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',
-    '<script>window.APT_LANG="' + code + '";</script>\n<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt_' + code + '.js"></script>\n<script src="/assets/apt_session_' + code + '.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>', "scripts");
+  one('<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt-ui.js" defer></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',
+    '<script>window.APT_LANG="' + code + '";</script>\n<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt_' + code + '.js"></script>\n<script src="/assets/apt_session_' + code + '.js"></script>\n<script src="/assets/apt-ui.js" defer></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>', "scripts");
   one("<!-- परत 1: CONFIG + LINKS -->", "<!-- layer 1: CONFIG + LINKS -->", "टिप्पणी");
   if (LANGS.NOTICE.indexOf(code) >= 0) {
     if (!S.notice) bad(st, "notice नहीं (इस भाषा के पन्ने पर \"AI-अनुवाद, समिति-जाँच बाक़ी\" पट्टी अनिवार्य है)");
@@ -248,7 +248,7 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
   var hre = out.match(/hreflang="[^"]+"/g) || [], uq = {}; hre.forEach(function (h) { uq[h] = 1; });
   if (hre.length !== HL.length || Object.keys(uq).length !== HL.length) bad(st, "hreflang raw=" + hre.length + " unique=" + Object.keys(uq).length + " (चाहिए " + HL.length + ")");
   if (count(out, 'hreflang="' + code + '" href="' + url + '"') !== 1) bad(st, "hreflang में अपनी भाषा की पंक्ति नहीं");
-  var order = ['window.APT_LANG="' + code + '"', "/assets/apt_strings.js", "/assets/apt_" + code + ".js", "/assets/apt_session_" + code + ".js", "/assets/aptitude-test.js", "/assets/apt-session.js", "/assets/apt-pay.js"], last = -1;
+  var order = ['window.APT_LANG="' + code + '"', "/assets/apt_strings.js", "/assets/apt_" + code + ".js", "/assets/apt_session_" + code + ".js", "/assets/apt-ui.js", "/assets/aptitude-test.js", "/assets/apt-session.js", "/assets/apt-pay.js"], last = -1;
   order.forEach(function (x) { var k = out.indexOf(x); if (k < 0 || k < last) bad(st, "scripts का क्रम ग़लत: " + x); last = k; });
   newText.forEach(function (t) { if (t.indexOf("\u2014") >= 0) bad(st, "नए पाठ में लंबी रेखा (—)"); });
   outs[code + "/aptitude-test.html"] = out;

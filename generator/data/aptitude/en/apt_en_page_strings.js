@@ -100,7 +100,7 @@ module.exports = {
     ['<div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>', '<div id="apt-sess-box" class="apt-card"><p>The full test is opening…</p></div>', 1],
 
     /* ---- scripts: भाषा-निशान + English की तालिकाएँ (इंजन से पहले) + वही इंजन और भुगतान-फ़ाइल जो हिंदी पन्ने पर ---- */
-    ['<script src="/assets/apt_strings.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',
-     '<script>window.APT_LANG="en";</script>\n<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt_en.js"></script>\n<script src="/assets/apt_session_en.js"></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>', 1]
+    ['<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt-ui.js" defer></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>',
+     '<script>window.APT_LANG="en";</script>\n<script src="/assets/apt_strings.js"></script>\n<script src="/assets/apt_en.js"></script>\n<script src="/assets/apt_session_en.js"></script>\n<script src="/assets/apt-ui.js" defer></script>\n<script src="/assets/aptitude-test.js" defer></script>\n<script src="/assets/apt-session.js" defer></script>\n<script type="module" src="/assets/apt-pay.js"></script>', 1]
   ]
 };
