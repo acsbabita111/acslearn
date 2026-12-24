@@ -48,6 +48,7 @@ function prepare(T) {
 
 /* पाठ के वे हिस्से, जिन्हें छुआ नहीं जाता: [शुरू, अंत) की सूची */
 function shields(text, T) {
+  if (T.block === "4E00") text = String(text).replace(/\uFF08/g, "(").replace(/\uFF09/g, ")");   /* (चीनी, 24-Dec-2026) पूरी चौड़ाई के कोष्ठक = गोल कोष्ठक; लंबाई वही रहती है */
   const out = [];
   const add = function (re) { let m; re.lastIndex = 0; while ((m = re.exec(text))) { if (m[0].length === 0) { re.lastIndex++; continue; } out.push([m.index, m.index + m[0].length]); } };
   add(/<[^<>]*>/g);                                   /* HTML tag */
@@ -65,7 +66,7 @@ function shields(text, T) {
   add(/\b[A-Z]{2,}-\d{4}-[\d…]*/g);
   (T.phr || []).forEach(function (p) { let i = -1; while ((i = text.indexOf(p, i + 1)) >= 0) out.push([i, i + p.length]); });
   /* गोल कोष्ठक में सिर्फ़ Latin, और ठीक पहले उस भाषा का शब्द */
-  const br = /\(([^()]*)\)/g; let m;
+  const br = /[(\uff08]([^()\uff08\uff09]*)[)\uff09]/g; let m;   /* (24-Dec-2026, चीनी) चौड़ा कोष्ठक （ ） भी */
   while ((m = br.exec(text))) {
     if (!/[A-Za-z]/.test(m[1]) || T.own.test(m[1])) continue;
     let k = m.index - 1; while (k >= 0 && /[\s\u200c\u200d]/.test(text[k])) k--;

@@ -80,8 +80,8 @@ Object.keys(LB).forEach(function (lg) {
   const want = ['[aria-label="Menu"] aria-label=' + o.menu, '[aria-label="Close"] aria-label=' + o.close, '[aria-label="Footer menu"] aria-label=' + o.footer, '[aria-label="Contact on WhatsApp"] aria-label=' + o.wa, 'img[alt="ACS logo"] alt=' + o.logo];
   A(want.every(w => (x.__set || []).indexOf(w) >= 0) && (x.__set || []).length === want.length, "/" + lg + "/: पहले से लिखे 5 English नाम (Menu, Close, Footer menu, WhatsApp, logo) इसी भाषा के नाम से बदले जाते हैं");
 });
-e = boot("/zh/career.html", true);
-A(!LB.zh && e.acsMenuList.children.length === 10 && /Home$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/en/" && e.__legal.innerHTML.indexOf("Refund Policy") >= 0 && !(e.__q || []).length && !(e.__set || []).length, "जिस भाषा की पंक्ति नहीं (zh): मेन्यू और नीति की कड़ियाँ पहले जैसी English में");
+e = boot("/es/career.html", true);
+A(!LB.es && e.acsMenuList.children.length === 10 && /Home$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/en/" && e.__legal.innerHTML.indexOf("Refund Policy") >= 0 && !(e.__q || []).length && !(e.__set || []).length, "जिस भाषा की पंक्ति नहीं (es): मेन्यू और नीति की कड़ियाँ पहले जैसी English में");
 e = boot("/career.html", true);
 A(/होम$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/" && e.__legal.innerHTML.indexOf("रिफंड") >= 0, "हिंदी पन्ना: मेन्यू और नीति की कड़ियाँ हिंदी में (पहले जैसी)");
 e = boot("/en/career.html", true);

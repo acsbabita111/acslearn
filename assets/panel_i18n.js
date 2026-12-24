@@ -1,5 +1,8 @@
 /* ════════════════════════════════════════════════════════════
-   panel_i18n.js v1.8 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   panel_i18n.js v2.5 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   • (v2.5, 24-Dec-2026, चीनी च-1) चीनी के चौड़े चिह्न "：" "，" "（" "）" "。" भी वही माने जाते हैं जो ":" "," "(" ")" ".":
+     (1) जगह के नाम के पड़ोस की जाँच में, (2) "（English）" वाले कोष्ठक की ढाल में। बाक़ी भाषाओं में ये चिह्न नहीं आते, इसलिए उनका बर्ताव वही। (3) इंजन का अपना बदला पाठ
+     (ORIG, AORIG में t) शब्द-तालिका से दोबारा नहीं गुज़रता: वह हिंदी मूल को ढक देता था, और हिंदी पर लौटने पर पाठ चीनी में रह जाता था।
    • (v2.4, 17-Dec-2026, Founder: भाषा सिर्फ़ एक dropdown में) भाषा-पट्टी के सब बटन हटे; एक <select id="acsPanelLangSel">,
      हर भाषा एक <option data-plang> (नाम वही तीन रूप में, names3)। बदलने पर वही set(): v2.2/v2.3 वाली भाषा-नीति (हाथ से चुनी
      भाषा acs_dash_lang_hand, पिछले पन्ने की भाषा, बिना-पैनल भाषा = English) जस की तस। (join-login-bhasha v1.2 का dropdown,
@@ -79,14 +82,14 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="2.4";
+var VER="2.5";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
    (जो रूप दूसरे जैसा ही हो, वह दोबारा नहीं)। तीनों नाम साइट के 🌐 बटन की तालिका (acs-universal.js:
    ACS_LANG_DEVA, ACS_LANG_ROMAN, ACS_LANG_NAMES) से हूबहू; पहरा: dev_lang_switch_check.js। */
-var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"]];
-var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js"};
+var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"],["zh","चीनी","Chinese","中文"]];
+var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js",zh:"/assets/i18n/panel_zh.js"};
 /* (v1.9, बांग्ला ब-1) DEVC = "इस पाठ में हिंदी बची है?"। आम तौर पर देवनागरी-खंड का कोई भी चिह्न (DEVA)। जिस भाषा का अपना
    पूर्ण-विराम "।" है (पैक में dn:1: बांग्ला, असमिया, ओड़िया, पंजाबी), वहाँ "।" और "॥" नहीं गिने जाते (DEVL): वरना बदला हुआ
    पाठ "हिंदी" दिखता और उसका "।" "." में बदल जाता। भाषा बदलते ही useLang इसे दोबारा तय करता है। */
@@ -155,7 +158,7 @@ function fragSwap(t){
       okR=!(e<out.length&&devAt(out,e)&&devAt(k,k.length-1));
       /* जगह का नाम (पैक की G-सूची) वाक्य के बीच सिर्फ़ सूची-जैसी जगह पर: पहले ":" "," "·" "(" या शुरुआत,
          बाद में "," "·" ")" "।" "." या अंत। ("गया" जिला बदले, "भेजा गया" की क्रिया नहीं) */
-      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(])\s*$/.test(phx(out.slice(0,idx),vals)); okR=/^\s*($|[,\u00b7()\u0964.])/.test(phx(out.slice(e),vals)); }   /* (v2.1) dv: निशान की जगह उसका पाठ देखकर */
+      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(\uff1a\uff0c\uff08])\s*$/.test(phx(out.slice(0,idx),vals)); okR=/^\s*($|[,\u00b7()\u0964.\uff0c\uff08\uff09\u3002])/.test(phx(out.slice(e),vals)); }   /* (v2.1) dv: निशान की जगह उसका पाठ देखकर */
       if(okL&&okR){ if(vals){ res+=out.slice(pos,idx)+"\uE000"+String.fromCharCode(0xE100+vals.length); vals.push(D[k]); } else res+=out.slice(pos,idx)+D[k]; pos=e; }
       idx=out.indexOf(k,e);
     }
@@ -222,7 +225,7 @@ function lshield(t){
   add(/\{[^{}]*\}/g); add(/https?:\/\/[^\s<>"')]+/g); add(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g);
   add(/(?:[\w-]+\/)*[\w-]+(\.[\w-]+)*\.(com|org|in|html|js|json|pdf|png|jpg)(?![A-Za-z])(\/[^\s<>"',;)]*)?/gi);
   add(/ACS-[A-Z]{0,3}-?\d{4}-[\dX\u2026.]*/g); add(/\d[\dA-Za-z]*[A-Za-z]/g); add(/\bv\d+(\.\d+)*\b/g); add(/[A-Za-z]+_[A-Za-z_]+/g);
-  re=/\(([^()]*)\)/g;
+  re=/[(\uff08]([^()\uff08\uff09]*)[)\uff09]/g;
   while((m=re.exec(t))){ if(!/[A-Za-z]/.test(m[1])||OWNRE.test(m[1])) continue;
     k=m.index-1; while(k>=0&&/[\s\u200c\u200d]/.test(t.charAt(k))) k--;
     if(k>=0&&OWNRE.test(t.charAt(k))) out.push([m.index,m.index+m[0].length]); }
@@ -303,6 +306,7 @@ function doText(n){
     if(ORIG) ORIG.set(n,{o:v,t:alt}); n.nodeValue=alt; return; }
   if(v&&(LXRE||NM)&&!DEVC.test(v)){   /* (v1.8) पूरा पाठ Latin का: सिर्फ़ तब, जब वह पन्ने का अपना शब्द हो (किसी का नाम या data नहीं) */
     if(p&&p.nodeType===1&&p.hasAttribute("data-i18n-user")) return;
+    var r0=ORIG&&ORIG.get(n); if(r0&&r0.t===v) return;   /* (v2.5) इंजन का अपना बदला पाठ: दोबारा नहीं, वरना हिंदी मूल खो जाता है */
     alt=latinOwn(v); if(alt!==v){ if(ORIG) ORIG.set(n,{o:v,t:alt}); n.nodeValue=alt; } return; }
   if(!v||!DEVC.test(v)) return;
   if(outIs(v)) return;   /* (v2.1) dv: इंजन का अपना बनाया पाठ */
@@ -322,6 +326,7 @@ function doAttrs(root){
     /* (v1.2) textarea का भीतर का पाठ उपयोगकर्ता का है, पर उसका placeholder/title बदलते हैं */
     if(el.tagName==="TEXTAREA"?(skipped(el.parentNode)||el.hasAttribute("data-i18n-skip")||el.getAttribute("translate")==="no"):skipped(el)) continue;
     for(i=0;i<ATTRS.length;i++){ a=ATTRS[i]; v=el.getAttribute(a);
+      rec=AORIG&&AORIG.get(el); if(rec&&rec[a]&&rec[a].t===v) continue;   /* (v2.5) */
       if(v&&!outIs(v)&&(DEVC.test(v)||LXRE||NM)){ nv=DEVC.test(v)?tr(v):latinOwn(v); if(nv!==v){
         if(AORIG){ rec=AORIG.get(el)||{}; rec[a]={o:v,t:nv}; AORIG.set(el,rec); }
         el.setAttribute(a,nv); } } }

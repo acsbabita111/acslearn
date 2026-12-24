@@ -1,4 +1,6 @@
-/* generator/build_rules_consent_en.js v1.5 (परत-4; 09-Dec-2026, मराठी पैनल)
+/* generator/build_rules_consent_en.js v1.6 (परत-4; 24-Dec-2026, चीनी पैनल)
+   v1.6: चीनी (Hans) में अंत का चिह्न पूरी चौड़ाई का (：？！) भी मान्य। बाक़ी भाषाओं के पत्र अक्षर-अक्षर पहले जैसे।
+   --- v1.5 (09-Dec-2026, मराठी पैनल) ---
    v1.5: देवनागरी लिपि वाली भाषा (मराठी; lib_panel_langs.info().script === "Deva") भी। ऐसी भाषा में "देवनागरी बची?" की जाँच का अर्थ
      "हिंदी बची?" है: (क) अनुवाद में हिंदी के निशान नहीं (lib_apt_langs.hindiMark: हिंदी के शब्द, नुक़्ता, पूर्ण-विराम "।");
      (ख) बने पत्र से हर डाला गया अनुवाद हटाने पर एक भी देवनागरी अक्षर न बचे (यानी हिंदी मूल का कोई टुकड़ा अनुवाद के बिना न रह जाए)।
@@ -88,7 +90,7 @@ function langBad(r, t) {
   if (/Applied Computer School/.test(r.hi) && !/Applied Computer School/.test(t)) return "brand का नाम \"Applied Computer School\" रोमन में नहीं";
   if (r.k === "attr" && /["<>]/.test(t)) return "attribute के पाठ में \" < >";
   const he = r.hi.trim().slice(-1), te = t.slice(-1);
-  if (/[:?!]/.test(he) && he !== te && !(RTL && PL.RTL_PUNCT[he] === te)) return "अंत का चिह्न \"" + he + "\" नहीं";   /* (v1.4) उर्दू में "?" = "؟" */
+  if (/[:?!]/.test(he) && he !== te && !(RTL && PL.RTL_PUNCT[he] === te) && !(LI.script === "Hans" && PL.hansHalf(te) === he)) return "अंत का चिह्न \"" + he + "\" नहीं";   /* (v1.4) उर्दू में "?" = "؟" */
   return "";
 }
 for (const r0 of (EN ? RAW : RAW.units)) {
@@ -101,7 +103,8 @@ for (const r0 of (EN ? RAW : RAW.units)) {
   /* अर्थ का मशीन-पहरा: हर इकाई में संख्याएँ (रक़म, दिन, प्रतिशत, नियम-क्रमांक) और चिह्न हिंदी जितने ही */
   const nums = x => (x.replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)*/g) || []).map(y => y.replace(/,/g, "")).sort().join(" ");
   const cnt = (x, re) => (x.match(re) || []).length;
-  if (nums(r.hi) !== nums(r.en)) { console.log("⛔ तालिका: संख्याएँ हिंदी से अलग: " + r.en.slice(0, 70) + " | hi: " + nums(r.hi) + " | en: " + nums(r.en)); process.exit(1); }
+  const hn = LI && LI.script === "Hans" ? PL.hansNum(r.hi, r.en) : [r.hi, r.en];   /* (v1.6) चीनी: "1 अप्रैल" = "4 月 1 日" */
+  if (nums(hn[0]) !== nums(hn[1])) { console.log("⛔ तालिका: संख्याएँ हिंदी से अलग: " + r.en.slice(0, 70) + " | hi: " + nums(r.hi) + " | en: " + nums(r.en)); process.exit(1); }
   const rt = RTL ? PL.flipArrows(r.en) : r.en;   /* (v1.4) दाएँ से बाएँ वाली भाषा में तीर उलटे (→ = ←): गिनती उलटकर मिलाई जाती है */
   for (const re of [/<b>/g, /<\/b>/g, /→/g, /₹/g, /%/g, /<span/g, /<br/g, /·/g, /🟢/g, /🟡/g])
     if (cnt(r.hi, re) !== cnt(rt, re)) { console.log("⛔ तालिका: चिह्न " + re.source + " की गिनती हिंदी से अलग: " + r.en.slice(0, 70)); process.exit(1); }
@@ -236,4 +239,4 @@ for (const r of outs) {
   if (CHECK) console.log("⛔ बासी या ग़ायब: " + LANG + "/" + r.file); else fs.writeFileSync(p, r.out);
 }
 if (CHECK && stale) { console.log("⛔ " + stale + " " + (EN ? "English" : LANG) + " नियम-पत्र बासी हैं। चलाएँ: node generator/build_rules_consent_en.js" + (EN ? "" : " " + LANG)); process.exit(1); }
-console.log("🏁 build_rules_consent_en v1.5: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · " + (DVL ? "हिंदी बची 0" : "देवनागरी 0"));
+console.log("🏁 build_rules_consent_en v1.6: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · " + (DVL ? "हिंदी बची 0" : "देवनागरी 0"));

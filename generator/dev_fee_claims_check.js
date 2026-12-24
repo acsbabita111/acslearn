@@ -98,7 +98,7 @@ for (const f of surf) { const h = oldHits(rd(f)); ok(h.length === 0, f + " : प
 
 /* पैनल-पैक: हर कुंजी और हर अनुवाद पुराने दावे से साफ़ */
 const packs = fs.readdirSync(path.join(ROOT, "assets/i18n")).filter(f => /^panel_[a-z]+\.js$/.test(f));
-ok(packs.length === 13, "पैनल-पैक 13 (मिले " + packs.length + ")");
+ok(packs.length === 14, "पैनल-पैक 14 (मिले " + packs.length + ")");
 const S4 = 'इस नतीजे का प्रमाणपत्र पहले से बना है। उसे "मेरे कोर्स" की तालिका से मुफ़्त निकालिए। दोबारा ₹125 नहीं लगेंगे।';
 /* (v1.6) पुराने "₹100 का टेस्ट-चांस" वाले 4 बेकार वाक्य (उनके शुरू के शब्द): साइट पर कहीं इस्तेमाल नहीं, इसलिए हटे */
 const DEAD = ["इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ₹100 का टेस्ट-चांस",
@@ -116,7 +116,7 @@ PAYMSG.push("इस प्रमाणपत्र का ₹125 वापस (r
 const OLD_WA = ["आपके पिछले ₹125 के भुगतान की जाँच चल रही है। दोबारा पैसा न दें। एक मिनट बाद इसी बटन से भुगतान की स्थिति जाँचें। समस्या बनी रहे तो रसीद के साथ सहायता लें: WhatsApp +91 9431210092।", "इस ₹125 order का पैसा वापस (refund) हो चुका है, इसलिए इस पर रिपोर्ट या प्रमाणपत्र नहीं बनता। मदद के लिए रसीद के साथ सहायता लें: WhatsApp +91 9431210092।", "आपके खाते में पहले का एक ₹125 रिपोर्ट-भुगतान है, जो किसी परीक्षा-पहचान से नहीं जुड़ा। अगर यह वही रिपोर्ट है, तो दोबारा पैसा न दें: अपनी पुरानी रसीद के साथ सहायता लें, WhatsApp +91 9431210092। अगर यह नई परीक्षा की रिपोर्ट है, तो नीचे का बटन “यह नई परीक्षा है, आगे बढ़ें” दबाइए।"];   /* (v1.9) WhatsApp वाले पुराने रूप: कहीं नहीं */
 const OLD_RETRY = "भुगतान की स्थिति अभी नहीं पूछी जा सकी। थोड़ी देर बाद अपने-आप दोबारा कोशिश होगी।";
 const MARKS = ["₹125", "WhatsApp +91 9431210092", "info@ffgpmt.org", "Razorpay", "(refund)", "2027"];   /* (v1.9) ईमेल और तारीख़ भी */
-const sameMarks = (k, t) => MARKS.every(m => (k.indexOf(m) > -1) === (String(t).indexOf(m) > -1));
+const sameMarks = (k, t) => { const u = String(t).replace(/\uFF08/g, "(").replace(/\uFF09/g, ")"); return MARKS.every(m => (k.indexOf(m) > -1) === (u.indexOf(m) > -1)); };   /* चीनी के पूरी चौड़ाई वाले कोष्ठक भी */
 const NEWK = ["— फुल टेस्ट सबके लिए मुफ़्त है।", "⏱️ एक दिन में अधिकतम 2 परीक्षा दे सकते हैं (करियर टेस्ट और कोर्स-परीक्षा मिलाकर)।", S4];
 for (const f of packs) {
   const s = rd("assets/i18n/" + f), L = f.slice(6, -3), h = "window.ACS_PANEL_PACKS[" + JSON.stringify(L) + "]=";
@@ -157,7 +157,7 @@ for (const f of packs) {
   PAYMSG.forEach(k => ok(SMv.msgs.some(m => m.hi === k), "server_msgs.json : नया भुगतान-संदेश सूची में: " + k.slice(0, 40)));
   ok(!SMv.msgs.some(m => m.hi === OLD_RETRY), "server_msgs.json : पुराना \"अपने-आप दोबारा कोशिश\" वाला संदेश नहीं");
   ok(!SMv.msgs.some(m => OLD_WA.indexOf(m.hi) > -1), "server_msgs.json : (v1.9) WhatsApp वाले 3 पुराने भुगतान-संदेश नहीं");
-  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne"];
+  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh"];
   for (const l of LG) {
     const M = JSON.parse(rd("generator/data/panel_i18n/" + l + ".json"));
     const deadJ = Object.keys(M.ui || {}).filter(k => DEAD.some(d => k.indexOf(d) === 0));
@@ -273,7 +273,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
   ok(BAD.every(function (b) { return A7.indexOf(b) < 0; }) && A7.indexOf("server उनसे अंक गिनता है और आपके खाते में सिर्फ़ नतीजा रखता है") > -1,
      "(v1.11) निजता-पाठ: पुराना ग़लत पाठ इंजन में नहीं, नया सच्चा पाठ है");
-  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne"], bad = [];
+  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh"], bad = [];
   PK.forEach(function (l) {
     const t = rd("assets/apt_session_" + l + ".js"), m = /window\.APT_SX\.[a-z]+=(\{[\s\S]*\});\s*$/.exec(t), X = m ? JSON.parse(m[1]) : {};
     const K39 = Object.keys(X).filter(function (k) { return k.indexOf("🔒 आपका जन्म का साल इसी फ़ोन में रहता है") > -1; })[0];
@@ -331,7 +331,7 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   const A2 = rd("assets/apt-session.js"), iN = A2.indexOf("L('" + W01 + "')"), iW = A2.indexOf("<div id=\"apt-report-save-wrap\"");
   ok(iN > 0 && iW > iN && /^'\)\)? \+ +\/\*[^*]*\*\/\s*'$/.test(A2.slice(iN + W01.length + 3, iW)), "apt-session.js : गोल्डन बैज की शर्त ठीक ₹125 बटन के ऊपर (बीच में और कुछ नहीं)");
   const vm = require("vm");
-  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne"].forEach(l => {
+  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne", "zh"].forEach(l => {
     const f = "assets/apt_session_" + l + ".js"; let t = null;
     try { const w = { APT_SX: {} }; vm.runInNewContext(rd(f), { window: w }); t = (w.APT_SX[l] || {})[W01]; } catch (e) { t = null; }
     ok(typeof t === "string" && t.indexOf("🏅") > -1 && t.indexOf("₹125") > -1 && /^<div class="apt-note">[\s\S]*<\/div>$/.test(t) && t !== W01, f + " : गोल्डन बैज की शर्त उसी भाषा में", t);

@@ -29,7 +29,7 @@ const path = require("path");
 const P1 = require("./dev_panel_i18n_check.js"), P2 = require("./dev_panel_dash_check.js");
 const { settle, waitFor, click } = P1;
 const PL = require("./lib_panel_langs.js"), APTL = require("./lib_apt_langs.js");
-const ALL = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "mr", "te", "ml", "as", "pa", "ne"];
+const ALL = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "mr", "te", "ml", "as", "pa", "ne", "zh"];
 const ARGS = process.argv.slice(2).filter(a => ALL.indexOf(a) > -1), LANGS = ARGS.length ? ARGS : ALL;
 let pass = 0, fail = 0; const t0 = Date.now(), FAILS = {};
 const PAY_OPEN = "1", PAY_LATER = String(Date.now() + 20 * 86400000);   /* (v1.2) भुगतान वाला दौर / मुफ़्त दौर */

@@ -58,7 +58,7 @@ const arbHash = require("crypto").createHash("sha256").update(ARB.replace(/\r\n/
 ck("S7 addRoleBar का code वही, जिस पर पूरी जाँच चली (पिन)", arbHash === ARB_PIN, arbHash);
 const RBT = {}; Array.from(((D.match(/const RB_T = \{([\s\S]*?)\};/) || ["", ""])[1]).matchAll(/(\w+):\s*"([^"]+)"/g)).forEach(x => { RBT[x[1]] = x[2]; });
 ck("S6 नए बटन के वाक्य तालिका (RB_T) में", RBT.yes === "आगे बढ़ें" && RBT.no === "रद्द करें" && RBT.ok === "ठीक है, बंद करें" && !!RBT.cons && !!RBT.rules && RBT.lbl === "मेरी भूमिका:");
-const LANGS = ["en", "kn", "bn", "or", "ur", "gu", "ta", "mr", "te", "ml", "as", "pa", "ne"];
+const LANGS = ["en", "kn", "bn", "or", "ur", "gu", "ta", "mr", "te", "ml", "as", "pa", "ne", "zh"];
 for (const lg of LANGS) {
   let Dk = {};
   try { const P = rd("assets/i18n/panel_" + lg + ".js"), m = P.match(/window\.ACS_PANEL_PACKS\["[a-z]+"\]=(\{[\s\S]*\});\s*$/); Dk = JSON.parse(m[1]).D; } catch (e) {}

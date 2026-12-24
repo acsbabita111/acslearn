@@ -254,6 +254,21 @@ if (myBaked !== hiBaked) {
   else bad('question count ' + hiBaked + ': page \u00d7' + nOut + ' \u2260 hi source \u00d7' + nHi);
 }
 
+/* 7e) 25-Dec-2026 (ChatGPT audit of the Chinese zip, ZH-04 and ZH-05): two honest lines for a language that asks for them in its META.
+   draftNote: "this text is an AI draft, the language committee has not checked it yet", at the top of the page.
+   coverNote: 1,172 is the master list of enterprises; {q} questions of this language deal directly with {n} of them (apt_counts.json "bank_udyam", counted by machine
+   from the server bank). Pages of the other languages are not touched. */
+if (META.draftNote) {
+  const m0 = out.indexOf('<main id="acs-content">'), m1 = out.indexOf('</style>', m0) + 8;
+  if (m0 < 0 || m1 < 8 || out.slice(m1, m1 + 4) !== '<svg') bad('draft note: place not found');
+  else { out = out.slice(0, m1) + '<p style="max-width:860px;margin:4px auto 12px;padding:10px 14px;background:#FFF8E1;border:1.5px solid #F9A825;border-radius:10px;color:#0B1F3A;font-size:17px;line-height:1.7;text-align:center">🌐 ' + META.draftNote + '</p>' + out.slice(m1); ok('AI draft note'); }
+}
+if (META.coverNote) {
+  const nU = (COUNTS.bank_udyam || {})[code], c0 = out.indexOf(META.coverAfter), c1 = out.indexOf('</p>', c0) + 4;
+  if (!(nU > 0) || c0 < 0 || c1 < 4 || count(out, META.coverAfter) !== 1) bad('cover note: number or place not found');
+  else { out = out.slice(0, c1) + '<p style="font-size:19px;line-height:1.8;text-align:justify">' + META.coverNote.replace('{q}', myBaked).replace('{n}', nU.toLocaleString('en-IN')) + '</p>' + out.slice(c1); ok('cover note: ' + nU + ' enterprises'); }
+}
+
 /* 8) gates */
 /* mojibake gate: broken escapes in strings show up as U+FFFD or lone surrogates */
 if (out.indexOf('\uFFFD') === -1) ok('no replacement char \uFFFD');

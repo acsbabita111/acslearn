@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# generator/build_learner_consent_lang.py v3.2 (परत-4)
+# generator/build_learner_consent_lang.py v3.8 (परत-4)
+# v3.8 (24-Dec-2026, चीनी पैनल): zh की तालिका पैनल के शब्दों से; "26 जनवरी 2027 तक मुफ़्त" की पंक्ति का अनुवाद अब तालिका JAN26 में (पहले सिर्फ़ बने पन्नों में था)।
 # v3.7 (16-Dec-2026, फ़ीस-नियम v1.1; संस्करण 1.3 ही): नियम 3 और नियम 4 (उद्यमी) से "950" हटा ("उद्यमों की सूची"); नियम 6 में
 #   "सिर्फ़ 24-प्रश्न वाली वॉर्म-अप झलक बिना रजिस्ट्रेशन"। अनुवाद consent_learner_strings.py के _MUFT11 में (जोड़े ठीक एक बार मिलें)।
 # v3.6 (09-Dec-2026, नेपाली पैनल): ne जुड़ी (font Noto Sans Devanagari)। नेपाली देवनागरी में लिखी जाती है, इसलिए "देवनागरी बची?" की जगह
@@ -167,6 +168,8 @@ def build(code,D,outdir):
     if D.get('X_EG'):   # v2.4: नाम के खाने का उदाहरण ("e.g. RAJESH KUMAR") उसी भाषा के शब्द के साथ; नाम रोमन बड़े अक्षरों में ही (खाना वही माँगता है)
         e='placeholder="e.g. RAJESH KUMAR"'; assert s.count(e)==1, code+' नाम का उदाहरण'
         s=s.replace(e,'placeholder="'+D['X_EG']+'"')
+    j=_m.JAN26_EN; assert s.count(j)==1 and _m.JAN26.get(code), code+' JAN26'   # v3.8: "26 जनवरी 2027 तक मुफ़्त" की पंक्ति
+    s=s.replace(j,_m.JAN26[code])
     for kname,v in D.items():
         if kname.startswith('X_'): continue
         k=K[kname]
@@ -174,6 +177,8 @@ def build(code,D,outdir):
         if code in RTL and kname not in JS_SKIP and not (kname=='VER' and D.get('X_HI')):   # v2.7: पैनल वाली दाएँ-से-बाएँ भाषा (उर्दू) की VER-पंक्ति लेखक के <bdi> के साथ हूबहू (rules-gate.js "<b>Version: 1.3</b>" खोजता है)
             v = uni(v) if kname in UNI_KEYS else bdi(v)
         s=s.replace(k,v)
+    if D.get('X_DRAFT'):   # v3.9 (25-Dec-2026, ChatGPT ऑडिट ZH-05): "AI-मसौदा, भाषा समिति की जाँच बाक़ी" की पंक्ति अनुवाद-सूचना के डिब्बे में; सिर्फ़ जिस भाषा में लिखी हो
+        t0=s.index('<div class="transnote">'); t1=s.index('</div>',t0); s=s[:t1]+'<br><b>'+D['X_DRAFT']+'</b>'+s[t1:]
     os.makedirs(outdir,exist_ok=True)
     s=clean_head(s)
     open(os.path.join(outdir,'rules-consent-learner.html'),'w',encoding='utf-8').write(s)

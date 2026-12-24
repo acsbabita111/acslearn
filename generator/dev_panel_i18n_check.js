@@ -409,7 +409,7 @@ async function loginSuite() {
     '<script src="/assets/acs-config.js"></script><script src="/assets/links.js"></script><script src="/assets/acs-universal.js"></script></body></html>';
   /* v1.9 (21-Nov-2026, खेप M-1; Founder 16-Nov: "हिंदी के बाद कहीं हिंदी नहीं, दक्षिण भारत में English डिफ़ॉल्ट"):
      जिस भाषा-घर का पैनल है (kn, bn) वहाँ ?lang=<कोड>; बाक़ी भाषा-घर (जैसे te) से ?lang=en (पहले हिंदी पैनल खुल सकता था) */
-  for (const [p, want] of [["/en/", "/dashboard/?lang=en"], ["/", "/dashboard/"], ["/te/", "/dashboard/?lang=te"], ["/as/", "/dashboard/?lang=as"], ["/zh/", "/dashboard/?lang=en"], ["/kn/", "/dashboard/?lang=kn"], ["/contact/en/", "/dashboard/?lang=en"]]) {
+  for (const [p, want] of [["/en/", "/dashboard/?lang=en"], ["/", "/dashboard/"], ["/te/", "/dashboard/?lang=te"], ["/as/", "/dashboard/?lang=as"], ["/zh/", "/dashboard/?lang=zh"], ["/es/", "/dashboard/?lang=en"], ["/kn/", "/dashboard/?lang=kn"], ["/contact/en/", "/dashboard/?lang=en"]]) {
     const dom = new JSDOM(mini, { url: "https://acslearn.com" + p, runScripts: "dangerously", resources: new Loader(), virtualConsole: new VirtualConsole() });
     await new Promise(r => { dom.window.addEventListener("load", r); setTimeout(r, 3000); });
     ck("LE " + p + " पर Login-कड़ी = " + want, dom.window.document.getElementById("acsLogin").getAttribute("href") === want, dom.window.document.getElementById("acsLogin").getAttribute("href"));

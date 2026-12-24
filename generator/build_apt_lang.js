@@ -154,7 +154,7 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
     if (anchor && k.indexOf(anchor) < 0) bad(st, label + (i + 1) + ": English स्रोत का लंगर \"" + anchor + "\" इस वाक्यांश में नहीं (क्रम बिगड़ा)");
     if (tags(k) !== tags(t)) bad(st, label + (i + 1) + ": HTML tag हिंदी से अलग: " + strip(k).trim().slice(0, 40));
     if (/\s$/.test(k) !== /\s$/.test(t)) bad(st, label + (i + 1) + ": पीछे की ख़ाली जगह अलग: " + strip(k).trim().slice(0, 40));
-    if (/^\s/.test(k) !== /^\s/.test(t) && !/^[:.।،。]/.test(t)) bad(st, label + (i + 1) + ": आगे की ख़ाली जगह अलग: " + strip(k).trim().slice(0, 40));
+    if (/^\s/.test(k) !== /^\s/.test(t) && !/^[:.।،。\uFF1A]/.test(t)) bad(st, label + (i + 1) + ": आगे की ख़ाली जगह अलग: " + strip(k).trim().slice(0, 40));
     var f = textFail(t, k, { mayBeEmpty: !strip(k).replace(/[^\u0900-\u097F]/g, "").length || strip(k).trim().length < 4, sameOk: strip(k).trim().split(/\s+/).length < 3 }); if (f) bad(st, label + (i + 1) + ": " + f + " | " + strip(k).trim().slice(0, 40));
     if (Object.prototype.hasOwnProperty.call(map, k) && map[k] !== t) bad(st, label + (i + 1) + ": वही हिंदी वाक्यांश दो जगह, पर अनुवाद अलग");
     map[k] = t;

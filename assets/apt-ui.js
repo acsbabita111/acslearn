@@ -9,7 +9,7 @@
   "use strict";
   if (window.ACS_APT_UI) return;
   var LANG = (typeof window.APT_LANG === "string" && window.APT_LANG) ? window.APT_LANG : "hi";
-  var TTS = { hi: "hi-IN", en: "en-IN", bn: "bn-IN", gu: "gu-IN", kn: "kn-IN", ml: "ml-IN", mr: "mr-IN", ne: "ne-NP", or: "or-IN", pa: "pa-IN", ta: "ta-IN", te: "te-IN", ur: "ur-IN", as: "as-IN" }[LANG] || LANG;
+  var TTS = { hi: "hi-IN", en: "en-IN", bn: "bn-IN", gu: "gu-IN", kn: "kn-IN", ml: "ml-IN", mr: "mr-IN", ne: "ne-NP", or: "or-IN", pa: "pa-IN", ta: "ta-IN", te: "te-IN", ur: "ur-IN", as: "as-IN", zh: "zh-CN" }[LANG] || LANG;
   function S(k) { var T = window.APT_STR || {}; return (T[LANG] && T[LANG][k] != null) ? T[LANG][k] : ((T.hi && T.hi[k] != null) ? T.hi[k] : ""); }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 

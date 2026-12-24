@@ -21,7 +21,7 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
-const LANGS = ["hi", "en", "as", "bn", "gu", "kn", "ml", "mr", "ne", "or", "pa", "ta", "te", "ur"];
+const LANGS = ["hi", "en", "as", "bn", "gu", "kn", "ml", "mr", "ne", "or", "pa", "ta", "te", "ur", "zh"];
 const KEYS = ["btnFinish", "note3", "note3p", "btnFull"];
 const EDGE = Date.UTC(2027, 0, 25, 18, 30, 0);   /* 26-Jan-2027 00:00 IST */
 let pass = 0, fail = 0;

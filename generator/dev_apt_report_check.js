@@ -34,7 +34,7 @@ const SRV = process.argv[2] || "";
 let pass = 0, fail = 0;
 function ok(c, m, info) { if (c) pass++; else { fail++; console.log("❌ " + m + (info ? "\n     " + String(info).slice(0, 320) : "")); } return !!c; }
 function rd(p) { return fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n/g, "\n"); }
-const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne"];
+const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh"];
 const DEV = /[\u0900-\u0963\u0966-\u097F]/;
 const CODEKEY = "ACS कोड ", NONEKEY = "इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।", FEWKEY = "इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ";
 const NEWKEY = "सेक्टर: ", HEADKEY = '<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">';
@@ -78,7 +78,7 @@ LANGS.forEach(function (l) {
   try { vm.runInNewContext(rd("assets/apt_session_" + l + ".js"), { window: w }); } catch (e) {}
   const T = (w.APT_SX || {})[l] || {}, v = T[NEWKEY];
   ok(typeof T[CODEKEY] === "string" && /\S $/.test(T[CODEKEY]) && typeof T[NONEKEY] === "string" && typeof T[FEWKEY] === "string" && /\S $/.test(T[FEWKEY]) && (l === "mr" || l === "ne" || !DEV.test(T[CODEKEY] + T[NONEKEY] + T[FEWKEY])), "S6 " + l + ": भाषा-पैक में \"ACS कोड \", \"कोई उद्यम नहीं\" और \"इतने उद्यम\" के वाक्य", JSON.stringify(T[CODEKEY]));
-  ok(typeof v === "string" && /\S: $/.test(v) && (l === "mr" || l === "ne" || !DEV.test(v)) && typeof T[HEADKEY] === "string" && T["सुझाए कोर्स:"] === undefined && T["इसका प्रश्न नहीं आया"] === undefined && !Object.keys(T).some(function (k) { return k.indexOf("सभी 24 सेक्टर") > -1 || k.indexOf("5 सेक्टर और अंक") > -1; }),
+  ok(typeof v === "string" && /\S[:\uFF1A] $/.test(v) && (l === "mr" || l === "ne" || !DEV.test(v)) && typeof T[HEADKEY] === "string" && T["सुझाए कोर्स:"] === undefined && T["इसका प्रश्न नहीं आया"] === undefined && !Object.keys(T).some(function (k) { return k.indexOf("सभी 24 सेक्टर") > -1 || k.indexOf("5 सेक्टर और अंक") > -1; }),
      "S6 " + l + ": भाषा-पैक में \"सेक्टर: \" का अनुवाद (अंत में ख़ाली जगह), शीर्षक का अनुवाद; हटे वाक्य नहीं", JSON.stringify(v));
 });
 ok(ENG.indexOf("wrap.style.flexWrap = 'wrap';") > 0 && /el\.id = 'apt-report-no'; el\.style\.cssText = '[^']*flex:1 1 100%[^']*overflow-wrap:anywhere/.test(ENG),

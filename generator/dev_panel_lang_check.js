@@ -154,7 +154,7 @@ function staticSuite() {
   let P = null; try { P = m && JSON.parse(m[1]); } catch (e) {}
   if (!ck("S2 पैक पढ़ने-योग्य JSON, भाषा-कोड सही", !!P && P.lang === LG)) return;
   { /* SR (v2.4, Founder का आदेश 18-Nov-2026) एकरूपता: भारतीय भाषा में हर भूमिका के नाम के साथ English भी, कोष्ठक में */
-    const badR = ((MX && MX.cards) || []).map(c => c.public_label || c.label).filter(k => { const v = (P.D || {})[k]; return !(typeof v === "string" && /\S\s\([A-Za-z][A-Za-z -]*\)\s*$/.test(v)); });
+    const badR = ((MX && MX.cards) || []).map(c => c.public_label || c.label).filter(k => { const v = (P.D || {})[k]; return !(typeof v === "string" && (/\S\s\([A-Za-z][A-Za-z -]*\)\s*$/.test(v) || (LI.script === "Hans" && /\S（[A-Za-z][A-Za-z -]*）\s*$/.test(v)))); });
     ck("SR हर भूमिका के नाम में स्थानीय नाम के साथ English भी (कोष्ठक में)", ((MX && MX.cards) || []).length >= 14 && badR.length === 0, badR.join(" ‖ "));
     ck("SR लॉगिन का माथा इस भाषा में है", typeof (P.D || {})["सुंदर भविष्य के लिए मुफ़्त ऑनलाइन कोर्स से हुनर और भाषा सीखें!"] === "string" && !/अप्लाइड कंप्यूटर स्कूल से जुड़ें/.test(rd("dashboard/index.html"))); }
   if (TERMS) { /* SL (v1.7) शब्द-नियम: नियम-पत्रों के पाठ में और पैक के हर मान में छूट-सूची के बाहर English शब्द नहीं */
@@ -204,7 +204,9 @@ function staticSuite() {
     "D " + Object.keys(P.D).length + " / " + Object.keys(EP.D).length + " · T " + P.T.length + " / " + EP.T.length + " · G " + P.G.length + " / " + EP.G.length);
   ck("S4 पैक के हर मान में देवनागरी, लंबी रेखा और टूटा अक्षर शून्य", vals.every(v => !DEV.test(v) && !/[\u2014\u2013\uFFFD]/.test(v)), vals.filter(v => DEV.test(v) || /[\u2014\u2013\uFFFD]/.test(v)).slice(0, 5).join(" | "));
   ck("S5 पैक के हर मान में अपनी लिपि (" + LI.script + ") का अक्षर (सिर्फ़ brand का नाम हो तो रोमन ही)", vals.every(v => own(v) || !/\p{L}/u.test(PL.noBrand(v))), vals.filter(v => !own(v) && /\p{L}/u.test(PL.noBrand(v))).slice(0, 8).join(" | "));
-  { const bad = []; for (const [h, v] of Object.entries(P.D).concat(P.T)) for (const x of PL.parity(LG, h, v, ["AI"], TERMS)) bad.push(x + ": " + h);
+  /* (24-Dec-2026, चीनी) भारत के बाहर की भाषा में भारतीय पते, सरकारी नाम और brand रोमन में रहते हैं: वही सूची जो पैक का generator मानता है (latin_ok) */
+  const LOKR = LI.script === "Hans" ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
+  { const bad = []; for (const [h, v] of Object.entries(P.D).concat(P.T)) for (const x of PL.parity(LG, h, v, LOKR, TERMS)) bad.push(x + ": " + h);
     ck("S6 हर अनुवाद हिंदी मूल से मिलता है (अंक, {n}, चिह्न, emoji, रोमन शब्द, विराम)", bad.length === 0, bad.length + ": " + bad.slice(0, 5).join(" ‖ ")); }
   { const sp = Object.keys(P.D).filter(h => { const a = EP.D[h], b = P.D[h]; return /^\s*/.exec(a)[0] !== /^\s*/.exec(b)[0] || /\s*$/.exec(a)[0] !== /\s*$/.exec(b)[0]; });
     ck("S7 अनुवाद के आगे-पीछे की ख़ाली जगह English पैक जैसी (टुकड़े उसी तरह जुड़ें)", sp.length === 0, sp.slice(0, 5).join(" | ")); }

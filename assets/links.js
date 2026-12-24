@@ -110,7 +110,12 @@ const ACS_LINKS = {
           register: "दर्ता", verify: "प्रमाणपत्र", network: "सञ्जाल", vani: "वाणी", contact: "सम्पर्क",
           refund: "फिर्ता नीति", privacy: "गोपनीयता नीति", terms: "नियम र सर्तहरू",
           top: "पृष्ठको माथि जानुहोस्", back: "पछाडि जानुहोस्", menu: "मेनु", close: "बन्द गर्नुहोस्",
-          footer: "फुटर मेनु", wa: "WhatsApp मा सम्पर्क गर्नुहोस्", logo: "ACS लोगो" }
+          footer: "फुटर मेनु", wa: "WhatsApp मा सम्पर्क गर्नुहोस्", logo: "ACS लोगो" },
+    zh: { home: "首页", mission: "使命", salah: "指导", udyam: "创业", courses: "课程",
+          register: "注册", verify: "证书", network: "网络", vani: "Vani 语音", contact: "联系",
+          refund: "退款政策", privacy: "隐私政策", terms: "条款与条件",
+          top: "回到页面顶部", back: "返回", menu: "菜单", close: "关闭",
+          footer: "页脚菜单", wa: "通过 WhatsApp 联系", logo: "ACS 标志" }
   },
 
   /* ---------- ख़ास paths (single source) ---------- */

@@ -1,0 +1,1661 @@
+{
+ "_": "चीनी (सरल लिपि) पैनल का शब्द-नियम (खेप च-1, 24-Dec-2026)। Founder का आदेश (16-Nov-2026): जिस भाषा का पैनल हो, उसमें सब कुछ उसी भाषा में। terms = English शब्द → चीनी (AI-मसौदा, चीनी जानने वाले की जाँच बाक़ी)। keep = जो Latin अक्षरों में रहते हैं (brand, छोटे रूप, लोगों के नाम के नमूने)।",
+ "lang": "zh",
+ "script": "\\u4E00-\\u9FFF",
+ "block": "4E00",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma 数学课堂",
+  "Raju 拖拉机修理店",
+  "Rafiq 木工课堂",
+  "Rahman 缝纫工坊",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "创始人"
+  ],
+  "head": [
+   "主管"
+  ],
+  "heads": [
+   "主管"
+  ],
+  "head office": [
+   "总部"
+  ],
+  "admin": [
+   "管理员"
+  ],
+  "legal head": [
+   "法务主管"
+  ],
+  "finance head": [
+   "财务主管"
+  ],
+  "establishment head": [
+   "人事行政主管"
+  ],
+  "academic head": [
+   "教务主管"
+  ],
+  "examination head": [
+   "考试主管"
+  ],
+  "employment head": [
+   "就业主管"
+  ],
+  "network head": [
+   "网络主管"
+  ],
+  "system security head": [
+   "系统安全主管"
+  ],
+  "state head": [
+   "邦主管"
+  ],
+  "country head": [
+   "国家主管"
+  ],
+  "continental head": [
+   "大洲主管"
+  ],
+  "continental": [
+   "大洲"
+  ],
+  "zonal": [
+   "地带"
+  ],
+  "regional": [
+   "区域"
+  ],
+  "legal": [
+   "法务"
+  ],
+  "finance": [
+   "财务"
+  ],
+  "establishment": [
+   "人事行政"
+  ],
+  "academic": [
+   "学术"
+  ],
+  "examination": [
+   "考试"
+  ],
+  "employment": [
+   "就业"
+  ],
+  "department": [
+   "部门"
+  ],
+  "system security": [
+   "系统安全"
+  ],
+  "system": [
+   "系统"
+  ],
+  "security": [
+   "安全"
+  ],
+  "call center": [
+   "呼叫中心"
+  ],
+  "content creator": [
+   "内容创作者"
+  ],
+  "course creator": [
+   "课程创作者"
+  ],
+  "creator": [
+   "创作者"
+  ],
+  "social media manager": [
+   "社交媒体经理"
+  ],
+  "social media": [
+   "社交媒体"
+  ],
+  "social": [
+   "社交"
+  ],
+  "media": [
+   "媒体"
+  ],
+  "manager": [
+   "经理"
+  ],
+  "data entry operator": [
+   "数据录入员"
+  ],
+  "operator": [
+   "操作员"
+  ],
+  "officer": [
+   "负责人"
+  ],
+  "referring officer": [
+   "推荐负责人"
+  ],
+  "volunteer": [
+   "志愿者"
+  ],
+  "intern": [
+   "实习生"
+  ],
+  "internship": [
+   "实习"
+  ],
+  "staff": [
+   "工作人员"
+  ],
+  "field staff": [
+   "实地工作人员"
+  ],
+  "field": [
+   "实地"
+  ],
+  "teacher": [
+   "教师"
+  ],
+  "student": [
+   "学生"
+  ],
+  "students": [
+   "学生"
+  ],
+  "learner": [
+   "学习者"
+  ],
+  "employer": [
+   "雇主"
+  ],
+  "employers": [
+   "雇主"
+  ],
+  "vendor": [
+   "供应商"
+  ],
+  "counselor": [
+   "顾问"
+  ],
+  "counselling": [
+   "咨询"
+  ],
+  "agent": [
+   "中介"
+  ],
+  "foreign agent": [
+   "外派中介"
+  ],
+  "foreign": [
+   "外国"
+  ],
+  "overseas": [
+   "海外"
+  ],
+  "agency": [
+   "中介公司"
+  ],
+  "firm": [
+   "公司"
+  ],
+  "consultants": [
+   "顾问公司"
+  ],
+  "worker": [
+   "工人"
+  ],
+  "guardian": [
+   "监护人"
+  ],
+  "owner": [
+   "负责人"
+  ],
+  "mentor": [
+   "导师"
+  ],
+  "ustad": [
+   "技艺师傅"
+  ],
+  "customer": [
+   "顾客"
+  ],
+  "candidate": [
+   "申请人"
+  ],
+  "publisher": [
+   "发布员"
+  ],
+  "writer": [
+   "撰写员"
+  ],
+  "script writer": [
+   "脚本撰写员"
+  ],
+  "editor": [
+   "编辑"
+  ],
+  "designer": [
+   "设计师"
+  ],
+  "animator": [
+   "动画师"
+  ],
+  "artist": [
+   "艺术家"
+  ],
+  "entrepreneur": [
+   "创业者"
+  ],
+  "job seeker": [
+   "求职者"
+  ],
+  "job seekers": [
+   "求职者"
+  ],
+  "seeker": [
+   "求职者"
+  ],
+  "sweeper": [
+   "清洁工"
+  ],
+  "superior": [
+   "上级"
+  ],
+  "immediate superior": [
+   "直接上级"
+  ],
+  "intermediary": [
+   "中间人"
+  ],
+  "minor": [
+   "未成年人"
+  ],
+  "team": [
+   "团队"
+  ],
+  "mitra": [
+   "伙伴"
+  ],
+  "finance mitra": [
+   "金融伙伴"
+  ],
+  "digital mitra": [
+   "数字伙伴"
+  ],
+  "bank mitra": [
+   "银行伙伴"
+  ],
+  "center": [
+   "中心"
+  ],
+  "centre": [
+   "中心"
+  ],
+  "workshop": [
+   "工坊"
+  ],
+  "office": [
+   "办公室"
+  ],
+  "state": [
+   "邦"
+  ],
+  "country": [
+   "国家"
+  ],
+  "metro": [
+   "大城市"
+  ],
+  "metropolitan": [
+   "大城市"
+  ],
+  "town": [
+   "镇"
+  ],
+  "village": [
+   "村"
+  ],
+  "area": [
+   "区域"
+  ],
+  "india": [
+   "印度"
+  ],
+  "global south": [
+   "全球南方"
+  ],
+  "global": [
+   "全球"
+  ],
+  "university": [
+   "大学"
+  ],
+  "shop": [
+   "商店"
+  ],
+  "lab": [
+   "实验室"
+  ],
+  "platform": [
+   "平台"
+  ],
+  "platform fee": [
+   "平台费"
+  ],
+  "network": [
+   "网络"
+  ],
+  "trust": [
+   "信托"
+  ],
+  "trust policy": [
+   "信任政策"
+  ],
+  "bank": [
+   "银行"
+  ],
+  "police": [
+   "警方"
+  ],
+  "police verification": [
+   "警方核验"
+  ],
+  "dashboard": [
+   "面板"
+  ],
+  "panel": [
+   "面板"
+  ],
+  "login": [
+   "登录"
+  ],
+  "logout": [
+   "退出登录"
+  ],
+  "password": [
+   "密码"
+  ],
+  "account": [
+   "账户"
+  ],
+  "accounts": [
+   "账户"
+  ],
+  "email": [
+   "邮箱"
+  ],
+  "mobile": [
+   "手机"
+  ],
+  "inbox": [
+   "收件箱"
+  ],
+  "spam": [
+   "垃圾邮件"
+  ],
+  "session": [
+   "会话"
+  ],
+  "server": [
+   "服务器"
+  ],
+  "browser": [
+   "浏览器"
+  ],
+  "internet": [
+   "网络"
+  ],
+  "online": [
+   "在线"
+  ],
+  "offline": [
+   "线下"
+  ],
+  "website": [
+   "网站"
+  ],
+  "portal": [
+   "平台"
+  ],
+  "app": [
+   "应用"
+  ],
+  "software": [
+   "软件"
+  ],
+  "device": [
+   "设备"
+  ],
+  "laptop": [
+   "笔记本电脑"
+  ],
+  "desktop": [
+   "台式电脑"
+  ],
+  "computer": [
+   "电脑"
+  ],
+  "link": [
+   "链接"
+  ],
+  "button": [
+   "按钮"
+  ],
+  "master button": [
+   "总按钮"
+  ],
+  "master": [
+   "总"
+  ],
+  "menu": [
+   "菜单"
+  ],
+  "page": [
+   "页面"
+  ],
+  "form": [
+   "表格"
+  ],
+  "format": [
+   "格式"
+  ],
+  "font": [
+   "字体"
+  ],
+  "code": [
+   "验证码"
+  ],
+  "referral code": [
+   "推荐码"
+  ],
+  "referral": [
+   "推荐"
+  ],
+  "click": [
+   "点击"
+  ],
+  "copy": [
+   "复制"
+  ],
+  "download": [
+   "下载"
+  ],
+  "upload": [
+   "上传"
+  ],
+  "print": [
+   "打印"
+  ],
+  "share": [
+   "分享"
+  ],
+  "submit": [
+   "提交"
+  ],
+  "refresh": [
+   "刷新"
+  ],
+  "search": [
+   "搜索"
+  ],
+  "preview": [
+   "预览"
+  ],
+  "free preview": [
+   "免费预览"
+  ],
+  "status": [
+   "状态"
+  ],
+  "step": [
+   "步骤"
+  ],
+  "mode": [
+   "模式"
+  ],
+  "slot": [
+   "时段"
+  ],
+  "seat": [
+   "名额"
+  ],
+  "batch": [
+   "班"
+  ],
+  "tag": [
+   "标记"
+  ],
+  "banner": [
+   "横幅"
+  ],
+  "poster": [
+   "海报"
+  ],
+  "thumbnail": [
+   "封面"
+  ],
+  "logo": [
+   "标志"
+  ],
+  "image": [
+   "图片"
+  ],
+  "video": [
+   "视频"
+  ],
+  "live video": [
+   "直播视频"
+  ],
+  "voice": [
+   "声音"
+  ],
+  "recording": [
+   "录音"
+  ],
+  "live": [
+   "直播"
+  ],
+  "live class": [
+   "直播课"
+  ],
+  "post": [
+   "发布"
+  ],
+  "channel": [
+   "频道"
+  ],
+  "script": [
+   "脚本"
+  ],
+  "prompt": [
+   "提示"
+  ],
+  "tools": [
+   "工具"
+  ],
+  "robot": [
+   "机器人"
+  ],
+  "check robot": [
+   "检查机器人"
+  ],
+  "data": [
+   "数据"
+  ],
+  "database": [
+   "数据库"
+  ],
+  "record": [
+   "记录"
+  ],
+  "log": [
+   "日志"
+  ],
+  "backup": [
+   "备份"
+  ],
+  "key": [
+   "密钥"
+  ],
+  "access": [
+   "访问"
+  ],
+  "permission": [
+   "权限"
+  ],
+  "credentials": [
+   "登录凭据"
+  ],
+  "hack": [
+   "入侵"
+  ],
+  "leak": [
+   "泄露"
+  ],
+  "block": [
+   "限制"
+  ],
+  "crash": [
+   "崩溃"
+  ],
+  "patch": [
+   "补丁"
+  ],
+  "firewall": [
+   "防火墙"
+  ],
+  "cyber": [
+   "网络安全"
+  ],
+  "uptime": [
+   "运行时间"
+  ],
+  "connectivity": [
+   "连接性"
+  ],
+  "connection": [
+   "连接"
+  ],
+  "control": [
+   "控制"
+  ],
+  "audit": [
+   "审计"
+  ],
+  "audit trail": [
+   "审计记录"
+  ],
+  "trail": [
+   "记录"
+  ],
+  "privacy": [
+   "隐私"
+  ],
+  "privacy by design": [
+   "隐私设计"
+  ],
+  "deploy": [
+   "部署"
+  ],
+  "function": [
+   "功能"
+  ],
+  "cloud": [
+   "云"
+  ],
+  "push": [
+   "推送"
+  ],
+  "feature": [
+   "功能"
+  ],
+  "flow": [
+   "流程"
+  ],
+  "source": [
+   "来源"
+  ],
+  "handover": [
+   "交接"
+  ],
+  "delegation": [
+   "委托"
+  ],
+  "approval": [
+   "批准"
+  ],
+  "approve": [
+   "批准"
+  ],
+  "approved": [
+   "已批准"
+  ],
+  "reject": [
+   "拒绝"
+  ],
+  "provisional": [
+   "临时"
+  ],
+  "pending": [
+   "待处理"
+  ],
+  "active": [
+   "有效"
+  ],
+  "hold": [
+   "暂停"
+  ],
+  "un hold": [
+   "解除暂停"
+  ],
+  "transfer": [
+   "调动"
+  ],
+  "verification": [
+   "核验"
+  ],
+  "verify": [
+   "核验"
+  ],
+  "verified": [
+   "已核验"
+  ],
+  "verified badge": [
+   "认证徽章"
+  ],
+  "badge": [
+   "徽章"
+  ],
+  "golden pass": [
+   "金徽章"
+  ],
+  "golden badge": [
+   "金徽章"
+  ],
+  "golden": [
+   "金"
+  ],
+  "pass": [
+   "会员证"
+  ],
+  "green tick": [
+   "绿色对勾"
+  ],
+  "green": [
+   "绿色"
+  ],
+  "tick": [
+   "对勾"
+  ],
+  "yellow": [
+   "黄色"
+  ],
+  "notice": [
+   "通知"
+  ],
+  "short notice": [
+   "短期通知"
+  ],
+  "short": [
+   "短"
+  ],
+  "show cause": [
+   "理由说明"
+  ],
+  "suspension": [
+   "暂停"
+  ],
+  "emergency suspension": [
+   "紧急暂停"
+  ],
+  "emergency": [
+   "紧急"
+  ],
+  "rules": [
+   "规则"
+  ],
+  "terms": [
+   "条款"
+  ],
+  "policy": [
+   "政策"
+  ],
+  "charter": [
+   "章程"
+  ],
+  "annexure": [
+   "附件"
+  ],
+  "article": [
+   "条"
+  ],
+  "act": [
+   "法"
+  ],
+  "agreement": [
+   "协议"
+  ],
+  "compliance": [
+   "合规"
+  ],
+  "license": [
+   "许可证"
+  ],
+  "copyright": [
+   "版权"
+  ],
+  "moral rights": [
+   "精神权利"
+  ],
+  "moral": [
+   "精神"
+  ],
+  "rights": [
+   "权利"
+  ],
+  "integrity": [
+   "诚信"
+  ],
+  "fairness": [
+   "公平"
+  ],
+  "fraud": [
+   "欺诈"
+  ],
+  "complaint": [
+   "投诉"
+  ],
+  "disclaimer": [
+   "免责声明"
+  ],
+  "guarantee": [
+   "保证"
+  ],
+  "guaranteed": [
+   "有保证"
+  ],
+  "warranty": [
+   "保修"
+  ],
+  "official": [
+   "官方"
+  ],
+  "original": [
+   "原件"
+  ],
+  "public": [
+   "公开"
+  ],
+  "internal": [
+   "内部"
+  ],
+  "technical": [
+   "技术"
+  ],
+  "norm": [
+   "规范"
+  ],
+  "child labor": [
+   "童工"
+  ],
+  "minimum wage act": [
+   "最低工资法"
+  ],
+  "minimum wage": [
+   "最低工资"
+  ],
+  "minimum": [
+   "最低"
+  ],
+  "wage": [
+   "工资"
+  ],
+  "human trafficking": [
+   "人口贩卖"
+  ],
+  "human": [
+   "人"
+  ],
+  "trafficking": [
+   "贩卖"
+  ],
+  "work from home": [
+   "在家工作"
+  ],
+  "bypass": [
+   "绕过"
+  ],
+  "shortcut": [
+   "捷径"
+  ],
+  "manual": [
+   "人工"
+  ],
+  "designation": [
+   "职位"
+  ],
+  "role": [
+   "角色"
+  ],
+  "fee": [
+   "费用"
+  ],
+  "fees": [
+   "费用"
+  ],
+  "paid": [
+   "付费"
+  ],
+  "free": [
+   "免费"
+  ],
+  "payment": [
+   "付款"
+  ],
+  "refund": [
+   "退款"
+  ],
+  "commission": [
+   "佣金"
+  ],
+  "royalty": [
+   "版税"
+  ],
+  "revenue": [
+   "收入"
+  ],
+  "income": [
+   "收入"
+  ],
+  "stipend": [
+   "津贴"
+  ],
+  "fund": [
+   "款项"
+  ],
+  "gift": [
+   "赠送"
+  ],
+  "loan": [
+   "贷款"
+  ],
+  "disbursement": [
+   "发放"
+  ],
+  "slab": [
+   "标准"
+  ],
+  "rate": [
+   "价格"
+  ],
+  "bill": [
+   "账单"
+  ],
+  "order": [
+   "订单"
+  ],
+  "booking": [
+   "预约"
+  ],
+  "cancel": [
+   "取消"
+  ],
+  "escrow": [
+   "第三方托管"
+  ],
+  "cheque": [
+   "支票"
+  ],
+  "passbook": [
+   "存折"
+  ],
+  "processing": [
+   "处理"
+  ],
+  "advance": [
+   "预付款"
+  ],
+  "split": [
+   "分配"
+  ],
+  "empanelment": [
+   "入选名录"
+  ],
+  "course": [
+   "课程"
+  ],
+  "class": [
+   "班"
+  ],
+  "lesson": [
+   "课时"
+  ],
+  "module": [
+   "模块"
+  ],
+  "content": [
+   "内容"
+  ],
+  "material": [
+   "材料"
+  ],
+  "study material": [
+   "学习材料"
+  ],
+  "study": [
+   "学习"
+  ],
+  "notes": [
+   "笔记"
+  ],
+  "coaching": [
+   "补习"
+  ],
+  "training": [
+   "培训"
+  ],
+  "practical": [
+   "实操"
+  ],
+  "exam": [
+   "考试"
+  ],
+  "test": [
+   "测试"
+  ],
+  "result": [
+   "成绩"
+  ],
+  "score": [
+   "分数"
+  ],
+  "grade": [
+   "等级"
+  ],
+  "fail": [
+   "不合格"
+  ],
+  "qualifying": [
+   "合格制"
+  ],
+  "certificate": [
+   "证书"
+  ],
+  "aptitude": [
+   "兴趣测试"
+  ],
+  "career": [
+   "职业"
+  ],
+  "admission": [
+   "入学"
+  ],
+  "enrollment": [
+   "报名"
+  ],
+  "enrolled": [
+   "已报名"
+  ],
+  "registration": [
+   "注册"
+  ],
+  "registrations": [
+   "注册"
+  ],
+  "register": [
+   "注册"
+  ],
+  "registered": [
+   "已注册"
+  ],
+  "apprenticeship": [
+   "学徒培训"
+  ],
+  "placement": [
+   "就业安置"
+  ],
+  "job": [
+   "工作"
+  ],
+  "jobs": [
+   "工作"
+  ],
+  "joining": [
+   "入职"
+  ],
+  "work": [
+   "工作"
+  ],
+  "tour": [
+   "考察"
+  ],
+  "industrial tour": [
+   "产业考察"
+  ],
+  "industrial area": [
+   "工业区"
+  ],
+  "industrial": [
+   "工业"
+  ],
+  "business": [
+   "生意"
+  ],
+  "project": [
+   "项目"
+  ],
+  "project report": [
+   "项目报告"
+  ],
+  "bank finance ready": [
+   "可供银行融资"
+  ],
+  "report": [
+   "报告"
+  ],
+  "ready": [
+   "准备好"
+  ],
+  "marketing": [
+   "营销"
+  ],
+  "branding": [
+   "品牌"
+  ],
+  "brand": [
+   "品牌"
+  ],
+  "packaging": [
+   "包装"
+  ],
+  "delivery": [
+   "配送"
+  ],
+  "export": [
+   "出口"
+  ],
+  "listing": [
+   "列表"
+  ],
+  "rating": [
+   "评级"
+  ],
+  "star rating": [
+   "星级"
+  ],
+  "star": [
+   "星"
+  ],
+  "testimonials": [
+   "评价"
+  ],
+  "portfolio": [
+   "作品集"
+  ],
+  "ecosystem": [
+   "生态系统"
+  ],
+  "blueprint": [
+   "蓝图"
+  ],
+  "mission": [
+   "使命"
+  ],
+  "first customer mission": [
+   "第一位顾客任务"
+  ],
+  "first": [
+   "第一"
+  ],
+  "recovery": [
+   "恢复"
+  ],
+  "turn key": [
+   "一站式"
+  ],
+  "design": [
+   "设计"
+  ],
+  "electronics": [
+   "电子"
+  ],
+  "digital": [
+   "数字"
+  ],
+  "analytics": [
+   "分析"
+  ],
+  "sector": [
+   "行业"
+  ],
+  "stand up india": [
+   "自立印度"
+  ],
+  "name": [
+   "姓名"
+  ],
+  "number": [
+   "编号"
+  ],
+  "unique": [
+   "唯一"
+  ],
+  "unique number": [
+   "唯一编号"
+  ],
+  "detail": [
+   "详情"
+  ],
+  "details": [
+   "详情"
+  ],
+  "history": [
+   "历史"
+  ],
+  "action": [
+   "操作"
+  ],
+  "cycle": [
+   "周期"
+  ],
+  "functioning": [
+   "运作"
+  ],
+  "support": [
+   "支持"
+  ],
+  "review": [
+   "审核"
+  ],
+  "version": [
+   "版本"
+  ],
+  "tier": [
+   "级别"
+  ],
+  "best": [
+   "最好"
+  ],
+  "immediate": [
+   "直接"
+  ],
+  "final": [
+   "最终"
+  ],
+  "lifetime": [
+   "终身"
+  ],
+  "future": [
+   "未来"
+  ],
+  "other": [
+   "其他"
+  ],
+  "english": [
+   "英语"
+  ],
+  "japanese": [
+   "日语"
+  ],
+  "roman capital": [
+   "大写罗马字母"
+  ],
+  "roman": [
+   "罗马字母"
+  ],
+  "capital": [
+   "大写"
+  ],
+  "bracket": [
+   "括号"
+  ],
+  "square bracket": [
+   "方括号"
+  ],
+  "square": [
+   "方"
+  ],
+  "space": [
+   "空格"
+  ],
+  "text": [
+   "文字"
+  ],
+  "passport": [
+   "护照"
+  ],
+  "voter": [
+   "选民证"
+  ],
+  "masters": [
+   "硕士"
+  ],
+  "govt": [
+   "政府"
+  ],
+  "just in time": [
+   "按需"
+  ],
+  "close up": [
+   "特写"
+  ],
+  "publish": [
+   "发布"
+  ],
+  "apply": [
+   "申请"
+  ],
+  "add": [
+   "添加"
+  ],
+  "valid": [
+   "有效"
+  ],
+  "generation": [
+   "生成"
+  ],
+  "kind": [
+   "种类"
+  ],
+  "reason": [
+   "理由"
+  ],
+  "purpose": [
+   "目的"
+  ],
+  "type": [
+   "类型"
+  ],
+  "label": [
+   "标签"
+  ],
+  "labels": [
+   "标签"
+  ],
+  "diagram": [
+   "图"
+  ],
+  "element": [
+   "元素"
+  ],
+  "sync": [
+   "同步"
+  ],
+  "parse": [
+   "解析"
+  ],
+  "call": [
+   "通话"
+  ],
+  "video call": [
+   "视频通话"
+  ],
+  "registration no": [
+   "注册编号"
+  ],
+  "reg no": [
+   "注册号"
+  ],
+  "data entry": [
+   "数据录入"
+  ],
+  "entry": [
+   "录入"
+  ],
+  "voter id": [
+   "选民证件"
+  ],
+  "supersedes": [
+   "取代"
+  ],
+  "original content only": [
+   "只限原创内容"
+  ],
+  "only": [
+   "只"
+  ],
+  "institutional details": [
+   "机构信息"
+  ],
+  "accreditations": [
+   "认可"
+  ],
+  "view": [
+   "查看"
+  ],
+  "reg": [
+   "注册"
+  ],
+  "company": [
+   "公司"
+  ],
+  "international": [
+   "国际"
+  ],
+  "driving licence": [
+   "驾驶证"
+  ],
+  "licence": [
+   "许可证"
+  ]
+ }
+}
