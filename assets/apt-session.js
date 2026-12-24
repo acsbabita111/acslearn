@@ -823,6 +823,7 @@
       prev: C.doneOrder.length > 0 ? { id: 'apt-prev', text: L('← पिछला') } : null,
       next: { id: 'apt-skiporgo', go: dn, text: dn ? L('आगे ➜') : L('⏭ अभी छोड़ें (यह प्रश्न फिर आएगा)').replace(/\s*\([^)]*\)\s*$/, '') } };
     UI.screen(box, UI.question(o));
+    if (window.APT_PHOTO_PRE) for (var pn = 1; pn < 4; pn++) window.APT_PHOTO_PRE(qmap[C.queue[pn]]);
     UI.say(UI.speech(o));
     bind(q);
     var pv = document.getElementById('apt-prev');

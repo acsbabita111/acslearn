@@ -1,4 +1,4 @@
-/* /assets/apt-ui.js : v1.0 (23-Dec-2026, Founder: "प्रश्न पूरे स्क्रीन पर फैले, जगह फिक्स हो, अक्षर बड़े हों, प्रश्न आते ही आवाज़ सुनाई दे")
+/* /assets/apt-ui.js : v1.1 (24-Dec-2026: फ़ोटो जैसे चित्र, न खुलें तो रेखा-चित्र) · v1.0 (23-Dec-2026, Founder: "प्रश्न पूरे स्क्रीन पर फैले, जगह फिक्स हो, अक्षर बड़े हों, प्रश्न आते ही आवाज़ सुनाई दे")
    करियर टेस्ट के प्रश्न का एक ही पर्दा, जो वॉर्म-अप टेस्ट (aptitude-test.js) और फुल टेस्ट (apt-session.js) दोनों में लगता है।
    यह फ़ाइल सिर्फ़ दिखाती और बोलती है। जवाब, गिनती, समय और server की कोई बात यहाँ नहीं है।
    - हर प्रश्न का ढाँचा एक जैसा: ऊपर पट्टी, प्रश्न का डिब्बा, चित्र, जवाब के बटन, नीचे पट्टी। नाप पर्दे से तय होती है, प्रश्न की लंबाई से नहीं।
@@ -150,7 +150,16 @@
     for (i = 0; i < a.length; i++) { if (a[i].id || a[i].querySelector("p,.aq-hear")) continue; t = clean(a[i].textContent); if (t) p.push({ t: t }); }
     say(p);
   }
-  function screen(box, html) { box.classList.add("aq"); box.classList[html.indexOf('class="aq-ans"') > 0 ? "add" : "remove"]("aq-3"); box.innerHTML = html; paintVoice(); fit(); }
+  /* फ़ोटो न खुले, या 4 सेकंड में न आए, तो उस पर्दे के सब चित्र रेखा-चित्र बन जाते हैं: एक विकल्प फ़ोटो और दूसरा रेखा-चित्र हो, तो आदमी फ़ोटो की ओर झुकेगा */
+  function draw(g) { var a = g.querySelectorAll(".aq-ph"), i; for (i = 0; i < a.length; i++) a[i].classList.add("er"); }
+  function group(x) { var g = x; while (g && g !== document && !(g.classList && (g.classList.contains("aq-opts") || g.classList.contains("apt-gimg")))) g = g.parentNode; return g && g !== document ? g : x.parentNode.parentNode; }
+  document.addEventListener("error", function (e) { var t = e.target; if (t && t.tagName === "IMG" && t.parentNode && t.parentNode.classList.contains("aq-ph")) draw(group(t)); }, true);
+  var SLOW = null;
+  function photos(box) {
+    clearTimeout(SLOW);
+    SLOW = setTimeout(function () { var a = box.querySelectorAll(".aq-ph img"), i; for (i = 0; i < a.length; i++) if (!(a[i].complete && a[i].naturalWidth)) { draw(group(a[i])); } }, 4000);
+  }
+  function screen(box, html) { box.classList.add("aq"); box.classList[html.indexOf('class="aq-ans"') > 0 ? "add" : "remove"]("aq-3"); box.innerHTML = html; photos(box); paintVoice(); fit(); }
   function plain(box) { box.classList.remove("aq"); box.classList.remove("aq-3"); }
   window.ACS_APT_UI = { question: question, speech: speech, howTo: howTo, howSpeech: howSpeech, story: story, screen: screen, plain: plain, say: say, sayBox: sayBox, earBtn: earBtn, stop: stop, again: again, press: press, fit: fit, ear: EAR, note: note, state: state };
 })();

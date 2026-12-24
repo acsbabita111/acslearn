@@ -215,6 +215,7 @@
     var q = step.q, o = view(q, base);
     html = UI.question(o);
     UI.screen(box, html);
+    if (window.APT_PHOTO_PRE) for (var pn = 1; pn < 4; pn++) { var nx = flow[ST.pos + pn]; if (nx) window.APT_PHOTO_PRE(nx.kind === "k" ? nx.k : nx.q); }
     if (!keep || q.type === "pick") UI.say(UI.speech(o));
     wireQ(q); wireNav(); wireClose();
   }

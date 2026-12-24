@@ -1,5 +1,5 @@
 /* ============================================================
-   /assets/aptitude_art.js — v5.0 (+ खेप-5 के 2 नए चित्र = कुल 100)
+   /assets/aptitude_art.js — v6.0 (100 रेखा-चित्र + फ़ोटो जैसे 104 चित्र, नीचे देखें)
    ACS Aptitude चित्र-भंडार (परत-3 data — एक चीज़ = एक जगह)
    ------------------------------------------------------------
    - चित्र-गिनती: 100 (खेप-1: 46 · खेप-2: 47 · खेप-3: 3 · खेप-4: 2 ·
@@ -19,6 +19,11 @@
        group_lead→team_win · stitch_girl→embroidery · brick_boy→brick_wall
        shop_stall→shop_sell · travel_new→travel_road · seed_girl→seed_sow
        nature_watch→forest_birds · decorate→decoration
+   v6.0 (24-Dec-2026, Founder: 100 रेखा-चित्रों की जगह फ़ोटो जैसे चित्र)
+   - चित्र: /assets/apt-photo/(id).webp (512x512, कुल 104, Gemini से बने; सब भाषाओं में वही)।
+   - ऊपर का रेखा-चित्र मिटा नहीं: फ़ोटो न खुले या देर करे, तो वही दिखता है (apt-ui.js)। एक प्रश्न के सब विकल्प हमेशा एक जैसे रूप में।
+   - 4 नए id: वॉर्म-अप में जहाँ एक चित्र दो अलग बातों पर लगा था।
+   - इस पट्टी के नीचे के code में हिंदी टिप्पणी न लिखें।
    ============================================================ */
 window.APT_ART = {
 
@@ -1213,3 +1218,16 @@ patang:
 '</svg>'
 
 };
+
+/* photo pictures: see v6.0 in the header (no Hindi text here: build_apt_lang.js reads Hindi between tags as picture text) */
+(function (A) {
+  A.make_self = A.make_alone; A.news_tell = A.news_boy; A.toy_paint = A.paint_toy; A.queue_kids = A.queue_line;
+  var P = "/assets/apt-photo/", done = {}, k;
+  for (k in A) if (A.hasOwnProperty(k)) A[k] = '<span class="aq-ph">' + A[k] + '<img src="' + P + k + '.webp" alt="" draggable="false"></span>';
+  /* load the pictures of the next questions ahead */
+  window.APT_PHOTO_PRE = function (q) {
+    if (!q || typeof Image === "undefined") return;
+    var a = [q.img], i, m; for (i = 0; q.opts && i < q.opts.length; i++) a.push(q.opts[i].img);
+    for (i = 0; i < a.length; i++) if (a[i] && A[a[i]] && !done[a[i]]) { done[a[i]] = 1; m = new Image(); m.src = P + a[i] + ".webp"; }
+  };
+})(window.APT_ART);
