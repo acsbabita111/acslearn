@@ -2,8 +2,8 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-069",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -26,13 +26,6 @@
    "made_for_kids": false
   },
   {
-   "id": "jvzfJUnL7CQ",
-   "title": "YouTube Impressions and CTR Kaise Check Kare | How to Check CTR in YT Studio (2026)",
-   "channel": "Dipak Saha Vlogs",
-   "duration_sec": 215,
-   "made_for_kids": false
-  },
-  {
    "id": "1Z74VtLlalw",
    "title": "CTR को 35% तक बढ़ाने की SECRET Trick 🔥 How to Increase CTR on YouTube",
    "channel": "Creator Guide",
@@ -51,20 +44,6 @@
    "title": "CTR & Audience Retention कितना होना चाहिए कि Video Viral हो जाए | Audience Retention YouTube",
    "channel": "Technical Yogi",
    "duration_sec": 313,
-   "made_for_kids": false
-  },
-  {
-   "id": "LZd27Tgi7SE",
-   "title": "YouTube CTR क्या है? Impressions से Views कैसे मिलते हैं? | CTR Explained in Hindi",
-   "channel": "The Creator Matrix",
-   "duration_sec": 421,
-   "made_for_kids": false
-  },
-  {
-   "id": "Rq66sqWOAXU",
-   "title": "YouTube Algorithm Explained in 5 Minutes: CTR, Audience Retention & Virality",
-   "channel": "TechYoutube",
-   "duration_sec": 352,
    "made_for_kids": false
   }
  ]

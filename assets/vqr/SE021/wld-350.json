@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-350",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "His82DmqYpQ",
+   "title": "5G आर्क वेल्डिंग पाइप में कैसे मारे | Final 5G Arc Welding",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "XzFi3E4rfD4",
+   "title": "5G Arc Welding Test 🔥 कैसे होता है वेल्डिंग टेस्ट? पूरी जानकारी हिंदी में",
+   "channel": "Tig And Arc Welding 1",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "80wnxpwd-uU",
+   "title": "Pipe Welding Position 1G, 2G, 5G & 6G !!! पाइप मैं कितना G का पोजीशन आता है सिखलो #dasfabrication",
+   "channel": "Das Fabrication ",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "MRfInquWdVo",
+   "title": "वेल्डिंग इंटरव्यू में पूछे जाने वाले कॉमन सवाल | welding interview questions Hindi | welding",
+   "channel": "Rajeshtop Technical",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "7663J0weqNA",
+   "title": "[Hindi] Pipe Welding Positions 1G, 2G, 5G & 6G",
+   "channel": "Welding and NDT",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "GE6zEhIKa1k",
+   "title": "Tig welding hindi /Argon welding hindistainless pipe/5G Horizontal Root Keyhole Technique सीखें",
+   "channel": "K R piping welding",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZCmUA02B_d4",
+   "title": "6010 Stick Welding in hindi ||🧑‍🏭🔥 5g Position 6010 का वेल्डिंग कैसे मारा जाता है",
+   "channel": "Cpnishad Tig Arc Welding Tips",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "t6kmDDiZ8Yo",
+   "title": "7018 इलेक्ट्रोड से रूट पाइप में कैसे मारे//today my job 7018 electrode arc welding with pipeline",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 539,
+   "made_for_kids": false
+  },
+  {
+   "id": "xXpQ5PAlzhI",
+   "title": "Pipe Welding क्या है? 🔥 1G, 2G, 5G, 6G Positions, Root Gap & Complete Basic Knowledge | ITI Welder",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 327,
+   "made_for_kids": false
+  }
+ ]
+}

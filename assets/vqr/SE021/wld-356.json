@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-356",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2TxLFULFhZM",
+   "title": "लोहा से सस्ता स्टील का ग्रिल 4×4 Ss Grill Weight वजन And Price Full Details",
+   "channel": "Nasim Steel",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "DSdMg9i5jFY",
+   "title": "MS grill design India | without welding cheap and best metal railing design | लोहे की ग्रिल डिजाइन",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "c0QioDYFSbI",
+   "title": "How to learn ARC Welding | Electric Welding Karna Sikhe | वेल्डिंग करना सीखे हिंदी मे",
+   "channel": "Serious Point",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "course_id": "SE026",
  "lesson_id": "dmt-4.06",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -48,7 +48,7 @@
   },
   {
    "id": "jtm1oO08X8w",
-   "title": "Star Animation PowerPoint Tutorial | Make Twinkling Stars Effect | Easy Step by Step",
+   "title": "How to Make Twinkling Stars in PowerPoint (Easy!)",
    "channel": "Akshrika Tutorials",
    "duration_sec": 516,
    "made_for_kids": false

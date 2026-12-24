@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-322",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RFlIr7MbWKw",
+   "title": "Carbon Steel | Types of Carbon Steel | mild steel,Medium Carbon Steel,high Carbon Steel ||",
+   "channel": "Mechanical Paathshaala",
+   "duration_sec": 213,
+   "made_for_kids": false
+  },
+  {
+   "id": "kB3XVC1dn2M",
+   "title": "Carbon Steel | Types of Steel | Mild Steel | Types of Carbon Steel | Low,Medium,High Carbon Steel",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z4WMefeieJQ",
+   "title": "Carbon Steel kya hota hai? |Types of Carbon Steel in Hindi | Low, Medium & High Carbon Steel #carbon",
+   "channel": "Fab Bridge",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "-jWHnAD8Q5Q",
+   "title": "LOW CARBON STEEL (हिन्दी) - PLAIN CARBON STEEL - ANUNIVERSE 22",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "gDZFj1lQa4A",
+   "title": "Carbon % In Material in Hindi | Percentage of Carbon in Steel | Carbon Percentage in Steel | C%",
+   "channel": "Objective Center",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "EsJjV9rAlPk",
+   "title": "Plain Carbon Steel Classification | Low, Medium & High Carbon Steel समझिए आसान भाषा में #itifitter ",
+   "channel": "ITI SKILL GURU",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "sRU7T-GAemM",
+   "title": "Carbon Steel | Types of Steel | Mild Steel | Types of Carbon Steel | Low,Medium,High Carbon Stee||",
+   "channel": "TECH & CNC HUB",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "832NUdfmEbQ",
+   "title": "Types of Steel || Uses of Steel || Carbon Steel || Alloy Steel || Stainless Steel || Steel in Hindi",
+   "channel": "Knowledge Boosting",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZQHfpsm3-LM",
+   "title": "Types of Steel Explained in Hindi Carbon, Alloy Steel, Stainless Carbon, Stainless & more",
+   "channel": "Fab Bridge",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "Yt9ynW2MigU",
+   "title": "कार्बन स्टील के प्रकार  - high carbon steel , medium carbon steel, mild steel # for ITI technical",
+   "channel": "Ma Narmade technical education by vanshraaj sir",
+   "duration_sec": 494,
+   "made_for_kids": false
+  }
+ ]
+}

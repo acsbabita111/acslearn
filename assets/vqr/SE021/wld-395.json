@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-395",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ziadcOA5WLM",
+   "title": "9 Common Welding Defects | Crack, Undercut, Porosity & More | Hindi",
+   "channel": "Oil & Gas Technical Hindi with Dinesh",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "24na6t_00Cc",
+   "title": "welding Defect Kyo hota hai?. वेल्डिंग डिफेक्ट क्यों होता है. #welder #welding #weldinggurublog",
+   "channel": "Welding Guru Ravi Singh vlog ",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "2cBntsw268M",
+   "title": "Welding में Undercut क्या है? कारण और रोकने का सही तरीका | Welding Undercut Explained | #welding",
+   "channel": "factwithअनिल",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "8_QmynF6OUg",
+   "title": "WELDING DEFECTS  UNDERCUT",
+   "channel": "PRABHU BALAJII  APEIWTES AWS TECHNOLOGY CENTER",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gnb8-sFfiMg",
+   "title": "Welding Defects #Causes #Remedies",
+   "channel": "Harjinder Pal Singh Mechanical Engg &OtherTutorial",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "c6fwebnjAhI",
+   "title": "Undercut || Welding Defect || Types of Welding Defects in Hindi",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "z7iyCMfB_f0",
+   "title": "Part-06 | Welding Question Answer Series | Welding Defects | Cause & Remedies | Porosity | Undercut",
+   "channel": "SoNu SiNgH Refinery",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "YNz_nHFeiW4",
+   "title": "WELDING DEFECTS | वेल्डिंग विफलता | Types Of Welding Defects | Insulsion,Porosity,undercuts,overlays",
+   "channel": "Study Central",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6pxXRPaMZU",
+   "title": "Welding Defects & Their Causes 🔥 | Porosity, Center Crack & Undercut Explained in Hindi. Part 1 ",
+   "channel": "Accurate Weldarc",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "26nQyy2k3sk",
+   "title": "WELDING DEFECTS || वेल्डिंग दोष | UNDER CUT | POROSITY @ArjunTechnicalClasses1",
+   "channel": "Arjun Technical Classes ",
+   "duration_sec": 486,
+   "made_for_kids": false
+  }
+ ]
+}

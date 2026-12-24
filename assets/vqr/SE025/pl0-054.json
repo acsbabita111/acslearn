@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-054",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -20,7 +20,7 @@
   },
   {
    "id": "OTQK_oTg-tY",
-   "title": "File and Folder in Hindi: Path, Extensions & File Types | L18",
+   "title": "File and Folder in Hindi: Path, Extensions & File Types",
    "channel": "eduKaksha Tech",
    "duration_sec": 303,
    "made_for_kids": false

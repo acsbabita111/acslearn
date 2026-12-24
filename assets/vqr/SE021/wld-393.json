@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-393",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sYLqgtYrM_0",
+   "title": "Radiographic Welding Discontinuity Lack of Fusion",
+   "channel": "RTFIpro",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "ySVzicLJ_0A",
+   "title": "[Hindi/Urdu] Lack of Fusion (LOF/LF) or Incomplete fusion in welding (Welding Defects)",
+   "channel": "Welding and NDT",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y36Rfvm4z38",
+   "title": "Lack of Fusion || Welding Defect || Types of Welding Defects in Hindi",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "JnqMFOh-kGA",
+   "title": "[Hindi/Urdu] Lack of Penetration in welding (Welding Defects)",
+   "channel": "Welding and NDT",
+   "duration_sec": 431,
+   "made_for_kids": false
+  }
+ ]
+}

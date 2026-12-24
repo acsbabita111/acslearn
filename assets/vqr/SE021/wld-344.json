@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-344",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xVeu3HhQ2FY",
+   "title": "37.5° degree Bevel || beveling grinding/पाइप मे बेबेल बनाने का फार्मूला/pipe bevel formula in Hindi.",
+   "channel": "HDR Technical Guruji",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "KHn6tV2ZeMk",
+   "title": "Pipe Bevel Degree कैसे चेक करें// How To Check Bevel Degree In Pipe and Plate//Bevel Degree Formula",
+   "channel": "HDR Technical Guruji",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "RKXrjtBzn2c",
+   "title": "Pipe bevel 37.5 degree / pipe bevel formula / 37.5 डिग्री बेवेल",
+   "channel": "RKG Technical",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "L_P_aOoy3_8",
+   "title": "Welding Root Gap || Welding Penetration in Hindi || Technical shadab sir",
+   "channel": "Technical shadab sir",
+   "duration_sec": 264,
+   "made_for_kids": false
+  }
+ ]
+}

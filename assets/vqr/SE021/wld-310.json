@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-310",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OQ0A1VBa_QQ",
+   "title": "{सबमर्ज्ड आरक वेल्डिंग} Submerged arc welding in हिंदी | SAW | Submerged Arc Welding process | SC",
+   "channel": "Study Central",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "OvZDct637jo",
+   "title": "SAW Welding क्या होता है? और कैसे करते है? | Submerged Arc Welding #SAW #SAW_Welding",
+   "channel": "Metal Fabrication Engg.77",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "a9YnzGDnsiU",
+   "title": "RRB JE CBT 2 || Submerged Arc Welding क्या होती है ||  What is Submerged Arc Welding",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "P_VL6y_yNTs",
+   "title": "Submerged Arc Welding (Understand Easily)हिन्दी",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "qCjEisqr5Tc",
+   "title": "Submerged Arc Welding (SAW) Flux | Types, Advantages & Uses | हिंदी में समझें #fab #stickwelding",
+   "channel": "Fab Bridge",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "v9lxwTIYUnQ",
+   "title": "SAW Welding Flux Types Explained | Submerged Arc Welding Flux कौन-कौन से होते हैं? #flux #sawwelding",
+   "channel": "Metal Mistri",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "fjXDjP_LzAY",
+   "title": "SAW (Submerged arc welding) full detail in hindi",
+   "channel": "AK All Education",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "AZj7tZ3ml2I",
+   "title": "Submerged Arc Welding (SAW) • Construction And Working • Advantages & Disadvantages • In Hindi",
+   "channel": "Learn Mech Tech",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "HynpKlAQofw",
+   "title": "Saw welding kya hota hai#saw welding किस तारिका से किया जाता है#saw  welding information video?",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 451,
+   "made_for_kids": false
+  }
+ ]
+}

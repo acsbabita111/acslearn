@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-360",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iT3lvI_xI8k",
+   "title": "Roof Truss Design & Price for Home | Gazebo Roof shed Idea for Garden | MS Steel roof Shed Design |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "83Vr9-X192M",
+   "title": "20×12'5\" tin shed material and labor cost per sqft ? टीन शेड बनाने मे कितना खर्चा आता है।",
+   "channel": "Marble flooring Jitendra sharma",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "gzDSJzFrfv0",
+   "title": "How to Install Pipe Pole for MS Metal Roofing Truss | शेड बनाते समय पोल एक लेवल में कैसे खड़े करें",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "JMLKFpRi0H4",
+   "title": "2023 में प्रोफाइल शीट का शेड बनाना चाहते हैं तो यह वीडियो आपके लिए है |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "7zxTj3lNsaw",
+   "title": "Ms Metal Roof Truss detail ln हिंदी | घर के लिए लोहे की profile sheet का shed कितने रुपए में बनता है",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "RuRkagGuuSc",
+   "title": "40x40 Roof Shed Fabrication Work || Car Parking Steel Shed Design #fabrication",
+   "channel": "ss fabrication welding works",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "nFhqidrrnCE",
+   "title": "how to make low cost profile roof in india 2020 | build a shed roof house | build a small roof India",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 446,
+   "made_for_kids": false
+  },
+  {
+   "id": "h7JC1LDcs3c",
+   "title": "Tin Shade Making Cost Per Square Feet | शेड/गोदाम बनाने में कितना खर्च आता है | Low Cost warehouse ",
+   "channel": "Pavan Welding Works",
+   "duration_sec": 383,
+   "made_for_kids": false
+  }
+ ]
+}

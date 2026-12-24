@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-337",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Lif7vvyEjeY",
+   "title": "Chloride SCC: Why Stainless Steel Cracks Under Insulation | API 571",
+   "channel": "Elganzory Oil & Gas Academy",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "_u7Z953UCoo",
+   "title": "What is Stainless Steel ? | Stainless Steel Properties & Applications",
+   "channel": "Pratik S Pagade",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "bNixWKkgSbs",
+   "title": "Stainless Steel Welding Metallurgy Explained | Sensitization, Ferrite Number, Sigma Phase",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "4NjNbJ2Wn90",
+   "title": "Stainless steel types",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "9sJInCPUU_I",
+   "title": "The Welding Betrayal: Why Stainless Steel Corodes After Being Welded! 👨‍🏭⚡",
+   "channel": "Mechanical general",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ljy9aEuoAyA",
+   "title": "Does Stainless Steel Really Rust? The Hidden Metallurgy Truth Explained!",
+   "channel": "Mechanical general",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "8vVU0CkzA8g",
+   "title": "The Secret Behind SUS304: The Superpowers and Kryptonite of Stainless Steel!",
+   "channel": "Mechanical general",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

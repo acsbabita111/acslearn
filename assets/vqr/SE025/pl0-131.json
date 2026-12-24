@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-131",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -58,13 +58,6 @@
    "title": "Python Variables के साथ Output कैसे दिखाएं? | print() Function Explained | Python Tutorial Hindi",
    "channel": "desi code",
    "duration_sec": 392,
-   "made_for_kids": false
-  },
-  {
-   "id": "iXzVoV9AUA8",
-   "title": "Python में print() कैसे काम करता है?🤔 | कहाँ गलती है और क्या Print करना है?|Python Tutorial in Hindi",
-   "channel": "Raja coding learning",
-   "duration_sec": 521,
    "made_for_kids": false
   },
   {

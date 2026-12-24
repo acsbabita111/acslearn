@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-053",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -56,7 +56,7 @@
   {
    "id": "LtuCeBGl1UY",
    "title": "किसी भी files को फोल्डर के अंदर कैसे सेव करें Folder ke under save kaise kare | ramjiTechnical टिप्स",
-   "channel": "RamjiTechnical",
+   "channel": "Technical Ramji ",
    "duration_sec": 330,
    "made_for_kids": false
   },

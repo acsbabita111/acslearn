@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-358",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FztGxwNUzoY",
+   "title": "पहले चौकठ लगाये या प्लास्टर करे? | First Plastering or Door Window Frame Fixing",
+   "channel": "Civil Engineer Deepak Kumar",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "y3wbffKJg-Q",
+   "title": "Column को बिना तोड़े Door frame कैसे लगाये ? How fix Wooden Door frame in RCC Column ?",
+   "channel": "Focus Civil Work",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "CjQVcQw_KVg",
+   "title": "Column में Door Frame को Fix कैसे करें | Tips For Door Frame Fitting After Column Casting In HINDI |",
+   "channel": "Positive Builder",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q4HOB4E-fJc",
+   "title": "Learn window and flashing installation.  Learn  how to keep the water out💪 #window #flashing #learn",
+   "channel": "BAS Renovations ",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "oykAtnGb_MY",
+   "title": "House Window Installation _Excellent 900sq ft house Door frame and Window fitting work|sumi works",
+   "channel": "Sumi Construction",
+   "duration_sec": 402,
+   "made_for_kids": false
+  }
+ ]
+}

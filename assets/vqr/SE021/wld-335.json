@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-335",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kW-3Kr9PGKs",
+   "title": "Flame straightening of metal.",
+   "channel": "Craft Zona",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "0BI6itb9IpA",
+   "title": "BOC Lindoflamm Flame Straightening Technology.",
+   "channel": "BOConline",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "Zj5CsYb7b4E",
+   "title": "Heat straightening metal",
+   "channel": "Opies Machine Shop",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "2BLnSSrOM18",
+   "title": "Flame Straightening Square Steel Tubing",
+   "channel": "Farmersamm",
+   "duration_sec": 587,
+   "made_for_kids": false
+  },
+  {
+   "id": "koMmqxeVCOM",
+   "title": "Heat Straightening Steel Square Tubing",
+   "channel": "Brian Barnes",
+   "duration_sec": 369,
+   "made_for_kids": false
+  }
+ ]
+}

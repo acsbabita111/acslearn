@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-171",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -27,7 +27,7 @@
   },
   {
    "id": "Ip6dsk4ID4E",
-   "title": "while loop in Python in Hindi | Infinite Loop & PIN Check | L13",
+   "title": "While loop in Python in Hindi | Infinite Loop & PIN Check",
    "channel": "eduKaksha Tech",
    "duration_sec": 310,
    "made_for_kids": false
@@ -43,7 +43,7 @@
    "id": "StI9M6c7MyU",
    "title": "Ek Line 100 Baar Print Kaise Karein? 🤯 Python Loops (for, while) Hindi Mein",
    "channel": "Learn with Vivek",
-   "duration_sec": 306,
+   "duration_sec": 307,
    "made_for_kids": false
   },
   {

@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-151",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -14,7 +14,7 @@
   {
    "id": "37dV2d2iCCQ",
    "title": "Build a Simple Calculator in Python | Beginner Project | Ep 22 (Hindi/Urdu) #python #urdu #hindi",
-   "channel": "Farrukh Anwaar",
+   "channel": "Coderboy with Farrukh Anwaar",
    "duration_sec": 201,
    "made_for_kids": false
   },

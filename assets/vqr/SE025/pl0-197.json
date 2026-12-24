@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-197",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -37,13 +37,6 @@
    "title": "Python Mini Projects for Beginners | Build Calculator & Number Guessing Game + Interview Questions",
    "channel": "PyRuntime",
    "duration_sec": 400,
-   "made_for_kids": false
-  },
-  {
-   "id": "jf-ehtLo06Q",
-   "title": "Build Your First Python Game! 🎮 Number Guessing Game for Beginners",
-   "channel": "Unbaffle",
-   "duration_sec": 478,
    "made_for_kids": false
   }
  ]

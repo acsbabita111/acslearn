@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-331",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rf5qUyLdADc",
+   "title": "Lamellar Tearing in Welding – The Crack Hidden in the Plate | Welding Defects Ep 3",
+   "channel": "Mechanical-Marvels_IN",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "qFlqTzEYofE",
+   "title": "Reheat Cracking: When PWHT Cracks Your Weld | Welding Defects Ep 4",
+   "channel": "Mechanical-Marvels_IN",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "0TwK_eE8iCI",
+   "title": "Root Gap, Root Face & Bevel Angle: Get Them Wrong and the Weld Fails | Welding Defects Ep 5",
+   "channel": "Mechanical-Marvels_IN",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Z874_1aflw",
+   "title": "Weld Cracks Explained: 6 Types & How to Stop Them | Welding Made Simple",
+   "channel": "Mechanical-Marvels_IN",
+   "duration_sec": 326,
+   "made_for_kids": false
+  },
+  {
+   "id": "LnbXein_1hk",
+   "title": "Part 3 Weldability Issues-Hot & Cold Cracking",
+   "channel": "WELDING EDUCATION",
+   "duration_sec": 600,
+   "made_for_kids": false
+  }
+ ]
+}

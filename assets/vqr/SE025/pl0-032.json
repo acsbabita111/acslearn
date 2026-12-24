@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-032",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -20,7 +20,7 @@
   },
   {
    "id": "aJgXuAiA7c0",
-   "title": "Flowchart Real Life Example: Smart Greenhouse (If-Else)",
+   "title": "Flowchart Real Life Example: Smart Greenhouse | Flowchart Part 5",
    "channel": "Code With Sunil",
    "duration_sec": 407,
    "made_for_kids": false

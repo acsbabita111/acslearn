@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-055",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -76,7 +76,7 @@
   },
   {
    "id": "sCWt8yAFQeI",
-   "title": "इंटरनेट कैसे काम करता है? 😳 समुद्र के नीचे छिपा है असली राज! How Does the Internet Work?",
+   "title": "समुद्र में बिछी पतली सी तार कैसे चलाती है पूरी दुनिया का इंटरनेट? 😱 How Does the Internet Work?",
    "channel": "Process Decoder",
    "duration_sec": 589,
    "made_for_kids": false

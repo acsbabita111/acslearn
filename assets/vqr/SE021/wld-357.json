@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-357",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-H7BEMmhf4E",
+   "title": "Standard Size of Main Gate | Main Gate की चौड़ाई कम से कम कितनी रखनी चाहिए? Main Gate Column Size?",
+   "channel": "My Engineering Support",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "sA6ua2drWfY",
+   "title": "लोहा पाइप गेट बनवाने का खर्चा ? Iron Pipe main Gate Price Per Kg | boundary ka gate Rate calculation",
+   "channel": "Nirala Construction",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "GKBDzVHq_WM",
+   "title": "Aluminium Profile Slide Gate Design and price detail 2024 | Latest SS Front Gate for Home |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 489,
+   "made_for_kids": false
+  }
+ ]
+}

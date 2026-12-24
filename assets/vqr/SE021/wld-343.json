@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-343",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xnc32Hrrbxg",
+   "title": "Pipe size| What is | ID | OD | NPS | NB | DN | CF | Thickness | Pipe Schedule |  हिन्दी में |",
+   "channel": "Mechanical And Piping Duniya",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "UkQ_S9MEkUE",
+   "title": "Pipe OD, ID, CF, DN, NB, THK, किसे कहते है | Pipe Size Calculation",
+   "channel": "Think and Achieve",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "UGYi2Uy301g",
+   "title": "Pipe Schedule | Pipe Schedule kya hota hai | पाइप शेड्यूल क्या होता है #pipesize #pipeschedule",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "JV_bWT8Q6Jw",
+   "title": "Understanding Pipe Size: NPS, DN, NB | Demystifying NPS, DN, and NB in Piping",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "ICPaiowmd7Y",
+   "title": "Pipe Schedule से थिकनेस कैसे निकलते है। #sch to thikness #piping guruji",
+   "channel": "Piping Guruji",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "yVMcdhHg4m0",
+   "title": "Pipe OD,ID,CF Formula/Pipe Schedule Chart PDF Download/पाइप का OD,ID,CF कैसे पता करते है ?",
+   "channel": "HDR Technical Guruji",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "HsTSCQ43weU",
+   "title": "how to find pipe schedule with formula | metal pipe schedule calculation formula",
+   "channel": "construction L&i",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "OsYpoyvMg8E",
+   "title": "Pipe का NB, OD और ID क्या होता है? | Pipe Size Explained in Hindi | STEEL KA GYAAN",
+   "channel": "Steel Ka Gyaan",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "RjDUF1ORUhw",
+   "title": "Pipe OD CF Formula | Pipe OD CF Calculation | Pipe Size Calculation",
+   "channel": "Think and Achieve",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "XCTv5SbRrSY",
+   "title": "Pipe Schedule से Thickness कैसे निकालें? | Pipe Thickness से Schedule कैसे पता करें? | Pipe Formula",
+   "channel": "HDR Technical Guruji",
+   "duration_sec": 560,
+   "made_for_kids": false
+  }
+ ]
+}

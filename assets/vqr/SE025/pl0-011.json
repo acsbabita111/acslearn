@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-011",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -16,13 +16,6 @@
    "title": "Unplugged Coding Example with a BUS - Robot Motion with OLLO Kinder (STEAMCUP) Robotics Kit",
    "channel": "STEAMCUP USA",
    "duration_sec": 180,
-   "made_for_kids": false
-  },
-  {
-   "id": "6RtXzJ2WLjM",
-   "title": "Fuzzy Fall Harvest | Unplugged Coding Activity | Kodable",
-   "channel": "Kodable",
-   "duration_sec": 252,
    "made_for_kids": false
   },
   {

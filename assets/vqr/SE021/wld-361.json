@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-361",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "X0-qrhrRjOs",
+   "title": "मूर्खो की समझ में नहीं आएगी | MS Metal Roof Truss बनवाते समय इन पांच बातों का ध्यान रखें |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "smQkIP1e1YY",
+   "title": "Fabrication work/making ruffing shed steel frame । full tutorial in Hindi | Mr.Neel |",
+   "channel": "MR. NEEL",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "iT3lvI_xI8k",
+   "title": "Roof Truss Design & Price for Home | Gazebo Roof shed Idea for Garden | MS Steel roof Shed Design |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "-LxCF9_xnwI",
+   "title": "How to install roof trusses || छत पर ट्रस कैसे स्थापित करें ||",
+   "channel": "Nipon fabrication",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "kSjMglMBXtc",
+   "title": "How to Make Hut Style Roofing Shed | MS Roof Truss Design |",
+   "channel": "SS fibre glass and fabrication works",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "xUEbQGOfOYo",
+   "title": "Steel Structure roof truss | Steel Frame construction | 3D animation",
+   "channel": "Comten Consulting Engineers",
+   "duration_sec": 483,
+   "made_for_kids": false
+  }
+ ]
+}

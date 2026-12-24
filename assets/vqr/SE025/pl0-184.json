@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-184",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -20,7 +20,7 @@
   },
   {
    "id": "9XdxowCIDaw",
-   "title": "Merge Sort in Python in Hindi | Divide, Merge & O(n log n) | L19",
+   "title": "Merge Sort in Python in Hindi | Divide, Merge & O(n log n)",
    "channel": "eduKaksha Tech",
    "duration_sec": 308,
    "made_for_kids": false

@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-147",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -58,13 +58,6 @@
    "title": "Input function in python in Hindi | Input( )using map( ) and split Function",
    "channel": "CMC IT PROGRAM",
    "duration_sec": 433,
-   "made_for_kids": false
-  },
-  {
-   "id": "nyxU_7TIjts",
-   "title": "Python Input Function Explained in Hindi | Create a Percentage Calculator ",
-   "channel": "Aman Orbit Official ",
-   "duration_sec": 386,
    "made_for_kids": false
   },
   {

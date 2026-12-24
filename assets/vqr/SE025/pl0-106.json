@@ -2,8 +2,8 @@
  "course_id": "SE025",
  "lesson_id": "pl0-106",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 4,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -37,13 +37,6 @@
    "title": "id and class in html in hindi | id aur class kya hota hai | html id and class difference",
    "channel": "Techno Graphics",
    "duration_sec": 311,
-   "made_for_kids": false
-  },
-  {
-   "id": "wKCdkboaRec",
-   "title": "Kya  Aap jante h HTML me class kya hoti h || Hindi tutriols",
-   "channel": "South Mass Cuts",
-   "duration_sec": 348,
    "made_for_kids": false
   }
  ]

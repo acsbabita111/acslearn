@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-318",
+ "language": "hi",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4BPol1VcFlE",
+   "title": "Welding के 7 Common Types | MIG, TIG, Arc, Spot Welding कैसे काम करती है? #welding #shorts #industry",
+   "channel": "JUNIOR ENGINEER HK",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "U8Pyr0F6AjQ",
+   "title": "TIG vs MIG Welding: क्या है असली फर्क?",
+   "channel": "EXOTIC EDIFY",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "Lvibkjl1nws",
+   "title": "वेल्डिंग क्या होती है ! MIG Welding  Vs ARC Welding. #welding #welder",
+   "channel": "The Engineering Zone ",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "DZ6B8Ed2FLg",
+   "title": "AC welding and DC welding Difference (हिन्दी में)",
+   "channel": "ANUNIVERSE 22",
+   "duration_sec": 428,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "course_id": "PJ017",
  "lesson_id": "aidm-080",
  "language": "hi",
- "checked_on": "2026-12-05",
- "expires_on": "2027-01-04",
+ "checked_on": "2026-12-25",
+ "expires_on": "2027-01-24",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -42,7 +42,7 @@
   {
    "id": "4WhN2XF2SYY",
    "title": "YouTube SEO Kya Hai | YouTube SEO Kaise Kare  | Rank  Video Tips | Beginner to Advanced",
-   "channel": "TITTOAI TECH AGRA",
+   "channel": "TITTOAI TECH ",
    "duration_sec": 331,
    "made_for_kids": false
   },
