@@ -4,7 +4,7 @@
    Founder का आदेश (16-Dec-2026): "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर
    जाने के लिए डायवर्ट करना होगा।"
    यह पहरेदार दो बातें जाँचता है:
-   (क) पैनल की भाषा का चुनाव (assets/panel_i18n.js का pick): जिस भाषा का पैनल नहीं (अरबी, जापानी ...), उसका संकेत मिले
+   (क) पैनल की भाषा का चुनाव (assets/panel_i18n.js का pick): जिस भाषा का पैनल नहीं (फ़्रेंच, जापानी ...), उसका संकेत मिले
        तो English; पैनल वाली भाषा का संकेत मिले तो वही; कोई संकेत न हो तो हिंदी।
    (ख) हिंदी के सिवा हर भाषा का पन्ना (करियर, होम, करियर टेस्ट, नियम-पत्र) किसी हिंदी-मात्र पन्ने पर कड़ी नहीं देता:
        /aptitude-test.html, /bhasha.html, /hunar.html, /udyam-shuruat.html। करियर पन्नों पर रजिस्ट्रेशन और Dashboard
@@ -43,16 +43,18 @@ function run(search, stored, referrer, extra) {
 }
 const S = 'https://acslearn.com';
 [
-  ['?lang=ar', '', '', 'en', 'en', '?lang=ar → English'],
+  ['?lang=fr', '', '', 'en', 'en', '?lang=fr → English'],
   ['?lang=ja', 'hi', '', 'en', 'en', '?lang=ja (पहले हिंदी चुनी) → English'],
   ['?lang=zh', 'hi', '', 'zh', 'zh', '?lang=zh (पहले हिंदी चुनी) → चीनी'],
   ['?lang=es', 'hi', '', 'es', 'es', '?lang=es (पहले हिंदी चुनी) → स्पेनिश'],
   ['', '', S + '/es/career.html', 'es', 'es', 'पिछला पन्ना /es/career.html → स्पेनिश'],
+  ['?lang=ar', 'hi', '', 'ar', 'ar', '?lang=ar (पहले हिंदी चुनी) → अरबी'],
+  ['', '', S + '/ar/career.html', 'ar', 'ar', 'पिछला पन्ना /ar/career.html → अरबी'],
   ['?lang=gu', '', '', 'gu', 'gu', '?lang=gu → गुजराती'],
   ['?lang=hi', 'en', '', 'hi', 'hi', '?lang=hi → हिंदी'],
-  ['', 'ar', '', 'en', 'en', 'चुनी भाषा ar → English'],
+  ['', 'fr', '', 'en', 'en', 'चुनी भाषा fr → English'],
   ['', 'kn', S + '/ar/career.html', 'kn', 'kn', 'चुनी भाषा kn → कन्नड़ (पिछला पन्ना नहीं देखा जाता)'],
-  ['', '', S + '/ar/career.html', 'en', 'en', 'पिछला पन्ना /ar/career.html → English'],
+  ['', '', S + '/fr/career.html', 'en', 'en', 'पिछला पन्ना /fr/career.html → English'],
   ['', '', S + '/ja/', 'en', 'en', 'पिछला पन्ना /ja/ → English'],
   ['', '', S + '/zh/', 'zh', 'zh', 'पिछला पन्ना /zh/ → चीनी'],
   ['', '', S + '/gu/rules-consent-center.html', 'gu', 'gu', 'पिछला पन्ना गुजराती नियम-पत्र → गुजराती'],
@@ -64,12 +66,12 @@ const S = 'https://acslearn.com';
   ['', '', 'https://www.google.com/ar/search', 'hi', '', 'दूसरी साइट से → हिंदी'],
   ['', '', '', 'hi', '', 'कोई संकेत नहीं → हिंदी'],
   /* (v1.1, ChatGPT ऑडिट P1) पहले से याद हिंदी + दूसरी भाषा का पिछला पन्ना */
-  ['', 'hi', S + '/ar/career.html', 'en', 'en', 'याद हिंदी (हाथ से नहीं), पिछला पन्ना अरबी → English'],
+  ['', 'hi', S + '/fr/career.html', 'en', 'en', 'याद हिंदी (हाथ से नहीं), पिछला पन्ना फ़्रेंच → English'],
   ['', 'hi', S + '/ja/', 'en', 'en', 'याद हिंदी (हाथ से नहीं), पिछला पन्ना जापानी होम → English'],
   ['', 'hi', S + '/gu/career.html', 'gu', 'gu', 'याद हिंदी (हाथ से नहीं), पिछला पन्ना गुजराती → गुजराती'],
   ['', 'hi', S + '/ar/career.html', 'hi', '', 'हाथ से चुनी हिंदी (पैनल-पट्टी/🌐), पिछला पन्ना अरबी → हिंदी', { acs_dash_lang_hand: 'hi' }],
   ['', 'hi', S + '/ar/career.html', 'hi', '', 'पुराने यूजर की 🌐-चुनी हिंदी (acs_lang_pick), पिछला पन्ना अरबी → हिंदी', { acs_lang_pick: 'hi' }],
-  ['', 'hi', S + '/ar/career.html', 'en', 'en', 'हाथ से बाद में English चुनी (पुरानी acs_lang_pick हिंदी), याद हिंदी, पिछला अरबी → English', { acs_dash_lang_hand: 'en', acs_lang_pick: 'hi' }],
+  ['', 'hi', S + '/fr/career.html', 'en', 'en', 'हाथ से बाद में English चुनी (पुरानी acs_lang_pick हिंदी), याद हिंदी, पिछला फ़्रेंच → English', { acs_dash_lang_hand: 'en', acs_lang_pick: 'hi' }],
   ['?lang=hi', 'en', S + '/ar/career.html', 'hi', 'hi', 'साफ़ ?lang=hi (पिछला पन्ना अरबी) → हिंदी'],
   ['?lang=en', 'hi', '', 'en', 'en', 'साफ़ ?lang=en (हाथ से चुनी हिंदी भी हो) → English', { acs_dash_lang_hand: 'hi' }],
   ['', 'hi', S + '/career.html', 'hi', '', 'याद हिंदी, पिछला पन्ना हिंदी → हिंदी'],

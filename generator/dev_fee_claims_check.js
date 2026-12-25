@@ -98,7 +98,7 @@ for (const f of surf) { const h = oldHits(rd(f)); ok(h.length === 0, f + " : प
 
 /* पैनल-पैक: हर कुंजी और हर अनुवाद पुराने दावे से साफ़ */
 const packs = fs.readdirSync(path.join(ROOT, "assets/i18n")).filter(f => /^panel_[a-z]+\.js$/.test(f));
-ok(packs.length === 15, "पैनल-पैक 15 (मिले " + packs.length + ")");
+ok(packs.length === 16, "पैनल-पैक 16 (मिले " + packs.length + ")");
 const S4 = 'इस नतीजे का प्रमाणपत्र पहले से बना है। उसे "मेरे कोर्स" की तालिका से मुफ़्त निकालिए। दोबारा ₹125 नहीं लगेंगे।';
 /* (v1.6) पुराने "₹100 का टेस्ट-चांस" वाले 4 बेकार वाक्य (उनके शुरू के शब्द): साइट पर कहीं इस्तेमाल नहीं, इसलिए हटे */
 const DEAD = ["इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ₹100 का टेस्ट-चांस",
@@ -157,7 +157,7 @@ for (const f of packs) {
   PAYMSG.forEach(k => ok(SMv.msgs.some(m => m.hi === k), "server_msgs.json : नया भुगतान-संदेश सूची में: " + k.slice(0, 40)));
   ok(!SMv.msgs.some(m => m.hi === OLD_RETRY), "server_msgs.json : पुराना \"अपने-आप दोबारा कोशिश\" वाला संदेश नहीं");
   ok(!SMv.msgs.some(m => OLD_WA.indexOf(m.hi) > -1), "server_msgs.json : (v1.9) WhatsApp वाले 3 पुराने भुगतान-संदेश नहीं");
-  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es"];
+  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"];
   for (const l of LG) {
     const M = JSON.parse(rd("generator/data/panel_i18n/" + l + ".json"));
     const deadJ = Object.keys(M.ui || {}).filter(k => DEAD.some(d => k.indexOf(d) === 0));
@@ -273,7 +273,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
   ok(BAD.every(function (b) { return A7.indexOf(b) < 0; }) && A7.indexOf("server उनसे अंक गिनता है और आपके खाते में सिर्फ़ नतीजा रखता है") > -1,
      "(v1.11) निजता-पाठ: पुराना ग़लत पाठ इंजन में नहीं, नया सच्चा पाठ है");
-  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es"], bad = [];
+  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"], bad = [];
   PK.forEach(function (l) {
     const t = rd("assets/apt_session_" + l + ".js"), m = /window\.APT_SX\.[a-z]+=(\{[\s\S]*\});\s*$/.exec(t), X = m ? JSON.parse(m[1]) : {};
     const K39 = Object.keys(X).filter(function (k) { return k.indexOf("🔒 आपका जन्म का साल इसी फ़ोन में रहता है") > -1; })[0];
@@ -331,7 +331,7 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   const A2 = rd("assets/apt-session.js"), iN = A2.indexOf("L('" + W01 + "')"), iW = A2.indexOf("<div id=\"apt-report-save-wrap\"");
   ok(iN > 0 && iW > iN && /^'\)\)? \+ +\/\*[^*]*\*\/\s*'$/.test(A2.slice(iN + W01.length + 3, iW)), "apt-session.js : गोल्डन बैज की शर्त ठीक ₹125 बटन के ऊपर (बीच में और कुछ नहीं)");
   const vm = require("vm");
-  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne", "zh", "es"].forEach(l => {
+  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne", "zh", "es", "ar"].forEach(l => {
     const f = "assets/apt_session_" + l + ".js"; let t = null;
     try { const w = { APT_SX: {} }; vm.runInNewContext(rd(f), { window: w }); t = (w.APT_SX[l] || {})[W01]; } catch (e) { t = null; }
     ok(typeof t === "string" && t.indexOf("🏅") > -1 && t.indexOf("₹125") > -1 && /^<div class="apt-note">[\s\S]*<\/div>$/.test(t) && t !== W01, f + " : गोल्डन बैज की शर्त उसी भाषा में", t);

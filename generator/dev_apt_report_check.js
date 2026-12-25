@@ -34,7 +34,7 @@ const SRV = process.argv[2] || "";
 let pass = 0, fail = 0;
 function ok(c, m, info) { if (c) pass++; else { fail++; console.log("❌ " + m + (info ? "\n     " + String(info).slice(0, 320) : "")); } return !!c; }
 function rd(p) { return fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n/g, "\n"); }
-const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es"];
+const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"];
 const DEV = /[\u0900-\u0963\u0966-\u097F]/;
 const CODEKEY = "ACS कोड ", NONEKEY = "इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।", FEWKEY = "इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ";
 const NEWKEY = "सेक्टर: ", HEADKEY = '<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">';

@@ -1,0 +1,1684 @@
+{
+ "_": "अरबी पैनल का शब्द-नियम (24-Dec-2026)। terms = English शब्द → अरबी (AI-मसौदा, अरबी जानने वाले की जाँच बाक़ी)। keep = जो Latin अक्षरों में रहते हैं (brand, छोटे रूप, लोगों के नाम के नमूने)।",
+ "lang": "ar",
+ "script": "\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF",
+ "block": "0600",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "المؤسس"
+  ],
+  "head": [
+   "رئيس"
+  ],
+  "heads": [
+   "رؤساء"
+  ],
+  "head office": [
+   "المقر الرئيسي"
+  ],
+  "admin": [
+   "المسؤول"
+  ],
+  "legal head": [
+   "رئيس الشؤون القانونية"
+  ],
+  "finance head": [
+   "رئيس المالية"
+  ],
+  "establishment head": [
+   "رئيس شؤون الموظفين والإدارة"
+  ],
+  "academic head": [
+   "رئيس الشؤون الأكاديمية"
+  ],
+  "examination head": [
+   "رئيس الامتحانات"
+  ],
+  "employment head": [
+   "رئيس التوظيف"
+  ],
+  "network head": [
+   "رئيس الشبكة"
+  ],
+  "system security head": [
+   "رئيس أمن الأنظمة"
+  ],
+  "state head": [
+   "مدير الولاية"
+  ],
+  "country head": [
+   "مدير البلد"
+  ],
+  "continental head": [
+   "رئيس القارة"
+  ],
+  "continental": [
+   "قاري"
+  ],
+  "zonal": [
+   "خاص بالولاية"
+  ],
+  "regional": [
+   "إقليمي"
+  ],
+  "legal": [
+   "قانوني"
+  ],
+  "finance": [
+   "المالية"
+  ],
+  "establishment": [
+   "شؤون الموظفين والإدارة"
+  ],
+  "academic": [
+   "أكاديمي"
+  ],
+  "examination": [
+   "الامتحانات"
+  ],
+  "employment": [
+   "التوظيف"
+  ],
+  "department": [
+   "قسم"
+  ],
+  "system security": [
+   "أمن الأنظمة"
+  ],
+  "system": [
+   "نظام"
+  ],
+  "security": [
+   "أمن"
+  ],
+  "call center": [
+   "مركز الاتصال"
+  ],
+  "content creator": [
+   "منشئ المحتوى"
+  ],
+  "course creator": [
+   "منشئ الدورة"
+  ],
+  "creator": [
+   "منشئ"
+  ],
+  "social media manager": [
+   "مدير وسائل التواصل الاجتماعي"
+  ],
+  "social media": [
+   "وسائل التواصل"
+  ],
+  "social": [
+   "اجتماعي"
+  ],
+  "media": [
+   "وسائط"
+  ],
+  "manager": [
+   "مدير"
+  ],
+  "data entry operator": [
+   "موظف إدخال البيانات"
+  ],
+  "operator": [
+   "مشغّل"
+  ],
+  "officer": [
+   "موظف مسؤول"
+  ],
+  "referring officer": [
+   "الموظف المُحيل"
+  ],
+  "volunteer": [
+   "متطوع"
+  ],
+  "intern": [
+   "متدرب"
+  ],
+  "internship": [
+   "فترة تدريب"
+  ],
+  "staff": [
+   "موظفون"
+  ],
+  "field staff": [
+   "موظفو الميدان"
+  ],
+  "field": [
+   "الميدان"
+  ],
+  "teacher": [
+   "مدرّس"
+  ],
+  "student": [
+   "طالب"
+  ],
+  "students": [
+   "طلاب"
+  ],
+  "learner": [
+   "متعلم"
+  ],
+  "employer": [
+   "صاحب عمل"
+  ],
+  "employers": [
+   "أصحاب العمل"
+  ],
+  "vendor": [
+   "مورّد"
+  ],
+  "counselor": [
+   "مرشد"
+  ],
+  "counselling": [
+   "إرشاد"
+  ],
+  "agent": [
+   "وكيل"
+  ],
+  "foreign agent": [
+   "وكيل خارجي"
+  ],
+  "foreign": [
+   "خارجي"
+  ],
+  "overseas": [
+   "الخارج"
+  ],
+  "agency": [
+   "وكالة"
+  ],
+  "firm": [
+   "منشأة"
+  ],
+  "consultants": [
+   "مستشارون"
+  ],
+  "worker": [
+   "عامل"
+  ],
+  "guardian": [
+   "ولي الأمر"
+  ],
+  "owner": [
+   "مالك"
+  ],
+  "mentor": [
+   "موجّه"
+  ],
+  "ustad": [
+   "معلّم حرفة"
+  ],
+  "customer": [
+   "زبون"
+  ],
+  "candidate": [
+   "مرشّح"
+  ],
+  "publisher": [
+   "ناشر"
+  ],
+  "writer": [
+   "كاتب"
+  ],
+  "script writer": [
+   "كاتب نصوص"
+  ],
+  "editor": [
+   "محرر"
+  ],
+  "designer": [
+   "مصمم"
+  ],
+  "animator": [
+   "رسام متحرك"
+  ],
+  "artist": [
+   "فنان"
+  ],
+  "entrepreneur": [
+   "رائد أعمال"
+  ],
+  "job seeker": [
+   "باحث عن عمل"
+  ],
+  "job seekers": [
+   "باحثون عن عمل"
+  ],
+  "seeker": [
+   "باحث"
+  ],
+  "sweeper": [
+   "عامل نظافة"
+  ],
+  "superior": [
+   "الأعلى"
+  ],
+  "immediate superior": [
+   "الرئيس المباشر"
+  ],
+  "intermediary": [
+   "وسيط"
+  ],
+  "minor": [
+   "قاصر"
+  ],
+  "team": [
+   "فريق"
+  ],
+  "mitra": [
+   "حليف"
+  ],
+  "finance mitra": [
+   "الشريك المالي"
+  ],
+  "digital mitra": [
+   "الحليف الرقمي"
+  ],
+  "bank mitra": [
+   "حليف البنك"
+  ],
+  "center": [
+   "مركز"
+  ],
+  "centre": [
+   "مركز"
+  ],
+  "workshop": [
+   "ورشة"
+  ],
+  "office": [
+   "مكتب"
+  ],
+  "state": [
+   "ولاية"
+  ],
+  "country": [
+   "بلد"
+  ],
+  "metro": [
+   "مدينة كبرى"
+  ],
+  "metropolitan": [
+   "حضري"
+  ],
+  "town": [
+   "بلدة"
+  ],
+  "village": [
+   "قرية"
+  ],
+  "area": [
+   "منطقة"
+  ],
+  "india": [
+   "الهند"
+  ],
+  "global south": [
+   "الجنوب العالمي"
+  ],
+  "global": [
+   "عالمي"
+  ],
+  "university": [
+   "جامعة"
+  ],
+  "shop": [
+   "متجر"
+  ],
+  "lab": [
+   "مختبر"
+  ],
+  "platform": [
+   "منصة"
+  ],
+  "platform fee": [
+   "رسم المنصة"
+  ],
+  "network": [
+   "شبكة"
+  ],
+  "trust": [
+   "مؤسسة"
+  ],
+  "trust policy": [
+   "سياسة المؤسسة"
+  ],
+  "bank": [
+   "بنك"
+  ],
+  "police": [
+   "شرطة"
+  ],
+  "police verification": [
+   "تحقق الشرطة"
+  ],
+  "dashboard": [
+   "لوحة التحكم"
+  ],
+  "panel": [
+   "لوحة"
+  ],
+  "login": [
+   "دخول"
+  ],
+  "logout": [
+   "خروج"
+  ],
+  "password": [
+   "كلمة المرور"
+  ],
+  "account": [
+   "حساب"
+  ],
+  "accounts": [
+   "حسابات"
+  ],
+  "email": [
+   "البريد الإلكتروني"
+  ],
+  "mobile": [
+   "هاتف"
+  ],
+  "inbox": [
+   "صندوق الوارد"
+  ],
+  "spam": [
+   "البريد غير المرغوب"
+  ],
+  "session": [
+   "جلسة"
+  ],
+  "server": [
+   "خادم"
+  ],
+  "browser": [
+   "متصفح"
+  ],
+  "internet": [
+   "الإنترنت"
+  ],
+  "online": [
+   "عبر الإنترنت"
+  ],
+  "offline": [
+   "حضوري"
+  ],
+  "website": [
+   "موقع"
+  ],
+  "portal": [
+   "بوابة"
+  ],
+  "app": [
+   "تطبيق"
+  ],
+  "software": [
+   "برنامج"
+  ],
+  "device": [
+   "جهاز"
+  ],
+  "laptop": [
+   "حاسوب محمول"
+  ],
+  "desktop": [
+   "حاسوب مكتبي"
+  ],
+  "computer": [
+   "حاسوب"
+  ],
+  "link": [
+   "رابط"
+  ],
+  "button": [
+   "زر"
+  ],
+  "master button": [
+   "الزر الرئيسي"
+  ],
+  "master": [
+   "رئيسي"
+  ],
+  "menu": [
+   "قائمة"
+  ],
+  "page": [
+   "صفحة"
+  ],
+  "form": [
+   "استمارة"
+  ],
+  "format": [
+   "صيغة"
+  ],
+  "font": [
+   "خط"
+  ],
+  "code": [
+   "رمز"
+  ],
+  "referral code": [
+   "رمز الإحالة"
+  ],
+  "referral": [
+   "إحالة"
+  ],
+  "click": [
+   "نقرة"
+  ],
+  "copy": [
+   "نسخ"
+  ],
+  "download": [
+   "تنزيل"
+  ],
+  "upload": [
+   "رفع"
+  ],
+  "print": [
+   "طباعة"
+  ],
+  "share": [
+   "مشاركة"
+  ],
+  "submit": [
+   "تقديم"
+  ],
+  "refresh": [
+   "تحديث"
+  ],
+  "search": [
+   "بحث"
+  ],
+  "preview": [
+   "معاينة"
+  ],
+  "free preview": [
+   "معاينة مجانية"
+  ],
+  "status": [
+   "حالة"
+  ],
+  "step": [
+   "خطوة"
+  ],
+  "mode": [
+   "وضع"
+  ],
+  "slot": [
+   "خانة"
+  ],
+  "seat": [
+   "مقعد"
+  ],
+  "batch": [
+   "مجموعة"
+  ],
+  "tag": [
+   "وسم"
+  ],
+  "banner": [
+   "لافتة"
+  ],
+  "poster": [
+   "ملصق"
+  ],
+  "thumbnail": [
+   "صورة مصغرة"
+  ],
+  "logo": [
+   "شعار"
+  ],
+  "image": [
+   "صورة"
+  ],
+  "video": [
+   "فيديو"
+  ],
+  "live video": [
+   "فيديو مباشر"
+  ],
+  "voice": [
+   "صوت"
+  ],
+  "recording": [
+   "تسجيل صوتي"
+  ],
+  "live": [
+   "مباشر"
+  ],
+  "live class": [
+   "حصة مباشرة"
+  ],
+  "post": [
+   "منشور"
+  ],
+  "channel": [
+   "قناة"
+  ],
+  "script": [
+   "نص"
+  ],
+  "prompt": [
+   "تعليمات"
+  ],
+  "tools": [
+   "أدوات"
+  ],
+  "robot": [
+   "روبوت"
+  ],
+  "check robot": [
+   "روبوت الفحص"
+  ],
+  "data": [
+   "بيانات"
+  ],
+  "database": [
+   "قاعدة بيانات"
+  ],
+  "record": [
+   "سجل"
+  ],
+  "log": [
+   "سجل"
+  ],
+  "backup": [
+   "نسخة احتياطية"
+  ],
+  "key": [
+   "مفتاح"
+  ],
+  "access": [
+   "وصول"
+  ],
+  "permission": [
+   "إذن"
+  ],
+  "credentials": [
+   "بيانات الدخول"
+  ],
+  "hack": [
+   "اختراق"
+  ],
+  "leak": [
+   "تسريب"
+  ],
+  "block": [
+   "منع"
+  ],
+  "crash": [
+   "تعطّل"
+  ],
+  "patch": [
+   "إصلاح"
+  ],
+  "firewall": [
+   "جدار ناري"
+  ],
+  "cyber": [
+   "سيبراني"
+  ],
+  "uptime": [
+   "زمن التشغيل"
+  ],
+  "connectivity": [
+   "الاتصال"
+  ],
+  "connection": [
+   "اتصال"
+  ],
+  "control": [
+   "تحكم"
+  ],
+  "audit": [
+   "تدقيق"
+  ],
+  "audit trail": [
+   "سجل التدقيق"
+  ],
+  "trail": [
+   "سجل"
+  ],
+  "privacy": [
+   "خصوصية"
+  ],
+  "privacy by design": [
+   "الخصوصية بالتصميم"
+  ],
+  "deploy": [
+   "نشر"
+  ],
+  "function": [
+   "وظيفة"
+  ],
+  "cloud": [
+   "سحابة"
+  ],
+  "push": [
+   "رفع"
+  ],
+  "feature": [
+   "ميزة"
+  ],
+  "flow": [
+   "مسار"
+  ],
+  "source": [
+   "مصدر"
+  ],
+  "handover": [
+   "تسليم"
+  ],
+  "delegation": [
+   "تفويض"
+  ],
+  "approval": [
+   "موافقة"
+  ],
+  "approve": [
+   "قبول"
+  ],
+  "approved": [
+   "مقبول"
+  ],
+  "reject": [
+   "رفض"
+  ],
+  "provisional": [
+   "مؤقت"
+  ],
+  "pending": [
+   "قيد الانتظار"
+  ],
+  "active": [
+   "فعّال"
+  ],
+  "hold": [
+   "إيقاف"
+  ],
+  "un hold": [
+   "رفع الإيقاف"
+  ],
+  "transfer": [
+   "نقل"
+  ],
+  "verification": [
+   "تحقق"
+  ],
+  "verify": [
+   "تحقّق"
+  ],
+  "verified": [
+   "موثّق"
+  ],
+  "verified badge": [
+   "الشارة الموثّقة"
+  ],
+  "badge": [
+   "شارة"
+  ],
+  "golden pass": [
+   "البطاقة الذهبية"
+  ],
+  "golden badge": [
+   "الشارة الذهبية"
+  ],
+  "golden": [
+   "ذهبي"
+  ],
+  "pass": [
+   "بطاقة"
+  ],
+  "green tick": [
+   "العلامة الخضراء"
+  ],
+  "green": [
+   "أخضر"
+  ],
+  "tick": [
+   "علامة"
+  ],
+  "yellow": [
+   "أصفر"
+  ],
+  "notice": [
+   "إشعار"
+  ],
+  "short notice": [
+   "إشعار قصير"
+  ],
+  "short": [
+   "قصير"
+  ],
+  "show cause": [
+   "إشعار توضيح"
+  ],
+  "suspension": [
+   "تعليق"
+  ],
+  "emergency suspension": [
+   "تعليق طارئ"
+  ],
+  "emergency": [
+   "طوارئ"
+  ],
+  "rules": [
+   "قواعد"
+  ],
+  "terms": [
+   "شروط"
+  ],
+  "policy": [
+   "سياسة"
+  ],
+  "charter": [
+   "ميثاق"
+  ],
+  "annexure": [
+   "ملحق"
+  ],
+  "article": [
+   "مادة"
+  ],
+  "act": [
+   "قانون"
+  ],
+  "agreement": [
+   "اتفاق"
+  ],
+  "compliance": [
+   "التزام"
+  ],
+  "license": [
+   "ترخيص"
+  ],
+  "copyright": [
+   "حقوق النشر"
+  ],
+  "moral rights": [
+   "الحقوق الأدبية"
+  ],
+  "moral": [
+   "أدبي"
+  ],
+  "rights": [
+   "حقوق"
+  ],
+  "integrity": [
+   "نزاهة"
+  ],
+  "fairness": [
+   "عدالة"
+  ],
+  "fraud": [
+   "احتيال"
+  ],
+  "complaint": [
+   "شكوى"
+  ],
+  "disclaimer": [
+   "إخلاء مسؤولية"
+  ],
+  "guarantee": [
+   "ضمان"
+  ],
+  "guaranteed": [
+   "مضمون"
+  ],
+  "warranty": [
+   "كفالة"
+  ],
+  "official": [
+   "رسمي"
+  ],
+  "original": [
+   "أصلي"
+  ],
+  "public": [
+   "عام"
+  ],
+  "internal": [
+   "داخلي"
+  ],
+  "technical": [
+   "تقني"
+  ],
+  "norm": [
+   "معيار"
+  ],
+  "child labor": [
+   "عمالة الأطفال"
+  ],
+  "minimum wage act": [
+   "قانون الحد الأدنى للأجور"
+  ],
+  "minimum wage": [
+   "الحد الأدنى للأجور"
+  ],
+  "minimum": [
+   "الحد الأدنى"
+  ],
+  "wage": [
+   "أجر"
+  ],
+  "human trafficking": [
+   "الاتجار بالبشر"
+  ],
+  "human": [
+   "بشري"
+  ],
+  "trafficking": [
+   "اتجار"
+  ],
+  "work from home": [
+   "العمل من المنزل"
+  ],
+  "bypass": [
+   "تجاوز"
+  ],
+  "shortcut": [
+   "طريق مختصر"
+  ],
+  "manual": [
+   "دليل"
+  ],
+  "designation": [
+   "منصب"
+  ],
+  "role": [
+   "دور"
+  ],
+  "fee": [
+   "رسم"
+  ],
+  "fees": [
+   "رسوم"
+  ],
+  "paid": [
+   "مدفوع"
+  ],
+  "free": [
+   "مجاني"
+  ],
+  "payment": [
+   "دفع"
+  ],
+  "refund": [
+   "استرداد"
+  ],
+  "commission": [
+   "عمولة"
+  ],
+  "royalty": [
+   "حقوق المحتوى"
+  ],
+  "revenue": [
+   "إيرادات"
+  ],
+  "income": [
+   "دخل"
+  ],
+  "stipend": [
+   "مكافأة"
+  ],
+  "fund": [
+   "رصيد"
+  ],
+  "gift": [
+   "هدية"
+  ],
+  "loan": [
+   "قرض"
+  ],
+  "disbursement": [
+   "صرف"
+  ],
+  "slab": [
+   "شريحة"
+  ],
+  "rate": [
+   "سعر"
+  ],
+  "bill": [
+   "فاتورة"
+  ],
+  "order": [
+   "طلب"
+  ],
+  "booking": [
+   "حجز"
+  ],
+  "cancel": [
+   "إلغاء"
+  ],
+  "escrow": [
+   "حساب ضمان"
+  ],
+  "cheque": [
+   "شيك"
+  ],
+  "passbook": [
+   "دفتر توفير"
+  ],
+  "processing": [
+   "معالجة"
+  ],
+  "advance": [
+   "دفعة مقدمة"
+  ],
+  "split": [
+   "توزيع"
+  ],
+  "empanelment": [
+   "اعتماد"
+  ],
+  "course": [
+   "دورة"
+  ],
+  "class": [
+   "صف"
+  ],
+  "lesson": [
+   "درس"
+  ],
+  "module": [
+   "وحدة"
+  ],
+  "content": [
+   "محتوى"
+  ],
+  "material": [
+   "مادة"
+  ],
+  "study material": [
+   "مادة دراسية"
+  ],
+  "study": [
+   "دراسة"
+  ],
+  "notes": [
+   "ملاحظات"
+  ],
+  "coaching": [
+   "دروس تقوية"
+  ],
+  "training": [
+   "تدريب"
+  ],
+  "practical": [
+   "عملي"
+  ],
+  "exam": [
+   "امتحان"
+  ],
+  "test": [
+   "اختبار"
+  ],
+  "result": [
+   "نتيجة"
+  ],
+  "score": [
+   "درجة"
+  ],
+  "grade": [
+   "صف دراسي"
+  ],
+  "fail": [
+   "رسوب"
+  ],
+  "qualifying": [
+   "تأهيلي"
+  ],
+  "certificate": [
+   "شهادة"
+  ],
+  "aptitude": [
+   "ميول"
+  ],
+  "career": [
+   "مهنة"
+  ],
+  "admission": [
+   "قبول"
+  ],
+  "enrollment": [
+   "التحاق"
+  ],
+  "enrolled": [
+   "ملتحق"
+  ],
+  "registration": [
+   "تسجيل"
+  ],
+  "registrations": [
+   "تسجيلات"
+  ],
+  "register": [
+   "سجّل"
+  ],
+  "registered": [
+   "مسجّل"
+  ],
+  "apprenticeship": [
+   "تلمذة مهنية"
+  ],
+  "placement": [
+   "توظيف"
+  ],
+  "job": [
+   "وظيفة"
+  ],
+  "jobs": [
+   "وظائف"
+  ],
+  "joining": [
+   "انضمام"
+  ],
+  "work": [
+   "عمل"
+  ],
+  "tour": [
+   "جولة"
+  ],
+  "industrial tour": [
+   "جولة صناعية"
+  ],
+  "industrial area": [
+   "منطقة صناعية"
+  ],
+  "industrial": [
+   "صناعي"
+  ],
+  "business": [
+   "نشاط تجاري"
+  ],
+  "project": [
+   "مشروع"
+  ],
+  "project report": [
+   "تقرير المشروع"
+  ],
+  "bank finance ready": [
+   "جاهز للتمويل البنكي"
+  ],
+  "report": [
+   "تقرير"
+  ],
+  "ready": [
+   "جاهز"
+  ],
+  "marketing": [
+   "تسويق"
+  ],
+  "branding": [
+   "هوية تجارية"
+  ],
+  "brand": [
+   "علامة تجارية"
+  ],
+  "packaging": [
+   "تغليف"
+  ],
+  "delivery": [
+   "توصيل"
+  ],
+  "export": [
+   "تصدير"
+  ],
+  "listing": [
+   "قائمة"
+  ],
+  "rating": [
+   "تقييم"
+  ],
+  "star rating": [
+   "تقييم بالنجوم"
+  ],
+  "star": [
+   "نجمة"
+  ],
+  "testimonials": [
+   "شهادات العملاء"
+  ],
+  "portfolio": [
+   "ملف أعمال"
+  ],
+  "ecosystem": [
+   "منظومة"
+  ],
+  "blueprint": [
+   "مخطط"
+  ],
+  "mission": [
+   "مهمة"
+  ],
+  "first customer mission": [
+   "مهمة الزبون الأول"
+  ],
+  "first": [
+   "أول"
+  ],
+  "recovery": [
+   "تعافٍ"
+  ],
+  "turn key": [
+   "جاهز للتشغيل"
+  ],
+  "design": [
+   "تصميم"
+  ],
+  "electronics": [
+   "إلكترونيات"
+  ],
+  "digital": [
+   "رقمي"
+  ],
+  "analytics": [
+   "تحليلات"
+  ],
+  "sector": [
+   "قطاع"
+  ],
+  "stand up india": [
+   "برنامج انهض يا هند"
+  ],
+  "name": [
+   "اسم"
+  ],
+  "number": [
+   "رقم"
+  ],
+  "unique": [
+   "فريد"
+  ],
+  "unique number": [
+   "رقم فريد"
+  ],
+  "detail": [
+   "تفصيل"
+  ],
+  "details": [
+   "تفاصيل"
+  ],
+  "history": [
+   "سجل تاريخي"
+  ],
+  "action": [
+   "إجراء"
+  ],
+  "cycle": [
+   "دورة زمنية"
+  ],
+  "functioning": [
+   "سير العمل"
+  ],
+  "support": [
+   "مساندة"
+  ],
+  "review": [
+   "مراجعة"
+  ],
+  "version": [
+   "نسخة"
+  ],
+  "tier": [
+   "مستوى"
+  ],
+  "best": [
+   "أفضل"
+  ],
+  "immediate": [
+   "مباشر"
+  ],
+  "final": [
+   "نهائي"
+  ],
+  "lifetime": [
+   "مدى الحياة"
+  ],
+  "future": [
+   "مستقبلي"
+  ],
+  "other": [
+   "آخر"
+  ],
+  "english": [
+   "الإنجليزية"
+  ],
+  "japanese": [
+   "اليابانية"
+  ],
+  "roman capital": [
+   "أحرف لاتينية كبيرة"
+  ],
+  "roman": [
+   "لاتيني"
+  ],
+  "capital": [
+   "حرف كبير"
+  ],
+  "bracket": [
+   "قوس"
+  ],
+  "square bracket": [
+   "قوس مربع"
+  ],
+  "square": [
+   "مربع"
+  ],
+  "space": [
+   "مسافة"
+  ],
+  "text": [
+   "نص"
+  ],
+  "passport": [
+   "جواز سفر"
+  ],
+  "voter": [
+   "ناخب"
+  ],
+  "masters": [
+   "ماجستير"
+  ],
+  "govt": [
+   "حكومي"
+  ],
+  "just in time": [
+   "في الوقت المناسب"
+  ],
+  "close up": [
+   "لقطة قريبة"
+  ],
+  "publish": [
+   "نشر"
+  ],
+  "apply": [
+   "تقديم طلب"
+  ],
+  "add": [
+   "إضافة"
+  ],
+  "valid": [
+   "صالح"
+  ],
+  "generation": [
+   "إنشاء"
+  ],
+  "kind": [
+   "نوع"
+  ],
+  "reason": [
+   "سبب"
+  ],
+  "purpose": [
+   "غرض"
+  ],
+  "type": [
+   "نوع"
+  ],
+  "label": [
+   "تسمية"
+  ],
+  "labels": [
+   "تسميات"
+  ],
+  "diagram": [
+   "رسم توضيحي"
+  ],
+  "element": [
+   "عنصر"
+  ],
+  "sync": [
+   "مزامنة"
+  ],
+  "parse": [
+   "تحليل"
+  ],
+  "call": [
+   "مكالمة"
+  ],
+  "video call": [
+   "مكالمة فيديو"
+  ],
+  "registration no": [
+   "رقم التسجيل"
+  ],
+  "reg no": [
+   "رقم التسجيل"
+  ],
+  "data entry": [
+   "إدخال البيانات"
+  ],
+  "entry": [
+   "إدخال"
+  ],
+  "voter id": [
+   "بطاقة الناخب"
+  ],
+  "supersedes": [
+   "يحل محل"
+  ],
+  "original content only": [
+   "محتوى أصلي فقط"
+  ],
+  "only": [
+   "فقط"
+  ],
+  "institutional details": [
+   "بيانات المؤسسة"
+  ],
+  "accreditations": [
+   "الاعتمادات"
+  ],
+  "view": [
+   "عرض"
+  ],
+  "reg": [
+   "تسجيل"
+  ],
+  "company": [
+   "شركة"
+  ],
+  "international": [
+   "دولي"
+  ],
+  "driving licence": [
+   "رخصة القيادة"
+  ],
+  "licence": [
+   "رخصة"
+  ],
+  "state / country head": [
+   "مدير الولاية / البلد"
+  ],
+  "admin dashboard": [
+   "لوحة تحكم المسؤول"
+  ],
+  "volunteer dashboard": [
+   "لوحة تحكم المتطوع"
+  ],
+  "founder dashboard": [
+   "لوحة تحكم المؤسس"
+  ],
+  "rm dashboard": [
+   "لوحة تحكم RM"
+  ],
+  "zm dashboard": [
+   "لوحة تحكم ZM"
+  ]
+ }
+}

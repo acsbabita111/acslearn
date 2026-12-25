@@ -15,7 +15,7 @@
    ═══════════════════════════════════════════════════════════ */
 "use strict";
 const APT=require("./lib_apt_langs.js");
-const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa","ne","zh","es"];   /* (09-Dec-2026, नेपाली ने-0) ne जुड़ी: देवनागरी (मराठी जैसा dv-रास्ता); "।" नेपाली का अपना पूर्ण-विराम (hindiMark ने इसे छूट दी) */
+const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa","ne","zh","es","ar"];   /* (09-Dec-2026, नेपाली ने-0) ne जुड़ी: देवनागरी (मराठी जैसा dv-रास्ता); "।" नेपाली का अपना पूर्ण-विराम (hindiMark ने इसे छूट दी) */
 function info(code){
   if(ORDER.indexOf(code)<0) return null;
   const L=APT.L[code]; if(!L||!L.script) return null;
@@ -82,11 +82,11 @@ const noBrand=s=>BRAND.reduce((x,b)=>x.split(b[1]).join(" "),String(s));
    जा सकता है; और अनुवाद में छूट-सूची के बाहर कोई English शब्द नहीं रह सकता। */
 function parity(code, hi, tr, latinOk, T){
   const I=info(code), out=[]; if(!I) return ["अनजान भाषा-कोड "+code];
-  const h=String(hi), rtl=RTL_SCRIPTS.indexOf(I.script)>-1, t0=String(tr), hans=I.script==="Hans", ltn=I.script==="Latn"&&code!=="en", t=rtl?flipArrows(t0):hans?hansHalf(t0):t0, th=h.trim(), tt=t.trim();
+  const h=String(hi), rtl=RTL_SCRIPTS.indexOf(I.script)>-1, t0=String(tr), hans=I.script==="Hans", ltn=I.script==="Latn"&&code!=="en", t=rtl?flipArrows(t0).replace(/\u2B05/g,"\u27A1"):hans?hansHalf(t0):t0, th=h.trim(), tt=t.trim();
   if(!tt) return ["ख़ाली अनुवाद"];
   if(/[\u2014\u2013]/.test(t)) out.push("लंबी रेखा (em dash या en dash)");
   if(t.indexOf("\uFFFD")>-1) out.push("टूटा अक्षर (U+FFFD)");
-  const hn=hans?hansNum(h,t):ltn?latnNum(h,t):[h,t];
+  const hn=hans?hansNum(h,t):ltn?latnNum(h,t):code==="ar"?[h,t.replace(/\s*\([\d.,]+\s*(?:ألف|آلاف|مليون|ملايين|مليار|مليارات)[^()]*\)/g,"")]:[h,t];   /* (24-Dec-2026, अरबी) लाख/करोड़ के बाद समझाने वाली रक़म "(10 ملايين)" नहीं गिनी जाती */
   if(dig(hn[0])!==dig(hn[1])) out.push("अंक अलग ("+dig(hn[0])+" ≠ "+dig(hn[1])+")");
   if(ph(h)!==ph(t)) out.push("{n} अलग");
   if(emo(h)!==emo(t)) out.push("emoji या तीर अलग");

@@ -121,6 +121,10 @@ if (META.dir === 'rtl') {
       /* <bdi> is invalid inside SVG <text> (content gets dropped) — use
          Unicode bidi isolates LRI(U+2066)…PDI(U+2069) instead. */
       TT[i] = TT[i].replace(BDI_RUN, function (run) { isolated++; return '\u2066' + run + '\u2069'; });
+      /* 24-Dec-2026 (Arabic v1.0): the browser draws SVG text with a left-to-right base, so a line with a number put its words in the
+         wrong order ("24 sectors on your phone" became "sectors on your phone 24"). The whole line is a right-to-left isolate RLI(U+2067)…PDI.
+         A numbered list line ("1. ...") stays: its number belongs to the left edge of the card; so does a label ending in ":" (its value is the next piece). */
+      if (/[\u0600-\u06FF]/.test(TT[i]) && !/^\s*\u2066?\d+\./.test(TT[i]) && !/:\s*$/.test(TT[i])) TT[i] = '\u2067' + TT[i] + '\u2069';
     } else {
       /* 08-Dec-2026 (Urdu v1.0): a run inside ( ) keeps its spaces as no-break spaces, so "(Career Interest Test)"
          never breaks over two lines (a broken LTR run in RTL put the brackets on the wrong ends of the lines). */
@@ -208,6 +212,19 @@ for (const sw of (META.swaps || [])) {
   const need = sw.min || 1;
   if (c < need) { bad('swap "' + (sw.label || sw.from.slice(0, 30)) + '" \u00d7' + c + ' < ' + need); continue; }
   out = out.split(sw.from).join(sw.to); ok('swap: ' + (sw.label || sw.from.slice(0, 30)) + ' \u00d7' + c);
+}
+
+/* 7c) 24-Dec-2026 (Arabic v1.0): a <bdi> written by hand inside SVG <text> is not drawn by the browser, so the numbers 120 and 5
+   were missing from the last line of the engine picture in Urdu and Arabic. Such a line becomes one right-to-left isolate with its numbers. */
+if (META.dir === 'rtl') {
+  let fixed = 0;
+  out = out.replace(/<svg[\s\S]*?<\/svg>/g, function (g) {
+    return g.replace(/(<text[^>]*>)([^<]*(?:<bdi dir="ltr">[^<]*<\/bdi>[^<]*)+)(<\/text>)/g, function (m, a, t, z) {
+      fixed++; return a + '\u2067' + t.replace(/<bdi dir="ltr">([^<]*)<\/bdi>/g, '\u2066$1\u2069') + '\u2069' + z;
+    });
+  });
+  if (/<svg(?:(?!<\/svg>)[\s\S])*<bdi/.test(out)) bad('a <bdi> is still inside an SVG picture');
+  else ok('SVG lines with hand-written numbers: ' + fixed);
 }
 
 /* 7b2) v1.9 (16-Dec-2026, Founder: "हिन्दी के अलावे कोई भाषा का कोई पेज अगर हिन्दी पर आता है तो उसको इंग्लिश पर

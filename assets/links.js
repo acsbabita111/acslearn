@@ -120,7 +120,12 @@ const ACS_LINKS = {
           register: "Registro", verify: "Certificado", network: "Red", vani: "Vani", contact: "Contacto",
           refund: "Política de reembolso", privacy: "Política de privacidad", terms: "Términos y condiciones",
           top: "Ir al inicio de la página", back: "Volver", menu: "Menú", close: "Cerrar",
-          footer: "Menú del pie de página", wa: "Contactar por WhatsApp", logo: "Logotipo de ACS" }
+          footer: "Menú del pie de página", wa: "Contactar por WhatsApp", logo: "Logotipo de ACS" },
+    ar: { home: "الرئيسية", mission: "الرسالة", salah: "الإرشاد", udyam: "المشاريع", courses: "الدورات",
+          register: "التسجيل", verify: "الشهادة", network: "الشبكة", vani: "فاني", contact: "اتصل بنا",
+          refund: "سياسة الاسترداد", privacy: "سياسة الخصوصية", terms: "الشروط والأحكام",
+          top: "إلى أعلى الصفحة", back: "رجوع", menu: "القائمة", close: "إغلاق",
+          footer: "قائمة أسفل الصفحة", wa: "تواصل عبر WhatsApp", logo: "شعار ACS" }
   },
 
   /* ---------- ख़ास paths (single source) ---------- */

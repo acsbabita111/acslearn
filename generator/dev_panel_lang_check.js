@@ -207,7 +207,7 @@ function staticSuite() {
   ck("S4 पैक के हर मान में देवनागरी, लंबी रेखा और टूटा अक्षर शून्य", vals.every(v => !DEV.test(v) && !/[\u2014\u2013\uFFFD]/.test(v)), vals.filter(v => DEV.test(v) || /[\u2014\u2013\uFFFD]/.test(v)).slice(0, 5).join(" | "));
   ck("S5 पैक के हर मान में अपनी लिपि (" + LI.script + ") का अक्षर (सिर्फ़ brand का नाम हो तो रोमन ही)", vals.every(v => own(v) || !/\p{L}/u.test(PL.noBrand(v))), vals.filter(v => !own(v) && /\p{L}/u.test(PL.noBrand(v))).slice(0, 8).join(" | "));
   /* (24-Dec-2026, चीनी) भारत के बाहर की भाषा में भारतीय पते, सरकारी नाम और brand रोमन में रहते हैं: वही सूची जो पैक का generator मानता है (latin_ok) */
-  const LOKR = (LI.script === "Hans" || LI.script === "Latn") ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
+  const LOKR = (LI.script === "Hans" || LI.script === "Latn" || LG === "ar") ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
   { const bad = []; for (const [h, v] of Object.entries(P.D).concat(P.T)) for (const x of PL.parity(LG, h, v, LOKR, TERMS)) bad.push(x + ": " + h);
     ck("S6 हर अनुवाद हिंदी मूल से मिलता है (अंक, {n}, चिह्न, emoji, रोमन शब्द, विराम)", bad.length === 0, bad.length + ": " + bad.slice(0, 5).join(" ‖ ")); }
   { const sp = Object.keys(P.D).filter(h => { const a = EP.D[h], b = P.D[h]; return /^\s*/.exec(a)[0] !== /^\s*/.exec(b)[0] || /\s*$/.exec(a)[0] !== /\s*$/.exec(b)[0]; });
