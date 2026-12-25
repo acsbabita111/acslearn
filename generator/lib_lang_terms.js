@@ -32,6 +32,15 @@ function prepare(T) {
   /* तालिका के हर वाक्यांश के शब्द: हिंदी मूल का ऐसा रोमन शब्द अनुवाद में अपनी लिपि में जा सकता है */
   T.termWords = new Set((T.drop_ok || []).map(function (x) { return x.toLowerCase(); }));
   T.keys.forEach(function (k) { k.split(" ").forEach(function (x) { T.termWords.add(x); }); });
+  /* (24-Dec-2026, स्पेनिश) latn: भाषा ख़ुद Latin अक्षरों में लिखी जाती है। वहाँ "Latin शब्द = English शब्द" नहीं चलता;
+     English शब्द = terms के वाक्यांशों के शब्द + "english" के आम शब्द, उनमें से वे घटाकर जो इस भाषा के अपने शब्द भी हैं (terms के रूप + "same") */
+  if (T.latn) {
+    const own = new Set((T.same || []).map(function (x) { return x.toLowerCase(); }));
+    T.keys.forEach(function (k) { (String((T.terms[k] || [])[0]).toLowerCase().match(/[a-z\u00c0-\u024f]+/g) || []).forEach(function (x) { own.add(x); }); });
+    T.engWords = new Set((T.english || []).map(function (x) { return x.toLowerCase(); }));
+    T.keys.forEach(function (k) { k.split(/[^a-z0-9]+/).forEach(function (x) { if (x.length > 1) T.engWords.add(x); }); });
+    own.forEach(function (x) { T.engWords.delete(x); });
+  }
   T.maxWords = T.keys.reduce(function (m, k) { return Math.max(m, k.split(" ").length); }, 1);
   /* तालिका ख़ुद साफ़ हो: हर English वाक्यांश छोटे अक्षरों में; हर रूप उसी भाषा की लिपि में, और उसमें छूट-सूची के बाहर कोई English शब्द नहीं */
   const badT = [];
@@ -39,7 +48,7 @@ function prepare(T) {
     const v = T.terms[k], w = Array.isArray(v) ? String(v[0] || "") : "";
     if (k !== k.toLowerCase() || !/^[a-z0-9][a-z0-9 '&/.]*$/.test(k)) badT.push(k + " (वाक्यांश छोटे अक्षरों में नहीं)");
     else if (!w || !T.own.test(w)) badT.push(k + " (रूप उस भाषा की लिपि में नहीं)");
-    else if ((w.match(/[A-Za-z][A-Za-z0-9]*/g) || []).some(function (x) { return x.length > 1 && !T.keepSet.has(x) && !T.keepLower.has(x.toLowerCase()) && !/^[A-Z0-9]+$/.test(x); })) badT.push(k + " (रूप में English शब्द: " + w + ")");
+    else if (!T.latn && (w.match(/[A-Za-z][A-Za-z0-9]*/g) || []).some(function (x) { return x.length > 1 && !T.keepSet.has(x) && !T.keepLower.has(x.toLowerCase()) && !/^[A-Z0-9]+$/.test(x); })) badT.push(k + " (रूप में English शब्द: " + w + ")");
     else if (v.length > 1 && !(T.suffix_forms || {})[v[1]]) badT.push(k + " (शब्द के अंत का वर्ग अनजान: " + v[1] + ")");
   });
   if (badT.length) throw new Error("शब्द-तालिका ठीक नहीं (" + badT.length + "): " + badT.slice(0, 6).join("; "));
@@ -65,9 +74,10 @@ function shields(text, T) {
   add(/'\s*\+\s*[\w.]+\s*\+\s*'/g);                  /* पन्ने के code का टुकड़ा */
   add(/\b[A-Z]{2,}-\d{4}-[\d…]*/g);
   (T.phr || []).forEach(function (p) { let i = -1; while ((i = text.indexOf(p, i + 1)) >= 0) out.push([i, i + p.length]); });
+  (T.paren_ok || []).forEach(function (p) { const q = "(" + p + ")"; let i = -1; while ((i = text.indexOf(q, i + 1)) >= 0) out.push([i, i + q.length]); });   /* (24-Dec-2026) latn: भूमिका के नाम के साथ उसका English नाम कोष्ठक में */
   /* गोल कोष्ठक में सिर्फ़ Latin, और ठीक पहले उस भाषा का शब्द */
   const br = /[(\uff08]([^()\uff08\uff09]*)[)\uff09]/g; let m;   /* (24-Dec-2026, चीनी) चौड़ा कोष्ठक （ ） भी */
-  while ((m = br.exec(text))) {
+  while (!T.latn && (m = br.exec(text))) {
     if (!/[A-Za-z]/.test(m[1]) || T.own.test(m[1])) continue;
     let k = m.index - 1; while (k >= 0 && /[\s\u200c\u200d]/.test(text[k])) k--;
     if (k >= 0 && T.own.test(text[k])) out.push([m.index, m.index + m[0].length]);
@@ -78,7 +88,7 @@ function shielded(sh, i, j) { for (let k = 0; k < sh.length; k++) if (i < sh[k][
 
 /* Latin शब्द: [शब्द, शुरू, अंत] (छुए न जाने वाले हिस्सों के बाहर) */
 function words(text, T) {
-  const sh = shields(text, T), out = [], re = /[A-Za-z](?:[A-Za-z0-9]|['\u2019](?=[A-Za-z]))*/g; let m;
+  const sh = shields(text, T), out = [], re = T.latn ? /[A-Za-z\u00C0-\u024F](?:[A-Za-z0-9\u00C0-\u024F]|['\u2019](?=[A-Za-z]))*/g : /[A-Za-z](?:[A-Za-z0-9]|['\u2019](?=[A-Za-z]))*/g; let m;
   while ((m = re.exec(text))) { if (!shielded(sh, m.index, m.index + m[0].length)) out.push([m[0], m.index, m.index + m[0].length]); }
   return out;
 }
@@ -114,7 +124,7 @@ function forKey(T, key) {
 function scan(text, T, key) {
   T = forKey(T, key); if (!T) return [];
   const ws = words(String(text), T), bad = [];
-  for (let i = 0; i < ws.length; i++) { if (!isKept(ws[i][0], T)) bad.push(ws[i][0]); }
+  for (let i = 0; i < ws.length; i++) { if (T.latn && !T.engWords.has(ws[i][0].toLowerCase())) continue; if (!isKept(ws[i][0], T)) bad.push(ws[i][0]); }
   return bad;
 }
 
@@ -139,6 +149,7 @@ function join(term, cls, role, T) {
 function apply(text, T, key) {
   text = String(text);
   T = forKey(T, key); if (!T) return { text: text, notes: [] };
+  if (T.latn) { const o = T.options || {}, k = text.trim(); return { text: Object.prototype.hasOwnProperty.call(o, k) ? text.replace(k, function () { return o[k]; }) : text, notes: [] }; }   /* latn: सिर्फ़ पूरे नाम ("options"); शब्द-शब्द बदलाव नहीं ("Editor de video" का "Editor" अपना शब्द है) */
   const ws = words(text, T), notes = [];
   let out = "", pos = 0, prev = 0;
   for (let i = 0; i < ws.length; i++) {

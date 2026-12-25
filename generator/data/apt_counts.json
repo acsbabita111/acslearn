@@ -20,10 +20,12 @@
   "ta": 22729,
   "te": 22729,
   "ur": 22729,
-  "zh": 3467
+  "zh": 3467,
+  "es": 3467
  },
  "bank_udyam": {
-  "zh": 908
+  "zh": 908,
+  "es": 908
  },
  "note": "मशीन-गिनती: dev_count_claims.js से। bank = हर भाषा के server-भंडार के प्रश्न (करियर-पन्ना यही छापता है; पन्ने पर live गिनती assets/apt-live-count.js लगाता है)। question_total = झलक के 48 + हिंदी server-भंडार।"
 }

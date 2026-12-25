@@ -1,5 +1,6 @@
 /* ════════════════════════════════════════════════════════════
-   panel_i18n.js v2.5 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   panel_i18n.js v2.6 · 16-Nov-2026 (+ 19-Nov-2026 खेप E-4: भाषा बदलते ही ACS EXAM ऐप को बताया जाता है, ACSApp.setLang) · पैनल का साझा भाषा-इंजन (पैनल-1, पैनल-1ख, पैनल-2, पैनल-3, पैनल-4, पैनल-4ख, कन्नड़ क-1, कन्नड़ क-3)
+   • (v2.6, 24-Dec-2026, स्पेनिश) जो भाषा ख़ुद Latin अक्षरों में लिखी जाती है: बचे English शब्द (Email, Mobile, Copy ...) तालिका से उस भाषा में; उसके अपने शब्द English नहीं गिने जाते। बाक़ी भाषाओं का रास्ता वही।
    • (v2.5, 24-Dec-2026, चीनी च-1) चीनी के चौड़े चिह्न "：" "，" "（" "）" "。" भी वही माने जाते हैं जो ":" "," "(" ")" ".":
      (1) जगह के नाम के पड़ोस की जाँच में, (2) "（English）" वाले कोष्ठक की ढाल में। बाक़ी भाषाओं में ये चिह्न नहीं आते, इसलिए उनका बर्ताव वही। (3) इंजन का अपना बदला पाठ
      (ORIG, AORIG में t) शब्द-तालिका से दोबारा नहीं गुज़रता: वह हिंदी मूल को ढक देता था, और हिंदी पर लौटने पर पाठ चीनी में रह जाता था।
@@ -82,14 +83,14 @@
 (function(){
 "use strict";
 if(window.ACS_PANEL_I18N) return;
-var VER="2.5";
+var VER="2.6";
 var LSK="acs_dash_lang";
 /* पैनल की भाषाएँ: [कोड, देवनागरी नाम, रोमन नाम, अपनी लिपि में नाम]। नई भाषा = यहाँ एक पंक्ति + उसका पैक।
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
    (जो रूप दूसरे जैसा ही हो, वह दोबारा नहीं)। तीनों नाम साइट के 🌐 बटन की तालिका (acs-universal.js:
    ACS_LANG_DEVA, ACS_LANG_ROMAN, ACS_LANG_NAMES) से हूबहू; पहरा: dev_lang_switch_check.js। */
-var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"],["zh","चीनी","Chinese","中文"]];
-var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js",zh:"/assets/i18n/panel_zh.js"};
+var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"],["zh","चीनी","Chinese","中文"],["es","स्पेनिश","Spanish","Español"]];
+var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js",zh:"/assets/i18n/panel_zh.js",es:"/assets/i18n/panel_es.js"};
 /* (v1.9, बांग्ला ब-1) DEVC = "इस पाठ में हिंदी बची है?"। आम तौर पर देवनागरी-खंड का कोई भी चिह्न (DEVA)। जिस भाषा का अपना
    पूर्ण-विराम "।" है (पैक में dn:1: बांग्ला, असमिया, ओड़िया, पंजाबी), वहाँ "।" और "॥" नहीं गिने जाते (DEVL): वरना बदला हुआ
    पाठ "हिंदी" दिखता और उसका "।" "." में बदल जाता। भाषा बदलते ही useLang इसे दोबारा तय करता है। */
@@ -209,14 +210,15 @@ function tplSwap(c, depth){
    नहीं छुआ जाता: पते, email, फ़ाइलों के नाम, ACS-नंबर, {खाने}, और "(English)" वाला कोष्ठक जो उस भाषा के शब्द के ठीक बाद हो।
    strict = पूरा पाठ Latin का है (हिंदी से अनुवाद होकर नहीं आया): तब बदलाव तभी, जब बदलने के बाद कोई और English शब्द न बचे
    (बचे, तो वह किसी का नाम या data है: वैसा ही रहता है)। */
-var LX=null, LXRE=null, LKEEP={}, OWNRE=null, LPHR=[];
+var LX=null, LXRE=null, LKEEP={}, OWNRE=null, LPHR=[], LOWN=null;   /* LOWN (v2.6, स्पेनिश): भाषा ख़ुद Latin अक्षरों की है, तो तालिका के रूपों के शब्द उसके अपने हैं */
 function compileL(L, K, S, P){
-  LX=null; LXRE=null; LKEEP={}; OWNRE=null; LPHR=P||[]; if(!L||!S) return;
+  LX=null; LXRE=null; LKEEP={}; OWNRE=null; LPHR=P||[]; LOWN=null; if(!L||!S) return;
   var ks=Object.keys(L).sort(function(a,b){ return b.length-a.length; }), parts=[], i;
   if(!ks.length) return;
   for(i=0;i<ks.length;i++) parts.push(ks[i].replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&").replace(/ /g,"[ -]"));
   try{ OWNRE=new RegExp("["+S+"]"); LXRE=new RegExp("(^|[^A-Za-z0-9_@])("+parts.join("|")+")(?![A-Za-z0-9_@])","gi"); }catch(e){ LXRE=null; return; }
   LX=L; for(i=0;i<(K||[]).length;i++) LKEEP[K[i]]=1;
+  if(OWNRE.test("e")){ LOWN={}; for(i=0;i<ks.length;i++) (String(L[ks[i]]).toLowerCase().match(/[a-z\u00c0-\u024f]+/g)||[]).forEach(function(x){ LOWN[x]=1; }); }
 }
 function lshield(t){
   var out=[], m, k, re;
@@ -239,11 +241,12 @@ function latinFix(t, strict){
   while((m=LXRE.exec(t))){ a=m.index+m[1].length; b=a+m[2].length;
     if(inSh(sh,a,b)) continue;
     k=m[2].toLowerCase().replace(/-/g," "); if(!Object.prototype.hasOwnProperty.call(LX,k)) continue;
+    if(LOWN){ if(LOWN[k]===1&&!strict) continue; x=LX[k]; if(/^[A-Z]/.test(m[2])) x=x.charAt(0).toUpperCase()+x.slice(1); out+=t.slice(pos,a)+x; pos=b; hit=true; continue; }
     out+=t.slice(pos,a)+LX[k]; pos=b; hit=true; }
   if(!hit) return t;
   out+=t.slice(pos);
-  if(strict){ sh2=lshield(out); w=/[A-Za-z][A-Za-z0-9]*/g;
-    while((x=w.exec(out))){ if(x[0].length<2||inSh(sh2,x.index,x.index+x[0].length)||LKEEP[x[0]]===1||/[a-z][A-Z]/.test(x[0])) continue; return t; } }
+  if(strict){ sh2=lshield(out); w=LOWN?/[A-Za-z\u00c0-\u024f][A-Za-z0-9\u00c0-\u024f]*/g:/[A-Za-z][A-Za-z0-9]*/g;
+    while((x=w.exec(out))){ if(x[0].length<2||inSh(sh2,x.index,x.index+x[0].length)||LKEEP[x[0]]===1||(LOWN&&LOWN[x[0].toLowerCase()]===1)||/[a-z][A-Z]/.test(x[0])) continue; return t; } }
   return out;
 }
 /* पूरा पाठ Latin का: पहले नाम-तालिका में ठीक वही नाम (देश, उदाहरण); नहीं, तो शब्द-तालिका (strict) */

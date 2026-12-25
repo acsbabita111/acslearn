@@ -109,7 +109,7 @@ async function openPage(lang, store) {
 }
 const GATE = (last, uid) => ({ ok: true, loggedIn: true, now: Date.now(), mode: "free", quota: { canStart: true }, rules: { minSetSec: 600, maxSetSec: 2400, pauseMinSec: 60, pauseMaxSec: 300 }, langs: ["hi"], last: last, uid: uid === undefined ? UID : uid });   /* uid: apt-pay.js v2.17 जोड़ता है */
 const LAST = { sid: SID_A, top: [{ k: 1, score: 80 }, { k: 3, score: 72 }, { k: 7, score: 66 }, { k: 12, score: 60 }, { k: 20, score: 55 }], answered: 110, endAtMs: Date.now() - 86400000, finishDay: "2026-12-17", lang: "hi" };
-const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh"];
+const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es"];
 
 (async function () {
   console.log("A. दूसरा फ़ोन: \"आपका पिछला नतीजा\" कार्ड, 14 भाषाओं में; रिपोर्ट server की असली जाँच से");

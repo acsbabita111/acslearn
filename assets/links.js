@@ -115,7 +115,12 @@ const ACS_LINKS = {
           register: "注册", verify: "证书", network: "网络", vani: "Vani 语音", contact: "联系",
           refund: "退款政策", privacy: "隐私政策", terms: "条款与条件",
           top: "回到页面顶部", back: "返回", menu: "菜单", close: "关闭",
-          footer: "页脚菜单", wa: "通过 WhatsApp 联系", logo: "ACS 标志" }
+          footer: "页脚菜单", wa: "通过 WhatsApp 联系", logo: "ACS 标志" },
+    es: { home: "Inicio", mission: "Misión", salah: "Orientación", udyam: "Negocios", courses: "Cursos",
+          register: "Registro", verify: "Certificado", network: "Red", vani: "Vani", contact: "Contacto",
+          refund: "Política de reembolso", privacy: "Política de privacidad", terms: "Términos y condiciones",
+          top: "Ir al inicio de la página", back: "Volver", menu: "Menú", close: "Cerrar",
+          footer: "Menú del pie de página", wa: "Contactar por WhatsApp", logo: "Logotipo de ACS" }
   },
 
   /* ---------- ख़ास paths (single source) ---------- */

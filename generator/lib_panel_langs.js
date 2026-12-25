@@ -15,7 +15,7 @@
    ═══════════════════════════════════════════════════════════ */
 "use strict";
 const APT=require("./lib_apt_langs.js");
-const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa","ne","zh"];   /* (09-Dec-2026, नेपाली ने-0) ne जुड़ी: देवनागरी (मराठी जैसा dv-रास्ता); "।" नेपाली का अपना पूर्ण-विराम (hindiMark ने इसे छूट दी) */
+const ORDER=["en","kn","bn","or","ur","gu","ta","ml","te","as","mr","pa","ne","zh","es"];   /* (09-Dec-2026, नेपाली ने-0) ne जुड़ी: देवनागरी (मराठी जैसा dv-रास्ता); "।" नेपाली का अपना पूर्ण-विराम (hindiMark ने इसे छूट दी) */
 function info(code){
   if(ORDER.indexOf(code)<0) return null;
   const L=APT.L[code]; if(!L||!L.script) return null;
@@ -53,6 +53,21 @@ function hansNum(h,t){
   if(HI_MONTH.test(h)) t2=t2.replace(/\d{1,2}\s*月/g,"");
   return [h2,t2];
 }
+/* (24-Dec-2026, स्पेनिश) Latin लिपि की विदेशी भाषाएँ: रक़म पूरी लिखी जाती है (₹1 लाख = ₹100,000; ₹1 करोड़ = ₹10 millones)।
+   दोनों ओर अंकों के बीच का comma हटाकर और लाख/करोड़/millones को पूरी रक़म बनाकर मिलान; "प्रतिशत" = "por ciento" = "%" */
+const LATN_MILLION=/(\d+(?:\.\d+)?)\s*(millones|millón|milhões|milhão|millions?|Millionen|Million|juta)(?![A-Za-zÀ-ɏ])/g;
+function latnNum(h,t){
+  const nc=s=>String(s).replace(/(\d),(?=\d{2,3}(?!\d))/g,"$1");
+  let a=nc(h), b=nc(t);
+  if(/लाख|करोड़|[Ll]akh|[Cc]rore/.test(a)){
+    a=a.replace(/(?<![\d,.])(\d{1,3}(?:\.\d+)?)\s*(से|to|–|-)\s*(₹?\s*)(\d+(?:\.\d+)?)\s*(लाख|करोड़|lakh|crore)/g,(m,x,j,r,y,w)=>x+" "+w+" "+j+" "+r+y+" "+w);
+    a=a.replace(/(\d+(?:\.\d+)?)\s*(लाख|करोड़|lakh|crore)/gi,(m,n,w)=>" "+Math.round(parseFloat(n)*(/लाख|lakh/i.test(w)?1e5:1e7))+" "); }
+  b=b.replace(/(?<![\d.])(\d+(?:\.\d+)?)(\s*(?:a|y|e|à|et|und|bis|dan|sampai|hingga|-)\s*₹?\s*)(\d+(?:\.\d+)?\s*)(millones|milhões|millions|Millionen|juta)/g,"$1 $4$2$3$4");
+  b=b.replace(LATN_MILLION,(m,n)=>" "+Math.round(parseFloat(n)*1e6)+" ");
+  return [a,b];
+}
+function latnSym(h,t){ const pc=/porcentajes?|por ciento|por cento|pour cent|Prozent|persen/; const rs=/रुपय|रुपए/.test(h), f=x=>rs?x.replace(/₹/g,""):x;
+  return [f(h.replace(/प्रतिशत|फ़ीसदी/g,"%")), f(t.replace(new RegExp(pc.source,"g"),"%"))]; }
 const RTL_PUNCT={"?":"\u061F",",":"\u060C",";":"\u061B","\u0964":"\u06D4"};
 const emo=s=>(s.match(/[\u{1F000}-\u{1FAFF}\u2600-\u27BF\u2190-\u21FF\u2B00-\u2BFF]/gu)||[]).sort().join("");
 const dig=s=>(s.replace(/\{\d+\}/g,"").match(/\d+/g)||[]).sort().join(",");
@@ -67,15 +82,15 @@ const noBrand=s=>BRAND.reduce((x,b)=>x.split(b[1]).join(" "),String(s));
    जा सकता है; और अनुवाद में छूट-सूची के बाहर कोई English शब्द नहीं रह सकता। */
 function parity(code, hi, tr, latinOk, T){
   const I=info(code), out=[]; if(!I) return ["अनजान भाषा-कोड "+code];
-  const h=String(hi), rtl=RTL_SCRIPTS.indexOf(I.script)>-1, t0=String(tr), hans=I.script==="Hans", t=rtl?flipArrows(t0):hans?hansHalf(t0):t0, th=h.trim(), tt=t.trim();
+  const h=String(hi), rtl=RTL_SCRIPTS.indexOf(I.script)>-1, t0=String(tr), hans=I.script==="Hans", ltn=I.script==="Latn"&&code!=="en", t=rtl?flipArrows(t0):hans?hansHalf(t0):t0, th=h.trim(), tt=t.trim();
   if(!tt) return ["ख़ाली अनुवाद"];
   if(/[\u2014\u2013]/.test(t)) out.push("लंबी रेखा (em dash या en dash)");
   if(t.indexOf("\uFFFD")>-1) out.push("टूटा अक्षर (U+FFFD)");
-  const hn=hans?hansNum(h,t):[h,t];
+  const hn=hans?hansNum(h,t):ltn?latnNum(h,t):[h,t];
   if(dig(hn[0])!==dig(hn[1])) out.push("अंक अलग ("+dig(hn[0])+" ≠ "+dig(hn[1])+")");
   if(ph(h)!==ph(t)) out.push("{n} अलग");
   if(emo(h)!==emo(t)) out.push("emoji या तीर अलग");
-  const hs=hans?hansSym(h,t):[h,t];
+  const hs=hans?hansSym(h,t):ltn?latnSym(h,t):[h,t];
   if(sym(hs[0])!==sym(hs[1])) out.push("चिह्न ₹ % → · ™ © ® अलग");
   const tl=t.toLowerCase(), hl=new Set(lat(h).map(w=>w.toLowerCase())), ok=new Set((latinOk||[]).map(w=>w.toLowerCase()));
   for(const b of BRAND) if(h.indexOf(b[0])>-1){ if(t.indexOf(b[1])<0) out.push("brand का नाम रोमन में नहीं (\""+b[1]+"\" चाहिए)"); else lat(b[1]).forEach(w=>ok.add(w.toLowerCase())); }
@@ -96,4 +111,4 @@ function parity(code, hi, tr, latinOk, T){
   if(I.script==="Deva"){ const m=APT.hindiMark(code,t); if(m) out.push(m); }
   return out;
 }
-module.exports={ ORDER:ORDER, info:info, parity:parity, noBrand:noBrand, BRAND:BRAND, dandaOwn:dandaOwn, devRe:devRe, isRtl:isRtl, flipArrows:flipArrows, RTL_PUNCT:RTL_PUNCT, hansHalf:hansHalf, hansNum:hansNum };
+module.exports={ ORDER:ORDER, info:info, parity:parity, noBrand:noBrand, BRAND:BRAND, dandaOwn:dandaOwn, devRe:devRe, isRtl:isRtl, flipArrows:flipArrows, RTL_PUNCT:RTL_PUNCT, hansHalf:hansHalf, hansNum:hansNum, latnNum:latnNum };

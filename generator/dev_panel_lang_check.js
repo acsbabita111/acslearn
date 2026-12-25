@@ -143,7 +143,9 @@ function noErr(c, where) { const e = c.errors.splice(0); return ck(where + " : �
 /* (09-Dec-2026, मराठी) ownL = "इसी भाषा का पाठ?"। देवनागरी भाषा में हिंदी भी उसी लिपि में है, इसलिए "हिंदी पर लौटे" वाली जाँचें
    मराठी के आम शब्दों (हिंदी में नहीं आते) से पहचानती हैं। बाक़ी भाषाओं में यह own() ही है। */
 const MRK = /(^|[^\u0900-\u097F])(आहे|आहेत|आणि|नाही|करा|तुमचा|तुमची|तुमचे|तुमच्या|अहवाल|क्रमांक|येते|केले|झाले|पर्यंत|मध्ये)(?![\u0900-\u097F])/;
-const ownL = t => DVL ? MRK.test(String(t)) : own(t);
+const LATN = LI.script === "Latn";   /* (24-Dec-2026, स्पेनिश) English भी Latin में है: "इसी भाषा का पाठ?" इस भाषा के अपने चिह्नों से (¿ ¡ á ñ ...) */
+const ownL = t => DVL ? MRK.test(String(t)) : LATN ? /[¿¡áéíóúñ]/i.test(String(t)) : own(t);
+const ownX = t => LATN ? ownL(t) : own(t);
 const own = t => { for (let i = 0; i < t.length; i++) { const sc = require("./lib_apt_langs.js").scriptOf(t.codePointAt(i)); if (sc === LI.script) return true; } return false; };
 
 /* ───────────── S: स्थिर जाँच ───────────── */
@@ -205,7 +207,7 @@ function staticSuite() {
   ck("S4 पैक के हर मान में देवनागरी, लंबी रेखा और टूटा अक्षर शून्य", vals.every(v => !DEV.test(v) && !/[\u2014\u2013\uFFFD]/.test(v)), vals.filter(v => DEV.test(v) || /[\u2014\u2013\uFFFD]/.test(v)).slice(0, 5).join(" | "));
   ck("S5 पैक के हर मान में अपनी लिपि (" + LI.script + ") का अक्षर (सिर्फ़ brand का नाम हो तो रोमन ही)", vals.every(v => own(v) || !/\p{L}/u.test(PL.noBrand(v))), vals.filter(v => !own(v) && /\p{L}/u.test(PL.noBrand(v))).slice(0, 8).join(" | "));
   /* (24-Dec-2026, चीनी) भारत के बाहर की भाषा में भारतीय पते, सरकारी नाम और brand रोमन में रहते हैं: वही सूची जो पैक का generator मानता है (latin_ok) */
-  const LOKR = LI.script === "Hans" ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
+  const LOKR = (LI.script === "Hans" || LI.script === "Latn") ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
   { const bad = []; for (const [h, v] of Object.entries(P.D).concat(P.T)) for (const x of PL.parity(LG, h, v, LOKR, TERMS)) bad.push(x + ": " + h);
     ck("S6 हर अनुवाद हिंदी मूल से मिलता है (अंक, {n}, चिह्न, emoji, रोमन शब्द, विराम)", bad.length === 0, bad.length + ": " + bad.slice(0, 5).join(" ‖ ")); }
   { const sp = Object.keys(P.D).filter(h => { const a = EP.D[h], b = P.D[h]; return /^\s*/.exec(a)[0] !== /^\s*/.exec(b)[0] || /\s*$/.exec(a)[0] !== /\s*$/.exec(b)[0]; });
@@ -371,7 +373,7 @@ const gh = $("rulesGateHi"), gl = $("rulesGateLink");
   click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.active); await settle(c);
   clean(c, "LS3 हिंदी → " + LG + " दोबारा");
   click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="en"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === "en"); await settle(c); await settle(c);
-  { const L = leaks(c); ck("LS4 " + LG + " → English: देवनागरी शून्य, इस भाषा की लिपि का एक भी अक्षर नहीं बचा, AI-मसौदा की सूचना हटी", L.length === 0 && !(DVL ? /[\u0900-\u097F]/.test(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "")) : own(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, ""))) && !c.d.getElementById("acsPanelDraft") && c.d.body.classList.contains("en") && !c.d.body.classList.contains(LG), L.slice(0, 4).join(" ‖ ") + " · " + ((bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "").match(/.{0,60}[\u0900-\u097F].{0,40}/) || [""])[0]) + " · draft=" + !!c.d.getElementById("acsPanelDraft") + " cls=" + c.d.body.className); }
+  { const L = leaks(c); ck("LS4 " + LG + " → English: देवनागरी शून्य, इस भाषा की लिपि का एक भी अक्षर नहीं बचा, AI-मसौदा की सूचना हटी", L.length === 0 && !(DVL ? /[\u0900-\u097F]/.test(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "")) : LI.script === "Latn" ? /[¿¡áéíóúñ]/i.test(bodyText(c).replace(/<(button|option)[^>]*[\s\S]*?<\/\1>/g, "")) : own(bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, ""))) && !c.d.getElementById("acsPanelDraft") && c.d.body.classList.contains("en") && !c.d.body.classList.contains(LG), L.slice(0, 4).join(" ‖ ") + " · " + ((bodyText(c).replace(/<button[^>]*data-plang[\s\S]*?<\/button>/g, "").replace(/<!--[\s\S]*?-->/g, "").match(/.{0,60}[\u0900-\u097F].{0,40}/) || [""])[0]) + " · draft=" + !!c.d.getElementById("acsPanelDraft") + " cls=" + c.d.body.className); }
   click(c, c.d.querySelector('#acsPanelLangBar option[data-plang="' + LG + '"]')); await waitFor(c, () => c.w.ACS_PANEL_I18N.lang() === LG); await settle(c); await settle(c);
   clean(c, "LS5 English → " + LG);
   ck("LS5 English → " + LG + ": body class और html lang ठीक, सूचना वापस", c.d.body.classList.contains(LG) && !c.d.body.classList.contains("en") && c.d.documentElement.getAttribute("lang") === LG && !!c.d.getElementById("acsPanelDraft"));
@@ -696,7 +698,8 @@ async function dashSuite() {
     G.forEach(g => { want.add(g.en); want.add(String(g.en || "").split("(")[0].replace("Indian languages: ", "Indian: ").trim()); });
     const mg = /const MG_EN = (\{[\s\S]*?\});/.exec(rd("assets/dashboard.js")); if (mg) Object.values(JSON.parse(mg[1])).forEach(v => { want.add(v); want.add("\uD83C\uDF3E " + v); });
     ["Valid until 02-11-2027", "valid until 02-11-2027", "01-11-2026 to 30-11-2026"].forEach(v => want.add(v));
-    const bad = []; want.forEach(x => { if (!x) return; const r = c.w.ACS_PANEL_I18N.name(x); if (r === x || !own(r) || DEV.test(r) || LTM.scan(r, TERMS, null).filter(w => !/^[A-Z]{2,}$/.test(w)).length) bad.push(x + " → " + r); });
+    const NTB = LI.script === "Latn" ? JSON.parse(rd("assets/i18n/panel_" + LG + ".js").match(/window\.ACS_PANEL_PACKS\["[a-z]+"\]=(\{[\s\S]*\});\s*$/)[1]).N : null;   /* (स्पेनिश) तमिल = Tamil: Latin लिपि की भाषा में कुछ नाम English जैसे ही होते हैं; वही मान्य, जो नाम-तालिका में हाथ से दर्ज हैं */
+    const bad = []; want.forEach(x => { if (!x) return; const r = c.w.ACS_PANEL_I18N.name(x); if ((r === x && !(LI.script === "Latn" && NTB && NTB[x.replace("\uD83C\uDF3E ", "")] === x.replace("\uD83C\uDF3E ", ""))) || !own(r) || DEV.test(r) || LTM.scan(r, TERMS, null).filter(w => !/^[A-Z]{2,}$/.test(w)).length) bad.push(x + " → " + r); });
     ck("D नाम-तालिका : कोर्स-सूची, भाषाओं, समूहों और करियर-क्षेत्रों के " + want.size + " नाम इसी भाषा में मिलते हैं (English नहीं बचा)", want.size > 900 && bad.length === 0, bad.length + " नाम: " + bad.slice(0, 6).join(" ‖ "));
     ck("D नाम-तालिका : अनजान नाम वैसा ही रहता है (आधा अनुवाद नहीं)", c.w.ACS_PANEL_I18N.name("Zzqx Course of Nothing") === "Zzqx Course of Nothing" && c.w.ACS_PANEL_I18N.name("ACS Certificate in Spoken Zzqx") === "ACS Certificate in Spoken Zzqx");
     /* पैक का पूरा वाक्य इंजन से अक्षर-अक्षर वैसा ही निकलता है (प्रमाणपत्र की दो भाषा वाली पंक्तियों में English आधा नहीं बदलता) */
@@ -709,7 +712,7 @@ async function dashSuite() {
     { const mk = t => { const e = c.d.createElement("p"); e.textContent = t; c.d.body.appendChild(e); return e; };
       const e1 = mk("Manager"), e2 = mk("Rajesh Manager"), e3 = mk("Sharma Computer Centre"), e4 = mk("Applied Computer School"), e5 = c.d.createElement("p"); e5.setAttribute("data-i18n-user", "1"); e5.textContent = "Manager"; c.d.body.appendChild(e5);
       c.w.ACS_PANEL_I18N.walk(c.d.body);
-      ck("D इंजन : पन्ने का अपना Latin शब्द इसी भाषा में (\"Manager\")", own(e1.textContent) && !/[A-Za-z]/.test(e1.textContent), e1.textContent);
+      ck("D इंजन : पन्ने का अपना Latin शब्द इसी भाषा में (\"Manager\")", own(e1.textContent) && (LI.script === "Latn" ? !/Manager/.test(e1.textContent) : !/[A-Za-z]/.test(e1.textContent)), e1.textContent);
       ck("D इंजन : जिस Latin पाठ में अनजान शब्द भी हो (किसी का नाम, संस्था का नाम), वह अक्षर-अक्षर वैसा ही रहता है", e2.textContent === "Rajesh Manager" && e3.textContent === "Sharma Computer Centre", e2.textContent + " | " + e3.textContent);
       ck("D इंजन : brand का नाम और उपयोगकर्ता का भरा पाठ (data-i18n-user) वैसा ही", e4.textContent === "Applied Computer School" && e5.textContent === "Manager", e4.textContent + " | " + e5.textContent);
       [e1, e2, e3, e4, e5].forEach(e => e.remove()); }
@@ -745,7 +748,7 @@ async function dashSuite() {
             const ss = e.d.getElementById("idStuSel");
             if (ss && ss.options.length > 1) { ss.selectedIndex = 1; ss.dispatchEvent(new e.w.Event("change", { bubbles: true })); await settle(e);
               const rv = (e.d.getElementById("idRole") || {}).value || "";
-              ck(tag + " : पहचान-पत्र में विद्यार्थी के कोर्स का नाम इसी भाषा में", own(rv) && !DEV.test(rv) && !/[A-Za-z]{3}/.test(rv), rv); } else if (f.split("/")[1] === "center") ck(tag + " : पहचान-पत्र की विद्यार्थी-सूची भरी", false, "विकल्प " + (ss ? ss.options.length : 0)); }
+              ck(tag + " : पहचान-पत्र में विद्यार्थी के कोर्स का नाम इसी भाषा में", own(rv) && !DEV.test(rv) && (LI.script === "Latn" ? !LTM.scan(rv, TERMS, null).length : !/[A-Za-z]{3}/.test(rv)), rv); } else if (f.split("/")[1] === "center") ck(tag + " : पहचान-पत्र की विद्यार्थी-सूची भरी", false, "विकल्प " + (ss ? ss.options.length : 0)); }
         }
         if (f.split("/")[1] === "student") {
           /* (v1.7) पैक में नाम-तालिका ("N") हो, तो कोर्स का सहेजा नाम इसी भाषा में; न हो, तो सूची के English नाम में */
@@ -811,7 +814,7 @@ async function dashSuite() {
           "बटन " + okK + "/" + okH + " · पंक्तियाँ " + core.length + " (छाप " + (tK.length - core.length) + ") · दोनों दौर एक-जैसे: " + (JSON.stringify(t1) === JSON.stringify(t2)) + " · पक्की पंक्तियाँ नहीं मिलीं: " + missF.concat(missE, missS).slice(0, 4).join(" | ") + " · " + tK.filter(t => DEV.test(t) || /[{}]/.test(t)).slice(0, 2).join(" | "));
         const want = [FILL(DC.cert_issued, { issued: "", valid: "" }).split(" ")[0]], dts = t2.filter(z => /^\d{1,2}$/.test(z)).length;
         ck("D student : प्रमाणपत्र पर परीक्षा की तिथि इसी भाषा के महीने के साथ, और जारी-पंक्ति इसी भाषा में", ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"].some(m => own(TRK(m)) && J.indexOf(" " + TRK(m) + " ") > -1) && J.indexOf(want[0]) > -1 && dts >= 1, J.slice(0, 400));
-        ck("D student : English पैनल का प्रमाणपत्र सिर्फ़ English में (इस भाषा का एक भी अक्षर नहीं), पहले जैसा", tH.length > 30 && !tH.some(own) && !tH.some(t => DEV.test(t)) && tH.indexOf("This is to certify that") > -1, tH.filter(own).slice(0, 2).join(" | "));
+        ck("D student : English पैनल का प्रमाणपत्र सिर्फ़ English में (इस भाषा का एक भी अक्षर नहीं), पहले जैसा", tH.length > 30 && !tH.some(ownX) && !tH.some(t => DEV.test(t)) && tH.indexOf("This is to certify that") > -1, tH.filter(ownX).slice(0, 2).join(" | "));
         /* करियर रिपोर्ट की जाँच-पंक्ति: पन्ने पर, छपाई में, WhatsApp के संदेश में */
         const wantNo = FILL(DC.report_valid, { no: "ACS-R-2026-0007", date: "12.11.2031" }), noEl = k.d.getElementById("apt-old-no");
         ck("D student : रिपोर्ट-नंबर की पंक्ति पन्ने पर इसी भाषा में (साँचे से भरी)", !!noEl && noEl.textContent === wantNo && own(noEl.textContent) && !DEV.test(noEl.textContent), noEl && noEl.textContent);
@@ -824,7 +827,7 @@ async function dashSuite() {
       /* पहले से लिखे संदेश (WhatsApp) इसी भाषा में; करियर टेस्ट की कड़ी इसी भाषा के पन्ने पर; बाक़ी कड़ियाँ वही जो English पैनल में */
       const OWNP = (k.w.ACS_PANEL_PACKS[LG] || {}).P || {}, hk = docLinks(k).map(a => a.getAttribute("href")), hh = docLinks(h).map(a => a.getAttribute("href"));
       const wa = hk.filter(x => /wa\.me/.test(x)).map(decText), waE = hh.filter(x => /wa\.me/.test(x)).map(decText);
-      ck("D student : WhatsApp के पहले से लिखे संदेश इसी भाषा में (जिनका पक्का वाक्य पैक में है; रिपोर्ट का पाठ और बिना-संदेश की कड़ी English पैनल जैसी), देवनागरी शून्य", wa.length > 0 && wa.length === waE.length && wa.every((t, i) => !DEV.test(t.split(NAME_HI.trim()).join("")) && (own(t) ? t !== waE[i] : t === waE[i])) && wa.filter(own).length >= 2, "इसी भाषा में " + wa.filter(own).length + " / " + wa.length + " · " + wa.filter((t, i) => DEV.test(t.split(NAME_HI.trim()).join("")) || (!own(t) && t !== waE[i])).slice(0, 2).join(" | "));
+      ck("D student : WhatsApp के पहले से लिखे संदेश इसी भाषा में (जिनका पक्का वाक्य पैक में है; रिपोर्ट का पाठ और बिना-संदेश की कड़ी English पैनल जैसी), देवनागरी शून्य", wa.length > 0 && wa.length === waE.length && wa.every((t, i) => !DEV.test(t.split(NAME_HI.trim()).join("")) && (LATN || (ownX(t) ? t !== waE[i] : t === waE[i]))) && (LATN ? wa.filter((t, i) => t !== waE[i]) : wa.filter(ownX)).length >= 2, "इसी भाषा में " + wa.filter(ownX).length + " / " + wa.length + " · " + wa.filter((t, i) => DEV.test(t.split(NAME_HI.trim()).join("")) || (!ownX(t) && t !== waE[i])).slice(0, 2).join(" | "));
       const ap = hk.filter(x => /aptitude-test\.html/.test(x)), want = OWNP["/en/aptitude-test.html"];
       ck("D student : करियर टेस्ट की कड़ियाँ (" + ap.length + ") इसी भाषा के टेस्ट-पन्ने पर (" + (want || "पन्ना नहीं: English") + "), लौटने का पता साथ", ap.length > 0 && ap.every(x => x.indexOf(want || "/en/aptitude-test.html") === 0) && ap.some(x => /\?back=/.test(x)), ap.join(" , "));
       const rest = x => x.filter(y => !/wa\.me|aptitude-test\.html/.test(y));

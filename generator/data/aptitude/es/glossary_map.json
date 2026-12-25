@@ -1,0 +1,13 @@
+{
+  "_note": "तय शब्दावली (स्पेनिश, 24-Dec-2026): हिंदी शब्द आए तो स्पेनिश पाठ में ज़रूरी शब्दों में से कोई एक हो। AI-मसौदा, स्पेनिश भाषा-समिति की जाँच बाक़ी।",
+  "rules": [
+    { "hi": "पानी", "need": ["agua", "lluvia", "riego", "regar", "hídric"] },
+    { "hi": "मंडी", "need": ["mercado", "mayorista"] },
+    { "hi": "धंधा", "need": ["negocio", "oficio", "trabajo"] },
+    { "hi": "धंधे", "need": ["negocio", "oficio", "trabajo"] },
+    { "hi": "हुनर", "need": ["oficio", "habilidad"] },
+    { "hi": "हाट", "need": ["mercado", "feria"] },
+    { "hi": "टोली", "need": ["grupo", "equipo"] }
+  ],
+  "exceptions": {}
+}

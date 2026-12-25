@@ -1,4 +1,5 @@
-/* generator/build_rules_consent_en.js v1.6 (परत-4; 24-Dec-2026, चीनी पैनल)
+/* generator/build_rules_consent_en.js v1.7 (परत-4; 24-Dec-2026, चीनी और स्पेनिश पैनल)
+   v1.7 (24-Dec-2026, स्पेनिश): रोमन लिपि वाली दूसरी भाषाएँ भी (English शब्द की पहचान शब्द-तालिका से, lib_lang_terms.js का latn)।
    v1.6: चीनी (Hans) में अंत का चिह्न पूरी चौड़ाई का (：？！) भी मान्य। बाक़ी भाषाओं के पत्र अक्षर-अक्षर पहले जैसे।
    --- v1.5 (09-Dec-2026, मराठी पैनल) ---
    v1.5: देवनागरी लिपि वाली भाषा (मराठी; lib_panel_langs.info().script === "Deva") भी। ऐसी भाषा में "देवनागरी बची?" की जाँच का अर्थ
@@ -52,7 +53,7 @@ const EN = LANG === "en";
 /* दूसरी भाषा: क्रम की सूची और लिपि (fail-closed) + रजिस्टर से font */
 const PL = EN ? null : require("./lib_panel_langs.js"), APT = EN ? null : require("./lib_apt_langs.js");
 const LI = EN ? null : PL.info(LANG);
-if (!EN && (!LI || LI.script === "Latn")) { console.log("⛔ भाषा-कोड " + LANG + ": यह मशीन अभी सिर्फ़ उन भाषाओं के लिए है जो lib_panel_langs.js के ORDER में हैं और जिनकी लिपि रोमन नहीं।"); process.exit(1); }
+if (!EN && !LI) { console.log("⛔ भाषा-कोड " + LANG + ": यह मशीन अभी सिर्फ़ उन भाषाओं के लिए है जो lib_panel_langs.js के ORDER में हैं।"); process.exit(1); }
 const REG = EN ? null : require("./lib_lang_registry.js").load()[LANG];
 if (!EN && (!REG || !REG.font || !/^[A-Za-z0-9+]+$/.test(REG.gfam || ""))) { console.log("⛔ भाषा-कोड " + LANG + ": भाषा-रजिस्टर में font नहीं मिला।"); process.exit(1); }
 const DEV = /[ऀ-ॿ]/;
@@ -239,4 +240,4 @@ for (const r of outs) {
   if (CHECK) console.log("⛔ बासी या ग़ायब: " + LANG + "/" + r.file); else fs.writeFileSync(p, r.out);
 }
 if (CHECK && stale) { console.log("⛔ " + stale + " " + (EN ? "English" : LANG) + " नियम-पत्र बासी हैं। चलाएँ: node generator/build_rules_consent_en.js" + (EN ? "" : " " + LANG)); process.exit(1); }
-console.log("🏁 build_rules_consent_en v1.6: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · " + (DVL ? "हिंदी बची 0" : "देवनागरी 0"));
+console.log("🏁 build_rules_consent_en v1.7: " + outs.length + " " + (EN ? "English" : LANG) + " नियम-पत्र " + (CHECK ? "ताज़ा हैं" : "(" + stale + " लिखे)") + " · तालिका " + Object.keys(TABLE).length + " इकाइयाँ · " + (DVL ? "हिंदी बची 0" : "देवनागरी 0"));

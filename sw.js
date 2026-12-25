@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v1003';  // 2026-12-24 चीनी (zh) पैनल, नियम-पत्र और करियर टेस्ट: panel_zh.js, panel_i18n.js v2.5, apt_zh.js, apt_session_zh.js, apt_udyam_zh.js, apt_srv_zh.js, links.js, apt-ui.js (आवाज़ zh-CN) : cache-first असेट
+const CACHE_VERSION = 'v1004';  // 2026-12-24 स्पेनिश (es) पैनल, नियम-पत्र और करियर टेस्ट: panel_es.js, panel_i18n.js v2.6, apt_es.js, apt_session_es.js, apt_udyam_es.js, apt_srv_es.js, links.js, apt-ui.js (आवाज़ es-ES) : cache-first असेट
+// पिछला 'v1003';  // 2026-12-24 चीनी (zh) पैनल, नियम-पत्र और करियर टेस्ट: panel_zh.js, panel_i18n.js v2.5, apt_zh.js, apt_session_zh.js, apt_udyam_zh.js, apt_srv_zh.js, links.js, apt-ui.js (आवाज़ zh-CN) : cache-first असेट
 // पिछला 'v1002';  // 2026-12-24 करियर टेस्ट में फ़ोटो जैसे 104 चित्र (assets/apt-photo/), न खुलें तो वही रेखा-चित्र: aptitude_art.js v6.0, apt-ui.js v1.1, aptitude-test.js, apt-session.js, aptitude-test.css, aptitude_data.js (4 चित्र-id) : cache-first असेट
 // पिछला 'v1001';  // 2026-12-23 करियर टेस्ट आवाज़ और चित्र के साथ (Founder 18:12, 20:46): प्रश्न पूरे पर्दे पर, पक्की जगह, बड़े अक्षर, प्रश्न अपने-आप बोला जाता है; 14 भाषाएँ। नई फ़ाइल assets/apt-ui.js; apt-session.js v2.35, aptitude-test.js v3.0। (v1000 = करियर रिपोर्ट V3.3; ब्योरा CHANGELOG-sw.md में।)
 // पिछला 'v998';  // 2026-12-21 नाम बदला (Founder 21-Dec 03:43): हर जगह «उद्यम यात्रा»। /udyam/ पन्ना, 56 उद्यम-पेज, रिफंड पन्ना (हिंदी, English), सिलाई का एक पाठ, तीनों प्रशिक्षु-पैनल, 13 भाषा-पैक; dashboard.js v6.75.0 (सिर्फ़ टिप्पणी और संस्करण)। नियम, शुल्क और तर्क अछूते।

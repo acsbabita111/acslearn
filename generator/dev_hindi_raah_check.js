@@ -46,6 +46,8 @@ const S = 'https://acslearn.com';
   ['?lang=ar', '', '', 'en', 'en', '?lang=ar → English'],
   ['?lang=ja', 'hi', '', 'en', 'en', '?lang=ja (पहले हिंदी चुनी) → English'],
   ['?lang=zh', 'hi', '', 'zh', 'zh', '?lang=zh (पहले हिंदी चुनी) → चीनी'],
+  ['?lang=es', 'hi', '', 'es', 'es', '?lang=es (पहले हिंदी चुनी) → स्पेनिश'],
+  ['', '', S + '/es/career.html', 'es', 'es', 'पिछला पन्ना /es/career.html → स्पेनिश'],
   ['?lang=gu', '', '', 'gu', 'gu', '?lang=gu → गुजराती'],
   ['?lang=hi', 'en', '', 'hi', 'hi', '?lang=hi → हिंदी'],
   ['', 'ar', '', 'en', 'en', 'चुनी भाषा ar → English'],

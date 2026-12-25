@@ -1,0 +1,56 @@
+# generator/data/aptitude/es/preview.txt: v1.0 (24-Dec-2026) · स्पेनिश · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: generator/data/aptitude/en/apt_en_questions.js
+# संबोधन "usted" (पैनल जैसा) · AI-मसौदा: स्पेनिश भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Abrir un juguete o un reloj para ver qué hay dentro: ¿qué le parece?
+q002|Cuidar a una persona enferma o a un animal enfermo: ¿qué le parece?
+q003|Encontrar una aplicación nueva en el teléfono y aprenderla del todo: ¿qué le parece?
+q004|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Cocinar|Bordar en tela|Hacer un juguete de madera|Hacer figuras de barro
+q005|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Levantar un muro de ladrillo|Arreglar una bombilla o un ventilador|Coser a máquina|Encontrar el fallo de un vehículo por el sonido
+q006|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Vender y llevar las cuentas en una tienda|Ahorrar dinero en la alcancía|Organizar una boda o una reunión|Buscar un camino nuevo y recordarlo
+q007|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Sembrar semillas y plantas|Criar peces en un estanque|Ordeñar y cuidar el ganado|Conocer los árboles y pájaros del bosque
+q008|En una feria, ¿adónde iría primero: a ver la máquina de la noria o a oír las canciones del escenario?|A ver la máquina de la noria|A oír las canciones del escenario
+q009|¿Qué es más divertido: contar dinero y hacer cuentas, o manejar una máquina?|Contar dinero y hacer cuentas|Manejar una máquina
+q010|Está lloviendo y el techo de la escuela empieza a gotear. ¿Qué haría?|Subiría a ver por dónde gotea|Llevaría las cosas de todos a un lugar seguro|Correría a avisar al maestro|Pensaría: ¿cómo se hace un techo fuerte?
+q011|Enseñar a niños pequeños o mostrarles algo nuevo: ¿qué le parece?
+q012|Hacer algo nuevo y útil con cosas viejas: ¿qué le parece?
+q013|En un juego, formar un equipo y guiar a todos a ganar: ¿qué le parece?
+q014|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Una chica que enseña a niños|Un chico que venda una herida|Una obra en el escenario|Una chica que da noticias con micrófono
+q015|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Usar aplicaciones del teléfono|Conectar un tablero eléctrico|Ajustar las piezas de una máquina|Llevar las cuentas en un cuaderno
+q016|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Una chica que siembra semillas|Un chico que pone ladrillos|Una chica que borda|Un chico que lee las noticias
+q017|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Conducir un autobús o un tractor|Pesar y regatear en el mercado|Tener una granja de pollos|Hacer abono con basura
+q018|En una boda, ¿qué trabajo haría: encargarse de la decoración o cuidar la comida?|Encargarse de la decoración|Cuidar la comida
+q019|¿Qué es mejor: ir a lugares nuevos en autobús y tren, o poner un puesto y vender en una feria?|Ir a lugares nuevos|Poner un puesto y vender
+q020|Puede trabajar un día en la feria del pueblo. ¿Qué trabajo elegiría?|Cuidar la máquina de la noria|Llevar las cuentas del dinero de las entradas|Presentar el programa del escenario|Atender los objetos perdidos y el orden de la gente
+q021|¿Qué es más divertido: resolver solo un acertijo difícil, o reunir a todos para hacer un trabajo?|Resolverlo solo|Reunir a todos para trabajar
+q022|Si aprende a hacer algo, ¿se sentaría solo a hacer más, o también enseñaría a otros?|Me sentaría solo a hacer más|También enseñaría a otros
+q023|¿Qué le gusta más: los animales de la casa, o los ríos, los árboles y el tiempo?|Los animales de la casa|Los ríos, los árboles y el tiempo
+q024|Recibe ₹100. ¿Qué haría?|Los guardaría en la alcancía|Compraría mercancía y la vendería|Compraría una herramienta y haría algo|Compraría semillas o pollitos
+q025|Hacer en casa cosas como jabón, color o perfume: ¿qué le parece?
+q026|Hacer un juguete que se mueve solo: ¿qué le parece?
+q027|Ver cosas y mapas de muchos países y aprender sobre ellos: ¿qué le parece?
+q028|Estar al frente en la preparación de una oración o una fiesta: ¿qué le parece?
+q029|Escuchar la pelea de dos amigos y decidir quién tiene razón: ¿qué le parece?
+q030|Escribir un cuento o un poema: ¿qué le parece?
+q031|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Tomar la temperatura|Reconocer hierbas por su nombre|Tener una farmacia|Enseñar ejercicio
+q032|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Arar el campo con un tractor|Regar con una manguera|Cultivar y vender flores|Cuidar cajas de abejas
+q033|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Arreglar cerraduras y llaves|Arreglar bicicletas|Coser sandalias y zapatos|Soldar
+q034|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Tomar fotos|Grabar y montar videos|Escribir en un ordenador|Entender las reglas de un juego
+q035|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Arreglar una bomba de mano o un grifo|Instalar paneles solares|Medir un tanque o un pozo|Conectar tiras de luces
+q036|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Hacer encurtidos y tortas finas|Hacer dulces|Hacer varitas de incienso|Llenar y pesar paquetes
+q037|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Coleccionar monedas y sellos de otros países|Cocinar platos de otro país|Aprender un idioma nuevo|Buscar países en el mapa
+q038|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Ayudar a personas mayores|Indicar el camino a la gente|Servir en una comida gratis para todos|Poner en fila a niños pequeños
+q039|¿Qué es más divertido: hacer un robot de juguete, o pintarlo y decorarlo?|Hacer un robot de juguete|Pintarlo y decorarlo
+q040|¿Qué es más divertido: hacer jabón o vender jabón?|Hacer jabón|Vender jabón
+q041|¿Qué haría primero: servir en una fiesta del templo o preparar el campo de deportes?|Servir en la fiesta del templo|Preparar el campo de deportes
+q042|¿Qué es mejor: pensar una máquina nueva e ingeniosa, o mantener en marcha una máquina vieja?|Pensar una máquina nueva e ingeniosa|Mantener en marcha una máquina vieja
+q043|¿Qué es más divertido: revisar un libro de cuentas, o contar mercancía y guardarla en el almacén?|Revisar un libro de cuentas|Contar mercancía y guardarla en el almacén
+q044|¿Qué forma de explicar es mejor: hacer fotos y videos, o enseñar cara a cara?|Hacer fotos y videos|Enseñar cara a cara
+q045|¿Qué es mejor: plantar y contar árboles, o separar la basura?|Plantar y contar árboles|Separar la basura
+q046|La lluvia fuerte llenó de agua el camino del pueblo. ¿Qué haría?|Buscaría un camino por terreno alto|Llevaría las cosas a un lugar alto|Pensaría cómo sacar el agua|Sacaría primero a los niños y a los ancianos
+q047|Su grupo va a poner un puesto en la feria de la escuela. ¿Qué parte tomaría?|Hacer los productos|Poner precios y vender|La decoración y el letrero|Guardar el dinero y llevar las cuentas
+q048|El teléfono se paró mientras lo usaba. ¿Qué haría primero?|Lo revisaría yo mismo|Preguntaría al de la tienda|Buscaría la forma en un libro o un video|Recordaría cómo se arregló la última vez
+k_panchar|Raju y el pinchazo|Raju vio por primera vez a su tío arreglar un pinchazo. Salió aire de la rueda y subieron burbujas en el agua: ¡apareció el agujero! Raju se rio: “Así que cada cosa rota dice ella misma dónde está su mal; solo hay que saber mirar”. Desde ese día, Raju mira con atención cada cosa rota.
+k_bagiya|El huerto de Meena|Meena plantó cuatro tomateras en un rincón del patio. Las regaba cada día y las contaba cada día. A los dos meses hubo tantos tomates que comió toda la casa y aún sobraron. Mamá vendió el resto en el mercado: ¡fueron los primeros ingresos de Meena! Meena dijo: “Lo que crece un poquito cada día, un día llena la cesta”.
+k_sabun|El jabón de Geeta|Geeta hizo jabón de neem con su abuela. Aceite, neem y un poco de espera: ¡al tercer día el jabón estaba listo! La tía lo olió y pidió dos jabones. Geeta dijo: “Hacer lo que se usa todos los días también es un oficio”.
+k_naav|El barco de Aamir|El coche de juguete de Aamir estaba roto y guardado. Sacó su pequeño motor y lo puso en un barco hecho con una caja: ¡el barco empezó a andar solo en el agua! Todos los niños se quedaron mirando. Aamir dijo: “Quien entiende el idioma de las piezas también hace hablar a las cosas nuevas”.
