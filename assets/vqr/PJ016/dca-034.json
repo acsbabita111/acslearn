@@ -2,8 +2,8 @@
  "course_id": "PJ016",
  "lesson_id": "dca-034",
  "language": "hi",
- "checked_on": "2026-12-06",
- "expires_on": "2027-01-05",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -58,13 +58,6 @@
    "title": "CPU के सारे कनेक्शंस की जानकारी। CPU Ports and Connections in Hindi.",
    "channel": "Complete Technology",
    "duration_sec": 523,
-   "made_for_kids": false
-  },
-  {
-   "id": "twfxhpli338",
-   "title": "“Computer Ports Explained in Hindi | 16 Types of Ports | HDMI, USB-C, VGA, Ethernet क्या है?”",
-   "channel": "technical Suneel MP 1.5m views . 1 hours ago ",
-   "duration_sec": 378,
    "made_for_kids": false
   },
   {

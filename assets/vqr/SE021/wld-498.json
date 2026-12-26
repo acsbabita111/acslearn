@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-498",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "l5DpyzqQSgY",
+   "title": "घर पर प्लास्टिक के आइटम्स को कैसे रिपेयर करें | Plastic Repair Machine How To Use",
+   "channel": "Dakshu Techno Tips",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "PBBcc6rX8_s",
+   "title": "Presentation for Development of Welding Machine Preventive Maintenance Reminder System",
+   "channel": "Ulfan Abdullah",
+   "duration_sec": 503,
+   "made_for_kids": false
+  },
+  {
+   "id": "3AGC2Erxh2I",
+   "title": "228. Welding Machine Repair & Preventive Maintenance",
+   "channel": "MRTDJLP My daily work and my pets",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "GWFWs3Qcga0",
+   "title": "278. Welding machine repair/preventive maintenance",
+   "channel": "MRTDJLP My daily work and my pets",
+   "duration_sec": 476,
+   "made_for_kids": false
+  }
+ ]
+}

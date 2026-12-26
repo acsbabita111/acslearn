@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-427",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J2CZVqApAg0",
+   "title": "WPS और PQR क्या होते हैं? | WPS vs PQR Difference | Welding Inspection Interview Questions| #andt",
+   "channel": "ANDT Testing & Training",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "6CyP2MPtL0k",
+   "title": "Pressure Equipment Welding: WPS, PQR & WPQ Explained (Latest Code Trends)",
+   "channel": "Pressure Equipment Academy",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "kV0s4m5GlVE",
+   "title": "PQR vs WPS in Welding: ASME Section IX Guide (Procedure Qualification Record Explained)",
+   "channel": "NDT Mechanical Tech",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "Adcna2IjXWM",
+   "title": "What is WPS, PQR & WQT Explained in Hindi | CGD Pipeline Welding Documentation",
+   "channel": "Mechenergybynishant",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "qWjlpDYZJ2Y",
+   "title": "wps welding procedure specification. wps kya hota hai.wps pqr welding procedure",
+   "channel": "REFINERY SHUTDOWN WORKS ",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "V07KazDgJTM",
+   "title": "PQR Request to Lab. How welding engineer conveys tests required as per specification.",
+   "channel": "QHSE Concepts, Welding & NDT.",
+   "duration_sec": 406,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-429",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "yDzT1zHg5hk",
+   "title": "ASME Section IX Explained | WPS, PQR & Welder Qualification for Piping/Skids | 3D DECODE",
+   "channel": "3D DECODE",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "7MxsP7UJsYQ",
+   "title": "Welder Qualification Range l Position, Pipe Dia. & Thickness l As per ASME SEC IX in Tamil",
+   "channel": "QA QC Welding & NDT",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "RyF-bC2m5Og",
+   "title": "ASME SECTION IX - WELDER QUALIFICATION RANGES- EXPLAINED WITH EXAMPLE",
+   "channel": "Weld Maniac",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "cDJZ2u0kRjs",
+   "title": "Thickness limit for welding | qw 451 asme | asme | wps thickness qualification | welder qualificatio",
+   "channel": "Weld Tech",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "l5wV4N6iVHY",
+   "title": "Range  qualification  :WPS vs WQT",
+   "channel": "Ram's Welding class",
+   "duration_sec": 591,
+   "made_for_kids": false
+  }
+ ]
+}

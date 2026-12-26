@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-423",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1DcWlg5cXwE",
+   "title": "Destructive Testing Video Topic 6 Fillet Weld break Test",
+   "channel": "j (fspsyco)",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "jdUNDeVwJ4E",
+   "title": "FILLET WELD BREAK TEST | DESTRUCTIVE TEST (DT) | EDUCATION",
+   "channel": "Ts. Muhamad Syakir",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "_VDZYgo79KY",
+   "title": "Destructive Testing Video Topic 5 Nick Break Test",
+   "channel": "j (fspsyco)",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "hAJCNplxjqI",
+   "title": "6061 aluminum fillet weld break test! Miller-Matic 220 AC/DC MIG",
+   "channel": "Justin Faudree",
+   "duration_sec": 251,
+   "made_for_kids": true
+  },
+  {
+   "id": "0FC2rKWVSpw",
+   "title": "Fillet Micro examination and Bend test Result | Just for your knowledge | Tee Joint |",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "_tHVFe4uNe0",
+   "title": "Checking a fillet weld fracture for a welder qualification test",
+   "channel": "J F",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "o4W4t2DyxL8",
+   "title": "FILLET FRACTURE, testing and Evaluation. Difference between Fracture and Macro test",
+   "channel": "Junior JJL Physica Mechanica Lumbu",
+   "duration_sec": 461,
+   "made_for_kids": false
+  }
+ ]
+}

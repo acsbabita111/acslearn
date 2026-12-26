@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-468",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DuAvHfE3pqM",
+   "title": "Your Trusted Insurance Guide Problem Fix 2026 | Phone Me Koi Bhi App Open Nahi Ho Raha Hai",
+   "channel": "SP Techz",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "diGRdkKwGg4",
+   "title": "▶️4 new Ideas to grow your Insurance business  ✅| BITV",
+   "channel": "BITV ",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "sGKsw-5uzy0",
+   "title": "HEALTH INSURANCE कैसे और कब लें? Insurance लेते समय इन बातों का रखें ध्यान",
+   "channel": "Dr. Abhishek Shukla- Aastha Old Age Hospital",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "pOEmcHceF6A",
+   "title": "LIC की Business Kahani | India की सबसे बड़ी Insurance Company कैसे बनी? हिंदी में",
+   "channel": "VariantInvestor Hindi",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "P7REK3XhUKw",
+   "title": "fix your trusted insurance guide problem | phone me koi bhi app open nahi ho raha",
+   "channel": "Yah Kaise",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "T1IXhM8xNfI",
+   "title": "Video #73 || Meaning of Social Security in Insurance, Role of insurance in Social Security ||",
+   "channel": "Commerce Point - Sunil Adhikari",
+   "duration_sec": 463,
+   "made_for_kids": false
+  }
+ ]
+}

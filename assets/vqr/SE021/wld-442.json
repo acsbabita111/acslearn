@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-442",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3_qNz2HoDqg",
+   "title": "Safety Animation for Oil and Gas Industry| Welding Safety Animation| EFFE Animation| Hot Work Safety",
+   "channel": "EFFE Animation",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "8zpucYIRI5U",
+   "title": "What is Hot Work Permit? (Red Permit) - Welding/Grinding Safety - Hot Work Kya Hai?",
+   "channel": "Rohail Akhtar",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "llDUhue9pZc",
+   "title": "Hot Work Permit Safety Talk: Guide To Safe Operations & Fire Prevention",
+   "channel": "Safelyio",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "S2eHXSUmqcM",
+   "title": "Hot Work Permits",
+   "channel": "RedVectorOnline",
+   "duration_sec": 540,
+   "made_for_kids": false
+  }
+ ]
+}

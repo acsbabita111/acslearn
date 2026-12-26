@@ -2,8 +2,8 @@
  "course_id": "PJ016",
  "lesson_id": "dca-066",
  "language": "hi",
- "checked_on": "2026-12-06",
- "expires_on": "2027-01-05",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -14,7 +14,7 @@
   {
    "id": "OVl2sebPWm0",
    "title": "software ko uninstall kaise karen windows 10 | how to uninstall programs in windows 10 ||",
-   "channel": "ASHISH TECHNICAL WORLD",
+   "channel": "Online Wala",
    "duration_sec": 130,
    "made_for_kids": false
   },

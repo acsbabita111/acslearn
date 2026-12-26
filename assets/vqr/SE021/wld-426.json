@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-426",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "giKuhV9MODY",
+   "title": "Essential vs. Nonessential vs. Supplementary Essential Variables -Episode 5",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "wXfrcr15vAA",
+   "title": "WPS Requalification Rules | Welding Essential Variables Explained",
+   "channel": "Ravi Refinery Academy ",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "aZ2Ou6tL864",
+   "title": "WPS essential, Non Essential & Supplementary Variables #trending #ASME #viral #welding #Fab-Bridge",
+   "channel": "Fab Bridge",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "A440efqsgK0",
+   "title": "Essential & Non essential variables in welding | #wpsqualification | #essentialvariables | #welding",
+   "channel": "Weld Tech",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "FgwN_1CtAXs",
+   "title": "VARIABLES OF  WPS (ASME SEC IX).",
+   "channel": "Manoj Kumar",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "mV_rPgG7thE",
+   "title": "Welding Variables II Essential Variables II Supplementary Variables II Non Essential Variables",
+   "channel": "Welding  Engineers Adda Official",
+   "duration_sec": 592,
+   "made_for_kids": false
+  },
+  {
+   "id": "rVnbXCObIZs",
+   "title": "(Tamil) Welding variables I Types of welding variables",
+   "channel": "QA QC Welding & NDT",
+   "duration_sec": 424,
+   "made_for_kids": false
+  }
+ ]
+}

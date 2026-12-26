@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-412",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xEK-c1pkTUI",
+   "title": "Dye Penetrant Inspection",
+   "channel": "MaterialsScience2000",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "8I1onrUqjDA",
+   "title": "KD-CHECK: Dye Penetrant Testing on Welds",
+   "channel": "NDTChannel",
+   "duration_sec": 234,
+   "made_for_kids": false
+  },
+  {
+   "id": "4mQR7xifwkA",
+   "title": "Dye Penetrant Test - DPT | liquid Penetrate Inspection -LPI | DP Kit | DPT Practical Video",
+   "channel": "Explore With HASNAIN ",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "UAeYTbMzGbM",
+   "title": "Dye penetrant test किस तरह से किया जाता है!dpt test kaise kare! #DPT#LPI#LPT#PT, test kaise hota hai",
+   "channel": "singh weld pro",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "bHTRmTQDZzg",
+   "title": "Liquid Penetrant Testing",
+   "channel": "Alta Vista Solutions",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "9A_JB9AYK3Q",
+   "title": "Dye Penetrant Test (DPT) in Gas Pipeline | Step by Step Process | NDT Welding Inspection",
+   "channel": "Mechenergybynishant",
+   "duration_sec": 334,
+   "made_for_kids": false
+  }
+ ]
+}

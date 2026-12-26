@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-476",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Tak8xHXu-vE",
+   "title": "Robotics: Online Programming - Teach Pendant & Lead-through",
+   "channel": "Knowledge World",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "HBVrs-1yCLs",
+   "title": "ABB Robot || How to create a program",
+   "channel": "Mechatronics",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "it0WC4qKF7Y",
+   "title": "1-How to add a new program in the Panasonic welding robot teach pendant?",
+   "channel": "KELITEWELD",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "kjZVi8x-m0E",
+   "title": "6-Axis FANUC Industrial Robot PROGRAMMING| FREE CLASS FOR INDUSTRIAL ROBOTICS | RVM CAD",
+   "channel": "RVM CAD",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "FsiX6qdknQs",
+   "title": "OTC Daihen FD Robot programming demonstration",
+   "channel": "jason robinson",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "jO5mAhvYGPc",
+   "title": "How to Create New Program in Fanuc Robot || Fanuc Robot Teaching Programming In Hindi|| Fanuc Robot",
+   "channel": "Robotic Guyss",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "IAiHj1MNFAU",
+   "title": "How to create a new program#Program#Robot#Panasonic#",
+   "channel": "Tathagat Manglam",
+   "duration_sec": 507,
+   "made_for_kids": false
+  }
+ ]
+}

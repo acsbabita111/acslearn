@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-464",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "syTkriY-Iwo",
+   "title": "CNC Tool Life कैसे Optimise करे? CNC Programming Tool Life Optimisation | RVM CAD Faridabad & Pune",
+   "channel": "RVM CAD",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "e0e-_7VME_U",
+   "title": "Kistler Group help increase tool life and process stability",
+   "channel": "MTDCNC",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "1sVIkOyPyr8",
+   "title": "Cast Iron Machining Tips | Tool Life Kaise Badhaye? | CNC Machining Tips in Hindi",
+   "channel": "Deepak Patidar technical ",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "LZxJ58G40Fo",
+   "title": "Tool Life Management | Monitor Tool Usage & Tool Wear Easily",
+   "channel": "Jayaprakash ",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "XaXm3t0qsbY",
+   "title": "(3) HOW TO CONTROL TOOL LIFE WITH THE HELP OF MACRO IN CNC! FANUC CONTROL!",
+   "channel": "CNC HUB INDIA",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "0xAka8QJ-Yc",
+   "title": "Tool Life Management | CNC | Turning | Milling | Fanuc | Insert Change Alarm Generates Automatically",
+   "channel": "Agravat Vishal",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "t54TsZAJpXA",
+   "title": "#TOOL LIFE CNC में किसी भी TOOL की लाइफ कैसे निकालते हैं, देखते हैं? CUTTING SPEED,FEED,RPM,DOC",
+   "channel": "GNEA EXPERT CNC",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

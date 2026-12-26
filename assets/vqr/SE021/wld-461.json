@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-461",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "afFry51nhPo",
+   "title": "▶️  Angle Grinder Jaam Ho gaya kaise theak karein ",
+   "channel": "Electro Mitra",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "TZXhWf-kUO8",
+   "title": "Angle Grinder full repairing Step By By Step| एंगल ग्राइंडर फुल रिपेयरिंग| #powertool",
+   "channel": "Technical samay",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "fs2dzVOzLrM",
+   "title": "Grinder Machine कैसे Repair करे | How to Repair Angle Grinder Machine",
+   "channel": "Mukesh Sokil",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "qzSjhZHmcvw",
+   "title": "एंगल ग्राइंडर गर्म क्यों होता है | Ghar par angle grinder ko repair kese kare | Angle Grinder Repair",
+   "channel": "Marble Flooring Desgine Imran Marble Polish",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "PViGvAaaN48",
+   "title": "Ag4 ग्रेंडर मशीन रिपेयरिंग / Ag4 Grinder Machine Repair and maintenance / technical master Abhay",
+   "channel": "Technical Master",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "RXiKg6_UcDI",
+   "title": "Grinder Machine चालू नहीं हो रहा है कैसे ठीक करें | Angal grinder reapir at home | grinder repair",
+   "channel": "Electrical Amit",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "qCCqw3FJp7A",
+   "title": "G15AS2 ग्राइंडर फील्ड कोइल सीक्रेट | How to restore G15SA2 angle grinder by #Electricsolution ||",
+   "channel": "electric solution",
+   "duration_sec": 476,
+   "made_for_kids": false
+  }
+ ]
+}

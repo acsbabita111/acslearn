@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-411",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gMM5-XO1lrY",
+   "title": "[Hindi] Liquid Penetrant Testing | Dye Penetrant Test",
+   "channel": "POWERPLANT KNOWLEDGE",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mpfj6AH4Vl8",
+   "title": "Liquid Penetrant Testing (Non Destructive Testing) हिन्दी",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 331,
+   "made_for_kids": false
+  },
+  {
+   "id": "UAeYTbMzGbM",
+   "title": "Dye penetrant test किस तरह से किया जाता है!dpt test kaise kare! #DPT#LPI#LPT#PT, test kaise hota hai",
+   "channel": "singh weld pro",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "xpyjS-m90hA",
+   "title": "Penetrant Testing Question and Answer PPT in Hindi video.",
+   "channel": "NDT Mechanical Tech",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "3zuWhyLMft4",
+   "title": "DPT | DPT NDT | DPT KESE KARTE HE | DPT KYA HOTA HE | WELDTECH | DPT PRINCIPAL | DPT TESTING",
+   "channel": "Weld Tech",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "zDsLxMo4Aug",
+   "title": "Radiographic Testing In Hindi | RT Testing In NDT  Non Destructive Testing| radiographic testing ndt",
+   "channel": "Know The Everything",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "9A_JB9AYK3Q",
+   "title": "Dye Penetrant Test (DPT) in Gas Pipeline | Step by Step Process | NDT Welding Inspection",
+   "channel": "Mechenergybynishant",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "3oc60TpJ5t8",
+   "title": "What is LPT(liquid Penetrant testing) in (हिन्दी ) | NDT Level II  Training Course",
+   "channel": "World Wide NDT Institute",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z_tn-D9RZj4",
+   "title": "DPT test किस तरह से किया जाता है!Dye penetrant test kaise kare!DPT,  LpI, LpT, pt test kya hota hai,",
+   "channel": "Ibr bigg Boss",
+   "duration_sec": 550,
+   "made_for_kids": false
+  }
+ ]
+}

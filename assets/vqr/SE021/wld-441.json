@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-441",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "M_6ub-i-Kh8",
+   "title": "How to Write NCR | Non Conformity Report Kaise Likhe | NCR With Example",
+   "channel": "Safety Jankari",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "dRisizMFagQ",
+   "title": "Web QMS Software: Overview of Nonconformance Report (NCR) App",
+   "channel": "ISO & API Mastery with Miriam",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "yOuuwmY8umE",
+   "title": "NON CONFORMANCE kya hai ? NCR #Quality Inspection",
+   "channel": "Industrial Engineering",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "xV6wYGR8HvM",
+   "title": "NCR | NON CONFORMANCE REPORT | #NCR #NONCONFORMITY | #WELDTECH | MANUFACTURING NCR",
+   "channel": "Weld Tech",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "ovw6LGFeyWs",
+   "title": "What Is NCR in Construction | Non Conformance Report | How to Fill and Close NCR Complete Process |",
+   "channel": "Skills Civil Engineer",
+   "duration_sec": 433,
+   "made_for_kids": false
+  }
+ ]
+}

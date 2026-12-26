@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-432",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "utVFPaJnt0E",
+   "title": "ASME Section IX Welder Qualification | Interview Se Pehle Zaroor Dekho",
+   "channel": "Mechanical Wale",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "ADgNpXn-QYQ",
+   "title": "What Is ASME Section IX? (The Code Behind Every Qualified Welder)",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "RyF-bC2m5Og",
+   "title": "ASME SECTION IX - WELDER QUALIFICATION RANGES- EXPLAINED WITH EXAMPLE",
+   "channel": "Weld Maniac",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "4zsenPi0mFc",
+   "title": "ASME SEC IX, AWS D1.1 WELDING POSITIONS",
+   "channel": "Boiler NDT",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "DwikT4IgHzA",
+   "title": "ASME IX Certification Practice Quiz - Pocket Welder Helper",
+   "channel": "Pocket Welder Helper",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "7MxsP7UJsYQ",
+   "title": "Welder Qualification Range l Position, Pipe Dia. & Thickness l As per ASME SEC IX in Tamil",
+   "channel": "QA QC Welding & NDT",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "QhNu5Vw_rwg",
+   "title": "ASME Section IX explained: WPS, PQR, WPQ, welding variables & qualification process. Weld smart!",
+   "channel": "Welding Fabrication World",
+   "duration_sec": 375,
+   "made_for_kids": false
+  }
+ ]
+}

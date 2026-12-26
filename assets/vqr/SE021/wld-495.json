@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-495",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k2CRJ6sgiE8",
+   "title": "TU Delft - RAMLAB AISI316L WAAM",
+   "channel": "Jose Luis Galán",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "tkIcaHpVb0w",
+   "title": "INSANE Robotic Metal 3D Printer in Action with WAAM Technology",
+   "channel": "ENCYCAM_INDIA ",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "KPInZLHGs-0",
+   "title": "Wire Arc Additive Manufacturing (WAAM) IIW Artpiece 2",
+   "channel": "Stephen Pan",
+   "duration_sec": 175,
+   "made_for_kids": false
+  }
+ ]
+}

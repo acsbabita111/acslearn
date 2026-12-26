@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-421",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "SHHGuDKqkbc",
+   "title": "Hobart Brothers Company   Weld Tensile Test Overview",
+   "channel": "Hobart Filler Metals",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "CcE6WTUQW-Y",
+   "title": "Transverse Tensile Test, Dstructive Test, वेल्ड टेस्ट कैसे  करते है? विधि और प्रोसेस।  अमेरिकन विधि।",
+   "channel": "Fab Bridge",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "D8U4G5kcpcM",
+   "title": "Tensile Test",
+   "channel": "MaterialsScience2000",
+   "duration_sec": 539,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-430",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dteQy4IsgN0",
+   "title": "Welder Free Certificate | Welder Exam by TechView Team | Welder certificate in 25 Minute",
+   "channel": "TechView Team",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "QqBGVCkzJho",
+   "title": "How to Create an AWS D1.1 Welder Qualification Certificate (WPQ) Online | EasyDoc Welding",
+   "channel": "easydoc technology",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "3VYyp4gRL3c",
+   "title": "#6GTig welding #experience #certificate कैसे बनवाएं running card कहाँ मिलेगा #सर्टिफिकेट #tigwelding",
+   "channel": "TIG ARC IBR",
+   "duration_sec": 574,
+   "made_for_kids": false
+  }
+ ]
+}

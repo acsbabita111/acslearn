@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-413",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jBZIY7i3ewA",
+   "title": "Magnetic Particle Testing चुम्बकीय कण परीक्षण in Hindi",
+   "channel": "Student Portal YouTube Channel",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "5WXimWH75pU",
+   "title": "Non Destructive Testing | Magnetic Particle Test | In Hindi Full  Detail Explanation.",
+   "channel": "Jignesh Shah",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "4-HsataYutU",
+   "title": "🔥 MPT क्या है? छोटी सी दरार कैसे पकड़ता है ये टेस्ट? | Magnetic Particle Testing | UPTTI#MPT #NDT ",
+   "channel": "UPTTI Institute",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "sfjK1GZ2W9A",
+   "title": "Magnetic Particle Testing (Non Destructive Testing) हिन्दी",
+   "channel": "LEARN AND GROW",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "qdOORC_Islo",
+   "title": "MPT(Magnetic Particle Testing) in (हिन्दी ) || NON- Destructive Testing (NDT) - PART 1",
+   "channel": "World Wide NDT Institute",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "_XQWXyGmtTc",
+   "title": "Magnetic Particle Testing In Hindi | magnetic particle non destructive testing | NDT #engineering",
+   "channel": "Know The Everything",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "nK8zH5YZsmY",
+   "title": "magnetic particle testing procedure in Hindi",
+   "channel": "NDT Mechanical Tech",
+   "duration_sec": 412,
+   "made_for_kids": false
+  },
+  {
+   "id": "MEa0v2OZd9o",
+   "title": "Magnetic particle testing and its basic principles in urdu hindi",
+   "channel": "Technical study",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDIDpx86gt8",
+   "title": "Magnetic Particle Inspection Technique Lecture-13",
+   "channel": "Krishna Education",
+   "duration_sec": 600,
+   "made_for_kids": false
+  },
+  {
+   "id": "fp7J3XdgoI4",
+   "title": "। हिंदी। Magnetic Particle Testing (MPT) - Visible Dry Method Practical Demonstration",
+   "channel": "RAHUL KUMAR",
+   "duration_sec": 365,
+   "made_for_kids": false
+  }
+ ]
+}

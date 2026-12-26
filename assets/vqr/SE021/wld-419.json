@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-419",
+ "language": "hi",
+ "checked_on": "2026-12-26",
+ "expires_on": "2027-01-25",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "naKDJxU02Sg",
+   "title": "HOW TO WRITE A WPS (Welding Procedure Specification)",
+   "channel": "Weld Tech QC",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "Adcna2IjXWM",
+   "title": "What is WPS, PQR & WQT Explained in Hindi | CGD Pipeline Welding Documentation",
+   "channel": "Mechenergybynishant",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "qWjlpDYZJ2Y",
+   "title": "wps welding procedure specification. wps kya hota hai.wps pqr welding procedure",
+   "channel": "REFINERY SHUTDOWN WORKS ",
+   "duration_sec": 555,
+   "made_for_kids": false
+  },
+  {
+   "id": "s7It5JyqseI",
+   "title": "Welding Procedures Specifications - WPS - Software",
+   "channel": "IWE-Consulting",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "tq6PqzNWDso",
+   "title": "WPS | Welding procedure specification | wps kya hota he | wps kese bnate he | importance of wps",
+   "channel": "Weld Tech",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}
