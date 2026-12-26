@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-545",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8Cm9wirIPPs",
+   "title": "WhatsApp Business API में QR Code Scan करके UPI Payment कैसे करें? Complete Guide Hindi",
+   "channel": "Digital Cart",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "JfHMKYFGL6U",
+   "title": "WhatsApp Business में UPI कैसे Add करें? | UPI Payment & QR Code Setup",
+   "channel": "Adv. Deepak Yadav ETW",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "HAXcDfW-w1Y",
+   "title": "Difference Between Whatsapp And Whatsapp Business in hindi । whatsapp vs whatsapp business 2024",
+   "channel": "Easy Tech With Pankaj",
+   "duration_sec": 196,
+   "made_for_kids": false
+  },
+  {
+   "id": "7lCt6stXSNQ",
+   "title": "WhatsApp Business Charge : WhatsApp पर मैसेज करने के बदले में अब देने होंगे पैसे!",
+   "channel": "MoneyControl Hindi",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Aw-Pny987I",
+   "title": "WhatsApp Business API में UPI से पैसे कैसे Add करें? Complete Payment Tutorial in Hindi",
+   "channel": "GD Marketing",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "ARLeDU3Sqq8",
+   "title": "Whatsapp Vs Whatsapp Business | Difference Between Whatsapp and Whatsapp Business",
+   "channel": "Intech India",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "2NsOL1s31_g",
+   "title": "What Is Business Account In Whatsapp !! Whatsapp Me Business Account Ka Matlab Kya Hota Hai",
+   "channel": "Quick India",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "9WHUBXp8V5M",
+   "title": "Whatsapp Business Account Ko Normal Account Mein Kaise Badle?",
+   "channel": "Tech Guru Support",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Lt2CQJyRhs",
+   "title": "Whatsapp Business Nahi Chal Raha Hai | Whatsapp Business App Not Working/Opening Problem",
+   "channel": "Technical Dilshad",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "n2vqnz39W6s",
+   "title": "WhatsApp Business API में UPI से पैसे कैसे Add करें? UPI Payment Method Setup Guide",
+   "channel": "Genius Devel",
+   "duration_sec": 136,
+   "made_for_kids": false
+  }
+ ]
+}

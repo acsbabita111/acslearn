@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-500",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "F4pNV4xM3BA",
+   "title": "Claude ko Study Partner Banao 🔥 Samjhao, Ghalti Pakdo, Viva Do (Voice Mode)",
+   "channel": "Piyara Abuzar",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "YOnvtdqP1yA",
+   "title": "Sanwariya Seth ko Study Partner Kaise Banayein? 📚 | सांवरिया सेठ अर्जी | Part 2 #shorts",
+   "channel": "AshishStoryWala",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "OvWVpsKtP6Y",
+   "title": "Ai से पढ़ाई कैसे Smart बनाएं? | The Smart Student’s Guide to AI for Learning (Hindi) | Ai Podcaster7",
+   "channel": "Ai Podcaster7",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-522",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_HjAwXl1Gl0",
+   "title": "दुकान के लिए बिजली कनेक्शन कैसे ले | Dukan Ke liye Naya Bijli Conection Kaise Le | #BijliConection",
+   "channel": "Video Creator Chandan",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mh_nSXT26D0",
+   "title": "UP 1 KW Commercial Electricity Connection | New Connection Charges 2026 | पूरा खर्च कितना लगेगा? ||",
+   "channel": "NK ONLINE MITRA",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "kWkf80UCwWI",
+   "title": "UPPCL 1 K W किलोवाट कमर्शियल बिजली कनेक्शन का कितना पैसा लगता है  1 kilowatt commercial connection",
+   "channel": "NK ONLINE MITRA",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "2cQqlzPXJEo",
+   "title": "gharelu aur commercial||घरेलू और कमर्शियल में क्या अंतर#uppcl #bijlikabil #बिजली",
+   "channel": "MK UPPCL",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "fNznBfhiW-w",
+   "title": "Bijli Conection kaise le | commercial electric connection fees | commercial connection kaise le |",
+   "channel": "AB SABKUCH",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "YU4LFpBndB0",
+   "title": "बिजली कनेक्शन कितने प्रकार के होते है?|| कौन-सा कनेक्शन किस काम के लिए उपयोग किया जाता है। #bijli",
+   "channel": "STRUGGLE GYAN POINT",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "ElEYXZXmrng",
+   "title": "बिजली कनेक्शन लेने से पहले ये जानकारी आपको होनी चाहिए / domestic/ Commercial / Industrial connection",
+   "channel": "RAHUL ELECTRICAL POINT",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "GdYEQT-1Uq8",
+   "title": "घरेलु बिजली कनेक्शन से कमर्शियल उपयोग करते है तो क्या दिक्कत होगी",
+   "channel": "Bijli Forum",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "keLHXrJBepA",
+   "title": "नया बिजली कनेक्शन कैसे लें 2027 | घरेलू, कमर्शियल और इंडस्ट्रियल कनेक्शन के जरूरी डॉक्यूमेंट",
+   "channel": "Vikas UPPCL",
+   "duration_sec": 230,
+   "made_for_kids": false
+  },
+  {
+   "id": "tR9VcRVWVEU",
+   "title": "Commercial Bijali Conection Apply Online Kaise Karen | Dukan Ke liye Bijali Connection kaise Le 2026",
+   "channel": "Cyber Help",
+   "duration_sec": 522,
+   "made_for_kids": false
+  }
+ ]
+}

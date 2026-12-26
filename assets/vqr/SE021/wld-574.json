@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-574",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mYCS3ogIHOg",
+   "title": "PERSONAL PROTECTIVE EQUIPMENT ( PPES) #02",
+   "channel": "SAFETY TIPS",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "LTM6NrCvWPg",
+   "title": "What is Safety Culture in Hindi| How to improve Safety Culture| Element, Indicator of Safety culture",
+   "channel": "Knowledge & Guidance",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "vjnMQ-pDLTs",
+   "title": "Personal Protective Equipment Hindi TBT|PPE क्या होता है ?|PPE  कितने प्रकार के होते हैं?#nitinpatel",
+   "channel": "Nitin Patel",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "FlSK2chi2v8",
+   "title": "Singapore Construction SOC Guide | Safety Orientation Course (SOC) | PPE, WSH Rules & Site Safety",
+   "channel": "House Making Tour",
+   "duration_sec": 322,
+   "made_for_kids": false
+  }
+ ]
+}

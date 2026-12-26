@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-512",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6kMzYWSuv30",
+   "title": "वेल्डिंग का बिज़नेस कैसे शुरू करें? | How to start metal fabrication workshop welding business ",
+   "channel": "Kishan Patwa",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "2T-74plM8wI",
+   "title": "welding shop कैसे शुरू करें ,how to start metal fabrication business #businessideas #welding",
+   "channel": "Businessman Bano",
+   "duration_sec": 274,
+   "made_for_kids": false
+  },
+  {
+   "id": "dfHUK_mIG9U",
+   "title": "how to start welding business | welding machine | welding ki light lagne par kya kare",
+   "channel": "Sultan Business idea ",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "heAk5UOOqMM",
+   "title": "वेल्डिंग का बिज़नेस कैसे शुरू करें? | how to start metal fabrication workshop |welding business |ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "D6NcYreQLGY",
+   "title": "वेल्डिंग का बिजनेस कैसे करे | welding buisness | welding ka kaam kaise shuru karen",
+   "channel": "Arun Paswan",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Nk3LQ-_EPs",
+   "title": "अपने नई वेल्डिंग की दुकान को जीरो से हीरो पर कैसे ले जाएं। How to grow your welding workshop",
+   "channel": "Gyanchandra fabrication",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "eeIUpMvYfbM",
+   "title": "Welding Meterial Ka Bussiness Kaise Karen | Welding equipment की दुकान कैसे खोलें | A to Z जानकारी",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 592,
+   "made_for_kids": false
+  },
+  {
+   "id": "ShQyFlAF_DU",
+   "title": "लोहे के ग्रील का दुकान कैसे करें, How to start welding business,​#prabhatkumaryadav #earning duniya",
+   "channel": "Earning Duniya",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "yBpFiy8r_FE",
+   "title": "Welding Business Ideas Hindi | welding machine se paise kaise kamaye | gate design welding",
+   "channel": "Technical Braj",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "S4OuXPQkimE",
+   "title": "How to start welding shop | Welding business idea | वेल्डिंग का धंधा कैसे शुरू करें",
+   "channel": "Review Vlogger",
+   "duration_sec": 511,
+   "made_for_kids": false
+  }
+ ]
+}

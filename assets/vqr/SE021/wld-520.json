@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-520",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JQR-4_USqO0",
+   "title": "How to Make Rent Agreement for Room/House/Shop Online | Online Rent Agreement kaise Bnaye?",
+   "channel": "Anup Giri",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "OgKc3Wz7ssA",
+   "title": "How to Make Rent Agreement for Room/House/Shop | Online Rent Agreement kaise Bnaye?",
+   "channel": "Anup Giri",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "k657BlabJoc",
+   "title": "किरायानामा नोटेरी बनवाये या रजिस्टर्ड II Get The Rent Deed Notarized Or Registered",
+   "channel": "Soppal Singh Rathore : Real Estate Consultant",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "0PXwScgddn0",
+   "title": "How to make rent agreement in hindi for room/shop/GST | notary rent agreement kaise banaye format",
+   "channel": "Desi Tech Unlock",
+   "duration_sec": 469,
+   "made_for_kids": false
+  },
+  {
+   "id": "FvGrX-UxIwc",
+   "title": "Registered Vs. Notarized Rent Agreement | Difference Between Notrized and Registered Paper",
+   "channel": "The Legal Help in Hindi",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "tEmkEpF2AjI",
+   "title": "Rent Agreement Kaise Banaye | How to Make Rent Agreement | Online Rent Agreement for Room House Shop",
+   "channel": "MyOnlineCA",
+   "duration_sec": 456,
+   "made_for_kids": false
+  },
+  {
+   "id": "cwaBACx9qC8",
+   "title": "Notary और Registration🔥कौन ज़्यादा वैध है? | नोटरी और रजिस्ट्री में अंतर | Legal Knowledge in Hindi",
+   "channel": "LAW with SACHIN ",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}

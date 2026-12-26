@@ -1,0 +1,36 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-584",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2V_Z5Egztt8",
+   "title": "NRI Money Transfer To India 2026: Legal, Tax-Free & Safe Ways To Send Money Rules Explained",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "4y5yr1dDSC8",
+   "title": "How to send money to other country 💸 | India से Foreign में Money Transfer 2025 | 100% Live Proof",
+   "channel": "technical rahul titan",
+   "duration_sec": 493,
+   "made_for_kids": false
+  },
+  {
+   "id": "LToISHTAc5U",
+   "title": "NRI Money Transfer Rules | Income Tax Notice on Money Sent from Abroad | Why your parents can get...",
+   "channel": "PADTAL GLOBAL",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

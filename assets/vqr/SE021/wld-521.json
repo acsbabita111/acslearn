@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-521",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XEYnOa_l0u0",
+   "title": "How to draft rent agreement",
+   "channel": "Harsimran singh Sachdeva",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "XCgQ6p1LI2A",
+   "title": "Rent Agreement ke 7 Imp clauses in Hindi#Shorts#Rent Agreement",
+   "channel": "FinLaw World ",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "4mgZTx1O7Ls",
+   "title": "Rent Agreement पर आया New Rule! ⚠️ Landlords हो जाओ सावधान | Property Mishra Show",
+   "channel": "Pradeep Mishra - Real Estate",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "9WdshDIbv3U",
+   "title": "Top 5 Most Important Clauses in Rent Agreement | किरायेदार और मकान मालिक दोनों के लिए ज़रूरी ✅",
+   "channel": "Lawbestow",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "iW4zjCbEQgs",
+   "title": "New Rent Agreement 2025 | Big Changes in India’s Tenancy Laws! | Sanskriti IAS | UPSC",
+   "channel": "SANSKRITI IAS",
+   "duration_sec": 468,
+   "made_for_kids": false
+  }
+ ]
+}

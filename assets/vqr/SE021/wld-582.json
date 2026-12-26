@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-582",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rHOvBb2fVUY",
+   "title": "ECR पासपोर्ट पर इमीग्रेशन कैसे करें? How to do emigration on ecr passport complete process in 2022¦¦",
+   "channel": "Rehbar Kazmi Vlogs",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "XP-V2XKcHFM",
+   "title": "Immigration Visa क्या होता है? | What is Immigration Visa in Hindi? | Immigration Visa Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nqh9NZcZJ8I",
+   "title": "what is immigration. सरकार इमिग्रेशन क्यों करवाती हैं.Immigration check required Indian passport ECR",
+   "channel": "amit ki awaaz",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "LsLYP86Pv0o",
+   "title": "Emigrate portal kya hai| Full Guide to eMigrate Portal | Verify fake visa agent @Realabroadtalk",
+   "channel": "Real Abroad Talk",
+   "duration_sec": 472,
+   "made_for_kids": false
+  },
+  {
+   "id": "SWLDqBDjDR8",
+   "title": " “Indian Passport Emigration Status Check Online 2025 | 1 Minute Me Full Process!”",
+   "channel": "imran YouTube channel",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "QEGVz72wI6g",
+   "title": "emigration kaise check kare |पासपोर्ट इमिग्रेशन के लिए गया है या नहीं कैसे पता करे",
+   "channel": "Saudi News Hindi",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "ONI4IbrNKwY",
+   "title": "ECR Passport vs ECNR Passport in Hindi | ECR Passport | ECNR Passport",
+   "channel": "Sarkari DNA",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vs7GRYCEwGQ",
+   "title": "eMigrate Portal Overseas Jobs | Government Approved Jobs Abroad for Indians ",
+   "channel": "Public Engine",
+   "duration_sec": 495,
+   "made_for_kids": false
+  }
+ ]
+}

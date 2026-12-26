@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-530",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OEWFO-_kdSc",
+   "title": "गुमास्ता लाइसेंस कैसे बनवाये | shop and establishment license |apply for shop and establishment |ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "rupPwVhxdnU",
+   "title": "Rajasthan Shop Registration kaise kare?",
+   "channel": "Er Technical king",
+   "duration_sec": 346,
+   "made_for_kids": false
+  },
+  {
+   "id": "kRezbzTLlNA",
+   "title": "Why Your Shop Needs Shop And Establishment Registration NOW | shop and establishment registration",
+   "channel": "Gyan with sanjeev sharma",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "OASkvvpK3tU",
+   "title": "Shop Act Registration | Shop and Establishment Registration | Shop Establishment Online Registration",
+   "channel": "MyOnlineCA",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "WGb-3utXru8",
+   "title": "गुमास्ता लाईसेंस की पूरी जानकारी-How To Apply Gumasta License Online,Gumasta Registration,Gumasta",
+   "channel": "Solid Business Ideas",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "OqKxSOhhXl4",
+   "title": "How to Download Shop and Establishment Certificate Online | Gumasta License Kaise Download Kare 2022",
+   "channel": "Hindi Tech Mantra",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "i6HA-1DlzrE",
+   "title": "Gumasta Licence Kaise Banaye Mumbai | Shop Act Registration Process online in Maharashtra",
+   "channel": "Learn to Win",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "HlSFsfFyU2s",
+   "title": "Shop Act Licence (Gumasta) Maharashtra Online Process 2022 | Gumasta Shop License Online Maharashtra",
+   "channel": "MyOnlineCA",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "1W0eiCErkVo",
+   "title": "दुकान का रजिस्ट्रेशन कैसे करवाएं✍️ Shop Registration Process📱 Udham Aadhaar Udyog Aadhaar🛜",
+   "channel": "FAX WORLD",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "iGes3CvPZbY",
+   "title": "Mumbai Gumasta License Kaise Banaye Online 2026 | Shop Act License Apply Step by Step.",
+   "channel": "India29 Online Services",
+   "duration_sec": 384,
+   "made_for_kids": false
+  }
+ ]
+}

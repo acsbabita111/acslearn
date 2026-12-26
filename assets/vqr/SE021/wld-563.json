@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-563",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eauSn5djGjg",
+   "title": "🚨 EPFO New Rule Explained | ₹25,000 Wage Ceiling | Salary Impact 💰",
+   "channel": "Arun Sharma",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "OtX_CoAiJ04",
+   "title": "EPFO New Rule 2026: क्या आपकी Salary से ज्यादा PF कटेगा? | EPFO Latest Update",
+   "channel": "UPSC Unstoppables by Unacademy",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "sRsfGypC4dU",
+   "title": "Contract Worker Gratuity Rules 2027: कितने दिन काम करने पर मिलेगा पैसा? ठेका  कर्मचारी Big Update",
+   "channel": "WorkerVoice.in",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "mtTTzlp6kG0",
+   "title": "8th Pay Commission: केंद्रीय कर्मचारियों को मिलेगा बंपर एरियर!  DA Hike। Salary Hike | Pension",
+   "channel": "Dainik Jagran - दैनिक जागरण",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "1-dDkmLRcKY",
+   "title": "Wage Code Bill 2019 सैलरी बढ़ेगी या घटेगी | New Wage Code Bill 2021 in Hindi | Salary definition A-Z",
+   "channel": "WorkerVoice.in",
+   "duration_sec": 514,
+   "made_for_kids": false
+  }
+ ]
+}

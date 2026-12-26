@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-511",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-m5uQGiogJ0",
+   "title": "ITI वेल्डर ट्रेड का करियर व जॉब अवसर |वेल्डर ट्रेड से ITI करना सही है या गलत | Iti weder trade",
+   "channel": "Guideline hub",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "NESkJvDsXFw",
+   "title": "🔥 ITI Welder Course 🔥  Scope, Salary, Syllabus, Job & Career  ITI Welder Full Details in Hindi",
+   "channel": "The Teaching Network",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "havk_oAzkgc",
+   "title": "ITI में कौन सा Trade चुनें? Electrician, Fitter, Welder में किसकी Salary ज्यादा?",
+   "channel": "Guru Chakachak",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "0tj5UcKABpg",
+   "title": "ITI Welder के लिए Career Growth के Options | Career Growth Options for ITI Welder",
+   "channel": "ShramIN Shala",
+   "duration_sec": 325,
+   "made_for_kids": false
+  },
+  {
+   "id": "uEVv0B8JCKQ",
+   "title": "ITI Welder Trade 2026 | ITI Welder Kya Hai? Course, Salary, Jobs, Scope & Career Guide in Hindi",
+   "channel": "ITI SKILLS ZONE",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "LzTXtFuTZlI",
+   "title": "ITI Welder से अच्छी job ऐसे लें| ITI Welder Career options Jobs/Salary | ITI Welder ढेरों Jobs #iti",
+   "channel": "ShramIN Shala",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "aoeXGut_HkU",
+   "title": "ITI Welder Trade Introduction in Hindi 🔥 | काम, Skills, Job & Career Opportunities |",
+   "channel": "Learning with Saurabh official",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "4x4la3TjYtQ",
+   "title": "Electrician vs Fitter vs Welder 🔥 कौन-सा ITI Trade Best है? Salary, Job & Career 2026",
+   "channel": "Skills Hub 2.0",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "KIh93HsDZ8A",
+   "title": "CAREER GUIDENCE IN WELDING FOR ITI WELDER AND FITTERS #WELDING वेल्डिंग में करियर कैसे बनाये",
+   "channel": "ALL WELD SOLUTIONS",
+   "duration_sec": 553,
+   "made_for_kids": false
+  }
+ ]
+}

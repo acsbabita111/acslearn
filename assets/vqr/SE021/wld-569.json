@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-569",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "NESkJvDsXFw",
+   "title": "🔥 ITI Welder Course 🔥  Scope, Salary, Syllabus, Job & Career  ITI Welder Full Details in Hindi",
+   "channel": "The Teaching Network",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "-m5uQGiogJ0",
+   "title": "ITI वेल्डर ट्रेड का करियर व जॉब अवसर |वेल्डर ट्रेड से ITI करना सही है या गलत | Iti weder trade",
+   "channel": "Guideline hub",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "zqwtuALNPkE",
+   "title": "iti welder subjects | welder subject | welder trade subject | welder trade theory | welder practical",
+   "channel": "iTi360Degrees",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "ocHjFI6mqi0",
+   "title": "iti Welder Practical exam 2025 | Welder practical questions 2025 | trade practical book\\class",
+   "channel": "Online ITI Mantra",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

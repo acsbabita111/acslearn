@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-514",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cfoODbcENV4",
+   "title": "ये 3 Manufacturing Business कभी बंद नहीं होंगे!",
+   "channel": "Ashish Kumar Agarwal - Franchise Batao",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "IBgQxrsAO5I",
+   "title": "Aquarium Shop Business 🐠 ₹5 लाख Investment से ₹96,750 Monthly Profit? | Business Ideas#shorts",
+   "channel": "MR FOUNDER SHORTS ",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZjFp74gXU4I",
+   "title": "2027 के लिए 5 Franchise Business Ideas!",
+   "channel": "Ashish Kumar Agarwal - Franchise Batao",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "3LcupTQqUsA",
+   "title": "[7]Demand and Supply Trading Strategy Hindi | Technical Analysis Course | chatur trader",
+   "channel": "CHATUR TRADER",
+   "duration_sec": 315,
+   "made_for_kids": false
+  }
+ ]
+}

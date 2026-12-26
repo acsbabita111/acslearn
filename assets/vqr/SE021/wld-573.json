@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-573",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sAXZh65j75A",
+   "title": "light house ki night shift | Hindi Horror Story | Dream team horror",
+   "channel": "Dream Team Horror",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "b776XwmPB-Y",
+   "title": "Night Shifts? Try THESE 3 Hacks Before Bed",
+   "channel": "Tata 1mg",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "kMvBQdLRnDY",
+   "title": "BHEL Technician की असली ज़िंदगी 🔧 | Inside Factory Life | Shifts, Salary & Hard Work 🇮🇳",
+   "channel": "Bhel Info Hub",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZJeCF5P53Y",
+   "title": "महिलाओं के नाइट शिफ्ट में काम करने संबंधी क्या हैं प्रावधान | Night Shift Rules For Women",
+   "channel": "Jansatta",
+   "duration_sec": 271,
+   "made_for_kids": false
+  }
+ ]
+}

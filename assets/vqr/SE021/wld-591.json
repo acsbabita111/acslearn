@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-591",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "XNNq2rjUE-A",
+   "title": "PM Vishwakarma Yojana 2025 | Tool Kit Yojana | ₹15,000 की मदद + Loan मिलेगा | Full Process” #sarkari",
+   "channel": "Sarkari Help Guru",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "MqMYB0-M82Y",
+   "title": "PM Vishwakarma Yojana 2025 | ₹15,000 Free Tool Kit & ₹3 Lakh Loan | Apply Online",
+   "channel": "Cyber Master Vivek ",
+   "duration_sec": 393,
+   "made_for_kids": false
+  },
+  {
+   "id": "5_mgxW8v5zQ",
+   "title": "PM Vishwakarma Scheme for Artisans | Full Application Process",
+   "channel": "Startup Sprouts",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "KdgHNqgnDQk",
+   "title": "PM Vishwakarma Yojna se kaise loan Len. Aadhar card se 2 lakh Tak Loan ।Artisan Loan with tool kit",
+   "channel": "Shanu Tiwari Tech ",
+   "duration_sec": 561,
+   "made_for_kids": false
+  }
+ ]
+}

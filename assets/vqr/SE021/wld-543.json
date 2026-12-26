@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-543",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "q4k-zh_hVwg",
+   "title": "उधार में पैसा डूबा हुआ कैसे निकाले ? #SanjayKathuriya #TheReadymadewalaShow #BusinessPodcast",
+   "channel": "PRAKASH ENTERPRISE KOLKATA",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "kP3DtoAgmio",
+   "title": "उधार देना बंद कर दो आज से | वरना पछताओगे | Osho Hindi Speech Life Changing Truth ",
+   "channel": "Enlightened Talks\n",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "1DKG50VbCZ4",
+   "title": "उधार देकर अमीर कैसे बनते हैं? मारवाड़ियों की Secret Business Trick!",
+   "channel": "Monnu Finance ",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "xqDdKIu_fkY",
+   "title": "दुकानदारी का दुश्मन उधारी | Dukaan me udhari se kaise bache | Udhar se Kaise bache",
+   "channel": "A to Z CONCEPT",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "xI3VAThfAP0",
+   "title": "Jan Samarth Business Loan Apply | कितनी मिलेगी Subsidy? Business Loan कैसे लें?",
+   "channel": "Desi Profit Talk",
+   "duration_sec": 448,
+   "made_for_kids": false
+  },
+  {
+   "id": "M900ZDVSuck",
+   "title": "Personal Loan vs Gold Loan में से कौन सा लेना फ़ायदे का सौदा Paisa Vasool (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 310,
+   "made_for_kids": false
+  }
+ ]
+}

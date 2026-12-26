@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-535",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8bVyPwlZR9U",
+   "title": "Phonepe Cibil Score Check | Cibil Score Phonepe | How to Check Cibil in Phonepe | 2026",
+   "channel": "Manish4u",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "6qG75xZt2dU",
+   "title": "Credit Card Bill Payment : क्रेडिट कार्ड की सबसे बड़ी गलती जो लोग रोज करते हैं! | CIBIL Score |",
+   "channel": "TV9 Bharatvarsh",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z9EG9yEzvXg",
+   "title": "CIBIL Fake Loan Remove Report में बोल रहे  गलत लोन? ऐसे करें Complaint और हटाए वो सारे Loans #cibil",
+   "channel": "CA Sumit Sharma",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "fZHmYbi0Ph4",
+   "title": "Best Day to Pay Credit Card Bill and Increase CIBIL Score | Every Paisa Matters",
+   "channel": "Every Paisa Matters",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Sv-g98l0dY",
+   "title": "Best Credit Card For Beginners 2025 #shorts #banking",
+   "channel": "XY- Axis Education",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "S8LqGcDrjoU",
+   "title": "CIBIL Score Kitne Din Mein Update Hota Hai? Payment Ke Baad CIBIL Update Time!",
+   "channel": "Abhishek Anand-Learn And Earn",
+   "duration_sec": 400,
+   "made_for_kids": false
+  }
+ ]
+}

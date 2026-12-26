@@ -1,0 +1,85 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-523",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gMdrJmW6XuQ",
+   "title": "What is Single Phase and Three Phase Connection",
+   "channel": "Uncut Gyan",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "fed4k8Bpr-E",
+   "title": "Single Phase और Three Phase में  क्या अन्तर है? पूरी जानकारी | Single Phase Vs Three Phase",
+   "channel": "STRUGGLE GYAN POINT",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "KmstDDoauQQ",
+   "title": "3 Phase और 1 Phase में क्या फर्क है? | Easy Hindi Guide ||",
+   "channel": "Electrical Kaharba ",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "lJazCG87gDE",
+   "title": "Single phase vs three phase submersible pump || difference of single phase vs three phase | easy fit",
+   "channel": "Easy Fit",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "i-YGzEBhmyM",
+   "title": "1 Phase Vs 3 Phase Electrical System | Single Phase and Three Phase Explained (HINDI)",
+   "channel": "The Electromerz",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "izNpSB-Mm_I",
+   "title": "AC Supply 220V and 440 Voltage Difference - Electrical Interview Question",
+   "channel": "Electrical Dost",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "F0o4VhscrQE",
+   "title": "1 Phase vs 3 Phase बिजली कैसे काम करती है? | 230V vs 415V Explained",
+   "channel": "ElectricalGyaan ",
+   "duration_sec": 404,
+   "made_for_kids": false
+  },
+  {
+   "id": "K3gSDWmdvWw",
+   "title": "Single Phase vs Three Phase Electricity Connection: Billing and charges. What You Need to Know!",
+   "channel": "Zaroori Baatein",
+   "duration_sec": 530,
+   "made_for_kids": false
+  },
+  {
+   "id": "M_LVWfucNYc",
+   "title": "220V aur 440V Me Kya Antar Hai? | Single Phase vs Three Phase Explained | Electromerz",
+   "channel": "The Electromerz",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "OFQPLuoV-wE",
+   "title": "Difference in Single Phase & 3 Phase Motor | Electrical Interview Question @Electromerz",
+   "channel": "The Electromerz",
+   "duration_sec": 337,
+   "made_for_kids": false
+  }
+ ]
+}

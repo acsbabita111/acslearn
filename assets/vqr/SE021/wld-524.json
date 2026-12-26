@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-524",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cg0TDwUPmyw",
+   "title": "Electricity Bill Subsidy - बिजली बिल में Subsidy कब और कैसे मिलती है ? #electricitybillsubsidy",
+   "channel": "Bijli Forum",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "ldkqD8yHSqw",
+   "title": "बिजली बिल बकाया होने पर क्या हम उसी घर में दूसरा कनेक्शन ले सकते है । में बोलता हूं ले सकते ह कैसे?",
+   "channel": "Sonu Lineman",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "towh247uSzk",
+   "title": "2KW बिजली कनेक्शन में कितना बिजली बिल आएगा ||   Electricity Bill in 2KW Connection || 2024  ||",
+   "channel": "DTH Electricity",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "tKD8nw54E7o",
+   "title": "How to Calculate Submeter Electricity Bill! Submeter की Unit कैसे निकालते हैं!Electric Meter Reading",
+   "channel": "SN TECHNICAL SPECIAL",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "qsjlwfhEMDM",
+   "title": "अपने मोबाइल से बिजली बिल लिस्ट और Bijli Connection किसके नाम पर है कैसे देखे ||बिजली कनेक्शन लिस्ट||",
+   "channel": "Bundeli Tech & Education",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "I4Krglquj1s",
+   "title": "\"HPSEBL ऐप का पूरा इस्तेमाल सीखें | बिजली बिल देखें, भरें और शिकायत दर्ज करें मोबाइल से!\"",
+   "channel": "R L Solutions",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "UdRGuytqfxM",
+   "title": "बिजली बिल की पर्ची कैसे देखें | उत्तर प्रदेश बिजली बिल कैसे देखें | #electricitybill #bijli",
+   "channel": "Sabri Electronics",
+   "duration_sec": 536,
+   "made_for_kids": false
+  }
+ ]
+}

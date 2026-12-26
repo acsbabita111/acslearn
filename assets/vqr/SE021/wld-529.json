@@ -1,0 +1,57 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-529",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6o6QznXtVpc",
+   "title": "MSME Certificate Kaise Banaye 2025 | Udyam Aadhaar Apply Online | Benefits & Process",
+   "channel": "Sarkari DNA",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "wBFM6iVsqN8",
+   "title": "Udyam Registration Number Kaise Pata Kare 2027 | MSME Registration online #msmeregistration",
+   "channel": "Vijay Solutions",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "tVtNnRNMEHI",
+   "title": "Udyam Registration 2026 | MSME Registration Online | Apply for Udyam Certificate Online|Purajankari",
+   "channel": "Flight Information",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "Su1o_oVTor8",
+   "title": "Udyam Registration Online | Udyam Certificate Kaise Banaye | MSME Udyam Registration Online",
+   "channel": "MyOnlineCA",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "jCX-QWZ8iAE",
+   "title": "उद्यम सर्टिफिकेट क्या है? | Udyam Registration Ke Fayde 🤩 | MSME Certificate Apply",
+   "channel": "Help In hindi",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "13I0KlCz-Pk",
+   "title": "MSME Registration Online | MSME Certificate Kaise Banaye | How to Make MSME Certificate",
+   "channel": "MyOnlineCA",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-558",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2qhSOJ9DeyU",
+   "title": "BotMaster WhatsApp Marketing Software | Button Message, ChatGPT & Gemini AI Auto Reply Full Tutorial",
+   "channel": "Digital Softek",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "PN1GysTPy3g",
+   "title": "TxtCart Demo: AI SMS Marketing for Shopify",
+   "channel": "TxtCart",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "w1JC8Gr63c8",
+   "title": "SMS Marketing AI Agent — How to Guide",
+   "channel": "Delaverse",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cui1B0lKTvU",
+   "title": "Creating An SMS Marketing Campaign Using AI",
+   "channel": "Creekside Marketing ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "JzVDT2YvkmE",
+   "title": "Cold SMS Marketing With AI: Full Campaign Setup Using Claude MCP",
+   "channel": "Textivo",
+   "duration_sec": 575,
+   "made_for_kids": false
+  }
+ ]
+}

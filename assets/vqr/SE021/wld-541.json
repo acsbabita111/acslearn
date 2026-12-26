@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-541",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "BmGCnVr0cbQ",
+   "title": "How to get Teenshade Quotation ||टीनशैड कोटेशन कैसे निकालते है || #tinshed #quotation #fabrication",
+   "channel": "MR. NEEL",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "NFCmd_iFGJA",
+   "title": "Fabrication Quotation Format | Gate, grill ka estimate | BahiSathi",
+   "channel": "BahiSathi",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "SbmGwvyVOXw",
+   "title": "How to Make Quotation for an Industrial Building | Quotation Format for Civil Work🔥",
+   "channel": "REINFORCE",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "joumh794v04",
+   "title": "Price Quotation Kya Hota Hai? Pice Quotation Kaise Banaye? Aur Ye Kyu Zaruri Hai?",
+   "channel": "Let's Go Digital",
+   "duration_sec": 421,
+   "made_for_kids": false
+  }
+ ]
+}

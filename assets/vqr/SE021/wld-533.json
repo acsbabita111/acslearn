@@ -1,0 +1,78 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-533",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sUHnVLxUL6E",
+   "title": "Saving Account Vs Current Account | Differences Between Saving Account & Current Account | Testbook",
+   "channel": "Banking Testbook",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "R8IRbbdVjrs",
+   "title": "📢Current Account Vs Saving A/c💵 | करंट अकाउंट और सेविंग अकाउंट में क्या अंतर है | in Hindi🎯",
+   "channel": "MARKET MYSTERY",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "fHMoScVZ1eE",
+   "title": "Saving account Vs Current account | Difference & Benefits | Hindi",
+   "channel": "Basic Gyaan",
+   "duration_sec": 352,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZJu3tOLVzGk",
+   "title": "Saving Account और Current Account में क्या अंतर होता है? कौन सा अकाउंट खुलवाना चाहिए?",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "jMioEXWEuYA",
+   "title": "Saving Bank Account VS Current Bank Account Difference & Benefits in Hindi | Humsafar Tech",
+   "channel": "Humsafar Tech",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "JBYAZFmXNKA",
+   "title": "Saving Account & Current Account क्या होता है || कौन सा अकाउंट आपके लिए सही है.!",
+   "channel": "KHAN SIR COPYRIGHT TEAM",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "WG4gwHMT5k8",
+   "title": "Saving Account Vs Current Account | Differences Between Saving Account & Current Account | Hindi",
+   "channel": "TrendIQ",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "L4WbOQiFXeM",
+   "title": "बिज़नेस के लिए कौनसा खाता सही होता है | saving account vs current account | best bank account | ASK",
+   "channel": "Anoop Singh Kamboj",
+   "duration_sec": 337,
+   "made_for_kids": false
+  },
+  {
+   "id": "Zg0r7CvZFlQ",
+   "title": "Saving Account & Current Account में क्या अंतर होता है | Difference Between Saving & Current Account",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 346,
+   "made_for_kids": false
+  }
+ ]
+}

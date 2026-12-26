@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-556",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hUQHj_Jb7Ow",
+   "title": "Good, Better, Best Quote Options for Your Small Business (with AI)",
+   "channel": "Agent Admin HQ",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "5QOdlmrd77U",
+   "title": "6 Free AI Prompts to Write Estimates and Quotes in Seconds (Small Business)",
+   "channel": "Small Biz AI Prompts",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZrAhxTHWyps",
+   "title": "AI Workflow Automation for Small Business: Draft Quotes Safely",
+   "channel": "Jochen Siepmann The Awesome Improver",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "wAyF1b66vWw",
+   "title": "How to Turn Messy Notes Into Professional Quotes With AI | Small Business",
+   "channel": "Using AI Today",
+   "duration_sec": 360,
+   "made_for_kids": false
+  }
+ ]
+}

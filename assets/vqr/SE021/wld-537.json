@@ -1,0 +1,64 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-537",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aalG7v1l1oA",
+   "title": "New Business Idea 2026 💰 | Paisa Kamane Ka Secret (Low Investment Business)",
+   "channel": "Shivam Malik",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "O5vEOU-osaE",
+   "title": "Pani Puri Stall Business 2026 💰 | Full Investment, Daily Income & Profit Reality | Street Food ",
+   "channel": "Business Khojee",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "aBNkSmqObOQ",
+   "title": "Finance business कितने  Capital  से Start कर सकते हैं || Finance business || CA. Deepankar Samaddar",
+   "channel": "CADeepankarSamaddar - Business Coach",
+   "duration_sec": 480,
+   "made_for_kids": false
+  },
+  {
+   "id": "77g-PF1NFOc",
+   "title": "20 Best Business Ideas for Women | Low Investment Businesses | Business Ideas in Hindi",
+   "channel": "Boss Wallah Daily Hindi",
+   "duration_sec": 594,
+   "made_for_kids": false
+  },
+  {
+   "id": "o2hhs2kcLUs",
+   "title": "₹1,000 में शुरू करो ये 7 Business | low investment business ideas",
+   "channel": "Wealth Raaz",
+   "duration_sec": 358,
+   "made_for_kids": false
+  },
+  {
+   "id": "Sq-sMlKYTxU",
+   "title": "How to Start a Solar Business from Home | No Investment Needed | Earn ₹2 Lakh/Month",
+   "channel": "My Business Launchpad",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "UD67Kfilsio",
+   "title": "₹10,000 से शुरू होने वाले 5 Best Business Ideas जो आपको अमीर बना सकते हैं",
+   "channel": "Smart Wealth Hindi",
+   "duration_sec": 520,
+   "made_for_kids": false
+  }
+ ]
+}

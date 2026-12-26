@@ -1,0 +1,71 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-548",
+ "language": "hi",
+ "checked_on": "2026-12-27",
+ "expires_on": "2027-01-26",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RDqFHrkQ-fw",
+   "title": "GeM Portal Business Explained 🔥 सरकार को सामान बेचकर Business कैसे करें? Full Process in Hindi",
+   "channel": "Abhishek Goswami Vlogs",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "OyxEp1_n1Oo",
+   "title": "GeM Portal पर Tender Search करने का पूरा तरीका | Basic Search, Advanced Search",
+   "channel": "Tendersontime",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "XBh2L10UYNU",
+   "title": "GeM टेंडर के प्रकार: पूरी जानकारी | GeM पोर्टल पर कौनसे टेंडर होते हैं",
+   "channel": "Tenderkart",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "8-P6YWqNj_E",
+   "title": "All About GeM Bids | GeM Tenders | What are GeM Bids | Different Types of Bids on GeM | #gembid",
+   "channel": "Edafter",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "jsvXxFefwSM",
+   "title": "🔥 GEM Portal Full Tutorial 2026 | सरकारी टेंडर कैसे भरें? Step-by-Step Process | |",
+   "channel": "AIMA GLOBAL",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "8LnBwvfYEos",
+   "title": "What is Gem? | What is Government e Marketplace ? gem kya hai or kaise kam kare",
+   "channel": "Vijay Solutions",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "-e2Y7DP0S7M",
+   "title": "GeM Tender Kaise Dekhe 2026 | how to search bid on gem portal #GeM",
+   "channel": "Vijay Solutions",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "tP07MiQrMjI",
+   "title": "GeM Tender Search by Location 2027 | gem tender kaise dekhe",
+   "channel": "Vijay Solutions",
+   "duration_sec": 431,
+   "made_for_kids": false
+  }
+ ]
+}
