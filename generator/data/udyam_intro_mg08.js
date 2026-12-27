@@ -1603,4 +1603,6 @@ const UDYAM_INTRO_MG08 = {
    यह टुकड़ा-प्रणाली हमेशा-खुली-रहेगी: किसी भी नए MG-8-उद्यम के लिए तैयार, चाहे वह कल आए
    या दस साल बाद। कोई संख्या-सीमा नहीं: जितने चाहें उतने नए उद्यम यहीं जुड़ सकते हैं। */
 
+/* 27-Dec-2026: दोपहिया मैकेनिक पन्ने के अपने "बाज़ार" और "बड़े नाम" (घर: udyam_intro_dopahiya.js) */
+if (typeof require !== "undefined") { const D = require("./udyam_intro_dopahiya.js"); Object.assign(UDYAM_INTRO_MG08["1086"].parts, { bazar: D.bazar, leaders: D.leaders }); }
 if (typeof module !== "undefined") module.exports = UDYAM_INTRO_MG08;
