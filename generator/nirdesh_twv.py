@@ -18,7 +18,7 @@ for f,d in N.items():
      '<div class="nrd-c nrd-u"><h3>🔧 उस्ताद के लिए निर्देश</h3>\n<p>'+e('ustad')+'</p></div>\n'
      '<div class="nrd-c nrd-w"><h3>🏠 वर्कशॉप के लिए निर्देश</h3>\n<p>'+e('workshop')+'</p></div>\n'
      '<div class="nrd-c nrd-p"><h3>👷 प्रशिक्षु के लिए निर्देश</h3>\n<p>'+e('prashikshu')+'</p>\n'
-     '<p class="nrd-n">वीडियो 10-15 सेकंड का रखो और फ़ोन में सँभालो।</p></div>\n</section>\n'+B+'\n')
+     '<a class="nrd-go nrd-up" href="/naya-panel.html?p='+f[:-5]+'" rel="nofollow">📷 फ़ोटो / वीडियो अपलोड करो</a>\n<p class="nrd-n">वीडियो 10-15 सेकंड का रखो।</p></div>\n</section>\n'+B+'\n')
     t=t.replace(CSS,CSS+'\n<link rel="stylesheet" href="/assets/twv-nirdesh.css">')
     i=t.index('</header>',t.index('<header class="lsn-head">')); t=t[:i]+GO+t[i:]
     t=t.replace('<nav class="lsn-nav"',S+'<nav class="lsn-nav"')
