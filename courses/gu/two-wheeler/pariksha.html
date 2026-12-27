@@ -39,10 +39,16 @@ h2{font-size:25px;margin:26px 0 4px;line-height:1.35}#weak a{display:flex;align-
 #result .b{margin-top:14px}#result .b.ghost{color:var(--navy)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media(max-height:480px){#say{width:56px;height:56px;font-size:28px}#bar{height:44px}#bar img{width:32px;height:32px}#ask{padding-top:44px}#zoom{padding-top:50px}.yn button{min-height:58px}.yn span{display:inline;font-size:24px}#foot{min-height:50px;padding:4px}#later{min-height:40px}}
-</style><script src="/assets/chitra-kors/ghar.js?v=2"></script>
+</style><script src="/assets/chitra-kors/ghar.js?v=3"></script>
+<style>.raasta{display:grid;grid-template-columns:repeat(4,1fr);background:#0B1F3A;position:relative;z-index:6}.raasta a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;padding:6px 2px;color:#fff;text-decoration:none;font:700 17px/1.25 "Noto Sans Devanagari","Inter",system-ui,sans-serif;text-align:center;border-left:1px solid #2B4468}.raasta a:first-child{border-left:0}.raasta a:active{background:#1565C0}.raasta i{font-style:normal;font-size:24px;line-height:1.15;color:#F9A825}
+.cmenu{display:none}body.cine .cmenu{display:flex;align-items:center;justify-content:center;position:fixed;right:12px;top:12px;width:60px;height:60px;z-index:16;border:0;border-radius:16px;background:#0B1F3A;color:#F9A825;font-size:32px;line-height:1;cursor:pointer}body.cine.showctl .cmenu{display:none}
+body.cine .raasta{display:none}body.cine.showctl .raasta{display:grid;position:fixed;left:0;right:0;top:0;z-index:16}body.cine .pic .lgn{right:80px}body.cine.showctl #toast,body.cine.showctl .toast{display:none}
+.xbtn{flex:none;min-height:42px;padding:4px 12px;border:2px solid #F9A825;border-radius:12px;background:none;color:#fff;font:700 17px/1.2 inherit;font-family:inherit;cursor:pointer}
+.xask{position:fixed;inset:0;z-index:50;background:rgba(11,31,58,.86);display:flex;align-items:center;justify-content:center;padding:16px}.xask[hidden]{display:none}.xask>div{background:#fff;color:#0B1F3A;border-radius:22px;padding:22px 16px;width:100%;max-width:520px;text-align:center}.xask h2{font-size:27px;line-height:1.35;margin:0 0 8px}.xask p{font-size:20px;line-height:1.5;margin:0 0 18px}.xask button{width:100%;min-height:72px;border:0;border-radius:18px;background:#F9A825;color:#0B1F3A;font-size:24px;font-weight:800;font-family:inherit;box-shadow:0 5px 0 #B56F00;margin-bottom:20px;cursor:pointer}.xask .raasta{border-radius:16px;overflow:hidden}
+</style>
 </head><body>
 <main>
-<section id="home" class="scr"><div class="w"><div class="br"><img src="/assets/chitra-kors/acs-logo.webp" alt="ACSનો લોગો"><span><b>ACSLearn.com</b>અપ્લાઇડ કમ્પ્યુટર સ્કૂલ®</span></div>
+<section id="home" class="scr"><nav class="raasta" aria-label="Menu"><a href="./" data-back><i aria-hidden="true">◀</i>પાછળ</a><a href="/gu/"><i aria-hidden="true">🏠</i>હોમ</a><a href="/dashboard/"><i aria-hidden="true">👤</i>પેનલ</a><a href="./"><i aria-hidden="true">☰</i>બધા પાઠ</a></nav><div class="w"><div class="br"><img src="/assets/chitra-kors/acs-logo.webp" alt="ACSનો લોગો"><span><b>ACSLearn.com</b>અપ્લાઇડ કમ્પ્યુટર સ્કૂલ®</span></div>
 <h1>છેલ્લી પરીક્ષા</h1><p>મોટરસાઇકલ રિપેરિંગનો ઓનલાઇન સર્ટિફિકેટ કોર્સ</p>
 <ul class="how"><li><span>👂</span>સવાલ સાંભળો</li><li><span>👆</span>ચિત્ર દબાવો</li><li><span>✅</span>પાકું કરો</li></ul>
 <button class="b gold" id="go" type="button">▶ શરૂ કરો</button><button class="b gold" id="resume" type="button" hidden></button>
@@ -53,10 +59,11 @@ h2{font-size:25px;margin:26px 0 4px;line-height:1.35}#weak a{display:flex;align-
 <section id="zoom" hidden><div class="im"><img id="big" alt="પસંદ કરેલું ચિત્ર"></div><div class="yn"><button id="no" type="button"><span>↩</span> પાછા</button><button id="yes" type="button"><span>✔</span> આ જ છે</button></div></section>
 <section id="pause" class="scr" hidden><p id="pauseH"></p><div id="dots"></div><button class="b gold" id="cont" type="button">▶ આગળ</button></section>
 <section id="wait" class="scr" hidden><i></i><b>ચિત્રો આવી રહ્યાં છે…</b></section>
-<section id="result" hidden><div class="top"><div id="ring"><div><span id="rP"></span><span id="rN"></span></div></div><div id="rMark"></div><p id="rH"></p><span id="rT"></span></div>
+<section id="result" hidden><nav class="raasta" aria-label="Menu"><a href="./" data-back><i aria-hidden="true">◀</i>પાછળ</a><a href="/gu/"><i aria-hidden="true">🏠</i>હોમ</a><a href="/dashboard/"><i aria-hidden="true">👤</i>પેનલ</a><a href="./"><i aria-hidden="true">☰</i>બધા પાઠ</a></nav><div class="top"><div id="ring"><div><span id="rP"></span><span id="rN"></span></div></div><div id="rMark"></div><p id="rH"></p><span id="rT"></span></div>
 <div class="w"><button class="b gold" id="rSay" type="button" style="margin-top:0">🔊 પરિણામ સાંભળો</button><h2>પાંચ ભાગનું પરિણામ</h2><div id="rows"></div><div id="weakBox"><h2>આ પાઠ ફરી જુઓ</h2><div id="weak"></div></div>
 <button class="b ghost" id="again" type="button">↻ નવી પરીક્ષા આપો (સવાલ બદલાઈ જશે)</button><p class="fine">પાસ થવાની રેખા 90 ટકા (120 માંથી 108 સાચા) રાખી છે. આ પરિણામ પર સર્ટિફિકેટ બનતું નથી.</p></div></section>
 </main>
 <script src="https://ffgpmt-darbaan.falling-union-53be.workers.dev/moto-q7v4kx82/gu/pariksha-data.js"></script>
-<script src="/assets/chitra-kors/pariksha-gu.js?v=2"></script>
-<script src="/assets/chitra-kors/inaam.js?v=2"></script></body></html>
+<script src="/assets/chitra-kors/pariksha-gu.js?v=3"></script>
+<script src="/assets/chitra-kors/inaam.js?v=3"></script><script src="/assets/chitra-kors/raasta.js?v=3"></script>
+</body></html>
