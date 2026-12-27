@@ -186,6 +186,16 @@ body.atstart .ctl .row,body.atstart .bar,body.atstart .prog,body.atstart #sTitle
 /* ustad ke saath padho : ek line ka drop-down */
 .ust{background:#fff;border:3px solid var(--navy,#0B1F3A);border-radius:20px;padding:16px 14px;margin:18px 0;text-align:center}
 .ust h2{font-size:28px;line-height:1.3;margin:0 0 14px;font-weight:800;text-align:center}.ust h2 small{display:block;font-size:20px;font-weight:700;color:#1565C0;margin-top:2px}
-.ust select{display:block;width:100%;min-height:68px;font-size:21px;font-weight:700;line-height:1.3;font-family:inherit;color:#0B1F3A;background:#fff;border:3px solid #1565C0;border-radius:16px;padding:8px 10px;text-overflow:ellipsis}
+.ust select{display:block;width:100%;min-height:68px;font-size:21px;font-weight:700;line-height:1.3;font-family:inherit;color:#0B1F3A;background:#fff;border:3px solid #1565C0;border-radius:16px;padding:8px 10px;text-overflow:ellipsis;-webkit-appearance:none;appearance:none;padding-right:70px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 62'%3E%3Crect width='56' height='62' rx='11' fill='%231565C0'/%3E%3Cpath d='M16 24l12 14 12-14' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 0 center/56px 100%}
 .ust .kh{display:flex;align-items:center;justify-content:center;min-height:72px;margin-top:14px;background:#F9A825;color:#0B1F3A;border-radius:18px;font-size:25px;font-weight:800;text-decoration:none;box-shadow:0 5px 0 #B56F00;padding:6px 10px}
 .ust .kh:active{transform:translateY(3px);box-shadow:0 2px 0 #B56F00}.ust .sn{width:100%;margin-top:16px;min-height:60px;border:2px solid #0B1F3A;background:#FFF6DF;border-radius:16px;font-size:22px;font-weight:700;color:#0B1F3A}.ust .sn.on{background:#F9A825}
+/* chitra ke upar: logo ke bagal mein school ka naam, course ki bhasha mein */
+.pic{--h:62px;aspect-ratio:auto;height:calc(min(42vh,100vw,532px) + var(--h));max-height:none}
+.pic .ph,body.cine .pic .ph{position:absolute;inset:auto;left:0;top:var(--h);width:100%;height:calc(100% - var(--h))}
+.pic .tr{inset:auto;left:0;top:var(--h);height:calc(100% - var(--h))}
+.pic .lg,body.cine .pic .lg{left:8px;top:4px;width:54px;height:54px}
+.pic .lgn{position:absolute;left:70px;right:8px;top:4px;height:54px;display:flex;align-items:center;font-weight:800;font-size:clamp(20px,6vw,28px);line-height:1.15;color:#0B1F3A;z-index:2;pointer-events:none}
+body.cine .pic{--h:84px;height:auto}
+body.cine .pic .lg{left:12px;top:12px;width:62px;height:62px}
+body.cine .pic .lgn{left:84px;top:12px;height:62px}
+@media (orientation:landscape){body.cine .pic{--h:0px}body.cine .pic .lgn{right:auto;max-width:calc(50vw - 25vh - 90px);font-size:clamp(18px,2.2vw,28px);line-height:1.12}}

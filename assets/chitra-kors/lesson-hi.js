@@ -65,7 +65,7 @@
     var rv = REVIEW ? '<div class="rv" data-n="' + t.n + '"><button type="button" class="ok" data-v="1">✔ सही है</button><button type="button" class="no" data-v="0">✘ ग़लत है</button></div>' : "";
     var h = '<article class="card" data-n="' + t.n + '">' +
       '<div class="pic"><img class="ph" loading="lazy" decoding="async" width="640" height="640" draggable="false" src="' + src(t) + '" alt="' + esc(t.hi) + '">' + arrows(t) +
-      '<img class="lg" src="' + LOGO + '" alt="" draggable="false"></div>' + rv +
+      '<img class="lg" src="' + LOGO + '" alt="" draggable="false"><span class="lgn" aria-hidden="true">' + esc(D.meta.org) + '</span></div>' + rv +
       '<div class="txt">' + (b ? '<div class="badges">' + b + "</div>" : "") +
       '<h2 class="name">' + words(t.hi, st) + "</h2>" +
       (t.en ? '<p class="en">' + esc(t.en) + "</p>" : "") +
