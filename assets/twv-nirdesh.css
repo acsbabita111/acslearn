@@ -1,0 +1,11 @@
+/* twv-nirdesh.css - पुराने मोटरसाइकिल पाठों के तीन निर्देश-कार्ड */
+.nrd{scroll-margin-top:90px}
+.nrd-c{border-radius:16px;padding:18px 18px 20px;margin:0 0 18px;border:2px solid;background:#fff}
+.nrd-c h3{font-size:25px;line-height:1.35;margin:0 0 8px;font-weight:800;color:#0B1F3A}
+.nrd-c p{font-size:23px;line-height:1.6;margin:0;color:#0B1F3A}
+.nrd-u{border-color:#1565C0;background:#EEF5FD}
+.nrd-w{border-color:#F9A825;background:#FFF8E8}
+.nrd-p{border-color:#2E7D32;background:#EFF8F0}
+.nrd-c p.nrd-n{font-size:18px;margin-top:12px;color:#2E7D32;font-weight:600}
+.nrd-go{display:block;text-align:center;background:#2E7D32;color:#fff!important;font-size:21px;font-weight:800;text-decoration:none;border-radius:14px;padding:14px 16px;margin:14px 0 4px;box-shadow:0 5px 0 #1d5521}
+.nrd-go:active{transform:translateY(4px);box-shadow:0 1px 0 #1d5521}
