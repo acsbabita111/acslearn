@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-01-09",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Wiyq0MVN-go",
+   "title": "INDIA से EUROPE Truck Driver कैसे बनें? | Salary, Visa & Life Reality 🇮🇳🚛🇪🇺#europe #famouskaro53 ",
+   "channel": "Famous karo",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "R9UUsfWiS6Y",
+   "title": "New ड्राइवर Ola Uber काम कैसे करे ll New driver how to work in ola uber ???",
+   "channel": "Tour With Aayu",
+   "duration_sec": 441,
+   "made_for_kids": false
+  },
+  {
+   "id": "h9zHhBqtMac",
+   "title": "Rapido first Ride kaise kare || How to Get First Ride in Rapido Captain || Rapido Bike Taxi Job ",
+   "channel": "Tech DP",
+   "duration_sec": 589,
+   "made_for_kids": false
+  },
+  {
+   "id": "VeowOu1XZBo",
+   "title": "सऊदी में न्यू ड्राइवर पहला दिन | Saudi New House Driver Training | Gulf Jobs | ‎@SadreExplore",
+   "channel": "Sadre Explore",
+   "duration_sec": 451,
+   "made_for_kids": false
+  },
+  {
+   "id": "aFLkueRVfHs",
+   "title": "Uber Driver Training Video || How To Use Uber Driver App || Uber Driver App Kaise Chalaye 2025 ",
+   "channel": "Sumit Rider Vlogs",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

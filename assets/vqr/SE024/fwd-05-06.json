@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-06",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "J3AVeuIGrMw",
+   "title": "How to Control Clutch and Accelerator | Clutch और Accelerator कैसे इस्तेमाल करें | Drive Sense",
+   "channel": "Drive Sense",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "4LRhG-w5PWg",
+   "title": "Brake & Accelerator explained Automatic Car |Hindi",
+   "channel": "Ashish Kant",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "dxJidj12er4",
+   "title": "Using Clutch, Brake and Accelerator effectively in Car | in Hindi | #AskTTG",
+   "channel": "THE TECHWIZ GUY",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "v1ArPkDslMk",
+   "title": "Accidently ⚠️ Hit ACCELERATOR Instead Pressing BRAKE🙄? Know 3 Steps To Avoid The Mistake 🔥 Alto Cng",
+   "channel": "Sunny Forever",
+   "duration_sec": 423,
+   "made_for_kids": false
+  }
+ ]
+}

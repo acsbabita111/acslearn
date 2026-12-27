@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-04-02",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-589ugEH2Ok",
+   "title": "कितनी शराब पीकर चला सकते है गाड़ी / DRINK AND DRIVE",
+   "channel": "Advocate Yogesh Aggarwal",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "nds-dOubtoo",
+   "title": "दारू पीकर गाड़ी चलाना कानूनन अपराध है | Emotional Road Safety Song | Drink & Drive Awareness Video",
+   "channel": "OM MUSIC SAVE NATURE",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "8FbbjK3DoFA",
+   "title": "When drink and drive case in court ।। drink and drive case",
+   "channel": "Om Prakash Shandilya : Advocate",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "drANAQxFZgU",
+   "title": "Ek Galti, Zindagi Bhar Ka Pachtawa | Hindi Short Film | Drink & Drive Awareness",
+   "channel": "Naughty Dishita kavya Vlogs",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "cm4EoQg0v8Q",
+   "title": "Drink & Drive? How Breathalyzers Work? Blood Alcohol Check?",
+   "channel": "Technical Guruji",
+   "duration_sec": 308,
+   "made_for_kids": false
+  }
+ ]
+}

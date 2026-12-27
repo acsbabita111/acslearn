@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-01-07",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "km5x2UQBB5I",
+   "title": "Driving Licence बनवाना अब होगा मुश्किल 😱😱",
+   "channel": "Rojgar with Ankit",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "L9UctGi1-24",
+   "title": "Driving License कैसे बनवाएं, इसमें कितना खर्च आता है और इसका पूरी प्रक्रिया क्या होती है? (BBC)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 376,
+   "made_for_kids": false
+  },
+  {
+   "id": "NjGLSH9Kxrk",
+   "title": "Driving Licence Online Apply 2024 |  ड्राइविंग लाइसेंस कैसे अप्लाई करें? | Driving Licence Apply",
+   "channel": "Vivekanand Tiwari The Traffic cop",
+   "duration_sec": 547,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-04-08",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "msbu0TVhN8E",
+   "title": "Galtiyan Tumhari Sabse Badi Teacher Hain! 🔥 | Learn From Mistakes | Hindi Motivation",
+   "channel": "THE ARJUN WAY",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "otO_gxLMIqw",
+   "title": "Learn from your mistakes by Sandeep Maheshwari hindi motivation, Animated video",
+   "channel": "Success Vichar",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "dayvkGo2afo",
+   "title": "ये गलती कभी भी न करें। Never Make This Mistake Motivational Story for Success in Hindi । Ankur Rathi",
+   "channel": "Ankur Rathi Notes",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "-l68GUNot1o",
+   "title": "Stop Fearing Start Daring | Learn From Your Mistakes | गलतियों से डरो मत, उनसे सीखो | Hindi #shorts",
+   "channel": "Suyash Kasare Life Coach",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "nPci9IFOaIk",
+   "title": "Accept Your Mistakes & Move On - By Sandeep Maheshwari",
+   "channel": "Sandeep Maheshwari",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "AMyzbaiPHR4",
+   "title": "Hindi Motivational Video | 5 Mistakes That Can Ruin Your Career",
+   "channel": "SolutionFor LifeProblems",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "mNSAdVdZ6NI",
+   "title": "Make Mistakes, Learn from them & Move On (Hindi): Dr. Mrugesh Vaishnav",
+   "channel": "Dr. Mrugesh Vaishnav",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "e7pSxI0yFOc",
+   "title": "18-25 उम्र की 7 बड़ी गलतियाँ | 7 Mistakes to Avoid",
+   "channel": "Positive Mindset ",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "A47ZCuOWd34",
+   "title": "Exam ka Pressure - Gattu's Mistake | Cartoon | Moral Story | Hindi Kahaniya | PunToon Kids Hindi",
+   "channel": "PunToon Kids - Hindi",
+   "duration_sec": 538,
+   "made_for_kids": true
+  }
+ ]
+}

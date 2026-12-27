@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-18",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "t9YcE8L_KQY",
+   "title": "Reverse Parking का ये बेहतरीन तरीका सीख लें || इस से आसान तरीका नहीं || टोरॉन्टो ड्राइवर्स",
+   "channel": "Toronto Drivers",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "7MwPHGVUl0o",
+   "title": "कार रिवर्स करते समय Left और Right turn कैसे करे | How to reverse a car in left and right direction",
+   "channel": "Drive Sense",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "WQN0R8HS6Ok",
+   "title": "नए Drivers भी 5 मिनट में सीख जाएंगे Reverse Driving | Reverse Parking आसान तरीका",
+   "channel": "Drive Sense",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "gAqI1KOljEY",
+   "title": "Reverse Gear कैसे लगाये With Basics Part 1 | Driving lesson | सही तरीक़ा 👍",
+   "channel": "Gaurav Singh",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "_1Aya84_47k",
+   "title": "नये DRIVERS पाँच मिनट में सीख जाएंगे REVERSE DRIVING | Blogocars |",
+   "channel": "Blogocars",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "0rXyzx7zHMs",
+   "title": "नये Drivers ka Reverse ka bada Problem 😲 4 Most Important Tips | Learn in 2 Days",
+   "channel": "Plus Drive",
+   "duration_sec": 561,
+   "made_for_kids": false
+  }
+ ]
+}

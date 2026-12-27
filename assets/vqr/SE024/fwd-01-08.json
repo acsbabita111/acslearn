@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-01-08",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8V2SFSeIx4E",
+   "title": "अपना Daily Routine कैसे बनाएं? | सही Routine बनाने का सही तरीका | Vikas Sir",
+   "channel": "Ceramic Academy",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "KmwGzQEPhNE",
+   "title": "Agniveer Training Full Details | Daily Routine of Agniveer | Indian Army Agnipath Scheme #agniveer",
+   "channel": "Centurion Digital - Agniveer",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "3SiRw-rEGIE",
+   "title": "LBSNAA Daily Schedule for IAS IPS IFS Training | LBSNAA Full Day Schedule | Daily Routine in LBSNAA",
+   "channel": "Priyanshu Dev Singh",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "wdfyihgMVdk",
+   "title": "CRPF Tradesman Driver Trade Daily Routine | Subah Se Sham Tak Kya Kaam Hota Hai? | Job Profile Hindi",
+   "channel": "Rakesh Foji Official ",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "23T-E_jEYFQ",
+   "title": "Skin की care कैसे करे? Dr.Sanchika Skin care tips (in Hindi)",
+   "channel": "Tata 1mg",
+   "duration_sec": 458,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-01-10",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tkm8iOu7L5o",
+   "title": "एक अच्छे Car Driver की 10 खास खूबियां | Best Driver Skills in Hindi | Cars Mr.Growth",
+   "channel": "Cars Mr.Growth",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "S6PrP25raj0",
+   "title": "एक अच्छे ड्राइवर की क्या हैं खूबियां? HOW TO IDENTIFY REAL DRIVER ?",
+   "channel": "Safety Awareness Class",
+   "duration_sec": 554,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z1ks6fCI6yA",
+   "title": "Qualities Of A Good Driver Hindi - Learn Car Driving Skills With Us",
+   "channel": "ExtraPopular Videos",
+   "duration_sec": 597,
+   "made_for_kids": false
+  },
+  {
+   "id": "9ki703TiwSc",
+   "title": "Achhe Driver Ki 5 Khas Baat |एक्सपर्ट ड्राइवर कैसे बने | Car Driver Kaise Bane",
+   "channel": "Taxi Driver Arvind ",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

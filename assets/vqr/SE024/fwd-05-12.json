@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-12",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QqTosJfm1Hs",
+   "title": "Automatic Car Start kaise kare | How To Start Automatic Car | Automatic कार कैसे Start करे",
+   "channel": "AG DRIVE MIND",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "FTrcuLS3lBQ",
+   "title": "कार स्टार्ट करने का सही तरीका || car starting tutorial || how to start a car",
+   "channel": "Xplore Auto",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "XGeDxezGpew",
+   "title": "सर्दियों में सुबह कार स्टार्ट नहीं होती?🤔Use This Amazing Trick To Cold Start Your Car🤗In Winter's🤗",
+   "channel": "Manish Auto Garage",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "obkSiCOtkC8",
+   "title": "Swift car start kaise karen | Swift car start karne ka Sahi tarika | Car start kaise karen",
+   "channel": "RS DRIVE MIND",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "RjTX0C7c18c",
+   "title": "Learn Driving In 5 Min | Car Chalana Sikhiye | Car Kaise Chalay | Car Driving First Time",
+   "channel": "Rv Rajat Verma",
+   "duration_sec": 386,
+   "made_for_kids": false
+  },
+  {
+   "id": "Uut27IKWtys",
+   "title": "Car Start Kaise Kare || How To Car Start || Gadi Start Karne Ka Sahi Tarika || Hindi",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 406,
+   "made_for_kids": false
+  }
+ ]
+}

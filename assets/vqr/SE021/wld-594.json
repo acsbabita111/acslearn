@@ -1,0 +1,43 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-594",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "q9X8zs9eZa4",
+   "title": "Welding की थ्योरी Class full information Tig /MIG welding training in punjab ",
+   "channel": "TSS TRALLA & JCB TRAINING SCHOOL JANDU SINGHA",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "dL6pJIGpTZc",
+   "title": "Becoming a Certified Welding Fabricator: Career Outlook, Training & Certification, and Job Demand",
+   "channel": "American Welding Society ®",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "4vnzNgyHWLI",
+   "title": "भारत का No.1 Training  Institute 90% प्रैक्टिकल, full  प्लेसमेंट  Support। Welding Training",
+   "channel": "Rashtriya Technical Institute",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "7DMPceKAN3g",
+   "title": "Welding सीखो ।। 100% Job मिलेगा ।। ज्यादा Salary के लिए Welding Training करे।।",
+   "channel": "Gulf Training Institute",
+   "duration_sec": 533,
+   "made_for_kids": false
+  }
+ ]
+}

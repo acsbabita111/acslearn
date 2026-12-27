@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-19",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2mt31RE2-y8",
+   "title": "Learn Parallel Parking in 3 mins | आसान है | Expert Tips for narrow spaces",
+   "channel": "Satej Drives",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "t9YcE8L_KQY",
+   "title": "Reverse Parking का ये बेहतरीन तरीका सीख लें || इस से आसान तरीका नहीं || टोरॉन्टो ड्राइवर्स",
+   "channel": "Toronto Drivers",
+   "duration_sec": 290,
+   "made_for_kids": false
+  },
+  {
+   "id": "rrI2JrQcQAc",
+   "title": "Parking करना इतना आसान | Car Parking Technique | How To Park Car In Reverse | Car Parking Kaise Kare",
+   "channel": "Driving Dynamic",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "bUvtZBQk5NI",
+   "title": "घर की Parking से Car ऐसे निकालें 😎 | Car Parking Kaise Kare | How To Park a car Between Two Cars",
+   "channel": "Driving Dynamic",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "rwZz3j3IaKs",
+   "title": "Beginners Parallel Parking से Car कैसे Exit करे❓️Driving Tips 4 Beginners✅️ #drivingtipsforbeginners",
+   "channel": "Sunny Forever",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "IDxwCvJiBbk",
+   "title": "Car Parking सीखो बस 5 मिनट में।zip of life|Motozip",
+   "channel": "THE MOTOZIP",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "hOgA8myUKNE",
+   "title": "Easy Car Parking Tips for New Drivers | Front, Back, Left – Sab Kuch Seekhiye! | Driving Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 451,
+   "made_for_kids": false
+  },
+  {
+   "id": "0T6JNdw3wqM",
+   "title": "how to car parking in porch कार को पोर्च में रखना और निकालना सीखें बिना घबराए हुए",
+   "channel": "Learning To Drive!!!!!",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

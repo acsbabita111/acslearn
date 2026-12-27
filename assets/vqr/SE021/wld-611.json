@@ -1,0 +1,29 @@
+{
+ "course_id": "SE021",
+ "lesson_id": "wld-611",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZonbDub9CMk",
+   "title": "Simple truss work - 80'x60' Low cost Study centre shed work - Metal roofing tamil",
+   "channel": "Simple Truss Work l தமிழ்",
+   "duration_sec": 139,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rqoz9AXRfto",
+   "title": "DIY TRUSSES / How To Build Shed Roof Trusses / Workshop Shed Truss Design / How To Make Shed Trusses",
+   "channel": "Fab2Ku",
+   "duration_sec": 450,
+   "made_for_kids": false
+  }
+ ]
+}

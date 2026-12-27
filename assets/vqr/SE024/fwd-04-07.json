@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-04-07",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZUSsc-bL1BA",
+   "title": "5 Habits of Highly Successful People (in Hindi)",
+   "channel": "Create Your Success",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "3is4Z1JK2Mo",
+   "title": "HOW TO BUILD GOOD HABITS FOR SUCCESS HINDI",
+   "channel": "BRAINUNLOCKEY",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "b7fbzFJC5BY",
+   "title": "Atomic Habits Hindi Summary | 5 Life-Changing Lessons That Can Transform Your Life | James Clear",
+   "channel": "anusha_tales",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "YT45hkt-LyY",
+   "title": "सफल लोगों की 6 आदतें || 6 Habits Of Successful People in Hindi || Rich By Books",
+   "channel": "Digital era 4u",
+   "duration_sec": 400,
+   "made_for_kids": false
+  }
+ ]
+}

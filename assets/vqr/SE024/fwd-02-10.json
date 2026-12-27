@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-02-10",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2SNffD-V9_Y",
+   "title": "सीट बेल्ट लगाने से जान कैसे बचती है? | Seat Belt Science Explained in Hindi | Road Safety #science",
+   "channel": "GLOBAL KNOWLEDGE INSTITUTE (SAHASPUR)",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "7VPz9gNekEw",
+   "title": "गाड़ी में लोग ज्यादातर सीट बेल्ट लगाने से बचने के लिए खास की का इस्तेमाल करते हैं | Aaj Tak",
+   "channel": "Aaj Tak",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "k6TjEckWCeo",
+   "title": "How Seat Belt Work? || Why Seat Belts are so important || Seat Belt कैसे काम करता है?#khansir#khangs",
+   "channel": "@Khan Sir Patna",
+   "duration_sec": 423,
+   "made_for_kids": false
+  },
+  {
+   "id": "ewK-upb6QcQ",
+   "title": "How Car Seat Belt Works? | Seat Belts History & Mechanism Explained in Hindi",
+   "channel": "My Motor Talks",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "qAMKKaAFF6U",
+   "title": "सीट बेल्ट लगाने के 10 फायदे 🚗 | 10 Benefits Of Wearing Seat Belt | सीट बेल्ट लगाना क्यों जरूरी हैं",
+   "channel": "On The Royal Highway",
+   "duration_sec": 571,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Qoc3lHoHeo",
+   "title": "Hindi - Helmet & Seatbelt Safety",
+   "channel": "Honda 2 Wheelers India",
+   "duration_sec": 379,
+   "made_for_kids": false
+  },
+  {
+   "id": "xtwddcNZXek",
+   "title": "Why Seat Belts Save Lives: Preventing Brain & Spinal Cord Injuries in Car Accidents",
+   "channel": "Dr Sandip Mavani",
+   "duration_sec": 437,
+   "made_for_kids": false
+  }
+ ]
+}

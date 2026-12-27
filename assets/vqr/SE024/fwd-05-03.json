@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-03",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "R6UAvvK3ScI",
+   "title": "All Basic Car Control Explained in Detail || Hindi",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "T_bOAsfqIOE",
+   "title": "कार में Cruise Control क्या होता है, जानिए इस फीचर के काम करने का तरीका",
+   "channel": "DLS News",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "NRRZKfG7lNM",
+   "title": "HOW TO USE AC CONTROLS IN CAR | ALL AC CONTROLS EXPLAINED IN HINDI 2023",
+   "channel": "All About cars ",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "LoLkdecaOlM",
+   "title": "नए Driver की सबसे बड़ी Confusion ख़त्म! Car के Basic Controls आसान भाषा में",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 306,
+   "made_for_kids": false
+  },
+  {
+   "id": "gbKmWyrbbTQ",
+   "title": "Steering Control for Beginners | CAR का Steering Control कैसे करें",
+   "channel": "Drive Sense",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "6D0QBO8BRYc",
+   "title": "Car Headlight Controls and all other lights | Explained in Hindi | #AskTTG",
+   "channel": "THE TECHWIZ GUY",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "uwx3AW49SUQ",
+   "title": "Car Basics Explained 🚗 | CNG, AC, Boot & All Controls Guide (Hindi)",
+   "channel": "Bhandari Car Driving School",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "RpFwtjfDxwE",
+   "title": "[HINDI] What is Cruise control in car?",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 349,
+   "made_for_kids": false
+  },
+  {
+   "id": "7UwKAjEluRo",
+   "title": "Car lightning control lever Details l Headlights l Car lights l Alto l In Hindi l Rahul Raj l",
+   "channel": "Rahul Raj",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "rMs2HFKdCeA",
+   "title": "Automatic Climate Control In Cars (हिंदी)🚗 Pros & Cons - Do You Need It? CarDekho",
+   "channel": "CarDekho",
+   "duration_sec": 339,
+   "made_for_kids": false
+  }
+ ]
+}

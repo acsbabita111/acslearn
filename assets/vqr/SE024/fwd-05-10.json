@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-10",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wNAkt4mOZMA",
+   "title": "Manual vs Automatic Car : which is better in 2026 | Manual Car advantages | Automatic Car advantage ",
+   "channel": "Dharmendra Singh",
+   "duration_sec": 145,
+   "made_for_kids": false
+  },
+  {
+   "id": "DEJLeao8GJc",
+   "title": "Manual or Automatic Konsi Car Le ? 2027 | Manual vs Automatic Difference | automatic vs manual car ",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "y3_kySBx0Xw",
+   "title": "Automatic Car Vs Manual Car Which Is Best In India? आपको कौनसी लेनी चाहिए?",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "_vCXtmDjhPo",
+   "title": "Automatic Car का अलग ही कमाल है। Problems in an AMT Car",
+   "channel": "Daily Auto Life",
+   "duration_sec": 461,
+   "made_for_kids": false
+  },
+  {
+   "id": "_G-UYSyi_Fg",
+   "title": "Manual vs Automatic: Which Gearbox Should YOU Buy in 2026?",
+   "channel": "Trakin Auto",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "IWEoXw7xKFk",
+   "title": "Manual Transmission vs Automatic Transmission ⚡ Manual Vs IMT vs AMT Vs DCT vs CVT जानिए सबकुछ",
+   "channel": "Trakin Auto",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "HQ_PXRbl_Dc",
+   "title": "Manual aur Automatic Car की पूरी जानकारी – Kaun Si Gaadi Best Hai? @MotorBeamHindi",
+   "channel": "MotorBeam Hindi",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "bZ4V8f2I_zM",
+   "title": "Manual vs Automatic Car 🚗 | India Mein Kaun Si Better Hai? Full Honest Comparison in 2026",
+   "channel": "Boss Wallah Daily Hindi",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "DVAV9r0KGd0",
+   "title": "MANUAL Vs AUTOMATIC TRANSMISSION - Which Is Better? | मैन्युअल और ऑटोमैटिक ट्रांसमिशन  कौन बेहतर है?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 525,
+   "made_for_kids": false
+  }
+ ]
+}

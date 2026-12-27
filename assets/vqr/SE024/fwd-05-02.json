@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-02",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5zTaHOByheA",
+   "title": "Mahindra Bolero All Parts Explained हिन्दी मै  | Bolero मै Bonnet के नीचे सभी पार्ट्स की जानकारी",
+   "channel": "Pankaj Car Workshop",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "s_Um5vscOcM",
+   "title": "Part-20 | A Car's all body parts names | Mechanical Jugadu | हिंदी में",
+   "channel": "Mechanical Jugadu",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "5ZNjIo5Itdg",
+   "title": "Car Ke Sabhi Parts Ke Naam Hindi Mein | Complete Car Parts Explained For Beginners🚗",
+   "channel": "SUMANT ZONE",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "O0wIuk9Meac",
+   "title": "Engine Parts Name ,Function, Material,  Cleaning,Major Components, Basic Parts, Interview Questions",
+   "channel": "ORIGINAL TECH  KNOWLEDGE",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "yVFWoT5Iz-4",
+   "title": "Car parts vocabulary in Hindi and English | Car parts name | कार के सभी हिस्सों के नाम |",
+   "channel": "English Campus",
+   "duration_sec": 524,
+   "made_for_kids": false
+  },
+  {
+   "id": "G0M0pFkYJJM",
+   "title": "What Are The Parts Under The BONNET/HOOD Of A Car? Ft. Baleno | Car Driving- Part 4",
+   "channel": "Arka Choudhury",
+   "duration_sec": 566,
+   "made_for_kids": false
+  },
+  {
+   "id": "XgBokJgHO3U",
+   "title": "6) Inside the Car Bonnet (कार बोनट) || Automobile || Hindi || All Parts || Auto and vehicles - Basic",
+   "channel": "Defence and SSC Exam",
+   "duration_sec": 330,
+   "made_for_kids": false
+  }
+ ]
+}

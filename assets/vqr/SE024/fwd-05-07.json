@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-07",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3_j1zPXtBDo",
+   "title": "Clutch First or Brake First | 3 Different Situation to Use Clutch And Brake | Driving Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 269,
+   "made_for_kids": false
+  },
+  {
+   "id": "LkqJJbHiKOI",
+   "title": "ब्रेक लगाने के 4 तरीके जो आपको पता होना चाहिए | 4 Super Braking Trick of Applying Brake",
+   "channel": "Drive Sense",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "JSATEzPvrK8",
+   "title": "ब्रेक ऐसे लगाओगे तो ही डर खुलेगा | Car में Brake लगाने का सही तरीका सीखो! 🚗 | Driving Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 593,
+   "made_for_kids": false
+  },
+  {
+   "id": "GW-o5Ml8Ioo",
+   "title": "हाईवे पर अचानक आने पर कार में इमरजेंसी ब्रेक कैसे लगाएं || how to control car emergency break",
+   "channel": "Learning To Drive!!!!!",
+   "duration_sec": 504,
+   "made_for_kids": false
+  }
+ ]
+}

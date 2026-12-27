@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-11",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "EUH2OoR7TqM",
+   "title": "साइड मिरर का कन्फ्यूजन दूर करें | ORVM Ka Judgement | Right Left Lene Se Pahle Mirror Ko Jarur Dekhe",
+   "channel": "Mr Arvind Tiwari",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "dGEqyh6XFbE",
+   "title": "How to Judge Distance by Side Mirror of Car | Aniket Jangid",
+   "channel": "Aniket Jangid",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "HgNQKcV6G5Y",
+   "title": "Side mirror 👀 kaise use kare while riding scooty|| Scooty learning for beginners 🛵🛵 ||",
+   "channel": "Mamma's world by CA Sonam Jain",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ea_fgz95f-I",
+   "title": "कार के मिरर कैसे सेट करैं | ORVM Adjustment | Rear View Mirror [Trick 2021]",
+   "channel": "Drive Sense",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "gIgu170CBf4",
+   "title": "99% ड्राइवर कार के साइड मिरर को ग़लत सेट  करते है !! 99% drivers set car ORVMs wrongly !!",
+   "channel": "Knowledge Kingdom",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "9LqSC-whfaY",
+   "title": "Driving में सबसे पहले क्या देखें? | Road, Mirror या Speed? | 90% Drivers करते हैं ये गलती!",
+   "channel": "Saini car drive with susheel ",
+   "duration_sec": 363,
+   "made_for_kids": false
+  }
+ ]
+}

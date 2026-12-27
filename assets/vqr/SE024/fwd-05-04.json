@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-04",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ea_fgz95f-I",
+   "title": "कार के मिरर कैसे सेट करैं | ORVM Adjustment | Rear View Mirror [Trick 2021]",
+   "channel": "Drive Sense",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "p9IQUJ8od5A",
+   "title": "ORVM's कैसे Adjust करें | Creta | S | Electric Mirror Adjustment",
+   "channel": "Chanchal Choudhary",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "Nviljrg061Q",
+   "title": "How to Adjust Your Car Seat Correctly | Dubai RTA Driving Test Tips",
+   "channel": "Nouman Nazir",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "3XDyOVmiKmI",
+   "title": "Easily Adjust your Car Seat & Mirrors | Tata Tigor |कार की सीट और दर्पण को कैसे Adjust करें",
+   "channel": "DKT tech",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "gIgu170CBf4",
+   "title": "99% ड्राइवर कार के साइड मिरर को ग़लत सेट  करते है !! 99% drivers set car ORVMs wrongly !!",
+   "channel": "Knowledge Kingdom",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "dozJ2mGWaLk",
+   "title": "How to Adjust Car Mirrors correctly to reduce Blind Spots in Hindi",
+   "channel": "amit saxena",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

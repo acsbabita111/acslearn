@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-01",
+ "language": "hi",
+ "checked_on": "2026-12-28",
+ "expires_on": "2027-01-27",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LVkjzKILApw",
+   "title": "XUV, TUV, MPV, SUV, Coupé Hatchback, Sadan और Convertible Car में क्या अंतर होता है?",
+   "channel": "Awesome Gyan",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "AFtgyEfexMI",
+   "title": "Sedan, Hatchback, SUV और MUV Explained | कौन सी कार आपके लिए बेस्ट है #shorts #ytshorts #car #cars",
+   "channel": "GyaanWale Raaste",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "1Y6WtP9bdzg",
+   "title": "Sales Report By Cars Body Type In India | SUV | MUV | Sedan | Hatchback (Explain In Hindi)",
+   "channel": "Top list Provider",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "fqUdeSX-Buk",
+   "title": "Hatchback or Sedan, आप के लिए कौन सी बेहतर?  | Car kaise kharide | Sedan vs Hatchback difference",
+   "channel": "Autogron ",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "79NbMQBuKR8",
+   "title": "SUV MUV SEDAN HATCHBACK CAR BODY TYPE EXPLAINED || SUV vs SEDAN vs HATCHBACK vs MUV  BODY TYPE ||",
+   "channel": "GATIMAAN SANDEEP",
+   "duration_sec": 255,
+   "made_for_kids": false
+  },
+  {
+   "id": "c4kjBZYX74k",
+   "title": "Cars | MOST COMMON CAR TYPES IN INDIA | HATCHBACK | SUV | MUV | SEDAN",
+   "channel": "Cars",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "8VFLn-IP8Rk",
+   "title": "DIFFERENT CAR TYPES BY SHAPE AND DESIGN | गाडिय़ों के नाम और उनके प्रकार | SEDAN, HATCHBACK, SUV MUV",
+   "channel": "Sanjay Meena",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "A3K864t4xQg",
+   "title": "किसे कहते है Hatchback, Sedan, Crossover, Real SUV, MPV/MUV? | All segments explained | Jeet Patel",
+   "channel": "Jeet Patel",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ed5C5CjYJ8c",
+   "title": "Hatchback vs Sedan vs SUV vs MPV | सही कार कैसे चुनें? Ultimate Car Buying Guide in Hindi !",
+   "channel": "Tech Fact Professor ",
+   "duration_sec": 373,
+   "made_for_kids": false
+  },
+  {
+   "id": "CiSuNqHlHt8",
+   "title": "Cars कितने तरह की होती हैं? Car Body Types Explained | Hatchback, SUV, Coupe, Roadster & More",
+   "channel": "Hybrid Academy",
+   "duration_sec": 305,
+   "made_for_kids": false
+  }
+ ]
+}
