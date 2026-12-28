@@ -36,7 +36,9 @@ function ekPage(html, l) {
   /* script चलने से पहले भी यही पर्दा दिखे (और खोज-इंजन इसे पढ़े); apt-baat.js इसी को ज़िंदा करता है */
   const gate = '<div class="bt"><div class="bt-ph"><img src="/assets/home-photo/ladki_computer.webp" width="800" height="450" alt=""></div><div class="bt-tx"><div class="bt-bub"><h1>' + T.b1a + " <em>" + T.b1b + "</em></h1><p>" + T.b1p +
     '</p></div><button type="button" class="bt-go">' + T.bGo + '</button><a class="bt-l" href="#tulna">' + T.bTul + " ↓</a></div></div>";
-  html = html.slice(0, i) + S + '\n<div class="apt-wrap">\n<div id="apt-box">' + gate + '</div>\n<div id="apt-sess-box"></div>\n' + crh + (note ? "\n" + note : "") + "\n</div>\n" + html.slice(j);
+  /* login किया हुआ व्यक्ति: वही फ़ोटो और नमस्ते तुरंत; 10 टेस्ट वाला हिस्सा पल भर को भी न चमके (28-Dec-2026 18:17) */
+  const li = '<script>try{if(localStorage.getItem("acs_apt_li")==="1")document.getElementById("apt-sess-box").innerHTML=' + JSON.stringify('<div class="bt"><div class="bt-ph"><img src="/assets/home-photo/ladki_computer.webp" width="800" height="450" alt=""></div><div class="bt-tx"><div class="bt-bub"><h2>' + T.f1 + "</h2></div></div></div>").replace(/<\//g, "<\\/") + "}catch(e){}</script>\n", li0 = '<script>try{if(localStorage.getItem("acs_apt_li")==="1")document.body.className+=" apt-in apt-li"}catch(e){}</script>\n';
+  html = html.slice(0, i) + S + '\n<div class="apt-wrap">\n' + li0 + '<div id="apt-box">' + gate + '</div>\n<div id="apt-sess-box"></div>\n' + li + crh + (note ? "\n" + note : "") + "\n</div>\n" + html.slice(j);
   /* ऊपर एक ही तिरंगा पट्टी (होम वाली) */
   const fb = (html.match(/\n<div class="acs-freebar">[\s\S]*?<\/div>/) || [])[0]; if (!fb) throw new Error("lib_apt_ek: नारे की पट्टी नहीं");
   html = once(html, fb, "", "पट्टी"); html = once(html, '<header class="acs-nav">', '<header class="acs-nav ek-patti">', "header");

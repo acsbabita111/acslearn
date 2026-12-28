@@ -17,7 +17,7 @@
     return '<div class="bt"><div class="bt-ph"><img src="' + PH + '" width="800" height="450" alt=""><button type="button" class="bt-ear aq-ear" aria-label="' + (UI.listen || "") + '">' + UI.ear + "</button></div>" +
       '<div class="bt-tx"><div class="bt-bub">' + h + "</div>" + rest + UI.note() + "</div></div>";
   }
-  function cr(tul, jan) { var c = $("cr"), t = $("tulna"), j = $("jankari"); if (c) c.style.display = tul || jan ? "" : "none"; if (t) t.style.display = tul ? "" : "none"; if (j) j.style.display = jan ? "" : "none"; }
+  function cr(tul, jan) { document.body.classList.remove("apt-li"); var c = $("cr"), t = $("tulna"), j = $("jankari"); if (c) c.style.display = tul || jan ? "" : "none"; if (t) t.style.display = tul ? "" : "none"; if (j) j.style.display = jan ? "" : "none"; }
   /* छोटे फ़ोन पर लंबी भाषा: फ़ोटो और अक्षर थोड़े छोटे, ताकि बड़ा बटन पहले ही पर्दे पर दिखे */
   function fit(box) { var g = box.querySelector(".bt-go"), w = box.querySelector(".bt"), k; if (!g || !w) return; for (k = 1; k < 3 && g.getBoundingClientRect().bottom + (window.pageYOffset || 0) > window.innerHeight - 6; k++) w.className = "bt bt-c" + k; }
   function put(box, h, say) { box.innerHTML = h; fit(box); try { if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { fit(box); }); } catch (e) {} UI.say(say.map(function (t) { return { t: t }; })); }
@@ -33,7 +33,7 @@
   window.ACS_APT_BAAT = {
     S: S, shell: shell, head: head, cr: cr,
     /* login किया हुआ व्यक्ति भीतर: बातचीत का डिब्बा छिपे, असली टेस्ट दिखे */
-    andar: function (on) { document.body.classList[on ? "add" : "remove"]("apt-in"); },
+    andar: function (on) { if (!on) document.body.classList.remove("apt-li"); document.body.classList[on ? "add" : "remove"]("apt-in"); },
     gate: function (box, n, at, f) {
       put(box, shell(n ? head("h1", S("bRa"), S("bRb", at)) + "<p>" + S("bRp", n) + "</p>" : head("h1", S("b1a"), S("b1b")) + "<p>" + S("b1p") + "</p>",
         '<button type="button" class="bt-go" id="bt-go">' + (n ? S("bAge") : S("bGo")) + '</button><a class="bt-l" href="#tulna">' + S("bTul") + " ↓</a>"),

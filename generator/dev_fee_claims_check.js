@@ -85,7 +85,7 @@ function oldHits(s) { return OLD.filter(r => r.test(s)).map(String); }
 
 /* (क) सतहें */
 const surf = ["assets/dashboard.js", "assets/apt-session.js", "assets/exam-session.js", "assets/apt-pay.js",
-  "hi/salah.html", "refund.html", "en/refund.html", "exam-app.html", "registration-guide.html", "aptitude-test.html", "en/aptitude-test.html"].filter(ex);
+  "refund.html", "en/refund.html", "exam-app.html", "registration-guide.html", "aptitude-test.html", "en/aptitude-test.html"].filter(ex);
 fs.readdirSync(path.join(ROOT, "dashboard")).forEach(d => { const f = "dashboard/" + d + "/index.html"; if (ex(f)) surf.push(f); });
 ["career.html", "en/career.html"].concat(fs.readdirSync(ROOT).filter(d => /^[a-z]{2,3}$/.test(d) && ex(d + "/career.html")).map(d => d + "/career.html"))
   .forEach(f => { if (ex(f) && surf.indexOf(f) < 0) surf.push(f); });
@@ -311,7 +311,6 @@ ok(/code === 'pay' \|\| code === 'login' \|\| code === 'reg'/.test(A) && /if \(c
 ["student", "jobseeker", "entrepreneur"].forEach(r => { const s = rd("dashboard/" + r + "/index.html");
   ok(/एक दिन में अधिकतम 2 परीक्षा \(करियर टेस्ट और कोर्स-परीक्षा मिलाकर\)/.test(s) && /फुल टेस्ट के लिए ईमेल से रजिस्ट्रेशन ज़रूरी है/.test(s), "dashboard/" + r + " : रजिस्ट्रेशन + दिन में अधिकतम 2"); });
 ok(/हर परीक्षा भी मुफ़्त है \(ईमेल से रजिस्ट्रेशन ज़रूरी; एक दिन में अधिकतम 2\)/.test(rd("dashboard/student/index.html")), "dashboard/student : गोल्डन बैज पैनल का नया पाठ");
-ok(/फुल टेस्ट मुफ़्त है, पर एक दिन में अधिकतम 2 परीक्षा/.test(rd("hi/salah.html")), "hi/salah.html : दिन में अधिकतम 2");
 const WARM = { "": "सिर्फ़ 24-प्रश्न वाली वॉर्म-अप झलक के लिए रजिस्ट्रेशन नहीं चाहिए", "en/": "only the 24-question warm-up needs no registration" };
 for (const f of letters) {
   const s = rd(f), dir = f.indexOf("/") > -1 ? f.slice(0, f.indexOf("/") + 1) : "";

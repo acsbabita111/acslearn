@@ -5667,7 +5667,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
             encodeURIComponent(u2.nm+" expert documentary"), 'https://www.youtube.com/results?search_query='+encodeURIComponent((parenEn(u2.nm)||u2.nm)+" expert documentary"))+'>🎬 दुनिया के उस्ताद देखें</a></div>';
         });
         h+=aptIdxHtml(P);
-        h+='<div class="pd">🧑‍🏫 राह पर बात करनी हो — <a href="/hi/salah.html" data-href-en="/en/counseling.html" style="font-weight:800">सलाहकार-पन्ना खोलें</a></div>';
+        h+='<div class="pd">🧑‍🏫 राह पर बात करनी हो — <a href="/contact/hi/" data-href-en="/contact/en/" style="font-weight:800">सलाहकार-पन्ना खोलें</a></div>';
         return h;
       }
       if(badgeTill){

@@ -128,11 +128,6 @@ function enStates() {
 }
 
 const PAGES = {
-  "en/counseling.html": (s, f) => {
-    s = rep(s, f, '<a class="acs-brand" href="/">', '<a class="acs-brand" href="/en/">', 1);
-    s = rep(s, f, '<a href="/courses/hi/" style="padding:12px 20px;', '<a href="/courses/en/" style="padding:12px 20px;', 1);
-    return s;
-  },
   "en/mission.html": (s, f) => {
     s = rep(s, f, '<a class="acs-brand" href="/">', '<a class="acs-brand" href="/en/">', 1);
     s = rep(s, f, 'href="/join.html"', 'href="/join.html?lang=en"', 1);

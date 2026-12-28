@@ -22,7 +22,7 @@ for (const c of HOMES) {
   const dir = path.join(ROOT, c);
   if (fs.existsSync(dir)) for (const f of fs.readdirSync(dir)) if (/^(career|aptitude)[\w-]*\.html$|^rules-consent-learner\.html$/.test(f)) add(c + "/" + f);
 }
-["en/counseling.html", "en/mission.html", "en/industries/index.html", "en/verify/index.html", "vani/en/index.html", "courses/en/index.html"].forEach(add);
+["en/mission.html", "en/industries/index.html", "en/verify/index.html", "vani/en/index.html", "courses/en/index.html"].forEach(add);
 const codeOf = (rel) => { const p = rel.split("/"); return (p[0] === "vani" || p[0] === "courses") ? p[1] : p[0]; };
 
 const strip = (s) => s.replace(/<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, "");

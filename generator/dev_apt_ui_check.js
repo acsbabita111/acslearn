@@ -6,7 +6,7 @@ const fs = require("fs"), path = require("path"), vm = require("vm"), ROOT = pat
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8"), LANGS = require("./lib_apt_langs.js").LIVE;
 let ok = 0, bad = 0; const ck = (n, c, x) => { if (c) ok++; else { bad++; console.log("\u274C " + n + (x ? " : " + x : "")); } };
 const KEYS = ["listen", "noVoice", "howHead", "howYes", "howNo", "howDk", "howEnd", "howGo", "warmEnd"], ui = rd("assets/apt-ui.js"), seen = {};
-const pages = LANGS.map((l) => (l === "hi" ? "" : l + "/") + "career.html").concat(["hi/salah.html"]);
+const pages = LANGS.map((l) => (l === "hi" ? "" : l + "/") + "career.html");
 pages.forEach((p) => { const h = rd(p), a = h.indexOf('src="/assets/apt-ui.js"'), t = h.indexOf('src="/assets/aptitude-test.js"'), s = h.indexOf('src="/assets/apt-session.js"');
   ck(p + ": apt-ui.js एक बार, दोनों इंजनों से पहले", a > 0 && a < t && t < s && h.split("/assets/apt-ui.js").length === 2); });
 const w = { APT_STR: {} }; vm.createContext(w); w.window = w; vm.runInContext(rd("assets/apt_strings.js"), w);

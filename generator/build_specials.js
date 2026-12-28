@@ -880,167 +880,11 @@ buildSpecial({
   content: EXAMAPP_CONTENT
 });
 
-/* ===================== salah content (काम-अभिरुचि-भुगतान, 22-Jul) =====================
-   पहले हाथ से बना था (कोई generator-निशान नहीं) — परत-4 का उल्लंघन था
-   (मशीन-ऑडिट से पकड़ा गया)। अब यहीं generator-रास्ते में लाया गया —
-   पुराना "जल्द आ रहा है" placeholder हटाकर असली टेस्ट-embed (aptitude-test.html
-   जैसा apt-box + apt-sess-box ढाँचा), बाक़ी सब content (career-paths,
-   counselors, CTA) हूबहू पुराने salah.html से। */
-const SALAH_CONTENT = `    <!-- ════════ सलाह (salah) — बीच का content ════════ -->
-
-<section class="page-hero" style="padding:34px 16px">
-  <div class="page-hero-inner">
-    <div style="font-size:2.6rem">🧭</div>
-    <h1 style="color:var(--navy)">करियर सलाह</h1>
-    <p style="color:var(--muted);max-width:640px;margin:6px auto 0">
-      सही रास्ता चुनें — अभिरुचि परखें, रास्ते समझें, और काउंसलर (counselor) से बात करें।
-    </p>
-  </div>
-</section>
-
-<!-- ASLI APTITUDE TEST (लाइव) -->
-<section class="section-container apt-wrap" style="max-width:760px">
-  <div class="notice-card" style="text-align:center">
-    <div style="font-size:2.4rem">🧠</div>
-    <h2 style="color:var(--navy);margin:6px 0">अभिरुचि परीक्षा (Aptitude Test)</h2>
-    <p style="color:var(--muted);margin:0 auto;max-width:600px">
-      यह कोई पास/फेल परीक्षा नहीं — सिर्फ़ <b>रुचि</b> जानने का तरीक़ा।
-    </p>
-    <div class="apt-note">🔒 वॉर्म-अप टेस्ट के जवाब आपके फ़ोन में रहते हैं।</div>
-    <div class="apt-note" id="apt-dummy-notice" style="background:var(--gold-bg);font-weight:700">⚠️ यह वॉर्म-अप टेस्ट है — असली पूरे 120-प्रश्न टेस्ट के लिए रजिस्ट्रेशन ज़रूरी है।</div>
-    <div id="apt-box" class="apt-card"><p>टेस्ट खुल रहा है…</p></div>
-  </div>
-</section>
-
-<section class="section-container apt-wrap" style="max-width:760px;padding-top:0">
-  <div class="notice-card" style="text-align:center">
-    <div id="apt-full-info">
-    <h2 style="color:var(--navy);font-size:22px;margin:4px 0">🧭 फुल टेस्ट — 120 प्रश्न, 3 खंड</h2>
-    <p style="color:var(--muted)">रजिस्ट्रेशन करके Login कीजिए। फुल टेस्ट मुफ़्त है, पर एक दिन में अधिकतम 2 परीक्षा। करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त सेव होती है। उसके बाद ₹125, सिर्फ़ सक्रिय गोल्डन बैज वालों को।</p>
-    <p style="color:var(--muted)">फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के सर्वर (server) को जाते हैं।</p>
-    <p style="color:var(--muted)">सर्वर उनसे नतीजा गिनता है और जवाब सहेजता नहीं।</p>
-    </div>
-    <div id="apt-sess-box" class="apt-card"><p>पूरा टेस्ट खुल रहा है…</p></div>
-  </div>
-  <p style="color:var(--muted);font-size:16px;text-align:center;margin-top:10px">
-    (आधार: RIASEC अभिरुचि-विज्ञान, 1959 पर आधारित/प्रेरित — यह दिशा भर है, अंतिम फ़ैसला नहीं।)
-  </p>
-</section>
-
-<!-- CAREER PATHS -->
-<section class="section-container" style="max-width:1000px;padding-top:0">
-  <div class="section-title-block"><h2 style="color:var(--navy)">🗺️ रास्ते — आपके लिए कौन-सा सही?</h2></div>
-  <div class="content-grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-    <div class="notice-card"><div style="font-size:1.8rem">🏛️</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.1rem">सरकारी नौकरी (Government Job)</div>
-      <div style="color:var(--muted)">UPSC, BPSC, Railway, Bank, SSC — स्थिर आय, सुरक्षित भविष्य, पेंशन (pension)।</div></div>
-    <div class="notice-card"><div style="font-size:1.8rem">🏢</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.1rem">कॉर्पोरेट नौकरी (Corporate Job)</div>
-      <div style="color:var(--muted)">IT, Finance, Marketing, HR — तेज़ growth, अच्छी salary।</div></div>
-    <div class="notice-card"><div style="font-size:1.8rem">🏪</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.1rem">प्राइवेट नौकरी (Private Job)</div>
-      <div style="color:var(--muted)">स्थानीय (local) उद्योग, दुकान, कंपनी — तुरंत काम, तुरंत कमाई।</div></div>
-    <div class="notice-card"><div style="font-size:1.8rem">💼</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.1rem">खुद का व्यवसाय (Own Business)</div>
-      <div style="color:var(--muted)">₹0 से शुरू → ₹200 करोड़ तक। L1 से L15 का पूरा रास्ता।</div></div>
-    <div class="notice-card"><div style="font-size:1.8rem">🔧</div>
-      <div style="font-weight:800;color:var(--navy);font-size:1.1rem">स्वरोजगार (Self-Employment)</div>
-      <div style="color:var(--muted)">मरम्मत, सेवा, फ्रीलांस (freelance) — हुनर (lure) से कमाई, लचीला (flexible)।</div></div>
-  </div>
-</section>
-
-<!-- COUNSELORS -->
-<section class="section-container" style="max-width:1000px;padding-top:0">
-  <div class="section-title-block"><h2 style="color:var(--navy)">🧭 काउंसलर से मिलें (Meet a Counselor)</h2>
-    <p style="color:var(--muted)">हमारे विशेषज्ञ काउंसलर (expert counselors) आपकी मदद के लिए तैयार हैं।</p></div>
-  <div class="content-grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
-    <div class="notice-card">
-      <div style="font-size:2rem">🧑</div>
-      <div style="font-weight:800;color:var(--navy)">ACS Founder · मुख्य काउंसलर</div>
-      <div style="color:var(--muted);font-size:16px">📍 विद्यार्थीनगर, चौथम, खगड़िया, बिहार</div>
-      <div style="margin:8px 0;color:var(--muted)">व्यवसाय (business) · करियर (career) · हिंदी</div>
-      <div class="hero-secondary-links" style="justify-content:flex-start">
-        <a href="https://wa.me/919431210092" target="_blank" rel="noopener" class="btn btn-primary" style="min-width:auto;padding:10px 16px">💬 WhatsApp</a>
-        <a href="tel:+919431210092" class="btn btn-accent" style="min-width:auto;padding:10px 16px">📞 Call</a>
-      </div>
-    </div>
-    <div class="notice-card">
-      <div style="font-size:2rem">🏫</div>
-      <div style="font-weight:800;color:var(--navy)">ACS Chautham Centre</div>
-      <div style="color:var(--muted);font-size:16px">मुख्यालय केंद्र (headquarters center) · ⭐4.8 (318 Reviews)</div>
-      <div style="margin:8px 0;color:var(--muted)">सभी कोर्स · सोमवार–शनिवार · सुबह 6 — रात 8</div>
-      <div class="hero-secondary-links" style="justify-content:flex-start">
-        <a href="https://wa.me/919431210092" target="_blank" rel="noopener" class="btn btn-primary" style="min-width:auto;padding:10px 16px">💬 WhatsApp</a>
-        <a href="mailto:info@ffgpmt.org" class="btn btn-accent" style="min-width:auto;padding:10px 16px">✉️ Email</a>
-      </div>
-    </div>
-    <div class="notice-card">
-      <div style="font-size:2rem">🌐</div>
-      <div style="font-weight:800;color:var(--navy)">ऑनलाइन काउंसलिंग (Online Counseling)</div>
-      <div style="color:var(--muted);font-size:16px">WhatsApp / Video Call · कहीं से भी, किसी भी समय</div>
-      <div style="margin:8px 0;color:var(--muted)">निःशुल्क (free) · ऑनलाइन · 24×7</div>
-      <div class="hero-secondary-links" style="justify-content:flex-start">
-        <a href="https://wa.me/919431210092?text=नमस्ते, मुझे सलाह चाहिए।" target="_blank" rel="noopener" class="btn btn-gold" style="min-width:auto;padding:10px 16px">🧭 सलाह लें</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="section-container" style="max-width:760px;padding-top:0;text-align:center">
-  <div class="notice-card">
-    <h3 style="color:var(--navy);margin:0 0 6px">रास्ता तय करने में मदद चाहिए?</h3>
-    <p style="color:var(--muted);margin:0 0 14px">पहले काउंसलर से मुफ़्त बात करें, फिर उद्यम/कोर्स चुनें।</p>
-    <div class="hero-secondary-links">
-      <a href="/udyam/" class="btn btn-gold">🌍 उद्यम खोजें</a>
-      <a href="/courses/hi/" class="btn btn-primary">📚 कोर्स देखें</a>
-      <a href="/join.html" class="btn btn-accent">📝 जुड़ें</a>
-    </div>
-  </div>
-</section>
-`;
-
-buildSpecial({
-  out: "hi/salah.html", langStrict: false,
-  title: "करियर सलाह — सही रास्ता चुनें | Applied Computer School®",
-  desc: "ACS सलाह — अभिरुचि परखें, 5 करियर रास्ते (सरकारी/कॉर्पोरेट/प्राइवेट नौकरी, व्यवसाय, स्वरोजगार) समझें, और विशेषज्ञ काउंसलर से मुफ़्त बात करें।",
-  head: [
-    '<link rel="stylesheet" href="/assets/aptitude-test.css">',
-    `<style>
-/* सलाह-पेज बूस्टर CSS (31-Jul, Founder-टोका "टूटा हुआ है") — असली जड़: यह पेज acs-style.css/
-   acs-universal.css load करता है, जिनमें .notice-card/.content-grid/.section-container/.page-hero
-   जैसे classes परिभाषित ही नहीं थे (सिर्फ़ root /style.css में हैं, वह यहाँ load नहीं होता)।
-   body{color:var(--navy);background:var(--navy)} है — बिना card-background के टेक्स्ट navy-पर-navy
-   बनकर पूरी तरह अदृश्य हो गया था (चिह्न/emoji दिखते रहे क्योंकि वे रंग-ग्लिफ़ हैं, CSS color से अछूते)।
-   नीचे वही classes root style.css से हूबहू (ब्रांड-एकरूपता) — सिर्फ़ इसी पेज के लिए, स्वतंत्र। */
-:root{ --border:#E8EDF5; --radius:16px; --primary:#1565C0; --muted:#475569; --gold-bg:#FFF4D6; --white:#FFFFFF; }
-.page-hero{background:#F3F4F6;background-image:radial-gradient(rgba(21,101,192,.08) 1px,transparent 0);background-size:24px 24px;text-align:center;padding:36px 16px;border-radius:0 0 28px 28px}
-.page-hero-inner{max-width:640px;margin:auto}
-.page-hero h1{font-size:clamp(28px,6vw,40px);font-weight:900;margin:10px 0 6px;line-height:1.2}
-.notice-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:0 4px 12px #0b1f3a0f}
-.content-grid{display:grid;grid-template-columns:1fr;gap:18px}
-.section-container{padding:36px 16px;max-width:1200px;margin:auto}
-.section-title-block{text-align:center;margin-bottom:22px}
-.section-title-block h2{font-size:22px}
-.hero-secondary-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-width:160px;padding:14px 20px;border-radius:999px;font-weight:900;font-size:16px;text-align:center;box-shadow:0 4px 10px #0001}
-.btn-primary{background:var(--green);color:#fff}
-.btn-accent{background:var(--primary);color:#fff}
-.btn-gold{background:var(--gold);color:var(--navy)}
-</style>`
-  ],
-  foot: [
-    '<script src="/assets/mg_names.js"></scr' + 'ipt>',
-    '<script src="/assets/aptitude_art.js"></scr' + 'ipt>',
-    '<script src="/assets/aptitude_data.js"></scr' + 'ipt>',
-    '<script src="/assets/apt_strings.js"></scr' + 'ipt>',
-    '<script src="/assets/apt-ui.js" defer></scr' + 'ipt>',   /* (23-Dec-2026) साझा पर्दा और आवाज़: दोनों इंजनों से पहले */
-    '<script src="/assets/aptitude-test.js" defer></scr' + 'ipt>',
-    '<script src="/assets/apt-session.js" defer></scr' + 'ipt>',
-    '<script type="module" src="/assets/apt-pay.js"></scr' + 'ipt>'
-  ],
-  content: SALAH_CONTENT
-});
+/* ===================== सलाह (menu-3) =====================
+   Founder 28-Dec-2026 18:23: "salah.html और career.html, दोनों पर एक ही पेज खुलना चाहिए"।
+   घर एक ही: /career.html। पुराने दोनों पते (hi/salah.html, en/counseling.html) सिर्फ़ वहीं भेजते हैं। */
+fs.writeFileSync(path.join(ROOT, "hi/salah.html"), require("./lib_apt_ek.js").slip("hi"), "utf8");
+fs.writeFileSync(path.join(ROOT, "en/counseling.html"), require("./lib_apt_ek.js").slip("en"), "utf8");
 
 /* ===================== काम की भाषा — एक इंजन, हर भाषा (26-Aug-2026) =====================
    कूट-नाम kkb (सिर्फ़ फ़ाइल-नाम/internal) · public नाम "ACS काम की भाषा — <भाषा> for Work"।
@@ -3917,8 +3761,8 @@ const OLD_PREFIX = [
   ["/courses/hi/art-culture.html", "/courses/hi/"],
   ["/courses/hi/agriculture.html", "/courses/hi/"],
   ["/courses/hi/digital.html", "/courses/hi/"],
-  ["/counselors/", "/hi/salah.html"],
-  ["/mentors/", "/hi/salah.html"],
+  ["/counselors/", "/career.html"],
+  ["/mentors/", "/career.html"],
   ["/career/", "/career.html"],
   ["/students/hi/resume-builder", "/career-kit.html"],
   ["/employers/", "/hi/network.html"],

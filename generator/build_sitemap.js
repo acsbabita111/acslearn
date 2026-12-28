@@ -63,7 +63,7 @@ const MIRROR = Object.keys(require("./data/mirror_home_strings.js"));
 
 /* हर पता live-सत्यापित — नया पता जोड़ने से पहले 200-जाँच अनिवार्य */
 const main = [
-  "/", "/hi/mission.html", "/hi/salah.html", "/udyam/", "/courses/hi/",
+  "/", "/hi/mission.html", "/udyam/", "/courses/hi/",
   "/join.html", "/verify/", "/hi/network.html", "/vani/", "/contact/hi/",
   "/career-kit.html", "/career.html", /* (28-Dec-2026) करियर टेस्ट का एक ही पन्ना: /career.html; aptitude-test.html रास्ता है, सूची में नहीं */
   "/bhasha.html", "/hunar.html", "/udyam-shuruat.html" /* v2.2: तीन hub-पेज */, "/sector.html" /* v2.9 (02-Dec-2026): 24 सेक्टर एक नज़र में */
@@ -72,7 +72,7 @@ const main = [
   "/refund.html", "/privacy.html", "/terms.html",
   "/exam-app.html" /* 19-Nov-2026, E-1: ACS परीक्षा-ऐप का डाउनलोड पन्ना */,
   /* 13-Sep SEO: English पेज (मूल→अंग्रेज़ी→बाक़ी क्रम) + उद्यम-विकी + rules-consent */
-  "/en/", "/en/mission.html", "/en/counseling.html", "/en/industries/", "/en/career.html", "/vani/en/", "/udyam/wiki.html"
+  "/en/", "/en/mission.html", "/en/industries/", "/en/career.html", "/vani/en/", "/udyam/wiki.html"
 ]).concat(fs.readdirSync(ROOT).filter(f => /^rules-consent-.*\.html$/.test(f)).sort().map(f => "/" + f))
   .concat(MIRROR.filter(c => fs.existsSync(path.join(ROOT, c, "index.html"))).map(c => "/" + c + "/"))
   /* v2.2: भाषा-वार learner नियम-पेज */
