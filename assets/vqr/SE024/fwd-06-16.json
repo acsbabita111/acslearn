@@ -1,0 +1,29 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-06-16",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "o43oslBS2SM",
+   "title": "रात में हाईवे पर हेड लाइट और डिपर का प्रयोग ऐसे करो || how to use dipper on highway at night",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "qVXsZcVDego",
+   "title": "How To Use Car DIPPER In Traffic❓️Tips To Use PASS LIGHT For New DRIVERS 🔥 #drivingtips #dipper",
+   "channel": "Sunny Forever",
+   "duration_sec": 262,
+   "made_for_kids": false
+  }
+ ]
+}

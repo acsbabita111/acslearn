@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-22",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "xth_WUK7H_8",
+   "title": "airbag ke sath pretensioner & load limiter seat belt kyo jaruri hai/  how does it work?  #car",
+   "channel": "Car bike guru",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "zYdu83bkmVU",
+   "title": "Airbag Warning Light जल रही है तो ये गलती मत करना! ⚠️",
+   "channel": "Maruti SDT Expert",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "O70YTb9UmwU",
+   "title": "Air Bag और Seat Belt को Bypass करना सीखें। How to use a Resistance in Air bag।",
+   "channel": "Smart Car Work",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "iloAaridHuw",
+   "title": "Seat Belt कैसे काम करती है? Buckle, Retractor, Pretensioner और Airbag का पूरा सिस्टम",
+   "channel": "I4U TECH CHANNEL ",
+   "duration_sec": 371,
+   "made_for_kids": false
+  },
+  {
+   "id": "FefUYid58lE",
+   "title": "Airbag negative points & Airbag with seatbelt connection in Car",
+   "channel": "PR Play ",
+   "duration_sec": 486,
+   "made_for_kids": false
+  },
+  {
+   "id": "FwZ9cG4Zagw",
+   "title": "car airbag light stays on | Airbag light glowing on cluster meter | Airbag की लाइट क्यों आ रही है ?",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 406,
+   "made_for_kids": false
+  },
+  {
+   "id": "FxATgW02svw",
+   "title": "HOW TO REPAIR STUCKED UP SEATBELT DUE TO ACCIDENT (DEPLOYED AIRBAG)",
+   "channel": "Cruisers Crib Auto Care Center",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "hw8EgHYzjMk",
+   "title": "will airbags works without seat belt",
+   "channel": "Mad mechanic garage ",
+   "duration_sec": 338,
+   "made_for_kids": false
+  }
+ ]
+}

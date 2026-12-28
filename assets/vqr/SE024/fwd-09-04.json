@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-04",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nmGsR-WoPCA",
+   "title": "Charge your Electric Vehicle Anywhere Anytime with Wundercurrent EV charger | Tata Curvv EV",
+   "channel": "Amar Drayan",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "zntsHWJeHB4",
+   "title": "How to use Statiq to charge your electric vehicles?| Hindi| EV Charging Station",
+   "channel": "Statiq India",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "AD8J5It-XgY",
+   "title": "Battery Operated Toy Car  Problems Solution | Charging Not working problem | 2minut Mein theek Karen",
+   "channel": "MohdAmir786",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "d-wgKn38PzQ",
+   "title": "BPCL पर EV CAR Charge कैसे करें? | Full Process Hindi | BPCL Ev charging station ",
+   "channel": "Petrolpump Story",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qi6tVJM1pOE",
+   "title": "IndianOil e-Charge App Kaise Use Kare ⚡ Full Guide 2026 | EV Charging Step by Step Hindi",
+   "channel": "YASH EV TECHNOLOGY",
+   "duration_sec": 300,
+   "made_for_kids": false
+  },
+  {
+   "id": "HD0QFerNRNU",
+   "title": "Bajaj Gogo P7012//चार्जिंग बोर्ड सेटअप करें//full Video #Bajajgogo#Remix15m#2025",
+   "channel": "REMIX15M",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "O1cNZ2J9LIQ",
+   "title": "How to charge EV vehicles on charging stations || Statiq charger || EV car charging guide",
+   "channel": "EV Talks with Dheeraj",
+   "duration_sec": 320,
+   "made_for_kids": false
+  },
+  {
+   "id": "uuvu-YLNLBI",
+   "title": "कितने रुपए में चार्ज होती है Tata Nexon EV Facelift Charging Cost | Nexon EV Running Cost ?",
+   "channel": "Dm Auto Corner",
+   "duration_sec": 489,
+   "made_for_kids": false
+  }
+ ]
+}

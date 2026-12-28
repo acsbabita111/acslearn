@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-04",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5AQ07-LF5JA",
+   "title": "[HINDI] How CRDI Fuel Injection System Works?",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "8DjmT9TjGSk",
+   "title": "Fuel Supply System in petrol Engine Hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 225,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dxo20qYgUY0",
+   "title": "ईंधन प्रणाली।Fuel Supply System In Hindi। डीजल सप्लाई सिस्टम हिंदी में।Tractor Nagar ।",
+   "channel": "Tractor Nagar",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "sbhQ1JEZ11E",
+   "title": "[HINDI] How MPFI System Works? Multi Point Fuel Injection System",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "cjxtF8wfb-I",
+   "title": "Diesel Car का Fuel System कैसे काम करता है? 😱 पूरा सच जानिए! | Common Rail System",
+   "channel": "Lifeline Car Doctor",
+   "duration_sec": 231,
+   "made_for_kids": false
+  },
+  {
+   "id": "CI_aTfX41xI",
+   "title": "Fuel Injector Cleaner | Fuel Additives useful ? Fact & figures | Ask CARGURU |",
+   "channel": "Ask CarGuru",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "v2Y2IbMD9pc",
+   "title": "Petrol Fuel Injection System in Hindi || How fuel injection system works || fuel injector in bikes",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "7c28VtbY7w4",
+   "title": "Petrol Additives - Do They Really Beneficial For Engine? | क्या गाड़ी मे Fuel Additives डलवाना चाहिए?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "09O7YkPJyKg",
+   "title": "MPFI system in Hindi || MPFI system kya hota hai | Multi Point Fuel Injection",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "O1UZtRV8Z9Y",
+   "title": "CRDI Fuel Injection System || CRDI system working in Hindi || CRDI Engine",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 505,
+   "made_for_kids": false
+  }
+ ]
+}

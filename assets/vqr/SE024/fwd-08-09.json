@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-09",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2_9ugKBgaLo",
+   "title": "[HINDI] MacPherson Strut Suspension : Animation | History | Advantages | Drawbacks",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 191,
+   "made_for_kids": false
+  },
+  {
+   "id": "CBbyn0OIYec",
+   "title": "Suspension System क्या है? | Types of Suspension System Explained | How may types of suspension ",
+   "channel": "Automobiles facts ",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "fD7aYA9kSks",
+   "title": "गाडी़ का सस्पेन्सन कैसे चेक करे बिना खोलें// How To Check Car Suspension Conditions//Alignment Guru",
+   "channel": "ALIGNMENT GURU",
+   "duration_sec": 591,
+   "made_for_kids": false
+  }
+ ]
+}

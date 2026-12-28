@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-12",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-tXEZHjLQaE",
+   "title": "How does Lead-Acid Battery work? | लेड एसिड बैटरी कैसे काम करता है? | 3D Animation 🔥🔥🔥",
+   "channel": "The SCIENCE news - हिन्दी",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "K5uTwFk8zI0",
+   "title": "लेड एसिड बैटरी कैसे बनाया जाता है? | How are lead acid batteries made? | 3D Animation 🔥🔥🔥",
+   "channel": "The SCIENCE news - हिन्दी",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "28IPZ0PqkT8",
+   "title": "कार की BATTERY में पानी कैसे और कब डाले ? 🔥 How and When To Fill Distiiled WATER in CAR BATTERY ?",
+   "channel": "Battery GuruJi",
+   "duration_sec": 216,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dhhd1JWuc6k",
+   "title": "Maintenance of a car battery Hindi | Car battery Maintenance",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "DLabzJRt5yA",
+   "title": "How To Jumpstart A Car ⚡ #cars24",
+   "channel": "Cars24",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "s_gI6ovMqIQ",
+   "title": "Battery Ignition System in Hindi || Ignition system in Cars || Gear Institute",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 466,
+   "made_for_kids": false
+  },
+  {
+   "id": "yUs9m5CooXI",
+   "title": "MG Windsor EV Pro & MG Comet Battery Assembly Process | Hindi",
+   "channel": "What Car? India",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "UeftNcDSevA",
+   "title": "What is Ah and mAh in battery - electrical interview question",
+   "channel": "Electrical Dost",
+   "duration_sec": 423,
+   "made_for_kids": false
+  }
+ ]
+}

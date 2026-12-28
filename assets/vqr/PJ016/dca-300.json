@@ -2,8 +2,8 @@
  "course_id": "PJ016",
  "lesson_id": "dca-300",
  "language": "hi",
- "checked_on": "2026-12-09",
- "expires_on": "2027-01-08",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -28,7 +28,7 @@
   {
    "id": "Jo1eo_5E6r4",
    "title": "Phone में App Permission कैसे Check करें? Camera, Location और Mic Settings",
-   "channel": "Tec Raja Help ",
+   "channel": "Tech Tips Hindi",
    "duration_sec": 237,
    "made_for_kids": false
   },

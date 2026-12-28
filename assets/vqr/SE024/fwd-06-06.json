@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-06-06",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZJT160iULHU",
+   "title": "👉 Zebra Crossing Rule India 😱 | Stop Line Before Zebra Crossing | Challan se bacho!",
+   "channel": "MDK Rising",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "NIi4UyuKEXc",
+   "title": "सड़क पर बनी ज़ेबरा क्रॉसिंग के काली सफेद लाइनों का जानें क्या होता है मतलब !",
+   "channel": "Rubaroo Bihar",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "cgPoCutjFlw",
+   "title": "Road पार करने के लिए बनी सफेद पट्टियों को Zebra Crossing हीं क्यों कहते हैं? नहीं जानते होंगे कारण",
+   "channel": "Live Cities Media Private Limited",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "QpB1IVYXI2A",
+   "title": "Signal jump ना करें, zebra crossing क्या है??? Stop line क्या है?? Stop line cross करने पर जुर्माना",
+   "channel": "DSP Lalita Mehar",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "68TQVW3kAOk",
+   "title": "सड़क पर ये सफेद लाइन क्यों होती हैं? | Zebra Crossing Facts in Hindi",
+   "channel": "Science and innovations",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "TNMeLiI5KZs",
+   "title": "हिंदी traffic signal yellow light and zebra Crossing combination 🚦🚧 traffic signal ko samjhaie",
+   "channel": "city to village",
+   "duration_sec": 285,
+   "made_for_kids": false
+  }
+ ]
+}

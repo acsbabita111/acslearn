@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-07-01",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jc8vVXD5SP0",
+   "title": "Defensive Driving Safety Training | Defensive Driving Kya Hai? 10 Important Safety Rules | in Hindi ",
+   "channel": "Ehs information",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "WRhsYsmewDc",
+   "title": "Road Safety...Defensive Driving techniques in Hindi/ Urdu",
+   "channel": "Seekho mat samjho",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q_vB7rGx2Wk",
+   "title": "Defensive Driving Kya Hai? Road Safety Rules & Techniques Explained in Hindi",
+   "channel": "SAFETY LEARNINGS",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "8VhetgflSYU",
+   "title": "Defensive Driving | रक्षात्मक ड्राइविंग  सड़क पर सुरक्षा की कला | Defensive driving in HINDI",
+   "channel": "SHAHID HSE GUIDE",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oxk_Hfqnevw",
+   "title": "Defensive Driving Training Video in Hindi | Road safety Training Video | Safety Gurukul | Narendra",
+   "channel": "Safety Gurukul",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "pFQvi9HgM-E",
+   "title": "New Drivers की ये 10 गलत आदतें आपको Skilled Driver नहीं बनने देंगी! | Driving Tips Hindi #driving",
+   "channel": "Drive Sense",
+   "duration_sec": 500,
+   "made_for_kids": false
+  },
+  {
+   "id": "h_wOWKNqBSc",
+   "title": "What Is Defensive Driving & Its Techniques?😱 ऐसे चलाओगे तो  Safe रहोगे 💯 Alto CNG #sunnyforever #car",
+   "channel": "Sunny Forever",
+   "duration_sec": 483,
+   "made_for_kids": false
+  },
+  {
+   "id": "K8wJbru7iNM",
+   "title": "Defensive Driving training in Hindi!Safe Driving!Safety Point of Safe Driving!Safe 4 wheeler driving",
+   "channel": "Industrial Safety Class",
+   "duration_sec": 491,
+   "made_for_kids": false
+  }
+ ]
+}

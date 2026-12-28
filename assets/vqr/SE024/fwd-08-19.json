@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-19",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PpJ8T2rPSqc",
+   "title": "Electronic Parking Brake with Auto Hold button benifits | Brocars",
+   "channel": "Brocars",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "OHj4iZGrhBY",
+   "title": "Electric Parking Brake(EPB) & Auto Hold not working// EPB Auto Hold Parking brake light bilgking",
+   "channel": "NK Car auto tach",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZOrQlMr6V0k",
+   "title": "Innova Hycross 2023 Electronic HandBrake| EPB | Electronic Parking Brake| Camry/ Vellfire Handbrake",
+   "channel": "Know Your Car- Mohammed Nadeem",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "L4beYRQwBc0",
+   "title": "How to Use Electronic Parking Brake with Park mode",
+   "channel": "Sunil Jangid",
+   "duration_sec": 473,
+   "made_for_kids": false
+  },
+  {
+   "id": "w8-A6GHthzQ",
+   "title": "Electronic Parking Brake कैसे काम करता है? EPB का पूरा Mechanism | Car Technology Hindi",
+   "channel": "Cars Mechanism Works ",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

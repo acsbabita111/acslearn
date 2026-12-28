@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-03",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tp89Nx6Uups",
+   "title": "Difference Between Petrol and Diesel Engine in Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Xip_bdrcBI",
+   "title": "Diesel vs Petrol car 2026 | Diesel Car disadvantages.| Diesel car लें या Petrol ",
+   "channel": "Dharmendra Singh",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "3tcmGAAfGNk",
+   "title": "Diesel or Petrol - Compression combustion engine  #storywise #physics",
+   "channel": "Storywise",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "9u27uRtvI4E",
+   "title": "Petrol vs Diesel Engine: असली फर्क क्या है? (3D)",
+   "channel": "Hindustani Hustler",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "v2YcysiD_hc",
+   "title": "Petrol vs Diesel: कौन सी गाड़ी खरीदनी चाहिए? पूरा सच जानिए",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "r16MxXzBlrk",
+   "title": "Petrol गाड़ी लेनी चाहिए या Disel गाड़ी लेनी चाहिए || Disel vs Petrol engine #khansirpatna #khansir",
+   "channel": "@Khan Sir Patna",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "snCFE0UB5H8",
+   "title": "Petrol Engine Vs Diesel Engine | Which is Better ? | By Automotive Engine Hindi",
+   "channel": "Automotive Engine Hindi",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "D9PF8JIVy3k",
+   "title": "[HINDI] Petrol Engine Vs Diesel Engine : Difference | Comparision | Opinion",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "wkwTT_O22eA",
+   "title": "Petrol VS Diesel Car Which is Better ? Sahi Choice Bacha Sakti Hai ₹2 Lakh+ (हिन्दी)",
+   "channel": "Truth About Cars",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "2ZwzBCIOBEs",
+   "title": "समझ लो Diesel और Petrol Engine का स्वभाव (Behaviour)",
+   "channel": "DDS",
+   "duration_sec": 547,
+   "made_for_kids": false
+  }
+ ]
+}

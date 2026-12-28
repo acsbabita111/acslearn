@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-01",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "DWw_t4QPJys",
+   "title": "Electric Car (EV) Working Explained in Hindi | #shorts #electriccar #electrical #technology #science",
+   "channel": "JUNIOR ENGINEER HK",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "PDYuYGHT668",
+   "title": "Introduction To Embedded System Explained in Hindi l Embedded and Real Time Operating System Course",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 257,
+   "made_for_kids": false
+  },
+  {
+   "id": "QRmrC782T4Q",
+   "title": "Towing a Car - The Correct Way! 🪝#cars24",
+   "channel": "Cars24",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "-WbCuyG0SaM",
+   "title": "🚗 Major Systems of an Automobile Explained in Hindi | Complete Introduction | AutomobileWorld",
+   "channel": "MechPlayz🕹",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "v7r1Yn3sr-g",
+   "title": "Introduction To Real Time Operating System Part -1 Explained in Hindi l ERTOS Course",
+   "channel": "5 Minutes Engineering",
+   "duration_sec": 453,
+   "made_for_kids": false
+  }
+ ]
+}

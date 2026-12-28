@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-18",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OWncsCRdEoI",
+   "title": "How to join Green sm | Green SM Taxi Driver Jobs 2026 | ₹35,000 Salary | Driving jobs 2026  ",
+   "channel": "Learn with vyom",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "CfY-4mMceW4",
+   "title": "Uber Green Car Driver Job 2025 | कार ड्राइवर की नौकरी कैसे मिलेगी | Uber Green Me Joining Kaise Hogi",
+   "channel": "Sagar Annu Vlogs ",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "mlQuQUQHpTU",
+   "title": "Green SM Cab Driver बनकर कितना कमा सकते हैं? 😮 Job Process Explained!",
+   "channel": "JournoAnkit",
+   "duration_sec": 425,
+   "made_for_kids": false
+  }
+ ]
+}

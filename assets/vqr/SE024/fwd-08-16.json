@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-16",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PLuFZL6mTMw",
+   "title": "अपनी कार का Engine Oil कैसे check ✅ करे  || How to check engine oil in car 👍",
+   "channel": "steam magnet1729",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "EOvKvt42cts",
+   "title": "Splendor Plus Ka Engine Oil Kaise Check Kare  | Splendor Ka Engine Oil Kaise Check Kare",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "WbzEBtUS03g",
+   "title": "splendor ka engine oil kaise check karen || engine oil kaise check kiya jata hai",
+   "channel": "Ajay Mechanic Bsc ",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "njm2K_gvQ00",
+   "title": "Right Technique To Check Engine Oil Level Of Bike & Scooter With Dipstick | Low Engine Oil Checking",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "tC3mKB8HUPI",
+   "title": "correct method to check engine oil level || how to check engine oil level in your car ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

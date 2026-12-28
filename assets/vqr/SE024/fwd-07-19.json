@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-07-19",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eJbpjiVpAyI",
+   "title": "car tyre burst | why tyre burst | गाड़ी के टायर क्यों फटते है | tips to keep your tyre safe",
+   "channel": "Moto Gyan (MG)",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "PyIJuqVZRMw",
+   "title": "How to prevent Tyre Burst | Hindi",
+   "channel": "thekuriousguy",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "AjB9PlK09n8",
+   "title": "Live देखिए Tyre कैसे फटता है💥 || Tyre Bursting While Driving",
+   "channel": "Technical Gyan",
+   "duration_sec": 462,
+   "made_for_kids": false
+  },
+  {
+   "id": "oTiPuyJalqE",
+   "title": "How to Avoid Car Tyre Burst on High Speed? ⚠️ Why Does Tire Burst Highway? Tips to Keep Tire Safe 🛑",
+   "channel": "Sujeet",
+   "duration_sec": 434,
+   "made_for_kids": false
+  }
+ ]
+}

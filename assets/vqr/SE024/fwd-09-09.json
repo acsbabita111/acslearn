@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-09",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "j4ldo0m_nIc",
+   "title": "What is Hybrid Car Technology | How Hybrid Car Works | Car Hybrid System in Hindi",
+   "channel": "Car Explainer",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "1NZd1BvQ8t0",
+   "title": "How hybrid cars save Petrol!",
+   "channel": "Faad Technician",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "8CX_-E35kMM",
+   "title": "Hybrid Cars 2023: क्या होती है Hybrid cars? | What are Hybrid Cars And How Do They Work?",
+   "channel": "Jansatta",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "etaq1_ASCOM",
+   "title": "Hybrid Cars: कितनी तरह की होती हैं हाइब्रिड कारें और कैसे करती हैं काम?",
+   "channel": "Awesome Gyan",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "kvJukHpXxfg",
+   "title": "सबसे ज्यादा माइलेज देनेवाली 7 HYBRID CARS | Best Mileage Hybrid Cars in 2025",
+   "channel": "Auto With Sid",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "pufPV0VLtxY",
+   "title": "Hybrid गाड़ी क्या होती है? 🤔 Hybrid Car Kaise Kaam Karti Hai? 3D Animation के साथ आसान Explanation",
+   "channel": "crazy AK blog",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "zHTR9pILERU",
+   "title": "Hybrid Car कैसे काम करती है? 😱 Petrol + Electric का पूरा खेल | Toyota HyCross Explained #youtube",
+   "channel": "SunnY LakhotrA",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "LSkIOgR3EWk",
+   "title": "Hybrid Cars क्या हैं ? Do we need them? What is the future? Hindi | GearFliQ",
+   "channel": "Steerloq",
+   "duration_sec": 444,
+   "made_for_kids": false
+  },
+  {
+   "id": "X8apkrhArIE",
+   "title": "स्मार्ट हाइब्रिड कार का पूरा सच ? truth of  Smart Hybrid car's || smart hybrid good or bad ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "PZkrLExIZ6A",
+   "title": "Hybrid Car Kya Hoti Hai? | What Is a Hybrid Car & How Does It Work? | Hybrid Cars in India",
+   "channel": "Price Wala  - 1 Lakh",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

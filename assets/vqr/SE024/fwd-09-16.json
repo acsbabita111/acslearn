@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-16",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "aLw9817IfYs",
+   "title": "Parking Sensors कितनी दूर से आवाज़ करना शुरू कर देते हैं ? Mechanical Jugadu",
+   "channel": "Mechanical Jugadu",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "BamjL3trKik",
+   "title": "car parking sensor installation in hindi",
+   "channel": "your host amit",
+   "duration_sec": 319,
+   "made_for_kids": false
+  },
+  {
+   "id": "9OkUcGE8gmU",
+   "title": "Front Parking Sensors 😱 | Better Than 360° Camera? | Akshat Kapoor ",
+   "channel": "Akshat Kapoor",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "RSHnOROXLOc",
+   "title": "Car Reverse Judgement करना बहुत आसान camera और sensors की मदद से with measurement",
+   "channel": "Pb26",
+   "duration_sec": 456,
+   "made_for_kids": false
+  }
+ ]
+}

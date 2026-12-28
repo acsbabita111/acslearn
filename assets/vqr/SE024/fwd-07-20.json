@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-07-20",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "eV9Ug-b4_y4",
+   "title": "Brake Fail In Automatic Car 💥 What To Do 💢 @raviautotech",
+   "channel": "Auto Tech with Ravi",
+   "duration_sec": 286,
+   "made_for_kids": false
+  },
+  {
+   "id": "mlfOdbzKEko",
+   "title": "कार के ब्रेक फेल हो जाएं तो क्या करें | how to stop car when brake fails",
+   "channel": "AUV",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "8GgRz45Aqy8",
+   "title": "Brake fail kaise hoti hai II How to adjust Brake in TATA 2.5 Ton",
+   "channel": "The Indian Car Doctor",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "xCYMg6kmzac",
+   "title": "indigo brake problem/car me break fail ho jaye to kya kre/automobile by gaurav",
+   "channel": "Automobile by Gaurav",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "22uRQOISuWA",
+   "title": "पहाड़ों पर Brake Fail हो जाए तो कैसे Control करोगे गाड़ी ?",
+   "channel": "Mechanical Jugadu",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "6IKvBnWzmbQ",
+   "title": "गाड़ी में ब्रेक फेल हो जाये तो क्या करना‌ चाहिए || ट्रक का ब्रेक फेल होने पर कैसे रोकें ||",
+   "channel": "Raju Driver up54",
+   "duration_sec": 591,
+   "made_for_kids": false
+  },
+  {
+   "id": "996coCTem6g",
+   "title": "चलती कार का ब्रेक फेल हो जाए तो? ये 3 गलतियां जान ले लेती हैं ⚠️ | Brake Failure. Explained In 3D",
+   "channel": "Dizura",
+   "duration_sec": 343,
+   "made_for_kids": false
+  },
+  {
+   "id": "LkqJJbHiKOI",
+   "title": "ब्रेक लगाने के 4 तरीके जो आपको पता होना चाहिए | 4 Super Braking Trick of Applying Brake",
+   "channel": "Drive Sense",
+   "duration_sec": 407,
+   "made_for_kids": false
+  }
+ ]
+}

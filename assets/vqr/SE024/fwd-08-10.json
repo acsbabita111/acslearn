@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-10",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZQrysZos0zQ",
+   "title": "Tyre dimensions explained | How to read tyre dimensions |",
+   "channel": "Motor Planet Official",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "q_DqVTD7usI",
+   "title": "Tyre Size कैसे पढ़ें ❓| 185/65 R15 Ka Matlab क्या होता हैं❓Tyre size Explained in Hindi ✅ #tyresize",
+   "channel": "JD Automobiles",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "nyXN8pvOG3Y",
+   "title": "Cycle Tyre Size Kaise Pata Kare? | 26, 27.5, 29 Inch Tyre Size Check Karne Ka Asaan Tarika",
+   "channel": "RJ CYCLE WORLD ",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "4c1QA_M0mPs",
+   "title": "कौन सा अगला है कौन सा पिछला /कैसे जाने / Front tubeless tyre // Rear tubeless tyre",
+   "channel": "Rstyres Hindi",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "QDhUbodgjw8",
+   "title": "Tyre Number Meaning Explained | टायर पे लिखें नंबरों का क्या मतलब होता है",
+   "channel": "SUPER FAST STUDY & Experiment",
+   "duration_sec": 232,
+   "made_for_kids": false
+  },
+  {
+   "id": "751bnVu59N8",
+   "title": "Car Tyre Size Explained | 215/60 R16 ka matlab kya hai ❓ Advantage or disadvantage ⚠️ #tyresize ",
+   "channel": "JD Automobiles",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "rgrj8poCWKA",
+   "title": "What is Wheel Base and Track Width I How to Read Tractor Tyre Size II Technical Terms of Tractor I",
+   "channel": "Satish Kumar Verma",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "3IaYGylYMOA",
+   "title": "Bike Tyre Specification || Hindi || MotorCycle tyre size explained || Bike tyre size Explained",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gu2Yj1RGx2k",
+   "title": "Types of Tyres Explained in Hindi🚗/टायर पर लिखे नंबर, Size, Speed Rating और Load Index का पूरा मतलब!",
+   "channel": "Cars Mechanism Works ",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "kurjAhpWJ3s",
+   "title": "Best Rear Tyre Size 2.75-18 v/s 3.00-18 ll 3.00 18 Tyre Vs 80/100/18  Splendor Plus HF Deluxe",
+   "channel": "Fk Review and information",
+   "duration_sec": 401,
+   "made_for_kids": false
+  }
+ ]
+}

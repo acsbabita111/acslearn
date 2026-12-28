@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-10",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LJeHY3i4PfA",
+   "title": "CNG गैस से चलने वाली गाड़ी चलाने से पहले ये देखिए @Viral_Khan_Sir",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "bV8hQElm3Y8",
+   "title": "CNG या Petrol E20, फायदेमंद कौन है? 🔥 Ask CARGURU",
+   "channel": "Ask CarGuru",
+   "duration_sec": 534,
+   "made_for_kids": false
+  },
+  {
+   "id": "akcHwukjKco",
+   "title": "तो भूलकर भी मत लेना CNG ! Why to Say NO ❌ to cng cars in 2025 - planning to buy a new car in 2025?",
+   "channel": "Ashish Masih",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "eqArSDYFzqY",
+   "title": "9 Reasons Not To Buy A CNG Car In India 2026 - Hindi",
+   "channel": "My Motor Talks",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "KuvqKILADtk",
+   "title": "Problems with CNG cars!",
+   "channel": "MotorOctane",
+   "duration_sec": 563,
+   "made_for_kids": false
+  },
+  {
+   "id": "IaZcbIfIe4M",
+   "title": "ARE TATA CNG CARS SAFE? 🤔 | ध्यान से समझिये और अपना कन्फूसिओं दूर कीजिये 😎",
+   "channel": "EM CARS",
+   "duration_sec": 352,
+   "made_for_kids": false
+  }
+ ]
+}

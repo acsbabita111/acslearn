@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-13",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ptaIE6hfTKo",
+   "title": "[HINDI] ESC System : Electronic Stability Control | Working | Animation | Circuit",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 268,
+   "made_for_kids": false
+  },
+  {
+   "id": "iw5Lob9pNTo",
+   "title": "Electronic Stability Program (ESP) पूरा समझें हिंदी में”ABS ASR ESP",
+   "channel": "FTechno",
+   "duration_sec": 228,
+   "made_for_kids": false
+  },
+  {
+   "id": "Aiq_c3D6D_4",
+   "title": "Use of this button in your CAR | ESP & TRC | Vehicle Stability & Traction Control | Mahindra XUV 700",
+   "channel": "Tech Travel With Aditya",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "3TNgIy-7RTE",
+   "title": "Use of this button in your car | VSC & TRC off | Vehicle Stability & Traction Control |Toyota Innova",
+   "channel": "Learner Dot Com",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "b95oPMIDmmI",
+   "title": "Car Electronic Stability Program (ESP) | Electronic Stability Control (ESC) Explained In Hindi",
+   "channel": "My Motor Talks",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "zEZkxm3qgsc",
+   "title": "Car में Electronic Stability Control (ESC) क्या है? | What is Electronic Stability Programme?",
+   "channel": "Car Knowledge Plus",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "f1cP4p3Vl38",
+   "title": "Electronic stability control(ESC) fun with easy to learn in hindi",
+   "channel": "Technology Explain",
+   "duration_sec": 398,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fswab_wpc88",
+   "title": "electronic stability control (hindi)",
+   "channel": "BHOLA MechTech",
+   "duration_sec": 335,
+   "made_for_kids": false
+  },
+  {
+   "id": "8EA47sguXDQ",
+   "title": "How ESC Stops Your Car Skidding | Electronic Stability Control Explained ESC #ESP #CarSafety #Bharat",
+   "channel": "Prabodha Manas Yarlagadda",
+   "duration_sec": 440,
+   "made_for_kids": false
+  }
+ ]
+}

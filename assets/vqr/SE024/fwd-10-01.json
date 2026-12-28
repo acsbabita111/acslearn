@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-10-01",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gLdeNAJ4vaw",
+   "title": "Vehicle Safety Pre-Checks Before Load || Vehicle Inspection Checklist For Load Urdu / Hindi | Part-2",
+   "channel": "BSL HSSE NORTH",
+   "duration_sec": 227,
+   "made_for_kids": false
+  },
+  {
+   "id": "Oeh_OvD9CjQ",
+   "title": "Vehicle Safety Pre-Checks Before Load || Vehicle Inspection Checklist For Load Urdu / Hindi | Part-3",
+   "channel": "BSL HSSE NORTH",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "W6iXoeXqt3c",
+   "title": "Vehicle Preload Inspection || Preload Inspection Hindi Urdu || HSSE Chapter # 04 || BSL - TSD",
+   "channel": "BSL HSSE NORTH",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "FfWmm3KldXQ",
+   "title": "How to PDI of new car 🚗 | do pdi of new car before buying #newcar",
+   "channel": "Auto Review",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "MhofO7lVoyc",
+   "title": "🚗 Class 4 Pre Trip Inspection Full Guide | ICBC Road Test in Hindi",
+   "channel": "Manjhu vlogs",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "FwgwRMiDtuM",
+   "title": "Doing pre-trip inspection in Tata Nexon | pre-trip inspection ज़रूर करें | Nexon amt long drive",
+   "channel": "CarCrazy390",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "syqFYzZDfb0",
+   "title": "Car Inspection live  (in Hindi) Car comprehensive insurance kaise kare #car #insurance",
+   "channel": "Hexa Detailingstudio",
+   "duration_sec": 377,
+   "made_for_kids": false
+  },
+  {
+   "id": "VWbf6O1NY6g",
+   "title": "Spinny Inspection | Spinny Full Process to Inspect Car | Verna Car Inspection by Chhora Gudgamewala",
+   "channel": "Mr.Rider10x",
+   "duration_sec": 490,
+   "made_for_kids": false
+  }
+ ]
+}

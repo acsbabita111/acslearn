@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-06-22",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hJNauZdQrR4",
+   "title": "Motor Vehicles Bill: अब चालान नहीं... सीधा लाइसेंस रद्द! ट्रैफिक नियम तोड़ने वालों पर सरकार की सख्ती",
+   "channel": "Aaj Tak",
+   "duration_sec": 204,
+   "made_for_kids": false
+  },
+  {
+   "id": "TjCJNCJlHis",
+   "title": "Motor vehicle act 2019 in Hindi यातायात नियम तोड़ने पर कितना जुर्माना लगेगा",
+   "channel": "Fit Facts India | Dinkar India Live",
+   "duration_sec": 296,
+   "made_for_kids": false
+  },
+  {
+   "id": "WpC35rLGEtI",
+   "title": "Traffic Rules तोड़ने पर नहीं भरा Challan, तो क्या-क्या होगा, बच जाएंगे या फंसेंगे, जान लीजिए आज...",
+   "channel": "Live Cities Media Private Limited",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "vLCY0ukcSjs",
+   "title": "Traffic Rules New Update 2026 🔥 | 24 Points पर Driving Licence Cancel? | New Traffic Rules India",
+   "channel": "Adda247 SSC Exams",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "-P2TT9nD6l4",
+   "title": "Steep penalties for traffic rule violations from today",
+   "channel": "IndiaTV",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "8EDDxTi6RQg",
+   "title": "New Traffic Rules 2020 || Driving Rules and Penalties in India | New Traffic Challans 2020",
+   "channel": "LAW CAPSULE",
+   "duration_sec": 312,
+   "made_for_kids": false
+  },
+  {
+   "id": "r5cqfnNPHdI",
+   "title": "बार बार ट्रैफ़िक तोड़ना अब पढ़ेगा बहुत भारी| DL Penalty Points | Motor Vehicle Amendment  Bill 2026 ",
+   "channel": "Transport Solution",
+   "duration_sec": 389,
+   "made_for_kids": false
+  }
+ ]
+}

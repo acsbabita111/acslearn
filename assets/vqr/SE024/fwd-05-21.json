@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-21",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oqymja1A8Ng",
+   "title": "Clutch Control on a Hill | Uphill Driving in Traffic | चड़ाई पर गाड़ी कैसे उठाये? [#2021]",
+   "channel": "Drive Sense",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "iklb0MZQS78",
+   "title": "चढ़ाई पर पीछे भागती है कार? जाने ये आसान ट्रिक | Hill Start",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "KMaE4xIhxe0",
+   "title": "चढ़ाई पर कार कैसे चढ़ाएं? 99% Beginners यही गलती करते हैं | Hill Start in Hindi | Clutch Control",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "ig2Uqfh-ZnA",
+   "title": "Hill Par Car Roll Back Nahi Hogi! Clutch Control Masterclass |How to Drive Manual Car on Hills Slope",
+   "channel": "Motor Adda",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "rhpZ1m6irjc",
+   "title": "स्लोप पर कार 1 इंच भी पीछे नहीं जाएगी 😱 | Hill Start & Parking Trick for Beginners",
+   "channel": "KAVITA 4WHEELER TRAINER",
+   "duration_sec": 237,
+   "made_for_kids": false
+  },
+  {
+   "id": "3cAHcNUFDNM",
+   "title": "How to Start a Manual Car on a Steep Hill (Handbrake Method)",
+   "channel": "Drive To Explore 2.0",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "caI_P51XnL8",
+   "title": "Steep Hill पर Manual Car कैसे चलाएं? | Clutch Control & Hill Start Masterclass",
+   "channel": "DRIVE WITH SACHIN",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "vcDXLDXoxkI",
+   "title": "चढ़ाई पर क्लच कंट्रोल कैसे करें? 3 आसान टिप्स | Car Hill Start Tips | गाड़ी पीछे नहीं जाएगी",
+   "channel": "Learning To Drive!!!!!",
+   "duration_sec": 492,
+   "made_for_kids": false
+  }
+ ]
+}

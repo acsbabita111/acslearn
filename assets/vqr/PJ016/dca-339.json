@@ -2,8 +2,8 @@
  "course_id": "PJ016",
  "lesson_id": "dca-339",
  "language": "hi",
- "checked_on": "2026-12-09",
- "expires_on": "2027-01-08",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -48,7 +48,7 @@
   },
   {
    "id": "BZcnhU0Mn4M",
-   "title": "How to Create Database in MongoDB Atlas & Compass (2026) 🔥 | Tutorial For Free MongoDB Cloud",
+   "title": "How to Create Database in MongoDB Atlas & Compass (2027) 🔥 | Tutorial For Free MongoDB Cloud",
    "channel": "WebX Learner",
    "duration_sec": 409,
    "made_for_kids": false

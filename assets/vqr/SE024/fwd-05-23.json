@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-23",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fAE3GVEHRzw",
+   "title": "Emergency Brake कब लगाते है 🤔 | #car #automobile #driving #drivingschool #drivinglessons #cars",
+   "channel": "Driving Dynamic",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "GW-o5Ml8Ioo",
+   "title": "हाईवे पर अचानक आने पर कार में इमरजेंसी ब्रेक कैसे लगाएं || how to control car emergency break",
+   "channel": "Learning To Drive!!!!!",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "zEOXkNU6QPY",
+   "title": "Emergency Braking in Motorcycle | Bike chalana sikhe ",
+   "channel": "Aakash Cars ",
+   "duration_sec": 364,
+   "made_for_kids": false
+  }
+ ]
+}

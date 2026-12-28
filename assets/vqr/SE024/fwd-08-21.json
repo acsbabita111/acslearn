@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-21",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nFAZD0L9MNM",
+   "title": "“Traffic Me Nayi Scorpio Se Jalne Ki Smell 😱 Kya Clutch Jal Raha Hai?” @Souravdrivevideo ",
+   "channel": "Sourav verma",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "bj-HqUIeYyM",
+   "title": "10 Reasons For BURNING🔥 SMELL From Car BRAKES & Solutions ⚠️ #burningbrakesmell #braketips",
+   "channel": "Sunny Forever",
+   "duration_sec": 581,
+   "made_for_kids": false
+  },
+  {
+   "id": "JaQr3CREI3A",
+   "title": "Fuel or smoke smell in car Cabin II In Hindi",
+   "channel": "Craft4Model",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "CLBKaapCSLQ",
+   "title": "घर में Burning Smell आए तो सबसे पहले क्या Check करें? 🔥 8 जरूरी बातें | Electrical Safety",
+   "channel": " ITI JOBS IG",
+   "duration_sec": 368,
+   "made_for_kids": false
+  },
+  {
+   "id": "2P9DKqAa_LY",
+   "title": "Fixing Burning Oil Smell From Vent (Andy’s Garage: Episode - 510)",
+   "channel": "Phillips Vision",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "305wz_MJGEw",
+   "title": "Car engine consuming engine oil | car burning engine oil | बार बार Engine Oil कम हो रहा ?",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

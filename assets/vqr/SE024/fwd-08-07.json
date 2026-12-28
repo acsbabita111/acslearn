@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-07",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OCzr--L99TE",
+   "title": "Disk Brake VS Drum Brake Which System Is Best In Motorcycle",
+   "channel": "Rahul VS Mintu Bike",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDzYsQn4rIE",
+   "title": "[HINDI] Hydraulic Brake System : Animation | Disc & Drum Brake | Working | Circuit",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "MoRrFK6Zzq8",
+   "title": "Drum Brake System in hindi || Mechanical Brake System in hindi",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "Hzh3EGJTIEU",
+   "title": "जानें हर चीज़ |Drum vs Disc Brake| Difference|Car Engineer| Sumit Choudhary",
+   "channel": "Motorcar India",
+   "duration_sec": 498,
+   "made_for_kids": false
+  },
+  {
+   "id": "sOHJJq2uklo",
+   "title": "DISC BRAKE Vs DRUM BRAKE - Which Is Better? | डिस्क और ड्रम ब्रेक में कौन बेहतर हैं? | Motorcycle",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "U4Ako-2Wa5A",
+   "title": "Working of Drum Brake (Explain in Hindi with Animation)",
+   "channel": "LEARN AND TEACH",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "ouopg-m6_HA",
+   "title": "Hydraulic Brake System in hindi || Hydraulic brake system",
+   "channel": "Gear Institute Mechanical Engineering Videos",
+   "duration_sec": 486,
+   "made_for_kids": false
+  }
+ ]
+}

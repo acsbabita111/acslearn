@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-07-08",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9aqwBw3tuvo",
+   "title": "कितना risky होता है Blindspot? | इससे कैसे बचे? | Everything about Blindspot & Rearview mirror",
+   "channel": "Rahul Drive Zone",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "oxaU1WYZxFA",
+   "title": "360 Degree rotatable adjustable car Blind spot mirror for car ORVM",
+   "channel": "Sindhu Saab",
+   "duration_sec": 183,
+   "made_for_kids": false
+  },
+  {
+   "id": "Px1tKwRSgN0",
+   "title": "Blind spot mirror for car , Useful or not 🚫|| Hyundai Nios ||",
+   "channel": "CarAddict",
+   "duration_sec": 190,
+   "made_for_kids": false
+  },
+  {
+   "id": "L9MEdSXL47s",
+   "title": "कार में Blind Spot कहाँ होते हैं और उन्हें कैसे समझें | ORVM का सही इस्तेमाल | New Drivers Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "6X1zh5TuHYc",
+   "title": "Blind Spot कैसे पहचाने और कैसे संभालें | Blind Spot Cover Technique | Driving Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 453,
+   "made_for_kids": false
+  },
+  {
+   "id": "iZwmH2s9snM",
+   "title": "Blind Spot Mirror For Car | Installation & Position Explained Live Demo on Road",
+   "channel": "Camera Clicker Anand",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "-FOiDzut3aA",
+   "title": "Blind Spot mirror for car || Blind spot mirror Installation",
+   "channel": "Awesome Tech Rider",
+   "duration_sec": 431,
+   "made_for_kids": false
+  },
+  {
+   "id": "dozJ2mGWaLk",
+   "title": "How to Adjust Car Mirrors correctly to reduce Blind Spots in Hindi",
+   "channel": "amit saxena",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

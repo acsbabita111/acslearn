@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-05-22",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jWuAlpNbN28",
+   "title": "Metro Train Ka Secret! Itni Tez Acceleration Aur Smooth Braking Kaise Hoti Hai",
+   "channel": "MYSTERON",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "LkqJJbHiKOI",
+   "title": "ब्रेक लगाने के 4 तरीके जो आपको पता होना चाहिए | 4 Super Braking Trick of Applying Brake",
+   "channel": "Drive Sense",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fc-cEqRfj-Y",
+   "title": "02 How to Brake on a Scooter | Scooty Chalana Sikhe Course | Praks Bikers Guide",
+   "channel": "Prak's Bikers Guide",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "Iyx3i5gpSrQ",
+   "title": "KTM Duke 250 Engine Braking Ka Sahi Use | Smooth Braking Secret Every Rider Should Know!",
+   "channel": "Atul Agnihotri Vlog",
+   "duration_sec": 301,
+   "made_for_kids": false
+  }
+ ]
+}

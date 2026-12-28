@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-06-21",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JXRcQXbW8-E",
+   "title": "जाने ट्रैफिक पुलिस द्वारा हाथ से ट्रैफिक कंट्रोल के संकेत | Traffic Police Training | Sumant Singh",
+   "channel": "sumantsingh COP",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "WyiCyzunCFg",
+   "title": "यातायात पुलिस द्वारा हाथ के संकेत Traffic Police Hand sign By Sumant singh indore Traffic Police",
+   "channel": "sumantsingh COP",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "AnLlUmxbjd8",
+   "title": "Traffic police Hand Signals",
+   "channel": "DOOR INDIA",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "YqX5j3GUDqQ",
+   "title": "Video 12 - Traffic Police Hand Signals",
+   "channel": "Sudarshan_in_action_MPPolice",
+   "duration_sec": 275,
+   "made_for_kids": false
+  },
+  {
+   "id": "rx5MfkfSYQQ",
+   "title": "Hand signals for driving in India.  2021...My information channel.",
+   "channel": "MY INFORMATION CHANNEL (M.I.C)",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "PS9TmJy65wc",
+   "title": "traffic police hand signals | Safety | Traffic signals | traffic police | traffic rules | by Dk ravi",
+   "channel": "DK.RAVI. CLASSES",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "XroHE9Nyt5o",
+   "title": "Manual Traffic Signs by Traffic Police Bilaspur || when to stop || follow the rules  || Signals",
+   "channel": "DSP Lalita Mehar",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "_ee5DheDwyQ",
+   "title": "All Traffic Hand Signal Given By Drivers Or traffic Police",
+   "channel": "ONLINE HUB 2019",
+   "duration_sec": 598,
+   "made_for_kids": false
+  },
+  {
+   "id": "5jtuF6mR46M",
+   "title": "Traffic sanket || up police || upp training 41520",
+   "channel": "Up police News",
+   "duration_sec": 479,
+   "made_for_kids": false
+  },
+  {
+   "id": "j7Y034Faxbo",
+   "title": "Traffic Police Hand Signals-Hand Signals by Policemen (GK class)/Bharat-Vikas Classes",
+   "channel": "Bharat Vikas Wellness ",
+   "duration_sec": 443,
+   "made_for_kids": false
+  }
+ ]
+}

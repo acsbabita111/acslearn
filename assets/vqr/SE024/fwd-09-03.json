@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-03",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sKWjZKdF5E8",
+   "title": "Hero Electric Cycle Finance 5000 मे, Range Top Speed Charging Time Fully Detail ! Top Electric Cycle",
+   "channel": "Universal Bike Knowledge",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "x-AI_XrjyUg",
+   "title": " Range Test |1 Charge में कितने KM?TATA arcus Electric Cycle”",
+   "channel": "ALTAF CYCLE WORLD",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "CeOyVN72_bg",
+   "title": "600 KM Range, 10-Min Charge? This Solid-State battery Changes Everything",
+   "channel": "EV Gyan",
+   "duration_sec": 399,
+   "made_for_kids": false
+  },
+  {
+   "id": "5sFfgrs0mGA",
+   "title": "Best Electric Cycle in India 2026 🔥 Best E Cycle 🔥 Best Battery Cycle in India 🔥 Best E Bicycle",
+   "channel": "SolarClap | Shashank Tyagi",
+   "duration_sec": 556,
+   "made_for_kids": false
+  },
+  {
+   "id": "sO-DCZ4Zv7c",
+   "title": "Top 5 Best Electric Cycle | Rs.20000 - 25000 | India 2026 | Best Electric Cycle under 25k | EMOTORAD",
+   "channel": "Buy Bindass",
+   "duration_sec": 522,
+   "made_for_kids": false
+  },
+  {
+   "id": "aRmnxNiJJz8",
+   "title": "मैंने गलती कर दी? 😱 EMotorad Doodle Pro Electric Cycle Reality Test!",
+   "channel": "DEV Ke Tech",
+   "duration_sec": 423,
+   "made_for_kids": false
+  }
+ ]
+}

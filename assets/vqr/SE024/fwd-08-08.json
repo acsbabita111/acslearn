@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-08",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sGUddjEcpq4",
+   "title": "चलाने में कौनसी ज्यादा मजेदार ? hydraulic power steering या electorinc power steering?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "mCsv9CksKq8",
+   "title": "[HINDI] HPS System : Hydraulic Power Steering | Circuit | Animation | Advantage",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "jy3BuEm0dhY",
+   "title": "कौनसा पावर स्टियरिंग ज्यादा सुरक्षित है ?🙄 hydraulic power steering vs electronic power steering",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "FcZksdee6so",
+   "title": "Electric Power Steering कैसे काम करता है? | Steering इतना हल्का कैसे होता है? #powersteering #shorts",
+   "channel": "JUNIOR ENGINEER HK",
+   "duration_sec": 150,
+   "made_for_kids": false
+  },
+  {
+   "id": "G6XPMJRgOKo",
+   "title": "electronic vs hydraulic power steering",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "tUxQJfftaJk",
+   "title": "Power Steering(पावर स्टीयरिंग )- Hydraulic vs Electric: Twizards Automobile",
+   "channel": " Vineet Sharma | Leadership Coach",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z62-pyEghDA",
+   "title": "😱 कार का Power Steering कैसे काम करता है? | Hydraulic vs Electric Power Steering | 3D Animation",
+   "channel": "KendraPal ",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "R8ssIGSeBys",
+   "title": "How Power Steering Works | Hydraulic Steering System | Complete Engineering",
+   "channel": "Complete Engineering",
+   "duration_sec": 465,
+   "made_for_kids": false
+  },
+  {
+   "id": "15ek4vWcrX4",
+   "title": "अब बहुत ज्यादा सस्ते में होगा आपका ट्रैक्टर भी पावर स्टीयरिंग | Electronic Power Steering🚜",
+   "channel": "Arun Choudhary",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "GR_iLkTnAiI",
+   "title": "Electro Hydraulic Power Steering System in Hindi. Auto space.",
+   "channel": "AUTO SPACE",
+   "duration_sec": 534,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-08-17",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "TDmbKt8MTkw",
+   "title": "How is working Car AC ❄️Full Explanation AC system ￼In हिन्दी ￼",
+   "channel": "FTechno",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Rdah_49Bjw",
+   "title": "How to work car air conditioner in Hindi || car ac working process in Hindi || how work car ac",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 264,
+   "made_for_kids": false
+  },
+  {
+   "id": "nyCPkDcAseA",
+   "title": "🚗 Car AC कैसे काम करता है? | Full 3D Animation | Car AC Working Explained",
+   "channel": "Zareef Electrician ki Lab",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZzBQRlvzgr8",
+   "title": "Car Ac working Explaned in Urdu and Hindi/Animation  English subtitles added",
+   "channel": "BB PK Tool's 🔧",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "POrSRW8hC4A",
+   "title": "[HINDI] How Car Ac Works?",
+   "channel": "The Automotives By M-KAT",
+   "duration_sec": 351,
+   "made_for_kids": false
+  },
+  {
+   "id": "BBs4awzkdNA",
+   "title": "Using Fresh Air and AC Controls | All Functions Explained in HINDI | @TheTechwizGuy",
+   "channel": "THE TECHWIZ GUY",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "-VFtecwqm4I",
+   "title": "Car में AC कैसे काम करता है। ❄ RaviAuto #TGBR @raviautotech",
+   "channel": "Auto Tech with Ravi",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "zo5H6R7Q0kI",
+   "title": "CAR का AC कैसे काम करता है? | How a Car Air Conditioning System Works?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 407,
+   "made_for_kids": false
+  },
+  {
+   "id": "NRRZKfG7lNM",
+   "title": "HOW TO USE AC CONTROLS IN CAR | ALL AC CONTROLS EXPLAINED IN HINDI 2023",
+   "channel": "All About cars ",
+   "duration_sec": 505,
+   "made_for_kids": false
+  },
+  {
+   "id": "DzGY7t2CT9w",
+   "title": "99% लोग कार के इस बटन का सही उपयोग नही जानते है !! Correct use of recirculation button in a car !!",
+   "channel": "Knowledge Kingdom",
+   "duration_sec": 340,
+   "made_for_kids": false
+  }
+ ]
+}

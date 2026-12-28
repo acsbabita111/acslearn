@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-05",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FBbEDlthYFo",
+   "title": "EV Charging Safety Tips | EV में आग से कैसे बचें सही तरीका जान लो । Ev fire safety tips ",
+   "channel": "EV Explorer Ajmer",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "O4hRrdh9zpo",
+   "title": "EV Charging करते समय ये 5 गलतियाँ कभी न करें! ⚠️ | Electric Scooter Battery Safety",
+   "channel": "GEETKAM EV MOTORS",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "bd7G-TSQ8ms",
+   "title": "कहाँ गिरेगी बिजली? #electricfield #thunder",
+   "channel": "Storywise",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "HGuus0N_vVw",
+   "title": "How to Prevent EV Fires: EV Charging Safety Tips | ⚠️ Indore EV fire Incident!",
+   "channel": "EV Talks with Dheeraj",
+   "duration_sec": 435,
+   "made_for_kids": false
+  },
+  {
+   "id": "-oRNx033pBE",
+   "title": "CEA Safety Regulations 2023 | Chapter 11: Safety Requirements for Electric Vehicle Charging Station",
+   "channel": "Sanjay Shah Electrical ",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "I1LYXr5Lqik",
+   "title": "Noida Fire: चार्ज हो रही स्कूटी से लगी आग | सुरक्षित EV चार्जिंग के नियम",
+   "channel": "Indian Express Hindi",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "j2AoT1nJn68",
+   "title": "Best EV Charging Extension Cable for Road Trips: Wundercurrent Review & Safety Guide ⚡",
+   "channel": "Ankush Nagpal | EV Roadtrips",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "jdSNsBJDPz8",
+   "title": "Ola Electric Scooter | Cell Balancing ⚠ Charging Safety Tips #olaelectricscooter",
+   "channel": "Auto Wiser",
+   "duration_sec": 356,
+   "made_for_kids": false
+  }
+ ]
+}

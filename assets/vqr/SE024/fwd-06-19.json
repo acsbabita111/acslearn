@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-06-19",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pKnU28G38F4",
+   "title": "RailRoad Crossing Non-Interlocked Gates Explained | Gateman & Station Master Duty",
+   "channel": "Indian Railways भारतीय रेल",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "THYaRc5_pMQ",
+   "title": "Level Crossing Gate Operation | Non-Interlocked & Interlocked Gate | ENGG. DEPTT. HOWRAH DIVISION",
+   "channel": "Engineering Department Howrah Division",
+   "duration_sec": 504,
+   "made_for_kids": false
+  },
+  {
+   "id": "jt-CQFwwKIw",
+   "title": "Level crossing gate in railway | types of level crossing gate | TVU (train vehicle unit ) in railway",
+   "channel": "Station master Deepak",
+   "duration_sec": 441,
+   "made_for_kids": false
+  }
+ ]
+}

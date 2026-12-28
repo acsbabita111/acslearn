@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-09-11",
+ "language": "hi",
+ "checked_on": "2026-12-29",
+ "expires_on": "2027-01-28",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "bx2sUXB6VPU",
+   "title": "CNG और CBG फिलिंग सेफ्टी वीडियो // Most important video for CNG vehicle //  #safety #CNG  #CBG ",
+   "channel": "Arm Academy UP",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "nAQVBkcFeAc",
+   "title": "CNG Cylinder Blast क्यों होता है? 😱 CNG Car Safety के 5 जरूरी नियम | CNG Gas Facts | Knowverse ",
+   "channel": "Knowverse",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "O0WQwvNkdm4",
+   "title": "Compressed gas cylinder safety in hindi | how to handle and store compressed gas cylinder | #manish",
+   "channel": "SAFETY MGMT STUDY",
+   "duration_sec": 265,
+   "made_for_kids": false
+  },
+  {
+   "id": "0iFkpZSqXic",
+   "title": "CNG Cylinder Testing | कब, क्यों, कैसे और कहाँ कराएं? Cost + Safety Full Guide",
+   "channel": "HYDRASUN ENGINEERING STATION",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "HDvVubpDFfk",
+   "title": "कम्प्रेस्ड गैस सिलेंडर सुरक्षा | Compressed Gas Cylinder Safety | EHS Training Hindi",
+   "channel": "Global EHS",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "QaXqSMRGegs",
+   "title": "Petrol vs CNG Cost Calculation in Hindi - Mileage, Breakeven & Full Cost Analysis",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "Kyl5oJW_Z7o",
+   "title": "Gas Cutting Safety Full Training in Hindi | Flashback Arrester, PPE, Cylinder Safety Explained",
+   "channel": "Safety With Surya",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "HSS0h9J54XE",
+   "title": "Workplace Safety Rules in Hindi | Safety Rules at Workplace | Company Safety Rules in Hindi",
+   "channel": "Safety Jankari",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}
