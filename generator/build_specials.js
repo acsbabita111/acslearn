@@ -163,7 +163,7 @@ function langCheckStrict(name, html) {
 
 /* ---- एक विशेष पेज बनाना ---- */
 function buildSpecial(spec) {
-  if (SLIP.isSlip(path.join(ROOT, spec.out))) { console.log("↷ पर्ची है, छुआ नहीं → /" + spec.out); return; }
+  if (!spec.ek && SLIP.isSlip(path.join(ROOT, spec.out))) { console.log("↷ पर्ची है, छुआ नहीं → /" + spec.out); return; }
   check(spec.out, spec.content);
   if (spec.langStrict) langCheckStrict(spec.out, spec.content);
   const S = "<!-- PAGE-CONTENT-START -->", E = "<!-- PAGE-CONTENT-END -->";
@@ -190,6 +190,7 @@ function buildSpecial(spec) {
   page = page.replace("</body>", MENU_FALLBACK_JS + "\n" + spec.foot.join("\n") + "\n</body>");
   page = page.replace("<!DOCTYPE html>", "<!DOCTYPE html>\n" + GEN_NOTE);
   fs.mkdirSync(path.dirname(path.join(ROOT, spec.out)), { recursive: true }); /* v1.3: उप-folder पेज */
+  if (spec.ek) { fs.writeFileSync(spec.ek.MOOL, page, "utf8"); fs.writeFileSync(path.join(ROOT, "career.html"), spec.ek.ekPage(page, "hi"), "utf8"); page = spec.ek.slip("hi"); }   /* (28-Dec-2026) करियर टेस्ट: ढाँचा mool.html में, पूरा पन्ना career.html में; aptitude-test.html रास्ता */
   fs.writeFileSync(path.join(ROOT, spec.out), page, "utf8");
   console.log("✅ विशेष पेज → /" + spec.out);
 }
@@ -744,7 +745,7 @@ const APT_CONTENT =
 '<p class="apl-small" style="text-align:center;margin:4px 0 18px"><a href="/career.html" style="color:#1565C0;font-weight:800">📖 फीस, नमूना-रिपोर्ट और टॉप-10 तुलना — करियर-पेज पर →</a></p></div>';
 
 buildSpecial({
-  out: "aptitude-test.html", langStrict: true,
+  out: "aptitude-test.html", langStrict: true, ek: require("./lib_apt_ek.js"),
   /* v2.2 (09-Nov-2026, काम-अनुवाद-1): hi-en hreflang-जोड़ा + strings-table (apt_strings.js)।
      English दर्पण-पेज /en/aptitude-test.html इसी generated पन्ने से build_mirror_apt.js बनाता है। */
   title: "अभिरुचि-टेस्ट दें — वॉर्म-अप टेस्ट और फुल 120-प्रश्न टेस्ट, दोनों मुफ़्त | अप्लाइड कंप्यूटर स्कूल",

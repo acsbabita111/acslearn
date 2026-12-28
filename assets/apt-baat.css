@@ -1,0 +1,83 @@
+/* /assets/apt-baat.css v1.0 (28-Dec-2026, Founder 16:42: "पेज स्टूडेंट से बात करे और टेस्ट देने के लिए मजबूर कर दे"; नमूना 16:54 पास)
+   सिर्फ़ /<भाषा>/aptitude-test.html लादता है। दीदी की बातचीत के पर्दे, प्रश्न का बुलबुला और शाबाशी। चालक: assets/apt-baat.js */
+main{padding:0!important;margin:0!important;max-width:none!important;background:#F5F7FA}
+.apt-wrap{max-width:none!important;padding:0!important;margin:0!important;background:none!important;box-shadow:none!important;border-radius:0!important}
+#apt-box{max-width:none!important;padding:0!important;margin:0!important;border:0;box-shadow:none;border-radius:0}
+.bt{display:grid;grid-template-columns:1fr;background:#F5F7FA;color:#0B1F3A;min-height:calc(100vh - 104px);min-height:calc(100dvh - 104px);grid-template-rows:33vh 1fr}
+.bt-ph{overflow:hidden;position:relative}
+.bt-ph img{width:100%;height:100%;object-fit:cover;object-position:18% 22%;display:block;animation:btz 14s ease-in-out infinite alternate}
+@keyframes btz{from{transform:scale(1)}to{transform:scale(1.07)}}
+.bt-tx{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;padding:0 18px 22px;margin-top:-34px;position:relative}
+.bt-bub{background:#fff;border-radius:28px;padding:18px 16px 16px;box-shadow:0 14px 34px rgba(11,31,58,.18);position:relative;width:100%;max-width:640px;text-align:center}
+.bt-bub:before{content:"";position:absolute;top:-22px;left:62px;border:12px solid transparent;border-bottom-color:#fff}
+.bt-bub h1,.bt-bub h2{margin:0;font-size:clamp(27px,7.4vw,46px);line-height:1.34;font-weight:900;color:#0B1F3A;text-align:center}
+.bt-bub h1 em,.bt-bub h2 em{font-style:normal;color:#2E7D32}
+.bt-bub p{margin:10px 0 0;font-size:clamp(19px,5vw,25px);line-height:1.55;font-weight:600;text-align:center!important}
+.bt-bub .w{opacity:0;display:inline-block;max-width:100%;transform:translateY(12px) scale(.9);animation:btw .34s cubic-bezier(.2,1.5,.5,1) forwards}
+@keyframes btw{to{opacity:1;transform:none}}
+.bt-go{position:relative;display:flex;align-items:center;justify-content:center;width:100%;max-width:560px;min-height:78px;border:0;border-radius:24px;background:#2E7D32;color:#fff!important;font-size:clamp(26px,7vw,36px);font-weight:900;line-height:1.25;font-family:inherit;text-decoration:none!important;cursor:pointer;padding:12px 18px;box-shadow:0 8px 0 #1b5420,0 18px 28px rgba(46,125,50,.35);animation:btg 1.7s ease-in-out infinite;text-align:center;box-sizing:border-box}
+.bt-go:active{transform:translateY(7px);box-shadow:0 1px 0 #1b5420;animation:none}
+@keyframes btg{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.bt-ear{position:absolute;right:16px;top:16px;width:60px;height:60px;border-radius:50%;border:0;background:#F9A825;color:#0B1F3A;padding:12px;cursor:pointer;box-shadow:0 4px 12px rgba(11,31,58,.35);z-index:3}
+.bt-ear svg{width:100%;height:100%;display:block}
+.bt-l{color:#1565C0;font-size:20px;font-weight:800;background:none;border:0;font-family:inherit;padding:10px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.bt-d{width:100%;max-width:560px;border-top:1px solid #0B1F3A22}
+.bt-d summary{font-size:19px;font-weight:800;padding:13px 4px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bt-d p{margin:0 4px 14px;font-size:18px;line-height:1.6;text-align:left!important}
+.bt .aq-novoice{border-radius:12px;width:100%;max-width:560px;box-sizing:border-box}
+/* प्रश्न = दीदी की बात */
+.apt-live.aq .aq-q{background:#dfeaf8;padding:12px 14px;display:grid;grid-template-columns:clamp(74px,19vw,128px) minmax(0,1fr);gap:16px;align-items:center;justify-content:stretch}
+.didi{width:100%;aspect-ratio:1;border-radius:50%;background-size:cover;border:4px solid #fff;box-shadow:0 4px 12px rgba(11,31,58,.25);box-sizing:border-box}
+.aq-bub{background:#fff;border-radius:22px;height:100%;min-height:0;box-sizing:border-box;padding:0;position:relative;box-shadow:0 5px 14px rgba(11,31,58,.14)}
+.aq-bub:before{content:"";position:absolute;left:-20px;top:50%;margin-top:-10px;border:10px solid transparent;border-right-color:#fff}
+.aq-bin{position:absolute;inset:8px 14px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.apt-live.aq .aq-q p{color:#0B1F3A}
+.aq-q.aq-say .didi{animation:aqp 1s infinite;border-color:#F9A825}
+.aq-b,.aq-n.go{box-shadow:inset 0 -7px 0 rgba(11,31,58,.22)}
+.aq-o{box-shadow:0 6px 0 #0f4a8a}
+@media (min-aspect-ratio:1/1){.apt-live.aq{--qh:25vh}.apt-live.aq .aq-q{grid-template-columns:min(19vh,150px) minmax(0,1100px);justify-content:center;gap:26px}}
+/* शाबाशी */
+.sb{position:fixed;inset:0;z-index:5000;background:#2E7D32;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;text-align:center;overflow:hidden;cursor:pointer;animation:sbi .22s ease-out}
+@keyframes sbi{from{opacity:0;transform:scale(1.08)}}
+.sb .didi{width:min(46vw,230px);animation:sbd .5s cubic-bezier(.2,1.7,.4,1)}
+@keyframes sbd{from{transform:scale(.3) rotate(-14deg)}}
+.sb b{font-size:clamp(38px,11vw,76px);font-weight:900;line-height:1.25}
+.sb span{font-size:clamp(23px,6.2vw,36px);font-weight:700;line-height:1.45;max-width:760px}
+.sb i{position:absolute;left:50%;top:38%;width:18px;height:18px;border-radius:4px;background:#F9A825}
+.acs-wa,.acs-fab,.udy-float{display:none!important}
+@media (max-width:899px) and (max-height:660px){.bt{grid-template-rows:25vh 1fr}.bt-bub h1,.bt-bub h2{font-size:25px}.bt-bub p{font-size:18px;margin-top:6px}.bt-go{min-height:66px}}
+@media (min-width:900px){
+ .bt-ear{right:96px}
+ .bt-d{align-self:flex-end;width:calc(100% - 84px);max-width:none}
+ .bt-tx{gap:20px}
+ #apt-box .bt-go{font-size:36px;min-height:92px}
+ .bt{grid-template-columns:54% 46%;grid-template-rows:1fr;min-height:calc(100vh - 92px)}
+ .bt-ph img{object-position:20% 40%;position:absolute;inset:0}
+ .bt-tx{margin:0 0 0 -64px;justify-content:center;gap:26px;padding:26px 48px 26px 0}
+ .bt-bub{padding:34px 34px 30px;max-width:none}
+ .bt-bub:before{left:-22px;top:70px;border-color:transparent;border-right-color:#fff}
+ .bt-bub h1,.bt-bub h2{font-size:clamp(34px,3.5vw,54px)}
+}
+@media (prefers-reduced-motion:reduce){.bt-go,.bt-ph img,.bt-bub .w,.sb,.sb .didi{animation:none;opacity:1;transform:none}}
+
+.didi{background-image:url(/assets/home-photo/didi.webp)}
+#tulna{scroll-margin-top:96px}#jankari{scroll-margin-top:110px}
+/* login किया हुआ व्यक्ति: सिर्फ़ असली टेस्ट का डिब्बा */
+#apt-sess-box{max-width:none!important;padding:0!important;margin:0!important;border:0;box-shadow:none;border-radius:0}
+#apt-sess-box:not(.apt-live){background:none}
+body:not(.apt-in) #apt-sess-box:not(.apt-live){display:none}
+body.apt-in #apt-box{display:none!important}
+#apt-sess-box:not(.apt-live)>*:not(.bt),#apt-hisab{max-width:820px!important;margin:16px auto!important;box-sizing:border-box;width:calc(100% - 24px)}
+.bt .apt-nav{width:100%;max-width:560px;margin:0;justify-content:center}.bt .apt-note{max-width:560px;margin:0;font-size:18px;line-height:1.6}
+.bt-yob{display:flex;flex-direction:column;align-items:center;gap:8px;width:100%;max-width:560px;font-size:20px;font-weight:700;text-align:center}
+.bt-yob .apt-sel{font-size:26px;font-weight:800;padding:10px 22px;border-radius:16px;border:3px solid #1565C0;background:#fff;color:#0B1F3A}
+#apt-ai-note{max-width:820px;margin:0 auto 26px!important;width:calc(100% - 24px);box-sizing:border-box}
+html[dir=rtl] .bt-bub:before{left:auto;right:62px}html[dir=rtl] .bt-ear{right:auto;left:16px}html[dir=rtl] .bt-d p{text-align:right!important}
+html[dir=rtl] .aq-bub:before{left:auto;right:-20px;border-right-color:transparent;border-left-color:#fff}
+@media (min-width:900px){html[dir=rtl] .bt-tx{margin:0 -64px 0 0;padding:26px 0 26px 48px}html[dir=rtl] .bt-bub:before{right:-22px;border-color:transparent;border-left-color:#fff}html[dir=rtl] .bt-ear{left:96px}html[dir=rtl] .bt-ph img{object-position:50% 40%}}
+html:lang(ur) .bt,html:lang(ks) .bt,html:lang(ur) .sb,html:lang(ks) .sb{line-height:2}html:lang(ur) .bt-bub h1,html:lang(ks) .bt-bub h1,html:lang(ur) .bt-bub h2,html:lang(ks) .bt-bub h2,html:lang(ur) .bt-bub p,html:lang(ks) .bt-bub p{line-height:1.95}
+html:lang(my) .bt-bub h1,html:lang(my) .bt-bub h2,html:lang(km) .bt-bub h1,html:lang(km) .bt-bub h2{line-height:1.65;font-size:clamp(24px,6.4vw,42px)}
+.bt-bub h1,.bt-bub h2,.bt-bub p,.bt-go,.bt-l{overflow-wrap:break-word;max-width:100%}
+@media (max-width:899px){.bt.bt-c1{grid-template-rows:19vh 1fr}.bt-c1 .bt-tx{gap:10px}.bt-c1 .bt-bub{padding:12px 14px}.bt-c1 .bt-bub h1,.bt-c1 .bt-bub h2{font-size:24px;line-height:1.3}.bt-c1 .bt-bub p{font-size:18px;line-height:1.45;margin-top:6px}.bt-c1 .bt-go{min-height:62px;font-size:24px}
+.bt.bt-c2{grid-template-rows:15vh 1fr}.bt-c2 .bt-tx{gap:8px;margin-top:-28px}.bt-c2 .bt-bub{padding:10px 12px}.bt-c2 .bt-bub h1,.bt-c2 .bt-bub h2{font-size:21px;line-height:1.3}.bt-c2 .bt-bub p{font-size:17px;line-height:1.4;margin-top:4px}.bt-c2 .bt-go{min-height:58px;font-size:21px}}
+@media (min-width:900px){.bt.bt-c1 .bt-bub h1,.bt.bt-c1 .bt-bub h2,.bt.bt-c2 .bt-bub h1,.bt.bt-c2 .bt-bub h2{font-size:34px}.bt.bt-c1 .bt-tx,.bt.bt-c2 .bt-tx{gap:14px}}

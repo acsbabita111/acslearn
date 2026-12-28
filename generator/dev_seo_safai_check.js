@@ -272,7 +272,7 @@ console.log("-- उ) पर्चियाँ (पुराना पता → 
   ck("हर पर्ची का लक्ष्य मौजूद है और ख़ुद पर्ची नहीं (ज़ंजीर नहीं)", chain.length === 0, chain.slice(0, 4).join(" | "));
   /* जो पर्चियाँ build_moved_stubs की नहीं हैं: सिर्फ़ ये जानी-पहचानी (अपने-अपने generator की) */
   const OLD_OK = new Set(["courses/hi/bhasha/english/a2/index.html", "network/index.html", "network/bihar/index.html", "network/firm/index.html", "en/network/index.html", "en/network/bihar/index.html", "en/network/firm/index.html"]);
-  const strange = old.filter((f) => !OLD_OK.has(f));
+  const strange = old.filter((f) => !OLD_OK.has(f) && !(/^([a-z]{2,3}\/)?aptitude-test\.html$/.test(f) && /url=(\/[a-z]{2,3})?\/career\.html"/.test(rd(f))));   /* (28-Dec-2026) करियर टेस्ट का पता career.html ही (lib_apt_ek.js) */
   ck("build_moved_stubs के बाहर की पर्चियाँ सिर्फ़ जानी-पहचानी (" + OLD_OK.size + "); पुरानी बनावट (rename_legacy_lessons, हाथ की) कोई नहीं बची", strange.length === 0, strange.slice(0, 5).join(", "));
   const TW = require("./data/seo_twin_pages.js");
   ck("दोहरा पन्ना (वही पाठ दो पतों पर) कोई नहीं बचा: मशरूम पाठ-368 का पुराना पता अब पर्ची है", Object.keys(TW).length === 0 && /http-equiv="refresh"/.test(rd("courses/hi/mushroom-cultivation-marketing/msh-368-thndi-kadai-cold-chain-ki-puri-janjir-aur-tapaman-ra.html")));

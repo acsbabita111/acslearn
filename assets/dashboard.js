@@ -1906,6 +1906,17 @@ async function myUdyOpen(){
   muDraw();
 }
 LAZY["pnl-myudy"] = myUdyOpen;
+/* (28-Dec-2026, Founder 17:09: "सब एक है… उस पैनल को भी पुराने के साथ मर्ज कर दो") "काम भेजो, जाँच पाओ": सीखने वालों के 3 घर, उस्ताद और वर्कशॉप।
+   पहले यह ffgpmt.org/panel/ पर अलग पैनल था। अब पैनल assets/kaam/app.js ख़ुद बनाता है (सिर्फ़ हिंदी पैनल में: यह काम हिंदी कोर्स का है)।
+   न खुले तो बाक़ी पैनल पर कोई असर नहीं। देखने के मोड में नहीं दिखता। */
+function kaamBoot(reg){
+  if(VIEW || !/^\/dashboard\/(student|jobseeker|entrepreneur|ustad|workshop)\//.test(ROOP_HOME.replace(/index\.html$/,""))) return;
+  import("/assets/kaam/app.js").then(m=>{
+    LAZY["pnl-kaam"]=m.kholo;
+    m.boot({ home:ROOP_HOME, naam:reg.name_local||reg.name_roman||reg.name||reg.fullName||"", phone:reg.phone||reg.mobile||"", ws:reg.org_name||(reg.fields&&reg.fields.org_name)||"",
+      navGo:navGo, recount:nxRecount, lang:()=>{ const I=window.ACS_PANEL_I18N; return (I&&I.lang)?I.lang():"hi"; } });
+  }).catch(e=>console.warn("kaam", e));
+}
 
 /* ── 💰 मेरी कमाई की डायरी ── साल = 1 अप्रैल से 31 मार्च। टैक्स का हिसाब नहीं (Founder की मंज़ूरी और असली नियम की जाँच बाक़ी)।
    बनावटी (demo) आँकड़े नहीं: डायरी ख़ाली से शुरू। लाइन: {id, d:"YYYY-MM-DD", s, a:कमाई, x:ख़र्च, t:नोट}। */
@@ -2719,6 +2730,7 @@ async function guardExternalRender(user, reg){
     firestore:{ getFirestore, collection, query, orderBy, onSnapshot },
     uid:user.uid, lang:"hi" }; }catch(e){}
   initNav("ext");
+  kaamBoot(reg);
   /* (19-Jul) बैज-निशान: engine का hook हो तो चलाओ — न हो तो चुप (गूँगा-fallback नहीं, वैकल्पिक-सजावट) */
   if(typeof window.__acsBadgeMark==="function"){ try{ window.__acsBadgeMark(); }catch(e){} }
   /* v4.1: role-इंजन (जैसे विद्यार्थी-इंजन) को reg सौंपो — hook न हो तो चुप */
@@ -5630,7 +5642,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
         chance=!!(cr.data&&cr.data.available); }catch(e){} }
       /* (v6.59.0, 16-Dec-2026, फ़ीस-नियम v1.1) "जितनी बार चाहें" का दावा हटा: हर परीक्षा मुफ़्त, पर दिन में अधिकतम 2 (server की गिनती) */
       var DAY2='<div class="note">⏱️ एक दिन में अधिकतम 2 परीक्षा दे सकते हैं (करियर टेस्ट और कोर्स-परीक्षा मिलाकर)।</div>';
-      var goBtn='<a class="abtn ok" style="display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>▶️ नया टेस्ट दें / जारी रखें</a>';
+      var goBtn='<a class="abtn ok" style="display:inline-block;text-decoration:none" '+HREF2('/career.html?back='+back, '/en/career.html?back='+back)+'>▶️ नया टेस्ट दें / जारी रखें</a>';
       /* (29-Jul, Founder — रोगी→रिपोर्ट→दवा→दुकान) आख़िरी टेस्ट की रिपोर्ट यहीं:
          ⭐ सेक्टर · 5+ उद्यम + सफलता-संभावना · 📚 कोर्स-कड़ी · 🎬 विशेषज्ञ-video ·
          🧑‍🏫 सलाहकार — पन्ने की पूरी उपयोगिता एक जगह। */
@@ -5670,7 +5682,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
       }
       draw(reportHTML()+
         '<div class="pd">🎁 वॉर्म-अप टेस्ट (24 प्रश्न) और फुल टेस्ट (120 प्रश्न), दोनों मुफ़्त हैं।</div>'+
-        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/aptitude-test.html?back='+back, '/en/aptitude-test.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+DAY2+
+        '<a class="abtn ok" style="background:var(--blue);display:inline-block;text-decoration:none" '+HREF2('/career.html?back='+back, '/en/career.html?back='+back)+'>🧭 करियर टेस्ट दें</a>'+DAY2+
         '<div class="note apt-fee-note">'+aptFeeNote()+'</div>');   /* (v6.77.0, UDV2-04) */
     }catch(e){
       draw('<span class="note" style="color:#B71C1C">स्थिति नहीं खुली: '+esc((e&&e.message)||e)+'</span>');

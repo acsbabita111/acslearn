@@ -86,7 +86,7 @@ function sessRecord(over, uid) {   /* (v1.2) uid = खाते वाला ड
 }
 function wait(ms) { return new Promise((r) => setTimeout(r, ms)); }
 async function openPage(lang, store) {
-  const file = lang === "hi" ? "aptitude-test.html" : lang + "/aptitude-test.html";
+  const file = lang === "hi" ? "career.html" : lang + "/career.html";
   const html = fs.readFileSync(path.join(ROOT, file), "utf8");
   const calls = { finish: [], save: [], num: 0 };
   let finishAnswer = null;

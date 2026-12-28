@@ -98,7 +98,7 @@
       '<button type="button" class="aq-ear" aria-label="' + esc(S("listen")) + '">' + EAR + "</button></div>";
   }
   function note() { return '<div class="aq-novoice" style="display:none">' + esc(S("noVoice")) + "</div>"; }
-  function qbox(t) { return '<div class="aq-q"><p class="aq-fit apt-qt" data-min="17" data-max="68">' + show(t) + "</p></div>"; }
+  function qbox(t) { return '<div class="aq-q"><span class="didi" aria-hidden="true"></span><div class="aq-bub"><div class="aq-bin"><p class="aq-fit apt-qt" data-min="17" data-max="54">' + show(t) + "</p></div></div></div>";   /* (28-Dec-2026) प्रश्न = दीदी की बात */ }
   /* o = {type, text, img (svg पाठ), opts:[{t, img}], a (जवाब), count, pct, clock, closeId, closeText, prev:{id,text}|null, next:{id,text}|null} */
   function question(o) {
     var a = o.a || {}, h = top(o) + note() + qbox(o.text), i, c;
@@ -161,5 +161,5 @@
   }
   function screen(box, html) { box.classList.add("aq"); box.classList[html.indexOf('class="aq-ans"') > 0 ? "add" : "remove"]("aq-3"); box.innerHTML = html; photos(box); paintVoice(); fit(); }
   function plain(box) { box.classList.remove("aq"); box.classList.remove("aq-3"); }
-  window.ACS_APT_UI = { question: question, speech: speech, howTo: howTo, howSpeech: howSpeech, story: story, screen: screen, plain: plain, say: say, sayBox: sayBox, earBtn: earBtn, stop: stop, again: again, press: press, fit: fit, ear: EAR, note: note, state: state };
+  window.ACS_APT_UI = { question: question, speech: speech, howTo: howTo, howSpeech: howSpeech, story: story, screen: screen, plain: plain, say: say, sayBox: sayBox, earBtn: earBtn, stop: stop, again: again, press: press, fit: fit, ear: EAR, listen: S("listen"), note: note, state: state };
 })();

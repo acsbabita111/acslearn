@@ -70,7 +70,7 @@ function gateFrom(file, re, name) {
   };
 }
 const G = [
-  ["assets/aptitude-test.js", /function payOpenW\(\) \{[^\n]*?\}/, "payOpenW()"],
+  /* (28-Dec-2026) aptitude-test.js में फीस की पंक्ति अब नहीं है (एक पर्दा = एक बात); फीस "और जानना है?" में, दोनों तारीख़ों के साथ */
   ["assets/apt-session.js", /function aptPayOpen\(\) \{[^\n]*?return Date\.now\(\) >= f; \}/, "aptPayOpen()"],
   ["assets/dashboard.js", /const PAY_FROM_MS = [^\n]*;\n(?:[^\n]*\n){0,2}?function payOpenNow\(\)\{[^\n]*?\}/, "payOpenNow()"]
 ];
@@ -106,7 +106,7 @@ class Loader extends ResourceLoader {
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
 async function openAt(lang, now) {
-  const file = lang === "hi" ? "aptitude-test.html" : lang + "/aptitude-test.html";
+  const file = lang === "hi" ? "career.html" : lang + "/career.html";
   const vc = new VirtualConsole();
   const dom = new JSDOM(rd(file), { url: "https://acslearn.com/" + file, runScripts: "dangerously", resources: new Loader(), pretendToBeVisual: true, virtualConsole: vc,
     beforeParse(w) {
@@ -115,30 +115,24 @@ async function openAt(lang, now) {
       w.confirm = () => true; w.alert = () => {}; w.scrollTo = () => {};
     } });
   const w = dom.window;
-  for (let i = 0; i < 100 && !(w.document.readyState === "complete" && w.document.getElementById("apt-warm-fee")); i++) await wait(50);
+  for (let i = 0; i < 100 && !(w.document.readyState === "complete" && w.document.getElementById("bt-go")); i++) await wait(50);
   return w;
 }
 (async function () {
+  /* (28-Dec-2026) नया पन्ना: झलक पूरी हो चुकी हो तो दीदी का "अब असली टेस्ट" वाला पर्दा; फीस की दोनों तारीख़ें "और जानना है?" में */
   for (const l of LANGS) {
-    const t = STR[l]; if (!t) continue;
-    for (const c of [[EDGE - 1000, "free", "note3"], [EDGE, "paid", "note3p"]]) {
-      let w = null;
-      try {
-        w = await openAt(l, c[0]);
-        const d = w.document, fee = d.getElementById("apt-warm-fee"), go = d.getElementById("apt-go-full");
-        const want = d.createElement("div"); want.innerHTML = t[c[2]];
-        ok(!!fee, "W5 " + l + " (" + c[1] + "): फीस की पंक्ति नहीं मिली");
-        if (fee) {
-          ok(fee.getAttribute("data-era") === c[1], "W5 " + l + ": data-era " + fee.getAttribute("data-era") + ", चाहिए " + c[1]);
-          ok(tx(fee) === tx(want), "W5 " + l + " (" + c[1] + "): फीस की पंक्ति " + c[2] + " से नहीं मिलती");
-        }
-        ok(!!go && go.getAttribute("href") === "#apt-full", "W5 " + l + ": फुल टेस्ट का बटन या उसका पता नहीं");
-        if (go) { const b = d.createElement("div"); b.innerHTML = t.btnFull; ok(tx(go) === tx(b), "W5 " + l + ": फुल टेस्ट के बटन का पाठ तालिका से नहीं मिलता"); }
-        ok(!!d.getElementById("apt-full"), "W5 " + l + ": पन्ने में #apt-full हिस्सा नहीं");
-        ok(!!d.getElementById("apt-warm-done"), "W5 " + l + ": «पूरा हुआ» वाला डिब्बा नहीं");
-      } catch (e) { ok(false, "W5 " + l + " (" + c[1] + "): पन्ना नहीं खुला: " + String(e && e.message).slice(0, 120)); }
-      if (w) w.close();
-    }
+    let w = null;
+    try {
+      w = await openAt(l, EDGE);
+      const d = w.document, T = w.BT_S || {}, go = d.getElementById("bt-go"), h = d.querySelector(".bt-bub h2");
+      ok(tx(h) === tx({ textContent: T.e1 + " " + T.e2 }), "W5 " + l + ": «अब असली टेस्ट» वाला पर्दा नहीं");
+      ok(tx(go) === tx({ textContent: T.eGo }), "W5 " + l + ": असली टेस्ट का बटन नहीं");
+      if (go) { go.click(); await wait(400); }
+      const k = d.getElementById("bt-go");
+      ok(!!k && /^\/join\.html/.test(k.getAttribute("href") || ""), "W5 " + l + ": खाता बनाने का बटन नहीं");
+      ok(!!d.getElementById("tulna") && !!d.getElementById("jankari"), "W5 " + l + ": तुलना या जानकारी वाला हिस्सा नहीं");
+    } catch (e) { ok(false, "W5 " + l + ": पन्ना नहीं खुला: " + String(e && e.message).slice(0, 120)); }
+    if (w) w.close();
   }
   done(true);
 })();

@@ -30,6 +30,7 @@ if (!hiPage || !dataFile || !outFile) {
   process.exit(1);
 }
 var T = require(path.resolve(dataFile));
+if (path.basename(hiPage) === "aptitude-test.html") hiPage = require("./lib_apt_ek.js").MOOL;   /* (28-Dec-2026) ढाँचा mool.html से */
 var src = fs.readFileSync(hiPage, "utf8").replace(/\r\n/g, "\n"); /* v1.1: Windows की CRLF checkout पर भी वही नतीजा */
 var fails = 0;
 function bad(m) { fails++; console.log("  ❌ " + m); }
@@ -98,5 +99,6 @@ else ok("डैश-नियम: नए पाठ में लंबी रे�
 
 if (fails) { console.log("⛔ FAIL : " + fails + " दोष : फ़ाइल नहीं लिखी गई।"); process.exit(1); }
 fs.mkdirSync(path.dirname(outFile), { recursive: true });
-fs.writeFileSync(outFile, out);
+fs.writeFileSync(path.join(path.dirname(outFile), "career.html"), require("./lib_apt_ek.js").ekPage(out, "en"));   /* (28-Dec-2026) पन्ना en/career.html पर; aptitude-test.html रास्ता */
+fs.writeFileSync(outFile, require("./lib_apt_ek.js").slip("en"));
 console.log("🏁 लिखा: " + outFile + " (" + fs.statSync(outFile).size + " bytes)");

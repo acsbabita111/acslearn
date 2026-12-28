@@ -60,20 +60,19 @@ const BASE = "https://acslearn.com";
 const USE_GIT = process.argv.includes("--git");
 /* भाषा-सूची का एकमात्र घर: mirror-data की कुंजियाँ (टॉप-15 क्रम) */
 const MIRROR = Object.keys(require("./data/mirror_home_strings.js"));
-const CAREER_LANGS = ["en"].concat(MIRROR).filter(c => fs.existsSync(path.join(ROOT, c, "career.html")));
 
 /* हर पता live-सत्यापित — नया पता जोड़ने से पहले 200-जाँच अनिवार्य */
 const main = [
   "/", "/hi/mission.html", "/hi/salah.html", "/udyam/", "/courses/hi/",
   "/join.html", "/verify/", "/hi/network.html", "/vani/", "/contact/hi/",
-  "/aptitude-test.html", "/career-kit.html", "/career.html",
+  "/career-kit.html", "/career.html", /* (28-Dec-2026) करियर टेस्ट का एक ही पन्ना: /career.html; aptitude-test.html रास्ता है, सूची में नहीं */
   "/bhasha.html", "/hunar.html", "/udyam-shuruat.html" /* v2.2: तीन hub-पेज */, "/sector.html" /* v2.9 (02-Dec-2026): 24 सेक्टर एक नज़र में */
-].concat(CAREER_LANGS.map(c => "/" + c + "/career.html")).concat([
+].concat([
   "/registration-guide.html",
   "/refund.html", "/privacy.html", "/terms.html",
   "/exam-app.html" /* 19-Nov-2026, E-1: ACS परीक्षा-ऐप का डाउनलोड पन्ना */,
   /* 13-Sep SEO: English पेज (मूल→अंग्रेज़ी→बाक़ी क्रम) + उद्यम-विकी + rules-consent */
-  "/en/", "/en/mission.html", "/en/counseling.html", "/en/industries/", "/en/aptitude-test.html", "/vani/en/", "/udyam/wiki.html"
+  "/en/", "/en/mission.html", "/en/counseling.html", "/en/industries/", "/en/career.html", "/vani/en/", "/udyam/wiki.html"
 ]).concat(fs.readdirSync(ROOT).filter(f => /^rules-consent-.*\.html$/.test(f)).sort().map(f => "/" + f))
   .concat(MIRROR.filter(c => fs.existsSync(path.join(ROOT, c, "index.html"))).map(c => "/" + c + "/"))
   /* v2.2: भाषा-वार learner नियम-पेज */
@@ -83,7 +82,7 @@ const main = [
   /* v2.5 (16-Nov-2026, कन्नड़ क-2क): बाक़ी भाषाओं के 26 भूमिका-नियम-पत्र (generator/build_rules_consent_en.js <कोड> से बने), जो फ़ाइल मौजूद हो */
   .concat(MIRROR.reduce((a, c) => a.concat(fs.readdirSync(path.join(ROOT, c)).filter(f => /^rules-consent-.*\.html$/.test(f) && f !== "rules-consent-learner.html").sort().map(f => "/" + c + "/" + f)), []))
   /* v2.3: अभिरुचि-परीक्षा के भाषा-पन्ने (हिंदी और English ऊपर पहले से): LIVE-सूची का एकमात्र घर generator/lib_apt_langs.js */
-  .concat(require("./lib_apt_langs.js").LIVE.filter(c => c !== "hi" && c !== "en" && fs.existsSync(path.join(ROOT, c, "aptitude-test.html"))).map(c => "/" + c + "/aptitude-test.html"))
+  .concat(require("./lib_apt_langs.js").LIVE.filter(c => c !== "hi" && c !== "en" && fs.existsSync(path.join(ROOT, c, "career.html"))).map(c => "/" + c + "/career.html"))
   /* v2.6 (21-Nov-2026, खेप M-1): मेन्यू के भाषा-पन्ने (generator/build_menu_lang.js से बने); सूची का घर lib_menu_lang.js */
   .concat((function () { const MLG = require("./lib_menu_lang.js"), LK = MLG.readLinks(), out = [];
     for (const k of Object.keys(MLG.PAGES)) for (const lg of MLG.PAGES[k].make) { const u = MLG.hrefOf(LK, k, lg); if (u && fs.existsSync(path.join(ROOT, MLG.fileOf(u)))) out.push(u); }

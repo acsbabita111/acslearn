@@ -42,7 +42,7 @@ function teen(T, code) {
   if (T.teen) return T.teen;
   const ar = RTL_ARROW[code] ? " ←" : " →"; if (!START[code]) throw new Error("build_home (" + code + "): START में शब्द नहीं");
   const cap = t => t.charAt(0).toLocaleUpperCase(code) + t.slice(1);
-  const own = "/" + code + "/aptitude-test.html", test = fs.existsSync(path.join(ROOT, own.slice(1))) ? own : T.testUrl;
+  const own = "/" + code + "/career.html", test = fs.existsSync(path.join(ROOT, own.slice(1))) ? own : T.testUrl;
   return [
     { img: ["home-photo/ladki_computer"], h: noArrow(T.startA), b: [[test, START[code] + ar]] },
     { img: ["home-photo/engine_marammat", "learn_lang"], h: cap(T.h1b.replace(/^¡(.)/, (m, c) => "¡" + c.toUpperCase())), b: [["/courses/en/#hunar", "🛠️ " + noArrow(T.steps[1][2]) + ar], ["/courses/en/", "💬 " + noArrow(T.steps[2][2]) + ar]] },

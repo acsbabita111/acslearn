@@ -28,7 +28,7 @@ module.exports = {
     doors: [["/career.html", "", "🧭 अपना करियर चुनें!"], ["/bhasha.html", " stack", "🗣️ नई भाषा सीखें!"], ["/hunar.html", "", "🛠️ नया हुनर सीखें!"], ["/udyam-shuruat.html", "", "🏭 अपना उद्यम शुरू करें!"]],
     /* 28-Dec-2026 (Founder): होम पर सिर्फ़ ये तीन काम; शीर्षक Founder के शब्द */
     teen: [
-      { img: ["home-photo/ladki_computer"], h: "करियर टेस्ट दो", b: [["/aptitude-test.html", "🧭 टेस्ट शुरू करो →"]] },
+      { img: ["home-photo/ladki_computer"], h: "करियर टेस्ट दो", b: [["/career.html", "🧭 टेस्ट शुरू करो →"]] },
       { img: ["home-photo/engine_marammat", "learn_lang"], h: "स्किल और भाषा सीखो", b: [["/hunar.html", "🛠️ स्किल सीखो →"], ["/bhasha.html", "💬 भाषा सीखो →"]] },
       { img: ["home-photo/driver_class"], h: "उद्यम सेवा शुरू करो", b: [["/udyam/", "🏭 उद्यम शुरू करो →"]] }
     ],
@@ -50,14 +50,14 @@ module.exports = {
     desc: "Free online courses: take the career test, learn one skill, learn English and one more foreign language, pass the exam and earn a certificate. Courses, skills and certificates on your phone: always-free online learning in your own language, from village to the Global South. Applied Computer School (ACS).",
     seoWords: ["free online courses", "always-free", "learning", "online", "courses", "skills", "languages", "career test", "career", "English", "foreign language", "certificate", "certificates", "enterprise", "your own language", "from village to the Global South", "Applied Computer School", "ACS", "phone", "learn"],
     ogdesc: null,   /* English og:description को build_mirror_homes.js जाँचता है : यहाँ से नहीं बदलता */
-    pill: "✨ For a Bright Future", h1a: "Free online courses:", h1b: "learn skills and languages!",
+    pill: "✨ For a Bright Future", h1a: "Free online courses:", h1b: "learn skills and languages!", hA: "Learn skills and languages with free online courses and", hB: "start your own enterprise!",
     sAria: "Search skills, languages, enterprises or career", sPh: "Search courses…", sBtn: "🔍 Search", sEg: "e.g. welding, Japanese, DCA",
     kind: { b: "Language", h: "Skill", u: "Enterprise", k: "Career" },
     none: "not found. Try another word, or", fail: "The list did not open.", allLabel: "See all courses →", allUrl: "/courses/en/",   /* 10-Dec-2026: English कोर्स-पन्ना बना */
     startQ: "Not sure where to start?", startA: "Take the Career Test →", testUrl: "/en/career.html",
     doors: [["/en/career.html", "", "🧭 Choose Your Career!"], ["/bhasha.html", " stack", "🗣️ Learn a New Language!"], ["/hunar.html", "", "🛠️ Learn a New Skill!"], ["/udyam-shuruat.html", "", "🏭 Start Your Enterprise!"]],
     teen: [
-      { img: ["home-photo/ladki_computer"], h: "Take the Career Test", b: [["/en/aptitude-test.html", "🧭 Start the test →"]] },
+      { img: ["home-photo/ladki_computer"], h: "Take the Career Test", b: [["/en/career.html", "🧭 Start the test →"]] },
       { img: ["home-photo/engine_marammat", "learn_lang"], h: "Learn a skill and a language", b: [["/courses/en/#hunar", "🛠️ Learn a skill →"], ["/courses/en/", "💬 Learn a language →"]] },
       { img: ["home-photo/driver_class"], h: "Start your enterprise", b: [["/en/industries/", "🏭 Start now →"]] }
     ],

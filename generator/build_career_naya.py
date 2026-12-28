@@ -212,5 +212,72 @@ def w(p,t):
     t=t.replace('<meta name="robots" content="noindex">','<meta name="robots" content="index, follow">',1)
     ti=re.search(r'<title>(.*?)</title>',t).group(1);de=re.search(r'<meta name="description" content="(.*?)">',t).group(1)
     _w(p,t.replace('</head>',SEO%(ti,de,'https://acslearn.com/'+p)+'</head>',1))
+
+# ---- (28-Dec-2026, Founder 16:55: "दोनों में से 1 ही पेज को रहना है"; 17:17: "पता career.html ही रहने देना, गूगल सर्च में ट्रेंड कर रहा है")
+# career.html = वही एक पन्ना (दीदी की बातचीत + नीचे का यह हिस्सा)। यह यंत्र अब सिर्फ़ नीचे का टुकड़ा ("10 टेस्ट की तुलना" और "और जानना है?")
+# generator/data/apt_baat/cr/<भाषा>.html में लिखता है; पूरा पन्ना generator/lib_apt_ek.js जोड़ता है। aptitude-test.html career.html पर ले जाती पर्ची है।
+def _split(css):
+    o=[];i=0
+    while i<len(css):
+        j=css.find('{',i)
+        if j<0: break
+        d=1;k=j+1
+        while d: d+={'{':1,'}':-1}.get(css[k],0);k+=1
+        o.append((css[i:j].strip(),css[j+1:k-1]));i=k
+    return o
+_DROP=re.compile(r'^(html|header|nav\b|footer|\.nm|\.mb|\.lg|\.l$|\.tri|\.hero|\.ph|ol\.r|\.card|\.ch\b|\.f$|\.f\b|\.an\b|\.nara|\.udy-float|\.acs-)')
+def _one(s):
+    s=s.strip()
+    if _DROP.match(s) or not s: return None
+    if s in(':root','body'): return '#cr'
+    return '#cr '+s
+def _parts(s):  # कॉमा: कोष्ठक के बाहर
+    o=[];d=0;c=''
+    for x in s:
+        if x=='(':d+=1
+        if x==')':d-=1
+        if x==',' and d==0:o.append(c);c=''
+        else:c+=x
+    return o+[c]
+def scope(css):
+    r=''
+    for s,b in _split(css):
+        if s.startswith('@keyframes'): r+=s+'{'+b+'}';continue
+        if s.startswith('@media print'): continue
+        if s.startswith('@'):
+            x=scope(b)
+            if x: r+=s+'{'+x+'}'
+            continue
+        q=[y for y in (_one(z) for z in _parts(s)) if y]
+        if q: r+=','.join(q)+'{'+b+'}'
+    return r
+
+CRD='generator/data/apt_baat/cr/'
+def _out(p,t):
+    global stale
+    f=ROOT+p
+    if CHECK:
+        if not os.path.exists(f) or open(f,encoding='utf-8').read()!=t: stale+=1;print('बासी:',p)
+        return
+    os.makedirs(os.path.dirname(f) or '.',exist_ok=True);open(f,'w',encoding='utf-8',newline='').write(t)
+_CSS={}
+def ek(p,t):
+    l=p.split('/')[0] if '/' in p else 'hi'
+    t=re.sub(r'(<a\b[^>]*href=")https://acslearn\.com(/[^"]*")',r'\1\2',t)
+    t=re.sub(r'href="(?:/[a-z]{2,3})?/aptitude-test\.html(#[a-z-]+)?"',lambda m:'href="'+(m.group(1) or '#apt-start')+'"',t)
+    st=[re.sub(r'/\*.*?\*/','',x,flags=re.S) for x in re.findall(r'<style>(.*?)</style>',t,re.S)];assert len(st)==3,(l,len(st))
+    F=font(l)[1];V='var(--crf)'
+    base=scope(st[0])+scope(st[1]).replace('font-family:Inter,system-ui','font-family:@@').replace(F,V).replace('font-family:@@','font-family:Inter,system-ui');_CSS[l]=base
+    i=t.find('<section class="s n tul"');j=t.find('</section>',i)+10;a=t.find('<div class="more" id="jankari">');b=re.search(r'</div>\s*<footer',t[a:]).start()+a+6;assert 0<i<j<a<b
+    ob=lambda x:x.replace('<div class="me1">','<div class="me1">',1)
+    tag=re.search(r'<script src="/assets/apt-live-count\.js"[^>]*></script>',open(OLD(l),encoding='utf-8').read()).group(0)
+    _out(CRD+l+'.html','<!--META '+json.dumps({'title':T(l)['c01'],'desc':T(l)['c02']},ensure_ascii=False)+'-->\n<style>#cr{--crf:'+F+'}'+scope(st[2])+'</style>\n<div id="cr">'+t[i:j]+t[a:b]+'</div>\n'+tag+'\n')
+if not FFG: _w=ek
 for l in only: career(l)
+if not FFG:
+    d=set(_CSS.values());import collections as _c
+    if len(d)>1:
+        A=sorted(d,key=len);n=next(i for i in range(len(A[0])) if A[0][i]!=A[1][i]);print([x[n-80:n+120] for x in A],[ [l for l in _CSS if _CSS[l]==x][:60] for x in A])
+    assert len(d)==1,('सब भाषाओं का ढाँचा एक नहीं',len(d))
+    _out('assets/apt-cr.css','/* /assets/apt-cr.css : करियर टेस्ट के पन्ने पर "दुनिया के 10 टेस्ट" और "और जानना है?" का रूप। build_career_naya.py बनाता है; हाथ से न बदलें। */\n'+d.pop()+'\n')
 print('🏁 build_career_naya v1.0 :',len(only),'भाषाएँ','' if not bad and not stale else '❌ कमी %d, बासी %d'%(bad,stale));sys.exit(1 if bad or stale else 0)

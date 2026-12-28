@@ -3,6 +3,8 @@
    v2.1 (13-Nov-2026)
    Founder के 13-Nov-2026 के नियम: झलक के 24 प्रश्न अब 48 के नमूना-सेट में से हर बार बेतरतीब चुने जाते हैं,
    और चुनाव ऐसा होता है कि 24 में से कोई सेक्टर न छूटे। login किए हुए व्यक्ति को झलक नहीं दिखती। */
+/* v3.1 (28-Dec-2026, Founder 16:42 और 16:55): दीदी की बातचीत (assets/apt-baat.js): शुरुआत, शाबाशी, अंत और खाता, सब एक-एक बात के पर्दे।
+   पुराना द्वार-कार्ड, "जवाब कैसे देना है" वाला पर्दा और अंत का भरा हुआ पन्ना हट गए। जवाब और गिनती वही। */
 /* ============================================================
    /assets/aptitude-test.js — v3.0 (अभिरुचि-टेस्ट इंजन · वॉर्म-अप टेस्ट 24 प्रश्न)
    v3.0 · 23-Dec-2026 (Founder 18:12 और 20:46): प्रश्न का पर्दा और आवाज़ साझा फ़ाइल assets/apt-ui.js से; पहले एक पन्ना "जवाब कैसे देना है"; जवाब
@@ -85,7 +87,7 @@
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 
   var D = window.APT_DATA, ART = window.APT_ART, MG = window.MG_NAMES;
-  var box = $("apt-box"), UI = window.ACS_APT_UI;
+  var box = $("apt-box"), UI = window.ACS_APT_UI, BT = window.ACS_APT_BAAT;
   if (!box) return;
   if (!D || !ART || !MG || !STRH || !UI) {
     box.innerHTML = '<div class="apt-note">⚠️ टेस्ट की फ़ाइलें नहीं खुल पाईं। पन्ना दोबारा खोलें या बाद में आएँ।</div>';
@@ -117,7 +119,10 @@
       mgOf(q).forEach(function (x) { delete need[x]; });
     }
     while (out.length < 24 && left.length) out.push(left.shift());
-    return mix(out).map(function (q) { return q.id; });
+    out = mix(out);
+    /* (28-Dec-2026) पहला प्रश्न सबसे आसान: दो बड़े चित्रों में से एक */
+    for (i = 0; i < out.length; i++) if (out[i].type === "pair") { out.unshift(out.splice(i, 1)[0]); break; }
+    return out.map(function (q) { return q.id; });
   }
   function buildFlow(ids) {
     var map = {}, i, n = 0;
@@ -176,16 +181,8 @@
   /* ---- द्वार-कार्ड: टेस्ट बटन दबाने पर ही पर्दा खुले ---- */
   function renderGate() {
     appOff();
-    var started = (ST.pos > 0 || (ST.ans && Object.keys(ST.ans).length > 0));
-    box.innerHTML = '<div class="apt-gate apt-gpic">' + '<div class="apt-gimg">' + (AX(ART.make_alone) || "") + (AX(ART.sewing_machine) || "") + (AX(ART.cycle_fix) || "") + "</div>" +
-      '<p class="apt-q">' + S("gateTitle") + '</p>' +
-      '<p>' + S("gateL1") + '</p>' +
-      '<p>' + S("gateL2") + '</p>' +
-      '<div class="apt-nav"><button class="apt-btn green" id="apt-open">' +
-      (started ? S("resumePre") + qIndexAt(ST.pos) + S("resumeFrom") : S("btnStart")) +
-      "</button></div></div>";
-    var b = $("apt-open");
-    if (b) b.onclick = function () { ST.started = Date.now(); saveState(); appOn(); render(); };
+    var n = 0, k; for (k in ST.ans) if (Object.prototype.hasOwnProperty.call(ST.ans, k)) n++;
+    BT.gate(box, n, qIndexAt(ST.pos), function () { ST.started = Date.now(); saveState(); appOn(); render(); });
   }
 
   /* ---- नज़र टेस्ट-डिब्बे पर लाना (पन्ने के ऊपर नहीं) ---- */
@@ -201,11 +198,6 @@
     appOn();
     var step = flow[ST.pos], qn = qIndexAt(ST.pos), html;
     var base = { count: qn + " / " + TOTAL_Q, pct: (qn - 1) * 100 / TOTAL_Q, closeId: "apt-close", closeText: S("btnClose"), prev: ST.pos > 0 ? { id: "apt-back", text: S("btnBack") } : null };
-    /* (v3.0) सबसे पहले एक बार: जवाब कैसे देना है, बोलकर */
-    if (!HOW && ST.pos === 0 && !answeredAny()) {
-      base.goId = "apt-how-go"; UI.screen(box, UI.howTo(base)); UI.say(UI.howSpeech());
-      $("apt-how-go").onclick = function () { HOW = true; render(); }; wireClose(); return;
-    }
     if (step.kind === "k") {
       var k = step.k;
       base.img = AX(ART[k.img]) || ""; base.title = kTitle(k); base.text = kText(k); base.next = { id: "apt-next", text: S("btnNext") };
@@ -220,7 +212,7 @@
     wireQ(q); wireNav(); wireClose();
   }
   /* प्रश्न को साझा पर्दे (assets/apt-ui.js) के रूप में: जवाब की गिनती वही पुरानी (scale: 0/2/4 = पसंद नहीं / पता नहीं / पसंद है) */
-  var SV = { 0: -5, 2: 0, 4: 5 }, HOW = false;
+  var SV = { 0: -5, 2: 0, 4: 5 };
   function view(q, o) {
     var a = ST.ans[q.id] || {}, i;
     o.type = q.type; o.text = qTxt(q); o.img = q.img && ART[q.img] ? AX(ART[q.img]) : "";
@@ -229,7 +221,6 @@
     o.next = answered(q) ? { id: "apt-next", go: 1, text: ST.pos >= flow.length - 1 ? S("btnFinish") : S("btnNext") } : null;
     return o;
   }
-  function answeredAny() { return !!(ST.ans && Object.keys(ST.ans).length); }
   function wireClose() { var x = $("apt-close"); if (x) x.onclick = function () { appOff(); renderGate(); }; }
   function answered(q) {
     var a = ST.ans[q.id];
@@ -237,7 +228,12 @@
     if (q.type === "pick") return a.first != null && a.last != null;
     return a.v != null;
   }
-  function goNext() { ST.pos++; if (ST.pos >= flow.length) finish(); else { saveState(); render(); } }
+  function goNext() {
+    /* (28-Dec-2026) 1, 6, 12, 18, 23 जवाब पर एक बार दीदी की शाबाशी */
+    var s = flow[ST.pos], n = qIndexAt(ST.pos), sn = ST.seen || {};
+    if (s && s.kind === "q" && ST.pos < flow.length - 1 && !sn[n] && BT.has(n)) { sn[n] = 1; ST.seen = sn; saveState(); BT.sab(n, step2); } else step2();
+  }
+  function step2() { ST.pos++; if (ST.pos >= flow.length) finish(); else { saveState(); render(); } }
   function wireNav() {
     var b = $("apt-back"), n = $("apt-next");
     if (b) b.onclick = function () { ST.pos--; saveState(); render(); };
@@ -267,39 +263,27 @@
     saveState(); renderResult();
   }
 
-  /* (v2.5) भुगतान का दौर: 26 जनवरी 2027 00:00 भारतीय समय से (server यही समय बताए तो वही: window.ACS_PAY_START_MS) */
-  function payOpenW() { var f = (typeof window.ACS_PAY_START_MS === "number" && window.ACS_PAY_START_MS > 0) ? window.ACS_PAY_START_MS : Date.UTC(2027, 0, 25, 18, 30, 0); return Date.now() >= f; }
+  /* अंत: एक ही बात, एक ही बटन (assets/apt-baat.js)। वॉर्म-अप का नतीजा नहीं बनता; फीस की बात नीचे "और जानना है?" में है। */
   function renderResult() {
     appOff();
-    /* (v2.4, Founder 22-Dec-2026: "करियर रिपोर्ट में सेक्टर के नाम नहीं; 5 उद्यम और हर उद्यम का सेक्टर") वॉर्म-अप टेस्ट के 48 प्रश्नों पर
-       उद्यम का ठप्पा नहीं है, इसलिए यहाँ उद्यम नहीं निकल सकते। अंत में सिर्फ़ "पूरा हुआ" का पन्ना: कोई सेक्टर नहीं, कोई अंक नहीं। */
-    var html = '<div class="apt-top"><span class="apt-prog">' + S("doneHead") + esc(ST.doneAt || "") + ')</span>' +
-      '<a class="apt-back-dash" href="' + BACK + '">' + (S("backDash") || "↩ Dashboard") + '</a></div>';
-    html += UI.earBtn() + '<div class="apt-res-top" id="apt-warm-done"><p>' + S("doneP1") + '</p><p>' + S("doneP2") + '</p></div>';
-    html += '<div class="apt-note">' + S("note2") + '</div>';
-    /* (v2.5, V3, ChatGPT संयुक्त ऑडिट 22-Dec, UDV2-04) फीस की पंक्ति तारीख़ से: 26 जनवरी 2027 00:00 (भारतीय समय) से पहले करियर रिपोर्ट
-       मुफ़्त है (न बैज, न ₹125); उसके बाद सक्रिय गोल्डन बैज और ₹125। शब्द "करियर रिपोर्ट" (प्रमाणपत्र नहीं)। नियम वही, जो server का है। */
-    html += '<div class="apt-note" id="apt-warm-fee" data-era="' + (payOpenW() ? "paid" : "free") + '">' + (payOpenW() ? S("note3p") : S("note3")) + '</div>';
-    /* (v2.5, UDV2-07) सबसे पहले अगला कदम: फुल टेस्ट (इसी पन्ने का हिस्सा #apt-full: login और रजिस्ट्रेशन का द्वार वहीं है, कोई छूट नहीं) */
-    html += '<div class="apt-nav"><a class="apt-btn gold" id="apt-go-full" style="text-align:center;text-decoration:none" href="#apt-full">' + S("btnFull") + '</a></div>';
-    html += '<div class="apt-nav"><button type="button" class="apt-btn blue" id="apt-again">' + S("btnAgain") + '</button>' +
-      '<a class="apt-btn ghost" style="text-align:center;text-decoration:none" href="/udyam/">' + S("btnUdyam") + '</a></div>';
-    box.innerHTML = html;
-    $("apt-again").onclick = function () {
+    BT.pul(box, function () {
       ST = { pos: 0, ans: {}, done: false, started: Date.now(), ids: pick24() };
       buildFlow(ST.ids);
-      saveState(); render();
-    };
-    focusBox();
-    UI.say([{ t: S("warmEnd") }, { t: S("doneP2") }]);
+      saveState(); appOn(); render();
+    });
   }
 
   /* ---- शुरुआत: नतीजा बना हो तो वही; वरना द्वार-कार्ड (v2.0) ---- */
-  if (ST.done) render(); else renderGate();
+  var LI = false; try { LI = localStorage.getItem("acs_apt_li") === "1"; } catch (e) {}
+  function full() { if (!LI && location.hash === "#apt-full") { appOff(); BT.khata(box); return true; } return false; }
+  function shuru() { if (!full()) { if (ST.done) renderResult(); else renderGate(); } }
+  if (!LI) shuru();
+  window.addEventListener("hashchange", full);
 
   /* ---- login किए हुए व्यक्ति को झलक नहीं दिखती (apt-pay.js login की हालत बताता है) ---- */
   function showPreview(on) {
     try {
+      BT.andar(!on);
       var ids = ["apt-jhalak-sec", "apt-dummy-notice"], i, el;
       for (i = 0; i < ids.length; i++) { el = $(ids[i]); if (el && el.style) el.style.display = on ? "" : "none"; }
       if (box.style) box.style.display = on ? "" : "none";
@@ -308,6 +292,6 @@
       for (i = 0; i < a.length; i++) a[i].style.display = on ? "" : "none";
     } catch (e) {}
   }
-  window.ACS_APT_PREVIEW = { hide: function () { showPreview(false); }, show: function () { if (!window.ACS_APT_FULL_ON) showPreview(true); } };
-  try { if (localStorage.getItem("acs_apt_li") === "1") showPreview(false); } catch (e) {}
+  window.ACS_APT_PREVIEW = { hide: function () { LI = true; showPreview(false); }, show: function () { if (window.ACS_APT_FULL_ON) return; var w = LI; LI = false; showPreview(true); if (w) shuru(); } };
+  if (LI) showPreview(false);
 })();

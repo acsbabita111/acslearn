@@ -47,7 +47,7 @@ en_hrefs = re.findall(r'class="(?:btn[^"]*|kb)" href="([^"]+)"', en)
 # v2.3 (18-Dec-2026): Founder का 16-Dec आदेश "हिन्दी के अलावे कोई भाषा का पेज हिन्दी पर न आए" (हिंदी से English राह v1.2, commit 4f0a2b24):
 #   भाषा-होम के बाक़ी 3 बटन अब English पन्नों पर: bhasha/hunar -> /courses/en/, udyam-shuruat -> /en/industries/।
 #   यह जाँच पुरानी हिंदी कड़ियाँ माँगती रही, इसलिए 16-Dec से हर push पर seo-gate लाल (FAIL 1) था। अब नई कड़ियाँ माँगती है।
-EN_BTN = ["/en/aptitude-test.html", "/courses/en/#hunar", "/courses/en/", "/en/industries/"]   # 28-Dec-2026: सिर्फ़ 3 काम वाला होम
+EN_BTN = ["/en/career.html", "/courses/en/#hunar", "/courses/en/", "/en/industries/"]   # 28-Dec-2026: सिर्फ़ 3 काम वाला होम
 ck("en: 4 बटन-कड़ी", en_hrefs == EN_BTN, " ".join(en_hrefs))
 ck("en: कोई बटन हिंदी पन्ने पर नहीं", not any(h in ("/bhasha.html", "/hunar.html", "/udyam-shuruat.html") for h in en_hrefs))
 

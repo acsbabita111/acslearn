@@ -48,7 +48,7 @@ for (const c of ALL) {
   }
   if (c === "hi" || c === "en" || !has(hf)) continue;
   const s = rd(hf), T = M[c];
-  const own1 = "/" + c + "/career.html", apt1 = "/" + c + "/aptitude-test.html", kb = (s.match(/<a class="kb" href="([^"]+)"/) || [])[1];
+  const own1 = "/" + c + "/career.html", apt1 = "/" + c + "/career.html", kb = (s.match(/<a class="kb" href="([^"]+)"/) || [])[1];
   const b1 = kb ? (kb === (has(apt1.slice(1)) ? apt1 : own1) ? own1 : kb) : (s.match(/class="btn btn-(?:white|green)" href="([^"]+)"/) || [])[1];   /* 28-Dec-2026: सिर्फ़ 3 काम वाला होम: पहला बटन = अपनी भाषा का टेस्ट, न हो तो करियर-पन्ना */   /* 12-Nov-2026: नए रूप वाले भाषा-होम में दरवाज़े हरे */
   ck(c + " होम: 🧭 बटन → " + (T.btn1href || "/" + c + "/career.html"), b1 === (T.btn1href || "/" + c + "/career.html"), b1);
   ck(c + " होम: dir", (T.dir === "rtl") === /<html lang="[a-z]+" dir="rtl">/.test(s));
@@ -59,7 +59,7 @@ for (const c of ALL) {
 }
 ck("होम-titles सब अलग (" + ORDER.length + ")", titles.size === ORDER.length, titles.size);
 { const en = has("en/index.html") ? rd("en/index.html") : "";
-  ck("en होम: 🧭 बटन → /en/career.html", (en.match(/class="btn btn-(?:white|green)" href="([^"]+)"/) || [])[1] === "/en/career.html" || /<a class="kb" href="\/en\/aptitude-test\.html"/.test(en)); } /* 12-Nov-2026: नए होम में चारों दरवाज़े हरे (build_home.js) */
+  ck("en होम: 🧭 बटन → /en/career.html", (en.match(/class="btn btn-(?:white|green)" href="([^"]+)"/) || [])[1] === "/en/career.html" || /<a class="kb" href="\/en\/career\.html"/.test(en)); } /* 12-Nov-2026: नए होम में चारों दरवाज़े हरे (build_home.js) */
 
 /* 3) runtime-तालिकाएँ + sw */
 const U = rd("assets/acs-universal.js");

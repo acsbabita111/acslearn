@@ -126,7 +126,7 @@ ok(!/unique नंबर|Unique नंबर|फ़ोन बदलने पर
 ok(!/id="apt-all24"/.test(code) && code.indexOf("सभी 24 सेक्टर के स्कोर") < 0, "(22-Dec-2026, Founder: रिपोर्ट में सेक्टर के नाम नहीं) नतीजे में 24 सेक्टरों के स्कोर की सूची नहीं; सिर्फ़ उद्यम, हर एक के साथ उसका सेक्टर");
 var prevJs = noComments(rd("assets/aptitude-test.js"));
 /* (22-Dec-2026, aptitude-test.js v2.4; Founder: "करियर रिपोर्ट में सेक्टर के नाम नहीं") वॉर्म-अप टेस्ट अब सिर्फ़ अभ्यास है: अंत में कोई गिनती, कोई सेक्टर, कोई अंक नहीं */
-ok(!/function compute\(/.test(prevJs) && !/apt-row/.test(prevJs) && !/S\("res(Strong|Next|24|Head)"\)/.test(prevJs) && /id="apt-warm-done"/.test(prevJs) && /S\("doneP1"\)/.test(prevJs) && /S\("doneP2"\)/.test(prevJs), "वॉर्म-अप टेस्ट के अंत में सेक्टर की सूची और अंक नहीं; सिर्फ़ \"पूरा हुआ\" का पन्ना");
+ok(!/function compute\(/.test(prevJs) && !/apt-row/.test(prevJs) && !/S\("res(Strong|Next|24|Head)"\)/.test(prevJs) && /BT\.pul\(box,/.test(prevJs) && /head\("h2", S\("e1"\), S\("e2"\)\)/.test(rd("assets/apt-baat.js")), "वॉर्म-अप टेस्ट के अंत में सेक्टर की सूची और अंक नहीं; सिर्फ़ \"पूरा हुआ\" का पन्ना");
 (function () { var H = fs.readFileSync(path.join(ROOT, "assets/apt_strings.js"), "utf8"); ok(!/res(Strong|Next|24|Head): |unk[HP]: |note1: /.test(H) && /doneHead: "✅ वॉर्म-अप टेस्ट पूरा हुआ \("/.test(H) && /doneP2: "120 प्रश्नों के फुल टेस्ट के बाद आपको 5 उद्यमों तक के नाम मिलते हैं। हर उद्यम के साथ उसका सेक्टर लिखा होता है।"/.test(H), "हिंदी वाक्य-तालिका: सेक्टर वाले नतीजे की कुंजियाँ हटीं, \"पूरा हुआ\" के वाक्य जुड़े"); ["en","as","bn","gu","kn","ml","mr","ne","or","pa","ta","te","ur"].forEach(function (c) { var P = fs.readFileSync(path.join(ROOT, "assets/apt_" + c + ".js"), "utf8"); ok(!/"res(Strong|Next|24|Head)"|"unk[HP]"|"note1"/.test(P) && /"doneHead"/.test(P) && /"doneP1"/.test(P) && /"doneP2"/.test(P), "पैक " + c + ": वही कुंजियाँ (सेक्टर वाला नतीजा नहीं)"); }); })();
 
 var consent = ["rules-consent-learner.html"].concat(fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/rules-consent-learner.html"); }).map(function (d) { return d + "/rules-consent-learner.html"; })), cbad = [];
@@ -219,14 +219,14 @@ ok(/function UN\(name, n\)/.test(code) && (code.match(/UN\(p\.u\.name, p\.u\.n\)
 ok(/function AX\(svg\)/.test(prevJs) && (prevJs.match(/AX\(ART\[/g) || []).length === 4 && !/[^(]ART\[[a-z.]+\] \+ "<\/div>"/.test(prevJs), "वॉर्म-अप इंजन: हर जगह चित्र के भीतर का हिंदी अक्षर इस भाषा के अक्षर से बदला जाता है");
 var HL = LANGS.hreflangLines().join("\n");
 function hlOf(f) { return (rd(f).match(/<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g) || []).join("\n"); }
-var hlBad = ["aptitude-test.html", "en/aptitude-test.html"].concat(NEWL.map(function (c) { return c + "/aptitude-test.html"; })).filter(function (f) { return !ex(f) || hlOf(f) !== HL; });
+var hlBad = ["career.html", "en/career.html"].concat(NEWL.map(function (c) { return c + "/career.html"; })).filter(function (f) { return !ex(f) || hlOf(f) !== (typeof HL === "string" ? HL.split("/aptitude-test.html").join("/career.html") : HL); });
 ok(hlBad.length === 0, "हिंदी, English और हर नई भाषा के परीक्षा-पन्ने पर भाषा-कड़ियाँ रजिस्टर के बराबर (" + LANGS.hreflangLines().length + " पंक्तियाँ): " + hlBad.join(","));
-var testPages = fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/aptitude-test.html"); }).sort();
+var testPages = fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/career.html"); }).sort();
 ok(testPages.join() === LANGS.LIVE.filter(function (c) { return c !== "hi"; }).sort().join(), "परीक्षा-पन्ने ठीक उन्हीं भाषाओं के हैं जो LIVE सूची में हैं: " + testPages.join(","));
 NEWL.forEach(function (c) {
   var r2 = cp.spawnSync(process.execPath, [path.join(__dirname, "build_apt_lang.js"), c, "--check"], { encoding: "utf8" });
-  ok(r2.status === 0 && /दोष 0/.test(r2.stdout || "") && /4 फ़ाइलें ताज़ा/.test(r2.stdout || ""), c + ": चारों फ़ाइलें यंत्र से ताज़ा हैं: " + ((r2.stdout || "").split("\n").filter(function (l) { return /⛔|🏁/.test(l); })[0] || "").slice(0, 110));
-  var pg = ex(c + "/aptitude-test.html") ? rd(c + "/aptitude-test.html") : "";
+  ok(r2.status === 0 && /दोष 0/.test(r2.stdout || "") && /5 फ़ाइलें ताज़ा/.test(r2.stdout || ""), c + ": चारों फ़ाइलें यंत्र से ताज़ा हैं: " + ((r2.stdout || "").split("\n").filter(function (l) { return /⛔|🏁/.test(l); })[0] || "").slice(0, 110));
+  var pg = ex(c + "/career.html") ? rd(c + "/career.html") : "";
   ok(pg.indexOf('window.APT_LANG="' + c + '"') > 0 && pg.indexOf("/assets/apt_" + c + ".js") > 0 && pg.indexOf("/assets/apt_session_" + c + ".js") > 0 && pg.indexOf('<html lang="' + c + '"') >= 0, c + ": पन्ने पर भाषा का निशान और उसी भाषा की दोनों तालिकाएँ");
   var sx = {}; try { var w3 = { APT_SX: {} }; vm.runInNewContext(rd("assets/apt_session_" + c + ".js"), { window: w3 }); sx = w3.APT_SX[c] || {}; } catch (e3) {}
   var hiKeys = Object.keys(sx).filter(function (k) { return k.charAt(0) !== "@"; });
@@ -253,10 +253,10 @@ NEWL.forEach(function (c) {
       ok(miss.length === 0 && wrong.length === 0, c + ": हिंदी-पहचान के नियम के नमूने: " + MUST.length + " पकड़े, " + FREE.length + " छूटे" + (miss.length ? " (नहीं पकड़ा: " + miss[0] + ")" : "") + (wrong.length ? " (ग़लत पकड़ा: " + wrong[0] + ")" : ""));
     }
   }
-  var cz = ex(PUR + c + ".html") ? rd(PUR + c + ".html") : "", nz = ex(c + "/career.html") ? rd(c + "/career.html") : "";
-  ok(nz.indexOf('href="/' + c + '/aptitude-test.html') > 0 && nz.indexOf('href="/aptitude-test.html') < 0 && nz.indexOf('<i style="--p:1.000"></i><b>53</b>') > 0, c + ": नया करियर-पन्ना: टेस्ट की कड़ी इसी भाषा की, तुलना-पट्टी में 53 भाषाएँ");
+  var cz = ex(PUR + c + ".html") ? rd(PUR + c + ".html") : "", nz = ex(c + "/career.html") ? rd(c + "/career.html") : "", sl = ex(c + "/aptitude-test.html") ? rd(c + "/aptitude-test.html") : "";
+  ok(nz.indexOf('id="tulna"') > 0 && nz.indexOf('<i style="--p:1.000"></i><b>53</b>') > 0 && nz.indexOf('id="jankari"') > 0 && nz.indexOf("window.BT_S=") > 0 && nz.indexOf('aptitude-test.html') < 0 && nz.indexOf('href="/career.html') < 0 && nz.indexOf('<link rel="canonical" href="https://acslearn.com/' + c + '/career.html">') > 0 && sl.indexOf('url=/' + c + '/career.html"') > 0, c + ": एक ही पन्ना: दीदी की बातचीत, 10 टेस्ट की तुलना (53 भाषाएँ), और जानना है; पता career.html, पुराना टेस्ट-पता उसी पर ले जाता है");
   ok(cz.split('href="/' + c + '/aptitude-test.html#apt-full"').length - 1 === 3 && cz.indexOf('href="/aptitude-test.html#apt-full"') < 0, c + ": करियर-पन्ने की तीनों \"पूरी परीक्षा\" कड़ियाँ इसी भाषा की परीक्षा पर");
-  ok(rd("sitemap-core.xml").indexOf("https://acslearn.com/" + c + "/aptitude-test.html") > 0, c + ": परीक्षा-पन्ना sitemap में है");
+  ok(rd("sitemap-core.xml").indexOf("https://acslearn.com/" + c + "/career.html") > 0, c + ": परीक्षा-पन्ना sitemap में है");
 });
 
 console.log((fail ? "⛔ " : "🏁 ") + "पहरेदार जाँच: पास " + pass + " · फेल " + fail);

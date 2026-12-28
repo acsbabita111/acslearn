@@ -53,7 +53,7 @@ class Loader extends ResourceLoader {
 }
 /* sc = हालत: { gate: {reject|resolve}, status: {resolve|reject}, impFail } */
 async function run(lg, sc) {
-  const file = (lg === "hi" ? "" : lg + "/") + "aptitude-test.html";
+  const file = (lg === "hi" ? "" : lg + "/") + "career.html";
   const vc = new VirtualConsole(), errs = [];
   vc.on("jsdomError", e => { const m = String(e && (e.message || e)); if (!/Not implemented|Could not load (link|img|iframe)|Could not parse CSS/.test(m)) errs.push(m.slice(0, 200)); });
   const dom = new JSDOM(rd(file), { url: "https://acslearn.com/" + file, runScripts: "dangerously", resources: new Loader(), pretendToBeVisual: true, virtualConsole: vc,
@@ -97,7 +97,7 @@ async function run(lg, sc) {
 }
 (async function () {
   for (const lg of LANGS) {
-    if (!fs.existsSync(path.join(ROOT, (lg === "hi" ? "" : lg + "/") + "aptitude-test.html"))) { ck(lg + " : करियर टेस्ट पन्ना है", false); continue; }
+    if (!fs.existsSync(path.join(ROOT, (lg === "hi" ? "" : lg + "/") + "career.html"))) { ck(lg + " : करियर टेस्ट पन्ना है", false); continue; }
     const HI = lg === "hi", hindi = hindiTest(lg);
     let P = null;
     if (!HI) { const f = "assets/i18n/apt_srv_" + lg + ".js"; if (!ck(lg + " : " + f + " है", fs.existsSync(path.join(ROOT, f)))) continue;

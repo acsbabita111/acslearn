@@ -229,7 +229,7 @@ function panelGate(code) {
 }
 function dateLocaleOf(code) { return L[code].dateLocale + (["fa", "ps", "th"].indexOf(code) >= 0 ? "-u-ca-gregory-nu-latn" : "-u-nu-latn"); }   /* fa, ps, th: ग्रेगोरियन पंचांग, वरना साल 1405 या 2569 छपता */
 /* परीक्षा-पन्ने का पता */
-function pageUrl(code) { return "https://acslearn.com/" + (code === "hi" ? "" : code + "/") + "aptitude-test.html"; }
+function pageUrl(code) { return "https://acslearn.com/" + (code === "hi" ? "" : code + "/") + "aptitude-test.html"; }   /* ढाँचे का पता; lib_apt_ek.js आख़िर में इसे career.html करता है */
 /* hreflang की पंक्तियाँ: LIVE की हर भाषा + x-default (हिंदी मूल)। सब पन्नों पर हूबहू यही (आपसी कड़ी)। */
 function hreflangLines() {
   return LIVE.map(function (c) { return '<link rel="alternate" hreflang="' + c + '" href="' + pageUrl(c) + '">'; })
