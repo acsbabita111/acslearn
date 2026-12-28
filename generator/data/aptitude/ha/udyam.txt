@@ -1,0 +1,1473 @@
+# generator/data/aptitude/ha/udyam.txt: हौसा: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/ha.json) से एक-शब्दावली · AI-मसौदा, हौसा भाषा-समिति की जाँच बाक़ी
+1|Shinkafa
+2|Alkama
+3|Masara
+4|Dangin wake
+5|’Ya’yan mai (waken soya, mustard)
+6|Rake/Sukari
+7|Auduga
+8|Jute
+9|Shayi
+10|Kofi
+11|Mangwaro
+12|Ayaba
+13|Inabi/Giyar inabi
+14|Tuffa
+15|Lemu da lemo
+16|Afokado
+17|Kashu/Gyaɗoji
+18|Blueberry
+19|Tumatir/Dankali
+20|Kayan lambun yaji
+21|Kiwon shanun madara
+22|Kiwon awaki/tumaki
+23|Kiwon kaji
+24|Kiwon alade
+25|Kiwon kifi
+26|Kiwon zuma
+27|Kiwon tsutsar siliki/Siliki
+28|Samar da ulu
+29|Ulun Llama/Alpaca
+30|Jatan lande/Abincin teku
+31|Noman gora
+32|Gonar itacen teak
+33|Noman roba
+34|Kwakwa
+35|Manja
+36|Koko
+37|Ƙaro/Ruwan itace
+38|Katakon yin takarda
+39|Katakon gini
+40|Kwak (daga ɓawon itace)
+41|Baƙin barkono
+42|Kurkur/Citta
+43|Hel (cardamom)
+44|Zafaran
+45|Aloe vera/Magungunan ganye
+46|Hemp na masana’antu
+47|Quinoa
+48|Stevia
+49|Vanilla
+50|Noman takin gargajiya
+51|Injin niƙan shinkafa/gari
+52|Injin man girki
+53|Sarrafa madara
+54|Sarrafa nama
+55|Sarrafa abincin teku
+56|Sarrafa ’ya’yan itace/kayan lambu
+57|Yin giyar inabi/Barasa
+58|Yin cakulan
+59|Gidan burodi
+60|Abinci mai ƙanƙara
+61|Achar/Jam/Chutney
+62|Sarrafa kayan yaji
+63|Yin abincin dabbobi/kaji
+64|Noman furanni na kasuwanci
+65|Noman shinkafa-kifi tare
+66|Masana’antar man da aka matse da sanyi da na hannu
+67|Hanyar samar da furannin kasuwanci
+# ── समूह 2 ──
+68|Ma’adinin ƙarfe/Ƙarfe
+69|Kwal
+70|Zinariya
+71|Daimon
+72|Jan ƙarfe
+73|Lithium
+74|Kobalt
+75|Nickel
+76|Bauxite/Aluminiyam
+77|Uranium
+78|Ma’adinai masu wuyar samu
+79|Granite/Marmara
+80|Gishiri
+81|Fosfet
+82|Potash
+83|Ɗanyen mai
+84|Iskar gas
+85|Iskar gas ta ruwa (LNG)
+86|Matatar man fetur
+# ── समूह 13 ──
+87|Sinadaran man fetur
+# ── समूह 2 ──
+88|CNG/PNG
+# ── समूह 20 ──
+89|Ethanol/Man halittu
+90|Dizal na halittu
+# ── समूह 2 ──
+91|Hidimar haƙar kwal
+92|Hidimar rijiyar mai
+# ── समूह 20 ──
+93|Wutar hasken rana
+94|Makamashin iska
+95|Wutar lantarkin ruwa
+96|Makamashin zafin ƙasa
+97|Gas na halittu
+98|Makamashin igiyar ruwa
+99|Hydrogen mai tsafta
+100|Ajiyar lantarki a baturi
+101|Ƙera faifan hasken rana
+102|Ƙera injin iska
+103|Ruwan sha na leda
+104|Tsaftace/Tace ruwa
+105|Tace ruwan najasa
+106|Kula da shara
+107|Sake amfani da shara
+# ── समूह 13 ──
+108|Ƙera Polymer da Resin
+# ── समूह 2 ──
+110|Hidimar bincike da nazarin zurfin teku
+# ── समूह 3 ──
+111|Ƙera ƙarfe
+112|Kayan aluminiyam
+113|Kayan jan ƙarfe/tagulla
+114|Kujerun ƙarfe
+115|Bututu da mahaɗan masana’antu
+116|Gine-ginen ƙarfe
+117|Waya da kebul
+118|Narkar da ƙarfe/Masana’antar zubi
+119|Aikin kwanon ƙarfe
+120|Siftin da ƙusoshi
+121|Kayan gona/Tarakta
+122|Kayan aikin gini
+123|Kayan haƙar ma’adinai
+124|Injinan marufi
+125|Injinan yadi
+126|Injinan sarrafa abinci
+128|Injinan bugu
+129|Famfo da mota
+130|Janareto
+131|Ƙera motoci
+132|Ƙera abin hawa mai ƙafa biyu
+133|Ƙera babbar mota/bas
+134|Ƙera tarakta
+135|Motar lantarki (EV)
+136|Kayan gyaran mota
+137|Tayoyi da roba
+138|Gilashin mota
+139|Kayan lantarkin mota
+140|Ƙera babur
+141|Ƙera jirgin sama
+142|Ƙera helikwafta
+143|Ƙera jirgi marar matuƙi
+# ── समूह 24 ──
+145|Kayan tsaron ƙasa
+146|Radar/Tsarin sa ido
+# ── समूह 3 ──
+148|Sassan jiragen sama da sararin samaniya
+150|Ƙera jirgin ruwa
+151|Dandamalin mai na teku
+152|Jirgin ƙarƙashin ruwa
+153|Jirgin kamun kifi
+154|Jirgin shaƙatawa/Kwale-kwalen alfarma
+155|Kayan tashar jirgin ruwa
+# ── समूह 8 ──
+156|Hidimar teku
+# ── समूह 3 ──
+158|Gyaran jirgin ruwa
+159|Zanen jirgin ruwa
+160|Gilashin faifai da na masana’antu
+161|Shafa ƙarfe da lantarki da rufin sama
+162|Yin zaren gilashi da haɗaɗɗen kaya
+# ── समूह 4 ──
+163|Gina gida
+164|Ginin gidajen haya
+165|Gina gine-ginen kasuwanci
+166|Bunƙasa ƙaramin gari
+167|Gidaje masu araha
+168|Gidajen haɗawa
+169|Ginin da bai cutar da muhalli ba
+170|Fasahar gida mai fasaha
+171|Zane da adon cikin gida
+172|Zanen shimfidar wuri da lambu
+173|Gina hanya
+174|Gina layin dogo
+175|Jirgin ƙasa na Metro
+176|Gina filin jirgin sama
+177|Tashar jirgin ruwa/Mafaka
+178|Gada da gadar sama
+179|Gina madatsar ruwa
+180|Bututun ruwa
+181|Layukan wutar lantarki
+182|Kafa hasumiyar sadarwa
+183|Gina ramin hanya
+184|Gina ramin haƙar ma’adinai
+185|Bututun mai da gas
+186|Gina filin hasken rana
+187|Kafa gonar iska
+188|Gina tashar nukiliya
+189|Gina asibiti
+190|Gina filin wasa
+191|Bunƙasa yankin masana’antu
+192|Yankin tattalin arziki na musamman (SEZ)
+# ── समूह 5 ──
+193|Zaren auduga
+194|Zaren ƙira
+195|Sarrafa ulu
+196|Sarrafa siliki
+197|Kayan jute
+198|Saƙar hannu
+199|Saƙar suwaita da safa
+200|Yin yadin jeans
+201|Yadin fasaha
+202|Yadin asibiti
+203|Shiryayyun tufafi (RMG)
+204|Tufafin wasa
+205|Tufafin alfarma
+206|Tufafin gargajiya
+207|Tufafin yara
+208|Kayan aiki/Yunifom
+209|Kayan aure
+210|Shagon kayan ado na zamani
+211|Samfurin tufafin intanet
+212|Tufafin zamani masu sauri
+213|Kayan fata
+214|Yin takalma
+215|Yin jakar hannu
+216|Sirdi da kayan doki
+217|Jaket/Tufafin fata
+218|Takalman wasa
+219|Fatar ƙira/PU
+220|Takalman gargajiya
+221|Fata mai ingancin fitarwa
+222|Masana’antar jemar fata
+223|Kayan adon zinariya
+224|Kayan adon daimon
+225|Kayan adon azurfa
+226|Kayan ado na jabu/na zamani
+227|Ƙera agogo
+228|Tabarau/Kayan ido
+229|Kayan adon jaka
+230|Maɓallan riga/Maƙallai
+231|Kayan adon ƙabila/gargajiya
+232|Yankan duwatsu masu daraja
+# ── समूह 6 ──
+233|Magunguna marasa sunan kamfani
+234|Ainihin sinadarin magani (API)
+235|Yin rigakafi
+236|Fasahar halittu/Magungunan halittu
+237|Maganin ganye/Ayurveda
+238|Kayan maganin Homeopathy
+239|Na’urorin likitanci
+240|Kayan gwajin cuta
+241|Kayan asibiti
+242|Kayan tiyata
+243|Asibiti/Ƙaramin asibiti
+244|Magani daga nesa
+245|Yawon neman magani
+246|Hidimar haƙori
+247|Kula da ido
+248|Hidimar lafiyar ƙwaƙwalwa
+249|Kula da tsofaffi
+250|Hidimar lafiya a gida
+251|Hidimar motar asibiti
+252|Bankin jini/Plasma
+253|Fasahar halittun noma
+254|Fasahar halittun masana’antu
+255|Fasahar halittun teku
+256|Injiniyancin tsokar jiki
+257|Maganin ƙwayar gado
+258|Gwajin DNA
+# ── समूह 1 ──
+259|Maganin ƙwari na halittu
+260|Takin halittu
+# ── समूह 6 ──
+261|Kiwon ƙwayoyin halitta
+262|Binciken tushen ƙwayar halitta
+263|Maganin dabbobi da lafiyarsu
+# ── समूह 20 ──
+264|Kula da sharar asibiti da mai haɗari
+# ── समूह 7 ──
+265|Gina manhaja
+266|Gina manhajar waya
+267|Aikin gajimare na kwamfuta
+# ── समूह 24 ──
+268|Tsaron intanet
+# ── समूह 7 ──
+269|Ƙirƙirarriyar basira da koyon na’ura (AI/ML)
+270|Blockchain
+271|Intanet na kayayyaki (IoT)
+272|Ƙarin gaskiya da gaskiyar na’ura (AR/VR)
+273|Wasannin bidiyo
+274|Metaverse
+275|Ƙera semiconductor/chip
+276|Ƙera kwamfuta/laptop
+277|Ƙera waya/Smartphone
+278|TV/Kayan lantarkin gida
+279|Kayan lantarkin masana’antu
+280|Allon lantarki (PCB)
+281|Ƙera LED/Allo
+282|Sassan lantarki
+283|Kayan buga 3D
+284|Kwamfutar Quantum
+285|Hanyar sadarwar waya (4G/5G)
+286|Mai samar da intanet (ISP)
+287|Sadarwar tauraron ɗan adam
+288|Talabijin na waya/Dandalin OTT
+# ── समूह 10 ──
+289|Yaɗa shirye-shiryen rediyo
+# ── समूह 7 ──
+290|Hanyar sadarwar fiber optic
+291|Kayan sadarwa
+292|Cibiyar kira/BPO
+# ── समूह 18 ──
+293|Cibiyar bayanai
+# ── समूह 7 ──
+294|Wayar ƙarƙashin teku
+295|Dandalin cinikin intanet
+296|Kamfanin tallan dijital
+# ── समूह 10 ──
+297|Ƙirƙirar abun ciki
+# ── समूह 23 ──
+299|Fasahar kuɗi (Fintech)
+# ── समूह 7 ──
+300|Dandalin sada zumunta
+301|Injin bincike
+# ── समूह 10 ──
+302|Kafofin dijital/Labarai
+# ── समूह 7 ──
+303|Dandalin aikin kai
+304|Manhaja a matsayin hidima (SaaS)
+305|Situdiyon tasirin hoto da zanen kwamfuta (VFX/CGI)
+# ── समूह 18 ──
+306|Kayan cibiyar bayanai
+307|Kayan sanyaya da wutar cibiyar bayanai
+# ── समूह 8 ──
+308|Sufurin babbar mota
+309|Sufurin bas
+310|Hidimar tasi/mota
+311|Keken napep na lantarki/Auto
+312|Isar da kaya/Matakin ƙarshe
+313|Kiran mota (tasin manhaja)
+314|Kamfanin jigila
+315|Masu ɗaurawa da jigilar kaya
+316|Hayar mota
+317|Jerin motocin lantarki
+318|Jirgin ƙasan fasinja
+319|Jirgin ƙasan kaya
+320|Hidimar jirgin Metro
+321|Ƙera kayan jirgin ƙasa
+322|Gyaran layin dogo
+323|Jirgin ƙasa mai sauri
+# ── समूह 10 ──
+324|Abincin jirgin ƙasa
+325|Yawon jirgin ƙasa
+# ── समूह 8 ──
+326|Ƙaramin jirgin ƙasa/Tram
+327|Hyperloop
+328|Jigilar kwantena
+329|Jigilar jirgin ruwan kaya
+330|Tafiyar da tashar jirgin ruwa
+# ── समूह 1 ──
+331|Masana’antar kamun kifi
+# ── समूह 8 ──
+332|Hidimar jirgin fito
+333|Jirgin ruwan yawo
+334|Tafiyar da jirgin dakon mai
+336|Samar da kayan jirgin ruwa
+337|Hidimar yashe ƙasan ruwa
+338|Jiragen saman fasinja
+339|Jiragen saman kaya
+340|Tafiyar da filin jirgin sama
+341|Gyaran jirgin sama
+342|Man jirgin sama
+343|Hidimar helikwafta
+344|Isar da kaya da jirgi marar matuƙi
+345|Kula da zirga-zirgar jiragen sama
+347|Hayar jirgin sama na kai
+348|Ajiyar kaya
+349|Ma’ajiyar sanyi
+350|Rumbun hatsi/Silo
+351|Hidimar hayaƙin kashe ƙwari
+352|Fasahar jigila
+353|Kula da hanyar samar da kaya
+354|Fitar da kaya daga kwastam
+355|Dillancin jigilar kaya
+356|Jigilar kamfani na uku (3PL)
+357|Cika odar intanet
+358|Aika kaya cikin gaggawa da fakitin ƙasa da ƙasa
+359|Jigilar magunguna cikin sanyi
+# ── समूह 9 ──
+360|Babban kanti/Babbar kasuwa
+361|Shago na musamman
+362|Sayarwar intanet
+363|Babban kanti
+364|Shagon kusa
+365|Jerin shagunan magani/Jan Aushadhi
+366|Gidan mai/Sayar da mai
+367|Sayar da kayan lantarki
+368|Sayar da tufafi
+369|Dillancin mota
+370|Cinikin kayan noma
+371|Cinikin kayan masana’antu
+# ── समूह 14 ──
+372|Cinikin shigo da kaya/fitarwa
+# ── समूह 9 ──
+373|Cinikin daimon/duwatsu masu daraja
+# ── समूह 23 ──
+374|Kasuwar kayayyaki
+# ── समूह 9 ──
+375|Cinikin ƙarfe
+376|Cinikin sinadarai
+377|Sayar da abinci da yawa
+378|Rarraba kayan lantarki
+379|Rarraba magunguna
+# ── समूह 23 ──
+380|Bankin kasuwanci
+381|Ƙaramin rance/MFI
+382|Bankin zuba jari
+383|Kasuwar hannun jari
+384|Asusun haɗin gwiwa
+385|Inshora
+386|Asusun fansho
+387|Jarin kasada
+388|Jarin kamfanoni masu zaman kansu
+# ── समूह 9 ──
+390|Gidajen zama
+391|Gidajen kasuwanci
+392|Gidajen masana’antu
+# ── समूह 4 ──
+393|Bunƙasa ƙasa
+# ── समूह 23 ──
+394|Asusun zuba jari a gidaje (REIT)
+# ── समूह 9 ──
+395|Kula da gidaje
+# ── समूह 7 ──
+396|Fasahar gidaje (Proptech)
+# ── समूह 4 ──
+397|Shawarar gine-gine
+398|Tsara birni
+399|Bunƙasa birni mai fasaha
+# ── समूह 9 ──
+400|Kimanta da auna kadara
+401|Ofishin aiki tare da ake kula da shi
+402|Hayar kayan masana’antu da motoci
+# ── समूह 10 ──
+403|Otal/Wurin hutu
+404|Mai shirya yawo
+405|Yawon kasada
+407|Yawon muhalli
+408|Yawon al’adu
+410|Yawon jirgin ruwa
+411|Yawon jin daɗin jiki
+412|Yawon gona/Yawon giya
+413|Babban gidan abinci na alfarma
+414|Abincin titi/Dhaba
+415|Jerin gidajen abincin gaggawa
+416|Hidimar abincin taro
+417|Girkin sayarwa ta intanet
+418|Manhajar kai abinci
+419|Gidan burodi/Gidan kofi
+420|Mashaya/Gidan giya
+421|Motar sayar da abinci
+422|Girkin makarantu da ofisoshi
+423|Shirya fim/sinima
+424|Shirya shirin talabijin
+425|Dandalin Over-The-Top (OTT)
+426|Shirya kiɗa
+428|Wurin shaƙatawa/Wurin wasa
+# ── समूह 22 ──
+429|Nishaɗin wasanni
+# ── समूह 10 ──
+430|Wasan barkwanci/Stand-up
+431|Wasan sakas/Nuna fasaha
+# ── समूह 22 ──
+432|Makaranta da ƙungiyoyin wasannin lantarki
+433|Gasar da kulob na kurket
+434|Kula da kulob da gasar ƙwallon ƙafa
+435|Gasar da kulob na ƙwallon kwando
+436|Tennis
+437|Wasannin Olympics
+438|Ƙera kayan wasanni
+439|Makarantar wasanni
+440|Abincin ’yan wasa
+# ── समूह 11 ──
+442|Makarantar rainon yara/Ta wasa
+443|Makarantar firamare
+444|Makarantar sakandare
+445|Makarantar CBSE/ICSE
+446|Makarantar ƙasa da ƙasa
+447|Ilimi na musamman
+448|Karatun gida
+449|Makarantar intanet
+450|Makarantar kwana
+451|Makarantar sakandaren sana’a
+452|Kwalejin injiniyanci
+453|Kwalejin likitanci
+454|Makarantar kasuwanci/MBA
+455|Makarantar shari’a
+456|Kwalejin fasaha da kimiyya
+457|Kwalejin noma
+458|Kwalejin zane-zane
+459|Kwalejin magunguna
+460|Makarantar zanen gine-gine
+461|Jami’a
+462|ITI/Kwalejin fasaha
+463|Cibiyar kwamfuta
+464|Cibiyar bunƙasa sana’a
+465|Makarantar tuƙi
+466|Makarantar kwalliya/gyaran jiki
+467|Makarantar girki/abinci
+468|Cibiyar harshe
+469|Makarantar kiɗa/rawa
+471|Horon harkar jirgin sama
+472|Fasahar ilimi (Ed-tech)
+473|Babban kwas na intanet na kowa (MOOC)
+474|Manhajar koyon harshe
+475|Dandalin shirin jarabawa
+476|Horon kamfani
+477|Takardar shaidar ƙwarewa
+478|Sansanin koyon rubuta lamba
+479|Koyarwa ta intanet
+480|Manhajar koyon yara
+481|Dandalin auna ƙwarewa
+482|Bincike da bunƙasa magunguna
+483|Binciken noma
+484|Binciken sararin samaniya
+485|Binciken kimiyyar kayayyaki
+486|Ɗakin binciken AI/ML
+487|Binciken yanayi
+488|Binciken teku
+489|Binciken tsaron ƙasa
+490|Cibiyar tunani/Binciken manufofi
+491|Wallafar ilimi
+# ── समूह 12 ──
+492|Sana’ar hannun gora
+493|Tukwane/Yumɓu
+494|Sana’ar katako
+495|Saƙa/Surfani
+496|Kafet/Darduma
+497|Zanen gargajiya (Madhubani, Warli)
+498|Sassaƙa
+499|Fasahar gilashi
+500|Sana’ar hannu ta dutse
+501|Mai yin kyandir/sabulu
+# ── समूह 7 ──
+502|Zanen hoto na kwamfuta
+# ── समूह 5 ──
+503|Zanen tufafi
+# ── समूह 3 ──
+505|Zanen kayan masana’antu
+506|Zanen kaya
+# ── समूह 10 ──
+507|Situdiyon zane mai motsi
+508|Situdiyon hoto
+509|Shirya bidiyo
+# ── समूह 4 ──
+510|Zanen gine-gine
+# ── समूह 12 ──
+511|Zanen UX/UI
+# ── समूह 10 ──
+512|Wallafar littattafai
+513|Mujalla/Mujallar ilimi
+514|Jarida
+516|Shirya Podcast
+517|Fim ɗin gaskiya
+519|Littafin zane/Manga
+# ── समूह 21 ──
+520|Wallafar addini
+# ── समूह 12 ──
+521|Abun cikin ilimi
+# ── समूह 10 ──
+522|Kula da gidan tarihi
+523|Yawon wuraren tarihi
+524|Bikin al’adu
+# ── समूह 12 ──
+525|Kiɗa/Rawar gargajiya
+526|Adana fasahar gargajiya
+527|Hidimar kayan tarihi
+528|Ɗakin baje zane-zane
+529|Cinikin kayan tarihi
+530|Hidimar maido da tsohon kaya
+531|Shirin musayar al’adu
+# ── समूह 13 ──
+532|Sinadaran tushe
+533|Sinadarai na musamman
+534|Sinadaran noma
+535|Fenti da abin shafawa
+536|Gam
+537|Kayan danƙo
+538|Kayan roba
+539|Kayan Polymer/Haɗaɗɗu
+540|Rini da launuka
+541|Iskar gas ta masana’antu
+542|Sabulu
+543|Shamfu/Kula da gashi
+544|Kula da fata/Kayan kwalliya
+545|Man goge haƙori/Kula da baki
+546|Omo
+547|Kayan tsaftace gida
+548|Kayan jarirai
+549|Tsaftar mata
+550|Turare da mai hana warin jiki
+551|Kayan tsafta
+# ── समूह 1 ──
+552|Yin abinci da kayan dabbobin gida
+# ── समूह 3 ──
+553|Marufin takarda
+554|Marufin roba
+555|Marufin gilashi
+556|Gwangwani/Kwano
+557|Marufi mai laushi
+558|Akwatin kwali
+559|Marufi mai kyau ga muhalli
+560|Marufin magunguna
+561|Marufin abinci
+562|Marufin alfarma
+# ── समूह 4 ──
+563|Siminti
+564|Rodin ƙarfe/TMT
+565|Bulo/Tayal
+# ── समूह 2 ──
+566|Yashi/Tsakuwa
+# ── समूह 4 ──
+568|Gilashin gini
+569|Bututun PVC/CPVC
+570|Falayawud/Allon MDF
+571|Tayal na yumɓu/Vitrified
+572|Kayan hana ruwa shiga
+# ── समूह 3 ──
+573|Marufin masana’antu da na kariya
+# ── समूह 1 ──
+574|Masana’antar wiwi ta bisa doka
+575|Zumar itacen maple (tsarin Kanada)
+576|Kaguwar lobster/Abincin teku
+# ── समूह 10 ──
+577|Masana’antar fim ta Hollywood
+# ── समूह 15 ──
+578|Masana’antar sararin samaniya mai zaman kanta
+# ── समूह 7 ──
+579|Muhallin sabbin kamfanoni na Silicon Valley
+# ── समूह 2 ──
+580|Fasa dutse don iskar gas
+# ── समूह 1 ──
+581|Kiwon kifin Salmon
+# ── समूह 24 ──
+582|Tsaron sararin sama
+# ── समूह 5 ──
+583|Masana’antar gashin dabba (tsarin Kanada)
+584|Kayan alfarma (tsarin Faransa)
+# ── समूह 1 ──
+585|Giyar inabi da Champagne (tsarin Faransa, Italiya)
+# ── समूह 5 ──
+586|Agogon Switzerland/Aikin auna daidai
+# ── समूह 22 ──
+587|Tseren mota da Formula One (F1)
+# ── समूह 5 ──
+588|Masana’antar kayan ado (tsarin Milan, Paris)
+# ── समूह 20 ──
+589|Wutar nukiliya
+# ── समूह 6 ──
+590|Sabbin dabarun magunguna (tsarin Switzerland)
+# ── समूह 8 ──
+591|Jigilar tashar Rotterdam
+# ── समूह 11 ──
+592|Fitar da tsarin jin daɗi/ilimin Nordic
+# ── समूह 10 ──
+594|Yawon Safari da namun daji
+# ── समूह 14 ──
+595|Fitar da koko da kofi
+597|Fitar da muhimman ma’adinai
+# ── समूह 23 ──
+598|Kuɗin waya (tsarin Kenya)
+# ── समूह 10 ──
+599|Fim ɗin Nollywood (tsarin Najeriya)
+600|Kiɗan Afrobeat (tsarin Najeriya)
+# ── समूह 14 ──
+601|Fitar da furanni
+# ── समूह 1 ──
+602|Noman Savanna
+# ── समूह 14 ──
+603|Cinikin AfCFTA
+# ── समूह 10 ──
+604|Yawon muhalli na Amazon
+# ── समूह 14 ──
+605|Fitar da waken soya da naman shanu
+# ── समूह 1 ──
+606|Gina samfurin kofi
+# ── समूह 14 ──
+607|Fitar da Quinoa
+# ── समूह 2 ──
+608|Haƙar jan ƙarfe (tsarin Chile, Peru)
+609|Haƙar Lithium (tsarin Chile, Ajantina)
+# ── समूह 3 ──
+610|Ƙera jirgin saman yanki (tsarin Brazil)
+# ── समूह 8 ──
+611|Hidimar mashigin Panama
+# ── समूह 1 ──
+613|Masana’antar Pisco da Rum
+# ── समूह 14 ──
+614|Fitar da fasahar haƙar ma’adinai
+615|Fitar da giyar inabi
+616|Fitar da ulu da Merino
+617|Fitar da naman shanu/raguna
+618|Fitar da Uranium
+619|Fitar da LNG
+# ── समूह 2 ──
+620|Haƙar Opal da duwatsu masu daraja
+# ── समूह 10 ──
+621|Yawon yanayi (tsarin Australiya)
+# ── समूह 1 ──
+622|Kayan Kangaroo
+# ── समूह 14 ──
+623|Fitar da Kiwi/madara na NZ
+# ── समूह 5 ──
+625|Masana’antun tufafi masu kare muhalli
+# ── समूह 14 ──
+626|Fitar da shayi
+# ── समूह 2 ──
+627|Haƙar duwatsu masu daraja da Sapphire
+# ── समूह 14 ──
+628|Fitar da kafet
+629|Fitar da fasahar IT da manhaja
+630|Fitar da magunguna
+631|Hidimar aika kuɗi gida
+632|Fitar da wutar lantarkin ruwa
+633|Fitar da yadin Pakistan
+635|Fitar da roba
+# ── समूह 2 ──
+636|Haƙar kuza (tsarin Indonesiya, Malesiya)
+# ── समूह 14 ──
+638|Fitar da shinkafa
+# ── समूह 10 ──
+639|Yawon tsibiri da bakin teku (tsarin Bali)
+# ── समूह 1 ──
+642|Sarar da cinikin katakon teak
+# ── समूह 5 ──
+643|Tufafin Kambodiya
+# ── समूह 2 ──
+644|Mai da gas (tsarin Gulf)
+# ── समूह 23 ──
+645|Harkar kuɗin Musulunci
+# ── समूह 9 ──
+646|Cinikin zinariya (tsarin Dubai)
+# ── समूह 14 ──
+647|Fitar da dabino
+# ── समूह 1 ──
+649|Masana’antar abincin halal
+# ── समूह 21 ──
+650|Tafiyar Hajji/Umara
+# ── समूह 9 ──
+651|Harkar gidaje (tsarin Dubai)
+# ── समूह 24 ──
+652|Masana’antar tsaron ƙasa
+# ── समूह 14 ──
+653|Fitar da sinadaran man fetur
+# ── समूह 15 ──
+654|Gina samfurin AI
+655|Kiwon lafiya da AI
+656|Noma da AI
+657|Harkar kuɗi da AI
+658|Masana’antu da AI
+659|Ilimin AI
+660|Hidimar shari’a da AI
+661|Ɗaukar ma’aikata da AI
+662|Motoci masu tuƙa kansu (babu direba)
+663|Mutum-mutumin AI
+664|Harba jirgin sararin samaniya na kasuwanci
+665|Ƙera tauraron ɗan adam
+666|Yawon sararin samaniya
+667|Haƙar ma’adinan taurari
+668|Noman sararin samaniya
+669|Tattalin arzikin wata
+670|Tallafin tafiyar duniyar Mars
+671|Lura da duniya
+672|Hidimar GPS/nuna hanya
+673|Tsaron sararin samaniya
+674|Naman da aka yi a ɗakin gwaji
+675|Noman sama-sama
+676|Gyaran ƙwayar gado (CRISPR)
+677|Maganin da ya dace da mutum
+678|Tsawon rai/Hana tsufa
+679|Kayan ƙananan ƙwayoyi
+680|Ilimin halittun ƙira
+681|Kayan da ake yi daga halittu masu rai
+682|Furotin ƙwari
+683|Abincin teku daga ƙwayoyin halitta
+684|Haɗin ƙwayar nukiliya
+685|Tattalin arzikin hydrogen
+686|Ammonia a matsayin mai
+687|Baturi mai tauri
+688|Superconductor
+689|Girbin makamashi
+690|Ƙarfe mai kare muhalli
+691|Simintin da bai cutar da muhalli ba
+692|Kamawa da ajiyar carbon (CCS)
+694|Kaya a matsayin hidima
+# ── समूह 20 ──
+695|Sake amfani da sharar lantarki
+696|Sake amfani da yadi
+697|Fasahar sharar abinci
+698|Tatso ƙarfe daga sharar birni
+699|Kayayyaki masu ruɓewa
+# ── समूह 15 ──
+700|Tattalin arzikin rabawa
+# ── समूह 20 ──
+701|Masana’antar mayar da shara kaya mai daraja
+702|Ƙera ba tare da shara ba
+703|Kayayyaki marasa ƙarin carbon
+# ── समूह 16 ──
+704|Kamfanonin lauyoyi
+705|Hidimar dokar kamfani
+706|Hidimar mallakar basira (IP)
+707|Hidimar patent da alamar kasuwanci
+708|Sulhu da shiga tsakani
+709|Hidimar bin doka da ƙa’ida
+710|Hidimar sakataren kamfani (CS)
+711|Hidimar binciken shaidar laifi
+712|Ba da aikin shari’a a waje (LPO)
+713|Hidimar neman shaidar lantarki
+714|Aikin babban akanta (CA)
+715|Shawarar haraji (GST, harajin samu)
+716|Hidimar binciken kuɗi
+717|Hidimar rubuta lissafi
+# ── समूह 10 ──
+718|Sarrafa albashi
+719|Shawarar kasuwanci
+720|Shawarar gudanarwa
+721|Hidimar shawarar haɗari
+722|Shawarar muhalli, al’umma da gudanarwa (ESG)
+723|Hidimar shawarar kamfani
+724|Kamfanin ɗaukar ma’aikata
+725|Neman manyan ma’aikata/Farautar ƙwararru
+726|Hidimar samar da ma’aikata
+727|Hidimar aikin wucin gadi
+728|Dandalin ma’aikatan gajeren aiki
+731|Fasahar kula da ma’aikata (HRTech)
+# ── समूह 11 ──
+732|Hidimar jarabawa da gwajin halayya
+# ── समूह 10 ──
+733|Hidimar taimakon waɗanda suka bar aiki
+# ── समूह 17 ──
+734|Gudanar da mulki
+735|Hidimar ƙaramar hukuma
+736|Gwamnatin intanet
+737|Gudanar da kuɗin shiga
+738|Sayayyar gwamnati
+739|Hidimar ƙididdiga
+740|Hidimar ƙidayar jama’a
+741|Tafiyar da manufofi
+742|Hukumomin sa ido
+744|Ƙungiya mai zaman kanta (NGO)
+745|Ƙungiyoyin agaji
+746|Kasuwancin taimakon al’umma
+747|Gidauniyoyin agaji
+748|Ƙungiyoyin jin ƙai
+749|Bunƙasa al’umma
+750|Bunƙasar ƙasa da ƙasa
+# ── समूह 21 ──
+751|Ƙungiyoyin addini
+752|Cibiyoyin addini (haikali, masallaci, coci, Gurudwara)
+# ── समूह 10 ──
+754|Wanki da guga
+755|Hidimar gyaran gashi da kwalliya
+756|Cibiyoyin Spa da jin daɗi
+757|Hidimar kula da dabbobin gida
+758|Hidimar gyaran ɗaki
+759|Hidimar gyaran gida
+760|Hidimar shirya taro
+761|Hidimar biki
+762|Hidimar binne gawa
+# ── समूह 9 ──
+764|Tallan titi
+# ── समूह 20 ──
+765|Kabadi/Tsintar shara
+# ── समूह 12 ──
+766|Maƙerin gargajiya
+767|Maginin tukwane na gargajiya
+768|Baduƙun gargajiya
+# ── समूह 10 ──
+769|Mai wankin gargajiya
+770|Wanzamin gargajiya
+# ── समूह 23 ──
+771|Jingina da rancen zinariya
+# ── समूह 5 ──
+772|Charkha da Khadi
+# ── समूह 12 ──
+773|Yin mutum-mutumin ibada/Murti
+# ── समूह 18 ──
+774|Dillancin bayanai
+775|Yi wa bayanai alama (bayanan horar da AI)
+776|Taswirar tsarin bayanan ƙasa (GIS)
+777|Hidimar bayanan wurare
+778|Hidimar nazarin bayanai
+779|Nazarin bayanan kasuwanci
+780|Binciken kasuwa
+781|Binciken masu saye
+782|Dandalin buɗaɗɗun bayanai
+783|Samun kuɗi daga bayanai
+# ── समूह 10 ──
+784|Tattalin arzikin masu tasiri a intanet
+785|Tattalin arzikin masu ƙirƙira
+786|Hanyar shirya bidiyon YouTube (MCN)
+787|Watsa kai tsaye
+788|Wasiƙar labarai da kafar biyan kuɗi
+789|Masana’antar littafin sauti
+790|Rumbun hoto da bidiyo
+791|Cinikin masu ƙirƙira (kayan samfuri)
+792|Lasisin kadarorin dijital
+793|Dandalin membobin magoya baya
+# ── समूह 11 ──
+794|Binciken ilimi
+# ── समूह 6 ──
+795|Binciken asibiti (CRO)
+# ── समूह 11 ──
+796|Binciken zamantakewa
+# ── समूह 18 ──
+797|Jin ra’ayi/Bincike
+798|Hidimar hasashen yanayi
+# ── समूह 23 ──
+799|Bincike/Nazarin kuɗi
+# ── समूह 11 ──
+800|Ɗakunan binciken masana’antu
+802|Binciken kayan tarihi
+# ── समूह 18 ──
+803|Hidimar bayanan sararin samaniya
+# ── समूह 7 ──
+805|Zanen semiconductor babu masana’anta
+806|Ƙera semiconductor a Foundry
+807|Marufi da gwajin chip (OSAT)
+808|Manhajar zanen lantarki da kansa (EDA)
+809|Kayan ƙera semiconductor
+810|Chip ɗin ajiya
+811|Semiconductor na wuta (GaN, SiC)
+812|Haɗaɗɗen semiconductor
+813|Photonics/Chip na haske
+814|Chip na Quantum
+# ── समूह 19 ──
+815|Mutum-mutumin masana’antu
+816|Mutum-mutumin hidima
+817|Mutum-mutumin noma (feshi da jirgi marar matuƙi)
+818|Mutum-mutumin likitanci
+819|Mutum-mutumi mai siffar mutum
+820|Mutum-mutumin ƙarƙashin ruwa
+821|Mutum-mutumin sararin samaniya
+822|Mutum-mutumi mai aiki tare (Cobot)
+823|Manhajar mutum-mutumi/AI
+824|Hidimar gyaran mutum-mutumi
+# ── समूह 3 ──
+825|Ƙera ta yadudduka/Bugun 3D
+# ── समूह 15 ──
+826|Fasahar nano
+# ── समूह 19 ──
+827|Masana’anta mai fasaha (Industry 4.0)
+828|Masana’antar kwafin dijital
+# ── समूह 3 ──
+829|Injiniyancin kayan zamani
+830|Injiniyancin auna daidai
+831|Ƙera ƙananan kaya
+832|Ƙera a ɗaki mai tsafta
+# ── समूह 7 ──
+833|Kayan lantarki masu lanƙwasa
+# ── समूह 15 ──
+834|Ƙera ta hanyar halittu
+# ── समूह 20 ──
+835|Fasahar yanayi (CleanTech)
+836|Rahoton muhalli, al’umma da gudanarwa (ESG)
+837|Hidimar lissafin carbon
+838|Shawarar haɗarin yanayi
+839|Hidimar nau’in halittu
+# ── समूह 23 ──
+840|Harkar kuɗin kare muhalli
+# ── समूह 20 ──
+841|Hanyar samar da kaya mai ɗorewa
+# ── समूह 23 ──
+842|Inshorar yanayi
+# ── समूह 20 ──
+843|Shawarar Net Zero
+844|Nazarin bayanan yanayi
+845|Noman ciyawar teku
+847|Hidimar lura da teku
+# ── समूह 2 ──
+848|Haƙar ma’adinan zurfin teku
+# ── समूह 20 ──
+849|Makamashin teku mai sabuntawa
+850|Makamashin iska na teku
+852|Fasahar cire gishiri daga ruwa
+853|Kwashe robar teku
+855|Cinikin da dillancin lamunin carbon
+# ── समूह 21 ──
+856|Ilimin taurari da Jyotish
+857|Vastu/Feng Shui
+858|Tarot/Ilimin lambobi
+859|Hidimar yawon addini
+860|Kayan ibada Puja/Turaren wuta
+861|Hidimar Yoga/Natsuwa
+862|Kula da tafiyar ibada
+863|Gina manhajar addini
+864|Cibiyar natsuwar ruhi
+865|Kula da haikali/coci
+# ── समूह 22 ──
+866|Kula da wasanni
+867|Haƙƙin yaɗa wasanni
+868|Shirya taron wasanni
+869|Wakilcin ’yan wasa
+870|Wasannin tunani
+871|Nazarin wasanni
+872|Masana’antar wasannin kasada
+873|Gasar wasannin lantarki
+874|Kula da filin wasa
+# ── समूह 23 ──
+876|Inshorar lafiya
+877|Inshorar inshora
+878|Inshorar noma (inshorar amfanin gona)
+879|Inshorar teku
+880|Fasahar inshora (InsurTech)
+881|Hidimar kuɗin kirifto
+882|Kula da kadarorin dijital
+883|Kula da dukiya
+884|Hidimar kula da dukiyar iyali
+885|Harkar kuɗi a cikin manhaja
+886|Bankin dijital kaɗai
+887|Saya yanzu biya daga baya (BNPL)
+888|Dandalin ƙaramin jari
+889|Dandalin tara kuɗin jama’a
+890|Fintech na Musulunci
+# ── समूह 24 ──
+891|Hidimar tsaro
+892|Kamfanin tsaro mai zaman kansa
+893|Tsarin sa ido na lantarki
+894|Tsarin sarrafa shiga
+895|Hidimar kariya daga gobara
+896|Hidimar farfaɗowa bayan bala’i
+897|Magance harin intanet
+898|Kula da gaggawa
+899|Shawarar tsaro
+900|Hidimar tsaro ta binciken shaida
+# ── समूह 3 ──
+901|Ƙananan masana’antun China
+902|Manyan masana’antun China
+# ── समूह 7 ──
+903|Kayan lantarkin China
+# ── समूह 20 ──
+904|Ƙera kayan hasken rana na China
+# ── समूह 3 ──
+905|Ƙera motocin lantarki na China
+# ── समूह 1 ──
+906|Noman shinkafa na China (shinkafar haɗin iri)
+# ── समूह 12 ──
+908|Masana’antar gora ta China
+# ── समूह 7 ──
+909|Cinikin intanet na China (sayarwa kai tsaye)
+# ── समूह 14 ──
+910|Masana’antar Belt & Road ta China
+# ── समूह 7 ──
+911|Masana’antar lantarki ta Japan
+# ── समूह 19 ──
+912|Mutum-mutumin Japan
+# ── समूह 1 ──
+913|Fasahar noma ta Japan
+# ── समूह 3 ──
+914|Tsarin ƙera na Toyota (ƙera ba ɓarna)
+# ── समूह 1 ──
+915|Masana’antar abinci ta Japan
+# ── समूह 7 ──
+916|Kayan lantarkin Koriya ta Kudu
+# ── समूह 3 ──
+917|Ƙera jirgin ruwa na Koriya ta Kudu
+# ── समूह 10 ──
+918|Masana’antar al’adun Koriya ta Kudu (K-Culture)
+# ── समूह 3 ──
+919|Masana’antar ƙarfe ta Koriya ta Kudu
+# ── समूह 7 ──
+920|Fasahar allon Koriya ta Kudu
+921|Kayan lantarkin Biyetnam
+# ── समूह 5 ──
+922|Masana’antar yadin Biyetnam
+# ── समूह 1 ──
+923|Masana’antar kofin Biyetnam
+924|Jatan lande da abincin tekun Biyetnam
+# ── समूह 12 ──
+925|Tattalin arzikin gorar Biyetnam
+# ── समूह 23 ──
+926|Cibiyar kuɗi ta Singapore
+# ── समूह 8 ──
+927|Cibiyar jigila ta Singapore
+# ── समूह 6 ──
+928|Cibiyar magunguna ta Singapore
+# ── समूह 11 ──
+929|Fitar da ilimin Singapore
+# ── समूह 17 ──
+930|Ƙasa mai fasaha: Singapore
+# ── समूह 10 ──
+931|Masana’antar yawon Tailan
+# ── समूह 1 ──
+932|Masana’antar abincin Tailan
+# ── समूह 3 ──
+933|Motocin Tailan
+# ── समूह 1 ──
+934|Masana’antar robar Tailan
+# ── समूह 5 ──
+935|Duwatsu da kayan adon Tailan
+# ── समूह 1 ──
+936|Kiwon shanun madara na Australiya (na makiyaya)
+937|Masana’antar ulu ta Australiya (Merino)
+938|Masana’antar naman shanu ta Australiya
+# ── समूह 2 ──
+939|Fasahar haƙar ma’adinai ta Australiya
+# ── समूह 1 ──
+940|Masana’antar giyar inabi ta Australiya
+941|Aquaponics (kifi da kayan lambu tare)
+942|Noma mai auna daidai (tsarin Asiya)
+943|Noman kwangila (tsarin Tailan, Biyetnam)
+# ── समूह 14 ──
+944|Yankin sarrafa kayan fitarwa (tsarin China, Biyetnam)
+# ── समूह 3 ──
+945|Kaizen (inganta kullum)
+# ── समूह 10 ──
+947|Caca da lottery
+948|Jarfa da zanen jiki
+950|Masana’antar haɗin aure da neman masoya
+# ── समूह 1 ──
+951|Noma da sana’ar naman kaza
+# ── समूह 7 ──
+952|Cibiyar hidimar dijital
+# ── समूह 1 ──
+953|Albasa da tafarnuwa
+954|Koren kayan lambu (Parwal, kuɓewa, yalo, duma)
+955|Kabejin fure da kabeji
+956|Koren wake da na gwangwani
+957|Doyar ƙafar giwa da gwaza
+958|Litchi (Shahi da China)
+959|Gwaiba da gwanda
+960|Makhana (ɗanye da soyayye)
+961|Kayan yaji (kurkur, citta, korianda, barkono)
+962|Takin tsutsa da busasshen kashin shanu
+963|Aikin gona (girbi, dashe) da feshin maganin ƙwari
+964|Bututun ban ruwa, ɗigo da tsarin feshi
+965|Injin yankan ciyawa (Kutti, na hannu da na lantarki)
+966|Mazubin abinci, na ruwa da kayan ɗumama ’yan tsaki
+967|Ledar Polyhouse, koren raga (ta inuwa) da ledar rufe ƙasa
+968|Kayan gwada ƙasa da na’urar pH
+969|Fakitin irin kayan lambu na zamani da na gida
+970|Abincin kifi, farar ƙasa da maganin tafki
+971|Na’urar busarwa ta hasken rana (don ’ya’yan itace, kayan lambu, naman kaza da kifi)
+972|Ɗakin sanyi na hasken rana (ƙaramar ma’ajiya)
+973|Tarkon ƙwari na hasken rana (na haske) da na Pheromone
+974|Injin shingen hasken rana (kariyar gona)
+975|Noman Azolla (abincin dabbobi) da tiren ciyawar ruwa
+976|Ɓaure
+977|Abarba
+978|Rumman
+979|Amla na Indiya (Aonla)
+980|Peach
+981|Tsamiya
+982|Jackfruit
+983|Kiwi
+984|Dabino (Khajoor)
+985|Aprikot
+986|Chironji
+987|Chilgoza (’ya’yan pine)
+988|Sapota (Chiku)
+989|Tapioca (rogo)
+990|Pear
+991|Magarya (Ber)
+992|Mahua
+993|Gwandar daji (Sitafal)
+994|Strawberry
+# ── समूह 2 ──
+995|Samar da yumɓu da ƙasar cikewa
+996|Farar ƙasa, Surkhi da kayan shafa fari
+# ── समूह 4 ──
+997|Bulon hanya da tayal mai haɗuwa
+998|Rumfar kwano, kwanon rufi mai launi da na Asbestos
+# ── समूह 1 ──
+999|Sattu na kaza da masara (na gida)
+1000|Katarni Chura (shinkafa bugaggiya) da Murhi (busasshiyar shinkafa mai kumburi)
+1001|Mazarƙwaila (dunƙule da gari)
+1002|Papad, Adauri (Wadi) da Tilauri
+1003|Thekua, Khaja da Anarsa (kayan zaƙi na gargajiya)
+1004|Tilkut da Lai (Chura, Murhi, ridi)
+1005|Gujiya (Pidkiya), Peda da Laddu
+1006|Gasasshen Makhana da Namkeen
+# ── समूह 12 ──
+1007|Faranti da kwanonin ganye (ganyen Sal, ayaba, takarda)
+1008|Tsintsiya (ta ciyawa da ta tsinken kwakwa)
+# ── समूह 3 ──
+1009|Littattafan rubutu da rajistar makaranta
+1010|Alli (na allo) da magogi
+# ── समूह 12 ──
+1011|Fitilu, turaren Dhoop da tukwanen fure na kashin shanu
+# ── समूह 1 ──
+1012|Taliya, Sewai da Pasta (ƙaramar masana’anta)
+1013|Dunƙulen waken soya (Nutrela) da awara (Soya Paneer)
+1014|Ƙanƙarar bulo (masana’antar ƙanƙara) da ice cream, Kulfi
+# ── समूह 3 ──
+1015|Ƙusoshi, waya mai ƙaya (ta shinge) da ragar ƙarfe
+# ── समूह 5 ──
+1016|Ɗinkakkiyar tamfol, yadin tanti da Shamiana
+# ── समूह 3 ──
+1017|Abin wuyan fure, damin fure da turaren busasshen fure
+1018|Kofin takarda, kofin jefarwa da mazubin abinci
+1019|Akwatin kayan lambu da ’ya’yan itace (na roba da katako)
+1020|Lakabin kaya, sitikar barcode da tef ɗin marufi
+# ── समूह 1 ──
+1021|Kek, ƙananan kek da cakulan na gida (mata masu gasa a gida)
+# ── समूह 12 ──
+1022|Rakhi, Toran, Bandanwar da adon biki na hannu
+# ── समूह 1 ──
+1023|Sattu mai gina jiki, garin Ragi da hatsin gida na yara
+# ── समूह 4 ──
+1024|Magini
+1025|Mai sa tayal da marmara
+1026|Mai aikin famfo (sa famfo da bututu)
+1027|Kafinta (sa ƙofa da taga)
+1028|Mai walda (ƙofar ƙarfe da shinge)
+1029|Mai haɗa katakon gini da ɗaurin rodi
+1030|Mai aikin POP da rufin silin
+1031|Makanikin rijiya da famfon hannu
+1032|Sa gilashi da aluminiyam
+1033|Mai haɗa dandamalin gini (matsayin Gulf da waje)
+1034|Mai haɗa bututun masana’antu da walda TIG/MIG
+1035|Mai gyaran HVAC (babbar AC da injin sanyi)
+# ── समूह 24 ──
+1036|Jami’in tsaron masana’antu da mataimakin kariyar gobara
+# ── समूह 4 ──
+1037|Mai aikin allon gypsum, bangon busasshe da rufin zafi
+1038|Mai ɗaurin rodi da mai fentin masana’antu (feshin yashi)
+# ── समूह 5 ──
+1039|Telan mata (Blouse, Suit, Lehenga)
+1040|Telan maza (riga, wando, Kurta)
+1041|Aikin surfani, Pico da Fall a yadi
+1042|Sari, Dupatta da yadin silikin Bhagalpur
+1043|Ɗinkakken fatari, rigar barci da Kurti
+1044|Gidan sauro da katifa-bargon auduga (kaɗi da cikawa)
+1045|Ɗinkin labule, murfin kujera, zanin tebur da murfin firij
+# ── समूह 6 ──
+1046|Maganin motsa jiki da tausar ƙashi da gaɓa (a gida)
+1047|Ɗakin gwajin cuta da ɗaukar jini a gida
+1048|Likitan dabbobi da Pashu Mitra (bayar da ciki ta fasaha, rigakafi)
+# ── समूह 7 ──
+1049|Gyaran firinta da injin kwafi, cika tawada
+1050|Buga rubutun Hindi-Turanci, shigar da bayanai da DTP
+1051|Kwafi, bugu, laminashan da ɗaurin takarda
+# ── समूह 8 ──
+1052|Pickup, Magic da Chhota Hathi (jigilar kaya)
+1053|Direban kasuwanci na duniya (yankin Gulf da waje)
+1054|Mai tura kura da ɗan dako (lodi da saukewa)
+1055|Direban bas da motar makaranta
+1056|Wurin gyaran jikin mota, fenti da lanƙwasa
+1057|Mai gyaran lantarkin mota da cajin baturi
+1058|Sa murfin kujera, rufi da Rexine na mota
+1059|Yin lambar mota (HSRP) da sitikar Radium
+1060|Motar jan motoci da taimakon hanya
+1061|Sa da gyaran na’urar CNG
+1062|Hidimar auna babbar mota (Dharamkanta, na lantarki)
+1063|Mai ɗauko kaya, marufi da ƙidayar ma’ajiya (aikin ƙaura)
+# ── समूह 9 ──
+1064|Ɗakin haya da masauki (don ɗalibai da ma’aikata)
+1065|Gidan haya da gidan iyali
+1066|PG da hostel (tare da abinci)
+1067|Tanadin zauren biki da na al’umma
+1068|Hayar tafki da lambun itace (mangwaro, litchi)
+1069|Fankar sama, ta tebur da ta fitar da iska
+1070|Na’urar sanyaya iska, dumama ɗaki da dumama ruwa
+1071|Firij, injin wanki da AC
+1072|Bilanda, murhun induction da ayon ɗin guga
+1073|Na’urar daidaita wuta, MCB da allon soket
+1074|Injin tace ruwa na RO da matatarsa
+1075|Keken ɗinki (na ƙafa da na lantarki) da injin Overlock
+1076|Na’urar zanen yatsa da firintar zafi (don CSC)
+1077|Kayan lasifika, makirfo da amfilifaya
+1078|Kasuwar kayan lambu da dankali-albasa Mandi ta jumla
+1079|Kasuwar ’ya’yan itace Mandi ta jumla (mangwaro, litchi, ayaba, tuffa)
+1080|Samar da madara, Paneer da Khoa na jumla (kasuwar madara)
+1081|Dillalin jumla na kayan ƙarfe, falayawud da kayan gini
+1082|FPO (ƙungiyar manoma masu samarwa) da cibiyar siyan jumla ta Jeevika
+1083|Akwatin kifi, kifin ado da matattara
+# ── समूह 10 ──
+1084|Mai yin lalle Mehndi (hidima a gida)
+1085|Abincin gida na Tiffin da Thali na Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Makanikin babur (babur da scooty)
+# ── समूह 10 ──
+1087|Gyaran fanka, na’urar sanyaya da dumama
+1088|Gyaran injin wanki da microwave
+1089|Sa da gyaran injin tace ruwa na RO
+1090|Sa da gyaran TV (LED, LCD) da DTH
+1091|Gyara da kula da keken ɗinki
+1092|Sa da gyaran inverter da baturi
+# ── समूह 14 ──
+1093|Jagoran aikin ƙasashen waje da tafiya mai aminci
+# ── समूह 10 ──
+1094|Adon furen aure da Mandap
+1095|Hidimar kiɗan aure, Shehnai, doki da keken aure
+1096|Buga katin aure, banner, Flex da allo
+1097|Jagoran yawo (ziyara, tarihi da hanyar Buddha)
+1098|Wakilin tafiya (tikitin jirgin ƙasa, bas da jirgin sama)
+1099|Hawan kwale-kwale da yawon kogi
+# ── समूह 16 ──
+1100|Ilimin doka da hidimar mai sa kai na shari’a (PLV)
+# ── समूह 24 ──
+1101|Hidimar sa kai ta agajin ambaliya da bala’i
+# ── समूह 1 ──
+1102|Gaushala da kula da dabbobin da ba su da mai su
+# ── समूह 10 ──
+1103|Gidan bugun Offset (littattafai, fosta, kalanda)
+1104|Buga katin suna, littafin kuɗi, rasiɗi da ƙasida
+1105|Bugu a T-shirt, kofi, hula da katin shaida (Sublimation)
+1106|Ɗaurin littafi, rufe takarda da bugun zinariya
+1107|Rubutun bango (talla) da hidimar mai fenti
+1108|Fassara da muryar harsunan yanki (Maithili, Bhojpuri, Angika, Magahi)
+1109|Rubuta abun ciki da rahoton aikin gwamnati (DPR)
+1110|Mai girki na duniya, mai gasa burodi da mataimakin kicin
+1111|Hidimar tsaftacewa da kula da akwatin kifi
+1112|Hidimar gyaran agogo, tabarau da laima
+1113|Gyaran zif ɗin akwati, jakar taya da ta makaranta
+1114|Wasa wuƙa, almakashi da lauje (Sikligar)
+1115|Bikin haihuwar yara, adon balan-balan da wasan sihiri
+# ── समूह 11 ──
+1116|Malamin gida (Aji 1 zuwa 12)
+1117|Mai koya maganar Turanci (don mutanen karkara da ma’aikata masu ƙaura)
+1118|Mai horar da ɗinki, surfani da kwalliya
+# ── समूह 22 ──
+1119|Mai horon wasa da motsa jiki (gudun soja da ’yan sanda)
+# ── समूह 11 ──
+1120|Laburare da ɗakin karatun kai
+# ── समूह 12 ──
+1121|Mutum-mutumi da adon yumɓu
+1122|Matankaɗin gora, kwando (Daura) da kwanduna
+1123|Mafificin gora (Bena), tabarma da tsani
+1124|Akwatuna, kayan wasa da ado na ciyawar Sikki
+1125|Gadon igiya Charpai (Khatiya), Chowki da Peedha na katako
+1126|Zanen Tikuli da na Manjusha (Bhagalpur)
+1127|Kayan adon bango da jaka na dutsen ado, ulu da Macrame
+# ── समूह 20 ──
+1128|Fitilar hasken rana ta hannu, ta gida da ta titi
+1129|Inverter, UPS da baturin hasken rana
+1130|Wanke faifan hasken rana da kulawar shekara (AMC)
+# ── समूह 16 ──
+1131|Shawarar doka (lauya, mataimakin lauya)
+1132|Rajistar ƙasa, canja suna (Dakhil-Kharij) da marubucin takarda (Katib)
+1133|Lauyan farar hula da rikicin ƙasa
+1134|Lauyan laifuka da beli
+1135|Notary, takardar rantsuwa da mai sayar da tambari
+1136|Lauyan dokar aiki (kotun aiki), PF da diyya
+1137|Rubuta yarjejeniyar haya, wasiyya da haɗin gwiwa
+1138|Hidimar auren kotu da rajistar aure
+# ── समूह 17 ──
+1139|Jagorar shirye-shiryen gwamnati da tallafi
+1140|Jagora kyauta ta jami’ai da malamai masu ritaya
+1141|Hidimar rajista da sabunta MSME (Udyam)
+1142|Hidimar lasisin shago (Gumashta) da na kasuwanci
+1143|Rajistar katin E-Shram, katin aiki da katin Ayushman Bharat
+1144|Hidimar intanet ta takardun aji na al’umma, samu, zama, haihuwa-mutuwa da katin abinci
+1145|Hidimar Bihar Udyami Yojana da rahoton aikin sabon kamfani (DPR)
+1146|Mai ba da shawarar rajistar NGO Darpan, 12A, 80G da CSR-1
+# ── समूह 20 ──
+1147|Kwashe masai (tanka da inji)
+1148|Kashe ƙwari (gara, sauro, ɓera da ƙwari)
+1149|Sa tsarin tara ruwan sama
+1150|Tsaftace magudanar ruwa, tafki da tushen ruwa (yashe laka)
+# ── समूह 21 ──
+1151|Pandit, Purohit, Maulvi, Padri (ibada da al’adun addini)
+# ── समूह 22 ──
+1152|Kofi, lambar yabo, garkuwa da kyautar wasanni
+# ── समूह 23 ──
+1153|Shawarar kuɗi, rancen banki da rancen ƙungiyar taimakon kai (SHG)
+1154|Shirya takardun rancen Mudra, PMEGP da KCC (katin rancen manomi)
+1155|Mai ba da shawarar ƙaramin rance da haɗa ƙungiyar Jeevika (SHG) da banki
+1156|Wakilin ajiyar gidan waya, asusun Sukanya Samriddhi da PPF
+1157|Duba makin CIBIL da shawarar sake tsara rance
+1158|Cibiyar aika kuɗi (DMT), kuɗin wuta da cajin FASTag
+# ── समूह 4 ──
+1159|Mai aikin lantarki (jan waya a gida da shago)
+# ── समूह 10 ──
+1160|Gyaran wayar hannu (Smartphone)
+# ── समूह 7 ──
+1161|Sa da gyaran kwamfuta, laptop da hanyar sadarwa
+# ── समूह 10 ──
+1162|Makanikin lantarki (gyaran LED, caja da ƙananan kaya)
+1163|Gyaran firij da AC da cika gas
+# ── समूह 8 ──
+1164|Garejin makanikin mota (mota, Jeep)
+1165|Facin taya, cika iska da canja taya
+1166|Wankin abin hawa (babur da mota)
+# ── समूह 4 ──
+1167|Hayar da sarrafa JCB, kuren, mahaɗi da injinan gini
+# ── समूह 1 ──
+1168|Hidimar hayar tarakta da injinan gona
+# ── समूह 8 ──
+1169|Tonga, keken shanu da sufurin dabbobi
+# ── समूह 10 ──
+1170|Mai yin makulli (yin mabuɗi da gyaran makulli)
+# ── समूह 12 ──
+1171|Yin kayan kiɗa da gyaransu
+# ── समूह 22 ──
+1172|Mai horon motsa jiki
+# ── समूह 10 ──
+1173|Hidimar kula da yara (mai raino da gidan raino)
+# ── समूह 6 ──
+1174|Shawarar abinci da gina jiki (masanin abinci)
+# ── समूह 10 ──
+1175|Sa hoto a firam da gilashi
+# ── समूह 12 ──
+1176|Yin kayan wasan yara (na katako da na hannu)
+1177|Tabarmar ciyawa da ganye da labulen Khas (Vetiver)
+1178|Yin burushi da hannu
+# ── समूह 5 ──
+1179|Tabarma da igiyar gashin kwakwa
+# ── समूह 12 ──
+1180|Yin tarun kamun kifi
+# ── समूह 5 ──
+1181|Bugun yadi da rini da hannu
+1182|Yin gashin ƙari da sa shi
+1183|Yin laima
+# ── समूह 12 ──
+1184|Matsefi da sana’ar ƙaho da ƙashi (daga matattun dabbobi)
+# ── समूह 13 ──
+1185|Yin ashana
+# ── समूह 3 ──
+1186|Yin fensir da kayan rubutu
+# ── समूह 1 ──
+1187|Tara itacen girki da ƙananan kayan daji
+1188|Neera (ruwan dabino marar giya) da mazarƙwailar dabino
+# ── समूह 10 ──
+1189|Yin hatimin roba
+# ── समूह 8 ──
+1190|Hidimar direba (motar kai da ta haya)
+# ── समूह 10 ──
+1191|Mai girki a gida
+1192|Rumfar shayi
+# ── समूह 9 ──
+1193|Mai madara (kai madara gida)
+# ── समूह 10 ──
+1194|Mai sayar da jarida (kai gida)
+# ── समूह 9 ──
+1195|Shagon nama da kaji (mahauci)
+# ── समूह 1 ──
+1196|Makiyayi (hidimar kiwon shanu)
+# ── समूह 10 ──
+1197|Mai kwalliya (amarya da taro)
+1198|Tanti, haske, sauti da DJ
+# ── समूह 8 ──
+1199|Makanikin tarakta da manyan injina (JCB)
+# ── समूह 12 ──
+1200|Yin kayan katako (gado, kabad, tebur-kujera)
+1201|Goge katakon kujeru da ƙofofi
+# ── समूह 5 ──
+1202|Yin kujerun falo da gyaransu (Upholstery)
+# ── समूह 4 ──
+1203|Niƙa da goge bene (marmara, Mosaic)
+# ── समूह 5 ──
+1204|Yin mundayen gilashi
+# ── समूह 12 ──
+1205|Yin furen jabu na takarda da yadi
+# ── समूह 5 ──
+1206|Yin ganyen azurfa da zinariya (Varq)
+# ── समूह 1 ──
+1207|Noman lac da tara shi
+# ── समूह 4 ──
+1208|Ma’aikacin gini (albashin yini)
+# ── समूह 9 ──
+1209|Kurar kayan lambu da ’ya’yan itace (sari)
+# ── समूह 10 ──
+1210|Kura da rumfar Momos
+1211|Kurar Pani Puri (Golgappa, Puchka)
+# ── समूह 1 ──
+1212|Mai kula da lambu (kula ta yau da kullum)
+1213|Mai hawan bishiyar kwakwa (tsinkar kwakwa)
+# ── समूह 21 ──
+1214|Ƙungiyar Kirtan / Bhajan / Qawwali (hidimar waƙar ibada)
+# ── समूह 8 ──
+1215|Hidimar babur na haya (achaba)

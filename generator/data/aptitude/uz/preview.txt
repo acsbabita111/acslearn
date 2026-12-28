@@ -1,0 +1,56 @@
+# generator/data/aptitude/uz/preview.txt: v1.0 (26-Dec-2026) · उज़्बेक · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: उज़्बेक भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Oʻyinchoq yoki soatni ochib, ichida nima borligini koʻrish: sizga qanday tuyuladi?
+q002|Bemor odamga yoki kasal hayvonga qarash: sizga qanday tuyuladi?
+q003|Telefonda yangi ilova topib, uni toʻliq oʻrganish: sizga qanday tuyuladi?
+q004|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Ovqat pishirish|Matoga kashta tikish|Yogʻochdan oʻyinchoq yasash|Loydan haykalcha yasash
+q005|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Gʻishtdan devor terish|Lampochka yoki ventilyator tuzatish|Mashinada kiyim tikish|Mashina nosozligini ovozidan topish
+q006|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Doʻkonda sotib, hisob yuritish|Qulluqqa pul yigʻish|Toʻy yoki yigʻilish tashkil qilish|Yangi yoʻllarni topib, eslab qolish
+q007|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Urugʻ va koʻchat ekish|Hovuzda baliq boqish|Sigir sogʻib, molga qarash|Oʻrmondagi daraxtlar va qushlarni tanish
+q008|Yarmarkada avval qayerga borasiz: aylanma gʻildirak mashinasini koʻrishgami yoki sahnadagi qoʻshiqni eshitishgami?|Aylanma gʻildirak mashinasini koʻrishga|Sahnadagi qoʻshiqni eshitishga
+q009|Qaysi biri qiziqroq: pul sanab, hisob-kitob qilishmi yoki mashina ishlatishmi?|Pul sanab, hisob-kitob qilish|Mashina ishlatish
+q010|Yomgʻirda maktab tomidan chakka oʻta boshladi. Nima qilasiz?|Pastdan qarab, qayerdan oʻtayotganini topaman|Hammaning narsasini xavfsiz joyga qoʻyaman|Yugurib borib, oʻqituvchiga aytaman|Oʻylayman: mustahkam tom qanday quriladi?
+q011|Kichik bolalarga dars berish yoki ularga yangi narsa koʻrsatish: sizga qanday tuyuladi?
+q012|Eski narsalardan yangi va foydali buyum yasash: sizga qanday tuyuladi?
+q013|Oʻyinda jamoa tuzib, hammani gʻalabaga boshlash: sizga qanday tuyuladi?
+q014|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Bolalarga dars berayotgan qiz|Yarani bogʻlayotgan oʻgʻil bola|Sahnadagi tomosha|Mikrofonda yangilik oʻqiyotgan qiz
+q015|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Telefon ilovalaridan foydalanish|Elektr taxtasining simlarini ulash|Mashina qismlarini mahkamlash|Daftarga hisob yozish
+q016|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Urugʻ ekayotgan qiz|Gʻisht terayotgan oʻgʻil bola|Kashta tikayotgan qiz|Yangilik aytayotgan oʻgʻil bola
+q017|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Avtobus yoki traktor haydash|Bozorda tortib, narx kelishish|Tovuq fermasini yuritish|Chiqindidan oʻgʻit tayyorlash
+q018|Toʻyda qaysi ishni olasiz: bezatishnimi yoki ovqat ishinimi?|Bezatish ishini|Ovqat ishini
+q019|Qaysi biri yaxshiroq: avtobus va poyezdda yangi joylarga borishmi yoki yarmarkada doʻkoncha ochib sotishmi?|Yangi joylarga borish|Doʻkoncha ochib sotish
+q020|Qishloq yarmarkasida bir kun ishlashingiz mumkin. Qaysi ishni tanlaysiz?|Aylanma gʻildirak mashinasiga qarash|Chipta pulining hisobini yuritish|Sahna dasturini olib borish|Yoʻqolgan narsalar va odamlar tartibiga qarash
+q021|Qaysi biri qiziqroq: qiyin topishmoqni yolgʻiz yechishmi yoki hammani yigʻib, bir ish qilishmi?|Yolgʻiz yechish|Hammani yigʻib ish qilish
+q022|Biror narsa yasashni oʻrgansangiz, uni yolgʻiz yasayverasizmi yoki boshqalarga ham oʻrgatasizmi?|Yolgʻiz yasayveraman|Boshqalarga ham oʻrgataman
+q023|Qaysi biri koʻproq yoqadi: uydagi hayvonlarmi yoki daryo, daraxt va ob-havomi?|Uydagi hayvonlar|Daryo, daraxt va ob-havo
+q024|Sizga ₹100 berildi. Nima qilasiz?|Qulluqqa solaman|Mol olib, sotaman|Asbob olib, biror narsa yasayman|Urugʻ yoki joʻja olaman
+q025|Uyda sovun, boʻyoq yoki atir kabi narsalar tayyorlash: sizga qanday tuyuladi?
+q026|Oʻzi yuradigan oʻyinchoq yasash: sizga qanday tuyuladi?
+q027|Koʻp mamlakatlarning buyumlari va xaritalarini koʻrib, tanish: sizga qanday tuyuladi?
+q028|Ibodat yoki bayram tayyorgarligida oldinda boʻlish: sizga qanday tuyuladi?
+q029|Ikki doʻstning janjalini eshitib, kim haqligini hal qilish: sizga qanday tuyuladi?
+q030|Hikoya yoki sheʼr yozish: sizga qanday tuyuladi?
+q031|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Isitmani oʻlchash|Shifobaxsh oʻtlarni nomi bilan tanish|Dorixona yuritish|Mashq oʻrgatish
+q032|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Traktorda dala haydash|Quvur bilan sugʻorish|Gul yetishtirib sotish|Asalari uyalariga qarash
+q033|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Qulf va kalit tuzatish|Velosiped tuzatish|Shippak va oyoq kiyim tikish|Payvandlash
+q034|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Surat olish|Video olib, tahrirlash|Kompyuterda matn terish|Oʻyin qoidalarini tushunish
+q035|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Qoʻl nasosi yoki jumrakni tuzatish|Quyosh panelini oʻrnatish|Suv idishi yoki quduqni oʻlchash|Bezak chiroqlarining simini tortish
+q036|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Tuzlama va papad tayyorlash|Shirinlik tayyorlash|Xushboʻy tayoqcha yasash|Paket toʻldirib, tortish
+q037|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Boshqa mamlakatlarning tanga va markalarini yigʻish|Boshqa mamlakat taomini pishirish|Yangi til oʻrganish|Xaritadan mamlakat topish
+q038|Bulardan qaysi birini avval qilishni xohlaysiz? Qaysi birini eng kam?|Keksalarga yordam berish|Odamlarga yoʻl koʻrsatish|Hamma uchun bepul ovqatda xizmat qilish|Kichik bolalarni safga tizish
+q039|Qaysi biri qiziqroq: oʻyinchoq robot yasashmi yoki uni boʻyab, bezatishmi?|Oʻyinchoq robot yasash|Uni boʻyab, bezatish
+q040|Qaysi biri qiziqroq: sovun tayyorlashmi yoki sovun sotishmi?|Sovun tayyorlash|Sovun sotish
+q041|Avval qaysi birini qilasiz: ibodatxona bayramida xizmat qilishnimi yoki oʻyin maydonini tayyorlashnimi?|Ibodatxona bayramida xizmat qilish|Oʻyin maydonini tayyorlash
+q042|Qaysi biri yaxshiroq: yangi, aqlli mashina oʻylab topishmi yoki eski mashinani ishlatib turishmi?|Yangi, aqlli mashina oʻylab topish|Eski mashinani ishlatib turish
+q043|Qaysi biri qiziqroq: hisob daftarini tekshirishmi yoki molni sanab, omborga terishmi?|Hisob daftarini tekshirish|Molni sanab, omborga terish
+q044|Tushuntirishning qaysi yoʻli yaxshiroq: surat va video tayyorlashmi yoki yuzma-yuz oʻrgatishmi?|Surat va video tayyorlash|Yuzma-yuz oʻrgatish
+q045|Qaysi biri yaxshiroq: daraxt ekib, sanashmi yoki axlatni saralashmi?|Daraxt ekib, sanash|Axlatni saralash
+q046|Kuchli yomgʻirda qishloq yoʻlini suv bosdi. Nima qilasiz?|Balandroq yoʻl qidiraman|Narsalarni balandga qoʻyaman|Suvni chiqarish yoʻlini oʻylayman|Avval bolalar va keksalarni olib chiqaman
+q047|Guruhingiz maktab yarmarkasida doʻkoncha ochmoqchi. Qaysi qismini olasiz?|Buyum tayyorlash|Narx qoʻyib, sotish|Bezak va lavha|Pulni saqlab, hisob yozish
+q048|Telefon ishlab turib oʻchib qoldi. Avval nima qilasiz?|Oʻzim tekshiraman|Doʻkonchidan soʻrayman|Yoʻlini kitob yoki videodan qidiraman|Oʻtgan safar qanday tuzatilganini eslayman
+k_panchar|Raju va teshilgan gʻildirak|Raju amakisining teshilgan gʻildirakni tuzatganini birinchi marta koʻrdi. Gʻildirakdan havo chiqdi, suvda pufakchalar koʻtarildi: teshik topildi! Raju kuldi: "Demak, buzilgan har bir narsa dardi qayerda ekanini oʻzi aytar ekan; faqat qarashni bilish kerak." Oʻsha kundan beri Raju har bir buzilgan narsaga diqqat bilan qaraydi.
+k_bagiya|Meenaning bogʻi|Meena hovli burchagiga toʻrtta pomidor koʻchatini ekdi. Har kuni suv quydi, har kuni sanadi. Ikki oyda pomidor shunchalik koʻp boʻldiki, butun uy yedi, yana ortib qoldi. Onasi ortganini bozorda sotdi: bu Meenaning birinchi daromadi edi! Meena dedi: "Har kuni ozgina oʻsadigan narsa bir kuni savatni toʻldiradi."
+k_sabun|Geetaning sovuni|Geeta buvisi bilan nim sovuni tayyorladi. Yogʻ, nim va biroz kutish: uchinchi kuni sovun tayyor boʻldi! Qoʻshni xola hidlab koʻrib, ikkita sovun soʻradi. Geeta dedi: "Har kuni ishlatiladigan narsani tayyorlash ham bir hunar."
+k_naav|Aamirning qayigʻi|Aamirning oʻyinchoq mashinasi buzilib, yotib qolgan edi. U kichik motorini olib, qutidan yasagan qayigʻiga oʻrnatdi: qayiq suvda oʻzi yurib ketdi! Hamma bolalar qarab qoldi. Aamir dedi: "Qismlarning tilini tushungan odam yangi narsalarni ham gapirtiradi."

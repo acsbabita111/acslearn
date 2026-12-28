@@ -143,7 +143,7 @@ window.APT_TR = {
  "q010": {
   "text": "Está lloviendo y el techo de la escuela empieza a gotear. ¿Qué haría?",
   "opts": [
-   "Subiría a ver por dónde gotea",
+   "Miraría desde abajo por dónde gotea",
    "Llevaría las cosas de todos a un lugar seguro",
    "Correría a avisar al maestro",
    "Pensaría: ¿cómo se hace un techo fuerte?"

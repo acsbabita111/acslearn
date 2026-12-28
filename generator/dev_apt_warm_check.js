@@ -21,7 +21,7 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.join(__dirname, "..");
 const rd = (f) => fs.readFileSync(path.join(ROOT, f), "utf8");
-const LANGS = ["hi", "en", "as", "bn", "gu", "kn", "ml", "mr", "ne", "or", "pa", "ta", "te", "ur", "zh", "es", "ar"];
+const LANGS = ["hi", "en", "as", "bn", "gu", "kn", "ml", "mr", "ne", "or", "pa", "ta", "te", "ur", "zh", "es", "ar", "fr", "pt", "ru", "id", "de", "ja", "sd", "fa", "he", "ps", "si", "ms", "tr", "az", "kk", "uz", "vi", "tl", "sw", "ha", "so", "yo", "zu", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"];
 const KEYS = ["btnFinish", "note3", "note3p", "btnFull"];
 const EDGE = Date.UTC(2027, 0, 25, 18, 30, 0);   /* 26-Jan-2027 00:00 IST */
 let pass = 0, fail = 0;
@@ -50,7 +50,7 @@ LANGS.forEach((l) => {
     ok(!/प्रमाणपत्र|प्रमाण पत्र/.test(t.note3 + t.note3p), "W2 hi: फीस की पंक्ति में «प्रमाणपत्र» लिखा है");
     ok(/वॉर्म-अप/.test(t.btnFinish), "W2 hi: btnFinish में «वॉर्म-अप» नहीं");
     ok(/फुल टेस्ट/.test(t.btnFull), "W2 hi: btnFull में «फुल टेस्ट» नहीं");
-  } else if (l === "mr" || l === "ne") {
+  } else if (["mr","ne","mai","sa","gom","doi","brx"].indexOf(l) > -1) {
     KEYS.forEach((k) => ok(!HI_ONLY.test(t[k] || ""), "W3 " + l + "." + k + " में हिंदी का वाक्य बचा है"));
   } else {
     KEYS.forEach((k) => ok(!/[\u0900-\u0963\u0966-\u097F]/.test(t[k] || ""), "W3 " + l + "." + k + " में देवनागरी बची है"));

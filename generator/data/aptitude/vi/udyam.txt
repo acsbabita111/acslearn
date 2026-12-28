@@ -1,0 +1,1473 @@
+# generator/data/aptitude/vi/udyam.txt: वियतनामी: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/vi.json) से एक-शब्दावली · AI-मसौदा, वियतनामी भाषा-समिति की जाँच बाक़ी
+1|Gạo
+2|Lúa mì
+3|Ngô/Bắp
+4|Các loại đậu
+5|Hạt có dầu (đậu nành, cải mù tạt)
+6|Mía/Đường
+7|Bông
+8|Cây đay
+9|Trà
+10|Cà phê
+11|Xoài
+12|Chuối
+13|Nho/Rượu vang
+14|Táo
+15|Cam quýt
+16|Bơ (trái)
+17|Hạt điều/Các loại hạt
+18|Việt quất
+19|Cà chua/Khoai tây
+20|Rau gia vị
+21|Chăn nuôi bò sữa
+22|Nuôi dê/cừu
+23|Chăn nuôi gia cầm
+24|Nuôi lợn
+25|Nuôi trồng thủy sản
+26|Nuôi ong
+27|Nuôi tằm/Tơ lụa
+28|Sản xuất len
+29|Len Llama/Alpaca
+30|Tôm/Hải sản
+31|Trồng tre
+32|Trồng gỗ tếch
+33|Trồng cao su
+34|Dừa
+35|Dầu cọ
+36|Ca cao
+37|Gôm/Nhựa cây
+38|Gỗ làm bột giấy
+39|Gỗ xây dựng
+40|Gỗ bần (cork)
+41|Hạt tiêu đen
+42|Nghệ/Gừng
+43|Bạch đậu khấu
+44|Nhụy hoa nghệ tây
+45|Nha đam/Thảo dược
+46|Cây gai dầu công nghiệp
+47|Hạt Quinoa
+48|Cỏ ngọt Stevia
+49|Va-ni
+50|Canh tác hữu cơ
+51|Nhà máy xay gạo/bột mì
+52|Nhà máy dầu ăn
+53|Chế biến sữa
+54|Chế biến thịt
+55|Chế biến hải sản
+56|Chế biến trái cây/rau củ
+57|Sản xuất rượu vang/bia
+58|Sản xuất sô-cô-la
+59|Tiệm bánh
+60|Thực phẩm đông lạnh
+61|Dưa muối/Mứt/Sốt Chutney
+62|Chế biến gia vị
+63|Sản xuất thức ăn chăn nuôi/gia cầm
+64|Trồng hoa thương mại
+65|Mô hình lúa-cá kết hợp
+66|Ngành dầu ép lạnh và dầu thủ công
+67|Chuỗi cung ứng hoa thương mại
+# ── समूह 2 ──
+68|Quặng sắt/Thép
+69|Than đá
+70|Vàng
+71|Kim cương
+72|Đồng
+73|Lithium
+74|Coban
+75|Niken
+76|Quặng Bauxite/Nhôm
+77|Urani
+78|Khoáng sản đất hiếm
+79|Đá granit/Đá hoa
+80|Muối
+81|Phốt phát
+82|Kali cacbonat (phân kali)
+83|Dầu thô
+84|Khí thiên nhiên
+85|Khí thiên nhiên hóa lỏng (LNG)
+86|Nhà máy lọc dầu
+# ── समूह 13 ──
+87|Hóa dầu
+# ── समूह 2 ──
+88|CNG/PNG
+# ── समूह 20 ──
+89|Ethanol/Nhiên liệu sinh học
+90|Dầu diesel sinh học
+# ── समूह 2 ──
+91|Dịch vụ khai thác than
+92|Dịch vụ giếng dầu
+# ── समूह 20 ──
+93|Điện mặt trời
+94|Năng lượng gió
+95|Thủy điện
+96|Năng lượng địa nhiệt
+97|Khí sinh học
+98|Năng lượng thủy triều
+99|Hydro xanh
+100|Lưu trữ điện bằng pin
+101|Sản xuất tấm pin mặt trời
+102|Sản xuất tua-bin gió
+103|Nước uống đóng chai
+104|Xử lý/Lọc nước
+105|Xử lý nước thải
+106|Quản lý rác thải
+107|Tái chế
+# ── समूह 13 ──
+108|Sản xuất Polymer và nhựa Resin
+# ── समूह 2 ──
+110|Dịch vụ nghiên cứu và thăm dò biển sâu
+# ── समूह 3 ──
+111|Sản xuất thép
+112|Sản phẩm nhôm
+113|Sản phẩm đồng đỏ/đồng thau
+114|Đồ nội thất kim loại
+115|Ống và phụ kiện ống công nghiệp
+116|Kết cấu thép
+117|Dây và cáp điện
+118|Đúc kim loại/Lò đúc
+119|Gia công tôn tấm
+120|Lò xo và ốc vít
+121|Thiết bị nông trại/Máy kéo
+122|Thiết bị xây dựng
+123|Thiết bị khai mỏ
+124|Máy đóng gói
+125|Máy dệt
+126|Máy chế biến thực phẩm
+128|Máy in ấn
+129|Máy bơm và động cơ
+130|Máy phát điện
+131|Sản xuất ô tô
+132|Sản xuất xe hai bánh
+133|Sản xuất xe tải/xe buýt
+134|Sản xuất máy kéo
+135|Xe điện (EV)
+136|Phụ tùng ô tô
+137|Lốp xe và cao su
+138|Kính ô tô
+139|Điện tử ô tô
+140|Sản xuất xe máy
+141|Sản xuất máy bay
+142|Sản xuất trực thăng
+143|Sản xuất drone
+# ── समूह 24 ──
+145|Thiết bị quốc phòng
+146|Radar/Hệ thống giám sát
+# ── समूह 3 ──
+148|Linh kiện hàng không vũ trụ
+150|Đóng tàu
+151|Giàn dầu ngoài khơi
+152|Tàu ngầm
+153|Tàu đánh cá
+154|Du thuyền/Thuyền sang trọng
+155|Thiết bị cảng
+# ── समूह 8 ──
+156|Dịch vụ hàng hải
+# ── समूह 3 ──
+158|Sửa chữa tàu
+159|Kiến trúc tàu thủy
+160|Kính nổi và kính công nghiệp
+161|Mạ điện và phủ bề mặt kim loại
+162|Sản xuất sợi thủy tinh và vật liệu tổng hợp
+# ── समूह 4 ──
+163|Xây nhà ở
+164|Tòa nhà căn hộ
+165|Xây dựng tòa nhà thương mại
+166|Phát triển khu đô thị
+167|Nhà ở giá rẻ
+168|Nhà lắp ghép
+169|Công trình xanh
+170|Công nghệ nhà thông minh
+171|Thiết kế và trang trí nội thất
+172|Thiết kế cảnh quan và sân vườn
+173|Làm đường
+174|Xây dựng đường sắt
+175|Tàu điện ngầm Metro
+176|Xây dựng sân bay
+177|Cảng/Bến tàu
+178|Cầu và cầu vượt
+179|Xây đập
+180|Đường ống nước
+181|Đường dây tải điện
+182|Lắp cột viễn thông
+183|Xây dựng đường hầm
+184|Xây dựng mỏ hầm lò
+185|Đường ống dầu và khí
+186|Xây dựng khu điện mặt trời
+187|Lắp đặt trại điện gió
+188|Xây nhà máy điện hạt nhân
+189|Xây bệnh viện
+190|Xây sân vận động
+191|Phát triển khu công nghiệp
+192|Khu kinh tế đặc biệt (SEZ)
+# ── समूह 5 ──
+193|Sợi bông
+194|Sợi tổng hợp
+195|Chế biến len
+196|Chế biến tơ lụa
+197|Sản phẩm từ đay
+198|Dệt khung cửi tay
+199|Dệt kim và hàng tất
+200|Sản xuất vải bò
+201|Vải kỹ thuật
+202|Hàng dệt y tế
+203|Quần áo may sẵn (RMG)
+204|Quần áo thể thao
+205|Thời trang xa xỉ
+206|Trang phục truyền thống
+207|Quần áo trẻ em
+208|Đồ bảo hộ/Đồng phục
+209|Váy cưới
+210|Tiệm thời trang thiết kế
+211|Thương hiệu thời trang bán trực tuyến
+212|Thời trang nhanh
+213|Đồ da
+214|Sản xuất giày dép
+215|Sản xuất túi xách
+216|Yên ngựa và dây cương
+217|Áo khoác/Trang phục da
+218|Giày thể thao
+219|Da tổng hợp/PU
+220|Giày dép truyền thống
+221|Da thuộc chất lượng xuất khẩu
+222|Ngành thuộc da
+223|Trang sức vàng
+224|Trang sức kim cương
+225|Trang sức bạc
+226|Trang sức giả/thời trang
+227|Sản xuất đồng hồ
+228|Kính mắt/Gọng kính
+229|Phụ kiện túi xách
+230|Cúc áo/Khóa cài
+231|Trang sức bộ tộc/truyền thống
+232|Cắt đá quý
+# ── समूह 6 ──
+233|Thuốc generic
+234|Dược chất hoạt tính (API)
+235|Sản xuất vắc-xin
+236|Công nghệ sinh học/Dược sinh học
+237|Thuốc thảo dược/Ayurveda
+238|Sản phẩm vi lượng đồng căn
+239|Dụng cụ y tế
+240|Thiết bị chẩn đoán
+241|Vật tư bệnh viện
+242|Dụng cụ phẫu thuật
+243|Bệnh viện/Phòng khám
+244|Khám bệnh từ xa
+245|Du lịch chữa bệnh
+246|Dịch vụ nha khoa
+247|Chăm sóc mắt
+248|Dịch vụ sức khỏe tâm thần
+249|Chăm sóc người già
+250|Dịch vụ y tế tại nhà
+251|Dịch vụ xe cứu thương
+252|Ngân hàng máu/Huyết tương
+253|Công nghệ sinh học nông nghiệp
+254|Công nghệ sinh học công nghiệp
+255|Công nghệ sinh học biển
+256|Kỹ thuật mô
+257|Liệu pháp gen
+258|Xét nghiệm DNA
+# ── समूह 1 ──
+259|Thuốc trừ sâu sinh học
+260|Phân bón sinh học
+# ── समूह 6 ──
+261|Nuôi cấy tế bào
+262|Nghiên cứu tế bào gốc
+263|Thuốc thú y và sức khỏe vật nuôi
+# ── समूह 20 ──
+264|Quản lý rác thải y tế và chất thải nguy hại
+# ── समूह 7 ──
+265|Phát triển phần mềm
+266|Phát triển ứng dụng di động
+267|Điện toán đám mây
+# ── समूह 24 ──
+268|An ninh mạng
+# ── समूह 7 ──
+269|Trí tuệ nhân tạo và Học máy (AI/ML)
+270|Blockchain
+271|Internet vạn vật (IoT)
+272|Thực tế tăng cường và thực tế ảo (AR/VR)
+273|Trò chơi điện tử
+274|Metaverse
+275|Sản xuất chất bán dẫn/chip
+276|Sản xuất máy tính/máy xách tay
+277|Sản xuất điện thoại di động/thông minh
+278|TV/Điện tử tiêu dùng
+279|Điện tử công nghiệp
+280|Bo mạch in (PCB)
+281|Sản xuất LED/Màn hình
+282|Linh kiện điện tử
+283|Thiết bị in 3D
+284|Điện toán lượng tử
+285|Mạng di động (4G/5G)
+286|Nhà cung cấp dịch vụ Internet (ISP)
+287|Viễn thông vệ tinh
+288|Truyền hình cáp/Nền tảng OTT
+# ── समूह 10 ──
+289|Phát thanh
+# ── समूह 7 ──
+290|Mạng cáp quang
+291|Thiết bị viễn thông
+292|Tổng đài/BPO
+# ── समूह 18 ──
+293|Trung tâm dữ liệu
+# ── समूह 7 ──
+294|Cáp ngầm dưới biển
+295|Nền tảng thương mại điện tử
+296|Công ty tiếp thị số
+# ── समूह 10 ──
+297|Sáng tạo nội dung
+# ── समूह 23 ──
+299|Công nghệ tài chính (Fintech)
+# ── समूह 7 ──
+300|Nền tảng mạng xã hội
+301|Công cụ tìm kiếm
+# ── समूह 10 ──
+302|Truyền thông số/Tin tức
+# ── समूह 7 ──
+303|Nền tảng việc tự do
+304|Phần mềm dạng dịch vụ (SaaS)
+305|Xưởng hiệu ứng hình ảnh và đồ họa máy tính (VFX/CGI)
+# ── समूह 18 ──
+306|Hạ tầng trung tâm dữ liệu
+307|Hạ tầng làm mát và điện cho trung tâm dữ liệu
+# ── समूह 8 ──
+308|Vận tải xe tải
+309|Vận tải xe buýt
+310|Dịch vụ taxi/xe thuê
+311|Xe ba bánh điện/Auto
+312|Giao hàng/Chặng cuối
+313|Gọi xe (taxi qua ứng dụng)
+314|Công ty hậu cần
+315|Dịch vụ đóng gói và chuyển nhà
+316|Cho thuê ô tô
+317|Đội xe điện
+318|Đường sắt chở khách
+319|Đường sắt chở hàng
+320|Dịch vụ tàu Metro
+321|Sản xuất thiết bị đường sắt
+322|Bảo trì đường sắt
+323|Đường sắt cao tốc
+# ── समूह 10 ──
+324|Phục vụ ăn uống trên tàu hỏa
+325|Du lịch đường sắt
+# ── समूह 8 ──
+326|Đường sắt nhẹ/Xe điện
+327|Hyperloop
+328|Vận tải biển container
+329|Vận tải biển hàng rời
+330|Vận hành cảng
+# ── समूह 1 ──
+331|Ngành đánh cá
+# ── समूह 8 ──
+332|Dịch vụ phà
+333|Tàu du lịch biển
+334|Vận hành tàu chở dầu
+336|Cung ứng cho tàu biển
+337|Dịch vụ nạo vét
+338|Hàng không chở khách
+339|Hàng không chở hàng
+340|Vận hành sân bay
+341|Bảo dưỡng máy bay
+342|Nhiên liệu máy bay
+343|Dịch vụ trực thăng
+344|Giao hàng bằng drone
+345|Quản lý không lưu
+347|Thuê máy bay riêng
+348|Kho bãi
+349|Kho lạnh
+350|Kho thóc/Silo
+351|Dịch vụ xông khói diệt côn trùng
+352|Công nghệ hậu cần
+353|Quản lý chuỗi cung ứng
+354|Thông quan hải quan
+355|Giao nhận vận tải
+356|Hậu cần bên thứ ba (3PL)
+357|Kho và giao đơn hàng trực tuyến
+358|Chuyển phát nhanh và bưu kiện quốc tế
+359|Hậu cần chuỗi lạnh dược phẩm
+# ── समूह 9 ──
+360|Siêu thị/Đại siêu thị
+361|Cửa hàng chuyên doanh
+362|Bán lẻ trực tuyến
+363|Cửa hàng bách hóa
+364|Cửa hàng tiện lợi
+365|Chuỗi nhà thuốc/Jan Aushadhi
+366|Trạm xăng/Bán lẻ nhiên liệu
+367|Bán lẻ hàng điện tử
+368|Bán lẻ quần áo
+369|Đại lý ô tô
+370|Buôn bán nông sản
+371|Buôn bán hàng công nghiệp
+# ── समूह 14 ──
+372|Buôn bán nhập khẩu/xuất khẩu
+# ── समूह 9 ──
+373|Buôn bán kim cương/đá quý
+# ── समूह 23 ──
+374|Sàn giao dịch hàng hóa
+# ── समूह 9 ──
+375|Buôn bán thép
+376|Buôn bán hóa chất
+377|Bán buôn thực phẩm
+378|Phân phối hàng điện tử
+379|Phân phối dược phẩm
+# ── समूह 23 ──
+380|Ngân hàng thương mại
+381|Tài chính vi mô/MFI
+382|Ngân hàng đầu tư
+383|Sàn chứng khoán
+384|Quỹ tương hỗ
+385|Bảo hiểm
+386|Quỹ hưu trí
+387|Vốn mạo hiểm
+388|Quỹ đầu tư tư nhân
+# ── समूह 9 ──
+390|Bất động sản nhà ở
+391|Bất động sản thương mại
+392|Bất động sản công nghiệp
+# ── समूह 4 ──
+393|Phát triển đất đai
+# ── समूह 23 ──
+394|Quỹ tín thác đầu tư bất động sản (REIT)
+# ── समूह 9 ──
+395|Quản lý bất động sản
+# ── समूह 7 ──
+396|Công nghệ bất động sản (Proptech)
+# ── समूह 4 ──
+397|Tư vấn xây dựng
+398|Quy hoạch đô thị
+399|Phát triển thành phố thông minh
+# ── समूह 9 ──
+400|Định giá và khảo sát bất động sản
+401|Văn phòng làm việc chung và có quản lý
+402|Cho thuê thiết bị công nghiệp và đội xe
+# ── समूह 10 ──
+403|Khách sạn/Khu nghỉ dưỡng
+404|Công ty lữ hành
+405|Du lịch mạo hiểm
+407|Du lịch sinh thái
+408|Du lịch văn hóa
+410|Du lịch tàu biển
+411|Du lịch nghỉ dưỡng sức khỏe
+412|Du lịch nông trại/Tham quan vùng rượu vang
+413|Nhà hàng cao cấp
+414|Đồ ăn đường phố/Dhaba
+415|Chuỗi đồ ăn nhanh
+416|Dịch vụ nấu tiệc
+417|Bếp chỉ bán giao hàng
+418|Ứng dụng giao đồ ăn
+419|Tiệm bánh/Quán cà phê
+420|Quán bar/Quán rượu
+421|Xe bán đồ ăn
+422|Nấu ăn tập thể cho cơ quan
+423|Sản xuất phim/điện ảnh
+424|Sản xuất truyền hình
+425|Nền tảng Over-The-Top (OTT)
+426|Sản xuất âm nhạc
+428|Công viên giải trí/Công viên chủ đề
+# ── समूह 22 ──
+429|Giải trí thể thao
+# ── समूह 10 ──
+430|Hài kịch/Hài độc thoại
+431|Xiếc/Biểu diễn
+# ── समूह 22 ──
+432|Học viện và đội thể thao điện tử
+433|Giải đấu và câu lạc bộ Cricket
+434|Quản lý câu lạc bộ và giải bóng đá
+435|Giải đấu và câu lạc bộ bóng rổ
+436|Quần vợt
+437|Thể thao Olympic
+438|Sản xuất dụng cụ thể thao
+439|Học viện thể thao
+440|Dinh dưỡng thể thao
+# ── समूह 11 ──
+442|Mẫu giáo/Nhà trẻ
+443|Trường tiểu học
+444|Trường trung học
+445|Trường CBSE/ICSE
+446|Trường quốc tế
+447|Giáo dục đặc biệt
+448|Học tại nhà
+449|Trường học trực tuyến
+450|Trường nội trú
+451|Trường trung học nghề
+452|Trường cao đẳng kỹ thuật
+453|Trường y
+454|Trường kinh doanh/MBA
+455|Trường luật
+456|Trường cao đẳng nghệ thuật và khoa học
+457|Trường cao đẳng nông nghiệp
+458|Trường cao đẳng mỹ thuật
+459|Trường dược
+460|Trường kiến trúc
+461|Trường đại học
+462|Trường nghề ITI/Bách khoa
+463|Trường dạy máy tính
+464|Trung tâm phát triển tay nghề
+465|Trường dạy lái xe
+466|Trường làm đẹp/thẩm mỹ
+467|Trường nấu ăn/ẩm thực
+468|Trung tâm ngoại ngữ
+469|Học viện âm nhạc/múa
+471|Đào tạo hàng không
+472|Công nghệ giáo dục (Ed-tech)
+473|Khóa học trực tuyến đại chúng (MOOC)
+474|Ứng dụng học ngôn ngữ
+475|Nền tảng luyện thi
+476|Đào tạo doanh nghiệp
+477|Chứng chỉ nghề nghiệp
+478|Lớp học lập trình cấp tốc
+479|Dạy kèm trực tuyến
+480|Ứng dụng học cho trẻ em
+481|Nền tảng đánh giá tay nghề
+482|Nghiên cứu và phát triển dược phẩm
+483|Nghiên cứu nông nghiệp
+484|Nghiên cứu vũ trụ
+485|Nghiên cứu khoa học vật liệu
+486|Phòng nghiên cứu AI/ML
+487|Nghiên cứu khí hậu
+488|Nghiên cứu biển
+489|Nghiên cứu quốc phòng
+490|Viện tư vấn/Nghiên cứu chính sách
+491|Xuất bản học thuật
+# ── समूह 12 ──
+492|Đồ thủ công tre
+493|Đồ gốm/Sứ
+494|Đồ gỗ thủ công
+495|Dệt/Thêu
+496|Thảm lớn/Thảm nhỏ
+497|Tranh dân gian (Madhubani, Warli)
+498|Điêu khắc
+499|Nghệ thuật thủy tinh
+500|Đồ thủ công bằng đá
+501|Thợ làm nến/xà phòng
+# ── समूह 7 ──
+502|Thiết kế đồ họa
+# ── समूह 5 ──
+503|Thiết kế thời trang
+# ── समूह 3 ──
+505|Thiết kế công nghiệp
+506|Thiết kế sản phẩm
+# ── समूह 10 ──
+507|Xưởng phim hoạt hình
+508|Tiệm chụp ảnh
+509|Sản xuất video
+# ── समूह 4 ──
+510|Thiết kế kiến trúc
+# ── समूह 12 ──
+511|Thiết kế UX/UI
+# ── समूह 10 ──
+512|Xuất bản sách
+513|Tạp chí/Tập san
+514|Báo
+516|Sản xuất Podcast
+517|Phim tài liệu
+519|Truyện tranh/Manga
+# ── समूह 21 ──
+520|Xuất bản sách tôn giáo
+# ── समूह 12 ──
+521|Nội dung giáo dục
+# ── समूह 10 ──
+522|Quản lý bảo tàng
+523|Du lịch di sản
+524|Lễ hội văn hóa
+# ── समूह 12 ──
+525|Âm nhạc/Múa truyền thống
+526|Bảo tồn nghệ thuật dân gian
+527|Dịch vụ khảo cổ
+528|Phòng tranh
+529|Buôn bán đồ cổ
+530|Dịch vụ phục chế
+531|Chương trình giao lưu văn hóa
+# ── समूह 13 ──
+532|Hóa chất cơ bản
+533|Hóa chất đặc dụng
+534|Hóa chất nông nghiệp
+535|Sơn và lớp phủ
+536|Keo dán
+537|Sản phẩm cao su
+538|Sản phẩm nhựa
+539|Vật liệu Polymer/Tổng hợp
+540|Thuốc nhuộm và bột màu
+541|Khí công nghiệp
+542|Xà phòng
+543|Dầu gội/Chăm sóc tóc
+544|Chăm sóc da/Mỹ phẩm
+545|Kem đánh răng/Chăm sóc miệng
+546|Bột giặt
+547|Chất tẩy rửa gia dụng
+548|Đồ dùng cho em bé
+549|Vệ sinh phụ nữ
+550|Nước hoa và chất khử mùi
+551|Sản phẩm vệ sinh
+# ── समूह 1 ──
+552|Sản xuất thức ăn và phụ kiện thú cưng
+# ── समूह 3 ──
+553|Bao bì giấy
+554|Bao bì nhựa
+555|Bao bì thủy tinh
+556|Lon/Hộp kim loại
+557|Bao bì mềm
+558|Thùng giấy gợn sóng
+559|Bao bì thân thiện môi trường
+560|Bao bì dược phẩm
+561|Bao bì thực phẩm
+562|Bao bì cao cấp
+# ── समूह 4 ──
+563|Xi măng
+564|Thép cây/TMT
+565|Gạch xây/Gạch lát
+# ── समूह 2 ──
+566|Cát/Đá dăm
+# ── समूह 4 ──
+568|Kính xây dựng
+569|Ống PVC/CPVC
+570|Ván ép/Ván MDF
+571|Gạch men/Gạch bóng kính
+572|Sản phẩm chống thấm
+# ── समूह 3 ──
+573|Bao bì công nghiệp và bảo vệ
+# ── समूह 1 ──
+574|Ngành cần sa hợp pháp
+575|Si-rô cây phong (mô hình Canada)
+576|Tôm hùm/Hải sản
+# ── समूह 10 ──
+577|Ngành điện ảnh Hollywood
+# ── समूह 15 ──
+578|Ngành vũ trụ tư nhân
+# ── समूह 7 ──
+579|Hệ sinh thái khởi nghiệp Silicon Valley
+# ── समूह 2 ──
+580|Khai thác khí thiên nhiên bằng nứt vỡ thủy lực
+# ── समूह 1 ──
+581|Nuôi cá hồi
+# ── समूह 24 ──
+582|Quốc phòng hàng không vũ trụ
+# ── समूह 5 ──
+583|Ngành lông thú (mô hình Canada)
+584|Hàng xa xỉ (mô hình Pháp)
+# ── समूह 1 ──
+585|Rượu vang và Champagne (mô hình Pháp, Ý)
+# ── समूह 5 ──
+586|Đồng hồ/Cơ khí chính xác Thụy Sĩ
+# ── समूह 22 ──
+587|Đua ô tô và Công thức 1 (F1)
+# ── समूह 5 ──
+588|Ngành thời trang (mô hình Milan, Paris)
+# ── समूह 20 ──
+589|Điện hạt nhân
+# ── समूह 6 ──
+590|Đổi mới dược phẩm (mô hình Thụy Sĩ)
+# ── समूह 8 ──
+591|Hậu cần cảng Rotterdam
+# ── समूह 11 ──
+592|Xuất khẩu phúc lợi/giáo dục Bắc Âu
+# ── समूह 10 ──
+594|Du lịch Safari và động vật hoang dã
+# ── समूह 14 ──
+595|Xuất khẩu ca cao và cà phê
+597|Xuất khẩu khoáng sản thiết yếu
+# ── समूह 23 ──
+598|Tiền di động (mô hình Kenya)
+# ── समूह 10 ──
+599|Phim Nollywood (mô hình Nigeria)
+600|Nhạc Afrobeat (mô hình Nigeria)
+# ── समूह 14 ──
+601|Xuất khẩu hoa
+# ── समूह 1 ──
+602|Nông nghiệp đồng cỏ Savanna
+# ── समूह 14 ──
+603|Thương mại AfCFTA
+# ── समूह 10 ──
+604|Du lịch sinh thái Amazon
+# ── समूह 14 ──
+605|Xuất khẩu đậu nành và thịt bò
+# ── समूह 1 ──
+606|Xây dựng thương hiệu cà phê
+# ── समूह 14 ──
+607|Xuất khẩu Quinoa
+# ── समूह 2 ──
+608|Khai thác đồng (mô hình Chile, Peru)
+609|Khai thác Lithium (mô hình Chile, Argentina)
+# ── समूह 3 ──
+610|Sản xuất máy bay tầm ngắn (mô hình Brazil)
+# ── समूह 8 ──
+611|Dịch vụ kênh đào Panama
+# ── समूह 1 ──
+613|Ngành rượu Pisco và Rum
+# ── समूह 14 ──
+614|Xuất khẩu công nghệ khai mỏ
+615|Xuất khẩu rượu vang
+616|Xuất khẩu len và Merino
+617|Xuất khẩu thịt bò/thịt cừu
+618|Xuất khẩu Urani
+619|Xuất khẩu LNG
+# ── समूह 2 ──
+620|Khai thác Opal và đá quý
+# ── समूह 10 ──
+621|Du lịch thiên nhiên (mô hình Úc)
+# ── समूह 1 ──
+622|Sản phẩm từ Kangaroo
+# ── समूह 14 ──
+623|Xuất khẩu Kiwi/sữa New Zealand
+# ── समूह 5 ──
+625|Nhà máy may mặc xanh
+# ── समूह 14 ──
+626|Xuất khẩu trà
+# ── समूह 2 ──
+627|Khai thác đá quý và Sapphire
+# ── समूह 14 ──
+628|Xuất khẩu thảm
+629|Xuất khẩu công nghệ thông tin và phần mềm
+630|Xuất khẩu dược phẩm
+631|Dịch vụ kiều hối
+632|Xuất khẩu thủy điện
+633|Xuất khẩu hàng dệt Pakistan
+635|Xuất khẩu cao su
+# ── समूह 2 ──
+636|Khai thác thiếc (mô hình Indonesia, Malaysia)
+# ── समूह 14 ──
+638|Xuất khẩu gạo
+# ── समूह 10 ──
+639|Du lịch đảo và biển (mô hình Bali)
+# ── समूह 1 ──
+642|Khai thác và buôn bán gỗ tếch
+# ── समूह 5 ──
+643|Hàng may mặc Campuchia
+# ── समूह 2 ──
+644|Dầu và khí (mô hình vùng Vịnh)
+# ── समूह 23 ──
+645|Tài chính Hồi giáo
+# ── समूह 9 ──
+646|Buôn bán vàng (mô hình Dubai)
+# ── समूह 14 ──
+647|Xuất khẩu chà là
+# ── समूह 1 ──
+649|Ngành thực phẩm Halal
+# ── समूह 21 ──
+650|Du lịch hành hương Hajj/Umrah
+# ── समूह 9 ──
+651|Bất động sản (mô hình Dubai)
+# ── समूह 24 ──
+652|Công nghiệp quốc phòng
+# ── समूह 14 ──
+653|Xuất khẩu hóa dầu
+# ── समूह 15 ──
+654|Phát triển mô hình AI
+655|Y tế dùng AI
+656|Nông nghiệp dùng AI
+657|Tài chính dùng AI
+658|Sản xuất dùng AI
+659|Giáo dục dùng AI
+660|Dịch vụ pháp lý dùng AI
+661|Tuyển dụng dùng AI
+662|Xe tự hành (tự lái)
+663|Robot dùng AI
+664|Phóng tên lửa thương mại
+665|Sản xuất vệ tinh
+666|Du lịch vũ trụ
+667|Khai thác tiểu hành tinh
+668|Nông nghiệp vũ trụ
+669|Kinh tế Mặt Trăng
+670|Hỗ trợ sứ mệnh Sao Hỏa
+671|Quan sát Trái Đất
+672|Dịch vụ GPS/dẫn đường
+673|Quốc phòng vũ trụ
+674|Thịt nuôi trong phòng thí nghiệm
+675|Canh tác thẳng đứng
+676|Chỉnh sửa gen (CRISPR)
+677|Y học cá thể hóa
+678|Sống thọ/Chống lão hóa
+679|Sản phẩm hệ vi sinh
+680|Sinh học tổng hợp
+681|Vật liệu từ sinh vật sống
+682|Đạm từ côn trùng
+683|Hải sản nuôi từ tế bào
+684|Nhiệt hạch hạt nhân
+685|Kinh tế hydro
+686|Amoniac làm nhiên liệu
+687|Pin thể rắn
+688|Chất siêu dẫn
+689|Thu gom năng lượng
+690|Thép xanh
+691|Xi măng xanh
+692|Thu giữ và lưu trữ carbon (CCS)
+694|Sản phẩm cho thuê theo dịch vụ
+# ── समूह 20 ──
+695|Tái chế rác điện tử
+696|Tái chế vải
+697|Công nghệ xử lý thức ăn thừa
+698|Khai thác kim loại từ rác đô thị
+699|Sản phẩm tự phân hủy
+# ── समूह 15 ──
+700|Kinh tế chia sẻ
+# ── समूह 20 ──
+701|Ngành tái chế nâng cấp
+702|Sản xuất không rác thải
+703|Sản phẩm trung hòa carbon
+# ── समूह 16 ──
+704|Hãng luật
+705|Dịch vụ pháp lý doanh nghiệp
+706|Dịch vụ sở hữu trí tuệ (IP)
+707|Dịch vụ bằng sáng chế và nhãn hiệu
+708|Trọng tài và hòa giải
+709|Dịch vụ tuân thủ và quy định
+710|Dịch vụ thư ký công ty (CS)
+711|Giám định hình sự
+712|Thuê ngoài công việc pháp lý (LPO)
+713|Dịch vụ tìm chứng cứ điện tử
+714|Nghề kế toán công chứng (CA)
+715|Tư vấn thuế (GST, thuế thu nhập)
+716|Dịch vụ kiểm toán
+717|Dịch vụ ghi sổ kế toán
+# ── समूह 10 ──
+718|Xử lý bảng lương
+719|Tư vấn kinh doanh
+720|Tư vấn quản lý
+721|Dịch vụ tư vấn rủi ro
+722|Tư vấn môi trường, xã hội và quản trị (ESG)
+723|Dịch vụ tư vấn doanh nghiệp
+724|Công ty tuyển dụng
+725|Tìm lãnh đạo/Săn đầu người
+726|Dịch vụ cung ứng nhân sự
+727|Dịch vụ việc làm tạm thời
+728|Nền tảng lao động việc ngắn hạn
+731|Công nghệ nhân sự (HRTech)
+# ── समूह 11 ──
+732|Dịch vụ thi cử và trắc nghiệm tâm lý
+# ── समूह 10 ──
+733|Dịch vụ hỗ trợ người thôi việc
+# ── समूह 17 ──
+734|Hành chính công
+735|Dịch vụ đô thị
+736|Quản trị điện tử
+737|Hành chính thuế
+738|Mua sắm công
+739|Dịch vụ thống kê
+740|Dịch vụ điều tra dân số
+741|Quản lý chính sách
+742|Cơ quan quản lý
+744|Tổ chức phi chính phủ (NGO)
+745|Tổ chức từ thiện
+746|Doanh nghiệp xã hội
+747|Quỹ từ thiện
+748|Tổ chức nhân đạo
+749|Phát triển cộng đồng
+750|Phát triển quốc tế
+# ── समूह 21 ──
+751|Tổ chức tôn giáo
+752|Cơ sở tôn giáo (đền, thánh đường Hồi giáo, nhà thờ, Gurudwara)
+# ── समूह 10 ──
+754|Giặt là và giặt khô
+755|Dịch vụ tiệm tóc và làm đẹp
+756|Trung tâm Spa và chăm sóc sức khỏe
+757|Dịch vụ chăm sóc thú cưng
+758|Dịch vụ dọn phòng
+759|Dịch vụ bảo trì nhà cửa
+760|Dịch vụ tổ chức sự kiện
+761|Dịch vụ cưới
+762|Dịch vụ mai táng
+# ── समूह 9 ──
+764|Bán hàng rong
+# ── समूह 20 ──
+765|Nhặt ve chai/Rác
+# ── समूह 12 ──
+766|Thợ rèn truyền thống
+767|Thợ gốm truyền thống
+768|Thợ giày truyền thống
+# ── समूह 10 ──
+769|Thợ giặt truyền thống
+770|Thợ cắt tóc truyền thống
+# ── समूह 23 ──
+771|Cầm đồ và cho vay cầm vàng
+# ── समूह 5 ──
+772|Guồng quay tơ Charkha và vải Khadi
+# ── समूह 12 ──
+773|Làm tượng thờ Murti
+# ── समूह 18 ──
+774|Môi giới dữ liệu
+775|Gắn nhãn dữ liệu (dữ liệu dạy AI)
+776|Lập bản đồ hệ thống thông tin địa lý (GIS)
+777|Dịch vụ thông tin không gian địa lý
+778|Dịch vụ phân tích dữ liệu
+779|Phân tích dữ liệu kinh doanh
+780|Nghiên cứu thị trường
+781|Nghiên cứu người tiêu dùng
+782|Nền tảng dữ liệu mở
+783|Kiếm tiền từ dữ liệu
+# ── समूह 10 ──
+784|Kinh tế người ảnh hưởng
+785|Kinh tế của người sáng tạo
+786|Mạng lưới sản xuất YouTube (MCN)
+787|Phát sóng trực tiếp
+788|Bản tin và truyền thông thu phí
+789|Ngành sách nói
+790|Kho ảnh và video
+791|Bán hàng của người sáng tạo (hàng lưu niệm)
+792|Cấp phép tài sản số
+793|Nền tảng hội viên cho người hâm mộ
+# ── समूह 11 ──
+794|Nghiên cứu học thuật
+# ── समूह 6 ──
+795|Nghiên cứu lâm sàng (CRO)
+# ── समूह 11 ──
+796|Nghiên cứu xã hội
+# ── समूह 18 ──
+797|Thăm dò ý kiến/Khảo sát
+798|Dịch vụ dự báo thời tiết
+# ── समूह 23 ──
+799|Nghiên cứu/Phân tích tài chính
+# ── समूह 11 ──
+800|Phòng nghiên cứu công nghiệp
+802|Nghiên cứu khảo cổ
+# ── समूह 18 ──
+803|Dịch vụ dữ liệu vũ trụ
+# ── समूह 7 ──
+805|Thiết kế chip không nhà máy
+806|Sản xuất chip bán dẫn gia công
+807|Đóng gói và kiểm tra chip (OSAT)
+808|Phần mềm tự động thiết kế điện tử (EDA)
+809|Thiết bị bán dẫn
+810|Chip nhớ
+811|Chất bán dẫn công suất (GaN, SiC)
+812|Chất bán dẫn hợp chất
+813|Quang tử/Chip quang học
+814|Chip lượng tử
+# ── समूह 19 ──
+815|Robot công nghiệp
+816|Robot dịch vụ
+817|Robot nông nghiệp (phun bằng drone)
+818|Robot y tế
+819|Robot hình người
+820|Robot dưới nước
+821|Robot vũ trụ
+822|Robot cộng tác (Cobot)
+823|Phần mềm robot/AI
+824|Dịch vụ bảo trì robot
+# ── समूह 3 ──
+825|Sản xuất đắp lớp/In 3D
+# ── समूह 15 ──
+826|Công nghệ nano
+# ── समूह 19 ──
+827|Nhà máy thông minh (Công nghiệp 4.0)
+828|Ngành bản sao số
+# ── समूह 3 ──
+829|Kỹ thuật vật liệu tiên tiến
+830|Kỹ thuật chính xác
+831|Sản xuất vi mô
+832|Sản xuất trong phòng sạch
+# ── समूह 7 ──
+833|Điện tử dẻo
+# ── समूह 15 ──
+834|Sản xuất sinh học
+# ── समूह 20 ──
+835|Công nghệ khí hậu (CleanTech)
+836|Báo cáo môi trường, xã hội và quản trị (ESG)
+837|Dịch vụ tính lượng carbon
+838|Tư vấn rủi ro khí hậu
+839|Dịch vụ đa dạng sinh học
+# ── समूह 23 ──
+840|Tài chính xanh
+# ── समूह 20 ──
+841|Chuỗi cung ứng bền vững
+# ── समूह 23 ──
+842|Bảo hiểm khí hậu
+# ── समूह 20 ──
+843|Tư vấn phát thải ròng bằng không
+844|Phân tích dữ liệu khí hậu
+845|Trồng rong biển
+847|Dịch vụ quan sát đại dương
+# ── समूह 2 ──
+848|Khai thác mỏ biển sâu
+# ── समूह 20 ──
+849|Năng lượng tái tạo từ biển
+850|Điện gió ngoài khơi
+852|Công nghệ khử mặn nước
+853|Dọn rác nhựa đại dương
+855|Mua bán và môi giới tín chỉ carbon
+# ── समूह 21 ──
+856|Chiêm tinh và Jyotish
+857|Vastu/Phong thủy
+858|Tarot/Thần số học
+859|Dịch vụ du lịch tôn giáo
+860|Đồ cúng/Nhang
+861|Dịch vụ Yoga/thiền
+862|Tổ chức hành hương
+863|Phát triển ứng dụng tôn giáo
+864|Trung tâm tĩnh tâm
+865|Quản lý đền/nhà thờ
+# ── समूह 22 ──
+866|Quản lý thể thao
+867|Bản quyền truyền thông thể thao
+868|Tổ chức sự kiện thể thao
+869|Đại diện vận động viên
+870|Thể thao giả tưởng
+871|Phân tích thể thao
+872|Ngành thể thao mạo hiểm
+873|Giải thể thao điện tử
+874|Quản lý địa điểm thể thao
+# ── समूह 23 ──
+876|Bảo hiểm sức khỏe
+877|Tái bảo hiểm
+878|Bảo hiểm nông nghiệp (bảo hiểm cây trồng)
+879|Bảo hiểm hàng hải
+880|Công nghệ bảo hiểm (InsurTech)
+881|Dịch vụ tiền mã hóa
+882|Quản lý tài sản số
+883|Quản lý tài sản cá nhân
+884|Dịch vụ quản lý tài sản gia đình
+885|Tài chính nhúng
+886|Ngân hàng số không chi nhánh
+887|Mua trước trả sau (BNPL)
+888|Nền tảng đầu tư nhỏ
+889|Nền tảng gọi vốn cộng đồng
+890|Fintech Hồi giáo
+# ── समूह 24 ──
+891|Dịch vụ bảo vệ
+892|Công ty bảo vệ tư nhân
+893|Hệ thống giám sát điện tử
+894|Hệ thống kiểm soát ra vào
+895|Dịch vụ phòng cháy chữa cháy
+896|Dịch vụ khôi phục sau thảm họa
+897|Ứng phó sự cố mạng
+898|Quản lý khẩn cấp
+899|Tư vấn an ninh
+900|Giám định chứng cứ an ninh
+# ── समूह 3 ──
+901|Sản xuất công nghiệp nhẹ Trung Quốc
+902|Sản xuất công nghiệp nặng Trung Quốc
+# ── समूह 7 ──
+903|Điện tử Trung Quốc
+# ── समूह 20 ──
+904|Sản xuất pin mặt trời Trung Quốc
+# ── समूह 3 ──
+905|Sản xuất xe điện Trung Quốc
+# ── समूह 1 ──
+906|Trồng lúa Trung Quốc (lúa lai)
+# ── समूह 12 ──
+908|Ngành tre Trung Quốc
+# ── समूह 7 ──
+909|Thương mại điện tử Trung Quốc (bán hàng trực tiếp)
+# ── समूह 14 ──
+910|Sản xuất Vành đai và Con đường của Trung Quốc
+# ── समूह 7 ──
+911|Ngành điện Nhật Bản
+# ── समूह 19 ──
+912|Robot Nhật Bản
+# ── समूह 1 ──
+913|Công nghệ nông nghiệp Nhật Bản
+# ── समूह 3 ──
+914|Hệ thống sản xuất Toyota (sản xuất tinh gọn)
+# ── समूह 1 ──
+915|Ngành thực phẩm Nhật Bản
+# ── समूह 7 ──
+916|Điện tử Hàn Quốc
+# ── समूह 3 ──
+917|Đóng tàu Hàn Quốc
+# ── समूह 10 ──
+918|Ngành văn hóa Hàn Quốc (K-Culture)
+# ── समूह 3 ──
+919|Ngành thép Hàn Quốc
+# ── समूह 7 ──
+920|Công nghệ màn hình Hàn Quốc
+921|Điện tử Việt Nam
+# ── समूह 5 ──
+922|Ngành dệt may Việt Nam
+# ── समूह 1 ──
+923|Ngành cà phê Việt Nam
+924|Tôm và hải sản Việt Nam
+# ── समूह 12 ──
+925|Kinh tế tre Việt Nam
+# ── समूह 23 ──
+926|Trung tâm tài chính Singapore
+# ── समूह 8 ──
+927|Trung tâm hậu cần Singapore
+# ── समूह 6 ──
+928|Trung tâm y sinh Singapore
+# ── समूह 11 ──
+929|Xuất khẩu giáo dục Singapore
+# ── समूह 17 ──
+930|Quốc gia thông minh Singapore
+# ── समूह 10 ──
+931|Ngành du lịch Thái Lan
+# ── समूह 1 ──
+932|Ngành thực phẩm Thái Lan
+# ── समूह 3 ──
+933|Ngành ô tô Thái Lan
+# ── समूह 1 ──
+934|Ngành cao su Thái Lan
+# ── समूह 5 ──
+935|Đá quý và trang sức Thái Lan
+# ── समूह 1 ──
+936|Chăn nuôi bò sữa Úc (chăn thả đồng cỏ)
+937|Ngành len Úc (Merino)
+938|Ngành thịt bò Úc
+# ── समूह 2 ──
+939|Công nghệ khai mỏ Úc
+# ── समूह 1 ──
+940|Ngành rượu vang Úc
+941|Aquaponics (nuôi cá và trồng rau cùng nhau)
+942|Nông nghiệp chính xác (mô hình châu Á)
+943|Canh tác theo hợp đồng (mô hình Thái Lan, Việt Nam)
+# ── समूह 14 ──
+944|Khu chế xuất (mô hình Trung Quốc, Việt Nam)
+# ── समूह 3 ──
+945|Kaizen (cải tiến liên tục)
+# ── समूह 10 ──
+947|Cờ bạc và xổ số
+948|Xăm hình và vẽ trên cơ thể
+950|Ngành mai mối và hẹn hò
+# ── समूह 1 ──
+951|Trồng và kinh doanh nấm
+# ── समूह 7 ──
+952|Trung tâm dịch vụ số
+# ── समूह 1 ──
+953|Hành và tỏi
+954|Rau xanh (mướp Parwal, đậu bắp, cà tím, bầu)
+955|Súp lơ và bắp cải
+956|Đậu Hà Lan và các loại đậu quả
+957|Khoai nưa và khoai môn
+958|Vải thiều (Shahi và China)
+959|Ổi và đu đủ
+960|Hạt Makhana (hạt súng, thô và nổ)
+961|Gia vị (nghệ, gừng, rau mùi, ớt)
+962|Phân giun và bánh phân bò
+963|Lao động nông trại (gặt, cấy) và phun thuốc trừ sâu
+964|Ống tưới, hệ thống tưới nhỏ giọt và phun mưa
+965|Máy cắt rơm (Kutti, quay tay và chạy điện)
+966|Máng ăn, máng uống và thiết bị úm gà
+967|Màng nhà kính Polyhouse, lưới xanh (lưới che nắng) và màng phủ đất
+968|Bộ thử đất và máy đo pH
+969|Gói hạt giống rau lai và giống bản địa
+970|Thức ăn cho cá, vôi và thuốc cho ao
+971|Máy sấy năng lượng mặt trời (trái cây, rau, nấm và cá)
+972|Phòng lạnh chạy điện mặt trời (kho lạnh nhỏ)
+973|Bẫy côn trùng chạy điện mặt trời (đèn bẫy) và bẫy Pheromone
+974|Máy hàng rào điện mặt trời (bảo vệ ruộng)
+975|Nuôi bèo Azolla (thức ăn vật nuôi) và khay cỏ thủy canh
+976|Quả sung ngọt
+977|Dứa
+978|Lựu
+979|Me rừng Ấn Độ (Aonla)
+980|Đào
+981|Me
+982|Mít
+983|Quả Kiwi
+984|Chà là (Khajoor)
+985|Mơ
+986|Hạt Chironji
+987|Hạt thông (Chilgoza)
+988|Hồng xiêm (Chiku)
+989|Bột năng (sắn)
+990|Lê
+991|Táo ta (Ber)
+992|Hoa Mahua
+993|Mãng cầu ta (Sitafal)
+994|Dâu tây
+# ── समूह 2 ──
+995|Cung cấp đất sét và đất san lấp
+996|Vôi, bột gạch Surkhi và vật liệu quét vôi
+# ── समूह 4 ──
+997|Gạch lát đường và gạch khóa
+998|Mái tôn, tôn lợp màu và tấm lợp Asbestos
+# ── समूह 1 ──
+999|Bột Sattu từ đậu gà và ngô (nhà làm)
+1000|Gạo dẹt Katarni Chura và gạo nổ Murhi
+1001|Đường thô (khối và bột)
+1002|Bánh Papad, Adauri (Wadi) và Tilauri
+1003|Bánh Thekua, Khaja và Anarsa (bánh ngọt truyền thống)
+1004|Kẹo Tilkut và Lai (gạo dẹt Chura, gạo nổ Murhi, mè)
+1005|Bánh Gujiya (Pidkiya), Peda và Laddu
+1006|Đồ ăn vặt Makhana rang và Namkeen
+# ── समूह 12 ──
+1007|Đĩa và bát bằng lá (lá Sal, lá chuối, giấy)
+1008|Chổi (chổi cỏ và chổi xương dừa)
+# ── समूह 3 ──
+1009|Vở học sinh, sổ và tập
+1010|Phấn (bảng đá và bảng đen) và đồ lau bảng
+# ── समूह 12 ──
+1011|Đèn, hương và chậu hoa bằng phân bò
+# ── समूह 1 ──
+1012|Mì, bún Sewai và Pasta (xưởng nhỏ)
+1013|Miếng đậu nành (Nutrela) và đậu phụ (Soya Paneer)
+1014|Đá cây (nhà máy đá), kem và Kulfi
+# ── समूह 3 ──
+1015|Đinh sắt, dây thép gai (dây rào) và lưới thép
+# ── समूह 5 ──
+1016|Bạt may, vải lều và Shamiana
+# ── समूह 3 ──
+1017|Vòng hoa, bó hoa và nhang từ hoa khô
+1018|Cốc giấy, cốc dùng một lần và hộp đựng thức ăn
+1019|Thùng đựng rau quả (nhựa và gỗ)
+1020|Nhãn sản phẩm, tem mã vạch và băng dính đóng gói
+# ── समूह 1 ──
+1021|Bánh kem, Cupcake và sô-cô-la nhà làm (phụ nữ làm bánh tại nhà)
+# ── समूह 12 ──
+1022|Vòng Rakhi, dây Toran, Bandanwar và đồ trang trí lễ hội làm tay
+# ── समूह 1 ──
+1023|Bột Sattu bổ dưỡng, mạch nha kê Ragi và ngũ cốc nhà làm cho trẻ
+# ── समूह 4 ──
+1024|Thợ nề
+1025|Thợ lát gạch và đá hoa
+1026|Thợ ống nước (lắp vòi và ống)
+1027|Thợ mộc (lắp cửa và cửa sổ)
+1028|Thợ hàn (cổng sắt và song sắt)
+1029|Thợ ghép cốp pha và buộc thép
+1030|Thợ thạch cao POP và trần giả
+1031|Thợ khoan giếng và máy bơm tay
+1032|Lắp đặt kính và nhôm
+1033|Thợ giàn giáo (chuẩn vùng Vịnh và nước ngoài)
+1034|Thợ lắp ống công nghiệp và thợ hàn TIG/MIG
+1035|Kỹ thuật viên HVAC (điều hòa trung tâm và máy làm lạnh)
+# ── समूह 24 ──
+1036|Cán bộ an toàn lao động và phụ trách phòng cháy
+# ── समूह 4 ──
+1037|Thợ tấm thạch cao, vách khô và cách nhiệt
+1038|Thợ buộc thép và thợ sơn công nghiệp (phun cát)
+# ── समूह 5 ──
+1039|Thợ may đồ nữ (áo Blouse, bộ Suit, Lehenga)
+1040|Thợ may đồ nam (áo sơ mi, quần, Kurta)
+1041|Thêu, viền Pico và khâu Fall trên vải
+1042|Sari, khăn Dupatta và vải lụa Bhagalpur
+1043|Váy lót, váy ngủ và áo Kurti may sẵn
+1044|Màn chống muỗi và nệm-chăn bông (chải và nhồi bông)
+1045|May rèm, vỏ bọc sofa, khăn trải bàn và áo tủ lạnh
+# ── समूह 6 ──
+1046|Vật lý trị liệu và xoa bóp xương khớp (tại nhà)
+1047|Phòng xét nghiệm và lấy mẫu máu tại nhà
+1048|Bác sĩ thú y và Pashu Mitra (thụ tinh nhân tạo, tiêm phòng)
+# ── समूह 7 ──
+1049|Sửa máy in và máy photo, đổ mực
+1050|Đánh máy Hindi-Anh, nhập dữ liệu và DTP
+1051|Photo, in, ép plastic và đóng gáy xoắn
+# ── समूह 8 ──
+1052|Xe tải nhỏ Pickup, Magic và Chhota Hathi (chở hàng)
+1053|Tài xế vận tải quốc tế (vùng Vịnh và nước ngoài)
+1054|Người kéo xe và bốc vác (lên xuống hàng)
+1055|Tài xế xe buýt và xe đưa đón học sinh
+1056|Xưởng gò, sơn và sửa thân xe
+1057|Thợ điện ô tô và sạc ắc quy xe
+1058|Lắp bọc ghế, mui và da giả cho xe
+1059|Làm biển số (HSRP) và tem dán Radium
+1060|Xe kéo cứu hộ và giúp đỡ trên đường
+1061|Lắp và bảo dưỡng bộ CNG
+1062|Dịch vụ cân xe tải điện tử (Dharamkanta)
+1063|Nhân viên lấy hàng, đóng gói và kiểm kho (lao động di cư)
+# ── समूह 9 ──
+1064|Phòng trọ và nhà trọ (cho học sinh và người lao động)
+1065|Nhà cho thuê và căn hộ gia đình
+1066|Nhà trọ PG và ký túc xá (có bữa ăn)
+1067|Đặt hội trường cưới và nhà cộng đồng
+1068|Thuê ao và vườn cây (xoài, vải thiều)
+1069|Quạt trần, quạt bàn và quạt hút
+1070|Quạt hơi nước, máy sưởi và bình nước nóng
+1071|Tủ lạnh, máy giặt và điều hòa
+1072|Máy xay, bếp từ và bàn ủi điện
+1073|Bộ ổn áp, MCB và ổ cắm nối dài
+1074|Máy lọc nước RO và lõi lọc
+1075|Máy may (đạp chân và chạy điện) và máy vắt sổ
+1076|Máy quét vân tay và máy in nhiệt (cho CSC)
+1077|Bộ loa, micro và âm ly
+1078|Chợ đầu mối rau và khoai tây-hành Mandi
+1079|Chợ đầu mối trái cây Mandi (xoài, vải thiều, chuối, táo)
+1080|Bán buôn sữa, Paneer và Khoa (chợ sữa)
+1081|Đại lý bán buôn đồ sắt, ván ép và vật liệu xây dựng
+1082|FPO (tổ chức nông dân sản xuất) và trung tâm thu mua Jeevika
+1083|Bể cá, cá cảnh và bộ lọc
+# ── समूह 10 ──
+1084|Người vẽ henna Mehndi (tại nhà)
+1085|Cơm hộp nhà nấu và mâm cơm Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Thợ sửa xe hai bánh (xe máy và xe tay ga)
+# ── समूह 10 ──
+1087|Sửa quạt, quạt hơi nước và máy sưởi
+1088|Sửa máy giặt và lò vi sóng
+1089|Lắp đặt và sửa máy lọc nước RO
+1090|Lắp và sửa TV (LED, LCD) và DTH
+1091|Sửa và bảo dưỡng máy may
+1092|Lắp đặt và sửa bộ đổi điện và ắc quy
+# ── समूह 14 ──
+1093|Hướng dẫn việc làm nước ngoài và đi an toàn
+# ── समूह 10 ──
+1094|Trang trí hoa cưới và rạp Mandap
+1095|Dịch vụ ban nhạc cưới, kèn Shehnai, ngựa và xe rước
+1096|In thiệp cưới, băng rôn, Flex và in lụa
+1097|Hướng dẫn viên du lịch (hành hương, lịch sử và tuyến Phật giáo)
+1098|Đại lý du lịch (vé tàu, xe buýt và máy bay)
+1099|Chèo thuyền và du lịch sông nước
+# ── समूह 16 ──
+1100|Phổ biến pháp luật và tình nguyện viên trợ giúp pháp lý (PLV)
+# ── समूह 24 ──
+1101|Dịch vụ tình nguyện cứu trợ lũ lụt và thiên tai
+# ── समूह 1 ──
+1102|Trại nuôi bò Gaushala và chăm sóc vật đi lạc
+# ── समूह 10 ──
+1103|Nhà in Offset (sách, áp phích, lịch)
+1104|In danh thiếp, sổ hóa đơn, biên nhận và tờ rơi
+1105|In áo thun, cốc, mũ và thẻ tên (Sublimation)
+1106|Đóng sách, ép plastic và in nhũ vàng
+1107|Viết và vẽ quảng cáo trên tường và dịch vụ thợ sơn
+1108|Dịch và lồng tiếng ngôn ngữ vùng miền (Maithili, Bhojpuri, Angika, Magahi)
+1109|Viết nội dung và báo cáo dự án cho chính phủ (DPR)
+1110|Đầu bếp quốc tế, thợ làm bánh và phụ bếp
+1111|Dịch vụ vệ sinh và chăm sóc bể cá
+1112|Dịch vụ sửa đồng hồ, kính mắt và ô
+1113|Sửa khóa kéo vali, túi kéo và cặp học sinh
+1114|Mài dao, kéo và liềm (Sikligar)
+1115|Tiệc sinh nhật trẻ em, trang trí bóng bay và biểu diễn ảo thuật
+# ── समूह 11 ──
+1116|Gia sư tại nhà (lớp 1 đến 12)
+1117|Người dạy nói tiếng Anh (cho người nông thôn và lao động di cư)
+1118|Người dạy may, thêu và làm đẹp
+# ── समूह 22 ──
+1119|Huấn luyện viên thể thao và thể lực (chạy thi quân đội, cảnh sát)
+# ── समूह 11 ──
+1120|Thư viện và phòng tự học
+# ── समूह 12 ──
+1121|Tượng thờ và đồ trang trí đất nung
+1122|Sàng tre, thúng (Daura) và rổ
+1123|Quạt tre cầm tay (Bena), chiếu và thang
+1124|Hộp, đồ chơi và đồ trang trí bằng cỏ Sikki
+1125|Giường dây Charpai (Khatiya), bục Chowki và ghế thấp Peedha bằng gỗ
+1126|Tranh Tikuli và tranh Manjusha (Bhagalpur)
+1127|Đồ treo tường và ví bằng hạt cườm, len và thắt dây Macrame
+# ── समूह 20 ──
+1128|Đèn lồng, đèn nhà và đèn đường năng lượng mặt trời
+1129|Bộ đổi điện, UPS và ắc quy mặt trời
+1130|Vệ sinh tấm pin mặt trời và bảo trì hằng năm (AMC)
+# ── समूह 16 ──
+1131|Tư vấn pháp luật (luật sư, trợ lý pháp lý)
+1132|Đăng ký đất, sang tên (Dakhil-Kharij) và người viết giấy tờ (Katib)
+1133|Luật sư dân sự và tranh chấp đất đai
+1134|Luật sư hình sự và bảo lãnh
+1135|Công chứng viên, bản khai có tuyên thệ và bán tem thuế
+1136|Luật sư lao động (tòa lao động), PF và bồi thường
+1137|Viết hợp đồng thuê nhà, di chúc và hợp đồng hợp tác
+1138|Dịch vụ kết hôn tại tòa và đăng ký kết hôn
+# ── समूह 17 ──
+1139|Hướng dẫn chương trình và trợ cấp của chính phủ
+1140|Hướng dẫn miễn phí của cán bộ và giáo viên đã nghỉ hưu
+1141|Dịch vụ đăng ký và cập nhật MSME (Udyam)
+1142|Dịch vụ giấy phép cửa hàng (Gumashta) và giấy phép kinh doanh
+1143|Đăng ký thẻ E-Shram, thẻ lao động và thẻ Ayushman Bharat
+1144|Dịch vụ trực tuyến giấy đẳng cấp, thu nhập, cư trú, khai sinh-khai tử và thẻ lương thực
+1145|Dịch vụ Bihar Udyami Yojana và báo cáo dự án khởi nghiệp (DPR)
+1146|Người tư vấn đăng ký NGO Darpan, 12A, 80G và CSR-1
+# ── समूह 20 ──
+1147|Hút bể phốt (xe bồn và máy)
+1148|Diệt côn trùng (mối, muỗi, chuột và sâu bọ)
+1149|Lắp hệ thống hứng nước mưa
+1150|Vệ sinh cống, ao và nguồn nước (nạo bùn)
+# ── समूह 21 ──
+1151|Người chủ lễ Pandit, Purohit, Maulvi, Padri (lễ thờ và nghi thức tôn giáo)
+# ── समूह 22 ──
+1152|Cúp, huy chương, khiên và đồ giải thưởng thể thao
+# ── समूह 23 ──
+1153|Tư vấn tài chính, vay ngân hàng và tín dụng nhóm tự giúp (SHG)
+1154|Làm hồ sơ vay Mudra, PMEGP và KCC (thẻ tín dụng nông dân)
+1155|Người tư vấn tài chính vi mô và nối ngân hàng cho nhóm Jeevika (SHG)
+1156|Đại lý tiết kiệm bưu điện, tài khoản Sukanya Samriddhi và PPF
+1157|Kiểm tra điểm CIBIL và tư vấn cơ cấu lại khoản vay
+1158|Điểm chuyển tiền (DMT), trả tiền điện và nạp FASTag
+# ── समूह 4 ──
+1159|Thợ điện (đi dây và lắp điện nhà, cửa hàng)
+# ── समूह 10 ──
+1160|Sửa điện thoại di động (điện thoại thông minh)
+# ── समूह 7 ──
+1161|Lắp đặt và sửa máy tính, máy xách tay và mạng
+# ── समूह 10 ──
+1162|Thợ điện tử (sửa đèn LED, sạc và đồ điện tử nhỏ)
+1163|Sửa tủ lạnh, điều hòa và nạp gas
+# ── समूह 8 ──
+1164|Tiệm sửa xe bốn bánh (ô tô, xe Jeep)
+1165|Vá lốp, bơm hơi và thay lốp
+1166|Rửa xe (xe máy và ô tô)
+# ── समूह 4 ──
+1167|Cho thuê và lái máy xây dựng JCB, cần cẩu, máy trộn
+# ── समूह 1 ──
+1168|Dịch vụ cho thuê máy kéo và máy nông nghiệp
+# ── समूह 8 ──
+1169|Xe ngựa Tonga, xe bò và xe súc vật kéo
+# ── समूह 10 ──
+1170|Thợ khóa (làm chìa và sửa khóa)
+# ── समूह 12 ──
+1171|Làm và sửa nhạc cụ
+# ── समूह 22 ──
+1172|Huấn luyện viên phòng tập và thể hình
+# ── समूह 10 ──
+1173|Dịch vụ trông trẻ (người trông trẻ và nhà trẻ)
+# ── समूह 6 ──
+1174|Tư vấn ăn uống và dinh dưỡng (chuyên viên dinh dưỡng)
+# ── समूह 10 ──
+1175|Đóng khung ảnh và lắp kính
+# ── समूह 12 ──
+1176|Làm đồ chơi (gỗ và thủ công)
+1177|Chiếu cỏ, chiếu lá và mành cỏ Khas (Vetiver)
+1178|Làm bàn chải thủ công
+# ── समूह 5 ──
+1179|Thảm và dây xơ dừa
+# ── समूह 12 ──
+1180|Làm lưới đánh cá
+# ── समूह 5 ──
+1181|In khắc gỗ và nhuộm vải bằng tay
+1182|Làm và đội tóc giả
+1183|Làm ô dù
+# ── समूह 12 ──
+1184|Lược và đồ thủ công từ sừng, xương (của vật đã chết)
+# ── समूह 13 ──
+1185|Làm hộp diêm
+# ── समूह 3 ──
+1186|Làm bút chì và văn phòng phẩm
+# ── समूह 1 ──
+1187|Thu nhặt củi và lâm sản phụ
+1188|Nước Neera (nhựa cọ tươi không cồn) và đường thốt nốt
+# ── समूह 10 ──
+1189|Khắc dấu cao su
+# ── समूह 8 ──
+1190|Dịch vụ tài xế (lái xe riêng và xe thuê)
+# ── समूह 10 ──
+1191|Người nấu ăn tại nhà
+1192|Quán trà
+# ── समूह 9 ──
+1193|Người bán sữa (giao sữa tận nhà)
+# ── समूह 10 ──
+1194|Người giao báo tận nhà
+# ── समूह 9 ──
+1195|Cửa hàng thịt và thịt gà (người bán thịt)
+# ── समूह 1 ──
+1196|Người chăn gia súc (dịch vụ chăn bò)
+# ── समूह 10 ──
+1197|Chuyên viên trang điểm (cô dâu và sự kiện)
+1198|Cho thuê rạp, đèn, âm thanh và DJ
+# ── समूह 8 ──
+1199|Thợ sửa máy kéo và máy hạng nặng (JCB)
+# ── समूह 12 ──
+1200|Đóng đồ gỗ (giường, tủ, bàn ghế)
+1201|Đánh bóng gỗ đồ nội thất và cửa
+# ── समूह 5 ──
+1202|Đóng và sửa ghế sofa (bọc nệm)
+# ── समूह 4 ──
+1203|Mài và đánh bóng sàn (đá hoa, Mosaic)
+# ── समूह 5 ──
+1204|Làm vòng tay thủy tinh
+# ── समूह 12 ──
+1205|Làm hoa giả bằng giấy và vải
+# ── समूह 5 ──
+1206|Làm lá bạc và lá vàng (Varq)
+# ── समूह 1 ──
+1207|Nuôi và thu cánh kiến đỏ
+# ── समूह 4 ──
+1208|Thợ xây công nhật
+# ── समूह 9 ──
+1209|Xe bán rau và trái cây (bán lẻ)
+# ── समूह 10 ──
+1210|Xe và quầy bán bánh Momos
+1211|Xe bán Pani Puri (Golgappa, Puchka)
+# ── समूह 1 ──
+1212|Người làm vườn (chăm vườn hằng ngày)
+1213|Người leo cây dừa (hái dừa)
+# ── समूह 21 ──
+1214|Nhóm hát Kirtan / Bhajan / Qawwali (dịch vụ hát lễ)
+# ── समूह 8 ──
+1215|Dịch vụ taxi xe máy

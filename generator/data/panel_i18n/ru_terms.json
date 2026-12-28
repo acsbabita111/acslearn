@@ -1,0 +1,1758 @@
+{
+ "_": "रूसी पैनल का शब्द-नियम (26-Dec-2026)। terms = English → रूसी (AI-मसौदा, रूसी जानने वाले की जाँच बाक़ी)।",
+ "lang": "ru",
+ "script": "\\u0400-\\u04FF",
+ "block": "0400",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma 数学课堂",
+  "Raju 拖拉机修理店",
+  "Rafiq 木工课堂",
+  "Rahman 缝纫工坊",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg",
+  "email"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Основатель"
+  ],
+  "head": [
+   "руководитель"
+  ],
+  "heads": [
+   "руководители"
+  ],
+  "head office": [
+   "головной офис"
+  ],
+  "admin": [
+   "администратор"
+  ],
+  "legal head": [
+   "Руководитель юридического отдела"
+  ],
+  "finance head": [
+   "Руководитель финансов"
+  ],
+  "establishment head": [
+   "Руководитель отдела кадров"
+  ],
+  "academic head": [
+   "Руководитель учебного отдела"
+  ],
+  "examination head": [
+   "Руководитель отдела экзаменов"
+  ],
+  "employment head": [
+   "Руководитель отдела занятости"
+  ],
+  "network head": [
+   "Руководитель сети"
+  ],
+  "system security head": [
+   "Руководитель безопасности системы"
+  ],
+  "state head": [
+   "Руководитель штата"
+  ],
+  "country head": [
+   "Руководитель страны"
+  ],
+  "continental head": [
+   "Руководитель континента"
+  ],
+  "continental": [
+   "континентальный"
+  ],
+  "zonal": [
+   "зональный"
+  ],
+  "regional": [
+   "региональный"
+  ],
+  "legal": [
+   "юридический"
+  ],
+  "finance": [
+   "финансы"
+  ],
+  "establishment": [
+   "кадры"
+  ],
+  "academic": [
+   "учебный"
+  ],
+  "examination": [
+   "экзамены"
+  ],
+  "employment": [
+   "занятость"
+  ],
+  "department": [
+   "отдел"
+  ],
+  "system security": [
+   "безопасность системы"
+  ],
+  "system": [
+   "система"
+  ],
+  "security": [
+   "безопасность"
+  ],
+  "call center": [
+   "колл-центр"
+  ],
+  "content creator": [
+   "создатель контента"
+  ],
+  "course creator": [
+   "создатель курса"
+  ],
+  "creator": [
+   "создатель"
+  ],
+  "social media manager": [
+   "менеджер соцсетей"
+  ],
+  "social media": [
+   "соцсети"
+  ],
+  "social": [
+   "социальный"
+  ],
+  "media": [
+   "медиа"
+  ],
+  "manager": [
+   "менеджер"
+  ],
+  "data entry operator": [
+   "оператор ввода данных"
+  ],
+  "operator": [
+   "оператор"
+  ],
+  "officer": [
+   "сотрудник"
+  ],
+  "referring officer": [
+   "направивший сотрудник"
+  ],
+  "volunteer": [
+   "волонтёр"
+  ],
+  "intern": [
+   "стажёр"
+  ],
+  "internship": [
+   "стажировка"
+  ],
+  "staff": [
+   "сотрудники"
+  ],
+  "field staff": [
+   "полевые сотрудники"
+  ],
+  "field": [
+   "поле"
+  ],
+  "teacher": [
+   "учитель"
+  ],
+  "student": [
+   "ученик"
+  ],
+  "students": [
+   "ученики"
+  ],
+  "learner": [
+   "ученик"
+  ],
+  "employer": [
+   "работодатель"
+  ],
+  "employers": [
+   "работодатели"
+  ],
+  "vendor": [
+   "поставщик"
+  ],
+  "counselor": [
+   "консультант"
+  ],
+  "counselling": [
+   "консультация"
+  ],
+  "agent": [
+   "агент"
+  ],
+  "foreign agent": [
+   "зарубежный агент"
+  ],
+  "foreign": [
+   "зарубежный"
+  ],
+  "overseas": [
+   "за границей"
+  ],
+  "agency": [
+   "агентство"
+  ],
+  "firm": [
+   "фирма"
+  ],
+  "consultants": [
+   "консалтинг"
+  ],
+  "worker": [
+   "работник"
+  ],
+  "guardian": [
+   "опекун"
+  ],
+  "owner": [
+   "владелец"
+  ],
+  "mentor": [
+   "наставник"
+  ],
+  "ustad": [
+   "мастер"
+  ],
+  "customer": [
+   "клиент"
+  ],
+  "candidate": [
+   "кандидат"
+  ],
+  "publisher": [
+   "издатель"
+  ],
+  "writer": [
+   "автор"
+  ],
+  "script writer": [
+   "сценарист"
+  ],
+  "editor": [
+   "монтажёр"
+  ],
+  "designer": [
+   "дизайнер"
+  ],
+  "animator": [
+   "аниматор"
+  ],
+  "artist": [
+   "художник"
+  ],
+  "entrepreneur": [
+   "предприниматель"
+  ],
+  "job seeker": [
+   "ищущий работу"
+  ],
+  "job seekers": [
+   "ищущие работу"
+  ],
+  "seeker": [
+   "ищущий"
+  ],
+  "sweeper": [
+   "уборщик"
+  ],
+  "superior": [
+   "вышестоящий"
+  ],
+  "immediate superior": [
+   "прямой руководитель"
+  ],
+  "intermediary": [
+   "посредник"
+  ],
+  "minor": [
+   "несовершеннолетний"
+  ],
+  "team": [
+   "команда"
+  ],
+  "mitra": [
+   "партнёр"
+  ],
+  "finance mitra": [
+   "финансовый партнёр"
+  ],
+  "digital mitra": [
+   "цифровой помощник"
+  ],
+  "bank mitra": [
+   "банковский партнёр"
+  ],
+  "center": [
+   "центр"
+  ],
+  "centre": [
+   "центр"
+  ],
+  "workshop": [
+   "мастерская"
+  ],
+  "office": [
+   "офис"
+  ],
+  "state": [
+   "штат"
+  ],
+  "country": [
+   "страна"
+  ],
+  "metro": [
+   "мегаполис"
+  ],
+  "metropolitan": [
+   "столичный"
+  ],
+  "town": [
+   "город"
+  ],
+  "village": [
+   "деревня"
+  ],
+  "area": [
+   "район"
+  ],
+  "india": [
+   "Индия"
+  ],
+  "global south": [
+   "Глобальный Юг"
+  ],
+  "global": [
+   "всемирный"
+  ],
+  "university": [
+   "университет"
+  ],
+  "shop": [
+   "магазин"
+  ],
+  "lab": [
+   "лаборатория"
+  ],
+  "platform": [
+   "платформа"
+  ],
+  "platform fee": [
+   "плата за платформу"
+  ],
+  "network": [
+   "сеть"
+  ],
+  "trust": [
+   "фонд"
+  ],
+  "trust policy": [
+   "политика фонда"
+  ],
+  "bank": [
+   "банк"
+  ],
+  "police": [
+   "полиция"
+  ],
+  "police verification": [
+   "проверка полиции"
+  ],
+  "dashboard": [
+   "панель"
+  ],
+  "panel": [
+   "панель"
+  ],
+  "login": [
+   "вход"
+  ],
+  "logout": [
+   "выход"
+  ],
+  "password": [
+   "пароль"
+  ],
+  "account": [
+   "аккаунт"
+  ],
+  "accounts": [
+   "аккаунты"
+  ],
+  "mobile": [
+   "мобильный телефон"
+  ],
+  "inbox": [
+   "входящие"
+  ],
+  "spam": [
+   "спам"
+  ],
+  "session": [
+   "сеанс"
+  ],
+  "server": [
+   "сервер"
+  ],
+  "browser": [
+   "браузер"
+  ],
+  "internet": [
+   "интернет"
+  ],
+  "online": [
+   "онлайн"
+  ],
+  "offline": [
+   "офлайн"
+  ],
+  "website": [
+   "сайт"
+  ],
+  "portal": [
+   "портал"
+  ],
+  "app": [
+   "приложение"
+  ],
+  "software": [
+   "программа"
+  ],
+  "device": [
+   "устройство"
+  ],
+  "laptop": [
+   "ноутбук"
+  ],
+  "desktop": [
+   "настольный компьютер"
+  ],
+  "computer": [
+   "компьютер"
+  ],
+  "link": [
+   "ссылка"
+  ],
+  "button": [
+   "кнопка"
+  ],
+  "master button": [
+   "главная кнопка"
+  ],
+  "master": [
+   "главный"
+  ],
+  "menu": [
+   "меню"
+  ],
+  "page": [
+   "страница"
+  ],
+  "form": [
+   "форма"
+  ],
+  "format": [
+   "формат"
+  ],
+  "font": [
+   "шрифт"
+  ],
+  "code": [
+   "код"
+  ],
+  "referral code": [
+   "код приглашения"
+  ],
+  "referral": [
+   "приглашение"
+  ],
+  "click": [
+   "нажатие"
+  ],
+  "copy": [
+   "копия"
+  ],
+  "download": [
+   "скачать"
+  ],
+  "upload": [
+   "загрузка"
+  ],
+  "print": [
+   "печать"
+  ],
+  "share": [
+   "поделиться"
+  ],
+  "submit": [
+   "отправить"
+  ],
+  "refresh": [
+   "обновить"
+  ],
+  "search": [
+   "поиск"
+  ],
+  "preview": [
+   "предпросмотр"
+  ],
+  "free preview": [
+   "бесплатный просмотр"
+  ],
+  "status": [
+   "состояние"
+  ],
+  "step": [
+   "шаг"
+  ],
+  "mode": [
+   "режим"
+  ],
+  "slot": [
+   "окно"
+  ],
+  "seat": [
+   "место"
+  ],
+  "batch": [
+   "группа"
+  ],
+  "tag": [
+   "метка"
+  ],
+  "banner": [
+   "баннер"
+  ],
+  "poster": [
+   "плакат"
+  ],
+  "thumbnail": [
+   "миниатюра"
+  ],
+  "logo": [
+   "логотип"
+  ],
+  "image": [
+   "изображение"
+  ],
+  "video": [
+   "видео"
+  ],
+  "live video": [
+   "прямое видео"
+  ],
+  "voice": [
+   "голос"
+  ],
+  "recording": [
+   "запись звука"
+  ],
+  "live": [
+   "прямой эфир"
+  ],
+  "live class": [
+   "прямое занятие"
+  ],
+  "post": [
+   "публикация"
+  ],
+  "channel": [
+   "канал"
+  ],
+  "script": [
+   "сценарий"
+  ],
+  "prompt": [
+   "инструкция для ИИ"
+  ],
+  "tools": [
+   "инструменты"
+  ],
+  "robot": [
+   "робот"
+  ],
+  "check robot": [
+   "робот проверки"
+  ],
+  "data": [
+   "данные"
+  ],
+  "database": [
+   "база данных"
+  ],
+  "record": [
+   "запись"
+  ],
+  "log": [
+   "журнал"
+  ],
+  "backup": [
+   "резервная копия"
+  ],
+  "key": [
+   "ключ"
+  ],
+  "access": [
+   "доступ"
+  ],
+  "permission": [
+   "разрешение"
+  ],
+  "credentials": [
+   "данные для входа"
+  ],
+  "hack": [
+   "взлом"
+  ],
+  "leak": [
+   "утечка"
+  ],
+  "block": [
+   "блокировка"
+  ],
+  "crash": [
+   "сбой"
+  ],
+  "patch": [
+   "исправление"
+  ],
+  "firewall": [
+   "межсетевой экран"
+  ],
+  "cyber": [
+   "кибер"
+  ],
+  "uptime": [
+   "время работы"
+  ],
+  "connectivity": [
+   "связь"
+  ],
+  "connection": [
+   "соединение"
+  ],
+  "control": [
+   "контроль"
+  ],
+  "audit": [
+   "аудит"
+  ],
+  "audit trail": [
+   "журнал аудита"
+  ],
+  "trail": [
+   "след"
+  ],
+  "privacy": [
+   "приватность"
+  ],
+  "privacy by design": [
+   "приватность с самого начала"
+  ],
+  "deploy": [
+   "запуск"
+  ],
+  "function": [
+   "функция"
+  ],
+  "cloud": [
+   "облако"
+  ],
+  "push": [
+   "отправка"
+  ],
+  "feature": [
+   "возможность"
+  ],
+  "flow": [
+   "ход"
+  ],
+  "source": [
+   "источник"
+  ],
+  "handover": [
+   "передача дел"
+  ],
+  "delegation": [
+   "передача прав"
+  ],
+  "approval": [
+   "одобрение"
+  ],
+  "approve": [
+   "одобрить"
+  ],
+  "approved": [
+   "одобрено"
+  ],
+  "reject": [
+   "отклонить"
+  ],
+  "provisional": [
+   "временный"
+  ],
+  "pending": [
+   "ожидает"
+  ],
+  "active": [
+   "активный"
+  ],
+  "hold": [
+   "приостановка"
+  ],
+  "un hold": [
+   "снять приостановку"
+  ],
+  "transfer": [
+   "перевод"
+  ],
+  "verification": [
+   "проверка"
+  ],
+  "verify": [
+   "проверить"
+  ],
+  "verified": [
+   "проверено"
+  ],
+  "verified badge": [
+   "Проверенный значок"
+  ],
+  "badge": [
+   "значок"
+  ],
+  "golden pass": [
+   "Золотой пропуск"
+  ],
+  "golden badge": [
+   "Золотой значок"
+  ],
+  "golden": [
+   "золотой"
+  ],
+  "pass": [
+   "пропуск"
+  ],
+  "green tick": [
+   "зелёная галочка"
+  ],
+  "green": [
+   "зелёный"
+  ],
+  "tick": [
+   "галочка"
+  ],
+  "yellow": [
+   "жёлтый"
+  ],
+  "notice": [
+   "уведомление"
+  ],
+  "short notice": [
+   "короткое уведомление"
+  ],
+  "short": [
+   "короткий"
+  ],
+  "show cause": [
+   "уведомление на 7 дней"
+  ],
+  "suspension": [
+   "отстранение"
+  ],
+  "emergency suspension": [
+   "срочное отстранение"
+  ],
+  "emergency": [
+   "экстренный случай"
+  ],
+  "rules": [
+   "правила"
+  ],
+  "terms": [
+   "условия"
+  ],
+  "policy": [
+   "политика"
+  ],
+  "charter": [
+   "хартия"
+  ],
+  "annexure": [
+   "приложение к договору"
+  ],
+  "article": [
+   "статья"
+  ],
+  "act": [
+   "закон"
+  ],
+  "agreement": [
+   "соглашение"
+  ],
+  "compliance": [
+   "соблюдение правил"
+  ],
+  "license": [
+   "лицензия"
+  ],
+  "copyright": [
+   "авторское право"
+  ],
+  "moral rights": [
+   "личные права автора"
+  ],
+  "moral": [
+   "моральный"
+  ],
+  "rights": [
+   "права"
+  ],
+  "integrity": [
+   "честность"
+  ],
+  "fairness": [
+   "справедливость"
+  ],
+  "fraud": [
+   "мошенничество"
+  ],
+  "complaint": [
+   "жалоба"
+  ],
+  "disclaimer": [
+   "оговорка"
+  ],
+  "guarantee": [
+   "гарантия"
+  ],
+  "guaranteed": [
+   "гарантировано"
+  ],
+  "warranty": [
+   "гарантийный срок"
+  ],
+  "official": [
+   "официальный"
+  ],
+  "original": [
+   "оригинал"
+  ],
+  "public": [
+   "публичный"
+  ],
+  "internal": [
+   "внутренний"
+  ],
+  "technical": [
+   "технический"
+  ],
+  "norm": [
+   "норма"
+  ],
+  "child labor": [
+   "детский труд"
+  ],
+  "minimum wage act": [
+   "закон о минимальной зарплате"
+  ],
+  "minimum wage": [
+   "минимальная зарплата"
+  ],
+  "minimum": [
+   "минимум"
+  ],
+  "wage": [
+   "зарплата"
+  ],
+  "human trafficking": [
+   "торговля людьми"
+  ],
+  "human": [
+   "человеческий"
+  ],
+  "trafficking": [
+   "незаконная торговля"
+  ],
+  "work from home": [
+   "работа из дома"
+  ],
+  "bypass": [
+   "обход"
+  ],
+  "shortcut": [
+   "короткий путь"
+  ],
+  "manual": [
+   "ручной"
+  ],
+  "designation": [
+   "должность"
+  ],
+  "role": [
+   "роль"
+  ],
+  "fee": [
+   "плата"
+  ],
+  "fees": [
+   "сборы"
+  ],
+  "paid": [
+   "платный"
+  ],
+  "free": [
+   "бесплатно"
+  ],
+  "payment": [
+   "платёж"
+  ],
+  "refund": [
+   "возврат"
+  ],
+  "commission": [
+   "комиссия"
+  ],
+  "royalty": [
+   "роялти"
+  ],
+  "revenue": [
+   "выручка"
+  ],
+  "income": [
+   "доход"
+  ],
+  "stipend": [
+   "пособие"
+  ],
+  "fund": [
+   "фонд средств"
+  ],
+  "gift": [
+   "подарок"
+  ],
+  "loan": [
+   "кредит"
+  ],
+  "disbursement": [
+   "выдача денег"
+  ],
+  "slab": [
+   "тарифная ступень"
+  ],
+  "rate": [
+   "ставка"
+  ],
+  "bill": [
+   "счёт"
+  ],
+  "order": [
+   "заказ"
+  ],
+  "booking": [
+   "бронь"
+  ],
+  "cancel": [
+   "отменить"
+  ],
+  "escrow": [
+   "эскроу"
+  ],
+  "cheque": [
+   "чек"
+  ],
+  "passbook": [
+   "банковская книжка"
+  ],
+  "processing": [
+   "обработка"
+  ],
+  "advance": [
+   "аванс"
+  ],
+  "split": [
+   "раздел"
+  ],
+  "empanelment": [
+   "аккредитация"
+  ],
+  "course": [
+   "курс"
+  ],
+  "class": [
+   "занятие"
+  ],
+  "lesson": [
+   "урок"
+  ],
+  "module": [
+   "модуль"
+  ],
+  "content": [
+   "контент"
+  ],
+  "material": [
+   "материал"
+  ],
+  "study material": [
+   "учебный материал"
+  ],
+  "study": [
+   "учёба"
+  ],
+  "notes": [
+   "конспекты"
+  ],
+  "coaching": [
+   "репетиторство"
+  ],
+  "training": [
+   "обучение"
+  ],
+  "practical": [
+   "практика"
+  ],
+  "exam": [
+   "экзамен"
+  ],
+  "test": [
+   "тест"
+  ],
+  "result": [
+   "результат"
+  ],
+  "score": [
+   "балл"
+  ],
+  "grade": [
+   "оценка"
+  ],
+  "fail": [
+   "не сдано"
+  ],
+  "qualifying": [
+   "отборочный"
+  ],
+  "certificate": [
+   "сертификат"
+  ],
+  "aptitude": [
+   "склонности"
+  ],
+  "career": [
+   "карьера"
+  ],
+  "admission": [
+   "приём"
+  ],
+  "enrollment": [
+   "запись на курс"
+  ],
+  "enrolled": [
+   "записан"
+  ],
+  "registration": [
+   "регистрация"
+  ],
+  "registrations": [
+   "регистрации"
+  ],
+  "register": [
+   "зарегистрироваться"
+  ],
+  "registered": [
+   "зарегистрирован"
+  ],
+  "apprenticeship": [
+   "ученичество"
+  ],
+  "placement": [
+   "трудоустройство"
+  ],
+  "job": [
+   "работа"
+  ],
+  "jobs": [
+   "вакансии"
+  ],
+  "joining": [
+   "вступление"
+  ],
+  "work": [
+   "работа"
+  ],
+  "tour": [
+   "поездка"
+  ],
+  "industrial tour": [
+   "промышленная поездка"
+  ],
+  "industrial area": [
+   "промышленная зона"
+  ],
+  "industrial": [
+   "промышленный"
+  ],
+  "business": [
+   "дело"
+  ],
+  "project": [
+   "проект"
+  ],
+  "project report": [
+   "отчёт о проекте"
+  ],
+  "bank finance ready": [
+   "готово для банка"
+  ],
+  "report": [
+   "отчёт"
+  ],
+  "ready": [
+   "готово"
+  ],
+  "marketing": [
+   "маркетинг"
+  ],
+  "branding": [
+   "брендинг"
+  ],
+  "brand": [
+   "бренд"
+  ],
+  "packaging": [
+   "упаковка"
+  ],
+  "delivery": [
+   "доставка"
+  ],
+  "export": [
+   "экспорт"
+  ],
+  "listing": [
+   "размещение в списке"
+  ],
+  "rating": [
+   "рейтинг"
+  ],
+  "star rating": [
+   "оценка звёздами"
+  ],
+  "star": [
+   "звезда"
+  ],
+  "testimonials": [
+   "отзывы"
+  ],
+  "portfolio": [
+   "портфолио"
+  ],
+  "ecosystem": [
+   "экосистема"
+  ],
+  "blueprint": [
+   "план"
+  ],
+  "mission": [
+   "миссия"
+  ],
+  "first customer mission": [
+   "миссия первого клиента"
+  ],
+  "first": [
+   "первый"
+  ],
+  "recovery": [
+   "восстановление"
+  ],
+  "turn key": [
+   "под ключ"
+  ],
+  "design": [
+   "дизайн"
+  ],
+  "electronics": [
+   "электроника"
+  ],
+  "digital": [
+   "цифровой"
+  ],
+  "analytics": [
+   "аналитика"
+  ],
+  "sector": [
+   "сектор"
+  ],
+  "stand up india": [
+   "Стенд-Ап Индия"
+  ],
+  "name": [
+   "имя"
+  ],
+  "number": [
+   "номер"
+  ],
+  "unique": [
+   "уникальный"
+  ],
+  "unique number": [
+   "уникальный номер"
+  ],
+  "detail": [
+   "подробность"
+  ],
+  "details": [
+   "подробности"
+  ],
+  "history": [
+   "история"
+  ],
+  "action": [
+   "действие"
+  ],
+  "cycle": [
+   "цикл"
+  ],
+  "functioning": [
+   "работа системы"
+  ],
+  "support": [
+   "поддержка"
+  ],
+  "review": [
+   "рассмотрение"
+  ],
+  "version": [
+   "версия"
+  ],
+  "tier": [
+   "уровень"
+  ],
+  "best": [
+   "лучший"
+  ],
+  "immediate": [
+   "немедленный"
+  ],
+  "final": [
+   "окончательный"
+  ],
+  "lifetime": [
+   "пожизненный"
+  ],
+  "future": [
+   "будущее"
+  ],
+  "other": [
+   "другой"
+  ],
+  "english": [
+   "английский"
+  ],
+  "japanese": [
+   "японский"
+  ],
+  "roman capital": [
+   "заглавные латинские буквы"
+  ],
+  "roman": [
+   "латинский"
+  ],
+  "capital": [
+   "заглавная буква"
+  ],
+  "bracket": [
+   "скобка"
+  ],
+  "square bracket": [
+   "квадратная скобка"
+  ],
+  "square": [
+   "квадрат"
+  ],
+  "space": [
+   "пробел"
+  ],
+  "text": [
+   "текст"
+  ],
+  "passport": [
+   "паспорт"
+  ],
+  "voter": [
+   "избиратель"
+  ],
+  "masters": [
+   "магистратура"
+  ],
+  "govt": [
+   "правительство"
+  ],
+  "just in time": [
+   "в нужное время"
+  ],
+  "close up": [
+   "крупный план"
+  ],
+  "publish": [
+   "опубликовать"
+  ],
+  "apply": [
+   "подать заявку"
+  ],
+  "add": [
+   "добавить"
+  ],
+  "valid": [
+   "действителен"
+  ],
+  "generation": [
+   "создание"
+  ],
+  "kind": [
+   "вид"
+  ],
+  "reason": [
+   "причина"
+  ],
+  "purpose": [
+   "цель"
+  ],
+  "type": [
+   "тип"
+  ],
+  "label": [
+   "подпись"
+  ],
+  "labels": [
+   "подписи"
+  ],
+  "diagram": [
+   "схема"
+  ],
+  "element": [
+   "элемент"
+  ],
+  "sync": [
+   "синхронизация"
+  ],
+  "parse": [
+   "разбор"
+  ],
+  "call": [
+   "звонок"
+  ],
+  "video call": [
+   "видеозвонок"
+  ],
+  "registration no": [
+   "номер регистрации"
+  ],
+  "reg no": [
+   "номер регистрации"
+  ],
+  "data entry": [
+   "ввод данных"
+  ],
+  "entry": [
+   "внесение"
+  ],
+  "voter id": [
+   "карта избирателя"
+  ],
+  "supersedes": [
+   "заменяет"
+  ],
+  "original content only": [
+   "только оригинальный контент"
+  ],
+  "only": [
+   "только"
+  ],
+  "institutional details": [
+   "данные учреждения"
+  ],
+  "accreditations": [
+   "аккредитации"
+  ],
+  "view": [
+   "просмотр"
+  ],
+  "reg": [
+   "рег."
+  ],
+  "company": [
+   "компания"
+  ],
+  "international": [
+   "международный"
+  ],
+  "driving licence": [
+   "водительские права"
+  ],
+  "licence": [
+   "лицензия"
+  ],
+  "state / country head": [
+   "Руководитель штата/страны"
+  ],
+  "admin dashboard": [
+   "панель администратора"
+  ],
+  "volunteer dashboard": [
+   "панель волонтёра"
+  ],
+  "founder dashboard": [
+   "панель Основателя"
+  ],
+  "rm dashboard": [
+   "панель RM"
+  ],
+  "zm dashboard": [
+   "панель ZM"
+  ]
+ },
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Оператор колл-центра",
+  "Data Entry Operator": "Оператор ввода данных",
+  "4th Grade Staff": "Персонал 4-го уровня",
+  "Marketing Manager": "Менеджер по маркетингу",
+  "Social Media Manager": "Менеджер соцсетей",
+  "Sweeper": "Уборщик",
+  "Company / Firm": "Компания / фирма",
+  "International / MNC": "Международная компания / MNC"
+ }
+}

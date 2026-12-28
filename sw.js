@@ -1,7 +1,7 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v1017';  // 2026-12-28 🌐 भाषा-सूची: हर बटन पर तीन साफ़ नाम (अपनी लिपि, हिंदी, English), छाया-नाम हटा, बटन छोटे: acs-universal.js v3.3 : cache-first असेट
+const CACHE_VERSION = 'v1018';  // 2026-12-28 भारत की 8 और भाषाएँ (अब 53) + होम पर सिर्फ़ 3 काम, नई तिरंगा पट्टी, खेल वाला शीर्षक : cache-first असेट
 // पिछला 'v1005';  // 2026-12-24 अरबी (ar) पैनल, नियम-पत्र और करियर टेस्ट: panel_ar.js, panel_i18n.js (भाषा-सूची), apt_ar.js, apt_session_ar.js, apt_udyam_ar.js, apt_srv_ar.js, links.js, apt-ui.js (आवाज़ ar-SA) : cache-first असेट
 // पिछला 'v1004';  // 2026-12-24 स्पेनिश (es) पैनल, नियम-पत्र और करियर टेस्ट: panel_es.js, panel_i18n.js v2.6, apt_es.js, apt_session_es.js, apt_udyam_es.js, apt_srv_es.js, links.js, apt-ui.js (आवाज़ es-ES) : cache-first असेट
 // पिछला 'v1003';  // 2026-12-24 चीनी (zh) पैनल, नियम-पत्र और करियर टेस्ट: panel_zh.js, panel_i18n.js v2.5, apt_zh.js, apt_session_zh.js, apt_udyam_zh.js, apt_srv_zh.js, links.js, apt-ui.js (आवाज़ zh-CN) : cache-first असेट

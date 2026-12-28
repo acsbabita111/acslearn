@@ -80,7 +80,8 @@ console.log("-- आ) सूची हर जगह एक जैसी");
   const sh = require(path.join(ROOT, "generator/data/udyam_intro_shared.js")).MG_INTRO || {};
   const shBad = Object.keys(sh).filter((g) => !D.MG[g] || String(sh[g].name || "").indexOf(D.MG[g].n + " (") !== 0);
   ck("उद्यम-परिचय के साझा हिस्से (MG_INTRO) में सेक्टर का हिंदी नाम mg_names.js वाला ही", shBad.length === 0, shBad.join(", "));
-  const twins = fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /\.js$/.test(f) && ["mg_names.js", "dashboard.js", "roles.js", "suchi_index.js"].indexOf(f) === -1).filter((f) => { const s = rd("assets/" + f); return /MG_NAMES\s*=\s*\{/.test(s) || (names.filter((n) => s.indexOf("'" + n + "'") > -1 || s.indexOf('"' + n + '"') > -1).length >= 20 && /रोबोटिक्स/.test(s) && /डिजिटल वित्त/.test(s)); });
+  const twins = fs.readdirSync(path.join(ROOT, "assets")).filter((f) => /\.js$/.test(f) && ["mg_names.js", "dashboard.js", "roles.js", "suchi_index.js"].indexOf(f) === -1).filter((f) => !/^(apt_|apt_session_|apt_udyam_)(mai|sa|gom|doi|brx)\.js$/.test(f))   /* Devanagari languages: their own translation holds the same words */
+    .filter((f) => { const s = rd("assets/" + f); return /MG_NAMES\s*=\s*\{/.test(s) || (names.filter((n) => s.indexOf("'" + n + "'") > -1 || s.indexOf('"' + n + '"') > -1).length >= 20 && /रोबोटिक्स/.test(s) && /डिजिटल वित्त/.test(s)); });
   ck("assets/ की कोई दूसरी फ़ाइल सेक्टर की अपनी सूची नहीं रखती (घर mg_names.js; roles.js और suchi_index.js की प्रतियाँ generator की हैं, नीचे जाँची)", twins.length === 0 && ds.split("MG_NAMES = {").length === 1, twins.join(", "));
 }
 

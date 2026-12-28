@@ -1,0 +1,1473 @@
+# generator/data/aptitude/zu/udyam.txt: ज़ुलु: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/zu.json) से एक-शब्दावली · AI-मसौदा, ज़ुलु भाषा-समिति की जाँच बाक़ी
+1|Ilayisi
+2|Ukolweni
+3|Ummbila/ukolweni wommbila
+4|Amabhontshisi omile
+5|Imbewu yamafutha (usoya, isinaphi)
+6|Umoba/ushukela
+7|Ukotini
+8|I-jute
+9|Itiye
+10|Ikhofi
+11|Umango
+12|Ubhanana
+13|Amagilebhisi/iwayini
+14|Ama-apula
+15|Izithelo zohlobo lwewolintshi
+16|Ukwatapheya
+17|Amakhasho/amantongomane
+18|Ama-blueberry
+19|Utamatisi/amazambane
+20|Imifino yezinongo
+21|Ukufuya izinkomo zobisi
+22|Ukufuya izimbuzi/izimvu
+23|Ukufuya izinkukhu
+24|Ukufuya izingulube
+25|Ukufuywa kwezinhlanzi
+26|Ukufuya izinyosi
+27|Ukufuya izibungu zikasilika/usilika
+28|Ukukhiqizwa koboya
+29|Uboya be-llama/be-alpaca
+30|Imfanzi/ukudla kwasolwandle
+31|Ukutshala uqalo
+32|Ukutshala i-teak
+33|Ukutshala irabha
+34|Ukhukhunathi
+35|Amafutha esundu
+36|Ukhokho
+37|Inhlaka yezihlahla/i-resin
+38|Ukhuni lwephepha
+39|Amapulangwe okwakha
+40|I-cork (amagxolo esihlahla)
+41|Upelepele omnyama
+42|I-turmeric/ujinja
+43|I-cardamom
+44|Isafroni
+45|Inhlaba/amakhambi
+46|I-hemp yezimboni
+47|I-quinoa
+48|I-stevia
+49|I-vanilla
+50|Ukulima ngemvelo
+51|Isigayo selayisi/sefulawa
+52|Isigayo samafutha okudla
+53|Ukucutshungulwa kobisi
+54|Ukucutshungulwa kwenyama
+55|Ukucutshungulwa kokudla kwasolwandle
+56|Ukucutshungulwa kwezithelo/kwemifino
+57|Ukukhiqizwa kwewayini/kobhiya
+58|Ukukhiqiza ushokoledi
+59|Ibhikawozi
+60|Ukudla okufriziwe
+61|Uphikili/ujamu/i-chutney
+62|Ukucutshungulwa kwezinongo
+63|Ukukhiqiza ukudla kwezilwane/kwezinkukhu
+64|Ukutshala izimbali zokuthengisa
+65|Ukulima ilayisi nezinhlanzi ndawonye
+66|Imboni yamafutha akhanywe ngaphandle kokushisa
+67|Uchungechunge lokuhlinzeka ngezimbali
+# ── समूह 2 ──
+68|Insimbi eluhlaza/insimbi
+69|Amalahle
+70|Igolide
+71|Idayimane
+72|Ithusi
+73|I-lithium
+74|I-cobalt
+75|I-nickel
+76|I-bauxite/i-aluminiyamu
+77|I-uranium
+78|Amaminerali omhlaba angavamile
+79|Igranayithi/imabula
+80|Usawoti
+81|I-phosphate
+82|I-potash
+83|Uwoyela ongahluziwe
+84|Igesi yemvelo
+85|Igesi yemvelo ewuketshezi (LNG)
+86|Isikhungo sokuhluza uwoyela
+# ── समूह 13 ──
+87|Amakhemikhali kaphethiloli
+# ── समूह 2 ──
+88|Igesi ye-CNG/PNG
+# ── समूह 20 ──
+89|I-ethanol/uphethiloli wezitshalo
+90|I-biodiesel
+# ── समूह 2 ──
+91|Izinsizakalo zokumba amalahle
+92|Izinsizakalo zomthombo kawoyela
+# ── समूह 20 ──
+93|Amandla elanga
+94|Amandla omoya
+95|Ugesi wamanzi
+96|Amandla okushisa komhlaba
+97|I-biogas
+98|Amandla amagagasi olwandle
+99|I-hydrogen eluhlaza
+100|Ukugcinwa kukagesi emabhethrini
+101|Ukukhiqizwa kwamaphaneli elanga
+102|Ukukhiqizwa kwezinjini zomoya
+103|Amanzi okuphuza apakishiwe
+104|Ukwelashwa/ukuhlanzwa kwamanzi
+105|Ukuhlanzwa kwamanzi angcolile
+106|Ukulawulwa kwemfucuza
+107|Ukuvuselelwa kwemfucuza
+# ── समूह 13 ──
+108|Ukukhiqizwa kwe-polymer ne-resin
+# ── समूह 2 ──
+110|Izinsizakalo zocwaningo nokuhlola ekujuleni kolwandle
+# ── समूह 3 ──
+111|Ukukhiqizwa kwensimbi
+112|Imikhiqizo ye-aluminiyamu
+113|Imikhiqizo yethusi/ye-brass
+114|Ifenisha yensimbi
+115|Amapayipi ezimboni nezixhumi
+116|Izakhiwo zensimbi
+117|Izintambo namakhebula
+118|Ukubumba insimbi/i-foundry
+119|Ukwenza ngamashidi ensimbi
+120|Iziprenge nezibophi
+121|Imishini yasepulazini/ugandaganda
+122|Imishini yokwakha
+123|Imishini yezimayini
+124|Imishini yokupakisha
+125|Imishini yezindwangu
+126|Imishini yokucubungula ukudla
+128|Imishini yokuphrinta
+129|Ipompi nenjini
+130|Ujeneretha
+131|Ukwakhiwa kwezimoto
+132|Ukukhiqizwa kwezithuthuthu nezikuta
+133|Ukukhiqizwa kwamaloli/amabhasi
+134|Ukukhiqizwa kogandaganda
+135|Imoto kagesi (EV)
+136|Izingxenye zezimoto
+137|Amathayi nerabha
+138|Ingilazi yezimoto
+139|Ezikagesi zezimoto
+140|Ukukhiqizwa kwezithuthuthu
+141|Ukwakhiwa kwezindiza
+142|Ukwakhiwa kwezindiza ezinophephela
+143|Ukwakhiwa kwamadroni
+# ── समूह 24 ──
+145|Imishini yezokuvikela
+146|Amasistimu e-radar/okugada
+# ── समूह 3 ──
+148|Izingxenye zezindiza nezomkhathi
+150|Ukwakhiwa kwemikhumbi
+151|Inkundla kawoyela yasolwandle
+152|Umkhumbi ongaphansi kwamanzi
+153|Isikebhe sokudoba
+154|Isikebhe se-yacht/sikanokusho
+155|Imishini yasethekwini
+# ── समूह 8 ──
+156|Izinsizakalo zemikhumbi
+# ── समूह 3 ──
+158|Ukulungiswa kwemikhumbi
+159|Ukuklama imikhumbi
+160|Ingilazi eyisicaba neyezimboni
+161|Ukumbozwa kwensimbi ngogesi nokwembozwa kwendawo
+162|Ukukhiqizwa kwefayibha yengilazi nezinto ezixubile
+# ── समूह 4 ──
+163|Ukwakhiwa kwezindlu
+164|Ibhilidi lamafulethi
+165|Ukwakhiwa kwezakhiwo zebhizinisi
+166|Ukuthuthukiswa kwelokishi
+167|Izindlu ezithengekayo
+168|Izindlu ezakhiwe ngaphambili
+169|Isakhiwo esivikela imvelo
+170|Ubuchwepheshe bekhaya elihlakaniphile
+171|Ukuklama nokuhlobisa ingaphakathi
+172|Ukuhlobisa indawo nokuklama ingadi
+173|Ukwakhiwa kwemigwaqo
+174|Ukwakhiwa kojantshi
+175|Isitimela sangaphansi komhlaba edolobheni
+176|Ukwakhiwa kwezikhumulo zezindiza
+177|Itheku/ichweba
+178|Amabhuloho nemigwaqo ephakeme
+179|Ukwakhiwa kwamadamu
+180|Ipayipi lamanzi
+181|Izintambo zokudlulisa ugesi
+182|Ukufakwa kombhoshongo wezokuxhumana
+183|Ukwakhiwa kwemigudu
+184|Ukwakhiwa kwemayini engaphansi komhlaba
+185|Ipayipi likawoyela negesi
+186|Ukwakhiwa kwepaki yelanga
+187|Ukufakwa kwepulazi lomoya
+188|Ukwakhiwa kwesikhungo senuzi
+189|Ukwakhiwa kwezibhedlela
+190|Ukwakhiwa kwenkundla
+191|Ukwakhiwa kwepaki yezimboni
+192|Indawo yezomnotho ekhethekile (SEZ)
+# ── समूह 5 ──
+193|Intambo kakotini
+194|Ifayibha yokwenziwa
+195|Ukucutshungulwa koboya
+196|Ukucutshungulwa kukasilika
+197|Imikhiqizo ye-jute
+198|Ukweluka ngesandla
+199|Ukunitha namasokisi
+200|Ukukhiqiza idenim
+201|Izindwangu zobuchwepheshe
+202|Izindwangu zezokwelapha
+203|Izingubo ezithungiwe (RMG)
+204|Izingubo zemidlalo
+205|Imfashini kanokusho
+206|Izingubo zendabuko
+207|Izingubo zezingane
+208|Izingubo zomsebenzi/umfaniswano
+209|Ingubo yomshado
+210|Ibhuthikhi yomklami
+211|Umkhiqizo wemfashini we-e-commerce
+212|Imfashini esheshayo
+213|Izimpahla zesikhumba
+214|Ukukhiqizwa kwezicathulo
+215|Ukukhiqizwa kwezikhwama
+216|Isihlalo sehhashi namatomu
+217|Ijakhethi/ingubo yesikhumba
+218|Izicathulo zemidlalo
+219|Isikhumba sokwenziwa/se-PU
+220|Izicathulo zendabuko
+221|Isikhumba sekhwalithi yokuthengisa phesheya
+222|Imboni yokushuka izikhumba
+223|Ubucwebe begolide
+224|Ubucwebe bedayimane
+225|Ubucwebe besiliva
+226|Ubucwebe bokulingisa/befeshini
+227|Ukukhiqizwa kwamawashi
+228|Izibuko/okwamehlo
+229|Izesekeli zezikhwama
+230|Izinkinobho/izibophi
+231|Ubucwebe besizwe/bendabuko
+232|Ukusika amatshe ayigugu
+# ── समूह 6 ──
+233|Imithi eyi-generic
+234|Isithako esisebenzayo somuthi (API)
+235|Ukukhiqizwa kwemigomo
+236|I-biotechnology/imithi yemvelo
+237|Imithi yamakhambi/ye-Ayurveda
+238|Imikhiqizo ye-homeopathy
+239|Amathuluzi ezokwelapha
+240|Imishini yokuxilonga
+241|Izinsiza zasesibhedlela
+242|Amathuluzi okuhlinza
+243|Isibhedlela/umtholampilo
+244|Ukwelapha nge-inthanethi
+245|Ezokuvakasha zezokwelapha
+246|Izinsizakalo zamazinyo
+247|Ukunakekelwa kwamehlo
+248|Izinsizakalo zempilo yengqondo
+249|Ukunakekelwa kwabadala
+250|Izinsizakalo zezempilo zasekhaya
+251|Izinsizakalo ze-ambulense
+252|Ibhange legazi/i-plasma
+253|I-biotech yezolimo
+254|I-biotech yezimboni
+255|I-biotech yasolwandle
+256|Ubunjiniyela bezicubu
+257|Ukwelapha ngezakhi zofuzo
+258|Ukuhlolwa kwe-DNA
+# ── समूह 1 ──
+259|Izibulala-zinambuzane zemvelo
+260|Umanyolo wemvelo ophilayo
+# ── समूह 6 ──
+261|Ukukhulisa amaseli
+262|Ucwaningo lwamaseli ayisisekelo
+263|Imithi yezilwane nempilo yazo
+# ── समूह 20 ──
+264|Ukulawulwa kwemfucuza yezokwelapha neyingozi
+# ── समूह 7 ──
+265|Ukwakha isofthiwe
+266|Ukwakha ama-app eselula
+267|Ukusebenzisa amakhompyutha asefwini
+# ── समूह 24 ──
+268|Ukuphepha kwe-inthanethi
+# ── समूह 7 ──
+269|Ubuhlakani bokwenziwa nokufunda komshini (AI/ML)
+270|I-blockchain
+271|I-inthanethi yezinto (IoT)
+272|Iqiniso elengeziwe nelibonakalayo (AR/VR)
+273|Imidlalo yekhompyutha
+274|I-metaverse
+275|Ukukhiqizwa kwe-semiconductor/kwe-chip
+276|Ukukhiqizwa kwamakhompyutha/amalaptop
+277|Ukukhiqizwa kwamaselula/kwama-smartphone
+278|I-TV/ezikagesi zasekhaya
+279|Ezikagesi zezimboni
+280|Ibhodi yesekethe ephrintiwe (PCB)
+281|Ukukhiqizwa kwe-LED/izikrini
+282|Izingxenye zikagesi
+283|Imishini yokuphrinta ye-3D
+284|Amakhompyutha e-quantum
+285|Inethiwekhi yeselula (4G/5G)
+286|Umhlinzeki we-inthanethi (ISP)
+287|Ezokuxhumana ngesathelayithi
+288|I-TV yekhebula/inkundla ye-OTT (ividiyo ye-inthanethi)
+# ── समूह 10 ──
+289|Ukusakaza komsakazo
+# ── समूह 7 ──
+290|Inethiwekhi yefayibha
+291|Imishini yezokuxhumana
+292|Isikhungo sezingcingo/i-BPO (umsebenzi wezinye izinkampani)
+# ── समूह 18 ──
+293|Isikhungo sedatha
+# ── समूह 7 ──
+294|Ikhebula elingaphansi kolwandle
+295|Inkundla ye-e-commerce
+296|I-ejensi yokukhangisa kwedijithali
+# ── समूह 10 ──
+297|Ukudala okuqukethwe
+# ── समूह 23 ──
+299|Ubuchwepheshe bezezimali (fintech)
+# ── समूह 7 ──
+300|Inkundla yezokuxhumana
+301|Injini yokusesha
+# ── समूह 10 ──
+302|Abezindaba/izindaba zedijithali
+# ── समूह 7 ──
+303|Inkundla yomsebenzi ozimele
+304|Isofthiwe njengensizakalo (SaaS)
+305|Isitudiyo semiphumela ebonwayo nemidwebo yekhompyutha (VFX/CGI)
+# ── समूह 18 ──
+306|Ingqalasizinda yesikhungo sedatha
+307|Ingqalasizinda yokupholisa nogesi yesikhungo sedatha
+# ── समूह 8 ──
+308|Ukuthutha ngamaloli
+309|Ezokuthutha zamabhasi
+310|Insizakalo yetekisi/ye-cab
+311|I-rickshaw kagesi/ithuk-thuk
+312|Ukulethwa/kuze kufike emnyango
+313|Ukubiza imoto (itekisi ye-app)
+314|Inkampani yezokuthutha impahla
+315|Abapakishi nabathuthi
+316|Ukuqashisa izimoto
+317|Iqembu lezimoto zikagesi
+318|Isitimela sabagibeli
+319|Isitimela sempahla
+320|Izinsizakalo zesitimela sangaphansi komhlaba edolobheni
+321|Ukukhiqizwa kwemishini yezitimela
+322|Ukunakekelwa kojantshi
+323|Isitimela esinejubane
+# ── समूह 10 ──
+324|Ukudla kwasesitimeleni
+325|Ezokuvakasha ngezitimela
+# ── समूह 8 ──
+326|Isitimela esincane/i-tram
+327|I-hyperloop
+328|Ukuthuthwa kwamakhonteyna ngemikhumbi
+329|Ukuthuthwa kwempahla eningi ngemikhumbi
+330|Ukusebenza kwetheku
+# ── समूह 1 ──
+331|Imboni yokudoba
+# ── समूह 8 ──
+332|Izinsizakalo zesikebhe sokuwela
+333|Imikhumbi yokuvakasha
+334|Ukusebenza kwamathangi kawoyela
+336|Ukuhlinzeka imikhumbi ngezinsiza
+337|Izinsizakalo zokumba phansi emanzini
+338|Izindiza zabagibeli
+339|Izindiza zempahla
+340|Ukusebenza kwesikhumulo sezindiza
+341|Ukunakekelwa kwezindiza
+342|Uphethiloli wezindiza
+343|Izinsizakalo zezindiza ezinophephela
+344|Ukulethwa ngedroni
+345|Ukulawulwa kwethrafikhi yasemoyeni
+347|Ukuqasha indiza yangasese
+348|Ukugcina izimpahla ezitoreji
+349|Isitoreji esibandayo
+350|Ukugcinwa kokusanhlamvu/isilo
+351|Izinsizakalo zokubulala izinambuzane ngentuthu
+352|Ubuchwepheshe bokuthutha impahla
+353|Ukuphathwa kochungechunge lokuhlinzeka
+354|Ukukhishwa kwempahla kwezentela
+355|Ukuhlelwa kokuthunyelwa kwempahla
+356|Ukuthuthwa kwempahla yinkampani yesithathu (3PL)
+357|Ukupakisha nokuthumela ama-oda e-inthanethi
+358|Ukulethwa okusheshayo namaphasela aphesheya
+359|Ukuthuthwa kwemithi ebandayo
+# ── समूह 9 ──
+360|Isuphamakethe/ihayiphamakethe
+361|Isitolo somkhiqizo okhethekile
+362|Ukuthengisa nge-inthanethi
+363|Isitolo esikhulu semikhiqizo eminingi
+364|Isitolo esiseduze
+365|Uchungechunge lwamakhemisi/i-Jan Aushadhi (imithi eshibhile kahulumeni)
+366|Igalaji likaphethiloli/ukuthengisa uphethiloli
+367|Ukuthengisa ezikagesi
+368|Ukuthengisa izingubo
+369|Ukuthengisa izimoto
+370|Ukuhweba ngemikhiqizo yezolimo
+371|Ukuhweba ngempahla yezimboni
+# ── समूह 14 ──
+372|Ukuhweba ngokungenisa/ngokuthumela phesheya
+# ── समूह 9 ──
+373|Ukuhweba ngamadayimane/ngamatshe ayigugu
+# ── समूह 23 ──
+374|Imakethe yokuhweba ngempahla
+# ── समूह 9 ──
+375|Ukuhweba ngensimbi
+376|Ukuhweba ngamakhemikhali
+377|Ukuthengisa ukudla ngobuningi
+378|Ukusatshalaliswa kwezikagesi
+379|Ukusatshalaliswa kwemithi
+# ── समूह 23 ──
+380|Amabhange ohwebo
+381|Izimali ezincane/i-MFI
+382|Amabhange otshalo-mali
+383|Imakethe yamasheya
+384|Isikhwama sotshalo-mali oluhlanganyelwe
+385|Umshwalense
+386|Isikhwama somhlalaphansi
+387|Imali yotshalo lwamabhizinisi amasha
+388|Utshalo-mali ezinkampanini zangasese
+# ── समूह 9 ──
+390|Izindlu zokuhlala
+391|Izakhiwo nomhlaba webhizinisi
+392|Izakhiwo nomhlaba wezimboni
+# ── समूह 4 ──
+393|Ukuthuthukiswa komhlaba
+# ── समूह 23 ──
+394|Isikhwama sotshalo-mali lwezakhiwo (REIT)
+# ── समूह 9 ──
+395|Ukuphathwa kwezakhiwo
+# ── समूह 7 ──
+396|Ubuchwepheshe bezakhiwo (proptech)
+# ── समूह 4 ──
+397|Iseluleko sokwakha
+398|Ukuhlelwa kwamadolobha
+399|Ukwakhiwa kwedolobha elihlakaniphile
+# ── समूह 9 ──
+400|Ukuhlolwa kwenani lezakhiwo nokukala
+401|Izindawo zokusebenza ezihlanganyelwe namahhovisi aphethwe
+402|Ukuqashisa imishini yezimboni nezimoto
+# ── समूह 10 ──
+403|Ihhotela/iresort
+404|Umhleli wezokuvakasha
+405|Ezokuvakasha zezigigaba
+407|Ezokuvakasha zemvelo
+408|Ezokuvakasha zamasiko
+410|Ezokuvakasha zemikhumbi
+411|Ezokuvakasha zenhlalakahle
+412|Ukuvakasha emapulazini/ezivinini
+413|Irestorenti yezinga eliphezulu
+414|Ukudla kwasemgwaqweni/i-dhaba
+415|Uchungechunge lokudla okusheshayo
+416|Izinsizakalo zokuphakela ukudla
+417|Ikhishi elithengisa nge-inthanethi
+418|I-app yokuletha ukudla
+419|Ibhikawozi/ikhefi
+420|Ibha/ithaveni
+421|Iloli lokudla
+422|Ukuphakela izikhungo ukudla
+423|Ukukhiqizwa kwamafilimu/amamuvi
+424|Ukukhiqizwa kwezinhlelo zethelevishini
+425|Inkundla yevidiyo ye-inthanethi (OTT)
+426|Ukukhiqizwa komculo
+428|Ipaki lokuzijabulisa/lesihloko
+# ── समूह 22 ──
+429|Ezokuzijabulisa zemidlalo
+# ── समूह 10 ──
+430|Amahlaya/umdlali wamahlaya
+431|Isekisi/umbukiso
+# ── समूह 22 ──
+432|Isikole namaqembu e-esports
+433|Iligi neklabhu yekhilikithi
+434|Ukuphathwa kweklabhu neligi yebhola
+435|Iligi neklabhu yebhasikidi
+436|Ithenisi
+437|Imidlalo ye-Olympics
+438|Ukukhiqizwa kwezinto zemidlalo
+439|Isikole sezemidlalo
+440|Umsoco wabasubathi
+# ── समूह 11 ──
+442|Inkulisa/isikole sokudlala
+443|Isikole samabanga aphansi
+444|Isikole samabanga aphezulu
+445|Isikole se-CBSE/ICSE
+446|Isikole somhlaba
+447|Imfundo ekhethekile
+448|Ukufundela ekhaya
+449|Isikole se-inthanethi
+450|Isikole sokuhlala
+451|Isikole samabanga aphezulu sobuchwepheshe
+452|Ikolishi lobunjiniyela
+453|Ikolishi lezokwelapha
+454|Isikole sebhizinisi/i-MBA
+455|Isikole somthetho
+456|Ikolishi lobuciko nesayensi
+457|Ikolishi lezolimo
+458|Ikolishi lezobuciko
+459|Ikolishi lezokhemisi
+460|Isikole sokuklama izakhiwo
+461|Inyuvesi
+462|I-ITI/ipholithekhnikhi
+463|Isikhungo samakhompyutha
+464|Isikhungo sokuthuthukisa amakhono
+465|Isikole sokushayela
+466|Isikole sobuhle/sezimonyo
+467|Isikole sokupheka/sezokudla
+468|Isikhungo sezilimi
+469|Isikole somculo/somdanso
+471|Ukuqeqeshelwa ezindiza
+472|Ubuchwepheshe bemfundo (ed-tech)
+473|Izifundo ezinkulu ezivulekile ze-inthanethi (MOOC)
+474|I-app yokufunda izilimi
+475|Inkundla yokulungiselela izivivinyo
+476|Ukuqeqeshwa kwezinkampani
+477|Isitifiketi sobuchwepheshe
+478|Ukuqeqeshwa okusheshayo kokubhala amakhodi
+479|Ukufundisa nge-inthanethi
+480|I-app yokufunda yezingane
+481|Inkundla yokuhlola amakhono
+482|Ucwaningo nokuthuthukiswa kwemithi
+483|Ucwaningo lwezolimo
+484|Ucwaningo lomkhathi
+485|Ucwaningo lwesayensi yezinto
+486|Ilebhu yocwaningo ye-AI/ML
+487|Ucwaningo lwesimo sezulu
+488|Ucwaningo lwasolwandle
+489|Ucwaningo lwezokuvikela
+490|Isikhungo semibono/ucwaningo lwenqubomgomo
+491|Ukushicilelwa kwezincwadi zemfundo
+# ── समूह 12 ──
+492|Umsebenzi wezandla woqalo
+493|Ubumba/i-ceramics
+494|Umsebenzi wezandla wokhuni
+495|Ukweluka/ukufekethisa
+496|Ikhaphethi/umata
+497|Imidwebo yendabuko (Madhubani, Warli)
+498|Ukubaza izithombe
+499|Ubuciko bengilazi
+500|Umsebenzi wezandla wetshe
+501|Umenzi wamakhandlela/insipho
+# ── समूह 7 ──
+502|Ukuklama imidwebo
+# ── समूह 5 ──
+503|Ukuklama imfashini
+# ── समूह 3 ──
+505|Ukuklama imikhiqizo yezimboni
+506|Ukuklama umkhiqizo
+# ── समूह 10 ──
+507|Isitudiyo semidwebo enyakazayo
+508|Isitudiyo sezithombe
+509|Ukukhiqizwa kwevidiyo
+# ── समूह 4 ──
+510|Ukuklama izakhiwo
+# ── समूह 12 ──
+511|Ukuklama kwe-UX/UI
+# ── समूह 10 ──
+512|Ukushicilelwa kwezincwadi
+513|Umagazini/ijenali
+514|Iphephandaba
+516|Ukukhiqizwa kwe-podcast
+517|Ifilimu eliyidokhumentari
+519|Amahlaya anemidwebo/i-manga
+# ── समूह 21 ──
+520|Ukushicilelwa kwezincwadi zenkolo
+# ── समूह 12 ──
+521|Okuqukethwe kwemfundo
+# ── समूह 10 ──
+522|Ukuphathwa kwemnyuziyemu
+523|Ezokuvakasha zamagugu
+524|Umkhosi wamasiko
+# ── समूह 12 ──
+525|Umculo/umdanso wendabuko
+526|Ukulondolozwa kobuciko bendabuko
+527|Izinsizakalo zemivubukulo
+528|Igalari yobuciko
+529|Ukuhweba ngezinto zakudala
+530|Izinsizakalo zokuvuselela
+531|Izinhlelo zokushintshana ngamasiko
+# ── समूह 13 ──
+532|Amakhemikhali ayisisekelo
+533|Amakhemikhali akhethekile
+534|Amakhemikhali ezolimo
+535|Upende nezimbozo
+536|Izinamathiseli
+537|Imikhiqizo yerabha
+538|Imikhiqizo yepulasitiki
+539|Izinto ze-polymer/ezixubile
+540|Odayi nemibala
+541|Amagesi ezimboni
+542|Insipho
+543|Ishampu/ukunakekela izinwele
+544|Ukunakekela isikhumba/izimonyo
+545|Umuthi wokuxubha/ukunakekela umlomo
+546|Insipho yokuwasha
+547|Izinto zokuhlanza zasekhaya
+548|Imikhiqizo yezinsana
+549|Inhlanzeko yabesifazane
+550|Amakha nesiqedi-phunga
+551|Imikhiqizo yenhlanzeko
+# ── समूह 1 ──
+552|Ukukhiqizwa kokudla nezesekeli zezilwane zasekhaya
+# ── समूह 3 ──
+553|Ukupakisha ngephepha
+554|Ukupakisha ngepulasitiki
+555|Ukupakisha ngengilazi
+556|Amathini ensimbi/amakani
+557|Ukupakisha okuthambile
+558|Ibhokisi likakhadibhodi
+559|Ukupakisha okuvikela imvelo
+560|Ukupakisha imithi
+561|Ukupakisha ukudla
+562|Ukupakisha kukanokusho
+# ── समूह 4 ──
+563|Usimende
+564|Izinsimbi/i-TMT
+565|Izitini/amathayela
+# ── समूह 2 ──
+566|Isihlabathi/itshe eligayiwe
+# ── समूह 4 ──
+568|Ingilazi yezakhiwo
+569|Amapayipi e-PVC/CPVC
+570|Amabhodi e-plywood/MDF
+571|Amathayela obumba/acwebezelayo
+572|Imikhiqizo evimbela amanzi
+# ── समूह 3 ──
+573|Ukupakisha kwezimboni nokuvikelayo
+# ── समूह 1 ──
+574|Imboni yensangu esemthethweni
+575|Isiraphu ye-maple (imodeli yase-Canada)
+576|I-lobster/ukudla kwasolwandle
+# ── समूह 10 ──
+577|Imboni yamafilimu yase-Hollywood
+# ── समूह 15 ──
+578|Imboni yomkhathi yangasese
+# ── समूह 7 ──
+579|Izimboni ezintsha zase-Silicon Valley
+# ── समूह 2 ──
+580|Ukuqhekeza idwala kukhishwe igesi yemvelo
+# ── समूह 1 ──
+581|Ukufuywa kwe-salmon
+# ── समूह 24 ──
+582|Ezokuvikela zasemoyeni nasemkhathini
+# ── समूह 5 ──
+583|Imboni yoboya besikhumba (imodeli yase-Canada)
+584|Izimpahla zikanokusho (imodeli yase-France)
+# ── समूह 1 ──
+585|Iwayini ne-champagne (imodeli yase-France ne-Italy)
+# ── समूह 5 ──
+586|Amawashi/ubunembe base-Switzerland
+# ── समूह 22 ──
+587|Umjaho wezimoto ne-Formula One (F1)
+# ── समूह 5 ──
+588|Imboni yemfashini (imodeli yase-Milan ne-Paris)
+# ── समूह 20 ──
+589|Amandla enuzi
+# ── समूह 6 ──
+590|Ukusungulwa kwemithi emisha (imodeli yase-Switzerland)
+# ── समूह 8 ──
+591|Ukuthuthwa kwempahla etheku lase-Rotterdam
+# ── समूह 11 ──
+592|Ukuthengisa phesheya ezenhlalakahle/imfundo yase-Nordic
+# ── समूह 10 ──
+594|I-safari nezokuvakasha zezilwane zasendle
+# ── समूह 14 ──
+595|Ukuthengisa ukhokho nekhofi phesheya
+597|Ukuthengisa amaminerali abalulekile phesheya
+# ── समूह 23 ──
+598|Imali yeselula (imodeli yase-Kenya)
+# ── समूह 10 ──
+599|Amafilimu ase-Nollywood (imodeli yase-Nigeria)
+600|Umculo we-Afrobeat (imodeli yase-Nigeria)
+# ── समूह 14 ──
+601|Ukuthengisa izimbali phesheya
+# ── समूह 1 ──
+602|Ezolimo ze-savanna
+# ── समूह 14 ──
+603|Ukuhwebelana kwe-AfCFTA
+# ── समूह 10 ──
+604|Ezokuvakasha zemvelo zase-Amazon
+# ── समूह 14 ──
+605|Ukuthengisa usoya nenyama yenkomo phesheya
+# ── समूह 1 ──
+606|Ukwakha igama lomkhiqizo wekhofi
+# ── समूह 14 ──
+607|Ukuthengisa i-quinoa phesheya
+# ── समूह 2 ──
+608|Ukumba ithusi (imodeli yase-Chile ne-Peru)
+609|Ukumba i-lithium (imodeli yase-Chile ne-Argentina)
+# ── समूह 3 ──
+610|Ukwakhiwa kwezindiza zesifunda (imodeli yase-Brazil)
+# ── समूह 8 ──
+611|Izinsizakalo ze-Panama Canal
+# ── समूह 1 ──
+613|Imboni ye-pisco ne-rum
+# ── समूह 14 ──
+614|Ukuthengisa ubuchwepheshe bezimayini phesheya
+615|Ukuthengisa iwayini phesheya
+616|Ukuthengisa uboya ne-Merino phesheya
+617|Ukuthengisa phesheya inyama yenkomo/yemvu
+618|Ukuthengisa i-uranium phesheya
+619|Ukuthengisa i-LNG (igesi ewuketshezi) phesheya
+# ── समूह 2 ──
+620|Ukumba i-opal namatshe ayigugu
+# ── समूह 10 ──
+621|Ezokuvakasha zemvelo (imodeli yase-Australia)
+# ── समूह 1 ──
+622|Imikhiqizo yekhangaru
+# ── समूह 14 ──
+623|Ukuthengisa phesheya i-kiwi/ubisi lwase-New Zealand
+# ── समूह 5 ──
+625|Amafekthri ezingubo avikela imvelo
+# ── समूह 14 ──
+626|Ukuthengisa itiye phesheya
+# ── समूह 2 ──
+627|Ukumba amatshe ayigugu nesafire
+# ── समूह 14 ──
+628|Ukuthengisa amakhaphethi phesheya
+629|Ukuthengisa i-IT nesofthiwe phesheya
+630|Ukuthengisa imithi phesheya
+631|Izinsizakalo zokuthumela imali
+632|Ukuthengisa ugesi wamanzi phesheya
+633|Ukuthengisa izindwangu zase-Pakistan phesheya
+635|Ukuthengisa irabha phesheya
+# ── समूह 2 ──
+636|Ukumba ithini (imodeli yase-Indonesia ne-Malaysia)
+# ── समूह 14 ──
+638|Ukuthengisa ilayisi phesheya
+# ── समूह 10 ──
+639|Ezokuvakasha zeziqhingi namabhishi (imodeli yase-Bali)
+# ── समूह 1 ──
+642|Ukugawula nokuhweba nge-teak
+# ── समूह 5 ──
+643|Izingubo zase-Cambodia
+# ── समूह 2 ──
+644|Uwoyela negesi (imodeli yase-Gulf)
+# ── समूह 23 ──
+645|Ezezimali zobu-Islam
+# ── समूह 9 ──
+646|Ukuhweba ngegolide (imodeli yase-Dubai)
+# ── समूह 14 ──
+647|Ukuthengisa amasundu phesheya
+# ── समूह 1 ──
+649|Imboni yokudla kwe-halal
+# ── समूह 21 ──
+650|Uhambo lwe-Hajj/Umrah
+# ── समूह 9 ──
+651|Izakhiwo nomhlaba (imodeli yase-Dubai)
+# ── समूह 24 ──
+652|Imboni yezokuvikela
+# ── समूह 14 ──
+653|Ukuthengisa amakhemikhali kaphethiloli phesheya
+# ── समूह 15 ──
+654|Ukwakha amamodeli e-AI
+655|I-AI kwezempilo
+656|I-AI kwezolimo
+657|I-AI kwezezimali
+658|Ukukhiqiza nge-AI
+659|Imfundo ye-AI
+660|Izinsizakalo zomthetho nge-AI
+661|Ukuqasha nge-AI
+662|Izimoto ezizishayelayo (ngaphandle komshayeli)
+663|Amarobhothi e-AI
+664|Ukwethulwa komkhathi kwebhizinisi
+665|Ukwakhiwa kwamasathelayithi
+666|Ezokuvakasha emkhathini
+667|Ukumba ku-asteroid
+668|Ezolimo emkhathini
+669|Umnotho wasenyangeni
+670|Ukusekela umkhankaso we-Mars
+671|Ukubheka umhlaba usemkhathini
+672|Izinsizakalo ze-GPS/zokukhomba indlela
+673|Ezokuvikela emkhathini
+674|Inyama ekhuliswe elebhu
+675|Ukulima okuqonde phezulu
+676|Ukuhlelwa kwezakhi zofuzo (CRISPR)
+677|Ukwelapha okufanele umuntu ngamunye
+678|Impilo ende/ukuvimbela ukuguga
+679|Imikhiqizo yamagciwane amahle
+680|Ibhayoloji yokwenziwa
+681|Izinto ezenziwe ngemvelo ephilayo
+682|Amaprotheni ezinambuzane
+683|Ukudla kwasolwandle okukhuliswe ngamaseli
+684|Ukuhlanganiswa kwenuzi
+685|Umnotho we-hydrogen
+686|I-ammonia njengophethiloli
+687|Ibhethri eliqinile
+688|Izinto ezidlulisa ugesi ngaphandle kokuvinjwa
+689|Ukuqoqa amandla emvelweni
+690|Insimbi evikela imvelo
+691|Usimende ovikela imvelo
+692|Ukubanjwa nokugcinwa kwekhabhoni (CCS)
+694|Umkhiqizo njengensizakalo
+# ── समूह 20 ──
+695|Ukuvuselelwa kwemfucuza kagesi
+696|Ukuvuselelwa kwezindwangu
+697|Ubuchwepheshe bemfucuza yokudla
+698|Ukukhipha izinsimbi emfucuzeni yedolobha
+699|Imikhiqizo ebolayo ngokwemvelo
+# ── समूह 15 ──
+700|Umnotho wokwabelana
+# ── समूह 20 ──
+701|Imboni yokwenza okudala kube kusha okubalulekile
+702|Ukukhiqiza ngaphandle kwemfucuza
+703|Imikhiqizo engangezi ikhabhoni
+# ── समूह 16 ──
+704|Izinkampani zabameli
+705|Izinsizakalo zomthetho zezinkampani
+706|Izinsizakalo zempahla yengqondo (IP)
+707|Izinsizakalo zamalungelo obunikazi nophawu lomkhiqizo
+708|Ukulamula nokuxazulula izingxabano
+709|Izinsizakalo zokuthobela umthetho
+710|Izinsizakalo zikanobhala wenkampani (CS)
+711|Izinsizakalo zophenyo lwe-forensic
+712|Umsebenzi wezomthetho wezinye izinkampani (LPO)
+713|Izinsizakalo zokuthola ubufakazi bedijithali
+714|Umsebenzi we-chartered accountant (CA)
+715|Iseluleko sentela (i-GST, intela yemali engenayo)
+716|Izinsizakalo zocwaningo-mabhuku
+717|Izinsizakalo zokugcina amabhuku
+# ── समूह 10 ──
+718|Ukucutshungulwa kwamaholo
+719|Iseluleko sebhizinisi
+720|Iseluleko sokuphatha
+721|Izinsizakalo zokweluleka ngobungozi
+722|Iseluleko semvelo, umphakathi nokuphatha (ESG)
+723|Izinsizakalo zokweluleka izinkampani
+724|I-ejensi yokuqasha
+725|Ukufuna abaphathi/abasebenzi abanekhono
+726|Izinsizakalo zokuhlinzeka abasebenzi
+727|Izinsizakalo zomsebenzi wesikhashana
+728|Izinkundla zabasebenzi besikhashana
+731|Ubuchwepheshe bezabasebenzi (HRTech)
+# ── समूह 11 ──
+732|Izinsizakalo zezivivinyo nokuhlola ingqondo
+# ── समूह 10 ──
+733|Izinsizakalo zokusiza abalahlekelwe umsebenzi
+# ── समूह 17 ──
+734|Ukuphathwa komphakathi
+735|Izinsizakalo zikamasipala
+736|Uhulumeni nge-inthanethi
+737|Ukuphathwa kwemali engenayo kahulumeni
+738|Ukuthenga kukahulumeni
+739|Izinsizakalo zezibalo
+740|Izinsizakalo zokubalwa kwabantu
+741|Ukuphathwa kwamapholisi omshwalense
+742|Iziphathimandla ezilawulayo
+744|Inhlangano engekho ngaphansi kukahulumeni (NGO)
+745|Izinhlangano zosizo
+746|Amabhizinisi omphakathi
+747|Izisekelo zosizo
+748|Izinhlangano zosizo lwabantu
+749|Ukuthuthukiswa komphakathi
+750|Intuthuko yomhlaba
+# ── समूह 21 ──
+751|Izinhlangano zezenkolo
+752|Izikhungo zenkolo (ithempeli, i-mosque, isonto, i-gurudwara)
+# ── समूह 10 ──
+754|Ukuwasha nokuhlanza okomile
+755|Izinsizakalo zesaluni nobuhle
+756|Izikhungo ze-spa nenhlalakahle
+757|Izinsizakalo zokunakekela izilwane zasekhaya
+758|Izinsizakalo zokuhlanza indlu
+759|Izinsizakalo zokunakekela ikhaya
+760|Izinsizakalo zokuhlela imicimbi
+761|Izinsizakalo zomshado
+762|Izinsizakalo zomngcwabo
+# ── समूह 9 ──
+764|Ukuthengisa emgwaqweni
+# ── समूह 20 ──
+765|I-kabadi (umthengi wezinsalela)/ukucosha imfucuza
+# ── समूह 12 ──
+766|Umkhandi wensimbi wendabuko
+767|Umbumbi wendabuko
+768|Umkhandi wezicathulo wendabuko
+# ── समूह 10 ──
+769|Umwashi wendabuko
+770|Umgundi wendabuko
+# ── समूह 23 ──
+771|Ukubambisa impahla nemalimboleko yegolide
+# ── समूह 5 ──
+772|Isondo lokuphotha (charkha) nendwangu elukwe ngesandla (khadi)
+# ── समूह 12 ──
+773|Ukwenza izithombe/i-murti
+# ── समूह 18 ──
+774|Ukuxhumanisa ngedatha
+775|Ukuchazwa kwedatha (idatha yokuqeqesha i-AI)
+776|Ukwenza amamephu esistimu yolwazi lwezindawo (GIS)
+777|Izinsizakalo zolwazi lwezindawo
+778|Izinsizakalo zokuhlaziya idatha
+779|Ukuhlaziywa kwedatha yebhizinisi
+780|Ucwaningo lwemakethe
+781|Ucwaningo lwabathengi
+782|Izinkundla zedatha evulekile
+783|Ukwenza imali ngedatha
+# ── समूह 10 ──
+784|Umnotho wabagqugquzeli be-inthanethi
+785|Umnotho wabadali
+786|Inethiwekhi yokukhiqiza ye-YouTube (MCN)
+787|Ukusakaza bukhoma
+788|Izincwadi zezindaba nabezindaba ababhaliselwayo
+789|Imboni yezincwadi ezilalelwayo
+790|Izithombe namavidiyo okuthengisa
+791|Uhwebo lwabadali (ukuthengisa imikhiqizo yabo)
+792|Ukunikeza amalayisense ezimpahla zedijithali
+793|Izinkundla zobulungu babalandeli
+# ── समूह 11 ──
+794|Ucwaningo lwemfundo
+# ── समूह 6 ──
+795|Ucwaningo lwezokwelapha (CRO)
+# ── समूह 11 ──
+796|Ucwaningo lomphakathi
+# ── समूह 18 ──
+797|Ucwaningo lwemibono/inhlolovo
+798|Izinsizakalo zokubikezela isimo sezulu
+# ── समूह 23 ──
+799|Ucwaningo lwezezimali/umhlaziyi
+# ── समूह 11 ──
+800|Amalebhu ocwaningo lwezimboni
+802|Ucwaningo lwemivubukulo
+# ── समूह 18 ──
+803|Izinsizakalo zedatha yomkhathi
+# ── समूह 7 ──
+805|Ukuklama i-semiconductor ngaphandle kwefekthri
+806|Ukukhiqiza i-semiconductor kwezinye izinkampani
+807|Ukupakisha nokuhlola ama-chip (OSAT)
+808|Isofthiwe yokuklama kwezikagesi okuzenzakalelayo (EDA)
+809|Imishini ye-semiconductor
+810|I-chip yememori
+811|I-semiconductor yamandla (GaN, SiC)
+812|I-semiconductor exubile
+813|I-photonics/ama-chip okukhanya
+814|Ama-chip e-quantum
+# ── समूह 19 ──
+815|Amarobhothi ezimboni
+816|Amarobhothi ezinsizakalo
+817|Amarobhothi ezolimo (ukufafaza ngedroni)
+818|Amarobhothi ezokwelapha
+819|Amarobhothi afana nabantu
+820|Amarobhothi angaphansi kwamanzi
+821|Amarobhothi omkhathi
+822|Amarobhothi asebenza nabantu (cobot)
+823|Isofthiwe yamarobhothi/i-AI
+824|Izinsizakalo zokunakekela amarobhothi
+# ── समूह 3 ──
+825|Ukukhiqiza ngokwengeza/ukuphrinta kwe-3D
+# ── समूह 15 ──
+826|I-nanotechnology (izinto ezincane kakhulu)
+# ── समूह 19 ──
+827|Ifekthri ehlakaniphile (Industry 4.0)
+828|Imboni yewele ledijithali
+# ── समूह 3 ──
+829|Ubunjiniyela bezinto ezithuthukile
+830|Ubunjiniyela obunembayo
+831|Ukukhiqiza okuncane
+832|Ukukhiqiza egumbini elihlanzekile kakhulu
+# ── समूह 7 ──
+833|Ezikagesi ezigobekayo
+# ── समूह 15 ──
+834|Ukukhiqiza ngezinto eziphilayo
+# ── समूह 20 ──
+835|Ubuchwepheshe besimo sezulu (CleanTech)
+836|Umbiko wemvelo, umphakathi nokuphatha (ESG)
+837|Izinsizakalo zokubala ikhabhoni
+838|Iseluleko ngobungozi besimo sezulu
+839|Izinsizakalo zokuhlukahluka kwemvelo
+# ── समूह 23 ──
+840|Ezezimali ezivikela imvelo
+# ── समूह 20 ──
+841|Uchungechunge lokuhlinzeka olusimeme
+# ── समूह 23 ──
+842|Umshwalense wesimo sezulu
+# ── समूह 20 ──
+843|Iseluleko sokufinyelela i-net zero
+844|Ukuhlaziywa kwedatha yesimo sezulu
+845|Ukulima ukhula lwasolwandle
+847|Izinsizakalo zokubheka ulwandle
+# ── समूह 2 ──
+848|Ukumba ekujuleni kolwandle
+# ── समूह 20 ──
+849|Amandla avuselelekayo olwandle
+850|Amandla omoya wasolwandle
+852|Ubuchwepheshe bokususa usawoti emanzini
+853|Ukuhlanza ipulasitiki olwandle
+855|Ukuhweba nokuxhumanisa ngamakhredithi ekhabhoni
+# ── समूह 21 ──
+856|Ukubhula ngezinkanyezi ne-Jyotish
+857|I-vastu/i-feng shui (ukuhlelwa kwendlu kwendabuko)
+858|I-tarot/ukubhula ngezinombolo
+859|Izinsizakalo zokuvakasha zenkolo
+860|Izinto ze-puja (umkhuleko)/i-agarbatti (impepho)
+861|Izinsizakalo ze-yoga/zokuzindla
+862|Ukuphathwa kohambo lwenkolo
+863|Ukwakha ama-app enkolo
+864|Isikhungo sokuthula komoya
+865|Ukuphathwa kwethempeli/kwesonto
+# ── समूह 22 ──
+866|Ukuphathwa kwezemidlalo
+867|Amalungelo okusakaza ezemidlalo
+868|Ukuhlelwa kwemicimbi yemidlalo
+869|Ukumela abasubathi
+870|Imidlalo yokuqagela amaqembu
+871|Ukuhlaziywa kwezemidlalo
+872|Imboni yemidlalo yezigigaba
+873|Imiqhudelwano ye-esports
+874|Ukuphathwa kwenkundla yemidlalo
+# ── समूह 23 ──
+876|Umshwalense wezempilo
+877|Umshwalense wezinkampani zomshwalense
+878|Umshwalense wezolimo (umshwalense wezitshalo)
+879|Umshwalense wasolwandle
+880|Ubuchwepheshe bomshwalense (InsurTech)
+881|Izinsizakalo ze-cryptocurrency
+882|Ukuphathwa kwezimpahla zedijithali
+883|Ukuphathwa komcebo
+884|Izinsizakalo zokuphatha umcebo womndeni
+885|Ezezimali ezifakwe kwezinye izinhlelo zokusebenza
+886|Ibhange le-inthanethi kuphela
+887|Thenga manje ukhokhe kamuva (BNPL)
+888|Izinkundla zotshalo-mali oluncane
+889|Izinkundla zokuqoqa imali emphakathini
+890|I-fintech yobu-Islam
+# ── समूह 24 ──
+891|Izinsizakalo zokuphepha zezindawo
+892|Inkampani yonogada yangasese
+893|Amasistimu kagesi okugada
+894|Amasistimu okulawula ukungena
+895|Izinsizakalo zokuvikela emlilweni
+896|Izinsizakalo zokululama ngemva kwenhlekelele
+897|Ukuphendula izigameko zokuhlaselwa kwe-inthanethi
+898|Ukuphathwa kwezimo eziphuthumayo
+899|Iseluleko sokuphepha
+900|Izinsizakalo zokuphepha ze-forensic
+# ── समूह 3 ──
+901|Ukukhiqiza okulula kwase-China
+902|Ukukhiqiza okukhulu kwase-China
+# ── समूह 7 ──
+903|Ezikagesi zase-China
+# ── समूह 20 ──
+904|Ukukhiqizwa kwe-solar e-China
+# ── समूह 3 ──
+905|Ukukhiqizwa kwezimoto zikagesi e-China
+# ── समूह 1 ──
+906|Ukulima ilayisi e-China (ilayisi elixubile)
+# ── समूह 12 ──
+908|Imboni yoqalo yase-China
+# ── समूह 7 ──
+909|I-e-commerce yase-China (ukuthengisa bukhoma)
+# ── समूह 14 ──
+910|Ukukhiqiza kwephrojekthi yaseShayina yebhande nomgwaqo
+# ── समूह 7 ──
+911|Imboni kagesi yase-Japan
+# ── समूह 19 ──
+912|Amarobhothi ase-Japan
+# ── समूह 1 ──
+913|Ubuchwepheshe bezolimo base-Japan
+# ── समूह 3 ──
+914|Isistimu yokukhiqiza ye-Toyota (ukukhiqiza ngaphandle kokumosha)
+# ── समूह 1 ──
+915|Imboni yokudla yase-Japan
+# ── समूह 7 ──
+916|Ezikagesi zaseNingizimu Korea
+# ── समूह 3 ──
+917|Ukwakhiwa kwemikhumbi eNingizimu Korea
+# ── समूह 10 ──
+918|Imboni yamasiko yaseNingizimu Korea (K-Culture)
+# ── समूह 3 ──
+919|Imboni yensimbi yaseNingizimu Korea
+# ── समूह 7 ──
+920|Ubuchwepheshe bezikrini baseNingizimu Korea
+921|Ezikagesi zase-Vietnam
+# ── समूह 5 ──
+922|Imboni yezindwangu yase-Vietnam
+# ── समूह 1 ──
+923|Imboni yekhofi yase-Vietnam
+924|Imfanzi nokudla kwasolwandle kwase-Vietnam
+# ── समूह 12 ──
+925|Umnotho woqalo wase-Vietnam
+# ── समूह 23 ──
+926|Isikhungo sezezimali sase-Singapore
+# ── समूह 8 ──
+927|Isikhungo sokuthutha impahla sase-Singapore
+# ── समूह 6 ──
+928|Isikhungo se-biomedical sase-Singapore
+# ── समूह 11 ──
+929|Ukuthengisa imfundo yase-Singapore phesheya
+# ── समूह 17 ──
+930|Isizwe esihlakaniphile sase-Singapore
+# ── समूह 10 ──
+931|Imboni yezokuvakasha yase-Thailand
+# ── समूह 1 ──
+932|Imboni yokudla yase-Thailand
+# ── समूह 3 ──
+933|Ezezimoto zase-Thailand
+# ── समूह 1 ──
+934|Imboni yerabha yase-Thailand
+# ── समूह 5 ──
+935|Amatshe ayigugu nobucwebe base-Thailand
+# ── समूह 1 ──
+936|Ukufuya izinkomo zobisi e-Australia (emadlelweni)
+937|Imboni yoboya yase-Australia (Merino)
+938|Imboni yenyama yenkomo yase-Australia
+# ── समूह 2 ──
+939|Ubuchwepheshe bezimayini base-Australia
+# ── समूह 1 ──
+940|Imboni yewayini yase-Australia
+941|I-aquaponics (izinhlanzi nemifino ndawonye)
+942|Ukulima okunembayo (imodeli yase-Asia)
+943|Ukulima ngenkontileka (imodeli yase-Thailand ne-Vietnam)
+# ── समूह 14 ──
+944|Indawo yokukhiqizela ukuthengisa phesheya (imodeli yase-China ne-Vietnam)
+# ── समूह 3 ──
+945|I-kaizen (ukuthuthuka njalo)
+# ── समूह 10 ──
+947|Ukugembula nelotho
+948|Ama-tattoo nobuciko bomzimba
+950|Imboni yokufuna umshado nokuthandana
+# ── समूह 1 ──
+951|Ukulima amakhowe nebhizinisi
+# ── समूह 7 ──
+952|Isikhungo sezinsizakalo zedijithali
+# ── समूह 1 ──
+953|U-anyanisi nogaliki
+954|Imifino eluhlaza (i-parwal, i-okra, ubhringeli, iselwa)
+955|Ukholifulawa neklabishi
+956|Uphizi oluhlaza nobhontshisi
+957|Ubhatata wonyawo lwendlovu namadumbe
+958|Ama-litchi (Shahi ne-China)
+959|Ugwava nopopo
+960|I-makhana (i-fox nut, eluhlaza neqhumayo)
+961|Izinongo (i-turmeric, ujinja, ikhoriyanda, upelepele)
+962|Umanyolo wezibungu nobulongwe obomisiwe
+963|Umsebenzi wasepulazini (ukuvuna, ukutshala kabusha) nokufafaza izibulala-zinambuzane
+964|Amapayipi okunisela, isistimu yokuconsa neyokufafaza
+965|Umshini wokusika utshani (wesandla nokagesi)
+966|Izinto zokudlisa, ukuphuzisa nokufudumeza izinkukhu
+967|Ishidi le-polyhouse, inetha eliluhlaza (shade net) nefilimu yokumboza umhlabathi
+968|Ikhithi yokuhlola umhlabathi nemitha ye-pH
+969|Amaphakethe embewu yemifino exubile neyendabuko
+970|Ukudla kwezinhlanzi, umcako wechibi nemithi
+971|Isomisi selanga (sezithelo, imifino, amakhowe nezinhlanzi)
+972|Igumbi elibandayo lelanga (isitoreji esincane)
+973|Ugibe lwezinambuzane lwelanga (ukukhanya kwelanga) ne-pheromone (iphunga)
+974|Umshini wocingo lwelanga (ukuvikela ipulazi)
+975|Ukutshala i-azolla (ukudla kwezilwane) nokudla kwezilwane okukhula emanzini
+976|Ikhiwane
+977|Uphayinaphu
+978|Ipomegranati
+979|I-gooseberry yase-India (aonla)
+980|Ipentshisi
+981|I-tamarind
+982|I-jackfruit
+983|Isithelo se-kiwi
+984|Isundu (khajoor)
+985|Amabhilikosi
+986|I-chironji
+987|I-chilgoza (imbewu yephayini)
+988|I-sapota (chiku)
+989|I-tapioca (umdumbula)
+990|Ipheya
+991|I-jujube yase-India (ber)
+992|Izimbali ze-mahua
+993|I-custard apple (sitafal)
+994|Ama-strawberry
+# ── समूह 2 ──
+995|Ukulethwa kobumba nomhlabathi wokugcwalisa
+996|Umcako, i-surkhi (impuphu yezitini) nento yokucaka
+# ── समूह 4 ──
+997|Izitini zokugandaya namathayela axhumene
+998|Ishede lethini, amashidi ophahla anombala nawe-asbestos
+# ── समूह 1 ──
+999|I-sattu kabhontshisi nommbila (eyenziwe ekhaya)
+1000|I-katarni chura (ilayisi elicatshaziwe) ne-murhi (ilayisi eliqhumayo)
+1001|Ushukela wendabuko (ibhulokhi nempuphu)
+1002|I-papad (amakhekhe kabhontshisi acijile), i-adauri (wadi) ne-tilauri
+1003|I-thekua, i-khaja ne-anarsa (amaswidi endabuko)
+1004|I-tilkut ne-lai (i-chura, i-murhi, isesame)
+1005|Amaswidi: i-gujiya (pidkiya), i-peda ne-laddu
+1006|Ama-snack e-makhana athosiwe nanosawoti
+# ── समूह 12 ──
+1007|Amapuleti nezitsha zamaqabunga (iqabunga le-sal, elikabhanana, iphepha)
+1008|Imishanelo (yotshani neyezinti zikakhukhunathi)
+# ── समूह 3 ──
+1009|Izincwadi zokubhala, amarejista namakhophi esikole
+1010|Ushoki (wesileti nebhodi) nesisuli
+# ── समूह 12 ──
+1011|Izibani, i-dhoop (impepho) nezimbiza zezimbali zobulongwe
+# ── समूह 1 ──
+1012|Ama-noodle, i-sewai (izintambo ezincane) ne-pasta (imboni encane)
+1013|Izingcezu zesoya (Nutrela) ne-tofu (ushizi wesoya)
+1014|Amabhulokhi eqhwa (ifekthri yeqhwa), u-ayisikhilimu ne-kulfi
+# ── समूह 3 ──
+1015|Izipikili zensimbi, ucingo oluhlabayo (lokubiya) nomeshi
+# ── समूह 5 ──
+1016|Useyili othungiwe, indwangu yetende ne-shamiana (itende lemicimbi)
+# ── समूह 3 ──
+1017|Imihlaba yezimbali, izixha ne-agarbatti (impepho) yezimbali ezomile
+1018|Inkomishi yephepha, ingilazi elahlwayo nesitsha sokudla
+1019|Amabhokisi okupakisha izithelo nemifino (epulasitiki nawokhuni)
+1020|Ilebula yomkhiqizo, isitika se-barcode netheyiphu yokupakisha
+# ── समूह 1 ──
+1021|Ikhekhe, ama-cupcake noshokoledi basekhaya (ababhaki besifazane)
+# ── समूह 12 ──
+1022|I-rakhi (intambo yesihlakala), i-toran, i-bandanwar (imihlobiso yomnyango) nemihlobiso yemikhosi eyenziwe ngezandla
+# ── समूह 1 ──
+1023|Ukudla okunomsoco kwezingane: i-sattu, i-malt ye-ragi nesiriyeli yasekhaya
+# ── समूह 4 ──
+1024|Umakhi
+1025|Umakhi wamathayela nemabula
+1026|Umlungisi wamapayipi (ompompi namapayipi)
+1027|Umbazi (ukufaka iminyango namafasitela)
+1028|Umshiseli (isango lensimbi namagrili)
+1029|Umakhi wefomu nokubopha izinsimbi
+1030|Umakhi we-POP (i-gypsum) nophahla olungaphansi
+1031|Umakhenikha wemithombo nepompi yesandla
+1032|Ukufakwa kwengilazi ne-aluminiyamu
+1033|Umakhi we-scaffolding (izinga lase-Gulf naphesheya)
+1034|Umfaki wamapayipi ezimboni nomshiseli we-TIG/MIG
+1035|Uchwepheshe we-HVAC (i-AC emaphakathi nepulanti ye-chiller)
+# ── समूह 24 ──
+1036|Isikhulu sokuphepha ezimbonini nomsizi wokuphepha emlilweni
+# ── समूह 4 ──
+1037|Umakhi webhodi le-gypsum, udonga olomile nokuvikela ukushisa
+1038|Umfaki wezinsimbi nomupendi wezimboni (ukufafaza isihlabathi)
+# ── समूह 5 ──
+1039|Umthungi wabesifazane (ibhulawuzi, isudi, i-lehenga)
+1040|Umthungi wabesilisa (ihembe, ibhulukwe, i-kurta)
+1041|Ukufekethisa, i-pico (umphetho) ne-fall (iphansi le-sari) endwangwini
+1042|I-sari, i-dupatta (isikhafu) nendwangu kasilika yase-Bhagalpur
+1043|Ipitikoti, ingubo yokulala ne-kurti ethungiwe
+1044|Inetha likamiyane, umatilasi nengubo kakotini (ukucija nokugcwalisa)
+1045|Ukuthunga amakhethini, izembozo zosofa, indwangu yetafula nesembozo sefriji
+# ── समूह 6 ──
+1046|I-physiotherapy nokumasaja amathambo (ukuvakashela ekhaya)
+1047|Ilebhu yezokwelapha nokuthatha igazi ekhaya
+1048|Udokotela wezilwane ne-Pashu Mitra (umsizi wezilwane: ukukhulelisa, imigomo)
+# ── समूह 7 ──
+1049|Ukulungisa iphrinta nomshini wokukhophisha, ukugcwalisa i-toner
+1050|Ukuthayipha isi-Hindi nesiNgisi, ukufaka idatha ne-DTP
+1051|Ukukhophisha, ukuphrinta, ukulaminetha nokubopha
+# ── समूह 8 ──
+1052|Amaveni: i-pickup, i-Magic ne-Chhota Hathi (ukuthutha impahla)
+1053|Umshayeli wezohwebo womhlaba (e-Gulf naphesheya)
+1054|Odonsa inqola nomthwali (ukulayisha nokwethula)
+1055|Umshayeli webhasi neveni lesikole
+1056|Igalaji lokuqondisa, ukupenda nokulungisa umzimba wemoto
+1057|Umlungisi kagesi wezimoto nokushaja amabhethri
+1058|Ukufaka izembozo zezihlalo, ihudi ne-rexine emotweni
+1059|Ukwenza amapuleti ezinombolo (HSRP) nezitika ze-radium (ezikhanyayo)
+1060|Imoto yokudonsa nosizo lwasemgwaqweni
+1061|Ukufakwa nokunakekelwa kwekhithi ye-CNG
+1062|Insizakalo yokukala ye-dharamkanta (isikali samaloli sikagesi)
+1063|Umkhethi, umpakishi nomsizi wesitoko esitoreji (umsebenzi wokufuduka)
+# ── समूह 9 ──
+1064|Igumbi eliqashisayo nelodge (labafundi nabasebenzi)
+1065|Indlu eqashisayo nefulethi lomndeni
+1066|I-PG (igumbi eliqashisayo) nehostela (nokudla)
+1067|Ukubhukha ihholo lomshado nelomphakathi
+1068|Ukuqasha ichibi nengadi yezithelo (umango, i-litchi)
+1069|Ifeni yophahla, yetafula neyokukhipha umoya
+1070|Isipholisi-moya, isifudumezi segumbi negiza yamanzi
+1071|Ifriji, umshini wokuwasha ne-AC
+1072|Umshini wokugaya, isitofu se-induction neayini kagesi
+1073|Isilawuli-voltage, i-MCB nebhodi yesandiso
+1074|Isihlanzi samanzi se-RO nekhatriji yesihlungi
+1075|Umshini wokuthunga (wonyawo nowenjini) ne-overlock
+1076|Umshini weminwe nephrinta eshisayo (ye-CSC)
+1077|Isipikha, imakrofoni nesikhulisi-msindo
+1078|Imakethe enkulu yemifino, amazambane no-anyanisi
+1079|Imakethe enkulu yezithelo (umango, i-litchi, ubhanana, i-apula)
+1080|Ukuhlinzekwa okukhulu kobisi, i-paneer ne-khoa (imakethe yobisi)
+1081|Umthengisi omkhulu wehadiwe, i-plywood nezinto zokwakha
+1082|I-FPO (inhlangano yabalimi) nesikhungo sokuthenga ngobuningi se-Jeevika
+1083|Ithangi lezinhlanzi, izinhlanzi zokuhlobisa nesihlungi
+# ── समूह 10 ──
+1084|Umdwebi we-mehndi (i-henna) (insizakalo yasekhaya)
+1085|Ukudla kwasekhaya okusha kwe-tiffin nepuleti le-Didi-ki-Rasoi (ikhishi labesifazane)
+# ── समूह 8 ──
+1086|Umakhenikha wezithuthuthu (isithuthuthu nesikuta)
+# ── समूह 10 ──
+1087|Ukulungiswa kwefeni, isipholisi nesifudumezi
+1088|Ukulungisa umshini wokuwasha nemayikhroweyvu
+1089|Ukufaka nokulungisa isihlanzi samanzi se-RO
+1090|Ukufaka nokulungisa i-TV (LED, LCD) ne-DTH
+1091|Ukulungisa nokunakekela umshini wokuthunga
+1092|Ukufaka nokulungisa i-inverter nebhethri
+# ── समूह 14 ──
+1093|Umhlahlandlela wemisebenzi yaphesheya nokufuduka okuphephile
+# ── समूह 10 ──
+1094|Imihlobiso yezimbali zomshado ne-mandap (itende lomshado)
+1095|Ibhendi yomshado, umtshingo we-shehnai, ihhashi nenqola
+1096|Ukuphrinta amakhadi omshado, amabhanela, i-flex nokuphrinta ngesikrini
+1097|Umhlahlandlela wezivakashi (abahambi bezenkolo, umlando nendlela yamaBuddha)
+1098|I-ejenti yezokuhamba (amathikithi esitimela, ebhasi nendiza)
+1099|Izikebhe zomfula nezokuvakasha zomfula
+# ── समूह 16 ──
+1100|Insizakalo yokufundisa umthetho nevolontiya losizo lwezomthetho (PLV)
+# ── समूह 24 ──
+1101|Usizo lokuvolontiya ezikhukhuleni nasezinhlekeleleni
+# ── समूह 1 ──
+1102|I-gaushala (ikhaya lezinkomo) nokunakekela izilwane ezilahlekile
+# ── समूह 10 ──
+1103|Indawo yokuphrinta ye-offset (izincwadi, amaphosta, amakhalenda)
+1104|Ukuphrinta amakhadi ebhizinisi, izincwadi zama-invoyisi, amarisidi namapheshana
+1105|Ukuphrinta izikibha, izinkomishi, izigqoko namakhadi kamazisi (sublimation)
+1106|Ukubopha izincwadi, ukulaminetha nokuphrinta ngegolide
+1107|Ukubhala odongeni (isikhangiso esipendiwe) nensizakalo yompendi
+1108|Ukuhumusha izilimi zesifunda nokurekhoda izwi (Maithili, Bhojpuri, Angika, Magahi)
+1109|Ukubhala okuqukethwe nemibiko yemiklamo kahulumeni (DPR)
+1110|Umpheki womhlaba, umbhaki nomsizi wasekhishini
+1111|Ukuhlanzwa nokunakekelwa kwethangi lezinhlanzi
+1112|Insizakalo yokulungisa iwashi, izibuko nesambulela
+1113|Ukulungisa uziphu wesutikesi, isikhwama esinamasondo nesesikole
+1114|Ukulola imimese, izikele namasikela (sikligar)
+1115|Iphathi yosuku lokuzalwa lwezingane, ukuhlobisa ngamabhaluni nombukiso wemilingo
+# ── समूह 11 ──
+1116|Uthisha wasekhaya (ibanga 1 kuya ku-12)
+1117|Umqeqeshi wokukhuluma isiNgisi (wabasemakhaya nabafudukayo)
+1118|Umqeqeshi wokuthunga, ukufekethisa nobuhle
+# ── समूह 22 ──
+1119|Umqeqeshi wezemidlalo nomzimba (ukugijima kwamasosha namaphoyisa)
+# ── समूह 11 ──
+1120|Umtapo wolwazi negumbi lokuzifundela
+# ── समूह 12 ──
+1121|Izithombe nemihlobiso yobumba obushisiwe
+1122|Obhasikidi boqalo: isihluzo, ubhasikidi omkhulu (daura) nomncane
+1123|Ifeni yesandla yoqalo (bena), icansi neladi
+1124|Amabhokisi, amathoyizi nemihlobiso yotshani be-sikki
+1125|Umbhede wokhuni we-charpai (khatiya), i-chowki (ibhentshi) ne-peedha (isitulo esifushane)
+1126|Ubuciko be-Tikuli ne-Manjusha (Bhagalpur)
+1127|Imihlobiso yodonga nezikhwama zobuhlalu, uvolo ne-macrame
+# ── समूह 20 ──
+1128|Isibani selanga, izibani zasekhaya nezomgwaqo zelanga
+1129|I-inverter, i-UPS nebhethri lelanga
+1130|Ukuhlanza amaphaneli elanga nokunakekela kwaminyaka yonke (AMC)
+# ── समूह 16 ──
+1131|Iseluleko sezomthetho (ummeli, umsizi wezomthetho)
+1132|Ukubhaliswa komhlaba, ukushintsha umnikazi (dakhil-kharij) nombhali wamatayitela (katib)
+1133|Ummeli wamacala omphakathi nezingxabano zomhlaba
+1134|Ummeli wamacala obugebengu nebheyili
+1135|I-notary, i-affidavit nomthengisi wezitembu
+1136|Ummeli wezabasebenzi (inkantolo yabasebenzi), i-PF (imali yomhlalaphansi) nesinxephezelo
+1137|Ukubhala isivumelwano sokuqasha, incwadi yefa nesobambiswano
+1138|Insizakalo yomshado wasenkantolo nokubhaliswa komshado
+# ── समूह 17 ──
+1139|Umhlahlandlela wezinhlelo zikahulumeni noxhaso
+1140|Umhlahlandlela wamahhala wezikhulu nothisha asebethathe umhlalaphansi
+1141|Insizakalo yokubhaliswa nokubuyekezwa kwe-MSME (Udyam)
+1142|Insizakalo yelayisense lesitolo nebhizinisi (gumashta) nelokuhweba
+1143|Ukubhaliswa kwekhadi le-E-Shram, elabasebenzi nele-Ayushman Bharat
+1144|Insizakalo ye-inthanethi yezitifiketi zohlanga, imali, indawo, ukuzalwa nokufa, nekhadi lokudla
+1145|Insizakalo yombiko wephrojekthi (DPR) ye-Bihar Udyami Yojana nebhizinisi elisha
+1146|Umeluleki wokubhaliswa kwe-NGO Darpan, 12A, 80G ne-CSR-1
+# ── समूह 20 ──
+1147|Ukuhlanza ithangi lendle (iloli nomshini)
+1148|Ukulawula izilokazane (umuhlwa, omiyane, amagundane nezinambuzane)
+1149|Ukufaka isistimu yokuqoqa amanzi emvula
+1150|Ukuhlanza imisele, amachibi nemithombo yamanzi (ukususa udaka)
+# ── समूह 21 ──
+1151|I-pandit, i-purohit (umpristi wamaHindu), i-maulvi, umfundisi (ukukhonza nemicikilisho)
+# ── समूह 22 ──
+1152|Izindebe, izindondo, amahawu nemiklomelo yemidlalo
+# ── समूह 23 ──
+1153|Iseluleko sezezimali, imalimboleko yasebhange nesikweletu seqembu lokuzisiza (SHG)
+1154|Ukulungisa ifayela lemalimboleko ye-Mudra, i-PMEGP ne-KCC (ikhadi lesikweletu labalimi)
+1155|Umeluleki wezimali ezincane nokuxhumanisa iqembu le-Jeevika (SHG) nebhange
+1156|I-ejenti yama-akhawunti asePosini, i-Sukanya Samriddhi (yamantombazane) ne-PPF
+1157|Ukuhlola amaphuzu e-CIBIL (umlando wesikweletu) neseluleko sokuhlela kabusha imalimboleko
+1158|Isikhungo sokuthumela imali (DMT), ukukhokha ugesi ne-FASTag (imali yomgwaqo)
+# ── समूह 4 ──
+1159|Umlungisi kagesi (izintambo nokufaka endlini nasesitolo)
+# ── समूह 10 ──
+1160|Ukulungiswa kweselula (i-smartphone)
+# ── समूह 7 ──
+1161|Ukufakwa nokulungiswa kwekhompyutha, ilaptop nenethiwekhi
+# ── समूह 10 ──
+1162|Umakhenikha wezikagesi (ukulungisa i-LED, ishaja nezinto ezincane)
+1163|Ukulungisa ifriji ne-AC nokugcwalisa igesi
+# ── समूह 8 ──
+1164|Igalaji likamakhenikha wezimoto (imoto, ijiphu)
+1165|Ukuvala ithayi eliphantshile, ukufaka umoya nokushintsha ithayi
+1166|Ukuwasha izimoto (isithuthuthu nemoto)
+# ── समूह 4 ──
+1167|Ukuqashisa nokusebenzisa i-JCB, ikreni, umxubi nemishini yokwakha
+# ── समूह 1 ──
+1168|Insizakalo yokuqashisa ugandaganda nemishini yasepulazini
+# ── समूह 8 ──
+1169|Inqola yehhashi (tonga), inqola yezinkabi nokuthutha ngezilwane
+# ── समूह 10 ──
+1170|Umkhandi wezihluthulelo (ukwenza okhiye nokulungisa izingidi)
+# ── समूह 12 ──
+1171|Ukwenza nokulungisa izinsimbi zomculo
+# ── समूह 22 ──
+1172|Umqeqeshi wejimu nokuqina komzimba
+# ── समूह 10 ──
+1173|Insizakalo yokunakekela izingane (umzanyana nenkulisa)
+# ── समूह 6 ──
+1174|Iseluleko sokudla nomsoco (uchwepheshe wezokudla)
+# ── समूह 10 ──
+1175|Ukufaka izithombe ozimele nengilazi
+# ── समूह 12 ──
+1176|Ukwenza amathoyizi (okhuni nawezandla)
+1177|Amacansi otshani namaqabunga nezikrini ze-khas (vetiver)
+1178|Ukwenza amabhulashi ngesandla
+# ── समूह 5 ──
+1179|Amacansi nezintambo zefayibha (yekhukhunathi)
+# ── समूह 12 ──
+1180|Ukwenza amanetha okudoba
+# ── समूह 5 ──
+1181|Ukuphrinta ngebhulokhi nokudaya indwangu ngesandla
+1182|Ukwenza nokufaka iwigi
+1183|Ukwenza izambulela
+# ── समूह 12 ──
+1184|Ikama nomsebenzi wezandla wophondo nethambo (ezilwaneni ezifile)
+# ── समूह 13 ──
+1185|Ukwenza ibhokisi likamentshisi
+# ── समूह 3 ──
+1186|Ukwenza amapensela nezinto zokubhala
+# ── समूह 1 ──
+1187|Ukutheza izinkuni nokuqoqa imikhiqizo yasehlathini
+1188|I-neera (umhluzi wesundu ongenabo utshwala) noshukela wesundu
+# ── समूह 10 ──
+1189|Ukwenza izitembu zerabha
+# ── समूह 8 ──
+1190|Insizakalo yomshayeli (wemoto yangasese neqashiwe)
+# ── समूह 10 ──
+1191|Umpheki wasekhaya
+1192|Isitodlwana setiye
+# ── समूह 9 ──
+1193|Umthengisi wobisi (ukuletha ubisi emnyango)
+# ── समूह 10 ──
+1194|Umthengisi wamaphephandaba (ukuletha emnyango)
+# ── समूह 9 ──
+1195|Isitolo senyama nenkukhu (ibhusha)
+# ── समूह 1 ──
+1196|Umalusi (insizakalo yokwelusa izinkomo)
+# ── समूह 10 ──
+1197|Umenzi wezimonyo (umakoti nemicimbi)
+1198|Itende, izibani, umsindo ne-DJ
+# ── समूह 8 ──
+1199|Umakhenikha kagandaganda nemishini esindayo (JCB)
+# ── समूह 12 ──
+1200|Ukwenza ifenisha yokhuni (umbhede, ikhabethe, itafula nezihlalo)
+1201|Ukupholisha ukhuni lwefenisha neminyango
+# ── समूह 5 ──
+1202|Ukwenza nokulungisa osofa
+# ── समूह 4 ──
+1203|Ukugaya nokupholisha phansi (imabula, i-mosaic)
+# ── समूह 5 ──
+1204|Ukwenza amasongo engilazi
+# ── समूह 12 ──
+1205|Ukwenza izimbali zokwenziwa ngephepha nendwangu
+# ── समूह 5 ──
+1206|Ukwenza amaqabunga acijile esiliva negolide (varq)
+# ── समूह 1 ──
+1207|Ukukhiqiza nokuqoqa i-lac (inhlaka yezinambuzane)
+# ── समूह 4 ──
+1208|Isisebenzi sokwakha (iholo losuku)
+# ── समूह 9 ──
+1209|Inqola yemifino nezithelo (ukuthengisa)
+# ── समूह 10 ──
+1210|Inqola nesitodlwana se-momos (amadombolo)
+1211|Inqola ye-pani puri (golgappa, puchka)
+# ── समूह 1 ──
+1212|Umlimi wengadi (ukunakekela kwansuku zonke)
+1213|Umgibeli wezihlahla zikakhukhunathi (ukukha ukhukhunathi)
+# ── समूह 21 ──
+1214|Iqembu le-kirtan / bhajan / qawwali (insizakalo yezingoma zenkolo)
+# ── समूह 8 ──
+1215|Insizakalo yetekisi yesithuthuthu

@@ -1,0 +1,383 @@
+{
+"h01": [
+"गाँव से ग्लोबल साउथ तक",
+"From Village to Global South"
+],
+"h04": [
+"लॉगिन",
+"Login"
+],
+"h14": [
+"सुनो",
+"Listen"
+],
+"h15": [
+"रोको",
+"Stop"
+],
+"c01": [
+"मैं क्या बनूँ? मुफ़्त करियर टेस्ट | ACS",
+"What should I become? Free career test | ACS",
+"page title, max 60 characters"
+],
+"c02": [
+"मुफ़्त करियर टेस्ट: 53 भाषा में, फ़ोन पर, फ़ोटो और आवाज़ के साथ। 1172 तरह की सेवा और उद्यम में से आपके खास काम कौन-से हैं, पता करो।",
+"Free career test in 53 languages, on your phone, with pictures and voice. Find out which of 1172 kinds of services and businesses suit you.",
+"page description, max 155 characters"
+],
+"c03": [
+"मैं क्या बनूँ?",
+"What should I become?",
+"the biggest heading; a young person asking himself"
+],
+"c04": [
+"जवाब आपके मन में है।",
+"The answer is in your heart.",
+""
+],
+"c05": [
+"टेस्ट शुरू करो",
+"Start the test",
+"button"
+],
+"c06": [
+"कोई जवाब ग़लत नहीं",
+"No answer is wrong",
+"heading"
+],
+"c07": [
+"फ़ोटो देखो, सवाल सुनो और बताओ कि क्या पसंद है।",
+"Look at the picture, listen to the question and say what you like.",
+""
+],
+"c08": [
+"24 सवाल से शुरू करो",
+"Start with 24 questions",
+"button"
+],
+"c09": [
+"सेवा और उद्यम",
+"services and businesses",
+"small words after the number 1172"
+],
+"c10": [
+"आपके 5",
+"Your 5",
+"after an arrow: 1172 -> your 5"
+],
+"c11": [
+"गाय/भैंस डेयरी",
+"Cow/buffalo dairy",
+""
+],
+"c12": [
+"किराना दुकान",
+"Grocery shop",
+""
+],
+"c13": [
+"टैक्सी सेवा",
+"Taxi service",
+""
+],
+"c14": [
+"मुर्गी पालन",
+"Poultry farming",
+""
+],
+"c15": [
+"सिलाई का काम",
+"Tailoring",
+""
+],
+"c16": [
+"1172 में से आपके खास 5 कौन?",
+"Which 5 out of 1172 are yours?",
+"heading"
+],
+"c17": [
+"1172 तरह के सेवा या उद्यम हैं। आपके लिए खास 5 कौन-से हैं?",
+"There are 1172 kinds of services and businesses. Which 5 are special for you?",
+""
+],
+"c18": [
+"पता करो",
+"Find out",
+"button"
+],
+"c19": [
+"यह सूची नमूना है। असली 5 तक नाम 120 सवाल के टेस्ट से मिलते हैं।",
+"This list is a sample. The test of 120 questions gives your real names, up to 5.",
+""
+],
+"c20": [
+"टेस्ट मुफ़्त है",
+"The test is free",
+"heading"
+],
+"c21": [
+"पूरे टेस्ट के लिए बस ईमेल से एक बार नाम लिखाओ।",
+"For the full test, just register once with your email.",
+""
+],
+"c22": [
+"मुफ़्त नाम लिखाओ",
+"Register free",
+"button"
+],
+"c23": [
+"दुनिया के 10 टेस्ट और हमारा टेस्ट",
+"10 tests of the world and our test",
+"heading"
+],
+"c24": [
+"भाषा",
+"languages",
+"one word under a big number 45"
+],
+"c25": [
+"भारत में बना",
+"Made in India",
+""
+],
+"c26": [
+"टेस्ट और नतीजा मुफ़्त",
+"Test and result free",
+""
+],
+"c27": [
+"अपनी भाषा में शुरू करो",
+"Start in your language",
+"button"
+],
+"c28": [
+"टेस्ट और देश",
+"Test and country",
+"table column"
+],
+"c29": [
+"तरीक़ा",
+"Method",
+"table column"
+],
+"c30": [
+"कितनी भाषा",
+"Languages",
+"table column: how many languages"
+],
+"c31": [
+"फीस",
+"Fee",
+"table column"
+],
+"c32": [
+"ACS करियर टेस्ट",
+"ACS Career Test",
+""
+],
+"c33": [
+"भारत",
+"India",
+""
+],
+"c34": [
+"ब्रिटेन",
+"United Kingdom",
+""
+],
+"c35": [
+"अमेरिका",
+"United States",
+""
+],
+"c36": [
+"अमेरिकी सरकार",
+"US government",
+""
+],
+"c37": [
+"नीदरलैंड",
+"Netherlands",
+""
+],
+"c38": [
+"कनाडा",
+"Canada",
+""
+],
+"c39": [
+"रुचि नापता है, फ़ोटो और आवाज़ से",
+"Measures interest, with pictures and voice",
+""
+],
+"c40": [
+"रुचि नापता है",
+"Measures interest",
+""
+],
+"c41": [
+"स्वभाव नापता है",
+"Measures personality",
+""
+],
+"c42": [
+"34 ताक़तें नापता है",
+"Measures 34 strengths",
+""
+],
+"c43": [
+"काम की प्रेरणा नापता है",
+"Measures work motivation",
+""
+],
+"c44": [
+"16 तरह के स्वभाव",
+"16 personality types",
+""
+],
+"c45": [
+"दिमाग़ी खेल से योग्यता",
+"Aptitude, through brain games",
+""
+],
+"c46": [
+"रुचि और स्वभाव",
+"Interest and personality",
+""
+],
+"c47": [
+"टेस्ट मुफ़्त",
+"Test free",
+"fee"
+],
+"c48": [
+"नतीजा भी मुफ़्त",
+"Result free too",
+""
+],
+"c49": [
+"मुफ़्त",
+"Free",
+"fee"
+],
+"c50": [
+"शुरू मुफ़्त",
+"Basic free",
+"fee"
+],
+"c51": [
+"करियर रिपोर्ट",
+"Career report",
+"followed by a price"
+],
+"c52": [
+"झलक मुफ़्त",
+"Preview free",
+""
+],
+"c53": [
+"कुछ ख़ास टेस्ट के पैसे",
+"Some special tests are paid",
+""
+],
+"c54": [
+"पूरी रिपोर्ट के पैसे",
+"Full report is paid",
+""
+],
+"c55": [
+"गहरी रिपोर्ट के पैसे",
+"Deeper report is paid",
+""
+],
+"c56": [
+"यह जानकारी कहाँ से है?",
+"Where is this information from?",
+""
+],
+"c57": [
+"हर टेस्ट की अपनी वेबसाइट से, 28 दिसंबर 2026 को। फीस और भाषा बदलती रहती है, इसलिए ख़ुद भी देख लें। रुपये वाला दाम अंदाज़ा है।",
+"From the website of each test, on 28 December 2026. Fees and languages change, so please check yourself too. The price in rupees is an estimate.",
+""
+],
+"c58": [
+"ये सब टेस्ट एक ही चीज़ नहीं नापते। Truity और CareerExplorer ने भाषा की गिनती नहीं लिखी, वहाँ हमें अंग्रेज़ी ही दिखी। MBTI की गिनती उसकी ख़ुद से देने वाली साइट की है।",
+"These tests do not all measure the same thing. Truity and CareerExplorer do not state a number of languages; we saw only English there. The number for MBTI is that of its self-service website.",
+""
+],
+"c59": [
+"ACS का टेस्ट रुचि-विज्ञान (RIASEC) से प्रेरित है। इसका अपना अंक-मॉडल अभी जाँच में है। छपने वाली रिपोर्ट 26 जनवरी 2027 से ₹125 की है, गोल्डन बैज के साथ; तब तक मुफ़्त।",
+"The ACS test is inspired by interest science (RIASEC). Its own scoring model is still being validated. The printable report costs ₹125 from 26 January 2027, with a Golden Badge; until then it is free.",
+""
+],
+"c60": [
+"भारत का एक और जाना-माना टेस्ट:",
+"Another well-known test from India:",
+"followed by a name"
+],
+"c61": [
+"और जानना है?",
+"Want to know more?",
+"heading"
+],
+"c62": [
+"यह टेस्ट क्या है?",
+"What is this test?",
+""
+],
+"c63": [
+"इससे क्या फ़ायदा होगा?",
+"How will it help me?",
+""
+],
+"c64": [
+"विज्ञान और सीमा: पूरा सच",
+"Science and limits: the full truth",
+""
+],
+"c65": [
+"फीस का पूरा हिसाब",
+"Fees in full",
+""
+],
+"c66": [
+"मेरे जवाब कहाँ रहते हैं?",
+"Where are my answers kept?",
+""
+],
+"c67": [
+"18 से कम उम्र हो तो?",
+"If you are under 18?",
+""
+],
+"c68": [
+"प्रमाण पत्र देने वाली संस्था",
+"Certificate-issuing body",
+"followed by the name of the Trust"
+],
+"c69": [
+"यह अभ्यास है, नतीजा पूरे टेस्ट के बाद मिलता है।",
+"This is a practice; the result comes after the full test.",
+"about the 24-question warm-up"
+],
+"c70": [
+"यह अनुवाद AI-मसौदा है। भाषा-समिति की जाँच बाक़ी है।",
+"This translation is an AI draft. The language committee has not checked it yet.",
+"small line at the foot of the page"
+],
+"c71": [
+"इस भाषा की आवाज़ आपके फ़ोन में नहीं है।",
+"Your phone has no voice for this language.",
+"short message"
+],
+"c72": [
+"ट्रस्ट की पूरी जानकारी",
+"All about the Trust",
+"link"
+],
+"c73": [
+"मेन्यू",
+"Menu",
+"button name"
+]
+}

@@ -13,7 +13,8 @@ module.exports = {
   ko: "한국어", he: "עברית", ta: "தமிழ்", kn: "ಕನ್ನಡ", gu: "ગુજરાતી", ml: "മലയാളം", pa: "ਪੰਜਾਬੀ", or: "ଓଡ଼ିଆ",
   as: "অসমীয়া", ne: "नेपाली", ms: "Bahasa Melayu", tl: "Filipino", vi: "Tiếng Việt", th: "ไทย", sw: "Kiswahili",
   tr: "Türkçe", fa: "فارسی", uz: "Oʻzbekcha", kk: "Қазақша", az: "Azərbaycanca", so: "Soomaali", am: "አማርኛ",
-  ha: "Hausa", yo: "Yorùbá", zu: "isiZulu", si: "සිංහල", my: "မြန်မာ", km: "ខ្មែរ", ps: "پښتو", sd: "سنڌي"
+  ha: "Hausa", yo: "Yorùbá", zu: "isiZulu", si: "සිංහල", my: "မြန်မာ", km: "ខ្មែរ", ps: "پښتو", sd: "سنڌي",
+  mai: "मैथिली", sa: "संस्कृतम्", gom: "कोंकणी", doi: "डोगरी", ks: "کٲشُر", mni: "মৈতৈলোন্", brx: "बर'", sat: "ᱥᱟᱱᱛᱟᱲᱤ"
 };
 const ROMAN = {
   hi: "Hindi", en: "English", zh: "Chinese", es: "Spanish", ar: "Arabic", fr: "French", bn: "Bengali", pt: "Portuguese",
@@ -21,6 +22,7 @@ const ROMAN = {
   ko: "Korean", he: "Hebrew", ta: "Tamil", kn: "Kannada", gu: "Gujarati", ml: "Malayalam", pa: "Punjabi", or: "Odia",
   as: "Assamese", ne: "Nepali", ms: "Malay", tl: "Filipino", vi: "Vietnamese", th: "Thai", sw: "Swahili",
   tr: "Turkish", fa: "Persian", uz: "Uzbek", kk: "Kazakh", az: "Azerbaijani", so: "Somali", am: "Amharic",
-  ha: "Hausa", yo: "Yoruba", zu: "Zulu", si: "Sinhala", my: "Burmese", km: "Khmer", ps: "Pashto", sd: "Sindhi"
+  ha: "Hausa", yo: "Yoruba", zu: "Zulu", si: "Sinhala", my: "Burmese", km: "Khmer", ps: "Pashto", sd: "Sindhi",
+  mai: "Maithili", sa: "Sanskrit", gom: "Konkani", doi: "Dogri", ks: "Kashmiri", mni: "Manipuri", brx: "Bodo", sat: "Santali"
 };
 Object.defineProperty(module.exports, "ROMAN", { value: ROMAN, enumerable: false });

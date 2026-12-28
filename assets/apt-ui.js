@@ -9,7 +9,7 @@
   "use strict";
   if (window.ACS_APT_UI) return;
   var LANG = (typeof window.APT_LANG === "string" && window.APT_LANG) ? window.APT_LANG : "hi";
-  var TTS = { hi: "hi-IN", en: "en-IN", bn: "bn-IN", gu: "gu-IN", kn: "kn-IN", ml: "ml-IN", mr: "mr-IN", ne: "ne-NP", or: "or-IN", pa: "pa-IN", ta: "ta-IN", te: "te-IN", ur: "ur-IN", as: "as-IN", zh: "zh-CN", es: "es-ES", ar: "ar-SA" }[LANG] || LANG;
+  var TTS = { hi: "hi-IN", en: "en-IN", bn: "bn-IN", gu: "gu-IN", kn: "kn-IN", ml: "ml-IN", mr: "mr-IN", ne: "ne-NP", or: "or-IN", pa: "pa-IN", ta: "ta-IN", te: "te-IN", ur: "ur-IN", as: "as-IN", zh: "zh-CN", es: "es-ES", ar: "ar-SA", fr: "fr-FR", pt: "pt-BR", ru: "ru-RU", id: "id-ID", de: "de-DE", ja: "ja-JP", sd: "sd-IN", fa: "fa-IR", he: "he-IL", ps: "ps-AF", si: "si-LK", ms: "ms-MY", tr: "tr-TR", az: "az-AZ", kk: "kk-KZ", uz: "uz-UZ", vi: "vi-VN", tl: "fil-PH", sw: "sw-KE", ha: "ha-NG", so: "so-SO", yo: "yo-NG", zu: "zu-ZA", am: "am-ET", ko: "ko-KR", th: "th-TH", km: "km-KH", my: "my-MM", mai: "mai-IN", sa: "sa-IN", gom: "kok-IN", doi: "doi-IN", ks: "ks-IN", mni: "mni-IN", brx: "brx-IN", sat: "sat-IN" }[LANG] || LANG;
   function S(k) { var T = window.APT_STR || {}; return (T[LANG] && T[LANG][k] != null) ? T[LANG][k] : ((T.hi && T.hi[k] != null) ? T.hi[k] : ""); }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
 

@@ -1,0 +1,56 @@
+# generator/data/aptitude/so/preview.txt: v1.0 (27-Dec-2026) · सोमाली · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: सोमाली भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Inaad furto boonbale ama saacad si aad u aragto waxa ku jira: sidee baad u aragtaa?
+q002|Inaad daryeesho qof jirran ama xoolo jirran: sidee baad u aragtaa?
+q003|Inaad taleefanka ka hesho barnaamij cusub oo aad si buuxda u barato: sidee baad u aragtaa?
+q004|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Cunto karinta|Daabacaadda dunta ee dharka|Samaynta boonbale alwaax ah|Samaynta sawirro dhoobo ah
+q005|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Dhisidda derbi leben ah|Hagaajinta nal ama marawaxad|Tolidda mashiinka|In cilladda gaadhiga laga garto codkiisa
+q006|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Iibinta iyo xisaabta dukaanka|Lacag ku kaydinta khasnadda yar|Abaabulka aroos ama shir|Raadinta waddo cusub iyo xasuusinteeda
+q007|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Beeridda abuur iyo geedo|Dhaqashada kalluunka balliga|Lisidda iyo daryeelka lo’da|Garashada geedaha iyo shimbiraha kaynta
+q008|Bandhigga, xaggee marka hore tagi lahayd: inaad daawato mashiinka leexada weyn ama inaad dhegaysato heesaha masraxa?|Daawashada mashiinka leexada weyn|Dhegaysiga heesaha masraxa
+q009|Kee baa ka xiiso badan: inaad lacag tiriso oo xisaab samayso, ama inaad mashiin shaqaysiiso?|Tirinta lacagta iyo xisaabta|Shaqaysiinta mashiinka
+q010|Roob baa da’aya, saqafka dugsiguna wuu bilaabay inuu dareero. Maxaad samayn lahayd?|Hoos baan ka eegi lahaa meesha ay ka dareerayso|Alaabta qof walba meel badbaado ah baan dhigi lahaa|Waan ordi lahaa oo macallinka baan u sheegi lahaa|Waan fikiri lahaa: sidee saqaf adag loo sameeyaa?
+q011|Inaad carruurta yaryar wax barto ama aad wax cusub tusto: sidee baad u aragtaa?
+q012|Inaad alaab hore ka samayso wax cusub oo faa’iido leh: sidee baad u aragtaa?
+q013|Inaad ciyaar koox ka dhisto oo dhammaan guusha u hoggaamiso: sidee baad u aragtaa?
+q014|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Gabadh carruur wax baraysa|Wiil nabar faashad ku xidhaya|Riwaayad masraxa ah|Gabadh warka ka akhrinaysa makarafoonka
+q015|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Isticmaalka barnaamijyada taleefanka|Isku xidhka fiilooyinka looxa korontada|Habaynta qaybaha mashiinka|Xisaabta buugga ku qoridda
+q016|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Gabadh abuur beeraysa|Wiil leben dhisaya|Gabadh dun ku daabacaysa|Wiil warka akhrinaya
+q017|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Wadidda bas ama cagaf|Miisaanka iyo gorgortanka suuqa|Dhaqashada digaagga|Ka samaynta bacriminta qashinka
+q018|Arooska, shaqadee qaadan lahayd: qurxinta ama cuntada?|Ka shaqaynta qurxinta|Ka shaqaynta cuntada
+q019|Kee baa ka wanaagsan: inaad bas iyo tareen meelo cusub ku tagto, ama inaad bandhigga miis wax ku iibiso?|Meelo cusub tegidda|Miis wax ku iibinta
+q020|Hal maalin baad bandhigga tuulada ka shaqayn kartaa. Shaqadee dooran lahayd?|Ilaalinta mashiinka leexada weyn|Xisaabta lacagta tigidhada|Soo bandhigga barnaamijka masraxa|Ka shaqaynta alaabta luntay iyo kala dambaynta dadka
+q021|Kee baa ka xiiso badan: inaad keligaa xalliso halxidhaale adag, ama inaad dadka shaqo isugu keento?|Keligay baan xallin lahaa|Dadka baan shaqo isugu keeni lahaa
+q022|Haddii aad barato samaynta wax, ma keligaa baad in badan samayn lahayd, mise dadka kale ayaad sidoo kale bari lahayd?|Keligay baan in badan samayn lahaa|Dadka kale ayaan sidoo kale bari lahaa
+q023|Maxaad ka jeceshahay: xoolaha guriga, ama webiyada, geedaha iyo cimilada?|Xoolaha guriga|Webiyada, geedaha iyo cimilada
+q024|Waxaad heshay ₹100. Maxaad samayn lahayd?|Khasnadda yar baan ku ridi lahaa|Alaab baan iibsan lahaa oo iibin lahaa|Qalab baan iibsan lahaa oo wax baan samayn lahaa|Abuur ama jiijiile baan iibsan lahaa
+q025|Inaad guriga ku samayso saabuun, midab ama cadar: sidee baad u aragtaa?
+q026|Inaad samayso boonbale iskeed u dhaqaaqda: sidee baad u aragtaa?
+q027|Inaad aragto oo barato alaabta iyo khariidadaha waddamo badan: sidee baad u aragtaa?
+q028|Inaad hormuud ka noqoto diyaarinta cibaado ama ciid: sidee baad u aragtaa?
+q029|Inaad dhegaysato muranka laba saaxiib oo aad go’aamiso ka saxda ah: sidee baad u aragtaa?
+q030|Inaad qorto sheeko ama gabay: sidee baad u aragtaa?
+q031|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Cabbiridda heerkulka jidhka|Garashada geed-dawoyinka magacooda|Maamulka farmashiyaha|Baridda jimicsiga
+q032|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Beerta oo cagaf lagu qodo|Biyo ku waraabinta tuubo|Beeridda iyo iibinta ubaxa|Daryeelka godadka shinnida
+q033|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Hagaajinta qufulka iyo furaha|Hagaajinta baaskiilka|Tolidda kabaha|Alxanka birta
+q034|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Sawir qaadista|Duubista iyo tafatirka fiidyaha|Ku qoridda kombiyuutarka|Fahamka xeerarka ciyaarta
+q035|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Hagaajinta bamka gacanta ama tuubada|Ku xidhidda looxyada qorraxda|Cabbiridda taangiga ama ceelka|Isku xidhka nalalka qurxinta
+q036|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Samaynta achaar iyo rooti khafiif ah oo la shiilo|Samaynta macmacaanka|Samaynta uunsiga|Buuxinta iyo miisaanka baakadaha
+q037|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Ururinta lacagta iyo tigidhada waddamo kale|Karinta cuntada waddan kale|Barashada luqad cusub|Ka raadinta waddamada khariidadda
+q038|Kuwan midkee baad jeclaan lahayd inaad marka hore samayso? Midkeese ugu dambayn?|Caawinta dadka waayeelka ah|Dadka waddada tusidda|U adeegidda cunto bilaash ah oo dadka oo dhan|Carruurta yaryar saf gelinta
+q039|Kee baa ka xiiso badan: samaynta robot boonbale ah, ama rinjiyaynta iyo qurxintiisa?|Samaynta robot boonbale ah|Rinjiyaynta iyo qurxintiisa
+q040|Kee baa ka xiiso badan: samaynta saabuunta ama iibinta saabuunta?|Samaynta saabuunta|Iibinta saabuunta
+q041|Maxaad marka hore samayn lahayd: inaad ka adeegto ciidda macbadka ama inaad diyaariso garoonka ciyaaraha?|Ka adeegidda ciidda macbadka|Diyaarinta garoonka ciyaaraha
+q042|Kee baa ka wanaagsan: inaad ka fikirto mashiin cusub oo xariif ah, ama inaad mashiin hore shaqada ku hayso?|Ka fikiridda mashiin cusub oo xariif ah|Mashiin hore shaqada ku haynta
+q043|Kee baa ka xiiso badan: hubinta buugga xisaabta, ama tirinta alaabta iyo bakhaarka ku habaynteeda?|Hubinta buugga xisaabta|Tirinta alaabta iyo bakhaarka ku habaynteeda
+q044|Habkee wax u sharraxidda ugu wanaagsan: samaynta sawirro iyo fiidyow, ama wax baridda fool ka fool ah?|Samaynta sawirro iyo fiidyow|Wax baridda fool ka fool ah
+q045|Kee baa ka wanaagsan: beeridda iyo tirinta geedaha, ama kala soocidda qashinka?|Beeridda iyo tirinta geedaha|Kala soocidda qashinka
+q046|Roob xooggan ayaa waddada tuulada biyo ka buuxiyay. Maxaad samayn lahayd?|Waddo ka sarraysa baan raadin lahaa|Alaabta meel sare baan dhigi lahaa|Waxaan ka fikiri lahaa sida biyaha loo saaro|Marka hore carruurta iyo waayeelka ayaan saari lahaa
+q047|Kooxdaadu miis bay ka furan doontaa bandhigga dugsiga. Qaybtee qaadan lahayd?|Samaynta alaabta|Qiimaynta iyo iibinta|Qurxinta iyo boodhka|Haynta lacagta iyo xisaabta
+q048|Taleefanku wuu istaagay isagoo la isticmaalayo. Maxaad marka hore samayn lahayd?|Aniga ayaa hubin lahaa|Iibiyaha baan weydiin lahaa|Habka baan buug ama fiidyow ka raadin lahaa|Waxaan xasuusan lahaa sidii markii hore loo hagaajiyay
+k_panchar|Raju iyo taayirka banjaray|Markii ugu horraysay Raju wuxuu arkay adeerkii oo taayir banjar ah hagaajinaya. Hawo ayaa taayirka ka soo baxday, xumbana biyaha ayay ka soo kacday: godkii waa la helay! Raju wuu qoslay: “Markaa wax kasta oo jabay isaga ayaa sheega meesha uu ka xanuunayo; keliya waa in la yaqaan sida loo eego.” Maalintaas ka dib, Raju si fiican ayuu u eegaa wax kasta oo jabay.
+k_bagiya|Beerta Meena|Meena waxay geeska daaradda ku beeratay afar geed oo yaanyo ah. Maalin kasta way waraabin jirtay oo tirin jirtay. Laba bilood ka dib, yaanyadu aad bay u badatay, guriga oo dhan baa cunay, welina way soo hadhay. Hooyo waxay inta kale ku iibisay suuqa: taasi waxay ahayd dakhligii ugu horreeyay ee Meena! Meena waxay tidhi: “Wixii maalin kasta in yar kora, maalin ayay dambiisha buuxiyaan.”
+k_sabun|Saabuunta Geeta|Geeta waxay ayeeyadeed la samaysay saabuun geedka neem ah. Saliid, caleen neem iyo sugitaan yar: maalintii saddexaad, saabuuntii way diyaar noqotay! Eeddo way urisay oo laba saabuun bay codsatay. Geeta waxay tidhi: “Samaynta wax maalin kasta la isticmaalo waa xirfad sidoo kale.”
+k_naav|Doonta Aamir|Gaadhigii boonbalaha ahaa ee Aamir wuu jabay oo meel baa la dhigay. Matoorkiisii yaraa ayuu ka soo saaray oo ku xidhay doon sanduuq laga sameeyay: doontii iskeed bay biyaha ugu socotay! Carruurtii oo dhan way daawanayeen. Aamir wuxuu yidhi: “Qofka fahma luqadda qaybaha ayaa waxyaabaha cusubna ka hadalsiiya.”

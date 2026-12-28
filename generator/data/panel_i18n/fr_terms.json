@@ -1,0 +1,1989 @@
+{
+ "_": "फ़्रेंच (Latin लिपि) पैनल का शब्द-नियम (25-Dec-2026)। latn = यह भाषा ख़ुद Latin अक्षरों में लिखी जाती है, इसलिए \"Latin शब्द = English\" नहीं गिना जा सकता। जाँच: terms के English शब्द और नीचे \"english\" के आम शब्द अनुवाद में नहीं रह सकते; जो शब्द दोनों भाषाओं में एक जैसे हैं (terms के फ़्रेंच रूप और \"same\") वे ठीक। terms = English → फ़्रेंच (AI-मसौदा, फ़्रेंच जानने वाले की जाँच बाक़ी)।",
+ "lang": "fr",
+ "script": "A-Za-z\\u00C0-\\u024F",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Fondateur"
+  ],
+  "head": [
+   "chef"
+  ],
+  "heads": [
+   "chefs"
+  ],
+  "head office": [
+   "siège"
+  ],
+  "admin": [
+   "administrateur"
+  ],
+  "legal head": [
+   "Chef juridique"
+  ],
+  "finance head": [
+   "Chef des finances"
+  ],
+  "establishment head": [
+   "Chef du personnel et de l'administration"
+  ],
+  "academic head": [
+   "Chef académique"
+  ],
+  "examination head": [
+   "Chef des examens"
+  ],
+  "employment head": [
+   "Chef de l'emploi"
+  ],
+  "network head": [
+   "Chef du réseau"
+  ],
+  "system security head": [
+   "Chef de la sécurité du système"
+  ],
+  "state head": [
+   "Responsable d'État"
+  ],
+  "country head": [
+   "Responsable de pays"
+  ],
+  "continental head": [
+   "Responsable continental"
+  ],
+  "continental": [
+   "continental"
+  ],
+  "zonal": [
+   "zonal"
+  ],
+  "regional": [
+   "régional"
+  ],
+  "legal": [
+   "juridique"
+  ],
+  "finance": [
+   "finances"
+  ],
+  "establishment": [
+   "personnel et administration"
+  ],
+  "academic": [
+   "académique"
+  ],
+  "examination": [
+   "examens"
+  ],
+  "employment": [
+   "emploi"
+  ],
+  "department": [
+   "service"
+  ],
+  "system security": [
+   "sécurité du système"
+  ],
+  "system": [
+   "système"
+  ],
+  "security": [
+   "sécurité"
+  ],
+  "call center": [
+   "centre d'appels"
+  ],
+  "content creator": [
+   "créateur de contenu"
+  ],
+  "course creator": [
+   "créateur du cours"
+  ],
+  "creator": [
+   "créateur"
+  ],
+  "social media manager": [
+   "Responsable des réseaux sociaux"
+  ],
+  "social media": [
+   "réseaux sociaux"
+  ],
+  "social": [
+   "social"
+  ],
+  "media": [
+   "médias"
+  ],
+  "manager": [
+   "responsable"
+  ],
+  "data entry operator": [
+   "opérateur de saisie"
+  ],
+  "operator": [
+   "opérateur"
+  ],
+  "officer": [
+   "agent"
+  ],
+  "referring officer": [
+   "agent référent"
+  ],
+  "volunteer": [
+   "bénévole"
+  ],
+  "intern": [
+   "stagiaire"
+  ],
+  "internship": [
+   "stage"
+  ],
+  "staff": [
+   "personnel"
+  ],
+  "field staff": [
+   "personnel de terrain"
+  ],
+  "field": [
+   "terrain"
+  ],
+  "teacher": [
+   "enseignant"
+  ],
+  "student": [
+   "étudiant"
+  ],
+  "students": [
+   "étudiants"
+  ],
+  "learner": [
+   "apprenant"
+  ],
+  "employer": [
+   "employeur"
+  ],
+  "employers": [
+   "employeurs"
+  ],
+  "vendor": [
+   "fournisseur"
+  ],
+  "counselor": [
+   "conseiller"
+  ],
+  "counselling": [
+   "conseil"
+  ],
+  "agent": [
+   "agent"
+  ],
+  "foreign agent": [
+   "agent à l'étranger"
+  ],
+  "foreign": [
+   "étranger"
+  ],
+  "overseas": [
+   "étranger"
+  ],
+  "agency": [
+   "agence"
+  ],
+  "firm": [
+   "entreprise"
+  ],
+  "consultants": [
+   "consultants"
+  ],
+  "worker": [
+   "travailleur"
+  ],
+  "guardian": [
+   "tuteur"
+  ],
+  "owner": [
+   "propriétaire"
+  ],
+  "mentor": [
+   "mentor"
+  ],
+  "ustad": [
+   "maître artisan"
+  ],
+  "customer": [
+   "client"
+  ],
+  "candidate": [
+   "candidat"
+  ],
+  "publisher": [
+   "éditeur"
+  ],
+  "writer": [
+   "rédacteur"
+  ],
+  "script writer": [
+   "scénariste"
+  ],
+  "editor": [
+   "monteur"
+  ],
+  "designer": [
+   "concepteur"
+  ],
+  "animator": [
+   "animateur"
+  ],
+  "artist": [
+   "artiste"
+  ],
+  "entrepreneur": [
+   "entrepreneur"
+  ],
+  "job seeker": [
+   "chercheur d'emploi"
+  ],
+  "job seekers": [
+   "chercheurs d'emploi"
+  ],
+  "seeker": [
+   "chercheur"
+  ],
+  "sweeper": [
+   "agent de nettoyage"
+  ],
+  "superior": [
+   "supérieur"
+  ],
+  "immediate superior": [
+   "supérieur direct"
+  ],
+  "intermediary": [
+   "intermédiaire"
+  ],
+  "minor": [
+   "mineur"
+  ],
+  "team": [
+   "équipe"
+  ],
+  "mitra": [
+   "partenaire"
+  ],
+  "finance mitra": [
+   "partenaire financier"
+  ],
+  "digital mitra": [
+   "partenaire numérique"
+  ],
+  "bank mitra": [
+   "partenaire bancaire"
+  ],
+  "center": [
+   "centre"
+  ],
+  "centre": [
+   "centre"
+  ],
+  "workshop": [
+   "atelier"
+  ],
+  "office": [
+   "bureau"
+  ],
+  "state": [
+   "État"
+  ],
+  "country": [
+   "pays"
+  ],
+  "metro": [
+   "métropole"
+  ],
+  "metropolitan": [
+   "métropolitain"
+  ],
+  "town": [
+   "ville"
+  ],
+  "village": [
+   "village"
+  ],
+  "area": [
+   "zone"
+  ],
+  "india": [
+   "Inde"
+  ],
+  "global south": [
+   "Sud global"
+  ],
+  "global": [
+   "mondial"
+  ],
+  "university": [
+   "université"
+  ],
+  "shop": [
+   "boutique"
+  ],
+  "lab": [
+   "laboratoire"
+  ],
+  "platform": [
+   "plateforme"
+  ],
+  "platform fee": [
+   "tarif de la plateforme"
+  ],
+  "network": [
+   "réseau"
+  ],
+  "trust": [
+   "fondation"
+  ],
+  "trust policy": [
+   "politique de la fondation"
+  ],
+  "bank": [
+   "banque"
+  ],
+  "police": [
+   "police"
+  ],
+  "police verification": [
+   "vérification de police"
+  ],
+  "dashboard": [
+   "tableau de bord"
+  ],
+  "panel": [
+   "panneau"
+  ],
+  "login": [
+   "connexion"
+  ],
+  "logout": [
+   "déconnexion"
+  ],
+  "password": [
+   "mot de passe"
+  ],
+  "account": [
+   "compte"
+  ],
+  "accounts": [
+   "comptes"
+  ],
+  "email": [
+   "e-mail"
+  ],
+  "mobile": [
+   "mobile"
+  ],
+  "inbox": [
+   "boîte de réception"
+  ],
+  "spam": [
+   "courrier indésirable"
+  ],
+  "session": [
+   "session"
+  ],
+  "server": [
+   "serveur"
+  ],
+  "browser": [
+   "navigateur"
+  ],
+  "internet": [
+   "internet"
+  ],
+  "online": [
+   "en ligne"
+  ],
+  "offline": [
+   "hors ligne"
+  ],
+  "website": [
+   "site web"
+  ],
+  "portal": [
+   "portail"
+  ],
+  "app": [
+   "application"
+  ],
+  "software": [
+   "logiciel"
+  ],
+  "device": [
+   "appareil"
+  ],
+  "laptop": [
+   "portable"
+  ],
+  "desktop": [
+   "bureau"
+  ],
+  "computer": [
+   "ordinateur"
+  ],
+  "link": [
+   "lien"
+  ],
+  "button": [
+   "bouton"
+  ],
+  "master button": [
+   "bouton maître"
+  ],
+  "master": [
+   "maître"
+  ],
+  "menu": [
+   "menu"
+  ],
+  "page": [
+   "page"
+  ],
+  "form": [
+   "formulaire"
+  ],
+  "format": [
+   "format"
+  ],
+  "font": [
+   "police de caractères"
+  ],
+  "code": [
+   "code"
+  ],
+  "referral code": [
+   "code de parrainage"
+  ],
+  "referral": [
+   "parrainage"
+  ],
+  "click": [
+   "clic"
+  ],
+  "copy": [
+   "copie"
+  ],
+  "download": [
+   "téléchargement"
+  ],
+  "upload": [
+   "envoi"
+  ],
+  "print": [
+   "impression"
+  ],
+  "share": [
+   "partage"
+  ],
+  "submit": [
+   "envoi"
+  ],
+  "refresh": [
+   "actualisation"
+  ],
+  "search": [
+   "recherche"
+  ],
+  "preview": [
+   "aperçu"
+  ],
+  "free preview": [
+   "aperçu gratuit"
+  ],
+  "status": [
+   "état"
+  ],
+  "step": [
+   "étape"
+  ],
+  "mode": [
+   "mode"
+  ],
+  "slot": [
+   "créneau"
+  ],
+  "seat": [
+   "place"
+  ],
+  "batch": [
+   "groupe"
+  ],
+  "tag": [
+   "étiquette"
+  ],
+  "banner": [
+   "bannière"
+  ],
+  "poster": [
+   "affiche"
+  ],
+  "thumbnail": [
+   "miniature"
+  ],
+  "logo": [
+   "logo"
+  ],
+  "image": [
+   "image"
+  ],
+  "video": [
+   "vidéo"
+  ],
+  "live video": [
+   "vidéo en direct"
+  ],
+  "voice": [
+   "voix"
+  ],
+  "recording": [
+   "enregistrement"
+  ],
+  "live": [
+   "en direct"
+  ],
+  "live class": [
+   "classe en direct"
+  ],
+  "post": [
+   "poste"
+  ],
+  "channel": [
+   "chaîne"
+  ],
+  "script": [
+   "script"
+  ],
+  "prompt": [
+   "consigne"
+  ],
+  "tools": [
+   "outils"
+  ],
+  "robot": [
+   "robot"
+  ],
+  "check robot": [
+   "robot de contrôle"
+  ],
+  "data": [
+   "données"
+  ],
+  "database": [
+   "base de données"
+  ],
+  "record": [
+   "trace"
+  ],
+  "log": [
+   "journal"
+  ],
+  "backup": [
+   "sauvegarde"
+  ],
+  "key": [
+   "clé"
+  ],
+  "access": [
+   "accès"
+  ],
+  "permission": [
+   "permission"
+  ],
+  "credentials": [
+   "identifiants"
+  ],
+  "hack": [
+   "piratage"
+  ],
+  "leak": [
+   "fuite"
+  ],
+  "block": [
+   "bloc"
+  ],
+  "crash": [
+   "panne"
+  ],
+  "patch": [
+   "correctif"
+  ],
+  "firewall": [
+   "pare-feu"
+  ],
+  "cyber": [
+   "cyber"
+  ],
+  "uptime": [
+   "temps de marche"
+  ],
+  "connectivity": [
+   "connectivité"
+  ],
+  "connection": [
+   "connexion"
+  ],
+  "control": [
+   "contrôle"
+  ],
+  "audit": [
+   "audit"
+  ],
+  "audit trail": [
+   "historique d'audit"
+  ],
+  "trail": [
+   "historique"
+  ],
+  "privacy": [
+   "vie privée"
+  ],
+  "privacy by design": [
+   "vie privée dès la conception"
+  ],
+  "deploy": [
+   "mise en ligne"
+  ],
+  "function": [
+   "fonction"
+  ],
+  "cloud": [
+   "nuage"
+  ],
+  "push": [
+   "envoi"
+  ],
+  "feature": [
+   "fonctionnalité"
+  ],
+  "flow": [
+   "flux"
+  ],
+  "source": [
+   "source"
+  ],
+  "handover": [
+   "remise"
+  ],
+  "delegation": [
+   "délégation"
+  ],
+  "approval": [
+   "approbation"
+  ],
+  "approve": [
+   "approuver"
+  ],
+  "approved": [
+   "approuvé"
+  ],
+  "reject": [
+   "refuser"
+  ],
+  "provisional": [
+   "provisoire"
+  ],
+  "pending": [
+   "en attente"
+  ],
+  "active": [
+   "actif"
+  ],
+  "hold": [
+   "suspension"
+  ],
+  "un hold": [
+   "lever la suspension"
+  ],
+  "transfer": [
+   "transfert"
+  ],
+  "verification": [
+   "vérification"
+  ],
+  "verify": [
+   "vérifier"
+  ],
+  "verified": [
+   "vérifié"
+  ],
+  "verified badge": [
+   "badge vérifié"
+  ],
+  "badge": [
+   "badge"
+  ],
+  "golden pass": [
+   "Golden Pass"
+  ],
+  "golden badge": [
+   "Badge d'Or"
+  ],
+  "golden": [
+   "d'or"
+  ],
+  "pass": [
+   "pass"
+  ],
+  "green tick": [
+   "coche verte"
+  ],
+  "green": [
+   "vert"
+  ],
+  "tick": [
+   "coche"
+  ],
+  "yellow": [
+   "jaune"
+  ],
+  "notice": [
+   "préavis"
+  ],
+  "short notice": [
+   "préavis court"
+  ],
+  "short": [
+   "court"
+  ],
+  "show cause": [
+   "préavis de 7 jours"
+  ],
+  "suspension": [
+   "suspension"
+  ],
+  "emergency suspension": [
+   "suspension d'urgence"
+  ],
+  "emergency": [
+   "urgence"
+  ],
+  "rules": [
+   "règles"
+  ],
+  "terms": [
+   "conditions"
+  ],
+  "policy": [
+   "politique"
+  ],
+  "charter": [
+   "charte"
+  ],
+  "annexure": [
+   "annexe"
+  ],
+  "article": [
+   "article"
+  ],
+  "act": [
+   "loi"
+  ],
+  "agreement": [
+   "accord"
+  ],
+  "compliance": [
+   "conformité"
+  ],
+  "license": [
+   "licence"
+  ],
+  "copyright": [
+   "droit d'auteur"
+  ],
+  "moral rights": [
+   "droits moraux"
+  ],
+  "moral": [
+   "moral"
+  ],
+  "rights": [
+   "droits"
+  ],
+  "integrity": [
+   "intégrité"
+  ],
+  "fairness": [
+   "équité"
+  ],
+  "fraud": [
+   "fraude"
+  ],
+  "complaint": [
+   "plainte"
+  ],
+  "disclaimer": [
+   "avertissement"
+  ],
+  "guarantee": [
+   "garantie"
+  ],
+  "guaranteed": [
+   "garanti"
+  ],
+  "warranty": [
+   "garantie"
+  ],
+  "official": [
+   "officiel"
+  ],
+  "original": [
+   "original"
+  ],
+  "public": [
+   "public"
+  ],
+  "internal": [
+   "interne"
+  ],
+  "technical": [
+   "technique"
+  ],
+  "norm": [
+   "norme"
+  ],
+  "child labor": [
+   "travail des enfants"
+  ],
+  "minimum wage act": [
+   "loi sur le salaire minimum"
+  ],
+  "minimum wage": [
+   "salaire minimum"
+  ],
+  "minimum": [
+   "minimum"
+  ],
+  "wage": [
+   "salaire"
+  ],
+  "human trafficking": [
+   "traite des êtres humains"
+  ],
+  "human": [
+   "humain"
+  ],
+  "trafficking": [
+   "traite"
+  ],
+  "work from home": [
+   "travail à domicile"
+  ],
+  "bypass": [
+   "contourner"
+  ],
+  "shortcut": [
+   "raccourci"
+  ],
+  "manual": [
+   "manuel"
+  ],
+  "designation": [
+   "poste"
+  ],
+  "role": [
+   "rôle"
+  ],
+  "fee": [
+   "tarif"
+  ],
+  "fees": [
+   "tarifs"
+  ],
+  "paid": [
+   "payant"
+  ],
+  "free": [
+   "gratuit"
+  ],
+  "payment": [
+   "paiement"
+  ],
+  "refund": [
+   "remboursement"
+  ],
+  "commission": [
+   "commission"
+  ],
+  "royalty": [
+   "redevances"
+  ],
+  "revenue": [
+   "recettes"
+  ],
+  "income": [
+   "revenu"
+  ],
+  "stipend": [
+   "indemnité"
+  ],
+  "fund": [
+   "fonds"
+  ],
+  "gift": [
+   "cadeau"
+  ],
+  "loan": [
+   "prêt"
+  ],
+  "disbursement": [
+   "versement"
+  ],
+  "slab": [
+   "tranche"
+  ],
+  "rate": [
+   "tarif"
+  ],
+  "bill": [
+   "facture"
+  ],
+  "order": [
+   "commande"
+  ],
+  "booking": [
+   "réservation"
+  ],
+  "cancel": [
+   "annuler"
+  ],
+  "escrow": [
+   "compte bloqué"
+  ],
+  "cheque": [
+   "chèque"
+  ],
+  "passbook": [
+   "livret de banque"
+  ],
+  "processing": [
+   "traitement"
+  ],
+  "advance": [
+   "avance"
+  ],
+  "split": [
+   "partage"
+  ],
+  "empanelment": [
+   "agrément"
+  ],
+  "course": [
+   "cours"
+  ],
+  "class": [
+   "classe"
+  ],
+  "lesson": [
+   "leçon"
+  ],
+  "module": [
+   "module"
+  ],
+  "content": [
+   "contenu"
+  ],
+  "material": [
+   "matériel"
+  ],
+  "study material": [
+   "matériel d'étude"
+  ],
+  "study": [
+   "étude"
+  ],
+  "notes": [
+   "notes"
+  ],
+  "coaching": [
+   "soutien scolaire"
+  ],
+  "training": [
+   "formation"
+  ],
+  "practical": [
+   "pratique"
+  ],
+  "exam": [
+   "examen"
+  ],
+  "test": [
+   "test"
+  ],
+  "result": [
+   "résultat"
+  ],
+  "score": [
+   "score"
+  ],
+  "grade": [
+   "note"
+  ],
+  "fail": [
+   "échec"
+  ],
+  "qualifying": [
+   "qualificatif"
+  ],
+  "certificate": [
+   "certificat"
+  ],
+  "aptitude": [
+   "aptitude"
+  ],
+  "career": [
+   "carrière"
+  ],
+  "admission": [
+   "admission"
+  ],
+  "enrollment": [
+   "inscription"
+  ],
+  "enrolled": [
+   "inscrit"
+  ],
+  "registration": [
+   "inscription"
+  ],
+  "registrations": [
+   "inscriptions"
+  ],
+  "register": [
+   "s'inscrire"
+  ],
+  "registered": [
+   "inscrit"
+  ],
+  "apprenticeship": [
+   "apprentissage"
+  ],
+  "placement": [
+   "placement"
+  ],
+  "job": [
+   "emploi"
+  ],
+  "jobs": [
+   "emplois"
+  ],
+  "joining": [
+   "entrée en poste"
+  ],
+  "work": [
+   "travail"
+  ],
+  "tour": [
+   "visite"
+  ],
+  "industrial tour": [
+   "visite industrielle"
+  ],
+  "industrial area": [
+   "zone industrielle"
+  ],
+  "industrial": [
+   "industriel"
+  ],
+  "business": [
+   "entreprise"
+  ],
+  "project": [
+   "projet"
+  ],
+  "project report": [
+   "rapport de projet"
+  ],
+  "bank finance ready": [
+   "prêt pour la banque"
+  ],
+  "report": [
+   "rapport"
+  ],
+  "ready": [
+   "prêt"
+  ],
+  "marketing": [
+   "marketing"
+  ],
+  "branding": [
+   "image de marque"
+  ],
+  "brand": [
+   "marque"
+  ],
+  "packaging": [
+   "emballage"
+  ],
+  "delivery": [
+   "livraison"
+  ],
+  "export": [
+   "exportation"
+  ],
+  "listing": [
+   "liste"
+  ],
+  "rating": [
+   "évaluation"
+  ],
+  "star rating": [
+   "note en étoiles"
+  ],
+  "star": [
+   "étoile"
+  ],
+  "testimonials": [
+   "témoignages"
+  ],
+  "portfolio": [
+   "portfolio"
+  ],
+  "ecosystem": [
+   "écosystème"
+  ],
+  "blueprint": [
+   "plan"
+  ],
+  "mission": [
+   "mission"
+  ],
+  "first customer mission": [
+   "mission du premier client"
+  ],
+  "first": [
+   "premier"
+  ],
+  "recovery": [
+   "récupération"
+  ],
+  "turn key": [
+   "clé en main"
+  ],
+  "design": [
+   "conception"
+  ],
+  "electronics": [
+   "électronique"
+  ],
+  "digital": [
+   "numérique"
+  ],
+  "analytics": [
+   "analyse"
+  ],
+  "sector": [
+   "secteur"
+  ],
+  "stand up india": [
+   "Stand-Up India"
+  ],
+  "name": [
+   "nom"
+  ],
+  "number": [
+   "numéro"
+  ],
+  "unique": [
+   "unique"
+  ],
+  "unique number": [
+   "numéro unique"
+  ],
+  "detail": [
+   "détail"
+  ],
+  "details": [
+   "détails"
+  ],
+  "history": [
+   "historique"
+  ],
+  "action": [
+   "action"
+  ],
+  "cycle": [
+   "cycle"
+  ],
+  "functioning": [
+   "fonctionnement"
+  ],
+  "support": [
+   "aide"
+  ],
+  "review": [
+   "avis"
+  ],
+  "version": [
+   "version"
+  ],
+  "tier": [
+   "niveau"
+  ],
+  "best": [
+   "meilleur"
+  ],
+  "immediate": [
+   "immédiat"
+  ],
+  "final": [
+   "final"
+  ],
+  "lifetime": [
+   "à vie"
+  ],
+  "future": [
+   "avenir"
+  ],
+  "other": [
+   "autre"
+  ],
+  "english": [
+   "anglais"
+  ],
+  "japanese": [
+   "japonais"
+  ],
+  "roman capital": [
+   "majuscules latines"
+  ],
+  "roman": [
+   "latin"
+  ],
+  "capital": [
+   "majuscule"
+  ],
+  "bracket": [
+   "parenthèse"
+  ],
+  "square bracket": [
+   "crochet"
+  ],
+  "square": [
+   "carré"
+  ],
+  "space": [
+   "espace"
+  ],
+  "text": [
+   "texte"
+  ],
+  "passport": [
+   "passeport"
+  ],
+  "voter": [
+   "électeur"
+  ],
+  "masters": [
+   "master"
+  ],
+  "govt": [
+   "gouvernement"
+  ],
+  "just in time": [
+   "au bon moment"
+  ],
+  "close up": [
+   "gros plan"
+  ],
+  "publish": [
+   "publier"
+  ],
+  "apply": [
+   "demander"
+  ],
+  "add": [
+   "ajouter"
+  ],
+  "valid": [
+   "valable"
+  ],
+  "generation": [
+   "création"
+  ],
+  "kind": [
+   "genre"
+  ],
+  "reason": [
+   "motif"
+  ],
+  "purpose": [
+   "but"
+  ],
+  "type": [
+   "type"
+  ],
+  "label": [
+   "étiquette"
+  ],
+  "labels": [
+   "étiquettes"
+  ],
+  "diagram": [
+   "schéma"
+  ],
+  "element": [
+   "élément"
+  ],
+  "sync": [
+   "synchronisation"
+  ],
+  "parse": [
+   "analyse"
+  ],
+  "call": [
+   "appel"
+  ],
+  "video call": [
+   "appel vidéo"
+  ],
+  "registration no": [
+   "n° d'inscription"
+  ],
+  "reg no": [
+   "n° d'inscription"
+  ],
+  "data entry": [
+   "saisie de données"
+  ],
+  "entry": [
+   "saisie"
+  ],
+  "voter id": [
+   "carte d'électeur"
+  ],
+  "supersedes": [
+   "remplace"
+  ],
+  "original content only": [
+   "contenu original seulement"
+  ],
+  "only": [
+   "seulement"
+  ],
+  "institutional details": [
+   "coordonnées de l'institution"
+  ],
+  "accreditations": [
+   "accréditations"
+  ],
+  "view": [
+   "voir"
+  ],
+  "reg": [
+   "inscr."
+  ],
+  "company": [
+   "entreprise"
+  ],
+  "international": [
+   "international"
+  ],
+  "driving licence": [
+   "permis de conduire"
+  ],
+  "licence": [
+   "licence"
+  ],
+  "state / country head": [
+   "Responsable d'État ou de pays"
+  ],
+  "admin dashboard": [
+   "tableau de bord de l'administrateur"
+  ],
+  "volunteer dashboard": [
+   "tableau de bord du bénévole"
+  ],
+  "founder dashboard": [
+   "tableau de bord du Fondateur"
+  ],
+  "rm dashboard": [
+   "tableau de bord du RM"
+  ],
+  "zm dashboard": [
+   "tableau de bord du ZM"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "un",
+  "course",
+  "cloud",
+  "export",
+  "design",
+  "tour",
+  "font",
+  "change",
+  "content",
+  "file",
+  "files",
+  "voter",
+  "future",
+  "cause",
+  "revenue",
+  "district",
+  "districts",
+  "finance",
+  "non",
+  "me",
+  "a",
+  "on",
+  "or",
+  "an",
+  "en",
+  "page",
+  "note",
+  "notes",
+  "question",
+  "questions",
+  "table",
+  "date",
+  "documents",
+  "document",
+  "photo",
+  "correct",
+  "type",
+  "web",
+  "social",
+  "plan",
+  "normal",
+  "final",
+  "original",
+  "original",
+  "manuel",
+  "mentor",
+  "marketing",
+  "banner",
+  "stock",
+  "base",
+  "fin",
+  "son",
+  "se",
+  "sa",
+  "come",
+  "module",
+  "active",
+  "parse",
+  "metro",
+  "logo",
+  "test",
+  "pin",
+  "site",
+  "message",
+  "minute",
+  "minutes",
+  "place",
+  "code",
+  "badge",
+  "mode",
+  "image",
+  "session",
+  "robot",
+  "total",
+  "local",
+  "global",
+  "capital",
+  "blockchain",
+  "distance",
+  "service",
+  "services",
+  "source",
+  "commission",
+  "notice",
+  "public",
+  "important",
+  "station",
+  "transport",
+  "format",
+  "article",
+  "action",
+  "cycle",
+  "agent",
+  "moral",
+  "minimum"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Opérateur du centre d'appels",
+  "Data Entry Operator": "Opérateur de saisie",
+  "4th Grade Staff": "Personnel de 4e niveau",
+  "Marketing Manager": "Responsable marketing",
+  "Social Media Manager": "Responsable des réseaux sociaux",
+  "Sweeper": "Agent de nettoyage",
+  "Company / Firm": "Société / entreprise",
+  "International / MNC": "International / MNC"
+ }
+}

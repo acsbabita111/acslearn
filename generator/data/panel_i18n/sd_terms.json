@@ -1,0 +1,1707 @@
+{
+ "_": "सिंधी पैनल का शब्द-नियम (26-Dec-2026)। terms = English शब्द → सिंधी (AI-मसौदा, सिंधी जानने वाले की जाँच बाक़ी)।",
+ "lang": "sd",
+ "script": "\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF",
+ "block": "0600",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "باني"
+  ],
+  "head": [
+   "سربراهه"
+  ],
+  "heads": [
+   "سربراهه"
+  ],
+  "head office": [
+   "هيڊ آفيس"
+  ],
+  "admin": [
+   "منتظم"
+  ],
+  "legal head": [
+   "قانوني سربراهه"
+  ],
+  "finance head": [
+   "مالي سربراهه"
+  ],
+  "establishment head": [
+   "عملي جو سربراهه"
+  ],
+  "academic head": [
+   "تعليمي سربراهه"
+  ],
+  "examination head": [
+   "امتحانن جو سربراهه"
+  ],
+  "employment head": [
+   "روزگار جو سربراهه"
+  ],
+  "network head": [
+   "نيٽ ورڪ جو سربراهه"
+  ],
+  "system security head": [
+   "سسٽم سيڪيورٽي جو سربراهه"
+  ],
+  "state head": [
+   "رياستي سربراهه"
+  ],
+  "country head": [
+   "ملڪي سربراهه"
+  ],
+  "continental head": [
+   "براعظم جو سربراهه"
+  ],
+  "continental": [
+   "براعظمي"
+  ],
+  "zonal": [
+   "زون وارو"
+  ],
+  "regional": [
+   "علائقائي"
+  ],
+  "legal": [
+   "قانوني"
+  ],
+  "finance": [
+   "مالي"
+  ],
+  "establishment": [
+   "عملو"
+  ],
+  "academic": [
+   "تعليمي"
+  ],
+  "examination": [
+   "امتحان"
+  ],
+  "employment": [
+   "روزگار"
+  ],
+  "department": [
+   "کاتو"
+  ],
+  "system security": [
+   "سسٽم سيڪيورٽي"
+  ],
+  "system": [
+   "سسٽم"
+  ],
+  "security": [
+   "سيڪيورٽي"
+  ],
+  "call center": [
+   "ڪال سينٽر"
+  ],
+  "content creator": [
+   "مواد ٺاهيندڙ"
+  ],
+  "course creator": [
+   "ڪورس ٺاهيندڙ"
+  ],
+  "creator": [
+   "ٺاهيندڙ"
+  ],
+  "social media manager": [
+   "سوشل ميڊيا مئنيجر"
+  ],
+  "social media": [
+   "سوشل ميڊيا"
+  ],
+  "social": [
+   "سماجي"
+  ],
+  "media": [
+   "ميڊيا"
+  ],
+  "manager": [
+   "مئنيجر"
+  ],
+  "data entry operator": [
+   "ڊيٽا انٽري آپريٽر"
+  ],
+  "operator": [
+   "آپريٽر"
+  ],
+  "officer": [
+   "آفيسر"
+  ],
+  "referring officer": [
+   "حوالو ڏيندڙ آفيسر"
+  ],
+  "volunteer": [
+   "رضاڪار"
+  ],
+  "intern": [
+   "انٽرن"
+  ],
+  "internship": [
+   "انٽرنشپ"
+  ],
+  "staff": [
+   "عملو"
+  ],
+  "field staff": [
+   "فيلڊ عملو"
+  ],
+  "field": [
+   "فيلڊ"
+  ],
+  "teacher": [
+   "استاد"
+  ],
+  "student": [
+   "شاگرد"
+  ],
+  "students": [
+   "شاگرد"
+  ],
+  "learner": [
+   "سکندڙ"
+  ],
+  "employer": [
+   "ڪم ڏيندڙ"
+  ],
+  "employers": [
+   "ڪم ڏيندڙ"
+  ],
+  "vendor": [
+   "وڪڻندڙ"
+  ],
+  "counselor": [
+   "صلاحڪار"
+  ],
+  "counselling": [
+   "صلاح"
+  ],
+  "agent": [
+   "ايجنٽ"
+  ],
+  "foreign agent": [
+   "پرڏيهي ايجنٽ"
+  ],
+  "foreign": [
+   "پرڏيهي"
+  ],
+  "overseas": [
+   "ٻاهرين ملڪ"
+  ],
+  "agency": [
+   "ايجنسي"
+  ],
+  "firm": [
+   "فرم"
+  ],
+  "consultants": [
+   "صلاحڪار"
+  ],
+  "worker": [
+   "مزدور"
+  ],
+  "guardian": [
+   "سرپرست"
+  ],
+  "owner": [
+   "مالڪ"
+  ],
+  "mentor": [
+   "رهنما"
+  ],
+  "ustad": [
+   "هنر جو استاد"
+  ],
+  "customer": [
+   "گراهڪ"
+  ],
+  "candidate": [
+   "اميدوار"
+  ],
+  "publisher": [
+   "ڇپائيندڙ"
+  ],
+  "writer": [
+   "ليکڪ"
+  ],
+  "script writer": [
+   "اسڪرپٽ ليکڪ"
+  ],
+  "editor": [
+   "ايڊيٽر"
+  ],
+  "designer": [
+   "ڊزائنر"
+  ],
+  "animator": [
+   "اينيميٽر"
+  ],
+  "artist": [
+   "فنڪار"
+  ],
+  "entrepreneur": [
+   "ڪاروباري شخص"
+  ],
+  "job seeker": [
+   "نوڪري ڳوليندڙ"
+  ],
+  "job seekers": [
+   "نوڪري ڳوليندڙ"
+  ],
+  "seeker": [
+   "ڳوليندڙ"
+  ],
+  "sweeper": [
+   "صفائي ڪندڙ"
+  ],
+  "superior": [
+   "مٿيون آفيسر"
+  ],
+  "immediate superior": [
+   "سڌو مٿيون آفيسر"
+  ],
+  "intermediary": [
+   "وچ وارو ماڻهو"
+  ],
+  "minor": [
+   "نابالغ"
+  ],
+  "team": [
+   "ٽيم"
+  ],
+  "mitra": [
+   "ساٿي"
+  ],
+  "finance mitra": [
+   "مالي ساٿي"
+  ],
+  "digital mitra": [
+   "ڊجيٽل ساٿي"
+  ],
+  "bank mitra": [
+   "بئنڪ ساٿي"
+  ],
+  "center": [
+   "مرڪز"
+  ],
+  "centre": [
+   "مرڪز"
+  ],
+  "workshop": [
+   "ورڪشاپ"
+  ],
+  "office": [
+   "آفيس"
+  ],
+  "state": [
+   "رياست"
+  ],
+  "country": [
+   "ملڪ"
+  ],
+  "metro": [
+   "وڏو شهر"
+  ],
+  "metropolitan": [
+   "وڏي شهر جو"
+  ],
+  "town": [
+   "ننڍو شهر"
+  ],
+  "village": [
+   "ڳوٺ"
+  ],
+  "area": [
+   "علائقو"
+  ],
+  "india": [
+   "ڀارت"
+  ],
+  "global south": [
+   "عالمي ڏکڻ"
+  ],
+  "global": [
+   "عالمي"
+  ],
+  "university": [
+   "يونيورسٽي"
+  ],
+  "shop": [
+   "دڪان"
+  ],
+  "lab": [
+   "ليب"
+  ],
+  "platform": [
+   "پليٽ فارم"
+  ],
+  "platform fee": [
+   "پليٽ فارم فيس"
+  ],
+  "network": [
+   "نيٽ ورڪ"
+  ],
+  "trust": [
+   "ٽرسٽ"
+  ],
+  "trust policy": [
+   "اعتماد جي پاليسي"
+  ],
+  "bank": [
+   "بئنڪ"
+  ],
+  "police": [
+   "پوليس"
+  ],
+  "police verification": [
+   "پوليس تصديق"
+  ],
+  "dashboard": [
+   "ڊيش بورڊ"
+  ],
+  "panel": [
+   "پينل"
+  ],
+  "login": [
+   "لاگ ان"
+  ],
+  "logout": [
+   "لاگ آئوٽ"
+  ],
+  "password": [
+   "پاسورڊ"
+  ],
+  "account": [
+   "اڪائونٽ"
+  ],
+  "accounts": [
+   "حساب ڪتاب"
+  ],
+  "email": [
+   "اي ميل"
+  ],
+  "mobile": [
+   "موبائل"
+  ],
+  "inbox": [
+   "ان باڪس"
+  ],
+  "spam": [
+   "اسپام"
+  ],
+  "session": [
+   "سيشن"
+  ],
+  "server": [
+   "سرور"
+  ],
+  "browser": [
+   "برائوزر"
+  ],
+  "internet": [
+   "انٽرنيٽ"
+  ],
+  "online": [
+   "آن لائن"
+  ],
+  "offline": [
+   "آف لائن"
+  ],
+  "website": [
+   "ويب سائيٽ"
+  ],
+  "portal": [
+   "پورٽل"
+  ],
+  "app": [
+   "ايپ"
+  ],
+  "software": [
+   "سافٽ ويئر"
+  ],
+  "device": [
+   "ڊوائيس"
+  ],
+  "laptop": [
+   "ليپ ٽاپ"
+  ],
+  "desktop": [
+   "ڊيسڪ ٽاپ"
+  ],
+  "computer": [
+   "ڪمپيوٽر"
+  ],
+  "link": [
+   "لنڪ"
+  ],
+  "button": [
+   "بٽڻ"
+  ],
+  "master button": [
+   "مکيه بٽڻ"
+  ],
+  "master": [
+   "مکيه"
+  ],
+  "menu": [
+   "مينيو"
+  ],
+  "page": [
+   "صفحو"
+  ],
+  "form": [
+   "فارم"
+  ],
+  "format": [
+   "فارميٽ"
+  ],
+  "font": [
+   "فونٽ"
+  ],
+  "code": [
+   "ڪوڊ"
+  ],
+  "referral code": [
+   "دعوت جو ڪوڊ"
+  ],
+  "referral": [
+   "دعوت"
+  ],
+  "click": [
+   "ڪلڪ"
+  ],
+  "copy": [
+   "نقل"
+  ],
+  "download": [
+   "ڊائون لوڊ"
+  ],
+  "upload": [
+   "اپلوڊ"
+  ],
+  "print": [
+   "پرنٽ"
+  ],
+  "share": [
+   "شيئر"
+  ],
+  "submit": [
+   "جمع ڪريو"
+  ],
+  "refresh": [
+   "ريفريش"
+  ],
+  "search": [
+   "ڳوليو"
+  ],
+  "preview": [
+   "پيش ڏيک"
+  ],
+  "free preview": [
+   "مفت پيش ڏيک"
+  ],
+  "status": [
+   "حالت"
+  ],
+  "step": [
+   "مرحلو"
+  ],
+  "mode": [
+   "طريقو"
+  ],
+  "slot": [
+   "وقت جو خانو"
+  ],
+  "seat": [
+   "سيٽ"
+  ],
+  "batch": [
+   "بيچ"
+  ],
+  "tag": [
+   "ٽيگ"
+  ],
+  "banner": [
+   "بينر"
+  ],
+  "poster": [
+   "پوسٽر"
+  ],
+  "thumbnail": [
+   "ننڍي تصوير"
+  ],
+  "logo": [
+   "لوگو"
+  ],
+  "image": [
+   "تصوير"
+  ],
+  "video": [
+   "وڊيو"
+  ],
+  "live video": [
+   "لائيو وڊيو"
+  ],
+  "voice": [
+   "آواز"
+  ],
+  "recording": [
+   "رڪارڊنگ"
+  ],
+  "live": [
+   "لائيو"
+  ],
+  "live class": [
+   "لائيو ڪلاس"
+  ],
+  "post": [
+   "عهدو"
+  ],
+  "channel": [
+   "چينل"
+  ],
+  "script": [
+   "اسڪرپٽ"
+  ],
+  "prompt": [
+   "هدايت"
+  ],
+  "tools": [
+   "اوزار"
+  ],
+  "robot": [
+   "روبوٽ"
+  ],
+  "check robot": [
+   "جاچ روبوٽ"
+  ],
+  "data": [
+   "ڊيٽا"
+  ],
+  "database": [
+   "ڊيٽابيس"
+  ],
+  "record": [
+   "رڪارڊ"
+  ],
+  "log": [
+   "لاگ"
+  ],
+  "backup": [
+   "بيڪ اپ"
+  ],
+  "key": [
+   "ڪنجي"
+  ],
+  "access": [
+   "پهچ"
+  ],
+  "permission": [
+   "اجازت"
+  ],
+  "credentials": [
+   "لاگ ان جي معلومات"
+  ],
+  "hack": [
+   "هيڪ"
+  ],
+  "leak": [
+   "ليڪ"
+  ],
+  "block": [
+   "بلاڪ"
+  ],
+  "crash": [
+   "ڪريش"
+  ],
+  "patch": [
+   "سڌارو"
+  ],
+  "firewall": [
+   "فائر وال"
+  ],
+  "cyber": [
+   "سائبر"
+  ],
+  "uptime": [
+   "هلندڙ وقت"
+  ],
+  "connectivity": [
+   "رابطو"
+  ],
+  "connection": [
+   "ڪنيڪشن"
+  ],
+  "control": [
+   "ڪنٽرول"
+  ],
+  "audit": [
+   "آڊٽ"
+  ],
+  "audit trail": [
+   "آڊٽ جو رڪارڊ"
+  ],
+  "trail": [
+   "رڪارڊ جو سلسلو"
+  ],
+  "privacy": [
+   "رازداري"
+  ],
+  "privacy by design": [
+   "شروعات کان رازداري"
+  ],
+  "deploy": [
+   "هلائڻ"
+  ],
+  "function": [
+   "فنڪشن"
+  ],
+  "cloud": [
+   "ڪلائوڊ"
+  ],
+  "push": [
+   "پُش"
+  ],
+  "feature": [
+   "خصوصيت"
+  ],
+  "flow": [
+   "وهڪرو"
+  ],
+  "source": [
+   "ذريعو"
+  ],
+  "handover": [
+   "حوالگي"
+  ],
+  "delegation": [
+   "اختيار سونپڻ"
+  ],
+  "approval": [
+   "منظوري"
+  ],
+  "approve": [
+   "منظور ڪريو"
+  ],
+  "approved": [
+   "منظور ٿيل"
+  ],
+  "reject": [
+   "رد ڪريو"
+  ],
+  "provisional": [
+   "عارضي"
+  ],
+  "pending": [
+   "رهيل"
+  ],
+  "active": [
+   "فعال"
+  ],
+  "hold": [
+   "روڪ"
+  ],
+  "un hold": [
+   "روڪ ختم"
+  ],
+  "transfer": [
+   "منتقلي"
+  ],
+  "verification": [
+   "تصديق"
+  ],
+  "verify": [
+   "تصديق ڪريو"
+  ],
+  "verified": [
+   "تصديق ٿيل"
+  ],
+  "verified badge": [
+   "تصديق ٿيل بيج"
+  ],
+  "badge": [
+   "بيج"
+  ],
+  "golden pass": [
+   "گولڊن پاس"
+  ],
+  "golden badge": [
+   "گولڊن بيج"
+  ],
+  "golden": [
+   "سونهري"
+  ],
+  "pass": [
+   "پاس"
+  ],
+  "green tick": [
+   "سائو نشان"
+  ],
+  "green": [
+   "سائو"
+  ],
+  "tick": [
+   "نشان"
+  ],
+  "yellow": [
+   "پيلو"
+  ],
+  "notice": [
+   "نوٽيس"
+  ],
+  "short notice": [
+   "مختصر نوٽيس"
+  ],
+  "short": [
+   "مختصر"
+  ],
+  "show cause": [
+   "سبب ٻڌايو"
+  ],
+  "suspension": [
+   "معطلي"
+  ],
+  "emergency suspension": [
+   "هنگامي معطلي"
+  ],
+  "emergency": [
+   "هنگامي"
+  ],
+  "rules": [
+   "قاعدا"
+  ],
+  "terms": [
+   "شرط"
+  ],
+  "policy": [
+   "پاليسي"
+  ],
+  "charter": [
+   "منشور"
+  ],
+  "annexure": [
+   "ضميمو"
+  ],
+  "article": [
+   "شق"
+  ],
+  "act": [
+   "قانون"
+  ],
+  "agreement": [
+   "معاهدو"
+  ],
+  "compliance": [
+   "قاعدن جي پابندي"
+  ],
+  "license": [
+   "لائسنس"
+  ],
+  "copyright": [
+   "ڪاپي رائيٽ"
+  ],
+  "moral rights": [
+   "اخلاقي حق"
+  ],
+  "moral": [
+   "اخلاقي"
+  ],
+  "rights": [
+   "حق"
+  ],
+  "integrity": [
+   "ايمانداري"
+  ],
+  "fairness": [
+   "انصاف"
+  ],
+  "fraud": [
+   "ٺڳي"
+  ],
+  "complaint": [
+   "شڪايت"
+  ],
+  "disclaimer": [
+   "وضاحت"
+  ],
+  "guarantee": [
+   "ضمانت"
+  ],
+  "guaranteed": [
+   "ضمانت سان"
+  ],
+  "warranty": [
+   "وارنٽي"
+  ],
+  "official": [
+   "سرڪاري"
+  ],
+  "original": [
+   "اصل"
+  ],
+  "public": [
+   "عوامي"
+  ],
+  "internal": [
+   "اندروني"
+  ],
+  "technical": [
+   "فني"
+  ],
+  "norm": [
+   "معيار"
+  ],
+  "child labor": [
+   "ٻارن کان مزدوري"
+  ],
+  "minimum wage act": [
+   "گهٽ ۾ گهٽ اجرت جو قانون"
+  ],
+  "minimum wage": [
+   "گهٽ ۾ گهٽ اجرت"
+  ],
+  "minimum": [
+   "گهٽ ۾ گهٽ"
+  ],
+  "wage": [
+   "اجرت"
+  ],
+  "human trafficking": [
+   "انساني اسمگلنگ"
+  ],
+  "human": [
+   "انساني"
+  ],
+  "trafficking": [
+   "اسمگلنگ"
+  ],
+  "work from home": [
+   "گهر مان ڪم"
+  ],
+  "bypass": [
+   "رستو ٽارڻ"
+  ],
+  "shortcut": [
+   "شارٽ ڪٽ"
+  ],
+  "manual": [
+   "هٿ سان"
+  ],
+  "designation": [
+   "عهدو"
+  ],
+  "role": [
+   "ڪردار"
+  ],
+  "fee": [
+   "فيس"
+  ],
+  "fees": [
+   "فيس"
+  ],
+  "paid": [
+   "پئسا ڏنل"
+  ],
+  "free": [
+   "مفت"
+  ],
+  "payment": [
+   "ادائيگي"
+  ],
+  "refund": [
+   "واپسي"
+  ],
+  "commission": [
+   "ڪميشن"
+  ],
+  "royalty": [
+   "رائلٽي"
+  ],
+  "revenue": [
+   "آمدني"
+  ],
+  "income": [
+   "آمدني"
+  ],
+  "stipend": [
+   "وظيفو"
+  ],
+  "fund": [
+   "فنڊ"
+  ],
+  "gift": [
+   "تحفو"
+  ],
+  "loan": [
+   "قرض"
+  ],
+  "disbursement": [
+   "رقم جاري ڪرڻ"
+  ],
+  "slab": [
+   "درجو"
+  ],
+  "rate": [
+   "شرح"
+  ],
+  "bill": [
+   "بل"
+  ],
+  "order": [
+   "آرڊر"
+  ],
+  "booking": [
+   "بڪنگ"
+  ],
+  "cancel": [
+   "رد ڪريو"
+  ],
+  "escrow": [
+   "امانت کاتو"
+  ],
+  "cheque": [
+   "چيڪ"
+  ],
+  "passbook": [
+   "پاس بڪ"
+  ],
+  "processing": [
+   "ڪارروائي"
+  ],
+  "advance": [
+   "اڳواٽ رقم"
+  ],
+  "split": [
+   "ورڇ"
+  ],
+  "empanelment": [
+   "فهرست ۾ شموليت"
+  ],
+  "course": [
+   "ڪورس"
+  ],
+  "class": [
+   "ڪلاس"
+  ],
+  "lesson": [
+   "سبق"
+  ],
+  "module": [
+   "ماڊيول"
+  ],
+  "content": [
+   "مواد"
+  ],
+  "material": [
+   "سامان"
+  ],
+  "study material": [
+   "پڙهائي جو مواد"
+  ],
+  "study": [
+   "پڙهائي"
+  ],
+  "notes": [
+   "نوٽس"
+  ],
+  "coaching": [
+   "ڪوچنگ"
+  ],
+  "training": [
+   "تربيت"
+  ],
+  "practical": [
+   "عملي"
+  ],
+  "exam": [
+   "امتحان"
+  ],
+  "test": [
+   "ٽيسٽ"
+  ],
+  "result": [
+   "نتيجو"
+  ],
+  "score": [
+   "مارڪون"
+  ],
+  "grade": [
+   "گريڊ"
+  ],
+  "fail": [
+   "فيل"
+  ],
+  "qualifying": [
+   "داخلا لاءِ لازمي"
+  ],
+  "certificate": [
+   "سرٽيفڪيٽ"
+  ],
+  "aptitude": [
+   "لاڙو"
+  ],
+  "career": [
+   "ڪيريئر"
+  ],
+  "admission": [
+   "داخلا"
+  ],
+  "enrollment": [
+   "داخلا"
+  ],
+  "enrolled": [
+   "داخل ٿيل"
+  ],
+  "registration": [
+   "رجسٽريشن"
+  ],
+  "registrations": [
+   "رجسٽريشنون"
+  ],
+  "register": [
+   "رجسٽر ڪريو"
+  ],
+  "registered": [
+   "رجسٽر ٿيل"
+  ],
+  "apprenticeship": [
+   "شاگردي"
+  ],
+  "placement": [
+   "نوڪري ڏيارڻ"
+  ],
+  "job": [
+   "نوڪري"
+  ],
+  "jobs": [
+   "نوڪريون"
+  ],
+  "joining": [
+   "شامل ٿيڻ"
+  ],
+  "work": [
+   "ڪم"
+  ],
+  "tour": [
+   "دورو"
+  ],
+  "industrial tour": [
+   "صنعتي دورو"
+  ],
+  "industrial area": [
+   "صنعتي علائقو"
+  ],
+  "industrial": [
+   "صنعتي"
+  ],
+  "business": [
+   "ڪاروبار"
+  ],
+  "project": [
+   "منصوبو"
+  ],
+  "project report": [
+   "منصوبي جي رپورٽ"
+  ],
+  "bank finance ready": [
+   "بئنڪ قرض لاءِ تيار"
+  ],
+  "report": [
+   "رپورٽ"
+  ],
+  "ready": [
+   "تيار"
+  ],
+  "marketing": [
+   "مارڪيٽنگ"
+  ],
+  "branding": [
+   "برانڊ ٺاهڻ"
+  ],
+  "brand": [
+   "برانڊ"
+  ],
+  "packaging": [
+   "پيڪنگ"
+  ],
+  "delivery": [
+   "پهچائڻ"
+  ],
+  "export": [
+   "ايڪسپورٽ"
+  ],
+  "listing": [
+   "فهرست ۾ آڻڻ"
+  ],
+  "rating": [
+   "ريٽنگ"
+  ],
+  "star rating": [
+   "ستارن جي ريٽنگ"
+  ],
+  "star": [
+   "ستارو"
+  ],
+  "testimonials": [
+   "ماڻهن جا رايا"
+  ],
+  "portfolio": [
+   "ڪم جا نمونا"
+  ],
+  "ecosystem": [
+   "گڏيل نظام"
+  ],
+  "blueprint": [
+   "خاڪو"
+  ],
+  "mission": [
+   "مشن"
+  ],
+  "first customer mission": [
+   "پهرئين گراهڪ جو مشن"
+  ],
+  "first": [
+   "پهريون"
+  ],
+  "recovery": [
+   "بحالي"
+  ],
+  "turn key": [
+   "مڪمل تيار"
+  ],
+  "design": [
+   "ڊزائن"
+  ],
+  "electronics": [
+   "اليڪٽرانڪس"
+  ],
+  "digital": [
+   "ڊجيٽل"
+  ],
+  "analytics": [
+   "انگن جو جائزو"
+  ],
+  "sector": [
+   "شعبو"
+  ],
+  "stand up india": [
+   "اسٽينڊ اپ انڊيا"
+  ],
+  "name": [
+   "نالو"
+  ],
+  "number": [
+   "نمبر"
+  ],
+  "unique": [
+   "منفرد"
+  ],
+  "unique number": [
+   "منفرد نمبر"
+  ],
+  "detail": [
+   "تفصيل"
+  ],
+  "details": [
+   "تفصيل"
+  ],
+  "history": [
+   "تاريخ"
+  ],
+  "action": [
+   "ڪارروائي"
+  ],
+  "cycle": [
+   "چڪر"
+  ],
+  "functioning": [
+   "ڪم ڪار"
+  ],
+  "support": [
+   "مدد"
+  ],
+  "review": [
+   "جائزو"
+  ],
+  "version": [
+   "نسخو"
+  ],
+  "tier": [
+   "درجو"
+  ],
+  "best": [
+   "بهترين"
+  ],
+  "immediate": [
+   "فوري"
+  ],
+  "final": [
+   "آخري"
+  ],
+  "lifetime": [
+   "سڄي عمر"
+  ],
+  "future": [
+   "مستقبل"
+  ],
+  "other": [
+   "ٻيو"
+  ],
+  "english": [
+   "انگريزي"
+  ],
+  "japanese": [
+   "جاپاني"
+  ],
+  "roman capital": [
+   "رومن وڏا اکر"
+  ],
+  "roman": [
+   "رومن"
+  ],
+  "capital": [
+   "وڏو"
+  ],
+  "bracket": [
+   "ڏنگي"
+  ],
+  "square bracket": [
+   "چورس ڏنگي"
+  ],
+  "square": [
+   "چورس"
+  ],
+  "space": [
+   "خالي جڳهه"
+  ],
+  "text": [
+   "لکت"
+  ],
+  "passport": [
+   "پاسپورٽ"
+  ],
+  "voter": [
+   "ووٽر"
+  ],
+  "masters": [
+   "ماسٽرس"
+  ],
+  "govt": [
+   "سرڪاري"
+  ],
+  "just in time": [
+   "بروقت"
+  ],
+  "close up": [
+   "ويجهڙائي کان"
+  ],
+  "publish": [
+   "شايع ڪريو"
+  ],
+  "apply": [
+   "درخواست ڏيو"
+  ],
+  "add": [
+   "شامل ڪريو"
+  ],
+  "valid": [
+   "صحيح"
+  ],
+  "generation": [
+   "تيار ڪرڻ"
+  ],
+  "kind": [
+   "قسم"
+  ],
+  "reason": [
+   "سبب"
+  ],
+  "purpose": [
+   "مقصد"
+  ],
+  "type": [
+   "قسم"
+  ],
+  "label": [
+   "ليبل"
+  ],
+  "labels": [
+   "ليبل"
+  ],
+  "diagram": [
+   "خاڪي وارو چٽ"
+  ],
+  "element": [
+   "جزو"
+  ],
+  "sync": [
+   "هڪجهڙائي"
+  ],
+  "parse": [
+   "پڙهي ورهائڻ"
+  ],
+  "call": [
+   "ڪال"
+  ],
+  "video call": [
+   "وڊيو ڪال"
+  ],
+  "registration no": [
+   "رجسٽريشن نمبر"
+  ],
+  "reg no": [
+   "رجسٽريشن نمبر"
+  ],
+  "data entry": [
+   "ڊيٽا داخل ڪرڻ"
+  ],
+  "entry": [
+   "داخلا"
+  ],
+  "voter id": [
+   "ووٽر ڪارڊ"
+  ],
+  "supersedes": [
+   "جي جاءِ وٺي ٿو"
+  ],
+  "original content only": [
+   "رڳو اصل مواد"
+  ],
+  "only": [
+   "رڳو"
+  ],
+  "institutional details": [
+   "اداري جو تفصيل"
+  ],
+  "accreditations": [
+   "منظوريون"
+  ],
+  "view": [
+   "ڏسو"
+  ],
+  "reg": [
+   "رجسٽريشن"
+  ],
+  "company": [
+   "ڪمپني"
+  ],
+  "international": [
+   "بين الاقوامي"
+  ],
+  "driving licence": [
+   "ڊرائيونگ لائسنس"
+  ],
+  "licence": [
+   "لائسنس"
+  ],
+  "state / country head": [
+   "رياست / ملڪ جو سربراهه"
+  ],
+  "admin dashboard": [
+   "منتظم جو ڊيش بورڊ"
+  ],
+  "volunteer dashboard": [
+   "رضاڪار جو ڊيش بورڊ"
+  ],
+  "founder dashboard": [
+   "باني جو ڊيش بورڊ"
+  ],
+  "rm dashboard": [
+   "RM جو ڊيش بورڊ"
+  ],
+  "zm dashboard": [
+   "ZM جو ڊيش بورڊ"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "ڪال سينٽر آپريٽر",
+  "Data Entry Operator": "ڊيٽا اينٽري آپريٽر",
+  "4th Grade Staff": "چوٿين درجي جو عملو",
+  "Marketing Manager": "مارڪيٽنگ مئنيجر",
+  "Social Media Manager": "سوشل ميڊيا مئنيجر",
+  "Sweeper": "صفائي ڪندڙ",
+  "Company / Firm": "ڪمپني / فرم",
+  "International / MNC": "بين الاقوامي / MNC"
+ }
+}

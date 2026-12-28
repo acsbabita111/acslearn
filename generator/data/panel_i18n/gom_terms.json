@@ -1,0 +1,1712 @@
+{
+ "_": "कोंकणी पैनल का शब्द-नियम (28-Dec-2026)। terms = English शब्द → कोंकणी (AI-मसौदा, कोंकणी जानने वाले की जाँच बाक़ी)।",
+ "lang": "gom",
+ "script": "\\u0900-\\u097F",
+ "block": "0900",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "संस्थापक"
+  ],
+  "head": [
+   "मुखेली"
+  ],
+  "heads": [
+   "मुखेली"
+  ],
+  "head office": [
+   "मुखेल कार्यालय"
+  ],
+  "admin": [
+   "प्रशासक"
+  ],
+  "legal head": [
+   "कायदो मुखेली"
+  ],
+  "finance head": [
+   "वित्त मुखेली"
+  ],
+  "establishment head": [
+   "आस्थापना मुखेली"
+  ],
+  "academic head": [
+   "शिक्षण मुखेली"
+  ],
+  "examination head": [
+   "परिक्षा मुखेली"
+  ],
+  "employment head": [
+   "रोजगार मुखेली"
+  ],
+  "network head": [
+   "नेटवर्क मुखेली"
+  ],
+  "system security head": [
+   "सिस्टम सुरक्षा मुखेली"
+  ],
+  "state head": [
+   "राज्य मुखेली"
+  ],
+  "country head": [
+   "देश मुखेली"
+  ],
+  "continental head": [
+   "खंड मुखेली"
+  ],
+  "continental": [
+   "खंडाचो"
+  ],
+  "zonal": [
+   "विभागीय"
+  ],
+  "regional": [
+   "प्रादेशिक"
+  ],
+  "legal": [
+   "कायदेशीर"
+  ],
+  "finance": [
+   "वित्त"
+  ],
+  "establishment": [
+   "आस्थापना"
+  ],
+  "academic": [
+   "शिक्षणीक"
+  ],
+  "examination": [
+   "परिक्षा"
+  ],
+  "employment": [
+   "रोजगार"
+  ],
+  "department": [
+   "विभाग"
+  ],
+  "system security": [
+   "सिस्टम सुरक्षा"
+  ],
+  "system": [
+   "सिस्टम"
+  ],
+  "security": [
+   "सुरक्षा"
+  ],
+  "call center": [
+   "कॉल सेंटर"
+  ],
+  "content creator": [
+   "आशय तयार करपी"
+  ],
+  "course creator": [
+   "कोर्स तयार करपी"
+  ],
+  "creator": [
+   "तयार करपी"
+  ],
+  "social media manager": [
+   "सोशल मिडिया वेवस्थापक"
+  ],
+  "social media": [
+   "सोशल मिडिया"
+  ],
+  "social": [
+   "सामाजीक"
+  ],
+  "media": [
+   "माध्यम"
+  ],
+  "manager": [
+   "वेवस्थापक"
+  ],
+  "data entry operator": [
+   "डेटा एंट्री ऑपरेटर"
+  ],
+  "operator": [
+   "ऑपरेटर"
+  ],
+  "officer": [
+   "अधिकारी"
+  ],
+  "referring officer": [
+   "शिफारस करपी अधिकारी"
+  ],
+  "volunteer": [
+   "स्वयंसेवक"
+  ],
+  "intern": [
+   "इंटर्न"
+  ],
+  "internship": [
+   "इंटर्नशिप"
+  ],
+  "staff": [
+   "कर्मचारी"
+  ],
+  "field staff": [
+   "वाठारांतले कर्मचारी"
+  ],
+  "field": [
+   "वाठार"
+  ],
+  "teacher": [
+   "शिक्षक"
+  ],
+  "student": [
+   "विद्यार्थी"
+  ],
+  "students": [
+   "विद्यार्थी"
+  ],
+  "learner": [
+   "शिकपी"
+  ],
+  "employer": [
+   "कामाक दवरपी"
+  ],
+  "employers": [
+   "कामाक दवरपी"
+  ],
+  "vendor": [
+   "विक्रेतो"
+  ],
+  "counselor": [
+   "सल्लागार"
+  ],
+  "counselling": [
+   "सल्लो"
+  ],
+  "agent": [
+   "एजंट"
+  ],
+  "foreign agent": [
+   "विदेशी एजंट"
+  ],
+  "foreign": [
+   "विदेशी"
+  ],
+  "overseas": [
+   "विदेशांतलें"
+  ],
+  "agency": [
+   "एजन्सी"
+  ],
+  "firm": [
+   "फर्म"
+  ],
+  "consultants": [
+   "सल्लागार"
+  ],
+  "worker": [
+   "कामगार"
+  ],
+  "guardian": [
+   "पालक"
+  ],
+  "owner": [
+   "मालक"
+  ],
+  "mentor": [
+   "मार्गदर्शक"
+  ],
+  "ustad": [
+   "उस्ताद"
+  ],
+  "customer": [
+   "गिरायक"
+  ],
+  "candidate": [
+   "उमेदवार"
+  ],
+  "publisher": [
+   "प्रकाशक"
+  ],
+  "writer": [
+   "बरोवपी"
+  ],
+  "script writer": [
+   "स्क्रिप्ट बरोवपी"
+  ],
+  "editor": [
+   "संपादक"
+  ],
+  "designer": [
+   "डिझायनर"
+  ],
+  "animator": [
+   "ॲनिमेटर"
+  ],
+  "artist": [
+   "कलाकार"
+  ],
+  "entrepreneur": [
+   "उद्देजक"
+  ],
+  "job seeker": [
+   "काम सोदपी"
+  ],
+  "job seekers": [
+   "काम सोदपी"
+  ],
+  "seeker": [
+   "सोदपी"
+  ],
+  "sweeper": [
+   "सफाय कामगार"
+  ],
+  "superior": [
+   "वरिश्ठ"
+  ],
+  "immediate superior": [
+   "थेट वरिश्ठ"
+  ],
+  "intermediary": [
+   "मध्यस्थ"
+  ],
+  "minor": [
+   "अल्पवयीन"
+  ],
+  "team": [
+   "पंगड"
+  ],
+  "mitra": [
+   "मित्र"
+  ],
+  "finance mitra": [
+   "वित्त मित्र"
+  ],
+  "digital mitra": [
+   "डिजिटल मित्र"
+  ],
+  "bank mitra": [
+   "बँक मित्र"
+  ],
+  "center": [
+   "केंद्र"
+  ],
+  "centre": [
+   "केंद्र"
+  ],
+  "workshop": [
+   "कार्यशाळा"
+  ],
+  "office": [
+   "कार्यालय"
+  ],
+  "state": [
+   "राज्य"
+  ],
+  "country": [
+   "देश"
+  ],
+  "metro": [
+   "म्हानगर"
+  ],
+  "metropolitan": [
+   "म्हानगरी"
+  ],
+  "town": [
+   "नगर"
+  ],
+  "village": [
+   "गांव"
+  ],
+  "area": [
+   "वाठार"
+  ],
+  "india": [
+   "भारत"
+  ],
+  "global south": [
+   "ग्लोबल साउथ"
+  ],
+  "global": [
+   "जागतीक"
+  ],
+  "university": [
+   "विद्यापीठ"
+  ],
+  "shop": [
+   "दुकान"
+  ],
+  "lab": [
+   "प्रयोगशाळा"
+  ],
+  "platform": [
+   "प्लॅटफॉर्म"
+  ],
+  "platform fee": [
+   "प्लॅटफॉर्म फी"
+  ],
+  "network": [
+   "नेटवर्क"
+  ],
+  "trust": [
+   "विश्वस्त संस्था"
+  ],
+  "trust policy": [
+   "विस्वास धोरण"
+  ],
+  "bank": [
+   "बँक"
+  ],
+  "police": [
+   "पुलीस"
+  ],
+  "police verification": [
+   "पुलीस तपासणी"
+  ],
+  "dashboard": [
+   "डॅशबोर्ड"
+  ],
+  "panel": [
+   "पॅनल"
+  ],
+  "login": [
+   "लॉगइन"
+  ],
+  "logout": [
+   "लॉगआउट"
+  ],
+  "password": [
+   "पासवर्ड"
+  ],
+  "account": [
+   "खातें"
+  ],
+  "accounts": [
+   "खातीं"
+  ],
+  "email": [
+   "ईमेल"
+  ],
+  "mobile": [
+   "मोबायल"
+  ],
+  "inbox": [
+   "इनबॉक्स"
+  ],
+  "spam": [
+   "स्पॅम"
+  ],
+  "session": [
+   "सत्र"
+  ],
+  "server": [
+   "सर्व्हर"
+  ],
+  "browser": [
+   "ब्राउझर"
+  ],
+  "internet": [
+   "इंटरनेट"
+  ],
+  "online": [
+   "ऑनलायन"
+  ],
+  "offline": [
+   "ऑफलायन"
+  ],
+  "website": [
+   "वेबसायट"
+  ],
+  "portal": [
+   "पोर्टल"
+  ],
+  "app": [
+   "ॲप"
+  ],
+  "software": [
+   "सॉफ्टवेअर"
+  ],
+  "device": [
+   "उपकरण"
+  ],
+  "laptop": [
+   "लॅपटॉप"
+  ],
+  "desktop": [
+   "डेस्कटॉप"
+  ],
+  "computer": [
+   "संगणक"
+  ],
+  "link": [
+   "लिंक"
+  ],
+  "button": [
+   "बटण"
+  ],
+  "master button": [
+   "मुखेल बटण"
+  ],
+  "master": [
+   "मुखेल"
+  ],
+  "menu": [
+   "मेनू"
+  ],
+  "page": [
+   "पान"
+  ],
+  "form": [
+   "फॉर्म"
+  ],
+  "format": [
+   "स्वरूप"
+  ],
+  "font": [
+   "फॉन्ट"
+  ],
+  "code": [
+   "कोड"
+  ],
+  "referral code": [
+   "शिफारस कोड"
+  ],
+  "referral": [
+   "शिफारस"
+  ],
+  "click": [
+   "क्लिक"
+  ],
+  "copy": [
+   "प्रत"
+  ],
+  "download": [
+   "डाउनलोड"
+  ],
+  "upload": [
+   "अपलोड"
+  ],
+  "print": [
+   "छापप"
+  ],
+  "share": [
+   "शेअर"
+  ],
+  "submit": [
+   "सादर करप"
+  ],
+  "refresh": [
+   "परत लोड करप"
+  ],
+  "search": [
+   "सोद"
+  ],
+  "preview": [
+   "पूर्वनदर"
+  ],
+  "free preview": [
+   "मोफत पूर्वनदर"
+  ],
+  "status": [
+   "स्थिती"
+  ],
+  "step": [
+   "पांवडो"
+  ],
+  "mode": [
+   "पद्दत"
+  ],
+  "slot": [
+   "स्लॉट"
+  ],
+  "seat": [
+   "सुवात"
+  ],
+  "batch": [
+   "बॅच"
+  ],
+  "tag": [
+   "टॅग"
+  ],
+  "banner": [
+   "बॅनर"
+  ],
+  "poster": [
+   "पोस्टर"
+  ],
+  "thumbnail": [
+   "ल्हान चित्र"
+  ],
+  "logo": [
+   "बोधचिन्न"
+  ],
+  "image": [
+   "प्रतिमा"
+  ],
+  "video": [
+   "व्हिडिओ"
+  ],
+  "live video": [
+   "थेट व्हिडिओ"
+  ],
+  "voice": [
+   "आवाज"
+  ],
+  "recording": [
+   "रेकॉर्डिंग"
+  ],
+  "live": [
+   "थेट"
+  ],
+  "live class": [
+   "थेट वर्ग"
+  ],
+  "post": [
+   "पोस्ट"
+  ],
+  "channel": [
+   "चॅनल"
+  ],
+  "script": [
+   "स्क्रिप्ट"
+  ],
+  "prompt": [
+   "प्रॉम्प्ट"
+  ],
+  "tools": [
+   "साधनां"
+  ],
+  "robot": [
+   "रोबॉट"
+  ],
+  "check robot": [
+   "तपास रोबॉट"
+  ],
+  "data": [
+   "डेटा"
+  ],
+  "database": [
+   "डेटाबेज"
+  ],
+  "record": [
+   "नोंद"
+  ],
+  "log": [
+   "नोंदवही"
+  ],
+  "backup": [
+   "बॅकअप"
+  ],
+  "key": [
+   "चावी"
+  ],
+  "access": [
+   "प्रवेश"
+  ],
+  "permission": [
+   "परवानगी"
+  ],
+  "credentials": [
+   "वळख म्हायती"
+  ],
+  "hack": [
+   "हॅक"
+  ],
+  "leak": [
+   "गळटी"
+  ],
+  "block": [
+   "आडावप"
+  ],
+  "crash": [
+   "क्रॅश"
+  ],
+  "patch": [
+   "दुरुस्ती"
+  ],
+  "firewall": [
+   "फायरवॉल"
+  ],
+  "cyber": [
+   "सायबर"
+  ],
+  "uptime": [
+   "चालू वेळ"
+  ],
+  "connectivity": [
+   "जोडणी स्थिती"
+  ],
+  "connection": [
+   "जोडणी"
+  ],
+  "control": [
+   "नियंत्रण"
+  ],
+  "audit": [
+   "लेखापरिक्षा"
+  ],
+  "audit trail": [
+   "लेखापरिक्षा नोंद"
+  ],
+  "trail": [
+   "माग"
+  ],
+  "privacy": [
+   "खाजगीपण"
+  ],
+  "privacy by design": [
+   "रचणुकेंतूच खाजगीपण"
+  ],
+  "deploy": [
+   "कार्यान्वीत करप"
+  ],
+  "function": [
+   "कार्य"
+  ],
+  "cloud": [
+   "क्लाउड"
+  ],
+  "push": [
+   "धाडप"
+  ],
+  "feature": [
+   "वैशिश्ट्य"
+  ],
+  "flow": [
+   "क्रम"
+  ],
+  "source": [
+   "स्त्रोत"
+  ],
+  "handover": [
+   "सोंपोवणी"
+  ],
+  "delegation": [
+   "अधिकार सोंपोवप"
+  ],
+  "approval": [
+   "मान्यताय"
+  ],
+  "approve": [
+   "मान्य करप"
+  ],
+  "approved": [
+   "मान्य केल्लें"
+  ],
+  "reject": [
+   "न्हयकारप"
+  ],
+  "provisional": [
+   "तात्पुरतें"
+  ],
+  "pending": [
+   "प्रलंबीत"
+  ],
+  "active": [
+   "सक्रीय"
+  ],
+  "hold": [
+   "थांबोवप"
+  ],
+  "un hold": [
+   "थांबोवणी काडप"
+  ],
+  "transfer": [
+   "बदली"
+  ],
+  "verification": [
+   "पडटाळणी"
+  ],
+  "verify": [
+   "पडटाळप"
+  ],
+  "verified": [
+   "पडटाळिल्लें"
+  ],
+  "verified badge": [
+   "पडटाळिल्लो बॅज"
+  ],
+  "badge": [
+   "बॅज"
+  ],
+  "golden pass": [
+   "गोल्डन पास"
+  ],
+  "golden badge": [
+   "गोल्डन बॅज"
+  ],
+  "golden": [
+   "भांगराचो"
+  ],
+  "pass": [
+   "पास"
+  ],
+  "green tick": [
+   "पाचवी टिक"
+  ],
+  "green": [
+   "पाचवो"
+  ],
+  "tick": [
+   "टिक"
+  ],
+  "yellow": [
+   "हळडुवो"
+  ],
+  "notice": [
+   "सुचोवणी"
+  ],
+  "short notice": [
+   "उण्या वेळाची सुचोवणी"
+  ],
+  "short": [
+   "मटवें"
+  ],
+  "show cause": [
+   "कारण दाखोवप"
+  ],
+  "suspension": [
+   "निलंबन"
+  ],
+  "emergency suspension": [
+   "तातडीचें निलंबन"
+  ],
+  "emergency": [
+   "तातडी"
+  ],
+  "rules": [
+   "नेम"
+  ],
+  "terms": [
+   "अटी"
+  ],
+  "policy": [
+   "धोरण"
+  ],
+  "charter": [
+   "सनद"
+  ],
+  "annexure": [
+   "परिशिश्ट"
+  ],
+  "article": [
+   "कलम"
+  ],
+  "act": [
+   "कायदो"
+  ],
+  "agreement": [
+   "करार"
+  ],
+  "compliance": [
+   "नेमपालन"
+  ],
+  "license": [
+   "परवानो"
+  ],
+  "copyright": [
+   "कॉपीराइट"
+  ],
+  "moral rights": [
+   "नैतीक हक्क"
+  ],
+  "moral": [
+   "नैतीक"
+  ],
+  "rights": [
+   "हक्क"
+  ],
+  "integrity": [
+   "प्रामाणीकपण"
+  ],
+  "fairness": [
+   "समान न्याय"
+  ],
+  "fraud": [
+   "फटवणूक"
+  ],
+  "complaint": [
+   "कागाळ"
+  ],
+  "disclaimer": [
+   "जापसालदारकी नाकारप"
+  ],
+  "guarantee": [
+   "हमी"
+  ],
+  "guaranteed": [
+   "हमी आशिल्लें"
+  ],
+  "warranty": [
+   "वॉरंटी"
+  ],
+  "official": [
+   "अधिकृत"
+  ],
+  "original": [
+   "मूळ"
+  ],
+  "public": [
+   "भौशीक"
+  ],
+  "internal": [
+   "भितरलें"
+  ],
+  "technical": [
+   "तंत्रीक"
+  ],
+  "norm": [
+   "निकश"
+  ],
+  "child labor": [
+   "बालमजुरी"
+  ],
+  "minimum wage act": [
+   "किमान वेतन कायदो"
+  ],
+  "minimum wage": [
+   "किमान वेतन"
+  ],
+  "minimum": [
+   "किमान"
+  ],
+  "wage": [
+   "मजुरी"
+  ],
+  "human trafficking": [
+   "मनशांचो बेकायदेशीर वेपार"
+  ],
+  "human": [
+   "मनीस"
+  ],
+  "trafficking": [
+   "बेकायदेशीर वेपार"
+  ],
+  "work from home": [
+   "घरांतल्यान काम"
+  ],
+  "bypass": [
+   "टाळून वचप"
+  ],
+  "shortcut": [
+   "मटवी वाट"
+  ],
+  "manual": [
+   "हातान करपाचें"
+  ],
+  "designation": [
+   "हुद्दो"
+  ],
+  "role": [
+   "भुमिका"
+  ],
+  "fee": [
+   "फी"
+  ],
+  "fees": [
+   "फी"
+  ],
+  "paid": [
+   "फारीक केल्लें"
+  ],
+  "free": [
+   "मोफत"
+  ],
+  "payment": [
+   "फारीकणी"
+  ],
+  "refund": [
+   "परतावो"
+  ],
+  "commission": [
+   "कमिशन"
+  ],
+  "royalty": [
+   "रॉयल्टी"
+  ],
+  "revenue": [
+   "म्हसूल"
+  ],
+  "income": [
+   "कमाई"
+  ],
+  "stipend": [
+   "विद्यावेतन"
+  ],
+  "fund": [
+   "निधी"
+  ],
+  "gift": [
+   "भेट"
+  ],
+  "loan": [
+   "रीण"
+  ],
+  "disbursement": [
+   "वांटणी"
+  ],
+  "slab": [
+   "टप्पो"
+  ],
+  "rate": [
+   "दर"
+  ],
+  "bill": [
+   "बील"
+  ],
+  "order": [
+   "ऑर्डर"
+  ],
+  "booking": [
+   "बुकिंग"
+  ],
+  "cancel": [
+   "रद्द करप"
+  ],
+  "escrow": [
+   "एस्क्रो"
+  ],
+  "cheque": [
+   "चॅक"
+  ],
+  "passbook": [
+   "पासबूक"
+  ],
+  "processing": [
+   "प्रक्रिया"
+  ],
+  "advance": [
+   "आगावू"
+  ],
+  "split": [
+   "वांटो"
+  ],
+  "empanelment": [
+   "पॅनल नोंदणी"
+  ],
+  "course": [
+   "कोर्स"
+  ],
+  "class": [
+   "वर्ग"
+  ],
+  "lesson": [
+   "धडो"
+  ],
+  "module": [
+   "भाग"
+  ],
+  "content": [
+   "आशय"
+  ],
+  "material": [
+   "साहित्य"
+  ],
+  "study material": [
+   "अभ्यास साहित्य"
+  ],
+  "study": [
+   "अभ्यास"
+  ],
+  "notes": [
+   "टिपणां"
+  ],
+  "coaching": [
+   "कोचिंग"
+  ],
+  "training": [
+   "प्रशिक्षण"
+  ],
+  "practical": [
+   "प्रत्यक्ष काम"
+  ],
+  "exam": [
+   "परिक्षा"
+  ],
+  "test": [
+   "चांचणी"
+  ],
+  "result": [
+   "निकाल"
+  ],
+  "score": [
+   "गूण"
+  ],
+  "grade": [
+   "श्रेणी"
+  ],
+  "fail": [
+   "नापास"
+  ],
+  "qualifying": [
+   "पात्र थारपी"
+  ],
+  "certificate": [
+   "प्रमाणपत्र"
+  ],
+  "aptitude": [
+   "कुवत"
+  ],
+  "career": [
+   "करियर"
+  ],
+  "admission": [
+   "प्रवेश"
+  ],
+  "enrollment": [
+   "नांवनोंदणी"
+  ],
+  "enrolled": [
+   "नांव नोंद केल्लें"
+  ],
+  "registration": [
+   "नोंदणी"
+  ],
+  "registrations": [
+   "नोंदण्यो"
+  ],
+  "register": [
+   "नोंद करप"
+  ],
+  "registered": [
+   "नोंद केल्लें"
+  ],
+  "apprenticeship": [
+   "अप्रेंटिसशिप"
+  ],
+  "placement": [
+   "कामार लावप"
+  ],
+  "job": [
+   "नोकरी"
+  ],
+  "jobs": [
+   "नोकऱ्यो"
+  ],
+  "joining": [
+   "कामार रुजू जावप"
+  ],
+  "work": [
+   "काम"
+  ],
+  "tour": [
+   "भोंवडी"
+  ],
+  "industrial tour": [
+   "उद्देग भोंवडी"
+  ],
+  "industrial area": [
+   "उद्देगीक वाठार"
+  ],
+  "industrial": [
+   "उद्देगीक"
+  ],
+  "business": [
+   "वेवसाय"
+  ],
+  "project": [
+   "प्रकल्प"
+  ],
+  "project report": [
+   "प्रकल्प अहवाल"
+  ],
+  "bank finance ready": [
+   "बँक अर्थीक आदाराखातीर तयार"
+  ],
+  "report": [
+   "अहवाल"
+  ],
+  "ready": [
+   "तयार"
+  ],
+  "marketing": [
+   "मार्केटिंग"
+  ],
+  "branding": [
+   "ब्रँडिंग"
+  ],
+  "brand": [
+   "ब्रँड"
+  ],
+  "packaging": [
+   "पॅकेजिंग"
+  ],
+  "delivery": [
+   "पावोवणी"
+  ],
+  "export": [
+   "निर्यात"
+  ],
+  "listing": [
+   "वळेरी नोंद"
+  ],
+  "rating": [
+   "रेटिंग"
+  ],
+  "star rating": [
+   "नखेत्र रेटिंग"
+  ],
+  "star": [
+   "नखेत्र"
+  ],
+  "testimonials": [
+   "अणभव"
+  ],
+  "portfolio": [
+   "केल्ल्या कामाचो संग्रह"
+  ],
+  "ecosystem": [
+   "परिसंस्था"
+  ],
+  "blueprint": [
+   "आराखडो"
+  ],
+  "mission": [
+   "मिशन"
+  ],
+  "first customer mission": [
+   "पयलें गिरायक मिशन"
+  ],
+  "first": [
+   "पयलें"
+  ],
+  "recovery": [
+   "वसुली"
+  ],
+  "turn key": [
+   "पुरायपणान तयार"
+  ],
+  "design": [
+   "डिझायन"
+  ],
+  "electronics": [
+   "इलेक्ट्रॉनिक्स"
+  ],
+  "digital": [
+   "डिजिटल"
+  ],
+  "analytics": [
+   "विश्लेशण"
+  ],
+  "sector": [
+   "क्षेत्र"
+  ],
+  "stand up india": [
+   "स्टँड अप इंडिया"
+  ],
+  "name": [
+   "नांव"
+  ],
+  "number": [
+   "क्रमांक"
+  ],
+  "unique": [
+   "एकमेव"
+  ],
+  "unique number": [
+   "एकमेव क्रमांक"
+  ],
+  "detail": [
+   "तपशील"
+  ],
+  "details": [
+   "तपशील"
+  ],
+  "history": [
+   "इतिहास"
+  ],
+  "action": [
+   "कृती"
+  ],
+  "cycle": [
+   "चक्र"
+  ],
+  "functioning": [
+   "कामकाज"
+  ],
+  "support": [
+   "आदार"
+  ],
+  "review": [
+   "परत नदर"
+  ],
+  "version": [
+   "आवृत्ती"
+  ],
+  "tier": [
+   "थर"
+  ],
+  "best": [
+   "सगळ्यांत बरें"
+  ],
+  "immediate": [
+   "रोखडेंच"
+  ],
+  "final": [
+   "निमाणें"
+  ],
+  "lifetime": [
+   "आयुश्यभर"
+  ],
+  "future": [
+   "फुडार"
+  ],
+  "other": [
+   "हेर"
+  ],
+  "english": [
+   "इंग्लीश"
+  ],
+  "japanese": [
+   "जपानी"
+  ],
+  "roman capital": [
+   "रोमन व्हड अक्षरां"
+  ],
+  "roman": [
+   "रोमन"
+  ],
+  "capital": [
+   "व्हड अक्षर"
+  ],
+  "bracket": [
+   "कंस"
+  ],
+  "square bracket": [
+   "चौकोनी कंस"
+  ],
+  "square": [
+   "चौकोन"
+  ],
+  "space": [
+   "रिकामी सुवात"
+  ],
+  "text": [
+   "मजकूर"
+  ],
+  "passport": [
+   "पासपोर्ट"
+  ],
+  "voter": [
+   "मतदार"
+  ],
+  "masters": [
+   "पदव्युत्तर"
+  ],
+  "govt": [
+   "सरकारी"
+  ],
+  "just in time": [
+   "गरजे वेळारूच"
+  ],
+  "close up": [
+   "लागींचें चित्र"
+  ],
+  "publish": [
+   "प्रकाशीत करप"
+  ],
+  "apply": [
+   "अर्ज करप"
+  ],
+  "add": [
+   "जोडप"
+  ],
+  "valid": [
+   "वैध"
+  ],
+  "generation": [
+   "पिळगी"
+  ],
+  "kind": [
+   "प्रकार"
+  ],
+  "reason": [
+   "कारण"
+  ],
+  "purpose": [
+   "हेतू"
+  ],
+  "type": [
+   "प्रकार"
+  ],
+  "label": [
+   "लेबल"
+  ],
+  "labels": [
+   "लेबलां"
+  ],
+  "diagram": [
+   "आकृती"
+  ],
+  "element": [
+   "घटक"
+  ],
+  "sync": [
+   "सिंक"
+  ],
+  "parse": [
+   "पार्स"
+  ],
+  "call": [
+   "कॉल"
+  ],
+  "video call": [
+   "व्हिडिओ कॉल"
+  ],
+  "registration no": [
+   "नोंदणी क्रमांक"
+  ],
+  "reg no": [
+   "नोंदणी क्र."
+  ],
+  "data entry": [
+   "डेटा एंट्री"
+  ],
+  "entry": [
+   "नोंद"
+  ],
+  "voter id": [
+   "मतदार वळखपत्र"
+  ],
+  "supersedes": [
+   "हाचे जाग्यार घेता"
+  ],
+  "original content only": [
+   "फकत मूळ आशय"
+  ],
+  "only": [
+   "फकत"
+  ],
+  "institutional details": [
+   "संस्थेचे तपशील"
+  ],
+  "accreditations": [
+   "मान्यतायो"
+  ],
+  "view": [
+   "पळोवप"
+  ],
+  "reg": [
+   "नोंद."
+  ],
+  "company": [
+   "कंपनी"
+  ],
+  "international": [
+   "आंतरराश्ट्रीय"
+  ],
+  "driving licence": [
+   "गाडी चलोवपाचो परवानो"
+  ],
+  "licence": [
+   "परवानो"
+  ],
+  "state / country head": [
+   "राज्य / देश मुखेली"
+  ],
+  "admin dashboard": [
+   "प्रशासक डॅशबोर्ड"
+  ],
+  "volunteer dashboard": [
+   "स्वयंसेवक डॅशबोर्ड"
+  ],
+  "founder dashboard": [
+   "संस्थापक डॅशबोर्ड"
+  ],
+  "rm dashboard": [
+   "RM डॅशबोर्ड"
+  ],
+  "zm dashboard": [
+   "ZM डॅशबोर्ड"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "कॉल सेंटर ऑपरेटर",
+  "Data Entry Operator": "डेटा एंट्री ऑपरेटर",
+  "4th Grade Staff": "श्रेणी 4 कर्मचारी",
+  "Marketing Manager": "मार्केटिंग वेवस्थापक",
+  "Social Media Manager": "सोशल मिडिया वेवस्थापक",
+  "Sweeper": "सफाय कामगार",
+  "Company / Firm": "कंपनी / फर्म",
+  "International / MNC": "आंतरराश्ट्रीय / बहुराश्ट्रीय कंपनी"
+ }
+}

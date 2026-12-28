@@ -1,0 +1,1712 @@
+{
+ "_": "बर्मी पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → बर्मी (AI-मसौदा, बर्मी जानने वाले की जाँच बाक़ी)।",
+ "lang": "my",
+ "script": "\\u1000-\\u109F\\uAA60-\\uAA7F",
+ "block": "1000",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "တည်ထောင်သူ"
+  ],
+  "head": [
+   "အကြီးအကဲ"
+  ],
+  "heads": [
+   "အကြီးအကဲများ"
+  ],
+  "head office": [
+   "ရုံးချုပ်"
+  ],
+  "admin": [
+   "စီမံသူ"
+  ],
+  "legal head": [
+   "ဥပဒေဌာန အကြီးအကဲ"
+  ],
+  "finance head": [
+   "ဘဏ္ဍာရေးဌာန အကြီးအကဲ"
+  ],
+  "establishment head": [
+   "ဝန်ထမ်းရေးရာဌာန အကြီးအကဲ"
+  ],
+  "academic head": [
+   "ပညာရေးဌာန အကြီးအကဲ"
+  ],
+  "examination head": [
+   "စာမေးပွဲဌာန အကြီးအကဲ"
+  ],
+  "employment head": [
+   "အလုပ်အကိုင်ဌာန အကြီးအကဲ"
+  ],
+  "network head": [
+   "ကွန်ရက်ဌာန အကြီးအကဲ"
+  ],
+  "system security head": [
+   "စနစ်လုံခြုံရေး အကြီးအကဲ"
+  ],
+  "state head": [
+   "ပြည်နယ် အကြီးအကဲ"
+  ],
+  "country head": [
+   "နိုင်ငံဆိုင်ရာ အကြီးအကဲ"
+  ],
+  "continental head": [
+   "တိုက်ကြီးဆိုင်ရာ အကြီးအကဲ"
+  ],
+  "continental": [
+   "တိုက်ကြီးဆိုင်ရာ"
+  ],
+  "zonal": [
+   "ဇုန်ဆိုင်ရာ"
+  ],
+  "regional": [
+   "ဒေသဆိုင်ရာ"
+  ],
+  "legal": [
+   "ဥပဒေရေးရာ"
+  ],
+  "finance": [
+   "ဘဏ္ဍာရေး"
+  ],
+  "establishment": [
+   "ဝန်ထမ်းရေးရာ"
+  ],
+  "academic": [
+   "ပညာရေး"
+  ],
+  "examination": [
+   "စာမေးပွဲ"
+  ],
+  "employment": [
+   "အလုပ်အကိုင်"
+  ],
+  "department": [
+   "ဌာန"
+  ],
+  "system security": [
+   "စနစ်လုံခြုံရေး"
+  ],
+  "system": [
+   "စနစ်"
+  ],
+  "security": [
+   "လုံခြုံရေး"
+  ],
+  "call center": [
+   "ဖုန်းခေါ်ဆိုမှုဌာန"
+  ],
+  "content creator": [
+   "အကြောင်းအရာ ဖန်တီးသူ"
+  ],
+  "course creator": [
+   "သင်တန်း ဖန်တီးသူ"
+  ],
+  "creator": [
+   "ဖန်တီးသူ"
+  ],
+  "social media manager": [
+   "လူမှုကွန်ရက် မန်နေဂျာ"
+  ],
+  "social media": [
+   "လူမှုကွန်ရက်"
+  ],
+  "social": [
+   "လူမှုရေး"
+  ],
+  "media": [
+   "မီဒီယာ"
+  ],
+  "manager": [
+   "မန်နေဂျာ"
+  ],
+  "data entry operator": [
+   "ဒေတာထည့်သူ"
+  ],
+  "operator": [
+   "စက်ကိုင်သူ"
+  ],
+  "officer": [
+   "အရာရှိ"
+  ],
+  "referring officer": [
+   "လွှဲပြောင်းပေးသည့် အရာရှိ"
+  ],
+  "volunteer": [
+   "စေတနာ့ဝန်ထမ်း"
+  ],
+  "intern": [
+   "အလုပ်သင်"
+  ],
+  "internship": [
+   "အလုပ်သင်ဆင်းခြင်း"
+  ],
+  "staff": [
+   "ဝန်ထမ်း"
+  ],
+  "field staff": [
+   "ကွင်းဆင်းဝန်ထမ်း"
+  ],
+  "field": [
+   "ကွင်းဆင်း"
+  ],
+  "teacher": [
+   "ဆရာ"
+  ],
+  "student": [
+   "ကျောင်းသား"
+  ],
+  "students": [
+   "ကျောင်းသား"
+  ],
+  "learner": [
+   "သင်ယူသူ"
+  ],
+  "employer": [
+   "အလုပ်ရှင်"
+  ],
+  "employers": [
+   "အလုပ်ရှင်များ"
+  ],
+  "vendor": [
+   "ပစ္စည်းပေးသွင်းသူ"
+  ],
+  "counselor": [
+   "အကြံပေး"
+  ],
+  "counselling": [
+   "အကြံပေးခြင်း"
+  ],
+  "agent": [
+   "အေးဂျင့်"
+  ],
+  "foreign agent": [
+   "နိုင်ငံခြား အေးဂျင့်"
+  ],
+  "foreign": [
+   "နိုင်ငံခြား"
+  ],
+  "overseas": [
+   "ပြည်ပ"
+  ],
+  "agency": [
+   "အေဂျင်စီ"
+  ],
+  "firm": [
+   "ကုမ္ပဏီငယ်"
+  ],
+  "consultants": [
+   "အကြံပေးများ"
+  ],
+  "worker": [
+   "အလုပ်သမား"
+  ],
+  "guardian": [
+   "အုပ်ထိန်းသူ"
+  ],
+  "owner": [
+   "ပိုင်ရှင်"
+  ],
+  "mentor": [
+   "လမ်းညွှန်သူ"
+  ],
+  "ustad": [
+   "ဆရာကြီး"
+  ],
+  "customer": [
+   "ဖောက်သည်"
+  ],
+  "candidate": [
+   "လျှောက်ထားသူ"
+  ],
+  "publisher": [
+   "ထုတ်ဝေသူ"
+  ],
+  "writer": [
+   "စာရေးသူ"
+  ],
+  "script writer": [
+   "ဇာတ်ညွှန်းရေးသူ"
+  ],
+  "editor": [
+   "တည်းဖြတ်သူ"
+  ],
+  "designer": [
+   "ဒီဇိုင်နာ"
+  ],
+  "animator": [
+   "လှုပ်ရှားရုပ်ပုံ ဖန်တီးသူ"
+  ],
+  "artist": [
+   "အနုပညာရှင်"
+  ],
+  "entrepreneur": [
+   "လုပ်ငန်းရှင်"
+  ],
+  "job seeker": [
+   "အလုပ်ရှာသူ"
+  ],
+  "job seekers": [
+   "အလုပ်ရှာသူများ"
+  ],
+  "seeker": [
+   "ရှာဖွေသူ"
+  ],
+  "sweeper": [
+   "သန့်ရှင်းရေးဝန်ထမ်း"
+  ],
+  "superior": [
+   "အထက်လူကြီး"
+  ],
+  "immediate superior": [
+   "တိုက်ရိုက် အထက်လူကြီး"
+  ],
+  "intermediary": [
+   "ကြားခံလူ"
+  ],
+  "minor": [
+   "အရွယ်မရောက်သေးသူ"
+  ],
+  "team": [
+   "အဖွဲ့"
+  ],
+  "mitra": [
+   "မိတ်ဆွေ"
+  ],
+  "finance mitra": [
+   "ဘဏ္ဍာရေးမိတ်ဆွေ"
+  ],
+  "digital mitra": [
+   "ဒစ်ဂျစ်တယ် မိတ်ဆွေ"
+  ],
+  "bank mitra": [
+   "ဘဏ် မိတ်ဆွေ"
+  ],
+  "center": [
+   "စင်တာ"
+  ],
+  "centre": [
+   "စင်တာ"
+  ],
+  "workshop": [
+   "အလုပ်ရုံ"
+  ],
+  "office": [
+   "ရုံး"
+  ],
+  "state": [
+   "ပြည်နယ်"
+  ],
+  "country": [
+   "နိုင်ငံ"
+  ],
+  "metro": [
+   "မြို့ကြီး"
+  ],
+  "metropolitan": [
+   "မြို့တော်ကြီး"
+  ],
+  "town": [
+   "မြို့ငယ်"
+  ],
+  "village": [
+   "ရွာ"
+  ],
+  "area": [
+   "နယ်မြေ"
+  ],
+  "india": [
+   "အိန္ဒိယ"
+  ],
+  "global south": [
+   "ဖွံ့ဖြိုးဆဲ နိုင်ငံများ"
+  ],
+  "global": [
+   "ကမ္ဘာလုံးဆိုင်ရာ"
+  ],
+  "university": [
+   "တက္ကသိုလ်"
+  ],
+  "shop": [
+   "ဆိုင်"
+  ],
+  "lab": [
+   "လက်တွေ့ခန်း"
+  ],
+  "platform": [
+   "ပလက်ဖောင်း"
+  ],
+  "platform fee": [
+   "ပလက်ဖောင်း အခကြေး"
+  ],
+  "network": [
+   "ကွန်ရက်"
+  ],
+  "trust": [
+   "ထရပ်စ်အဖွဲ့"
+  ],
+  "trust policy": [
+   "ယုံကြည်မှု မူဝါဒ"
+  ],
+  "bank": [
+   "ဘဏ်"
+  ],
+  "police": [
+   "ရဲ"
+  ],
+  "police verification": [
+   "ရဲ စိစစ်ချက်"
+  ],
+  "dashboard": [
+   "ဒက်ရှ်ဘုတ်"
+  ],
+  "panel": [
+   "ပန်နယ်"
+  ],
+  "login": [
+   "ဝင်ရောက်ခြင်း"
+  ],
+  "logout": [
+   "ထွက်ခြင်း"
+  ],
+  "password": [
+   "စကားဝှက်"
+  ],
+  "account": [
+   "အကောင့်"
+  ],
+  "accounts": [
+   "စာရင်းကိုင်"
+  ],
+  "email": [
+   "အီးမေးလ်"
+  ],
+  "mobile": [
+   "ဖုန်း"
+  ],
+  "inbox": [
+   "ဝင်စာပုံး"
+  ],
+  "spam": [
+   "စပမ်း"
+  ],
+  "session": [
+   "အသုံးပြုချိန်"
+  ],
+  "server": [
+   "ဆာဗာ"
+  ],
+  "browser": [
+   "ဘရောက်ဇာ"
+  ],
+  "internet": [
+   "အင်တာနက်"
+  ],
+  "online": [
+   "အွန်လိုင်း"
+  ],
+  "offline": [
+   "အော့ဖ်လိုင်း"
+  ],
+  "website": [
+   "ဝက်ဘ်ဆိုက်"
+  ],
+  "portal": [
+   "ပေါ်တယ်"
+  ],
+  "app": [
+   "အက်ပ်"
+  ],
+  "software": [
+   "ဆော့ဖ်ဝဲ"
+  ],
+  "device": [
+   "စက်ပစ္စည်း"
+  ],
+  "laptop": [
+   "လက်တော့ပ်"
+  ],
+  "desktop": [
+   "ဒက်စ်တော့ပ်"
+  ],
+  "computer": [
+   "ကွန်ပျူတာ"
+  ],
+  "link": [
+   "လင့်ခ်"
+  ],
+  "button": [
+   "ခလုတ်"
+  ],
+  "master button": [
+   "ပင်မခလုတ်"
+  ],
+  "master": [
+   "ပင်မ"
+  ],
+  "menu": [
+   "မီနူး"
+  ],
+  "page": [
+   "စာမျက်နှာ"
+  ],
+  "form": [
+   "ဖောင်"
+  ],
+  "format": [
+   "ပုံစံ"
+  ],
+  "font": [
+   "စာလုံးပုံစံ"
+  ],
+  "code": [
+   "ကုဒ်"
+  ],
+  "referral code": [
+   "ညွှန်းဆိုကုဒ်"
+  ],
+  "referral": [
+   "ညွှန်းဆိုခြင်း"
+  ],
+  "click": [
+   "နှိပ်ခြင်း"
+  ],
+  "copy": [
+   "ကူးယူခြင်း"
+  ],
+  "download": [
+   "ဒေါင်းလုဒ်လုပ်ရန်"
+  ],
+  "upload": [
+   "အပ်လုဒ်"
+  ],
+  "print": [
+   "ပရင့်ထုတ်ခြင်း"
+  ],
+  "share": [
+   "မျှဝေခြင်း"
+  ],
+  "submit": [
+   "တင်သွင်းရန်"
+  ],
+  "refresh": [
+   "ပြန်လည်ဖွင့်ခြင်း"
+  ],
+  "search": [
+   "ရှာရန်"
+  ],
+  "preview": [
+   "ကြိုတင်ကြည့်ရှုခြင်း"
+  ],
+  "free preview": [
+   "အခမဲ့ ကြိုတင်ကြည့်ရှုခြင်း"
+  ],
+  "status": [
+   "အခြေအနေ"
+  ],
+  "step": [
+   "အဆင့်"
+  ],
+  "mode": [
+   "မုဒ်"
+  ],
+  "slot": [
+   "အချိန်နေရာ"
+  ],
+  "seat": [
+   "ထိုင်ခုံ"
+  ],
+  "batch": [
+   "အသုတ်"
+  ],
+  "tag": [
+   "တဂ်"
+  ],
+  "banner": [
+   "ဘန်နာ"
+  ],
+  "poster": [
+   "ပိုစတာ"
+  ],
+  "thumbnail": [
+   "ပုံငယ်"
+  ],
+  "logo": [
+   "လိုဂို"
+  ],
+  "image": [
+   "ပုံ"
+  ],
+  "video": [
+   "ဗီဒီယို"
+  ],
+  "live video": [
+   "တိုက်ရိုက် ဗီဒီယို"
+  ],
+  "voice": [
+   "အသံ"
+  ],
+  "recording": [
+   "အသံသွင်းခြင်း"
+  ],
+  "live": [
+   "တိုက်ရိုက်"
+  ],
+  "live class": [
+   "တိုက်ရိုက်အတန်း"
+  ],
+  "post": [
+   "ရာထူး"
+  ],
+  "channel": [
+   "ချန်နယ်"
+  ],
+  "script": [
+   "ဇာတ်ညွှန်း"
+  ],
+  "prompt": [
+   "ညွှန်ကြားစာ"
+  ],
+  "tools": [
+   "ကိရိယာများ"
+  ],
+  "robot": [
+   "စက်ရုပ်"
+  ],
+  "check robot": [
+   "စစ်ဆေးရေး စက်ရုပ်"
+  ],
+  "data": [
+   "ဒေတာ"
+  ],
+  "database": [
+   "ဒေတာဘေ့စ်"
+  ],
+  "record": [
+   "မှတ်တမ်း"
+  ],
+  "log": [
+   "မှတ်တမ်းစာရင်း"
+  ],
+  "backup": [
+   "အရန်မိတ္တူ"
+  ],
+  "key": [
+   "သော့"
+  ],
+  "access": [
+   "ဝင်ရောက်ခွင့်"
+  ],
+  "permission": [
+   "ခွင့်ပြုချက်"
+  ],
+  "credentials": [
+   "ဝင်ရောက်ရေး အချက်အလက်"
+  ],
+  "hack": [
+   "ဟက်ခ်လုပ်ခြင်း"
+  ],
+  "leak": [
+   "ပေါက်ကြားခြင်း"
+  ],
+  "block": [
+   "မြို့နယ်"
+  ],
+  "crash": [
+   "ရပ်တန့်ခြင်း"
+  ],
+  "patch": [
+   "ပြင်ဆင်ဖာထေးမှု"
+  ],
+  "firewall": [
+   "ဖိုင်းယားဝေါ"
+  ],
+  "cyber": [
+   "ဆိုက်ဘာ"
+  ],
+  "uptime": [
+   "အလုပ်လုပ်ချိန်"
+  ],
+  "connectivity": [
+   "ကွန်ရက်ချိတ်ဆက်မှု"
+  ],
+  "connection": [
+   "ချိတ်ဆက်မှု"
+  ],
+  "control": [
+   "ထိန်းချုပ်မှု"
+  ],
+  "audit": [
+   "စာရင်းစစ်"
+  ],
+  "audit trail": [
+   "စာရင်းစစ် ခြေရာ"
+  ],
+  "trail": [
+   "ခြေရာ"
+  ],
+  "privacy": [
+   "ကိုယ်ရေးလုံခြုံမှု"
+  ],
+  "privacy by design": [
+   "ဒီဇိုင်းမှစ၍ ကိုယ်ရေးလုံခြုံမှု"
+  ],
+  "deploy": [
+   "ဖြန့်ချိအသုံးပြုခြင်း"
+  ],
+  "function": [
+   "လုပ်ဆောင်ချက်"
+  ],
+  "cloud": [
+   "ကလောက်"
+  ],
+  "push": [
+   "တွန်းပို့ခြင်း"
+  ],
+  "feature": [
+   "အင်္ဂါရပ်"
+  ],
+  "flow": [
+   "လုပ်ငန်းစဉ်"
+  ],
+  "source": [
+   "ရင်းမြစ်"
+  ],
+  "handover": [
+   "လွှဲအပ်ခြင်း"
+  ],
+  "delegation": [
+   "တာဝန်လွှဲအပ်ခြင်း"
+  ],
+  "approval": [
+   "အတည်ပြုချက်"
+  ],
+  "approve": [
+   "အတည်ပြုရန်"
+  ],
+  "approved": [
+   "အတည်ပြုပြီး"
+  ],
+  "reject": [
+   "ပယ်ချရန်"
+  ],
+  "provisional": [
+   "ယာယီ"
+  ],
+  "pending": [
+   "စောင့်ဆိုင်းဆဲ"
+  ],
+  "active": [
+   "သက်တမ်းရှိ"
+  ],
+  "hold": [
+   "ဆိုင်းငံ့ထားခြင်း"
+  ],
+  "un hold": [
+   "ဆိုင်းငံ့မှု ရုပ်သိမ်းခြင်း"
+  ],
+  "transfer": [
+   "ပြောင်းရွှေ့ရန်"
+  ],
+  "verification": [
+   "စိစစ်ခြင်း"
+  ],
+  "verify": [
+   "စိစစ်ရန်"
+  ],
+  "verified": [
+   "စိစစ်ပြီး"
+  ],
+  "verified badge": [
+   "စိစစ်ပြီး တံဆိပ်"
+  ],
+  "badge": [
+   "တံဆိပ်"
+  ],
+  "golden pass": [
+   "ရွှေလက်မှတ်"
+  ],
+  "golden badge": [
+   "ရွှေတံဆိပ်"
+  ],
+  "golden": [
+   "ရွှေ"
+  ],
+  "pass": [
+   "အောင်"
+  ],
+  "green tick": [
+   "အစိမ်းရောင် အမှန်ခြစ်"
+  ],
+  "green": [
+   "အစိမ်း"
+  ],
+  "tick": [
+   "အမှန်ခြစ်"
+  ],
+  "yellow": [
+   "အဝါရောင်"
+  ],
+  "notice": [
+   "အသိပေးစာ"
+  ],
+  "short notice": [
+   "အချိန်တို အသိပေးချက်"
+  ],
+  "short": [
+   "တို"
+  ],
+  "show cause": [
+   "ရှင်းလင်းချက် တောင်းခံစာ"
+  ],
+  "suspension": [
+   "ရပ်ဆိုင်းခြင်း"
+  ],
+  "emergency suspension": [
+   "အရေးပေါ် ရပ်ဆိုင်းခြင်း"
+  ],
+  "emergency": [
+   "အရေးပေါ်"
+  ],
+  "rules": [
+   "စည်းကမ်းများ"
+  ],
+  "terms": [
+   "စည်းကမ်းချက်များ"
+  ],
+  "policy": [
+   "မူဝါဒ"
+  ],
+  "charter": [
+   "ပဋိညာဉ်စာတမ်း"
+  ],
+  "annexure": [
+   "နောက်ဆက်တွဲ"
+  ],
+  "article": [
+   "ပုဒ်မ"
+  ],
+  "act": [
+   "အက်ဥပဒေ"
+  ],
+  "agreement": [
+   "သဘောတူညီချက်"
+  ],
+  "compliance": [
+   "စည်းကမ်းလိုက်နာမှု"
+  ],
+  "license": [
+   "လိုင်စင်"
+  ],
+  "copyright": [
+   "မူပိုင်ခွင့်"
+  ],
+  "moral rights": [
+   "ကိုယ်ကျင့်တရားဆိုင်ရာ အခွင့်အရေး"
+  ],
+  "moral": [
+   "ကိုယ်ကျင့်တရား"
+  ],
+  "rights": [
+   "အခွင့်အရေးများ"
+  ],
+  "integrity": [
+   "ဖြောင့်မတ်မှု"
+  ],
+  "fairness": [
+   "မျှတမှု"
+  ],
+  "fraud": [
+   "လိမ်လည်မှု"
+  ],
+  "complaint": [
+   "တိုင်ကြားချက်"
+  ],
+  "disclaimer": [
+   "တာဝန်ကန့်သတ်ချက်"
+  ],
+  "guarantee": [
+   "အာမခံချက်"
+  ],
+  "guaranteed": [
+   "အာမခံထားသော"
+  ],
+  "warranty": [
+   "ပစ္စည်းအာမခံ"
+  ],
+  "official": [
+   "တရားဝင်"
+  ],
+  "original": [
+   "မူရင်း"
+  ],
+  "public": [
+   "အများပြည်သူ"
+  ],
+  "internal": [
+   "အတွင်းပိုင်း"
+  ],
+  "technical": [
+   "နည်းပညာဆိုင်ရာ"
+  ],
+  "norm": [
+   "စံနှုန်း"
+  ],
+  "child labor": [
+   "ကလေးလုပ်သား"
+  ],
+  "minimum wage act": [
+   "အနည်းဆုံးလုပ်ခ အက်ဥပဒေ"
+  ],
+  "minimum wage": [
+   "အနည်းဆုံးလုပ်ခ"
+  ],
+  "minimum": [
+   "အနည်းဆုံး"
+  ],
+  "wage": [
+   "လုပ်ခ"
+  ],
+  "human trafficking": [
+   "လူကုန်ကူးမှု"
+  ],
+  "human": [
+   "လူသား"
+  ],
+  "trafficking": [
+   "ကုန်ကူးမှု"
+  ],
+  "work from home": [
+   "အိမ်မှအလုပ်လုပ်ခြင်း"
+  ],
+  "bypass": [
+   "ကျော်ဖြတ်ခြင်း"
+  ],
+  "shortcut": [
+   "ဖြတ်လမ်း"
+  ],
+  "manual": [
+   "လက်ဖြင့်"
+  ],
+  "designation": [
+   "ရာထူး"
+  ],
+  "role": [
+   "အခန်းကဏ္ဍ"
+  ],
+  "fee": [
+   "အခကြေး"
+  ],
+  "fees": [
+   "အခကြေးများ"
+  ],
+  "paid": [
+   "ပေးပြီး"
+  ],
+  "free": [
+   "အခမဲ့"
+  ],
+  "payment": [
+   "ငွေပေးချေမှု"
+  ],
+  "refund": [
+   "ပြန်အမ်းငွေ"
+  ],
+  "commission": [
+   "ကော်မရှင်"
+  ],
+  "royalty": [
+   "မူပိုင်ခ"
+  ],
+  "revenue": [
+   "စုစုပေါင်းဝင်ငွေ"
+  ],
+  "income": [
+   "ဝင်ငွေ"
+  ],
+  "stipend": [
+   "ထောက်ပံ့ကြေး"
+  ],
+  "fund": [
+   "ရန်ပုံငွေ"
+  ],
+  "gift": [
+   "လက်ဆောင်"
+  ],
+  "loan": [
+   "ချေးငွေ"
+  ],
+  "disbursement": [
+   "ငွေထုတ်ပေးခြင်း"
+  ],
+  "slab": [
+   "နှုန်းအဆင့်"
+  ],
+  "rate": [
+   "နှုန်း"
+  ],
+  "bill": [
+   "ငွေတောင်းခံလွှာ"
+  ],
+  "order": [
+   "မှာယူမှု"
+  ],
+  "booking": [
+   "ကြိုတင်မှာယူခြင်း"
+  ],
+  "cancel": [
+   "ပယ်ဖျက်ရန်"
+  ],
+  "escrow": [
+   "ကြားခံထိန်းသိမ်းငွေ"
+  ],
+  "cheque": [
+   "ချက်လက်မှတ်"
+  ],
+  "passbook": [
+   "ဘဏ်စာအုပ်"
+  ],
+  "processing": [
+   "ဆောင်ရွက်ခြင်း"
+  ],
+  "advance": [
+   "ကြိုတင်ငွေ"
+  ],
+  "split": [
+   "ခွဲဝေမှု"
+  ],
+  "empanelment": [
+   "အသိအမှတ်ပြုစာရင်းသွင်းခြင်း"
+  ],
+  "course": [
+   "သင်တန်း"
+  ],
+  "class": [
+   "အတန်း"
+  ],
+  "lesson": [
+   "သင်ခန်းစာ"
+  ],
+  "module": [
+   "သင်ခန်းစာအုပ်စု"
+  ],
+  "content": [
+   "အကြောင်းအရာ"
+  ],
+  "material": [
+   "ပစ္စည်း"
+  ],
+  "study material": [
+   "လေ့လာရေး စာရွက်စာတမ်း"
+  ],
+  "study": [
+   "လေ့လာခြင်း"
+  ],
+  "notes": [
+   "မှတ်စု"
+  ],
+  "coaching": [
+   "ကျူရှင်"
+  ],
+  "training": [
+   "လေ့ကျင့်သင်ကြားမှု"
+  ],
+  "practical": [
+   "လက်တွေ့"
+  ],
+  "exam": [
+   "စာမေးပွဲ"
+  ],
+  "test": [
+   "စစ်ဆေးချက်"
+  ],
+  "result": [
+   "ရလဒ်"
+  ],
+  "score": [
+   "ရမှတ်"
+  ],
+  "grade": [
+   "အဆင့်သတ်မှတ်ချက်"
+  ],
+  "fail": [
+   "ကျရှုံး"
+  ],
+  "qualifying": [
+   "အရည်အချင်းစစ်"
+  ],
+  "certificate": [
+   "အသိအမှတ်ပြုလက်မှတ်"
+  ],
+  "aptitude": [
+   "အလုပ်အကိုင် စိတ်ဝင်စားမှု"
+  ],
+  "career": [
+   "အသက်မွေးမှု"
+  ],
+  "admission": [
+   "ဝင်ခွင့်"
+  ],
+  "enrollment": [
+   "စာရင်းသွင်းမှု"
+  ],
+  "enrolled": [
+   "သင်တန်းစာရင်းသွင်းပြီး"
+  ],
+  "registration": [
+   "မှတ်ပုံတင်ခြင်း"
+  ],
+  "registrations": [
+   "မှတ်ပုံတင်မှုများ"
+  ],
+  "register": [
+   "မှတ်ပုံတင်ရန်"
+  ],
+  "registered": [
+   "မှတ်ပုံတင်ပြီး"
+  ],
+  "apprenticeship": [
+   "အလုပ်သင်သင်တန်း"
+  ],
+  "placement": [
+   "အလုပ်နေရာချပေးခြင်း"
+  ],
+  "job": [
+   "အလုပ်"
+  ],
+  "jobs": [
+   "အလုပ်များ"
+  ],
+  "joining": [
+   "အလုပ်ဝင်ခြင်း"
+  ],
+  "work": [
+   "အလုပ်တာဝန်"
+  ],
+  "tour": [
+   "လေ့လာရေးခရီး"
+  ],
+  "industrial tour": [
+   "စက်မှုလုပ်ငန်း လေ့လာရေးခရီး"
+  ],
+  "industrial area": [
+   "စက်မှုဇုန်"
+  ],
+  "industrial": [
+   "စက်မှု"
+  ],
+  "business": [
+   "လုပ်ငန်း"
+  ],
+  "project": [
+   "စီမံကိန်း"
+  ],
+  "project report": [
+   "စီမံကိန်း အစီရင်ခံစာ"
+  ],
+  "bank finance ready": [
+   "ဘဏ်ချေးငွေအတွက် အဆင်သင့်"
+  ],
+  "report": [
+   "အစီရင်ခံစာ"
+  ],
+  "ready": [
+   "အဆင်သင့်"
+  ],
+  "marketing": [
+   "စျေးကွက်ရှာဖွေရေး"
+  ],
+  "branding": [
+   "အမှတ်တံဆိပ် တည်ဆောက်ခြင်း"
+  ],
+  "brand": [
+   "အမှတ်တံဆိပ်"
+  ],
+  "packaging": [
+   "ထုပ်ပိုးခြင်း"
+  ],
+  "delivery": [
+   "ပို့ဆောင်ခြင်း"
+  ],
+  "export": [
+   "ပို့ကုန်"
+  ],
+  "listing": [
+   "စာရင်းတင်ခြင်း"
+  ],
+  "rating": [
+   "အဆင့်သတ်မှတ်မှု"
+  ],
+  "star rating": [
+   "ကြယ်ပွင့် အဆင့်သတ်မှတ်မှု"
+  ],
+  "star": [
+   "ကြယ်ပွင့်"
+  ],
+  "testimonials": [
+   "သုံးစွဲသူ ထောက်ခံစာ"
+  ],
+  "portfolio": [
+   "လက်ရာစုစည်းမှု"
+  ],
+  "ecosystem": [
+   "ဂေဟစနစ်"
+  ],
+  "blueprint": [
+   "ပုံစံကြမ်း"
+  ],
+  "mission": [
+   "ရည်မှန်းချက်"
+  ],
+  "first customer mission": [
+   "ပထမဆုံး ဖောက်သည် ရည်မှန်းချက်"
+  ],
+  "first": [
+   "ပထမ"
+  ],
+  "recovery": [
+   "ပြန်လည်ထူထောင်ခြင်း"
+  ],
+  "turn key": [
+   "အသင့်သုံး"
+  ],
+  "design": [
+   "ဒီဇိုင်း"
+  ],
+  "electronics": [
+   "အီလက်ထရောနစ်"
+  ],
+  "digital": [
+   "ဒစ်ဂျစ်တယ်"
+  ],
+  "analytics": [
+   "ဒေတာ ဆန်းစစ်မှု"
+  ],
+  "sector": [
+   "ကဏ္ဍ"
+  ],
+  "stand up india": [
+   "စတန်းအပ် အိန္ဒိယ"
+  ],
+  "name": [
+   "အမည်"
+  ],
+  "number": [
+   "နံပါတ်"
+  ],
+  "unique": [
+   "တစ်မူထူးခြားသော"
+  ],
+  "unique number": [
+   "တစ်ခုတည်းသော နံပါတ်"
+  ],
+  "detail": [
+   "အသေးစိတ်"
+  ],
+  "details": [
+   "အသေးစိတ်အချက်များ"
+  ],
+  "history": [
+   "သမိုင်း"
+  ],
+  "action": [
+   "လုပ်ဆောင်ချက်"
+  ],
+  "cycle": [
+   "စက်ဝန်း"
+  ],
+  "functioning": [
+   "အလုပ်လုပ်နေခြင်း"
+  ],
+  "support": [
+   "အကူအညီ"
+  ],
+  "review": [
+   "ပြန်လည်စစ်ဆေးခြင်း"
+  ],
+  "version": [
+   "ဗားရှင်း"
+  ],
+  "tier": [
+   "အလွှာ"
+  ],
+  "best": [
+   "အကောင်းဆုံး"
+  ],
+  "immediate": [
+   "ချက်ချင်း"
+  ],
+  "final": [
+   "နောက်ဆုံး"
+  ],
+  "lifetime": [
+   "တစ်သက်တာ"
+  ],
+  "future": [
+   "အနာဂတ်"
+  ],
+  "other": [
+   "အခြား"
+  ],
+  "english": [
+   "အင်္ဂလိပ်ဘာသာ"
+  ],
+  "japanese": [
+   "ဂျပန်ဘာသာ"
+  ],
+  "roman capital": [
+   "ရောမ စာလုံးကြီး"
+  ],
+  "roman": [
+   "ရောမ"
+  ],
+  "capital": [
+   "စာလုံးကြီး"
+  ],
+  "bracket": [
+   "ကွင်း"
+  ],
+  "square bracket": [
+   "လေးထောင့်ကွင်း"
+  ],
+  "square": [
+   "စတုရန်း"
+  ],
+  "space": [
+   "နေရာလွတ်"
+  ],
+  "text": [
+   "စာသား"
+  ],
+  "passport": [
+   "နိုင်ငံကူးလက်မှတ်"
+  ],
+  "voter": [
+   "မဲဆန္ဒရှင်"
+  ],
+  "masters": [
+   "မဟာဘွဲ့"
+  ],
+  "govt": [
+   "အစိုးရ"
+  ],
+  "just in time": [
+   "လိုအပ်ချိန်မှ"
+  ],
+  "close up": [
+   "အနီးကပ်ပုံ"
+  ],
+  "publish": [
+   "ထုတ်ဝေရန်"
+  ],
+  "apply": [
+   "လျှောက်ထားရန်"
+  ],
+  "add": [
+   "ထည့်ရန်"
+  ],
+  "valid": [
+   "သက်တမ်းရှိသော"
+  ],
+  "generation": [
+   "မျိုးဆက်"
+  ],
+  "kind": [
+   "မျိုး"
+  ],
+  "reason": [
+   "အကြောင်းရင်း"
+  ],
+  "purpose": [
+   "ရည်ရွယ်ချက်"
+  ],
+  "type": [
+   "အမျိုးအစား"
+  ],
+  "label": [
+   "အညွှန်း"
+  ],
+  "labels": [
+   "အညွှန်းများ"
+  ],
+  "diagram": [
+   "ပုံကြမ်း"
+  ],
+  "element": [
+   "အစိတ်အပိုင်း"
+  ],
+  "sync": [
+   "ချိန်ကိုက်ခြင်း"
+  ],
+  "parse": [
+   "ခွဲခြမ်းဖတ်ခြင်း"
+  ],
+  "call": [
+   "ခေါ်ဆိုမှု"
+  ],
+  "video call": [
+   "ဗီဒီယိုခေါ်ဆိုမှု"
+  ],
+  "registration no": [
+   "မှတ်ပုံတင် နံပါတ်"
+  ],
+  "reg no": [
+   "မှတ်ပုံတင် နံပါတ်"
+  ],
+  "data entry": [
+   "ဒေတာထည့်သွင်းခြင်း"
+  ],
+  "entry": [
+   "ထည့်သွင်းခြင်း"
+  ],
+  "voter id": [
+   "မဲဆန္ဒရှင် ကတ်"
+  ],
+  "supersedes": [
+   "ယခင်မူကို အစားထိုးသည်"
+  ],
+  "original content only": [
+   "မူရင်းအကြောင်းအရာ သာ"
+  ],
+  "only": [
+   "သာ"
+  ],
+  "institutional details": [
+   "အဖွဲ့အစည်း အချက်အလက်"
+  ],
+  "accreditations": [
+   "တရားဝင် အသိအမှတ်ပြုချက်များ"
+  ],
+  "view": [
+   "ကြည့်ရန်"
+  ],
+  "reg": [
+   "မှတ်ပုံတင်"
+  ],
+  "company": [
+   "ကုမ္ပဏီ"
+  ],
+  "international": [
+   "အပြည်ပြည်ဆိုင်ရာ"
+  ],
+  "driving licence": [
+   "ယာဉ်မောင်းလိုင်စင်"
+  ],
+  "licence": [
+   "လိုင်စင်"
+  ],
+  "state / country head": [
+   "ပြည်နယ် / နိုင်ငံ အကြီးအကဲ"
+  ],
+  "admin dashboard": [
+   "စီမံသူ ဒက်ရှ်ဘုတ်"
+  ],
+  "volunteer dashboard": [
+   "စေတနာ့ဝန်ထမ်း ဒက်ရှ်ဘုတ်"
+  ],
+  "founder dashboard": [
+   "တည်ထောင်သူ ဒက်ရှ်ဘုတ်"
+  ],
+  "rm dashboard": [
+   "RM ဒက်ရှ်ဘုတ်"
+  ],
+  "zm dashboard": [
+   "ZM ဒက်ရှ်ဘုတ်"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "ဖုန်းခေါ်ဆိုရေးစင်တာ အော်ပရေတာ",
+  "Data Entry Operator": "ဒေတာသွင်းသူ",
+  "4th Grade Staff": "အဆင့် 4 ဝန်ထမ်း",
+  "Marketing Manager": "စျေးကွက်မန်နေဂျာ",
+  "Social Media Manager": "လူမှုမီဒီယာမန်နေဂျာ",
+  "Sweeper": "သန့်ရှင်းရေးဝန်ထမ်း",
+  "Company / Firm": "ကုမ္ပဏီ / လုပ်ငန်း",
+  "International / MNC": "နိုင်ငံတကာ / MNC"
+ }
+}

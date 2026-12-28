@@ -351,7 +351,7 @@ if(SCOPE.indexOf("server")>-1) for(const hi of SRV){ const en=MSRV[hi]; if(typeo
   const o=TR(fill(hi)), o2=TR("नहीं हुआ: "+fill(hi)), o3=TR(fill(hi)+" पहले login करें।");   /* o3: संदेश के बाद भी पाठ हो (साँचे के आगे-पीछे दोनों ओर बदले) */
   if(LEFT(fill(hi),o)||LEFT("नहीं हुआ: "+fill(hi),o2)||LEFT(fill(hi)+" पहले login करें।",o3)) miss.push("server :: "+hi+"  ⇒  "+o+"  |  "+o2+"  |  "+o3);
   else if(norm(o)!==norm(fill(en))) miss.push("server (नतीजा अनुवाद से अलग) :: "+hi+"  ⇒  "+o+"  ≠  "+fill(en));
-  else if(o2.indexOf(norm(fill(en)))<0) miss.push("server (\"नहीं हुआ: \" के बाद नतीजा अलग) :: "+hi+"  ⇒  "+o2); }
+  else if(norm(o2).indexOf(norm(fill(en)))<0) miss.push("server (\"नहीं हुआ: \" के बाद नतीजा अलग) :: "+hi+"  ⇒  "+o2); }
 /* (v1.3) अनुवाद-सूची बनाने का औज़ार: ACS_MISS=<फ़ाइल> पर छूटे टुकड़े (स्रोत :: हिंदी) उस फ़ाइल में */
 if(process.env.ACS_MISS) fs.writeFileSync(process.env.ACS_MISS, miss.join("\n")+"\n");
 if(miss.length){ bad.push("पहुँच-जाँच: "+miss.length+" हिंदी टुकड़े "+(MAN.name||LANG)+" में नहीं बदले:"); miss.slice(0,Number(process.env.ACS_SHOW||60)).forEach(x=>bad.push("   "+x)); }
@@ -404,7 +404,7 @@ const DOC_SPEC={
 if(EN_MODE&&MAN.docs){ console.log("⛔ en.json में \"docs\" खंड नहीं होता (English के काग़ज़ dashboard.js में पक्के लिखे हैं)"); process.exit(1); }
 if(!EN_MODE&&MAN.docs){
   const DB=[], DOCS=MAN.docs, LI2=PL.info(LANG), APT2=require("./lib_apt_langs.js");
-  const hasOwn=t=>{ for(const ch of t) if(APT2.scriptOf(ch.codePointAt(0))===LI2.script) return true; return false; };
+  const hasOwn=t=>{ for(const ch of t) if(APT2.scriptOf(ch.codePointAt(0),LI2.script)===LI2.script) return true; return false; };
   for(const k of Object.keys(DOCS)) if(!DOC_SPEC[k]) DB.push("अनजान कुंजी: "+k);
   for(const k of Object.keys(DOC_SPEC)){ const t=DOCS[k], [need,must,own]=DOC_SPEC[k];
     if(typeof t!=="string"||!t.trim()){ DB.push(k+": ख़ाली या ग़ायब"); continue; }
@@ -415,7 +415,7 @@ if(!EN_MODE&&MAN.docs){
     if(got!==want) DB.push(k+": {खाने} अलग (चाहिए: "+(want||"कोई नहीं")+"; मिले: "+(got||"कोई नहीं")+")");
     if(must&&t.indexOf(must)<0) DB.push(k+": \""+must+"\" नहीं");
     if(own&&LI2.script!=="Latn"&&!hasOwn(t)) DB.push(k+": अपनी लिपि ("+LI2.script+") का अक्षर नहीं");
-    for(const ch of t){ const sc=APT2.scriptOf(ch.codePointAt(0)); if(sc&&sc!==LI2.script&&sc!=="Latn"){ DB.push(k+": पराई लिपि का अक्षर ("+sc+")"); break; } }
+    for(const ch of t){ const sc=APT2.scriptOf(ch.codePointAt(0),LI2.script); if(sc&&sc!==LI2.script&&sc!=="Latn"){ DB.push(k+": पराई लिपि का अक्षर ("+sc+")"); break; } }
     if(/\d/.test(t.replace(/\{[^}]*\}/g,""))) DB.push(k+": साँचे में अंक (अंक सिर्फ़ {खानों} से आते हैं)"); }
   const REG2=require("./lib_lang_registry.js").load()[LANG];
   if(!REG2||!REG2.font||!/^[A-Za-z0-9 ]+$/.test(REG2.font)||!/^[A-Za-z0-9+]+$/.test(REG2.gfam||"")) DB.push("भाषा-रजिस्टर में इस भाषा का font नहीं मिला");
@@ -430,7 +430,7 @@ if(!EN_MODE&&MAN.names){
   const okv=(k,v)=>{ if(typeof v!=="string"||!v.trim()||v!==v.trim()) return NB.push("ख़ाली या किनारे पर जगह: "+k);
     if(DEVV.test(v)) NB.push("देवनागरी: "+k+" → "+v);
     if(/[\u2014\u2013\uFFFD]/.test(v)) NB.push("लंबी रेखा या टूटा अक्षर: "+k+" → "+v);
-    for(const ch of v){ const sc=APT3.scriptOf(ch.codePointAt(0)); if(sc&&sc!==LI3.script&&sc!=="Latn"){ NB.push("पराई लिपि ("+sc+"): "+k+" → "+v); break; } }
+    for(const ch of v){ const sc=APT3.scriptOf(ch.codePointAt(0),LI3.script); if(sc&&sc!==LI3.script&&sc!=="Latn"){ NB.push("पराई लिपि ("+sc+"): "+k+" → "+v); break; } }
     if(TERMS){ const left=LT.scan(v.replace(/\{\d\}/g," "),TERMS,null).filter(w=>!/^[A-Z]{2,}$/.test(w));   /* परीक्षा और संस्था के छोटे रूप (UPSC, SSC) नामों में रोमन में ही */
       if(left.length) NB.push("English शब्द ("+left.join(", ")+"): "+k+" → "+v); } };
   if(typeof NA!=="object"||Array.isArray(NA)) NB.push("\"names\" एक तालिका होनी चाहिए");

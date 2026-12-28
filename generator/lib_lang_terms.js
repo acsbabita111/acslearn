@@ -36,7 +36,7 @@ function prepare(T) {
      English शब्द = terms के वाक्यांशों के शब्द + "english" के आम शब्द, उनमें से वे घटाकर जो इस भाषा के अपने शब्द भी हैं (terms के रूप + "same") */
   if (T.latn) {
     const own = new Set((T.same || []).map(function (x) { return x.toLowerCase(); }));
-    T.keys.forEach(function (k) { (String((T.terms[k] || [])[0]).toLowerCase().match(/[a-z\u00c0-\u024f]+/g) || []).forEach(function (x) { own.add(x); }); });
+    T.keys.forEach(function (k) { (String((T.terms[k] || [])[0]).toLowerCase().match(/[a-z\u00c0-\u02bc\u0300-\u036f\u1e00-\u1eff]+/g) || []).forEach(function (x) { own.add(x); }); });
     T.engWords = new Set((T.english || []).map(function (x) { return x.toLowerCase(); }));
     T.keys.forEach(function (k) { k.split(/[^a-z0-9]+/).forEach(function (x) { if (x.length > 1) T.engWords.add(x); }); });
     own.forEach(function (x) { T.engWords.delete(x); });
@@ -88,7 +88,7 @@ function shielded(sh, i, j) { for (let k = 0; k < sh.length; k++) if (i < sh[k][
 
 /* Latin शब्द: [शब्द, शुरू, अंत] (छुए न जाने वाले हिस्सों के बाहर) */
 function words(text, T) {
-  const sh = shields(text, T), out = [], re = T.latn ? /[A-Za-z\u00C0-\u024F](?:[A-Za-z0-9\u00C0-\u024F]|['\u2019](?=[A-Za-z]))*/g : /[A-Za-z](?:[A-Za-z0-9]|['\u2019](?=[A-Za-z]))*/g; let m;
+  const sh = shields(text, T), out = [], re = T.latn ? /[A-Za-z\u00C0-\u024F\u0253\u0257\u0259\u02BB\u02BC\u0300-\u036F\u1E00-\u1EFF](?:[A-Za-z0-9\u00C0-\u024F\u0253\u0257\u0259\u02BB\u02BC\u0300-\u036F\u1E00-\u1EFF]|['\u2019](?=[A-Za-z]))*/g : /[A-Za-z](?:[A-Za-z0-9]|['\u2019](?=[A-Za-z]))*/g; let m;
   while ((m = re.exec(text))) { if (!shielded(sh, m.index, m.index + m[0].length)) out.push([m[0], m.index, m.index + m[0].length]); }
   return out;
 }

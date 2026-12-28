@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://acslearn.com/sw/rules-consent-learner.html"/>
+  <link rel="alternate" hreflang="hi" href="https://acslearn.com/rules-consent-learner.html"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/rules-consent-learner.html"/><link rel="alternate" hreflang="zh" href="https://acslearn.com/zh/rules-consent-learner.html"/><link rel="alternate" hreflang="es" href="https://acslearn.com/es/rules-consent-learner.html"/><link rel="alternate" hreflang="ar" href="https://acslearn.com/ar/rules-consent-learner.html"/><link rel="alternate" hreflang="fr" href="https://acslearn.com/fr/rules-consent-learner.html"/><link rel="alternate" hreflang="bn" href="https://acslearn.com/bn/rules-consent-learner.html"/><link rel="alternate" hreflang="pt" href="https://acslearn.com/pt/rules-consent-learner.html"/><link rel="alternate" hreflang="ru" href="https://acslearn.com/ru/rules-consent-learner.html"/><link rel="alternate" hreflang="id" href="https://acslearn.com/id/rules-consent-learner.html"/><link rel="alternate" hreflang="ur" href="https://acslearn.com/ur/rules-consent-learner.html"/><link rel="alternate" hreflang="de" href="https://acslearn.com/de/rules-consent-learner.html"/><link rel="alternate" hreflang="ja" href="https://acslearn.com/ja/rules-consent-learner.html"/><link rel="alternate" hreflang="mr" href="https://acslearn.com/mr/rules-consent-learner.html"/><link rel="alternate" hreflang="te" href="https://acslearn.com/te/rules-consent-learner.html"/><link rel="alternate" hreflang="sw" href="https://acslearn.com/sw/rules-consent-learner.html"/><link rel="alternate" hreflang="x-default" href="https://acslearn.com/rules-consent-learner.html"/>
+  <meta name="description" content="Kanuni na ridhaa, mjifunzaji: kanuni za kusoma na kukubali kabla ya kujisajili ACS (Applied Computer School)."/>
+<title>Kanuni na ridhaa: Mjifunzaji | ACS</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  ⚙️ अनुवाद-फ़ाइल (09-Nov-2026, खेप-consent-ml1 v1.2): क़ानूनी master = /rules-consent-learner.html (हिंदी, Version 1.1)।
+  ढाँचा/id/script-तर्क hi-फ़ाइल से हूबहू — join.html इसी #bulkConsentChk को adopt करता है।
+  नई भाषा = इसी ढाँचे की /<ACS-कोड>/rules-consent-learner.html प्रति (पता-नियम v1.1); 400+ भाषा इसी साँचे से।
+-->
+<style>
+  :root{--navy:#0B1F3A;--blue:#1565C0;--gold:#F9A825;--green:#2E7D32;--off:#F5F7FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans',sans-serif;letter-spacing:0;font-size:19px;line-height:1.8;color:#1a2433;background:var(--off);padding:12px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tiranga-bar{height:7px;display:flex;border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .tiranga-bar div{flex:1}
+  .tiranga-bar .saffron{background:#FF9933}
+  .tiranga-bar .white{background:#FFFFFF}
+  .tiranga-bar .greenstripe{background:#138808}
+  .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
+  .head h1{font-size:22px;line-height:1.5}
+  .head .org{color:var(--gold);font-weight:700;font-size:16px;margin-top:4px}
+  .head .sub{font-size:16px;color:#cfd8e3;margin-top:2px}
+  .ver{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:8px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:var(--navy)}
+  .transnote{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:9px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:#5a4500}
+  .idbox{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:14px;margin-bottom:12px}
+  .idbox h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+  .idrow{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+  .idrow label{font-size:16px;color:#555;font-weight:600}
+  .idrow input, .idrow select{font:inherit;font-size:18px;padding:9px 10px;border:1.5px solid #cfd8e3;border-radius:8px;background:#fff}
+  .guardianBox{display:none;background:#EAF3EC;border:1.5px solid var(--green);border-radius:9px;padding:10px;margin-top:6px}
+  .guardianBox.show{display:block}
+  .note{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:17px;margin-bottom:12px}
+  .part{background:var(--navy);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:17px;font-weight:800;margin:14px 0 6px}
+  .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
+  .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
+  .rule:last-child{border-bottom:none}
+  .rule input[type=checkbox]{width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:var(--green);cursor:pointer}
+  .rule .no{font-weight:800;color:var(--blue);min-width:38px;margin-top:2px}
+  .rule label{cursor:pointer;flex:1}
+  .rule.special{background:#FFF8E1;border-radius:8px}
+  .bar{position:sticky;bottom:0;background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:12px;margin-top:12px;box-shadow:0 -4px 14px rgba(11,31,58,.08)}
+  .count{font-size:16px;text-align:center;color:#555;margin-bottom:8px}
+  .final{display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:1.5px solid var(--green);border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:17px}
+  .final input{width:26px;height:26px;min-width:26px;margin-top:5px;accent-color:var(--green)}
+  .final input:disabled{opacity:.45}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1;min-width:150px;border:none;border-radius:10px;padding:14px;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+  #otpBtn{background:#c7cfda;color:#6b7686;cursor:not-allowed;transition:.3s}
+  #otpBtn.on{background:var(--green);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(46,125,50,.35)}
+  .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/sw/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 Mwanzo</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← Mwongozo wa Usajili</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 Matini asili ya Kihindi</a></div>
+
+  <div class="tiranga-bar"><div class="saffron"></div><div class="white"></div><div class="greenstripe"></div></div>
+
+  <div class="head">
+    <h1>Kanuni, haki na wajibu: Mjifunzaji</h1>
+    <div class="org">Applied Computer School® · FFGPMTrust</div>
+    <div class="sub">Lugha asili: Kihindi · jukumu: mjifunzaji (Mwanafunzi · Mtafuta kazi · Mjasiriamali)</div>
+  </div>
+
+  <div class="ver"><b>Version: 1.3</b> · Tarehe ya kuanza: 28 Novemba 2026</div>
+
+  <div class="transnote">🌐 Hii ni tafsiri ya Kiswahili kwa usomaji rahisi. Kukiwa na tofauti ya maana, yenye nguvu ya kisheria ni <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">matini asili ya Kihindi</a>.<br><b>Matini ya Kiswahili ya ukurasa huu ni rasimu ya tafsiri iliyotengenezwa na AI. Ukaguzi wa kamati ya lugha bado haujafanyika.</b></div>
+
+  <div class="idbox">
+    <h3>👤 Taarifa zako</h3>
+    <div class="idrow"><label>Jina: kwa lugha yako</label><input type="text" placeholder="mfano: Rajesh Kumar"></div>
+    <div class="idrow"><label>Jina: kwa HERUFI KUBWA</label><input type="text" placeholder="mfano: RAJESH KUMAR"></div>
+    <div class="idrow"><label>Wewe ni nani?</label>
+      <select id="typeSel">
+        <option value="student">Mwanafunzi</option>
+        <option value="jobseeker">Mtafuta kazi</option>
+        <option value="entrepreneur">Mjasiriamali</option>
+      </select>
+    </div>
+    <div class="idrow"><label>Umri</label><input type="number" id="ageInput" min="10" max="90" placeholder="Weka umri wako"></div>
+    <div class="guardianBox" id="guardianBox">
+      <div class="idrow"><label>Jina la mlezi (lazima kwa mtoto)</label><input type="text" placeholder="Jina kamili la mlezi"></div>
+      <div class="idrow"><label>Uhusiano na mlezi</label><input type="text" placeholder="mfano: baba, mama, mlezi"></div>
+    </div>
+  </div>
+
+  <div class="note">🙏 Tafadhali soma kila kanuni kwa makini (mtoto asome kwa msaada wa mlezi). <b>Unapoweka alama kwenye upau wa kijani "Kubali zote kwa pamoja", kanuni zote za hapo juu zinazokuhusu na "Uthibitisho wa mwisho" hukubaliwa kwa wakati mmoja: hapo tu ndipo kitufe cha "Tuma OTP" hufanya kazi.</b> Ukitaka, unaweza pia kusoma na kuweka alama ☑ kwa kanuni moja moja; hapo weka alama ya "Uthibitisho wa mwisho" peke yake mwishoni.</div>
+
+  <div class="part">Sehemu A : Ahadi kuu ya ACS</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">1.</span><label>Kanuni tano za ACS ndizo msingi wa kila jambo nawe: (1) <b>Mjifunzaji kwanza</b>, (2) <b>Uadilifu</b>, (3) <b>Ulinzi wa faragha</b>, (4) <b>Usawa</b>, (5) <b>Kutobagua</b>. Zinategemea Mkataba wa ACS wa Kusini mwa Dunia (tayari unatumika).</label></div>
+  </div>
+
+  <div class="part">Sehemu B : Umri, kujiunga na haki</div>
+  <div class="rules">
+    <div class="rule special"><input type="checkbox"><span class="no">2.</span><label><b>Kanuni ya umri:</b> <span id="ruleAge" data-s="Mwanafunzi: anaweza kujiunga kuanzia miaka 10; kuanzia miaka 10 hadi 17 ridhaa ya mlezi ni lazima." data-j="Mtafuta kazi: maandalizi ya kazi kuanzia miaka 16 (ridhaa ya mlezi kuanzia miaka 16 hadi 17); kazi halisi/maombi/kuanza kazi kuanzia miaka 18 tu." data-e="Mjasiriamali: umri wa chini miaka 16; kwa Ziara ya Viwanda, kuanzia miaka 16 hadi 17, ruhusa ya mlezi iliyothibitishwa na mthibitishaji ni lazima.">Mwanafunzi: anaweza kujiunga kuanzia miaka 10; kuanzia miaka 10 hadi 17 ridhaa ya mlezi ni lazima.</span></label></div>
+    <div class="rule"><input type="checkbox"><span class="no">3.</span><label>Hata bila kuingia, unaweza kuona bure: kozi zote, orodha ya biashara na taarifa za zana/mafunzo.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">4.</span><label><b>Faida zako kuu:</b> <span id="ruleBenefit" data-s="Baada ya kujisajili: Jaribio la Mwelekeo wa Kazi, ushauri, kozi katika Kituo, maudhui kwa lugha yako, cheti." data-j="Angalia taarifa/fursa za kazi; kuanzia miaka 18, wasiliana na mwajiri moja kwa moja kutoka dashibodi; ada ya jukwaa hulipwa moja kwa moja kwa ACS: kamwe si kando kwa mwajiri/wakala." data-e="Ripoti ya biashara iliyo tayari kwa benki, utafiti wa soko, orodha ya zana, kozi, ngazi ya uwekezaji (L1-L15), kifurushi cha Ziara ya Viwanda.">Baada ya kujisajili: Jaribio la Mwelekeo wa Kazi, ushauri, kozi katika Kituo, maudhui kwa lugha yako, cheti.</span></label></div>
+    <div class="rule special jobseeker-only" id="jsPoliceRule" style="display:none"><input type="checkbox"><span class="no">5.</span><label><b>Uhakiki wa polisi (lazima kwa mtafuta kazi tu):</b> kabla ya kuwasiliana na mwajiri/kuomba kazi halisi, lazima uwasilishe uhakiki wa polisi. Mkuu wa Sheria wa HQ ataukagua. Hadi ukamilike, huwezi kuwasiliana wala kuomba.</label></div>
+  </div>
+
+  <div class="part">Sehemu C : Ada, marejesho na taarifa ya hatari</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">6.</span><label>Kujisajili na kuangalia ni bure daima; ili kununua au kuuza huduma, uanachama wa mwaka wa ₹300 unahitajika (bei moja kila mahali; kwa Mwanafunzi hii ni Pasi ya Dhahabu); kozi zote na mitihani yote ni bure (mtihani unahitaji usajili kwa barua pepe; ni Jaribio la Mazoezi la maswali 24 tu linalofanywa bila usajili); cheti au ripoti ya ₹125 hutolewa tu kwa uanachama hai (Pasi ya Dhahabu); hadi 26 Januari 2027 cheti na ripoti hii ni bure (Pasi ya Dhahabu wala ₹125 havihitajiki), baada ya hapo ada iliyoandikwa hapo juu itatumika; <span id="ruleFee" data-s="Ada hutozwa kwa huduma hizi tu: Pasi ya Dhahabu ya mwaka (₹300; punguzo kulingana na tarehe ya kuzaliwa kwa walio chini ya 18) · Ripoti ya Mwelekeo wa Kazi ya kuchapisha au cheti ₹125 (kwa Pasi ya Dhahabu hai tu); Jaribio la Mazoezi la maswali 24 na Jaribio Kamili la maswali 120 ni bure · mafunzo ya ana kwa ana · uanagenzi katika karakana · ushauri wa mshauri · kuunganishwa na wakala wa kazi za nje" data-j="Uanachama wa mwaka ₹300 (bei moja kila mahali · siku 365; baada ya malipo RM hufanya uhakiki, kisha uanachama huanza na alama ya Imehakikiwa)" data-e="Uanachama wa mwaka wa Mjasiriamali ₹300 (bei moja kila mahali · siku 365; punguzo kulingana na tarehe ya kuzaliwa kwa walio chini ya 18; hai mara baada ya malipo) · Ziara ya Viwanda (ukishiriki)">Ada hutozwa kwa huduma hizi tu: Pasi ya Dhahabu ya mwaka (₹300; punguzo kulingana na tarehe ya kuzaliwa kwa walio chini ya 18) · Ripoti ya Mwelekeo wa Kazi ya kuchapisha au cheti ₹125 (kwa Pasi ya Dhahabu hai tu); Jaribio la Mazoezi la maswali 24 na Jaribio Kamili la maswali 120 ni bure · mafunzo ya ana kwa ana · uanagenzi katika karakana · ushauri wa mshauri · kuunganishwa na wakala wa kazi za nje</span><span id="ruleFeeX">. Mtihani wa mwisho wa mtandaoni wa kozi: bure kwa wote (usajili kwa barua pepe unahitajika); nafasi ya ₹100 imefungwa tangu 16 Desemba 2026; mitihani isiyozidi 2 kwa siku, yote kwa pamoja. Cheti cha kozi: ₹125 baada ya kufaulu mtihani, kwa uanachama hai tu (Pasi ya Dhahabu); ukaguzi wake wa mtandaoni hufanya kazi miaka 5 tangu tarehe ya kutolewa, na ₹1000 huongeza miaka 5 zaidi (baada ya tarehe ya mwisho ada ya kuchelewa pia huongezwa: ₹500 kwa kuchelewa hadi mwaka 1, ₹1000 kwa zaidi). Ripoti ya Mwelekeo wa Kazi iliyohifadhiwa inaweza kukaguliwa mtandaoni kwa miaka 5</span>. Kila ada itaelezwa wazi mapema.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">7.</span><label><b>Kanuni za marejesho:</b> <span id="ruleRefund" data-s="Jaribio la Mwelekeo wa Kazi: Jaribio la Mazoezi la maswali 24 na Jaribio Kamili ni bure kwa wote; ripoti ya kuchapisha ni ₹125: chukua tu ukitaka (kwa Pasi ya Dhahabu hai tu). Ushauri: kufuta angalau saa 1 kabla ya kikao = marejesho 90% (iwe mwanafunzi au mshauri amefuta). Kifo/janga = marejesho 75%." data-j="Kufuta kabla ya uhakiki wa beji = marejesho 90% (10% uchakataji); baada ya beji kutolewa = (kiasi kamili − 30%) × siku zilizobaki ÷ 365." data-e="Pesa ya Ziara ya Viwanda huwekwa katika akaunti ya amana; sehemu iliyotumika (visa/tiketi/uhifadhi) hairudishwi, iliyobaki hurudishwa.">Jaribio la Mwelekeo wa Kazi: Jaribio la Mazoezi la maswali 24 na Jaribio Kamili ni bure kwa wote; ripoti ya kuchapisha ni ₹125: chukua tu ukitaka (kwa Pasi ya Dhahabu hai tu). Ushauri: kufuta angalau saa 1 kabla ya kikao = marejesho 90% (iwe mwanafunzi au mshauri amefuta). Kifo/janga = marejesho 75%.</span> <span id="ruleRefundX">Nafasi ya ₹100 iliyonunuliwa kabla ya 16 Desemba 2026 hairudishiwi pesa, isipokuwa ACS ikiwa na kosa la kiufundi. Ada ya ₹125 (cheti au Ripoti ya Mwelekeo wa Kazi), ada ya kuongeza muda wa cheti na ada ya kuchelewa hazirudishwi; kosa la kiufundi likikata pesa mara mbili au kimakosa, hurekebishwa baada ya ukaguzi (marekebisho ya malipo). Kanuni ya 75% ya kifo/janga ni kwa huduma zinazoendelea tu (mafunzo, karakana, ada ya kozi, beji); si kwa nafasi za zamani za ₹100, ada ya ₹125, ada ya kuongeza muda au ada ya kuchelewa. Kanuni kamili: acslearn.com/refund.html</span></label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">8.</span><label><b>Taarifa ya hatari (lazima usome):</b> <span id="ruleRisk" data-s="Hakuna kozi/mafunzo yanayohakikisha kazi au kipato; cheti ni ushahidi wa uwezo, si ahadi ya kazi." data-j="Hakuna dhamana ya kufanikiwa kupata kazi/kupangwa; uamuzi wa mwisho wa kuajiri ni wa mwajiri; ACS ni mpatanishi (jukwaa) tu." data-e="Hatari daima ni sehemu ya biashara. ACS, FFGPMTrust na mshauri hawawajibiki kwa hasara/uharibifu wowote; uwekezaji na matokeo yake ni wajibu wako kikamilifu.">Hakuna kozi/mafunzo yanayohakikisha kazi au kipato; cheti ni ushahidi wa uwezo, si ahadi ya kazi.</span></label></div>
+  </div>
+
+  <div class="part">Sehemu D : Usalama na tabia</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">9.</span><label>Ulinzi wa watoto (POCSO) na ulinzi wa taarifa zako binafsi (DPDP): sheria hizi mbili zinatumika kikamilifu.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">10.</span><label>Usimpe mtu yeyote ID/nenosiri lako; wakati wa usajili jaza taarifa za kweli na sahihi tu.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">11.</span><label>Usitumie jukwaa la ACS kwa kampeni za siasa.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">12.</span><label>Waheshimu daima wajifunzaji wengine na timu ya ACS.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">13.</span><label><b>Cheti:</b> hutengenezwa tu kupitia njia halisi ya Mtihani → Matokeo → Cheti: hakuna njia ya mkato, kwa yeyote.</label></div>
+  </div>
+
+  <div class="part">Sehemu E : Kujiunga, kuingia na kumbukumbu</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">14.</span><label>Jinsi ya kujiunga: jaza fomu → thibitisha barua pepe kwa OTP → <b>hai mara moja</b>: hakuna kusubiri; unaweza kuanza papo hapo.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">15.</span><label><b>Kanuni ya kuingia (maalum kwako):</b> kila mara ID + nenosiri tu ndivyo vinahitajika: OTP haiombwi tena (kwa majukumu mengine ni tofauti). Baada ya dakika 10 bila shughuli, utatolewa kiotomatiki.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">16.</span><label>Kwa usalama wako na ikitokea mgogoro, kumbukumbu ya kidijitali ya kuingia na shughuli itahifadhiwa.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">17.</span><label>Kumbukumbu za vyeti huhifadhiwa milele; kumbukumbu nyingine za utawala, angalau miaka 7.</label></div>
+  </div>
+
+  <div class="part">Sehemu F : Mabadiliko ya kanuni, migogoro na mamlaka ya juu</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">18.</span><label>Mwanzilishi ana haki ya kubadilisha kanuni; utaarifiwa ndani ya siku 7. Hakuna badiliko litakalotumika kwa ada iliyokwisha kulipwa au huduma iliyokwisha kupokelewa.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">19.</span><label>Kutakuwa na nakala mbili sawa za ridhaa hii: moja kwako (na kwa mlezi wako, ikiwa yupo) na moja kwa ACS (idara ya Sheria ya HQ).</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">20.</span><label>Mgogoro wowote wa kisheria utasikilizwa tu katika <b>mahakama ya Khagaria (Bihar)</b> au mahakama husika ya madai mjini Patna. Kwa masuala ya kimataifa, kanuni za UNCITRAL zitatumika.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">21.</span><label><b>Kiambatisho cha nchi:</b> kanuni za ziada zinazotumika nje ya India zitatolewa katika kiambatisho cha nchi hiyo.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">22.</span><label>Juu ya yote: kanuni za ACS zilizoandikwa hivi karibuni na agizo la Mwanzilishi ndizo za mwisho.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">23.</span><label><b>Haki maalum ya ACS:</b> kukiwa na ulaghai, taarifa za uongo au ukiukaji mkubwa wa kanuni, akaunti yako inaweza kusimamishwa/kufungwa mara moja: taarifa ya kidijitali itatolewa ndani ya saa 12 hadi 24. Ada iliyolipwa itashughulikiwa kwa kanuni za marejesho hapo juu (kanuni ya 7).</label></div>
+    <div class="bulk-consent" id="bulkConsentWrap" style="display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:2px solid #2E7D32;border-radius:10px;padding:11px 10px;margin-top:8px">
+      <input type="checkbox" id="bulkConsentChk" style="width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:#2E7D32;cursor:pointer">
+      <label for="bulkConsentChk" style="font-weight:700">✅ Kubali zote kwa pamoja: nimesoma kanuni zote za hapo juu na ninazikubali zote. <span style="font-weight:400">(Ukitaka, unaweza pia kuweka alama kwa kanuni moja moja.)</span></label>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="count" id="count">0 / 22 kanuni zimekubaliwa (inapakia...)</div>
+    <div class="final" id="finalRow">
+      <input type="checkbox" id="finalChk" disabled>
+      <label for="finalChk"><b>Uthibitisho wa mwisho:</b> mimi (pamoja na mlezi wangu, ikiwa yupo) nimesoma kanuni zote za hapo juu na ninazikubali zote.</label>
+    </div>
+    <div class="btns">
+      <button id="otpBtn" type="button" disabled>📩 Tuma OTP</button>
+    </div>
+  </div>
+
+  <p class="foot">Nakala moja hubaki kwako na moja kwa ACS. Lugha asili: Kihindi. Idhini ya mwisho ya kisheria iko kwa Mkuu wa Sheria wa HQ.</p>
+
+</div>
+
+<script>
+(function(){
+  var typeSel = document.getElementById('typeSel');
+  var jsPoliceRule = document.getElementById('jsPoliceRule');
+  function updateText(){
+    var t = typeSel.value;
+    var k = {student:'s',jobseeker:'j',entrepreneur:'e'}[t];
+    ['ruleAge','ruleBenefit','ruleFee','ruleRefund','ruleRisk'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getAttribute && el.getAttribute('data-'+k)) el.textContent = el.getAttribute('data-'+k);
+    });
+    if (t === 'jobseeker') { jsPoliceRule.style.display = ''; }
+    else { jsPoliceRule.style.display = 'none'; jsPoliceRule.querySelector('input').checked = false; }
+    refresh();
+  }
+  typeSel.addEventListener('change', updateText);
+
+  var ageInput = document.getElementById('ageInput');
+  var guardianBox = document.getElementById('guardianBox');
+  ageInput.addEventListener('input', function(){
+    var age = parseInt(this.value, 10);
+    if(!isNaN(age) && age < 18 && age > 0){ guardianBox.classList.add('show'); }
+    else { guardianBox.classList.remove('show'); }
+  });
+
+  var boxes = document.querySelectorAll('.rule input[type=checkbox]:not(#bulkConsentChk)');
+  var otp = document.getElementById('otpBtn');
+  var fin = document.getElementById('finalChk');
+  var count = document.getElementById('count');
+  function visibleBoxes(){
+    return Array.prototype.filter.call(boxes, function(b){
+      var el = b.closest('.rule');
+      return el.style.display !== 'none' && el.offsetParent !== null;
+    });
+  }
+  function refresh(){
+    var vb = visibleBoxes();
+    var done = 0;
+    vb.forEach(function(b){ if(b.checked) done++; });
+    count.textContent = done + ' / ' + vb.length + ' kanuni zimekubaliwa';
+    var finalLabel = document.querySelector('label[for="finalChk"]');
+    finalLabel.innerHTML = '<b>Uthibitisho wa mwisho:</b> mimi (pamoja na mlezi wangu, ikiwa yupo) nimesoma kanuni zote ' + vb.length + ' za hapo juu na ninazikubali zote.';
+    if(bulk && done < vb.length){ bulk.checked = false; }
+    if(done === vb.length){ fin.disabled = false; }
+    else { fin.disabled = true; fin.checked = false; }
+    if(fin.checked && done === vb.length){ otp.classList.add('on'); otp.disabled = false; }
+    else { otp.classList.remove('on'); otp.disabled = true; }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', refresh); });
+  /* (09-Nov-2026, खेप-consent-en-1) Accept-all — standalone wiring.
+     Inside join.html this file is injected and join does the wiring itself
+     (#rulesContainer present = join world ⇒ do not attach a listener here, duplication guard). */
+  var bulk = document.getElementById('bulkConsentChk');
+  if(bulk && !document.getElementById('rulesContainer')){
+    bulk.addEventListener('change', function(){
+      var on = bulk.checked;
+      visibleBoxes().forEach(function(b){ b.checked = on; });
+      fin.disabled = !on; fin.checked = on;
+      refresh();
+    });
+  }
+  fin.addEventListener('change', refresh);
+  otp.addEventListener('click', function(){ if(!otp.disabled) alert('✅ (Mfano) Kutoka hapa ukurasa halisi utatuma OTP: kupitia Cloud Function + Brevo.'); });
+  updateText();
+})();
+</script>
+
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/sw/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 Mwanzo</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← Mwongozo wa Usajili</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 Matini asili ya Kihindi</a></div>
+</body>
+</html>

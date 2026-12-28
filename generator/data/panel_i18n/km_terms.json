@@ -1,0 +1,1712 @@
+{
+ "_": "खमेर पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → खमेर (AI-मसौदा, खमेर जानने वाले की जाँच बाक़ी)।",
+ "lang": "km",
+ "script": "\\u1780-\\u17FF\\u19E0-\\u19FF",
+ "block": "1780",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "ស្ថាបនិក"
+  ],
+  "head": [
+   "ប្រធាន"
+  ],
+  "heads": [
+   "ប្រធានផ្នែកនានា"
+  ],
+  "head office": [
+   "ទីស្នាក់ការកណ្ដាល"
+  ],
+  "admin": [
+   "អ្នកគ្រប់គ្រងប្រព័ន្ធ"
+  ],
+  "legal head": [
+   "ប្រធានផ្នែកច្បាប់"
+  ],
+  "finance head": [
+   "ប្រធានផ្នែកហិរញ្ញវត្ថុ"
+  ],
+  "establishment head": [
+   "ប្រធានផ្នែកបុគ្គលិក"
+  ],
+  "academic head": [
+   "ប្រធានផ្នែកសិក្សា"
+  ],
+  "examination head": [
+   "ប្រធានផ្នែកប្រឡង"
+  ],
+  "employment head": [
+   "ប្រធានផ្នែកការងារ"
+  ],
+  "network head": [
+   "ប្រធានផ្នែកបណ្ដាញ"
+  ],
+  "system security head": [
+   "ប្រធានផ្នែកសុវត្ថិភាពប្រព័ន្ធ"
+  ],
+  "state head": [
+   "ប្រធានរដ្ឋ"
+  ],
+  "country head": [
+   "ប្រធានប្រចាំប្រទេស"
+  ],
+  "continental head": [
+   "ប្រធានប្រចាំទ្វីប"
+  ],
+  "continental": [
+   "ប្រចាំទ្វីប"
+  ],
+  "zonal": [
+   "ប្រចាំតំបន់ធំ"
+  ],
+  "regional": [
+   "ប្រចាំតំបន់"
+  ],
+  "legal": [
+   "ផ្នែកច្បាប់"
+  ],
+  "finance": [
+   "ហិរញ្ញវត្ថុ"
+  ],
+  "establishment": [
+   "ផ្នែកបុគ្គលិក"
+  ],
+  "academic": [
+   "ការសិក្សា"
+  ],
+  "examination": [
+   "ការប្រឡង"
+  ],
+  "employment": [
+   "ការងារ"
+  ],
+  "department": [
+   "ផ្នែក"
+  ],
+  "system security": [
+   "សុវត្ថិភាពប្រព័ន្ធ"
+  ],
+  "system": [
+   "ប្រព័ន្ធ"
+  ],
+  "security": [
+   "សន្តិសុខ"
+  ],
+  "call center": [
+   "មជ្ឈមណ្ឌលទូរសព្ទ"
+  ],
+  "content creator": [
+   "អ្នកបង្កើតមាតិកា"
+  ],
+  "course creator": [
+   "អ្នកបង្កើតវគ្គសិក្សា"
+  ],
+  "creator": [
+   "អ្នកបង្កើត"
+  ],
+  "social media manager": [
+   "អ្នកគ្រប់គ្រងបណ្ដាញសង្គម"
+  ],
+  "social media": [
+   "បណ្ដាញសង្គម"
+  ],
+  "social": [
+   "សង្គម"
+  ],
+  "media": [
+   "ប្រព័ន្ធផ្សព្វផ្សាយ"
+  ],
+  "manager": [
+   "អ្នកគ្រប់គ្រង"
+  ],
+  "data entry operator": [
+   "អ្នកបញ្ចូលទិន្នន័យ"
+  ],
+  "operator": [
+   "អ្នកបញ្ជាម៉ាស៊ីន"
+  ],
+  "officer": [
+   "មន្ត្រី"
+  ],
+  "referring officer": [
+   "មន្ត្រីបញ្ជូនសំណុំរឿង"
+  ],
+  "volunteer": [
+   "អ្នកស្ម័គ្រចិត្ត"
+  ],
+  "intern": [
+   "អ្នកហាត់ការ"
+  ],
+  "internship": [
+   "ការហាត់ការ"
+  ],
+  "staff": [
+   "បុគ្គលិក"
+  ],
+  "field staff": [
+   "បុគ្គលិកចុះមូលដ្ឋាន"
+  ],
+  "field": [
+   "មូលដ្ឋាន"
+  ],
+  "teacher": [
+   "គ្រូ"
+  ],
+  "student": [
+   "សិស្ស"
+  ],
+  "students": [
+   "សិស្ស៖"
+  ],
+  "learner": [
+   "អ្នករៀន"
+  ],
+  "employer": [
+   "និយោជក"
+  ],
+  "employers": [
+   "និយោជកទាំងឡាយ"
+  ],
+  "vendor": [
+   "អ្នកផ្គត់ផ្គង់"
+  ],
+  "counselor": [
+   "អ្នកប្រឹក្សា"
+  ],
+  "counselling": [
+   "ការប្រឹក្សា"
+  ],
+  "agent": [
+   "ភ្នាក់ងារ"
+  ],
+  "foreign agent": [
+   "ភ្នាក់ងារបរទេស"
+  ],
+  "foreign": [
+   "បរទេស"
+  ],
+  "overseas": [
+   "ក្រៅប្រទេស"
+  ],
+  "agency": [
+   "ទីភ្នាក់ងារ"
+  ],
+  "firm": [
+   "ក្រុមហ៊ុនតូច"
+  ],
+  "consultants": [
+   "ក្រុមអ្នកប្រឹក្សា"
+  ],
+  "worker": [
+   "កម្មករ"
+  ],
+  "guardian": [
+   "អាណាព្យាបាល៖"
+  ],
+  "owner": [
+   "ម្ចាស់"
+  ],
+  "mentor": [
+   "អ្នកណែនាំ"
+  ],
+  "ustad": [
+   "ជាងឯក"
+  ],
+  "customer": [
+   "អតិថិជន"
+  ],
+  "candidate": [
+   "បេក្ខជន"
+  ],
+  "publisher": [
+   "អ្នកបោះពុម្ពផ្សាយ"
+  ],
+  "writer": [
+   "អ្នកនិពន្ធ"
+  ],
+  "script writer": [
+   "អ្នកសរសេររឿង"
+  ],
+  "editor": [
+   "អ្នកកែសម្រួល"
+  ],
+  "designer": [
+   "អ្នករចនា"
+  ],
+  "animator": [
+   "អ្នកធ្វើគំនូរជីវចល"
+  ],
+  "artist": [
+   "សិល្បករ"
+  ],
+  "entrepreneur": [
+   "សហគ្រិន"
+  ],
+  "job seeker": [
+   "អ្នករកការងារ"
+  ],
+  "job seekers": [
+   "អ្នករកការងារទាំងឡាយ"
+  ],
+  "seeker": [
+   "អ្នកស្វែងរក"
+  ],
+  "sweeper": [
+   "អ្នកបោសសម្អាត"
+  ],
+  "superior": [
+   "ថ្នាក់លើ"
+  ],
+  "immediate superior": [
+   "ថ្នាក់លើផ្ទាល់"
+  ],
+  "intermediary": [
+   "អ្នកកណ្ដាល"
+  ],
+  "minor": [
+   "អនីតិជន"
+  ],
+  "team": [
+   "ក្រុម"
+  ],
+  "mitra": [
+   "មិត្តជំនួយ"
+  ],
+  "finance mitra": [
+   "មិត្តហិរញ្ញវត្ថុ"
+  ],
+  "digital mitra": [
+   "មិត្តឌីជីថល"
+  ],
+  "bank mitra": [
+   "មិត្តធនាគារ"
+  ],
+  "center": [
+   "មជ្ឈមណ្ឌល"
+  ],
+  "centre": [
+   "មជ្ឈមណ្ឌល"
+  ],
+  "workshop": [
+   "រោងជាង"
+  ],
+  "office": [
+   "ការិយាល័យ៖"
+  ],
+  "state": [
+   "រដ្ឋ៖"
+  ],
+  "country": [
+   "ប្រទេស"
+  ],
+  "metro": [
+   "មហានគរ"
+  ],
+  "metropolitan": [
+   "ទីក្រុងធំ"
+  ],
+  "town": [
+   "ទីប្រជុំជន"
+  ],
+  "village": [
+   "ភូមិ"
+  ],
+  "area": [
+   "តំបន់៖"
+  ],
+  "india": [
+   "ឥណ្ឌា"
+  ],
+  "global south": [
+   "ប្រទេសកំពុងអភិវឌ្ឍ"
+  ],
+  "global": [
+   "សកល"
+  ],
+  "university": [
+   "សាកលវិទ្យាល័យ"
+  ],
+  "shop": [
+   "ហាង"
+  ],
+  "lab": [
+   "បន្ទប់ពិសោធន៍"
+  ],
+  "platform": [
+   "វេទិកា"
+  ],
+  "platform fee": [
+   "ថ្លៃវេទិកា"
+  ],
+  "network": [
+   "បណ្ដាញ"
+  ],
+  "trust": [
+   "មូលនិធិ"
+  ],
+  "trust policy": [
+   "គោលការណ៍ទំនុកចិត្ត"
+  ],
+  "bank": [
+   "ធនាគារ"
+  ],
+  "police": [
+   "ប៉ូលិស"
+  ],
+  "police verification": [
+   "ការផ្ទៀងផ្ទាត់ដោយប៉ូលិស"
+  ],
+  "dashboard": [
+   "ផ្ទាំងគ្រប់គ្រង"
+  ],
+  "panel": [
+   "ផ្ទាំង"
+  ],
+  "login": [
+   "ចូលគណនី"
+  ],
+  "logout": [
+   "ចាកចេញ"
+  ],
+  "password": [
+   "ពាក្យសម្ងាត់"
+  ],
+  "account": [
+   "គណនី"
+  ],
+  "accounts": [
+   "គណនេយ្យ"
+  ],
+  "email": [
+   "អ៊ីមែល៖"
+  ],
+  "mobile": [
+   "ទូរសព្ទ៖"
+  ],
+  "inbox": [
+   "ប្រអប់សំបុត្រ"
+  ],
+  "spam": [
+   "សំបុត្រឥតបានការ"
+  ],
+  "session": [
+   "វគ្គប្រើប្រាស់"
+  ],
+  "server": [
+   "ម៉ាស៊ីនមេ"
+  ],
+  "browser": [
+   "កម្មវិធីបើកគេហទំព័រ"
+  ],
+  "internet": [
+   "អ៊ីនធឺណិត"
+  ],
+  "online": [
+   "តាមអ៊ីនធឺណិត"
+  ],
+  "offline": [
+   "ក្រៅអ៊ីនធឺណិត"
+  ],
+  "website": [
+   "គេហទំព័រ៖"
+  ],
+  "portal": [
+   "ច្រកគេហទំព័រ"
+  ],
+  "app": [
+   "កម្មវិធី"
+  ],
+  "software": [
+   "កម្មវិធីកុំព្យូទ័រ"
+  ],
+  "device": [
+   "ឧបករណ៍"
+  ],
+  "laptop": [
+   "កុំព្យូទ័រយួរដៃ"
+  ],
+  "desktop": [
+   "កុំព្យូទ័រលើតុ"
+  ],
+  "computer": [
+   "កុំព្យូទ័រ"
+  ],
+  "link": [
+   "តំណ"
+  ],
+  "button": [
+   "ប៊ូតុង"
+  ],
+  "master button": [
+   "ប៊ូតុងមេ"
+  ],
+  "master": [
+   "មេ"
+  ],
+  "menu": [
+   "ម៉ឺនុយ"
+  ],
+  "page": [
+   "ទំព័រ"
+  ],
+  "form": [
+   "ទម្រង់បែបបទ"
+  ],
+  "format": [
+   "ទ្រង់ទ្រាយ"
+  ],
+  "font": [
+   "ពុម្ពអក្សរ"
+  ],
+  "code": [
+   "កូដ"
+  ],
+  "referral code": [
+   "កូដណែនាំ"
+  ],
+  "referral": [
+   "ការណែនាំមិត្ត"
+  ],
+  "click": [
+   "ចុច"
+  ],
+  "copy": [
+   "ចម្លង"
+  ],
+  "download": [
+   "ទាញយក"
+  ],
+  "upload": [
+   "ផ្ទុកឡើង"
+  ],
+  "print": [
+   "បោះពុម្ព"
+  ],
+  "share": [
+   "ចែករំលែក"
+  ],
+  "submit": [
+   "ដាក់ស្នើ"
+  ],
+  "refresh": [
+   "ផ្ទុកឡើងវិញ"
+  ],
+  "search": [
+   "ស្វែងរក"
+  ],
+  "preview": [
+   "មើលជាមុន"
+  ],
+  "free preview": [
+   "មើលជាមុនដោយឥតគិតថ្លៃ"
+  ],
+  "status": [
+   "ស្ថានភាព"
+  ],
+  "step": [
+   "ជំហាន"
+  ],
+  "mode": [
+   "របៀប"
+  ],
+  "slot": [
+   "ពេលទំនេរ"
+  ],
+  "seat": [
+   "កន្លែងអង្គុយ"
+  ],
+  "batch": [
+   "ក្រុម"
+  ],
+  "tag": [
+   "ស្លាកសម្គាល់"
+  ],
+  "banner": [
+   "ផ្ទាំងបដា"
+  ],
+  "poster": [
+   "ផ្ទាំងរូបភាព"
+  ],
+  "thumbnail": [
+   "រូបតូច"
+  ],
+  "logo": [
+   "ឡូហ្គោ"
+  ],
+  "image": [
+   "រូបភាព"
+  ],
+  "video": [
+   "វីដេអូ"
+  ],
+  "live video": [
+   "វីដេអូផ្សាយផ្ទាល់"
+  ],
+  "voice": [
+   "សំឡេង"
+  ],
+  "recording": [
+   "ការថតសំឡេង"
+  ],
+  "live": [
+   "ផ្សាយផ្ទាល់"
+  ],
+  "live class": [
+   "ថ្នាក់ផ្សាយផ្ទាល់"
+  ],
+  "post": [
+   "តួនាទី"
+  ],
+  "channel": [
+   "ឆានែល"
+  ],
+  "script": [
+   "អត្ថបទរឿង"
+  ],
+  "prompt": [
+   "ពាក្យបញ្ជា"
+  ],
+  "tools": [
+   "ឧបករណ៍ការងារ"
+  ],
+  "robot": [
+   "រ៉ូបូត"
+  ],
+  "check robot": [
+   "រ៉ូបូតត្រួតពិនិត្យ"
+  ],
+  "data": [
+   "ទិន្នន័យ"
+  ],
+  "database": [
+   "មូលដ្ឋានទិន្នន័យ"
+  ],
+  "record": [
+   "កំណត់ត្រា"
+  ],
+  "log": [
+   "កំណត់ហេតុ"
+  ],
+  "backup": [
+   "ច្បាប់ចម្លងបម្រុង"
+  ],
+  "key": [
+   "សោ"
+  ],
+  "access": [
+   "សិទ្ធិចូលប្រើ"
+  ],
+  "permission": [
+   "ការអនុញ្ញាត"
+  ],
+  "credentials": [
+   "ព័ត៌មានចូលគណនី"
+  ],
+  "hack": [
+   "ការលួចចូល"
+  ],
+  "leak": [
+   "ការលេចធ្លាយ"
+  ],
+  "block": [
+   "ឃុំ/ប្លុក"
+  ],
+  "crash": [
+   "ការគាំង"
+  ],
+  "patch": [
+   "ការប៉ះជួសជុល"
+  ],
+  "firewall": [
+   "ជញ្ជាំងការពារ"
+  ],
+  "cyber": [
+   "សាយប័រ"
+  ],
+  "uptime": [
+   "ពេលដំណើរការ"
+  ],
+  "connectivity": [
+   "ការតភ្ជាប់បណ្ដាញ"
+  ],
+  "connection": [
+   "ការតភ្ជាប់"
+  ],
+  "control": [
+   "ការគ្រប់គ្រង"
+  ],
+  "audit": [
+   "សវនកម្ម"
+  ],
+  "audit trail": [
+   "ដានសវនកម្ម"
+  ],
+  "trail": [
+   "ដាន"
+  ],
+  "privacy": [
+   "ឯកជនភាព"
+  ],
+  "privacy by design": [
+   "ឯកជនភាពតាំងពីការរចនា"
+  ],
+  "deploy": [
+   "ការដាក់ឱ្យដំណើរការ"
+  ],
+  "function": [
+   "មុខងារ"
+  ],
+  "cloud": [
+   "ពពកទិន្នន័យ"
+  ],
+  "push": [
+   "ការរុញចូល"
+  ],
+  "feature": [
+   "លក្ខណៈពិសេស"
+  ],
+  "flow": [
+   "លំហូរ"
+  ],
+  "source": [
+   "ប្រភព"
+  ],
+  "handover": [
+   "ការប្រគល់"
+  ],
+  "delegation": [
+   "ការផ្ទេរសិទ្ធិ"
+  ],
+  "approval": [
+   "ការយល់ព្រម"
+  ],
+  "approve": [
+   "យល់ព្រម"
+  ],
+  "approved": [
+   "បានយល់ព្រម"
+  ],
+  "reject": [
+   "បដិសេធ"
+  ],
+  "provisional": [
+   "បណ្ដោះអាសន្ន"
+  ],
+  "pending": [
+   "កំពុងរង់ចាំ"
+  ],
+  "active": [
+   "សកម្ម"
+  ],
+  "hold": [
+   "ផ្អាក"
+  ],
+  "un hold": [
+   "ដកការផ្អាក"
+  ],
+  "transfer": [
+   "ផ្ទេរ"
+  ],
+  "verification": [
+   "ការផ្ទៀងផ្ទាត់"
+  ],
+  "verify": [
+   "ផ្ទៀងផ្ទាត់"
+  ],
+  "verified": [
+   "បានផ្ទៀងផ្ទាត់"
+  ],
+  "verified badge": [
+   "ផ្លាកបានផ្ទៀងផ្ទាត់"
+  ],
+  "badge": [
+   "ផ្លាក"
+  ],
+  "golden pass": [
+   "សំបុត្រមាស"
+  ],
+  "golden badge": [
+   "ផ្លាកមាស"
+  ],
+  "golden": [
+   "មាស"
+  ],
+  "pass": [
+   "ជាប់"
+  ],
+  "green tick": [
+   "សញ្ញាធីកបៃតង"
+  ],
+  "green": [
+   "បៃតង"
+  ],
+  "tick": [
+   "សញ្ញាធីក"
+  ],
+  "yellow": [
+   "លឿង"
+  ],
+  "notice": [
+   "សេចក្ដីជូនដំណឹង"
+  ],
+  "short notice": [
+   "ការជូនដំណឹងខ្លី"
+  ],
+  "short": [
+   "ខ្លី"
+  ],
+  "show cause": [
+   "លិខិតសុំការពន្យល់"
+  ],
+  "suspension": [
+   "ការព្យួរ"
+  ],
+  "emergency suspension": [
+   "ការព្យួរបន្ទាន់"
+  ],
+  "emergency": [
+   "បន្ទាន់"
+  ],
+  "rules": [
+   "វិធាន"
+  ],
+  "terms": [
+   "លក្ខខណ្ឌ"
+  ],
+  "policy": [
+   "គោលការណ៍"
+  ],
+  "charter": [
+   "ធម្មនុញ្ញ"
+  ],
+  "annexure": [
+   "ឧបសម្ព័ន្ធ"
+  ],
+  "article": [
+   "មាត្រា"
+  ],
+  "act": [
+   "ច្បាប់"
+  ],
+  "agreement": [
+   "កិច្ចព្រមព្រៀង"
+  ],
+  "compliance": [
+   "ការអនុវត្តតាមវិធាន"
+  ],
+  "license": [
+   "អាជ្ញាប័ណ្ណ"
+  ],
+  "copyright": [
+   "សិទ្ធិអ្នកនិពន្ធ"
+  ],
+  "moral rights": [
+   "សិទ្ធិសីលធម៌"
+  ],
+  "moral": [
+   "សីលធម៌"
+  ],
+  "rights": [
+   "សិទ្ធិ"
+  ],
+  "integrity": [
+   "ភាពស្មោះត្រង់"
+  ],
+  "fairness": [
+   "ភាពយុត្តិធម៌"
+  ],
+  "fraud": [
+   "ការក្លែងបន្លំ"
+  ],
+  "complaint": [
+   "បណ្ដឹង៖"
+  ],
+  "disclaimer": [
+   "សេចក្ដីបញ្ជាក់កំណត់"
+  ],
+  "guarantee": [
+   "ការធានា"
+  ],
+  "guaranteed": [
+   "បានធានា"
+  ],
+  "warranty": [
+   "ការធានាទំនិញ"
+  ],
+  "official": [
+   "ផ្លូវការ"
+  ],
+  "original": [
+   "ដើម"
+  ],
+  "public": [
+   "សាធារណៈ"
+  ],
+  "internal": [
+   "ផ្ទៃក្នុង"
+  ],
+  "technical": [
+   "បច្ចេកទេស"
+  ],
+  "norm": [
+   "បទដ្ឋាន"
+  ],
+  "child labor": [
+   "ពលកម្មកុមារ"
+  ],
+  "minimum wage act": [
+   "ច្បាប់ប្រាក់ឈ្នួលអប្បបរមា"
+  ],
+  "minimum wage": [
+   "ប្រាក់ឈ្នួលអប្បបរមា"
+  ],
+  "minimum": [
+   "អប្បបរមា"
+  ],
+  "wage": [
+   "ប្រាក់ឈ្នួល"
+  ],
+  "human trafficking": [
+   "ការជួញដូរមនុស្ស"
+  ],
+  "human": [
+   "មនុស្ស"
+  ],
+  "trafficking": [
+   "ការជួញដូរ"
+  ],
+  "work from home": [
+   "ធ្វើការពីផ្ទះ"
+  ],
+  "bypass": [
+   "រំលង"
+  ],
+  "shortcut": [
+   "ផ្លូវកាត់"
+  ],
+  "manual": [
+   "ដោយដៃ"
+  ],
+  "designation": [
+   "តួនាទី"
+  ],
+  "role": [
+   "តួនាទី"
+  ],
+  "fee": [
+   "ថ្លៃ"
+  ],
+  "fees": [
+   "ថ្លៃសេវាទាំងឡាយ"
+  ],
+  "paid": [
+   "បានបង់"
+  ],
+  "free": [
+   "ឥតគិតថ្លៃ"
+  ],
+  "payment": [
+   "ការបង់ប្រាក់៖"
+  ],
+  "refund": [
+   "ប្រាក់សង៖"
+  ],
+  "commission": [
+   "កម្រៃជើងសា"
+  ],
+  "royalty": [
+   "សួយសារ"
+  ],
+  "revenue": [
+   "ចំណូលសរុប"
+  ],
+  "income": [
+   "ចំណូល"
+  ],
+  "stipend": [
+   "ប្រាក់ឧបត្ថម្ភ"
+  ],
+  "fund": [
+   "មូលនិធិប្រាក់"
+  ],
+  "gift": [
+   "អំណោយ"
+  ],
+  "loan": [
+   "ប្រាក់កម្ចី"
+  ],
+  "disbursement": [
+   "ការបើកប្រាក់"
+  ],
+  "slab": [
+   "កម្រិតថ្លៃ"
+  ],
+  "rate": [
+   "អត្រា"
+  ],
+  "bill": [
+   "វិក្កយបត្រ"
+  ],
+  "order": [
+   "ការបញ្ជាទិញ"
+  ],
+  "booking": [
+   "ការកក់"
+  ],
+  "cancel": [
+   "បោះបង់"
+  ],
+  "escrow": [
+   "ប្រាក់តម្កល់ធានា"
+  ],
+  "cheque": [
+   "មូលប្បទានប័ត្រ"
+  ],
+  "passbook": [
+   "សៀវភៅធនាគារ"
+  ],
+  "processing": [
+   "ការដំណើរការ"
+  ],
+  "advance": [
+   "ប្រាក់កក់មុន"
+  ],
+  "split": [
+   "ការបែងចែក៖"
+  ],
+  "empanelment": [
+   "ការចុះបញ្ជីអ្នកមានសិទ្ធិ"
+  ],
+  "course": [
+   "វគ្គសិក្សា"
+  ],
+  "class": [
+   "ថ្នាក់"
+  ],
+  "lesson": [
+   "មេរៀន"
+  ],
+  "module": [
+   "ម៉ូឌុល"
+  ],
+  "content": [
+   "មាតិកា"
+  ],
+  "material": [
+   "សម្ភារៈ"
+  ],
+  "study material": [
+   "សម្ភារៈសិក្សា"
+  ],
+  "study": [
+   "ការសិក្សា"
+  ],
+  "notes": [
+   "កំណត់ចំណាំ"
+  ],
+  "coaching": [
+   "ការបង្រៀនបន្ថែម"
+  ],
+  "training": [
+   "ការបណ្ដុះបណ្ដាល"
+  ],
+  "practical": [
+   "ការអនុវត្តជាក់ស្ដែង"
+  ],
+  "exam": [
+   "ការប្រឡង"
+  ],
+  "test": [
+   "តេស្ត"
+  ],
+  "result": [
+   "លទ្ធផល"
+  ],
+  "score": [
+   "ពិន្ទុ៖"
+  ],
+  "grade": [
+   "និទ្ទេស"
+  ],
+  "fail": [
+   "ធ្លាក់"
+  ],
+  "qualifying": [
+   "ត្រូវឆ្លងជាមុន"
+  ],
+  "certificate": [
+   "វិញ្ញាបនបត្រ"
+  ],
+  "aptitude": [
+   "ចំណាប់អារម្មណ៍អាជីព"
+  ],
+  "career": [
+   "អាជីព"
+  ],
+  "admission": [
+   "ការចូលរៀន"
+  ],
+  "enrollment": [
+   "ចុះឈ្មោះចូលរៀន៖"
+  ],
+  "enrolled": [
+   "បានចុះឈ្មោះចូលរៀន"
+  ],
+  "registration": [
+   "ការចុះឈ្មោះ"
+  ],
+  "registrations": [
+   "ការចុះឈ្មោះទាំងឡាយ"
+  ],
+  "register": [
+   "ចុះឈ្មោះ"
+  ],
+  "registered": [
+   "បានចុះឈ្មោះ"
+  ],
+  "apprenticeship": [
+   "ការហាត់រៀនជំនាញ"
+  ],
+  "placement": [
+   "ការរកការងារឱ្យ"
+  ],
+  "job": [
+   "ការងារ"
+  ],
+  "jobs": [
+   "ការងារនានា"
+  ],
+  "joining": [
+   "ការចូលធ្វើការ"
+  ],
+  "work": [
+   "ការងារធ្វើ"
+  ],
+  "tour": [
+   "ដំណើរទស្សនកិច្ច"
+  ],
+  "industrial tour": [
+   "ដំណើរទស្សនកិច្ចឧស្សាហកម្ម"
+  ],
+  "industrial area": [
+   "តំបន់ឧស្សាហកម្ម"
+  ],
+  "industrial": [
+   "ឧស្សាហកម្ម"
+  ],
+  "business": [
+   "អាជីវកម្ម៖"
+  ],
+  "project": [
+   "គម្រោង"
+  ],
+  "project report": [
+   "របាយការណ៍គម្រោង"
+  ],
+  "bank finance ready": [
+   "រួចរាល់សម្រាប់ហិរញ្ញប្បទានធនាគារ"
+  ],
+  "report": [
+   "របាយការណ៍"
+  ],
+  "ready": [
+   "រួចរាល់"
+  ],
+  "marketing": [
+   "ទីផ្សារ"
+  ],
+  "branding": [
+   "ការកសាងម៉ាក"
+  ],
+  "brand": [
+   "ម៉ាក"
+  ],
+  "packaging": [
+   "ការវេចខ្ចប់"
+  ],
+  "delivery": [
+   "ការដឹកជញ្ជូន"
+  ],
+  "export": [
+   "ការនាំចេញ"
+  ],
+  "listing": [
+   "ការចុះបញ្ជី"
+  ],
+  "rating": [
+   "ការវាយតម្លៃ"
+  ],
+  "star rating": [
+   "ការវាយតម្លៃជាផ្កាយ"
+  ],
+  "star": [
+   "ផ្កាយ"
+  ],
+  "testimonials": [
+   "មតិអ្នកប្រើ"
+  ],
+  "portfolio": [
+   "កម្រងស្នាដៃ"
+  ],
+  "ecosystem": [
+   "ប្រព័ន្ធអេកូ"
+  ],
+  "blueprint": [
+   "ប្លង់មេ"
+  ],
+  "mission": [
+   "បេសកកម្ម"
+  ],
+  "first customer mission": [
+   "បេសកកម្មអតិថិជនដំបូង"
+  ],
+  "first": [
+   "ដំបូង"
+  ],
+  "recovery": [
+   "ការស្ដារឡើងវិញ"
+  ],
+  "turn key": [
+   "រួចស្រេចប្រើបានភ្លាម"
+  ],
+  "design": [
+   "ការរចនា"
+  ],
+  "electronics": [
+   "អេឡិចត្រូនិក"
+  ],
+  "digital": [
+   "ឌីជីថល"
+  ],
+  "analytics": [
+   "ការវិភាគទិន្នន័យ"
+  ],
+  "sector": [
+   "វិស័យ"
+  ],
+  "stand up india": [
+   "ស្ទែនអាប់ អ៊ីនឌា"
+  ],
+  "name": [
+   "ឈ្មោះ៖"
+  ],
+  "number": [
+   "លេខ"
+  ],
+  "unique": [
+   "តែមួយគត់"
+  ],
+  "unique number": [
+   "លេខសម្គាល់តែមួយគត់"
+  ],
+  "detail": [
+   "ព័ត៌មានលម្អិត"
+  ],
+  "details": [
+   "ព័ត៌មានលម្អិត"
+  ],
+  "history": [
+   "ប្រវត្តិវិទ្យា"
+  ],
+  "action": [
+   "សកម្មភាព"
+  ],
+  "cycle": [
+   "វដ្ដ"
+  ],
+  "functioning": [
+   "ដំណើរការ"
+  ],
+  "support": [
+   "ជំនួយ"
+  ],
+  "review": [
+   "ការពិនិត្យសារឡើងវិញ"
+  ],
+  "version": [
+   "កំណែ"
+  ],
+  "tier": [
+   "ថ្នាក់"
+  ],
+  "best": [
+   "ល្អបំផុត"
+  ],
+  "immediate": [
+   "ភ្លាមៗ"
+  ],
+  "final": [
+   "ចុងក្រោយ"
+  ],
+  "lifetime": [
+   "ពេញមួយជីវិត"
+  ],
+  "future": [
+   "អនាគត"
+  ],
+  "other": [
+   "ផ្សេងទៀត"
+  ],
+  "english": [
+   "ភាសាអង់គ្លេស"
+  ],
+  "japanese": [
+   "ភាសាជប៉ុន"
+  ],
+  "roman capital": [
+   "អក្សររ៉ូម៉ាំងធំ"
+  ],
+  "roman": [
+   "រ៉ូម៉ាំង"
+  ],
+  "capital": [
+   "អក្សរធំ"
+  ],
+  "bracket": [
+   "វង់ក្រចក"
+  ],
+  "square bracket": [
+   "វង់ក្រចកជ្រុង"
+  ],
+  "square": [
+   "ការ៉េ"
+  ],
+  "space": [
+   "ដកឃ្លា"
+  ],
+  "text": [
+   "អត្ថបទ"
+  ],
+  "passport": [
+   "លិខិតឆ្លងដែន"
+  ],
+  "voter": [
+   "អ្នកបោះឆ្នោត"
+  ],
+  "masters": [
+   "បរិញ្ញាបត្រជាន់ខ្ពស់"
+  ],
+  "govt": [
+   "រដ្ឋាភិបាល"
+  ],
+  "just in time": [
+   "ទាន់ពេលត្រូវការ"
+  ],
+  "close up": [
+   "រូបថតជិត"
+  ],
+  "publish": [
+   "បោះពុម្ពផ្សាយ"
+  ],
+  "apply": [
+   "ដាក់ពាក្យ"
+  ],
+  "add": [
+   "បន្ថែម"
+  ],
+  "valid": [
+   "មានសុពលភាព"
+  ],
+  "generation": [
+   "ជំនាន់"
+  ],
+  "kind": [
+   "ប្រភេទ"
+  ],
+  "reason": [
+   "មូលហេតុ៖"
+  ],
+  "purpose": [
+   "គោលបំណង"
+  ],
+  "type": [
+   "ប្រភេទ"
+  ],
+  "label": [
+   "ស្លាក"
+  ],
+  "labels": [
+   "ស្លាកទាំងឡាយ"
+  ],
+  "diagram": [
+   "គំនូសតាង"
+  ],
+  "element": [
+   "ធាតុ"
+  ],
+  "sync": [
+   "ធ្វើសមកាលកម្ម"
+  ],
+  "parse": [
+   "វិភាគ"
+  ],
+  "call": [
+   "ការហៅ"
+  ],
+  "video call": [
+   "ហៅវីដេអូ"
+  ],
+  "registration no": [
+   "លេខចុះឈ្មោះ"
+  ],
+  "reg no": [
+   "លេខចុះឈ្មោះ"
+  ],
+  "data entry": [
+   "ការបញ្ចូលទិន្នន័យ"
+  ],
+  "entry": [
+   "ការបញ្ចូល"
+  ],
+  "voter id": [
+   "អត្តសញ្ញាណប័ណ្ណអ្នកបោះឆ្នោត"
+  ],
+  "supersedes": [
+   "ជំនួសច្បាប់មុន"
+  ],
+  "original content only": [
+   "មាតិកាដើមតែប៉ុណ្ណោះ"
+  ],
+  "only": [
+   "តែប៉ុណ្ណោះ"
+  ],
+  "institutional details": [
+   "ព័ត៌មានស្ថាប័ន"
+  ],
+  "accreditations": [
+   "ការទទួលស្គាល់ផ្លូវការ"
+  ],
+  "view": [
+   "មើល"
+  ],
+  "reg": [
+   "ចុះឈ្មោះ"
+  ],
+  "company": [
+   "ក្រុមហ៊ុន"
+  ],
+  "international": [
+   "អន្តរជាតិ"
+  ],
+  "driving licence": [
+   "ប័ណ្ណបើកបរ"
+  ],
+  "licence": [
+   "អាជ្ញាប័ណ្ណ"
+  ],
+  "state / country head": [
+   "ប្រធានរដ្ឋ / ប្រទេស"
+  ],
+  "admin dashboard": [
+   "ផ្ទាំងគ្រប់គ្រងរបស់អ្នកគ្រប់គ្រងប្រព័ន្ធ"
+  ],
+  "volunteer dashboard": [
+   "ផ្ទាំងគ្រប់គ្រងរបស់អ្នកស្ម័គ្រចិត្ត"
+  ],
+  "founder dashboard": [
+   "ផ្ទាំងគ្រប់គ្រងរបស់ស្ថាបនិក"
+  ],
+  "rm dashboard": [
+   "ផ្ទាំងគ្រប់គ្រង RM"
+  ],
+  "zm dashboard": [
+   "ផ្ទាំងគ្រប់គ្រង ZM"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "ប្រតិបត្តិករមជ្ឈមណ្ឌលទូរសព្ទ",
+  "Data Entry Operator": "អ្នកបញ្ចូលទិន្នន័យ",
+  "4th Grade Staff": "បុគ្គលិកថ្នាក់ទី 4",
+  "Marketing Manager": "អ្នកគ្រប់គ្រងទីផ្សារ",
+  "Social Media Manager": "អ្នកគ្រប់គ្រងបណ្ដាញសង្គម",
+  "Sweeper": "អ្នកបោសសម្អាត",
+  "Company / Firm": "ក្រុមហ៊ុន / ហាង",
+  "International / MNC": "អន្តរជាតិ / MNC"
+ }
+}

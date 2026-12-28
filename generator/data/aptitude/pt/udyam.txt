@@ -1,0 +1,1473 @@
+# generator/data/aptitude/pt/udyam.txt: पुर्तगाली: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/pt.json) से एक-शब्दावली · AI-मसौदा, पुर्तगाली भाषा-समिति की जाँच बाक़ी
+1|Arroz
+2|Trigo
+3|Milho
+4|Leguminosas (lentilha, feijão)
+5|Oleaginosas (soja, mostarda)
+6|Cana-de-açúcar/açúcar
+7|Algodão
+8|Juta
+9|Chá
+10|Café
+11|Manga
+12|Banana
+13|Uvas/vinho
+14|Maçã
+15|Frutas cítricas
+16|Abacate
+17|Castanha de caju/nozes
+18|Mirtilo
+19|Tomate/batata
+20|Hortaliças de tempero
+21|Pecuária leiteira
+22|Criação de cabras/ovelhas
+23|Avicultura
+24|Criação de porcos
+25|Aquicultura
+26|Apicultura
+27|Criação de bicho-da-seda/seda
+28|Produção de lã
+29|Lã de lhama/alpaca
+30|Camarão/frutos do mar
+31|Cultivo de bambu
+32|Plantação de teca
+33|Cultivo de seringueira
+34|Coco
+35|Óleo de palma
+36|Cacau
+37|Goma/resina
+38|Madeira para celulose
+39|Madeira de construção
+40|Cortiça
+41|Pimenta-do-reino
+42|Cúrcuma/gengibre
+43|Cardamomo
+44|Açafrão
+45|Babosa/ervas medicinais
+46|Cânhamo industrial
+47|Quinoa
+48|Estévia
+49|Baunilha
+50|Agricultura orgânica
+51|Moinho de arroz/farinha
+52|Moinho de óleo comestível
+53|Processamento de laticínios
+54|Processamento de carne
+55|Processamento de frutos do mar
+56|Processamento de frutas/verduras
+57|Produção de vinho/cerveja
+58|Fabricação de chocolate
+59|Padaria
+60|Alimentos congelados
+61|Picles/conserva/chutney
+62|Processamento de temperos
+63|Fabricação de ração para animais/aves
+64|Floricultura comercial
+65|Criação de peixes no arrozal
+66|Indústria de óleos prensados a frio e artesanais
+67|Cadeia de fornecimento de flores
+# ── समूह 2 ──
+68|Minério de ferro/aço
+69|Carvão
+70|Ouro
+71|Diamante
+72|Cobre
+73|Lítio
+74|Cobalto
+75|Níquel
+76|Bauxita/alumínio
+77|Urânio
+78|Terras raras
+79|Granito/mármore
+80|Sal
+81|Fosfato
+82|Potássio (fertilizante)
+83|Petróleo bruto
+84|Gás natural
+85|Gás natural liquefeito (LNG)
+86|Refinaria de petróleo
+# ── समूह 13 ──
+87|Petroquímica
+# ── समूह 2 ──
+88|Gás natural CNG/PNG
+# ── समूह 20 ──
+89|Etanol/biocombustível
+90|Biodiesel
+# ── समूह 2 ──
+91|Serviços para mineração de carvão
+92|Serviços em poços de petróleo
+# ── समूह 20 ──
+93|Energia solar
+94|Energia eólica
+95|Energia hidrelétrica
+96|Energia geotérmica
+97|Biogás
+98|Energia das marés
+99|Hidrogênio verde
+100|Armazenamento em baterias
+101|Fabricação de painéis solares
+102|Fabricação de turbinas eólicas
+103|Água potável engarrafada
+104|Tratamento/purificação de água
+105|Tratamento de esgoto
+106|Gestão de resíduos
+107|Reciclagem
+# ── समूह 13 ──
+108|Fabricação de polímeros e resinas
+# ── समूह 2 ──
+110|Pesquisa e exploração do mar profundo
+# ── समूह 3 ──
+111|Fabricação de aço
+112|Produtos de alumínio
+113|Produtos de cobre/latão
+114|Móveis de metal
+115|Tubos e conexões industriais
+116|Estruturas de aço
+117|Fios e cabos
+118|Fundição de metais
+119|Trabalhos em chapa de metal
+120|Molas e fixadores
+121|Máquinas agrícolas/trator
+122|Equipamentos de construção
+123|Equipamentos de mineração
+124|Máquinas de embalagem
+125|Máquinas têxteis
+126|Máquinas para processar alimentos
+128|Máquinas de impressão
+129|Bombas e motores
+130|Gerador
+131|Fabricação de carros
+132|Fabricação de motos e scooters
+133|Fabricação de caminhões/ônibus
+134|Fabricação de tratores
+135|Veículo elétrico (EV)
+136|Autopeças
+137|Pneus e borracha
+138|Vidro automotivo
+139|Eletrônica automotiva
+140|Fabricação de motocicletas
+141|Fabricação de aeronaves
+142|Fabricação de helicópteros
+143|Fabricação de drones
+# ── समूह 24 ──
+145|Equipamentos de defesa
+146|Radares/sistemas de vigilância
+# ── समूह 3 ──
+148|Componentes aeroespaciais
+150|Construção naval
+151|Plataforma de petróleo no mar
+152|Submarino
+153|Barco de pesca
+154|Iate/barco de luxo
+155|Equipamentos portuários
+# ── समूह 8 ──
+156|Serviços marítimos
+# ── समूह 3 ──
+158|Conserto de navios
+159|Arquitetura naval
+160|Vidro float e vidro industrial
+161|Galvanização e revestimento de metais
+162|Fabricação de fibra de vidro e compósitos
+# ── समूह 4 ──
+163|Construção de casas
+164|Prédio de apartamentos
+165|Construção de prédios comerciais
+166|Desenvolvimento de bairros planejados
+167|Moradia acessível
+168|Casas pré-fabricadas
+169|Construção verde
+170|Tecnologia para casa inteligente
+171|Design e decoração de interiores
+172|Paisagismo e projeto de jardins
+173|Construção de estradas
+174|Construção de ferrovias
+175|Metrô
+176|Construção de aeroportos
+177|Porto
+178|Pontes e viadutos
+179|Construção de barragens
+180|Adutora (tubulação de água)
+181|Linhas de transmissão de energia
+182|Instalação de torres de telefonia
+183|Construção de túneis
+184|Construção de minas subterrâneas
+185|Oleoduto e gasoduto
+186|Construção de parques solares
+187|Instalação de parques eólicos
+188|Construção de usinas nucleares
+189|Construção de hospitais
+190|Construção de estádios
+191|Desenvolvimento de parques industriais
+192|Zona econômica especial (SEZ)
+# ── समूह 5 ──
+193|Fio de algodão
+194|Fibra sintética
+195|Beneficiamento de lã
+196|Beneficiamento de seda
+197|Produtos de juta
+198|Tecelagem manual
+199|Malharia e meias
+200|Fabricação de jeans
+201|Tecidos técnicos
+202|Tecidos médicos
+203|Roupas prontas (RMG)
+204|Roupas esportivas
+205|Moda de luxo
+206|Roupas tradicionais
+207|Roupas infantis
+208|Roupas de trabalho/uniformes
+209|Vestido de noiva
+210|Butique de grife
+211|Marca de moda online
+212|Moda rápida (fast fashion)
+213|Artigos de couro
+214|Fabricação de calçados
+215|Fabricação de bolsas
+216|Selas e arreios
+217|Jaquetas/roupas de couro
+218|Tênis esportivos
+219|Couro sintético/PU
+220|Calçados tradicionais
+221|Couro com qualidade de exportação
+222|Indústria do curtume
+223|Joias de ouro
+224|Joias com diamante
+225|Joias de prata
+226|Bijuteria
+227|Fabricação de relógios
+228|Óculos
+229|Acessórios para bolsas
+230|Botões/fechos
+231|Joias tribais/tradicionais
+232|Lapidação de pedras preciosas
+# ── समूह 6 ──
+233|Medicamentos genéricos
+234|Ingrediente farmacêutico ativo (API)
+235|Fabricação de vacinas
+236|Biotecnologia/biofármacos
+237|Remédios de ervas/ayurveda
+238|Produtos homeopáticos
+239|Dispositivos médicos
+240|Equipamentos de diagnóstico
+241|Suprimentos hospitalares
+242|Instrumentos cirúrgicos
+243|Hospital/clínica
+244|Telemedicina
+245|Turismo médico
+246|Serviços dentários
+247|Cuidado dos olhos
+248|Serviços de saúde mental
+249|Cuidado de idosos
+250|Serviços de saúde em casa
+251|Serviços de ambulância
+252|Banco de sangue/plasma
+253|Biotecnologia agrícola
+254|Biotecnologia industrial
+255|Biotecnologia marinha
+256|Engenharia de tecidos do corpo
+257|Terapia gênica
+258|Teste de DNA
+# ── समूह 1 ──
+259|Biopesticidas
+260|Biofertilizantes
+# ── समूह 6 ──
+261|Cultura de células
+262|Pesquisa com células-tronco
+263|Medicamentos veterinários e saúde animal
+# ── समूह 20 ──
+264|Gestão de resíduos hospitalares e perigosos
+# ── समूह 7 ──
+265|Desenvolvimento de software
+266|Desenvolvimento de aplicativos de celular
+267|Computação em nuvem
+# ── समूह 24 ──
+268|Segurança cibernética
+# ── समूह 7 ──
+269|Inteligência artificial e aprendizado de máquina (AI/ML)
+270|Blockchain
+271|Internet das coisas (IoT)
+272|Realidade aumentada e virtual (AR/VR)
+273|Videogames
+274|Metaverso
+275|Fabricação de semicondutores/chips
+276|Fabricação de computadores/notebooks
+277|Fabricação de celulares/smartphones
+278|TV/eletrônicos de consumo
+279|Eletrônica industrial
+280|Placa de circuito impresso (PCB)
+281|Fabricação de LED/telas
+282|Componentes eletrônicos
+283|Equipamentos de impressão 3D
+284|Computação quântica
+285|Rede móvel (4G/5G)
+286|Provedor de internet (ISP)
+287|Comunicação por satélite
+288|TV a cabo/plataforma OTT
+# ── समूह 10 ──
+289|Rádio
+# ── समूह 7 ──
+290|Rede de fibra óptica
+291|Equipamentos de telecomunicações
+292|Central de atendimento/BPO
+# ── समूह 18 ──
+293|Centro de dados
+# ── समूह 7 ──
+294|Cabo submarino
+295|Plataforma de comércio eletrônico
+296|Agência de marketing digital
+# ── समूह 10 ──
+297|Criação de conteúdo
+# ── समूह 23 ──
+299|Tecnologia financeira (fintech)
+# ── समूह 7 ──
+300|Rede social
+301|Buscador da internet
+# ── समूह 10 ──
+302|Mídia/notícias digitais
+# ── समूह 7 ──
+303|Plataforma de freelancers
+304|Software como serviço (SaaS)
+305|Estúdio de efeitos visuais e computação gráfica (VFX/CGI)
+# ── समूह 18 ──
+306|Infraestrutura de centros de dados
+307|Refrigeração e energia para centros de dados
+# ── समूह 8 ──
+308|Transporte de caminhão
+309|Transporte de ônibus
+310|Serviço de táxi
+311|E-rickshaw/triciclo motorizado
+312|Entregas/última milha
+313|Transporte por aplicativo (táxi)
+314|Empresa de logística
+315|Empresa de mudanças
+316|Aluguel de carros
+317|Frota de veículos elétricos
+318|Trem de passageiros
+319|Ferrovia de carga
+320|Serviços de metrô
+321|Fabricação de equipamentos ferroviários
+322|Manutenção ferroviária
+323|Trem de alta velocidade
+# ── समूह 10 ──
+324|Refeições em trens
+325|Turismo de trem
+# ── समूह 8 ──
+326|VLT/bonde
+327|Hyperloop (trem em tubo)
+328|Transporte marítimo de contêineres
+329|Transporte marítimo de granéis
+330|Operação portuária
+# ── समूह 1 ──
+331|Indústria da pesca
+# ── समूह 8 ──
+332|Serviços de balsa
+333|Navios de cruzeiro
+334|Operação de navios petroleiros
+336|Fornecimento para navios
+337|Serviços de dragagem
+338|Companhias aéreas de passageiros
+339|Companhias aéreas de carga
+340|Operação de aeroportos
+341|Manutenção de aeronaves
+342|Combustível de aviação
+343|Serviços de helicóptero
+344|Entrega por drone
+345|Controle de tráfego aéreo
+347|Fretamento de jatos particulares
+348|Armazenagem
+349|Armazenagem refrigerada
+350|Armazenagem de grãos/silo
+351|Serviços de fumigação
+352|Tecnologia de logística
+353|Gestão da cadeia de suprimentos
+354|Despacho aduaneiro
+355|Agenciamento de cargas
+356|Logística feita por terceiros (3PL)
+357|Separação e envio de pedidos online
+358|Courier expresso e encomendas internacionais
+359|Logística refrigerada de medicamentos
+# ── समूह 9 ──
+360|Supermercado/hipermercado
+361|Loja especializada
+362|Varejo online
+363|Loja de departamentos
+364|Loja de conveniência
+365|Rede de farmácias/Jan Aushadhi (remédios baratos)
+366|Posto de combustível
+367|Loja de eletrônicos
+368|Loja de roupas
+369|Concessionária de veículos
+370|Comércio de produtos agrícolas
+371|Comércio de bens industriais
+# ── समूह 14 ──
+372|Comércio de importação/exportação
+# ── समूह 9 ──
+373|Comércio de diamantes/pedras preciosas
+# ── समूह 23 ──
+374|Bolsa de mercadorias
+# ── समूह 9 ──
+375|Comércio de aço
+376|Comércio de produtos químicos
+377|Atacado de alimentos
+378|Distribuição de eletrônicos
+379|Distribuição de medicamentos
+# ── समूह 23 ──
+380|Banco comercial
+381|Microfinanças (MFI)
+382|Banco de investimento
+383|Bolsa de valores
+384|Fundo mútuo
+385|Seguros
+386|Fundo de pensão
+387|Capital de risco
+388|Fundos de participação em empresas
+# ── समूह 9 ──
+390|Imóveis residenciais
+391|Imóveis comerciais
+392|Imóveis industriais
+# ── समूह 4 ──
+393|Loteamento e preparo de terrenos
+# ── समूह 23 ──
+394|Fundo de investimento imobiliário (REIT)
+# ── समूह 9 ──
+395|Administração de imóveis
+# ── समूह 7 ──
+396|Tecnologia imobiliária (Proptech)
+# ── समूह 4 ──
+397|Consultoria em construção
+398|Planejamento urbano
+399|Desenvolvimento de cidades inteligentes
+# ── समूह 9 ──
+400|Avaliação e vistoria de imóveis
+401|Coworking e escritórios administrados
+402|Aluguel de equipamentos industriais e frotas
+# ── समूह 10 ──
+403|Hotel/resort
+404|Operadora de turismo
+405|Turismo de aventura
+407|Ecoturismo
+408|Turismo cultural
+410|Turismo de cruzeiros
+411|Turismo de bem-estar
+412|Agroturismo/passeios em vinícolas
+413|Restaurante de alta gastronomia
+414|Comida de rua/dhaba (restaurante de estrada)
+415|Rede de fast-food
+416|Serviços de bufê
+417|Cozinha só para entregas
+418|Aplicativo de entrega de comida
+419|Padaria/café
+420|Bar/pub
+421|Food truck (comida no caminhão)
+422|Alimentação para instituições
+423|Produção de filmes
+424|Produção de televisão
+425|Plataforma de vídeo pela internet (OTT)
+426|Produção musical
+428|Parque de diversões/temático
+# ── समूह 22 ──
+429|Entretenimento esportivo
+# ── समूह 10 ──
+430|Comédia/stand-up
+431|Circo/espetáculos
+# ── समूह 22 ──
+432|Academia e equipes de e-sports
+433|Liga e clube de críquete
+434|Gestão de clubes e ligas de futebol
+435|Liga e clube de basquete
+436|Tênis (esporte)
+437|Esportes olímpicos
+438|Fabricação de equipamentos esportivos
+439|Academia esportiva
+440|Nutrição esportiva
+# ── समूह 11 ──
+442|Pré-escola
+443|Escola primária
+444|Escola secundária
+445|Escola CBSE/ICSE
+446|Escola internacional
+447|Educação especial
+448|Ensino em casa
+449|Escola online
+450|Internato
+451|Escola secundária profissionalizante
+452|Faculdade de engenharia
+453|Faculdade de medicina
+454|Escola de negócios/MBA
+455|Faculdade de direito
+456|Faculdade de artes e ciências
+457|Faculdade de agricultura
+458|Faculdade de belas artes
+459|Faculdade de farmácia
+460|Escola de arquitetura
+461|Universidade
+462|ITI/politécnico (escola técnica)
+463|Escola de informática
+464|Centro de desenvolvimento de habilidades
+465|Autoescola
+466|Escola de beleza/cosmetologia
+467|Escola de culinária
+468|Escola de idiomas
+469|Academia de música/dança
+471|Treinamento em aviação
+472|Tecnologia educacional (ed-tech)
+473|Curso online aberto e massivo (MOOC)
+474|Aplicativo de idiomas
+475|Plataforma de preparação para provas
+476|Treinamento corporativo
+477|Certificação profissional
+478|Curso intensivo de programação
+479|Aulas particulares online
+480|Aplicativo de aprendizagem infantil
+481|Plataforma de avaliação de habilidades
+482|Pesquisa e desenvolvimento de medicamentos
+483|Pesquisa agrícola
+484|Pesquisa espacial
+485|Pesquisa em ciência dos materiais
+486|Laboratório de pesquisa em IA/ML
+487|Pesquisa do clima
+488|Pesquisa marinha
+489|Pesquisa em defesa
+490|Centro de estudos/pesquisa de políticas públicas
+491|Editora acadêmica
+# ── समूह 12 ──
+492|Artesanato de bambu
+493|Cerâmica
+494|Artesanato em madeira
+495|Tecelagem/bordado
+496|Tapetes
+497|Pintura popular (madhubani, warli)
+498|Escultura
+499|Arte em vidro
+500|Artesanato em pedra
+501|Artesão de velas/sabonetes
+# ── समूह 7 ──
+502|Design gráfico
+# ── समूह 5 ──
+503|Design de moda
+# ── समूह 3 ──
+505|Design industrial
+506|Design de produtos
+# ── समूह 10 ──
+507|Estúdio de animação
+508|Estúdio de fotografia
+509|Produção de vídeo
+# ── समूह 4 ──
+510|Projeto de arquitetura
+# ── समूह 12 ──
+511|Design de telas e uso (UX/UI)
+# ── समूह 10 ──
+512|Editora de livros
+513|Revista
+514|Jornal
+516|Produção de podcasts
+517|Documentário
+519|Quadrinhos/mangá
+# ── समूह 21 ──
+520|Editora religiosa
+# ── समूह 12 ──
+521|Conteúdo educacional
+# ── समूह 10 ──
+522|Gestão de museus
+523|Turismo histórico
+524|Festival cultural
+# ── समूह 12 ──
+525|Música/dança tradicional
+526|Preservação da arte popular
+527|Serviços de arqueologia
+528|Galeria de arte
+529|Comércio de antiguidades
+530|Serviços de restauração
+531|Programas de intercâmbio cultural
+# ── समूह 13 ──
+532|Produtos químicos básicos
+533|Produtos químicos especiais
+534|Produtos químicos agrícolas
+535|Tintas e revestimentos
+536|Colas e adesivos
+537|Produtos de borracha
+538|Produtos de plástico
+539|Polímeros/materiais compostos
+540|Corantes e pigmentos
+541|Gases industriais
+542|Sabonete/sabão
+543|Xampu/cuidado dos cabelos
+544|Cuidados com a pele/cosméticos
+545|Pasta de dente/higiene bucal
+546|Detergente
+547|Produtos de limpeza doméstica
+548|Produtos para bebês
+549|Higiene feminina
+550|Perfume e desodorante
+551|Produtos sanitários
+# ── समूह 1 ──
+552|Fabricação de ração e acessórios para pets
+# ── समूह 3 ──
+553|Embalagem de papel
+554|Embalagem plástica
+555|Embalagem de vidro
+556|Latas de metal
+557|Embalagem flexível
+558|Caixa de papelão ondulado
+559|Embalagem ecológica
+560|Embalagem de medicamentos
+561|Embalagem de alimentos
+562|Embalagem de luxo
+# ── समूह 4 ──
+563|Cimento
+564|Vergalhões de aço/TMT
+565|Tijolos/telhas
+# ── समूह 2 ──
+566|Areia/brita
+# ── समूह 4 ──
+568|Vidro para construção
+569|Tubos de PVC/CPVC
+570|Compensado/MDF
+571|Pisos cerâmicos/porcelanatos
+572|Produtos de impermeabilização
+# ── समूह 3 ──
+573|Embalagem industrial e de proteção
+# ── समूह 1 ──
+574|Indústria legal da cannabis
+575|Xarope de bordo (modelo Canadá)
+576|Lagosta/frutos do mar
+# ── समूह 10 ──
+577|Indústria do cinema de Hollywood
+# ── समूह 15 ──
+578|Indústria espacial privada
+# ── समूह 7 ──
+579|Startups do Vale do Silício
+# ── समूह 2 ──
+580|Fraturamento de gás natural (fracking)
+# ── समूह 1 ──
+581|Criação de salmão
+# ── समूह 24 ──
+582|Defesa aeroespacial
+# ── समूह 5 ──
+583|Indústria de peles (modelo Canadá)
+584|Artigos de luxo (modelo França)
+# ── समूह 1 ──
+585|Vinho e champanhe (modelo França, Itália)
+# ── समूह 5 ──
+586|Relógios suíços/precisão
+# ── समूह 22 ──
+587|Corrida de carros e Fórmula 1 (F1)
+# ── समूह 5 ──
+588|Indústria da moda (modelo Milão, Paris)
+# ── समूह 20 ──
+589|Energia nuclear
+# ── समूह 6 ──
+590|Inovação farmacêutica (modelo Suíça)
+# ── समूह 8 ──
+591|Logística do porto de Roterdã
+# ── समूह 11 ──
+592|Exportação do modelo nórdico de bem-estar/educação
+# ── समूह 10 ──
+594|Safári e turismo de vida selvagem
+# ── समूह 14 ──
+595|Exportação de cacau e café
+597|Exportação de minerais críticos
+# ── समूह 23 ──
+598|Dinheiro pelo celular (modelo Quênia)
+# ── समूह 10 ──
+599|Cinema de Nollywood (modelo Nigéria)
+600|Música afrobeat (modelo da Nigéria)
+# ── समूह 14 ──
+601|Exportação de flores
+# ── समूह 1 ──
+602|Agricultura na savana
+# ── समूह 14 ──
+603|Comércio AfCFTA
+# ── समूह 10 ──
+604|Ecoturismo na Amazônia
+# ── समूह 14 ──
+605|Exportação de soja e carne bovina
+# ── समूह 1 ──
+606|Criação de marca de café
+# ── समूह 14 ──
+607|Exportação de quinoa
+# ── समूह 2 ──
+608|Mineração de cobre (modelo Chile, Peru)
+609|Mineração de lítio (modelo Chile, Argentina)
+# ── समूह 3 ──
+610|Fabricação de aviões regionais (modelo Brasil)
+# ── समूह 8 ──
+611|Serviços do Canal do Panamá
+# ── समूह 1 ──
+613|Indústria de pisco e rum
+# ── समूह 14 ──
+614|Exportação de tecnologia de mineração
+615|Exportação de vinho
+616|Exportação de lã e merino
+617|Exportação de carne bovina/cordeiro
+618|Exportação de urânio
+619|Exportação de GNL (LNG)
+# ── समूह 2 ──
+620|Mineração de opala e gemas
+# ── समूह 10 ──
+621|Turismo de natureza (modelo Austrália)
+# ── समूह 1 ──
+622|Produtos de canguru
+# ── समूह 14 ──
+623|Exportação de kiwi/laticínios da Nova Zelândia
+# ── समूह 5 ──
+625|Fábricas de roupas verdes
+# ── समूह 14 ──
+626|Exportação de chá
+# ── समूह 2 ──
+627|Mineração de gemas e safiras
+# ── समूह 14 ──
+628|Exportação de tapetes
+629|Exportação de TI e software
+630|Exportação de medicamentos
+631|Serviços de remessa de dinheiro
+632|Exportação de energia hidrelétrica
+633|Exportação têxtil do Paquistão
+635|Exportação de borracha
+# ── समूह 2 ──
+636|Mineração de estanho (modelo Indonésia, Malásia)
+# ── समूह 14 ──
+638|Exportação de arroz
+# ── समूह 10 ──
+639|Turismo de ilhas e praias (modelo Bali)
+# ── समूह 1 ──
+642|Corte e comércio de madeira de teca
+# ── समूह 5 ──
+643|Roupas do Camboja
+# ── समूह 2 ──
+644|Petróleo e gás (modelo do Golfo)
+# ── समूह 23 ──
+645|Finanças islâmicas
+# ── समूह 9 ──
+646|Comércio de ouro (modelo Dubai)
+# ── समूह 14 ──
+647|Exportação de tâmaras
+# ── समूह 1 ──
+649|Indústria de alimentos halal
+# ── समूह 21 ──
+650|Turismo de hajj/umrah
+# ── समूह 9 ──
+651|Imóveis (modelo Dubai)
+# ── समूह 24 ──
+652|Indústria de defesa
+# ── समूह 14 ──
+653|Exportação petroquímica
+# ── समूह 15 ──
+654|Desenvolvimento de modelos de IA
+655|IA na saúde
+656|IA na agricultura
+657|IA nas finanças
+658|IA na fabricação
+659|IA na educação
+660|Serviços jurídicos com IA
+661|Recrutamento com IA
+662|Veículos autônomos (dirigem sozinhos)
+663|Robótica com IA
+664|Lançamento espacial comercial
+665|Fabricação de satélites
+666|Turismo espacial
+667|Mineração de asteroides
+668|Agricultura espacial
+669|Economia lunar
+670|Apoio a missões a Marte
+671|Observação da Terra
+672|Serviços de GPS/navegação
+673|Defesa espacial
+674|Carne cultivada em laboratório
+675|Agricultura vertical
+676|Edição de genes (CRISPR)
+677|Medicina personalizada
+678|Longevidade/antienvelhecimento
+679|Produtos de microbioma (micróbios bons)
+680|Biologia sintética
+681|Materiais de origem biológica
+682|Proteína de insetos
+683|Frutos do mar cultivados de células
+684|Fusão nuclear
+685|Economia do hidrogênio
+686|Amônia como combustível
+687|Bateria de estado sólido
+688|Supercondutores
+689|Captação de energia do ambiente
+690|Aço verde
+691|Cimento verde
+692|Captura e armazenamento de carbono (CCS)
+694|Produto como serviço (usar sem comprar)
+# ── समूह 20 ──
+695|Reciclagem de lixo eletrônico
+696|Reciclagem de tecidos
+697|Tecnologia contra desperdício de alimentos
+698|Mineração urbana (metais do lixo)
+699|Produtos biodegradáveis
+# ── समूह 15 ──
+700|Economia compartilhada
+# ── समूह 20 ──
+701|Reaproveitamento criativo (upcycling)
+702|Fabricação sem desperdício
+703|Produtos carbono neutro
+# ── समूह 16 ──
+704|Escritórios de advocacia
+705|Serviços jurídicos empresariais
+706|Serviços de propriedade intelectual (IP)
+707|Serviços de patentes e marcas
+708|Arbitragem e mediação
+709|Serviços de conformidade e regulação
+710|Serviços de secretaria empresarial (CS)
+711|Serviços de investigação forense
+712|Terceirização de serviços jurídicos (LPO)
+713|Serviços de busca de provas digitais (e-discovery)
+714|Contador certificado (CA)
+715|Consultoria tributária (GST, imposto de renda)
+716|Serviços de auditoria
+717|Serviços de escrituração contábil
+# ── समूह 10 ──
+718|Processamento da folha de pagamento
+719|Consultoria empresarial
+720|Consultoria de gestão
+721|Consultoria de riscos
+722|Consultoria ambiental, social e de governança (ESG)
+723|Serviços de consultoria corporativa
+724|Agência de emprego
+725|Busca de executivos
+726|Fornecimento de mão de obra
+727|Serviços de trabalho temporário
+728|Plataformas de trabalho por tarefa
+731|Tecnologia de RH (HRTech)
+# ── समूह 11 ──
+732|Serviços de exames e testes psicométricos
+# ── समूह 10 ──
+733|Apoio para recolocação no trabalho
+# ── समूह 17 ──
+734|Administração pública
+735|Serviços municipais
+736|Governo eletrônico
+737|Administração tributária
+738|Compras públicas
+739|Serviços de estatística
+740|Serviços de censo
+741|Administração de políticas públicas
+742|Órgãos reguladores
+744|Organização não governamental (ONG)
+745|Organizações beneficentes
+746|Empresas sociais
+747|Fundações filantrópicas
+748|Organizações humanitárias
+749|Desenvolvimento comunitário
+750|Desenvolvimento internacional
+# ── समूह 21 ──
+751|Organizações religiosas
+752|Instituições religiosas (templo, mesquita, igreja, gurudwara)
+# ── समूह 10 ──
+754|Lavanderia e lavagem a seco
+755|Salão e serviços de beleza
+756|Spa e centros de bem-estar
+757|Cuidado de animais de estimação
+758|Serviços de limpeza e arrumação
+759|Serviços de manutenção da casa
+760|Serviços de organização de eventos
+761|Serviços de casamento
+762|Serviços funerários
+# ── समूह 9 ──
+764|Venda ambulante
+# ── समूह 20 ──
+765|Coleta de recicláveis (kabadi)
+# ── समूह 12 ──
+766|Ferreiro tradicional
+767|Oleiro tradicional
+768|Sapateiro tradicional
+# ── समूह 10 ──
+769|Lavadeiro tradicional
+770|Barbeiro tradicional
+# ── समूह 23 ──
+771|Casa de penhores e empréstimo com ouro
+# ── समूह 5 ──
+772|Charkha (roca) e khadi (tecido fiado à mão)
+# ── समूह 12 ──
+773|Fabricação de estátuas (murti)
+# ── समूह 18 ──
+774|Corretagem de dados
+775|Rotulagem de dados (para treinar IA)
+776|Mapeamento com sistema de informação geográfica (GIS)
+777|Serviços de informação geoespacial
+778|Serviços de análise de dados
+779|Inteligência de negócios
+780|Pesquisa de mercado
+781|Pesquisa de consumidores
+782|Plataformas de dados abertos
+783|Ganhar com dados
+# ── समूह 10 ──
+784|Economia dos influenciadores
+785|Economia dos criadores
+786|Rede de produção para YouTube (MCN)
+787|Transmissão ao vivo
+788|Newsletters e mídia por assinatura
+789|Indústria de audiolivros
+790|Banco de fotos e vídeos
+791|Comércio de criadores (produtos com marca própria)
+792|Licenciamento de ativos digitais
+793|Plataformas de clubes de fãs
+# ── समूह 11 ──
+794|Pesquisa acadêmica
+# ── समूह 6 ──
+795|Pesquisa clínica (CRO)
+# ── समूह 11 ──
+796|Pesquisa social
+# ── समूह 18 ──
+797|Pesquisa de opinião
+798|Previsão do tempo
+# ── समूह 23 ──
+799|Pesquisa/análise financeira
+# ── समूह 11 ──
+800|Laboratórios de pesquisa industrial
+802|Pesquisa arqueológica
+# ── समूह 18 ──
+803|Serviços de dados espaciais
+# ── समूह 7 ──
+805|Projeto de chips sem fábrica (fabless)
+806|Fábrica de chips por encomenda (foundry)
+807|Encapsulamento e teste de chips (OSAT)
+808|Software de projeto eletrônico (EDA)
+809|Equipamentos para semicondutores
+810|Chip de memória
+811|Semicondutor de potência (GaN, SiC)
+812|Semicondutor composto
+813|Fotônica/chips ópticos
+814|Chips quânticos
+# ── समूह 19 ──
+815|Robótica industrial
+816|Robôs de serviço
+817|Robótica agrícola (pulverização com drone)
+818|Robótica médica
+819|Robôs humanoides
+820|Robótica subaquática
+821|Robótica espacial
+822|Robôs colaborativos (cobots)
+823|Software de robôs/IA
+824|Manutenção de robôs
+# ── समूह 3 ──
+825|Manufatura aditiva/impressão 3D
+# ── समूह 15 ──
+826|Nanotecnologia
+# ── समूह 19 ──
+827|Fábrica inteligente (Indústria 4.0)
+828|Indústria de gêmeos digitais
+# ── समूह 3 ──
+829|Engenharia de materiais avançados
+830|Engenharia de precisão
+831|Microfabricação
+832|Fabricação em sala limpa
+# ── समूह 7 ──
+833|Eletrônica flexível
+# ── समूह 15 ──
+834|Biofabricação
+# ── समूह 20 ──
+835|Tecnologia climática (CleanTech)
+836|Relatórios ambientais, sociais e de governança (ESG)
+837|Serviços de contabilidade de carbono
+838|Consultoria em riscos climáticos
+839|Serviços de biodiversidade
+# ── समूह 23 ──
+840|Finanças verdes
+# ── समूह 20 ──
+841|Cadeia de suprimentos sustentável
+# ── समूह 23 ──
+842|Seguro climático
+# ── समूह 20 ──
+843|Consultoria net zero (zerar o carbono)
+844|Análise de dados climáticos
+845|Cultivo de algas marinhas
+847|Serviços de observação do oceano
+# ── समूह 2 ──
+848|Mineração em mar profundo
+# ── समूह 20 ──
+849|Energia renovável do mar
+850|Energia eólica no mar
+852|Tecnologia de dessalinização
+853|Limpeza de plástico no oceano
+855|Comércio e corretagem de créditos de carbono
+# ── समूह 21 ──
+856|Astrologia e jyotish (astrologia indiana)
+857|Vastu (arte indiana de harmonizar a casa)/feng shui
+858|Tarô/numerologia
+859|Serviços de turismo religioso
+860|Artigos de puja (culto)/agarbatti (incenso)
+861|Serviços de ioga/meditação
+862|Organização de peregrinações
+863|Desenvolvimento de aplicativos religiosos
+864|Centro de retiro espiritual
+865|Administração de templos/igrejas
+# ── समूह 22 ──
+866|Gestão esportiva
+867|Direitos de transmissão esportiva
+868|Organização de eventos esportivos
+869|Representação de atletas
+870|Esportes de fantasia (times imaginários)
+871|Análise de dados esportivos
+872|Indústria de esportes de aventura
+873|Torneios de e-sports
+874|Gestão de espaços esportivos
+# ── समूह 23 ──
+876|Seguro de saúde
+877|Resseguro
+878|Seguro agrícola (seguro de safra)
+879|Seguro marítimo
+880|Tecnologia de seguros (InsurTech)
+881|Serviços de criptomoedas
+882|Gestão de ativos digitais
+883|Gestão de patrimônio
+884|Gestão do patrimônio de famílias
+885|Finanças embutidas em aplicativos
+886|Banco só digital (neobank)
+887|Compre agora, pague depois (BNPL)
+888|Plataformas de microinvestimento
+889|Plataformas de financiamento coletivo
+890|Fintech islâmica
+# ── समूह 24 ──
+891|Serviços de segurança física
+892|Empresa de segurança privada
+893|Sistemas eletrônicos de vigilância
+894|Sistemas de controle de acesso
+895|Serviços de proteção contra incêndio
+896|Serviços de recuperação após desastres
+897|Resposta a incidentes cibernéticos
+898|Gestão de emergências
+899|Consultoria de segurança
+900|Serviços de segurança forense
+# ── समूह 3 ──
+901|Indústria leve da China
+902|Indústria pesada da China
+# ── समूह 7 ──
+903|Eletrônicos da China
+# ── समूह 20 ──
+904|Fabricação de painéis solares da China
+# ── समूह 3 ──
+905|Fabricação de veículos elétricos da China
+# ── समूह 1 ──
+906|Cultivo de arroz da China (arroz híbrido)
+# ── समूह 12 ──
+908|Indústria do bambu da China
+# ── समूह 7 ──
+909|Comércio eletrônico da China (vendas ao vivo)
+# ── समूह 14 ──
+910|Fabricação na Nova Rota da Seda da China
+# ── समूह 7 ──
+911|Indústria elétrica do Japão
+# ── समूह 19 ──
+912|Robótica do Japão
+# ── समूह 1 ──
+913|Tecnologia agrícola do Japão
+# ── समूह 3 ──
+914|Sistema Toyota de Produção (produção enxuta)
+# ── समूह 1 ──
+915|Indústria de alimentos do Japão
+# ── समूह 7 ──
+916|Eletrônicos da Coreia do Sul
+# ── समूह 3 ──
+917|Construção naval da Coreia do Sul
+# ── समूह 10 ──
+918|Indústria cultural da Coreia do Sul (K-Culture)
+# ── समूह 3 ──
+919|Indústria do aço da Coreia do Sul
+# ── समूह 7 ──
+920|Tecnologia de telas da Coreia do Sul
+921|Eletrônicos do Vietnã
+# ── समूह 5 ──
+922|Indústria têxtil do Vietnã
+# ── समूह 1 ──
+923|Indústria do café do Vietnã
+924|Camarão e frutos do mar do Vietnã
+# ── समूह 12 ──
+925|Economia do bambu do Vietnã
+# ── समूह 23 ──
+926|Centro financeiro de Singapura
+# ── समूह 8 ──
+927|Centro logístico de Singapura
+# ── समूह 6 ──
+928|Polo biomédico de Singapura
+# ── समूह 11 ──
+929|Exportação de educação de Singapura
+# ── समूह 17 ──
+930|Singapura, nação inteligente
+# ── समूह 10 ──
+931|Indústria do turismo da Tailândia
+# ── समूह 1 ──
+932|Indústria de alimentos da Tailândia
+# ── समूह 3 ──
+933|Indústria automotiva da Tailândia
+# ── समूह 1 ──
+934|Indústria da borracha da Tailândia
+# ── समूह 5 ──
+935|Gemas e joias da Tailândia
+# ── समूह 1 ──
+936|Pecuária leiteira da Austrália (a pasto)
+937|Indústria da lã da Austrália (merino)
+938|Indústria de carne bovina da Austrália
+# ── समूह 2 ──
+939|Tecnologia de mineração da Austrália
+# ── समूह 1 ──
+940|Indústria do vinho da Austrália
+941|Aquaponia (peixes e verduras juntos)
+942|Agricultura de precisão (modelo Ásia)
+943|Agricultura por contrato (modelo Tailândia, Vietnã)
+# ── समूह 14 ──
+944|Zona de processamento de exportação (modelo China, Vietnã)
+# ── समूह 3 ──
+945|Kaizen (melhoria contínua)
+# ── समूह 10 ──
+947|Apostas e loteria
+948|Tatuagem e arte corporal
+950|Sites de casamento e namoro
+# ── समूह 1 ──
+951|Cultivo e negócio de cogumelos
+# ── समूह 7 ──
+952|Centro de serviços digitais
+# ── समूह 1 ──
+953|Cebola e alho
+954|Verduras (parwal, quiabo, berinjela, cabaça)
+955|Couve-flor e repolho
+956|Ervilhas e feijão-vagem
+957|Inhame-elefante (suran) e taro
+958|Lichia (shahi e china)
+959|Goiaba e mamão
+960|Makhana (semente de lótus-espinhoso, crua e estourada)
+961|Temperos (cúrcuma, gengibre, coentro, pimenta)
+962|Húmus de minhoca e bolos de esterco (combustível)
+963|Trabalho no campo (colheita, transplante) e pulverização
+964|Tubos de irrigação, gotejamento e aspersão
+965|Picador de forragem (máquina kutti, manual e elétrica)
+966|Comedouro, bebedouro e aquecedor para aves
+967|Plástico para estufa, tela verde e filme de cobertura do solo
+968|Kit de teste de solo e medidor de pH
+969|Pacotes de sementes de hortaliças híbridas e nativas
+970|Ração para peixes, cal e remédio para tanques
+971|Secador solar (frutas, verduras, cogumelos e peixe)
+972|Câmara fria solar (pequena unidade)
+973|Armadilha solar de insetos (luz) e armadilha de feromônio
+974|Cerca elétrica solar (proteção da lavoura)
+975|Cultivo de azola (forragem) e bandejas de forragem hidropônica
+976|Figo
+977|Abacaxi
+978|Romã
+979|Groselha-indiana (aonla)
+980|Pêssego
+981|Tamarindo
+982|Jaca
+983|Kiwi
+984|Tamareira (tâmara)
+985|Damasco
+986|Chironji (sementes de buchanania)
+987|Chilgoza (pinhão)
+988|Sapoti (chiku)
+989|Tapioca (mandioca)
+990|Pera
+991|Jujuba-indiana (ber)
+992|Mahua (árvore de flores comestíveis)
+993|Fruta-do-conde (sitafal)
+994|Morango
+# ── समूह 2 ──
+995|Fornecimento de argila e terra de aterro
+996|Cal, surkhi (pó de tijolo) e material para caiação
+# ── समूह 4 ──
+997|Bloquetes e pisos intertravados
+998|Cobertura de zinco, telha metálica pintada e telha de amianto
+# ── समूह 1 ──
+999|Sattu (farinha torrada) de grão-de-bico e milho, caseiro
+1000|Arroz achatado katarni (chura) e arroz tufado (murhi)
+1001|Rapadura (jaggery, em bloco e em pó)
+1002|Papad (disco fino crocante), adauri (wadi) e tilauri de lentilha
+1003|Doces tradicionais: thekua, khaja e anarsa
+1004|Tilkut e lai (doces de arroz achatado, tufado e gergelim)
+1005|Doces indianos: gujiya (pastel doce), peda e laddu
+1006|Petiscos de makhana torrada e namkeen (salgadinhos)
+# ── समूह 12 ──
+1007|Pratos e tigelas de folha (sal, bananeira, papel)
+1008|Vassouras (de capim e de fibra de coqueiro)
+# ── समूह 3 ──
+1009|Cadernos e livros de registro escolares
+1010|Giz (lousa) e apagador
+# ── समूह 12 ──
+1011|Lamparinas de esterco de vaca, dhoop (incenso) e vasos
+# ── समूह 1 ──
+1012|Macarrão, aletria (sewai) e massas (pequena unidade)
+1013|Proteína de soja (nutrela) e tofu
+1014|Blocos de gelo (fábrica), sorvete e kulfi (sorvete indiano)
+# ── समूह 3 ──
+1015|Pregos, arame farpado e tela
+# ── समूह 5 ──
+1016|Lonas, tecido de tenda e shamiana (toldo de festa)
+# ── समूह 3 ──
+1017|Guirlandas, buquês e incenso (agarbatti) de flores secas
+1018|Copos de papel, copos descartáveis e potes para comida
+1019|Caixas para frutas e verduras (plástico e madeira)
+1020|Etiquetas, códigos de barras e fita de embalagem
+# ── समूह 1 ──
+1021|Bolos, cupcakes e chocolates caseiros (mulheres confeiteiras)
+# ── समूह 12 ──
+1022|Rakhi (pulseira de irmãos), toran, bandanwar e enfeites de festa feitos à mão
+# ── समूह 1 ──
+1023|Alimentos nutritivos infantis: sattu (farinha de grão torrado), malte de ragi e cereal caseiro
+# ── समूह 4 ──
+1024|Pedreiro
+1025|Assentador de azulejos e mármore
+1026|Encanador (torneiras e canos)
+1027|Carpinteiro (portas e janelas)
+1028|Soldador (portões e grades de ferro)
+1029|Armador e montador de fôrmas para concreto
+1030|Gesseiro (POP e forro rebaixado)
+1031|Perfuração de poços e mecânico de bomba manual
+1032|Instalação de vidro e alumínio
+1033|Montador de andaimes (padrão do Golfo e do exterior)
+1034|Encanador industrial e soldador TIG/MIG
+1035|Técnico de HVAC (ar-condicionado central e chiller)
+# ── समूह 24 ──
+1036|Técnico de segurança industrial e auxiliar contra incêndio
+# ── समूह 4 ──
+1037|Instalador de gesso acartonado, drywall e isolamento
+1038|Armador de ferragens e pintor industrial (jateamento)
+# ── समूह 5 ──
+1039|Costura feminina (blusa, traje, lehenga)
+1040|Alfaiate masculino (camisa, calça, kurta)
+1041|Bordado, bainha picot e barra em tecido
+1042|Sari, dupatta (véu) e tecido de seda de Bhagalpur
+1043|Anáguas, camisolas e kurtis costuradas
+1044|Mosquiteiro e colchão-edredom de algodão (cardar e encher)
+1045|Costura de cortinas, capas de sofá, toalhas de mesa e capas de geladeira
+# ── समूह 6 ──
+1046|Fisioterapia e massagem de ossos e articulações (em casa)
+1047|Laboratório de análises e coleta de sangue em casa
+1048|Veterinário e auxiliar de animais (inseminação, vacinação)
+# ── समूह 7 ──
+1049|Conserto de impressoras e copiadoras, recarga de toner
+1050|Digitação em hindi e inglês, entrada de dados e DTP
+1051|Cópias, impressão, plastificação e encadernação espiral
+# ── समूह 8 ──
+1052|Frete com picape, Magic e Chhota Hathi (caminhonete)
+1053|Motorista profissional internacional (Golfo e exterior)
+1054|Puxador de carroça e carregador (carga e descarga)
+1055|Motorista de ônibus e van escolar
+1056|Funilaria e pintura de veículos
+1057|Eletricista de automóveis e recarga de baterias
+1058|Capas de banco, capota e revestimento de veículos
+1059|Fabricação de placas de veículos (HSRP) e adesivos refletivos
+1060|Guincho e socorro na estrada
+1061|Instalação e manutenção de kit GNV (CNG)
+1062|Pesagem de caminhões (dharamkanta, balança eletrônica)
+1063|Separador, embalador e auxiliar de estoque (trabalho migrante)
+# ── समूह 9 ──
+1064|Quarto de aluguel e hospedagem (estudantes e trabalhadores)
+1065|Casa de aluguel e apartamento para família
+1066|Pensão e alojamento (com refeições)
+1067|Reserva de salão de festas e salão comunitário
+1068|Arrendamento de tanques e pomares (manga, lichia)
+1069|Ventilador de teto, de mesa e exaustor
+1070|Climatizador, aquecedor de ambiente e aquecedor de água
+1071|Geladeira, máquina de lavar e ar-condicionado
+1072|Liquidificador-moedor, fogão de indução e ferro elétrico
+1073|Estabilizador de tensão, disjuntor (MCB) e extensão
+1074|Purificador de água RO e refil de filtro
+1075|Máquina de costura (pedal e motor) e overloque
+1076|Leitor de impressão digital e impressora térmica (para CSC)
+1077|Alto-falante, microfone e amplificador
+1078|Mercado atacadista de verduras, batata e cebola
+1079|Mercado atacadista de frutas (manga, lichia, banana, maçã)
+1080|Atacado de leite, paneer (queijo indiano) e khoa (mercado de laticínios)
+1081|Atacado de ferragens, compensado e material de construção
+1082|Centro de compra coletiva da FPO (organização de agricultores) e da Jeevika
+1083|Aquário, peixes ornamentais e filtro
+# ── समूह 10 ──
+1084|Artista de mehndi (desenhos de hena, em domicílio)
+1085|Marmita caseira fresca (tiffin) e refeição thali do Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Mecânico de motos e scooters
+# ── समूह 10 ──
+1087|Conserto de ventilador, climatizador e aquecedor
+1088|Conserto de máquina de lavar e micro-ondas
+1089|Instalação e conserto de purificador de água RO
+1090|Instalação e conserto de TV (LED, LCD) e DTH
+1091|Conserto e manutenção de máquinas de costura
+1092|Instalação e conserto de inversor e bateria
+# ── समूह 14 ──
+1093|Orientação sobre empregos no exterior e migração segura
+# ── समूह 10 ──
+1094|Decoração floral de casamento e mandap (altar)
+1095|Banda de casamento, shehnai (oboé indiano), égua e carruagem
+1096|Impressão de convites, banners, flex e serigrafia
+1097|Guia de turismo (peregrinação, história e circuito budista)
+1098|Agente de viagens (passagens de trem, ônibus e avião)
+1099|Passeios de barco e turismo fluvial
+# ── समूह 16 ──
+1100|Educação jurídica e voluntariado para-legal (PLV)
+# ── समूह 24 ──
+1101|Voluntariado em enchentes e desastres
+# ── समूह 1 ──
+1102|Gaushala (abrigo de vacas) e cuidado de animais de rua
+# ── समूह 10 ──
+1103|Gráfica offset (livros, cartazes, calendários)
+1104|Impressão de cartões de visita, talões, recibos e panfletos
+1105|Impressão em camisetas, canecas, bonés e crachás (sublimação)
+1106|Encadernação, laminação e impressão dourada
+1107|Pintura de propaganda em muros e serviço de pintor
+1108|Tradução e locução em línguas regionais (maithili, bhojpuri, angika, magahi)
+1109|Redação de conteúdo e de projetos para o governo (DPR)
+1110|Chef internacional, padeiro e ajudante de cozinha
+1111|Limpeza e manutenção de aquários
+1112|Conserto de relógios, óculos e guarda-chuvas
+1113|Conserto de zíper de malas, bolsas de rodinhas e mochilas
+1114|Afiação de facas, tesouras e foices (sikligar)
+1115|Festa de aniversário infantil, balões e mágica
+# ── समूह 11 ──
+1116|Professor particular em casa (classes 1 a 12)
+1117|Instrutor de inglês falado (moradores rurais e migrantes)
+1118|Instrutor de costura, bordado e salão de beleza
+# ── समूह 22 ──
+1119|Treinador físico (corrida para exército e polícia)
+# ── समूह 11 ──
+1120|Biblioteca e sala de estudo
+# ── समूह 12 ──
+1121|Estátuas e enfeites de terracota
+1122|Peneira (soop) e cestos de bambu (daura, tokri)
+1123|Leque de bambu (bena), esteira e escada
+1124|Caixas, brinquedos e enfeites de capim sikki
+1125|Cama de corda (charpai), chowki e peedha (banquinho) de madeira
+1126|Arte tikuli e arte manjusha (Bhagalpur)
+1127|Enfeites de parede e bolsas de contas, lã e macramê
+# ── समूह 20 ──
+1128|Lanterna solar, luz solar para casa e poste solar
+1129|Inversor, nobreak (UPS) e bateria solar
+1130|Limpeza de painéis solares e manutenção anual (AMC)
+# ── समूह 16 ──
+1131|Orientação jurídica (advogado, para-legal)
+1132|Registro de terras, transferência (dakhil-kharij) e redator de escrituras
+1133|Advogado de causas cíveis e disputas de terra
+1134|Advogado criminal e de fiança
+1135|Cartório, declarações e venda de selos fiscais
+1136|Advogado trabalhista (tribunal do trabalho, PF e indenização)
+1137|Redação de contrato de aluguel, testamento e contrato de sociedade
+1138|Casamento civil e registro de casamento
+# ── समूह 17 ──
+1139|Orientação sobre programas e subsídios do governo
+1140|Orientação gratuita de oficiais e professores aposentados
+1141|Registro e atualização de pequena empresa (MSME Udyam)
+1142|Registro de loja (gumashta) e licença comercial
+1143|Cadastro nos cartões E-Shram, do trabalhador e Ayushman Bharat (saúde)
+1144|Serviço online de certidões (casta, renda, residência, nascimento, óbito) e cartão de alimentos
+1145|Bihar Udyami Yojana (apoio a empreendedores) e projeto de startup (DPR)
+1146|Orientador de registro de ONG (Darpan, 12A, 80G e CSR-1)
+# ── समूह 20 ──
+1147|Limpeza de fossas (caminhão-tanque e máquina)
+1148|Controle de pragas (cupins, mosquitos, ratos e insetos)
+1149|Instalação de captação de água da chuva
+1150|Limpeza de valas, tanques e nascentes (retirada de lodo)
+# ── समूह 21 ──
+1151|Sacerdotes (pandit, purohit, maulvi, padre) para ritos religiosos
+# ── समूह 22 ──
+1152|Troféus, medalhas e placas esportivas
+# ── समूह 23 ──
+1153|Orientação sobre finanças, empréstimo bancário e crédito de grupos de autoajuda (SHG)
+1154|Preparo de pedidos de crédito Mudra, PMEGP e KCC (cartão do agricultor)
+1155|Orientador de microcrédito e vínculo de grupos Jeevika (SHG) com o banco
+1156|Agente de poupança dos correios, Sukanya Samriddhi e PPF
+1157|Consulta da pontuação CIBIL e orientação para renegociar empréstimo
+1158|Ponto de envio de dinheiro (DMT), conta de luz e recarga de FASTag
+# ── समूह 4 ──
+1159|Eletricista (instalação em casas e lojas)
+# ── समूह 10 ──
+1160|Conserto de celulares (smartphones)
+# ── समूह 7 ──
+1161|Instalação e conserto de computadores, notebooks e redes
+# ── समूह 10 ──
+1162|Técnico em eletrônica (LED, carregador e pequenos aparelhos)
+1163|Conserto de geladeira e ar-condicionado e recarga de gás
+# ── समूह 8 ──
+1164|Oficina mecânica de carros e jipes
+1165|Borracharia (furo, calibragem e troca de pneus)
+1166|Lava-rápido (moto e carro)
+# ── समूह 4 ──
+1167|Aluguel e operação de JCB, guindaste, betoneira e máquinas de obra
+# ── समूह 1 ──
+1168|Aluguel de tratores e máquinas agrícolas
+# ── समूह 8 ──
+1169|Transporte com charrete (tonga) e carro de boi
+# ── समूह 10 ──
+1170|Chaveiro (fazer chaves e consertar fechaduras)
+# ── समूह 12 ──
+1171|Fabricação e conserto de instrumentos musicais
+# ── समूह 22 ──
+1172|Instrutor de academia
+# ── समूह 10 ──
+1173|Cuidado de crianças (babá e creche)
+# ── समूह 6 ──
+1174|Orientação sobre alimentação e nutrição (nutricionista)
+# ── समूह 10 ──
+1175|Molduras de fotos e colocação de vidro
+# ── समूह 12 ──
+1176|Fabricação de brinquedos (madeira e artesanais)
+1177|Esteiras de capim e folhas e cortinas de khas (vetiver)
+1178|Fabricação manual de escovas e pincéis
+# ── समूह 5 ──
+1179|Tapetes e cordas de fibra de coco
+# ── समूह 12 ──
+1180|Fabricação de redes de pesca
+# ── समूह 5 ──
+1181|Estampa com carimbo de madeira e tingimento à mão
+1182|Fabricação e colocação de perucas
+1183|Fabricação de guarda-chuvas
+# ── समूह 12 ──
+1184|Pentes e artesanato de chifre e osso (de animais mortos)
+# ── समूह 13 ──
+1185|Fabricação de caixas de fósforos
+# ── समूह 3 ──
+1186|Fabricação de lápis e papelaria
+# ── समूह 1 ──
+1187|Coleta de lenha e pequenos produtos da floresta
+1188|Neera (seiva doce de palmeira, sem álcool) e rapadura de palmeira
+# ── समूह 10 ──
+1189|Fabricação de carimbos
+# ── समूह 8 ──
+1190|Serviço de motorista (carro particular e de aluguel)
+# ── समूह 10 ──
+1191|Cozinheiro em casa de família
+1192|Barraca de chá
+# ── समूह 9 ──
+1193|Leiteiro (entrega em casa)
+# ── समूह 10 ──
+1194|Entregador de jornais (em casa)
+# ── समूह 9 ──
+1195|Açougue (carne e frango)
+# ── समूह 1 ──
+1196|Pastor (levar o gado ao pasto)
+# ── समूह 10 ──
+1197|Maquiador (noivas e eventos)
+1198|Tendas, luz, som e DJ para festas
+# ── समूह 8 ──
+1199|Mecânico de tratores e máquinas pesadas (JCB)
+# ── समूह 12 ──
+1200|Fabricação de móveis de madeira (cama, armário, mesa e cadeira)
+1201|Polimento de móveis e portas de madeira
+# ── समूह 5 ──
+1202|Fabricação e conserto de sofás (estofamento)
+# ── समूह 4 ──
+1203|Lixamento e polimento de pisos (mármore, mosaico)
+# ── समूह 5 ──
+1204|Fabricação de pulseiras de vidro
+# ── समूह 12 ──
+1205|Flores artificiais de papel e tecido
+# ── समूह 5 ──
+1206|Fabricação de folha de prata e ouro (varq)
+# ── समूह 1 ──
+1207|Cultivo e coleta de laca
+# ── समूह 4 ──
+1208|Ajudante de obra (diária)
+# ── समूह 9 ──
+1209|Carrinho de verduras e frutas (varejo)
+# ── समूह 10 ──
+1210|Carrinho e barraca de momos (pastéis no vapor)
+1211|Carrinho de pani puri (bolinhas crocantes com água temperada)
+# ── समूह 1 ──
+1212|Jardineiro (cuidado diário do jardim)
+1213|Colhedor de coco (sobe no coqueiro)
+# ── समूह 21 ──
+1214|Grupo de cânticos devocionais (kirtan, bhajan, qawwali)
+# ── समूह 8 ──
+1215|Serviço de mototáxi

@@ -19,3 +19,40 @@ exclude:
   # 28-Dec-2026 (Founder: ऑडिट का होल 3): काम की डायरी साइट पर /CHANGELOG-live.md और /CHANGELOG-live.html बनकर खुल रही थी।
   # repo में रहती है: नई चैट इसे GitHub से पढ़े (https://raw.githubusercontent.com/acsbabita111/acslearn/main/CHANGELOG-live.md)।
   - CHANGELOG-live.md
+  # 28-Dec-2026: 36 भाषाओं के बड़े पैनल-पैक: साइट इन्हें https://ffgpmt-org.web.app/assets/i18n/ से लेती है (assets/panel_i18n.js), इसलिए यहाँ प्रकाशित नहीं होते।
+  - assets/i18n/panel_am.js
+  - assets/i18n/panel_az.js
+  - assets/i18n/panel_brx.js
+  - assets/i18n/panel_de.js
+  - assets/i18n/panel_doi.js
+  - assets/i18n/panel_fa.js
+  - assets/i18n/panel_fr.js
+  - assets/i18n/panel_gom.js
+  - assets/i18n/panel_ha.js
+  - assets/i18n/panel_he.js
+  - assets/i18n/panel_id.js
+  - assets/i18n/panel_ja.js
+  - assets/i18n/panel_kk.js
+  - assets/i18n/panel_km.js
+  - assets/i18n/panel_ko.js
+  - assets/i18n/panel_ks.js
+  - assets/i18n/panel_mai.js
+  - assets/i18n/panel_mni.js
+  - assets/i18n/panel_ms.js
+  - assets/i18n/panel_my.js
+  - assets/i18n/panel_ps.js
+  - assets/i18n/panel_pt.js
+  - assets/i18n/panel_ru.js
+  - assets/i18n/panel_sa.js
+  - assets/i18n/panel_sat.js
+  - assets/i18n/panel_sd.js
+  - assets/i18n/panel_si.js
+  - assets/i18n/panel_so.js
+  - assets/i18n/panel_sw.js
+  - assets/i18n/panel_th.js
+  - assets/i18n/panel_tl.js
+  - assets/i18n/panel_tr.js
+  - assets/i18n/panel_uz.js
+  - assets/i18n/panel_vi.js
+  - assets/i18n/panel_yo.js
+  - assets/i18n/panel_zu.js

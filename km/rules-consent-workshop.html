@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<!-- generated: generator/build_rules_consent_en.js v1.1 | lang: km | source: /rules-consent-workshop.html | source-sha256: fca82cf827cc400b0b949d4f37cd570f9707edf1feb8c725e3354b9d530f0f47 | do not edit by hand -->
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://acslearn.com/km/rules-consent-workshop.html"/><link rel="alternate" hreflang="hi" href="https://acslearn.com/rules-consent-workshop.html"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/rules-consent-workshop.html"/><link rel="alternate" hreflang="km" href="https://acslearn.com/km/rules-consent-workshop.html"/><link rel="alternate" hreflang="x-default" href="https://acslearn.com/rules-consent-workshop.html"/><meta name="description" content="វិធាន និងការយល់ព្រម, រោងជាង៖ វិធានដែលត្រូវអាន និងយល់ព្រមមុនចុះឈ្មោះនៅ ACS (Applied Computer School)។"/>
+<title>វិធាន និងការយល់ព្រម៖ រោងជាង | ACS</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0B1F3A;--blue:#1565C0;--gold:#F9A825;--green:#2E7D32;--off:#F5F7FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans Khmer','Inter',sans-serif;font-size:19px;line-height:1.8;color:#1a2433;background:var(--off);padding:12px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tiranga-bar{height:7px;display:flex;border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .tiranga-bar div{flex:1}
+  .tiranga-bar .saffron{background:#FF9933}
+  .tiranga-bar .white{background:#FFFFFF}
+  .tiranga-bar .greenstripe{background:#138808}
+  .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
+  .head h1{font-size:22px;line-height:1.5}
+  .head .org{color:var(--gold);font-weight:700;font-size:16px;margin-top:4px}
+  .head .sub{font-size:16px;color:#cfd8e3;margin-top:2px}
+  .ver{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:8px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:var(--navy)}
+  .idbox{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:14px;margin-bottom:12px}
+  .idbox h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+  .idrow{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+  .idrow label{font-size:16px;color:#555;font-weight:600}
+  .idrow input, .idrow select{font:inherit;font-size:18px;padding:9px 10px;border:1.5px solid #cfd8e3;border-radius:8px;background:#fff}
+  .note{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:17px;margin-bottom:12px}
+  .part{background:var(--navy);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:17px;font-weight:800;margin:14px 0 6px}
+  .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
+  .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
+  .rule:last-child{border-bottom:none}
+  .rule input[type=checkbox]{width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:var(--green);cursor:pointer}
+  .rule .no{font-weight:800;color:var(--blue);min-width:38px;margin-top:2px}
+  .rule label{cursor:pointer;flex:1}
+  .rule.special{background:#FFF8E1;border-radius:8px}
+  .bar{position:sticky;bottom:0;background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:12px;margin-top:12px;box-shadow:0 -4px 14px rgba(11,31,58,.08)}
+  .count{font-size:16px;text-align:center;color:#555;margin-bottom:8px}
+  .final{display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:1.5px solid var(--green);border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:17px}
+  .final input{width:26px;height:26px;min-width:26px;margin-top:5px;accent-color:var(--green)}
+  .final input:disabled{opacity:.45}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1;min-width:150px;border:none;border-radius:10px;padding:14px;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+  #otpBtn{background:#c7cfda;color:#6b7686;cursor:not-allowed;transition:.3s}
+  #otpBtn.on{background:var(--green);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(46,125,50,.35)}
+  .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/km/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 ទំព័រដើម</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← មគ្គុទ្ទេសក៍ចុះឈ្មោះ</a></div>
+
+  <div class="tiranga-bar"><div class="saffron"></div><div class="white"></div><div class="greenstripe"></div></div>
+
+  <div class="head">
+    <h1>វិធាន សិទ្ធិ និងកាតព្វកិច្ច៖ រោងជាង</h1>
+    <div class="org">Applied Computer School® · FFGPMTrust</div>
+    <div class="sub">ភាសាដើម៖ ហិណ្ឌី · តួនាទី៖ រោងជាង</div>
+  </div>
+
+  <div class="ver"><b>Version: 1.3</b> · 28-11-2026 · ការសម្រេចរបស់ស្ថាបនិក៖ ត្រូវមានសមាជិកភាពប្រចាំឆ្នាំ ₹300 សម្រាប់សេវា</div>
+
+  <div class="trnote" style="background:#EEF4FB;border:1.5px solid #1565C0;border-radius:10px;padding:10px 13px;font-size:16px;margin-bottom:12px;color:#0B1F3A">🌐 នេះជាការបកប្រែភាសាខ្មែរសម្រាប់អានងាយ (សេចក្ដីព្រាងធ្វើដោយ AI៖ គណៈកម្មការភាសាមិនទាន់ពិនិត្យ)។ បើអត្ថន័យខុសគ្នា ឯកសារមានសុពលភាពផ្លូវច្បាប់គឺ <a href="/rules-consent-workshop.html" style="color:#1565C0;font-weight:700">ឯកសារវិធានដើមជាភាសាហិណ្ឌី</a>។</div>
+
+  <div class="idbox">
+    <h3>🏫 ព័ត៌មានរបស់អ្នក</h3>
+    <div class="idrow"><label>ឈ្មោះអ្នកទទួលខុសត្រូវ៖ ជាភាសារបស់អ្នក</label><input type="text" placeholder="ឧ. រាជេស គុមារ"></div>
+    <div class="idrow"><label>ឈ្មោះ៖ ជាអក្សររ៉ូម៉ាំងធំ</label><input type="text" placeholder="ឧ. RAJESH KUMAR"></div>
+    <div class="idrow"><label>អ្នកស្ថិតក្នុងប្រភេទណា?</label>
+      <select id="typeSel"><option value="workshop">រោងជាង (ជំនាញដែលរកចំណូលផ្ទាល់)</option></select>
+    </div>
+    <div class="idrow"><label id="nameLabel">ឈ្មោះរោងជាង</label><input type="text" id="orgNameInput" placeholder="ឧ. រោងជាង ACS Khagaria"></div>
+    <div class="idrow"><label>អាសយដ្ឋានពេញ</label><input type="text" placeholder="ភូមិ/ទីក្រុង ស្រុក រដ្ឋ"></div>
+    <div class="idrow"><label>ស្រុក</label><input type="text" placeholder="ឈ្មោះស្រុក"></div>
+  </div>
+
+  <div class="note">🙏 សូមអានវិធាននីមួយៗដោយយកចិត្តទុកដាក់។ <b>អានវិធាននីមួយៗដោយខ្លួនឯង ហើយធីក ☑ នៅខាងមុខវាម្ដងមួយៗ។</b> ពេលធីក ☑ គ្រប់ទាំង 49 ហើយ "ការបញ្ជាក់ចុងក្រោយ" ខាងក្រោមនឹងបើក, អ្នកត្រូវធីក ☑ វាដោយខ្លួនឯងដែរ ទើបប៊ូតុង "ផ្ញើ OTP" ដំណើរការ។ (ច្បាប់ចម្លង PDF នឹងផ្ដល់ឱ្យក្រោយការចុះឈ្មោះចុងក្រោយ។)</div>
+
+  <div class="part">ផ្នែក A៖ គោលការណ៍គ្រឹះ (ក្រមសីលធម៌)</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">1.</span><label>គោលការណ៍គ្រឹះទាំងប្រាំរបស់ ACS ជារង្វាស់សម្រាប់ការងារទាំងអស់របស់ខ្ញុំ៖ (1) <b>អ្នករៀនជាទីមួយ</b>, (2) <b>សុចរិតភាព</b>, (3) <b>ការពារឯកជនភាពតាំងពីដំបូង</b>, (4) <b>យុត្តិធម៌</b>, (5) <b>មិនរើសអើង</b>។ គោលការណ៍ទាំងនេះផ្អែកលើធម្មនុញ្ញ ACS ប្រទេសកំពុងអភិវឌ្ឍ (កំពុងអនុវត្ត), គោលការណ៍នៃធម្មនុញ្ញមានឋានៈខ្ពស់បំផុត។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក B៖ តំណែង ការងារ និងចំណែកចំណូល</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">2.</span><label>ការចូលរួម ACS ឥតគិតថ្លៃទាំងស្រុង។ អ្នកនឹងចូលរួមតាមការផ្ទៀងផ្ទាត់ផ្ទាល់ដោយ RM ការយល់ព្រមបណ្ដោះអាសន្នដោយ ZM និងការយល់ព្រមចុងក្រោយដោយ HQ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">3.</span><label><b>ការងារសំខាន់៖</b> <span id="ruleTask">រោងជាង៖ បង្រៀនជំនាញដែលរកចំណូលផ្ទាល់ ដូចជា៖ ជួសជុលត្រាក់ទ័រ ជួសជុលម៉ូតូ កាត់ដេរ ជាងដែក ជាងសំណង់ ផលិតទឹកដោះគោ/ចិញ្ចឹមត្រី។</span></label></div>
+    <div class="rule"><input type="checkbox"><span class="no">4.</span><label><b>ចំណែកចំណូល៖</b> សម្រាប់បង្រៀនវគ្គ ACS ដែលរៀបចំរួច៖ រោងជាង <b>80%</b> · អ្នកបង្កើតមាតិកា 7% · ក្រុមបង្កើតមាតិកាភាសាដែលភ្ជាប់នឹងវគ្គនោះ 3% · ACS/HQ 5% · រដ្ឋ 5%។ បើអ្នកបង្កើតមាតិកាដោយខ្លួនឯង <b>7% ពេញមួយជីវិត</b> របស់វានឹងមកអ្នកដាច់ដោយឡែក (សម្រាប់ចំណែកនេះ អ្នកក៏មានតួនាទីជាអ្នកបង្កើតមាតិកាដែរ)។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">5.</span><label>កំណត់ថ្លៃដោយខ្លួនឯង៖ មិនក្រោមអប្បបរមារបស់ ACS ហើយគ្មានកំណត់អតិបរមាទេ។ អ្នកអាចបញ្ចុះតម្លៃតាមផ្ទាំងបញ្ចុះតម្លៃ តែថ្លៃចុងក្រោយមិនត្រូវទាបជាងកម្រិតអប្បបរមារបស់ ACS ឡើយ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">6.</span><label>អ្នកនឹងបានសម្ភារៈម៉ាក ACS ឥតគិតថ្លៃ និងផ្ទាំង WhatsApp (សម្រាប់តែសិស្សចុះឈ្មោះដែលបានយល់ព្រម)។ ពេលបើកប្រាក់៖ 7 ថ្ងៃធ្វើការក្នុងឥណ្ឌា 10 សម្រាប់អន្តរជាតិ, ពេលស៊ើបអង្កេតផ្អាកមិនលើស 60 ថ្ងៃ ដោយជូនដំណឹងក្នុង 48 ម៉ោង។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក C៖ ផ្លាក វិន័យ វិញ្ញាបនបត្រអត្តចរិត មធ្យោបាយថ្មី និងការប្ដេជ្ញាចំពោះអតិថិជន</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">7.</span><label><b>សមាជិកភាពប្រចាំឆ្នាំ (ចាំបាច់)៖</b> ₹300 · តម្លៃតែមួយគ្រប់ទីកន្លែង · 365 ថ្ងៃ (គ្មានថ្លៃតាមអាយុ, នេះជាសមាជិកភាពកម្រិតមជ្ឈមណ្ឌល)។ ដើម្បីលក់សេវា ត្រូវមានសមាជិកភាព។ ក្រោយបង់ប្រាក់ RM នឹងពិនិត្យ, ពេលពិនិត្យចប់ សមាជិកភាពចាប់ផ្ដើម ហើយអ្នកបានសញ្ញាបានផ្ទៀងផ្ទាត់។ បន្តរៀងរាល់ឆ្នាំ ពី 1 មេសា ដល់ 31 មីនា។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">8.</span><label>អ្នកនឹងធ្វើការតាមការណែនាំរបស់ប្រធានខាងលើ (RM/ZM), អ្នកនឹងមិនសម្រេចរឿងធំដោយខ្លួនឯងទេ។</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">9.</span><label><b>វិញ្ញាបនបត្រអត្តចរិត (ចាំបាច់សម្រាប់អ្នកទទួលខុសត្រូវ)៖</b> ក្នុង <b>30 ថ្ងៃ</b> ពីពេលចាប់ផ្ដើមសេវា អ្នកត្រូវដាក់វិញ្ញាបនបត្រអត្តចរិតចេញដោយប៉ូលិសមូលដ្ឋាន។ <b>ប្រធានច្បាប់ HQ</b> នឹងផ្ទៀងផ្ទាត់វា។ <b>រហូតដល់ផ្ទៀងផ្ទាត់ចប់ ចំណែកចំណូលពីខែទីពីរនឹងត្រូវផ្អាក។</b></label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">10.</span><label><b>តម្លាភាពទីតាំង៖</b> ចាំបាច់ត្រូវបង្ហាញអាសយដ្ឋានពេញ និងត្រឹមត្រូវនៃរោងជាងរបស់អ្នកជាសាធារណៈលើគេហទំព័រ ដើម្បីឱ្យសិស្ស និងសាធារណជនស្វែងរក និងផ្ទៀងផ្ទាត់បាន។</label></div>
+    <div class="rule new"><input type="checkbox"><span class="no">11.</span><label><b>មធ្យោបាយមូលដ្ឋានអប្បបរមា (ចាំបាច់)៖</b> រោងជាងត្រូវមាន៖ បង្គន់ដាច់ដោយឡែកសម្រាប់កុមារ ឧបករណ៍ការពារអគ្គិភ័យ អគ្គិសនី ភ្លើង ទឹកស្អាតសម្រាប់ផឹក ខ្យល់ និងពន្លឺគ្រប់គ្រាន់នៅកន្លែងធ្វើការ និងកន្លែងអង្គុយសម្រាប់សិស្ស និងជាងឯក។ មានទូរទស្សន៍/ ក្ដារឌីជីថលគឺល្អ៖ មិនចាំបាច់ទេ។ បើគ្មានកុំព្យូទ័រយួរដៃ/ លើតុ ការងារឌីជីថលអាចធ្វើតាមទូរសព្ទរបស់អ្នកស្ម័គ្រចិត្ត ឬសិស្ស។ រោងជាងនីមួយៗត្រូវដាក់ផ្លាកសរសេរថា៖ "រោងជាងដៃគូរបស់ Applied Computer School។"</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">12.</span><label><b>រូបថតផ្លូវការ (ចាំបាច់)៖</b> ចាំបាច់ត្រូវដាក់រូបថតល្អនៃអគារ/ ទ្វារធំរបស់រោងជាង និងរូបថតផ្លូវការទំហំលិខិតឆ្លងដែនរបស់អ្នកទទួលខុសត្រូវ ដែលអ្នកណាក៏អាចមើលពេលស្វែងរក។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">13.</span><label><b>ការពង្រីកអាជីវកម្ម៖</b> ខិតខំគ្រប់យ៉ាងដើម្បីពង្រីកអាជីវកម្មរបស់ Applied Computer School ក៏ជាកាតព្វកិច្ចរបស់អ្នកដែរ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">14.</span><label><b>"អតិថិជនដូចជាព្រះ"</b>៖ វិធាននេះនឹងមិនត្រូវរំលងក្នុងស្ថានភាពណាមួយឡើយ។ អ្នកដែលនាំចំណូលមក ACS ដូចជាព្រះសម្រាប់យើង, ត្រូវគោរព និងបម្រើសិស្ស/ អ្នករៀនម្នាក់ៗជាចាំបាច់។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក D៖ កាតព្វកិច្ច និងការប្រព្រឹត្ត</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">15.</span><label>អ្នកត្រូវធ្វើតាមវិធានទាំងអស់របស់ ACS។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">16.</span><label>ថ្លៃមិនទាបជាងកម្រិតអប្បបរមារបស់ ACS ឡើយ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">17.</span><label><b>វិញ្ញាបនបត្រ៖</b> ធ្វើតែតាមលំដាប់ពិត ប្រឡង → លទ្ធផល → វិញ្ញាបនបត្រ៖ គ្មានផ្លូវកាត់ដោយដៃទេ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">18.</span><label>សុវត្ថិភាពស្ត្រី (POSH) សុវត្ថិភាពកុមារ (POCSO) និងការការពារព័ត៌មានផ្ទាល់ខ្លួន (DPDP)៖ ត្រូវធ្វើតាមច្បាប់ទាំងនេះជានិច្ច, គ្មានការរើសអើងណាមួយឡើយ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">19.</span><label><b>ការសម្ងាត់៖</b> ព័ត៌មានផ្ទៃក្នុងរបស់ ACS មិនត្រូវចេញក្រៅទេ។ អ្នកនឹងមើលតែទិន្នន័យដែលភ្ជាប់នឹងមជ្ឈមណ្ឌលរបស់អ្នក។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">20.</span><label><b>កម្មសិទ្ធិបញ្ញា (IP)៖</b> បើអ្នកបង្កើតមាតិកា ACS មានសិទ្ធិប្រើ/ ចែកចាយវាលើវេទិកា (អ្នកនឹងបន្តទទួលកម្រៃសិទ្ធិតាមវិធាន 4)។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">21.</span><label><b>ទំនាស់ផលប្រយោជន៍៖</b> បើគ្មានការអនុញ្ញាតជាលាយលក្ខណ៍អក្សរពី ACS អ្នកនឹងមិនចូលរួមវេទិកាប្រកួតប្រជែង ហើយផ្ដល់សេវាដដែលទេ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">22.</span><label><b>វិធានបណ្ដាញសង្គម៖</b> មិនអនុញ្ញាតឱ្យចែករំលែកព័ត៌មានផ្ទៃក្នុងរបស់ ACS ឬព័ត៌មានផ្ទាល់ខ្លួនរបស់សិស្ស លើ Facebook, YouTube, Instagram, LinkedIn, Telegram ឬវេទិកាផ្សេងឡើយ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">23.</span><label><b>អព្យាក្រឹតភាពនយោបាយ៖</b> ACS មិនមែនជាផ្នែកនៃគណបក្ស មេដឹកនាំ ឬមនោគមវិជ្ជានយោបាយណាទេ។ អ្នកនឹងមិនប្រើរោងជាងរបស់អ្នកសម្រាប់ឃោសនានយោបាយទេ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">24.</span><label><b>វិធាន AI៖</b> ប្រើតែឧបករណ៍ AI ដែលគោលនយោបាយ ACS អនុញ្ញាត។ ព័ត៌មានរសើបមិនត្រូវដាក់ក្នុងសេវា AI សាធារណៈដោយគ្មានការអនុញ្ញាតទេ។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក E៖ ការចូលរួម ការចូលគណនី និងកំណត់ត្រា</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">25.</span><label>របៀបចូលរួម៖ បំពេញទម្រង់ → ពិនិត្យដោយ OTP → ចុះឈ្មោះបណ្ដោះអាសន្ន → ផ្ទៀងផ្ទាត់ផ្ទាល់ដោយ RM ក្នុង 2 ដល់ 7 ថ្ងៃធ្វើការ → ការយល់ព្រមបណ្ដោះអាសន្នដោយ ZM (🟡) → HQ ចុងក្រោយ (🟢)។ មុនក្លាយជាអចិន្ត្រៃយ៍ អ្នកអាចត្រឹមមើលផ្ទាំងគ្រប់គ្រង, ធ្វើការងារមិនបានទេ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">26.</span><label>វិធានចូលគណនី៖ រាល់ពេលត្រូវបញ្ចូលពាក្យសម្ងាត់ និង OTP អ៊ីមែល 6 ខ្ទង់។ អត្តសញ្ញាណមួយដំណើរការតែកន្លែងមួយក្នុងពេលតែមួយ។ បើគ្មានសកម្មភាព 10 នាទី អ្នកនឹងចាកចេញដោយស្វ័យប្រវត្តិ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">27.</span><label><b>កំណត់ត្រាឌីជីថល៖</b> កំណត់ត្រាឌីជីថលនៃការចូលគណនី ការចុះឈ្មោះចូលរៀន និងការបង់ប្រាក់នីមួយៗនឹងរក្សាទុកដោយស្វ័យប្រវត្តិ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">28.</span><label><b>ភស្តុតាងឌីជីថល៖</b> កំណត់ហេតុផ្ទាំងគ្រប់គ្រង កំណត់ត្រា OTP និងកំណត់ត្រាអ៊ីមែលរបស់ ACS នឹងចាត់ទុកជាកំណត់ត្រាផ្លូវការ ហើយមានសុពលភាពក្នុងការស៊ើបអង្កេត/ វិវាទ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">29.</span><label><b>រយៈពេលរក្សាកំណត់ត្រា៖</b> កំណត់ហេតុរដ្ឋបាលយ៉ាងតិច 7 ឆ្នាំ, កំណត់ត្រាវិញ្ញាបនបត្ររក្សាជារៀងរហូត។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក F៖ ឧប្បត្តិហេតុសុវត្ថិភាព ការរាយការណ៍ និងគ្រោះមហន្តរាយ</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">30.</span><label><b>ជូនដំណឹងបញ្ហាភ្លាមៗ៖</b> ពេលដឹងពីការលួចចូលគណនី ការបែកធ្លាយពាក្យសម្ងាត់ វិញ្ញាបនបត្រក្លែងក្លាយ ឬបញ្ហាផ្សេង អ្នកត្រូវប្រាប់ RM/ZM របស់អ្នកភ្លាម។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">31.</span><label><b>រាយការណ៍អំពើខុស៖</b> បើឃើញអំពើពុករលួយ ឬការងារក្លែងក្លាយដោយមន្ត្រី/ បុគ្គលិកណាម្នាក់ អ្នកត្រូវរាយការណ៍ដោយផ្ទាល់ និងសម្ងាត់ទៅស្ថាបនិក, វិធានការបន្តនឹងធ្វើដោយរក្សាអត្តសញ្ញាណអ្នករាយការណ៍ពិតជាសម្ងាត់។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">32.</span><label><b>ជូនដំណឹងគ្រោះមហន្តរាយ៖</b> បើមានបញ្ហាទិន្នន័យ/ វិញ្ញាបនបត្រ អ្នកត្រូវជូនដំណឹងភ្លាម។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">33.</span><label><b>ការផ្អាកបន្ទាន់៖</b> បើមានការលួចចូលគណនី សង្ស័យការឆបោក ឬការវាយប្រហារតាមអ៊ីនធឺណិត ស្ថាបនិកអាចបញ្ឈប់គណនីណាមួយភ្លាម រហូតដល់ស៊ើបអង្កេតចប់។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក G៖ វិន័យ និងការបញ្ចប់សេវា</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">34.</span><label>បើមានកំហុស ដំបូងអ្នកនឹងទទួលលិខិតសុំការពន្យល់ 7 ថ្ងៃ៖ ឱកាសឆ្លើយជាលាយលក្ខណ៍អក្សរ។ អ្នកអាចប្ដឹងតវ៉ាលើការសម្រេចក្នុង 15 ថ្ងៃ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">35.</span><label>ចំពោះការធ្វើវិញ្ញាបនបត្រក្លែងក្លាយ ឬការបង្ខូចកេរ្តិ៍ឈ្មោះ ACS/បុគ្គលណាមួយ អាចប្រើដំណើរការដកចេញបន្ទាន់ក្រោមវិធាន 45៖ ការចូលប្រើនឹងត្រូវបិទភ្លាម ហើយលិខិតជូនដំណឹងឌីជីថលខ្លី 12 ដល់ 24 ម៉ោងនឹងផ្ញើ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">36.</span><label>ពេលស៊ើបអង្កេត ចំណែកចំណូលអាចផ្អាកមិនលើស 60 ថ្ងៃ, ការជូនដំណឹងផ្អាកនឹងផ្ដល់ក្នុង 48 ម៉ោង។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">37.</span><label><b>បិទការចូលប្រើពេលចប់សេវា៖</b> ពេលសេវាចប់ អ៊ីមែល ACS និងផ្ទាំងគ្រប់គ្រង៖ ការចូលប្រើទាំងអស់នឹងត្រូវបិទ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">38.</span><label><b>ប្រគល់/លុបទិន្នន័យ៖</b> ចាប់ពីពេលសេវាចប់ភ្លាម អង្គការនឹងមានសិទ្ធិលើទិន្នន័យ ACS ទាំងអស់ដែលអ្នកកាន់។ ក្នុង 24 ម៉ោងបន្ទាប់ អ្នកត្រូវដាក់លិខិតបញ្ជាក់ឌីជីថលថាទិន្នន័យត្រូវបានបំផ្លាញ/ ដកចេញពីឧបករណ៍ផ្ទាល់ខ្លួនរបស់អ្នក។</label></div>
+  </div>
+
+  <div class="part">ផ្នែក H៖ ការប្ដូរវិធាន វិវាទ និងឧត្តមភាព</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">39.</span><label>ស្ថាបនិកមានសិទ្ធិប្ដូរវិធាន, ការជូនដំណឹងពីការប្ដូរនឹងផ្ដល់ក្នុង 7 ថ្ងៃ, មិនអាចជំទាស់បានទេ។ តែការប្ដូរណាក៏ដោយមិនអនុវត្តថយក្រោយលើប្រាក់ដែលបានទទួល/ បង់រួចទេ។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">40.</span><label>លិខិតយល់ព្រមនេះមានច្បាប់ដូចគ្នាពីរ៖ មួយនៅអ្នក មួយនៅ ACS (ផ្នែកច្បាប់ HQ)។ ពេលមានវិវាទ មានតែច្បាប់ទាំងនេះមានសុពលភាព។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">41.</span><label>បើមានវិវាទផ្លូវច្បាប់ រឿងនឹងដោះស្រាយតែក្រោមដែនសមត្ថកិច្ចរបស់<b>តុលាការ Khagaria (Bihar)</b> ឬតុលាការស៊ីវិល/ តុលាការការងារមានសមត្ថកិច្ចនៅ ប៉ាតណា។ ក្នុងរឿងបរទេស វិធាន UNCITRAL នឹងអនុវត្ត។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">42.</span><label><b>ឧបសម្ព័ន្ធប្រទេស៖</b> វិធានបន្ថែមដែលអនុវត្តក្រៅឥណ្ឌានឹងចេញតាមឧបសម្ព័ន្ធនៃប្រទេសនោះ, ឯកសារមេនៅដដែល។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">43.</span><label><b>ការរៀបចំបន្ទាន់ (ពេលស្ថាបនិកមិនទំនេរ)៖</b> តំណែងដែលស្ថាបនិកបានដាក់ឈ្មោះជាលាយលក្ខណ៍អក្សរជាមុន នឹងមានតែសិទ្ធិរដ្ឋបាលប្រចាំថ្ងៃមានកម្រិត។</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">44.</span><label>ខ្ពស់ជាងអ្វីៗទាំងអស់៖ វិធាន ACS ដែលកត់ត្រាចុងក្រោយ និងការណែនាំរបស់ស្ថាបនិកជាការសម្រេចចុងក្រោយ។ រាល់ការសម្រេចរបស់ស្ថាបនិកនឹងស្ថិតក្នុងវិធាន ACS ច្បាប់ដែលអនុវត្ត និងផលប្រយោជន៍អង្គការ។</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">45.</span><label><b>សិទ្ធិពិសេសរបស់ស្ថាបនិក (បញ្ចប់សេវាភ្លាម)៖</b> ដើម្បីការពារសុវត្ថិភាព វិន័យ ផលប្រយោជន៍ហិរញ្ញវត្ថុ ការធ្វើតាមច្បាប់ ឬប្រព័ន្ធឌីជីថលរបស់អង្គការ ស្ថាបនិកអាចបញ្ចប់ការចូលរួមរបស់រោងជាងណាមួយភ្លាមៗ។ ក្នុងករណីនោះ ការចូលប្រើនឹងត្រូវបិទភ្លាម ហើយលិខិតសុំការពន្យល់ឌីជីថលនឹងផ្ញើក្នុង 12 ដល់ 24 ម៉ោង។ ប្រាក់ដែលត្រូវបើកដល់ពេលនោះ នឹងរក្សាទុករហូតដល់មានការដោះស្រាយតាមច្បាប់។ វិធាននេះអនុវត្តដូចគ្នាចំពោះអ្នកពាក់ព័ន្ធទាំងអស់របស់ Applied Computer School។</label></div>
+    <div class="rule new"><input type="checkbox"><span class="no">46.</span><label><b>អាយុរោងជាង (អត្តសញ្ញាណចាំបាច់)៖</b> មានតែរោងជាងដែលដំណើរការយ៉ាងតិច 3 ឆ្នាំទេអាចចូលរួម ACS។ ឆ្នាំបង្កើតដែលសរសេរក្នុងការចុះឈ្មោះ (ឆ្នាំដែលរោងជាងចាប់ផ្ដើម) ត្រូវត្រូវគ្នានឹងឯកសារចុះបញ្ជី/ អាជ្ញាប័ណ្ណ។ សរសេរឆ្នាំខុស = លាក់ការពិត៖ ជាមូលហេតុលុបពាក្យសុំ ឬបញ្ចប់សេវា។</label></div>
+    <div class="rule new"><input type="checkbox"><span class="no">47.</span><label><b>សុវត្ថិភាពឧបករណ៍/ម៉ាស៊ីន៖</b> រោងជាងទទួលខុសត្រូវលើសុវត្ថិភាព និងការមើលថែពេលធ្វើការជាមួយឧបករណ៍ និងម៉ាស៊ីន។ ចាំបាច់ឱ្យមនុស្សពាក់ឧបករណ៍ការពារសមនឹងការងារ (ដូចជាវ៉ែនតា ស្រោមដៃ ស្បែកជើង)។ យកចិត្តទុកដាក់ពិសេសចំពោះអ្នកអាយុក្រោម 18៖ ច្បាប់សុវត្ថិភាពកុមារ (POCSO) អនុវត្ត។ បើមានគ្រោះថ្នាក់ធ្ងន់ធ្ងរ ចាំបាច់ត្រូវជូនដំណឹង ACS ក្នុង 24 ម៉ោង។ បើរៀបចំជំរុំ RM/ZM វិធានសុវត្ថិភាពដំណើរទស្សនកិច្ចរបស់ ACS (ដូចជា អ្នកមើលថែ 1 នាក់សម្រាប់កុមារ 10-15 នាក់) ក៏អនុវត្តដែរ។</label></div>
+    <div class="rule new"><input type="checkbox"><span class="no">48.</span><label><b>គោលការណ៍កន្លែងអនុវត្ត (វិធានស្ថាបនិក, 18-Jul-2026)៖</b> សិស្ស ACS មកក្រោយអានមាតិកាអ៊ីនធឺណិតឥតគិតថ្លៃ៖ រោងជាងជាកន្លែងសម្រាប់តែការអនុវត្តដោយដៃ និងបន្ទប់ពិសោធន៍។ ហាមដាច់ខាតលក់ ឬបង្ខំឱ្យសិស្សទិញសៀវភៅ កំណត់ត្រា ឬសម្ភារៈសិក្សា ឬយកថ្លៃសម្ភារៈ។ ថ្លៃយកតែសម្រាប់ការបណ្ដុះបណ្ដាល/ បន្ទប់ពិសោធន៍។ ការបំពាន = ប្លន់សិស្ស៖ ជាមូលហេតុចាត់វិធានការភ្លាម។</label></div>
+    <div class="rule new"><input type="checkbox"><span class="no">49.</span><label><b>ការបែងចែកផ្ទៃក្នុង និងកំណត់ចំនួនក្រុម៖</b> ការបែងចែកប្រាក់ក្នុងរោងជាង (រវាងម្ចាស់ ជាងឯក និងបុគ្គលិក) ជារឿងផ្ទៃក្នុងរបស់អ្នក៖ ACS មិនមែនជាភាគីទេ, ACS ផ្ដល់ឱ្យរោងជាងតែចំណែកតាមវិធានដែលបានកត់ត្រា។ ក្នុងមួយក្រុម ជាងឯក 1 នាក់មានសិស្សមិនលើស 10 នាក់៖ បើលើស ត្រូវមានក្រុមថ្មី ឬជាងឯកថ្មី (វិធានស្ថាបនិក, 18-Jul-2026)។</label></div>
+  </div>
+
+  <div class="bar">
+    <div class="count" id="count">បានយល់ព្រម 0 / 49 វិធាន</div>
+    <div class="final" id="finalRow">
+      <input type="checkbox" id="finalChk" disabled>
+      <label for="finalChk"><b>ការបញ្ជាក់ចុងក្រោយ៖</b> ខ្ញុំបានអានវិធានខាងលើទាំងអស់ដោយខ្លួនឯង ហើយយល់ព្រមម្ដងមួយៗ។</label>
+    </div>
+    <div class="btns">
+      <button id="otpBtn" type="button" disabled>📩 ផ្ញើ OTP</button>
+    </div>
+  </div>
+
+  <p class="foot">ច្បាប់មួយនៅអ្នក មួយនៅ ACS។ ភាសាដើម៖ ហិណ្ឌី ការយល់ព្រមច្បាប់ចុងក្រោយជារបស់ប្រធានច្បាប់ HQ។</p>
+
+</div>
+
+<script>
+(function(){
+  var TASKS = {
+    center: "មជ្ឈមណ្ឌល/ ថ្នាក់បង្រៀន៖ ចំណេះដឹងផ្អែកលើសៀវភៅ និងប៊ិក, បង្រៀនគ្រប់មុខវិជ្ជាពីថ្នាក់ទី 6 ឡើងទៅ។",
+    workshop: "រោងជាង៖ បង្រៀនជំនាញដែលរកចំណូលផ្ទាល់ ដូចជា៖ ជួសជុលត្រាក់ទ័រ ជួសជុលម៉ូតូ កាត់ដេរ ជាងដែក ធ្វើតួឡានក្រុង ជាងសំណង់ ឬការងារដៃណាមួយ។"
+  };
+  var NAME_LABEL = { center: "ឈ្មោះមជ្ឈមណ្ឌល/ ថ្នាក់បង្រៀន", workshop: "ឈ្មោះរោងជាង" };
+  var NAME_PH = { center: "ឧ. មជ្ឈមណ្ឌល ACS Khagaria", workshop: "ឧ. យានដ្ឋានត្រាក់ទ័រ រាជូ" };
+
+  var typeSel = document.getElementById('typeSel');
+  function updateText(){
+    document.getElementById('ruleTask').textContent = TASKS[typeSel.value];
+    document.getElementById('nameLabel').textContent = NAME_LABEL[typeSel.value];
+    document.getElementById('orgNameInput').placeholder = NAME_PH[typeSel.value];
+  }
+  typeSel.addEventListener('change', updateText);
+  updateText();
+
+  var boxes = document.querySelectorAll('.rule input[type=checkbox]');
+  var otp = document.getElementById('otpBtn');
+  var fin = document.getElementById('finalChk');
+  var count = document.getElementById('count');
+  function refresh(){
+    var done = 0;
+    boxes.forEach(function(b){ if(b.checked) done++; });
+    count.textContent = done + ' / ' + boxes.length + ' វិធានបានយល់ព្រម';
+    if(done === boxes.length){ fin.disabled = false; }
+    else { fin.disabled = true; fin.checked = false; }
+    if(fin.checked && done === boxes.length){ otp.classList.add('on'); otp.disabled = false; }
+    else { otp.classList.remove('on'); otp.disabled = true; }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', refresh); });
+  fin.addEventListener('change', refresh);
+  otp.addEventListener('click', function(){ if(!otp.disabled) alert('✅ (គំរូ) ពីទីនេះ ទំព័រពិតនឹងផ្ញើ OTP៖ តាមមុខងារពពក + Brevo។'); });
+  refresh();
+})();
+</script>
+
+  
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/km/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 ទំព័រដើម</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← មគ្គុទ្ទេសក៍ចុះឈ្មោះ</a></div>
+</body>
+</html>

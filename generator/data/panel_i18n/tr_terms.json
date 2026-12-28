@@ -1,0 +1,1997 @@
+{
+ "_": "तुर्की पैनल का शब्द-नियम (26-Dec-2026)। terms = English शब्द → तुर्की (AI-मसौदा, तुर्की जानने वाले की जाँच बाक़ी)। latn = भाषा ख़ुद Latin अक्षरों में लिखी जाती है; \"same\" = दोनों भाषाओं के एक जैसे शब्द।",
+ "lang": "tr",
+ "script": "A-Za-z\\u00C0-\\u024F\\u0259\\u02BB\\u02BC",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "New Zealand",
+  "Papua New Guinea"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Kurucu"
+  ],
+  "head": [
+   "Başkan"
+  ],
+  "heads": [
+   "Başkanlar"
+  ],
+  "head office": [
+   "Merkez ofis"
+  ],
+  "admin": [
+   "Yönetici"
+  ],
+  "legal head": [
+   "Hukuk Başkanı"
+  ],
+  "finance head": [
+   "Finans Başkanı"
+  ],
+  "establishment head": [
+   "Personel Başkanı"
+  ],
+  "academic head": [
+   "Eğitim Başkanı"
+  ],
+  "examination head": [
+   "Sınav Başkanı"
+  ],
+  "employment head": [
+   "İstihdam Başkanı"
+  ],
+  "network head": [
+   "Ağ Başkanı"
+  ],
+  "system security head": [
+   "Sistem Güvenliği Başkanı"
+  ],
+  "state head": [
+   "Eyalet Başkanı"
+  ],
+  "country head": [
+   "Ülke Başkanı"
+  ],
+  "continental head": [
+   "Kıta Başkanı"
+  ],
+  "continental": [
+   "kıtasal"
+  ],
+  "zonal": [
+   "bölgesel"
+  ],
+  "regional": [
+   "bölge"
+  ],
+  "legal": [
+   "Hukuk"
+  ],
+  "finance": [
+   "finans"
+  ],
+  "establishment": [
+   "personel"
+  ],
+  "academic": [
+   "akademik"
+  ],
+  "examination": [
+   "sınav"
+  ],
+  "employment": [
+   "istihdam"
+  ],
+  "department": [
+   "bölüm"
+  ],
+  "system security": [
+   "sistem güvenliği"
+  ],
+  "system": [
+   "sistem"
+  ],
+  "security": [
+   "Güvenlik"
+  ],
+  "call center": [
+   "Çağrı merkezi"
+  ],
+  "content creator": [
+   "İçerik üreticisi"
+  ],
+  "course creator": [
+   "kurs hazırlayan"
+  ],
+  "creator": [
+   "üretici"
+  ],
+  "social media manager": [
+   "Sosyal medya yöneticisi"
+  ],
+  "social media": [
+   "sosyal medya"
+  ],
+  "social": [
+   "sosyal"
+  ],
+  "media": [
+   "medya"
+  ],
+  "manager": [
+   "Müdür"
+  ],
+  "data entry operator": [
+   "Veri Giriş Operatörü"
+  ],
+  "operator": [
+   "operatör"
+  ],
+  "officer": [
+   "görevli"
+  ],
+  "referring officer": [
+   "yönlendiren görevli"
+  ],
+  "volunteer": [
+   "Gönüllü"
+  ],
+  "intern": [
+   "Stajyer"
+  ],
+  "internship": [
+   "staj"
+  ],
+  "staff": [
+   "Çalışan"
+  ],
+  "field staff": [
+   "saha personeli"
+  ],
+  "field": [
+   "saha"
+  ],
+  "teacher": [
+   "Öğretmen"
+  ],
+  "student": [
+   "Öğrenci"
+  ],
+  "students": [
+   "Öğrenciler"
+  ],
+  "learner": [
+   "öğrenen"
+  ],
+  "employer": [
+   "İşveren"
+  ],
+  "employers": [
+   "İşverenler"
+  ],
+  "vendor": [
+   "Tedarikçi"
+  ],
+  "counselor": [
+   "Danışman"
+  ],
+  "counselling": [
+   "danışmanlık"
+  ],
+  "agent": [
+   "temsilci"
+  ],
+  "foreign agent": [
+   "Yurt Dışı Temsilcisi"
+  ],
+  "foreign": [
+   "yabancı"
+  ],
+  "overseas": [
+   "yurt dışı"
+  ],
+  "agency": [
+   "ajans"
+  ],
+  "firm": [
+   "firma"
+  ],
+  "consultants": [
+   "danışmanlar"
+  ],
+  "worker": [
+   "işçi"
+  ],
+  "guardian": [
+   "Veli"
+  ],
+  "owner": [
+   "Sahip"
+  ],
+  "mentor": [
+   "rehber"
+  ],
+  "ustad": [
+   "Zanaat Ustası"
+  ],
+  "customer": [
+   "müşteri"
+  ],
+  "candidate": [
+   "aday"
+  ],
+  "publisher": [
+   "yayıncı"
+  ],
+  "writer": [
+   "yazar"
+  ],
+  "script writer": [
+   "senaryo yazarı"
+  ],
+  "editor": [
+   "editör"
+  ],
+  "designer": [
+   "tasarımcı"
+  ],
+  "animator": [
+   "animatör"
+  ],
+  "artist": [
+   "sanatçı"
+  ],
+  "entrepreneur": [
+   "Girişimci"
+  ],
+  "job seeker": [
+   "İş arayan"
+  ],
+  "job seekers": [
+   "İş arayanlar"
+  ],
+  "seeker": [
+   "arayan"
+  ],
+  "sweeper": [
+   "temizlik görevlisi"
+  ],
+  "superior": [
+   "üst"
+  ],
+  "immediate superior": [
+   "ilk üst"
+  ],
+  "intermediary": [
+   "aracı"
+  ],
+  "minor": [
+   "reşit olmayan"
+  ],
+  "team": [
+   "ekip"
+  ],
+  "mitra": [
+   "dost"
+  ],
+  "finance mitra": [
+   "Finans Dostu"
+  ],
+  "digital mitra": [
+   "Dijital Dost"
+  ],
+  "bank mitra": [
+   "Banka Dostu"
+  ],
+  "center": [
+   "Merkez"
+  ],
+  "centre": [
+   "Merkez"
+  ],
+  "workshop": [
+   "Atölye"
+  ],
+  "office": [
+   "Ofis"
+  ],
+  "state": [
+   "Eyalet"
+  ],
+  "country": [
+   "Ülke"
+  ],
+  "metro": [
+   "metro"
+  ],
+  "metropolitan": [
+   "büyükşehir"
+  ],
+  "town": [
+   "kasaba"
+  ],
+  "village": [
+   "Köy"
+  ],
+  "area": [
+   "Alan"
+  ],
+  "india": [
+   "Hindistan"
+  ],
+  "global south": [
+   "Küresel Güney"
+  ],
+  "global": [
+   "Küresel"
+  ],
+  "university": [
+   "Üniversite"
+  ],
+  "shop": [
+   "dükkân"
+  ],
+  "lab": [
+   "laboratuvar"
+  ],
+  "platform": [
+   "platform"
+  ],
+  "platform fee": [
+   "platform ücreti"
+  ],
+  "network": [
+   "ağ"
+  ],
+  "trust": [
+   "vakıf"
+  ],
+  "trust policy": [
+   "güven politikası"
+  ],
+  "bank": [
+   "banka"
+  ],
+  "police": [
+   "polis"
+  ],
+  "police verification": [
+   "polis doğrulaması"
+  ],
+  "dashboard": [
+   "kontrol paneli"
+  ],
+  "panel": [
+   "panel"
+  ],
+  "login": [
+   "Giriş"
+  ],
+  "logout": [
+   "Çıkış"
+  ],
+  "password": [
+   "Şifre"
+  ],
+  "account": [
+   "hesap"
+  ],
+  "accounts": [
+   "hesaplar"
+  ],
+  "email": [
+   "E-posta"
+  ],
+  "mobile": [
+   "Cep telefonu"
+  ],
+  "inbox": [
+   "gelen kutusu"
+  ],
+  "spam": [
+   "spam"
+  ],
+  "session": [
+   "oturum"
+  ],
+  "server": [
+   "sunucu"
+  ],
+  "browser": [
+   "tarayıcı"
+  ],
+  "internet": [
+   "internet"
+  ],
+  "online": [
+   "çevrim içi"
+  ],
+  "offline": [
+   "çevrim dışı"
+  ],
+  "website": [
+   "Web sitesi"
+  ],
+  "portal": [
+   "portal"
+  ],
+  "app": [
+   "uygulama"
+  ],
+  "software": [
+   "yazılım"
+  ],
+  "device": [
+   "cihaz"
+  ],
+  "laptop": [
+   "dizüstü bilgisayar"
+  ],
+  "desktop": [
+   "masaüstü bilgisayar"
+  ],
+  "computer": [
+   "bilgisayar"
+  ],
+  "link": [
+   "bağlantı"
+  ],
+  "button": [
+   "düğme"
+  ],
+  "master button": [
+   "ana düğme"
+  ],
+  "master": [
+   "ana"
+  ],
+  "menu": [
+   "Menü"
+  ],
+  "page": [
+   "sayfa"
+  ],
+  "form": [
+   "form"
+  ],
+  "format": [
+   "biçim"
+  ],
+  "font": [
+   "yazı tipi"
+  ],
+  "code": [
+   "Kod"
+  ],
+  "referral code": [
+   "davet kodu"
+  ],
+  "referral": [
+   "davet"
+  ],
+  "click": [
+   "tıklama"
+  ],
+  "copy": [
+   "kopyala"
+  ],
+  "download": [
+   "İndir"
+  ],
+  "upload": [
+   "yükle"
+  ],
+  "print": [
+   "yazdır"
+  ],
+  "share": [
+   "paylaş"
+  ],
+  "submit": [
+   "Gönder"
+  ],
+  "refresh": [
+   "yenile"
+  ],
+  "search": [
+   "Ara"
+  ],
+  "preview": [
+   "önizleme"
+  ],
+  "free preview": [
+   "ücretsiz önizleme"
+  ],
+  "status": [
+   "durum"
+  ],
+  "step": [
+   "adım"
+  ],
+  "mode": [
+   "mod"
+  ],
+  "slot": [
+   "zaman dilimi"
+  ],
+  "seat": [
+   "kontenjan"
+  ],
+  "batch": [
+   "Grup"
+  ],
+  "tag": [
+   "etiket"
+  ],
+  "banner": [
+   "afiş"
+  ],
+  "poster": [
+   "poster"
+  ],
+  "thumbnail": [
+   "küçük resim"
+  ],
+  "logo": [
+   "logo"
+  ],
+  "image": [
+   "görsel"
+  ],
+  "video": [
+   "Video"
+  ],
+  "live video": [
+   "canlı video"
+  ],
+  "voice": [
+   "ses"
+  ],
+  "recording": [
+   "kayıt"
+  ],
+  "live": [
+   "canlı"
+  ],
+  "live class": [
+   "canlı ders"
+  ],
+  "post": [
+   "Görev"
+  ],
+  "channel": [
+   "kanal"
+  ],
+  "script": [
+   "senaryo"
+  ],
+  "prompt": [
+   "komut"
+  ],
+  "tools": [
+   "araçlar"
+  ],
+  "robot": [
+   "robot"
+  ],
+  "check robot": [
+   "denetim robotu"
+  ],
+  "data": [
+   "Veri"
+  ],
+  "database": [
+   "veri tabanı"
+  ],
+  "record": [
+   "kayıt"
+  ],
+  "log": [
+   "günlük"
+  ],
+  "backup": [
+   "yedek"
+  ],
+  "key": [
+   "anahtar"
+  ],
+  "access": [
+   "erişim"
+  ],
+  "permission": [
+   "izin"
+  ],
+  "credentials": [
+   "giriş bilgileri"
+  ],
+  "hack": [
+   "siber saldırı"
+  ],
+  "leak": [
+   "sızıntı"
+  ],
+  "block": [
+   "Blok"
+  ],
+  "crash": [
+   "çökme"
+  ],
+  "patch": [
+   "yama"
+  ],
+  "firewall": [
+   "güvenlik duvarı"
+  ],
+  "cyber": [
+   "siber"
+  ],
+  "uptime": [
+   "çalışma süresi"
+  ],
+  "connectivity": [
+   "bağlantı"
+  ],
+  "connection": [
+   "bağlantı"
+  ],
+  "control": [
+   "denetim"
+  ],
+  "audit": [
+   "denetim"
+  ],
+  "audit trail": [
+   "denetim izi"
+  ],
+  "trail": [
+   "iz"
+  ],
+  "privacy": [
+   "gizlilik"
+  ],
+  "privacy by design": [
+   "tasarımdan itibaren gizlilik"
+  ],
+  "deploy": [
+   "yayına alma"
+  ],
+  "function": [
+   "işlev"
+  ],
+  "cloud": [
+   "bulut"
+  ],
+  "push": [
+   "gönderme"
+  ],
+  "feature": [
+   "özellik"
+  ],
+  "flow": [
+   "akış"
+  ],
+  "source": [
+   "Kaynak"
+  ],
+  "handover": [
+   "devir teslim"
+  ],
+  "delegation": [
+   "yetki devri"
+  ],
+  "approval": [
+   "Onay"
+  ],
+  "approve": [
+   "Onayla"
+  ],
+  "approved": [
+   "Onaylandı"
+  ],
+  "reject": [
+   "Reddet"
+  ],
+  "provisional": [
+   "geçici"
+  ],
+  "pending": [
+   "beklemede"
+  ],
+  "active": [
+   "Aktif"
+  ],
+  "hold": [
+   "askıya alma"
+  ],
+  "un hold": [
+   "askıyı kaldırma"
+  ],
+  "transfer": [
+   "Devret"
+  ],
+  "verification": [
+   "doğrulama"
+  ],
+  "verify": [
+   "Doğrula"
+  ],
+  "verified": [
+   "Doğrulandı"
+  ],
+  "verified badge": [
+   "Doğrulanmış Rozet"
+  ],
+  "badge": [
+   "Rozet"
+  ],
+  "golden pass": [
+   "Altın Kart"
+  ],
+  "golden badge": [
+   "Altın Rozet"
+  ],
+  "golden": [
+   "altın"
+  ],
+  "pass": [
+   "Geçti"
+  ],
+  "green tick": [
+   "yeşil onay işareti"
+  ],
+  "green": [
+   "Yeşil"
+  ],
+  "tick": [
+   "işaret"
+  ],
+  "yellow": [
+   "sarı"
+  ],
+  "notice": [
+   "bildirim"
+  ],
+  "short notice": [
+   "kısa süreli bildirim"
+  ],
+  "short": [
+   "kısa"
+  ],
+  "show cause": [
+   "savunma isteme"
+  ],
+  "suspension": [
+   "uzaklaştırma"
+  ],
+  "emergency suspension": [
+   "acil uzaklaştırma"
+  ],
+  "emergency": [
+   "acil durum"
+  ],
+  "rules": [
+   "Kurallar"
+  ],
+  "terms": [
+   "şartlar"
+  ],
+  "policy": [
+   "politika"
+  ],
+  "charter": [
+   "tüzük"
+  ],
+  "annexure": [
+   "ek"
+  ],
+  "article": [
+   "madde"
+  ],
+  "act": [
+   "kanun"
+  ],
+  "agreement": [
+   "sözleşme"
+  ],
+  "compliance": [
+   "uyum"
+  ],
+  "license": [
+   "lisans"
+  ],
+  "copyright": [
+   "telif hakkı"
+  ],
+  "moral rights": [
+   "manevi haklar"
+  ],
+  "moral": [
+   "manevi"
+  ],
+  "rights": [
+   "haklar"
+  ],
+  "integrity": [
+   "dürüstlük"
+  ],
+  "fairness": [
+   "adalet"
+  ],
+  "fraud": [
+   "dolandırıcılık"
+  ],
+  "complaint": [
+   "Şikâyet"
+  ],
+  "disclaimer": [
+   "sorumluluk reddi"
+  ],
+  "guarantee": [
+   "garanti"
+  ],
+  "guaranteed": [
+   "garantili"
+  ],
+  "warranty": [
+   "ürün garantisi"
+  ],
+  "official": [
+   "resmî"
+  ],
+  "original": [
+   "Özgün"
+  ],
+  "public": [
+   "herkese açık"
+  ],
+  "internal": [
+   "iç"
+  ],
+  "technical": [
+   "teknik"
+  ],
+  "norm": [
+   "ölçüt"
+  ],
+  "child labor": [
+   "çocuk işçiliği"
+  ],
+  "minimum wage act": [
+   "Asgari Ücret Kanunu"
+  ],
+  "minimum wage": [
+   "asgari ücret"
+  ],
+  "minimum": [
+   "asgari"
+  ],
+  "wage": [
+   "ücret"
+  ],
+  "human trafficking": [
+   "insan ticareti"
+  ],
+  "human": [
+   "insan"
+  ],
+  "trafficking": [
+   "kaçakçılık"
+  ],
+  "work from home": [
+   "evden çalışma"
+  ],
+  "bypass": [
+   "atlatma"
+  ],
+  "shortcut": [
+   "kestirme yol"
+  ],
+  "manual": [
+   "elle"
+  ],
+  "designation": [
+   "Görev unvanı"
+  ],
+  "role": [
+   "role"
+  ],
+  "fee": [
+   "ücret"
+  ],
+  "fees": [
+   "ücretler"
+  ],
+  "paid": [
+   "Ödendi"
+  ],
+  "free": [
+   "ücretsiz"
+  ],
+  "payment": [
+   "ödeme"
+  ],
+  "refund": [
+   "İade"
+  ],
+  "commission": [
+   "komisyon"
+  ],
+  "royalty": [
+   "telif payı"
+  ],
+  "revenue": [
+   "gelir"
+  ],
+  "income": [
+   "Gelir"
+  ],
+  "stipend": [
+   "burs"
+  ],
+  "fund": [
+   "fon"
+  ],
+  "gift": [
+   "hediye"
+  ],
+  "loan": [
+   "kredi"
+  ],
+  "disbursement": [
+   "ödeme çıkışı"
+  ],
+  "slab": [
+   "ücret kademesi"
+  ],
+  "rate": [
+   "oran"
+  ],
+  "bill": [
+   "fatura"
+  ],
+  "order": [
+   "sipariş"
+  ],
+  "booking": [
+   "rezervasyon"
+  ],
+  "cancel": [
+   "İptal"
+  ],
+  "escrow": [
+   "emanet hesabı"
+  ],
+  "cheque": [
+   "çek"
+  ],
+  "passbook": [
+   "banka cüzdanı"
+  ],
+  "processing": [
+   "işlem"
+  ],
+  "advance": [
+   "avans"
+  ],
+  "split": [
+   "Paylaşım"
+  ],
+  "empanelment": [
+   "resmî listeye alınma"
+  ],
+  "course": [
+   "kurs"
+  ],
+  "class": [
+   "Ders"
+  ],
+  "lesson": [
+   "ders"
+  ],
+  "module": [
+   "modül"
+  ],
+  "content": [
+   "içerik"
+  ],
+  "material": [
+   "malzeme"
+  ],
+  "study material": [
+   "ders malzemesi"
+  ],
+  "study": [
+   "çalışma"
+  ],
+  "notes": [
+   "notlar"
+  ],
+  "coaching": [
+   "özel ders"
+  ],
+  "training": [
+   "eğitim"
+  ],
+  "practical": [
+   "uygulamalı"
+  ],
+  "exam": [
+   "Sınav"
+  ],
+  "test": [
+   "test"
+  ],
+  "result": [
+   "sonuç"
+  ],
+  "score": [
+   "Puan"
+  ],
+  "grade": [
+   "not"
+  ],
+  "fail": [
+   "başarısız"
+  ],
+  "qualifying": [
+   "ön koşul"
+  ],
+  "certificate": [
+   "Sertifika"
+  ],
+  "aptitude": [
+   "yatkınlık"
+  ],
+  "career": [
+   "kariyer"
+  ],
+  "admission": [
+   "kabul"
+  ],
+  "enrollment": [
+   "kurs kaydı"
+  ],
+  "enrolled": [
+   "kayıtlı"
+  ],
+  "registration": [
+   "kayıt"
+  ],
+  "registrations": [
+   "kayıtlar"
+  ],
+  "register": [
+   "kaydol"
+  ],
+  "registered": [
+   "kayıtlı"
+  ],
+  "apprenticeship": [
+   "çıraklık"
+  ],
+  "placement": [
+   "işe yerleştirme"
+  ],
+  "job": [
+   "İş"
+  ],
+  "jobs": [
+   "işler"
+  ],
+  "joining": [
+   "katılım"
+  ],
+  "work": [
+   "çalışma"
+  ],
+  "tour": [
+   "gezi"
+  ],
+  "industrial tour": [
+   "Sanayi Gezisi"
+  ],
+  "industrial area": [
+   "sanayi bölgesi"
+  ],
+  "industrial": [
+   "sanayi"
+  ],
+  "business": [
+   "İş"
+  ],
+  "project": [
+   "proje"
+  ],
+  "project report": [
+   "proje raporu"
+  ],
+  "bank finance ready": [
+   "banka finansmanına hazır"
+  ],
+  "report": [
+   "rapor"
+  ],
+  "ready": [
+   "hazır"
+  ],
+  "marketing": [
+   "pazarlama"
+  ],
+  "branding": [
+   "markalaşma"
+  ],
+  "brand": [
+   "marka"
+  ],
+  "packaging": [
+   "paketleme"
+  ],
+  "delivery": [
+   "teslimat"
+  ],
+  "export": [
+   "ihracat"
+  ],
+  "listing": [
+   "listeleme"
+  ],
+  "rating": [
+   "puanlama"
+  ],
+  "star rating": [
+   "yıldız puanı"
+  ],
+  "star": [
+   "yıldız"
+  ],
+  "testimonials": [
+   "kullanıcı yorumları"
+  ],
+  "portfolio": [
+   "portfolyo"
+  ],
+  "ecosystem": [
+   "ekosistem"
+  ],
+  "blueprint": [
+   "plan"
+  ],
+  "mission": [
+   "misyon"
+  ],
+  "first customer mission": [
+   "İlk Müşteri Misyonu"
+  ],
+  "first": [
+   "ilk"
+  ],
+  "recovery": [
+   "toparlanma"
+  ],
+  "turn key": [
+   "anahtar teslim"
+  ],
+  "design": [
+   "tasarım"
+  ],
+  "electronics": [
+   "elektronik"
+  ],
+  "digital": [
+   "dijital"
+  ],
+  "analytics": [
+   "analiz"
+  ],
+  "sector": [
+   "Sektör"
+  ],
+  "stand up india": [
+   "Stand Up India (Hindistan kredi programı)"
+  ],
+  "name": [
+   "Ad"
+  ],
+  "number": [
+   "numara"
+  ],
+  "unique": [
+   "benzersiz"
+  ],
+  "unique number": [
+   "benzersiz numara"
+  ],
+  "detail": [
+   "ayrıntı"
+  ],
+  "details": [
+   "ayrıntılar"
+  ],
+  "history": [
+   "Tarih"
+  ],
+  "action": [
+   "işlem"
+  ],
+  "cycle": [
+   "döngü"
+  ],
+  "functioning": [
+   "çalışma"
+  ],
+  "support": [
+   "destek"
+  ],
+  "review": [
+   "inceleme"
+  ],
+  "version": [
+   "sürüm"
+  ],
+  "tier": [
+   "kademe"
+  ],
+  "best": [
+   "en iyi"
+  ],
+  "immediate": [
+   "doğrudan"
+  ],
+  "final": [
+   "son"
+  ],
+  "lifetime": [
+   "ömür boyu"
+  ],
+  "future": [
+   "Gelecek"
+  ],
+  "other": [
+   "Diğer"
+  ],
+  "english": [
+   "İngilizce"
+  ],
+  "japanese": [
+   "Japonca"
+  ],
+  "roman capital": [
+   "Latin büyük harf"
+  ],
+  "roman": [
+   "roman"
+  ],
+  "capital": [
+   "sermaye"
+  ],
+  "bracket": [
+   "parantez"
+  ],
+  "square bracket": [
+   "köşeli parantez"
+  ],
+  "square": [
+   "kare"
+  ],
+  "space": [
+   "boşluk"
+  ],
+  "text": [
+   "metin"
+  ],
+  "passport": [
+   "pasaport"
+  ],
+  "voter": [
+   "seçmen"
+  ],
+  "masters": [
+   "yüksek lisans"
+  ],
+  "govt": [
+   "devlet"
+  ],
+  "just in time": [
+   "tam zamanında"
+  ],
+  "close up": [
+   "yakın çekim"
+  ],
+  "publish": [
+   "yayımla"
+  ],
+  "apply": [
+   "başvur"
+  ],
+  "add": [
+   "Ekle"
+  ],
+  "valid": [
+   "geçerli"
+  ],
+  "generation": [
+   "üretim"
+  ],
+  "kind": [
+   "tür"
+  ],
+  "reason": [
+   "Neden"
+  ],
+  "purpose": [
+   "amaç"
+  ],
+  "type": [
+   "tür"
+  ],
+  "label": [
+   "etiket"
+  ],
+  "labels": [
+   "etiketler"
+  ],
+  "diagram": [
+   "şema"
+  ],
+  "element": [
+   "öğe"
+  ],
+  "sync": [
+   "eşitleme"
+  ],
+  "parse": [
+   "çözümleme"
+  ],
+  "call": [
+   "arama"
+  ],
+  "video call": [
+   "Görüntülü arama"
+  ],
+  "registration no": [
+   "Kayıt no"
+  ],
+  "reg no": [
+   "Kayıt no"
+  ],
+  "data entry": [
+   "veri girişi"
+  ],
+  "entry": [
+   "giriş"
+  ],
+  "voter id": [
+   "seçmen kimliği"
+  ],
+  "supersedes": [
+   "yerine geçer"
+  ],
+  "original content only": [
+   "yalnızca özgün içerik"
+  ],
+  "only": [
+   "yalnızca"
+  ],
+  "institutional details": [
+   "kurum bilgileri"
+  ],
+  "accreditations": [
+   "akreditasyonlar"
+  ],
+  "view": [
+   "Gör"
+  ],
+  "reg": [
+   "kayıt"
+  ],
+  "company": [
+   "şirket"
+  ],
+  "international": [
+   "uluslararası"
+  ],
+  "driving licence": [
+   "sürücü belgesi"
+  ],
+  "licence": [
+   "lisans"
+  ],
+  "state / country head": [
+   "Eyalet / Ülke Başkanı"
+  ],
+  "admin dashboard": [
+   "Yönetici paneli"
+  ],
+  "volunteer dashboard": [
+   "Gönüllü paneli"
+  ],
+  "founder dashboard": [
+   "Kurucu paneli"
+  ],
+  "rm dashboard": [
+   "RM paneli"
+  ],
+  "zm dashboard": [
+   "ZM paneli"
+  ],
+  "on": [
+   "on"
+  ],
+  "son": [
+   "son"
+  ],
+  "file": [
+   "file"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "for",
+  "score",
+  "login",
+  "download",
+  "email",
+  "com",
+  "ID",
+  "original",
+  "normal",
+  "final",
+  "total",
+  "social",
+  "local",
+  "digital",
+  "capital",
+  "moral",
+  "global",
+  "marketing",
+  "status",
+  "robot",
+  "badge",
+  "menu",
+  "link",
+  "online",
+  "offline",
+  "spam",
+  "logo",
+  "script",
+  "software",
+  "hardware",
+  "e-mail",
+  "internet",
+  "site",
+  "web",
+  "app",
+  "data",
+  "to",
+  "an",
+  "on",
+  "or",
+  "tour",
+  "workshop",
+  "design",
+  "manual",
+  "revenue",
+  "date",
+  "real",
+  "base",
+  "escrow",
+  "me",
+  "banner",
+  "export",
+  "formal",
+  "table",
+  "note",
+  "use",
+  "some",
+  "come",
+  "fine",
+  "more",
+  "in",
+  "un",
+  "role",
+  "son",
+  "at",
+  "bin",
+  "bank",
+  "minimum",
+  "video",
+  "panel",
+  "print",
+  "yer",
+  "model",
+  "kod"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Çağrı Merkezi Operatörü",
+  "Data Entry Operator": "Veri Giriş Operatörü",
+  "4th Grade Staff": "4. Derece Çalışan",
+  "Marketing Manager": "Pazarlama Yöneticisi",
+  "Social Media Manager": "Sosyal Medya Yöneticisi",
+  "Sweeper": "Temizlik Görevlisi",
+  "Company / Firm": "Şirket / firma",
+  "International / MNC": "Uluslararası / MNC"
+ }
+}

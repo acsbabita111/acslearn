@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://acslearn.com/kk/rules-consent-learner.html"/>
+  <link rel="alternate" hreflang="hi" href="https://acslearn.com/rules-consent-learner.html"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/rules-consent-learner.html"/><link rel="alternate" hreflang="zh" href="https://acslearn.com/zh/rules-consent-learner.html"/><link rel="alternate" hreflang="es" href="https://acslearn.com/es/rules-consent-learner.html"/><link rel="alternate" hreflang="ar" href="https://acslearn.com/ar/rules-consent-learner.html"/><link rel="alternate" hreflang="fr" href="https://acslearn.com/fr/rules-consent-learner.html"/><link rel="alternate" hreflang="bn" href="https://acslearn.com/bn/rules-consent-learner.html"/><link rel="alternate" hreflang="pt" href="https://acslearn.com/pt/rules-consent-learner.html"/><link rel="alternate" hreflang="ru" href="https://acslearn.com/ru/rules-consent-learner.html"/><link rel="alternate" hreflang="id" href="https://acslearn.com/id/rules-consent-learner.html"/><link rel="alternate" hreflang="ur" href="https://acslearn.com/ur/rules-consent-learner.html"/><link rel="alternate" hreflang="de" href="https://acslearn.com/de/rules-consent-learner.html"/><link rel="alternate" hreflang="ja" href="https://acslearn.com/ja/rules-consent-learner.html"/><link rel="alternate" hreflang="mr" href="https://acslearn.com/mr/rules-consent-learner.html"/><link rel="alternate" hreflang="te" href="https://acslearn.com/te/rules-consent-learner.html"/><link rel="alternate" hreflang="kk" href="https://acslearn.com/kk/rules-consent-learner.html"/><link rel="alternate" hreflang="x-default" href="https://acslearn.com/rules-consent-learner.html"/>
+  <meta name="description" content="Ережелер және келісім, үйренуші: ACS (Applied Computer School) мектебіне тіркелмес бұрын оқып, қабылдайтын ережелер."/>
+<title>Ережелер және келісім: Үйренуші | ACS</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  ⚙️ अनुवाद-फ़ाइल (09-Nov-2026, खेप-consent-ml1 v1.2): क़ानूनी master = /rules-consent-learner.html (हिंदी, Version 1.1)।
+  ढाँचा/id/script-तर्क hi-फ़ाइल से हूबहू — join.html इसी #bulkConsentChk को adopt करता है।
+  नई भाषा = इसी ढाँचे की /<ACS-कोड>/rules-consent-learner.html प्रति (पता-नियम v1.1); 400+ भाषा इसी साँचे से।
+-->
+<style>
+  :root{--navy:#0B1F3A;--blue:#1565C0;--gold:#F9A825;--green:#2E7D32;--off:#F5F7FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans',sans-serif;letter-spacing:0;font-size:19px;line-height:1.8;color:#1a2433;background:var(--off);padding:12px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tiranga-bar{height:7px;display:flex;border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .tiranga-bar div{flex:1}
+  .tiranga-bar .saffron{background:#FF9933}
+  .tiranga-bar .white{background:#FFFFFF}
+  .tiranga-bar .greenstripe{background:#138808}
+  .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
+  .head h1{font-size:22px;line-height:1.5}
+  .head .org{color:var(--gold);font-weight:700;font-size:16px;margin-top:4px}
+  .head .sub{font-size:16px;color:#cfd8e3;margin-top:2px}
+  .ver{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:8px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:var(--navy)}
+  .transnote{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:9px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:#5a4500}
+  .idbox{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:14px;margin-bottom:12px}
+  .idbox h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+  .idrow{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+  .idrow label{font-size:16px;color:#555;font-weight:600}
+  .idrow input, .idrow select{font:inherit;font-size:18px;padding:9px 10px;border:1.5px solid #cfd8e3;border-radius:8px;background:#fff}
+  .guardianBox{display:none;background:#EAF3EC;border:1.5px solid var(--green);border-radius:9px;padding:10px;margin-top:6px}
+  .guardianBox.show{display:block}
+  .note{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:17px;margin-bottom:12px}
+  .part{background:var(--navy);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:17px;font-weight:800;margin:14px 0 6px}
+  .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
+  .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
+  .rule:last-child{border-bottom:none}
+  .rule input[type=checkbox]{width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:var(--green);cursor:pointer}
+  .rule .no{font-weight:800;color:var(--blue);min-width:38px;margin-top:2px}
+  .rule label{cursor:pointer;flex:1}
+  .rule.special{background:#FFF8E1;border-radius:8px}
+  .bar{position:sticky;bottom:0;background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:12px;margin-top:12px;box-shadow:0 -4px 14px rgba(11,31,58,.08)}
+  .count{font-size:16px;text-align:center;color:#555;margin-bottom:8px}
+  .final{display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:1.5px solid var(--green);border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:17px}
+  .final input{width:26px;height:26px;min-width:26px;margin-top:5px;accent-color:var(--green)}
+  .final input:disabled{opacity:.45}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1;min-width:150px;border:none;border-radius:10px;padding:14px;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+  #otpBtn{background:#c7cfda;color:#6b7686;cursor:not-allowed;transition:.3s}
+  #otpBtn.on{background:var(--green);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(46,125,50,.35)}
+  .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/kk/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 Басты бет</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← Тіркелу нұсқаулығы</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 Хинди тіліндегі түпнұсқа</a></div>
+
+  <div class="tiranga-bar"><div class="saffron"></div><div class="white"></div><div class="greenstripe"></div></div>
+
+  <div class="head">
+    <h1>Ережелер, құқықтар және міндеттер: Үйренуші</h1>
+    <div class="org">Applied Computer School® · FFGPMTrust</div>
+    <div class="sub">Түпнұсқа тіл: хинди · рөл: үйренуші (Оқушы · Жұмыс іздеуші · Кәсіпкер)</div>
+  </div>
+
+  <div class="ver"><b>Version: 1.3</b> · Күшіне ену күні: 2026 жылғы 28 қараша</div>
+
+  <div class="transnote">🌐 Бұл - оңай оқуға арналған қазақша аударма. Мағынада айырма болса, заң бойынша жарамдысы - <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">хинди тіліндегі түпнұсқа</a>.<br><b>Бұл беттің қазақша мәтіні - AI көмегімен жасалған аударма жобасы. Тіл комитетінің тексеруі әлі алда.</b></div>
+
+  <div class="idbox">
+    <h3>👤 Сіздің мәліметтеріңіз</h3>
+    <div class="idrow"><label>Аты: өз тіліңізде</label><input type="text" placeholder="мыс. Раджеш Кумар"></div>
+    <div class="idrow"><label>Аты: ҮЛКЕН ЛАТЫН ӘРІПТЕРМЕН</label><input type="text" placeholder="мыс. RAJESH KUMAR"></div>
+    <div class="idrow"><label>Сіз кімсіз?</label>
+      <select id="typeSel">
+        <option value="student">Оқушы</option>
+        <option value="jobseeker">Жұмыс іздеуші</option>
+        <option value="entrepreneur">Кәсіпкер</option>
+      </select>
+    </div>
+    <div class="idrow"><label>Жасы</label><input type="number" id="ageInput" min="10" max="90" placeholder="Жасыңызды жазыңыз"></div>
+    <div class="guardianBox" id="guardianBox">
+      <div class="idrow"><label>Қамқоршының аты (кәмелетке толмағандарға міндетті)</label><input type="text" placeholder="Қамқоршының толық аты"></div>
+      <div class="idrow"><label>Қамқоршымен туыстық</label><input type="text" placeholder="мыс. әке, ана, қамқоршы"></div>
+    </div>
+  </div>
+
+  <div class="note">🙏 Әр ережені мұқият оқыңыз (кәмелетке толмағандар қамқоршының көмегімен оқуы керек). <b>Жасыл "Бәрін бірден қабылдау" жолағын белгілегенде, сізге қатысты жоғарыдағы барлық ереже мен "Соңғы растау" бірге қабылданады: сонда ғана "OTP жіберу" түймесі істейді.</b> Қаласаңыз, ережелерді бір-бірлеп оқып, ☑ қоюыңызға болады; онда соңында "Соңғы растауды" бөлек белгілеңіз.</div>
+
+  <div class="part">A бөлімі : ACS-тің басты уәдесі</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">1.</span><label>ACS-тің бес қағидасы - сізбен әр қарым-қатынастың негізі: (1) <b>Алдымен үйренуші</b>, (2) <b>Адалдық</b>, (3) <b>Құпиялылықты қорғау</b>, (4) <b>Әділдік</b>, (5) <b>Кемсітпеу</b>. Олар ACS Жаһандық Оңтүстік жарғысына негізделген (қазір күшінде).</label></div>
+  </div>
+
+  <div class="part">B бөлімі : Жас, қосылу және құқықтар</div>
+  <div class="rules">
+    <div class="rule special"><input type="checkbox"><span class="no">2.</span><label><b>Жас ережесі:</b> <span id="ruleAge" data-s="Оқушы: 10 жастан қосыла алады; 10-17 жаста қамқоршының келісімі міндетті." data-j="Жұмыс іздеуші: 16 жастан жұмысқа дайындық (16-17 жаста қамқоршының келісімі); нақты жұмыс/өтініш/жұмысқа кірісу тек 18 жастан." data-e="Кәсіпкер: ең төменгі жас 16; Өнеркәсіпке сапар үшін 16-17 жаста қамқоршының нотариус растаған рұқсаты міндетті.">Оқушы: 10 жастан қосыла алады; 10-17 жаста қамқоршының келісімі міндетті.</span></label></div>
+    <div class="rule"><input type="checkbox"><span class="no">3.</span><label>Кірмей-ақ тегін көре аласыз: барлық курс, кәсіптер тізімі және құрал/оқыту туралы мәлімет.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">4.</span><label><b>Негізгі пайдаларыңыз:</b> <span id="ruleBenefit" data-s="Тіркелген соң: Мансаптық қызығушылық тесті, кеңес, Орталықтағы курстар, өз тіліңіздегі контент, сертификат." data-j="Жұмыс туралы мәлімет/мүмкіндіктерді көру; 18 жастан басқару тақтасынан жұмыс берушіге тікелей хабарласу; платформа ақысы тікелей ACS-ке төленеді: жұмыс берушіге/агентке ешқашан бөлек емес." data-e="Банкке дайын кәсіп есептері, нарықты зерттеу, құралдар тізімі, курстар, инвестиция баспалдағы (L1-L15), Өнеркәсіпке сапар топтамалары.">Тіркелген соң: Мансаптық қызығушылық тесті, кеңес, Орталықтағы курстар, өз тіліңіздегі контент, сертификат.</span></label></div>
+    <div class="rule special jobseeker-only" id="jsPoliceRule" style="display:none"><input type="checkbox"><span class="no">5.</span><label><b>Полиция тексеруі (тек жұмыс іздеушілерге міндетті):</b> нақты жұмыс үшін жұмыс берушіге хабарласпас/өтініш бермес бұрын полиция тексеруін тапсыруыңыз керек. Оны HQ Заң бөлімінің басшысы тексереді. Ол біткенше хабарласа да, өтініш бере де алмайсыз.</label></div>
+  </div>
+
+  <div class="part">C бөлімі : Ақы, қайтару және тәуекел туралы хабарлама</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">6.</span><label>Тіркелу және көру әрқашан тегін; қызмет алу не сату үшін ₹300 жылдық мүшелік керек (барлық жерде бір мөлшер; Оқушы үшін бұл - Алтын рұқсатнама); барлық курс пен барлық емтихан тегін (емтиханға пошта арқылы тіркелу керек; тек 24 сұрақтық Жаттығу тесті тіркелусіз өтеді); ₹125 тұратын сертификат немесе есеп тек белсенді мүшелікпен (Алтын рұқсатнама) беріледі; 2027 жылғы 26 қаңтарға дейін бұл сертификат пен есеп тегін (Алтын рұқсатнама да, ₹125 те керек емес), содан кейін жоғарыда жазылған ақы қолданылады; <span id="ruleFee" data-s="Ақы тек осы қызметтерге алынады: жылдық Алтын рұқсатнама (₹300; 18 жасқа толмағандарға туған күні бойынша жеңілдік) · басып шығаратын Мансаптық қызығушылық есебі немесе сертификат ₹125 (тек белсенді Алтын рұқсатнамамен); 24 сұрақтық Жаттығу тесті және 120 сұрақтық Толық тест тегін · бетпе-бет оқыту · шеберханадағы шәкірттік · кеңесшінің кеңесі · шетел агентімен байланыс" data-j="Жылдық мүшелік ₹300 (барлық жерде бір мөлшер · 365 күн; төлемнен кейін RM тексереді, содан соң мүшелік Расталған белгісімен басталады)" data-e="Кәсіпкердің жылдық мүшелігі ₹300 (барлық жерде бір мөлшер · 365 күн; 18 жасқа толмағандарға туған күні бойынша жеңілдік; төлеген бойда белсенді) · Өнеркәсіпке сапар (қатыссаңыз)">Ақы тек осы қызметтерге алынады: жылдық Алтын рұқсатнама (₹300; 18 жасқа толмағандарға туған күні бойынша жеңілдік) · басып шығаратын Мансаптық қызығушылық есебі немесе сертификат ₹125 (тек белсенді Алтын рұқсатнамамен); 24 сұрақтық Жаттығу тесті және 120 сұрақтық Толық тест тегін · бетпе-бет оқыту · шеберханадағы шәкірттік · кеңесшінің кеңесі · шетел агентімен байланыс</span><span id="ruleFeeX">. Курстың онлайн қорытынды емтиханы: барлығына тегін (пошта арқылы тіркелу керек); ₹100 мүмкіндігі 2026 жылғы 16 желтоқсаннан бері жабық; барлық емтихан бірге күніне ең көбі 2. Курс сертификаты: емтиханнан өткен соң ₹125, тек белсенді мүшелікпен (Алтын рұқсатнама); оны онлайн тексеру берілген күннен 5 жыл істейді, ал ₹1000 тағы 5 жыл қосады (жарамдылық күнінен кейін кешігу ақысы да қосылады: 1 жылға дейін кешіксе ₹500, одан артық болса ₹1000). Сақталған Мансаптық қызығушылық есебін 5 жыл бойы онлайн тексеруге болады</span>. Әр ақы алдын ала анық айтылады.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">7.</span><label><b>Ақша қайтару ережелері:</b> <span id="ruleRefund" data-s="Мансаптық қызығушылық тесті: 24 сұрақтық Жаттығу тесті және Толық тест барлығына тегін; басып шығаратын есеп ₹125: тек қаласаңыз алыңыз (тек белсенді Алтын рұқсатнамамен). Кеңес: сеанстан кемінде 1 сағат бұрын бас тарту = 90% қайтарылады (үйренуші не кеңесші бас тартса да). Қайтыс болу/апат болса = 75% қайтарылады." data-j="Белгі тексеруіне дейін бас тарту = 90% қайтарылады (10% өңдеу); белгі берілгеннен кейін = (толық сома − 30%) × қалған күн ÷ 365." data-e="Өнеркәсіпке сапар ақшасы сенімді шотта тұрады; жұмсалған бөлігі (виза/билет/брондау) қайтарылмайды, қалғаны қайтарылады.">Мансаптық қызығушылық тесті: 24 сұрақтық Жаттығу тесті және Толық тест барлығына тегін; басып шығаратын есеп ₹125: тек қаласаңыз алыңыз (тек белсенді Алтын рұқсатнамамен). Кеңес: сеанстан кемінде 1 сағат бұрын бас тарту = 90% қайтарылады (үйренуші не кеңесші бас тартса да). Қайтыс болу/апат болса = 75% қайтарылады.</span> <span id="ruleRefundX">2026 жылғы 16 желтоқсанға дейін алынған ₹100 мүмкіндігі қайтарылмайды, ACS-тің техникалық қатесінен басқа. ₹125 ақысы (сертификат немесе Мансаптық қызығушылық есебі), сертификат мерзімін ұзарту ақысы және кешігу ақысы қайтарылмайды; техникалық қате ақшаны екі рет немесе қате алса, тексерген соң түзетіледі (төлемді түзету). Қайтыс болу/апат жағдайындағы 75% ережесі тек жүріп жатқан қызметтерге (оқыту, шеберхана, курс ақысы, белгі) арналған; ескі ₹100 мүмкіндіктеріне, ₹125 ақысына, ұзарту немесе кешігу ақысына қатысты емес. Толық ереже: acslearn.com/refund.html</span></label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">8.</span><label><b>Тәуекел туралы хабарлама (міндетті түрде оқыңыз):</b> <span id="ruleRisk" data-s="Ешбір курс/оқыту жұмысқа не табысқа кепілдік бермейді; сертификат - қабілеттің дәлелі, жұмыс уәдесі емес." data-j="Жұмысқа/орналасуға табыс кепілдігі жоқ; жұмысқа алудың соңғы шешімі - жұмыс берушіде; ACS тек делдал (платформа)." data-e="Тәуекел әрқашан бизнестің бір бөлігі. ACS, FFGPMTrust және кеңесшілер ешбір шығынға/зиянға жауап бермейді; инвестиция мен нәтиже толығымен сіздің жауапкершілігіңіз.">Ешбір курс/оқыту жұмысқа не табысқа кепілдік бермейді; сертификат - қабілеттің дәлелі, жұмыс уәдесі емес.</span></label></div>
+  </div>
+
+  <div class="part">D бөлімі : Қауіпсіздік және мінез-құлық</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">9.</span><label>Балаларды қорғау (POCSO) және жеке мәліметіңізді қорғау (DPDP): екі заң да толық қолданылады.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">10.</span><label>ID/құпиясөзіңізді ешкімге бермеңіз; тіркелгенде тек шын әрі дұрыс мәлімет жазыңыз.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">11.</span><label>ACS платформасын саяси үгіт үшін қолданбаңыз.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">12.</span><label>Басқа үйренушілерге және ACS командасына әрқашан құрметпен қараңыз.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">13.</span><label><b>Сертификат:</b> тек шынайы Емтихан → Нәтиже → Сертификат жолымен жасалады: ешкімге оңай жол жоқ.</label></div>
+  </div>
+
+  <div class="part">E бөлімі : Қосылу, кіру және жазбалар</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">14.</span><label>Қосылу жолы: форманы толтырасыз → поштаны OTP арқылы растайсыз → <b>бірден белсенді</b>: күту жоқ; бірден бастай аласыз.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">15.</span><label><b>Кіру ережесі (сізге арнайы):</b> әр жолы тек ID + құпиясөз жеткілікті: OTP қайта сұралмайды (басқа рөлдерде басқаша). 10 минут әрекет болмаса, автоматты түрде шығасыз.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">16.</span><label>Қауіпсіздігіңіз үшін және дау туса деп кіру мен әрекеттердің цифрлық жазбасы сақталады.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">17.</span><label>Сертификат жазбалары тұрақты сақталады; басқа әкімшілік жазбалар кемінде 7 жыл.</label></div>
+  </div>
+
+  <div class="part">F бөлімі : Ереже өзгерістері, даулар және үстемдік</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">18.</span><label>Құрылтайшының ережені өзгертуге құқығы бар; сізге 7 күн ішінде хабарланады. Ешбір өзгеріс төленген ақыға немесе алынған қызметке кері қолданылмайды.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">19.</span><label>Бұл келісімнің екі бірдей көшірмесі болады: бірі сізде (және қамқоршыңызда, болса), бірі ACS-те (HQ Заң бөлімі).</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">20.</span><label>Кез келген құқықтық дау тек <b>Кхагария (Бихар) сотында</b> немесе Патнадағы құзыретті азаматтық сотта қаралады. Халықаралық істерде UNCITRAL ережелері қолданылады.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">21.</span><label><b>Ел қосымшасы:</b> Үндістаннан тыс қолданылатын қосымша ережелер сол елдің қосымшасында беріледі.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">22.</span><label>Бәрінен жоғары: ACS-тің ең соңғы жазылған ережелері мен Құрылтайшы нұсқауы түпкілікті.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">23.</span><label><b>ACS-тің ерекше құқығы:</b> алаяқтық, жалған мәлімет немесе ережені өрескел бұзу болса, аккаунтыңыз бірден тоқтатылуы/жабылуы мүмкін: 12-24 сағат ішінде цифрлық хабарлама беріледі. Төленген ақы жоғарыдағы қайтару ережелері (7-ереже) бойынша есептеледі.</label></div>
+    <div class="bulk-consent" id="bulkConsentWrap" style="display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:2px solid #2E7D32;border-radius:10px;padding:11px 10px;margin-top:8px">
+      <input type="checkbox" id="bulkConsentChk" style="width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:#2E7D32;cursor:pointer">
+      <label for="bulkConsentChk" style="font-weight:700">✅ Бәрін бірден қабылдау: жоғарыдағы барлық ережені оқыдым және бәрін қабылдаймын. <span style="font-weight:400">(Қаласаңыз, ережелерді бір-бірлеп те белгілеуге болады.)</span></label>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="count" id="count">0 / 22 ереже қабылданды (жүктелуде...)</div>
+    <div class="final" id="finalRow">
+      <input type="checkbox" id="finalChk" disabled>
+      <label for="finalChk"><b>Соңғы растау:</b> мен (қамқоршым болса, онымен бірге) жоғарыдағы барлық ережені оқыдым және бәрін қабылдаймын.</label>
+    </div>
+    <div class="btns">
+      <button id="otpBtn" type="button" disabled>📩 OTP жіберу</button>
+    </div>
+  </div>
+
+  <p class="foot">Бір көшірме сізде, біреуі ACS-те қалады. Түпнұсқа тіл: хинди. Соңғы заңды мақұлдау HQ Заң бөлімінің басшысына тиесілі.</p>
+
+</div>
+
+<script>
+(function(){
+  var typeSel = document.getElementById('typeSel');
+  var jsPoliceRule = document.getElementById('jsPoliceRule');
+  function updateText(){
+    var t = typeSel.value;
+    var k = {student:'s',jobseeker:'j',entrepreneur:'e'}[t];
+    ['ruleAge','ruleBenefit','ruleFee','ruleRefund','ruleRisk'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getAttribute && el.getAttribute('data-'+k)) el.textContent = el.getAttribute('data-'+k);
+    });
+    if (t === 'jobseeker') { jsPoliceRule.style.display = ''; }
+    else { jsPoliceRule.style.display = 'none'; jsPoliceRule.querySelector('input').checked = false; }
+    refresh();
+  }
+  typeSel.addEventListener('change', updateText);
+
+  var ageInput = document.getElementById('ageInput');
+  var guardianBox = document.getElementById('guardianBox');
+  ageInput.addEventListener('input', function(){
+    var age = parseInt(this.value, 10);
+    if(!isNaN(age) && age < 18 && age > 0){ guardianBox.classList.add('show'); }
+    else { guardianBox.classList.remove('show'); }
+  });
+
+  var boxes = document.querySelectorAll('.rule input[type=checkbox]:not(#bulkConsentChk)');
+  var otp = document.getElementById('otpBtn');
+  var fin = document.getElementById('finalChk');
+  var count = document.getElementById('count');
+  function visibleBoxes(){
+    return Array.prototype.filter.call(boxes, function(b){
+      var el = b.closest('.rule');
+      return el.style.display !== 'none' && el.offsetParent !== null;
+    });
+  }
+  function refresh(){
+    var vb = visibleBoxes();
+    var done = 0;
+    vb.forEach(function(b){ if(b.checked) done++; });
+    count.textContent = done + ' / ' + vb.length + ' ереже қабылданды';
+    var finalLabel = document.querySelector('label[for="finalChk"]');
+    finalLabel.innerHTML = '<b>Соңғы растау:</b> мен (қамқоршым болса, онымен бірге) жоғарыдағы ' + vb.length + ' ереженің бәрін оқыдым және қабылдаймын.';
+    if(bulk && done < vb.length){ bulk.checked = false; }
+    if(done === vb.length){ fin.disabled = false; }
+    else { fin.disabled = true; fin.checked = false; }
+    if(fin.checked && done === vb.length){ otp.classList.add('on'); otp.disabled = false; }
+    else { otp.classList.remove('on'); otp.disabled = true; }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', refresh); });
+  /* (09-Nov-2026, खेप-consent-en-1) Accept-all — standalone wiring.
+     Inside join.html this file is injected and join does the wiring itself
+     (#rulesContainer present = join world ⇒ do not attach a listener here, duplication guard). */
+  var bulk = document.getElementById('bulkConsentChk');
+  if(bulk && !document.getElementById('rulesContainer')){
+    bulk.addEventListener('change', function(){
+      var on = bulk.checked;
+      visibleBoxes().forEach(function(b){ b.checked = on; });
+      fin.disabled = !on; fin.checked = on;
+      refresh();
+    });
+  }
+  fin.addEventListener('change', refresh);
+  otp.addEventListener('click', function(){ if(!otp.disabled) alert('✅ (Үлгі) Нағыз бет OTP кодын осы жерден жібереді: Cloud Function + Brevo арқылы.'); });
+  updateText();
+})();
+</script>
+
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/kk/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 Басты бет</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← Тіркелу нұсқаулығы</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 Хинди тіліндегі түпнұсқа</a></div>
+</body>
+</html>

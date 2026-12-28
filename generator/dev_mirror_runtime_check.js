@@ -27,7 +27,7 @@ function boot(pathname, realLinks){
     ACS_LINKS: realLinks ? REAL_LINKS : {build:(l)=>[{icon:"🏠",href:"/",text:(l==="hi"?"होम":"Home")}],
       login:{icon:"🔑",href:"/dashboard/",label:{hi:"लॉगिन",en:"Login / Dashboard"}}} };
   els.acsMenuList.children = []; els.acsFooterMenu.children = [];
-  eval(SRC);
+  eval(pathname.indexOf("/nl/") === 0 ? SRC.replace("ACS_LANG_HOMES = {", "ACS_LANG_HOMES = {nl:1,") : SRC);   /* (27-Dec-2026) 45 भाषाओं के घर में सबकी पंक्ति है; बिना पंक्ति वाली हालत की जाँच के लिए बनावटी घर nl */
   return els;
 }
 function A(c, m){ if(!c) throw new Error("FAIL: "+m); console.log("✅", m); }
@@ -80,8 +80,8 @@ Object.keys(LB).forEach(function (lg) {
   const want = ['[aria-label="Menu"] aria-label=' + o.menu, '[aria-label="Close"] aria-label=' + o.close, '[aria-label="Footer menu"] aria-label=' + o.footer, '[aria-label="Contact on WhatsApp"] aria-label=' + o.wa, 'img[alt="ACS logo"] alt=' + o.logo];
   A(want.every(w => (x.__set || []).indexOf(w) >= 0) && (x.__set || []).length === want.length, "/" + lg + "/: पहले से लिखे 5 English नाम (Menu, Close, Footer menu, WhatsApp, logo) इसी भाषा के नाम से बदले जाते हैं");
 });
-e = boot("/fr/career.html", true);
-A(!LB.fr && e.acsMenuList.children.length === 10 && /Home$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/en/" && e.__legal.innerHTML.indexOf("Refund Policy") >= 0 && !(e.__q || []).length && !(e.__set || []).length, "जिस भाषा की पंक्ति नहीं (fr): मेन्यू और नीति की कड़ियाँ पहले जैसी English में");
+e = boot("/nl/career.html", true);
+A(!LB.nl && e.acsMenuList.children.length === 10 && /Home$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/en/" && e.__legal.innerHTML.indexOf("Refund Policy") >= 0 && !(e.__q || []).length && !(e.__set || []).length, "जिस भाषा की पंक्ति नहीं (nl): मेन्यू और नीति की कड़ियाँ पहले जैसी English में");
 e = boot("/career.html", true);
 A(/होम$/.test(e.acsMenuList.children[0].innerHTML) && e.acsMenuList.children[0].href === "/" && e.__legal.innerHTML.indexOf("रिफंड") >= 0, "हिंदी पन्ना: मेन्यू और नीति की कड़ियाँ हिंदी में (पहले जैसी)");
 e = boot("/en/career.html", true);

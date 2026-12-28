@@ -1,5 +1,5 @@
 /* ============================================================
-   build_sitemap.js v2.8 (परत-4) — sitemap-index + 5 खंड-sitemap
+   build_sitemap.js v2.9 (परत-4) — sitemap-index + 5 खंड-sitemap
    v2.8 (27-Nov-2026, खेप SEO-सफ़ाई v2): बदलाव-तारीख़ (lastmod) अब पन्ने के "असली पाठ" से।
         पहले: फ़ाइल का एक अक्षर भी बदले (मेन्यू, कड़ी का पता, script का version), तो तारीख़ नई हो जाती थी।
         तब Google हज़ारों पुराने पन्ने दोबारा पढ़ता था, और नए पन्नों तक देर से पहुँचता था।
@@ -114,9 +114,16 @@ const LEGacy = ["/courses/hi/digital/dca/", "/courses/hi/digital/ai-digital-mast
   .filter(u => fs.existsSync(path.join(ROOT, u.slice(1), "index.html")))
   .filter(u => !coursePages.includes(u) && !coursePages.includes(u + "index.html"));
 
+/* v2.9 (28-Dec-2026): चित्र-आवाज़ वाला मोटरसाइकिल कोर्स (courses/<कोड>/two-wheeler/ के path-, parichay और index पन्ने) अपने अलग साँचे से बना है,
+   उसमें acs-universal.js नहीं है। उसका पता उसकी अपनी canonical से; noindex वाला पन्ना नहीं जुड़ता। */
+const PIC = walk(path.join(ROOT, "courses"), []).filter(p => /[\\/]two-wheeler[\\/](?:index|parichay|path-[^\\/]+)\.html$/.test(p))
+  .map(p => fs.readFileSync(p, "utf8")).filter(h => !h.includes("/assets/acs-universal.js") && !/<meta name="robots"[^>]*noindex/i.test(h))
+  .map(h => (h.match(/<link rel="canonical" href="https:\/\/acslearn\.com(\/[^"]*)"/) || [])[1]).filter(Boolean)
+  .filter((u, i, a) => a.indexOf(u) === i && !coursePages.includes(u) && !coursePages.includes(u + "index.html")).sort();
+
 /* ---------- खंड-बँटवारा (हर URL ठीक एक खंड में) ---------- */
 const bhasha = coursePages.filter(u => u.startsWith("/courses/hi/bhasha/"));
-const hunar  = coursePages.filter(u => !u.startsWith("/courses/hi/bhasha/")).concat(LEGacy);
+const hunar  = coursePages.filter(u => !u.startsWith("/courses/hi/bhasha/")).concat(PIC, LEGacy);
 /* v2.7: नेटवर्क के पन्ने (lib_network.js) */
 const NW = require("./lib_network.js");
 const network = NW.pageUrls(NW.loadRecords()).filter(u => fs.existsSync(path.join(ROOT, NW.fileOf(u))));

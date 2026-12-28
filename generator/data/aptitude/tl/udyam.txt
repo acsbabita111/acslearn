@@ -1,0 +1,1473 @@
+# generator/data/aptitude/tl/udyam.txt: तागालोग: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/tl.json) से एक-शब्दावली · AI-मसौदा, तागालोग भाषा-समिति की जाँच बाक़ी
+1|Bigas
+2|Trigo
+3|Mais
+4|Munggo at Butong Gulay
+5|Butong Pinagkukunan ng Langis (Soybean, Mustasa)
+6|Tubo/Asukal
+7|Bulak
+8|Jute
+9|Tsaa
+10|Kape
+11|Mangga
+12|Saging
+13|Ubas/Alak
+14|Mansanas
+15|Sitrus
+16|Abukado
+17|Kasoy/Mani at Buto
+18|Blueberry
+19|Kamatis/Patatas
+20|Gulay na Pampalasa
+21|Paggagatas ng Baka
+22|Pag-aalaga ng Kambing/Tupa
+23|Pagmamanok
+24|Pag-aalaga ng Baboy
+25|Akwakultura
+26|Pag-aalaga ng Pukyutan
+27|Pag-aalaga ng Uod-seda/Seda
+28|Produksiyon ng Lana
+29|Lana ng Llama/Alpaca
+30|Hipon/Pagkaing-dagat
+31|Pagtatanim ng Kawayan
+32|Taniman ng Teak
+33|Pagtatanim ng Goma
+34|Niyog
+35|Langis ng Palma
+36|Kakaw
+37|Gum/Dagta
+38|Kahoy na Pang-pulp
+39|Tabla
+40|Cork (Balat ng Puno)
+41|Paminta
+42|Luyang-dilaw/Luya
+43|Kardamomo
+44|Saffron
+45|Aloe Vera/Halamang Gamot
+46|Pang-industriyang Hemp
+47|Quinoa
+48|Stevia
+49|Vanilla
+50|Organikong Pagsasaka
+51|Gilingan ng Palay/Harina
+52|Gilingan ng Mantika
+53|Pagpoproseso ng Gatas
+54|Pagpoproseso ng Karne
+55|Pagpoproseso ng Pagkaing-dagat
+56|Pagpoproseso ng Prutas/Gulay
+57|Paggawa ng Alak/Serbesa
+58|Paggawa ng Tsokolate
+59|Panaderya
+60|Pagkaing Naka-freeze
+61|Atsara/Preserba/Chutney
+62|Pagpoproseso ng Pampalasa
+63|Paggawa ng Pakain sa Hayop/Manok
+64|Komersiyal na Paghahalaman ng Bulaklak
+65|Pinagsamang Pagsasaka ng Palay-Isda
+66|Industriya ng Cold Pressed at Gawang-kamay na Langis
+67|Supply Chain ng Komersiyal na Bulaklak
+# ── समूह 2 ──
+68|Batong Bakal/Bakal
+69|Uling
+70|Ginto
+71|Diyamante
+72|Tanso
+73|Lithium
+74|Kobalt
+75|Nickel
+76|Bauxite/Aluminyo
+77|Uranium
+78|Rare Earth na Mineral
+79|Granito/Marmol
+80|Asin
+81|Pospeyt
+82|Potash
+83|Krudo
+84|Natural Gas
+85|Liquefied Natural Gas (LNG)
+86|Repinerya ng Petrolyo
+# ── समूह 13 ──
+87|Petrokemikal
+# ── समूह 2 ──
+88|CNG/PNG
+# ── समूह 20 ──
+89|Ethanol/Biofuel
+90|Biodiesel
+# ── समूह 2 ──
+91|Serbisyo sa Pagmimina ng Uling
+92|Serbisyo sa Balon ng Langis
+# ── समूह 20 ──
+93|Solar Power
+94|Enerhiya ng Hangin
+95|Hydropower
+96|Enerhiyang Geothermal
+97|Biogas
+98|Enerhiya ng Paglaki ng Tubig
+99|Luntiang Hydrogen
+100|Imbakan sa Baterya
+101|Paggawa ng Solar Panel
+102|Paggawa ng Wind Turbine
+103|Nakabalot na Tubig na Inumin
+104|Paggamot/Paglilinis ng Tubig
+105|Paglilinis ng Dumi sa Alkantarilya
+106|Pamamahala ng Basura
+107|Pag-recycle
+# ── समूह 13 ──
+108|Paggawa ng Polymer at Resin
+# ── समूह 2 ──
+110|Serbisyo sa Pananaliksik at Paggalugad sa Malalim na Dagat
+# ── समूह 3 ──
+111|Paggawa ng Bakal
+112|Mga Produktong Aluminyo
+113|Produktong Tanso/Brass
+114|Muwebles na Metal
+115|Pang-industriyang Tubo at Kabitan
+116|Estrukturang Bakal
+117|Alambre at Kable
+118|Paghuhulma ng Metal/Foundry
+119|Paggawa ng Yero at Metal Sheet
+120|Spring at Turnilyo
+121|Kagamitan sa Bukid/Traktora
+122|Kagamitan sa Konstruksiyon
+123|Kagamitan sa Pagmimina
+124|Makinarya sa Pagbabalot
+125|Makinarya sa Tela
+126|Makinarya sa Pagpoproseso ng Pagkain
+128|Makinarya sa Pag-iimprenta
+129|Bomba at Motor
+130|Generator
+131|Paggawa ng Kotse
+132|Paggawa ng Dalawang Gulong
+133|Paggawa ng Trak/Bus
+134|Paggawa ng Traktora
+135|Sasakyang De-kuryente (EV)
+136|Piyesa ng Sasakyan
+137|Gulong at Goma
+138|Salamin ng Sasakyan
+139|Elektronika ng Sasakyan
+140|Paggawa ng Motorsiklo
+141|Paggawa ng Eroplano
+142|Paggawa ng Helikopter
+143|Paggawa ng Drone
+# ── समूह 24 ──
+145|Kagamitang Pandepensa
+146|Radar/Sistema ng Pagmamatyag
+# ── समूह 3 ──
+148|Mga Piyesa ng Aerospace
+150|Paggawa ng Barko
+151|Plataporma ng Langis sa Laot
+152|Submarino
+153|Barkong Pangisda
+154|Yate/Marangyang Bangka
+155|Kagamitan ng Pantalan
+# ── समूह 8 ──
+156|Serbisyong Pandagat
+# ── समूह 3 ──
+158|Pagkukumpuni ng Barko
+159|Arkitekturang Pandagat
+160|Float Glass at Pang-industriyang Salamin
+161|Electroplating at Pagpapahid ng Metal
+162|Paggawa ng Fiberglass at Composite
+# ── समूह 4 ──
+163|Pagtatayo ng Bahay
+164|Gusaling Apartment
+165|Pagtatayo ng Komersiyal na Gusali
+166|Pagpapaunlad ng Township
+167|Abot-kayang Pabahay
+168|Prefabricated na Bahay
+169|Luntiang Gusali
+170|Teknolohiya sa Smart Home
+171|Disenyo at Dekorasyong Panloob
+172|Disenyo ng Landscape at Hardin
+173|Pagtatayo ng Kalsada
+174|Pagtatayo ng Riles
+175|Metro Rail
+176|Pagtatayo ng Paliparan
+177|Pantalan/Daungan
+178|Tulay at Flyover
+179|Pagtatayo ng Dam
+180|Tubo ng Tubig
+181|Mga Linya ng Kuryente
+182|Pagtatayo ng Tore ng Telekomunikasyon
+183|Pagtatayo ng Tunel
+184|Konstruksiyon ng Minahan sa Ilalim ng Lupa
+185|Tubo ng Langis at Gas
+186|Pagtatayo ng Solar Park
+187|Pagtatayo ng Wind Farm
+188|Pagtatayo ng Plantang Nukleyar
+189|Pagtatayo ng Ospital
+190|Pagtatayo ng Istadyum
+191|Pagpapaunlad ng Industrial Park
+192|Special Economic Zone (SEZ)
+# ── समूह 5 ──
+193|Sinulid na Bulak
+194|Sintetikong Hibla
+195|Pagpoproseso ng Lana
+196|Pagpoproseso ng Seda
+197|Mga Produktong Jute
+198|Paghahabi sa Habihan
+199|Pagniniting at Medyas
+200|Paggawa ng Denim
+201|Teknikal na Tela
+202|Medikal na Tela
+203|Ready-Made na Damit (RMG)
+204|Damit na Pampalakasan
+205|Marangyang Moda
+206|Tradisyonal na Kasuotan
+207|Damit ng Bata
+208|Damit-pangtrabaho/Uniporme
+209|Damit-pangkasal
+210|Designer Boutique
+211|Tatak ng Moda sa E-commerce
+212|Fast Fashion
+213|Mga Gamit na Katad
+214|Paggawa ng Sapatos
+215|Paggawa ng Handbag
+216|Siya at Guwarnisyon
+217|Jacket/Damit na Katad
+218|Sapatos na Pampalakasan
+219|Sintetiko/PU na Katad
+220|Tradisyonal na Sapin sa Paa
+221|Katad na Pang-export
+222|Industriya ng Pagkukulti ng Katad
+223|Alahas na Ginto
+224|Alahas na Diyamante
+225|Alahas na Pilak
+226|Imitasyon/Fashion na Alahas
+227|Paggawa ng Relo
+228|Salamin sa Mata/Eyewear
+229|Aksesorya ng Handbag
+230|Butones/Pangkabit
+231|Alahas na Tribal/Tradisyonal
+232|Pagputol ng Batong-hiyas
+# ── समूह 6 ──
+233|Generic na Gamot
+234|Aktibong Sangkap ng Gamot (API)
+235|Paggawa ng Bakuna
+236|Bioteknolohiya/Biopharmaceutical
+237|Halamang Gamot/Ayurveda
+238|Mga Produktong Homeopathic
+239|Mga Medikal na Aparato
+240|Kagamitang Diyagnostiko
+241|Mga Suplay ng Ospital
+242|Instrumento sa Operasyon
+243|Ospital/Klinika
+244|Telemedisina
+245|Medikal na Turismo
+246|Serbisyong Dental
+247|Pangangalaga sa Mata
+248|Serbisyo sa Kalusugang Pangkaisipan
+249|Pangangalaga sa Matatanda
+250|Serbisyong Pangkalusugan sa Bahay
+251|Serbisyo ng Ambulansya
+252|Bangko ng Dugo/Plasma
+253|Bioteknolohiyang Pang-agrikultura
+254|Pang-industriyang Bioteknolohiya
+255|Bioteknolohiyang Pandagat
+256|Tissue Engineering
+257|Terapiya sa Gene
+258|Pagsusuri ng DNA
+# ── समूह 1 ──
+259|Biopesticide
+260|Biofertilizer
+# ── समूह 6 ──
+261|Cell Culture
+262|Pananaliksik sa Stem Cell
+263|Gamot sa Beterinaryo at Kalusugan ng Hayop
+# ── समूह 20 ──
+264|Pamamahala ng Basurang Medikal at Mapanganib
+# ── समूह 7 ──
+265|Pagbuo ng Software
+266|Pagbuo ng Mobile App
+267|Cloud Computing
+# ── समूह 24 ──
+268|Cybersecurity
+# ── समूह 7 ──
+269|Artificial Intelligence at Machine Learning (AI/ML)
+270|Blockchain
+271|Internet of Things (IoT)
+272|Augmented at Virtual Reality (AR/VR)
+273|Gaming
+274|Metaverse
+275|Paggawa ng Semiconductor/Chip
+276|Paggawa ng Kompyuter/Laptop
+277|Paggawa ng Cellphone/Smartphone
+278|TV/Consumer Electronics
+279|Pang-industriyang Elektronika
+280|Printed Circuit Board (PCB)
+281|Paggawa ng LED/Display
+282|Elektronikong Piyesa
+283|Kagamitan sa 3D Printing
+284|Quantum Computing
+285|Mobile Network (4G/5G)
+286|Tagapagbigay ng Serbisyong Internet (ISP)
+287|Komunikasyon sa Satellite
+288|Cable TV/Platapormang OTT
+# ── समूह 10 ──
+289|Pagsasahimpapawid sa Radyo
+# ── समूह 7 ──
+290|Network ng Fiber Optic
+291|Kagamitan sa Telekomunikasyon
+292|Call Center/BPO
+# ── समूह 18 ──
+293|Data Center
+# ── समूह 7 ──
+294|Kable sa Ilalim ng Dagat
+295|Plataporma ng E-Commerce
+296|Ahensiya sa Digital Marketing
+# ── समूह 10 ──
+297|Paglikha ng Nilalaman
+# ── समूह 23 ──
+299|Teknolohiya sa Pananalapi (Fintech)
+# ── समूह 7 ──
+300|Plataporma ng Social Media
+301|Search Engine
+# ── समूह 10 ──
+302|Digital na Media/Balita
+# ── समूह 7 ──
+303|Plataporma ng Freelancing
+304|Software bilang Serbisyo (SaaS)
+305|Estudyo ng Visual Effects at Computer Graphics (VFX/CGI)
+# ── समूह 18 ──
+306|Imprastruktura ng Data Center
+307|Imprastruktura ng Pagpapalamig at Kuryente ng Data Center
+# ── समूह 8 ──
+308|Transportasyong Trak
+309|Transportasyong Bus
+310|Serbisyo ng Taxi/Cab
+311|E-Rickshaw/Auto
+312|Paghahatid/Last Mile
+313|Ride Hailing (Taxi sa App)
+314|Kompanya ng Logistics
+315|Packers & Movers
+316|Pag-upa ng Kotse
+317|Pangkat ng Sasakyang De-kuryente
+318|Riles ng Pasahero
+319|Riles ng Kargamento
+320|Serbisyo ng Metro Rail
+321|Paggawa ng Kagamitan sa Riles
+322|Pagmementena ng Riles
+323|High Speed Rail
+# ── समूह 10 ──
+324|Catering sa Tren
+325|Turismong Riles
+# ── समूह 8 ──
+326|Light Rail/Tram
+327|Hyperloop
+328|Pagpapadala ng Container
+329|Pagpapadala sa Bulk Carrier
+330|Pagpapatakbo ng Pantalan
+# ── समूह 1 ──
+331|Industriya ng Pangingisda
+# ── समूह 8 ──
+332|Serbisyo ng Ferry
+333|Barkong Pang-cruise
+334|Pagpapatakbo ng Tanker ng Langis
+336|Pagsusuplay sa Barko
+337|Serbisyo sa Dredging
+338|Airline ng Pasahero
+339|Airline ng Kargamento
+340|Pagpapatakbo ng Paliparan
+341|Pagmementena ng Eroplano
+342|Gatong ng Eroplano
+343|Serbisyo ng Helikopter
+344|Paghahatid gamit ang Drone
+345|Pamamahala ng Trapiko sa Himpapawid
+347|Pag-upa ng Private Jet
+348|Pag-iimbak sa Bodega
+349|Cold Storage
+350|Imbakan ng Butil/Silo
+351|Serbisyo sa Fumigation
+352|Teknolohiya sa Logistics
+353|Pamamahala ng Supply Chain
+354|Customs Clearance
+355|Freight Forwarding
+356|Third Party Logistics (3PL)
+357|Fulfillment ng E-commerce
+358|Express Courier at Pandaigdigang Parsela
+359|Cold-Chain Logistics ng Gamot
+# ── समूह 9 ──
+360|Supermarket/Hypermarket
+361|Espesyal na Tindahan
+362|Tingiang E-commerce
+363|Department Store
+364|Convenience Store
+365|Kadena ng Botika/Jan Aushadhi
+366|Gasolinahan/Tingiang Gatong
+367|Tingiang Elektronika
+368|Tingiang Tindahan ng Damit
+369|Dealer ng Sasakyan
+370|Kalakalan ng Produktong Agrikultural
+371|Kalakalan ng Pang-industriyang Produkto
+# ── समूह 14 ──
+372|Kalakalang Import/Export
+# ── समूह 9 ──
+373|Kalakalan ng Diyamante/Hiyas
+# ── समूह 23 ──
+374|Palitan ng Kalakal
+# ── समूह 9 ──
+375|Kalakalan ng Bakal
+376|Kalakalan ng Kemikal
+377|Pakyawang Pagkain
+378|Distribusyon ng Elektronika
+379|Distribusyon ng Gamot
+# ── समूह 23 ──
+380|Komersiyal na Pagbabangko
+381|Microfinance/MFI
+382|Pamumuhunang Pagbabangko
+383|Pamilihan ng Sapi
+384|Mutual Fund
+385|Seguro
+386|Pondo ng Pensiyon
+387|Venture Capital
+388|Private Equity
+# ── समूह 9 ──
+390|Residensiyal na Real Estate
+391|Komersiyal na Real Estate
+392|Pang-industriyang Real Estate
+# ── समूह 4 ──
+393|Pagpapaunlad ng Lupa
+# ── समूह 23 ──
+394|Real Estate Investment Trust (REIT)
+# ── समूह 9 ──
+395|Pamamahala ng Ari-arian
+# ── समूह 7 ──
+396|Teknolohiya sa Ari-arian (Proptech)
+# ── समूह 4 ──
+397|Pagpapayo sa Konstruksiyon
+398|Pagpaplano ng Lungsod
+399|Pagpapaunlad ng Smart City
+# ── समूह 9 ──
+400|Pagtatasa at Survey ng Ari-arian
+401|Co-working at Pinamamahalaang Opisina
+402|Pagpapaupa ng Pang-industriyang Kagamitan at Sasakyan
+# ── समूह 10 ──
+403|Hotel/Resort
+404|Tour Operator
+405|Turismong Pakikipagsapalaran
+407|Ekoturismo
+408|Turismong Kultural
+410|Turismong Cruise
+411|Turismong Pangkalusugan
+412|Agri-Turismo/Wine Tour
+413|Restawrang Fine Dining
+414|Pagkaing-kalye/Dhaba
+415|Kadena ng Fast Food
+416|Serbisyo sa Catering
+417|Cloud Kitchen
+418|App sa Paghahatid ng Pagkain
+419|Panaderya/Kapihan
+420|Bar/Pub
+421|Food Truck
+422|Catering para sa Institusyon
+423|Paggawa ng Pelikula/Sine
+424|Produksiyon sa Telebisyon
+425|Over-The-Top na Plataporma (OTT)
+426|Paggawa ng Musika
+428|Amusement/Theme Park
+# ── समूह 22 ──
+429|Libangang Pampalakasan
+# ── समूह 10 ──
+430|Komedya/Stand-up
+431|Sirkus/Pagtatanghal
+# ── समूह 22 ──
+432|Akademya at mga Koponan ng Esports
+433|Liga at Klub ng Kriket
+434|Pamamahala ng Klub at Liga ng Putbol
+435|Liga at Klub ng Basketbol
+436|Tenis
+437|Palakasang Olympics
+438|Paggawa ng Kagamitang Pampalakasan
+439|Akademya ng Palakasan
+440|Nutrisyong Pampalakasan
+# ── समूह 11 ──
+442|Pre-School/Play School
+443|Paaralang Elementarya
+444|Paaralang Sekundarya
+445|Paaralang CBSE/ICSE
+446|Pandaigdigang Paaralan
+447|Espesyal na Edukasyon
+448|Home Schooling
+449|Online na Paaralan
+450|Boarding School
+451|Bokasyonal na Paaralang Sekundarya
+452|Kolehiyo ng Inhinyeriya
+453|Kolehiyo ng Medisina
+454|Business School/MBA
+455|Paaralan ng Batas
+456|Kolehiyo ng Sining at Agham
+457|Kolehiyo ng Agrikultura
+458|Kolehiyo ng Pinong Sining
+459|Kolehiyo ng Parmasya
+460|Paaralan ng Arkitektura
+461|Unibersidad
+462|ITI/Politekniko
+463|Institusyon ng Kompyuter
+464|Sentro ng Pagpapaunlad ng Kasanayan
+465|Paaralan ng Pagmamaneho
+466|Paaralan ng Pagpapaganda/Kosmetolohiya
+467|Paaralan ng Pagluluto/Culinary
+468|Institusyon ng Wika
+469|Akademya ng Musika/Sayaw
+471|Pagsasanay sa Abyasyon
+472|Teknolohiyang Pang-edukasyon (Ed-tech)
+473|Massive Open Online Course (MOOC)
+474|App sa Pag-aaral ng Wika
+475|Plataporma ng Paghahanda sa Pagsusulit
+476|Pagsasanay sa Korporasyon
+477|Propesyonal na Sertipikasyon
+478|Coding Bootcamp
+479|Online na Pagtuturo
+480|App sa Pag-aaral ng Bata
+481|Plataporma ng Pagtatasa ng Kasanayan
+482|R&D ng Gamot
+483|Pananaliksik sa Agrikultura
+484|Pananaliksik sa Kalawakan
+485|Pananaliksik sa Agham ng Materyales
+486|Laboratoryo ng Pananaliksik sa AI/ML
+487|Pananaliksik sa Klima
+488|Pananaliksik sa Dagat
+489|Pananaliksik sa Depensa
+490|Think Tank/Pananaliksik sa Patakaran
+491|Paglalathalang Akademiko
+# ── समूह 12 ──
+492|Gawang-kamay sa Kawayan
+493|Palayok/Seramika
+494|Gawang-kahoy
+495|Paghahabi/Pagbuburda
+496|Karpet/Alpombra
+497|Katutubong Pagpipinta (Madhubani, Warli)
+498|Eskultura
+499|Sining sa Salamin
+500|Gawang-kamay sa Bato
+501|Artesano ng Kandila/Sabon
+# ── समूह 7 ──
+502|Disenyong Grapiko
+# ── समूह 5 ──
+503|Disenyo ng Moda
+# ── समूह 3 ──
+505|Pang-industriyang Disenyo
+506|Disenyo ng Produkto
+# ── समूह 10 ──
+507|Estudyo ng Animasyon
+508|Estudyo ng Potograpiya
+509|Paggawa ng Video
+# ── समूह 4 ──
+510|Disenyong Arkitektura
+# ── समूह 12 ──
+511|Disenyo ng UX/UI
+# ── समूह 10 ──
+512|Paglalathala ng Aklat
+513|Magasin/Journal
+514|Pahayagan
+516|Paggawa ng Podcast
+517|Pelikulang Dokumentaryo
+519|Komiks/Manga
+# ── समूह 21 ──
+520|Paglalathalang Panrelihiyon
+# ── समूह 12 ──
+521|Nilalamang Pang-edukasyon
+# ── समूह 10 ──
+522|Pamamahala ng Museo
+523|Turismong Pamana
+524|Pistang Kultural
+# ── समूह 12 ──
+525|Tradisyonal na Musika/Sayaw
+526|Pangangalaga sa Sining-bayan
+527|Serbisyo sa Arkeolohiya
+528|Galeriya ng Sining
+529|Kalakalan ng Antigo
+530|Serbisyo sa Pagpapanumbalik
+531|Programa sa Palitang Kultural
+# ── समूह 13 ──
+532|Batayang Kemikal
+533|Espesyal na Kemikal
+534|Kemikal na Pang-agrikultura
+535|Pintura at Pahid
+536|Mga Pandikit
+537|Mga Produktong Goma
+538|Mga Produktong Plastik
+539|Materyales na Polymer/Composite
+540|Tina at Pigmento
+541|Pang-industriyang Gas
+542|Sabon
+543|Shampoo/Pangangalaga sa Buhok
+544|Pangangalaga sa Balat/Kosmetiko
+545|Toothpaste/Pangangalaga sa Bibig
+546|Detergent
+547|Panlinis ng Bahay
+548|Mga Gamit ng Sanggol
+549|Kalinisan ng Kababaihan
+550|Pabango at Deodorant
+551|Mga Produktong Sanitary
+# ── समूह 1 ──
+552|Paggawa ng Pagkain at Gamit ng Alagang Hayop
+# ── समूह 3 ──
+553|Paketeng Papel
+554|Paketeng Plastik
+555|Paketeng Salamin
+556|Lata/Tin
+557|Flexible na Pakete
+558|Corrugated na Kahon
+559|Eco-Friendly na Pakete
+560|Pakete ng Gamot
+561|Pakete ng Pagkain
+562|Marangyang Pakete
+# ── समूह 4 ──
+563|Semento
+564|Bakal na Bara/TMT
+565|Laryo/Baldosa
+# ── समूह 2 ──
+566|Buhangin/Graba
+# ── समूह 4 ──
+568|Salamin sa Gusali
+569|Tubong PVC/CPVC
+570|Plywood/MDF Board
+571|Baldosang Ceramic/Vitrified
+572|Mga Produktong Waterproofing
+# ── समूह 3 ──
+573|Pang-industriya at Protektibong Pakete
+# ── समूह 1 ──
+574|Legal na Industriya ng Cannabis
+575|Maple Syrup (Modelong Canada)
+576|Ulang/Pagkaing-dagat
+# ── समूह 10 ──
+577|Industriya ng Pelikulang Hollywood
+# ── समूह 15 ──
+578|Pribadong Industriya ng Kalawakan
+# ── समूह 7 ──
+579|Startup Ecosystem ng Silicon Valley
+# ── समूह 2 ──
+580|Fracking ng Natural Gas
+# ── समूह 1 ──
+581|Pag-aalaga ng Salmon
+# ── समूह 24 ──
+582|Depensa sa Aerospace
+# ── समूह 5 ──
+583|Industriya ng Balahibo ng Hayop (Modelong Canada)
+584|Mga Marangyang Produkto (Modelong France)
+# ── समूह 1 ──
+585|Alak at Champagne (Modelong France, Italy)
+# ── समूह 5 ──
+586|Relong Swiss/Precision
+# ── समूह 22 ──
+587|Karera ng Kotse at Formula One (F1)
+# ── समूह 5 ──
+588|Industriya ng Moda (Modelong Milan, Paris)
+# ── समूह 20 ──
+589|Enerhiyang Nukleyar
+# ── समूह 6 ──
+590|Inobasyon sa Gamot (Modelong Switzerland)
+# ── समूह 8 ──
+591|Logistics ng Pantalan ng Rotterdam
+# ── समूह 11 ──
+592|Pag-export ng Nordic Welfare/Edukasyon
+# ── समूह 10 ──
+594|Turismong Safari at Buhay-ilang
+# ── समूह 14 ──
+595|Pag-export ng Kakaw at Kape
+597|Pag-export ng Kritikal na Mineral
+# ── समूह 23 ──
+598|Mobile Money (Modelong Kenya)
+# ── समूह 10 ──
+599|Pelikulang Nollywood (Modelong Nigeria)
+600|Musikang Afrobeat (Modelong Nigeria)
+# ── समूह 14 ──
+601|Pag-export ng Bulaklak
+# ── समूह 1 ──
+602|Agrikultura sa Savanna
+# ── समूह 14 ──
+603|Kalakalang AfCFTA
+# ── समूह 10 ──
+604|Ekoturismo sa Amazon
+# ── समूह 14 ──
+605|Pag-export ng Soybean at Karne ng Baka
+# ── समूह 1 ──
+606|Pagbuo ng Tatak ng Kape
+# ── समूह 14 ──
+607|Pag-export ng Quinoa
+# ── समूह 2 ──
+608|Pagmimina ng Tanso (Modelong Chile, Peru)
+609|Pagmimina ng Lithium (Modelong Chile, Argentina)
+# ── समूह 3 ──
+610|Paggawa ng Panrehiyong Eroplano (Modelong Brazil)
+# ── समूह 8 ──
+611|Serbisyo ng Panama Canal
+# ── समूह 1 ──
+613|Industriya ng Pisco at Rum
+# ── समूह 14 ──
+614|Pag-export ng Teknolohiya sa Pagmimina
+615|Pag-export ng Alak
+616|Pag-export ng Lana at Merino
+617|Pag-export ng Karne ng Baka/Tupa
+618|Pag-export ng Uranium
+619|Pag-export ng LNG
+# ── समूह 2 ──
+620|Pagmimina ng Opal at Hiyas
+# ── समूह 10 ──
+621|Turismong Kalikasan (Modelong Australia)
+# ── समूह 1 ──
+622|Mga Produktong Kangaroo
+# ── समूह 14 ──
+623|Pag-export ng Kiwi/Gatas ng NZ
+# ── समूह 5 ──
+625|Luntiang Pabrika ng Kasuotan
+# ── समूह 14 ──
+626|Pag-export ng Tsaa
+# ── समूह 2 ──
+627|Pagmimina ng Hiyas at Sapiro
+# ── समूह 14 ──
+628|Pag-export ng Karpet
+629|Pag-export ng IT at Software
+630|Pag-export ng Gamot
+631|Serbisyo sa Remittance
+632|Pag-export ng Hydropower
+633|Pag-export ng Tela ng Pakistan
+635|Pag-export ng Goma
+# ── समूह 2 ──
+636|Pagmimina ng Lata (Modelong Indonesia, Malaysia)
+# ── समूह 14 ──
+638|Pag-export ng Bigas
+# ── समूह 10 ──
+639|Turismong Isla at Baybayin (Modelong Bali)
+# ── समूह 1 ──
+642|Pag-ani at Kalakalan ng Kahoy na Teak
+# ── समूह 5 ──
+643|Kasuotan ng Cambodia
+# ── समूह 2 ──
+644|Langis at Gas (Modelong Gulf)
+# ── समूह 23 ──
+645|Islamikong Pananalapi
+# ── समूह 9 ──
+646|Kalakalan ng Ginto (Modelong Dubai)
+# ── समूह 14 ──
+647|Pag-export ng Datiles
+# ── समूह 1 ──
+649|Industriya ng Pagkaing Halal
+# ── समूह 21 ──
+650|Turismong Hajj/Umrah
+# ── समूह 9 ──
+651|Real Estate (Modelong Dubai)
+# ── समूह 24 ──
+652|Industriya ng Depensa
+# ── समूह 14 ──
+653|Pag-export ng Petrokemikal
+# ── समूह 15 ──
+654|Pagbuo ng Modelo ng AI
+655|Pangangalagang Pangkalusugan na may AI
+656|Agrikultura na may AI
+657|Pananalaping may AI
+658|Pagmamanupaktura na may AI
+659|Edukasyong may AI
+660|Serbisyong Legal na may AI
+661|Pagkuha ng Tauhan na may AI
+662|Awtonomong Sasakyan (Self-Driving)
+663|Robotika na may AI
+664|Komersiyal na Paglulunsad sa Kalawakan
+665|Paggawa ng Satellite
+666|Turismong Pangkalawakan
+667|Pagmimina ng Asteroid
+668|Agrikultura sa Kalawakan
+669|Ekonomiya ng Buwan
+670|Suporta sa Misyon sa Mars
+671|Pagmamasid sa Daigdig
+672|Serbisyo sa GPS/Nabigasyon
+673|Depensa sa Kalawakan
+674|Karneng Pinalaki sa Laboratoryo
+675|Vertical Farming
+676|Pag-edit ng Gene (CRISPR)
+677|Personalisadong Medisina
+678|Mahabang Buhay/Anti-Aging
+679|Mga Produktong Microbiome
+680|Sintetikong Biyolohiya
+681|Materyales mula sa Buhay na Bagay
+682|Protina mula sa Insekto
+683|Pagkaing-dagat mula sa Selula
+684|Nuclear Fusion
+685|Ekonomiya ng Hydrogen
+686|Ammonia bilang Gatong
+687|Solid State na Baterya
+688|Superconductor
+689|Pag-aani ng Enerhiya
+690|Luntiang Bakal
+691|Luntiang Semento
+692|Pagkuha at Pag-iimbak ng Carbon (CCS)
+694|Produkto bilang Serbisyo
+# ── समूह 20 ──
+695|Pag-recycle ng E-waste
+696|Pag-recycle ng Tela
+697|Teknolohiya sa Tira ng Pagkain
+698|Pagmimina sa Basura ng Lungsod
+699|Mga Produktong Nabubulok
+# ── समूह 15 ──
+700|Ekonomiyang Bahaginan
+# ── समूह 20 ──
+701|Industriya ng Upcycling
+702|Zero-Waste na Pagmamanupaktura
+703|Mga Produktong Carbon Neutral
+# ── समूह 16 ──
+704|Mga Law Firm
+705|Serbisyong Legal sa Korporasyon
+706|Serbisyo sa Intelektuwal na Ari-arian (IP)
+707|Serbisyo sa Patent at Trademark
+708|Arbitrasyon at Pamamagitan
+709|Serbisyo sa Pagsunod at Regulasyon
+710|Serbisyo ng Kalihim ng Kompanya (CS)
+711|Porensikong Pagsusuri ng Ebidensiya
+712|Legal Process Outsourcing (LPO)
+713|Serbisyo sa E-Discovery
+714|Chartered Accountancy (CA)
+715|Pagpapayo sa Buwis (GST, Buwis sa Kita)
+716|Serbisyo sa Awdit
+717|Serbisyo sa Bookkeeping
+# ── समूह 10 ──
+718|Pagpoproseso ng Payroll
+719|Pagpapayo sa Negosyo
+720|Pagpapayo sa Pamamahala
+721|Serbisyo sa Pagpapayo sa Panganib
+722|Pagpapayo sa Kapaligiran, Panlipunan at Pamamahala (ESG)
+723|Serbisyo sa Pagpapayo sa Korporasyon
+724|Ahensiya sa Pagkuha ng Tauhan
+725|Paghahanap ng Executive/Headhunting
+726|Serbisyo sa Staffing
+727|Serbisyo sa Pansamantalang Trabaho
+728|Plataporma ng Gig na Manggagawa
+731|Teknolohiya sa HR (HRTech)
+# ── समूह 11 ──
+732|Serbisyo sa Eksaminasyon at Psychometric Testing
+# ── समूह 10 ──
+733|Serbisyo sa Outplacement
+# ── समूह 17 ──
+734|Pampublikong Administrasyon
+735|Serbisyong Munisipal
+736|E-Governance
+737|Pangangasiwa ng Kita ng Pamahalaan
+738|Pampublikong Pagbili
+739|Serbisyo sa Estadistika
+740|Serbisyo sa Senso
+741|Pangangasiwa ng Patakaran
+742|Mga Awtoridad sa Regulasyon
+744|Non-Governmental Organisation (NGO)
+745|Mga Organisasyong Kawanggawa
+746|Mga Panlipunang Negosyo
+747|Mga Pilantropikong Pundasyon
+748|Mga Organisasyong Makatao
+749|Pagpapaunlad ng Komunidad
+750|Pandaigdigang Pagpapaunlad
+# ── समूह 21 ──
+751|Mga Organisasyong Panrelihiyon
+752|Mga Institusyong Panrelihiyon (Templo, Moske, Simbahan, Gurudwara)
+# ── समूह 10 ──
+754|Labada at Dry Cleaning
+755|Serbisyo sa Salon at Pagpapaganda
+756|Mga Sentro ng Spa at Wellness
+757|Serbisyo sa Alagang Hayop
+758|Serbisyo sa Housekeeping
+759|Serbisyo sa Pagmementena ng Bahay
+760|Serbisyo sa Pagpaplano ng Kaganapan
+761|Serbisyo sa Kasal
+762|Serbisyo sa Libing
+# ── समूह 9 ──
+764|Pagtitinda sa Kalye
+# ── समूह 20 ──
+765|Kabadi/Pangangalakal ng Basura
+# ── समूह 12 ──
+766|Tradisyonal na Panday
+767|Tradisyonal na Magpapalayok
+768|Tradisyonal na Sapatero
+# ── समूह 10 ──
+769|Tradisyonal na Labandero
+770|Tradisyonal na Barbero
+# ── समूह 23 ──
+771|Sanglaan at Pautang sa Ginto
+# ── समूह 5 ──
+772|Charkha at Khadi
+# ── समूह 12 ──
+773|Paggawa ng Idolo/Murti
+# ── समूह 18 ──
+774|Brokerage ng Datos
+775|Pag-aanotasyon ng Datos (Datos sa Pagsasanay ng AI)
+776|Pagmamapa ng Geographic Information System (GIS)
+777|Serbisyo sa Impormasyong Geospatial
+778|Serbisyo sa Pagsusuri ng Datos
+779|Business Intelligence
+780|Pananaliksik sa Pamilihan
+781|Pananaliksik sa Mamimili
+782|Plataporma ng Bukas na Datos
+783|Pagkita mula sa Datos
+# ── समूह 10 ──
+784|Ekonomiya ng Influencer
+785|Ekonomiya ng Creator
+786|YouTube Production Network (MCN)
+787|Live Streaming
+788|Newsletter at Media na May Suskripsiyon
+789|Industriya ng Audiobook
+790|Stock na Larawan at Video
+791|Creator Commerce (Merchandising)
+792|Paglilisensiya ng Digital Asset
+793|Plataporma ng Pagiging Kasapi ng Tagahanga
+# ── समूह 11 ──
+794|Pananaliksik na Akademiko
+# ── समूह 6 ──
+795|Klinikal na Pananaliksik (CRO)
+# ── समूह 11 ──
+796|Panlipunang Pananaliksik
+# ── समूह 18 ──
+797|Sarbey ng Opinyon/Survey
+798|Serbisyo sa Pagtataya ng Panahon
+# ── समूह 23 ──
+799|Pananaliksik/Pagsusuri sa Pananalapi
+# ── समूह 11 ──
+800|Pang-industriyang Laboratoryo ng Pananaliksik
+802|Pananaliksik sa Arkeolohiya
+# ── समूह 18 ──
+803|Serbisyo sa Datos ng Kalawakan
+# ── समूह 7 ──
+805|Fabless na Disenyo ng Semiconductor
+806|Paggawa sa Semiconductor Foundry
+807|Pagbabalot at Pagsubok ng Chip (OSAT)
+808|Software sa Electronic Design Automation (EDA)
+809|Kagamitan sa Semiconductor
+810|Memory Chip
+811|Power Semiconductor (GaN, SiC)
+812|Compound Semiconductor
+813|Photonics/Optical Chip
+814|Quantum Chip
+# ── समूह 19 ──
+815|Pang-industriyang Robotika
+816|Robotikang Panserbisyo
+817|Robotikang Pang-agrikultura (Pag-ispray gamit ang Drone)
+818|Medikal na Robotika
+819|Humanoid na Robotika
+820|Robotika sa Ilalim ng Tubig
+821|Robotika sa Kalawakan
+822|Collaborative na Robot (Cobot)
+823|Software ng Robot/AI
+824|Serbisyo sa Pagmementena ng Robot
+# ── समूह 3 ──
+825|Additive Manufacturing/3D Printing
+# ── समूह 15 ──
+826|Nanoteknolohiya
+# ── समूह 19 ──
+827|Smart na Pabrika (Industry 4.0)
+828|Industriya ng Digital Twin
+# ── समूह 3 ──
+829|Inhinyeriya ng Makabagong Materyales
+830|Precision Engineering
+831|Micro-manufacturing
+832|Pagmamanupaktura sa Cleanroom
+# ── समूह 7 ──
+833|Flexible na Elektronika
+# ── समूह 15 ──
+834|Biomanufacturing
+# ── समूह 20 ──
+835|Teknolohiyang Pangklima (CleanTech)
+836|Pag-uulat sa Kapaligiran, Panlipunan at Pamamahala (ESG)
+837|Serbisyo sa Pagkukuwenta ng Carbon
+838|Pagpapayo sa Panganib ng Klima
+839|Serbisyo sa Biodibersidad
+# ── समूह 23 ──
+840|Luntiang Pananalapi
+# ── समूह 20 ──
+841|Napapanatiling Supply Chain
+# ── समूह 23 ──
+842|Seguro sa Klima
+# ── समूह 20 ──
+843|Pagpapayo sa Net Zero
+844|Pagsusuri ng Datos ng Klima
+845|Pagtatanim ng Halamang-dagat
+847|Serbisyo sa Pagmamasid sa Karagatan
+# ── समूह 2 ──
+848|Pagmimina sa Malalim na Dagat
+# ── समूह 20 ──
+849|Renewable na Enerhiya mula sa Dagat
+850|Enerhiya ng Hangin sa Laot
+852|Teknolohiya sa Pag-aalis ng Asin sa Tubig
+853|Paglilinis ng Plastik sa Karagatan
+855|Kalakalan at Brokerage ng Carbon Credit
+# ── समूह 21 ──
+856|Astrolohiya at Jyotish
+857|Vastu/Feng Shui
+858|Tarot/Numerolohiya
+859|Serbisyo sa Turismong Panrelihiyon
+860|Gamit sa Puja/Agarbatti
+861|Serbisyo sa Yoga/Meditasyon
+862|Pamamahala ng Peregrinasyon
+863|Pagbuo ng App na Panrelihiyon
+864|Sentro ng Espirituwal na Retreat
+865|Pamamahala ng Templo/Simbahan
+# ── समूह 22 ──
+866|Pamamahala sa Palakasan
+867|Karapatan sa Media ng Palakasan
+868|Pamamahala ng Kaganapang Pampalakasan
+869|Pagkatawan sa Atleta
+870|Fantasy Sports
+871|Pagsusuri sa Palakasan
+872|Industriya ng Adventure Sports
+873|Torneo ng Esports
+874|Pamamahala ng Pasilidad ng Palakasan
+# ── समूह 23 ──
+876|Seguro sa Kalusugan
+877|Reinsurance
+878|Seguro sa Agrikultura (Seguro sa Pananim)
+879|Segurong Pandagat
+880|Teknolohiya sa Seguro (InsurTech)
+881|Serbisyo sa Cryptocurrency
+882|Pamamahala ng Digital Asset
+883|Pamamahala ng Yaman
+884|Serbisyo ng Family Office
+885|Naka-embed na Pananalapi
+886|Neobanking
+887|Bumili Ngayon Magbayad Mamaya (BNPL)
+888|Plataporma ng Maliit na Pamumuhunan
+889|Platapormang Crowdfunding
+890|Islamikong Fintech
+# ── समूह 24 ──
+891|Serbisyo sa Pisikal na Seguridad
+892|Pribadong Ahensiya ng Seguridad
+893|Elektronikong Sistema ng Pagmamatyag
+894|Mga Sistema ng Kontrol sa Pagpasok
+895|Serbisyo sa Proteksiyon sa Sunog
+896|Serbisyo sa Pagbangon mula sa Sakuna
+897|Pagtugon sa Insidenteng Cyber
+898|Pamamahala sa Emerhensiya
+899|Pagpapayo sa Seguridad
+900|Serbisyo sa Porensikong Seguridad
+# ── समूह 3 ──
+901|Magaang Pagmamanupaktura ng China
+902|Mabigat na Pagmamanupaktura ng China
+# ── समूह 7 ──
+903|Elektronika ng China
+# ── समूह 20 ──
+904|Paggawa ng Solar ng China
+# ── समूह 3 ──
+905|Paggawa ng Sasakyang De-kuryente ng China
+# ── समूह 1 ──
+906|Pagsasaka ng Palay sa China (Hybrid Rice)
+# ── समूह 12 ──
+908|Industriya ng Kawayan ng China
+# ── समूह 7 ──
+909|E-Commerce ng China (Live na Pagbebenta)
+# ── समूह 14 ──
+910|Pagmamanupakturang Belt & Road ng China
+# ── समूह 7 ──
+911|Industriyang Elektrikal ng Japan
+# ── समूह 19 ──
+912|Robotika ng Japan
+# ── समूह 1 ──
+913|Agri-Tech ng Japan
+# ── समूह 3 ──
+914|Toyota Production System (Lean Manufacturing)
+# ── समूह 1 ──
+915|Industriya ng Pagkain ng Japan
+# ── समूह 7 ──
+916|Elektronika ng South Korea
+# ── समूह 3 ──
+917|Paggawa ng Barko ng South Korea
+# ── समूह 10 ──
+918|Industriya ng Kultura ng South Korea (K-Culture)
+# ── समूह 3 ──
+919|Industriya ng Bakal ng South Korea
+# ── समूह 7 ──
+920|Teknolohiya sa Display ng South Korea
+921|Elektronika ng Vietnam
+# ── समूह 5 ──
+922|Industriya ng Tela ng Vietnam
+# ── समूह 1 ──
+923|Industriya ng Kape ng Vietnam
+924|Hipon at Pagkaing-dagat ng Vietnam
+# ── समूह 12 ──
+925|Ekonomiya ng Kawayan ng Vietnam
+# ── समूह 23 ──
+926|Sentrong Pampinansiya ng Singapore
+# ── समूह 8 ──
+927|Sentro ng Logistics ng Singapore
+# ── समूह 6 ──
+928|Biomedical Hub ng Singapore
+# ── समूह 11 ──
+929|Pag-export ng Edukasyon ng Singapore
+# ── समूह 17 ──
+930|Smart Nation ng Singapore
+# ── समूह 10 ──
+931|Industriya ng Turismo ng Thailand
+# ── समूह 1 ──
+932|Industriya ng Pagkain ng Thailand
+# ── समूह 3 ──
+933|Automotive ng Thailand
+# ── समूह 1 ──
+934|Industriya ng Goma ng Thailand
+# ── समूह 5 ──
+935|Hiyas at Alahas ng Thailand
+# ── समूह 1 ──
+936|Paggagatas sa Australia (Pastulan)
+937|Industriya ng Lana ng Australia (Merino)
+938|Industriya ng Karne ng Baka ng Australia
+# ── समूह 2 ──
+939|Teknolohiya sa Pagmimina ng Australia
+# ── समूह 1 ──
+940|Industriya ng Alak ng Australia
+941|Aquaponics (Isda at Gulay na Magkasama)
+942|Precision Agriculture (Modelong Asya)
+943|Kontratang Pagsasaka (Modelong Thailand, Vietnam)
+# ── समूह 14 ──
+944|Export Processing Zone (Modelong China, Vietnam)
+# ── समूह 3 ──
+945|Kaizen (Tuloy-tuloy na Pagpapabuti)
+# ── समूह 10 ──
+947|Pagsusugal at Loterya
+948|Tattoo at Sining sa Katawan
+950|Industriya ng Pagtutugma sa Kasal at Dating
+# ── समूह 1 ──
+951|Pagtatanim at Negosyo ng Kabute
+# ── समूह 7 ──
+952|Digital na Sentro ng Serbisyo
+# ── समूह 1 ──
+953|Sibuyas at Bawang
+954|Berdeng Gulay (Pointed Gourd, Okra, Talong, Upo)
+955|Koliplor at Repolyo
+956|Berdeng Gisantes at Beans
+957|Pungapong at Gabi
+958|Litsiyas (Shahi at China)
+959|Bayabas at Papaya
+960|Makhana (Fox Nut, hilaw at pinaputok)
+961|Pampalasa (Luyang-dilaw, Luya, Kulantro, Sili)
+962|Vermicompost at Tuyong Dumi ng Baka
+963|Manggagawa sa Bukid (Pag-aani, Pagtatanim) at Pag-ispray ng Pestisidyo
+964|Tubo ng Irigasyon, Drip at Sprinkler System
+965|Pamutol ng Dayami (Makinang Kutti, manwal at de-kuryente)
+966|Pakainan, Painuman at Brooder ng Manok
+967|Polyhouse Sheet, Green Net (Shade Net) at Mulching Film
+968|Kit sa Pagsusuri ng Lupa at pH Meter
+969|Pakete ng Hybrid at Katutubong Binhi ng Gulay
+970|Pakain sa Isda at Apog at Gamot sa Palaisdaan
+971|Solar Dryer (para sa prutas, gulay, kabute at isda)
+972|Solar Cold Room (maliit na cold storage)
+973|Solar na Patibong ng Insekto (light trap) at Pheromone Trap
+974|Solar Fencing Machine (proteksiyon ng bukid)
+975|Pagpapalaki ng Azolla (pakain sa hayop) at Hydroponic na Tray ng Damo
+976|Igos
+977|Pinya
+978|Granada
+979|Amla ng India (Aonla)
+980|Melokoton (Peach)
+981|Sampalok
+982|Langka
+983|Kiwi
+984|Datiles (Khajoor)
+985|Aprikot
+986|Chironji
+987|Chilgoza (Buto ng Pino)
+988|Tsiko (Chiku)
+989|Tapioca (Kamoteng-kahoy)
+990|Peras
+991|Mansanitas ng India (Ber)
+992|Mahua
+993|Atis (Sitafal)
+994|Strawberry
+# ── समूह 2 ──
+995|Pagsusuplay ng Luwad at Panambak na Lupa
+996|Apog, Surkhi at Materyales na Pampaputi
+# ── समूह 4 ──
+997|Paver Block at Interlocking Tile
+998|Bubong na Yero, Colour-Coated na Yero at Asbestos Sheet
+# ── समूह 1 ──
+999|Sattu ng Garbansos at Mais (gawang-bahay)
+1000|Katarni Chura (pinipig) at Murhi (ampaw)
+1001|Desi na Panutsa (bloke at pulbos)
+1002|Papad, Adauri (Wadi) at Tilauri
+1003|Thekua, Khaja at Anarsa (tradisyonal na matamis)
+1004|Tilkut at Lai (Chura, Murhi, Linga)
+1005|Gujiya (Pidkiya), Peda at Laddu
+1006|Inihaw na Makhana at Namkeen
+# ── समूह 12 ──
+1007|Plato at Mangkok na Dahon (dahon ng Sal, saging, papel)
+1008|Walis (Walis Tambo at Walis Tingting)
+# ── समूह 3 ──
+1009|Kuwaderno, Rehistro at Notebook sa Paaralan
+1010|Tsok (pisara) at Pambura
+# ── समूह 12 ──
+1011|Ilawan, Dhoop at Paso mula sa Dumi ng Baka
+# ── समूह 1 ──
+1012|Noodles, Bihon (Sewai) at Pasta (maliit na yunit)
+1013|Soya Chunks (Nutrela) at Tokwa (Soya Paneer)
+1014|Bloke ng Yelo (pabrika ng yelo) at Sorbetes, Kulfi
+# ── समूह 3 ──
+1015|Pako, Alambreng May Tinik (pambakod) at Mesh
+# ── समूह 5 ──
+1016|Tinahing Trapal, Tela ng Tolda at Shamiana
+# ── समूह 3 ──
+1017|Kuwintas na Bulaklak, Bouquet at Agarbatti mula sa Tuyong Bulaklak
+1018|Papel na Baso, Disposable na Baso at Lalagyan ng Pagkain
+1019|Krate ng Prutas at Gulay (plastik at kahoy)
+1020|Label ng Produkto, Barcode Sticker at Packing Tape
+# ── समूह 1 ──
+1021|Gawang-bahay na Cake, Cupcake at Tsokolate (kababaihang panadero sa bahay)
+# ── समूह 12 ──
+1022|Gawang-kamay na Rakhi, Toran, Bandanwar at Palamuti sa Pista
+# ── समूह 1 ──
+1023|Masustansiyang Sattu, Ragi Malt at Gawang-bahay na Cereal ng Bata
+# ── समूह 4 ──
+1024|Mason
+1025|Manggagawa sa Baldosa at Marmol
+1026|Tubero (Pagkakabit ng Gripo at Tubo)
+1027|Karpintero (Pagkakabit ng Pinto at Bintana)
+1028|Welder (Bakal na Gate at Rehas)
+1029|Manggagawa sa Shuttering at Pagtatali ng Bakal
+1030|Manggagawa sa POP at Pekeng Kisame
+1031|Mekaniko ng Pagbabarena at Poso
+1032|Pagkakabit ng Salamin at Aluminyo
+1033|Scaffolder (pamantayang Gulf at ibang bansa)
+1034|Pang-industriyang Tubero at TIG/MIG Welder
+1035|Teknisyan ng HVAC (sentral na AC at chiller plant)
+# ── समूह 24 ──
+1036|Opisyal sa Kaligtasan sa Industriya at Katulong sa Kaligtasan sa Sunog
+# ── समूह 4 ──
+1037|Manggagawa sa Gypsum Board, Drywall at Insulation
+1038|Steel Fixer at Pang-industriyang Pintor (sandblasting)
+# ── समूह 5 ──
+1039|Mananahi ng Damit Pambabae (Blusa, Suit, Lehenga)
+1040|Mananahi ng Damit Panlalaki (Polo, Pantalon, Kurta)
+1041|Pagbuburda, Pico at Fall sa Tela
+1042|Saree, Dupatta at Telang Seda ng Bhagalpur
+1043|Tinahing Petticoat, Nightie at Kurti
+1044|Kulambo at Kutson-Kumot na Bulak (pagkardada at pagpuno)
+1045|Pananahi ng Kurtina, Takip ng Sofa, Mantel at Takip ng Ref
+# ── समूह 6 ──
+1046|Physiotherapy at Masahe sa Buto at Kasu-kasuan (sa bahay)
+1047|Laboratoryong Patolohiya at Pagkuha ng Dugo sa Bahay
+1048|Beterinaryo at Pashu Mitra (Artificial Insemination, Pagbabakuna)
+# ── समूह 7 ──
+1049|Pagkukumpuni ng Printer at Photocopier, Pag-refill ng Toner
+1050|Pag-type sa Hindi-Ingles, Data Entry at DTP
+1051|Photocopy, Print, Lamination at Spiral Binding
+# ── समूह 8 ──
+1052|Pickup, Magic at Chhota Hathi (paghahakot)
+1053|Pandaigdigang Komersiyal na Tsuper (Gulf at ibang bansa)
+1054|Taga-hila ng Kariton at Kargador (pagkarga at pagbaba)
+1055|Tsuper ng School Bus at Van
+1056|Talyer ng Pagpapakinis, Pintura at Katawan ng Sasakyan
+1057|Elektrisyan ng Sasakyan at Pag-charge ng Baterya
+1058|Pagkakabit ng Seat Cover, Hood at Rexine ng Sasakyan
+1059|Paggawa ng Plaka (HSRP) at Radium Sticker
+1060|Towing Van at Tulong sa Daan
+1061|Pagkakabit at Serbisyo ng CNG Kit
+1062|Serbisyo sa Pagtimbang (Dharamkanta, elektronikong timbangan ng trak)
+1063|Picker, Packer at Katulong sa Imbentaryo sa Bodega (migranteng trabaho)
+# ── समूह 9 ──
+1064|Paupahang Silid at Lodge (para sa estudyante at manggagawa)
+1065|Paupahang Bahay at Pampamilyang Flat
+1066|PG at Hostel (may pagkain)
+1067|Pagpapareserba ng Bulwagang Pangkasal at Pangkomunidad
+1068|Pag-upa ng Palaisdaan at Taniman (Mangga, Litsiyas)
+1069|Bentilador sa Kisame, Mesa at Exhaust Fan
+1070|Air Cooler, Pampainit ng Silid at Water Heater
+1071|Refrigerator, Washing Machine at AC
+1072|Mixer Grinder, Induction Stove at Plantsa
+1073|Voltage Stabiliser, MCB at Extension Board
+1074|RO Water Purifier at Filter Cartridge
+1075|Makinang Panahi (de-pedal at de-motor) at Overlock Machine
+1076|Biometric Fingerprint Device at Thermal Printer (para sa CSC)
+1077|Set ng Loudspeaker, Mikropono at Amplifier
+1078|Pakyawang Mandi ng Gulay at Patatas-Sibuyas
+1079|Pakyawang Mandi ng Prutas (mangga, litsiyas, saging, mansanas)
+1080|Pakyawang Suplay ng Gatas, Paneer at Khoa (mandi ng gatas)
+1081|Pakyawang Dealer ng Hardware, Plywood at Materyales sa Gusali
+1082|FPO (Farmer Producer Organisation) at Sentro ng Maramihang Pagbili ng Jeevika
+1083|Akwaryum, Isdang Palamuti at Pansala
+# ── समूह 10 ──
+1084|Mehndi Artist (Serbisyo sa Bahay)
+1085|Sariwang Tiffin mula sa Bahay at Thali ng Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Mekaniko ng Dalawang Gulong (Bike at Scooty)
+# ── समूह 10 ──
+1087|Pagkukumpuni ng Bentilador, Cooler at Heater
+1088|Pagkukumpuni ng Washing Machine at Microwave
+1089|Pagkakabit at Pagkukumpuni ng RO Water Purifier
+1090|Pagkakabit at Pagkukumpuni ng TV (LED, LCD) at DTH
+1091|Pagkukumpuni at Serbisyo ng Makinang Panahi
+1092|Pagkakabit at Pagkukumpuni ng Inverter at Baterya
+# ── समूह 14 ──
+1093|Gabay sa Trabaho sa Ibang Bansa at Ligtas na Pangingibang-bansa
+# ── समूह 10 ──
+1094|Dekorasyong Bulaklak sa Kasal at Mandap
+1095|Serbisyo ng Banda, Shehnai, Kabayo at Karwahe sa Kasal
+1096|Pag-print ng Imbitasyon sa Kasal, Banner, Flex at Screen
+1097|Tour Guide (peregrino, makasaysayan at Buddhist circuit)
+1098|Travel Agent (tiket ng tren, bus at eroplano)
+1099|Pamamangka at Turismo sa Ilog
+# ── समूह 16 ──
+1100|Kaalamang Legal at Serbisyo ng Para-Legal Volunteer (PLV)
+# ── समूह 24 ──
+1101|Boluntaryong Serbisyo sa Baha at Sakuna
+# ── समूह 1 ──
+1102|Gaushala at Pangangalaga sa Ligaw na Hayop
+# ── समूह 10 ──
+1103|Offset Printing Press (aklat, poster, kalendaryo)
+1104|Pag-print ng Calling Card, Bill Book, Resibo at Polyeto
+1105|Pag-print sa T-shirt, Mug, Gora at ID Card (Sublimation)
+1106|Pagpapabalat ng Aklat, Lamination at Gold Foil Printing
+1107|Pagsusulat sa Dingding (patalastas) at Serbisyo ng Pintor
+1108|Pagsasalin at Voice-Over sa Panrehiyong Wika (Maithili, Bhojpuri, Angika, Magahi)
+1109|Pagsulat ng Nilalaman at Ulat ng Proyekto ng Pamahalaan (DPR)
+1110|Pandaigdigang Chef, Panadero at Katulong sa Kusina
+1111|Serbisyo sa Paglilinis at Pangangalaga ng Akwaryum
+1112|Serbisyo sa Pagkukumpuni ng Relo, Salamin at Payong
+1113|Pagkukumpuni ng Zipper ng Maleta, Trolley Bag at Bag sa Paaralan
+1114|Paghahasa ng Kutsilyo, Gunting at Karit (Sikligar)
+1115|Kaarawan ng Bata, Dekorasyong Lobo at Magic Show
+# ── समूह 11 ──
+1116|Tutor sa Bahay (Klase 1 hanggang 12)
+1117|Tagapagsanay sa Pagsasalita ng Ingles (para sa taga-nayon at migranteng manggagawa)
+1118|Tagapagsanay sa Pananahi, Pagbuburda at Beauty Parlor
+# ── समूह 22 ──
+1119|Tagapagsanay sa Palakasan at Pisikal (takbo para sa Army at Pulis)
+# ── समूह 11 ──
+1120|Aklatan at Silid sa Sariling Pag-aaral
+# ── समूह 12 ──
+1121|Idolo at Palamuti na Terracotta
+1122|Bilao, Basket (Daura) at Bayong na Kawayan
+1123|Pamaypay na Kawayan (Bena), Banig at Hagdan
+1124|Kahon, Laruan at Palamuti na Damong Sikki
+1125|Kahoy na Charpai (Khatiya), Chowki at Peedha
+1126|Sining Tikuli at Sining Manjusha (Bhagalpur)
+1127|Palamuti sa Dingding at Pitaka na Abaloryo, Lana at Macrame
+# ── समूह 20 ──
+1128|Solar na Lampara, Ilaw sa Bahay at Ilaw sa Kalye
+1129|Inverter, UPS at Solar na Baterya
+1130|Paglilinis ng Solar Panel at Taunang Maintenance (AMC)
+# ── समूह 16 ──
+1131|Payong Legal (Abogado, Para-Legal)
+1132|Rehistro ng Lupa, Mutation (Dakhil-Kharij) at Manunulat ng Kasulatan (Katib)
+1133|Abogado sa Sibil at Alitan sa Lupa
+1134|Abogado sa Kriminal at Piyansa
+1135|Notaryo Publiko, Apidabit at Tagatinda ng Selyo
+1136|Abogado sa Batas-Paggawa (Labour Court), PF at Kompensasyon
+1137|Pagsulat ng Kontrata sa Upa, Testamento at Kasunduan sa Pagsososyo
+1138|Serbisyo sa Kasal sa Hukuman at Pagpaparehistro ng Kasal
+# ── समूह 17 ──
+1139|Gabay sa Programa at Subsidiya ng Pamahalaan
+1140|Libreng Gabay ng mga Retiradong Opisyal at Guro
+1141|Serbisyo sa Rehistro at Pag-update ng MSME (Udyam)
+1142|Serbisyo sa Lisensiya ng Tindahan (Gumashta) at Kalakalan
+1143|Pagpaparehistro ng E-Shram Card, Labour Card at Ayushman Bharat Card
+1144|Online na Serbisyo sa Sertipiko ng Caste, Kita, Tirahan, Kapanganakan-Kamatayan at Ration Card
+1145|Serbisyo sa Bihar Udyami Yojana at Ulat ng Proyekto ng Startup (DPR)
+1146|Tagapayo sa Rehistro ng NGO Darpan, 12A, 80G at CSR-1
+# ── समूह 20 ──
+1147|Pagsipsip ng Poso Negro (tanker at makina)
+1148|Pagpuksa ng Peste (anay, lamok, daga at insekto)
+1149|Pagkakabit ng Sistema ng Pag-iipon ng Tubig-ulan
+1150|Paglilinis ng Kanal, Lawa at Pinagkukunan ng Tubig (pag-aalis ng banlik)
+# ── समूह 21 ──
+1151|Pandit, Purohit, Maulvi, Padri (pagsamba at ritwal na panrelihiyon)
+# ── समूह 22 ──
+1152|Tropeo, Medalya, Shield at Gawad Pampalakasan
+# ── समूह 23 ──
+1153|Payo sa Pananalapi, Pautang sa Bangko at Kredito ng Self-Help Group (SHG)
+1154|Paghahanda ng Dokumento para sa Mudra Loan, PMEGP at KCC (Kisan Credit Card)
+1155|Tagapayo sa Microfinance at Ugnayan sa Bangko ng Jeevika Group (SHG)
+1156|Ahente ng Ipon sa Post Office, Sukanya Samriddhi at PPF Account
+1157|Pagsusuri ng CIBIL Score at Payo sa Pagsasaayos ng Pautang
+1158|Sentro ng Padala ng Pera (DMT), Bayad sa Kuryente at Recharge ng FASTag
+# ── समूह 4 ──
+1159|Elektrisyan (Wiring at Pagkakabit sa Bahay at Tindahan)
+# ── समूह 10 ──
+1160|Pagkukumpuni ng Cellphone (Smartphone)
+# ── समूह 7 ──
+1161|Pagkakabit at Pagkukumpuni ng Kompyuter, Laptop at Network
+# ── समूह 10 ──
+1162|Mekaniko ng Elektronika (Pagkukumpuni ng LED, Charger at Maliliit na Elektronika)
+1163|Pagkukumpuni ng Ref at AC at Pag-refill ng Gas
+# ── समूह 8 ──
+1164|Talyer ng Mekaniko ng Apat na Gulong (Kotse, Jeep)
+1165|Pag-vulcanize, Pagpapahangin at Pagpapalit ng Gulong
+1166|Paghuhugas ng Sasakyan (Bike at Kotse)
+# ── समूह 4 ──
+1167|Pag-upa at Pagpapatakbo ng JCB, Crane, Mixer at Makina sa Konstruksiyon
+# ── समूह 1 ──
+1168|Serbisyo sa Pag-upa ng Traktora at Makinang Pansakahan
+# ── समूह 8 ──
+1169|Tonga, Kariton ng Kalabaw at Sasakyang Hila ng Hayop
+# ── समूह 10 ──
+1170|Panday-susi (Paggawa ng Susi at Pagkukumpuni ng Kandado)
+# ── समूह 12 ──
+1171|Paggawa at Pagkukumpuni ng Instrumentong Pangmusika
+# ── समूह 22 ──
+1172|Tagapagsanay sa Gym at Fitness
+# ── समूह 10 ──
+1173|Serbisyo sa Pag-aalaga ng Bata (Yaya at Creche)
+# ── समूह 6 ──
+1174|Payo sa Diyeta at Nutrisyon (Dietician)
+# ── समूह 10 ──
+1175|Pag-frame ng Larawan at Pagkakabit ng Salamin
+# ── समूह 12 ──
+1176|Paggawa ng Laruan (Kahoy at Gawang-kamay)
+1177|Banig na Damo at Dahon at Tabing na Khas (Vetiver)
+1178|Paggawa ng Brush sa Kamay
+# ── समूह 5 ──
+1179|Banig at Lubid na Bunot ng Niyog
+# ── समूह 12 ──
+1180|Paggawa ng Lambat
+# ── समूह 5 ──
+1181|Hand Block Printing at Mano-manong Pagtitina ng Tela
+1182|Paggawa at Paglalapat ng Peluka
+1183|Paggawa ng Payong
+# ── समूह 12 ──
+1184|Suklay at Gawang-kamay na Sungay at Buto (mula sa patay na hayop)
+# ── समूह 13 ──
+1185|Paggawa ng Posporo
+# ── समूह 3 ──
+1186|Paggawa ng Lapis at Gamit sa Opisina
+# ── समूह 1 ──
+1187|Pangangalap ng Panggatong at Maliliit na Produkto ng Gubat
+1188|Neera (sariwang dagta ng palma na walang alkohol) at Panutsang Palma
+# ── समूह 10 ──
+1189|Paggawa ng Rubber Stamp
+# ── समूह 8 ──
+1190|Serbisyo ng Tsuper (Pribado at Inuupahang Kotse)
+# ── समूह 10 ──
+1191|Kusinero sa Bahay
+1192|Tindahan ng Tsaa
+# ── समूह 9 ──
+1193|Maggagatas (Paghahatid ng Gatas sa Bahay)
+# ── समूह 10 ──
+1194|Tagahatid ng Diyaryo (sa Bahay)
+# ── समूह 9 ──
+1195|Tindahan ng Karne at Manok (Mangangatay)
+# ── समूह 1 ──
+1196|Pastol (Serbisyo sa Pagpapastol ng Baka)
+# ── समूह 10 ──
+1197|Makeup Artist (Kasal at Kaganapan)
+1198|Tolda, Ilaw, Tunog at DJ
+# ── समूह 8 ──
+1199|Mekaniko ng Traktora at Mabigat na Makina (JCB)
+# ── समूह 12 ──
+1200|Paggawa ng Muwebles na Kahoy (Kama, Aparador, Mesa-Upuan)
+1201|Pagpapakintab ng Muwebles at Pintong Kahoy
+# ── समूह 5 ──
+1202|Paggawa at Pagkukumpuni ng Sofa (Upholstery)
+# ── समूह 4 ──
+1203|Paggiling at Pagpapakintab ng Sahig (Marmol, Mosaic)
+# ── समूह 5 ──
+1204|Paggawa ng Pulseras na Salamin
+# ── समूह 12 ──
+1205|Paggawa ng Artipisyal na Bulaklak na Papel at Tela
+# ── समूह 5 ──
+1206|Paggawa ng Dahon ng Pilak at Ginto (Varq)
+# ── समूह 1 ──
+1207|Pagpaparami at Pangongolekta ng Lac
+# ── समूह 4 ──
+1208|Manggagawa sa Konstruksiyon (Arawang Sahod)
+# ── समूह 9 ──
+1209|Kariton ng Gulay at Prutas (Tingi)
+# ── समूह 10 ──
+1210|Kariton at Stall ng Momos
+1211|Kariton ng Pani Puri (Golgappa, Puchka)
+# ── समूह 1 ──
+1212|Hardinero (Araw-araw na Pag-aalaga ng Hardin)
+1213|Umaakyat sa Puno ng Niyog (Pamimitas ng Niyog)
+# ── समूह 21 ──
+1214|Kirtan / Bhajan / Qawwali Mandali (Serbisyong Debosyonal na Pag-awit)
+# ── समूह 8 ──
+1215|Serbisyong habal-habal (taxi na motorsiklo)

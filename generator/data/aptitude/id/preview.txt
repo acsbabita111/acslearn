@@ -1,0 +1,56 @@
+# generator/data/aptitude/id/preview.txt: v1.0 (26-Dec-2026) · इंडोनेशियाई · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English और फ़्रेंच
+# AI-मसौदा: इंडोनेशियाई भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Membuka mainan atau jam untuk melihat isinya: bagaimana menurut Anda?
+q002|Merawat orang sakit atau hewan sakit: bagaimana menurut Anda?
+q003|Menemukan aplikasi baru di ponsel dan mempelajarinya sampai bisa: bagaimana menurut Anda?
+q004|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Memasak|Menyulam kain|Membuat mainan kayu|Membuat boneka tanah liat
+q005|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Membangun tembok bata|Memperbaiki lampu atau kipas angin|Menjahit dengan mesin|Mencari kerusakan kendaraan dari suaranya
+q006|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Berjualan dan menghitung uang di toko|Menabung di celengan|Mengatur pernikahan atau pertemuan|Mencari jalan baru dan mengingatnya
+q007|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Menanam benih dan bibit|Memelihara ikan di kolam|Memerah susu dan merawat ternak|Mengenal pohon dan burung di hutan
+q008|Di pasar malam, ke mana Anda pergi dulu: melihat mesin kincir raksasa atau mendengar lagu di panggung?|Melihat mesin kincir raksasa|Mendengar lagu di panggung
+q009|Mana yang lebih menyenangkan: menghitung uang dan pembukuan, atau menjalankan mesin?|Menghitung uang dan pembukuan|Menjalankan mesin
+q010|Hujan turun dan atap sekolah mulai bocor. Apa yang Anda lakukan?|Melihat dari bawah di mana bocornya|Menaruh barang semua orang di tempat aman|Cepat memberi tahu guru|Berpikir: bagaimana cara membuat atap yang kuat?
+q011|Mengajar anak kecil atau menunjukkan sesuatu yang baru kepada mereka: bagaimana menurut Anda?
+q012|Membuat barang baru yang berguna dari barang lama: bagaimana menurut Anda?
+q013|Dalam permainan, membentuk tim dan memimpin semua orang sampai menang: bagaimana menurut Anda?
+q014|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Anak perempuan yang mengajar anak-anak|Anak laki-laki yang membalut luka|Sandiwara di panggung|Anak perempuan yang membacakan berita di mikrofon
+q015|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Memakai aplikasi ponsel|Memasang papan listrik|Menyetel bagian mesin|Mencatat hitungan di buku
+q016|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Anak perempuan yang menanam benih|Anak laki-laki yang memasang bata|Anak perempuan yang menyulam|Anak laki-laki yang membaca berita
+q017|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Mengemudikan bus atau traktor|Menimbang dan menawar harga di pasar|Mengurus peternakan ayam|Membuat kompos dari sampah
+q018|Di pesta pernikahan, pekerjaan mana yang Anda pilih: mengurus hiasan atau mengurus makanan?|Mengurus hiasan|Mengurus makanan
+q019|Mana yang lebih baik: pergi ke tempat baru naik bus dan kereta, atau membuka lapak dan berjualan di pasar malam?|Pergi ke tempat baru|Membuka lapak dan berjualan
+q020|Anda bisa bekerja sehari di pasar malam desa. Pekerjaan mana yang Anda pilih?|Menjaga mesin kincir raksasa|Menghitung uang karcis|Membawakan acara di panggung|Mengurus barang hilang dan ketertiban orang
+q021|Mana yang lebih menyenangkan: memecahkan teka-teki sulit sendiri, atau mengumpulkan semua orang untuk mengerjakan sesuatu?|Memecahkannya sendiri|Mengumpulkan semua orang untuk bekerja
+q022|Jika Anda belajar membuat sesuatu, apakah Anda membuat lebih banyak sendiri, atau mengajarkannya juga kepada orang lain?|Membuat lebih banyak sendiri|Mengajarkannya juga kepada orang lain
+q023|Mana yang lebih Anda sukai: hewan di rumah, atau sungai, pohon, dan cuaca?|Hewan di rumah|Sungai, pohon, dan cuaca
+q024|Anda mendapat ₹100. Apa yang Anda lakukan?|Memasukkannya ke celengan|Membeli barang lalu menjualnya|Membeli alat lalu membuat sesuatu|Membeli benih atau anak ayam
+q025|Membuat barang seperti sabun, warna, atau pewangi di rumah: bagaimana menurut Anda?
+q026|Membuat mainan yang bergerak sendiri: bagaimana menurut Anda?
+q027|Melihat barang dan peta dari banyak negara dan mengenalnya: bagaimana menurut Anda?
+q028|Berada di depan saat menyiapkan ibadah atau perayaan: bagaimana menurut Anda?
+q029|Mendengar pertengkaran dua teman dan memutuskan siapa yang benar: bagaimana menurut Anda?
+q030|Menulis cerita atau puisi: bagaimana menurut Anda?
+q031|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Mengukur demam|Mengenal tanaman obat dari namanya|Mengurus toko obat|Mengajarkan olahraga
+q032|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Membajak ladang dengan traktor|Menyiram air dengan selang|Menanam dan menjual bunga|Merawat kotak lebah
+q033|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Memperbaiki gembok dan kunci|Memperbaiki sepeda|Menjahit sandal dan sepatu|Mengelas
+q034|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Mengambil foto|Merekam dan menyunting video|Mengetik di komputer|Memahami aturan permainan
+q035|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Memperbaiki pompa tangan atau keran|Memasang panel surya|Mengukur tangki atau sumur|Menyambung lampu hias
+q036|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Membuat acar dan papad (kerupuk tipis dari kacang)|Membuat manisan|Membuat dupa batang|Mengisi dan menimbang bungkusan
+q037|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Mengumpulkan koin dan prangko negara lain|Memasak makanan negara lain|Belajar bahasa baru|Mencari negara di peta
+q038|Dari hal-hal ini, mana yang ingin Anda lakukan lebih dulu? Dan mana yang paling tidak?|Membantu orang lanjut usia|Menunjukkan jalan kepada orang|Melayani di makan gratis untuk semua|Mengatur barisan anak kecil
+q039|Mana yang lebih menyenangkan: membuat robot mainan, atau mewarnai dan menghiasnya?|Membuat robot mainan|Mewarnai dan menghiasnya
+q040|Mana yang lebih menyenangkan: membuat sabun atau menjual sabun?|Membuat sabun|Menjual sabun
+q041|Apa yang Anda lakukan dulu: melayani di pesta kuil atau menyiapkan lapangan olahraga?|Melayani di pesta kuil|Menyiapkan lapangan olahraga
+q042|Mana yang lebih baik: memikirkan mesin baru yang cerdik, atau menjaga mesin lama tetap jalan?|Memikirkan mesin baru yang cerdik|Menjaga mesin lama tetap jalan
+q043|Mana yang lebih menyenangkan: memeriksa buku hitungan, atau menghitung barang dan menatanya di gudang?|Memeriksa buku hitungan|Menghitung barang dan menatanya di gudang
+q044|Cara menjelaskan mana yang lebih baik: membuat foto dan video, atau mengajar langsung bertatap muka?|Membuat foto dan video|Mengajar langsung bertatap muka
+q045|Mana yang lebih baik: menanam dan menghitung pohon, atau memilah sampah?|Menanam dan menghitung pohon|Memilah sampah
+q046|Hujan deras membuat jalan desa terendam air. Apa yang Anda lakukan?|Mencari jalan yang lebih tinggi|Menaruh barang di tempat tinggi|Memikirkan cara mengalirkan air keluar|Mengeluarkan anak-anak dan orang lanjut usia dulu
+q047|Kelompok Anda akan membuka lapak di bazar sekolah. Bagian mana yang Anda ambil?|Membuat barangnya|Menentukan harga dan menjual|Hiasan dan papan nama|Memegang uang dan menghitungnya
+q048|Ponsel berhenti saat dipakai. Apa yang Anda lakukan dulu?|Memeriksanya sendiri|Bertanya kepada penjual|Mencari caranya di buku atau video|Mengingat bagaimana diperbaiki terakhir kali
+k_panchar|Raju dan ban bocor|Raju pertama kali melihat pamannya menambal ban bocor. Udara keluar dari roda dan gelembung naik di air: lubangnya ketemu! Raju tertawa: “Jadi setiap barang rusak memberi tahu sendiri di mana sakitnya; kita hanya perlu bisa melihat.” Sejak hari itu, Raju memperhatikan setiap barang rusak dengan teliti.
+k_bagiya|Kebun Meena|Meena menanam empat pohon tomat di pojok halaman. Setiap hari ia menyiram air, setiap hari ia menghitung. Dalam dua bulan tomatnya begitu banyak sehingga seisi rumah makan dan masih ada sisa. Ibu menjual sisanya di pasar: itulah penghasilan pertama Meena! Kata Meena: “Yang tumbuh sedikit setiap hari, suatu hari memenuhi keranjang.”
+k_sabun|Sabun Geeta|Geeta membuat sabun mimba (pohon obat) bersama neneknya. Minyak, mimba, dan sedikit menunggu: pada hari ketiga sabunnya jadi! Bibi menciumnya dan meminta dua sabun. Kata Geeta: “Membuat barang yang dipakai setiap hari juga sebuah keterampilan.”
+k_naav|Perahu Aamir|Mobil mainan Aamir rusak dan tersimpan saja. Ia mengeluarkan motor kecilnya dan memasangnya di perahu dari kotak: perahu itu berjalan sendiri di air! Semua anak melihat. Kata Aamir: “Siapa yang mengerti bahasa onderdil, bisa membuat barang baru ikut berbicara.”

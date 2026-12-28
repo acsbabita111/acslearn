@@ -73,7 +73,7 @@ if (!EN) {
   for (const f of ["note_a", "note_link", "note_b"]) { const t = META[f];
     if (!t.trim()) { console.log("⛔ तालिका के meta में " + f + " ख़ाली है"); process.exit(1); }
     if (DEVT.test(t) || /[\u2014\u2013\uFFFD<>"]/.test(t)) { console.log("⛔ तालिका के meta." + f + " में देवनागरी, लंबी रेखा, टूटा अक्षर या < > \" है"); process.exit(1); } }
-  for (const f of ["note_a", "note_link"]) { let own = false; for (let i = 0; i < META[f].length; i++) if (APT.scriptOf(META[f].codePointAt(i)) === LI.script) { own = true; break; }
+  for (const f of ["note_a", "note_link"]) { let own = false; for (let i = 0; i < META[f].length; i++) if (APT.scriptOf(META[f].codePointAt(i), LI.script) === LI.script) { own = true; break; }
     if (!own) { console.log("⛔ तालिका के meta." + f + " में अपनी लिपि (" + LI.script + ") का अक्षर नहीं"); process.exit(1); } }
   /* English तालिका ही हिंदी इकाइयों की पक्की सूची है: दूसरी भाषा की तालिका में ठीक वही इकाइयाँ हों */
   const E = JSON.parse(fs.readFileSync(path.join(__dirname, "data", "rules_consent_en.json"), "utf8")).map(r => r.k + "\u0001" + r.hi).sort().join("\u0002");
@@ -85,13 +85,13 @@ function langBad(r, t) {
   if (t !== t.trim() || /[\n\t]/.test(t)) return "किनारे की ख़ाली जगह या पंक्ति-टूट";
   if (t.indexOf("�") > -1) return "टूटा अक्षर";
   let own = false;
-  for (let i = 0; i < t.length; i++) { const cp = t.codePointAt(i); if (cp > 0xFFFF) i++; const sc = APT.scriptOf(cp); if (!sc) continue; if (sc === LI.script) { own = true; continue; } if (sc !== "Latn") return "पराई लिपि (" + sc + "): " + String.fromCodePoint(cp); }
+  for (let i = 0; i < t.length; i++) { const cp = t.codePointAt(i); if (cp > 0xFFFF) i++; const sc = APT.scriptOf(cp, LI.script); if (!sc) continue; if (sc === LI.script) { own = true; continue; } if (sc !== "Latn") return "पराई लिपि (" + sc + "): " + String.fromCodePoint(cp); }
   if (!own) return "अपनी लिपि (" + LI.script + ") का एक भी अक्षर नहीं";
   for (const b of PL.BRAND) if (r.hi.indexOf(b[0]) > -1 && t.indexOf(b[1]) < 0) return "brand का नाम रोमन में नहीं (\"" + b[1] + "\" चाहिए)";
   if (/Applied Computer School/.test(r.hi) && !/Applied Computer School/.test(t)) return "brand का नाम \"Applied Computer School\" रोमन में नहीं";
   if (r.k === "attr" && /["<>]/.test(t)) return "attribute के पाठ में \" < >";
   const he = r.hi.trim().slice(-1), te = t.slice(-1);
-  if (/[:?!]/.test(he) && he !== te && !(RTL && PL.RTL_PUNCT[he] === te) && !(LI.script === "Hans" && PL.hansHalf(te) === he)) return "अंत का चिह्न \"" + he + "\" नहीं";   /* (v1.4) उर्दू में "?" = "؟" */
+  if (/[:?!]/.test(he) && he !== te && !(RTL && PL.RTL_PUNCT[he] === te) && !((LI.script === "Hans" || LI.script === "Jpan") && PL.hansHalf(te) === he) && !(LI.script === "Khmr" && he === ":" && te === "\u17D6") && !(LI.script === "Mymr" && ((he === "?" && te === "\u104B") || (he === ":" && te === "-")))) return "अंत का चिह्न \"" + he + "\" नहीं";   /* (v1.4) उर्दू में "?" = "؟" */
   return "";
 }
 for (const r0 of (EN ? RAW : RAW.units)) {
@@ -104,7 +104,7 @@ for (const r0 of (EN ? RAW : RAW.units)) {
   /* अर्थ का मशीन-पहरा: हर इकाई में संख्याएँ (रक़म, दिन, प्रतिशत, नियम-क्रमांक) और चिह्न हिंदी जितने ही */
   const nums = x => (x.replace(/<[^>]+>/g, " ").match(/\d+(?:[.,]\d+)*/g) || []).map(y => y.replace(/,/g, "")).sort().join(" ");
   const cnt = (x, re) => (x.match(re) || []).length;
-  const hn = LI && LI.script === "Hans" ? PL.hansNum(r.hi, r.en) : [r.hi, r.en];   /* (v1.6) चीनी: "1 अप्रैल" = "4 月 1 日" */
+  const hn = LI && (LI.script === "Hans" || LI.script === "Jpan") ? PL.hansNum(r.hi, r.en) : LI && LI.script === "Kore" ? [r.hi, r.en.replace(/(^|[^\d])(?:1[0-2]|[1-9])월/g, "$1월")] : [r.hi, r.en];   /* (27-Dec-2026) कोरियाई: महीने का नाम अंक में, "4월 1일" */   /* (v1.6) चीनी: "1 अप्रैल" = "4 月 1 日" */
   if (nums(hn[0]) !== nums(hn[1])) { console.log("⛔ तालिका: संख्याएँ हिंदी से अलग: " + r.en.slice(0, 70) + " | hi: " + nums(r.hi) + " | en: " + nums(r.en)); process.exit(1); }
   const rt = RTL ? PL.flipArrows(r.en) : r.en;   /* (v1.4) दाएँ से बाएँ वाली भाषा में तीर उलटे (→ = ←): गिनती उलटकर मिलाई जाती है */
   for (const re of [/<b>/g, /<\/b>/g, /→/g, /₹/g, /%/g, /<span/g, /<br/g, /·/g, /🟢/g, /🟡/g])
@@ -120,7 +120,7 @@ const ruleNos = h => (h.match(/<div class="rule[^"]*"><input type="checkbox"><sp
 const LT = require("./lib_lang_terms.js"), TERMS = (!EN && LT.has(LANG)) ? LT.load(LANG) : null;
 if (TERMS) {   /* (v1.3) meta.eg: "e.g." का इस भाषा का शब्द (नाम के खाने के नमूने के लिए) */
   const t = META.eg; let own = false;
-  if (typeof t === "string") for (let i = 0; i < t.length; i++) if (APT.scriptOf(t.codePointAt(i)) === LI.script) { own = true; break; }
+  if (typeof t === "string") for (let i = 0; i < t.length; i++) if (APT.scriptOf(t.codePointAt(i), LI.script) === LI.script) { own = true; break; }
   if (typeof t !== "string" || !own || t !== t.trim() || DEVT.test(t) || /[\u2014\u2013\uFFFD<>"]/.test(t)) { console.log("⛔ तालिका के meta.eg में इस भाषा का शब्द चाहिए (\"e.g.\" की जगह; अपनी लिपि में, बिना देवनागरी, लंबी रेखा, < > \")"); process.exit(1); }
 }
 function build(file) {

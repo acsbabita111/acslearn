@@ -50,10 +50,21 @@ FONT={'zh':("Noto+Sans+SC:wght@400;600;700;800","'Noto Sans SC',sans-serif"),
  'as':("Noto+Sans+Bengali:wght@400;600;700;800","'Noto Sans Bengali',sans-serif"),
  'pa':("Noto+Sans+Gurmukhi:wght@400;600;700;800","'Noto Sans Gurmukhi',sans-serif"),
  'mr':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif"),
- 'ne':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif")}
-RTL={'ar','ur'}
-DANDA={'or','as','pa'}
-DEVA={'ne'}   # v3.6: देवनागरी में लिखी जाने वाली पैनल-भाषा (L15 के बाहर): "देवनागरी बची?" की जगह हिंदी-पहचान की जाँच (hindiMark)
+ 'ne':("Noto+Sans+Devanagari:wght@400;600;700;800","'Noto Sans Devanagari',sans-serif"),
+ 'sd':("Noto+Sans+Arabic:wght@400;600;700;800","'Noto Sans Arabic',sans-serif"),
+ 'fa':("Vazirmatn:wght@400;600;700;800","'Vazirmatn','Noto Sans Arabic',sans-serif"),
+ 'ps':("Noto+Sans+Arabic:wght@400;600;700;800","'Noto Sans Arabic',sans-serif"),
+ 'he':("Noto+Sans+Hebrew:wght@400;600;700;800","'Noto Sans Hebrew',sans-serif"),
+ 'si':("Noto+Sans+Sinhala:wght@400;600;700;800","'Noto Sans Sinhala',sans-serif")}
+FONT.update({c:("Noto+Sans:wght@400;600;700;800","'Noto Sans',sans-serif") for c in ('ms','tr','az','kk','uz')})
+FONT.update({c:("Noto+Sans:wght@400;600;700;800","'Noto Sans',sans-serif") for c in ('vi','tl','sw','ha','so')})
+FONT.update({c:("Noto+Sans:wght@400;600;700;800","'Noto Sans',sans-serif") for c in ('yo','zu')})
+FONT.update({'am':("Noto+Sans+Ethiopic:wght@400;600;700;800","'Noto Sans Ethiopic',sans-serif"),'ko':("Noto+Sans+KR:wght@400;600;700;800","'Noto Sans KR',sans-serif"),'th':("Noto+Sans+Thai:wght@400;600;700;800","'Noto Sans Thai',sans-serif")})
+FONT.update({'km':("Noto+Sans+Khmer:wght@400;600;700;800","'Noto Sans Khmer',sans-serif"),'my':("Noto+Sans+Myanmar:wght@400;600;700;800","'Noto Sans Myanmar',sans-serif")})
+FONT.update({'ks':("Noto+Sans+Arabic:wght@400;600;700;800","'Noto Sans Arabic',sans-serif"),'mni':("Noto+Sans+Bengali:wght@400;600;700;800","'Noto Sans Bengali',sans-serif"),'sat':("Noto+Sans+Ol+Chiki:wght@400;600;700","'Noto Sans Ol Chiki',sans-serif")})
+RTL={'ar','ur','sd','fa','he','ps','ks'}
+DANDA={'or','as','pa','mni'}
+DEVA={'ne','mai','sa','gom','doi','brx'}   # v3.6: देवनागरी में लिखी जाने वाली पैनल-भाषा (L15 के बाहर): "देवनागरी बची?" की जगह हिंदी-पहचान की जाँच (hindiMark)
 def hindi_left(code,t):
     import subprocess
     js='const A=require(process.argv[1]);const t=require("fs").readFileSync(0,"utf8");const x=A.hindiMark(process.argv[2],t);process.stdout.write(x?String(x):"")'

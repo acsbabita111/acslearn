@@ -115,7 +115,7 @@ if (count(en, BTN1_OLD) === 1) {
   write("en/index.html", en); console.log("en: 🧭 बटन → /en/career.html ✅");
 } else {
   /* 12-Nov-2026: नया होम (build_home.js) चारों दरवाज़े हरे बनाता है : दोनों रूप मान्य */
-  A(count(en, BTN1_EN) === 1 || count(en, 'class="btn btn-green" href="/en/career.html">') === 1, "en-btn1-verify"); console.log("en: 🧭 बटन /en/career.html verify ✅"); }
+  A(count(en, BTN1_EN) === 1 || count(en, 'class="btn btn-green" href="/en/career.html">') === 1 || count(en, '<article class="kaam ') === 3 /* 28-Dec-2026: सिर्फ़ 3 काम वाला होम (build_home.js v2.0) */, "en-btn1-verify"); console.log("en: 🧭 बटन verify ✅"); }
 
 /* ---------- 1-ग) बहाव-रोक (खेप-1 ऑडिट, 10-Nov): English होम = सब भाषा-होमों का स्रोत।
    tagline/pill ज़रूरत पर दूसरी पंक्ति में, बटनों का बहुत लंबा शब्द ज़रूरत पर टूटे — फ़ॉन्ट-स्वतंत्र।
@@ -153,7 +153,7 @@ function fontLink(T){
   if (T.gfam === "KEEP") return FONT_LINK_OLD;
   if (T.gfam === "LATIN")
     return '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">';
-  const w = (T.gfam === "Noto+Nastaliq+Urdu") ? "400;700" : "400;600;700;800;900";
+  const w = (T.gfam === "Noto+Nastaliq+Urdu") ? "400;700" : (T.gfam === "Noto+Sans+Ol+Chiki") ? "400;600;700" : "400;600;700;800;900";
   return '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family='+T.gfam+':wght@'+w+'&display=swap" rel="stylesheet">';
 }
 function fontStyle(code, T){
@@ -314,7 +314,7 @@ if (U.indexOf("ACS_LANG_HOMES") === -1) {
   /* v1.2 (12-Nov): देवनागरी छाया-नाम (बटन की पृष्ठभूमि) : घर = भाषा-रजिस्टर (bhasha_register.json का "hi" खाना);
      हिंदी की अपनी पंक्ति रजिस्टर में नहीं होती (हिंदी मूल है), इसलिए उसका नाम यहीं लिखा है। */
   const REG = JSON.parse(read("generator/data/bhasha_register.json")).langs;
-  const dv = {}; codes.forEach(c => { dv[c] = (c === "hi") ? "हिन्दी" : ((REG[c] || {}).hi || ""); });
+  const dv = {}; codes.forEach(c => { dv[c] = (c === "hi") ? "हिन्दी" : ((REG[c] || {}).hi || "").replace(/\s*\([^)]*\)\s*$/, ""); });
   codes.forEach(c => A(/^[\u0900-\u097F]+( [\u0900-\u097F]+)*$/.test(dv[c]), "lang-deva-" + c));
   const LINE_D = "var ACS_LANG_DEVA = " + JSON.stringify(dv) + "; /* भाषा के देवनागरी नाम (🌐 सूची में बटन की छाया); एकमात्र स्रोत = generator/data/bhasha_register.json; हाथ से न बदलें */";
   const RE4 = /var ACS_LANG_DEVA = \{[^\n]*/;

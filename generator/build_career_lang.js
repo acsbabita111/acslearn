@@ -47,9 +47,11 @@ const DEF = {
 const META = Object.assign({}, DEF, S.META || {});
 
 const ROOT = path.join(__dirname, '..');
-const SRC = path.join(ROOT, 'career.html');
+/* 28-Dec-2026: करियर का दिखने वाला पन्ना अब build_career_naya.py बनाता है; यह यंत्र उसका पाठ-स्रोत बनाता है: data/career_naya/purana/ */
+const PUR = path.join(ROOT, 'generator', 'data', 'career_naya', 'purana');
+const SRC = path.join(PUR, 'hi.html');
 const OUT_DIR = path.join(ROOT, code);
-const OUT = path.join(OUT_DIR, 'career.html');
+const OUT = path.join(PUR, code + '.html');
 
 let fails = 0;
 function ok(m){ console.log('  \u2713 ' + m); }
@@ -124,7 +126,7 @@ if (META.dir === 'rtl') {
       /* 24-Dec-2026 (Arabic v1.0): the browser draws SVG text with a left-to-right base, so a line with a number put its words in the
          wrong order ("24 sectors on your phone" became "sectors on your phone 24"). The whole line is a right-to-left isolate RLI(U+2067)…PDI.
          A numbered list line ("1. ...") stays: its number belongs to the left edge of the card; so does a label ending in ":" (its value is the next piece). */
-      if (/[\u0600-\u06FF]/.test(TT[i]) && !/^\s*\u2066?\d+\./.test(TT[i]) && !/:\s*$/.test(TT[i])) TT[i] = '\u2067' + TT[i] + '\u2069';
+      if (/[\u0590-\u06FF]/.test(TT[i]) && !/^\s*\u2066?\d+\./.test(TT[i]) && !/:\s*$/.test(TT[i])) TT[i] = '\u2067' + TT[i] + '\u2069';
     } else {
       /* 08-Dec-2026 (Urdu v1.0): a run inside ( ) keeps its spaces as no-break spaces, so "(Career Interest Test)"
          never breaks over two lines (a broken LTR run in RTL put the brackets on the wrong ends of the lines). */
@@ -280,7 +282,7 @@ if (META.draftNote) {
   if (m0 < 0 || m1 < 8 || out.slice(m1, m1 + 4) !== '<svg') bad('draft note: place not found');
   else { out = out.slice(0, m1) + '<p style="max-width:860px;margin:4px auto 12px;padding:10px 14px;background:#FFF8E1;border:1.5px solid #F9A825;border-radius:10px;color:#0B1F3A;font-size:17px;line-height:1.7;text-align:center">🌐 ' + META.draftNote + '</p>' + out.slice(m1); ok('AI draft note'); }
 }
-if (META.coverNote) {
+if (META.coverNote && !((COUNTS.bank_udyam || {})[code] >= COUNTS.udyam_total)) {   /* 27-Dec-2026: every enterprise has questions in this language = no note */
   const nU = (COUNTS.bank_udyam || {})[code], c0 = out.indexOf(META.coverAfter), c1 = out.indexOf('</p>', c0) + 4;
   if (!(nU > 0) || c0 < 0 || c1 < 4 || count(out, META.coverAfter) !== 1) bad('cover note: number or place not found');
   else { out = out.slice(0, c1) + '<p style="font-size:19px;line-height:1.8;text-align:justify">' + META.coverNote.replace('{q}', myBaked).replace('{n}', nU.toLocaleString('en-IN')) + '</p>' + out.slice(c1); ok('cover note: ' + nU + ' enterprises'); }

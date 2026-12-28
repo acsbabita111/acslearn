@@ -1,0 +1,56 @@
+# generator/data/aptitude/sw/preview.txt: v1.0 (27-Dec-2026) · स्वाहिली · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: स्वाहिली भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Kufungua mwanasesere au saa ili kuona kilichomo ndani: unaonaje?
+q002|Kumtunza mgonjwa au mnyama anayeumwa: unaonaje?
+q003|Kutafuta programu mpya kwenye simu na kuijifunza yote: unaonaje?
+q004|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kupika chakula|Kutarizi kitambaa|Kutengeneza vinyago vya mbao|Kutengeneza sanamu za udongo
+q005|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kujenga ukuta wa matofali|Kutengeneza taa au feni|Kushona kwa cherehani|Kutambua hitilafu ya gari kwa sauti yake
+q006|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kuuza na kuweka hesabu dukani|Kuweka pesa kwenye kibubu|Kuandaa harusi au mkutano|Kutafuta njia mpya na kuikumbuka
+q007|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kupanda mbegu na miche|Kufuga samaki bwawani|Kukamua maziwa na kutunza ng’ombe|Kutambua miti na ndege wa msituni
+q008|Kwenye maonyesho, ungeenda wapi kwanza: kuona mashine ya gurudumu kubwa la bembea au kusikiliza nyimbo jukwaani?|Kuona mashine ya gurudumu la bembea|Kusikiliza nyimbo jukwaani
+q009|Lipi linafurahisha zaidi: kuhesabu pesa na kuweka hesabu, au kuendesha mashine?|Kuhesabu pesa na kuweka hesabu|Kuendesha mashine
+q010|Mvua inanyesha na paa la shule linaanza kuvuja. Ungefanya nini?|Kuangalia kutoka chini kuona linapovuja|Kuweka vitu vya wote mahali salama|Kukimbia kumwambia mwalimu|Kufikiri: paa imara hutengenezwaje?
+q011|Kuwafundisha watoto wadogo au kuwaonyesha jambo jipya: unaonaje?
+q012|Kutengeneza kitu kipya chenye manufaa kutokana na vitu vya zamani: unaonaje?
+q013|Kuunda timu katika mchezo na kuwaongoza wote kushinda: unaonaje?
+q014|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Msichana anayefundisha watoto|Mvulana anayefunga kidonda bendeji|Mchezo wa kuigiza jukwaani|Msichana anayesoma habari kwenye kipaza sauti
+q015|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kutumia programu za simu|Kuunganisha nyaya za bodi ya umeme|Kurekebisha sehemu za mashine|Kuandika hesabu kwenye daftari
+q016|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Msichana anayepanda mbegu|Mvulana anayejenga kwa matofali|Msichana anayetarizi|Mvulana anayesoma habari
+q017|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kuendesha basi au trekta|Kupima na kupatana bei sokoni|Kufuga kuku bandani|Kutengeneza mbolea kutokana na taka
+q018|Katika harusi, ungechukua kazi gani: mapambo au chakula?|Kushughulikia mapambo|Kushughulikia chakula
+q019|Lipi ni bora: kwenda mahali papya kwa basi na treni, au kuweka kibanda na kuuza kwenye maonyesho?|Kwenda mahali papya|Kuweka kibanda na kuuza
+q020|Umepewa kazi ya siku moja kwenye maonyesho ya kijiji. Ungechagua kazi gani?|Kuangalia mashine ya gurudumu la bembea|Kuweka hesabu ya pesa za tiketi|Kutangaza programu ya jukwaani|Kushughulikia vitu vilivyopotea na utaratibu wa watu
+q021|Lipi linafurahisha zaidi: kutatua fumbo gumu peke yako, au kuwakusanya wote kufanya kazi?|Kutatua peke yangu|Kuwakusanya wote kufanya kazi
+q022|Ukijifunza kutengeneza kitu, ungebaki peke yako ukitengeneza zaidi, au ungewafundisha wengine pia?|Kutengeneza zaidi peke yangu|Kuwafundisha wengine pia
+q023|Unapenda nini zaidi: wanyama wa nyumbani, au mito, miti na hali ya hewa?|Wanyama wa nyumbani|Mito, miti na hali ya hewa
+q024|Umepata ₹100. Ungefanya nini?|Kuweka kwenye kibubu|Kununua bidhaa na kuuza|Kununua kifaa na kutengeneza kitu|Kununua mbegu au vifaranga
+q025|Kutengeneza nyumbani vitu kama sabuni, rangi au manukato: unaonaje?
+q026|Kutengeneza mwanasesere anayejiendesha: unaonaje?
+q027|Kuona na kujifunza vitu na ramani za nchi nyingi: unaonaje?
+q028|Kuwa mstari wa mbele kuandaa ibada au sikukuu: unaonaje?
+q029|Kusikiliza ugomvi wa marafiki wawili na kuamua nani yuko sahihi: unaonaje?
+q030|Kuandika hadithi au shairi: unaonaje?
+q031|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kupima joto la mwili|Kutambua mitishamba kwa jina|Kuendesha duka la dawa|Kufundisha mazoezi ya mwili
+q032|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kulima shamba kwa trekta|Kumwagilia maji kwa bomba|Kupanda na kuuza maua|Kutunza mizinga ya nyuki
+q033|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kutengeneza kufuli na funguo|Kutengeneza baiskeli|Kushona viatu na ndala|Kuchomelea chuma
+q034|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kupiga picha|Kurekodi na kuhariri video|Kuandika kwenye kompyuta|Kuelewa kanuni za mchezo
+q035|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kutengeneza pampu ya mkono au bomba|Kufunga paneli za jua|Kupima tangi au kisima|Kuunganisha taa za mapambo
+q036|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kutengeneza achari na mikate myembamba ya kukaanga|Kutengeneza peremende na vitamu|Kutengeneza udi|Kujaza na kupima pakiti
+q037|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kukusanya sarafu na stempu za nchi nyingine|Kupika chakula cha nchi nyingine|Kujifunza lugha mpya|Kutafuta nchi kwenye ramani
+q038|Kati ya haya, ungependa kufanya lipi kwanza? Na lipi unalipenda kidogo kuliko yote?|Kuwasaidia wazee|Kuwaonyesha watu njia|Kuhudumu kwenye chakula cha bure kwa wote|Kuwapanga watoto wadogo kwenye mstari
+q039|Lipi linafurahisha zaidi: kutengeneza roboti ya kuchezea, au kuipaka rangi na kuipamba?|Kutengeneza roboti ya kuchezea|Kuipaka rangi na kuipamba
+q040|Lipi linafurahisha zaidi: kutengeneza sabuni au kuuza sabuni?|Kutengeneza sabuni|Kuuza sabuni
+q041|Ungefanya nini kwanza: kuhudumu kwenye sikukuu ya hekalu au kuandaa uwanja wa michezo?|Kuhudumu kwenye sikukuu ya hekalu|Kuandaa uwanja wa michezo
+q042|Lipi ni bora: kubuni mashine mpya ya kijanja, au kuweka mashine ya zamani ikifanya kazi?|Kubuni mashine mpya ya kijanja|Kuweka mashine ya zamani ikifanya kazi
+q043|Lipi linafurahisha zaidi: kukagua daftari la hesabu, au kuhesabu bidhaa na kuzipanga ghalani?|Kukagua daftari la hesabu|Kuhesabu bidhaa na kuzipanga ghalani
+q044|Njia ipi ya kueleza ni bora: kutengeneza picha na video, au kufundisha ana kwa ana?|Kutengeneza picha na video|Kufundisha ana kwa ana
+q045|Lipi ni bora: kupanda na kuhesabu miti, au kutenganisha taka?|Kupanda na kuhesabu miti|Kutenganisha taka
+q046|Mvua kubwa imejaza maji kwenye njia ya kijiji. Ungefanya nini?|Kutafuta njia ya juu zaidi|Kuweka vitu juu|Kufikiri njia ya kutoa maji|Kuwatoa watoto na wazee kwanza
+q047|Kikundi chako kitaweka kibanda kwenye maonyesho ya shule. Ungechukua sehemu gani?|Kutengeneza bidhaa|Kupanga bei na kuuza|Mapambo na bango|Kutunza pesa na hesabu
+q048|Simu imezima wakati inatumika. Ungefanya nini kwanza?|Kuikagua mwenyewe|Kumuuliza muuzaji|Kutafuta njia kwenye kitabu au video|Kukumbuka ilivyotengenezwa mara iliyopita
+k_panchar|Raju na pancha|Kwa mara ya kwanza Raju alimwona mjomba wake akiziba pancha. Hewa ilitoka kwenye gurudumu na mapovu yakapanda ndani ya maji: tundu likapatikana! Raju akacheka: “Kumbe kila kitu kilichoharibika husema chenyewe kinaumwa wapi; ni lazima tu kujua kutazama.” Tangu siku hiyo, Raju hutazama kwa makini kila kitu kilichoharibika.
+k_bagiya|Bustani ya Meena|Meena alipanda miche minne ya nyanya kwenye kona ya ua. Kila siku aliimwagilia maji na kuihesabu. Baada ya miezi miwili, nyanya zilikuwa nyingi hata familia yote ikala na zikabaki. Mama aliuza zilizobaki sokoni: hayo yalikuwa mapato ya kwanza ya Meena! Meena akasema: “Kinachokua kidogo kidogo kila siku, siku moja hujaza kikapu.”
+k_sabun|Sabuni ya Geeta|Geeta alitengeneza sabuni ya mwarobaini pamoja na bibi yake. Mafuta, mwarobaini na kusubiri kidogo: siku ya tatu, sabuni ikawa tayari! Shangazi aliinusa na akaomba sabuni mbili. Geeta akasema: “Kutengeneza kitu tunachotumia kila siku pia ni ujuzi.”
+k_naav|Mashua ya Aamir|Gari la kuchezea la Aamir lilikuwa limeharibika na kuwekwa kando. Alitoa mota yake ndogo na kuifunga kwenye mashua iliyotengenezwa kwa boksi: mashua ikaanza kwenda yenyewe majini! Watoto wote walikuwa wakitazama. Aamir akasema: “Anayeelewa lugha ya vipuri huvifanya vitu vipya pia viseme.”

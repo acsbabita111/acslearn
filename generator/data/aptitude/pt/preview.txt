@@ -1,0 +1,56 @@
+# generator/data/aptitude/pt/preview.txt: v1.0 (26-Dec-2026) · पुर्तगाली · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English और फ़्रेंच
+# AI-मसौदा: पुर्तगाली भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Abrir um brinquedo ou um relógio para ver o que tem dentro: o que você acha?
+q002|Cuidar de uma pessoa doente ou de um animal doente: o que você acha?
+q003|Encontrar um aplicativo novo no celular e aprender a usá-lo por completo: o que você acha?
+q004|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Cozinhar|Bordar em tecido|Fazer um brinquedo de madeira|Fazer figuras de barro
+q005|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Levantar uma parede de tijolos|Consertar uma lâmpada ou um ventilador|Costurar na máquina|Achar pelo som o defeito de um veículo
+q006|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Vender e fazer as contas em uma loja|Guardar dinheiro em um cofrinho|Organizar um casamento ou uma reunião|Procurar um caminho novo e lembrar dele
+q007|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Semear sementes e mudas|Criar peixes em um tanque|Tirar leite e cuidar do gado|Conhecer as árvores e os pássaros da mata
+q008|Na feira, aonde você iria primeiro: ver a máquina da roda-gigante ou ouvir as músicas do palco?|Ver a máquina da roda-gigante|Ouvir as músicas do palco
+q009|O que é mais divertido: contar dinheiro e fazer contas, ou fazer uma máquina funcionar?|Contar dinheiro e fazer contas|Fazer uma máquina funcionar
+q010|Está chovendo e o telhado da escola começa a pingar. O que você faria?|Olharia de baixo para ver de onde pinga|Colocaria as coisas de todos em um lugar seguro|Correria para avisar o professor|Pensaria: como se faz um telhado forte?
+q011|Ensinar crianças pequenas ou mostrar a elas algo novo: o que você acha?
+q012|Fazer algo novo e útil com coisas velhas: o que você acha?
+q013|Em um jogo, montar um time e guiar todos até a vitória: o que você acha?
+q014|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Uma menina que ensina crianças|Um menino que faz curativo em um ferimento|Uma peça de teatro no palco|Uma menina que dá as notícias no microfone
+q015|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Usar aplicativos do celular|Ligar um quadro de energia|Ajustar as peças de uma máquina|Fazer as contas em um caderno
+q016|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Uma menina que semeia|Um menino que assenta tijolos|Uma menina que borda|Um menino que lê as notícias
+q017|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Dirigir um ônibus ou um trator|Pesar e negociar preços no mercado|Cuidar de uma criação de galinhas|Fazer adubo com o lixo
+q018|Em um casamento, que trabalho você faria: cuidar da decoração ou da comida?|Cuidar da decoração|Cuidar da comida
+q019|O que é melhor: ir a lugares novos de ônibus e de trem, ou montar uma barraca e vender na feira?|Ir a lugares novos|Montar uma barraca e vender
+q020|Você pode trabalhar um dia na feira da vila. Que trabalho escolheria?|Vigiar a máquina da roda-gigante|Fazer as contas do dinheiro dos bilhetes|Apresentar o programa do palco|Cuidar das coisas perdidas e da ordem das pessoas
+q021|O que é mais divertido: resolver sozinho uma charada difícil, ou juntar todos para fazer um trabalho?|Resolver sozinho|Juntar todos para trabalhar
+q022|Se você aprender a fazer alguma coisa, ficaria sozinho fazendo mais, ou ensinaria também aos outros?|Ficaria sozinho fazendo mais|Ensinaria também aos outros
+q023|De que você gosta mais: dos animais de casa, ou dos rios, das árvores e do tempo?|Dos animais de casa|Dos rios, das árvores e do tempo
+q024|Você ganha ₹100. O que faria?|Colocaria no cofrinho|Compraria mercadoria e venderia|Compraria uma ferramenta e faria alguma coisa|Compraria sementes ou pintinhos
+q025|Fazer em casa coisas como sabão, tinta ou perfume: o que você acha?
+q026|Fazer um brinquedo que se mexe sozinho: o que você acha?
+q027|Ver objetos e mapas de muitos países e aprender a conhecê-los: o que você acha?
+q028|Estar na frente nos preparativos de uma oração ou de uma festa: o que você acha?
+q029|Ouvir a briga de dois amigos e decidir quem tem razão: o que você acha?
+q030|Escrever uma história ou um poema: o que você acha?
+q031|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Medir a febre|Reconhecer ervas pelo nome|Cuidar de uma farmácia|Ensinar exercícios
+q032|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Arar a terra com um trator|Regar com uma mangueira|Cultivar e vender flores|Cuidar de colmeias de abelhas
+q033|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Consertar fechaduras e chaves|Consertar bicicletas|Costurar sandálias e sapatos|Soldar
+q034|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Tirar fotos|Filmar e montar vídeos|Digitar no computador|Entender as regras de um jogo
+q035|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Consertar uma bomba manual ou uma torneira|Colocar painéis solares|Medir uma caixa-d'água ou um poço|Ligar enfeites de luzes
+q036|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Fazer picles e papads (discos finos e crocantes de lentilha)|Fazer doces|Fazer varetas de incenso|Encher e pesar pacotes
+q037|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Juntar moedas e selos de outros países|Cozinhar pratos de outro país|Aprender uma língua nova|Procurar países no mapa
+q038|Destas coisas, qual você gostaria de fazer primeiro? E qual menos?|Ajudar pessoas idosas|Mostrar o caminho às pessoas|Servir em uma refeição grátis para todos|Colocar as crianças pequenas em fila
+q039|O que é mais divertido: fazer um robô de brinquedo, ou pintá-lo e enfeitá-lo?|Fazer um robô de brinquedo|Pintar e enfeitar
+q040|O que é mais divertido: fazer sabão ou vender sabão?|Fazer sabão|Vender sabão
+q041|O que você faria primeiro: servir em uma festa do templo ou preparar o campo de esportes?|Servir na festa do templo|Preparar o campo de esportes
+q042|O que é melhor: imaginar uma máquina nova e engenhosa, ou manter funcionando uma máquina velha?|Imaginar uma máquina nova e engenhosa|Manter funcionando uma máquina velha
+q043|O que é mais divertido: conferir um livro de contas, ou contar a mercadoria e arrumá-la no depósito?|Conferir um livro de contas|Contar a mercadoria e arrumá-la no depósito
+q044|Qual é o melhor jeito de explicar: fazer fotos e vídeos, ou ensinar frente a frente?|Fazer fotos e vídeos|Ensinar frente a frente
+q045|O que é melhor: plantar e contar árvores, ou separar o lixo?|Plantar e contar árvores|Separar o lixo
+q046|Uma chuva forte cobriu de água o caminho da vila. O que você faria?|Procuraria um caminho mais alto|Colocaria as coisas no alto|Pensaria em um jeito de fazer a água sair|Primeiro tiraria as crianças e as pessoas idosas
+q047|Seu grupo vai ter uma barraca na feira da escola. Que parte você faria?|Fazer os produtos|Definir os preços e vender|A decoração e a placa|Guardar o dinheiro e fazer as contas
+q048|O celular parou durante o uso. O que você faria primeiro?|Eu mesmo verificaria|Perguntaria ao vendedor|Procuraria o jeito em um livro ou vídeo|Lembraria como foi consertado da última vez
+k_panchar|Raju e o pneu furado|Raju viu pela primeira vez o tio consertar um pneu furado. O ar saiu da roda e subiram bolhas na água: o furo foi encontrado! Raju riu: “Então cada coisa quebrada diz sozinha onde está o problema; só é preciso saber olhar.” Desde aquele dia, Raju olha com atenção cada coisa quebrada.
+k_bagiya|A horta de Meena|Meena plantou quatro pés de tomate em um canto do quintal. Regava todos os dias e contava todos os dias. Em dois meses nasceram tantos tomates que a casa toda comeu e ainda sobrou. A mãe vendeu o resto no mercado: foi o primeiro ganho de Meena! Meena disse: “O que cresce um pouquinho todos os dias enche um dia a cesta.”
+k_sabun|O sabão de Geeta|Geeta fez sabão de nim (uma árvore medicinal) com a avó. Óleo, nim e um pouco de espera: no terceiro dia o sabão estava pronto! A tia cheirou e pediu dois sabões. Geeta disse: “Fazer aquilo que usamos todos os dias também é uma habilidade.”
+k_naav|O barco de Aamir|O carrinho de brinquedo de Aamir estava quebrado e guardado. Ele tirou o motorzinho e o colocou em um barco feito de uma caixa: o barco começou a andar sozinho na água! Todas as crianças olhavam. Aamir disse: “Quem entende a língua das peças faz as coisas novas falarem também.”

@@ -1,0 +1,56 @@
+# generator/data/aptitude/tl/preview.txt: v1.0 (27-Dec-2026) · तागालोग · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: तागालोग भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Buksan ang laruan o relo para makita ang nasa loob: ano ang pakiramdam mo?
+q002|Mag-alaga ng taong may sakit o hayop na may sakit: ano ang pakiramdam mo?
+q003|Humanap ng bagong app sa telepono at pag-aralan itong buo: ano ang pakiramdam mo?
+q004|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magluto|Magburda sa tela|Gumawa ng laruang kahoy|Gumawa ng pigurang luwad
+q005|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magpatong ng ladrilyo para sa pader|Magkumpuni ng bumbilya o bentilador|Manahi sa makina|Hanapin ang sira ng sasakyan sa tunog nito
+q006|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magtinda at maglista ng kuwenta sa tindahan|Mag-ipon ng pera sa alkansiya|Mag-ayos ng kasal o pulong|Humanap ng bagong daan at tandaan ito
+q007|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magtanim ng buto at halaman|Mag-alaga ng isda sa palaisdaan|Maggatas at mag-alaga ng baka|Kumilala ng mga puno at ibon sa gubat
+q008|Sa perya, saan ka pupunta muna: tingnan ang makina ng ferris wheel o makinig sa mga awit sa entablado?|Tingnan ang makina ng ferris wheel|Makinig sa mga awit sa entablado
+q009|Alin ang mas masaya: magbilang ng pera at magkuwenta, o magpaandar ng makina?|Magbilang ng pera at magkuwenta|Magpaandar ng makina
+q010|Umuulan at nagsimulang tumulo ang bubong ng paaralan. Ano ang gagawin mo?|Titingnan mula sa ibaba kung saan tumutulo|Ilalagay sa ligtas na lugar ang gamit ng lahat|Tatakbo para sabihin sa guro|Mag-iisip: paano ginagawa ang matibay na bubong?
+q011|Magturo sa maliliit na bata o magpakita sa kanila ng bagong bagay: ano ang pakiramdam mo?
+q012|Gumawa ng bago at kapaki-pakinabang mula sa lumang gamit: ano ang pakiramdam mo?
+q013|Bumuo ng koponan sa laro at dalhin ang lahat sa panalo: ano ang pakiramdam mo?
+q014|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Batang babae na nagtuturo sa mga bata|Batang lalaki na naglalagay ng benda sa sugat|Dula sa entablado|Batang babae na nagbabalita sa mikropono
+q015|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Gumamit ng mga app sa telepono|Magkabit ng kawad sa panel ng kuryente|Mag-ayos ng mga piyesa ng makina|Maglista ng kuwenta sa kuwaderno
+q016|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Batang babae na nagtatanim ng buto|Batang lalaki na nagpapatong ng ladrilyo|Batang babae na nagbuburda|Batang lalaki na nagbabasa ng balita
+q017|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magmaneho ng bus o traktora|Magtimbang at tumawad sa palengke|Mag-alaga ng manukan|Gumawa ng pataba mula sa basura
+q018|Sa kasal, aling gawain ang kukunin mo: ang dekorasyon o ang pagkain?|Asikasuhin ang dekorasyon|Asikasuhin ang pagkain
+q019|Alin ang mas maganda: pumunta sa mga bagong lugar sakay ng bus at tren, o magtinda sa puwesto sa perya?|Pumunta sa mga bagong lugar|Magtinda sa puwesto
+q020|Puwede kang magtrabaho nang isang araw sa perya ng baryo. Aling gawain ang pipiliin mo?|Bantayan ang makina ng ferris wheel|Ilista ang pera ng tiket|Ipakilala ang palabas sa entablado|Asikasuhin ang nawalang gamit at ang kaayusan ng tao
+q021|Alin ang mas masaya: lutasin nang mag-isa ang mahirap na bugtong, o tipunin ang lahat para gumawa?|Lutasin nang mag-isa|Tipunin ang lahat para gumawa
+q022|Kung matuto kang gumawa ng isang bagay, gagawa ka ba nang mag-isa ng mas marami, o ituturo mo rin sa iba?|Gagawa nang mag-isa ng mas marami|Ituturo rin sa iba
+q023|Alin ang mas gusto mo: mga alagang hayop, o ang ilog, puno at panahon?|Mga alagang hayop|Ang ilog, puno at panahon
+q024|Nakatanggap ka ng ₹100. Ano ang gagawin mo?|Ilalagay sa alkansiya|Bibili ng paninda at ibebenta|Bibili ng kagamitan at may gagawin|Bibili ng buto o sisiw
+q025|Gumawa sa bahay ng sabon, kulay o pabango: ano ang pakiramdam mo?
+q026|Gumawa ng laruang kusang gumagalaw: ano ang pakiramdam mo?
+q027|Tingnan at kilalanin ang mga bagay at mapa ng iba’t ibang bansa: ano ang pakiramdam mo?
+q028|Manguna sa paghahanda ng panalangin o pista: ano ang pakiramdam mo?
+q029|Pakinggan ang away ng dalawang kaibigan at pagpasyahan kung sino ang tama: ano ang pakiramdam mo?
+q030|Sumulat ng kuwento o tula: ano ang pakiramdam mo?
+q031|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Kumuha ng temperatura|Kumilala ng halamang-gamot ayon sa pangalan|Magbantay ng botika|Magturo ng ehersisyo
+q032|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Mag-araro ng bukid gamit ang traktora|Magdilig ng tubig gamit ang hose|Magtanim at magbenta ng bulaklak|Mag-alaga ng mga bahay-pukyutan
+q033|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magkumpuni ng kandado at susi|Magkumpuni ng bisikleta|Manahi ng tsinelas at sapatos|Magwelding
+q034|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Kumuha ng larawan|Kumuha at mag-edit ng video|Mag-type sa computer|Unawain ang tuntunin ng laro
+q035|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Magkumpuni ng poso o gripo|Magkabit ng solar panel|Sumukat ng tangke o balon|Magkabit ng mga pailaw
+q036|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Gumawa ng atsara at manipis na pritong tinapay|Gumawa ng matatamis|Gumawa ng insenso|Magpuno at magtimbang ng pakete
+q037|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Mag-ipon ng barya at selyo ng ibang bansa|Magluto ng pagkain ng ibang bansa|Mag-aral ng bagong wika|Hanapin ang mga bansa sa mapa
+q038|Alin dito ang gusto mong gawin muna? At alin ang pinakahuli?|Tumulong sa matatanda|Magturo ng daan sa mga tao|Maglingkod sa libreng pagkain para sa lahat|Papilahin ang maliliit na bata
+q039|Alin ang mas masaya: gumawa ng laruang robot, o pinturahan at palamutian ito?|Gumawa ng laruang robot|Pinturahan at palamutian ito
+q040|Alin ang mas masaya: gumawa ng sabon o magbenta ng sabon?|Gumawa ng sabon|Magbenta ng sabon
+q041|Ano ang uunahin mo: maglingkod sa pista ng templo o ihanda ang palaruan?|Maglingkod sa pista ng templo|Ihanda ang palaruan
+q042|Alin ang mas maganda: mag-isip ng bagong matalinong makina, o panatilihing umaandar ang lumang makina?|Mag-isip ng bagong matalinong makina|Panatilihing umaandar ang lumang makina
+q043|Alin ang mas masaya: suriin ang aklat ng kuwenta, o bilangin ang paninda at isalansan sa bodega?|Suriin ang aklat ng kuwenta|Bilangin ang paninda at isalansan sa bodega
+q044|Aling paraan ng pagpapaliwanag ang pinakamaganda: gumawa ng larawan at video, o magturo nang harapan?|Gumawa ng larawan at video|Magturo nang harapan
+q045|Alin ang mas maganda: magtanim at magbilang ng puno, o maghiwalay ng basura?|Magtanim at magbilang ng puno|Maghiwalay ng basura
+q046|Binaha ng tubig ang daan ng baryo dahil sa malakas na ulan. Ano ang gagawin mo?|Hahanap ng mas mataas na daan|Ilalagay sa mataas ang mga gamit|Mag-iisip kung paano palalabasin ang tubig|Uunahing ilabas ang mga bata at matatanda
+q047|Magkakaroon ng puwesto ang grupo mo sa perya ng paaralan. Aling bahagi ang kukunin mo?|Paggawa ng paninda|Pagtatakda ng presyo at pagbebenta|Dekorasyon at karatula|Paghawak ng pera at kuwenta
+q048|Tumigil ang telepono habang ginagamit. Ano ang uunahin mo?|Ako mismo ang magsusuri|Magtatanong sa nagtitinda|Hahanapin ang paraan sa aklat o video|Aalalahanin kung paano ito naayos noong nakaraan
+k_panchar|Si Raju at ang butas na gulong|Unang beses nakita ni Raju ang tiyo niya na nagtatapal ng gulong. Lumabas ang hangin sa gulong at umakyat ang mga bula sa tubig: nahanap ang butas! Tumawa si Raju: “Kung gayon, ang bawat sirang bagay ang mismong nagsasabi kung nasaan ang sira nito; kailangan lang marunong tumingin.” Mula noon, tinitingnang mabuti ni Raju ang bawat sirang bagay.
+k_bagiya|Ang hardin ni Meena|Nagtanim si Meena ng apat na kamatis sa sulok ng bakuran. Araw-araw niya itong dinidiligan ng tubig at binibilang. Sa loob ng dalawang buwan, napakaraming kamatis kaya kumain ang buong pamilya at may natira pa. Ibinenta ni Nanay ang natira sa palengke: iyon ang unang kita ni Meena! Sabi ni Meena: “Ang lumalaki nang kaunti araw-araw ay pupuno sa basket balang araw.”
+k_sabun|Ang sabon ni Geeta|Gumawa si Geeta ng sabon mula sa dahon ng neem kasama ang lola niya. Langis, neem at kaunting paghihintay: sa ikatlong araw, handa na ang sabon! Inamoy ito ng tiya at humingi ng dalawang sabon. Sabi ni Geeta: “Kasanayan din ang gumawa ng bagay na ginagamit araw-araw.”
+k_naav|Ang bangka ni Aamir|Sira at nakatabi na ang laruang kotse ni Aamir. Kinuha niya ang maliit na motor nito at ikinabit sa bangkang gawa sa kahon: kusang umandar ang bangka sa tubig! Nanood ang lahat ng bata. Sabi ni Aamir: “Ang nakauunawa sa wika ng mga piyesa ay nakapagpapasalita rin sa mga bagong bagay.”

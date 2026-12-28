@@ -184,7 +184,7 @@ if (S && S.lang !== code) bad("स्रोत", "strings.js में lang \"" 
   if (!S) return; var st = "पन्ना";
   var cf = P("generator/career_" + code + "_strings.js"); if (!fs.existsSync(cf)) { bad(st, "करियर-तालिका नहीं: generator/career_" + code + "_strings.js"); return; }
   var CS = require(cf), CT = CS.T || CS.EN, CAT = CS.ATTR_T || CS.ATTR_EN, META = Object.assign({ locale: "en_US", dir: "ltr", fontRepl: "", styleInject: "" }, CS.META || {});
-  var hi = fs.readFileSync(P("aptitude-test.html"), "utf8").replace(/\r\n/g, "\n"), car = fs.readFileSync(P("career.html"), "utf8").replace(/\r\n/g, "\n");
+  var hi = fs.readFileSync(P("aptitude-test.html"), "utf8").replace(/\r\n/g, "\n"), car = fs.readFileSync(P("generator/data/career_naya/purana/hi.html"), "utf8").replace(/\r\n/g, "\n");
   function count(h, n) { return h.split(n).length - 1; }
   function nodes(h) { var re = />([^<>]*[\u0900-\u097F][^<>]*)</g, m, seen = {}, o = []; while ((m = re.exec(h))) { if (m[1].trim() && !seen[m[1]]) { seen[m[1]] = 1; o.push(m[1]); } } return o; }
   function attrs(h) { var re = /(aria-label|alt|content|title|placeholder)="([^"]*[\u0900-\u097F][^"]*)"/g, m, seen = {}, o = []; while ((m = re.exec(h))) { if (!seen[m[2]]) { seen[m[2]] = 1; o.push(m[2]); } } return o; }

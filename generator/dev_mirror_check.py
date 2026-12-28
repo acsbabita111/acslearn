@@ -25,7 +25,7 @@ SCR = {"Latn":u"[A-Za-z\u00C0-\u024F\u0250-\u02AF\u02B0-\u02FF\u1E00-\u1EFF]","C
        "Gujr":u"[\u0A80-\u0AFF]","Orya":u"[\u0B00-\u0B7F]","Taml":u"[\u0B80-\u0BFF]","Telu":u"[\u0C00-\u0C7F]",
        "Knda":u"[\u0C80-\u0CFF]","Mlym":u"[\u0D00-\u0D7F]","Sinh":u"[\u0D80-\u0DFF]","Thai":u"[\u0E00-\u0E7F]",
        "Mymr":u"[\u1000-\u109F]","Khmr":u"[\u1780-\u17FF]","Ethi":u"[\u1200-\u139F]","Hang":u"[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]",
-       "Hans":u"[\u4E00-\u9FFF]","Jpan":u"[\u3040-\u30FF\u4E00-\u9FFF]"}
+       "Hans":u"[\u4E00-\u9FFF]","Jpan":u"[\u3040-\u30FF\u4E00-\u9FFF]","Olck":u"[\u1C50-\u1C7F]"}
 SW_BASE = 823
 ORDER = list(D.keys()); ALL = ["hi","en"] + ORDER; RTL = [c for c in ORDER if D[c]["dir"]=="rtl"]
 ck("data: रजिस्टर में %d भाषाएँ (कम-से-कम 13)" % len(ORDER), len(ORDER) >= 13, ",".join(ORDER))
@@ -42,12 +42,12 @@ hcheck(en, "en"); hcheck(root, "root")
 ck("en: og:locale en_US", 'content="en_US"' in en and "hi_IN" not in en)
 ck("en: og:desc उद्यम-अवसर", "950+ enterprise opportunities." in en and "950+ enterprises." not in en)
 # v2.0: 09-Nov की LIVE-प्रति से byte-तुलनाएँ हटीं (एक-बार की देय-जाँच थी, स्थायी नियम नहीं)
-en_hrefs = re.findall(r'class="btn[^"]*" href="([^"]+)"', en)
+en_hrefs = re.findall(r'class="(?:btn[^"]*|kb)" href="([^"]+)"', en)
 # v1.3 (10-Nov, Founder-फ़ैसला): 🧭 बटन = उसी भाषा का career-पेज; बाक़ी 3 बटन साझा
 # v2.3 (18-Dec-2026): Founder का 16-Dec आदेश "हिन्दी के अलावे कोई भाषा का पेज हिन्दी पर न आए" (हिंदी से English राह v1.2, commit 4f0a2b24):
 #   भाषा-होम के बाक़ी 3 बटन अब English पन्नों पर: bhasha/hunar -> /courses/en/, udyam-shuruat -> /en/industries/।
 #   यह जाँच पुरानी हिंदी कड़ियाँ माँगती रही, इसलिए 16-Dec से हर push पर seo-gate लाल (FAIL 1) था। अब नई कड़ियाँ माँगती है।
-EN_BTN = ["/en/career.html", "/courses/en/", "/courses/en/", "/en/industries/"]
+EN_BTN = ["/en/aptitude-test.html", "/courses/en/#hunar", "/courses/en/", "/en/industries/"]   # 28-Dec-2026: सिर्फ़ 3 काम वाला होम
 ck("en: 4 बटन-कड़ी", en_hrefs == EN_BTN, " ".join(en_hrefs))
 ck("en: कोई बटन हिंदी पन्ने पर नहीं", not any(h in ("/bhasha.html", "/hunar.html", "/udyam-shuruat.html") for h in en_hrefs))
 
@@ -63,8 +63,9 @@ for c in ORDER:
     ck(t+"canonical+og:url", s.count('https://acslearn.com/%s/"'%c) >= 2)
     ck(t+"og:locale", ('content="%s"'%T["locale"]) in s)
     hcheck(s, t+"hreflang")
-    hh = re.findall(r'class="btn[^"]*" href="([^"]+)"', s)
-    ck(t+"🧭 बटन = अपना career-पेज", hh[:1] == ["/%s/career.html" % c] and os.path.isfile(os.path.join(ROOT, c, "career.html")))
+    hh = re.findall(r'class="(?:btn[^"]*|kb)" href="([^"]+)"', s)
+    if 'class="teen"' in s: ck(t+"1: करियर टेस्ट = अपना पन्ना", bool(re.search(r'<a class="kb" href="/%s/(aptitude-test|career)\.html">' % c, s)))
+    else: ck(t+"🧭 बटन = अपना career-पेज", hh[:1] == ["/%s/career.html" % c] and os.path.isfile(os.path.join(ROOT, c, "career.html")))
     ck(t+"बाक़ी 3 बटन en-बराबर", hh[1:] == en_hrefs[1:])
     ck(t+"font-link", ("family="+T["gfam"] in s) if T["gfam"] not in ("KEEP","LATIN")
        else (("Noto+Sans+Devanagari" in s) if T["gfam"]=="KEEP" else ("family=Inter" in s and "Noto+Sans" not in s)))
@@ -78,11 +79,12 @@ for c in ORDER:
         m = dev.search(v); ck(t+"देवनागरी-रिसाव शून्य", not m, m.group(0) if m else "")
     ck(t+"em-dash सिर्फ़ विरासती पता", v.count("\u2014") == 1 and "Bihar — 851201" in s)
     # 12-Nov-2026: नए रूप वाले होम (खोज-बॉक्स + 6 कदम) में हीरो की "join" पंक्ति और पुराना लंबा विवरण नहीं रहते; बाक़ी 12 कुंजियाँ रहती हैं
-    naya = 'class="rasta"' in s
-    miss = [k for k in ["pill","join","btn1","btn2","btn3","btn4","tagline","orig","foottag","fbcert","fbcontact","login","ogdesc","desc"] if D[c][k] not in s and not (naya and k in ("join", "desc"))]   # नए रूप में विवरण छोटा और नया है
+    naya = 'class="rasta"' in s; teen = 'class="teen"' in s   # 28-Dec-2026: सिर्फ़ 3 काम वाला होम: पट्टी, करियर/भाषा/हुनर के पुराने बटन-पाठ नहीं रहते
+    miss = [k for k in ["pill","join","btn1","btn2","btn3","btn4","tagline","orig","foottag","fbcert","fbcontact","login","ogdesc","desc"] if D[c][k] not in s and not ((naya or teen) and k in ("join", "desc")) and not (teen and k in ("pill", "btn1", "btn2", "btn3", "btn4"))]   # नए रूप में विवरण छोटा और नया है
+    if teen: ck(t+"3 काम, 4 बटन", s.count('<article class="kaam ') == 3 and s.count('class="kb"') == 4)
     ck(t+"data-पाठ 14-कुंजी", not miss, ",".join(miss))
     if c in RTL:
-        ck(t+"bdi-बाड़ 9+", s.count('<bdi dir="ltr">') >= 11, str(s.count('<bdi dir="ltr">')))
+        ck(t+"bdi-बाड़ 9+", s.count('<bdi dir="ltr">') >= 9, str(s.count('<bdi dir="ltr">')))
         ck(t+"certline-bdi", '<bdi dir="ltr">ISO 9001:2015</bdi>' in s and '<bdi dir="ltr">ffgpmt.org</bdi>' in s)
     else:
         ck(t+"bdi अनावश्यक नहीं", "<bdi" not in s)

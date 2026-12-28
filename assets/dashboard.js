@@ -587,7 +587,7 @@ function udySecLine(m){ const n=Object.keys(MG_EN)[Number(m)-1]; return n ? '<di
 /* (v6.77.0, UDV2-04) करियर रिपोर्ट की फीस की पंक्ति तारीख़ से: 26 जनवरी 2027 से पहले मुफ़्त; उसके बाद सक्रिय गोल्डन बैज और ₹125 (वही वाक्य, जो वॉर्म-अप के अंत में है) */
 function aptFeeNote(){ return payOpenNow() ? '📄 फुल टेस्ट की करियर रिपोर्ट सेव करने के लिए सक्रिय गोल्डन बैज और ₹125 चाहिए। रिपोर्ट लेना या न लेना आपकी मर्ज़ी है।' : '📄 फुल टेस्ट की करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त सेव होती है। न गोल्डन बैज चाहिए, न ₹125।'; }
 function udyCode(n){ n=String(Number(n)||0); while(n.length<4) n="0"+n; return "U"+n; }
-function udyCodeLine(cd){ return cd ? '<div class="r2 apt-code" style="flex-basis:100%;color:#0B1F3A;font-weight:700">'+TT('ACS कोड','ACS code')+': '+esc(cd)+'</div>' : ''; }
+function udyCodeLine(cd){ return cd ? '<div class="r2 apt-code" style="flex-basis:100%;color:#0B1F3A;font-weight:700">'+'<span>ACS कोड</span>: '+esc(cd)+'</div>' : ''; }
 function udySecText(sn){ return sn ? '<div class="r2" style="flex-basis:100%;color:#1565C0;font-weight:700">'+TT('सेक्टर','Sector')+': '+esc(sn)+'</div>' : ''; }
 /* (v6.78.0, website zip V3.2; ChatGPT पुनः ऑडिट 23-Dec, UDV3-01, 02, 06) पिछला नतीजा हर बार ताज़ा पूछा जाता है: पैनल खुलने पर, और टेस्ट के पन्ने से
    (या दूसरी खिड़की से) लौटने पर। एक ही समय की दो पूछ मिलकर एक पूछ बनती हैं; जवाब आते ही वह पूछ भूल दी जाती है (नया नतीजा रुका नहीं रहता)।
@@ -4068,7 +4068,7 @@ if (MODE==="external" && ALLOWED.length===1 && NO_GATEWAY_EXT.indexOf(ALLOWED[0]
     if(!S.font || !S.gfam || !(document.fonts && document.fonts.load)) return;
     try{
       if(CERT_OWN_FONT!==S.font){ CERT_OWN_FONT=S.font;
-        const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family="+S.gfam+":wght@700;800&display=swap"; document.head.appendChild(l);
+        const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://fonts.googleapis.com/css2?family="+S.gfam+(/Ol\+Chiki/.test(S.gfam)?":wght@700":":wght@700;800")+"&display=swap"; document.head.appendChild(l);
         await new Promise(function(res){ l.onload=res; l.onerror=res; setTimeout(res,2500); }); }
       const t=S.title+" "+S.slogan;
       await Promise.race([Promise.all([document.fonts.load("700 24px '"+S.font+"'", t), document.fonts.load("800 40px '"+S.font+"'", t)]), new Promise(function(res){ setTimeout(res,2500); })]);
@@ -5377,6 +5377,7 @@ if (MODE==="external" && ALLOWED.length>=1) {
     ensureCoursesData(function(){ next(); });
     function next(){
       if(i>=need.length){ collect(); cb(K9C); return; }
+      if(need[i]==="/assets/udyam_data.js"){ i++; loadScriptOnce("/assets/udyam_data.js", function(){ return typeof ALL_SECTORS!=="undefined"; }).then(next,next); return; }   /* यही फ़ाइल दूसरे पैनल भी लाते हैं; दो बार लगे तो पन्ने में गड़बड़ आती थी */
       var sc=document.createElement("script"); sc.src=need[i++];
       sc.onload=next; sc.onerror=next;   /* एक फ़ाइल रुके तो बाक़ी चलें */
       document.body.appendChild(sc);

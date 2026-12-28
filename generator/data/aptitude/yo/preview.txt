@@ -1,0 +1,56 @@
+# generator/data/aptitude/yo/preview.txt: v1.0 (27-Dec-2026) · योरूबा · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: योरूबा भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Ṣíṣí ohun ìṣeré tàbí aago láti wo ohun tó wà nínú rẹ̀: báwo ló ṣe rí lára rẹ?
+q002|Títọ́jú ènìyàn tàbí ẹranko tó ń ṣàìsàn: báwo ló ṣe rí lára rẹ?
+q003|Wíwá áàpù tuntun lórí fóònù kí o sì kọ́ gbogbo rẹ̀: báwo ló ṣe rí lára rẹ?
+q004|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Sísè oúnjẹ|Ṣíṣe ọnà sí aṣọ|Ṣíṣe ohun ìṣeré onígi|Ṣíṣe ère amọ̀
+q005|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Mímọ ògiri bíríkì|Títún gílóòbù iná tàbí fáànù ṣe|Rírán aṣọ pẹ̀lú ẹ̀rọ|Mímọ ìṣòro ọkọ̀ láti inú ìró rẹ̀
+q006|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Títà ọjà àti kíkọ ìṣirò ní ṣọ́ọ̀bù|Fífi owó sínú kóló|Ṣíṣètò ìgbéyàwó tàbí ìpàdé|Wíwá ọ̀nà tuntun kí o sì rántí rẹ̀
+q007|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Gbígbin irúgbìn àti ohun ọ̀gbìn|Sísin ẹja nínú adágún|Fífún wàrà àti títọ́jú màlúù|Mímọ igi àti ẹyẹ inú igbó
+q008|Níbi ayẹyẹ, ibo ni o máa kọ́kọ́ lọ: wíwo ẹ̀rọ kẹ̀kẹ́ ńlá tó ń yí, tàbí gbígbọ́ orin lórí pèpéle?|Wíwo ẹ̀rọ kẹ̀kẹ́ ńlá|Gbígbọ́ orin lórí pèpéle
+q009|Èwo ló dùn jù: kíka owó àti ṣíṣe ìṣirò, tàbí fífi ẹ̀rọ ṣiṣẹ́?|Kíka owó àti ṣíṣe ìṣirò|Fífi ẹ̀rọ ṣiṣẹ́
+q010|Òjò ń rọ̀, òrùlé ilé-ìwé sì bẹ̀rẹ̀ sí í jò. Kí ni o máa ṣe?|Màá wò láti ìsàlẹ̀ ibi tó ti ń jò|Màá kó ẹrù gbogbo ènìyàn sí ibi tó dára|Màá sáré lọ sọ fún olùkọ́|Màá ronú: báwo ni a ṣe ń ṣe òrùlé tó lágbára?
+q011|Kíkọ́ àwọn ọmọ kékeré tàbí fífi ohun tuntun hàn wọ́n: báwo ló ṣe rí lára rẹ?
+q012|Fífi ohun àtijọ́ ṣe ohun tuntun tó wúlò: báwo ló ṣe rí lára rẹ?
+q013|Nínú eré, kíkó ẹgbẹ́ jọ àti dídarí gbogbo ènìyàn sí ìṣẹ́gun: báwo ló ṣe rí lára rẹ?
+q014|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Ọmọbìnrin tó ń kọ́ àwọn ọmọ|Ọmọkùnrin tó ń fi báńdéèjì di ọgbẹ́|Eré lórí pèpéle|Ọmọbìnrin tó ń ka ìròyìn lórí makirofóònù
+q015|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Lílo áàpù orí fóònù|Síso wáyà bọ́ọ̀dù iná|Ṣíṣètò àwọn ẹ̀yà ẹ̀rọ|Kíkọ ìṣirò sínú ìwé
+q016|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Ọmọbìnrin tó ń gbin irúgbìn|Ọmọkùnrin tó ń mọ bíríkì|Ọmọbìnrin tó ń ṣe ọnà sí aṣọ|Ọmọkùnrin tó ń ka ìròyìn
+q017|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Wíwa bọ́ọ̀sì tàbí tírákítọ̀|Wíwọn ọjà àti dídúnàádúrà ní ọjà|Sísin adìyẹ|Ṣíṣe ajílẹ̀ láti inú pàǹtírí
+q018|Níbi ìgbéyàwó, iṣẹ́ wo ni o máa ṣe: ọ̀ṣọ́ tàbí oúnjẹ?|Bíbójútó ọ̀ṣọ́|Bíbójútó oúnjẹ
+q019|Èwo ló dára jù: rírìn lọ sí ibi tuntun pẹ̀lú bọ́ọ̀sì àti ọkọ̀ ojú irin, tàbí ṣíṣí ìsọ̀ àti títà ọjà níbi ayẹyẹ?|Lílọ sí ibi tuntun|Ṣíṣí ìsọ̀ àti títà ọjà
+q020|O lè ṣiṣẹ́ fún ọjọ́ kan níbi ayẹyẹ abúlé. Iṣẹ́ wo ni o máa yàn?|Ṣíṣọ́ ẹ̀rọ kẹ̀kẹ́ ńlá|Kíkọ ìṣirò owó tíkẹ́ẹ̀tì|Ṣíṣe atọ́kùn ètò orí pèpéle|Títọ́jú ohun tó sọnù àti ètò àwọn ènìyàn
+q021|Èwo ló dùn jù: yíyanjú àlọ́ líle ní ìwọ nìkan, tàbí kíkó gbogbo ènìyàn jọ láti ṣe iṣẹ́ kan?|Yíyanjú rẹ̀ ní èmi nìkan|Kíkó gbogbo ènìyàn jọ láti ṣiṣẹ́
+q022|Tí o bá kọ́ bí a ṣe ń ṣe nǹkan, ṣé o máa dá jókòó láti ṣe púpọ̀ sí i, tàbí o máa kọ́ àwọn mìíràn náà?|Màá dá jókòó ṣe púpọ̀ sí i|Màá kọ́ àwọn mìíràn náà
+q023|Èwo ni o fẹ́ràn jù: ẹranko ilé, tàbí odò, igi àti ojú ọjọ́?|Ẹranko ilé|Odò, igi àti ojú ọjọ́
+q024|O gba ₹100. Kí ni o máa ṣe?|Màá fi sínú kóló|Màá ra ọjà kí n sì tà á|Màá ra ohun èlò kí n sì ṣe nǹkan|Màá ra irúgbìn tàbí òròmọdìyẹ
+q025|Ṣíṣe ohun bíi ọṣẹ, àwọ̀ tàbí lọ́fínńdà nílé: báwo ló ṣe rí lára rẹ?
+q026|Ṣíṣe ohun ìṣeré tó ń rìn fúnra rẹ̀: báwo ló ṣe rí lára rẹ?
+q027|Wíwo ohun àti máàpù orílẹ̀-èdè púpọ̀ kí o sì kọ́ láti mọ̀ wọ́n: báwo ló ṣe rí lára rẹ?
+q028|Wíwà níwájú nínú ìmúrasílẹ̀ àdúrà tàbí àjọ̀dún: báwo ló ṣe rí lára rẹ?
+q029|Gbígbọ́ àríyànjiyàn ọ̀rẹ́ méjì kí o sì pinnu ẹni tó tọ́: báwo ló ṣe rí lára rẹ?
+q030|Kíkọ ìtàn tàbí ewì: báwo ló ṣe rí lára rẹ?
+q031|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Wíwọn ìgbóná ara|Mímọ ewé ìwòsàn pẹ̀lú orúkọ wọn|Bíbójútó ilé ìtajà oògùn|Kíkọ́ni ní eré ìdárayá
+q032|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Fífi tírákítọ̀ ro oko|Fífi páìpù bomi rin|Gbígbin òdòdó àti títà á|Bíbójútó ilé oyin
+q033|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Títún àgádágodo àti kọ́kọ́rọ́ ṣe|Títún kẹ̀kẹ́ ṣe|Rírán sálúbàtà àti bàtà|Jíjó irin pọ̀
+q034|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Yíya fọ́tò|Yíya fídíò àti ṣíṣàtúnṣe rẹ̀|Títẹ̀wé lórí kọ̀ǹpútà|Lílóye òfin eré
+q035|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Títún ẹ̀rọ omi ọlọ́wọ́ tàbí ẹnu páìpù ṣe|Gbígbé pánẹ́ẹ̀lì oòrùn sókè|Wíwọn táńkì tàbí kànga|Síso iná ọ̀ṣọ́
+q036|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Ṣíṣe èso oníyọ̀ àti kèrépé gbígbẹ|Ṣíṣe ohun dídùn|Ṣíṣe igi tùràrí|Kíkún àpò àti wíwọ̀n rẹ̀
+q037|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Kíkó owó ẹyọ àti sítáǹpù orílẹ̀-èdè mìíràn jọ|Sísè oúnjẹ orílẹ̀-èdè mìíràn|Kíkọ́ èdè tuntun|Wíwá orílẹ̀-èdè lórí máàpù
+q038|Nínú àwọn wọ̀nyí, èwo ni o fẹ́ ṣe ṣáájú? Èwo ni ó wù ọ́ kéré jù lọ láti ṣe?|Ríran àwọn àgbà lọ́wọ́|Fífi ọ̀nà han àwọn ènìyàn|Bíbu oúnjẹ níbi oúnjẹ ọ̀fẹ́ fún gbogbo ènìyàn|Títo àwọn ọmọ kékeré sí ìlà
+q039|Èwo ló dùn jù: ṣíṣe róbọ́ọ̀tì ìṣeré, tàbí kíkùn ún àti ṣíṣe é lọ́ṣọ̀ọ́?|Ṣíṣe róbọ́ọ̀tì ìṣeré|Kíkùn ún àti ṣíṣe é lọ́ṣọ̀ọ́
+q040|Èwo ló dùn jù: ṣíṣe ọṣẹ tàbí títa ọṣẹ?|Ṣíṣe ọṣẹ|Títa ọṣẹ
+q041|Èwo ni o máa ṣe ṣáájú: ṣíṣiṣẹ́sìn níbi àjọ̀dún tẹ́ńpìlì, tàbí ṣíṣètò pápá eré?|Ṣíṣiṣẹ́sìn níbi àjọ̀dún tẹ́ńpìlì|Ṣíṣètò pápá eré
+q042|Èwo ló dára jù: ríronú ẹ̀rọ tuntun tó gbọ́n, tàbí mímú ẹ̀rọ àtijọ́ máa ṣiṣẹ́?|Ríronú ẹ̀rọ tuntun tó gbọ́n|Mímú ẹ̀rọ àtijọ́ máa ṣiṣẹ́
+q043|Èwo ló dùn jù: ṣíṣàyẹ̀wò ìwé ìṣirò, tàbí kíka ọjà àti títò ó sí ilé ìpamọ́?|Ṣíṣàyẹ̀wò ìwé ìṣirò|Kíka ọjà àti títò ó sí ilé ìpamọ́
+q044|Ọ̀nà àlàyé wo ló dára jù: ṣíṣe fọ́tò àti fídíò, tàbí kíkọ́ni ní ojúkojú?|Ṣíṣe fọ́tò àti fídíò|Kíkọ́ni ní ojúkojú
+q045|Èwo ló dára jù: gbígbin igi àti kíka wọ́n, tàbí yíya pàǹtírí sọ́tọ̀?|Gbígbin igi àti kíka wọ́n|Yíya pàǹtírí sọ́tọ̀
+q046|Òjò ńlá mú kí omi bo ọ̀nà abúlé. Kí ni o máa ṣe?|Màá wá ọ̀nà tó ga jù|Màá gbé ẹrù sí ibi gíga|Màá ronú ọ̀nà láti mú omi jáde|Màá kọ́kọ́ kó àwọn ọmọdé àti àgbàlagbà jáde
+q047|Ẹgbẹ́ rẹ máa ṣí ìsọ̀ níbi ayẹyẹ ilé-ìwé. Apá wo ni o máa gbà?|Ṣíṣe ọjà|Ṣíṣètò iye owó àti títà|Ọ̀ṣọ́ àti pátákó orúkọ|Títọ́jú owó àti kíkọ ìṣirò
+q048|Fóònù dúró nígbà tí a ń lò ó. Kí ni o máa kọ́kọ́ ṣe?|Màá yẹ̀ ẹ́ wò fúnra mi|Màá béèrè lọ́wọ́ ẹni tó ní ṣọ́ọ̀bù|Màá wá ọ̀nà nínú ìwé tàbí fídíò|Màá rántí bí a ṣe tún un ṣe nígbà tó kọjá
+k_panchar|Raju àti táyà tó jò|Raju rí àbúrò bàbá rẹ̀ tó ń tún táyà tó jò ṣe fún ìgbà àkọ́kọ́. Afẹ́fẹ́ jáde láti inú táyà, ìfófòó sì yọ nínú omi: ihò ti hàn! Raju rẹ́rìn-ín: "Ohun tó bàjẹ́ fúnra rẹ̀ máa ń sọ ibi tó ti ń dùn ún; ohun tó kù ni kí a mọ bí a ṣe ń wò." Láti ọjọ́ náà, Raju máa ń wo gbogbo ohun tó bàjẹ́ dáadáa.
+k_bagiya|Ọgbà Meena|Meena gbin igi tòmátò mẹ́rin sí igun àgbàlá. Ó ń bomi rin wọ́n lójoojúmọ́, ó sì ń kà wọ́n lójoojúmọ́. Láàárín oṣù méjì, tòmátò pọ̀ débi pé gbogbo ilé jẹ, ó sì ṣẹ́kù. Ìyá ta èyí tó kù ní ọjà: èyí ni owó àkọ́kọ́ Meena! Meena sọ pé: "Ohun tó ń dàgbà díẹ̀díẹ̀ lójoojúmọ́ máa ń kún apẹ̀rẹ̀ lọ́jọ́ kan."
+k_sabun|Ọṣẹ Geeta|Geeta àti ìyá àgbà rẹ̀ fi ewé dongoyaro ṣe ọṣẹ. Epo, ewé dongoyaro àti sùúrù díẹ̀: ní ọjọ́ kẹta, ọṣẹ ti ṣetán! Àǹtí gbọ́ òórùn rẹ̀, ó sì béèrè fún ọṣẹ méjì. Geeta sọ pé: "Ṣíṣe ohun tí a ń lò lójoojúmọ́ náà jẹ́ iṣẹ́ ọwọ́."
+k_naav|Ọkọ̀ ojú omi Aamir|Ọkọ̀ ìṣeré Aamir ti bàjẹ́, wọ́n sì gbé e sílẹ̀. Ó yọ mọ́tò kékeré rẹ̀, ó sì fi sínú ọkọ̀ ojú omi tí ó fi àpótí ṣe: ọkọ̀ náà bẹ̀rẹ̀ sí í rìn fúnra rẹ̀ nínú omi! Gbogbo ọmọ ń wò ó. Aamir sọ pé: "Ẹni tó bá gbọ́ èdè àwọn ẹ̀yà ẹ̀rọ lè mú kí ohun tuntun sọ̀rọ̀."

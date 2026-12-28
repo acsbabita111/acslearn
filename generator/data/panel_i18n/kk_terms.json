@@ -1,0 +1,1758 @@
+{
+ "_": "कज़ाख़ पैनल का शब्द-नियम (26-Dec-2026)। terms = English शब्द → कज़ाख़ (AI-मसौदा, कज़ाख़ जानने वाले की जाँच बाक़ी)।",
+ "lang": "kk",
+ "script": "\\u0400-\\u04FF",
+ "block": "0400",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma 数学课堂",
+  "Raju 拖拉机修理店",
+  "Rafiq 木工课堂",
+  "Rahman 缝纫工坊",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg",
+  "email"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Құрылтайшы"
+  ],
+  "head": [
+   "Басшы"
+  ],
+  "heads": [
+   "Басшылар"
+  ],
+  "head office": [
+   "Бас кеңсе"
+  ],
+  "admin": [
+   "Әкімші"
+  ],
+  "legal head": [
+   "Заң бөлімінің басшысы"
+  ],
+  "finance head": [
+   "Қаржы бөлімінің басшысы"
+  ],
+  "establishment head": [
+   "Кадр бөлімінің басшысы"
+  ],
+  "academic head": [
+   "Оқу бөлімінің басшысы"
+  ],
+  "examination head": [
+   "Емтихан бөлімінің басшысы"
+  ],
+  "employment head": [
+   "Жұмыспен қамту басшысы"
+  ],
+  "network head": [
+   "Желі басшысы"
+  ],
+  "system security head": [
+   "Жүйе қауіпсіздігінің басшысы"
+  ],
+  "state head": [
+   "Штат басшысы"
+  ],
+  "country head": [
+   "Ел бойынша басшы"
+  ],
+  "continental head": [
+   "Құрлық басшысы"
+  ],
+  "continental": [
+   "құрлықтық"
+  ],
+  "zonal": [
+   "аймақтық"
+  ],
+  "regional": [
+   "өңірлік"
+  ],
+  "legal": [
+   "Заң"
+  ],
+  "finance": [
+   "қаржы"
+  ],
+  "establishment": [
+   "кадрлар"
+  ],
+  "academic": [
+   "академиялық"
+  ],
+  "examination": [
+   "емтихан"
+  ],
+  "employment": [
+   "жұмыспен қамту"
+  ],
+  "department": [
+   "бөлім"
+  ],
+  "system security": [
+   "жүйе қауіпсіздігі"
+  ],
+  "system": [
+   "жүйе"
+  ],
+  "security": [
+   "Қауіпсіздік"
+  ],
+  "call center": [
+   "Байланыс орталығы"
+  ],
+  "content creator": [
+   "Контент жасаушы"
+  ],
+  "course creator": [
+   "курс жасаушы"
+  ],
+  "creator": [
+   "жасаушы"
+  ],
+  "social media manager": [
+   "Әлеуметтік желі менеджері"
+  ],
+  "social media": [
+   "әлеуметтік желі"
+  ],
+  "social": [
+   "әлеуметтік"
+  ],
+  "media": [
+   "медиа"
+  ],
+  "manager": [
+   "Менеджер"
+  ],
+  "data entry operator": [
+   "Дерек енгізу операторы"
+  ],
+  "operator": [
+   "оператор"
+  ],
+  "officer": [
+   "қызметкер"
+  ],
+  "referring officer": [
+   "жолдаған қызметкер"
+  ],
+  "volunteer": [
+   "Ерікті"
+  ],
+  "intern": [
+   "Тағылымгер"
+  ],
+  "internship": [
+   "тағылымдама"
+  ],
+  "staff": [
+   "Қызметкер"
+  ],
+  "field staff": [
+   "далалық қызметкерлер"
+  ],
+  "field": [
+   "дала"
+  ],
+  "teacher": [
+   "Мұғалім"
+  ],
+  "student": [
+   "Оқушы"
+  ],
+  "students": [
+   "Оқушылар"
+  ],
+  "learner": [
+   "үйренуші"
+  ],
+  "employer": [
+   "Жұмыс беруші"
+  ],
+  "employers": [
+   "Жұмыс берушілер"
+  ],
+  "vendor": [
+   "Жеткізуші"
+  ],
+  "counselor": [
+   "Кеңесші"
+  ],
+  "counselling": [
+   "кеңес беру"
+  ],
+  "agent": [
+   "агент"
+  ],
+  "foreign agent": [
+   "Шетел агенті"
+  ],
+  "foreign": [
+   "шетелдік"
+  ],
+  "overseas": [
+   "шетелде"
+  ],
+  "agency": [
+   "агенттік"
+  ],
+  "firm": [
+   "фирма"
+  ],
+  "consultants": [
+   "кеңесшілер"
+  ],
+  "worker": [
+   "жұмысшы"
+  ],
+  "guardian": [
+   "Қамқоршы"
+  ],
+  "owner": [
+   "Иесі"
+  ],
+  "mentor": [
+   "тәлімгер"
+  ],
+  "ustad": [
+   "Кәсіп шебері"
+  ],
+  "customer": [
+   "тұтынушы"
+  ],
+  "candidate": [
+   "үміткер"
+  ],
+  "publisher": [
+   "баспагер"
+  ],
+  "writer": [
+   "жазушы"
+  ],
+  "script writer": [
+   "сценарий авторы"
+  ],
+  "editor": [
+   "редактор"
+  ],
+  "designer": [
+   "дизайнер"
+  ],
+  "animator": [
+   "аниматор"
+  ],
+  "artist": [
+   "суретші"
+  ],
+  "entrepreneur": [
+   "Кәсіпкер"
+  ],
+  "job seeker": [
+   "Жұмыс іздеуші"
+  ],
+  "job seekers": [
+   "Жұмыс іздеушілер"
+  ],
+  "seeker": [
+   "іздеуші"
+  ],
+  "sweeper": [
+   "тазалаушы"
+  ],
+  "superior": [
+   "жоғары басшы"
+  ],
+  "immediate superior": [
+   "тікелей басшы"
+  ],
+  "intermediary": [
+   "делдал"
+  ],
+  "minor": [
+   "кәмелетке толмаған"
+  ],
+  "team": [
+   "команда"
+  ],
+  "mitra": [
+   "дос"
+  ],
+  "finance mitra": [
+   "Қаржы досы"
+  ],
+  "digital mitra": [
+   "Цифрлық дос"
+  ],
+  "bank mitra": [
+   "Банк досы"
+  ],
+  "center": [
+   "Орталық"
+  ],
+  "centre": [
+   "Орталық"
+  ],
+  "workshop": [
+   "Шеберхана"
+  ],
+  "office": [
+   "Кеңсе"
+  ],
+  "state": [
+   "Штат"
+  ],
+  "country": [
+   "Ел"
+  ],
+  "metro": [
+   "ірі қала"
+  ],
+  "metropolitan": [
+   "ірі қала"
+  ],
+  "town": [
+   "шағын қала"
+  ],
+  "village": [
+   "Ауыл"
+  ],
+  "area": [
+   "Аумақ"
+  ],
+  "india": [
+   "Үндістан"
+  ],
+  "global south": [
+   "Жаһандық Оңтүстік"
+  ],
+  "global": [
+   "Жаһандық"
+  ],
+  "university": [
+   "Университет"
+  ],
+  "shop": [
+   "дүкен"
+  ],
+  "lab": [
+   "зертхана"
+  ],
+  "platform": [
+   "платформа"
+  ],
+  "platform fee": [
+   "платформа ақысы"
+  ],
+  "network": [
+   "желі"
+  ],
+  "trust": [
+   "қор"
+  ],
+  "trust policy": [
+   "сенім саясаты"
+  ],
+  "bank": [
+   "банк"
+  ],
+  "police": [
+   "полиция"
+  ],
+  "police verification": [
+   "полиция тексеруі"
+  ],
+  "dashboard": [
+   "басқару тақтасы"
+  ],
+  "panel": [
+   "панель"
+  ],
+  "login": [
+   "Кіру"
+  ],
+  "logout": [
+   "Шығу"
+  ],
+  "password": [
+   "Құпиясөз"
+  ],
+  "account": [
+   "аккаунт"
+  ],
+  "accounts": [
+   "аккаунттар"
+  ],
+  "mobile": [
+   "Ұялы"
+  ],
+  "inbox": [
+   "кіріс жәшігі"
+  ],
+  "spam": [
+   "спам"
+  ],
+  "session": [
+   "сеанс"
+  ],
+  "server": [
+   "сервер"
+  ],
+  "browser": [
+   "браузер"
+  ],
+  "internet": [
+   "интернет"
+  ],
+  "online": [
+   "онлайн"
+  ],
+  "offline": [
+   "офлайн"
+  ],
+  "website": [
+   "Веб-сайт"
+  ],
+  "portal": [
+   "портал"
+  ],
+  "app": [
+   "қолданба"
+  ],
+  "software": [
+   "бағдарламалық жасақтама"
+  ],
+  "device": [
+   "құрылғы"
+  ],
+  "laptop": [
+   "ноутбук"
+  ],
+  "desktop": [
+   "үстел компьютері"
+  ],
+  "computer": [
+   "компьютер"
+  ],
+  "link": [
+   "сілтеме"
+  ],
+  "button": [
+   "түйме"
+  ],
+  "master button": [
+   "басты түйме"
+  ],
+  "master": [
+   "басты"
+  ],
+  "menu": [
+   "Мәзір"
+  ],
+  "page": [
+   "бет"
+  ],
+  "form": [
+   "форма"
+  ],
+  "format": [
+   "пішім"
+  ],
+  "font": [
+   "қаріп"
+  ],
+  "code": [
+   "Код"
+  ],
+  "referral code": [
+   "шақыру коды"
+  ],
+  "referral": [
+   "шақыру"
+  ],
+  "click": [
+   "басу"
+  ],
+  "copy": [
+   "көшіру"
+  ],
+  "download": [
+   "Жүктеп алу"
+  ],
+  "upload": [
+   "жүктеу"
+  ],
+  "print": [
+   "басып шығару"
+  ],
+  "share": [
+   "бөлісу"
+  ],
+  "submit": [
+   "Жіберу"
+  ],
+  "refresh": [
+   "жаңарту"
+  ],
+  "search": [
+   "Іздеу"
+  ],
+  "preview": [
+   "алдын ала қарау"
+  ],
+  "free preview": [
+   "тегін алдын ала қарау"
+  ],
+  "status": [
+   "күй"
+  ],
+  "step": [
+   "қадам"
+  ],
+  "mode": [
+   "режим"
+  ],
+  "slot": [
+   "уақыт аралығы"
+  ],
+  "seat": [
+   "орын"
+  ],
+  "batch": [
+   "Топ"
+  ],
+  "tag": [
+   "тег"
+  ],
+  "banner": [
+   "баннер"
+  ],
+  "poster": [
+   "плакат"
+  ],
+  "thumbnail": [
+   "шағын сурет"
+  ],
+  "logo": [
+   "логотип"
+  ],
+  "image": [
+   "сурет"
+  ],
+  "video": [
+   "Бейне"
+  ],
+  "live video": [
+   "тікелей бейне"
+  ],
+  "voice": [
+   "дауыс"
+  ],
+  "recording": [
+   "жазба"
+  ],
+  "live": [
+   "тікелей"
+  ],
+  "live class": [
+   "тікелей сабақ"
+  ],
+  "post": [
+   "Лауазым"
+  ],
+  "channel": [
+   "арна"
+  ],
+  "script": [
+   "сценарий"
+  ],
+  "prompt": [
+   "нұсқау"
+  ],
+  "tools": [
+   "құралдар"
+  ],
+  "robot": [
+   "робот"
+  ],
+  "check robot": [
+   "тексеру роботы"
+  ],
+  "data": [
+   "Деректер"
+  ],
+  "database": [
+   "дерекқор"
+  ],
+  "record": [
+   "жазба"
+  ],
+  "log": [
+   "журнал"
+  ],
+  "backup": [
+   "сақтық көшірме"
+  ],
+  "key": [
+   "кілт"
+  ],
+  "access": [
+   "қолжетімділік"
+  ],
+  "permission": [
+   "рұқсат"
+  ],
+  "credentials": [
+   "кіру деректері"
+  ],
+  "hack": [
+   "бұзып кіру"
+  ],
+  "leak": [
+   "жария болу"
+  ],
+  "block": [
+   "Блок"
+  ],
+  "crash": [
+   "істен шығу"
+  ],
+  "patch": [
+   "түзету"
+  ],
+  "firewall": [
+   "желіаралық қалқан"
+  ],
+  "cyber": [
+   "кибер"
+  ],
+  "uptime": [
+   "жұмыс уақыты"
+  ],
+  "connectivity": [
+   "байланыс"
+  ],
+  "connection": [
+   "қосылым"
+  ],
+  "control": [
+   "бақылау"
+  ],
+  "audit": [
+   "аудит"
+  ],
+  "audit trail": [
+   "аудит ізі"
+  ],
+  "trail": [
+   "із"
+  ],
+  "privacy": [
+   "құпиялылық"
+  ],
+  "privacy by design": [
+   "жобалаудан басталатын құпиялылық"
+  ],
+  "deploy": [
+   "орналастыру"
+  ],
+  "function": [
+   "функция"
+  ],
+  "cloud": [
+   "бұлт"
+  ],
+  "push": [
+   "жіберу"
+  ],
+  "feature": [
+   "мүмкіндік"
+  ],
+  "flow": [
+   "ағын"
+  ],
+  "source": [
+   "Көзі"
+  ],
+  "handover": [
+   "тапсыру"
+  ],
+  "delegation": [
+   "өкілеттік беру"
+  ],
+  "approval": [
+   "Мақұлдау"
+  ],
+  "approve": [
+   "Мақұлдау"
+  ],
+  "approved": [
+   "Мақұлданды"
+  ],
+  "reject": [
+   "Қабылдамау"
+  ],
+  "provisional": [
+   "уақытша"
+  ],
+  "pending": [
+   "күтуде"
+  ],
+  "active": [
+   "Белсенді"
+  ],
+  "hold": [
+   "тоқтата тұру"
+  ],
+  "un hold": [
+   "тоқтатуды алып тастау"
+  ],
+  "transfer": [
+   "Ауыстыру"
+  ],
+  "verification": [
+   "растау"
+  ],
+  "verify": [
+   "Растау"
+  ],
+  "verified": [
+   "Расталды"
+  ],
+  "verified badge": [
+   "Расталған белгі"
+  ],
+  "badge": [
+   "Белгі"
+  ],
+  "golden pass": [
+   "Алтын рұқсатнама"
+  ],
+  "golden badge": [
+   "Алтын белгі"
+  ],
+  "golden": [
+   "алтын"
+  ],
+  "pass": [
+   "Өтті"
+  ],
+  "green tick": [
+   "жасыл белгі"
+  ],
+  "green": [
+   "Жасыл"
+  ],
+  "tick": [
+   "құсбелгі"
+  ],
+  "yellow": [
+   "сары"
+  ],
+  "notice": [
+   "хабарлама"
+  ],
+  "short notice": [
+   "қысқа мерзімді хабарлама"
+  ],
+  "short": [
+   "қысқа"
+  ],
+  "show cause": [
+   "түсініктеме талабы"
+  ],
+  "suspension": [
+   "уақытша шеттету"
+  ],
+  "emergency suspension": [
+   "шұғыл шеттету"
+  ],
+  "emergency": [
+   "төтенше жағдай"
+  ],
+  "rules": [
+   "Ережелер"
+  ],
+  "terms": [
+   "шарттар"
+  ],
+  "policy": [
+   "саясат"
+  ],
+  "charter": [
+   "жарғы"
+  ],
+  "annexure": [
+   "қосымша"
+  ],
+  "article": [
+   "бап"
+  ],
+  "act": [
+   "заң"
+  ],
+  "agreement": [
+   "келісім"
+  ],
+  "compliance": [
+   "талаптарды сақтау"
+  ],
+  "license": [
+   "лицензия"
+  ],
+  "copyright": [
+   "авторлық құқық"
+  ],
+  "moral rights": [
+   "моральдық құқықтар"
+  ],
+  "moral": [
+   "моральдық"
+  ],
+  "rights": [
+   "құқықтар"
+  ],
+  "integrity": [
+   "адалдық"
+  ],
+  "fairness": [
+   "әділдік"
+  ],
+  "fraud": [
+   "алаяқтық"
+  ],
+  "complaint": [
+   "Шағым"
+  ],
+  "disclaimer": [
+   "жауапкершілік туралы ескерту"
+  ],
+  "guarantee": [
+   "кепілдік"
+  ],
+  "guaranteed": [
+   "кепілдік берілген"
+  ],
+  "warranty": [
+   "тауар кепілдігі"
+  ],
+  "official": [
+   "ресми"
+  ],
+  "original": [
+   "Түпнұсқа"
+  ],
+  "public": [
+   "жалпыға ашық"
+  ],
+  "internal": [
+   "ішкі"
+  ],
+  "technical": [
+   "техникалық"
+  ],
+  "norm": [
+   "норма"
+  ],
+  "child labor": [
+   "балалар еңбегі"
+  ],
+  "minimum wage act": [
+   "Ең төменгі жалақы туралы заң"
+  ],
+  "minimum wage": [
+   "ең төменгі жалақы"
+  ],
+  "minimum": [
+   "ең төменгі"
+  ],
+  "wage": [
+   "жалақы"
+  ],
+  "human trafficking": [
+   "адам саудасы"
+  ],
+  "human": [
+   "адам"
+  ],
+  "trafficking": [
+   "заңсыз сауда"
+  ],
+  "work from home": [
+   "үйден жұмыс"
+  ],
+  "bypass": [
+   "айналып өту"
+  ],
+  "shortcut": [
+   "оңай жол"
+  ],
+  "manual": [
+   "қолмен"
+  ],
+  "designation": [
+   "Лауазым"
+  ],
+  "role": [
+   "Рөл"
+  ],
+  "fee": [
+   "ақы"
+  ],
+  "fees": [
+   "ақылар"
+  ],
+  "paid": [
+   "Төленді"
+  ],
+  "free": [
+   "тегін"
+  ],
+  "payment": [
+   "төлем"
+  ],
+  "refund": [
+   "Қайтару"
+  ],
+  "commission": [
+   "комиссия"
+  ],
+  "royalty": [
+   "авторлық үлес"
+  ],
+  "revenue": [
+   "кіріс"
+  ],
+  "income": [
+   "Табыс"
+  ],
+  "stipend": [
+   "стипендия"
+  ],
+  "fund": [
+   "қаражат"
+  ],
+  "gift": [
+   "сыйлық"
+  ],
+  "loan": [
+   "несие"
+  ],
+  "disbursement": [
+   "қаражат беру"
+  ],
+  "slab": [
+   "тариф деңгейі"
+  ],
+  "rate": [
+   "мөлшерлеме"
+  ],
+  "bill": [
+   "шот"
+  ],
+  "order": [
+   "тапсырыс"
+  ],
+  "booking": [
+   "алдын ала жазылу"
+  ],
+  "cancel": [
+   "Бас тарту"
+  ],
+  "escrow": [
+   "сақтау шоты"
+  ],
+  "cheque": [
+   "чек"
+  ],
+  "passbook": [
+   "банк кітапшасы"
+  ],
+  "processing": [
+   "өңдеу"
+  ],
+  "advance": [
+   "аванс"
+  ],
+  "split": [
+   "Бөлініс"
+  ],
+  "empanelment": [
+   "ресми тізімге енгізу"
+  ],
+  "course": [
+   "курс"
+  ],
+  "class": [
+   "Сабақ"
+  ],
+  "lesson": [
+   "сабақ"
+  ],
+  "module": [
+   "модуль"
+  ],
+  "content": [
+   "мазмұн"
+  ],
+  "material": [
+   "материал"
+  ],
+  "study material": [
+   "оқу материалы"
+  ],
+  "study": [
+   "оқу"
+  ],
+  "notes": [
+   "конспект"
+  ],
+  "coaching": [
+   "дайындық сабағы"
+  ],
+  "training": [
+   "оқыту"
+  ],
+  "practical": [
+   "практикалық"
+  ],
+  "exam": [
+   "Емтихан"
+  ],
+  "test": [
+   "тест"
+  ],
+  "result": [
+   "нәтиже"
+  ],
+  "score": [
+   "Ұпай"
+  ],
+  "grade": [
+   "баға"
+  ],
+  "fail": [
+   "өтпеді"
+  ],
+  "qualifying": [
+   "іріктеу"
+  ],
+  "certificate": [
+   "Сертификат"
+  ],
+  "aptitude": [
+   "бейімділік"
+  ],
+  "career": [
+   "мансап"
+  ],
+  "admission": [
+   "қабылдау"
+  ],
+  "enrollment": [
+   "курсқа жазылу"
+  ],
+  "enrolled": [
+   "жазылған"
+  ],
+  "registration": [
+   "тіркелу"
+  ],
+  "registrations": [
+   "тіркелулер"
+  ],
+  "register": [
+   "тіркелу"
+  ],
+  "registered": [
+   "тіркелген"
+  ],
+  "apprenticeship": [
+   "шәкірттік"
+  ],
+  "placement": [
+   "жұмысқа орналастыру"
+  ],
+  "job": [
+   "Жұмыс"
+  ],
+  "jobs": [
+   "жұмыстар"
+  ],
+  "joining": [
+   "қосылу"
+  ],
+  "work": [
+   "жұмыс"
+  ],
+  "tour": [
+   "сапар"
+  ],
+  "industrial tour": [
+   "Өнеркәсіпке сапар"
+  ],
+  "industrial area": [
+   "өнеркәсіп аймағы"
+  ],
+  "industrial": [
+   "өнеркәсіптік"
+  ],
+  "business": [
+   "Бизнес"
+  ],
+  "project": [
+   "жоба"
+  ],
+  "project report": [
+   "жоба есебі"
+  ],
+  "bank finance ready": [
+   "банк қаржысына дайын"
+  ],
+  "report": [
+   "есеп"
+  ],
+  "ready": [
+   "дайын"
+  ],
+  "marketing": [
+   "маркетинг"
+  ],
+  "branding": [
+   "брендинг"
+  ],
+  "brand": [
+   "бренд"
+  ],
+  "packaging": [
+   "қаптау"
+  ],
+  "delivery": [
+   "жеткізу"
+  ],
+  "export": [
+   "экспорт"
+  ],
+  "listing": [
+   "тізімге қосу"
+  ],
+  "rating": [
+   "рейтинг"
+  ],
+  "star rating": [
+   "жұлдызды рейтинг"
+  ],
+  "star": [
+   "жұлдыз"
+  ],
+  "testimonials": [
+   "пікірлер"
+  ],
+  "portfolio": [
+   "портфолио"
+  ],
+  "ecosystem": [
+   "экожүйе"
+  ],
+  "blueprint": [
+   "жоспар"
+  ],
+  "mission": [
+   "миссия"
+  ],
+  "first customer mission": [
+   "Алғашқы тұтынушы миссиясы"
+  ],
+  "first": [
+   "алғашқы"
+  ],
+  "recovery": [
+   "қалпына келу"
+  ],
+  "turn key": [
+   "толық дайын"
+  ],
+  "design": [
+   "дизайн"
+  ],
+  "electronics": [
+   "электроника"
+  ],
+  "digital": [
+   "цифрлық"
+  ],
+  "analytics": [
+   "талдау"
+  ],
+  "sector": [
+   "Сала"
+  ],
+  "stand up india": [
+   "Стенд-Ап Индия (Үндістанның несие бағдарламасы)"
+  ],
+  "name": [
+   "Аты"
+  ],
+  "number": [
+   "нөмір"
+  ],
+  "unique": [
+   "бірегей"
+  ],
+  "unique number": [
+   "бірегей нөмір"
+  ],
+  "detail": [
+   "мәлімет"
+  ],
+  "details": [
+   "мәліметтер"
+  ],
+  "history": [
+   "Тарих"
+  ],
+  "action": [
+   "әрекет"
+  ],
+  "cycle": [
+   "айналым"
+  ],
+  "functioning": [
+   "жұмыс істеуі"
+  ],
+  "support": [
+   "қолдау"
+  ],
+  "review": [
+   "қарап шығу"
+  ],
+  "version": [
+   "нұсқа"
+  ],
+  "tier": [
+   "деңгей"
+  ],
+  "best": [
+   "ең жақсы"
+  ],
+  "immediate": [
+   "тікелей"
+  ],
+  "final": [
+   "түпкілікті"
+  ],
+  "lifetime": [
+   "өмір бойғы"
+  ],
+  "future": [
+   "Болашақ"
+  ],
+  "other": [
+   "Басқа"
+  ],
+  "english": [
+   "Ағылшын тілі"
+  ],
+  "japanese": [
+   "Жапон тілі"
+  ],
+  "roman capital": [
+   "латын бас әріптері"
+  ],
+  "roman": [
+   "латын әріптері"
+  ],
+  "capital": [
+   "капитал"
+  ],
+  "bracket": [
+   "жақша"
+  ],
+  "square bracket": [
+   "төртбұрышты жақша"
+  ],
+  "square": [
+   "шаршы"
+  ],
+  "space": [
+   "бос орын"
+  ],
+  "text": [
+   "мәтін"
+  ],
+  "passport": [
+   "паспорт"
+  ],
+  "voter": [
+   "сайлаушы"
+  ],
+  "masters": [
+   "магистратура"
+  ],
+  "govt": [
+   "мемлекеттік"
+  ],
+  "just in time": [
+   "дәл уақытында"
+  ],
+  "close up": [
+   "жақыннан түсірілім"
+  ],
+  "publish": [
+   "жариялау"
+  ],
+  "apply": [
+   "өтініш беру"
+  ],
+  "add": [
+   "Қосу"
+  ],
+  "valid": [
+   "жарамды"
+  ],
+  "generation": [
+   "жасау"
+  ],
+  "kind": [
+   "түр"
+  ],
+  "reason": [
+   "Себебі"
+  ],
+  "purpose": [
+   "мақсат"
+  ],
+  "type": [
+   "түрі"
+  ],
+  "label": [
+   "жапсырма"
+  ],
+  "labels": [
+   "жапсырмалар"
+  ],
+  "diagram": [
+   "сызба"
+  ],
+  "element": [
+   "элемент"
+  ],
+  "sync": [
+   "синхрондау"
+  ],
+  "parse": [
+   "деректі оқу"
+  ],
+  "call": [
+   "қоңырау"
+  ],
+  "video call": [
+   "Бейнеқоңырау"
+  ],
+  "registration no": [
+   "Тіркеу №"
+  ],
+  "reg no": [
+   "Тіркеу №"
+  ],
+  "data entry": [
+   "деректер енгізу"
+  ],
+  "entry": [
+   "енгізу"
+  ],
+  "voter id": [
+   "сайлаушы куәлігі"
+  ],
+  "supersedes": [
+   "алмастырады"
+  ],
+  "original content only": [
+   "тек төл мазмұн"
+  ],
+  "only": [
+   "тек"
+  ],
+  "institutional details": [
+   "мекеме туралы мәліметтер"
+  ],
+  "accreditations": [
+   "аккредитациялар"
+  ],
+  "view": [
+   "Қарау"
+  ],
+  "reg": [
+   "тірк."
+  ],
+  "company": [
+   "компания"
+  ],
+  "international": [
+   "халықаралық"
+  ],
+  "driving licence": [
+   "жүргізуші куәлігі"
+  ],
+  "licence": [
+   "лицензия"
+  ],
+  "state / country head": [
+   "Штат / ел басшысы"
+  ],
+  "admin dashboard": [
+   "Әкімші тақтасы"
+  ],
+  "volunteer dashboard": [
+   "Ерікті тақтасы"
+  ],
+  "founder dashboard": [
+   "Құрылтайшы тақтасы"
+  ],
+  "rm dashboard": [
+   "RM тақтасы"
+  ],
+  "zm dashboard": [
+   "ZM тақтасы"
+  ]
+ },
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Байланыс орталығының операторы",
+  "Data Entry Operator": "Дерек енгізу операторы",
+  "4th Grade Staff": "4-санатты қызметкер",
+  "Marketing Manager": "Маркетинг менеджері",
+  "Social Media Manager": "Әлеуметтік желі менеджері",
+  "Sweeper": "Тазалаушы",
+  "Company / Firm": "Компания / фирма",
+  "International / MNC": "Халықаралық / MNC"
+ }
+}

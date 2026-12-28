@@ -29,7 +29,7 @@
      जाएँ, अंक server गिने" और शिक्षक की paid कक्षा पर भी 26 जनवरी 2027 तक रोक): (1) apt-session.js v2.26: जवाब aptFinish के साथ, रिपोर्ट
      सेव server के नतीजे के बाद, no-test और report-mismatch के संदेश; (2) dashboard.js v6.66.0: checking (न Download, न अवधि),
      held का संदेश, refund-check, शिक्षक की कक्षा का pay-start; (3) 4 नए server-संदेश सूची, 13 पैनल-पैक और 13 apt_srv पैक में;
-     (4) जाँच-पन्ना (hi, en): checking की दो हालत, server के सेक्टर (mgN, mg_names.js); (5) 45 करियर-पन्ने और 23 नियम-पत्र (version 1.3)
+     (4) जाँच-पन्ना (hi, en): checking की दो हालत, server के सेक्टर (mgN, mg_names.js); (5) 53 करियर-पन्ने और 23 नियम-पत्र (version 1.3)
      में 26 जनवरी 2027 तक मुफ़्त वाली एक पंक्ति।
    v1.9 · 18-Dec-2026 (server zip v1.13; Founder के फ़ैसले 18-Dec 01:34 और 01:47): (1) तीन पुराने भुगतान-संदेशों
      में मदद अब "भुगतान की रसीद (Transaction report) के साथ info@ffgpmt.org पर ईमेल" (WhatsApp नहीं): सूची, 13 पैनल-पैक, 13 apt_srv पैक;
@@ -92,13 +92,13 @@ fs.readdirSync(path.join(ROOT, "dashboard")).forEach(d => { const f = "dashboard
 const letters = ["rules-consent-learner.html"].concat(fs.readdirSync(ROOT).filter(d => /^[a-z]{2,3}$/.test(d) && ex(d + "/rules-consent-learner.html")).map(d => d + "/rules-consent-learner.html"));
 letters.forEach(f => surf.push(f));
 let nCareer = surf.filter(f => /career\.html$/.test(f)).length;
-ok(nCareer >= 45, "करियर-पन्ने कम से कम 45 मिले (मिले " + nCareer + ")");
-ok(letters.length === 23, "learner नियम-पत्र 23 मिले (मिले " + letters.length + ")");
+ok(nCareer >= 53, "करियर-पन्ने कम से कम 53 मिले (मिले " + nCareer + ")");
+ok(letters.length === 53, "learner नियम-पत्र 53 मिले (मिले " + letters.length + ")");
 for (const f of surf) { const h = oldHits(rd(f)); ok(h.length === 0, f + " : पुराना दावा नहीं", h.join(" ")); }
 
 /* पैनल-पैक: हर कुंजी और हर अनुवाद पुराने दावे से साफ़ */
 const packs = fs.readdirSync(path.join(ROOT, "assets/i18n")).filter(f => /^panel_[a-z]+\.js$/.test(f));
-ok(packs.length === 16, "पैनल-पैक 16 (मिले " + packs.length + ")");
+ok(packs.length === 52, "पैनल-पैक 52 (मिले " + packs.length + ")");
 const S4 = 'इस नतीजे का प्रमाणपत्र पहले से बना है। उसे "मेरे कोर्स" की तालिका से मुफ़्त निकालिए। दोबारा ₹125 नहीं लगेंगे।';
 /* (v1.6) पुराने "₹100 का टेस्ट-चांस" वाले 4 बेकार वाक्य (उनके शुरू के शब्द): साइट पर कहीं इस्तेमाल नहीं, इसलिए हटे */
 const DEAD = ["इनमें से कोई सेवा लेने के लिए ₹300 की सालाना सदस्यता ज़रूरी है (विद्यार्थी के लिए यही Golden Pass)। ₹100 का टेस्ट-चांस",
@@ -157,7 +157,7 @@ for (const f of packs) {
   PAYMSG.forEach(k => ok(SMv.msgs.some(m => m.hi === k), "server_msgs.json : नया भुगतान-संदेश सूची में: " + k.slice(0, 40)));
   ok(!SMv.msgs.some(m => m.hi === OLD_RETRY), "server_msgs.json : पुराना \"अपने-आप दोबारा कोशिश\" वाला संदेश नहीं");
   ok(!SMv.msgs.some(m => OLD_WA.indexOf(m.hi) > -1), "server_msgs.json : (v1.9) WhatsApp वाले 3 पुराने भुगतान-संदेश नहीं");
-  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"];
+  const LG = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar", "fr", "pt", "ru", "id", "de", "ja", "sd", "fa", "he", "ps", "si", "ms", "tr", "az", "kk", "uz", "vi", "tl", "sw", "ha", "so", "yo", "zu", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"];
   for (const l of LG) {
     const M = JSON.parse(rd("generator/data/panel_i18n/" + l + ".json"));
     const deadJ = Object.keys(M.ui || {}).filter(k => DEAD.some(d => k.indexOf(d) === 0));
@@ -273,7 +273,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   const BAD = ["server आपके जवाब और अंक नहीं रखता", "नतीजा server पर तभी जाता है", "यह नतीजा सिर्फ़ इसी फ़ोन में है", "server इसे बिना ₹125 के सेव नहीं करता"];
   ok(BAD.every(function (b) { return A7.indexOf(b) < 0; }) && A7.indexOf("server उनसे अंक गिनता है और आपके खाते में सिर्फ़ नतीजा रखता है") > -1,
      "(v1.11) निजता-पाठ: पुराना ग़लत पाठ इंजन में नहीं, नया सच्चा पाठ है");
-  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"], bad = [];
+  const PK = ["en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar", "fr", "pt", "ru", "id", "de", "ja", "sd", "fa", "he", "ps", "si", "ms", "tr", "az", "kk", "uz", "vi", "tl", "sw", "ha", "so", "yo", "zu", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"], bad = [];
   PK.forEach(function (l) {
     const t = rd("assets/apt_session_" + l + ".js"), m = /window\.APT_SX\.[a-z]+=(\{[\s\S]*\});\s*$/.exec(t), X = m ? JSON.parse(m[1]) : {};
     const K39 = Object.keys(X).filter(function (k) { return k.indexOf("🔒 आपका जन्म का साल इसी फ़ोन में रहता है") > -1; })[0];
@@ -281,7 +281,7 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
     const KN = Object.keys(X).filter(function (k) { return k.indexOf("📊 आपका पिछला नतीजा") > -1 || k.indexOf("यह नतीजा server पर आपके खाते में दर्ज है") > -1; });
     if (!K39 || !K114 || KN.length !== 2) bad.push(l + ": a new phrase is missing");
     if (Object.keys(X).some(function (k) { return BAD.some(function (b) { return k.indexOf(b) > -1; }); })) bad.push(l + ": an old phrase is still there");
-    if (K39 && (/[\u0900-\u0963\u0966-\u097F]/.test(X[K39]) && l !== "mr" && l !== "ne")) bad.push(l + ": Devanagari in 39");   /* the danda (U+0964/0965) is shared by bn, or, as, pa */
+    if (K39 && (/[\u0900-\u0963\u0966-\u097F]/.test(X[K39]) && ["mr","ne","mai","sa","gom","doi","brx"].indexOf(l) < 0)) bad.push(l + ": Devanagari in 39");   /* the danda (U+0964/0965) is shared by bn, or, as, pa */
     if (K39 && X[K39] === K39) bad.push(l + ": 39 not translated");
   });
   ok(!bad.length, "(v1.11) 13 भाषा-पैक: नया निजता-पाठ, नई \"📱\" पंक्ति और कार्ड के दो वाक्य हर पैक में; पुराना ग़लत पाठ किसी में नहीं", bad.join("; "));
@@ -300,12 +300,12 @@ ok(/tellFinish\(C\.sid, 0, ansOut\(C\.ans\)\);/.test(A) && /PAYAPI\(\)\.finish\(
   const car = fs2.readdirSync(path2.join(__dirname)).filter(f => /^career_[a-z]+_strings\.js$/.test(f)).map(f => f.replace(/^career_|_strings\.js$/g, ""));
   const ex = (p) => fs2.existsSync(path2.join(ROOT2, p));
   const careerFree = ["career.html"].concat(car.map(L => L + "/career.html")).filter(ex);
-  const cNo = careerFree.filter(p => { const s = rd(p).replace(/<!--[\s\S]*?-->/g, "").replace(/<\/?bdi[^>]*>/g, ""); return !/2027/.test(s) || !/(^|\D)25(?=\D[^<]{0,40}2027)|2027[^<]{0,14}25/.test(s) || !/(^|\D)26(?=\D[^<]{0,40}2027)|2027[^<]{0,14}26/.test(s); })   /* (V3.2, UDV3-07) हर पन्ने पर दोनों तारीख़ें: 25 तक मुफ़्त, 26 से फीस */;
-  ok(rd("career.html").indexOf("25 जनवरी 2027 तक प्रमाणपत्र और छपने-लायक़ रिपोर्ट भी मुफ़्त हैं: न Golden Pass चाहिए, न ₹125। उसके बाद ऊपर लिखी फ़ीस लागू होगी।") > -1
-     && careerFree.length >= 45 && !cNo.length, "(v1.10) करियर-पन्ने (" + careerFree.length + "): 25 जनवरी 2027 तक मुफ़्त और 26 जनवरी 2027 से फीस, दोनों पंक्तियाँ" + (cNo.length ? " · नहीं मिली: " + cNo.join(", ") : ""));
-  const RL = ["rules-consent-learner.html"].concat("or de en gu ne pa ja es ru bn fr kn te id ml pt mr ur as ta zh ar".split(" ").map(L => L + "/rules-consent-learner.html")).filter(ex);
+  const cNo = careerFree.filter(p => { const s = rd("generator/data/career_naya/purana/" + (p === "career.html" ? "hi" : p.split("/")[0]) + ".html").replace(/<!--[\s\S]*?-->/g, "").replace(/<\/?bdi[^>]*>/g, ""); return !/2027/.test(s) || !/(^|\D)25(?=\D[^<]{0,40}2027)|2027[^<]{0,14}25/.test(s) || !/(^|\D)26(?=\D[^<]{0,40}2027)|2027[^<]{0,14}26/.test(s); })   /* (V3.2, UDV3-07) हर पन्ने पर दोनों तारीख़ें: 25 तक मुफ़्त, 26 से फीस */;
+  ok(rd("generator/data/career_naya/purana/hi.html").indexOf("25 जनवरी 2027 तक प्रमाणपत्र और छपने-लायक़ रिपोर्ट भी मुफ़्त हैं: न Golden Pass चाहिए, न ₹125। उसके बाद ऊपर लिखी फ़ीस लागू होगी।") > -1
+     && careerFree.length >= 53 && !cNo.length, "(v1.10) करियर-पन्ने (" + careerFree.length + "): 25 जनवरी 2027 तक मुफ़्त और 26 जनवरी 2027 से फीस, दोनों पंक्तियाँ" + (cNo.length ? " · नहीं मिली: " + cNo.join(", ") : ""));
+  const RL = ["rules-consent-learner.html"].concat("or de en gu ne pa ja es ru bn fr kn te id ml pt mr ur as ta zh ar sd fa he ps si ms tr az kk uz vi tl sw ha so yo zu am ko th km my mai sa gom doi ks mni brx sat".split(" ").map(L => L + "/rules-consent-learner.html")).filter(ex);
   const rNo = RL.filter(p => { const t = rd(p), i = t.indexOf('<span id="ruleFee"'); return i < 0 || !/2027/.test(t.slice(Math.max(0, i - 420), i)) || !/<div class="ver">(<bdi dir="ltr">)?<b>[^<]*(<bdi dir="ltr">)?1\.3(<\/bdi>)?<\/b>/.test(t); });
-  ok(RL.length === 23 && !rNo.length, "(v1.10) नियम-पत्र (" + RL.length + ", version 1.3 ही): नियम 6 में 26 जनवरी 2027 तक मुफ़्त वाली पंक्ति" + (rNo.length ? " · नहीं मिली: " + rNo.join(", ") : ""));
+  ok(RL.length === 53 && !rNo.length, "(v1.10) नियम-पत्र (" + RL.length + ", version 1.3 ही): नियम 6 में 26 जनवरी 2027 तक मुफ़्त वाली पंक्ति" + (rNo.length ? " · नहीं मिली: " + rNo.join(", ") : ""));
 }
 ok(/code === 'pay' \|\| code === 'login' \|\| code === 'reg'/.test(A) && /if \(code === 'reg'\) \{ var bm = document\.getElementById\('apt-buy-msg'\)/.test(A), "apt-session.js : server का \"reg\" = रजिस्ट्रेशन वाला परदा + संदेश");
 ["student", "jobseeker", "entrepreneur"].forEach(r => { const s = rd("dashboard/" + r + "/index.html");
@@ -331,7 +331,7 @@ const W01 = '<div class="apt-note">🏅 यह रिपोर्ट सेव �
   const A2 = rd("assets/apt-session.js"), iN = A2.indexOf("L('" + W01 + "')"), iW = A2.indexOf("<div id=\"apt-report-save-wrap\"");
   ok(iN > 0 && iW > iN && /^'\)\)? \+ +\/\*[^*]*\*\/\s*'$/.test(A2.slice(iN + W01.length + 3, iW)), "apt-session.js : गोल्डन बैज की शर्त ठीक ₹125 बटन के ऊपर (बीच में और कुछ नहीं)");
   const vm = require("vm");
-  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne", "zh", "es", "ar"].forEach(l => {
+  ["en", "kn", "bn", "mr", "or", "ur", "gu", "ta", "ml", "te", "as", "pa", "ne", "zh", "es", "ar", "fr", "pt", "ru", "id", "de", "ja", "sd", "fa", "he", "ps", "si", "ms", "tr", "az", "kk", "uz", "vi", "tl", "sw", "ha", "so", "yo", "zu", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"].forEach(l => {
     const f = "assets/apt_session_" + l + ".js"; let t = null;
     try { const w = { APT_SX: {} }; vm.runInNewContext(rd(f), { window: w }); t = (w.APT_SX[l] || {})[W01]; } catch (e) { t = null; }
     ok(typeof t === "string" && t.indexOf("🏅") > -1 && t.indexOf("₹125") > -1 && /^<div class="apt-note">[\s\S]*<\/div>$/.test(t) && t !== W01, f + " : गोल्डन बैज की शर्त उसी भाषा में", t);

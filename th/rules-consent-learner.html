@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://acslearn.com/th/rules-consent-learner.html"/>
+  <link rel="alternate" hreflang="hi" href="https://acslearn.com/rules-consent-learner.html"/><link rel="alternate" hreflang="en" href="https://acslearn.com/en/rules-consent-learner.html"/><link rel="alternate" hreflang="zh" href="https://acslearn.com/zh/rules-consent-learner.html"/><link rel="alternate" hreflang="es" href="https://acslearn.com/es/rules-consent-learner.html"/><link rel="alternate" hreflang="ar" href="https://acslearn.com/ar/rules-consent-learner.html"/><link rel="alternate" hreflang="fr" href="https://acslearn.com/fr/rules-consent-learner.html"/><link rel="alternate" hreflang="bn" href="https://acslearn.com/bn/rules-consent-learner.html"/><link rel="alternate" hreflang="pt" href="https://acslearn.com/pt/rules-consent-learner.html"/><link rel="alternate" hreflang="ru" href="https://acslearn.com/ru/rules-consent-learner.html"/><link rel="alternate" hreflang="id" href="https://acslearn.com/id/rules-consent-learner.html"/><link rel="alternate" hreflang="ur" href="https://acslearn.com/ur/rules-consent-learner.html"/><link rel="alternate" hreflang="de" href="https://acslearn.com/de/rules-consent-learner.html"/><link rel="alternate" hreflang="ja" href="https://acslearn.com/ja/rules-consent-learner.html"/><link rel="alternate" hreflang="mr" href="https://acslearn.com/mr/rules-consent-learner.html"/><link rel="alternate" hreflang="te" href="https://acslearn.com/te/rules-consent-learner.html"/><link rel="alternate" hreflang="th" href="https://acslearn.com/th/rules-consent-learner.html"/><link rel="alternate" hreflang="x-default" href="https://acslearn.com/rules-consent-learner.html"/>
+  <meta name="description" content="กฎและความยินยอม ผู้เรียน: กฎที่ต้องอ่านและยอมรับก่อนลงทะเบียนที่ ACS (Applied Computer School)"/>
+<title>กฎและความยินยอม: ผู้เรียน | ACS</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  ⚙️ अनुवाद-फ़ाइल (09-Nov-2026, खेप-consent-ml1 v1.2): क़ानूनी master = /rules-consent-learner.html (हिंदी, Version 1.1)।
+  ढाँचा/id/script-तर्क hi-फ़ाइल से हूबहू — join.html इसी #bulkConsentChk को adopt करता है।
+  नई भाषा = इसी ढाँचे की /<ACS-कोड>/rules-consent-learner.html प्रति (पता-नियम v1.1); 400+ भाषा इसी साँचे से।
+-->
+<style>
+  :root{--navy:#0B1F3A;--blue:#1565C0;--gold:#F9A825;--green:#2E7D32;--off:#F5F7FA}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Noto Sans Thai',sans-serif;letter-spacing:0;font-size:19px;line-height:1.8;color:#1a2433;background:var(--off);padding:12px}
+  .wrap{max-width:820px;margin:0 auto}
+  .tiranga-bar{height:7px;display:flex;border-radius:6px;overflow:hidden;margin-bottom:8px}
+  .tiranga-bar div{flex:1}
+  .tiranga-bar .saffron{background:#FF9933}
+  .tiranga-bar .white{background:#FFFFFF}
+  .tiranga-bar .greenstripe{background:#138808}
+  .head{background:var(--navy);color:#fff;border-radius:12px;padding:16px;text-align:center;margin-bottom:10px}
+  .head h1{font-size:22px;line-height:1.5}
+  .head .org{color:var(--gold);font-weight:700;font-size:16px;margin-top:4px}
+  .head .sub{font-size:16px;color:#cfd8e3;margin-top:2px}
+  .ver{background:#fff;border:1.5px solid var(--blue);border-radius:10px;padding:8px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:var(--navy)}
+  .transnote{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:9px 12px;font-size:16px;text-align:center;margin-bottom:12px;color:#5a4500}
+  .idbox{background:#fff;border:2px solid var(--blue);border-radius:12px;padding:14px;margin-bottom:12px}
+  .idbox h3{color:var(--navy);font-size:17px;margin-bottom:8px}
+  .idrow{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
+  .idrow label{font-size:16px;color:#555;font-weight:600}
+  .idrow input, .idrow select{font:inherit;font-size:18px;padding:9px 10px;border:1.5px solid #cfd8e3;border-radius:8px;background:#fff}
+  .guardianBox{display:none;background:#EAF3EC;border:1.5px solid var(--green);border-radius:9px;padding:10px;margin-top:6px}
+  .guardianBox.show{display:block}
+  .note{background:#FFF8E1;border:1.5px solid var(--gold);border-radius:10px;padding:11px 13px;font-size:17px;margin-bottom:12px}
+  .part{background:var(--navy);color:var(--gold);border-radius:8px;padding:6px 12px;font-size:17px;font-weight:800;margin:14px 0 6px}
+  .rules{background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:8px 6px;margin-bottom:6px}
+  .rule{display:flex;gap:10px;align-items:flex-start;padding:11px 10px;border-bottom:1px dashed #e3e9f2}
+  .rule:last-child{border-bottom:none}
+  .rule input[type=checkbox]{width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:var(--green);cursor:pointer}
+  .rule .no{font-weight:800;color:var(--blue);min-width:38px;margin-top:2px}
+  .rule label{cursor:pointer;flex:1}
+  .rule.special{background:#FFF8E1;border-radius:8px}
+  .bar{position:sticky;bottom:0;background:#fff;border:1px solid #dfe6ef;border-radius:12px;padding:12px;margin-top:12px;box-shadow:0 -4px 14px rgba(11,31,58,.08)}
+  .count{font-size:16px;text-align:center;color:#555;margin-bottom:8px}
+  .final{display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:1.5px solid var(--green);border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:17px}
+  .final input{width:26px;height:26px;min-width:26px;margin-top:5px;accent-color:var(--green)}
+  .final input:disabled{opacity:.45}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  button{flex:1;min-width:150px;border:none;border-radius:10px;padding:14px;font:inherit;font-size:20px;font-weight:800;cursor:pointer}
+  #otpBtn{background:#c7cfda;color:#6b7686;cursor:not-allowed;transition:.3s}
+  #otpBtn.on{background:var(--green);color:#fff;cursor:pointer;box-shadow:0 4px 14px rgba(46,125,50,.35)}
+  .foot{text-align:center;color:#666;font-size:16px;margin:14px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/th/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 หน้าแรก</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← คู่มือลงทะเบียน</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 ต้นฉบับภาษาฮินดี</a></div>
+
+  <div class="tiranga-bar"><div class="saffron"></div><div class="white"></div><div class="greenstripe"></div></div>
+
+  <div class="head">
+    <h1>กฎ สิทธิ์ และหน้าที่: ผู้เรียน</h1>
+    <div class="org">Applied Computer School® · FFGPMTrust</div>
+    <div class="sub">ภาษาต้นฉบับ: ฮินดี · บทบาท: ผู้เรียน (นักเรียน · ผู้หางาน · ผู้ประกอบการ)</div>
+  </div>
+
+  <div class="ver"><b>Version: 1.3</b> · วันที่มีผล: 28 พฤศจิกายน 2026</div>
+
+  <div class="transnote">🌐 นี่คือคำแปลภาษาไทยเพื่อให้อ่านง่าย. หากความหมายต่างกัน ฉบับที่มีผลทางกฎหมายคือ <a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700">ต้นฉบับภาษาฮินดี</a>.<br><b>ข้อความภาษาไทยของหน้านี้เป็นฉบับร่างที่ AI แปล. คณะกรรมการภาษายังไม่ได้ตรวจ.</b></div>
+
+  <div class="idbox">
+    <h3>👤 ข้อมูลของคุณ</h3>
+    <div class="idrow"><label>ชื่อ: ในภาษาของคุณ</label><input type="text" placeholder="เช่น: Rajesh Kumar"></div>
+    <div class="idrow"><label>ชื่อ: ตัวพิมพ์ใหญ่อักษรโรมัน</label><input type="text" placeholder="เช่น: RAJESH KUMAR"></div>
+    <div class="idrow"><label>คุณคือใคร?</label>
+      <select id="typeSel">
+        <option value="student">นักเรียน</option>
+        <option value="jobseeker">ผู้หางาน</option>
+        <option value="entrepreneur">ผู้ประกอบการ</option>
+      </select>
+    </div>
+    <div class="idrow"><label>อายุ</label><input type="number" id="ageInput" min="10" max="90" placeholder="ใส่อายุของคุณ"></div>
+    <div class="guardianBox" id="guardianBox">
+      <div class="idrow"><label>ชื่อผู้ปกครอง (บังคับสำหรับผู้เยาว์)</label><input type="text" placeholder="ชื่อเต็มของผู้ปกครอง"></div>
+      <div class="idrow"><label>ความสัมพันธ์กับผู้ปกครอง</label><input type="text" placeholder="เช่น: พ่อ แม่ ผู้ปกครอง"></div>
+    </div>
+  </div>
+
+  <div class="note">🙏 โปรดอ่านกฎแต่ละข้อให้ดี (ผู้เยาว์ให้อ่านโดยมีผู้ปกครองช่วย). <b>เมื่อคุณทำเครื่องหมายที่แถบสีเขียว "ยอมรับทั้งหมดในครั้งเดียว" กฎทั้งหมดข้างต้นที่เกี่ยวกับคุณและ "การยืนยันสุดท้าย" จะถูกยอมรับพร้อมกัน: ปุ่ม "ส่ง OTP" จึงจะทำงาน.</b> ถ้าต้องการ คุณอ่านและทำเครื่องหมาย ☑ ทีละข้อก็ได้; กรณีนั้นให้ทำเครื่องหมาย "การยืนยันสุดท้าย" แยกที่ท้ายสุด.</div>
+
+  <div class="part">ส่วน A : คำมั่นหลักของ ACS</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">1.</span><label>หลักการห้าข้อของ ACS เป็นพื้นฐานของทุกเรื่องกับคุณ: (1) <b>ผู้เรียนมาก่อน</b> (2) <b>ความซื่อสัตย์</b> (3) <b>คุ้มครองความเป็นส่วนตัว</b> (4) <b>ความเป็นธรรม</b> (5) <b>ไม่เลือกปฏิบัติ</b>. หลักการเหล่านี้มาจากกฎบัตร ACS สำหรับซีกโลกใต้ (มีผลใช้แล้ว).</label></div>
+  </div>
+
+  <div class="part">ส่วน B : อายุ การเข้าร่วม และสิทธิ์</div>
+  <div class="rules">
+    <div class="rule special"><input type="checkbox"><span class="no">2.</span><label><b>กฎเรื่องอายุ:</b> <span id="ruleAge" data-s="นักเรียน: เข้าร่วมได้ตั้งแต่อายุ 10 ปี; อายุ 10 ถึง 17 ปีต้องมีความยินยอมของผู้ปกครอง." data-j="ผู้หางาน: เตรียมงานตั้งแต่อายุ 16 ปี (อายุ 16 ถึง 17 ปีต้องมีความยินยอมของผู้ปกครอง); งานจริง/สมัคร/เริ่มงานตั้งแต่อายุ 18 ปีเท่านั้น." data-e="ผู้ประกอบการ: อายุอย่างน้อย 16 ปี; สำหรับทัศนศึกษาอุตสาหกรรม อายุ 16 ถึง 17 ปีต้องมีหนังสืออนุญาตของผู้ปกครองที่รับรองโดยทนายความ.">นักเรียน: เข้าร่วมได้ตั้งแต่อายุ 10 ปี; อายุ 10 ถึง 17 ปีต้องมีความยินยอมของผู้ปกครอง.</span></label></div>
+    <div class="rule"><input type="checkbox"><span class="no">3.</span><label>แม้ไม่เข้าสู่ระบบ คุณดูได้ฟรี: หลักสูตรทั้งหมด รายชื่อธุรกิจ และข้อมูลเครื่องมือ/การฝึกอบรม.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">4.</span><label><b>ประโยชน์หลักของคุณ:</b> <span id="ruleBenefit" data-s="หลังลงทะเบียน: แบบทดสอบความสนใจด้านอาชีพ คำปรึกษา หลักสูตรที่ศูนย์ เนื้อหาในภาษาของคุณ ใบรับรอง." data-j="ดูข้อมูล/โอกาสงาน; ตั้งแต่อายุ 18 ปี ติดต่อนายจ้างโดยตรงจากแดชบอร์ด; ค่าแพลตฟอร์มจ่ายให้ ACS โดยตรง: ห้ามจ่ายแยกให้นายจ้าง/ตัวแทนเด็ดขาด." data-e="รายงานธุรกิจพร้อมยื่นธนาคาร วิจัยตลาด รายการเครื่องมือ หลักสูตร บันไดการลงทุน (L1-L15) แพ็กเกจทัศนศึกษาอุตสาหกรรม.">หลังลงทะเบียน: แบบทดสอบความสนใจด้านอาชีพ คำปรึกษา หลักสูตรที่ศูนย์ เนื้อหาในภาษาของคุณ ใบรับรอง.</span></label></div>
+    <div class="rule special jobseeker-only" id="jsPoliceRule" style="display:none"><input type="checkbox"><span class="no">5.</span><label><b>การตรวจของตำรวจ (บังคับเฉพาะผู้หางาน):</b> ก่อนติดต่อนายจ้าง/สมัครงานจริง คุณต้องส่งผลตรวจของตำรวจ. หัวหน้าฝ่ายกฎหมาย HQ จะตรวจ. จนกว่าจะเสร็จ คุณติดต่อหรือสมัครไม่ได้.</label></div>
+  </div>
+
+  <div class="part">ส่วน C : ค่าธรรมเนียม การคืนเงิน และคำเตือนความเสี่ยง</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">6.</span><label>ลงทะเบียนและดูฟรีเสมอ; ถ้าจะซื้อหรือขายบริการ ต้องเป็นสมาชิกรายปี ₹300 (ราคาเดียวทุกที่; สำหรับนักเรียนคือตราทอง); หลักสูตรทั้งหมดและการสอบทั้งหมดฟรี (การสอบต้องลงทะเบียนด้วยอีเมล; มีเพียงแบบทดสอบอุ่นเครื่อง 24 ข้อที่ทำได้โดยไม่ลงทะเบียน); ใบรับรองหรือรายงาน ₹125 ให้เฉพาะสมาชิกที่ใช้งานอยู่ (ตราทอง); จนถึง 26 มกราคม 2027 ใบรับรองและรายงานนี้ฟรี (ไม่ต้องมีตราทองหรือ ₹125) หลังจากนั้นใช้ค่าธรรมเนียมที่เขียนข้างต้น;<span id="ruleFee" data-s="มีค่าธรรมเนียมเฉพาะบริการเหล่านี้: ตราทองรายปี (₹300; ผู้อายุต่ำกว่า 18 ปีได้ส่วนลดตามวันเกิด) · รายงานความสนใจด้านอาชีพสำหรับพิมพ์หรือใบรับรอง ₹125 (เฉพาะตราทองที่ใช้งานอยู่); แบบทดสอบอุ่นเครื่อง 24 ข้อและแบบทดสอบเต็ม 120 ข้อฟรี · การฝึกอบรมต่อหน้า · การฝึกงานในโรงฝึกงาน · คำแนะนำของที่ปรึกษา · การเชื่อมกับตัวแทนงานต่างประเทศ" data-j="สมาชิกรายปี ₹300 (ราคาเดียวทุกที่ · 365 วัน; หลังจ่ายเงิน RM ตรวจยืนยัน แล้วสมาชิกเริ่มพร้อมเครื่องหมายตรวจแล้ว)" data-e="สมาชิกรายปีของผู้ประกอบการ ₹300 (ราคาเดียวทุกที่ · 365 วัน; ผู้อายุต่ำกว่า 18 ปีได้ส่วนลดตามวันเกิด; ใช้งานได้ทันทีที่จ่ายเงิน) · ทัศนศึกษาอุตสาหกรรม (ถ้าเข้าร่วม)">มีค่าธรรมเนียมเฉพาะบริการเหล่านี้: ตราทองรายปี (₹300; ผู้อายุต่ำกว่า 18 ปีได้ส่วนลดตามวันเกิด) · รายงานความสนใจด้านอาชีพสำหรับพิมพ์หรือใบรับรอง ₹125 (เฉพาะตราทองที่ใช้งานอยู่); แบบทดสอบอุ่นเครื่อง 24 ข้อและแบบทดสอบเต็ม 120 ข้อฟรี · การฝึกอบรมต่อหน้า · การฝึกงานในโรงฝึกงาน · คำแนะนำของที่ปรึกษา · การเชื่อมกับตัวแทนงานต่างประเทศ</span><span id="ruleFeeX">. การสอบออนไลน์สุดท้ายของหลักสูตร: ฟรีสำหรับทุกคน (ต้องลงทะเบียนด้วยอีเมล); โอกาส ₹100 ปิดแล้วตั้งแต่ 16 ธันวาคม 2026; สอบได้ไม่เกิน 2 ครั้งต่อวัน นับรวมทั้งหมด. ใบรับรองหลักสูตร: ₹125 หลังสอบผ่าน เฉพาะสมาชิกที่ใช้งานอยู่ (ตราทอง); ตรวจออนไลน์ได้ 5 ปีนับจากวันออก และ ₹1000 เพิ่มอีก 5 ปี (หลังวันหมดอายุมีค่าล่าช้าด้วย: ₹500 ถ้าไม่เกิน 1 ปี, ₹1000 ถ้านานกว่านั้น). รายงานความสนใจด้านอาชีพที่บันทึกไว้ตรวจออนไลน์ได้ 5 ปี</span>. ค่าธรรมเนียมทุกอย่างจะแจ้งชัดเจนล่วงหน้า.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">7.</span><label><b>กฎการคืนเงิน:</b> <span id="ruleRefund" data-s="แบบทดสอบความสนใจด้านอาชีพ: แบบทดสอบอุ่นเครื่อง 24 ข้อและแบบทดสอบเต็มฟรีสำหรับทุกคน; รายงานสำหรับพิมพ์ราคา ₹125: รับเฉพาะเมื่อต้องการ (เฉพาะตราทองที่ใช้งานอยู่). คำปรึกษา: ยกเลิกก่อนอย่างน้อย 1 ชั่วโมง = คืน 90% (ไม่ว่านักเรียนหรือที่ปรึกษายกเลิก). เสียชีวิต/ภัยพิบัติ = คืน 75%." data-j="ยกเลิกก่อนตรวจยืนยันตรา = คืน 90% (ค่าดำเนินการ 10%); หลังให้ตราแล้ว = (ค่าธรรมเนียมเต็ม − 30%) × วันที่เหลือ ÷ 365." data-e="เงินทัศนศึกษาอุตสาหกรรมเก็บในบัญชีพัก; ส่วนที่ใช้แล้ว (วีซ่า/ตั๋ว/การจอง) ไม่คืน ส่วนที่เหลือคืน.">แบบทดสอบความสนใจด้านอาชีพ: แบบทดสอบอุ่นเครื่อง 24 ข้อและแบบทดสอบเต็มฟรีสำหรับทุกคน; รายงานสำหรับพิมพ์ราคา ₹125: รับเฉพาะเมื่อต้องการ (เฉพาะตราทองที่ใช้งานอยู่). คำปรึกษา: ยกเลิกก่อนอย่างน้อย 1 ชั่วโมง = คืน 90% (ไม่ว่านักเรียนหรือที่ปรึกษายกเลิก). เสียชีวิต/ภัยพิบัติ = คืน 75%.</span> <span id="ruleRefundX">โอกาส ₹100 ที่ซื้อก่อน 16 ธันวาคม 2026 ไม่คืนเงิน เว้นแต่ ACS มีข้อผิดพลาดทางเทคนิค. ค่า ₹125 (ใบรับรองหรือรายงานความสนใจด้านอาชีพ) ค่าขยายอายุใบรับรอง และค่าล่าช้าไม่คืน; ถ้าข้อผิดพลาดทางเทคนิคตัดเงินสองครั้งหรือตัดผิด จะแก้ไขหลังตรวจสอบ (แก้ไขการชำระเงิน). กฎ 75% กรณีเสียชีวิต/ภัยพิบัติใช้กับบริการที่กำลังดำเนินเท่านั้น (การฝึกอบรม โรงฝึกงาน ค่าเรียน ตรา); ไม่ใช้กับโอกาส ₹100 เดิม ค่า ₹125 ค่าขยายอายุ หรือค่าล่าช้า. กฎฉบับเต็ม: acslearn.com/refund.html</span></label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">8.</span><label><b>คำเตือนความเสี่ยง (ต้องอ่าน):</b> <span id="ruleRisk" data-s="ไม่มีหลักสูตร/การฝึกใดรับประกันงานหรือรายได้; ใบรับรองเป็นหลักฐานความสามารถ ไม่ใช่คำสัญญาเรื่องงาน." data-j="ไม่รับประกันว่าจะได้งาน/ได้บรรจุ; การตัดสินใจจ้างขั้นสุดท้ายเป็นของนายจ้าง; ACS เป็นเพียงตัวกลาง (แพลตฟอร์ม)." data-e="ความเสี่ยงเป็นส่วนหนึ่งของธุรกิจเสมอ. ACS FFGPMTrust และที่ปรึกษาไม่รับผิดชอบต่อการขาดทุน/ความเสียหายใด; การลงทุนและผลลัพธ์เป็นความรับผิดชอบของคุณทั้งหมด.">ไม่มีหลักสูตร/การฝึกใดรับประกันงานหรือรายได้; ใบรับรองเป็นหลักฐานความสามารถ ไม่ใช่คำสัญญาเรื่องงาน.</span></label></div>
+  </div>
+
+  <div class="part">ส่วน D : ความปลอดภัยและมารยาท</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">9.</span><label>การคุ้มครองเด็ก (POCSO) และการคุ้มครองข้อมูลส่วนบุคคลของคุณ (DPDP): ใช้กฎหมายทั้งสองอย่างเต็มที่.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">10.</span><label>อย่าให้ ID/รหัสผ่านแก่ใคร; ตอนลงทะเบียนกรอกเฉพาะข้อมูลจริงและถูกต้อง.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">11.</span><label>อย่าใช้แพลตฟอร์ม ACS หาเสียงทางการเมือง.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">12.</span><label>เคารพผู้เรียนคนอื่นและทีม ACS เสมอ.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">13.</span><label><b>ใบรับรอง:</b> ทำผ่านเส้นทางจริง สอบ → ผล → ใบรับรอง เท่านั้น: ไม่มีทางลัดสำหรับใคร.</label></div>
+  </div>
+
+  <div class="part">ส่วน E : การเข้าร่วม การเข้าสู่ระบบ และบันทึก</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">14.</span><label>วิธีเข้าร่วม: กรอกแบบฟอร์ม → ยืนยันอีเมลด้วย OTP → <b>ใช้งานได้ทันที</b>: ไม่ต้องรอ; เริ่มได้เลย.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">15.</span><label><b>กฎการเข้าสู่ระบบ (เฉพาะคุณ):</b> แต่ละครั้งใช้แค่ ID + รหัสผ่าน: ไม่ถาม OTP อีก (บทบาทอื่นต่างกัน). ไม่ใช้งาน 10 นาที ระบบจะออกให้เอง.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">16.</span><label>เพื่อความปลอดภัยของคุณและกรณีมีข้อพิพาท จะเก็บบันทึกดิจิทัลของการเข้าสู่ระบบและกิจกรรม.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">17.</span><label>บันทึกใบรับรองเก็บถาวร; บันทึกงานบริหารอื่นอย่างน้อย 7 ปี.</label></div>
+  </div>
+
+  <div class="part">ส่วน F : การเปลี่ยนกฎ ข้อพิพาท และอำนาจสูงสุด</div>
+  <div class="rules">
+    <div class="rule"><input type="checkbox"><span class="no">18.</span><label>ผู้ก่อตั้งมีสิทธิ์เปลี่ยนกฎ; จะแจ้งคุณภายใน 7 วัน. การเปลี่ยนแปลงไม่มีผลย้อนหลังกับค่าธรรมเนียมที่จ่ายแล้วหรือบริการที่ได้รับแล้ว.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">19.</span><label>ความยินยอมนี้มีสองสำเนาเหมือนกัน: ฉบับหนึ่งอยู่กับคุณ (และผู้ปกครอง ถ้ามี) อีกฉบับอยู่กับ ACS (ฝ่ายกฎหมาย HQ).</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">20.</span><label>ข้อพิพาททางกฎหมายใดจะพิจารณาเฉพาะที่<b>ศาล Khagaria (Bihar)</b> หรือศาลแพ่งที่มีอำนาจในปัฏนา กรณีระหว่างประเทศใช้กฎ UNCITRAL.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">21.</span><label><b>ภาคผนวกรายประเทศ:</b> กฎเพิ่มเติมที่ใช้นอกอินเดียจะอยู่ในภาคผนวกของประเทศนั้น.</label></div>
+    <div class="rule"><input type="checkbox"><span class="no">22.</span><label>เหนือสิ่งอื่นใด: กฎ ACS ที่เขียนล่าสุดและคำสั่งของผู้ก่อตั้งเป็นที่สุด.</label></div>
+    <div class="rule special"><input type="checkbox"><span class="no">23.</span><label><b>สิทธิ์พิเศษของ ACS:</b> ถ้ามีการฉ้อโกง ข้อมูลเท็จ หรือละเมิดกฎร้ายแรง อาจระงับ/ปิดบัญชีของคุณทันที: จะแจ้งทางดิจิทัลภายใน 12 ถึง 24 ชั่วโมง. ค่าธรรมเนียมที่จ่ายแล้วเป็นไปตามกฎการคืนเงินข้างต้น (กฎข้อ 7).</label></div>
+    <div class="bulk-consent" id="bulkConsentWrap" style="display:flex;gap:10px;align-items:flex-start;background:#EAF3EC;border:2px solid #2E7D32;border-radius:10px;padding:11px 10px;margin-top:8px">
+      <input type="checkbox" id="bulkConsentChk" style="width:26px;height:26px;min-width:26px;margin-top:7px;accent-color:#2E7D32;cursor:pointer">
+      <label for="bulkConsentChk" style="font-weight:700">✅ ยอมรับทั้งหมดในครั้งเดียว: ฉันอ่านกฎทั้งหมดข้างต้นแล้วและยอมรับทั้งหมด. <span style="font-weight:400">(ถ้าต้องการ คุณทำเครื่องหมายทีละข้อก็ได้)</span></label>
+    </div>
+  </div>
+
+  <div class="bar">
+    <div class="count" id="count">0 / 22 ข้อที่ยอมรับแล้ว (กำลังโหลด...)</div>
+    <div class="final" id="finalRow">
+      <input type="checkbox" id="finalChk" disabled>
+      <label for="finalChk"><b>การยืนยันสุดท้าย:</b> ฉัน (พร้อมผู้ปกครอง ถ้ามี) อ่านกฎทั้งหมดข้างต้นแล้วและยอมรับทั้งหมด.</label>
+    </div>
+    <div class="btns">
+      <button id="otpBtn" type="button" disabled>📩 ส่ง OTP</button>
+    </div>
+  </div>
+
+  <p class="foot">สำเนาหนึ่งอยู่กับคุณ อีกหนึ่งอยู่กับ ACS. ภาษาต้นฉบับ: ฮินดี. การอนุมัติทางกฎหมายขั้นสุดท้ายอยู่ที่หัวหน้าฝ่ายกฎหมาย HQ.</p>
+
+</div>
+
+<script>
+(function(){
+  var typeSel = document.getElementById('typeSel');
+  var jsPoliceRule = document.getElementById('jsPoliceRule');
+  function updateText(){
+    var t = typeSel.value;
+    var k = {student:'s',jobseeker:'j',entrepreneur:'e'}[t];
+    ['ruleAge','ruleBenefit','ruleFee','ruleRefund','ruleRisk'].forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getAttribute && el.getAttribute('data-'+k)) el.textContent = el.getAttribute('data-'+k);
+    });
+    if (t === 'jobseeker') { jsPoliceRule.style.display = ''; }
+    else { jsPoliceRule.style.display = 'none'; jsPoliceRule.querySelector('input').checked = false; }
+    refresh();
+  }
+  typeSel.addEventListener('change', updateText);
+
+  var ageInput = document.getElementById('ageInput');
+  var guardianBox = document.getElementById('guardianBox');
+  ageInput.addEventListener('input', function(){
+    var age = parseInt(this.value, 10);
+    if(!isNaN(age) && age < 18 && age > 0){ guardianBox.classList.add('show'); }
+    else { guardianBox.classList.remove('show'); }
+  });
+
+  var boxes = document.querySelectorAll('.rule input[type=checkbox]:not(#bulkConsentChk)');
+  var otp = document.getElementById('otpBtn');
+  var fin = document.getElementById('finalChk');
+  var count = document.getElementById('count');
+  function visibleBoxes(){
+    return Array.prototype.filter.call(boxes, function(b){
+      var el = b.closest('.rule');
+      return el.style.display !== 'none' && el.offsetParent !== null;
+    });
+  }
+  function refresh(){
+    var vb = visibleBoxes();
+    var done = 0;
+    vb.forEach(function(b){ if(b.checked) done++; });
+    count.textContent = done + ' / ' + vb.length + ' ข้อที่ยอมรับแล้ว';
+    var finalLabel = document.querySelector('label[for="finalChk"]');
+    finalLabel.innerHTML = '<b>การยืนยันสุดท้าย:</b> ฉัน (พร้อมผู้ปกครอง ถ้ามี) อ่านกฎทั้ง ' + vb.length + ' ข้อข้างต้นแล้วและยอมรับทั้งหมด.';
+    if(bulk && done < vb.length){ bulk.checked = false; }
+    if(done === vb.length){ fin.disabled = false; }
+    else { fin.disabled = true; fin.checked = false; }
+    if(fin.checked && done === vb.length){ otp.classList.add('on'); otp.disabled = false; }
+    else { otp.classList.remove('on'); otp.disabled = true; }
+  }
+  boxes.forEach(function(b){ b.addEventListener('change', refresh); });
+  /* (09-Nov-2026, खेप-consent-en-1) Accept-all — standalone wiring.
+     Inside join.html this file is injected and join does the wiring itself
+     (#rulesContainer present = join world ⇒ do not attach a listener here, duplication guard). */
+  var bulk = document.getElementById('bulkConsentChk');
+  if(bulk && !document.getElementById('rulesContainer')){
+    bulk.addEventListener('change', function(){
+      var on = bulk.checked;
+      visibleBoxes().forEach(function(b){ b.checked = on; });
+      fin.disabled = !on; fin.checked = on;
+      refresh();
+    });
+  }
+  fin.addEventListener('change', refresh);
+  otp.addEventListener('click', function(){ if(!otp.disabled) alert('✅ (ตัวอย่าง) หน้าจริงจะส่ง OTP จากที่นี่: ผ่าน Cloud Function + Brevo.'); });
+  updateText();
+})();
+</script>
+
+  <!-- exit bar (rule v2.3, 18-Jul-2026): no dead ends -->
+  <div class="exitbar" style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:#F5F7FA;border:1px solid #d7dde6;border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-size:16px;line-height:1.7"><a href="/th/" style="color:#1565C0;font-weight:700;text-decoration:none">🏠 หน้าแรก</a><span style="color:#8a94a3">·</span><a href="/registration-guide.html" style="color:#1565C0;font-weight:700;text-decoration:none">← คู่มือลงทะเบียน</a><span style="color:#8a94a3">·</span><a href="/rules-consent-learner.html" style="color:#1565C0;font-weight:700;text-decoration:none">🇮🇳 ต้นฉบับภาษาฮินดี</a></div>
+</body>
+</html>

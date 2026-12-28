@@ -13,7 +13,7 @@
      3. मुफ़्त नमूना-सेट 48 प्रश्नों का है, और 24 प्रश्नों का हर बेतरतीब चुनाव सब 24 सेक्टर ढकता है।
      4. इंजन पुराने फ़ोन (ES5) पर चलने लायक़ है।
      5. English की पाठ-तालिका इंजन के हर वाक्य से मेल खाती है।
-     6. करियर-पेज (45 भाषाएँ) और टेस्ट-पेज परीक्षा के बारे में एक ही बात कहते हैं।
+     6. करियर-पेज (53 भाषाएँ) और टेस्ट-पेज परीक्षा के बारे में एक ही बात कहते हैं।
      7. निजता: server को क्या जाता है।
      8. (v1.7) नई भाषाएँ (generator/lib_apt_langs.js की LIVE सूची): किसी भी भाषा का भंडार या उसका स्रोत-पाठ repo में नहीं;
         हर नई भाषा की चारों फ़ाइलें यंत्र से ताज़ा; पन्नों की भाषा-कड़ियाँ रजिस्टर के बराबर; करियर-पन्ने की कड़ियाँ उसी भाषा की परीक्षा पर।
@@ -91,7 +91,9 @@ var tb = (sx.APT_SX && sx.APT_SX.en) || {}, devIn = Object.keys(tb).filter(funct
 ok(Object.keys(tb).length > 100 && devIn.length === 0, "English तालिका के English पाठ में देवनागरी नहीं (जोड़े " + Object.keys(tb).length + ")");
 
 console.log("6. करियर-पेज और टेस्ट-पेज एक ही बात कहते हैं");
-var hiC = rd("career.html"), enC = rd("en/career.html");
+/* 28-Dec-2026: दिखने वाला करियर-पन्ना build_career_naya.py का है; नियमों का पूरा पाठ उसके स्रोत purana/ में जाँचते हैं, और नीचे नया पन्ना ताज़ा है यह भी */
+var PUR = "generator/data/career_naya/purana/";
+var hiC = rd(PUR + "hi.html"), enC = rd(PUR + "en.html");
 ok(!/90 मिनट|असीमित|जितनी बार चाहें/.test(hiC), "हिंदी करियर-पेज पर पुराना दावा (90 मिनट, असीमित, जितनी बार चाहें) नहीं");
 /* (16-Dec-2026, muft-pariksha-v1) पूरा टेस्ट सबके लिए मुफ़्त; दिन की सीमा अब पूरे टेस्ट के कार्ड और तुलना-तालिका में (2 जगह); ₹100 कहीं नहीं */
 ok(/समय 3 × 40 मिनट का है/.test(hiC) && hiC.split("दिन में 2 बार तक").length - 1 === 2 && hiC.indexOf("पूरा 120-प्रश्न टेस्ट भी मुफ़्त है") > -1 && !/₹ ?100(?!\d)|100 रुपये/.test(hiC), "हिंदी करियर-पेज: 3 × 40 मिनट, पूरा टेस्ट मुफ़्त, \"दिन में 2 बार तक\" दोनों जगह, ₹100 कहीं नहीं");
@@ -99,14 +101,14 @@ ok(!/90 minutes|Unlimited times|as many times as you like|unlimited for pass hol
 ok(/The time is 3 × 40 minutes/.test(enC) && enC.split("p to 2 times a day").length - 1 === 2 && enC.indexOf("The full 120-question test is also free") > -1 && !/₹ ?100(?!\d)|100 rupees/.test(enC) && enC.split('href="/en/aptitude-test.html#apt-full"').length - 1 === 3, "English करियर-पेज: 3 × 40 मिनट, पूरा टेस्ट मुफ़्त, \"up to 2 times a day\" दोनों जगह, ₹100 कहीं नहीं, और पूरी परीक्षा की तीनों कड़ियाँ English पेज पर");
 var langDirs = fs.readdirSync(ROOT).filter(function (d) { return /^[a-z]{2,3}$/.test(d) && ex(d + "/career.html"); }), stale = [];
 /* (v1.24, 22-Dec-2026, website zip V3) तालिका की जगहें अब हिंदी करियर-पन्ने से निकलती हैं (पक्के नंबर नहीं): पन्ने में पंक्ति जुड़े, तो जाँच ख़ुद सही जगह देखे */
-var hiCarN = (function () { var h = rd("career.html"), re = />([^<>]*[\u0900-\u097F][^<>]*)</g, m, seen = {}, o = []; while ((m = re.exec(h))) { if (m[1].trim() && !seen[m[1]]) { seen[m[1]] = 1; o.push(m[1]); } } return o; })();
+var hiCarN = (function () { var h = rd(PUR + "hi.html"), re = />([^<>]*[\u0900-\u097F][^<>]*)</g, m, seen = {}, o = []; while ((m = re.exec(h))) { if (m[1].trim() && !seen[m[1]]) { seen[m[1]] = 1; o.push(m[1]); } } return o; })();
 function hiAt(start) { for (var i = 0; i < hiCarN.length; i++) if (hiCarN[i].indexOf(start) === 0) return i; return -1; }
 var IX_FULL = hiAt("इसमें 120 सवाल हैं।"), IX_CMP = hiAt("यहाँ: वॉर्म-अप टेस्ट और फुल टेस्ट, दोनों मुफ़्त"), IX_CERT = hiAt("📜 ₹125 का प्रमाणपत्र"), IX_PRIV = hiAt("फुल टेस्ट के जवाब टेस्ट पूरा होने पर ACS के server को जाते हैं।"), IX_FEE = hiAt("यहाँ: करियर रिपोर्ट 25 जनवरी 2027 तक मुफ़्त");
 ok(IX_FULL > 0 && IX_CMP > 0 && IX_CERT > 0 && IX_PRIV > 0 && IX_FEE > 0 && hiCarN.length === 265, "हिंदी करियर-पन्ने की पाँच पंक्तियाँ मिलीं (पूरा टेस्ट, तुलना, ₹125, निजता, फीस की तारीख़); कुल 265 खंड", [IX_FULL, IX_CMP, IX_CERT, IX_PRIV, IX_FEE, hiCarN.length].join(","));
 langDirs.forEach(function (d) {
   var src = path.join(ROOT, "generator", "career_" + d + "_strings.js");
   if (!fs.existsSync(src)) { stale.push(d + ":तालिका नहीं"); return; }
-  var S = require(src), T = S.T || S.EN, pg = rd(d + "/career.html");
+  var S = require(src), T = S.T || S.EN, pg = rd(PUR + d + ".html");
   if (!T || !/(^|\D)2(\D|$)/.test(T[IX_FULL]) || !/3 × 40/.test(T[IX_FULL]) || /(^|\D)90(\D|$)/.test(T[IX_FULL]) || !/(^|\D)2(\D|$)/.test(T[IX_CMP]) || !/125/.test(T[IX_CERT]) || /₹ ?100(?!\d)/.test(T.join("\n")) || T.length !== hiCarN.length) { stale.push(d + ":तालिका पुरानी"); return; }
   /* (v1.24, UDV2-04, UDV2-05; V3.2, UDV3-07) फीस की पंक्ति में मुफ़्त का आख़िरी दिन (25, 2027, 125) और निजता की पंक्ति हर भाषा की तालिका में */
   if (!/25/.test(String(T[IX_FEE]).replace(/125/g, "")) || /26/.test(T[IX_FEE]) || !/2027/.test(T[IX_FEE]) || !/125/.test(T[IX_FEE]) || !T[IX_PRIV] || T[IX_PRIV].length < 30) { stale.push(d + ":फीस या निजता की पंक्ति"); return; }
@@ -114,12 +116,12 @@ langDirs.forEach(function (d) {
   var gp = (S.META && S.META.requiredOwn && S.META.requiredOwn["ACS GOLDEN PASS"]) ? String(S.META.requiredOwn["ACS GOLDEN PASS"]).replace(/^ACS\s+/, "") : "Golden Pass";
   if (!gp || pg.indexOf(gp) < 0) stale.push(d + ":पेज");
 });
-ok(langDirs.length === 44 && stale.length === 0, "44 भाषाओं के करियर-पेज और उनकी तालिकाएँ नए नियम पर: " + langDirs.length + " पेज, दोष " + stale.join(","));
+ok(langDirs.length === 52 && stale.length === 0, "52 भाषाओं के करियर-पेज और उनकी तालिकाएँ नए नियम पर: " + langDirs.length + " पेज, दोष " + stale.join(","));
 ok(/पहले और दूसरे खंड के बाद 1 से 5 मिनट का विराम/.test(eng) && !/5 साल/.test(noComments(eng)), "टेस्ट-पेज का पाठ: विराम सिर्फ़ पहले और दूसरे खंड के बाद; \"5 साल\" का दावा नहीं (वह खेप 3 में आएगा)");
 
-var allCareer = ["career.html"].concat(langDirs.map(function (d) { return d + "/career.html"; })), claim = [];
+var allCareer = ["career.html", PUR + "hi.html"].concat(langDirs.map(function (d) { return d + "/career.html"; }), langDirs.map(function (d) { return PUR + d + ".html"; })), claim = [];
 allCareer.forEach(function (f) { var t = rd(f); if (/QR|career-report-sample/.test(t)) claim.push(f); });
-ok(allCareer.length === 45 && claim.length === 0, "45 करियर-पेजों पर QR, जाँच-नंबर या नमूना-रिपोर्ट का दावा नहीं (ये खेप 3 में प्रमाणपत्र के साथ लौटेंगे): " + claim.join(","));
+ok(allCareer.length === 106 && claim.length === 0, "53 करियर-पेजों पर QR, जाँच-नंबर या नमूना-रिपोर्ट का दावा नहीं (ये खेप 3 में प्रमाणपत्र के साथ लौटेंगे): " + claim.join(","));
 ok(!/unique नंबर|Unique नंबर|फ़ोन बदलने पर भी|नतीजा-सार \(login पर\)/.test(hiC) && !/unique number|survives a phone change|Full-test result summary/.test(enC), "करियर-पेज पर \"नतीजा अपने-आप server पर सेव\" और \"unique नंबर\" वाली पंक्तियाँ नहीं");
 ok(!/id="apt-all24"/.test(code) && code.indexOf("सभी 24 सेक्टर के स्कोर") < 0, "(22-Dec-2026, Founder: रिपोर्ट में सेक्टर के नाम नहीं) नतीजे में 24 सेक्टरों के स्कोर की सूची नहीं; सिर्फ़ उद्यम, हर एक के साथ उसका सेक्टर");
 var prevJs = noComments(rd("assets/aptitude-test.js"));
@@ -134,7 +136,7 @@ consent.forEach(function (f) { if (/असीमित|unlimited|ilimitad|illimi
    दिन की सीमा नियम 6 के ruleFeeX में ("सब परीक्षाएँ मिलाकर अधिकतम 2") हर भाषा में रहती है; पहरा उसी पर। */
 var dbad = []; consent.forEach(function (f) { var x = ((rd(f).match(/<span id="ruleFeeX">([\s\S]*?)<\/span>/) || [])[1] || "").replace(/<[^>]+>/g, ""); if (!(/(^|\D)2(\D|$)/.test(x) || /اختباران في اليوم/.test(x)) || !/125/.test(x)) dbad.push(f); });   /* अरबी में "2" द्विवचन-शब्द से: اختباران */
 var hiL = rd("rules-consent-learner.html");
-ok(consent.length === 23 && cbad.length === 0 && dbad.length === 0 && hiL.indexOf("एक दिन में सब परीक्षाएँ मिलाकर अधिकतम 2") > -1 && hiL.indexOf("कोर्स की अंतिम online परीक्षा सबके लिए मुफ़्त") > -1 && !/में पूरा टेस्ट मुफ़्त, दिन में 2 बार तक/.test(hiL), "learner नियम-पत्र (23 भाषाएँ): \"असीमित\" कहीं नहीं; नियम 6 में दिन की सीमा 2 और ₹125 हर भाषा में; हिंदी में परीक्षा सबके लिए मुफ़्त (16-Dec-2026)" + (cbad.length || dbad.length ? ": " + cbad.concat(dbad).join(",") : ""));
+ok(consent.length === 53 && cbad.length === 0 && dbad.length === 0 && hiL.indexOf("एक दिन में सब परीक्षाएँ मिलाकर अधिकतम 2") > -1 && hiL.indexOf("कोर्स की अंतिम online परीक्षा सबके लिए मुफ़्त") > -1 && !/में पूरा टेस्ट मुफ़्त, दिन में 2 बार तक/.test(hiL), "learner नियम-पत्र (53 भाषाएँ): \"असीमित\" कहीं नहीं; नियम 6 में दिन की सीमा 2 और ₹125 हर भाषा में; हिंदी में परीक्षा सबके लिए मुफ़्त (16-Dec-2026)" + (cbad.length || dbad.length ? ": " + cbad.concat(dbad).join(",") : ""));
 
 console.log("7. निजता: server को क्या जाता है");
 var payJs = noComments(rd("assets/apt-pay.js"));
@@ -251,7 +253,8 @@ NEWL.forEach(function (c) {
       ok(miss.length === 0 && wrong.length === 0, c + ": हिंदी-पहचान के नियम के नमूने: " + MUST.length + " पकड़े, " + FREE.length + " छूटे" + (miss.length ? " (नहीं पकड़ा: " + miss[0] + ")" : "") + (wrong.length ? " (ग़लत पकड़ा: " + wrong[0] + ")" : ""));
     }
   }
-  var cz = ex(c + "/career.html") ? rd(c + "/career.html") : "";
+  var cz = ex(PUR + c + ".html") ? rd(PUR + c + ".html") : "", nz = ex(c + "/career.html") ? rd(c + "/career.html") : "";
+  ok(nz.indexOf('href="/' + c + '/aptitude-test.html') > 0 && nz.indexOf('href="/aptitude-test.html') < 0 && nz.indexOf('<i style="--p:1.000"></i><b>53</b>') > 0, c + ": नया करियर-पन्ना: टेस्ट की कड़ी इसी भाषा की, तुलना-पट्टी में 53 भाषाएँ");
   ok(cz.split('href="/' + c + '/aptitude-test.html#apt-full"').length - 1 === 3 && cz.indexOf('href="/aptitude-test.html#apt-full"') < 0, c + ": करियर-पन्ने की तीनों \"पूरी परीक्षा\" कड़ियाँ इसी भाषा की परीक्षा पर");
   ok(rd("sitemap-core.xml").indexOf("https://acslearn.com/" + c + "/aptitude-test.html") > 0, c + ": परीक्षा-पन्ना sitemap में है");
 });

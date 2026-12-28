@@ -414,7 +414,7 @@ function cxCloseGroup(){
 }
 window.cxOpenGroup=cxOpenGroup; window.cxCloseGroup=cxCloseGroup;
 /* /courses/hi/#g0 … #g7: भाषा खोलो और वही समूह */
-function bhGoHash(){ var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
+function bhGoHash(){ if(location.hash==='#hunar'){ window.goTab(6); return; } var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
 window.addEventListener('hashchange',bhGoHash);
 /* bhasha-khoj.js v1.1 के शब्द (o.T): हिंदी पन्ने पर हूबहू वही जो engine के अपने हैं; English पन्ने पर अनुवाद-फ़ाइल से English */
 var BK_T={hiT:'🙂 हिंदी तो आप जानते हो!',hiTip:'यहाँ हिंदी से <b>दूसरी भाषा</b> सीखते हैं। जैसे: <b>अंग्रेज़ी</b>, <b>अरबी</b>, <b>जापानी</b>। उसका नाम लिखो।',one:'भाषा मिली',many:'भाषाएँ मिलीं',best:' · सबसे सही सबसे ऊपर',more:'और {n} भाषाएँ दिखाओ ⬇',none:'😕 "{q}" नाम की भाषा नहीं मिली।',tryTip:'ऐसे लिखकर देखो: <b>जापानी</b>, <b>japani</b>, <b>Japan</b> या देश का नाम।',sug:'क्या आप इनमें से कोई खोज रहे हो? 👇',waMsg:'नमस्ते ACS, मुझे यह भाषा सीखनी है: ',wa:'💬 यह भाषा हमें बताओ (व्हाट्सऐप)'};

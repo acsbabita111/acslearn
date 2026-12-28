@@ -1,0 +1,1712 @@
+{
+ "_": "कश्मीरी पैनल का शब्द-नियम (28-Dec-2026)। terms = English शब्द → कश्मीरी (AI-मसौदा, कश्मीरी जानने वाले की जाँच बाक़ी)।",
+ "lang": "ks",
+ "script": "\\u0600-\\u06FF\\u0750-\\u077F\\uFB50-\\uFDFF\\uFE70-\\uFEFF",
+ "block": "0600",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "بٲنی"
+  ],
+  "head": [
+   "سَربَراہ"
+  ],
+  "heads": [
+   "سَربَراہ (جَمع)"
+  ],
+  "head office": [
+   "صَدٕر دَفتَر"
+  ],
+  "admin": [
+   "ایڈمِن"
+  ],
+  "legal head": [
+   "قونوٗنی شوبُک سَربَراہ"
+  ],
+  "finance head": [
+   "مٲلی شوبُک سَربَراہ"
+  ],
+  "establishment head": [
+   "عَملہٕ شوبُک سَربَراہ"
+  ],
+  "academic head": [
+   "تٲلیٖمی شوبُک سَربَراہ"
+  ],
+  "examination head": [
+   "اِمتِحان شوبُک سَربَراہ"
+  ],
+  "employment head": [
+   "روزگار شوبُک سَربَراہ"
+  ],
+  "network head": [
+   "نیٹ وَرک شوبُک سَربَراہ"
+  ],
+  "system security head": [
+   "سِسٹَم حِفاظَت شوبُک سَربَراہ"
+  ],
+  "state head": [
+   "رِیاسٔتی سَربَراہ"
+  ],
+  "country head": [
+   "مُلکُک سَربَراہ"
+  ],
+  "continental head": [
+   "بَرِ اَعظَمُک سَربَراہ"
+  ],
+  "continental": [
+   "بَرِ اَعظَمی"
+  ],
+  "zonal": [
+   "زونَل"
+  ],
+  "regional": [
+   "عَلاقٲیی"
+  ],
+  "legal": [
+   "قونوٗنی"
+  ],
+  "finance": [
+   "مٲلی اُموٗر"
+  ],
+  "establishment": [
+   "عَملہٕ شوبہٕ"
+  ],
+  "academic": [
+   "تٲلیٖمی"
+  ],
+  "examination": [
+   "اِمتِحان"
+  ],
+  "employment": [
+   "روزگار"
+  ],
+  "department": [
+   "شوبہٕ"
+  ],
+  "system security": [
+   "سِسٹَمٕچ حِفاظَت"
+  ],
+  "system": [
+   "سِسٹَم"
+  ],
+  "security": [
+   "حِفاظَت"
+  ],
+  "call center": [
+   "کال سیٚنٹَر"
+  ],
+  "content creator": [
+   "مَواد بَناوَن وول"
+  ],
+  "course creator": [
+   "کورس بَناوَن وول"
+  ],
+  "creator": [
+   "بَناوَن وول"
+  ],
+  "social media manager": [
+   "سوشَل میٖڈیا مینیجَر"
+  ],
+  "social media": [
+   "سوشَل میٖڈیا"
+  ],
+  "social": [
+   "سَمٲجی"
+  ],
+  "media": [
+   "میٖڈیا"
+  ],
+  "manager": [
+   "مینیجَر"
+  ],
+  "data entry operator": [
+   "ڈاٹا اَنٛدراج آپریٹَر"
+  ],
+  "operator": [
+   "آپریٹَر"
+  ],
+  "officer": [
+   "اَفسَر"
+  ],
+  "referring officer": [
+   "سِفارِش کَرَن وول اَفسَر"
+  ],
+  "volunteer": [
+   "رَضاکار"
+  ],
+  "intern": [
+   "اِنٹَرن"
+  ],
+  "internship": [
+   "اِنٹَرنشِپ"
+  ],
+  "staff": [
+   "عَملہٕ"
+  ],
+  "field staff": [
+   "فیٖلڈ عَملہٕ"
+  ],
+  "field": [
+   "فیٖلڈ"
+  ],
+  "teacher": [
+   "ٹیٖچَر"
+  ],
+  "student": [
+   "طالبِ عِلٕم"
+  ],
+  "students": [
+   "طالبِ عِلٕم (جَمع)"
+  ],
+  "learner": [
+   "ہیٚچھَن وول"
+  ],
+  "employer": [
+   "کٲم دِنہٕ وول"
+  ],
+  "employers": [
+   "کٲم دِنہٕ وٲلؠ"
+  ],
+  "vendor": [
+   "سامان کَنَن وول (وینڈَر)"
+  ],
+  "counselor": [
+   "صَلاح کار"
+  ],
+  "counselling": [
+   "صَلاح مَشوَرٕ"
+  ],
+  "agent": [
+   "ایجَنٹ"
+  ],
+  "foreign agent": [
+   "غٲر مُلکی ایجَنٹ"
+  ],
+  "foreign": [
+   "غٲر مُلکی"
+  ],
+  "overseas": [
+   "غٲر مُلکَن مَنٛز"
+  ],
+  "agency": [
+   "ایجٔنسی"
+  ],
+  "firm": [
+   "فَرٕم"
+  ],
+  "consultants": [
+   "صَلاح کار (جَمع)"
+  ],
+  "worker": [
+   "کامگار"
+  ],
+  "guardian": [
+   "سَرپَرَست"
+  ],
+  "owner": [
+   "مٲلِک"
+  ],
+  "mentor": [
+   "رَہنُما"
+  ],
+  "ustad": [
+   "وۄستاد"
+  ],
+  "customer": [
+   "گاہک"
+  ],
+  "candidate": [
+   "اُمیٖدوار"
+  ],
+  "publisher": [
+   "شایع کَرَن وول"
+  ],
+  "writer": [
+   "لیٚکھَن وول"
+  ],
+  "script writer": [
+   "سکرِپٹ لیٚکھَن وول"
+  ],
+  "editor": [
+   "ایڈیٹَر"
+  ],
+  "designer": [
+   "ڈیزایِنَر"
+  ],
+  "animator": [
+   "اینِمیٹَر"
+  ],
+  "artist": [
+   "فَنکار"
+  ],
+  "entrepreneur": [
+   "کاروبٲری"
+  ],
+  "job seeker": [
+   "نوکری ژھانٛڈَن وول"
+  ],
+  "job seekers": [
+   "نوکری ژھانٛڈَن وٲلؠ"
+  ],
+  "seeker": [
+   "ژھانٛڈَن وول"
+  ],
+  "sweeper": [
+   "صَفٲیی کَرَن وول"
+  ],
+  "superior": [
+   "پیٚٹھیُم اَفسَر"
+  ],
+  "immediate superior": [
+   "سیٚدِ پیٚٹھیُم اَفسَر"
+  ],
+  "intermediary": [
+   "دَرمِیانُک نَفَر"
+  ],
+  "minor": [
+   "نابٲلِغ"
+  ],
+  "team": [
+   "ٹیٖم"
+  ],
+  "mitra": [
+   "مِتر (دوس)"
+  ],
+  "finance mitra": [
+   "مٲلی مِتر"
+  ],
+  "digital mitra": [
+   "ڈِجِٹَل مِتر"
+  ],
+  "bank mitra": [
+   "بینٛک مِتر"
+  ],
+  "center": [
+   "مَرکَز"
+  ],
+  "centre": [
+   "مَرکَز (سیٚنٹَر)"
+  ],
+  "workshop": [
+   "وَرکشاپ"
+  ],
+  "office": [
+   "دَفتَر"
+  ],
+  "state": [
+   "رِیاسَت"
+  ],
+  "country": [
+   "مُلُک"
+  ],
+  "metro": [
+   "بۆڈ شَہَر (میٹرو)"
+  ],
+  "metropolitan": [
+   "بۆڈ شَہَر"
+  ],
+  "town": [
+   "قَصبہٕ"
+  ],
+  "village": [
+   "گام"
+  ],
+  "area": [
+   "عَلاقہٕ"
+  ],
+  "india": [
+   "ہِندوستان"
+  ],
+  "global south": [
+   "گلوبَل ساوتھ"
+  ],
+  "global": [
+   "عالمی"
+  ],
+  "university": [
+   "یوٗنِوَرسِٹی"
+  ],
+  "shop": [
+   "دُکان"
+  ],
+  "lab": [
+   "لیب"
+  ],
+  "platform": [
+   "پلیٹ فارٕم"
+  ],
+  "platform fee": [
+   "پلیٹ فارٕم فیٖس"
+  ],
+  "network": [
+   "نیٹ وَرک"
+  ],
+  "trust": [
+   "ٹرٛسٹ"
+  ],
+  "trust policy": [
+   "ٹرٛسٹٕچ پالِسی"
+  ],
+  "bank": [
+   "بینٛک"
+  ],
+  "police": [
+   "پُلیٖس"
+  ],
+  "police verification": [
+   "پُلیٖس تَصدیٖق"
+  ],
+  "dashboard": [
+   "ڈیش بورڈ"
+  ],
+  "panel": [
+   "پینَل"
+  ],
+  "login": [
+   "لاگ اِن"
+  ],
+  "logout": [
+   "لاگ آوٹ"
+  ],
+  "password": [
+   "پاسوَرٕڈ"
+  ],
+  "account": [
+   "کھاتہٕ"
+  ],
+  "accounts": [
+   "کھاتہٕ (جَمع)"
+  ],
+  "email": [
+   "ایٖ میل"
+  ],
+  "mobile": [
+   "موبایِل"
+  ],
+  "inbox": [
+   "اِن باکس"
+  ],
+  "spam": [
+   "سپَیم"
+  ],
+  "session": [
+   "سیشَن"
+  ],
+  "server": [
+   "سَروَر"
+  ],
+  "browser": [
+   "براوزَر"
+  ],
+  "internet": [
+   "اِنٹرنیٹ"
+  ],
+  "online": [
+   "آنلایِن"
+  ],
+  "offline": [
+   "آفلایِن"
+  ],
+  "website": [
+   "ویب سایِٹ"
+  ],
+  "portal": [
+   "پورٹَل"
+  ],
+  "app": [
+   "ایٚپ"
+  ],
+  "software": [
+   "سافٹ ویَر"
+  ],
+  "device": [
+   "ڈِوایِس"
+  ],
+  "laptop": [
+   "لیپ ٹاپ"
+  ],
+  "desktop": [
+   "ڈیسک ٹاپ"
+  ],
+  "computer": [
+   "کَمپیوٗٹَر"
+  ],
+  "link": [
+   "لِنک"
+  ],
+  "button": [
+   "بَٹَن"
+  ],
+  "master button": [
+   "ماسٹَر بَٹَن"
+  ],
+  "master": [
+   "ماسٹَر"
+  ],
+  "menu": [
+   "مینوٗ"
+  ],
+  "page": [
+   "صَفہٕ"
+  ],
+  "form": [
+   "فارٕم"
+  ],
+  "format": [
+   "فارمیٹ"
+  ],
+  "font": [
+   "فونٹ"
+  ],
+  "code": [
+   "کوڈ"
+  ],
+  "referral code": [
+   "رِفرَل کوڈ"
+  ],
+  "referral": [
+   "رِفرَل"
+  ],
+  "click": [
+   "کٕلِک"
+  ],
+  "copy": [
+   "کاپی"
+  ],
+  "download": [
+   "ڈاونلوڈ"
+  ],
+  "upload": [
+   "اَپلوڈ"
+  ],
+  "print": [
+   "پرِنٹ"
+  ],
+  "share": [
+   "شیَر"
+  ],
+  "submit": [
+   "جَمع کَرُن"
+  ],
+  "refresh": [
+   "رِفریش"
+  ],
+  "search": [
+   "تَلاش"
+  ],
+  "preview": [
+   "گۄڈٕ وُچھُن"
+  ],
+  "free preview": [
+   "مُفت گۄڈٕ وُچھُن"
+  ],
+  "status": [
+   "حالَت"
+  ],
+  "step": [
+   "قَدَم"
+  ],
+  "mode": [
+   "موڈ"
+  ],
+  "slot": [
+   "سلاٹ"
+  ],
+  "seat": [
+   "سیٖٹ"
+  ],
+  "batch": [
+   "بیچ (گروٗپ)"
+  ],
+  "tag": [
+   "ٹیگ"
+  ],
+  "banner": [
+   "بینَر"
+  ],
+  "poster": [
+   "پوسٹَر"
+  ],
+  "thumbnail": [
+   "لۄکٕٹ تَصویٖر (تھَمبنیل)"
+  ],
+  "logo": [
+   "لوگو"
+  ],
+  "image": [
+   "تَصویٖر"
+  ],
+  "video": [
+   "ویٖڈیو"
+  ],
+  "live video": [
+   "لایِو ویٖڈیو"
+  ],
+  "voice": [
+   "آواز"
+  ],
+  "recording": [
+   "رِکارڈِنٛگ"
+  ],
+  "live": [
+   "لایِو"
+  ],
+  "live class": [
+   "لایِو کلاس"
+  ],
+  "post": [
+   "پوسٹ"
+  ],
+  "channel": [
+   "چینَل"
+  ],
+  "script": [
+   "سکرِپٹ"
+  ],
+  "prompt": [
+   "پرامٹ"
+  ],
+  "tools": [
+   "اوزار"
+  ],
+  "robot": [
+   "روبوٹ"
+  ],
+  "check robot": [
+   "جانٛچ روبوٹ"
+  ],
+  "data": [
+   "ڈاٹا"
+  ],
+  "database": [
+   "ڈاٹا بیس"
+  ],
+  "record": [
+   "رِکارڈ"
+  ],
+  "log": [
+   "لاگ"
+  ],
+  "backup": [
+   "بیک اَپ"
+  ],
+  "key": [
+   "کوٗنٛز"
+  ],
+  "access": [
+   "رَسٲیی"
+  ],
+  "permission": [
+   "اِجازَت"
+  ],
+  "credentials": [
+   "لاگ اِن تَفصیٖل"
+  ],
+  "hack": [
+   "ہیک"
+  ],
+  "leak": [
+   "لیٖک"
+  ],
+  "block": [
+   "بلاک"
+  ],
+  "crash": [
+   "کریش"
+  ],
+  "patch": [
+   "پیچ"
+  ],
+  "firewall": [
+   "فایَروال"
+  ],
+  "cyber": [
+   "سایِبَر"
+  ],
+  "uptime": [
+   "چالوٗ روزنُک وَقٕت"
+  ],
+  "connectivity": [
+   "رابطہٕ (کَنیکٹِوِٹی)"
+  ],
+  "connection": [
+   "کَنیکشَن"
+  ],
+  "control": [
+   "کَنٹرول"
+  ],
+  "audit": [
+   "آڈِٹ"
+  ],
+  "audit trail": [
+   "آڈِٹ رِکارڈ"
+  ],
+  "trail": [
+   "نِشانہٕ"
+  ],
+  "privacy": [
+   "رازدٲری"
+  ],
+  "privacy by design": [
+   "بَناوٹہِ پیٚٹھٕ رازدٲری"
+  ],
+  "deploy": [
+   "چالوٗ کَرُن (ڈِپلاے)"
+  ],
+  "function": [
+   "فَنکشَن"
+  ],
+  "cloud": [
+   "کلاوڈ"
+  ],
+  "push": [
+   "پُش"
+  ],
+  "feature": [
+   "سَہوٗلِیَت"
+  ],
+  "flow": [
+   "فلو"
+  ],
+  "source": [
+   "ذٔریعہٕ"
+  ],
+  "handover": [
+   "حَوالہٕ کَرُن"
+  ],
+  "delegation": [
+   "اِختِیار دِیُن"
+  ],
+  "approval": [
+   "مَنٛظوٗری"
+  ],
+  "approve": [
+   "مَنٛظوٗر کَرُن"
+  ],
+  "approved": [
+   "مَنٛظوٗر شُدہ"
+  ],
+  "reject": [
+   "رَد کَرُن"
+  ],
+  "provisional": [
+   "عارضی"
+  ],
+  "pending": [
+   "بٲقی"
+  ],
+  "active": [
+   "چالوٗ"
+  ],
+  "hold": [
+   "روک"
+  ],
+  "un hold": [
+   "روک ہَٹاوٕنؠ"
+  ],
+  "transfer": [
+   "تَبادلہٕ"
+  ],
+  "verification": [
+   "تَصدیٖق"
+  ],
+  "verify": [
+   "تَصدیٖق کَرٕنؠ"
+  ],
+  "verified": [
+   "تَصدیٖق شُدہ"
+  ],
+  "verified badge": [
+   "تَصدیٖق شُدہ بیج"
+  ],
+  "badge": [
+   "بیج"
+  ],
+  "golden pass": [
+   "گولڈَن پاس"
+  ],
+  "golden badge": [
+   "گولڈَن بیج"
+  ],
+  "golden": [
+   "گولڈَن"
+  ],
+  "pass": [
+   "پاس"
+  ],
+  "green tick": [
+   "سَبٕز ٹِک"
+  ],
+  "green": [
+   "سَبٕز"
+  ],
+  "tick": [
+   "ٹِک"
+  ],
+  "yellow": [
+   "لیوٚدُر"
+  ],
+  "notice": [
+   "نوٹِس"
+  ],
+  "short notice": [
+   "کَم وَقتُک نوٹِس"
+  ],
+  "short": [
+   "ژھۄٹ"
+  ],
+  "show cause": [
+   "وَجہ وَنُن (شو کاز)"
+  ],
+  "suspension": [
+   "مُعَطَّلی"
+  ],
+  "emergency suspension": [
+   "ہَنٛگٲمی مُعَطَّلی"
+  ],
+  "emergency": [
+   "ہَنٛگٲمی حالَت"
+  ],
+  "rules": [
+   "قٲیدٕ"
+  ],
+  "terms": [
+   "شَرطہٕ"
+  ],
+  "policy": [
+   "پالِسی"
+  ],
+  "charter": [
+   "مَنشوٗر"
+  ],
+  "annexure": [
+   "ضَمیٖمہٕ"
+  ],
+  "article": [
+   "دَفعہ"
+  ],
+  "act": [
+   "قونوٗن"
+  ],
+  "agreement": [
+   "مُعٲہِدٕ"
+  ],
+  "compliance": [
+   "قٲیدٕ مانٕنؠ"
+  ],
+  "license": [
+   "لایِسَنس"
+  ],
+  "copyright": [
+   "کاپی رایِٹ"
+  ],
+  "moral rights": [
+   "اَخلٲقی حَق"
+  ],
+  "moral": [
+   "اَخلٲقی"
+  ],
+  "rights": [
+   "حَق"
+  ],
+  "integrity": [
+   "ایٖماندٲری"
+  ],
+  "fairness": [
+   "اِنصاف"
+  ],
+  "fraud": [
+   "دۄکھہٕ"
+  ],
+  "complaint": [
+   "شِکایَت"
+  ],
+  "disclaimer": [
+   "وَضاحَتٕچ نوٹ (ڈِسکلیمَر)"
+  ],
+  "guarantee": [
+   "گارَنٹی"
+  ],
+  "guaranteed": [
+   "گارَنٹی سٟتؠ"
+  ],
+  "warranty": [
+   "وارَنٹی"
+  ],
+  "official": [
+   "اَصٕل (دَفتَری)"
+  ],
+  "original": [
+   "اَصٕل"
+  ],
+  "public": [
+   "عَوٲمی"
+  ],
+  "internal": [
+   "اَنٛدروٗنی"
+  ],
+  "technical": [
+   "تَکنیٖکی"
+  ],
+  "norm": [
+   "مِعیار"
+  ],
+  "child labor": [
+   "شُرؠن ہٕنٛز مَزوٗرؠ"
+  ],
+  "minimum wage act": [
+   "کَم کھۄتہٕ کَم مَزوٗرؠ قونوٗن"
+  ],
+  "minimum wage": [
+   "کَم کھۄتہٕ کَم مَزوٗرؠ"
+  ],
+  "minimum": [
+   "کَم کھۄتہٕ کَم"
+  ],
+  "wage": [
+   "مَزوٗرؠ"
+  ],
+  "human trafficking": [
+   "اِنسانَن ہٕنٛز سمَگلِنٛگ"
+  ],
+  "human": [
+   "اِنسان"
+  ],
+  "trafficking": [
+   "سمَگلِنٛگ"
+  ],
+  "work from home": [
+   "گَرِ پیٚٹھٕ کٲم"
+  ],
+  "bypass": [
+   "بایی پاس"
+  ],
+  "shortcut": [
+   "شارٹ کَٹ"
+  ],
+  "manual": [
+   "ہَتھہٕ کَرنٕچ"
+  ],
+  "designation": [
+   "عۄہدٕ"
+  ],
+  "role": [
+   "کِردار"
+  ],
+  "fee": [
+   "فیٖس"
+  ],
+  "fees": [
+   "فیٖس (جَمع)"
+  ],
+  "paid": [
+   "پٲسہٕ دِتھ"
+  ],
+  "free": [
+   "مُفت"
+  ],
+  "payment": [
+   "اَدایِگی"
+  ],
+  "refund": [
+   "پٲسہٕ واپَسی"
+  ],
+  "commission": [
+   "کَمیشَن"
+  ],
+  "royalty": [
+   "رایَلٹی"
+  ],
+  "revenue": [
+   "آمدٔنی (رِوینیوٗ)"
+  ],
+  "income": [
+   "آمدٔنی"
+  ],
+  "stipend": [
+   "وَظیٖفہٕ"
+  ],
+  "fund": [
+   "فَنڈ"
+  ],
+  "gift": [
+   "تۄحفہٕ"
+  ],
+  "loan": [
+   "قَرٕض"
+  ],
+  "disbursement": [
+   "رَقٕم دِنٕچ کٲم"
+  ],
+  "slab": [
+   "سلیب"
+  ],
+  "rate": [
+   "شَرَح"
+  ],
+  "bill": [
+   "بِل"
+  ],
+  "order": [
+   "آرڈَر"
+  ],
+  "booking": [
+   "بُکِنٛگ"
+  ],
+  "cancel": [
+   "مَنسوٗخ کَرُن"
+  ],
+  "escrow": [
+   "ایسکرو (اَمانَت کھاتہٕ)"
+  ],
+  "cheque": [
+   "چیٚک"
+  ],
+  "passbook": [
+   "پاس بُک"
+  ],
+  "processing": [
+   "کارَوٲیی چَلان"
+  ],
+  "advance": [
+   "پیشگی"
+  ],
+  "split": [
+   "حِصہٕ بَناونؠ"
+  ],
+  "empanelment": [
+   "پینَلَس مَنٛز شٲمِل کَرُن"
+  ],
+  "course": [
+   "کورس"
+  ],
+  "class": [
+   "کلاس"
+  ],
+  "lesson": [
+   "سَبَق"
+  ],
+  "module": [
+   "ماڈیوٗل"
+  ],
+  "content": [
+   "مَواد"
+  ],
+  "material": [
+   "سامان"
+  ],
+  "study material": [
+   "پَرنُک مَواد"
+  ],
+  "study": [
+   "پَرُن"
+  ],
+  "notes": [
+   "نوٹِس"
+  ],
+  "coaching": [
+   "کوچِنٛگ"
+  ],
+  "training": [
+   "ٹریٚنِنٛگ"
+  ],
+  "practical": [
+   "عَمٔلی کٲم"
+  ],
+  "exam": [
+   "اِمتِحان"
+  ],
+  "test": [
+   "ٹیٚسٹ"
+  ],
+  "result": [
+   "نَتیٖجہٕ"
+  ],
+  "score": [
+   "نَمبَر (سکور)"
+  ],
+  "grade": [
+   "دَرجہٕ"
+  ],
+  "fail": [
+   "فیل"
+  ],
+  "qualifying": [
+   "اَہَل بَناوَن وول"
+  ],
+  "certificate": [
+   "سَرٹیفِکیٹ"
+  ],
+  "aptitude": [
+   "رُجحان"
+  ],
+  "career": [
+   "کیریَر"
+  ],
+  "admission": [
+   "داخلہٕ"
+  ],
+  "enrollment": [
+   "ناو لیٚکھناوُن"
+  ],
+  "enrolled": [
+   "ناو لیٚکھنہٕ آمُت"
+  ],
+  "registration": [
+   "رَجِسٹریشَن"
+  ],
+  "registrations": [
+   "رَجِسٹریشَن (جَمع)"
+  ],
+  "register": [
+   "رَجِسٹَر کَرُن"
+  ],
+  "registered": [
+   "رَجِسٹَر شُدہ"
+  ],
+  "apprenticeship": [
+   "شٲگِردی"
+  ],
+  "placement": [
+   "نوکری دِیاوٕنؠ"
+  ],
+  "job": [
+   "نوکری"
+  ],
+  "jobs": [
+   "نوکرِیہِ"
+  ],
+  "joining": [
+   "شٲمِل گَژھُن"
+  ],
+  "work": [
+   "کٲم"
+  ],
+  "tour": [
+   "ٹوٗر"
+  ],
+  "industrial tour": [
+   "صَنعٔتی ٹوٗر"
+  ],
+  "industrial area": [
+   "صَنعٔتی عَلاقہٕ"
+  ],
+  "industrial": [
+   "صَنعٔتی"
+  ],
+  "business": [
+   "کاروبار"
+  ],
+  "project": [
+   "پروجیکٹ"
+  ],
+  "project report": [
+   "پروجیکٹ رِپورٹ"
+  ],
+  "bank finance ready": [
+   "بینٛک قَرضہٕ خٲطرٕ تَیار"
+  ],
+  "report": [
+   "رِپورٹ"
+  ],
+  "ready": [
+   "تَیار"
+  ],
+  "marketing": [
+   "مارکیٹِنٛگ"
+  ],
+  "branding": [
+   "برٛینڈِنٛگ"
+  ],
+  "brand": [
+   "برٛینڈ"
+  ],
+  "packaging": [
+   "پیکِنٛگ"
+  ],
+  "delivery": [
+   "ڈِلِوَری"
+  ],
+  "export": [
+   "بَرآمَد"
+  ],
+  "listing": [
+   "فِہرِسَت"
+  ],
+  "rating": [
+   "ریٹِنٛگ"
+  ],
+  "star rating": [
+   "سِتارٕ ریٹِنٛگ"
+  ],
+  "star": [
+   "سِتارٕ"
+  ],
+  "testimonials": [
+   "لوٗکَن ہٕنٛز راے"
+  ],
+  "portfolio": [
+   "پورٹفولیو"
+  ],
+  "ecosystem": [
+   "ماحول (ایکوسِسٹَم)"
+  ],
+  "blueprint": [
+   "خاکہٕ"
+  ],
+  "mission": [
+   "مِشَن"
+  ],
+  "first customer mission": [
+   "گۄڈنیُک گاہک مِشَن"
+  ],
+  "first": [
+   "گۄڈنیُک"
+  ],
+  "recovery": [
+   "واپَس یِنٕچ کٲم (رِکَوری)"
+  ],
+  "turn key": [
+   "پوٗرٕ تَیار کٔرِتھ دِیُن"
+  ],
+  "design": [
+   "ڈیزایِن"
+  ],
+  "electronics": [
+   "اِلیکٹرانِکس"
+  ],
+  "digital": [
+   "ڈِجِٹَل"
+  ],
+  "analytics": [
+   "اینیلِٹِکس"
+  ],
+  "sector": [
+   "شوبہٕ"
+  ],
+  "stand up india": [
+   "سٹینڈ اَپ اِنڈِیا"
+  ],
+  "name": [
+   "ناو"
+  ],
+  "number": [
+   "نَمبَر"
+  ],
+  "unique": [
+   "اَکُے (بیٚیُن)"
+  ],
+  "unique number": [
+   "پَنُن بیٚیُن نَمبَر"
+  ],
+  "detail": [
+   "تَفصیٖل"
+  ],
+  "details": [
+   "تَفصیٖل (جَمع)"
+  ],
+  "history": [
+   "تٲریٖخ (ہِسٹری)"
+  ],
+  "action": [
+   "کارَوٲیی"
+  ],
+  "cycle": [
+   "چَکَر"
+  ],
+  "functioning": [
+   "کٲم کَرنُک طَریٖقہٕ"
+  ],
+  "support": [
+   "مَدَد"
+  ],
+  "review": [
+   "جٲیزٕ"
+  ],
+  "version": [
+   "وَرژَن"
+  ],
+  "tier": [
+   "دَرجہٕ (ٹِیَر)"
+  ],
+  "best": [
+   "سارِوٕے کھۄتہٕ جان"
+  ],
+  "immediate": [
+   "فورَن"
+  ],
+  "final": [
+   "آخری"
+  ],
+  "lifetime": [
+   "عُمرِ خٲطرٕ"
+  ],
+  "future": [
+   "مُستَقبِل"
+  ],
+  "other": [
+   "بیٚیہِ"
+  ],
+  "english": [
+   "اَنٛگریٖزؠ"
+  ],
+  "japanese": [
+   "جاپٲنؠ"
+  ],
+  "roman capital": [
+   "رومَن بٔڈؠ حَرَف"
+  ],
+  "roman": [
+   "رومَن"
+  ],
+  "capital": [
+   "بٔڈؠ حَرَف"
+  ],
+  "bracket": [
+   "برٛیکٹ"
+  ],
+  "square bracket": [
+   "ژوکوٗر برٛیکٹ"
+  ],
+  "square": [
+   "ژوکوٗر"
+  ],
+  "space": [
+   "خٲلی جاے"
+  ],
+  "text": [
+   "لیٚکھُن مَتَن"
+  ],
+  "passport": [
+   "پاسپورٹ"
+  ],
+  "voter": [
+   "ووٹَر"
+  ],
+  "masters": [
+   "ماسٹَرس"
+  ],
+  "govt": [
+   "سَرکار"
+  ],
+  "just in time": [
+   "ٹھیٖک وَقتَس پیٚٹھ"
+  ],
+  "close up": [
+   "نَکھٕ پیٚٹھٕ تَصویٖر"
+  ],
+  "publish": [
+   "شایع کَرُن"
+  ],
+  "apply": [
+   "دَرخاست دِنؠ"
+  ],
+  "add": [
+   "جَمع کَرُن (بیٚیہِ تھاوُن)"
+  ],
+  "valid": [
+   "دُرُست"
+  ],
+  "generation": [
+   "بَناوُن"
+  ],
+  "kind": [
+   "قٕسٕم"
+  ],
+  "reason": [
+   "وَجہ"
+  ],
+  "purpose": [
+   "مَقصَد"
+  ],
+  "type": [
+   "قٕسٕم (ٹایِپ)"
+  ],
+  "label": [
+   "لیبَل"
+  ],
+  "labels": [
+   "لیبَل (جَمع)"
+  ],
+  "diagram": [
+   "خاکہٕ (ڈایَگرام)"
+  ],
+  "element": [
+   "حِصہٕ (ایلیمینٹ)"
+  ],
+  "sync": [
+   "سِنٛک"
+  ],
+  "parse": [
+   "پارس"
+  ],
+  "call": [
+   "کال"
+  ],
+  "video call": [
+   "ویٖڈیو کال"
+  ],
+  "registration no": [
+   "رَجِسٹریشَن نَمبَر"
+  ],
+  "reg no": [
+   "رَجِسٹریشَن نَمبَر (ژھۄٹ)"
+  ],
+  "data entry": [
+   "ڈاٹا اَنٛدراج"
+  ],
+  "entry": [
+   "اَنٛدراج"
+  ],
+  "voter id": [
+   "ووٹَر کارڈ"
+  ],
+  "supersedes": [
+   "پرٲنِس جایِہ چھُ یہِ"
+  ],
+  "original content only": [
+   "صِرِف پَنُن اَصٕل مَواد"
+  ],
+  "only": [
+   "صِرِف"
+  ],
+  "institutional details": [
+   "اِدارٕچ تَفصیٖل"
+  ],
+  "accreditations": [
+   "تَسلیٖم شُدہ سَنَدٕ"
+  ],
+  "view": [
+   "وُچھُن"
+  ],
+  "reg": [
+   "رَجِسٹریشَن (ژھۄٹ)"
+  ],
+  "company": [
+   "کَمپٔنی"
+  ],
+  "international": [
+   "بیٖنُ الاَقوٲمی"
+  ],
+  "driving licence": [
+   "ڈرایوِنٛگ لایِسَنس"
+  ],
+  "licence": [
+   "لایِسَنس (اِجازَت نامہٕ)"
+  ],
+  "state / country head": [
+   "رِیاسَت / مُلکُک سَربَراہ"
+  ],
+  "admin dashboard": [
+   "ایڈمِن ڈیش بورڈ"
+  ],
+  "volunteer dashboard": [
+   "رَضاکار ڈیش بورڈ"
+  ],
+  "founder dashboard": [
+   "بٲنی ڈیش بورڈ"
+  ],
+  "rm dashboard": [
+   "RM ڈیش بورڈ"
+  ],
+  "zm dashboard": [
+   "ZM ڈیش بورڈ"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "کال سیٚنٹَر آپریٹَر",
+  "Data Entry Operator": "ڈاٹا اَنٛدراج آپریٹَر",
+  "4th Grade Staff": "4 دَرجٕ عَملہٕ",
+  "Marketing Manager": "مارکیٹِنٛگ مینیجَر",
+  "Social Media Manager": "سوشَل میٖڈیا مینیجَر",
+  "Sweeper": "صَفٲیی کَرَن وول",
+  "Company / Firm": "کَمپٔنی / فَرٕم",
+  "International / MNC": "بیٖنُ الاَقوٲمی / MNC"
+ }
+}

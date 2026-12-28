@@ -34,8 +34,9 @@ const SRV = process.argv[2] || "";
 let pass = 0, fail = 0;
 function ok(c, m, info) { if (c) pass++; else { fail++; console.log("❌ " + m + (info ? "\n     " + String(info).slice(0, 320) : "")); } return !!c; }
 function rd(p) { return fs.readFileSync(path.join(ROOT, p), "utf8").replace(/\r\n/g, "\n"); }
-const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar"];
-const DEV = /[\u0900-\u0963\u0966-\u097F]/;
+const LANGS = ["hi", "en", "kn", "bn", "or", "ur", "gu", "ta", "ml", "te", "as", "mr", "pa", "ne", "zh", "es", "ar", "fr", "pt", "ru", "id", "de", "ja", "sd", "fa", "he", "ps", "si", "ms", "tr", "az", "kk", "uz", "vi", "tl", "sw", "ha", "so", "yo", "zu", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"];
+const DEV0 = /[\u0900-\u0963\u0966-\u097F]/, APTL8 = require("./lib_apt_langs.js"); let DEVL = "";   /* DEVL: the language that is being opened; a language written in Devanagari is checked for Hindi words */
+const DEV = { test: function (s) { return DEVL && APTL8.HINDI_MARKS[DEVL] && DEVL !== "mr" && DEVL !== "ne" ? !!APTL8.hindiMark(DEVL, s) : DEV0.test(s); } };
 const CODEKEY = "ACS कोड ", NONEKEY = "इस परीक्षा में किसी उद्यम में साफ़ रुचि नहीं दिखी। आप परीक्षा दोबारा दे सकते हैं।", FEWKEY = "इस परीक्षा में इतने उद्यमों में साफ़ रुचि दिखी: ";
 const NEWKEY = "सेक्टर: ", HEADKEY = '<p class="apt-q" style="font-size:19px">🏭 आपके लिए उद्यम:</p><div class="apt-opts" style="text-align:left">';
 
@@ -77,8 +78,8 @@ LANGS.forEach(function (l) {
   const w = { APT_SX: {} };
   try { vm.runInNewContext(rd("assets/apt_session_" + l + ".js"), { window: w }); } catch (e) {}
   const T = (w.APT_SX || {})[l] || {}, v = T[NEWKEY];
-  ok(typeof T[CODEKEY] === "string" && /\S $/.test(T[CODEKEY]) && typeof T[NONEKEY] === "string" && typeof T[FEWKEY] === "string" && /\S $/.test(T[FEWKEY]) && (l === "mr" || l === "ne" || !DEV.test(T[CODEKEY] + T[NONEKEY] + T[FEWKEY])), "S6 " + l + ": भाषा-पैक में \"ACS कोड \", \"कोई उद्यम नहीं\" और \"इतने उद्यम\" के वाक्य", JSON.stringify(T[CODEKEY]));
-  ok(typeof v === "string" && /\S[:\uFF1A] $/.test(v) && (l === "mr" || l === "ne" || !DEV.test(v)) && typeof T[HEADKEY] === "string" && T["सुझाए कोर्स:"] === undefined && T["इसका प्रश्न नहीं आया"] === undefined && !Object.keys(T).some(function (k) { return k.indexOf("सभी 24 सेक्टर") > -1 || k.indexOf("5 सेक्टर और अंक") > -1; }),
+  ok(typeof T[CODEKEY] === "string" && /\S $/.test(T[CODEKEY]) && typeof T[NONEKEY] === "string" && typeof T[FEWKEY] === "string" && /\S $/.test(T[FEWKEY]) && (["mr","ne","mai","sa","gom","doi","brx"].indexOf(l) > -1 || !DEV.test(T[CODEKEY] + T[NONEKEY] + T[FEWKEY])), "S6 " + l + ": भाषा-पैक में \"ACS कोड \", \"कोई उद्यम नहीं\" और \"इतने उद्यम\" के वाक्य", JSON.stringify(T[CODEKEY]));
+  ok(typeof v === "string" && /\S\u00A0?[:\uFF1A\u1366\u17D6] $/.test(v) && (["mr","ne","mai","sa","gom","doi","brx"].indexOf(l) > -1 || !DEV.test(v)) && typeof T[HEADKEY] === "string" && T["सुझाए कोर्स:"] === undefined && T["इसका प्रश्न नहीं आया"] === undefined && !Object.keys(T).some(function (k) { return k.indexOf("सभी 24 सेक्टर") > -1 || k.indexOf("5 सेक्टर और अंक") > -1; }),
      "S6 " + l + ": भाषा-पैक में \"सेक्टर: \" का अनुवाद (अंत में ख़ाली जगह), शीर्षक का अनुवाद; हटे वाक्य नहीं", JSON.stringify(v));
 });
 ok(ENG.indexOf("wrap.style.flexWrap = 'wrap';") > 0 && /el\.id = 'apt-report-no'; el\.style\.cssText = '[^']*flex:1 1 100%[^']*overflow-wrap:anywhere/.test(ENG),
@@ -197,6 +198,7 @@ async function openPage(lang, store) {
   return { w: w, calls: calls, errs: errs, answer(fn) { finishAnswer = fn; }, serverText(t) { srvText = t; }, close() { w.close(); } };
 }
 const GATE = (last) => ({ ok: true, loggedIn: true, now: Date.now(), mode: "free", quota: { canStart: true }, rules: { minSetSec: 600, maxSetSec: 2400, pauseMinSec: 60, pauseMaxSec: 300 }, langs: ["hi"], last: last, uid: UID });
+const tx1 = (t) => String(t).replace(/\s+/g, " ").trim();   /* फ़्रेंच में ":" से पहले न टूटने वाली ख़ाली जगह होती है */
 const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
 
 (async function () {
@@ -214,7 +216,7 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
   const repOf = (list) => RM ? JSON.parse(JSON.stringify(RM.buildRep({ rv: 2, lang: CURL, udy: list.map((u) => ({ n: u.n })) }))) : ({ rv: 2, lang: "xx", mv: "u-test", rows: list.map((u, i) => ({ n: u.n, code: ucode(u.n), name: "SrvName " + (i + 1) + " #" + u.n, m: u.mg, e: "◆", sec: "SrvSec " + u.mg })), none: list.length === 0 });
   let SRVTEXT = "SERVER-TEXT line 1\nSERVER-TEXT line 2 U0001";
   for (const L of LANGS) {
-    const notHi = L !== "hi" && L !== "mr" && L !== "ne";
+    const notHi = L !== "hi" && L !== "mr" && L !== "ne"; DEVL = L;
     /* ===== अ. पुराना server: जवाब में "rep" नहीं ===== */
     const P = await openPage(L, { [KS]: sessRecord(null), [KQ]: JSON.stringify({ sid: SID, qs: QS }) });
     const w = P.w, d = w.document;
@@ -248,9 +250,9 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
     ok(!!label && uA.every((l, i) => l === (i + 1) + ") " + PV[i].nm + " \u00B7 " + clabel + ucode(E[i].n) + " (" + label + secName[E[i].mg] + ")"), L + " R6: हर उद्यम-पंक्ति: \"N) नाम · ACS कोड U…… (सेक्टर: …)\" (UDV3-04)", uA.join(" | ").slice(0, 300));
     rows.forEach(function (r, i) {
       const nm = r.querySelector(".nm"), sec = r.querySelector(".apt-sec"), cod = r.querySelector(".apt-code"), pv = PV[i] || {};
-      ok(!!nm && nameOf(r) === String(pv.nm || "") && nameOf(r).length > 1, L + " R2: पंक्ति " + (i + 1) + ": उद्यम का नाम", nameOf(r) + " | " + pv.nm);
+      ok(!!nm && nameOf(r) === String(pv.nm || "") && nameOf(r).length > (L === "ja" || L === "zh" || L === "ko" ? 0 : 1), L + " R2: पंक्ति " + (i + 1) + ": उद्यम का नाम", nameOf(r) + " | " + pv.nm);
       ok(!!cod && !!clabel && tx(cod) === (clabel + ucode(E[i].n)).trim() && pv.cd === ucode(E[i].n) && !!(nm.compareDocumentPosition(cod) & 4), L + " R2: पंक्ति " + (i + 1) + ": नाम के बाद ACS कोड (U और चार अंक)", tx(cod) + " | " + pv.cd);
-      ok(!!sec && !!label && !!secName[E[i].mg] && tx(sec) === (label + secName[E[i].mg]).trim() && !!(cod.compareDocumentPosition(sec) & 4) && pv.m === E[i].mg,
+      ok(!!sec && !!label && !!secName[E[i].mg] && tx(sec) === tx1(label + secName[E[i].mg]) && !!(cod.compareDocumentPosition(sec) & 4) && pv.m === E[i].mg,
          L + " R2: पंक्ति " + (i + 1) + ": कोड के बाद \"सेक्टर: \" और उसी उद्यम का सेक्टर", tx(sec) + " | चाहिए: " + label + secName[E[i].mg]);
       const f2 = sec ? parseFloat((sec.getAttribute("style") || "").replace(/^.*font-size:\s*([\d.]+)px.*$/, "$1")) : 0, f3 = cod ? parseFloat((cod.getAttribute("style") || "").replace(/^.*font-size:\s*([\d.]+)px.*$/, "$1")) : 0;
       ok(f2 >= 16 && f3 >= 16, L + " R2: पंक्ति " + (i + 1) + ": कोड और सेक्टर की पंक्ति के अक्षर 16px या बड़े", f2 + " " + f3);
@@ -278,7 +280,7 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
     const S2 = JSON.parse(w2.localStorage.getItem(KS) || "{}"), PV2 = (S2.prev && S2.prev.udy) || [];
     ok(rows2.length === 5 && PV2.map((u) => u.n).join(",") === SRV.map((u) => u.n).join(",") && PV2.every((u, i) => u.m === SRV[i].mg && u.srv === 1 && u.cd === REP5.rows[i].code && u.nm === REP5.rows[i].name && u.sn === REP5.rows[i].e + " " + REP5.rows[i].sec),
        L + " N1: नतीजा server के रूप से (क्रम server का); फ़ोन में रखा नतीजा भी वही (नाम, कोड, सेक्टर server के)", JSON.stringify(PV2).slice(0, 260));
-    ok(rows2.every((r, i) => nameOf(r) === REP5.rows[i].name && tx(r.querySelector(".apt-code")) === (clabel + REP5.rows[i].code).trim() && tx(r.querySelector(".apt-sec")) === (label + REP5.rows[i].e + " " + REP5.rows[i].sec).trim()),
+    ok(rows2.every((r, i) => nameOf(r) === REP5.rows[i].name && tx(r.querySelector(".apt-code")) === (clabel + REP5.rows[i].code).trim() && tx(r.querySelector(".apt-sec")) === tx1(label + REP5.rows[i].e + " " + REP5.rows[i].sec)),
        L + " N1: हर पंक्ति: server का नाम, server का कोड, server का सेक्टर (फ़ोन की सूची के शब्द नहीं)", rows2.map((r) => nameOf(r) + " / " + tx(r.querySelector(".apt-code")) + " / " + tx(r.querySelector(".apt-sec"))).join(" | ").slice(0, 300));
     ok(!!card2 && card2.querySelectorAll(".apt-chip").length === 0 && !d2.getElementById("apt-all24") && !d2.getElementById("apt-udy-count"), L + " N1: सेक्टर के अंकों की कोई सूची नहीं; 5 उद्यम हों तो संख्या की पंक्ति नहीं");
     const b4 = rows2[3] ? rows2[3].querySelector("a.apt-btn.apt-mini") : null;
@@ -312,7 +314,7 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
     const c4 = P4.w.document.getElementById("apt-last");
     const secs4 = c4 ? Array.prototype.slice.call(c4.querySelectorAll(".apt-sec")) : [], cods4 = c4 ? Array.prototype.slice.call(c4.querySelectorAll(".apt-code")) : [];
     const names4 = cods4.map((x) => tx(x.previousElementSibling).replace(/^\d+\.\s*/, ""));
-    ok(!!c4 && secs4.length === 5 && cods4.length === 5 && c4.querySelectorAll(".apt-chip").length === 0 && secs4.every((x, i) => tx(x) === (label + REP5.rows[i].e + " " + REP5.rows[i].sec).trim()) && cods4.every((x, i) => tx(x) === (clabel + REP5.rows[i].code).trim()) && names4.join("|") === REP5.rows.map((u) => u.name).join("|"),
+    ok(!!c4 && secs4.length === 5 && cods4.length === 5 && c4.querySelectorAll(".apt-chip").length === 0 && secs4.every((x, i) => tx(x) === tx1(label + REP5.rows[i].e + " " + REP5.rows[i].sec)) && cods4.every((x, i) => tx(x) === (clabel + REP5.rows[i].code).trim()) && names4.join("|") === REP5.rows.map((u) => u.name).join("|"),
        L + " N4: दूसरे फ़ोन पर: server के 5 उद्यम, हर एक का कोड और सेक्टर; सेक्टर के अंक नहीं", c4 ? tx(c4).slice(0, 260) : "no card");
     sb = P4.w.document.getElementById("apt-report-save-btn"); if (sb) sb.click();
     for (let i = 0; i < 40 && !P4.calls.save.length; i++) await wait(50);
@@ -331,14 +333,14 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
       for (let i = 0; i < 80 && !X.w.document.getElementById("apt-udy-count"); i++) await wait(50);
       const cx = cardOf(X.w.document), rx = rowsOf(cx), cn = X.w.document.getElementById("apt-udy-count");
       ok(startOf(X.w.document) === "on", L + " N5: सूची है: \"इनमें से किसी 1 से शुरुआत\" दिखता है");
-      ok(rx.length === 3 && !!cn && tx(cn) === (fewS + "3").trim() && rx.every((r, i) => nameOf(r) === REP3.rows[i].name) && !!X.w.document.getElementById("apt-report-save-btn") && X.errs.length === 0,
+      ok(rx.length === 3 && !!cn && tx(cn) === tx1(fewS + "3") && rx.every((r, i) => nameOf(r) === REP3.rows[i].name) && !!X.w.document.getElementById("apt-report-save-btn") && X.errs.length === 0,
          L + " N5: server ने 3 उद्यम गिने: 3 ही पंक्तियाँ (कोई गढ़ी नहीं), और संख्या साफ़ लिखी", "rows " + rx.length + " · " + (cn ? tx(cn) : "no count") + " " + X.errs.join("|"));
       X.close();
       const X2 = await openPage(L, {});
       X2.w.ACS_APT_SESSION.unlock("free", GATE({ sid: SID, top: top5, rv: 2, rep: REP3, answered: 16, endAtMs: Date.now() - 86400000, finishDay: "2026-12-21", lang: L }));
       await wait(400);
       const c5 = X2.w.document.getElementById("apt-last");
-      ok(!!c5 && c5.querySelectorAll(".apt-code").length === 3 && tx(c5).indexOf((fewS + "3").trim()) > 0 && X2.errs.length === 0, L + " N5: कार्ड पर भी 3 ही, संख्या के साथ", c5 ? tx(c5).slice(0, 200) : "no card");
+      ok(!!c5 && c5.querySelectorAll(".apt-code").length === 3 && tx(c5).indexOf(tx1(fewS + "3")) > 0 && X2.errs.length === 0, L + " N5: कार्ड पर भी 3 ही, संख्या के साथ", c5 ? tx(c5).slice(0, 200) : "no card");
       X2.close();
     }
     /* ===== N6. कोई उद्यम नहीं: साफ़ वाक्य, सेव का बटन नहीं, कोई सेव-माँग नहीं ===== */
@@ -401,7 +403,7 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
     await wait(300);
     const c2 = P2.w.document.getElementById("apt-last");
     const secsO = c2 ? Array.prototype.slice.call(c2.querySelectorAll(".apt-sec")) : [], chipsO = c2 ? Array.prototype.slice.call(c2.querySelectorAll(".apt-chip")) : [];
-    ok(!!c2 && secsO.length === 5 && chipsO.length === 5 && secsO.every((x, i) => tx(x) === (label + secName[E[i].mg]).trim()) && !!(secsO[4].compareDocumentPosition(chipsO[0]) & 4),
+    ok(!!c2 && secsO.length === 5 && chipsO.length === 5 && secsO.every((x, i) => tx(x) === tx1(label + secName[E[i].mg])) && !!(secsO[4].compareDocumentPosition(chipsO[0]) & 4),
        L + " R8: पुरानी परीक्षा का कार्ड: इसी फ़ोन के 5 उद्यम (सेक्टर के साथ), फिर server के 5 सेक्टर (पुराना रूप)", c2 ? tx(c2).slice(0, 260) : "no card");
     const codO = c2 ? Array.prototype.slice.call(c2.querySelectorAll(".apt-code")) : [];
     ok(codO.length === 5 && codO.every((x, i) => tx(x) === (clabel + ucode(E[i].n)).trim()), L + " R8: पुराने कार्ड के हर उद्यम के साथ उसका ACS कोड (UDV3-04)", codO.map(tx).join(" | "));
@@ -419,7 +421,7 @@ const tx = (el) => (el ? el.textContent : "").replace(/\s+/g, " ").trim();
       P5.w.ACS_APT_SESSION.unlock("free", GATE(null));
       await wait(300);
       const hc = P5.w.document.getElementById("apt-hisab"), hs = hc ? Array.prototype.slice.call(hc.querySelectorAll(".apt-sec")) : [];
-      ok(!!hc && hs.length === 5 && hc.querySelectorAll(".apt-chip").length === 0 && hs.every((x, i) => tx(x) === (label + secName[E[i].mg]).trim()) && E.slice(0, 5).every((u) => tx(hc).indexOf(ucode(u.n)) > 0) && P5.errs.length === 0,
+      ok(!!hc && hs.length === 5 && hc.querySelectorAll(".apt-chip").length === 0 && hs.every((x, i) => tx(x) === tx1(label + secName[E[i].mg])) && E.slice(0, 5).every((u) => tx(hc).indexOf(ucode(u.n)) > 0) && P5.errs.length === 0,
          L + " \"पिछला हिसाब\" कार्ड: 5 उद्यम, हर एक का कोड और सेक्टर; सेक्टर के अंक नहीं", hc ? tx(hc).slice(0, 220) : "no card " + P5.errs.join("|"));
       P5.close();
     }

@@ -1,0 +1,1473 @@
+# generator/data/aptitude/ms/udyam.txt: मलय: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/ms.json) से एक-शब्दावली · AI-मसौदा, मलय भाषा-समिति की जाँच बाक़ी
+1|Beras
+2|Gandum
+3|Jagung/Bijirin Jagung
+4|Kekacang Dal
+5|Biji Minyak (Soya, Sawi)
+6|Tebu/Gula
+7|Kapas
+8|Jut
+9|Teh
+10|Kopi
+11|Mangga
+12|Pisang
+13|Anggur/Wain
+14|Epal
+15|Sitrus
+16|Avokado
+17|Gajus/Kekacang
+18|Beri Biru
+19|Tomato/Kentang
+20|Sayur Rempah
+21|Ternakan Tenusu
+22|Ternakan Kambing/Biri-biri
+23|Ternakan Ayam
+24|Ternakan Khinzir
+25|Akuakultur
+26|Penternakan Lebah
+27|Penternakan Ulat Sutera/Sutera
+28|Pengeluaran Bulu
+29|Bulu Llama/Alpaka
+30|Udang/Makanan Laut
+31|Penanaman Buluh
+32|Ladang Jati
+33|Penanaman Getah
+34|Kelapa
+35|Minyak Sawit
+36|Koko
+37|Gam/Resin
+38|Kayu Pulpa
+39|Kayu Binaan
+40|Gabus
+41|Lada Hitam
+42|Kunyit/Halia
+43|Buah Pelaga
+44|Safron
+45|Lidah Buaya/Herba
+46|Hem Industri
+47|Quinoa
+48|Stevia
+49|Vanila
+50|Pertanian Organik
+51|Kilang Beras/Tepung
+52|Kilang Minyak Masak
+53|Pemprosesan Tenusu
+54|Pemprosesan Daging
+55|Pemprosesan Makanan Laut
+56|Pemprosesan Buah/Sayur
+57|Pengeluaran Wain/Bir
+58|Pembuatan Coklat
+59|Bakeri
+60|Makanan Sejuk Beku
+61|Acar/Jeruk Manis/Chutney
+62|Pemprosesan Rempah
+63|Pembuatan Makanan Ternakan/Ayam
+64|Florikultur Komersial
+65|Pertanian Bersepadu Padi-Ikan
+66|Industri Minyak Perahan Sejuk dan Artisan
+67|Rantaian Bekalan Florikultur Komersial
+# ── समूह 2 ──
+68|Bijih Besi/Keluli
+69|Arang Batu
+70|Emas
+71|Berlian
+72|Tembaga
+73|Litium
+74|Kobalt
+75|Nikel
+76|Bauksit/Aluminium
+77|Uranium
+78|Mineral Nadir Bumi
+79|Granit/Marmar
+80|Garam
+81|Fosfat
+82|Potasy
+83|Minyak Mentah
+84|Gas Asli
+85|Gas Asli Cecair (LNG)
+86|Penapisan Petroleum
+# ── समूह 13 ──
+87|Petrokimia
+# ── समूह 2 ──
+88|CNG/PNG
+# ── समूह 20 ──
+89|Etanol/Biobahan Api
+90|Biodiesel
+# ── समूह 2 ──
+91|Perkhidmatan Perlombongan Arang Batu
+92|Perkhidmatan Telaga Minyak
+# ── समूह 20 ──
+93|Kuasa Solar
+94|Tenaga Angin
+95|Kuasa Hidro
+96|Tenaga Geoterma
+97|Biogas
+98|Tenaga Pasang Surut
+99|Hidrogen Hijau
+100|Storan Bateri
+101|Pembuatan Panel Solar
+102|Pembuatan Turbin Angin
+103|Air Minuman Berbungkus
+104|Rawatan/Penulenan Air
+105|Rawatan Kumbahan
+106|Pengurusan Sisa
+107|Kitar Semula
+# ── समूह 13 ──
+108|Pembuatan Polimer dan Resin
+# ── समूह 2 ──
+110|Perkhidmatan Penyelidikan dan Penerokaan Laut Dalam
+# ── समूह 3 ──
+111|Pembuatan Keluli
+112|Produk Aluminium
+113|Produk Tembaga/Loyang
+114|Perabot Logam
+115|Paip dan Kelengkapan Industri
+116|Struktur Keluli
+117|Wayar dan Kabel
+118|Tuangan Logam/Faundri
+119|Fabrikasi Kepingan Logam
+120|Spring dan Pengancing
+121|Peralatan Ladang/Traktor
+122|Peralatan Pembinaan
+123|Peralatan Perlombongan
+124|Mesin Pembungkusan
+125|Mesin Tekstil
+126|Mesin Pemprosesan Makanan
+128|Mesin Percetakan
+129|Pam dan Motor
+130|Penjana Kuasa
+131|Pembuatan Kereta
+132|Pembuatan Kenderaan Dua Roda
+133|Pembuatan Lori/Bas
+134|Pembuatan Traktor
+135|Kenderaan Elektrik (EV)
+136|Alat Ganti Kereta
+137|Tayar dan Getah
+138|Kaca Kenderaan
+139|Elektronik Kenderaan
+140|Pembuatan Motosikal
+141|Pembuatan Pesawat
+142|Pembuatan Helikopter
+143|Pembuatan Dron
+# ── समूह 24 ──
+145|Peralatan Pertahanan
+146|Sistem Radar/Pengawasan
+# ── समूह 3 ──
+148|Komponen Aeroangkasa
+150|Pembinaan Kapal
+151|Pelantar Minyak Luar Pesisir
+152|Kapal Selam
+153|Kapal Nelayan
+154|Yat/Bot Mewah
+155|Peralatan Pelabuhan
+# ── समूह 8 ──
+156|Perkhidmatan Maritim
+# ── समूह 3 ──
+158|Pembaikan Kapal
+159|Seni Bina Kapal
+160|Kaca Apung dan Kaca Industri
+161|Penyaduran Elektrik Logam dan Salutan Permukaan
+162|Pembuatan Gentian Kaca dan Komposit
+# ── समूह 4 ──
+163|Pembinaan Rumah
+164|Bangunan Pangsapuri
+165|Pembinaan Bangunan Komersial
+166|Pembangunan Perbandaran
+167|Rumah Mampu Milik
+168|Rumah Pasang Siap
+169|Bangunan Hijau
+170|Teknologi Rumah Pintar
+171|Reka Bentuk dan Hiasan Dalaman
+172|Reka Bentuk Landskap dan Taman
+173|Pembinaan Jalan
+174|Pembinaan Kereta Api
+175|Rel Metro
+176|Pembinaan Lapangan Terbang
+177|Pelabuhan/Dermaga
+178|Jambatan dan Jejambat
+179|Pembinaan Empangan
+180|Saluran Paip Air
+181|Talian Penghantaran Kuasa
+182|Pemasangan Menara Telekom
+183|Pembinaan Terowong
+184|Pembinaan Lombong Bawah Tanah
+185|Saluran Paip Minyak dan Gas
+186|Pembinaan Taman Solar
+187|Pemasangan Ladang Angin
+188|Pembinaan Loji Nuklear
+189|Pembinaan Hospital
+190|Pembinaan Stadium
+191|Pembangunan Taman Perindustrian
+192|Zon Ekonomi Khas (SEZ)
+# ── समूह 5 ──
+193|Benang Kapas
+194|Gentian Sintetik
+195|Pemprosesan Bulu
+196|Pemprosesan Sutera
+197|Produk Jut
+198|Tenunan Tangan
+199|Kait dan Hosieri
+200|Pembuatan Denim
+201|Tekstil Teknikal
+202|Tekstil Perubatan
+203|Pakaian Siap (RMG)
+204|Pakaian Sukan
+205|Fesyen Mewah
+206|Pakaian Tradisional
+207|Pakaian Kanak-kanak
+208|Pakaian Kerja/Seragam
+209|Baju Pengantin
+210|Butik Pereka
+211|Jenama Fesyen E-dagang
+212|Fesyen Pantas
+213|Barangan Kulit
+214|Pembuatan Kasut
+215|Pembuatan Beg Tangan
+216|Pelana dan Abah-abah
+217|Jaket/Pakaian Kulit
+218|Kasut Sukan
+219|Kulit Sintetik/PU
+220|Kasut Tradisional
+221|Kulit Kualiti Eksport
+222|Industri Penyamakan Kulit
+223|Barang Kemas Emas
+224|Barang Kemas Berlian
+225|Barang Kemas Perak
+226|Barang Kemas Tiruan/Fesyen
+227|Pembuatan Jam
+228|Cermin Mata/Kaca Mata
+229|Aksesori Beg Tangan
+230|Butang/Pengancing
+231|Barang Kemas Orang Asli/Tradisional
+232|Pemotongan Batu Permata
+# ── समूह 6 ──
+233|Ubat Generik
+234|Bahan Aktif Farmaseutikal (API)
+235|Pembuatan Vaksin
+236|Bioteknologi/Biofarmaseutikal
+237|Ubat Herba/Ayurveda
+238|Produk Homeopati
+239|Peranti Perubatan
+240|Peralatan Diagnostik
+241|Bekalan Hospital
+242|Alat Pembedahan
+243|Hospital/Klinik
+244|Teleperubatan
+245|Pelancongan Perubatan
+246|Perkhidmatan Pergigian
+247|Penjagaan Mata
+248|Perkhidmatan Kesihatan Mental
+249|Penjagaan Warga Emas
+250|Perkhidmatan Kesihatan di Rumah
+251|Perkhidmatan Ambulans
+252|Bank Darah/Plasma
+253|Bioteknologi Pertanian
+254|Bioteknologi Industri
+255|Bioteknologi Marin
+256|Kejuruteraan Tisu
+257|Terapi Gen
+258|Ujian DNA
+# ── समूह 1 ──
+259|Racun Perosak Bio
+260|Baja Bio
+# ── समूह 6 ──
+261|Kultur Sel
+262|Penyelidikan Sel Stem
+263|Ubat Veterinar dan Kesihatan Haiwan
+# ── समूह 20 ──
+264|Pengurusan Sisa Bioperubatan dan Berbahaya
+# ── समूह 7 ──
+265|Pembangunan Perisian
+266|Pembangunan Aplikasi Mudah Alih
+267|Pengkomputeran Awan
+# ── समूह 24 ──
+268|Keselamatan Siber
+# ── समूह 7 ──
+269|Kecerdasan Buatan dan Pembelajaran Mesin (AI/ML)
+270|Blockchain
+271|Internet Benda (IoT)
+272|Realiti Terimbuh dan Maya (AR/VR)
+273|Permainan Video
+274|Metaverse
+275|Pembuatan Semikonduktor/Cip
+276|Pembuatan Komputer/Laptop
+277|Pembuatan Telefon Mudah Alih/Telefon Pintar
+278|TV/Elektronik Pengguna
+279|Elektronik Industri
+280|Papan Litar Bercetak (PCB)
+281|Pembuatan LED/Paparan
+282|Komponen Elektronik
+283|Peralatan Percetakan 3D
+284|Pengkomputeran Kuantum
+285|Rangkaian Mudah Alih (4G/5G)
+286|Penyedia Perkhidmatan Internet (ISP)
+287|Komunikasi Satelit
+288|TV Kabel/Platform OTT
+# ── समूह 10 ──
+289|Penyiaran Radio
+# ── समूह 7 ──
+290|Rangkaian Gentian Optik
+291|Peralatan Telekom
+292|Pusat Panggilan/BPO
+# ── समूह 18 ──
+293|Pusat Data
+# ── समूह 7 ──
+294|Kabel Dasar Laut
+295|Platform E-Dagang
+296|Agensi Pemasaran Digital
+# ── समूह 10 ──
+297|Penciptaan Kandungan
+# ── समूह 23 ──
+299|Teknologi Kewangan (Fintech)
+# ── समूह 7 ──
+300|Platform Media Sosial
+301|Enjin Carian
+# ── समूह 10 ──
+302|Media/Berita Digital
+# ── समूह 7 ──
+303|Platform Bekerja Bebas
+304|Perisian sebagai Perkhidmatan (SaaS)
+305|Studio Kesan Visual dan Grafik Komputer (VFX/CGI)
+# ── समूह 18 ──
+306|Infrastruktur Pusat Data
+307|Infrastruktur Penyejukan dan Kuasa Pusat Data
+# ── समूह 8 ──
+308|Pengangkutan Lori
+309|Pengangkutan Bas
+310|Perkhidmatan Teksi/Kab
+311|E-Beca/Auto
+312|Penghantaran/Batu Terakhir
+313|E-Hailing (Teksi Aplikasi)
+314|Syarikat Logistik
+315|Pembungkus dan Pemindah
+316|Sewa Kereta
+317|Armada Kenderaan Elektrik
+318|Kereta Api Penumpang
+319|Kereta Api Kargo
+320|Perkhidmatan Rel Metro
+321|Pembuatan Peralatan Kereta Api
+322|Penyelenggaraan Kereta Api
+323|Rel Berkelajuan Tinggi
+# ── समूह 10 ──
+324|Katering Kereta Api
+325|Pelancongan Kereta Api
+# ── समूह 8 ──
+326|Rel Ringan/Trem
+327|Hyperloop
+328|Perkapalan Kontena
+329|Perkapalan Kargo Pukal
+330|Operasi Pelabuhan
+# ── समूह 1 ──
+331|Industri Perikanan
+# ── समूह 8 ──
+332|Perkhidmatan Feri
+333|Kapal Persiaran
+334|Operasi Kapal Tangki Minyak
+336|Bekalan Kapal
+337|Perkhidmatan Pengorekan
+338|Syarikat Penerbangan Penumpang
+339|Syarikat Penerbangan Kargo
+340|Operasi Lapangan Terbang
+341|Penyelenggaraan Pesawat
+342|Bahan Api Penerbangan
+343|Perkhidmatan Helikopter
+344|Penghantaran Dron
+345|Pengurusan Trafik Udara
+347|Sewa Khas Jet Persendirian
+348|Pergudangan
+349|Storan Sejuk
+350|Penyimpanan Bijirin/Silo
+351|Perkhidmatan Pewasapan
+352|Teknologi Logistik
+353|Pengurusan Rantaian Bekalan
+354|Pelepasan Kastam
+355|Penghantaran Fret
+356|Logistik Pihak Ketiga (3PL)
+357|Pemenuhan Pesanan E-dagang
+358|Kurier Ekspres dan Bungkusan Antarabangsa
+359|Logistik Rantaian Sejuk Farmaseutikal
+# ── समूह 9 ──
+360|Pasar Raya/Pasar Raya Besar
+361|Kedai Khusus
+362|Runcit E-dagang
+363|Gedung Beli-belah
+364|Kedai Serbaneka
+365|Rangkaian Farmasi/Jan Aushadhi
+366|Stesen Minyak/Runcit Bahan Api
+367|Runcit Elektronik
+368|Runcit Pakaian
+369|Pengedar Kereta
+370|Dagangan Komoditi Pertanian
+371|Dagangan Barang Industri
+# ── समूह 14 ──
+372|Perdagangan Import/Eksport
+# ── समूह 9 ──
+373|Dagangan Berlian/Permata
+# ── समूह 23 ──
+374|Bursa Komoditi
+# ── समूह 9 ──
+375|Dagangan Keluli
+376|Perdagangan Bahan Kimia
+377|Borong Makanan
+378|Pengedaran Elektronik
+379|Pengedaran Farmaseutikal
+# ── समूह 23 ──
+380|Perbankan Komersial
+381|Kewangan Mikro/MFI
+382|Perbankan Pelaburan
+383|Bursa Saham
+384|Dana Bersama
+385|Insurans
+386|Dana Pencen
+387|Modal Teroka
+388|Ekuiti Persendirian
+# ── समूह 9 ──
+390|Hartanah Kediaman
+391|Hartanah Komersial
+392|Hartanah Perindustrian
+# ── समूह 4 ──
+393|Pembangunan Tanah
+# ── समूह 23 ──
+394|Amanah Pelaburan Hartanah (REIT)
+# ── समूह 9 ──
+395|Pengurusan Hartanah
+# ── समूह 7 ──
+396|Teknologi Hartanah (Proptech)
+# ── समूह 4 ──
+397|Perundingan Pembinaan
+398|Perancangan Bandar
+399|Pembangunan Bandar Pintar
+# ── समूह 9 ──
+400|Penilaian dan Ukur Hartanah
+401|Ruang Kerja Bersama dan Pejabat Terurus
+402|Pajakan Peralatan Industri dan Armada
+# ── समूह 10 ──
+403|Hotel/Resort
+404|Pengendali Pelancongan
+405|Pelancongan Lasak
+407|Eko Pelancongan
+408|Pelancongan Budaya
+410|Pelancongan Persiaran
+411|Pelancongan Kesejahteraan
+412|Pelancongan Ladang/Lawatan Wain
+413|Restoran Mewah
+414|Makanan Jalanan/Dhaba
+415|Rangkaian Makanan Segera
+416|Perkhidmatan Katering
+417|Dapur Awan
+418|Aplikasi Penghantaran Makanan
+419|Bakeri/Kafe
+420|Bar/Pub
+421|Trak Makanan
+422|Katering Institusi
+423|Penerbitan Filem
+424|Penerbitan Televisyen
+425|Platform Menerusi Internet (OTT)
+426|Penerbitan Muzik
+428|Taman Hiburan/Tema
+# ── समूह 22 ──
+429|Hiburan Sukan
+# ── समूह 10 ──
+430|Komedi/Stand-up
+431|Sarkas/Persembahan
+# ── समूह 22 ──
+432|Akademi dan Pasukan E-sukan
+433|Liga dan Kelab Kriket
+434|Pengurusan Kelab dan Liga Bola Sepak
+435|Liga dan Kelab Bola Keranjang
+436|Tenis
+437|Sukan Olimpik
+438|Pembuatan Peralatan Sukan
+439|Akademi Sukan
+440|Pemakanan Sukan
+# ── समूह 11 ──
+442|Prasekolah/Tadika
+443|Sekolah Rendah
+444|Sekolah Menengah
+445|Sekolah CBSE/ICSE
+446|Sekolah Antarabangsa
+447|Pendidikan Khas
+448|Persekolahan di Rumah
+449|Sekolah Dalam Talian
+450|Sekolah Berasrama
+451|Sekolah Menengah Vokasional
+452|Kolej Kejuruteraan
+453|Kolej Perubatan
+454|Sekolah Perniagaan/MBA
+455|Sekolah Undang-undang
+456|Kolej Sastera dan Sains
+457|Kolej Pertanian
+458|Kolej Seni Halus
+459|Kolej Farmasi
+460|Sekolah Seni Bina
+461|Universiti
+462|ITI/Politeknik
+463|Institut Komputer
+464|Pusat Pembangunan Kemahiran
+465|Sekolah Memandu
+466|Sekolah Kecantikan/Kosmetologi
+467|Sekolah Masakan/Kulinari
+468|Institut Bahasa
+469|Akademi Muzik/Tarian
+471|Latihan Penerbangan
+472|Teknologi Pendidikan (Ed-tech)
+473|Kursus Dalam Talian Terbuka Besar-besaran (MOOC)
+474|Aplikasi Belajar Bahasa
+475|Platform Persediaan Ujian
+476|Latihan Korporat
+477|Pensijilan Profesional
+478|Bootcamp Pengaturcaraan
+479|Tuisyen Dalam Talian
+480|Aplikasi Pembelajaran Kanak-kanak
+481|Platform Penilaian Kemahiran
+482|Penyelidikan dan Pembangunan Farmaseutikal
+483|Penyelidikan Pertanian
+484|Penyelidikan Angkasa
+485|Penyelidikan Sains Bahan
+486|Makmal Penyelidikan AI/ML
+487|Penyelidikan Iklim
+488|Penyelidikan Marin
+489|Penyelidikan Pertahanan
+490|Badan Pemikir/Penyelidikan Dasar
+491|Penerbitan Akademik
+# ── समूह 12 ──
+492|Kraf Buluh
+493|Tembikar/Seramik
+494|Kraf Kayu
+495|Tenunan/Sulaman
+496|Permaidani/Hamparan
+497|Lukisan Rakyat (Madhubani, Warli)
+498|Seni Arca
+499|Seni Kaca
+500|Kraf Batu
+501|Artisan Lilin/Sabun
+# ── समूह 7 ──
+502|Reka Bentuk Grafik
+# ── समूह 5 ──
+503|Reka Bentuk Fesyen
+# ── समूह 3 ──
+505|Reka Bentuk Industri
+506|Reka Bentuk Produk
+# ── समूह 10 ──
+507|Studio Animasi
+508|Studio Fotografi
+509|Penerbitan Video
+# ── समूह 4 ──
+510|Reka Bentuk Seni Bina
+# ── समूह 12 ──
+511|Reka Bentuk UX/UI
+# ── समूह 10 ──
+512|Penerbitan Buku
+513|Majalah/Jurnal
+514|Akhbar
+516|Penerbitan Podcast
+517|Filem Dokumentari
+519|Komik/Manga
+# ── समूह 21 ──
+520|Penerbitan Keagamaan
+# ── समूह 12 ──
+521|Kandungan Pendidikan
+# ── समूह 10 ──
+522|Pengurusan Muzium
+523|Pelancongan Warisan
+524|Pesta Budaya
+# ── समूह 12 ──
+525|Muzik/Tarian Tradisional
+526|Pemuliharaan Seni Rakyat
+527|Perkhidmatan Arkeologi
+528|Galeri Seni
+529|Perniagaan Barang Antik
+530|Perkhidmatan Pemulihan
+531|Program Pertukaran Budaya
+# ── समूह 13 ──
+532|Bahan Kimia Asas
+533|Bahan Kimia Khusus
+534|Bahan Kimia Pertanian
+535|Cat dan Salutan
+536|Pelekat
+537|Produk Getah
+538|Produk Plastik
+539|Bahan Polimer/Komposit
+540|Pewarna dan Pigmen
+541|Gas Industri
+542|Sabun
+543|Syampu/Penjagaan Rambut
+544|Penjagaan Kulit/Kosmetik
+545|Ubat Gigi/Penjagaan Mulut
+546|Bahan Pencuci
+547|Pencuci Rumah
+548|Produk Bayi
+549|Kebersihan Wanita
+550|Minyak Wangi dan Deodoran
+551|Produk Kebersihan
+# ── समूह 1 ──
+552|Pembuatan Makanan dan Aksesori Haiwan Peliharaan
+# ── समूह 3 ──
+553|Pembungkusan Kertas
+554|Pembungkusan Plastik
+555|Pembungkusan Kaca
+556|Tin/Bekas Logam
+557|Pembungkusan Fleksibel
+558|Kotak Beralun
+559|Pembungkusan Mesra Alam
+560|Pembungkusan Farma
+561|Pembungkusan Makanan
+562|Pembungkusan Mewah
+# ── समूह 4 ──
+563|Simen
+564|Bar Keluli/TMT
+565|Bata/Jubin
+# ── समूह 2 ──
+566|Pasir/Agregat
+# ── समूह 4 ──
+568|Kaca Bangunan
+569|Paip PVC/CPVC
+570|Papan Lapis/Papan MDF
+571|Jubin Seramik/Vitrified
+572|Produk Kalis Air
+# ── समूह 3 ──
+573|Pembungkusan Industri dan Pelindung
+# ── समूह 1 ──
+574|Industri Kanabis Sah
+575|Sirap Mapel (Model Kanada)
+576|Udang Karang/Makanan Laut
+# ── समूह 10 ──
+577|Industri Filem Hollywood
+# ── समूह 15 ──
+578|Industri Angkasa Swasta
+# ── समूह 7 ──
+579|Ekosistem Syarikat Pemula Silicon Valley
+# ── समूह 2 ──
+580|Retakan Hidraulik Gas Asli
+# ── समूह 1 ──
+581|Ternakan Salmon
+# ── समूह 24 ──
+582|Pertahanan Aeroangkasa
+# ── समूह 5 ──
+583|Industri Bulu Haiwan (Model Kanada)
+584|Barangan Mewah (Model Perancis)
+# ── समूह 1 ──
+585|Wain dan Champagne (Model Perancis, Itali)
+# ── समूह 5 ──
+586|Jam Tangan Swiss/Kejituan
+# ── समूह 22 ──
+587|Lumba Kereta dan Formula One (F1)
+# ── समूह 5 ──
+588|Industri Fesyen (Model Milan, Paris)
+# ── समूह 20 ──
+589|Kuasa Nuklear
+# ── समूह 6 ──
+590|Inovasi Farmaseutikal (Model Switzerland)
+# ── समूह 8 ──
+591|Logistik Pelabuhan Rotterdam
+# ── समूह 11 ──
+592|Eksport Kebajikan/Pendidikan Nordik
+# ── समूह 10 ──
+594|Pelancongan Safari dan Hidupan Liar
+# ── समूह 14 ──
+595|Eksport Koko dan Kopi
+597|Eksport Mineral Kritikal
+# ── समूह 23 ──
+598|Wang Mudah Alih (Model Kenya)
+# ── समूह 10 ──
+599|Filem Nollywood (Model Nigeria)
+600|Muzik Afrobeat (Model Nigeria)
+# ── समूह 14 ──
+601|Eksport Bunga
+# ── समूह 1 ──
+602|Pertanian Savana
+# ── समूह 14 ──
+603|Perdagangan AfCFTA
+# ── समूह 10 ──
+604|Eko-Pelancongan Amazon
+# ── समूह 14 ──
+605|Eksport Kacang Soya dan Daging Lembu
+# ── समूह 1 ──
+606|Pembinaan Jenama Kopi
+# ── समूह 14 ──
+607|Eksport Quinoa
+# ── समूह 2 ──
+608|Perlombongan Tembaga (Model Chile, Peru)
+609|Perlombongan Litium (Model Chile, Argentina)
+# ── समूह 3 ──
+610|Pembuatan Pesawat Serantau (Model Brazil)
+# ── समूह 8 ──
+611|Perkhidmatan Terusan Panama
+# ── समूह 1 ──
+613|Industri Pisco dan Rum
+# ── समूह 14 ──
+614|Eksport Teknologi Perlombongan
+615|Eksport Wain
+616|Eksport Bulu dan Merino
+617|Eksport Daging Lembu/Biri-biri
+618|Eksport Uranium
+619|Eksport LNG
+# ── समूह 2 ──
+620|Perlombongan Opal dan Permata
+# ── समूह 10 ──
+621|Pelancongan Alam (Model Australia)
+# ── समूह 1 ──
+622|Produk Kanggaru
+# ── समूह 14 ──
+623|Eksport Kiwi/Tenusu NZ
+# ── समूह 5 ──
+625|Kilang Pakaian Hijau
+# ── समूह 14 ──
+626|Eksport Teh
+# ── समूह 2 ──
+627|Perlombongan Permata dan Nilam
+# ── समूह 14 ──
+628|Eksport Permaidani
+629|Eksport IT dan Perisian
+630|Eksport Farmaseutikal
+631|Perkhidmatan Kiriman Wang
+632|Eksport Kuasa Hidro
+633|Eksport Tekstil Pakistan
+635|Eksport Getah
+# ── समूह 2 ──
+636|Perlombongan Timah (Model Indonesia, Malaysia)
+# ── समूह 14 ──
+638|Eksport Beras
+# ── समूह 10 ──
+639|Pelancongan Pulau dan Pantai (Model Bali)
+# ── समूह 1 ──
+642|Penuaian dan Perdagangan Kayu Jati
+# ── समूह 5 ──
+643|Pakaian Kemboja
+# ── समूह 2 ──
+644|Minyak dan Gas (Model Teluk)
+# ── समूह 23 ──
+645|Kewangan Islam
+# ── समूह 9 ──
+646|Dagangan Emas (Model Dubai)
+# ── समूह 14 ──
+647|Eksport Kurma
+# ── समूह 1 ──
+649|Industri Makanan Halal
+# ── समूह 21 ──
+650|Pelancongan Haji/Umrah
+# ── समूह 9 ──
+651|Hartanah (Model Dubai)
+# ── समूह 24 ──
+652|Industri Pertahanan
+# ── समूह 14 ──
+653|Eksport Petrokimia
+# ── समूह 15 ──
+654|Pembangunan Model AI
+655|Penjagaan Kesihatan AI
+656|Pertanian AI
+657|Kewangan AI
+658|Pembuatan AI
+659|Pendidikan AI
+660|Perkhidmatan Undang-undang AI
+661|Pengambilan Pekerja dengan AI
+662|Kenderaan Autonomi (Pandu Sendiri)
+663|Robotik AI
+664|Pelancaran Angkasa Komersial
+665|Pembuatan Satelit
+666|Pelancongan Angkasa
+667|Perlombongan Asteroid
+668|Pertanian Angkasa
+669|Ekonomi Bulan
+670|Sokongan Misi Marikh
+671|Pemerhatian Bumi
+672|Perkhidmatan GPS/Navigasi
+673|Pertahanan Angkasa
+674|Daging Ditumbuhkan di Makmal
+675|Pertanian Menegak
+676|Penyuntingan Gen (CRISPR)
+677|Perubatan Peribadi
+678|Panjang Umur/Anti-Penuaan
+679|Produk Mikrobiom
+680|Biologi Sintetik
+681|Bahan Berasaskan Bio
+682|Protein Serangga
+683|Makanan Laut Berasaskan Sel
+684|Pelakuran Nuklear
+685|Ekonomi Hidrogen
+686|Ammonia sebagai Bahan Api
+687|Bateri Keadaan Pepejal
+688|Superkonduktor
+689|Penuaian Tenaga
+690|Keluli Hijau
+691|Simen Hijau
+692|Penangkapan dan Penyimpanan Karbon (CCS)
+694|Produk sebagai Perkhidmatan
+# ── समूह 20 ──
+695|Kitar Semula Sisa Elektronik
+696|Kitar Semula Tekstil
+697|Teknologi Sisa Makanan
+698|Perlombongan Bandar
+699|Produk Boleh Terurai
+# ── समूह 15 ──
+700|Ekonomi Perkongsian
+# ── समूह 20 ──
+701|Industri Kitar Naik
+702|Pembuatan Tanpa Sisa
+703|Produk Neutral Karbon
+# ── समूह 16 ──
+704|Firma Guaman
+705|Perkhidmatan Undang-undang Korporat
+706|Perkhidmatan Harta Intelek (IP)
+707|Perkhidmatan Paten dan Tanda Dagangan
+708|Timbang Tara dan Pengantaraan
+709|Perkhidmatan Pematuhan dan Peraturan
+710|Perkhidmatan Setiausaha Syarikat (CS)
+711|Perkhidmatan Siasatan Forensik
+712|Penyumberan Luar Proses Undang-undang (LPO)
+713|Perkhidmatan E-Penemuan Bukti
+714|Akauntan Bertauliah (CA)
+715|Perundingan Cukai (GST, Cukai Pendapatan)
+716|Perkhidmatan Audit
+717|Perkhidmatan Simpan Kira
+# ── समूह 10 ──
+718|Pemprosesan Gaji
+719|Khidmat Nasihat Perniagaan
+720|Perundingan Pengurusan
+721|Perkhidmatan Nasihat Risiko
+722|Perundingan Alam Sekitar, Sosial dan Tadbir Urus (ESG)
+723|Perkhidmatan Nasihat Korporat
+724|Agensi Pengambilan Pekerja
+725|Carian Eksekutif/Pemburu Bakat
+726|Perkhidmatan Penempatan Pekerja
+727|Perkhidmatan Pekerjaan Sementara
+728|Platform Pekerja Gig
+731|Teknologi HR (HRTech)
+# ── समूह 11 ──
+732|Perkhidmatan Peperiksaan dan Ujian Psikometrik
+# ── समूह 10 ──
+733|Perkhidmatan Penempatan Semula Kerja
+# ── समूह 17 ──
+734|Pentadbiran Awam
+735|Perkhidmatan Perbandaran
+736|E-Tadbir Urus
+737|Pentadbiran Hasil
+738|Perolehan Awam
+739|Perkhidmatan Statistik
+740|Perkhidmatan Banci
+741|Pentadbiran Polisi
+742|Pihak Berkuasa Kawal Selia
+744|Pertubuhan Bukan Kerajaan (NGO)
+745|Pertubuhan Amal
+746|Perusahaan Sosial
+747|Yayasan Dermawan
+748|Pertubuhan Kemanusiaan
+749|Pembangunan Komuniti
+750|Pembangunan Antarabangsa
+# ── समूह 21 ──
+751|Pertubuhan Berasaskan Agama
+752|Institusi Keagamaan (Kuil, Masjid, Gereja, Gurudwara)
+# ── समूह 10 ──
+754|Dobi dan Cucian Kering
+755|Perkhidmatan Salun dan Kecantikan
+756|Pusat Spa dan Kesejahteraan
+757|Perkhidmatan Penjagaan Haiwan Peliharaan
+758|Perkhidmatan Pengemasan
+759|Perkhidmatan Penyelenggaraan Rumah
+760|Perkhidmatan Perancangan Majlis
+761|Perkhidmatan Perkahwinan
+762|Perkhidmatan Pengebumian
+# ── समूह 9 ──
+764|Penjaja Jalanan
+# ── समूह 20 ──
+765|Pengumpul Barang Lusuh/Sisa
+# ── समूह 12 ──
+766|Tukang Besi Tradisional
+767|Tukang Tembikar Tradisional
+768|Tukang Kasut Tradisional
+# ── समूह 10 ──
+769|Dobi Tradisional
+770|Tukang Gunting Tradisional
+# ── समूह 23 ──
+771|Pajak Gadai dan Pinjaman Emas
+# ── समूह 5 ──
+772|Charkha dan Khadi
+# ── समूह 12 ──
+773|Pembuatan Patung/Murti
+# ── समूह 18 ──
+774|Broker Data
+775|Anotasi Data (Data Latihan AI)
+776|Pemetaan Sistem Maklumat Geografi (GIS)
+777|Perkhidmatan Maklumat Geospatial
+778|Perkhidmatan Analitik Data
+779|Perisikan Perniagaan
+780|Penyelidikan Pasaran
+781|Penyelidikan Pengguna
+782|Platform Data Terbuka
+783|Pengewangan Data
+# ── समूह 10 ──
+784|Ekonomi Pempengaruh
+785|Ekonomi Pencipta
+786|Rangkaian Penerbitan YouTube (MCN)
+787|Penstriman Langsung
+788|Surat Berita dan Media Langganan
+789|Industri Buku Audio
+790|Fotografi dan Video Stok
+791|Perdagangan Pencipta (Barangan Jenama)
+792|Pelesenan Aset Digital
+793|Platform Keahlian Peminat
+# ── समूह 11 ──
+794|Penyelidikan Akademik
+# ── समूह 6 ──
+795|Penyelidikan Klinikal (CRO)
+# ── समूह 11 ──
+796|Penyelidikan Sosial
+# ── समूह 18 ──
+797|Tinjauan Pendapat/Kaji Selidik
+798|Perkhidmatan Ramalan Cuaca
+# ── समूह 23 ──
+799|Penyelidikan/Penganalisis Kewangan
+# ── समूह 11 ──
+800|Makmal Penyelidikan Industri
+802|Penyelidikan Arkeologi
+# ── समूह 18 ──
+803|Perkhidmatan Data Angkasa
+# ── समूह 7 ──
+805|Reka Bentuk Semikonduktor Tanpa Kilang
+806|Pembuatan Faundri Semikonduktor
+807|Pembungkusan dan Pengujian Cip (OSAT)
+808|Perisian Automasi Reka Bentuk Elektronik (EDA)
+809|Peralatan Semikonduktor
+810|Cip Memori
+811|Semikonduktor Kuasa (GaN, SiC)
+812|Semikonduktor Sebatian
+813|Fotonik/Cip Optik
+814|Cip Kuantum
+# ── समूह 19 ──
+815|Robotik Industri
+816|Robotik Perkhidmatan
+817|Robotik Pertanian (Semburan Dron)
+818|Robotik Perubatan
+819|Robotik Humanoid
+820|Robotik Bawah Air
+821|Robotik Angkasa
+822|Robot Kolaboratif (Cobots)
+823|Perisian Robot/AI
+824|Perkhidmatan Penyelenggaraan Robot
+# ── समूह 3 ──
+825|Pembuatan Aditif/Percetakan 3D
+# ── समूह 15 ──
+826|Nanoteknologi
+# ── समूह 19 ──
+827|Kilang Pintar (Industri 4.0)
+828|Industri Kembar Digital
+# ── समूह 3 ──
+829|Kejuruteraan Bahan Termaju
+830|Kejuruteraan Kejituan
+831|Pembuatan Mikro
+832|Pembuatan Bilik Bersih
+# ── समूह 7 ──
+833|Elektronik Boleh Lentur
+# ── समूह 15 ──
+834|Biopembuatan
+# ── समूह 20 ──
+835|Teknologi Iklim (CleanTech)
+836|Pelaporan Alam Sekitar, Sosial dan Tadbir Urus (ESG)
+837|Perkhidmatan Perakaunan Karbon
+838|Perundingan Risiko Iklim
+839|Perkhidmatan Biodiversiti
+# ── समूह 23 ──
+840|Kewangan Hijau
+# ── समूह 20 ──
+841|Rantaian Bekalan Mampan
+# ── समूह 23 ──
+842|Insurans Iklim
+# ── समूह 20 ──
+843|Perundingan Sifar Bersih
+844|Analitik Data Iklim
+845|Penanaman Rumpai Laut
+847|Perkhidmatan Pemerhatian Lautan
+# ── समूह 2 ──
+848|Perlombongan Laut Dalam
+# ── समूह 20 ──
+849|Tenaga Boleh Baharu Marin
+850|Tenaga Angin Luar Pesisir
+852|Teknologi Penyahgaraman
+853|Pembersihan Plastik Lautan
+855|Dagangan dan Broker Kredit Karbon
+# ── समूह 21 ──
+856|Astrologi dan Jyotish
+857|Vastu/Feng Shui
+858|Tarot/Numerologi
+859|Perkhidmatan Pelancongan Keagamaan
+860|Barang Puja/Setanggi
+861|Perkhidmatan Yoga/Meditasi
+862|Pengurusan Ziarah
+863|Pembangunan Aplikasi Keagamaan
+864|Pusat Retret Rohani
+865|Pengurusan Kuil/Gereja
+# ── समूह 22 ──
+866|Pengurusan Sukan
+867|Hak Media Sukan
+868|Pengurusan Acara Sukan
+869|Perwakilan Atlet
+870|Sukan Fantasi
+871|Analitik Sukan
+872|Industri Sukan Lasak
+873|Kejohanan E-sukan
+874|Pengurusan Venue Sukan
+# ── समूह 23 ──
+876|Insurans Kesihatan
+877|Insurans Semula
+878|Insurans Pertanian (Insurans Tanaman)
+879|Insurans Marin
+880|Teknologi Insurans (InsurTech)
+881|Perkhidmatan Mata Wang Kripto
+882|Pengurusan Aset Digital
+883|Pengurusan Kekayaan
+884|Perkhidmatan Pejabat Keluarga
+885|Kewangan Terbenam
+886|Neobank
+887|Beli Sekarang Bayar Kemudian (BNPL)
+888|Platform Pelaburan Mikro
+889|Platform Pendanaan Awam
+890|Fintech Islam
+# ── समूह 24 ──
+891|Perkhidmatan Keselamatan Fizikal
+892|Agensi Keselamatan Persendirian
+893|Sistem Pengawasan Elektronik
+894|Sistem Kawalan Akses
+895|Perkhidmatan Perlindungan Kebakaran
+896|Perkhidmatan Pemulihan Bencana
+897|Respons Insiden Siber
+898|Pengurusan Kecemasan
+899|Perundingan Keselamatan
+900|Perkhidmatan Keselamatan Forensik
+# ── समूह 3 ──
+901|Pembuatan Ringan China
+902|Pembuatan Berat China
+# ── समूह 7 ──
+903|Elektronik China
+# ── समूह 20 ──
+904|Pembuatan Solar China
+# ── समूह 3 ──
+905|Pembuatan Kenderaan Elektrik China
+# ── समूह 1 ──
+906|Penanaman Padi China (Padi Hibrid)
+# ── समूह 12 ──
+908|Industri Buluh China
+# ── समूह 7 ──
+909|E-Dagang China (Jualan Langsung)
+# ── समूह 14 ──
+910|Pembuatan Jalur dan Jalan China
+# ── समूह 7 ──
+911|Industri Elektrik Jepun
+# ── समूह 19 ──
+912|Robotik Jepun
+# ── समूह 1 ──
+913|Teknologi Pertanian Jepun
+# ── समूह 3 ──
+914|Sistem Pengeluaran Toyota (Pembuatan Lean)
+# ── समूह 1 ──
+915|Industri Makanan Jepun
+# ── समूह 7 ──
+916|Elektronik Korea Selatan
+# ── समूह 3 ──
+917|Pembinaan Kapal Korea Selatan
+# ── समूह 10 ──
+918|Industri Budaya Korea Selatan (K-Culture)
+# ── समूह 3 ──
+919|Industri Keluli Korea Selatan
+# ── समूह 7 ──
+920|Teknologi Paparan Korea Selatan
+921|Elektronik Vietnam
+# ── समूह 5 ──
+922|Industri Tekstil Vietnam
+# ── समूह 1 ──
+923|Industri Kopi Vietnam
+924|Udang dan Makanan Laut Vietnam
+# ── समूह 12 ──
+925|Ekonomi Buluh Vietnam
+# ── समूह 23 ──
+926|Hab Kewangan Singapura
+# ── समूह 8 ──
+927|Hab Logistik Singapura
+# ── समूह 6 ──
+928|Hab Bioperubatan Singapura
+# ── समूह 11 ──
+929|Eksport Pendidikan Singapura
+# ── समूह 17 ──
+930|Negara Pintar Singapura
+# ── समूह 10 ──
+931|Industri Pelancongan Thailand
+# ── समूह 1 ──
+932|Industri Makanan Thailand
+# ── समूह 3 ──
+933|Automotif Thailand
+# ── समूह 1 ──
+934|Industri Getah Thailand
+# ── समूह 5 ──
+935|Permata dan Barang Kemas Thailand
+# ── समूह 1 ──
+936|Ternakan Tenusu Australia (Berasaskan Padang Ragut)
+937|Industri Bulu Biri-biri Australia (Merino)
+938|Industri Daging Lembu Australia
+# ── समूह 2 ──
+939|Teknologi Perlombongan Australia
+# ── समूह 1 ──
+940|Industri Wain Australia
+941|Akuaponik (Ikan dan Sayur Bersama)
+942|Pertanian Tepat (Model Asia)
+943|Pertanian Kontrak (Model Thailand, Vietnam)
+# ── समूह 14 ──
+944|Zon Pemprosesan Eksport (Model China, Vietnam)
+# ── समूह 3 ──
+945|Kaizen (Penambahbaikan Berterusan)
+# ── समूह 10 ──
+947|Perjudian dan Loteri
+948|Tatu dan Seni Badan
+950|Industri Cari Jodoh dan Janji Temu
+# ── समूह 1 ──
+951|Penanaman Cendawan dan Perniagaan
+# ── समूह 7 ──
+952|Pusat Perkhidmatan Digital
+# ── समूह 1 ──
+953|Bawang dan Bawang Putih
+954|Sayur Hijau (Petola Parwal, Bendi, Terung, Labu Air)
+955|Kubis Bunga dan Kubis
+956|Kacang Pis dan Kacang Buncis
+957|Ubi Kaki Gajah dan Keladi
+958|Laici (Shahi dan China)
+959|Jambu Batu dan Betik
+960|Makhana (Biji Teratai, mentah dan letup)
+961|Rempah (Kunyit, Halia, Ketumbar, Cili)
+962|Vermikompos dan Kek Najis Lembu
+963|Buruh Ladang (Menuai, Menanam Anak Padi) dan Semburan Racun Perosak
+964|Paip Pengairan, Sistem Titis dan Pemercik
+965|Pemotong Rumput Ternakan (Mesin Kutti, manual dan elektrik)
+966|Peralatan Bekas Makan, Minum dan Pengeram Ayam
+967|Kepingan Rumah Poli, Jaring Hijau (Jaring Teduh) dan Filem Sungkupan
+968|Kit Ujian Tanah dan Meter pH
+969|Paket Benih Sayur Hibrid dan Asli
+970|Makanan Ikan serta Kapur dan Ubat Kolam
+971|Pengering Solar (untuk buah, sayur, cendawan dan ikan)
+972|Bilik Sejuk Solar (unit simpanan sejuk mikro)
+973|Perangkap Serangga Solar (perangkap cahaya solar) dan Perangkap Feromon
+974|Mesin Pagar Solar (perlindungan ladang)
+975|Kultur Azolla (makanan ternakan) dan Dulang Rumput Hidroponik
+976|Buah Tin
+977|Nanas
+978|Delima
+979|Gooseberi India (Aonla)
+980|Pic
+981|Asam Jawa
+982|Nangka
+983|Kiwi
+984|Kurma (Khajoor)
+985|Aprikot
+986|Chironji
+987|Chilgoza (Kacang Pain)
+988|Ciku (Chiku)
+989|Tapioka (Ubi Kayu)
+990|Pir
+991|Bidara India (Ber)
+992|Mahua
+993|Nona (Sitafal)
+994|Strawberi
+# ── समूह 2 ──
+995|Bekalan Tanah Liat dan Tanah Tambun
+996|Kapur, Surkhi dan Bahan Sapu Kapur
+# ── समूह 4 ──
+997|Blok Penurap dan Jubin Saling Kunci
+998|Bangsal Zink, Kepingan Bumbung Berwarna dan Kepingan Asbestos
+# ── समूह 1 ──
+999|Sattu Kacang Kuda dan Jagung (buatan rumah)
+1000|Katarni Chura (emping padi) dan Murhi (bertih beras)
+1001|Gula Merah Asli (blok dan serbuk)
+1002|Papad, Adauri (Wadi) dan Tilauri
+1003|Thekua, Khaja dan Anarsa (kuih tradisional)
+1004|Tilkut dan Lai (Chura, Murhi, Til)
+1005|Gujiya (Pidkiya), Peda dan Laddu
+1006|Snek Makhana Panggang dan Namkeen
+# ── समूह 12 ──
+1007|Pinggan dan Mangkuk Daun (daun Sal, daun pisang, kertas)
+1008|Penyapu (Penyapu Rumput dan Penyapu Lidi)
+# ── समूह 3 ──
+1009|Buku Latihan Sekolah, Buku Daftar dan Buku Tulis
+1010|Kapur (batu tulis dan papan hitam) dan Pemadam
+# ── समूह 12 ──
+1011|Pelita Najis Lembu, Dhoop dan Pasu Bunga
+# ── समूह 1 ──
+1012|Mi, Bihun (Sewai) dan Pasta (unit kecil)
+1013|Ketulan Soya (Nutrela) dan Tauhu (Paneer Soya)
+1014|Bongkah Ais (kilang ais) serta Aiskrim, Kulfi
+# ── समूह 3 ──
+1015|Paku Besi, Kawat Berduri (kawat pagar) dan Jaring
+# ── समूह 5 ──
+1016|Kanvas, Kain Khemah dan Shamiana Berjahit
+# ── समूह 3 ──
+1017|Kalungan Bunga, Jambangan dan Setanggi Bunga Kering
+1018|Cawan Kertas, Gelas Pakai Buang dan Bekas Makanan
+1019|Peti Pembungkusan Buah dan Sayur (plastik dan kayu)
+1020|Label Produk, Pelekat Kod Bar dan Pita Pembungkusan
+# ── समूह 1 ──
+1021|Kek, Kek Cawan dan Coklat Buatan Rumah (pembakar wanita di rumah)
+# ── समूह 12 ──
+1022|Rakhi, Toran, Bandanwar dan Hiasan Perayaan Buatan Tangan
+# ── समूह 1 ──
+1023|Sattu Berkhasiat, Malt Ragi dan Bijirin Buatan Rumah untuk Kanak-kanak
+# ── समूह 4 ──
+1024|Tukang Batu
+1025|Tukang Jubin dan Marmar
+1026|Tukang Paip (Pemasangan Paip dan Pili)
+1027|Tukang Kayu (Pemasangan Pintu dan Tingkap)
+1028|Jurukimpal (Pagar dan Gril Besi)
+1029|Tukang Acuan dan Ikat Besi Tetulang
+1030|Tukang POP dan Siling Palsu
+1031|Mekanik Telaga Gerudi dan Pam Tangan
+1032|Pemasangan Kaca dan Aluminium
+1033|Pemasang Perancah (standard Teluk dan asing)
+1034|Pemasang Paip Industri dan Jurukimpal TIG/MIG
+1035|Juruteknik HVAC (AC pusat dan loji penyejuk)
+# ── समूह 24 ──
+1036|Pegawai Keselamatan Industri dan Pembantu Keselamatan Kebakaran
+# ── समूह 4 ──
+1037|Tukang Papan Gipsum, Dinding Kering dan Penebat
+1038|Pemasang Keluli dan Tukang Cat Industri (sembur pasir)
+# ── समूह 5 ──
+1039|Tukang Jahit Wanita (Blaus, Sut, Lehenga)
+1040|Tukang Jahit Lelaki (Kemeja, Seluar, Kurta)
+1041|Sulaman, Pico dan Kerja Fall pada Kain
+1042|Sari, Selendang dan Kain Sutera Bhagalpuri
+1043|Kain Dalam, Baju Tidur dan Kurti Berjahit
+1044|Kelambu serta Tilam-Selimut Kapas (memukul dan mengisi)
+1045|Jahitan Langsir, Sarung Sofa, Alas Meja dan Penutup Peti Sejuk
+# ── समूह 6 ──
+1046|Fisioterapi dan Urut Tulang-Sendi (lawatan ke rumah)
+1047|Makmal Patologi dan Pengambilan Sampel Darah di Rumah
+1048|Doktor Veterinar dan Pashu Mitra (Permanian Beradas, Vaksinasi)
+# ── समूह 7 ──
+1049|Pembaikan Pencetak dan Mesin Fotokopi, Isi Semula Toner
+1050|Menaip Hindi-Inggeris, Kemasukan Data dan DTP
+1051|Fotokopi, Cetakan, Laminasi dan Penjilidan Lingkaran
+# ── समूह 8 ──
+1052|Pickup, Magic dan Chhota Hathi (pengangkutan barang)
+1053|Pemandu Komersial Antarabangsa (Teluk dan luar negara)
+1054|Penarik Kereta Tangan dan Porter (memunggah barang)
+1055|Pemandu Bas dan Van Sekolah
+1056|Bengkel Ketuk, Cat dan Pembaikan Badan Kenderaan
+1057|Juruelektrik Kenderaan dan Pengecasan Bateri
+1058|Pemasangan Sarung Kerusi, Hud dan Rexine Kenderaan
+1059|Pembuatan Plat Nombor (HSRP) dan Pelekat Radium
+1060|Van Tunda dan Bantuan Tepi Jalan
+1061|Pemasangan dan Servis Kit CNG
+1062|Perkhidmatan Timbang Dharamkanta (jambatan timbang lori elektronik)
+1063|Pemilih, Pembungkus dan Pembantu Inventori Gudang (kerja perantau)
+# ── समूह 9 ──
+1064|Bilik Sewa dan Rumah Tumpangan (untuk pelajar dan pekerja)
+1065|Rumah Sewa dan Flat Keluarga
+1066|PG dan Asrama (dengan makanan)
+1067|Tempahan Dewan Kahwin dan Dewan Komuniti
+1068|Pajakan Kolam dan Dusun (Mangga, Laici)
+1069|Kipas Siling, Kipas Meja dan Kipas Ekzos
+1070|Penyejuk Udara, Pemanas Bilik dan Pemanas Air
+1071|Peti Sejuk, Mesin Basuh dan AC
+1072|Pengisar, Dapur Induksi dan Seterika Elektrik
+1073|Penstabil Voltan, MCB dan Papan Sambungan
+1074|Penulen Air RO dan Kartrij Penapis
+1075|Mesin Jahit (pedal dan motor) dan Mesin Overlock
+1076|Peranti Cap Jari Biometrik dan Pencetak Terma (untuk CSC)
+1077|Set Pembesar Suara, Mikrofon dan Penguat
+1078|Pasar Borong Sayur dan Kentang-Bawang
+1079|Pasar Borong Buah (mangga, laici, pisang, epal)
+1080|Bekalan Borong Susu, Paneer dan Khoa (pasar tenusu)
+1081|Peniaga Borong Perkakasan, Papan Lapis dan Bahan Binaan
+1082|FPO (Pertubuhan Pengeluar Petani) dan Pusat Belian Pukal Jeevika
+1083|Akuarium, Ikan Hiasan dan Penapis
+# ── समूह 10 ──
+1084|Artis Inai (Perkhidmatan di Rumah)
+1085|Bekal Makanan Rumah Segar dan Thali Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Mekanik Kenderaan Dua Roda (Motosikal dan Skuter)
+# ── समूह 10 ──
+1087|Pembaikan Kipas, Penyejuk dan Pemanas
+1088|Pembaikan Mesin Basuh dan Ketuhar Gelombang Mikro
+1089|Pemasangan dan Pembaikan Penulen Air RO
+1090|Pemasangan dan Pembaikan TV (LED, LCD) dan DTH
+1091|Pembaikan dan Servis Mesin Jahit
+1092|Pemasangan dan Pembaikan Penyongsang dan Bateri
+# ── समूह 14 ──
+1093|Panduan Kerja Luar Negara dan Migrasi Selamat
+# ── समूह 10 ──
+1094|Hiasan Bunga Perkahwinan dan Hiasan Mandap
+1095|Perkhidmatan Pancaragam, Shehnai, Kuda dan Kereta Kuda
+1096|Cetakan Kad Kahwin, Sepanduk, Flex dan Skrin
+1097|Pemandu Pelancong (litar ziarah, sejarah dan Buddha)
+1098|Ejen Perjalanan (tiket kereta api, bas dan kapal terbang)
+1099|Bersampan dan Pelancongan Sungai
+# ── समूह 16 ──
+1100|Literasi Undang-undang dan Perkhidmatan Sukarelawan Paralegal (PLV)
+# ── समूह 24 ──
+1101|Perkhidmatan Sukarelawan Banjir dan Bantuan Bencana
+# ── समूह 1 ──
+1102|Gaushala dan Penjagaan Haiwan Terbiar
+# ── समूह 10 ──
+1103|Mesin Cetak Ofset (buku, poster, kalendar)
+1104|Cetakan Kad Nama, Buku Bil, Resit dan Risalah
+1105|Cetakan Baju-T, Mug, Topi dan Kad ID (Sublimasi)
+1106|Penjilidan Buku, Laminasi dan Cetakan Kerajang Emas
+1107|Tulisan Dinding (iklan cat dinding) dan Perkhidmatan Tukang Cat
+1108|Terjemahan dan Suara Latar Bahasa Daerah (Maithili, Bhojpuri, Angika, Magahi)
+1109|Penulisan Kandungan dan Laporan Projek Kerajaan (DPR)
+1110|Cef Antarabangsa, Pembakar dan Pembantu Dapur
+1111|Perkhidmatan Pembersihan dan Penyelenggaraan Akuarium
+1112|Perkhidmatan Membaiki Jam, Cermin Mata dan Payung
+1113|Pembaikan Zip Beg Pakaian, Beg Troli dan Beg Sekolah
+1114|Mengasah Pisau, Gunting dan Sabit (Sikligar)
+1115|Parti Hari Jadi Kanak-kanak, Hiasan Belon dan Pertunjukan Silap Mata
+# ── समूह 11 ──
+1116|Tutor di Rumah (Darjah 1 hingga 12)
+1117|Jurulatih Bahasa Inggeris Pertuturan (untuk pekerja luar bandar dan perantau)
+1118|Jurulatih Jahitan, Sulaman dan Salun Kecantikan
+# ── समूह 22 ──
+1119|Jurulatih Sukan dan Fizikal (larian Tentera dan Polis)
+# ── समूह 11 ──
+1120|Perpustakaan dan Bilik Bacaan Sendiri
+# ── समूह 12 ──
+1121|Patung dan Hiasan Terakota
+1122|Nyiru Buluh, Bakul (Daura) dan Tokri
+1123|Kipas Tangan Buluh (Bena), Tikar dan Tangga
+1124|Kotak, Mainan dan Hiasan Rumput Sikki
+1125|Katil Tali Kayu (Khatiya), Chowki dan Peedha
+1126|Seni Tikuli dan Seni Manjusha (Bhagalpur)
+1127|Hiasan Dinding dan Dompet Manik, Benang Bulu dan Makrame
+# ── समूह 20 ──
+1128|Tanglung Solar, Lampu Rumah Solar dan Lampu Jalan
+1129|Penyongsang, UPS dan Bateri Solar
+1130|Pembersihan Panel Solar dan Penyelenggaraan Tahunan (AMC)
+# ── समूह 16 ──
+1131|Nasihat Undang-undang (Peguam, Paralegal)
+1132|Pendaftaran Tanah, Tukar Nama (Dakhil-Kharij) dan Penulis Surat Ikatan (Katib)
+1133|Peguam Sivil dan Pertikaian Tanah
+1134|Peguam Jenayah dan Jaminan
+1135|Notari Awam, Afidavit dan Penjual Setem
+1136|Peguam Undang-undang Buruh (Mahkamah Buruh), PF dan Pampasan
+1137|Penulisan Perjanjian Sewa, Wasiat dan Surat Ikatan Perkongsian
+1138|Perkhidmatan Perkahwinan Mahkamah dan Pendaftaran Nikah
+# ── समूह 17 ──
+1139|Panduan Skim dan Subsidi Kerajaan
+1140|Panduan Percuma oleh Pegawai dan Guru Bersara
+1141|Perkhidmatan Pendaftaran dan Kemas Kini MSME (Udyam)
+1142|Perkhidmatan Kedai dan Pertubuhan (Gumashta) serta Lesen Perniagaan
+1143|Pendaftaran Kad E-Shram, Kad Buruh dan Kad Ayushman Bharat
+1144|Perkhidmatan Dalam Talian Sijil Kasta, Pendapatan, Kediaman, Lahir-Mati dan Kad Catuan
+1145|Perkhidmatan Laporan Projek (DPR) Bihar Udyami Yojana dan Startup
+1146|Penasihat Pendaftaran NGO Darpan, 12A, 80G dan CSR-1
+# ── समूह 20 ──
+1147|Pembersihan Tangki Septik (lori tangki dan mesin)
+1148|Kawalan Perosak (anai-anai, nyamuk, tikus dan serangga)
+1149|Pemasangan Sistem Tadahan Air Hujan
+1150|Pembersihan Longkang, Kolam dan Sumber Air (buang lumpur)
+# ── समूह 21 ──
+1151|Pandit, Purohit, Maulvi, Paderi (ibadat dan upacara agama)
+# ── समूह 22 ──
+1152|Trofi, Pingat, Perisai dan Barang Anugerah Sukan
+# ── समूह 23 ──
+1153|Nasihat Kewangan, Pinjaman Bank dan Kredit Kumpulan Bantu Diri (SHG)
+1154|Penyediaan Fail Pinjaman Mudra, PMEGP dan KCC (Kad Kredit Kisan)
+1155|Penasihat Pautan Bank Kewangan Mikro dan Kumpulan Jeevika (SHG)
+1156|Ejen Simpanan Pejabat Pos, Sukanya Samriddhi dan Akaun PPF
+1157|Semakan Skor CIBIL dan Nasihat Penstrukturan Semula Pinjaman
+1158|Pusat Pindahan Wang (DMT), Bil Elektrik dan Tambah Nilai FASTag
+# ── समूह 4 ──
+1159|Juruelektrik (Pendawaian dan Pemasangan Rumah dan Kedai)
+# ── समूह 10 ──
+1160|Pembaikan Telefon Mudah Alih (Telefon Pintar)
+# ── समूह 7 ──
+1161|Pemasangan dan Pembaikan Komputer, Laptop dan Rangkaian
+# ── समूह 10 ──
+1162|Mekanik Elektronik (Pembaikan LED, Pengecas dan Elektronik Kecil)
+1163|Pembaikan Peti Sejuk dan AC serta Isi Semula Gas
+# ── समूह 8 ──
+1164|Bengkel Mekanik Kenderaan Empat Roda (Kereta, Jip)
+1165|Tampal Tayar, Isi Angin dan Tukar Tayar
+1166|Cuci Kenderaan (Motosikal dan Kereta)
+# ── समूह 4 ──
+1167|Sewaan dan Operasi JCB, Kren, Pengadun dan Mesin Binaan
+# ── समूह 1 ──
+1168|Perkhidmatan Sewa Traktor dan Mesin Ladang
+# ── समूह 8 ──
+1169|Tonga, Kereta Lembu dan Pengangkutan Haiwan
+# ── समूह 10 ──
+1170|Tukang Kunci (Membuat Kunci dan Membaiki Mangga)
+# ── समूह 12 ──
+1171|Pembuatan dan Pembaikan Alat Muzik
+# ── समूह 22 ──
+1172|Jurulatih Gim dan Kecergasan
+# ── समूह 10 ──
+1173|Perkhidmatan Penjagaan Kanak-kanak (Pengasuh dan Taska)
+# ── समूह 6 ──
+1174|Nasihat Diet dan Pemakanan (Pakar Diet)
+# ── समूह 10 ──
+1175|Bingkai Gambar dan Pemasangan Kaca
+# ── समूह 12 ──
+1176|Pembuatan Mainan (Mainan Kayu dan Buatan Tangan)
+1177|Tikar Rumput dan Daun serta Bidai Khas (Akar Wangi)
+1178|Pembuatan Berus Tangan
+# ── समूह 5 ──
+1179|Tikar dan Tali Sabut Kelapa (Coir)
+# ── समूह 12 ──
+1180|Pembuatan Jaring Ikan
+# ── समूह 5 ──
+1181|Cetakan Blok Tangan dan Celupan Tangan Kain
+1182|Pembuatan dan Pemasangan Rambut Palsu
+1183|Pembuatan Payung
+# ── समूह 12 ──
+1184|Sikat dan Kraf Tanduk dan Tulang (daripada haiwan mati)
+# ── समूह 13 ──
+1185|Pembuatan Kotak Mancis
+# ── समूह 3 ──
+1186|Pembuatan Pensel dan Alat Tulis
+# ── समूह 1 ──
+1187|Pengumpulan Kayu Api dan Hasil Hutan Kecil
+1188|Neera (nira segar tanpa alkohol) dan Gula Nira
+# ── समूह 10 ──
+1189|Pembuatan Cop Getah
+# ── समूह 8 ──
+1190|Perkhidmatan Pemandu (Pemandu Kereta Persendirian dan Sewa)
+# ── समूह 10 ──
+1191|Tukang Masak Rumah
+1192|Gerai Teh
+# ── समूह 9 ──
+1193|Penghantar Susu (Penghantaran Susu ke Rumah)
+# ── समूह 10 ──
+1194|Penjaja Akhbar (Penghantaran ke Rumah)
+# ── समूह 9 ──
+1195|Kedai Daging dan Ayam (Penyembelih)
+# ── समूह 1 ──
+1196|Penggembala (Perkhidmatan Meragut Lembu)
+# ── समूह 10 ──
+1197|Artis Solekan (Pengantin dan Majlis)
+1198|Sewa Khemah, Lampu, Bunyi dan DJ
+# ── समूह 8 ──
+1199|Mekanik Traktor dan Mesin Berat (JCB)
+# ── समूह 12 ──
+1200|Pembuatan Perabot Kayu (Katil, Almari, Meja-Kerusi)
+1201|Menggilap Kayu Perabot dan Pintu
+# ── समूह 5 ──
+1202|Pembuatan dan Pembaikan Sofa (Upholsteri)
+# ── समूह 4 ──
+1203|Mengisar dan Menggilap Lantai (Marmar, Mozek)
+# ── समूह 5 ──
+1204|Pembuatan Gelang Kaca
+# ── समूह 12 ──
+1205|Pembuatan Bunga Tiruan Kertas dan Kain
+# ── समूह 5 ──
+1206|Pembuatan Daun Perak dan Emas (Varq)
+# ── समूह 1 ──
+1207|Penanaman dan Pengumpulan Lak
+# ── समूह 4 ──
+1208|Buruh Binaan (Gaji Harian)
+# ── समूह 9 ──
+1209|Kereta Sorong Sayur dan Buah (Runcit)
+# ── समूह 10 ──
+1210|Kereta Sorong dan Gerai Momos
+1211|Kereta Sorong Pani Puri (Golgappa, Puchka)
+# ── समूह 1 ──
+1212|Tukang Kebun (Penjagaan Taman Harian)
+1213|Pemanjat Pokok Kelapa (Memetik Kelapa)
+# ── समूह 21 ──
+1214|Kumpulan Kirtan / Bhajan / Qawwali (Perkhidmatan Nyanyian Keagamaan)
+# ── समूह 8 ──
+1215|Perkhidmatan Teksi Motosikal

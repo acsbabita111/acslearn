@@ -11,7 +11,7 @@ q006|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Vender
 q007|De estas cosas, ¿cuál le gustaría hacer primero? ¿Y cuál menos?|Sembrar semillas y plantas|Criar peces en un estanque|Ordeñar y cuidar el ganado|Conocer los árboles y pájaros del bosque
 q008|En una feria, ¿adónde iría primero: a ver la máquina de la noria o a oír las canciones del escenario?|A ver la máquina de la noria|A oír las canciones del escenario
 q009|¿Qué es más divertido: contar dinero y hacer cuentas, o manejar una máquina?|Contar dinero y hacer cuentas|Manejar una máquina
-q010|Está lloviendo y el techo de la escuela empieza a gotear. ¿Qué haría?|Subiría a ver por dónde gotea|Llevaría las cosas de todos a un lugar seguro|Correría a avisar al maestro|Pensaría: ¿cómo se hace un techo fuerte?
+q010|Está lloviendo y el techo de la escuela empieza a gotear. ¿Qué haría?|Miraría desde abajo por dónde gotea|Llevaría las cosas de todos a un lugar seguro|Correría a avisar al maestro|Pensaría: ¿cómo se hace un techo fuerte?
 q011|Enseñar a niños pequeños o mostrarles algo nuevo: ¿qué le parece?
 q012|Hacer algo nuevo y útil con cosas viejas: ¿qué le parece?
 q013|En un juego, formar un equipo y guiar a todos a ganar: ¿qué le parece?

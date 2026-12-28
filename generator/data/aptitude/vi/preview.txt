@@ -1,0 +1,56 @@
+# generator/data/aptitude/vi/preview.txt: v1.0 (27-Dec-2026) · वियतनामी · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: वियतनामी भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Mở một món đồ chơi hoặc chiếc đồng hồ ra để xem bên trong có gì: bạn thấy thế nào?
+q002|Chăm sóc người bệnh hoặc con vật bị bệnh: bạn thấy thế nào?
+q003|Tìm một ứng dụng mới trên điện thoại và học dùng nó thật kỹ: bạn thấy thế nào?
+q004|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Nấu ăn|Thêu hoa trên vải|Làm đồ chơi bằng gỗ|Nặn tượng đất sét
+q005|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Xây tường gạch|Sửa bóng đèn hoặc quạt|May bằng máy|Nghe tiếng xe để tìm chỗ hỏng
+q006|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Bán hàng và ghi sổ ở cửa hàng|Bỏ tiền vào ống tiết kiệm|Tổ chức đám cưới hoặc buổi họp|Tìm đường mới và ghi nhớ đường đi
+q007|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Gieo hạt và trồng cây|Nuôi cá trong ao|Vắt sữa và chăm sóc bò|Nhận biết cây và chim trong rừng
+q008|Ở hội chợ, bạn sẽ đến đâu trước: xem máy của vòng đu quay hay nghe hát trên sân khấu?|Xem máy của vòng đu quay|Nghe hát trên sân khấu
+q009|Việc nào vui hơn: đếm tiền và tính sổ, hay cho máy chạy?|Đếm tiền và tính sổ|Cho máy chạy
+q010|Trời mưa và mái trường bắt đầu dột. Bạn sẽ làm gì?|Đứng bên dưới nhìn xem dột ở chỗ nào|Để đồ của mọi người vào nơi an toàn|Chạy đi báo thầy cô|Nghĩ xem: làm thế nào để có mái nhà chắc chắn?
+q011|Dạy các em nhỏ hoặc chỉ cho các em một điều mới: bạn thấy thế nào?
+q012|Làm ra một thứ mới và có ích từ đồ cũ: bạn thấy thế nào?
+q013|Lập đội trong trò chơi và dẫn mọi người đến chiến thắng: bạn thấy thế nào?
+q014|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Bạn gái dạy các em nhỏ|Bạn trai băng vết thương|Vở kịch trên sân khấu|Bạn gái đọc tin qua micrô
+q015|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Dùng ứng dụng trên điện thoại|Đấu dây bảng điện|Chỉnh các bộ phận của máy|Ghi sổ thu chi
+q016|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Bạn gái gieo hạt|Bạn trai xây gạch|Bạn gái thêu hoa|Bạn trai đọc tin
+q017|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Lái xe buýt hoặc máy kéo|Cân hàng và trả giá ở chợ|Nuôi gà ở trại|Làm phân bón từ rác
+q018|Trong đám cưới, bạn sẽ nhận việc nào: trang trí hay lo bữa ăn?|Lo việc trang trí|Lo bữa ăn
+q019|Việc nào hay hơn: đi đến nơi mới bằng xe buýt và tàu hỏa, hay mở quầy bán hàng ở hội chợ?|Đi đến nơi mới|Mở quầy bán hàng
+q020|Bạn được làm việc một ngày ở hội làng. Bạn sẽ chọn việc nào?|Trông máy vòng đu quay|Ghi sổ tiền vé|Dẫn chương trình trên sân khấu|Lo đồ thất lạc và giữ trật tự
+q021|Việc nào vui hơn: tự mình giải câu đố khó, hay gom mọi người lại cùng làm?|Tự mình giải|Gom mọi người lại cùng làm
+q022|Nếu bạn học làm được một thứ, bạn sẽ một mình làm thêm nhiều, hay dạy cả người khác?|Một mình làm thêm nhiều|Dạy cả người khác
+q023|Bạn thích gì hơn: vật nuôi trong nhà, hay sông, cây và thời tiết?|Vật nuôi trong nhà|Sông, cây và thời tiết
+q024|Bạn nhận được ₹100. Bạn sẽ làm gì?|Bỏ vào ống tiết kiệm|Mua hàng về bán lại|Mua dụng cụ để làm một thứ gì đó|Mua hạt giống hoặc gà con
+q025|Làm xà phòng, màu hay nước thơm ở nhà: bạn thấy thế nào?
+q026|Làm một món đồ chơi tự chạy được: bạn thấy thế nào?
+q027|Xem và tìm hiểu đồ vật, bản đồ của nhiều nước: bạn thấy thế nào?
+q028|Đi đầu trong việc chuẩn bị lễ cầu nguyện hoặc lễ hội: bạn thấy thế nào?
+q029|Nghe hai người bạn cãi nhau và phân xử ai đúng: bạn thấy thế nào?
+q030|Viết một câu chuyện hoặc bài thơ: bạn thấy thế nào?
+q031|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Đo nhiệt độ cơ thể|Nhận biết cây thuốc theo tên|Trông hiệu thuốc|Dạy tập thể dục
+q032|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Cày ruộng bằng máy kéo|Tưới nước bằng ống|Trồng và bán hoa|Chăm sóc tổ ong
+q033|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Sửa khóa và chìa|Sửa xe đạp|Khâu dép và giày|Hàn sắt
+q034|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Chụp ảnh|Quay và dựng video|Gõ máy tính|Hiểu luật của một trò chơi
+q035|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Sửa máy bơm tay hoặc vòi nước|Lắp tấm pin mặt trời|Đo bể nước hoặc giếng|Nối dây đèn trang trí
+q036|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Làm dưa muối và bánh đa mỏng|Làm bánh kẹo ngọt|Làm nhang thơm|Đóng gói và cân hàng
+q037|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Sưu tầm tiền xu và tem của nước khác|Nấu món ăn của nước khác|Học một ngôn ngữ mới|Tìm các nước trên bản đồ
+q038|Trong các việc này, bạn muốn làm việc nào trước? Và ít muốn làm việc nào nhất?|Giúp người già|Chỉ đường cho mọi người|Phục vụ bữa ăn miễn phí cho mọi người|Xếp hàng cho các em nhỏ
+q039|Việc nào vui hơn: làm rô-bốt đồ chơi, hay sơn và trang trí nó?|Làm rô-bốt đồ chơi|Sơn và trang trí nó
+q040|Việc nào vui hơn: làm xà phòng hay bán xà phòng?|Làm xà phòng|Bán xà phòng
+q041|Bạn sẽ làm gì trước: phục vụ ở lễ hội đền chùa hay chuẩn bị sân thể thao?|Phục vụ ở lễ hội đền chùa|Chuẩn bị sân thể thao
+q042|Việc nào hay hơn: nghĩ ra một máy mới khéo léo, hay giữ cho máy cũ chạy tốt?|Nghĩ ra một máy mới khéo léo|Giữ cho máy cũ chạy tốt
+q043|Việc nào vui hơn: kiểm tra sổ sách, hay đếm hàng và xếp vào kho?|Kiểm tra sổ sách|Đếm hàng và xếp vào kho
+q044|Cách giải thích nào hay nhất: làm ảnh và video, hay dạy trực tiếp?|Làm ảnh và video|Dạy trực tiếp
+q045|Việc nào hay hơn: trồng và đếm cây, hay phân loại rác?|Trồng và đếm cây|Phân loại rác
+q046|Mưa to làm nước ngập đường làng. Bạn sẽ làm gì?|Tìm đường ở chỗ cao hơn|Để đồ lên chỗ cao|Nghĩ cách cho nước thoát ra|Đưa trẻ em và người già ra trước
+q047|Nhóm của bạn sẽ mở quầy ở hội chợ trường. Bạn nhận phần nào?|Làm sản phẩm|Đặt giá và bán|Trang trí và làm bảng hiệu|Giữ tiền và ghi sổ
+q048|Điện thoại tự nhiên dừng khi đang dùng. Bạn sẽ làm gì trước?|Tự mình kiểm tra|Hỏi người bán|Tìm cách sửa trong sách hoặc video|Nhớ lại lần trước đã sửa thế nào
+k_panchar|Raju và lốp xe thủng|Lần đầu tiên Raju thấy chú vá lốp xe. Không khí thoát ra khỏi bánh xe và bọt nổi lên trong nước: tìm được lỗ thủng rồi! Raju cười: “Vậy là mỗi món đồ hỏng tự nói nó hỏng ở đâu; chỉ cần biết cách nhìn.” Từ hôm đó, Raju nhìn kỹ mọi món đồ hỏng.
+k_bagiya|Khu vườn của Meena|Meena trồng bốn cây cà chua ở góc sân. Mỗi ngày em tưới nước và đếm cây. Sau hai tháng, cà chua nhiều đến mức cả nhà ăn không hết. Mẹ đem phần còn lại ra chợ bán: đó là khoản tiền đầu tiên Meena kiếm được! Meena nói: “Cái gì mỗi ngày lớn lên một chút thì có ngày đầy cả giỏ.”
+k_sabun|Bánh xà phòng của Geeta|Geeta cùng bà làm xà phòng từ lá sầu đâu. Dầu, lá sầu đâu và một chút chờ đợi: ngày thứ ba, xà phòng đã xong! Cô hàng xóm ngửi rồi xin hai bánh. Geeta nói: “Tự làm được thứ mình dùng hằng ngày cũng là một kỹ năng.”
+k_naav|Chiếc thuyền của Aamir|Chiếc xe đồ chơi của Aamir bị hỏng và nằm một chỗ. Em lấy động cơ nhỏ của nó ra và lắp vào chiếc thuyền làm từ cái hộp: chiếc thuyền tự chạy trên mặt nước! Tất cả các bạn đều nhìn. Aamir nói: “Ai hiểu tiếng nói của các bộ phận thì làm cho đồ mới cũng biết nói.”

@@ -1,0 +1,56 @@
+# generator/data/aptitude/az/preview.txt: v1.0 (26-Dec-2026) · अज़रबैजानी · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: अज़रबैजानी भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Oyuncağı və ya saatı açıb içində nə olduğuna baxmaq: sizə necə gəlir?
+q002|Xəstə insana və ya xəstə heyvana qulluq etmək: sizə necə gəlir?
+q003|Telefonda yeni tətbiq tapıb onu tam öyrənmək: sizə necə gəlir?
+q004|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Yemək bişirmək|Parçaya naxış tikmək|Taxtadan oyuncaq düzəltmək|Gildən heykəl düzəltmək
+q005|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Kərpicdən divar hörmək|Lampa və ya ventilyator təmir etmək|Maşında paltar tikmək|Avtomobilin nasazlığını səsindən tapmaq
+q006|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Dükanda satış edib hesab aparmaq|Daxılda pul yığmaq|Toy və ya yığıncaq təşkil etmək|Yeni yollar tapıb yadda saxlamaq
+q007|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Toxum və tinglər əkmək|Gölməçədə balıq yetişdirmək|İnək sağmaq və mal-qaraya baxmaq|Meşədəki ağacları və quşları tanımaq
+q008|Yarmarkada əvvəl hara gedərsiniz: fırlanan çarxın maşınına baxmağa, yoxsa səhnədəki mahnıları dinləməyə?|Fırlanan çarxın maşınına baxmağa|Səhnədəki mahnıları dinləməyə
+q009|Hansı daha maraqlıdır: pul sayıb hesab aparmaq, yoxsa maşın işlətmək?|Pul sayıb hesab aparmaq|Maşın işlətmək
+q010|Yağışda məktəbin damı axmağa başladı. Nə edərsiniz?|Aşağıdan baxıb haradan axdığını taparam|Hamının əşyasını təhlükəsiz yerə qoyaram|Qaçıb müəllimə xəbər verərəm|Düşünərəm: möhkəm dam necə düzəldilir?
+q011|Kiçik uşaqlara dərs demək və ya onlara yeni bir şey göstərmək: sizə necə gəlir?
+q012|Köhnə əşyalardan yeni və lazımlı bir şey düzəltmək: sizə necə gəlir?
+q013|Oyunda komanda yığıb hamını qələbəyə aparmaq: sizə necə gəlir?
+q014|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Uşaqlara dərs deyən qız|Yaraya sarğı bağlayan oğlan|Səhnədə tamaşa|Mikrofonda xəbər oxuyan qız
+q015|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Telefon tətbiqlərini işlətmək|Elektrik lövhəsinin naqillərini bağlamaq|Maşın hissələrini bərkitmək|Dəftərə hesab yazmaq
+q016|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Toxum əkən qız|Kərpic düzən oğlan|Naxış tikən qız|Xəbər deyən oğlan
+q017|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Avtobus və ya traktor sürmək|Bazarda çəkib qiymət danışmaq|Toyuq fermasını idarə etmək|Tullantıdan gübrə hazırlamaq
+q018|Toyda hansı işi götürərsiniz: bəzək işini, yoxsa yemək işini?|Bəzək işini|Yemək işini
+q019|Hansı daha yaxşıdır: avtobus və qatarla yeni yerlərə getmək, yoxsa yarmarkada köşk qurub satmaq?|Yeni yerlərə getmək|Köşk qurub satmaq
+q020|Kənd yarmarkasında bir gün işləyə bilərsiniz. Hansı işi seçərsiniz?|Fırlanan çarxın maşınına nəzarət etmək|Bilet pulunun hesabını aparmaq|Səhnə proqramını aparmaq|İtmiş əşyalara və camaatın qaydasına baxmaq
+q021|Hansı daha maraqlıdır: çətin tapmacanı tək həll etmək, yoxsa hamını yığıb bir iş görmək?|Tək həll etmək|Hamını yığıb iş görmək
+q022|Bir şey düzəltməyi öyrənsəniz, onu tək düzəltməyə davam edərsiniz, yoxsa başqalarına da öyrədərsiniz?|Tək düzəltməyə davam edərəm|Başqalarına da öyrədərəm
+q023|Hansını daha çox xoşlayırsınız: evdəki heyvanları, yoxsa çayları, ağacları və havanı?|Evdəki heyvanları|Çayları, ağacları və havanı
+q024|Sizə ₹100 verildi. Nə edərsiniz?|Daxıla qoyaram|Mal alıb sataram|Alət alıb bir şey düzəldərəm|Toxum və ya cücə alaram
+q025|Evdə sabun, boya və ya ətir kimi şeylər hazırlamaq: sizə necə gəlir?
+q026|Özü hərəkət edən oyuncaq düzəltmək: sizə necə gəlir?
+q027|Çox ölkənin əşyalarına və xəritələrinə baxıb onları tanımaq: sizə necə gəlir?
+q028|İbadət və ya bayram hazırlığında ən öndə olmaq: sizə necə gəlir?
+q029|İki dostun mübahisəsini dinləyib kimin haqlı olduğuna qərar vermək: sizə necə gəlir?
+q030|Hekayə və ya şeir yazmaq: sizə necə gəlir?
+q031|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Qızdırma ölçmək|Şəfalı otları adı ilə tanımaq|Aptek işlətmək|İdman hərəkətləri öyrətmək
+q032|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Traktorla tarla şumlamaq|Boru ilə suvarmaq|Gül yetişdirib satmaq|Arı pətəklərinə baxmaq
+q033|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Qıfıl və açar düzəltmək|Velosiped təmir etmək|Çəkələk və ayaqqabı tikmək|Qaynaq etmək
+q034|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Şəkil çəkmək|Video çəkib montaj etmək|Kompüterdə yazmaq|Oyunun qaydalarını anlamaq
+q035|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Əl nasosunu və ya kranı təmir etmək|Günəş paneli quraşdırmaq|Su çənini və ya quyunu ölçmək|Bəzək işıqlarının naqilini çəkmək
+q036|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Turşu və papad hazırlamaq|Şirniyyat hazırlamaq|Ətirli çubuq hazırlamaq|Paket doldurub çəkmək
+q037|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Başqa ölkələrin sikkə və markalarını yığmaq|Başqa ölkənin yeməyini bişirmək|Yeni dil öyrənmək|Xəritədə ölkə tapmaq
+q038|Bunlardan hansını əvvəl etmək istərdiniz? Hansını ən az?|Yaşlılara kömək etmək|İnsanlara yol göstərmək|Hamı üçün pulsuz yeməkdə xidmət etmək|Kiçik uşaqları sıraya düzmək
+q039|Hansı daha maraqlıdır: oyuncaq robot düzəltmək, yoxsa onu boyayıb bəzəmək?|Oyuncaq robot düzəltmək|Onu boyayıb bəzəmək
+q040|Hansı daha maraqlıdır: sabun hazırlamaq, yoxsa sabun satmaq?|Sabun hazırlamaq|Sabun satmaq
+q041|Əvvəl hansını edərsiniz: məbəd bayramında xidməti, yoxsa oyun meydançasını hazırlamağı?|Məbəd bayramında xidmət|Oyun meydançasını hazırlamaq
+q042|Hansı daha yaxşıdır: yeni, ağıllı bir maşın fikirləşmək, yoxsa köhnə maşını işlək saxlamaq?|Yeni, ağıllı bir maşın fikirləşmək|Köhnə maşını işlək saxlamaq
+q043|Hansı daha maraqlıdır: hesab dəftərini yoxlamaq, yoxsa malı sayıb anbara düzmək?|Hesab dəftərini yoxlamaq|Malı sayıb anbara düzmək
+q044|Başa salmağın hansı yolu daha yaxşıdır: şəkil və video hazırlamaq, yoxsa üzbəüz öyrətmək?|Şəkil və video hazırlamaq|Üzbəüz öyrətmək
+q045|Hansı daha yaxşıdır: ağac əkib saymaq, yoxsa zibili ayırmaq?|Ağac əkib saymaq|Zibili ayırmaq
+q046|Güclü yağışda kəndin yolunu su basdı. Nə edərsiniz?|Daha hündür yol axtararam|Əşyaları yuxarı qoyaram|Suyu çıxarmağın yolunu düşünərəm|Əvvəlcə uşaqları və yaşlıları çıxararam
+q047|Qrupunuz məktəb yarmarkasında köşk quracaq. Hansı işi götürərsiniz?|Malı hazırlamaq|Qiymət qoyub satmaq|Bəzək və lövhə|Pulu saxlayıb hesab yazmaq
+q048|Telefon işləyərkən söndü. Əvvəl nə edərsiniz?|Özüm yoxlayaram|Dükançıdan soruşaram|Yolunu kitabda və ya videoda axtararam|Keçən dəfə necə düzəldiyini xatırlayaram
+k_panchar|Raju və deşik təkər|Raju əmisinin deşik təkəri düzəltməsini ilk dəfə gördü. Təkərdən hava çıxdı, suda qabarcıqlar qalxdı: deşik tapıldı! Raju güldü: "Deməli, xarab olan hər şey dərdinin harada olduğunu özü deyir; yalnız baxmağı bacarmaq lazımdır." O gündən Raju xarab olan hər şeyə diqqətlə baxır.
+k_bagiya|Meenanın bağçası|Meena həyətin küncündə dörd pomidor tingi əkdi. Hər gün su verdi, hər gün saydı. İki ayda o qədər pomidor oldu ki, bütün ev yedi, yenə artıq qaldı. Anası qalanını bazarda satdı: bu, Meenanın ilk qazancı idi! Meena dedi: "Hər gün azacıq böyüyən şey bir gün səbəti doldurur."
+k_sabun|Geetanın sabunu|Geeta nənəsi ilə neem sabunu hazırladı. Yağ, neem və bir az gözləmək: üçüncü gün sabun hazır oldu! Qonşu xala iylədi və iki sabun istədi. Geeta dedi: "Hər gün işlənən şeyi hazırlamaq da bir bacarıqdır."
+k_naav|Aamirin qayığı|Aamirin oyuncaq maşını xarab olub qalmışdı. O, kiçik motorunu çıxarıb qutudan düzəltdiyi qayığa taxdı: qayıq suda özü getməyə başladı! Bütün uşaqlar baxırdı. Aamir dedi: "Hissələrin dilini başa düşən yeni şeyləri də danışdırar."

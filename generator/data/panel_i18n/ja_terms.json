@@ -1,0 +1,1760 @@
+{
+ "_": "जापानी पैनल का शब्द-नियम (26-Dec-2026)। terms = English → जापानी (AI-मसौदा, जापानी जानने वाले की जाँच बाक़ी)।",
+ "lang": "ja",
+ "script": "\\u3040-\\u30FF\\u3400-\\u4DBF\\u4E00-\\u9FFF",
+ "block": "3040",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma 数学课堂",
+  "Raju 拖拉机修理店",
+  "Rafiq 木工课堂",
+  "Rahman 缝纫工坊",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "創設者"
+  ],
+  "head": [
+   "責任者"
+  ],
+  "heads": [
+   "責任者たち"
+  ],
+  "head office": [
+   "本部"
+  ],
+  "admin": [
+   "管理者"
+  ],
+  "legal head": [
+   "法務部門の責任者"
+  ],
+  "finance head": [
+   "経理部門の責任者"
+  ],
+  "establishment head": [
+   "人事部門の責任者"
+  ],
+  "academic head": [
+   "学習部門の責任者"
+  ],
+  "examination head": [
+   "試験部門の責任者"
+  ],
+  "employment head": [
+   "就職部門の責任者"
+  ],
+  "network head": [
+   "ネットワーク部門の責任者"
+  ],
+  "system security head": [
+   "システム安全の責任者"
+  ],
+  "state head": [
+   "州の責任者"
+  ],
+  "country head": [
+   "国の責任者"
+  ],
+  "continental head": [
+   "大陸の責任者"
+  ],
+  "continental": [
+   "大陸の"
+  ],
+  "zonal": [
+   "区域の"
+  ],
+  "regional": [
+   "地域の"
+  ],
+  "legal": [
+   "法律の"
+  ],
+  "finance": [
+   "お金"
+  ],
+  "establishment": [
+   "人事"
+  ],
+  "academic": [
+   "学習の"
+  ],
+  "examination": [
+   "試験"
+  ],
+  "employment": [
+   "就職"
+  ],
+  "department": [
+   "部門"
+  ],
+  "system security": [
+   "システムの安全"
+  ],
+  "system": [
+   "システム"
+  ],
+  "security": [
+   "安全"
+  ],
+  "call center": [
+   "電話窓口"
+  ],
+  "content creator": [
+   "コンテンツ制作者"
+  ],
+  "course creator": [
+   "コース制作者"
+  ],
+  "creator": [
+   "制作者"
+  ],
+  "social media manager": [
+   "交流サイトの担当者"
+  ],
+  "social media": [
+   "交流サイト（SNS）"
+  ],
+  "social": [
+   "社会の"
+  ],
+  "media": [
+   "メディア"
+  ],
+  "manager": [
+   "担当者"
+  ],
+  "data entry operator": [
+   "データ入力担当"
+  ],
+  "operator": [
+   "操作係"
+  ],
+  "officer": [
+   "担当の役人"
+  ],
+  "referring officer": [
+   "紹介した担当者"
+  ],
+  "volunteer": [
+   "ボランティア"
+  ],
+  "intern": [
+   "研修生"
+  ],
+  "internship": [
+   "研修"
+  ],
+  "staff": [
+   "スタッフ"
+  ],
+  "field staff": [
+   "現地スタッフ"
+  ],
+  "field": [
+   "現地"
+  ],
+  "teacher": [
+   "先生"
+  ],
+  "student": [
+   "学生"
+  ],
+  "students": [
+   "学生たち"
+  ],
+  "learner": [
+   "学生"
+  ],
+  "employer": [
+   "雇い主"
+  ],
+  "employers": [
+   "雇い主たち"
+  ],
+  "vendor": [
+   "納入業者"
+  ],
+  "counselor": [
+   "相談員"
+  ],
+  "counselling": [
+   "相談"
+  ],
+  "agent": [
+   "仲介者"
+  ],
+  "foreign agent": [
+   "海外の仲介者"
+  ],
+  "foreign": [
+   "外国の"
+  ],
+  "overseas": [
+   "海外"
+  ],
+  "agency": [
+   "代理店"
+  ],
+  "firm": [
+   "会社"
+  ],
+  "consultants": [
+   "相談会社"
+  ],
+  "worker": [
+   "働く人"
+  ],
+  "guardian": [
+   "保護者"
+  ],
+  "owner": [
+   "持ち主"
+  ],
+  "mentor": [
+   "助言者"
+  ],
+  "ustad": [
+   "職人の親方"
+  ],
+  "customer": [
+   "お客様"
+  ],
+  "candidate": [
+   "応募者"
+  ],
+  "publisher": [
+   "発行者"
+  ],
+  "writer": [
+   "書き手"
+  ],
+  "script writer": [
+   "台本の書き手"
+  ],
+  "editor": [
+   "編集者"
+  ],
+  "designer": [
+   "デザイナー"
+  ],
+  "animator": [
+   "アニメーター"
+  ],
+  "artist": [
+   "芸術家"
+  ],
+  "entrepreneur": [
+   "起業家"
+  ],
+  "job seeker": [
+   "仕事を探す人"
+  ],
+  "job seekers": [
+   "仕事を探す人たち"
+  ],
+  "seeker": [
+   "さがす人"
+  ],
+  "sweeper": [
+   "そうじ係"
+  ],
+  "superior": [
+   "上司"
+  ],
+  "immediate superior": [
+   "すぐ上の上司"
+  ],
+  "intermediary": [
+   "仲介者"
+  ],
+  "minor": [
+   "未成年"
+  ],
+  "team": [
+   "チーム"
+  ],
+  "mitra": [
+   "パートナー"
+  ],
+  "finance mitra": [
+   "お金のパートナー"
+  ],
+  "digital mitra": [
+   "デジタルのパートナー"
+  ],
+  "bank mitra": [
+   "銀行のパートナー"
+  ],
+  "center": [
+   "センター"
+  ],
+  "centre": [
+   "センター"
+  ],
+  "workshop": [
+   "工房"
+  ],
+  "office": [
+   "事務所"
+  ],
+  "state": [
+   "州"
+  ],
+  "country": [
+   "国"
+  ],
+  "metro": [
+   "大都市"
+  ],
+  "metropolitan": [
+   "大都市の"
+  ],
+  "town": [
+   "町"
+  ],
+  "village": [
+   "村"
+  ],
+  "area": [
+   "地域"
+  ],
+  "india": [
+   "インド"
+  ],
+  "global south": [
+   "グローバルサウス"
+  ],
+  "global": [
+   "世界の"
+  ],
+  "university": [
+   "大学"
+  ],
+  "shop": [
+   "店"
+  ],
+  "lab": [
+   "実習室"
+  ],
+  "platform": [
+   "サービス"
+  ],
+  "platform fee": [
+   "サービス利用料"
+  ],
+  "network": [
+   "ネットワーク"
+  ],
+  "trust": [
+   "財団"
+  ],
+  "trust policy": [
+   "財団の方針"
+  ],
+  "bank": [
+   "銀行"
+  ],
+  "police": [
+   "警察"
+  ],
+  "police verification": [
+   "警察の確認"
+  ],
+  "dashboard": [
+   "画面"
+  ],
+  "panel": [
+   "画面"
+  ],
+  "login": [
+   "ログイン"
+  ],
+  "logout": [
+   "ログアウト"
+  ],
+  "password": [
+   "パスワード"
+  ],
+  "account": [
+   "アカウント"
+  ],
+  "accounts": [
+   "アカウント"
+  ],
+  "email": [
+   "メール"
+  ],
+  "mobile": [
+   "携帯電話"
+  ],
+  "inbox": [
+   "受信箱"
+  ],
+  "spam": [
+   "迷惑メール"
+  ],
+  "session": [
+   "セッション"
+  ],
+  "server": [
+   "サーバー"
+  ],
+  "browser": [
+   "ブラウザー"
+  ],
+  "internet": [
+   "インターネット"
+  ],
+  "online": [
+   "オンライン"
+  ],
+  "offline": [
+   "オフライン"
+  ],
+  "website": [
+   "サイト"
+  ],
+  "portal": [
+   "ポータル"
+  ],
+  "app": [
+   "アプリ"
+  ],
+  "software": [
+   "ソフト"
+  ],
+  "device": [
+   "機器"
+  ],
+  "laptop": [
+   "ノートパソコン"
+  ],
+  "desktop": [
+   "デスクトップ"
+  ],
+  "computer": [
+   "コンピューター"
+  ],
+  "link": [
+   "リンク"
+  ],
+  "button": [
+   "ボタン"
+  ],
+  "master button": [
+   "主ボタン"
+  ],
+  "master": [
+   "主な"
+  ],
+  "menu": [
+   "メニュー"
+  ],
+  "page": [
+   "ページ"
+  ],
+  "form": [
+   "用紙"
+  ],
+  "format": [
+   "形式"
+  ],
+  "font": [
+   "文字の形"
+  ],
+  "code": [
+   "コード"
+  ],
+  "referral code": [
+   "紹介コード"
+  ],
+  "referral": [
+   "紹介"
+  ],
+  "click": [
+   "クリック"
+  ],
+  "copy": [
+   "コピー"
+  ],
+  "download": [
+   "ダウンロード"
+  ],
+  "upload": [
+   "アップロード"
+  ],
+  "print": [
+   "印刷"
+  ],
+  "share": [
+   "共有"
+  ],
+  "submit": [
+   "送信"
+  ],
+  "refresh": [
+   "更新"
+  ],
+  "search": [
+   "検索"
+  ],
+  "preview": [
+   "お試し"
+  ],
+  "free preview": [
+   "無料のお試し"
+  ],
+  "status": [
+   "状態"
+  ],
+  "step": [
+   "手順"
+  ],
+  "mode": [
+   "モード"
+  ],
+  "slot": [
+   "枠"
+  ],
+  "seat": [
+   "席"
+  ],
+  "batch": [
+   "組"
+  ],
+  "tag": [
+   "タグ"
+  ],
+  "banner": [
+   "バナー"
+  ],
+  "poster": [
+   "ポスター"
+  ],
+  "thumbnail": [
+   "小さい画像"
+  ],
+  "logo": [
+   "ロゴ"
+  ],
+  "image": [
+   "画像"
+  ],
+  "video": [
+   "動画"
+  ],
+  "live video": [
+   "生中継の動画"
+  ],
+  "voice": [
+   "声"
+  ],
+  "recording": [
+   "録音"
+  ],
+  "live": [
+   "生中継"
+  ],
+  "live class": [
+   "生中継のクラス"
+  ],
+  "post": [
+   "投稿"
+  ],
+  "channel": [
+   "チャンネル"
+  ],
+  "script": [
+   "台本"
+  ],
+  "prompt": [
+   "指示文"
+  ],
+  "tools": [
+   "道具"
+  ],
+  "robot": [
+   "ロボット"
+  ],
+  "check robot": [
+   "確認ロボット"
+  ],
+  "data": [
+   "データ"
+  ],
+  "database": [
+   "データベース"
+  ],
+  "record": [
+   "記録"
+  ],
+  "log": [
+   "ログ"
+  ],
+  "backup": [
+   "バックアップ"
+  ],
+  "key": [
+   "キー"
+  ],
+  "access": [
+   "アクセス"
+  ],
+  "permission": [
+   "許可"
+  ],
+  "credentials": [
+   "ログイン情報"
+  ],
+  "hack": [
+   "不正侵入"
+  ],
+  "leak": [
+   "漏れ"
+  ],
+  "block": [
+   "停止"
+  ],
+  "crash": [
+   "故障"
+  ],
+  "patch": [
+   "修正"
+  ],
+  "firewall": [
+   "防火壁"
+  ],
+  "cyber": [
+   "サイバー"
+  ],
+  "uptime": [
+   "稼働時間"
+  ],
+  "connectivity": [
+   "つながりやすさ"
+  ],
+  "connection": [
+   "接続"
+  ],
+  "control": [
+   "管理"
+  ],
+  "audit": [
+   "監査"
+  ],
+  "audit trail": [
+   "監査の記録"
+  ],
+  "trail": [
+   "あと"
+  ],
+  "privacy": [
+   "個人情報の保護"
+  ],
+  "privacy by design": [
+   "はじめから個人情報を守ること"
+  ],
+  "deploy": [
+   "公開作業"
+  ],
+  "function": [
+   "機能"
+  ],
+  "cloud": [
+   "クラウド"
+  ],
+  "push": [
+   "送り出し"
+  ],
+  "feature": [
+   "機能"
+  ],
+  "flow": [
+   "流れ"
+  ],
+  "source": [
+   "もと"
+  ],
+  "handover": [
+   "引きつぎ"
+  ],
+  "delegation": [
+   "代理"
+  ],
+  "approval": [
+   "承認"
+  ],
+  "approve": [
+   "承認する"
+  ],
+  "approved": [
+   "承認済み"
+  ],
+  "reject": [
+   "断る"
+  ],
+  "provisional": [
+   "仮の"
+  ],
+  "pending": [
+   "待ち"
+  ],
+  "active": [
+   "有効"
+  ],
+  "hold": [
+   "停止"
+  ],
+  "un hold": [
+   "停止をとく"
+  ],
+  "transfer": [
+   "異動"
+  ],
+  "verification": [
+   "確認"
+  ],
+  "verify": [
+   "確認する"
+  ],
+  "verified": [
+   "確認済み"
+  ],
+  "verified badge": [
+   "確認済みバッジ"
+  ],
+  "badge": [
+   "バッジ"
+  ],
+  "golden pass": [
+   "ゴールドパス"
+  ],
+  "golden badge": [
+   "ゴールドバッジ"
+  ],
+  "golden": [
+   "ゴールド"
+  ],
+  "pass": [
+   "パス"
+  ],
+  "green tick": [
+   "緑のチェック"
+  ],
+  "green": [
+   "緑"
+  ],
+  "tick": [
+   "チェック"
+  ],
+  "yellow": [
+   "黄色"
+  ],
+  "notice": [
+   "お知らせ"
+  ],
+  "short notice": [
+   "短い通知"
+  ],
+  "short": [
+   "短い"
+  ],
+  "show cause": [
+   "7日間の通知"
+  ],
+  "suspension": [
+   "停職"
+  ],
+  "emergency suspension": [
+   "緊急の停職"
+  ],
+  "emergency": [
+   "緊急"
+  ],
+  "rules": [
+   "規則"
+  ],
+  "terms": [
+   "条件"
+  ],
+  "policy": [
+   "方針"
+  ],
+  "charter": [
+   "憲章"
+  ],
+  "annexure": [
+   "付属の書類"
+  ],
+  "article": [
+   "条"
+  ],
+  "act": [
+   "法律"
+  ],
+  "agreement": [
+   "同意書"
+  ],
+  "compliance": [
+   "規則を守ること"
+  ],
+  "license": [
+   "許可証"
+  ],
+  "copyright": [
+   "著作権"
+  ],
+  "moral rights": [
+   "著作者人格権"
+  ],
+  "moral": [
+   "道徳の"
+  ],
+  "rights": [
+   "権利"
+  ],
+  "integrity": [
+   "誠実さ"
+  ],
+  "fairness": [
+   "公平"
+  ],
+  "fraud": [
+   "詐欺"
+  ],
+  "complaint": [
+   "苦情"
+  ],
+  "disclaimer": [
+   "ことわり書き"
+  ],
+  "guarantee": [
+   "保証"
+  ],
+  "guaranteed": [
+   "保証つき"
+  ],
+  "warranty": [
+   "品質の保証"
+  ],
+  "official": [
+   "公式"
+  ],
+  "original": [
+   "原本"
+  ],
+  "public": [
+   "公開"
+  ],
+  "internal": [
+   "内部の"
+  ],
+  "technical": [
+   "技術の"
+  ],
+  "norm": [
+   "基準"
+  ],
+  "child labor": [
+   "児童労働"
+  ],
+  "minimum wage act": [
+   "最低賃金法"
+  ],
+  "minimum wage": [
+   "最低賃金"
+  ],
+  "minimum": [
+   "最低"
+  ],
+  "wage": [
+   "賃金"
+  ],
+  "human trafficking": [
+   "人身売買"
+  ],
+  "human": [
+   "人の"
+  ],
+  "trafficking": [
+   "不正な取引"
+  ],
+  "work from home": [
+   "在宅の仕事"
+  ],
+  "bypass": [
+   "すりぬけ"
+  ],
+  "shortcut": [
+   "近道"
+  ],
+  "manual": [
+   "手作業の"
+  ],
+  "designation": [
+   "役職"
+  ],
+  "role": [
+   "役割"
+  ],
+  "fee": [
+   "料金"
+  ],
+  "fees": [
+   "料金"
+  ],
+  "paid": [
+   "有料"
+  ],
+  "free": [
+   "無料"
+  ],
+  "payment": [
+   "支払い"
+  ],
+  "refund": [
+   "返金"
+  ],
+  "commission": [
+   "手数料"
+  ],
+  "royalty": [
+   "著作料"
+  ],
+  "revenue": [
+   "売り上げ"
+  ],
+  "income": [
+   "収入"
+  ],
+  "stipend": [
+   "手当"
+  ],
+  "fund": [
+   "資金"
+  ],
+  "gift": [
+   "プレゼント"
+  ],
+  "loan": [
+   "ローン"
+  ],
+  "disbursement": [
+   "お金の支給"
+  ],
+  "slab": [
+   "料金の段"
+  ],
+  "rate": [
+   "率"
+  ],
+  "bill": [
+   "請求書"
+  ],
+  "order": [
+   "注文"
+  ],
+  "booking": [
+   "予約"
+  ],
+  "cancel": [
+   "取り消す"
+  ],
+  "escrow": [
+   "あずかり口座"
+  ],
+  "cheque": [
+   "小切手"
+  ],
+  "passbook": [
+   "通帳"
+  ],
+  "processing": [
+   "処理"
+  ],
+  "advance": [
+   "前払い"
+  ],
+  "split": [
+   "分け方"
+  ],
+  "empanelment": [
+   "委託の認定"
+  ],
+  "course": [
+   "コース"
+  ],
+  "class": [
+   "クラス"
+  ],
+  "lesson": [
+   "レッスン"
+  ],
+  "module": [
+   "単元"
+  ],
+  "content": [
+   "内容"
+  ],
+  "material": [
+   "教材"
+  ],
+  "study material": [
+   "学習の教材"
+  ],
+  "study": [
+   "勉強"
+  ],
+  "notes": [
+   "ノート"
+  ],
+  "coaching": [
+   "塾"
+  ],
+  "training": [
+   "訓練"
+  ],
+  "practical": [
+   "実習"
+  ],
+  "exam": [
+   "試験"
+  ],
+  "test": [
+   "テスト"
+  ],
+  "result": [
+   "結果"
+  ],
+  "score": [
+   "点数"
+  ],
+  "grade": [
+   "成績"
+  ],
+  "fail": [
+   "不合格"
+  ],
+  "qualifying": [
+   "予選の"
+  ],
+  "certificate": [
+   "証明書"
+  ],
+  "aptitude": [
+   "向き不向き"
+  ],
+  "career": [
+   "仕事の道"
+  ],
+  "admission": [
+   "入学"
+  ],
+  "enrollment": [
+   "入学"
+  ],
+  "enrolled": [
+   "入学済み"
+  ],
+  "registration": [
+   "登録"
+  ],
+  "registrations": [
+   "登録"
+  ],
+  "register": [
+   "登録する"
+  ],
+  "registered": [
+   "登録済み"
+  ],
+  "apprenticeship": [
+   "見習い"
+  ],
+  "placement": [
+   "就職の世話"
+  ],
+  "job": [
+   "仕事"
+  ],
+  "jobs": [
+   "仕事"
+  ],
+  "joining": [
+   "参加"
+  ],
+  "work": [
+   "仕事"
+  ],
+  "tour": [
+   "見学"
+  ],
+  "industrial tour": [
+   "工場見学"
+  ],
+  "industrial area": [
+   "工業地帯"
+  ],
+  "industrial": [
+   "工業の"
+  ],
+  "business": [
+   "事業"
+  ],
+  "project": [
+   "計画"
+  ],
+  "project report": [
+   "計画書"
+  ],
+  "bank finance ready": [
+   "銀行に出せる"
+  ],
+  "report": [
+   "レポート"
+  ],
+  "ready": [
+   "準備できた"
+  ],
+  "marketing": [
+   "宣伝"
+  ],
+  "branding": [
+   "ブランド作り"
+  ],
+  "brand": [
+   "ブランド"
+  ],
+  "packaging": [
+   "包装"
+  ],
+  "delivery": [
+   "配達"
+  ],
+  "export": [
+   "輸出"
+  ],
+  "listing": [
+   "一覧にのせること"
+  ],
+  "rating": [
+   "評価"
+  ],
+  "star rating": [
+   "星の評価"
+  ],
+  "star": [
+   "星"
+  ],
+  "testimonials": [
+   "感想"
+  ],
+  "portfolio": [
+   "作品集"
+  ],
+  "ecosystem": [
+   "しくみ全体"
+  ],
+  "blueprint": [
+   "設計図"
+  ],
+  "mission": [
+   "使命"
+  ],
+  "first customer mission": [
+   "最初のお客様の使命"
+  ],
+  "first": [
+   "最初の"
+  ],
+  "recovery": [
+   "立て直し"
+  ],
+  "turn key": [
+   "全部おまかせ"
+  ],
+  "design": [
+   "デザイン"
+  ],
+  "electronics": [
+   "電子機器"
+  ],
+  "digital": [
+   "デジタル"
+  ],
+  "analytics": [
+   "分析"
+  ],
+  "sector": [
+   "分野"
+  ],
+  "stand up india": [
+   "スタンドアップ・インディア"
+  ],
+  "name": [
+   "名前"
+  ],
+  "number": [
+   "番号"
+  ],
+  "unique": [
+   "一つだけの"
+  ],
+  "unique number": [
+   "一つだけの番号"
+  ],
+  "detail": [
+   "くわしい内容"
+  ],
+  "details": [
+   "くわしい内容"
+  ],
+  "history": [
+   "履歴"
+  ],
+  "action": [
+   "操作"
+  ],
+  "cycle": [
+   "周期"
+  ],
+  "functioning": [
+   "働き"
+  ],
+  "support": [
+   "助け"
+  ],
+  "review": [
+   "見直し"
+  ],
+  "version": [
+   "版"
+  ],
+  "tier": [
+   "段階"
+  ],
+  "best": [
+   "いちばん良い"
+  ],
+  "immediate": [
+   "すぐの"
+  ],
+  "final": [
+   "最後の"
+  ],
+  "lifetime": [
+   "一生の"
+  ],
+  "future": [
+   "未来"
+  ],
+  "other": [
+   "ほかの"
+  ],
+  "english": [
+   "英語"
+  ],
+  "japanese": [
+   "日本語"
+  ],
+  "roman capital": [
+   "ローマ字の大文字"
+  ],
+  "roman": [
+   "ローマ字"
+  ],
+  "capital": [
+   "大文字"
+  ],
+  "bracket": [
+   "かっこ"
+  ],
+  "square bracket": [
+   "角かっこ"
+  ],
+  "square": [
+   "正方形"
+  ],
+  "space": [
+   "空白"
+  ],
+  "text": [
+   "文"
+  ],
+  "passport": [
+   "パスポート"
+  ],
+  "voter": [
+   "有権者"
+  ],
+  "masters": [
+   "修士"
+  ],
+  "govt": [
+   "政府"
+  ],
+  "just in time": [
+   "必要なときに"
+  ],
+  "close up": [
+   "近くからの写真"
+  ],
+  "publish": [
+   "公開する"
+  ],
+  "apply": [
+   "申し込む"
+  ],
+  "add": [
+   "加える"
+  ],
+  "valid": [
+   "有効な"
+  ],
+  "generation": [
+   "作ること"
+  ],
+  "kind": [
+   "種類"
+  ],
+  "reason": [
+   "理由"
+  ],
+  "purpose": [
+   "目的"
+  ],
+  "type": [
+   "型"
+  ],
+  "label": [
+   "ラベル"
+  ],
+  "labels": [
+   "ラベル"
+  ],
+  "diagram": [
+   "図"
+  ],
+  "element": [
+   "部品"
+  ],
+  "sync": [
+   "同期"
+  ],
+  "parse": [
+   "読み取り"
+  ],
+  "call": [
+   "電話"
+  ],
+  "video call": [
+   "ビデオ通話"
+  ],
+  "registration no": [
+   "登録番号"
+  ],
+  "reg no": [
+   "登録番号"
+  ],
+  "data entry": [
+   "データ入力"
+  ],
+  "entry": [
+   "入力"
+  ],
+  "voter id": [
+   "有権者カード"
+  ],
+  "supersedes": [
+   "とってかわる"
+  ],
+  "original content only": [
+   "自分で作った内容だけ"
+  ],
+  "only": [
+   "だけ"
+  ],
+  "institutional details": [
+   "施設の情報"
+  ],
+  "accreditations": [
+   "認定"
+  ],
+  "view": [
+   "見る"
+  ],
+  "reg": [
+   "登録"
+  ],
+  "company": [
+   "会社"
+  ],
+  "international": [
+   "国際"
+  ],
+  "driving licence": [
+   "運転免許証"
+  ],
+  "licence": [
+   "許可証"
+  ],
+  "state / country head": [
+   "州/国の責任者"
+  ],
+  "admin dashboard": [
+   "管理者の画面"
+  ],
+  "volunteer dashboard": [
+   "ボランティアの画面"
+  ],
+  "founder dashboard": [
+   "創設者の画面"
+  ],
+  "rm dashboard": [
+   "RMの画面"
+  ],
+  "zm dashboard": [
+   "ZMの画面"
+  ]
+ },
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "電話窓口の操作係",
+  "Data Entry Operator": "データ入力担当",
+  "4th Grade Staff": "第4級の職員",
+  "Marketing Manager": "宣伝の担当者",
+  "Social Media Manager": "SNS担当者",
+  "Sweeper": "そうじ係",
+  "Company / Firm": "会社 / 商社",
+  "International / MNC": "国際企業 / MNC"
+ }
+}

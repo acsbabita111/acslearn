@@ -1,0 +1,56 @@
+# generator/data/aptitude/de/preview.txt: v1.0 (26-Dec-2026) · जर्मन · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English और फ़्रेंच
+# AI-मसौदा: जर्मन भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Ein Spielzeug oder eine Uhr öffnen und sehen, was darin ist: was halten Sie davon?
+q002|Einen kranken Menschen oder ein krankes Tier pflegen: was halten Sie davon?
+q003|Auf dem Handy eine neue App finden und sie ganz lernen: was halten Sie davon?
+q004|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Kochen|Stoff besticken|Ein Spielzeug aus Holz bauen|Figuren aus Ton formen
+q005|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Eine Mauer aus Ziegeln bauen|Eine Lampe oder einen Ventilator reparieren|An der Maschine nähen|Den Fehler eines Fahrzeugs am Klang finden
+q006|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|In einem Laden verkaufen und abrechnen|Geld in eine Spardose legen|Eine Hochzeit oder ein Treffen organisieren|Einen neuen Weg suchen und sich merken
+q007|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Samen säen und Pflanzen setzen|Fische im Teich züchten|Vieh melken und versorgen|Die Bäume und Vögel des Waldes kennen
+q008|Wohin würden Sie auf dem Jahrmarkt zuerst gehen: die Maschine des Riesenrads ansehen oder die Lieder auf der Bühne hören?|Die Maschine des Riesenrads ansehen|Die Lieder auf der Bühne hören
+q009|Was macht mehr Spaß: Geld zählen und abrechnen, oder eine Maschine laufen lassen?|Geld zählen und abrechnen|Eine Maschine laufen lassen
+q010|Es regnet und das Dach der Schule fängt an zu tropfen. Was würden Sie tun?|Ich würde von unten schauen, wo es tropft|Ich würde die Sachen aller an einen sicheren Ort bringen|Ich würde schnell dem Lehrer Bescheid sagen|Ich würde überlegen: wie baut man ein festes Dach?
+q011|Kleine Kinder unterrichten oder ihnen etwas Neues zeigen: was halten Sie davon?
+q012|Aus alten Sachen etwas Neues und Nützliches machen: was halten Sie davon?
+q013|In einem Spiel ein Team bilden und alle zum Sieg führen: was halten Sie davon?
+q014|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Ein Mädchen, das Kinder unterrichtet|Ein Junge, der eine Wunde verbindet|Ein Theaterstück auf der Bühne|Ein Mädchen, das am Mikrofon Nachrichten spricht
+q015|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Apps auf dem Handy benutzen|Einen Stromkasten anschließen|Die Teile einer Maschine einstellen|In einem Heft abrechnen
+q016|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Ein Mädchen, das Samen sät|Ein Junge, der Ziegel legt|Ein Mädchen, das stickt|Ein Junge, der Nachrichten vorliest
+q017|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Einen Bus oder einen Traktor fahren|Auf dem Markt wiegen und um Preise handeln|Eine Hühnerzucht führen|Aus Abfall Dünger machen
+q018|Welche Arbeit würden Sie auf einer Hochzeit machen: sich um den Schmuck oder um das Essen kümmern?|Um den Schmuck kümmern|Um das Essen kümmern
+q019|Was ist besser: mit Bus und Bahn an neue Orte fahren, oder auf dem Jahrmarkt einen Stand haben und verkaufen?|An neue Orte fahren|Einen Stand haben und verkaufen
+q020|Sie können einen Tag auf dem Dorffest arbeiten. Welche Arbeit würden Sie wählen?|Auf die Maschine des Riesenrads achten|Das Geld der Eintrittskarten abrechnen|Das Programm auf der Bühne ansagen|Mich um Fundsachen und um Ordnung unter den Leuten kümmern
+q021|Was macht mehr Spaß: allein ein schweres Rätsel lösen, oder alle zu einer Arbeit zusammenbringen?|Allein ein Rätsel lösen|Alle zu einer Arbeit zusammenbringen
+q022|Wenn Sie etwas zu machen lernen: würden Sie allein mehr davon machen, oder es auch anderen beibringen?|Allein mehr davon machen|Es auch anderen beibringen
+q023|Was gefällt Ihnen besser: die Tiere im Haus, oder Flüsse, Bäume und das Wetter?|Die Tiere im Haus|Flüsse, Bäume und das Wetter
+q024|Sie bekommen ₹100. Was würden Sie tun?|Ich würde sie in die Spardose legen|Ich würde Ware kaufen und verkaufen|Ich würde ein Werkzeug kaufen und etwas bauen|Ich würde Samen oder Küken kaufen
+q025|Zu Hause Dinge wie Seife, Farbe oder Duft herstellen: was halten Sie davon?
+q026|Ein Spielzeug bauen, das sich von selbst bewegt: was halten Sie davon?
+q027|Sachen und Karten aus vielen Ländern ansehen und kennenlernen: was halten Sie davon?
+q028|Bei der Vorbereitung eines Gebets oder eines Festes ganz vorn dabei sein: was halten Sie davon?
+q029|Den Streit zweier Freunde anhören und entscheiden, wer recht hat: was halten Sie davon?
+q030|Eine Geschichte oder ein Gedicht schreiben: was halten Sie davon?
+q031|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Fieber messen|Kräuter am Namen erkennen|Eine Apotheke führen|Übungen beibringen
+q032|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Das Feld mit dem Traktor pflügen|Mit dem Schlauch gießen|Blumen anbauen und verkaufen|Sich um Bienenkästen kümmern
+q033|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Schlösser und Schlüssel reparieren|Fahrräder reparieren|Sandalen und Schuhe nähen|Schweißen
+q034|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Fotos machen|Videos drehen und schneiden|Am Computer tippen|Die Regeln eines Spiels verstehen
+q035|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Eine Handpumpe oder einen Wasserhahn reparieren|Solarplatten anbringen|Einen Tank oder einen Brunnen ausmessen|Lichterketten anschließen
+q036|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Eingelegtes und Papads (dünne knusprige Linsenfladen) machen|Süßigkeiten machen|Räucherstäbchen machen|Päckchen füllen und wiegen
+q037|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Münzen und Briefmarken anderer Länder sammeln|Gerichte eines anderen Landes kochen|Eine neue Sprache lernen|Länder auf der Karte suchen
+q038|Was davon würden Sie gern zuerst machen? Und was am wenigsten gern?|Älteren Menschen helfen|Leuten den Weg zeigen|Bei einem Gratisessen für alle austeilen|Kleine Kinder in eine Reihe stellen
+q039|Was macht mehr Spaß: einen Spielzeugroboter bauen, oder ihn anmalen und schmücken?|Einen Spielzeugroboter bauen|Ihn anmalen und schmücken
+q040|Was macht mehr Spaß: Seife machen oder Seife verkaufen?|Seife machen|Seife verkaufen
+q041|Was würden Sie zuerst tun: bei einem Tempelfest helfen oder den Sportplatz vorbereiten?|Beim Tempelfest helfen|Den Sportplatz vorbereiten
+q042|Was ist besser: sich eine neue schlaue Maschine ausdenken, oder eine alte Maschine am Laufen halten?|Sich eine neue schlaue Maschine ausdenken|Eine alte Maschine am Laufen halten
+q043|Was macht mehr Spaß: ein Rechnungsbuch prüfen, oder Waren zählen und im Lager ordnen?|Ein Rechnungsbuch prüfen|Waren zählen und im Lager ordnen
+q044|Wie erklärt man am besten: Fotos und Videos machen, oder von Mensch zu Mensch unterrichten?|Fotos und Videos machen|Von Mensch zu Mensch unterrichten
+q045|Was ist besser: Bäume pflanzen und zählen, oder Abfall sortieren?|Bäume pflanzen und zählen|Abfall sortieren
+q046|Starker Regen hat den Dorfweg unter Wasser gesetzt. Was würden Sie tun?|Ich würde einen höheren Weg suchen|Ich würde die Sachen nach oben stellen|Ich würde überlegen, wie das Wasser abfließen kann|Ich würde zuerst Kinder und ältere Menschen herausbringen
+q047|Ihre Gruppe hat einen Stand auf dem Schulfest. Welchen Teil würden Sie machen?|Die Sachen herstellen|Preise festlegen und verkaufen|Den Schmuck und das Schild|Das Geld verwalten und abrechnen
+q048|Das Handy ist beim Benutzen stehen geblieben. Was würden Sie zuerst tun?|Ich würde es selbst prüfen|Ich würde den Händler fragen|Ich würde in einem Buch oder Video nach dem Weg suchen|Ich würde mich erinnern, wie es beim letzten Mal repariert wurde
+k_panchar|Raju und der platte Reifen|Raju sah zum ersten Mal, wie sein Onkel einen platten Reifen flickte. Luft kam aus dem Rad und im Wasser stiegen Blasen auf: das Loch war gefunden! Raju lachte: „Dann sagt also jedes kaputte Ding selbst, wo es ihm fehlt; man muss nur hinschauen können.“ Seit diesem Tag schaut Raju jedes kaputte Ding genau an.
+k_bagiya|Meenas Garten|Meena pflanzte vier Tomatenpflanzen in eine Ecke des Hofs. Jeden Tag goss sie Wasser, jeden Tag zählte sie. In zwei Monaten gab es so viele Tomaten, dass das ganze Haus davon aß und noch welche übrig blieben. Die Mutter verkaufte den Rest auf dem Markt: das war Meenas erster Verdienst! Meena sagte: „Was jeden Tag ein kleines bisschen wächst, füllt eines Tages den Korb.“
+k_sabun|Geetas Seife|Geeta machte mit ihrer Oma Seife aus Niem (einem Heilbaum). Öl, Niem und ein wenig Warten: am dritten Tag war die Seife fertig! Die Tante roch daran und bat um zwei Seifen. Geeta sagte: „Etwas zu machen, das man jeden Tag benutzt, ist auch ein Können.“
+k_naav|Aamirs Boot|Aamirs Spielzeugauto war kaputt und lag herum. Er nahm den kleinen Motor heraus und setzte ihn in ein Boot aus einer Schachtel: das Boot fuhr von selbst im Wasser los! Alle Kinder schauten zu. Aamir sagte: „Wer die Sprache der Teile versteht, bringt auch neue Dinge zum Sprechen.“

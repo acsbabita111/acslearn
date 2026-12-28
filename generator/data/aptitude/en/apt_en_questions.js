@@ -27,7 +27,7 @@ module.exports = {
     q009: { text: "Which is more fun: counting and adding money, or running a machine?",
       opts: ["Counting and adding money", "Running a machine"] },
     q010: { text: "In the rain, the school roof starts leaking. What will you do?",
-      opts: ["I will climb up and find where it leaks", "I will move everyone's things to safety", "I will run and inform the teacher", "I will think: how is a solid roof made?"] },
+      opts: ["I will look from below to find where it leaks", "I will move everyone's things to safety", "I will run and inform the teacher", "I will think: how is a solid roof made?"] },
     q011: { text: "Teaching small children or showing them something new: how does that feel?" },
     q012: { text: "Making a useful new thing out of old items: how does that feel?" },
     q013: { text: "Making a team in a game and leading everyone to win: how does that feel?" },

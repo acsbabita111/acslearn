@@ -1,0 +1,1707 @@
+{
+ "_": "सिंहली पैनल का शब्द-नियम (26-Dec-2026)। terms = English शब्द → सिंहली (AI-मसौदा, सिंहली जानने वाले की जाँच बाक़ी)।",
+ "lang": "si",
+ "script": "\\u0D80-\\u0DFF",
+ "block": "0D80",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "ආරම්භක"
+  ],
+  "head": [
+   "ප්‍රධානියා"
+  ],
+  "heads": [
+   "ප්‍රධානීන්"
+  ],
+  "head office": [
+   "ප්‍රධාන කාර්යාලය"
+  ],
+  "admin": [
+   "පරිපාලක"
+  ],
+  "legal head": [
+   "නීති ප්‍රධානියා"
+  ],
+  "finance head": [
+   "මූල්‍ය ප්‍රධානියා"
+  ],
+  "establishment head": [
+   "කාර්ය මණ්ඩල ප්‍රධානියා"
+  ],
+  "academic head": [
+   "අධ්‍යයන ප්‍රධානියා"
+  ],
+  "examination head": [
+   "විභාග ප්‍රධානියා"
+  ],
+  "employment head": [
+   "රැකියා ප්‍රධානියා"
+  ],
+  "network head": [
+   "ජාල ප්‍රධානියා"
+  ],
+  "system security head": [
+   "පද්ධති ආරක්ෂණ ප්‍රධානියා"
+  ],
+  "state head": [
+   "ප්‍රාන්ත ප්‍රධානියා"
+  ],
+  "country head": [
+   "රටේ ප්‍රධානියා"
+  ],
+  "continental head": [
+   "මහාද්වීප ප්‍රධානියා"
+  ],
+  "continental": [
+   "මහාද්වීපික"
+  ],
+  "zonal": [
+   "කලාපීය"
+  ],
+  "regional": [
+   "ප්‍රාදේශීය"
+  ],
+  "legal": [
+   "නීතිමය"
+  ],
+  "finance": [
+   "මූල්‍ය"
+  ],
+  "establishment": [
+   "කාර්ය මණ්ඩල අංශය"
+  ],
+  "academic": [
+   "අධ්‍යයන"
+  ],
+  "examination": [
+   "විභාගය"
+  ],
+  "employment": [
+   "රැකියා"
+  ],
+  "department": [
+   "දෙපාර්තමේන්තුව"
+  ],
+  "system security": [
+   "පද්ධති ආරක්ෂාව"
+  ],
+  "system": [
+   "පද්ධතිය"
+  ],
+  "security": [
+   "ආරක්ෂාව"
+  ],
+  "call center": [
+   "ඇමතුම් මධ්‍යස්ථානය"
+  ],
+  "content creator": [
+   "අන්තර්ගත නිර්මාපක"
+  ],
+  "course creator": [
+   "පාඨමාලා නිර්මාපක"
+  ],
+  "creator": [
+   "නිර්මාපක"
+  ],
+  "social media manager": [
+   "සමාජ මාධ්‍ය කළමනාකරු"
+  ],
+  "social media": [
+   "සමාජ මාධ්‍ය"
+  ],
+  "social": [
+   "සමාජ"
+  ],
+  "media": [
+   "මාධ්‍ය"
+  ],
+  "manager": [
+   "කළමනාකරු"
+  ],
+  "data entry operator": [
+   "දත්ත ඇතුළත් කිරීමේ ක්‍රියාකරු"
+  ],
+  "operator": [
+   "ක්‍රියාකරු"
+  ],
+  "officer": [
+   "නිලධාරියා"
+  ],
+  "referring officer": [
+   "යොමු කළ නිලධාරියා"
+  ],
+  "volunteer": [
+   "ස්වේච්ඡා සේවක"
+  ],
+  "intern": [
+   "සීමාවාසික"
+  ],
+  "internship": [
+   "සීමාවාසික පුහුණුව"
+  ],
+  "staff": [
+   "කාර්ය මණ්ඩලය"
+  ],
+  "field staff": [
+   "ක්ෂේත්‍ර කාර්ය මණ්ඩලය"
+  ],
+  "field": [
+   "ක්ෂේත්‍රය"
+  ],
+  "teacher": [
+   "ගුරුවරයා"
+  ],
+  "student": [
+   "ශිෂ්‍යයා"
+  ],
+  "students": [
+   "ශිෂ්‍යයන්"
+  ],
+  "learner": [
+   "ඉගෙනුම්කරු"
+  ],
+  "employer": [
+   "සේවා යෝජක"
+  ],
+  "employers": [
+   "සේවා යෝජකයන්"
+  ],
+  "vendor": [
+   "සැපයුම්කරු"
+  ],
+  "counselor": [
+   "උපදේශක"
+  ],
+  "counselling": [
+   "උපදේශනය"
+  ],
+  "agent": [
+   "නියෝජිත"
+  ],
+  "foreign agent": [
+   "විදේශ නියෝජිත"
+  ],
+  "foreign": [
+   "විදේශ"
+  ],
+  "overseas": [
+   "පිටරට"
+  ],
+  "agency": [
+   "නියෝජිතායතනය"
+  ],
+  "firm": [
+   "සමාගම"
+  ],
+  "consultants": [
+   "උපදේශකයන්"
+  ],
+  "worker": [
+   "සේවකයා"
+  ],
+  "guardian": [
+   "භාරකරු"
+  ],
+  "owner": [
+   "හිමිකරු"
+  ],
+  "mentor": [
+   "මඟ පෙන්වන්නා"
+  ],
+  "ustad": [
+   "ශිල්ප ගුරු"
+  ],
+  "customer": [
+   "පාරිභෝගිකයා"
+  ],
+  "candidate": [
+   "අපේක්ෂකයා"
+  ],
+  "publisher": [
+   "ප්‍රකාශකයා"
+  ],
+  "writer": [
+   "ලේඛකයා"
+  ],
+  "script writer": [
+   "පිටපත් රචකයා"
+  ],
+  "editor": [
+   "සංස්කාරක"
+  ],
+  "designer": [
+   "නිර්මාණ ශිල්පියා"
+  ],
+  "animator": [
+   "සජීවිකරණ ශිල්පියා"
+  ],
+  "artist": [
+   "කලාකරුවා"
+  ],
+  "entrepreneur": [
+   "ව්‍යවසායක"
+  ],
+  "job seeker": [
+   "රැකියා සොයන්නා"
+  ],
+  "job seekers": [
+   "රැකියා සොයන්නන්"
+  ],
+  "seeker": [
+   "සොයන්නා"
+  ],
+  "sweeper": [
+   "පිරිසිදු කරන්නා"
+  ],
+  "superior": [
+   "ඉහළ නිලධාරියා"
+  ],
+  "immediate superior": [
+   "ආසන්නතම ඉහළ නිලධාරියා"
+  ],
+  "intermediary": [
+   "අතරමැදියා"
+  ],
+  "minor": [
+   "බාල වයස්කරු"
+  ],
+  "team": [
+   "කණ්ඩායම"
+  ],
+  "mitra": [
+   "මිතුරා"
+  ],
+  "finance mitra": [
+   "මූල්‍ය මිතුරා"
+  ],
+  "digital mitra": [
+   "ඩිජිටල් මිතුරා"
+  ],
+  "bank mitra": [
+   "බැංකු මිතුරා"
+  ],
+  "center": [
+   "මධ්‍යස්ථානය"
+  ],
+  "centre": [
+   "මධ්‍යස්ථානය"
+  ],
+  "workshop": [
+   "වැඩමුළුව"
+  ],
+  "office": [
+   "කාර්යාලය"
+  ],
+  "state": [
+   "ප්‍රාන්තය"
+  ],
+  "country": [
+   "රට"
+  ],
+  "metro": [
+   "මහ නගරය"
+  ],
+  "metropolitan": [
+   "මහ නගර"
+  ],
+  "town": [
+   "කුඩා නගරය"
+  ],
+  "village": [
+   "ගම"
+  ],
+  "area": [
+   "ප්‍රදේශය"
+  ],
+  "india": [
+   "ඉන්දියාව"
+  ],
+  "global south": [
+   "ගෝලීය දකුණ"
+  ],
+  "global": [
+   "ගෝලීය"
+  ],
+  "university": [
+   "විශ්වවිද්‍යාලය"
+  ],
+  "shop": [
+   "කඩය"
+  ],
+  "lab": [
+   "රසායනාගාරය"
+  ],
+  "platform": [
+   "වේදිකාව"
+  ],
+  "platform fee": [
+   "වේදිකා ගාස්තුව"
+  ],
+  "network": [
+   "ජාලය"
+  ],
+  "trust": [
+   "භාරය"
+  ],
+  "trust policy": [
+   "විශ්වාස ප්‍රතිපත්තිය"
+  ],
+  "bank": [
+   "බැංකුව"
+  ],
+  "police": [
+   "පොලිසිය"
+  ],
+  "police verification": [
+   "පොලිස් තහවුරු කිරීම"
+  ],
+  "dashboard": [
+   "පුවරුව"
+  ],
+  "panel": [
+   "පැනලය"
+  ],
+  "login": [
+   "ඇතුළු වීම"
+  ],
+  "logout": [
+   "පිටවීම"
+  ],
+  "password": [
+   "මුරපදය"
+  ],
+  "account": [
+   "ගිණුම"
+  ],
+  "accounts": [
+   "ගිණුම්"
+  ],
+  "email": [
+   "විද්‍යුත් තැපෑල"
+  ],
+  "mobile": [
+   "ජංගම දුරකථනය"
+  ],
+  "inbox": [
+   "එන ලිපි"
+  ],
+  "spam": [
+   "අයාචිත තැපෑල"
+  ],
+  "session": [
+   "සැසිය"
+  ],
+  "server": [
+   "සේවාදායකය"
+  ],
+  "browser": [
+   "බ්‍රවුසරය"
+  ],
+  "internet": [
+   "අන්තර්ජාලය"
+  ],
+  "online": [
+   "මාර්ගගත"
+  ],
+  "offline": [
+   "මුහුණට මුහුණ"
+  ],
+  "website": [
+   "වෙබ් අඩවිය"
+  ],
+  "portal": [
+   "ද්වාරය"
+  ],
+  "app": [
+   "යෙදුම"
+  ],
+  "software": [
+   "මෘදුකාංගය"
+  ],
+  "device": [
+   "උපාංගය"
+  ],
+  "laptop": [
+   "ලැප්ටොපය"
+  ],
+  "desktop": [
+   "ඩෙස්ක්ටොප් පරිගණකය"
+  ],
+  "computer": [
+   "පරිගණකය"
+  ],
+  "link": [
+   "සබැඳිය"
+  ],
+  "button": [
+   "බොත්තම"
+  ],
+  "master button": [
+   "ප්‍රධාන බොත්තම"
+  ],
+  "master": [
+   "ප්‍රධාන"
+  ],
+  "menu": [
+   "මෙනුව"
+  ],
+  "page": [
+   "පිටුව"
+  ],
+  "form": [
+   "පෝරමය"
+  ],
+  "format": [
+   "ආකෘතිය"
+  ],
+  "font": [
+   "අකුරු වර්ගය"
+  ],
+  "code": [
+   "කේතය"
+  ],
+  "referral code": [
+   "යොමු කේතය"
+  ],
+  "referral": [
+   "යොමු කිරීම"
+  ],
+  "click": [
+   "ක්ලික්"
+  ],
+  "copy": [
+   "පිටපත"
+  ],
+  "download": [
+   "බාගන්න"
+  ],
+  "upload": [
+   "උඩුගත කිරීම"
+  ],
+  "print": [
+   "මුද්‍රණය"
+  ],
+  "share": [
+   "බෙදාගැනීම"
+  ],
+  "submit": [
+   "ඉදිරිපත් කරන්න"
+  ],
+  "refresh": [
+   "නැවුම් කිරීම"
+  ],
+  "search": [
+   "සොයන්න"
+  ],
+  "preview": [
+   "පෙරදසුන"
+  ],
+  "free preview": [
+   "නොමිලේ පෙරදසුන"
+  ],
+  "status": [
+   "තත්ත්වය"
+  ],
+  "step": [
+   "පියවර"
+  ],
+  "mode": [
+   "ආකාරය"
+  ],
+  "slot": [
+   "වේලා කොටස"
+  ],
+  "seat": [
+   "ආසනය"
+  ],
+  "batch": [
+   "කණ්ඩායම"
+  ],
+  "tag": [
+   "ටැගය"
+  ],
+  "banner": [
+   "බැනරය"
+  ],
+  "poster": [
+   "පෝස්ටරය"
+  ],
+  "thumbnail": [
+   "කුඩා රූපය"
+  ],
+  "logo": [
+   "ලාංඡනය"
+  ],
+  "image": [
+   "රූපය"
+  ],
+  "video": [
+   "වීඩියෝ"
+  ],
+  "live video": [
+   "සජීවී වීඩියෝව"
+  ],
+  "voice": [
+   "හඬ"
+  ],
+  "recording": [
+   "පටිගත කිරීම"
+  ],
+  "live": [
+   "සජීවී"
+  ],
+  "live class": [
+   "සජීවී පන්තිය"
+  ],
+  "post": [
+   "තනතුර"
+  ],
+  "channel": [
+   "නාලිකාව"
+  ],
+  "script": [
+   "පිටපත"
+  ],
+  "prompt": [
+   "විධානය"
+  ],
+  "tools": [
+   "මෙවලම්"
+  ],
+  "robot": [
+   "රොබෝවරයා"
+  ],
+  "check robot": [
+   "පරීක්ෂක රොබෝවරයා"
+  ],
+  "data": [
+   "දත්ත"
+  ],
+  "database": [
+   "දත්ත ගබඩාව"
+  ],
+  "record": [
+   "වාර්තාව"
+  ],
+  "log": [
+   "ලොගය"
+  ],
+  "backup": [
+   "උපස්ථය"
+  ],
+  "key": [
+   "යතුර"
+  ],
+  "access": [
+   "ප්‍රවේශය"
+  ],
+  "permission": [
+   "අවසරය"
+  ],
+  "credentials": [
+   "ඇතුළු වීමේ තොරතුරු"
+  ],
+  "hack": [
+   "හැක් කිරීම"
+  ],
+  "leak": [
+   "කාන්දු වීම"
+  ],
+  "block": [
+   "බ්ලොක්"
+  ],
+  "crash": [
+   "බිඳවැටීම"
+  ],
+  "patch": [
+   "පැච් එක"
+  ],
+  "firewall": [
+   "ගිනි පවුර"
+  ],
+  "cyber": [
+   "සයිබර්"
+  ],
+  "uptime": [
+   "ක්‍රියාකාරී කාලය"
+  ],
+  "connectivity": [
+   "සම්බන්ධතාව"
+  ],
+  "connection": [
+   "සම්බන්ධය"
+  ],
+  "control": [
+   "පාලනය"
+  ],
+  "audit": [
+   "විගණනය"
+  ],
+  "audit trail": [
+   "විගණන සටහන"
+  ],
+  "trail": [
+   "සටහන් මාලාව"
+  ],
+  "privacy": [
+   "රහස්‍යතාව"
+  ],
+  "privacy by design": [
+   "මුල සිටම රහස්‍යතාව"
+  ],
+  "deploy": [
+   "ක්‍රියාවට දැමීම"
+  ],
+  "function": [
+   "ශ්‍රිතය"
+  ],
+  "cloud": [
+   "වලාකුළු සේවාව"
+  ],
+  "push": [
+   "තල්ලු කිරීම"
+  ],
+  "feature": [
+   "විශේෂාංගය"
+  ],
+  "flow": [
+   "ගලායාම"
+  ],
+  "source": [
+   "මූලාශ්‍රය"
+  ],
+  "handover": [
+   "භාරදීම"
+  ],
+  "delegation": [
+   "බලය පැවරීම"
+  ],
+  "approval": [
+   "අනුමැතිය"
+  ],
+  "approve": [
+   "අනුමත කරන්න"
+  ],
+  "approved": [
+   "අනුමතයි"
+  ],
+  "reject": [
+   "ප්‍රතික්ෂේප කරන්න"
+  ],
+  "provisional": [
+   "තාවකාලික"
+  ],
+  "pending": [
+   "අපේක්ෂිත"
+  ],
+  "active": [
+   "සක්‍රියයි"
+  ],
+  "hold": [
+   "රඳවා තැබීම"
+  ],
+  "un hold": [
+   "රැඳවීම ඉවත් කිරීම"
+  ],
+  "transfer": [
+   "මාරු කිරීම"
+  ],
+  "verification": [
+   "තහවුරු කිරීම"
+  ],
+  "verify": [
+   "තහවුරු කරන්න"
+  ],
+  "verified": [
+   "තහවුරුයි"
+  ],
+  "verified badge": [
+   "තහවුරු කළ ලාංඡනය"
+  ],
+  "badge": [
+   "ලාංඡනය"
+  ],
+  "golden pass": [
+   "රන් අවසර පත්‍රය"
+  ],
+  "golden badge": [
+   "රන් ලාංඡනය"
+  ],
+  "golden": [
+   "රන්"
+  ],
+  "pass": [
+   "සමත්"
+  ],
+  "green tick": [
+   "කොළ ලකුණ"
+  ],
+  "green": [
+   "කොළ"
+  ],
+  "tick": [
+   "හරි ලකුණ"
+  ],
+  "yellow": [
+   "කහ"
+  ],
+  "notice": [
+   "දැන්වීම"
+  ],
+  "short notice": [
+   "කෙටි දැන්වීම"
+  ],
+  "short": [
+   "කෙටි"
+  ],
+  "show cause": [
+   "හේතු දැක්වීම"
+  ],
+  "suspension": [
+   "අත්හිටුවීම"
+  ],
+  "emergency suspension": [
+   "හදිසි අත්හිටුවීම"
+  ],
+  "emergency": [
+   "හදිසි"
+  ],
+  "rules": [
+   "නීති"
+  ],
+  "terms": [
+   "කොන්දේසි"
+  ],
+  "policy": [
+   "ප්‍රතිපත්තිය"
+  ],
+  "charter": [
+   "ප්‍රඥප්තිය"
+  ],
+  "annexure": [
+   "ඇමුණුම"
+  ],
+  "article": [
+   "වගන්තිය"
+  ],
+  "act": [
+   "පනත"
+  ],
+  "agreement": [
+   "ගිවිසුම"
+  ],
+  "compliance": [
+   "නීති පිළිපැදීම"
+  ],
+  "license": [
+   "බලපත්‍රය"
+  ],
+  "copyright": [
+   "කතුහිමිකම"
+  ],
+  "moral rights": [
+   "සදාචාරාත්මක අයිතිවාසිකම්"
+  ],
+  "moral": [
+   "සදාචාරාත්මක"
+  ],
+  "rights": [
+   "අයිතිවාසිකම්"
+  ],
+  "integrity": [
+   "අවංකභාවය"
+  ],
+  "fairness": [
+   "සාධාරණත්වය"
+  ],
+  "fraud": [
+   "වංචාව"
+  ],
+  "complaint": [
+   "පැමිණිල්ල"
+  ],
+  "disclaimer": [
+   "වගකීම් සටහන"
+  ],
+  "guarantee": [
+   "සහතිකය"
+  ],
+  "guaranteed": [
+   "සහතික කළ"
+  ],
+  "warranty": [
+   "වගකීම් කාලය"
+  ],
+  "official": [
+   "නිල"
+  ],
+  "original": [
+   "මුල්"
+  ],
+  "public": [
+   "පොදු"
+  ],
+  "internal": [
+   "අභ්‍යන්තර"
+  ],
+  "technical": [
+   "තාක්ෂණික"
+  ],
+  "norm": [
+   "සම්මතය"
+  ],
+  "child labor": [
+   "ළමා ශ්‍රමය"
+  ],
+  "minimum wage act": [
+   "අවම වැටුප් පනත"
+  ],
+  "minimum wage": [
+   "අවම වැටුප"
+  ],
+  "minimum": [
+   "අවම"
+  ],
+  "wage": [
+   "වැටුප"
+  ],
+  "human trafficking": [
+   "මිනිස් ජාවාරම"
+  ],
+  "human": [
+   "මානව"
+  ],
+  "trafficking": [
+   "ජාවාරම"
+  ],
+  "work from home": [
+   "නිවසේ සිට වැඩ"
+  ],
+  "bypass": [
+   "මගහැරීම"
+  ],
+  "shortcut": [
+   "කෙටි මඟ"
+  ],
+  "manual": [
+   "අතින් කරන"
+  ],
+  "designation": [
+   "තනතුර"
+  ],
+  "role": [
+   "භූමිකාව"
+  ],
+  "fee": [
+   "ගාස්තුව"
+  ],
+  "fees": [
+   "ගාස්තු"
+  ],
+  "paid": [
+   "ගෙවා ඇත"
+  ],
+  "free": [
+   "නොමිලේ"
+  ],
+  "payment": [
+   "ගෙවීම"
+  ],
+  "refund": [
+   "ආපසු ගෙවීම"
+  ],
+  "commission": [
+   "කොමිස්"
+  ],
+  "royalty": [
+   "කර්තෘ භාගය"
+  ],
+  "revenue": [
+   "ආදායම"
+  ],
+  "income": [
+   "ආදායම"
+  ],
+  "stipend": [
+   "දීමනාව"
+  ],
+  "fund": [
+   "අරමුදල"
+  ],
+  "gift": [
+   "තෑග්ග"
+  ],
+  "loan": [
+   "ණය"
+  ],
+  "disbursement": [
+   "මුදල් නිකුත් කිරීම"
+  ],
+  "slab": [
+   "ගාස්තු මට්ටම"
+  ],
+  "rate": [
+   "අනුපාතය"
+  ],
+  "bill": [
+   "බිල"
+  ],
+  "order": [
+   "ඇණවුම"
+  ],
+  "booking": [
+   "වෙන්කරවා ගැනීම"
+  ],
+  "cancel": [
+   "අවලංගු කරන්න"
+  ],
+  "escrow": [
+   "භාර ගිණුම"
+  ],
+  "cheque": [
+   "චෙක්පත"
+  ],
+  "passbook": [
+   "පාස් පොත"
+  ],
+  "processing": [
+   "සැකසීම"
+  ],
+  "advance": [
+   "අත්තිකාරම"
+  ],
+  "split": [
+   "බෙදීම"
+  ],
+  "empanelment": [
+   "ලියාපදිංචි ලැයිස්තුගත කිරීම"
+  ],
+  "course": [
+   "පාඨමාලාව"
+  ],
+  "class": [
+   "පන්තිය"
+  ],
+  "lesson": [
+   "පාඩම"
+  ],
+  "module": [
+   "මොඩියුලය"
+  ],
+  "content": [
+   "අන්තර්ගතය"
+  ],
+  "material": [
+   "ද්‍රව්‍ය"
+  ],
+  "study material": [
+   "අධ්‍යයන ද්‍රව්‍ය"
+  ],
+  "study": [
+   "අධ්‍යයනය"
+  ],
+  "notes": [
+   "සටහන්"
+  ],
+  "coaching": [
+   "උපකාරක පන්ති"
+  ],
+  "training": [
+   "පුහුණුව"
+  ],
+  "practical": [
+   "ප්‍රායෝගික"
+  ],
+  "exam": [
+   "විභාගය"
+  ],
+  "test": [
+   "පරීක්ෂණය"
+  ],
+  "result": [
+   "ප්‍රතිඵලය"
+  ],
+  "score": [
+   "ලකුණු"
+  ],
+  "grade": [
+   "ශ්‍රේණිය"
+  ],
+  "fail": [
+   "අසමත්"
+  ],
+  "qualifying": [
+   "සුදුසුකම් ලැබීමේ"
+  ],
+  "certificate": [
+   "සහතිකය"
+  ],
+  "aptitude": [
+   "අභියෝග්‍යතාව"
+  ],
+  "career": [
+   "වෘත්තිය"
+  ],
+  "admission": [
+   "ඇතුළත් වීම"
+  ],
+  "enrollment": [
+   "ලියාපදිංචිය"
+  ],
+  "enrolled": [
+   "ඇතුළත් වූ"
+  ],
+  "registration": [
+   "ලියාපදිංචිය"
+  ],
+  "registrations": [
+   "ලියාපදිංචි කිරීම්"
+  ],
+  "register": [
+   "ලියාපදිංචි වන්න"
+  ],
+  "registered": [
+   "ලියාපදිංචි වූ"
+  ],
+  "apprenticeship": [
+   "ආධුනික පුහුණුව"
+  ],
+  "placement": [
+   "රැකියාගත කිරීම"
+  ],
+  "job": [
+   "රැකියාව"
+  ],
+  "jobs": [
+   "රැකියා"
+  ],
+  "joining": [
+   "එක්වීම"
+  ],
+  "work": [
+   "වැඩ"
+  ],
+  "tour": [
+   "චාරිකාව"
+  ],
+  "industrial tour": [
+   "කාර්මික චාරිකාව"
+  ],
+  "industrial area": [
+   "කර්මාන්ත කලාපය"
+  ],
+  "industrial": [
+   "කාර්මික"
+  ],
+  "business": [
+   "ව්‍යාපාරය"
+  ],
+  "project": [
+   "ව්‍යාපෘතිය"
+  ],
+  "project report": [
+   "ව්‍යාපෘති වාර්තාව"
+  ],
+  "bank finance ready": [
+   "බැංකු ණයට සූදානම්"
+  ],
+  "report": [
+   "වාර්තාව"
+  ],
+  "ready": [
+   "සූදානම්"
+  ],
+  "marketing": [
+   "අලෙවිකරණය"
+  ],
+  "branding": [
+   "සන්නාම ගොඩනැගීම"
+  ],
+  "brand": [
+   "සන්නාමය"
+  ],
+  "packaging": [
+   "ඇසුරුම්කරණය"
+  ],
+  "delivery": [
+   "බෙදාහැරීම"
+  ],
+  "export": [
+   "අපනයනය"
+  ],
+  "listing": [
+   "ලැයිස්තුගත කිරීම"
+  ],
+  "rating": [
+   "ශ්‍රේණිගත කිරීම"
+  ],
+  "star rating": [
+   "තරු ශ්‍රේණිගත කිරීම"
+  ],
+  "star": [
+   "තරුව"
+  ],
+  "testimonials": [
+   "අත්දැකීම් ප්‍රකාශ"
+  ],
+  "portfolio": [
+   "වැඩ එකතුව"
+  ],
+  "ecosystem": [
+   "පරිසර පද්ධතිය"
+  ],
+  "blueprint": [
+   "සැලැස්ම"
+  ],
+  "mission": [
+   "මෙහෙවර"
+  ],
+  "first customer mission": [
+   "පළමු පාරිභෝගික මෙහෙවර"
+  ],
+  "first": [
+   "පළමු"
+  ],
+  "recovery": [
+   "යථා තත්ත්වයට පත්වීම"
+  ],
+  "turn key": [
+   "සම්පූර්ණ සූදානම්"
+  ],
+  "design": [
+   "නිර්මාණය"
+  ],
+  "electronics": [
+   "ඉලෙක්ට්‍රොනික"
+  ],
+  "digital": [
+   "ඩිජිටල්"
+  ],
+  "analytics": [
+   "දත්ත විශ්ලේෂණය"
+  ],
+  "sector": [
+   "ක්ෂේත්‍රය"
+  ],
+  "stand up india": [
+   "ස්ටෑන්ඩ් අප් ඉන්ඩියා"
+  ],
+  "name": [
+   "නම"
+  ],
+  "number": [
+   "අංකය"
+  ],
+  "unique": [
+   "අනන්‍ය"
+  ],
+  "unique number": [
+   "අනන්‍ය අංකය"
+  ],
+  "detail": [
+   "විස්තරය"
+  ],
+  "details": [
+   "විස්තර"
+  ],
+  "history": [
+   "ඉතිහාසය"
+  ],
+  "action": [
+   "ක්‍රියාමාර්ගය"
+  ],
+  "cycle": [
+   "චක්‍රය"
+  ],
+  "functioning": [
+   "ක්‍රියාකාරිත්වය"
+  ],
+  "support": [
+   "සහාය"
+  ],
+  "review": [
+   "සමාලෝචනය"
+  ],
+  "version": [
+   "අනුවාදය"
+  ],
+  "tier": [
+   "ස්තරය"
+  ],
+  "best": [
+   "හොඳම"
+  ],
+  "immediate": [
+   "ක්ෂණික"
+  ],
+  "final": [
+   "අවසාන"
+  ],
+  "lifetime": [
+   "ජීවිත කාලය"
+  ],
+  "future": [
+   "අනාගතය"
+  ],
+  "other": [
+   "වෙනත්"
+  ],
+  "english": [
+   "ඉංග්‍රීසි"
+  ],
+  "japanese": [
+   "ජපන්"
+  ],
+  "roman capital": [
+   "රෝම ලොකු අකුරු"
+  ],
+  "roman": [
+   "රෝම"
+  ],
+  "capital": [
+   "ලොකු"
+  ],
+  "bracket": [
+   "වරහන"
+  ],
+  "square bracket": [
+   "හතරැස් වරහන"
+  ],
+  "square": [
+   "හතරැස්"
+  ],
+  "space": [
+   "හිස් ඉඩ"
+  ],
+  "text": [
+   "පාඨය"
+  ],
+  "passport": [
+   "විදේශ ගමන් බලපත්‍රය"
+  ],
+  "voter": [
+   "ඡන්ද දායකයා"
+  ],
+  "masters": [
+   "පශ්චාත් උපාධිය"
+  ],
+  "govt": [
+   "රජයේ"
+  ],
+  "just in time": [
+   "නියමිත වේලාවට"
+  ],
+  "close up": [
+   "ළඟින්"
+  ],
+  "publish": [
+   "පළ කරන්න"
+  ],
+  "apply": [
+   "අයදුම් කරන්න"
+  ],
+  "add": [
+   "එක් කරන්න"
+  ],
+  "valid": [
+   "වලංගු"
+  ],
+  "generation": [
+   "ජනනය"
+  ],
+  "kind": [
+   "වර්ගය"
+  ],
+  "reason": [
+   "හේතුව"
+  ],
+  "purpose": [
+   "අරමුණ"
+  ],
+  "type": [
+   "වර්ගය"
+  ],
+  "label": [
+   "ලේබලය"
+  ],
+  "labels": [
+   "ලේබල"
+  ],
+  "diagram": [
+   "රූප සටහන"
+  ],
+  "element": [
+   "අංගය"
+  ],
+  "sync": [
+   "සමමුහුර්ත කිරීම"
+  ],
+  "parse": [
+   "විග්‍රහය"
+  ],
+  "call": [
+   "ඇමතුම"
+  ],
+  "video call": [
+   "වීඩියෝ ඇමතුම"
+  ],
+  "registration no": [
+   "ලියාපදිංචි අංකය"
+  ],
+  "reg no": [
+   "ලියාපදිංචි අංකය"
+  ],
+  "data entry": [
+   "දත්ත ඇතුළත් කිරීම"
+  ],
+  "entry": [
+   "ඇතුළත් කිරීම"
+  ],
+  "voter id": [
+   "ඡන්ද හැඳුනුම්පත"
+  ],
+  "supersedes": [
+   "වෙනුවට ක්‍රියාත්මක වේ"
+  ],
+  "original content only": [
+   "මුල් අන්තර්ගතය පමණයි"
+  ],
+  "only": [
+   "පමණයි"
+  ],
+  "institutional details": [
+   "ආයතනික විස්තර"
+  ],
+  "accreditations": [
+   "ප්‍රතීතනයන්"
+  ],
+  "view": [
+   "බලන්න"
+  ],
+  "reg": [
+   "ලියාපදිංචිය"
+  ],
+  "company": [
+   "සමාගම"
+  ],
+  "international": [
+   "ජාත්‍යන්තර"
+  ],
+  "driving licence": [
+   "රියදුරු බලපත්‍රය"
+  ],
+  "licence": [
+   "බලපත්‍රය"
+  ],
+  "state / country head": [
+   "ප්‍රාන්ත / රටේ ප්‍රධානී"
+  ],
+  "admin dashboard": [
+   "පරිපාලක පුවරුව"
+  ],
+  "volunteer dashboard": [
+   "ස්වේච්ඡා සේවක පුවරුව"
+  ],
+  "founder dashboard": [
+   "ආරම්භක පුවරුව"
+  ],
+  "rm dashboard": [
+   "RM පුවරුව"
+  ],
+  "zm dashboard": [
+   "ZM පුවරුව"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "ඇමතුම් මධ්‍යස්ථාන ක්‍රියාකරු",
+  "Data Entry Operator": "දත්ත ඇතුළත් කරන්නා",
+  "4th Grade Staff": "4 වන ශ්‍රේණියේ සේවකයා",
+  "Marketing Manager": "අලෙවිකරණ කළමනාකරු",
+  "Social Media Manager": "සමාජ මාධ්‍ය කළමනාකරු",
+  "Sweeper": "පිරිසිදු කරන්නා",
+  "Company / Firm": "සමාගම / ආයතනය",
+  "International / MNC": "ජාත්‍යන්තර / MNC"
+ }
+}

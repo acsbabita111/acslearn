@@ -1,0 +1,1473 @@
+# generator/data/aptitude/sw/udyam.txt: स्वाहिली: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/sw.json) से एक-शब्दावली · AI-मसौदा, स्वाहिली भाषा-समिति की जाँच बाक़ी
+1|Mchele
+2|Ngano
+3|Mahindi
+4|Jamii ya Kunde
+5|Mbegu za Mafuta (Soya, Haradali)
+6|Miwa/Sukari
+7|Pamba
+8|Juti
+9|Chai
+10|Kahawa
+11|Embe
+12|Ndizi
+13|Zabibu/Mvinyo
+14|Tufaha
+15|Machungwa na Ndimu
+16|Parachichi
+17|Korosho/Karanga
+18|Bluberi
+19|Nyanya/Viazi
+20|Mboga za Viungo
+21|Ufugaji wa Ng’ombe wa Maziwa
+22|Ufugaji wa Mbuzi/Kondoo
+23|Ufugaji wa Kuku
+24|Ufugaji wa Nguruwe
+25|Ufugaji wa Samaki
+26|Ufugaji wa Nyuki
+27|Ufugaji wa Viwavi vya Hariri/Hariri
+28|Uzalishaji wa Sufu
+29|Sufu ya Lama/Alpaka
+30|Uduvi/Vyakula vya Baharini
+31|Kilimo cha Mianzi
+32|Shamba la Misaji
+33|Kilimo cha Mpira
+34|Nazi
+35|Mafuta ya Mawese
+36|Kakao
+37|Gundi ya Miti/Utomvu
+38|Mbao za Karatasi
+39|Mbao za Ujenzi
+40|Gome la Koki
+41|Pilipili Manga
+42|Manjano/Tangawizi
+43|Iliki
+44|Zafarani
+45|Mshubiri/Mitishamba
+46|Katani ya Viwandani
+47|Kwinoa
+48|Stevia
+49|Vanila
+50|Kilimo Hai
+51|Kinu cha Mchele/Unga
+52|Kinu cha Mafuta ya Kula
+53|Usindikaji wa Maziwa
+54|Usindikaji wa Nyama
+55|Usindikaji wa Vyakula vya Baharini
+56|Usindikaji wa Matunda/Mboga
+57|Utengenezaji wa Mvinyo/Bia
+58|Utengenezaji wa Chokoleti
+59|Tanuri la Mikate
+60|Vyakula Vilivyogandishwa
+61|Achari/Jemu/Chatini
+62|Usindikaji wa Viungo
+63|Utengenezaji wa Chakula cha Mifugo/Kuku
+64|Kilimo cha Maua cha Biashara
+65|Kilimo Mseto cha Mpunga-Samaki
+66|Sekta ya Mafuta ya Kukamua Baridi na ya Mikono
+67|Mnyororo wa Ugavi wa Maua ya Biashara
+# ── समूह 2 ──
+68|Madini ya Chuma/Chuma cha Pua
+69|Makaa ya Mawe
+70|Dhahabu
+71|Almasi
+72|Shaba
+73|Lithiamu
+74|Kobalti
+75|Nikeli
+76|Bauksiti/Alumini
+77|Urani
+78|Madini Adimu
+79|Graniti/Marumaru
+80|Chumvi
+81|Fosfeti
+82|Potashi
+83|Mafuta Ghafi
+84|Gesi Asilia
+85|Gesi Asilia Iliyoyeyushwa (LNG)
+86|Kiwanda cha Kusafisha Mafuta
+# ── समूह 13 ──
+87|Petrokemikali
+# ── समूह 2 ──
+88|CNG/PNG
+# ── समूह 20 ──
+89|Ethanoli/Mafuta ya Mimea
+90|Dizeli ya Mimea
+# ── समूह 2 ──
+91|Huduma za Uchimbaji wa Makaa ya Mawe
+92|Huduma za Visima vya Mafuta
+# ── समूह 20 ──
+93|Umeme wa Jua
+94|Nishati ya Upepo
+95|Umeme wa Maji
+96|Nishati ya Jotoardhi
+97|Gesi ya Samadi
+98|Nishati ya Mawimbi ya Bahari
+99|Hidrojeni ya Kijani
+100|Uhifadhi wa Betri
+101|Utengenezaji wa Paneli za Sola
+102|Utengenezaji wa Tabo za Upepo
+103|Maji ya Kunywa ya Chupa
+104|Usafishaji/Uchujaji wa Maji
+105|Usafishaji wa Maji Taka
+106|Usimamizi wa Taka
+107|Urejelezaji
+# ── समूह 13 ──
+108|Utengenezaji wa Polima na Resini
+# ── समूह 2 ──
+110|Huduma za Utafiti na Uchunguzi wa Bahari Kuu
+# ── समूह 3 ──
+111|Utengenezaji wa Chuma
+112|Bidhaa za Alumini
+113|Bidhaa za Shaba/Shaba Njano
+114|Samani za Chuma
+115|Mabomba na Viungio vya Viwandani
+116|Miundo ya Chuma
+117|Waya na Kebo
+118|Usubiaji wa Metali/Kalibu
+119|Uundaji wa Bati
+120|Springi na Skrubu
+121|Vifaa vya Shamba/Trekta
+122|Vifaa vya Ujenzi
+123|Vifaa vya Uchimbaji Madini
+124|Mashine za Kufungashia
+125|Mashine za Nguo
+126|Mashine za Kusindika Chakula
+128|Mashine za Uchapishaji
+129|Pampu na Mota
+130|Jenereta
+131|Utengenezaji wa Magari
+132|Utengenezaji wa Magurudumu Mawili
+133|Utengenezaji wa Malori/Mabasi
+134|Utengenezaji wa Trekta
+135|Gari la Umeme (EV)
+136|Vipuri vya Magari
+137|Tairi na Mpira
+138|Vioo vya Magari
+139|Elektroniki za Magari
+140|Utengenezaji wa Pikipiki
+141|Utengenezaji wa Ndege
+142|Utengenezaji wa Helikopta
+143|Utengenezaji wa Droni
+# ── समूह 24 ──
+145|Vifaa vya Ulinzi
+146|Rada/Mifumo ya Ufuatiliaji
+# ── समूह 3 ──
+148|Vipuri vya Anga
+150|Ujenzi wa Meli
+151|Jukwaa la Mafuta Baharini
+152|Nyambizi
+153|Chombo cha Uvuvi
+154|Yoti/Boti ya Kifahari
+155|Vifaa vya Bandari
+# ── समूह 8 ──
+156|Huduma za Baharini
+# ── समूह 3 ──
+158|Ukarabati wa Meli
+159|Usanifu wa Meli
+160|Kioo cha Bapa na cha Viwandani
+161|Upakaji wa Metali kwa Umeme na Uso
+162|Utengenezaji wa Nyuzi za Kioo na Mchanganyiko
+# ── समूह 4 ──
+163|Ujenzi wa Nyumba
+164|Jengo la Fleti
+165|Ujenzi wa Majengo ya Biashara
+166|Uendelezaji wa Mji
+167|Nyumba za Bei Nafuu
+168|Nyumba za Kuunganisha
+169|Jengo la Kijani
+170|Teknolojia ya Nyumba Mahiri
+171|Usanifu na Mapambo ya Ndani
+172|Usanifu wa Mandhari na Bustani
+173|Ujenzi wa Barabara
+174|Ujenzi wa Reli
+175|Reli ya Metro
+176|Ujenzi wa Uwanja wa Ndege
+177|Bandari/Gati
+178|Daraja na Barabara ya Juu
+179|Ujenzi wa Bwawa
+180|Bomba la Maji
+181|Njia za Kusafirisha Umeme
+182|Ufungaji wa Minara ya Simu
+183|Ujenzi wa Handaki
+184|Ujenzi wa Migodi ya Chini ya Ardhi
+185|Bomba la Mafuta na Gesi
+186|Ujenzi wa Bustani ya Sola
+187|Ufungaji wa Shamba la Upepo
+188|Ujenzi wa Mtambo wa Nyuklia
+189|Ujenzi wa Hospitali
+190|Ujenzi wa Uwanja wa Michezo
+191|Uendelezaji wa Eneo la Viwanda
+192|Eneo Maalum la Kiuchumi (SEZ)
+# ── समूह 5 ──
+193|Uzi wa Pamba
+194|Nyuzi za Sanisi
+195|Usindikaji wa Sufu
+196|Usindikaji wa Hariri
+197|Bidhaa za Juti
+198|Ufumaji wa Mkono
+199|Ufumaji wa Sweta na Soksi
+200|Utengenezaji wa Denimu
+201|Nguo za Kiufundi
+202|Nguo za Tiba
+203|Nguo Zilizoshonwa Tayari (RMG)
+204|Nguo za Michezo
+205|Mitindo ya Kifahari
+206|Vazi la Jadi
+207|Nguo za Watoto
+208|Nguo za Kazi/Sare
+209|Vazi la Harusi
+210|Buti la Mitindo
+211|Chapa ya Mitindo ya Mtandaoni
+212|Mitindo ya Haraka
+213|Bidhaa za Ngozi
+214|Utengenezaji wa Viatu
+215|Utengenezaji wa Mikoba
+216|Tandiko na Lijamu
+217|Koti/Nguo za Ngozi
+218|Viatu vya Michezo
+219|Ngozi ya Sanisi/PU
+220|Viatu vya Jadi
+221|Ngozi ya Ubora wa Kuuza Nje
+222|Sekta ya Uchakataji wa Ngozi
+223|Vito vya Dhahabu
+224|Vito vya Almasi
+225|Vito vya Fedha
+226|Vito vya Bandia/Mitindo
+227|Utengenezaji wa Saa
+228|Miwani/Vifaa vya Macho
+229|Vifaa vya Mikoba
+230|Vifungo/Vibanio
+231|Vito vya Kikabila/Jadi
+232|Ukataji wa Vito
+# ── समूह 6 ──
+233|Dawa za Jenereki
+234|Kiambato Hai cha Dawa (API)
+235|Utengenezaji wa Chanjo
+236|Bioteknolojia/Dawa za Kibayolojia
+237|Dawa za Mitishamba/Ayurveda
+238|Bidhaa za Homeopathi
+239|Vifaa Tiba
+240|Vifaa vya Uchunguzi wa Magonjwa
+241|Vifaa vya Hospitali
+242|Vifaa vya Upasuaji
+243|Hospitali/Kliniki
+244|Tiba kwa Mtandao
+245|Utalii wa Tiba
+246|Huduma za Meno
+247|Huduma za Macho
+248|Huduma za Afya ya Akili
+249|Utunzaji wa Wazee
+250|Huduma za Afya Nyumbani
+251|Huduma za Gari la Wagonjwa
+252|Benki ya Damu/Plazima
+253|Bioteknolojia ya Kilimo
+254|Bioteknolojia ya Viwandani
+255|Bioteknolojia ya Baharini
+256|Uhandisi wa Tishu
+257|Tiba ya Jeni
+258|Upimaji wa DNA
+# ── समूह 1 ──
+259|Viuatilifu vya Kibayolojia
+260|Mbolea za Kibayolojia
+# ── समूह 6 ──
+261|Ukuzaji wa Seli
+262|Utafiti wa Seli Shina
+263|Dawa za Mifugo na Afya ya Wanyama
+# ── समूह 20 ──
+264|Usimamizi wa Taka za Hospitali na Hatari
+# ── समूह 7 ──
+265|Utengenezaji wa Programu
+266|Utengenezaji wa Programu za Simu
+267|Kompyuta ya Wingu
+# ── समूह 24 ──
+268|Usalama wa Mtandao
+# ── समूह 7 ──
+269|Akili Bandia na Ujifunzaji wa Mashine (AI/ML)
+270|Blockchain
+271|Intaneti ya Vitu (IoT)
+272|Uhalisia Ulioboreshwa na Pepe (AR/VR)
+273|Michezo ya Video
+274|Metaverse
+275|Utengenezaji wa Semikondukta/Chipu
+276|Utengenezaji wa Kompyuta/Laptop
+277|Utengenezaji wa Simu/Simujanja
+278|TV/Elektroniki za Nyumbani
+279|Elektroniki za Viwandani
+280|Bodi ya Saketi (PCB)
+281|Utengenezaji wa LED/Skrini
+282|Vipuri vya Elektroniki
+283|Vifaa vya uchapishaji wa 3D
+284|Kompyuta za Kwantamu
+285|Mtandao wa Simu (4G/5G)
+286|Mtoa Huduma za Intaneti (ISP)
+287|Mawasiliano ya Setilaiti
+288|Televisheni ya Kebo/Jukwaa la OTT
+# ── समूह 10 ──
+289|Utangazaji wa Redio
+# ── समूह 7 ──
+290|Mtandao wa Nyuzi za Mwanga
+291|Vifaa vya Mawasiliano ya Simu
+292|Kituo cha Simu/BPO
+# ── समूह 18 ──
+293|Kituo cha Data
+# ── समूह 7 ──
+294|Kebo ya Chini ya Bahari
+295|Jukwaa la Biashara ya Mtandaoni
+296|Wakala wa Masoko ya Kidijitali
+# ── समूह 10 ──
+297|Utengenezaji wa Maudhui
+# ── समूह 23 ──
+299|Teknolojia ya Fedha (Fintech)
+# ── समूह 7 ──
+300|Jukwaa la Mitandao ya Kijamii
+301|Injini ya Utafutaji
+# ── समूह 10 ──
+302|Vyombo vya Habari vya Kidijitali/Habari
+# ── समूह 7 ──
+303|Jukwaa la Kazi Huru
+304|Programu kama Huduma (SaaS)
+305|Studio ya Athari za Picha na Michoro ya Kompyuta (VFX/CGI)
+# ── समूह 18 ──
+306|Miundombinu ya Kituo cha Data
+307|Miundombinu ya Kupoza na Umeme ya Kituo cha Data
+# ── समूह 8 ──
+308|Usafiri wa Malori
+309|Usafiri wa Basi
+310|Huduma ya Teksi/Gari
+311|Bajaji ya Umeme/Auto
+312|Uwasilishaji/Hatua ya Mwisho
+313|Kuita Usafiri (Teksi ya Programu)
+314|Kampuni ya Usafirishaji
+315|Wafungashaji na Wahamishaji
+316|Kukodisha Magari
+317|Kundi la Magari ya Umeme
+318|Reli ya Abiria
+319|Reli ya Mizigo
+320|Huduma za Reli ya Metro
+321|Utengenezaji wa Vifaa vya Reli
+322|Matengenezo ya Reli
+323|Reli ya Mwendo Kasi
+# ── समूह 10 ──
+324|Huduma ya Chakula Relini
+325|Utalii wa Reli
+# ── समूह 8 ──
+326|Reli Nyepesi/Tramu
+327|Hyperloop
+328|Usafirishaji wa Makontena
+329|Usafirishaji wa Meli za Shehena
+330|Uendeshaji wa Bandari
+# ── समूह 1 ──
+331|Sekta ya Uvuvi
+# ── समूह 8 ──
+332|Huduma za Kivuko
+333|Meli za Kitalii
+334|Uendeshaji wa Meli za Mafuta
+336|Ugavi wa Mahitaji ya Meli
+337|Huduma za Uchimbaji wa Mchanga Majini
+338|Ndege za Abiria
+339|Ndege za Mizigo
+340|Uendeshaji wa Uwanja wa Ndege
+341|Matengenezo ya Ndege
+342|Mafuta ya Ndege
+343|Huduma za Helikopta
+344|Uwasilishaji kwa Droni
+345|Usimamizi wa Safari za Anga
+347|Kukodi Ndege Binafsi
+348|Uhifadhi Ghalani
+349|Ghala la Baridi
+350|Ghala la Nafaka/Silo
+351|Huduma za Ufukizaji
+352|Teknolojia ya Usafirishaji
+353|Usimamizi wa Mnyororo wa Ugavi
+354|Uondoaji wa Forodha
+355|Uwakala wa Usafirishaji wa Mizigo
+356|Usafirishaji wa Mtu wa Tatu (3PL)
+357|Utimizaji wa Oda za Mtandaoni
+358|Usafirishaji wa Haraka na Vifurushi vya Kimataifa
+359|Usafirishaji wa Dawa kwa Mnyororo wa Baridi
+# ── समूह 9 ──
+360|Supamaketi/Duka Kubwa
+361|Duka Maalum
+362|Uuzaji wa Rejareja Mtandaoni
+363|Duka Kuu
+364|Duka la Karibu
+365|Msururu wa Maduka ya Dawa/Jan Aushadhi
+366|Kituo cha Mafuta/Rejareja ya Mafuta
+367|Uuzaji wa Elektroniki Rejareja
+368|Uuzaji wa Nguo Rejareja
+369|Muuzaji wa Magari
+370|Biashara ya Mazao ya Kilimo
+371|Biashara ya Bidhaa za Viwandani
+# ── समूह 14 ──
+372|Biashara ya Kuingiza/Kuuza Nje
+# ── समूह 9 ──
+373|Biashara ya Almasi/Vito
+# ── समूह 23 ──
+374|Soko la Bidhaa
+# ── समूह 9 ──
+375|Biashara ya Chuma
+376|Biashara ya Kemikali
+377|Uuzaji wa Chakula kwa Jumla
+378|Usambazaji wa Elektroniki
+379|Usambazaji wa Dawa
+# ── समूह 23 ──
+380|Benki za Biashara
+381|Mikopo Midogo/MFI
+382|Benki ya Uwekezaji
+383|Soko la Hisa
+384|Mfuko wa Pamoja
+385|Bima
+386|Mfuko wa Pensheni
+387|Mtaji wa Ubia
+388|Hisa za Binafsi
+# ── समूह 9 ──
+390|Mali Isiyohamishika ya Makazi
+391|Mali Isiyohamishika ya Biashara
+392|Mali Isiyohamishika ya Viwandani
+# ── समूह 4 ──
+393|Uendelezaji wa Ardhi
+# ── समूह 23 ──
+394|Mfuko wa Uwekezaji wa Mali Isiyohamishika (REIT)
+# ── समूह 9 ──
+395|Usimamizi wa Mali
+# ── समूह 7 ──
+396|Teknolojia ya Mali (Proptech)
+# ── समूह 4 ──
+397|Ushauri wa Ujenzi
+398|Mipango Miji
+399|Uendelezaji wa Jiji Mahiri
+# ── समूह 9 ──
+400|Uthamini na Upimaji wa Mali
+401|Ofisi za Pamoja na Zinazosimamiwa
+402|Ukodishaji wa Vifaa na Magari ya Viwandani
+# ── समूह 10 ──
+403|Hoteli/Mapumziko
+404|Mwendesha Safari
+405|Utalii wa Kusisimua
+407|Utalii wa Mazingira
+408|Utalii wa Utamaduni
+410|Utalii wa Meli
+411|Utalii wa Ustawi
+412|Utalii wa Kilimo/Ziara za Mvinyo
+413|Mgahawa wa Hadhi ya Juu
+414|Chakula cha Mtaani/Dhaba
+415|Msururu wa Vyakula vya Haraka
+416|Huduma za Upishi
+417|Jiko la Oda za Mtandaoni
+418|Programu ya Kuletewa Chakula
+419|Tanuri la Mikate/Mkahawa
+420|Baa/Kilabu cha Pombe
+421|Gari la Chakula
+422|Upishi wa Taasisi
+423|Utengenezaji wa Filamu/Sinema
+424|Utayarishaji wa Televisheni
+425|Jukwaa la Over-The-Top (OTT)
+426|Utayarishaji wa Muziki
+428|Bustani ya Burudani/Maudhui
+# ── समूह 22 ──
+429|Burudani ya Michezo
+# ── समूह 10 ──
+430|Vichekesho/Stand-up
+431|Sarakasi/Maonyesho
+# ── समूह 22 ──
+432|Akademi na Timu za Michezo ya Kielektroniki
+433|Ligi na Klabu ya Kriketi
+434|Usimamizi wa Klabu na Ligi ya Mpira wa Miguu
+435|Ligi na Klabu ya Mpira wa Kikapu
+436|Tenisi
+437|Michezo ya Olimpiki
+438|Utengenezaji wa Vifaa vya Michezo
+439|Akademi ya Michezo
+440|Lishe ya Michezo
+# ── समूह 11 ──
+442|Chekechea/Shule ya Michezo
+443|Shule ya Msingi
+444|Shule ya Sekondari
+445|Shule ya CBSE/ICSE
+446|Shule ya Kimataifa
+447|Elimu Maalum
+448|Shule ya Nyumbani
+449|Shule ya Mtandaoni
+450|Shule ya Bweni
+451|Shule ya Sekondari ya Ufundi
+452|Chuo cha Uhandisi
+453|Chuo cha Tiba
+454|Shule ya Biashara/MBA
+455|Shule ya Sheria
+456|Chuo cha Sanaa na Sayansi
+457|Chuo cha Kilimo
+458|Chuo cha Sanaa
+459|Chuo cha Famasia
+460|Shule ya Usanifu Majengo
+461|Chuo Kikuu
+462|ITI/Politekniki
+463|Taasisi ya Kompyuta
+464|Kituo cha Kukuza Ujuzi
+465|Shule ya Udereva
+466|Shule ya Urembo/Vipodozi
+467|Shule ya Upishi/Mapishi
+468|Taasisi ya Lugha
+469|Akademi ya Muziki/Ngoma
+471|Mafunzo ya Usafiri wa Anga
+472|Teknolojia ya Elimu (Ed-tech)
+473|Kozi Huria ya Mtandaoni (MOOC)
+474|Programu ya Kujifunza Lugha
+475|Jukwaa la Maandalizi ya Mitihani
+476|Mafunzo ya Makampuni
+477|Vyeti vya Kitaalamu
+478|Kambi ya Kujifunza Programu
+479|Ufundishaji wa Mtandaoni
+480|Programu ya Kujifunza ya Watoto
+481|Jukwaa la Kutathmini Ujuzi
+482|Utafiti na Maendeleo ya Dawa
+483|Utafiti wa Kilimo
+484|Utafiti wa Anga za Juu
+485|Utafiti wa Sayansi ya Vifaa
+486|Maabara ya Utafiti wa AI/ML
+487|Utafiti wa Hali ya Hewa
+488|Utafiti wa Bahari
+489|Utafiti wa Ulinzi
+490|Taasisi ya Fikra/Utafiti wa Sera
+491|Uchapishaji wa Kitaaluma
+# ── समूह 12 ──
+492|Kazi za Mikono za Mianzi
+493|Ufinyanzi/Kauri
+494|Uchongaji wa Mbao
+495|Ufumaji/Udarizi
+496|Zulia/Busati
+497|Uchoraji wa Jadi (Madhubani, Warli)
+498|Uchongaji
+499|Sanaa ya Kioo
+500|Kazi za Mikono za Mawe
+501|Fundi wa Mishumaa/Sabuni
+# ── समूह 7 ──
+502|Usanifu wa Picha
+# ── समूह 5 ──
+503|Ubunifu wa Mitindo
+# ── समूह 3 ──
+505|Usanifu wa Viwandani
+506|Usanifu wa Bidhaa
+# ── समूह 10 ──
+507|Studio ya Katuni
+508|Studio ya Picha
+509|Utengenezaji wa Video
+# ── समूह 4 ──
+510|Ubunifu wa Majengo
+# ── समूह 12 ──
+511|Usanifu wa UX/UI
+# ── समूह 10 ──
+512|Uchapishaji wa Vitabu
+513|Jarida/Majarida ya Kitaaluma
+514|Gazeti
+516|Utayarishaji wa Podikasti
+517|Filamu ya Hali Halisi
+519|Vibonzo/Manga
+# ── समूह 21 ──
+520|Uchapishaji wa Kidini
+# ── समूह 12 ──
+521|Maudhui ya Elimu
+# ── समूह 10 ──
+522|Usimamizi wa Makumbusho
+523|Utalii wa Urithi
+524|Tamasha la Utamaduni
+# ── समूह 12 ──
+525|Muziki/Ngoma ya Jadi
+526|Uhifadhi wa Sanaa za Jadi
+527|Huduma za Akiolojia
+528|Jumba la Sanaa
+529|Biashara ya Vitu vya Kale
+530|Huduma za Urejeshaji
+531|Programu za Kubadilishana Utamaduni
+# ── समूह 13 ──
+532|Kemikali za Msingi
+533|Kemikali Maalum
+534|Kemikali za Kilimo
+535|Rangi na Mipako
+536|Gundi
+537|Bidhaa za Mpira
+538|Bidhaa za Plastiki
+539|Vifaa vya Polima/Mchanganyiko
+540|Rangi na Vikolezo
+541|Gesi za Viwandani
+542|Sabuni
+543|Shampuu/Utunzaji wa Nywele
+544|Utunzaji wa Ngozi/Vipodozi
+545|Dawa ya Meno/Utunzaji wa Kinywa
+546|Sabuni ya Unga
+547|Visafishaji vya Nyumbani
+548|Bidhaa za Watoto Wachanga
+549|Usafi wa Kike
+550|Manukato na Deodoranti
+551|Bidhaa za Usafi
+# ── समूह 1 ──
+552|Utengenezaji wa Chakula na Vifaa vya Wanyama Kipenzi
+# ── समूह 3 ──
+553|Vifungashio vya Karatasi
+554|Vifungashio vya Plastiki
+555|Vifungashio vya Kioo
+556|Makopo/Debe
+557|Vifungashio Laini
+558|Sanduku la Karatasi ya Mawimbi
+559|Vifungashio Rafiki kwa Mazingira
+560|Vifungashio vya Dawa
+561|Vifungashio vya Chakula
+562|Vifungashio vya Kifahari
+# ── समूह 4 ──
+563|Saruji
+564|Nondo/TMT
+565|Matofali/Vigae
+# ── समूह 2 ──
+566|Mchanga/Kokoto
+# ── समूह 4 ──
+568|Vioo vya Ujenzi
+569|Mabomba ya PVC/CPVC
+570|Plaiwudi/Bodi ya MDF
+571|Vigae vya Kauri/Vitrified
+572|Bidhaa za Kuzuia Maji
+# ── समूह 3 ──
+573|Vifungashio vya Viwandani na vya Kinga
+# ── समूह 1 ──
+574|Sekta ya Bangi Halali
+575|Sharubati ya Mapo (Mfano wa Kanada)
+576|Kamba/Vyakula vya Baharini
+# ── समूह 10 ──
+577|Sekta ya Filamu ya Hollywood
+# ── समूह 15 ──
+578|Sekta Binafsi ya Anga
+# ── समूह 7 ──
+579|Mazingira ya Kampuni Changa ya Silicon Valley
+# ── समूह 2 ──
+580|Upasuaji wa Miamba kwa Gesi Asilia
+# ── समूह 1 ──
+581|Ufugaji wa Samaki Samoni
+# ── समूह 24 ──
+582|Ulinzi wa Anga
+# ── समूह 5 ──
+583|Sekta ya Manyoya (Mfano wa Kanada)
+584|Bidhaa za Kifahari (Mfano wa Ufaransa)
+# ── समूह 1 ──
+585|Mvinyo na Shampeni (Mfano wa Ufaransa, Italia)
+# ── समूह 5 ──
+586|Saa za Uswisi/Usahihi
+# ── समूह 22 ──
+587|Mbio za Magari na Formula One (F1)
+# ── समूह 5 ──
+588|Sekta ya Mitindo (Mfano wa Milan, Paris)
+# ── समूह 20 ──
+589|Nishati ya Nyuklia
+# ── समूह 6 ──
+590|Uvumbuzi wa Dawa (Mfano wa Uswisi)
+# ── समूह 8 ──
+591|Usafirishaji wa Bandari ya Rotterdam
+# ── समूह 11 ──
+592|Usafirishaji wa Ustawi/Elimu ya Nordiki
+# ── समूह 10 ──
+594|Utalii wa Safari na Wanyamapori
+# ── समूह 14 ──
+595|Usafirishaji wa Kakao na Kahawa Nje
+597|Usafirishaji wa Madini Muhimu Nje
+# ── समूह 23 ──
+598|Pesa kwa Simu (Mfano wa Kenya)
+# ── समूह 10 ──
+599|Filamu za Nollywood (Mfano wa Nigeria)
+600|Muziki wa Afrobeat (Mfano wa Nigeria)
+# ── समूह 14 ──
+601|Usafirishaji wa Maua Nje
+# ── समूह 1 ──
+602|Kilimo cha Savana
+# ── समूह 14 ──
+603|Biashara ya AfCFTA
+# ── समूह 10 ──
+604|Utalii wa Mazingira wa Amazon
+# ── समूह 14 ──
+605|Usafirishaji wa Soya na Nyama ya Ng’ombe Nje
+# ── समूह 1 ──
+606|Ujenzi wa Chapa ya Kahawa
+# ── समूह 14 ──
+607|Usafirishaji wa Kwinoa Nje
+# ── समूह 2 ──
+608|Uchimbaji wa Shaba (Mfano wa Chile, Peru)
+609|Uchimbaji wa Lithiamu (Mfano wa Chile, Ajentina)
+# ── समूह 3 ──
+610|Utengenezaji wa Ndege za Kikanda (Mfano wa Brazili)
+# ── समूह 8 ──
+611|Huduma za Mfereji wa Panama
+# ── समूह 1 ──
+613|Sekta ya Pisco na Ramu
+# ── समूह 14 ──
+614|Usafirishaji wa Teknolojia ya Madini Nje
+615|Usafirishaji wa Mvinyo Nje
+616|Usafirishaji wa Sufu na Merino Nje
+617|Usafirishaji wa Nyama ya Ng’ombe/Kondoo Nje
+618|Usafirishaji wa Urani Nje
+619|Usafirishaji wa LNG Nje
+# ── समूह 2 ──
+620|Uchimbaji wa Opali na Vito
+# ── समूह 10 ──
+621|Utalii wa Asili (Mfano wa Australia)
+# ── समूह 1 ──
+622|Bidhaa za Kangaruu
+# ── समूह 14 ──
+623|Usafirishaji wa Kiwi/Maziwa ya NZ Nje
+# ── समूह 5 ──
+625|Viwanda vya Nguo vya Kijani
+# ── समूह 14 ──
+626|Usafirishaji wa Chai Nje
+# ── समूह 2 ──
+627|Uchimbaji wa Vito na Yakuti Samawi
+# ── समूह 14 ──
+628|Usafirishaji wa Mazulia Nje
+629|Usafirishaji wa TEHAMA na Programu Nje
+630|Usafirishaji wa Dawa Nje
+631|Huduma za Kutuma Pesa
+632|Usafirishaji wa Umeme wa Maji Nje
+633|Usafirishaji wa Nguo za Pakistani Nje
+635|Usafirishaji wa Mpira Nje
+# ── समूह 2 ──
+636|Uchimbaji wa Bati (Mfano wa Indonesia, Malaysia)
+# ── समूह 14 ──
+638|Usafirishaji wa Mchele Nje
+# ── समूह 10 ──
+639|Utalii wa Visiwa na Fukwe (Mfano wa Bali)
+# ── समूह 1 ──
+642|Uvunaji na Biashara ya Mbao za Msaji
+# ── समूह 5 ──
+643|Nguo za Kambodia
+# ── समूह 2 ──
+644|Mafuta na Gesi (Mfano wa Ghuba)
+# ── समूह 23 ──
+645|Fedha za Kiislamu
+# ── समूह 9 ──
+646|Biashara ya Dhahabu (Mfano wa Dubai)
+# ── समूह 14 ──
+647|Usafirishaji wa Tende Nje
+# ── समूह 1 ──
+649|Sekta ya Chakula Halali
+# ── समूह 21 ──
+650|Utalii wa Hija/Umra
+# ── समूह 9 ──
+651|Mali Isiyohamishika (Mfano wa Dubai)
+# ── समूह 24 ──
+652|Sekta ya Ulinzi
+# ── समूह 14 ──
+653|Usafirishaji wa Petrokemikali Nje
+# ── समूह 15 ──
+654|Utengenezaji wa Modeli za AI
+655|Huduma za Afya za AI
+656|Kilimo cha AI
+657|Fedha za AI
+658|Utengenezaji wa AI
+659|Elimu ya AI
+660|Huduma za Kisheria za AI
+661|Uajiri wa AI
+662|Magari Yanayojiendesha (Bila Dereva)
+663|Roboti za AI
+664|Urushaji wa Anga wa Biashara
+665|Utengenezaji wa Setilaiti
+666|Utalii wa Angani
+667|Uchimbaji wa Asteroidi
+668|Kilimo cha Angani
+669|Uchumi wa Mwezini
+670|Msaada wa Safari ya Mirihi
+671|Uangalizi wa Dunia
+672|Huduma za GPS/Uongozaji Njia
+673|Ulinzi wa Angani
+674|Nyama ya Maabara
+675|Kilimo cha Wima
+676|Uhariri wa Jeni (CRISPR)
+677|Tiba Binafsi
+678|Maisha Marefu/Kuzuia Uzee
+679|Bidhaa za Vijidudu Rafiki
+680|Biolojia Sanisi
+681|Vifaa Vitokanavyo na Viumbe Hai
+682|Protini ya Wadudu
+683|Vyakula vya Baharini vya Seli
+684|Muungano wa Nyuklia
+685|Uchumi wa Hidrojeni
+686|Amonia kama Nishati
+687|Betri ya Hali Imara
+688|Vipitishi Bora vya Umeme
+689|Uvunaji wa Nishati
+690|Chuma cha Kijani
+691|Saruji ya Kijani
+692|Ukamataji na Uhifadhi wa Kaboni (CCS)
+694|Bidhaa kama Huduma
+# ── समूह 20 ──
+695|Urejelezaji wa Taka za Kielektroniki
+696|Urejelezaji wa Nguo
+697|Teknolojia ya Taka za Chakula
+698|Uvunaji wa Madini ya Taka za Mjini
+699|Bidhaa Zinazooza
+# ── समूह 15 ──
+700|Uchumi wa Kushirikiana
+# ── समूह 20 ──
+701|Sekta ya Kuboresha Taka
+702|Utengenezaji Bila Taka
+703|Bidhaa Zisizoongeza Kaboni
+# ── समूह 16 ──
+704|Kampuni za Sheria
+705|Huduma za Kisheria za Makampuni
+706|Huduma za Mali ya Kiakili (IP)
+707|Huduma za Hataza na Alama za Biashara
+708|Usuluhishi na Upatanishi
+709|Huduma za Kufuata Sheria na Kanuni
+710|Huduma za Katibu wa Kampuni (CS)
+711|Huduma za Uchunguzi wa Kisayansi wa Jinai
+712|Kazi za Kisheria za Nje (LPO)
+713|Huduma za Ushahidi wa Kielektroniki
+714|Uhasibu Ulioidhinishwa (CA)
+715|Ushauri wa Kodi (GST, Kodi ya Mapato)
+716|Huduma za Ukaguzi wa Hesabu
+717|Huduma za Utunzaji wa Hesabu
+# ── समूह 10 ──
+718|Uandaaji wa Mishahara
+719|Ushauri wa Biashara
+720|Ushauri wa Usimamizi
+721|Huduma za Ushauri wa Hatari
+722|Ushauri wa Mazingira, Jamii na Utawala (ESG)
+723|Huduma za Ushauri wa Makampuni
+724|Wakala wa Ajira
+725|Utafutaji wa Wakuu/Kusaka Vipaji
+726|Huduma za Kuajiri Wafanyakazi
+727|Huduma za Ajira ya Muda
+728|Majukwaa ya Wafanyakazi wa Kazi za Muda
+731|Teknolojia ya Rasilimali Watu (HRTech)
+# ── समूह 11 ──
+732|Huduma za Mitihani na Vipimo vya Kisaikolojia
+# ── समूह 10 ──
+733|Huduma za Kusaidia Walioachishwa Kazi
+# ── समूह 17 ──
+734|Utawala wa Umma
+735|Huduma za Manispaa
+736|Serikali Mtandao
+737|Utawala wa Mapato
+738|Ununuzi wa Umma
+739|Huduma za Takwimu
+740|Huduma za Sensa
+741|Usimamizi wa Sera
+742|Mamlaka za Udhibiti
+744|Shirika Lisilo la Kiserikali (NGO)
+745|Mashirika ya Hisani
+746|Biashara za Kijamii
+747|Mifuko ya Hisani
+748|Mashirika ya Kibinadamu
+749|Maendeleo ya Jamii
+750|Maendeleo ya Kimataifa
+# ── समूह 21 ──
+751|Mashirika ya Kidini
+752|Taasisi za Kidini (Hekalu, Msikiti, Kanisa, Gurudwara)
+# ── समूह 10 ──
+754|Udobi na Usafi Mkavu
+755|Huduma za Saluni na Urembo
+756|Vituo vya Spa na Ustawi
+757|Huduma za Wanyama Kipenzi
+758|Huduma za Usafi wa Nyumba
+759|Huduma za Matengenezo ya Nyumba
+760|Huduma za Kupanga Matukio
+761|Huduma za Harusi
+762|Huduma za Maziko
+# ── समूह 9 ──
+764|Uchuuzi wa Mtaani
+# ── समूह 20 ──
+765|Kabadi/Kuokota Taka
+# ── समूह 12 ──
+766|Mhunzi wa Jadi
+767|Mfinyanzi wa Jadi
+768|Mshona Viatu wa Jadi
+# ── समूह 10 ──
+769|Dobi wa Jadi
+770|Kinyozi wa Jadi
+# ── समूह 23 ──
+771|Rehani na Mkopo wa Dhahabu
+# ── समूह 5 ──
+772|Charkha na Khadi
+# ── समूह 12 ──
+773|Utengenezaji wa Sanamu/Murti
+# ── समूह 18 ──
+774|Udalali wa Data
+775|Kuweka Alama Data (Data ya Kufundishia AI)
+776|Ramani za Mfumo wa Taarifa za Kijiografia (GIS)
+777|Huduma za Taarifa za Kijiografia
+778|Huduma za Uchambuzi wa Data
+779|Akili ya Biashara
+780|Utafiti wa Soko
+781|Utafiti wa Watumiaji
+782|Majukwaa ya Data Huria
+783|Kupata Kipato kwa Data
+# ── समूह 10 ──
+784|Uchumi wa Washawishi Mtandaoni
+785|Uchumi wa Wabunifu
+786|Mtandao wa Uzalishaji wa YouTube (MCN)
+787|Utiririshaji Mubashara
+788|Jarida la Barua Pepe na Vyombo vya Usajili
+789|Sekta ya Vitabu vya Sauti
+790|Hifadhi ya Picha na Video
+791|Biashara ya Wabunifu (Bidhaa za Chapa)
+792|Leseni za Mali za Kidijitali
+793|Majukwaa ya Uanachama wa Mashabiki
+# ── समूह 11 ──
+794|Utafiti wa Kitaaluma
+# ── समूह 6 ──
+795|Utafiti wa Kitabibu (CRO)
+# ── समूह 11 ──
+796|Utafiti wa Kijamii
+# ── समूह 18 ──
+797|Kura ya Maoni/Utafiti
+798|Huduma za Utabiri wa Hali ya Hewa
+# ── समूह 23 ──
+799|Utafiti/Uchambuzi wa Fedha
+# ── समूह 11 ──
+800|Maabara za Utafiti wa Viwandani
+802|Utafiti wa Akiolojia
+# ── समूह 18 ──
+803|Huduma za Data za Angani
+# ── समूह 7 ──
+805|Usanifu wa Semikondukta Bila Kiwanda
+806|Utengenezaji wa Semikondukta kwa Mkataba
+807|Ufungashaji na Upimaji wa Chipu (OSAT)
+808|Programu ya Usanifu wa Elektroniki wa Kiotomatiki (EDA)
+809|Vifaa vya Semikondukta
+810|Chipu ya Kumbukumbu
+811|Semikondukta za Nguvu (GaN, SiC)
+812|Semikondukta za Mchanganyiko
+813|Fotoniki/Chipu za Mwanga
+814|Chipu za Kwantamu
+# ── समूह 19 ──
+815|Roboti za Viwandani
+816|Roboti za Huduma
+817|Roboti za Kilimo (Kunyunyizia kwa Droni)
+818|Roboti za Tiba
+819|Roboti za Umbo la Binadamu
+820|Roboti za Chini ya Maji
+821|Roboti za Angani
+822|Roboti Shirikishi (Cobot)
+823|Programu za Roboti/AI
+824|Huduma za Matengenezo ya Roboti
+# ── समूह 3 ──
+825|Utengenezaji wa Tabaka/Uchapishaji wa 3D
+# ── समूह 15 ──
+826|Nanoteknolojia
+# ── समूह 19 ──
+827|Kiwanda Mahiri (Industry 4.0)
+828|Sekta ya Pacha wa Kidijitali
+# ── समूह 3 ──
+829|Uhandisi wa Vifaa vya Kisasa
+830|Uhandisi Sahihi
+831|Utengenezaji Mdogo Sana
+832|Utengenezaji katika Chumba Safi
+# ── समूह 7 ──
+833|Elektroniki Zinazokunjika
+# ── समूह 15 ──
+834|Utengenezaji wa Kibayolojia
+# ── समूह 20 ──
+835|Teknolojia ya Hali ya Hewa (CleanTech)
+836|Ripoti za Mazingira, Jamii na Utawala (ESG)
+837|Huduma za Uhasibu wa Kaboni
+838|Ushauri wa Hatari za Hali ya Hewa
+839|Huduma za Bioanuwai
+# ── समूह 23 ──
+840|Fedha za Kijani
+# ── समूह 20 ──
+841|Mnyororo Endelevu wa Ugavi
+# ── समूह 23 ──
+842|Bima ya Hali ya Hewa
+# ── समूह 20 ──
+843|Ushauri wa Net Zero
+844|Uchambuzi wa Data ya Hali ya Hewa
+845|Kilimo cha Mwani
+847|Huduma za Uangalizi wa Bahari
+# ── समूह 2 ──
+848|Uchimbaji wa Bahari Kuu
+# ── समूह 20 ──
+849|Nishati Jadidifu ya Baharini
+850|Nishati ya Upepo Baharini
+852|Teknolojia ya Kuondoa Chumvi Majini
+853|Usafishaji wa Plastiki Baharini
+855|Biashara na Udalali wa Mikopo ya Kaboni
+# ── समूह 21 ──
+856|Unajimu na Jyotish
+857|Vastu/Feng Shui
+858|Tarot/Numerolojia
+859|Huduma za Utalii wa Kidini
+860|Vifaa vya Puja/Udi
+861|Huduma za Yoga/Tafakuri
+862|Usimamizi wa Hija
+863|Utengenezaji wa Programu za Kidini
+864|Kituo cha Mapumziko ya Kiroho
+865|Usimamizi wa Hekalu/Kanisa
+# ── समूह 22 ──
+866|Usimamizi wa Michezo
+867|Haki za Matangazo ya Michezo
+868|Usimamizi wa Matukio ya Michezo
+869|Uwakilishi wa Wanamichezo
+870|Michezo ya Kubuni
+871|Uchambuzi wa Michezo
+872|Sekta ya Michezo ya Kusisimua
+873|Mashindano ya Michezo ya Kielektroniki
+874|Usimamizi wa Viwanja vya Michezo
+# ── समूह 23 ──
+876|Bima ya Afya
+877|Bima ya Pili
+878|Bima ya Kilimo (Bima ya Mazao)
+879|Bima ya Baharini
+880|Teknolojia ya Bima (InsurTech)
+881|Huduma za Sarafu za Kidijitali
+882|Usimamizi wa Mali za Kidijitali
+883|Usimamizi wa Utajiri
+884|Huduma za Ofisi ya Familia
+885|Fedha Zilizopachikwa
+886|Benki za Kidijitali Pekee
+887|Nunua Sasa Lipa Baadaye (BNPL)
+888|Majukwaa ya Uwekezaji Mdogo
+889|Majukwaa ya Kuchangisha Fedha
+890|Fintech ya Kiislamu
+# ── समूह 24 ──
+891|Huduma za Usalama wa Kimwili
+892|Wakala wa Ulinzi Binafsi
+893|Mifumo ya Ufuatiliaji ya Elektroniki
+894|Mifumo ya Kudhibiti Kuingia
+895|Huduma za Kinga ya Moto
+896|Huduma za Kujikwamua Baada ya Maafa
+897|Kukabili Matukio ya Mtandao
+898|Usimamizi wa Dharura
+899|Ushauri wa Usalama
+900|Uchunguzi wa Kisayansi wa Ushahidi wa Usalama
+# ── समूह 3 ──
+901|Utengenezaji Mwepesi wa China
+902|Utengenezaji Mzito wa China
+# ── समूह 7 ──
+903|Elektroniki za China
+# ── समूह 20 ──
+904|Utengenezaji wa Sola wa China
+# ── समूह 3 ──
+905|Utengenezaji wa Magari ya Umeme wa China
+# ── समूह 1 ──
+906|Kilimo cha Mpunga cha China (Mpunga Chotara)
+# ── समूह 12 ──
+908|Sekta ya Mianzi ya China
+# ── समूह 7 ──
+909|Biashara ya Mtandaoni ya China (Kuuza Mubashara)
+# ── समूह 14 ──
+910|Utengenezaji wa Belt & Road wa China
+# ── समूह 7 ──
+911|Sekta ya Umeme ya Japani
+# ── समूह 19 ──
+912|Roboti za Japani
+# ── समूह 1 ──
+913|Teknolojia ya Kilimo ya Japani
+# ── समूह 3 ──
+914|Mfumo wa Uzalishaji wa Toyota (Uzalishaji Bila Upotevu)
+# ── समूह 1 ──
+915|Sekta ya Chakula ya Japani
+# ── समूह 7 ──
+916|Elektroniki za Korea Kusini
+# ── समूह 3 ──
+917|Ujenzi wa Meli wa Korea Kusini
+# ── समूह 10 ──
+918|Sekta ya Utamaduni ya Korea Kusini (K-Culture)
+# ── समूह 3 ──
+919|Sekta ya Chuma ya Korea Kusini
+# ── समूह 7 ──
+920|Teknolojia ya Skrini ya Korea Kusini
+921|Elektroniki za Vietnam
+# ── समूह 5 ──
+922|Sekta ya Nguo ya Vietnam
+# ── समूह 1 ──
+923|Sekta ya Kahawa ya Vietnam
+924|Uduvi na Vyakula vya Baharini vya Vietnam
+# ── समूह 12 ──
+925|Uchumi wa Mianzi wa Vietnam
+# ── समूह 23 ──
+926|Kitovu cha Fedha cha Singapore
+# ── समूह 8 ──
+927|Kitovu cha Usafirishaji cha Singapore
+# ── समूह 6 ──
+928|Kitovu cha Tiba cha Singapore
+# ── समूह 11 ──
+929|Usafirishaji wa Elimu wa Singapore
+# ── समूह 17 ──
+930|Taifa Mahiri la Singapore
+# ── समूह 10 ──
+931|Sekta ya Utalii ya Thailand
+# ── समूह 1 ──
+932|Sekta ya Chakula ya Thailand
+# ── समूह 3 ──
+933|Magari ya Thailand
+# ── समूह 1 ──
+934|Sekta ya Mpira ya Thailand
+# ── समूह 5 ──
+935|Vito vya Thailand
+# ── समूह 1 ──
+936|Ufugaji wa Ng’ombe wa Maziwa wa Australia (wa Malisho)
+937|Sekta ya Sufu ya Australia (Merino)
+938|Sekta ya Nyama ya Ng’ombe ya Australia
+# ── समूह 2 ──
+939|Teknolojia ya Uchimbaji ya Australia
+# ── समूह 1 ──
+940|Sekta ya Mvinyo ya Australia
+941|Akuaponiki (Samaki na Mboga Pamoja)
+942|Kilimo Sahihi (Mfano wa Asia)
+943|Kilimo cha Mkataba (Mfano wa Thailand, Vietnam)
+# ── समूह 14 ──
+944|Eneo la Usindikaji wa Mauzo ya Nje (Mfano wa China, Vietnam)
+# ── समूह 3 ──
+945|Kaizen (Uboreshaji Endelevu)
+# ── समूह 10 ──
+947|Kamari na Bahati Nasibu
+948|Tatuu na Sanaa ya Mwili
+950|Sekta ya Kutafuta Wenza na Urafiki
+# ── समूह 1 ──
+951|Kilimo na Biashara ya Uyoga
+# ── समूह 7 ──
+952|Kituo cha Huduma za Kidijitali
+# ── समूह 1 ──
+953|Kitunguu na Kitunguu Saumu
+954|Mboga za Kijani (Parwal, Bamia, Biringanya, Mung’unye)
+955|Koliflawa na Kabichi
+956|Njegere na Maharage Mabichi
+957|Kiazi Mguu wa Tembo na Magimbi
+958|Lichi (Shahi na China)
+959|Mapera na Papai
+960|Makhana (Mbegu za Yungiyungi, mbichi na zilizotutumka)
+961|Viungo (Manjano, Tangawizi, Giligilani, Pilipili)
+962|Mboji ya Minyoo na Samadi ya Ng’ombe Iliyokaushwa
+963|Kibarua wa Shamba (Kuvuna, Kupandikiza) na Kunyunyizia Viuatilifu
+964|Mabomba ya Umwagiliaji, Matone na Mfumo wa Kunyunyizia
+965|Mashine ya Kukata Majani (Kutti, ya mkono na ya umeme)
+966|Vifaa vya Kulishia, Kunyweshea na Kulelea Vifaranga
+967|Karatasi ya Polyhouse, Wavu wa Kijani (wa Kivuli) na Filamu ya Matandazo
+968|Seti ya Kupima Udongo na Kipima pH
+969|Pakiti za Mbegu za Mboga Chotara na za Kienyeji
+970|Chakula cha Samaki na Chokaa na Dawa za Bwawa
+971|Kikaushio cha Sola (cha matunda, mboga, uyoga na samaki)
+972|Chumba cha Baridi cha Sola (ghala dogo la baridi)
+973|Mtego wa Wadudu wa Sola (wa mwanga) na wa Pheromone
+974|Mashine ya Uzio wa Sola (ulinzi wa shamba)
+975|Ukuzaji wa Azolla (chakula cha mifugo) na Trei za Malisho ya Maji
+976|Tini
+977|Nanasi
+978|Komamanga
+979|Tunda la Amla la India (Aonla)
+980|Pichi
+981|Ukwaju
+982|Fenesi
+983|Kiwi
+984|Tende (Khajoor)
+985|Aprikoti
+986|Chironji
+987|Chilgoza (Mbegu za Msonobari)
+988|Sapota (Chiku)
+989|Tapioka (Muhogo)
+990|Peasi
+991|Mkunazi wa India (Ber)
+992|Mahua
+993|Tope Tope (Sitafal)
+994|Stroberi
+# ── समूह 2 ──
+995|Usambazaji wa Udongo na Kifusi
+996|Chokaa, Surkhi na Vifaa vya Kupaka Chokaa
+# ── समूह 4 ──
+997|Matofali ya Paving na Vigae vya Kufungana
+998|Kibanda cha Bati, Bati la Rangi na la Asbestos
+# ── समूह 1 ──
+999|Sattu ya Dengu na Mahindi (ya nyumbani)
+1000|Katarni Chura (mchele bapa) na Murhi (bisi za mchele)
+1001|Sukari Guru (bonge na unga)
+1002|Papad, Adauri (Wadi) na Tilauri
+1003|Thekua, Khaja na Anarsa (vitamu vya jadi)
+1004|Tilkut na Lai (Chura, Murhi, Ufuta)
+1005|Gujiya (Pidkiya), Peda na Laddu
+1006|Vitafunio vya Makhana ya Kukaanga na Namkeen
+# ── समूह 12 ──
+1007|Sahani na Bakuli za Majani (jani la Sal, mgomba, karatasi)
+1008|Ufagio (wa Nyasi na wa Njiti za Mnazi)
+# ── समूह 3 ──
+1009|Madaftari na Rejista za Shule
+1010|Chaki (ya kibao na ubao) na Kifutio
+# ── समूह 12 ──
+1011|Taa, Dhoop na Vyungu vya Maua vya Kinyesi cha Ng’ombe
+# ── समूह 1 ──
+1012|Tambi, Sewai na Pasta (kiwanda kidogo)
+1013|Vipande vya Soya (Nutrela) na Tofu (Soya Paneer)
+1014|Barafu ya Mabonge (kiwanda cha barafu) na Aiskrimu, Kulfi
+# ── समूह 3 ──
+1015|Misumari, Waya wa Miiba (wa uzio) na Wavu wa Chuma
+# ── समूह 5 ──
+1016|Turubai, Kitambaa cha Hema na Shamiana Zilizoshonwa
+# ── समूह 3 ──
+1017|Taji la Maua, Shada na Udi wa Maua Makavu
+1018|Vikombe vya Karatasi, Bilauri za Kutupa na Vyombo vya Chakula
+1019|Kreti za Matunda na Mboga (za plastiki na mbao)
+1020|Lebo za Bidhaa, Vibandiko vya Msimbo Pau na Utepe wa Kufungia
+# ── समूह 1 ──
+1021|Keki, Keki Ndogo na Chokoleti za Nyumbani (wanawake waokaji)
+# ── समूह 12 ──
+1022|Rakhi, Toran, Bandanwar na Mapambo ya Sikukuu ya Mkono
+# ── समूह 1 ──
+1023|Sattu Yenye Lishe, Kimea cha Ragi na Nafaka za Nyumbani za Watoto
+# ── समूह 4 ──
+1024|Fundi Mwashi
+1025|Fundi wa Vigae na Marumaru
+1026|Fundi Bomba (Kufunga Mabomba na Mifereji)
+1027|Seremala (Kufunga Milango na Madirisha)
+1028|Mchomeleaji (Lango la Chuma na Grili)
+1029|Fundi wa Fomu na Kufunga Nondo
+1030|Fundi wa POP na Dari Bandia
+1031|Fundi wa Kuchimba Kisima na Pampu ya Mkono
+1032|Ufungaji wa Vioo na Alumini
+1033|Fundi wa Jukwaa la Ujenzi (kiwango cha Ghuba na nje)
+1034|Fundi wa Mabomba ya Viwandani na Mchomeleaji wa TIG/MIG
+1035|Fundi wa HVAC (AC kuu na mtambo wa kupoza)
+# ── समूह 24 ──
+1036|Afisa Usalama wa Viwandani na Msaidizi wa Usalama wa Moto
+# ── समूह 4 ──
+1037|Fundi wa Bodi za Jasi, Kuta Kavu na Vihami
+1038|Fundi Nondo na Mpaka Rangi wa Viwandani (kupuliza mchanga)
+# ── समूह 5 ──
+1039|Fundi Cherehani wa Kike (Blauzi, Suti, Lehenga)
+1040|Fundi Cherehani wa Kiume (Shati, Suruali, Kurta)
+1041|Kudarizi, Pico na Fall kwenye Vitambaa
+1042|Sari, Dupatta na Vitambaa vya Hariri ya Bhagalpur
+1043|Gauni la Ndani, la Kulalia na Kurti Zilizoshonwa
+1044|Chandarua na Godoro-Mfarishi wa Pamba (kuchambua na kujaza)
+1045|Ushonaji wa Mapazia, Foronya za Sofa, Vitambaa vya Meza na Vifuniko vya Friji
+# ── समूह 6 ──
+1046|Fiziotherapia na Kukanda Mifupa na Viungo (nyumbani)
+1047|Maabara ya Uchunguzi na Kuchukua Damu Nyumbani
+1048|Daktari wa Mifugo na Pashu Mitra (Uhimilishaji, Chanjo)
+# ── समूह 7 ──
+1049|Ukarabati wa Printa na Mashine ya Nakala, Kujaza Tona
+1050|Uchapaji wa Kihindi-Kiingereza, Uingizaji Data na DTP
+1051|Nakala, Uchapishaji, Laminesheni na Kujalidi
+# ── समूह 8 ──
+1052|Pikapu, Magic na Chhota Hathi (usafiri wa mizigo)
+1053|Dereva wa Biashara wa Kimataifa (Ghuba na nje)
+1054|Msukuma Mkokoteni na Mpagazi (kupakia na kupakua)
+1055|Dereva wa Basi na Gari la Shule
+1056|Karakana ya Kunyoosha, Kupaka Rangi na Kukarabati Bodi ya Gari
+1057|Fundi Umeme wa Magari na Kuchaji Betri
+1058|Ufungaji wa Vifuniko vya Viti, Paa na Rexine za Magari
+1059|Utengenezaji wa Namba za Gari (HSRP) na Vibandiko vya Radium
+1060|Gari la Kuvuta na Msaada wa Barabarani
+1061|Ufungaji na Matengenezo ya CNG
+1062|Huduma ya Mizani ya Magari (Dharamkanta, ya elektroniki)
+1063|Mchukuaji, Mfungashaji na Msaidizi wa Hesabu za Ghala (kazi ya uhamiaji)
+# ── समूह 9 ──
+1064|Chumba cha Kupanga na Lodge (kwa wanafunzi na wafanyakazi)
+1065|Nyumba ya Kupanga na Fleti ya Familia
+1066|PG na Hosteli (pamoja na chakula)
+1067|Uwekaji Nafasi za Ukumbi wa Harusi na wa Jamii
+1068|Kukodi Bwawa na Bustani ya Matunda (Embe, Lichi)
+1069|Feni ya Dari, ya Meza na ya Kutoa Hewa
+1070|Kipoza Hewa, Kipasha Joto cha Chumba na Kichemsha Maji
+1071|Friji, Mashine ya Kufulia na AC
+1072|Blenda, Jiko la Induction na Pasi ya Umeme
+1073|Kidhibiti Volti, MCB na Kiendelezi
+1074|Kisafisha Maji cha RO na Kichujio
+1075|Cherehani (ya kanyagio na ya mota) na Mashine ya Overlock
+1076|Kifaa cha Alama za Vidole na Printa ya Joto (kwa CSC)
+1077|Seti ya Spika, Maikrofoni na Amplifaya
+1078|Mandi ya Jumla ya Mboga na Viazi-Vitunguu
+1079|Mandi ya Jumla ya Matunda (embe, lichi, ndizi, tufaha)
+1080|Usambazaji wa Jumla wa Maziwa, Paneer na Khoa (soko la maziwa)
+1081|Muuzaji wa Jumla wa Vifaa vya Chuma, Plaiwudi na Ujenzi
+1082|FPO (Shirika la Wakulima Wazalishaji) na Kituo cha Ununuzi wa Jumla cha Jeevika
+1083|Tangi la Samaki, Samaki wa Mapambo na Kichujio
+# ── समूह 10 ──
+1084|Msanii wa Hina Mehndi (Huduma ya Nyumbani)
+1085|Chakula cha Nyumbani cha Tiffin na Thali ya Didi-ki-Rasoi
+# ── समूह 8 ──
+1086|Fundi wa Magurudumu Mawili (Pikipiki na Skuta)
+# ── समूह 10 ──
+1087|Ukarabati wa Feni, Kipoza na Kipasha Joto
+1088|Ukarabati wa Mashine ya Kufulia na Maikrowevu
+1089|Ufungaji na Ukarabati wa Kisafisha Maji cha RO
+1090|Ufungaji na Ukarabati wa TV (LED, LCD) na DTH
+1091|Ukarabati na Huduma ya Cherehani
+1092|Ufungaji na Ukarabati wa Inveta na Betri
+# ── समूह 14 ──
+1093|Mwongozo wa Kazi za Nje na Uhamiaji Salama
+# ── समूह 10 ──
+1094|Mapambo ya Maua ya Harusi na Mandap
+1095|Huduma ya Bendi, Shehnai, Farasi na Gari la Harusi
+1096|Uchapishaji wa Kadi za Harusi, Mabango, Flex na Skrini
+1097|Mwongoza Watalii (hija, historia na njia ya Kibudha)
+1098|Wakala wa Safari (tiketi za treni, basi na ndege)
+1099|Safari za Mtumbwi na Utalii wa Mto
+# ── समूह 16 ──
+1100|Elimu ya Sheria na Huduma ya Mtu wa Kujitolea wa Kisheria (PLV)
+# ── समूह 24 ──
+1101|Huduma ya Kujitolea ya Misaada ya Mafuriko na Maafa
+# ── समूह 1 ──
+1102|Gaushala na Utunzaji wa Wanyama Wasio na Makazi
+# ── समूह 10 ──
+1103|Kiwanda cha Uchapishaji cha Offset (vitabu, mabango, kalenda)
+1104|Uchapishaji wa Kadi za Biashara, Vitabu vya Bili, Risiti na Vipeperushi
+1105|Uchapishaji wa Fulana, Kikombe, Kofia na Kitambulisho (Sublimation)
+1106|Kujalidi Vitabu, Laminesheni na Uchapishaji wa Dhahabu
+1107|Uandishi wa Ukutani (matangazo) na Huduma ya Mchoraji
+1108|Tafsiri na Sauti ya Lugha za Kikanda (Maithili, Bhojpuri, Angika, Magahi)
+1109|Uandishi wa Maudhui na Ripoti za Miradi ya Serikali (DPR)
+1110|Mpishi wa Kimataifa, Mwokaji na Msaidizi wa Jikoni
+1111|Huduma ya Kusafisha na Kutunza Tangi la Samaki
+1112|Huduma ya Kukarabati Saa, Miwani na Mwavuli
+1113|Ukarabati wa Zipu za Sanduku, Begi la Magurudumu na la Shule
+1114|Kunoa Visu, Mikasi na Mundu (Sikligar)
+1115|Sherehe ya Kuzaliwa ya Watoto, Mapambo ya Maputo na Maonyesho ya Mazingaombwe
+# ── समूह 11 ──
+1116|Mwalimu wa Nyumbani (Darasa la 1 hadi 12)
+1117|Mkufunzi wa Kuzungumza Kiingereza (kwa wafanyakazi wa vijijini na wahamiaji)
+1118|Mkufunzi wa Ushonaji, Udarizi na Saluni ya Urembo
+# ── समूह 22 ──
+1119|Mkufunzi wa Michezo na Mazoezi (mbio za Jeshi na Polisi)
+# ── समूह 11 ──
+1120|Maktaba na Chumba cha Kujisomea
+# ── समूह 12 ──
+1121|Sanamu na Mapambo ya Udongo
+1122|Ungo, Kapu (Daura) na Kikapu vya Mianzi
+1123|Kipepeo cha Mianzi (Bena), Mkeka na Ngazi
+1124|Visanduku, Wanasesere na Mapambo ya Nyasi za Sikki
+1125|Charpai ya Mbao (Khatiya), Chowki na Peedha
+1126|Sanaa ya Tikuli na Manjusha (Bhagalpur)
+1127|Mapambo ya Ukutani na Pochi za Shanga, Sufu na Macrame
+# ── समूह 20 ──
+1128|Taa ya Sola ya Mkono, ya Nyumbani na ya Barabarani
+1129|Inveta, UPS na Betri ya Sola
+1130|Usafishaji wa Paneli za Sola na Matengenezo ya Mwaka (AMC)
+# ── समूह 16 ──
+1131|Ushauri wa Kisheria (Wakili, Msaidizi wa Kisheria)
+1132|Usajili wa Ardhi, Uhamisho (Dakhil-Kharij) na Mwandishi wa Hati (Katib)
+1133|Wakili wa Kesi za Madai na Migogoro ya Ardhi
+1134|Wakili wa Jinai na Dhamana
+1135|Mthibitishaji, Hati ya Kiapo na Muuza Stempu
+1136|Wakili wa Sheria za Kazi (Mahakama ya Kazi), PF na Fidia
+1137|Uandishi wa Mkataba wa Pango, Wosia na Ubia
+1138|Huduma ya Ndoa ya Mahakamani na Usajili wa Ndoa
+# ── समूह 17 ──
+1139|Mwongozo wa Mipango na Ruzuku za Serikali
+1140|Mwongozo wa Bure wa Maafisa na Walimu Wastaafu
+1141|Huduma ya Usajili na Usasishaji wa MSME (Udyam)
+1142|Huduma ya Leseni ya Duka (Gumashta) na ya Biashara
+1143|Usajili wa Kadi ya E-Shram, Kadi ya Kazi na Kadi ya Ayushman Bharat
+1144|Huduma ya Mtandaoni ya Vyeti vya Tabaka, Kipato, Makazi, Kuzaliwa-Kifo na Kadi ya Mgao
+1145|Huduma ya Bihar Udyami Yojana na Ripoti ya Mradi wa Biashara Mpya (DPR)
+1146|Mshauri wa Usajili wa NGO Darpan, 12A, 80G na CSR-1
+# ── समूह 20 ──
+1147|Kunyonya Tangi la Maji Taka (lori na mashine)
+1148|Udhibiti wa Wadudu (mchwa, mbu, panya na wadudu)
+1149|Ufungaji wa Mfumo wa Kuvuna Maji ya Mvua
+1150|Usafi wa Mitaro, Mabwawa na Vyanzo vya Maji (kuondoa matope)
+# ── समूह 21 ──
+1151|Pandit, Purohit, Maulvi, Padri (ibada na taratibu za dini)
+# ── समूह 22 ──
+1152|Kombe, Medali, Ngao na Tuzo za Michezo
+# ── समूह 23 ──
+1153|Ushauri wa Fedha, Mkopo wa Benki na Mikopo ya Vikundi vya Kujisaidia (SHG)
+1154|Maandalizi ya Faili la Mkopo wa Mudra, PMEGP na KCC (Kadi ya Mkopo ya Mkulima)
+1155|Mshauri wa Mikopo Midogo na Kuunganisha Kundi la Jeevika (SHG) na Benki
+1156|Wakala wa Akiba ya Posta, Sukanya Samriddhi na Akaunti ya PPF
+1157|Kuangalia Alama ya CIBIL na Ushauri wa Kupanga Upya Mkopo
+1158|Kituo cha Kutuma Pesa (DMT), Bili ya Umeme na Kujaza FASTag
+# ── समूह 4 ──
+1159|Fundi Umeme (Kufunga Nyaya za Nyumba na Duka)
+# ── समूह 10 ──
+1160|Ukarabati wa Simu (Simujanja)
+# ── समूह 7 ──
+1161|Ufungaji na Ukarabati wa Kompyuta, Laptop na Mtandao
+# ── समूह 10 ──
+1162|Fundi Elektroniki (Ukarabati wa LED, Chaja na Vifaa Vidogo)
+1163|Ukarabati wa Friji na AC na Kujaza Gesi
+# ── समूह 8 ──
+1164|Gereji ya Fundi wa Magari ya Magurudumu Manne (Gari, Jeep)
+1165|Kuziba Pancha, Kujaza Upepo na Kubadili Tairi
+1166|Kuosha Vyombo (Pikipiki na Gari)
+# ── समूह 4 ──
+1167|Kukodisha na Kuendesha JCB, Kreni, Mikisa na Mashine za Ujenzi
+# ── समूह 1 ──
+1168|Huduma ya Kukodisha Trekta na Mashine za Shamba
+# ── समूह 8 ──
+1169|Tonga, Mkokoteni wa Ng’ombe na Usafiri wa Wanyama
+# ── समूह 10 ──
+1170|Fundi Kufuli (Kutengeneza Funguo na Kukarabati Kufuli)
+# ── समूह 12 ──
+1171|Utengenezaji na Ukarabati wa Ala za Muziki
+# ── समूह 22 ──
+1172|Mkufunzi wa Mazoezi ya Mwili
+# ── समूह 10 ──
+1173|Huduma ya Malezi ya Watoto (Yaya na Kituo cha Watoto)
+# ── समूह 6 ──
+1174|Ushauri wa Lishe (Mtaalamu wa Lishe)
+# ── समूह 10 ──
+1175|Kuweka Picha Fremu na Kufunga Kioo
+# ── समूह 12 ──
+1176|Utengenezaji wa Wanasesere (wa Mbao na wa Mkono)
+1177|Mikeka ya Nyasi na Majani na Pazia za Khas (Vetiver)
+1178|Utengenezaji wa Brashi kwa Mkono
+# ── समूह 5 ──
+1179|Mikeka na Kamba za Makumbi (Nyuzi za Nazi)
+# ── समूह 12 ──
+1180|Utengenezaji wa Nyavu za Uvuvi
+# ── समूह 5 ──
+1181|Uchapishaji wa Vibao na Kutia Rangi Vitambaa kwa Mkono
+1182|Utengenezaji na Uvalishaji wa Wigi
+1183|Utengenezaji wa Miavuli
+# ── समूह 12 ──
+1184|Vitana na Kazi za Mikono za Pembe na Mifupa (za wanyama waliokufa)
+# ── समूह 13 ──
+1185|Utengenezaji wa Viberiti
+# ── समूह 3 ──
+1186|Utengenezaji wa Penseli na Vifaa vya Ofisi
+# ── समूह 1 ──
+1187|Ukusanyaji wa Kuni na Mazao Madogo ya Misitu
+1188|Neera (utomvu mbichi wa mnazi usio na kilevi) na Sukari ya Mnazi
+# ── समूह 10 ──
+1189|Utengenezaji wa Mihuri
+# ── समूह 8 ──
+1190|Huduma ya Dereva (Gari Binafsi na la Kukodi)
+# ── समूह 10 ──
+1191|Mpishi wa Nyumbani
+1192|Kibanda cha Chai
+# ── समूह 9 ──
+1193|Muuza Maziwa (Kupeleka Nyumbani)
+# ── समूह 10 ──
+1194|Muuza Magazeti (Kupeleka Nyumbani)
+# ── समूह 9 ──
+1195|Bucha ya Nyama na Kuku (Mchinjaji)
+# ── समूह 1 ──
+1196|Mchungaji (Huduma ya Kuchunga Ng’ombe)
+# ── समूह 10 ──
+1197|Msanii wa Vipodozi (Bibi Harusi na Matukio)
+1198|Hema, Taa, Sauti na DJ
+# ── समूह 8 ──
+1199|Fundi wa Trekta na Mashine Nzito (JCB)
+# ── समूह 12 ──
+1200|Utengenezaji wa Samani za Mbao (Kitanda, Kabati, Meza-Kiti)
+1201|Kung’arisha Samani na Milango ya Mbao
+# ── समूह 5 ──
+1202|Utengenezaji na Ukarabati wa Sofa (Upambaji)
+# ── समूह 4 ──
+1203|Kusaga na Kung’arisha Sakafu (Marumaru, Mosaic)
+# ── समूह 5 ──
+1204|Utengenezaji wa Bangili za Kioo
+# ── समूह 12 ──
+1205|Utengenezaji wa Maua Bandia ya Karatasi na Kitambaa
+# ── समूह 5 ──
+1206|Utengenezaji wa Majani ya Fedha na Dhahabu (Varq)
+# ── समूह 1 ──
+1207|Ukuzaji na Ukusanyaji wa Lakri
+# ── समूह 4 ──
+1208|Kibarua wa Ujenzi (Ujira wa Siku)
+# ── समूह 9 ──
+1209|Mkokoteni wa Mboga na Matunda (Rejareja)
+# ── समूह 10 ──
+1210|Mkokoteni na Kibanda cha Momos
+1211|Mkokoteni wa Pani Puri (Golgappa, Puchka)
+# ── समूह 1 ──
+1212|Mtunza Bustani (Utunzaji wa Kila Siku)
+1213|Mkwezi wa Minazi (Kuangua Nazi)
+# ── समूह 21 ──
+1214|Kundi la Kirtan / Bhajan / Qawwali (Huduma ya Nyimbo za Ibada)
+# ── समूह 8 ──
+1215|Huduma ya bodaboda

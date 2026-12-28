@@ -1,0 +1,1712 @@
+{
+ "_": "कोरियाई पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → कोरियाई (AI-मसौदा, कोरियाई जानने वाले की जाँच बाक़ी)।",
+ "lang": "ko",
+ "script": "\\uAC00-\\uD7A3\\u1100-\\u11FF\\u3130-\\u318F",
+ "block": "AC00",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "Grahak",
+  "Devo",
+  "Bhava",
+  "Darpan",
+  "Email",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "Grahak Devo Bhava",
+  "ACS Team",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "usa",
+  "reg",
+  "email",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "Razorpay की वापसी का नंबर (rfnd_…) या छोटा नोट लिखें (ज़रूरी):": [
+   "rfnd"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "설립자"
+  ],
+  "head": [
+   "책임자"
+  ],
+  "heads": [
+   "책임자들"
+  ],
+  "head office": [
+   "본사"
+  ],
+  "admin": [
+   "관리자"
+  ],
+  "legal head": [
+   "법무 책임자"
+  ],
+  "finance head": [
+   "재무 책임자"
+  ],
+  "establishment head": [
+   "인사 책임자"
+  ],
+  "academic head": [
+   "교육 책임자"
+  ],
+  "examination head": [
+   "시험 책임자"
+  ],
+  "employment head": [
+   "고용 책임자"
+  ],
+  "network head": [
+   "네트워크 책임자"
+  ],
+  "system security head": [
+   "시스템 보안 책임자"
+  ],
+  "state head": [
+   "주 책임자"
+  ],
+  "country head": [
+   "국가 책임자"
+  ],
+  "continental head": [
+   "대륙 책임자"
+  ],
+  "continental": [
+   "대륙"
+  ],
+  "zonal": [
+   "구역"
+  ],
+  "regional": [
+   "지역"
+  ],
+  "legal": [
+   "법률"
+  ],
+  "finance": [
+   "재무"
+  ],
+  "establishment": [
+   "인사"
+  ],
+  "academic": [
+   "교육"
+  ],
+  "examination": [
+   "시험"
+  ],
+  "employment": [
+   "고용"
+  ],
+  "department": [
+   "부서"
+  ],
+  "system security": [
+   "시스템 보안"
+  ],
+  "system": [
+   "시스템"
+  ],
+  "security": [
+   "보안"
+  ],
+  "call center": [
+   "콜센터"
+  ],
+  "content creator": [
+   "콘텐츠 제작자"
+  ],
+  "course creator": [
+   "강좌 제작자"
+  ],
+  "creator": [
+   "제작자"
+  ],
+  "social media manager": [
+   "소셜 미디어 관리자"
+  ],
+  "social media": [
+   "소셜 미디어"
+  ],
+  "social": [
+   "사회"
+  ],
+  "media": [
+   "미디어"
+  ],
+  "manager": [
+   "매니저"
+  ],
+  "data entry operator": [
+   "데이터 입력원"
+  ],
+  "operator": [
+   "운영자"
+  ],
+  "officer": [
+   "담당관"
+  ],
+  "referring officer": [
+   "추천 담당관"
+  ],
+  "volunteer": [
+   "자원봉사자"
+  ],
+  "intern": [
+   "인턴"
+  ],
+  "internship": [
+   "인턴십"
+  ],
+  "staff": [
+   "직원"
+  ],
+  "field staff": [
+   "현장 직원"
+  ],
+  "field": [
+   "현장"
+  ],
+  "teacher": [
+   "교사"
+  ],
+  "student": [
+   "학생"
+  ],
+  "students": [
+   "학생"
+  ],
+  "learner": [
+   "학습자"
+  ],
+  "employer": [
+   "고용주"
+  ],
+  "employers": [
+   "고용주들"
+  ],
+  "vendor": [
+   "공급업체"
+  ],
+  "counselor": [
+   "상담사"
+  ],
+  "counselling": [
+   "상담"
+  ],
+  "agent": [
+   "대리인"
+  ],
+  "foreign agent": [
+   "해외 대리인"
+  ],
+  "foreign": [
+   "외국"
+  ],
+  "overseas": [
+   "해외"
+  ],
+  "agency": [
+   "대행사"
+  ],
+  "firm": [
+   "업체"
+  ],
+  "consultants": [
+   "컨설턴트"
+  ],
+  "worker": [
+   "근로자"
+  ],
+  "guardian": [
+   "보호자"
+  ],
+  "owner": [
+   "소유자"
+  ],
+  "mentor": [
+   "멘토"
+  ],
+  "ustad": [
+   "기술 장인"
+  ],
+  "customer": [
+   "고객"
+  ],
+  "candidate": [
+   "지원자"
+  ],
+  "publisher": [
+   "발행인"
+  ],
+  "writer": [
+   "작가"
+  ],
+  "script writer": [
+   "대본 작가"
+  ],
+  "editor": [
+   "편집자"
+  ],
+  "designer": [
+   "디자이너"
+  ],
+  "animator": [
+   "애니메이터"
+  ],
+  "artist": [
+   "예술가"
+  ],
+  "entrepreneur": [
+   "창업자"
+  ],
+  "job seeker": [
+   "구직자"
+  ],
+  "job seekers": [
+   "구직자들"
+  ],
+  "seeker": [
+   "찾는 사람"
+  ],
+  "sweeper": [
+   "청소원"
+  ],
+  "superior": [
+   "상급자"
+  ],
+  "immediate superior": [
+   "직속 상급자"
+  ],
+  "intermediary": [
+   "중개인"
+  ],
+  "minor": [
+   "미성년자"
+  ],
+  "team": [
+   "팀"
+  ],
+  "mitra": [
+   "도우미"
+  ],
+  "finance mitra": [
+   "금융 도우미"
+  ],
+  "digital mitra": [
+   "디지털 도우미"
+  ],
+  "bank mitra": [
+   "은행 도우미"
+  ],
+  "center": [
+   "센터"
+  ],
+  "centre": [
+   "센터"
+  ],
+  "workshop": [
+   "작업장"
+  ],
+  "office": [
+   "사무소"
+  ],
+  "state": [
+   "주"
+  ],
+  "country": [
+   "나라"
+  ],
+  "metro": [
+   "대도시"
+  ],
+  "metropolitan": [
+   "대도시권"
+  ],
+  "town": [
+   "소도시"
+  ],
+  "village": [
+   "마을"
+  ],
+  "area": [
+   "지역"
+  ],
+  "india": [
+   "인도"
+  ],
+  "global south": [
+   "글로벌 사우스"
+  ],
+  "global": [
+   "세계"
+  ],
+  "university": [
+   "대학교"
+  ],
+  "shop": [
+   "가게"
+  ],
+  "lab": [
+   "실습실"
+  ],
+  "platform": [
+   "플랫폼"
+  ],
+  "platform fee": [
+   "플랫폼 이용료"
+  ],
+  "network": [
+   "네트워크"
+  ],
+  "trust": [
+   "공익 신탁"
+  ],
+  "trust policy": [
+   "신뢰 정책"
+  ],
+  "bank": [
+   "은행"
+  ],
+  "police": [
+   "경찰"
+  ],
+  "police verification": [
+   "경찰 신원 확인"
+  ],
+  "dashboard": [
+   "대시보드"
+  ],
+  "panel": [
+   "패널"
+  ],
+  "login": [
+   "로그인"
+  ],
+  "logout": [
+   "로그아웃"
+  ],
+  "password": [
+   "비밀번호"
+  ],
+  "account": [
+   "계정"
+  ],
+  "accounts": [
+   "계정들"
+  ],
+  "email": [
+   "이메일"
+  ],
+  "mobile": [
+   "휴대폰"
+  ],
+  "inbox": [
+   "받은편지함"
+  ],
+  "spam": [
+   "스팸"
+  ],
+  "session": [
+   "세션"
+  ],
+  "server": [
+   "서버"
+  ],
+  "browser": [
+   "브라우저"
+  ],
+  "internet": [
+   "인터넷"
+  ],
+  "online": [
+   "온라인"
+  ],
+  "offline": [
+   "오프라인"
+  ],
+  "website": [
+   "웹사이트"
+  ],
+  "portal": [
+   "포털"
+  ],
+  "app": [
+   "앱"
+  ],
+  "software": [
+   "소프트웨어"
+  ],
+  "device": [
+   "기기"
+  ],
+  "laptop": [
+   "노트북"
+  ],
+  "desktop": [
+   "데스크톱"
+  ],
+  "computer": [
+   "컴퓨터"
+  ],
+  "link": [
+   "링크"
+  ],
+  "button": [
+   "버튼"
+  ],
+  "master button": [
+   "마스터 버튼"
+  ],
+  "master": [
+   "마스터"
+  ],
+  "menu": [
+   "메뉴"
+  ],
+  "page": [
+   "페이지"
+  ],
+  "form": [
+   "양식"
+  ],
+  "format": [
+   "형식"
+  ],
+  "font": [
+   "글꼴"
+  ],
+  "code": [
+   "코드"
+  ],
+  "referral code": [
+   "추천 코드"
+  ],
+  "referral": [
+   "추천"
+  ],
+  "click": [
+   "클릭"
+  ],
+  "copy": [
+   "사본"
+  ],
+  "download": [
+   "받기"
+  ],
+  "upload": [
+   "업로드"
+  ],
+  "print": [
+   "인쇄"
+  ],
+  "share": [
+   "공유"
+  ],
+  "submit": [
+   "제출"
+  ],
+  "refresh": [
+   "새로고침"
+  ],
+  "search": [
+   "찾기"
+  ],
+  "preview": [
+   "미리보기"
+  ],
+  "free preview": [
+   "무료 미리보기"
+  ],
+  "status": [
+   "상태"
+  ],
+  "step": [
+   "단계"
+  ],
+  "mode": [
+   "모드"
+  ],
+  "slot": [
+   "시간대"
+  ],
+  "seat": [
+   "자리"
+  ],
+  "batch": [
+   "반"
+  ],
+  "tag": [
+   "태그"
+  ],
+  "banner": [
+   "배너"
+  ],
+  "poster": [
+   "포스터"
+  ],
+  "thumbnail": [
+   "썸네일"
+  ],
+  "logo": [
+   "로고"
+  ],
+  "image": [
+   "이미지"
+  ],
+  "video": [
+   "영상"
+  ],
+  "live video": [
+   "실시간 동영상"
+  ],
+  "voice": [
+   "목소리"
+  ],
+  "recording": [
+   "녹음"
+  ],
+  "live": [
+   "실시간"
+  ],
+  "live class": [
+   "실시간 수업"
+  ],
+  "post": [
+   "직책"
+  ],
+  "channel": [
+   "채널"
+  ],
+  "script": [
+   "대본"
+  ],
+  "prompt": [
+   "프롬프트"
+  ],
+  "tools": [
+   "도구"
+  ],
+  "robot": [
+   "로봇"
+  ],
+  "check robot": [
+   "점검 로봇"
+  ],
+  "data": [
+   "데이터"
+  ],
+  "database": [
+   "데이터베이스"
+  ],
+  "record": [
+   "기록"
+  ],
+  "log": [
+   "로그"
+  ],
+  "backup": [
+   "백업"
+  ],
+  "key": [
+   "키"
+  ],
+  "access": [
+   "접근"
+  ],
+  "permission": [
+   "권한"
+  ],
+  "credentials": [
+   "로그인 정보"
+  ],
+  "hack": [
+   "해킹"
+  ],
+  "leak": [
+   "유출"
+  ],
+  "block": [
+   "블록"
+  ],
+  "crash": [
+   "작동 중단"
+  ],
+  "patch": [
+   "패치"
+  ],
+  "firewall": [
+   "방화벽"
+  ],
+  "cyber": [
+   "사이버"
+  ],
+  "uptime": [
+   "가동 시간"
+  ],
+  "connectivity": [
+   "연결성"
+  ],
+  "connection": [
+   "연결"
+  ],
+  "control": [
+   "통제"
+  ],
+  "audit": [
+   "감사"
+  ],
+  "audit trail": [
+   "감사 기록"
+  ],
+  "trail": [
+   "흔적"
+  ],
+  "privacy": [
+   "개인정보 보호"
+  ],
+  "privacy by design": [
+   "설계 단계부터의 개인정보 보호"
+  ],
+  "deploy": [
+   "배포"
+  ],
+  "function": [
+   "기능"
+  ],
+  "cloud": [
+   "클라우드"
+  ],
+  "push": [
+   "푸시"
+  ],
+  "feature": [
+   "기능 항목"
+  ],
+  "flow": [
+   "흐름"
+  ],
+  "source": [
+   "출처"
+  ],
+  "handover": [
+   "인수인계"
+  ],
+  "delegation": [
+   "위임"
+  ],
+  "approval": [
+   "승인"
+  ],
+  "approve": [
+   "승인"
+  ],
+  "approved": [
+   "승인됨"
+  ],
+  "reject": [
+   "거절"
+  ],
+  "provisional": [
+   "임시"
+  ],
+  "pending": [
+   "대기 중"
+  ],
+  "active": [
+   "활성"
+  ],
+  "hold": [
+   "보류"
+  ],
+  "un hold": [
+   "보류 해제"
+  ],
+  "transfer": [
+   "이동"
+  ],
+  "verification": [
+   "확인"
+  ],
+  "verify": [
+   "확인"
+  ],
+  "verified": [
+   "확인됨"
+  ],
+  "verified badge": [
+   "인증 배지"
+  ],
+  "badge": [
+   "배지"
+  ],
+  "golden pass": [
+   "골든 패스"
+  ],
+  "golden badge": [
+   "골든 배지"
+  ],
+  "golden": [
+   "골든"
+  ],
+  "pass": [
+   "합격"
+  ],
+  "green tick": [
+   "초록 체크"
+  ],
+  "green": [
+   "초록"
+  ],
+  "tick": [
+   "체크 표시"
+  ],
+  "yellow": [
+   "노란색"
+  ],
+  "notice": [
+   "공지"
+  ],
+  "short notice": [
+   "짧은 사전 통지"
+  ],
+  "short": [
+   "짧은"
+  ],
+  "show cause": [
+   "소명 요구"
+  ],
+  "suspension": [
+   "정지"
+  ],
+  "emergency suspension": [
+   "긴급 정지"
+  ],
+  "emergency": [
+   "긴급"
+  ],
+  "rules": [
+   "규칙"
+  ],
+  "terms": [
+   "약관"
+  ],
+  "policy": [
+   "정책"
+  ],
+  "charter": [
+   "헌장"
+  ],
+  "annexure": [
+   "부속서"
+  ],
+  "article": [
+   "조항"
+  ],
+  "act": [
+   "법률"
+  ],
+  "agreement": [
+   "계약서"
+  ],
+  "compliance": [
+   "법규 준수"
+  ],
+  "license": [
+   "면허"
+  ],
+  "copyright": [
+   "저작권"
+  ],
+  "moral rights": [
+   "저작인격권"
+  ],
+  "moral": [
+   "도덕"
+  ],
+  "rights": [
+   "권리"
+  ],
+  "integrity": [
+   "청렴"
+  ],
+  "fairness": [
+   "공정성"
+  ],
+  "fraud": [
+   "사기"
+  ],
+  "complaint": [
+   "불만"
+  ],
+  "disclaimer": [
+   "면책 안내"
+  ],
+  "guarantee": [
+   "보장"
+  ],
+  "guaranteed": [
+   "보장된"
+  ],
+  "warranty": [
+   "품질 보증"
+  ],
+  "official": [
+   "공식"
+  ],
+  "original": [
+   "원문"
+  ],
+  "public": [
+   "공개"
+  ],
+  "internal": [
+   "내부"
+  ],
+  "technical": [
+   "기술"
+  ],
+  "norm": [
+   "기준"
+  ],
+  "child labor": [
+   "아동 노동"
+  ],
+  "minimum wage act": [
+   "최저임금법"
+  ],
+  "minimum wage": [
+   "최저임금"
+  ],
+  "minimum": [
+   "최소"
+  ],
+  "wage": [
+   "임금"
+  ],
+  "human trafficking": [
+   "인신매매"
+  ],
+  "human": [
+   "사람"
+  ],
+  "trafficking": [
+   "불법 거래"
+  ],
+  "work from home": [
+   "재택근무"
+  ],
+  "bypass": [
+   "우회"
+  ],
+  "shortcut": [
+   "지름길"
+  ],
+  "manual": [
+   "수동"
+  ],
+  "designation": [
+   "직책"
+  ],
+  "role": [
+   "역할"
+  ],
+  "fee": [
+   "요금"
+  ],
+  "fees": [
+   "요금들"
+  ],
+  "paid": [
+   "지급됨"
+  ],
+  "free": [
+   "무료"
+  ],
+  "payment": [
+   "결제"
+  ],
+  "refund": [
+   "환불"
+  ],
+  "commission": [
+   "수수료"
+  ],
+  "royalty": [
+   "저작권료"
+  ],
+  "revenue": [
+   "매출"
+  ],
+  "income": [
+   "수입"
+  ],
+  "stipend": [
+   "지원금"
+  ],
+  "fund": [
+   "기금"
+  ],
+  "gift": [
+   "선물"
+  ],
+  "loan": [
+   "대출"
+  ],
+  "disbursement": [
+   "지급"
+  ],
+  "slab": [
+   "요금 구간"
+  ],
+  "rate": [
+   "요율"
+  ],
+  "bill": [
+   "청구서"
+  ],
+  "order": [
+   "주문"
+  ],
+  "booking": [
+   "예약"
+  ],
+  "cancel": [
+   "취소"
+  ],
+  "escrow": [
+   "에스크로"
+  ],
+  "cheque": [
+   "수표"
+  ],
+  "passbook": [
+   "통장"
+  ],
+  "processing": [
+   "처리"
+  ],
+  "advance": [
+   "선금"
+  ],
+  "split": [
+   "나누기"
+  ],
+  "empanelment": [
+   "협력업체 등록"
+  ],
+  "course": [
+   "강좌"
+  ],
+  "class": [
+   "수업"
+  ],
+  "lesson": [
+   "수업 단원"
+  ],
+  "module": [
+   "모듈"
+  ],
+  "content": [
+   "콘텐츠"
+  ],
+  "material": [
+   "자료"
+  ],
+  "study material": [
+   "학습 자료"
+  ],
+  "study": [
+   "학습"
+  ],
+  "notes": [
+   "필기 노트"
+  ],
+  "coaching": [
+   "과외 지도"
+  ],
+  "training": [
+   "훈련"
+  ],
+  "practical": [
+   "실습"
+  ],
+  "exam": [
+   "시험"
+  ],
+  "test": [
+   "검사"
+  ],
+  "result": [
+   "결과"
+  ],
+  "score": [
+   "점수"
+  ],
+  "grade": [
+   "등급"
+  ],
+  "fail": [
+   "불합격"
+  ],
+  "qualifying": [
+   "자격 심사"
+  ],
+  "certificate": [
+   "수료증"
+  ],
+  "aptitude": [
+   "적성"
+  ],
+  "career": [
+   "진로"
+  ],
+  "admission": [
+   "입학"
+  ],
+  "enrollment": [
+   "등록"
+  ],
+  "enrolled": [
+   "수강 등록됨"
+  ],
+  "registration": [
+   "등록"
+  ],
+  "registrations": [
+   "등록 목록"
+  ],
+  "register": [
+   "등록하기"
+  ],
+  "registered": [
+   "등록됨"
+  ],
+  "apprenticeship": [
+   "견습"
+  ],
+  "placement": [
+   "취업 연계"
+  ],
+  "job": [
+   "직장"
+  ],
+  "jobs": [
+   "일자리들"
+  ],
+  "joining": [
+   "입사"
+  ],
+  "work": [
+   "업무"
+  ],
+  "tour": [
+   "견학"
+  ],
+  "industrial tour": [
+   "산업 견학"
+  ],
+  "industrial area": [
+   "산업 단지"
+  ],
+  "industrial": [
+   "산업"
+  ],
+  "business": [
+   "사업"
+  ],
+  "project": [
+   "프로젝트"
+  ],
+  "project report": [
+   "사업 계획서"
+  ],
+  "bank finance ready": [
+   "은행 대출 준비 완료"
+  ],
+  "report": [
+   "보고서"
+  ],
+  "ready": [
+   "준비됨"
+  ],
+  "marketing": [
+   "마케팅"
+  ],
+  "branding": [
+   "브랜드 만들기"
+  ],
+  "brand": [
+   "브랜드"
+  ],
+  "packaging": [
+   "포장"
+  ],
+  "delivery": [
+   "배송"
+  ],
+  "export": [
+   "수출"
+  ],
+  "listing": [
+   "목록 등록"
+  ],
+  "rating": [
+   "평점"
+  ],
+  "star rating": [
+   "별점"
+  ],
+  "star": [
+   "별"
+  ],
+  "testimonials": [
+   "이용 후기"
+  ],
+  "portfolio": [
+   "작업 모음집"
+  ],
+  "ecosystem": [
+   "생태계"
+  ],
+  "blueprint": [
+   "설계도"
+  ],
+  "mission": [
+   "사명"
+  ],
+  "first customer mission": [
+   "첫 고객 찾기 활동"
+  ],
+  "first": [
+   "첫 번째"
+  ],
+  "recovery": [
+   "회복"
+  ],
+  "turn key": [
+   "일괄 완성형"
+  ],
+  "design": [
+   "디자인"
+  ],
+  "electronics": [
+   "전자 기기"
+  ],
+  "digital": [
+   "디지털"
+  ],
+  "analytics": [
+   "데이터 분석"
+  ],
+  "sector": [
+   "분야"
+  ],
+  "stand up india": [
+   "스탠드업 인디아"
+  ],
+  "name": [
+   "이름"
+  ],
+  "number": [
+   "번호"
+  ],
+  "unique": [
+   "고유"
+  ],
+  "unique number": [
+   "고유 번호"
+  ],
+  "detail": [
+   "세부 사항"
+  ],
+  "details": [
+   "상세 정보"
+  ],
+  "history": [
+   "역사"
+  ],
+  "action": [
+   "조치"
+  ],
+  "cycle": [
+   "주기"
+  ],
+  "functioning": [
+   "작동"
+  ],
+  "support": [
+   "지원"
+  ],
+  "review": [
+   "검토"
+  ],
+  "version": [
+   "버전"
+  ],
+  "tier": [
+   "단계 등급"
+  ],
+  "best": [
+   "최고"
+  ],
+  "immediate": [
+   "즉시"
+  ],
+  "final": [
+   "최종"
+  ],
+  "lifetime": [
+   "평생"
+  ],
+  "future": [
+   "미래"
+  ],
+  "other": [
+   "기타"
+  ],
+  "english": [
+   "영어"
+  ],
+  "japanese": [
+   "일본어"
+  ],
+  "roman capital": [
+   "로마자 대문자"
+  ],
+  "roman": [
+   "로마자"
+  ],
+  "capital": [
+   "자본"
+  ],
+  "bracket": [
+   "괄호"
+  ],
+  "square bracket": [
+   "대괄호"
+  ],
+  "square": [
+   "정사각형"
+  ],
+  "space": [
+   "공간"
+  ],
+  "text": [
+   "글"
+  ],
+  "passport": [
+   "여권"
+  ],
+  "voter": [
+   "유권자"
+  ],
+  "masters": [
+   "석사"
+  ],
+  "govt": [
+   "정부"
+  ],
+  "just in time": [
+   "필요한 때에"
+  ],
+  "close up": [
+   "가까이 찍은 사진"
+  ],
+  "publish": [
+   "게시"
+  ],
+  "apply": [
+   "지원하기"
+  ],
+  "add": [
+   "추가"
+  ],
+  "valid": [
+   "유효"
+  ],
+  "generation": [
+   "세대"
+  ],
+  "kind": [
+   "종류"
+  ],
+  "reason": [
+   "이유"
+  ],
+  "purpose": [
+   "목적"
+  ],
+  "type": [
+   "유형"
+  ],
+  "label": [
+   "라벨"
+  ],
+  "labels": [
+   "라벨들"
+  ],
+  "diagram": [
+   "도표"
+  ],
+  "element": [
+   "요소"
+  ],
+  "sync": [
+   "동기화"
+  ],
+  "parse": [
+   "구문 분석"
+  ],
+  "call": [
+   "통화"
+  ],
+  "video call": [
+   "영상 통화"
+  ],
+  "registration no": [
+   "등록 번호"
+  ],
+  "reg no": [
+   "등록 번호"
+  ],
+  "data entry": [
+   "데이터 입력"
+  ],
+  "entry": [
+   "입력 항목"
+  ],
+  "voter id": [
+   "유권자 신분증"
+  ],
+  "supersedes": [
+   "이전 것을 대신함"
+  ],
+  "original content only": [
+   "직접 만든 콘텐츠만"
+  ],
+  "only": [
+   "만"
+  ],
+  "institutional details": [
+   "기관 정보"
+  ],
+  "accreditations": [
+   "공식 인가"
+  ],
+  "view": [
+   "보기"
+  ],
+  "reg": [
+   "등록"
+  ],
+  "company": [
+   "회사"
+  ],
+  "international": [
+   "국제"
+  ],
+  "driving licence": [
+   "운전면허증"
+  ],
+  "licence": [
+   "면허"
+  ],
+  "state / country head": [
+   "주 / 국가 책임자"
+  ],
+  "admin dashboard": [
+   "관리자 대시보드"
+  ],
+  "volunteer dashboard": [
+   "자원봉사자 대시보드"
+  ],
+  "founder dashboard": [
+   "설립자 대시보드"
+  ],
+  "rm dashboard": [
+   "RM 대시보드"
+  ],
+  "zm dashboard": [
+   "ZM 대시보드"
+  ]
+ },
+ "options": {
+  "Call Center Operator": "콜센터 상담원",
+  "Data Entry Operator": "자료 입력원",
+  "4th Grade Staff": "4급 직원",
+  "Marketing Manager": "마케팅 관리자",
+  "Social Media Manager": "소셜 미디어 관리자",
+  "Sweeper": "청소원",
+  "Company / Firm": "회사 / 업체",
+  "International / MNC": "국제 / MNC"
+ }
+}

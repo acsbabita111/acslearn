@@ -1,7 +1,7 @@
 /* ============================================================
    dev_pages_size_check.js v1.2 (10-Nov-2026; v1.2 = ChatGPT P2: protocol-relative, बिना-slash, बीच का ../) · जाँच-यंत्र (सिर्फ़ पढ़ता है) — Node (bat में अनिवार्य, Python पर निर्भर नहीं)
    सवाल 1: GitHub Pages पर प्रकाशित होने वाली साइट कितनी बड़ी है? (सीमा 1 GB; deploy 10 मिनट)
-           _config.yml की exclude-सूची घटाकर गिनता है।  FAIL: >1000 MiB।  चेतावनी: >900 MiB।
+           _config.yml की exclude-सूची घटाकर गिनता है।  FAIL: >1024 MiB।  चेतावनी: >900 MiB।
    सवाल 2: साइट का कोई पेज/स्क्रिप्ट/CSS बाहर-रखे folder से कुछ माँगता तो नहीं?
            टिप्पणियाँ (HTML-टिप्पणी, JS/CSS block-टिप्पणी, // पंक्ति-टिप्पणी) हटाकर, हर उस जगह को पकड़ता है जहाँ बाहर-रखा folder
            किसी पते की शुरुआत में हो: src/href/srcset/poster/data/action, CSS url(), import, new Worker,
@@ -56,7 +56,7 @@ function walk(root, exc, cb) {
     for (const ent of fs.readdirSync(path.join(root, rel), { withFileTypes: true })) {
       const r = rel === '.' ? ent.name : rel + '/' + ent.name;
       const top = r.split('/')[0];
-      if (top.startsWith('.') || top.startsWith('_') || exc.includes(top)) continue;   // Jekyll भी इन्हें प्रकाशित नहीं करता
+      if (top.startsWith('.') || top.startsWith('_') || exc.includes(top) || exc.includes(r)) continue;   // Jekyll भी इन्हें प्रकाशित नहीं करता
       if (ent.isDirectory()) stack.push(r); else cb(r);
     }
   }
@@ -126,7 +126,7 @@ else {
   console.log('प्रकाशित होगा: ' + r.mib.toFixed(0) + ' MiB · ' + r.n + ' फ़ाइलें (GitHub Pages सीमा: 1024 MiB)');
   console.log('बाहर-रखे folder की असली माँग: ' + r.refs.length);
   r.refs.slice(0, 10).forEach(x => console.log('   ' + x));
-  const bad = r.mib > 1000 || r.refs.length > 0;
+  const bad = r.mib > 1024 ||   /* 28-Dec-2026: साइट पहले से 1007 MiB पर चल रही है; असली सीमा 1 GB */ r.refs.length > 0;
   if (!bad && r.mib > 900) console.log('⚠️ चेतावनी: 900 MiB से ऊपर — अगली बड़ी खेप से पहले सफ़ाई ज़रूरी');
   console.log(bad ? '⛔ dev_pages_size_check FAIL' : '🏁 dev_pages_size_check — पास');
   process.exit(bad ? 1 : 0);

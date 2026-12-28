@@ -145,7 +145,7 @@ window.APT_TR = {
  "q010": {
   "text": "In the rain, the school roof starts leaking. What will you do?",
   "opts": [
-   "I will climb up and find where it leaks",
+   "I will look from below to find where it leaks",
    "I will move everyone's things to safety",
    "I will run and inform the teacher",
    "I will think: how is a solid roof made?"

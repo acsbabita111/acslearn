@@ -1,0 +1,1979 @@
+{
+ "_": "ज़ुलू पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → ज़ुलू (AI-मसौदा, ज़ुलू जानने वाले की जाँच बाक़ी)। latn = भाषा ख़ुद Latin अक्षरों में लिखी जाती है; \"same\" = दोनों भाषाओं के एक जैसे शब्द।",
+ "lang": "zu",
+ "script": "A-Za-z\\u00C0-\\u024F\\u0253\\u0257\\u0300-\\u036F\\u1E00-\\u1EFF",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "New Zealand",
+  "Papua New Guinea",
+  "New Caledonia",
+  "Over The Top",
+  "Over-The-Top"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg",
+  "machinery",
+  "raw"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "umsunguli"
+  ],
+  "head": [
+   "inhloko"
+  ],
+  "heads": [
+   "izinhloko"
+  ],
+  "head office": [
+   "ihhovisi elikhulu"
+  ],
+  "admin": [
+   "umlawuli"
+  ],
+  "legal head": [
+   "inhloko yezomthetho"
+  ],
+  "finance head": [
+   "inhloko yezezimali"
+  ],
+  "establishment head": [
+   "inhloko yezabasebenzi"
+  ],
+  "academic head": [
+   "inhloko yezemfundo"
+  ],
+  "examination head": [
+   "inhloko yezivivinyo"
+  ],
+  "employment head": [
+   "inhloko yezokuqashwa"
+  ],
+  "network head": [
+   "inhloko yenethiwekhi"
+  ],
+  "system security head": [
+   "inhloko yokuphepha kwesistimu"
+  ],
+  "state head": [
+   "inhloko yesifundazwe"
+  ],
+  "country head": [
+   "inhloko yezwe"
+  ],
+  "continental head": [
+   "inhloko yezwekazi"
+  ],
+  "continental": [
+   "yezwekazi"
+  ],
+  "zonal": [
+   "yendawo enkulu"
+  ],
+  "regional": [
+   "yesifunda"
+  ],
+  "legal": [
+   "Ezomthetho"
+  ],
+  "finance": [
+   "ezezimali"
+  ],
+  "establishment": [
+   "ezabasebenzi"
+  ],
+  "academic": [
+   "ezemfundo"
+  ],
+  "examination": [
+   "isivivinyo"
+  ],
+  "employment": [
+   "ukuqashwa"
+  ],
+  "department": [
+   "umnyango"
+  ],
+  "system security": [
+   "ukuphepha kwesistimu"
+  ],
+  "system": [
+   "isistimu"
+  ],
+  "security": [
+   "Ezokuphepha"
+  ],
+  "call center": [
+   "isikhungo sezingcingo"
+  ],
+  "content creator": [
+   "umdali wokuqukethwe"
+  ],
+  "course creator": [
+   "umdali wesifundo"
+  ],
+  "creator": [
+   "umdali"
+  ],
+  "social media manager": [
+   "umphathi wezinkundla zokuxhumana"
+  ],
+  "social media": [
+   "izinkundla zokuxhumana"
+  ],
+  "social": [
+   "yomphakathi"
+  ],
+  "media": [
+   "abezindaba"
+  ],
+  "manager": [
+   "Umphathi"
+  ],
+  "data entry operator": [
+   "Umfaki wedatha"
+  ],
+  "operator": [
+   "umsebenzisi womshini"
+  ],
+  "officer": [
+   "isikhulu"
+  ],
+  "referring officer": [
+   "isikhulu esidlulisayo"
+  ],
+  "volunteer": [
+   "Ivolontiya"
+  ],
+  "intern": [
+   "umfundi osemsebenzini"
+  ],
+  "internship": [
+   "ukuqeqeshwa emsebenzini"
+  ],
+  "staff": [
+   "Abasebenzi"
+  ],
+  "field staff": [
+   "abasebenzi basensimini yomsebenzi"
+  ],
+  "field": [
+   "indawo yomsebenzi"
+  ],
+  "teacher": [
+   "Uthisha"
+  ],
+  "student": [
+   "Umfundi"
+  ],
+  "students": [
+   "Abafundi"
+  ],
+  "learner": [
+   "ofundayo"
+  ],
+  "employer": [
+   "Umqashi"
+  ],
+  "employers": [
+   "abaqashi"
+  ],
+  "vendor": [
+   "Umhlinzeki"
+  ],
+  "counselor": [
+   "Umeluleki"
+  ],
+  "counselling": [
+   "ukwelulekwa"
+  ],
+  "agent": [
+   "i-ejenti"
+  ],
+  "foreign agent": [
+   "I-ejenti yaphesheya"
+  ],
+  "foreign": [
+   "yangaphandle"
+  ],
+  "overseas": [
+   "phesheya"
+  ],
+  "agency": [
+   "inkampani yama-ejenti"
+  ],
+  "firm": [
+   "ifemu"
+  ],
+  "consultants": [
+   "abeluleki bebhizinisi"
+  ],
+  "worker": [
+   "isisebenzi"
+  ],
+  "guardian": [
+   "Umqaphi"
+  ],
+  "owner": [
+   "Umnikazi"
+  ],
+  "mentor": [
+   "umeluleki womuntu"
+  ],
+  "ustad": [
+   "Ingcweti engumqeqeshi"
+  ],
+  "customer": [
+   "ikhasimende"
+  ],
+  "candidate": [
+   "umfakisicelo"
+  ],
+  "publisher": [
+   "umshicileli"
+  ],
+  "writer": [
+   "umbhali"
+  ],
+  "script writer": [
+   "umbhali weskripthi"
+  ],
+  "editor": [
+   "umhleli"
+  ],
+  "designer": [
+   "umklami"
+  ],
+  "animator": [
+   "umgqugquzeli wemidwebo enyakazayo"
+  ],
+  "artist": [
+   "umdwebi"
+  ],
+  "entrepreneur": [
+   "Usomabhizinisi"
+  ],
+  "job seeker": [
+   "ofuna umsebenzi"
+  ],
+  "job seekers": [
+   "abafuna umsebenzi"
+  ],
+  "seeker": [
+   "ofunayo"
+  ],
+  "sweeper": [
+   "umshaneli"
+  ],
+  "superior": [
+   "umphathi ophezulu"
+  ],
+  "immediate superior": [
+   "umphathi oqondile"
+  ],
+  "intermediary": [
+   "umxhumanisi"
+  ],
+  "minor": [
+   "ingane engaphansi kweminyaka engu-18"
+  ],
+  "team": [
+   "ithimba"
+  ],
+  "mitra": [
+   "umngane osizayo"
+  ],
+  "finance mitra": [
+   "Umsizi wezezimali"
+  ],
+  "digital mitra": [
+   "umsizi wezedijithali"
+  ],
+  "bank mitra": [
+   "umsizi wasebhange"
+  ],
+  "center": [
+   "Isikhungo"
+  ],
+  "centre": [
+   "isikhungo"
+  ],
+  "workshop": [
+   "Indawo yokusebenzela"
+  ],
+  "office": [
+   "Ihhovisi"
+  ],
+  "state": [
+   "Isifundazwe"
+  ],
+  "country": [
+   "Izwe"
+  ],
+  "metro": [
+   "idolobhakazi"
+  ],
+  "metropolitan": [
+   "yedolobhakazi"
+  ],
+  "town": [
+   "idolobha"
+  ],
+  "village": [
+   "Umuzi"
+  ],
+  "area": [
+   "Indawo"
+  ],
+  "india": [
+   "I-India"
+  ],
+  "global south": [
+   "iNingizimu Yomhlaba"
+  ],
+  "global": [
+   "Umhlaba wonke"
+  ],
+  "university": [
+   "Inyuvesi"
+  ],
+  "shop": [
+   "isitolo"
+  ],
+  "lab": [
+   "ilebhu"
+  ],
+  "platform": [
+   "inkundla"
+  ],
+  "platform fee": [
+   "imali yenkundla"
+  ],
+  "network": [
+   "inethiwekhi"
+  ],
+  "trust": [
+   "i-trust"
+  ],
+  "trust policy": [
+   "inqubomgomo yokwethembana"
+  ],
+  "bank": [
+   "ibhange"
+  ],
+  "police": [
+   "amaphoyisa"
+  ],
+  "police verification": [
+   "ukuhlolwa ngamaphoyisa"
+  ],
+  "dashboard": [
+   "ideshibhodi"
+  ],
+  "panel": [
+   "iphaneli"
+  ],
+  "login": [
+   "Ukungena"
+  ],
+  "logout": [
+   "ukuphuma"
+  ],
+  "password": [
+   "Iphasiwedi"
+  ],
+  "account": [
+   "i-akhawunti"
+  ],
+  "accounts": [
+   "ama-akhawunti"
+  ],
+  "email": [
+   "I-imeyili"
+  ],
+  "mobile": [
+   "Iselula"
+  ],
+  "inbox": [
+   "ibhokisi lokungenayo"
+  ],
+  "spam": [
+   "ugaxekile"
+  ],
+  "session": [
+   "iseshini"
+  ],
+  "server": [
+   "iseva"
+  ],
+  "browser": [
+   "isiphequluli"
+  ],
+  "internet": [
+   "i-inthanethi"
+  ],
+  "online": [
+   "ku-inthanethi"
+  ],
+  "offline": [
+   "ngaphandle kwe-inthanethi"
+  ],
+  "website": [
+   "Iwebhusayithi"
+  ],
+  "portal": [
+   "iphothali"
+  ],
+  "app": [
+   "uhlelo lokusebenza"
+  ],
+  "software": [
+   "isofthiwe"
+  ],
+  "device": [
+   "idivayisi"
+  ],
+  "laptop": [
+   "ilaptop"
+  ],
+  "desktop": [
+   "ikhompyutha yasetafuleni"
+  ],
+  "computer": [
+   "ikhompyutha"
+  ],
+  "link": [
+   "isixhumanisi"
+  ],
+  "button": [
+   "inkinobho"
+  ],
+  "master button": [
+   "inkinobho enkulu"
+  ],
+  "master": [
+   "okukhulu"
+  ],
+  "menu": [
+   "Imenyu"
+  ],
+  "page": [
+   "ikhasi"
+  ],
+  "form": [
+   "ifomu"
+  ],
+  "format": [
+   "ifomethi"
+  ],
+  "font": [
+   "ifonti"
+  ],
+  "code": [
+   "Ikhodi"
+  ],
+  "referral code": [
+   "ikhodi yokudlulisela"
+  ],
+  "referral": [
+   "ukudlulisela"
+  ],
+  "click": [
+   "chofoza"
+  ],
+  "copy": [
+   "ikhophi"
+  ],
+  "download": [
+   "Landa"
+  ],
+  "upload": [
+   "ukulayisha"
+  ],
+  "print": [
+   "ukuphrinta"
+  ],
+  "share": [
+   "yabelana"
+  ],
+  "submit": [
+   "Thumela"
+  ],
+  "refresh": [
+   "vuselela"
+  ],
+  "search": [
+   "Sesha"
+  ],
+  "preview": [
+   "ukubuka kuqala"
+  ],
+  "free preview": [
+   "ukubuka kuqala kwamahhala"
+  ],
+  "status": [
+   "isimo"
+  ],
+  "step": [
+   "isinyathelo"
+  ],
+  "mode": [
+   "imodi"
+  ],
+  "slot": [
+   "isikhala sesikhathi"
+  ],
+  "seat": [
+   "isihlalo"
+  ],
+  "batch": [
+   "Iqembu"
+  ],
+  "tag": [
+   "ithegi"
+  ],
+  "banner": [
+   "ibhanela"
+  ],
+  "poster": [
+   "iphosta"
+  ],
+  "thumbnail": [
+   "isithonjana"
+  ],
+  "logo": [
+   "ilogo"
+  ],
+  "image": [
+   "isithombe"
+  ],
+  "video": [
+   "Ividiyo"
+  ],
+  "live video": [
+   "ividiyo ebukhoma"
+  ],
+  "voice": [
+   "izwi"
+  ],
+  "recording": [
+   "okuqoshiwe"
+  ],
+  "live": [
+   "bukhoma"
+  ],
+  "live class": [
+   "ikilasi elibukhoma"
+  ],
+  "post": [
+   "Isikhundla"
+  ],
+  "channel": [
+   "isiteshi"
+  ],
+  "script": [
+   "iskripthi"
+  ],
+  "prompt": [
+   "umyalelo we-AI"
+  ],
+  "tools": [
+   "amathuluzi"
+  ],
+  "robot": [
+   "irobhothi"
+  ],
+  "check robot": [
+   "irobhothi elihlolayo"
+  ],
+  "data": [
+   "data"
+  ],
+  "database": [
+   "isizindalwazi"
+  ],
+  "record": [
+   "irekhodi"
+  ],
+  "log": [
+   "ilogi"
+  ],
+  "backup": [
+   "ikhophi yokuphepha"
+  ],
+  "key": [
+   "ukhiye"
+  ],
+  "access": [
+   "imvume yokungena"
+  ],
+  "permission": [
+   "imvume"
+  ],
+  "credentials": [
+   "imininingwane yokungena"
+  ],
+  "hack": [
+   "ukugebenga"
+  ],
+  "leak": [
+   "ukuputshuka"
+  ],
+  "block": [
+   "I-block"
+  ],
+  "crash": [
+   "ukuphahlazeka"
+  ],
+  "patch": [
+   "isichibiyelo"
+  ],
+  "firewall": [
+   "udonga lokuvikela"
+  ],
+  "cyber": [
+   "ye-inthanethi"
+  ],
+  "uptime": [
+   "isikhathi sokusebenza"
+  ],
+  "connectivity": [
+   "ukuxhumana"
+  ],
+  "connection": [
+   "ukuxhumana"
+  ],
+  "control": [
+   "ukulawula"
+  ],
+  "audit": [
+   "ucwaningo"
+  ],
+  "audit trail": [
+   "umkhondo wocwaningo"
+  ],
+  "trail": [
+   "umkhondo"
+  ],
+  "privacy": [
+   "ubumfihlo"
+  ],
+  "privacy by design": [
+   "ubumfihlo kusukela ekuklanyweni"
+  ],
+  "deploy": [
+   "ukwethula isistimu"
+  ],
+  "function": [
+   "umsebenzi wesistimu"
+  ],
+  "cloud": [
+   "ifu"
+  ],
+  "push": [
+   "ukuphusha"
+  ],
+  "feature": [
+   "isici"
+  ],
+  "flow": [
+   "ukuhamba komsebenzi"
+  ],
+  "source": [
+   "Umthombo"
+  ],
+  "handover": [
+   "ukudluliselwa komsebenzi"
+  ],
+  "delegation": [
+   "ukwabela omunye umsebenzi"
+  ],
+  "approval": [
+   "Ukugunyazwa"
+  ],
+  "approve": [
+   "Gunyaza"
+  ],
+  "approved": [
+   "Kugunyaziwe"
+  ],
+  "reject": [
+   "Yenqaba"
+  ],
+  "provisional": [
+   "yesikhashana"
+  ],
+  "pending": [
+   "kulindile"
+  ],
+  "active": [
+   "Kuyasebenza"
+  ],
+  "hold": [
+   "ukumiswa"
+  ],
+  "un hold": [
+   "susa ukumiswa"
+  ],
+  "transfer": [
+   "Dlulisela"
+  ],
+  "verification": [
+   "ukuqinisekiswa"
+  ],
+  "verify": [
+   "Qinisekisa"
+  ],
+  "verified": [
+   "Kuqinisekisiwe"
+  ],
+  "verified badge": [
+   "ibheji eliqinisekisiwe"
+  ],
+  "badge": [
+   "Ibheji"
+  ],
+  "golden pass": [
+   "iphasi yegolide"
+  ],
+  "golden badge": [
+   "iBheji leGolide"
+  ],
+  "golden": [
+   "okwegolide"
+  ],
+  "pass": [
+   "Uphumelele"
+  ],
+  "green tick": [
+   "uphawu oluluhlaza"
+  ],
+  "green": [
+   "Luhlaza okotshani"
+  ],
+  "tick": [
+   "uphawu lokuqinisekisa"
+  ],
+  "yellow": [
+   "okuphuzi"
+  ],
+  "notice": [
+   "isaziso"
+  ],
+  "short notice": [
+   "isaziso esifushane"
+  ],
+  "short": [
+   "okufushane"
+  ],
+  "show cause": [
+   "incwadi yokufuna incazelo"
+  ],
+  "suspension": [
+   "ukumiswa emsebenzini"
+  ],
+  "emergency suspension": [
+   "ukumiswa okuphuthumayo"
+  ],
+  "emergency": [
+   "isimo esiphuthumayo"
+  ],
+  "rules": [
+   "Imithetho"
+  ],
+  "terms": [
+   "imigomo"
+  ],
+  "policy": [
+   "inqubomgomo"
+  ],
+  "charter": [
+   "umqulu wamalungelo"
+  ],
+  "annexure": [
+   "isithasiselo"
+  ],
+  "article": [
+   "isigaba somthetho"
+  ],
+  "act": [
+   "umthetho kahulumeni"
+  ],
+  "agreement": [
+   "isivumelwano"
+  ],
+  "compliance": [
+   "ukuthobela umthetho"
+  ],
+  "license": [
+   "ilayisense"
+  ],
+  "copyright": [
+   "ilungelo lomqambi"
+  ],
+  "moral rights": [
+   "amalungelo okuziphatha"
+  ],
+  "moral": [
+   "okokuziphatha"
+  ],
+  "rights": [
+   "amalungelo"
+  ],
+  "integrity": [
+   "ubuqotho"
+  ],
+  "fairness": [
+   "ukulunga"
+  ],
+  "fraud": [
+   "ukukhwabanisa"
+  ],
+  "complaint": [
+   "Isikhalazo"
+  ],
+  "disclaimer": [
+   "isitatimende sokungabophezeleki"
+  ],
+  "guarantee": [
+   "isiqinisekiso"
+  ],
+  "guaranteed": [
+   "okuqinisekisiwe"
+  ],
+  "warranty": [
+   "iwaranti"
+  ],
+  "official": [
+   "okusemthethweni"
+  ],
+  "original": [
+   "Okokuqala"
+  ],
+  "public": [
+   "okomphakathi"
+  ],
+  "internal": [
+   "okwangaphakathi"
+  ],
+  "technical": [
+   "okobuchwepheshe"
+  ],
+  "norm": [
+   "izinga"
+  ],
+  "child labor": [
+   "ukusetshenziswa kwezingane"
+  ],
+  "minimum wage act": [
+   "umthetho weholo elincane"
+  ],
+  "minimum wage": [
+   "iholo elincane kakhulu"
+  ],
+  "minimum": [
+   "okuncane kakhulu"
+  ],
+  "wage": [
+   "iholo"
+  ],
+  "human trafficking": [
+   "ukushushumbiswa kwabantu"
+  ],
+  "human": [
+   "umuntu"
+  ],
+  "trafficking": [
+   "ukushushumbisa"
+  ],
+  "work from home": [
+   "ukusebenzela ekhaya"
+  ],
+  "bypass": [
+   "ukweqa"
+  ],
+  "shortcut": [
+   "indlela enqamulelayo"
+  ],
+  "manual": [
+   "okwenziwa ngesandla"
+  ],
+  "designation": [
+   "Isikhundla"
+  ],
+  "role": [
+   "Indima"
+  ],
+  "fee": [
+   "imali"
+  ],
+  "fees": [
+   "izimali ezikhokhwayo"
+  ],
+  "paid": [
+   "Kukhokhiwe"
+  ],
+  "free": [
+   "kumahhala"
+  ],
+  "payment": [
+   "inkokhelo"
+  ],
+  "refund": [
+   "Imali ebuyiswayo"
+  ],
+  "commission": [
+   "ikhomishini"
+  ],
+  "royalty": [
+   "imali yomqambi"
+  ],
+  "revenue": [
+   "imali engenayo yebhizinisi"
+  ],
+  "income": [
+   "Umholo"
+  ],
+  "stipend": [
+   "umxhaso wenyanga"
+  ],
+  "fund": [
+   "isikhwama semali"
+  ],
+  "gift": [
+   "isipho"
+  ],
+  "loan": [
+   "imalimboleko"
+  ],
+  "disbursement": [
+   "ukukhishwa kwemali"
+  ],
+  "slab": [
+   "izinga lemali"
+  ],
+  "rate": [
+   "inani"
+  ],
+  "bill": [
+   "ibhili"
+  ],
+  "order": [
+   "i-oda"
+  ],
+  "booking": [
+   "ukubhukha"
+  ],
+  "cancel": [
+   "Khansela"
+  ],
+  "escrow": [
+   "imali egcinwe owesithathu"
+  ],
+  "cheque": [
+   "isheke"
+  ],
+  "passbook": [
+   "incwadi yasebhange"
+  ],
+  "processing": [
+   "ukucutshungulwa"
+  ],
+  "advance": [
+   "imali ekhokhwa kusengaphambili"
+  ],
+  "split": [
+   "Ukwabiwa"
+  ],
+  "empanelment": [
+   "ukufakwa ohlwini lwabahlinzeki"
+  ],
+  "course": [
+   "isifundo"
+  ],
+  "class": [
+   "Ikilasi"
+  ],
+  "lesson": [
+   "isifundo ngasinye"
+  ],
+  "module": [
+   "imojula"
+  ],
+  "content": [
+   "okuqukethwe"
+  ],
+  "material": [
+   "izinto zokusebenza"
+  ],
+  "study material": [
+   "izinto zokufunda"
+  ],
+  "study": [
+   "ukufunda"
+  ],
+  "notes": [
+   "amanothi"
+  ],
+  "coaching": [
+   "ukufundiswa okwengeziwe"
+  ],
+  "training": [
+   "ukuqeqeshwa"
+  ],
+  "practical": [
+   "okwenziwa ngezandla"
+  ],
+  "exam": [
+   "Isivivinyo"
+  ],
+  "test": [
+   "ukuhlolwa"
+  ],
+  "result": [
+   "umphumela"
+  ],
+  "score": [
+   "Amaphuzu"
+  ],
+  "grade": [
+   "igredi"
+  ],
+  "fail": [
+   "ukwehluleka"
+  ],
+  "qualifying": [
+   "okokufaneleka"
+  ],
+  "certificate": [
+   "Isitifiketi"
+  ],
+  "aptitude": [
+   "ithalente nentshisekelo"
+  ],
+  "career": [
+   "umkhakha womsebenzi"
+  ],
+  "admission": [
+   "ukwamukelwa"
+  ],
+  "enrollment": [
+   "ukubhalisa"
+  ],
+  "enrolled": [
+   "ubhalisele isifundo"
+  ],
+  "registration": [
+   "ukubhalisa"
+  ],
+  "registrations": [
+   "okubhalisiwe"
+  ],
+  "register": [
+   "bhalisa"
+  ],
+  "registered": [
+   "ubhalisile"
+  ],
+  "apprenticeship": [
+   "ukufundela umsebenzi"
+  ],
+  "placement": [
+   "ukubekwa emsebenzini"
+  ],
+  "job": [
+   "Umsebenzi"
+  ],
+  "jobs": [
+   "imisebenzi"
+  ],
+  "joining": [
+   "ukuqala umsebenzi"
+  ],
+  "work": [
+   "ukusebenza"
+  ],
+  "tour": [
+   "uhambo"
+  ],
+  "industrial tour": [
+   "Uhambo lwezimboni"
+  ],
+  "industrial area": [
+   "indawo yezimboni"
+  ],
+  "industrial": [
+   "okwezimboni"
+  ],
+  "business": [
+   "Ibhizinisi"
+  ],
+  "project": [
+   "iphrojekthi"
+  ],
+  "project report": [
+   "umbiko wephrojekthi"
+  ],
+  "bank finance ready": [
+   "okulungele imalimboleko yasebhange"
+  ],
+  "report": [
+   "umbiko"
+  ],
+  "ready": [
+   "kulungile"
+  ],
+  "marketing": [
+   "ezokumaketha"
+  ],
+  "branding": [
+   "ukwakha igama lomkhiqizo"
+  ],
+  "brand": [
+   "igama lomkhiqizo"
+  ],
+  "packaging": [
+   "ukupakisha"
+  ],
+  "delivery": [
+   "ukulethwa kwempahla"
+  ],
+  "export": [
+   "ukuthengisa phesheya"
+  ],
+  "listing": [
+   "ukufakwa ohlwini"
+  ],
+  "rating": [
+   "isilinganiso"
+  ],
+  "star rating": [
+   "isilinganiso sezinkanyezi"
+  ],
+  "star": [
+   "inkanyezi"
+  ],
+  "testimonials": [
+   "ubufakazi bamakhasimende"
+  ],
+  "portfolio": [
+   "iphothifoliyo"
+  ],
+  "ecosystem": [
+   "umphakathi oxhumene"
+  ],
+  "blueprint": [
+   "uhlaka"
+  ],
+  "mission": [
+   "inhloso"
+  ],
+  "first customer mission": [
+   "inhloso yekhasimende lokuqala"
+  ],
+  "first": [
+   "okokuqala"
+  ],
+  "recovery": [
+   "ukululama"
+  ],
+  "turn key": [
+   "okulungele ukusetshenziswa ngokuphelele"
+  ],
+  "design": [
+   "ukuklama"
+  ],
+  "electronics": [
+   "ezikagesi"
+  ],
+  "digital": [
+   "okwedijithali"
+  ],
+  "analytics": [
+   "ukuhlaziywa kwedatha"
+  ],
+  "sector": [
+   "Umkhakha"
+  ],
+  "stand up india": [
+   "Stand Up India"
+  ],
+  "name": [
+   "Igama"
+  ],
+  "number": [
+   "inombolo"
+  ],
+  "unique": [
+   "okuyingqayizivele"
+  ],
+  "unique number": [
+   "inombolo eyingqayizivele"
+  ],
+  "detail": [
+   "umniningwane"
+  ],
+  "details": [
+   "imininingwane"
+  ],
+  "history": [
+   "Umlando"
+  ],
+  "action": [
+   "isenzo"
+  ],
+  "cycle": [
+   "umjikelezo"
+  ],
+  "functioning": [
+   "ukusebenza kwesistimu"
+  ],
+  "support": [
+   "usizo"
+  ],
+  "review": [
+   "ukubuyekezwa"
+  ],
+  "version": [
+   "inguqulo"
+  ],
+  "tier": [
+   "izinga"
+  ],
+  "best": [
+   "okungcono kakhulu"
+  ],
+  "immediate": [
+   "okusheshayo"
+  ],
+  "final": [
+   "okokugcina"
+  ],
+  "lifetime": [
+   "impilo yonke"
+  ],
+  "future": [
+   "Ikusasa"
+  ],
+  "other": [
+   "Okunye"
+  ],
+  "english": [
+   "IsiNgisi"
+  ],
+  "japanese": [
+   "Isi-Japanese"
+  ],
+  "roman capital": [
+   "osonhlamvukazi besiLatini"
+  ],
+  "roman": [
+   "isiLatini"
+  ],
+  "capital": [
+   "imali yokuqala"
+  ],
+  "bracket": [
+   "ubakaki"
+  ],
+  "square bracket": [
+   "ubakaki oyisikwele"
+  ],
+  "square": [
+   "isikwele"
+  ],
+  "space": [
+   "isikhala"
+  ],
+  "text": [
+   "umbhalo"
+  ],
+  "passport": [
+   "iphasiphothi"
+  ],
+  "voter": [
+   "umvoti"
+  ],
+  "masters": [
+   "iziqu ze-masters"
+  ],
+  "govt": [
+   "uhulumeni"
+  ],
+  "just in time": [
+   "ngesikhathi esifanele"
+  ],
+  "close up": [
+   "isithombe esiseduze"
+  ],
+  "publish": [
+   "shicilela"
+  ],
+  "apply": [
+   "faka isicelo"
+  ],
+  "add": [
+   "Engeza"
+  ],
+  "valid": [
+   "kuvumelekile"
+  ],
+  "generation": [
+   "isizukulwane"
+  ],
+  "kind": [
+   "uhlobo"
+  ],
+  "reason": [
+   "Isizathu"
+  ],
+  "purpose": [
+   "inhloso"
+  ],
+  "type": [
+   "uhlobo"
+  ],
+  "label": [
+   "ilebula"
+  ],
+  "labels": [
+   "amalebula"
+  ],
+  "diagram": [
+   "umdwebo ochazayo"
+  ],
+  "element": [
+   "isakhi"
+  ],
+  "sync": [
+   "ukuvumelanisa"
+  ],
+  "parse": [
+   "ukuhlaziya umbhalo"
+  ],
+  "call": [
+   "ucingo"
+  ],
+  "video call": [
+   "Ucingo lwevidiyo"
+  ],
+  "registration no": [
+   "inombolo yokubhalisa"
+  ],
+  "reg no": [
+   "inombolo yokubhalisa"
+  ],
+  "data entry": [
+   "ukufakwa kwedatha"
+  ],
+  "entry": [
+   "okufakiwe"
+  ],
+  "voter id": [
+   "umazisi womvoti"
+  ],
+  "supersedes": [
+   "kuthatha isikhundla sokudala"
+  ],
+  "original content only": [
+   "okuqukethwe kwangempela kuphela"
+  ],
+  "only": [
+   "kuphela"
+  ],
+  "institutional details": [
+   "imininingwane yesikhungo"
+  ],
+  "accreditations": [
+   "ukugunyazwa okusemthethweni"
+  ],
+  "view": [
+   "Buka"
+  ],
+  "reg": [
+   "ukubhalisa"
+  ],
+  "company": [
+   "inkampani"
+  ],
+  "international": [
+   "yamazwe ngamazwe"
+  ],
+  "driving licence": [
+   "ilayisense yokushayela"
+  ],
+  "licence": [
+   "ilayisense"
+  ],
+  "state / country head": [
+   "inhloko yesifundazwe / yezwe"
+  ],
+  "admin dashboard": [
+   "ideshibhodi yomlawuli"
+  ],
+  "volunteer dashboard": [
+   "ideshibhodi yevolontiya"
+  ],
+  "founder dashboard": [
+   "ideshibhodi yomsunguli"
+  ],
+  "rm dashboard": [
+   "ideshibhodi ye-RM"
+  ],
+  "zm dashboard": [
+   "ideshibhodi ye-ZM"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "for",
+  "score",
+  "login",
+  "download",
+  "email",
+  "com",
+  "ID",
+  "original",
+  "normal",
+  "final",
+  "total",
+  "social",
+  "local",
+  "digital",
+  "capital",
+  "moral",
+  "global",
+  "marketing",
+  "status",
+  "robot",
+  "badge",
+  "menu",
+  "link",
+  "online",
+  "offline",
+  "spam",
+  "logo",
+  "script",
+  "software",
+  "hardware",
+  "e-mail",
+  "internet",
+  "site",
+  "web",
+  "app",
+  "data",
+  "an",
+  "on",
+  "tour",
+  "design",
+  "manual",
+  "revenue",
+  "date",
+  "real",
+  "base",
+  "escrow",
+  "banner",
+  "export",
+  "formal",
+  "table",
+  "note",
+  "use",
+  "some",
+  "come",
+  "fine",
+  "more",
+  "use",
+  "bank",
+  "be",
+  "no"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Umsebenzi wesikhungo sezingcingo",
+  "Data Entry Operator": "Umfaki wedatha",
+  "4th Grade Staff": "Isisebenzi sebanga 4",
+  "Marketing Manager": "Umphathi wezokumaketha",
+  "Social Media Manager": "Umphathi wezinkundla zokuxhumana",
+  "Sweeper": "Umshaneli",
+  "Company / Firm": "Inkampani / ibhizinisi",
+  "International / MNC": "Yamazwe ngamazwe / MNC"
+ }
+}

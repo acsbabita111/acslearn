@@ -1,0 +1,56 @@
+# generator/data/aptitude/zu/preview.txt: v1.0 (27-Dec-2026) · ज़ुलु · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: ज़ुलु भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Ukuvula ithoyizi noma iwashi ukuze ubone okungaphakathi: uzizwa kanjani ngakho?
+q002|Ukunakekela umuntu ogulayo noma isilwane esigulayo: uzizwa kanjani ngakho?
+q003|Ukuthola uhlelo lokusebenza olusha efonini nokulufunda lonke: uzizwa kanjani ngakho?
+q004|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukupheka ukudla|Ukufekethisa indwangu|Ukwenza ithoyizi lokhuni|Ukubumba izithombe ngobumba
+q005|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukwakha udonga ngezitini|Ukulungisa iglobhu noma ifeni|Ukuthunga ngomshini|Ukuthola inkinga yemoto ngomsindo wayo
+q006|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukuthengisa nokubhala izimali esitolo|Ukufaka imali ebhokisini lokonga|Ukuhlela umshado noma umhlangano|Ukuthola indlela entsha nokuyikhumbula
+q007|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukutshala imbewu nezitshalo|Ukufuya izinhlanzi echibini|Ukusenga nokunakekela izinkomo|Ukwazi izihlahla nezinyoni zehlathi
+q008|Embukisweni, ungaya kuphi kuqala: ukubuka umshini wesondo elikhulu elizungezayo, noma ukulalela izingoma esiteji?|Ukubuka umshini wesondo elikhulu|Ukulalela izingoma esiteji
+q009|Yikuphi okumnandi kakhulu: ukubala imali nokwenza izibalo, noma ukusebenzisa umshini?|Ukubala imali nokwenza izibalo|Ukusebenzisa umshini
+q010|Liyana futhi uphahla lwesikole luqala ukuvuza. Ungenzani?|Ngingabheka ngiphansi ukuthi luvuza kuphi|Ngingabeka izinto zabo bonke endaweni ephephile|Ngingagijima ngitshele uthisha|Ngingacabanga: lwakhiwa kanjani uphahla oluqinile?
+q011|Ukufundisa izingane ezincane noma ukuzibonisa into entsha: uzizwa kanjani ngakho?
+q012|Ukwenza into entsha ewusizo ngezinto ezindala: uzizwa kanjani ngakho?
+q013|Emdlalweni, ukwakha iqembu nokuhola bonke baye ekunqobeni: uzizwa kanjani ngakho?
+q014|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Intombazane efundisa izingane|Umfana obopha isilonda ngebhandishi|Umdlalo wasesiteji|Intombazane efunda izindaba embhobhweni
+q015|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukusebenzisa izinhlelo zefoni|Ukuxhuma ibhodi likagesi|Ukulungisa izingxenye zomshini|Ukubhala izimali encwadini
+q016|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Intombazane etshala imbewu|Umfana obeka izitini|Intombazane efekethisayo|Umfana ofunda izindaba
+q017|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukushayela ibhasi noma ugandaganda|Ukukala nokuxoxisana ngentengo emakethe|Ukufuya izinkukhu|Ukwenza umanyolo ngemfucuza
+q018|Emshadweni, ungenza muphi umsebenzi: ukuhlobisa noma ukudla?|Ukunakekela ukuhlobisa|Ukunakekela ukudla
+q019|Yikuphi okungcono: ukuya ezindaweni ezintsha ngebhasi nangesitimela, noma ukuvula itafula uthengise embukisweni?|Ukuya ezindaweni ezintsha|Ukuvula itafula nokuthengisa
+q020|Ungasebenza usuku olulodwa embukisweni wesigodi. Ungakhetha muphi umsebenzi?|Ukuqapha umshini wesondo elikhulu|Ukubala imali yamathikithi|Ukwethula uhlelo lwasesiteji|Ukunakekela izinto ezilahlekile nokuhleleka kwabantu
+q021|Yikuphi okumnandi kakhulu: ukuxazulula impicabadala enzima uwedwa, noma ukuhlanganisa wonke umuntu nenze umsebenzi?|Ukuyixazulula ngedwa|Ukuhlanganisa wonke umuntu senze umsebenzi
+q022|Uma ufunda ukwenza into, ungahlala wedwa wenze eziningi, noma ungafundisa nabanye?|Ngingahlala ngedwa ngenze eziningi|Ngingafundisa nabanye
+q023|Yini oyithanda kakhulu: izilwane zasekhaya, noma imifula, izihlahla nesimo sezulu?|Izilwane zasekhaya|Imifula, izihlahla nesimo sezulu
+q024|Uthola u-₹100. Ungenzani?|Ngingamfaka ebhokisini lokonga|Ngingathenga impahla ngiyithengise|Ngingathenga ithuluzi ngenze into|Ngingathenga imbewu noma amachwane
+q025|Ukwenza izinto ezifana nensipho, umbala noma amakha ekhaya: uzizwa kanjani ngakho?
+q026|Ukwenza ithoyizi elizihambelayo: uzizwa kanjani ngakho?
+q027|Ukubuka izinto namamephu amazwe amaningi nokufunda ukuwazi: uzizwa kanjani ngakho?
+q028|Ukuba phambili ekulungiseleleni umkhuleko noma umkhosi: uzizwa kanjani ngakho?
+q029|Ukulalela ingxabano yabangani ababili nokunquma ukuthi ubani onembile: uzizwa kanjani ngakho?
+q030|Ukubhala indaba noma inkondlo: uzizwa kanjani ngakho?
+q031|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukukala izinga lokushisa komzimba|Ukwazi amakhambi ngamagama awo|Ukuphatha ikhemisi|Ukufundisa ukuzivocavoca
+q032|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukulima insimu ngogandaganda|Ukunisela ngepayipi|Ukutshala nokuthengisa izimbali|Ukunakekela izindlu zezinyosi
+q033|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukulungisa izingidi nokhiye|Ukulungisa amabhayisikili|Ukuthunga izimbadada nezicathulo|Ukushisela izinsimbi
+q034|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukuthatha izithombe|Ukuqopha nokuhlela amavidiyo|Ukuthayipha kukhompyutha|Ukuqonda imithetho yomdlalo
+q035|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukulungisa iphampu yesandla noma umpompi|Ukufaka amaphaneli elanga|Ukukala ithangi noma umthombo|Ukuxhuma izibani zokuhlobisa
+q036|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukwenza izithelo ezinosawoti namakhekhe omile|Ukwenza amaswidi|Ukwenza izinti zempepho|Ukugcwalisa nokukala amaphakethe
+q037|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukuqoqa izinhlamvu zemali nezitembu zamanye amazwe|Ukupheka ukudla kwelinye izwe|Ukufunda ulimi olusha|Ukuthola amazwe kumephu
+q038|Kulokhu, yikuphi ongathanda ukukwenza kuqala? Futhi yikuphi ongathanda ukukwenza kancane kakhulu?|Ukusiza abantu abadala|Ukukhombisa abantu indlela|Ukuphakela ekudleni kwamahhala kwabo bonke|Ukubeka izingane ezincane emgqeni
+q039|Yikuphi okumnandi kakhulu: ukwenza irobhothi lokudlala, noma ukulipenda nokulihlobisa?|Ukwenza irobhothi lokudlala|Ukulipenda nokulihlobisa
+q040|Yikuphi okumnandi kakhulu: ukwenza insipho noma ukuthengisa insipho?|Ukwenza insipho|Ukuthengisa insipho
+q041|Yini ongayenza kuqala: ukusiza emkhosini wasethempelini noma ukulungisa inkundla yemidlalo?|Ukusiza emkhosini wasethempelini|Ukulungisa inkundla yemidlalo
+q042|Yikuphi okungcono: ukucabanga umshini omusha ohlakaniphile, noma ukugcina umshini omdala usebenza?|Ukucabanga umshini omusha ohlakaniphile|Ukugcina umshini omdala usebenza
+q043|Yikuphi okumnandi kakhulu: ukuhlola incwadi yezimali, noma ukubala impahla nokuyihlela enqolobaneni?|Ukuhlola incwadi yezimali|Ukubala impahla nokuyihlela enqolobaneni
+q044|Iyiphi indlela yokuchaza engcono: ukwenza izithombe namavidiyo, noma ukufundisa ubuso nobuso?|Ukwenza izithombe namavidiyo|Ukufundisa ubuso nobuso
+q045|Yikuphi okungcono: ukutshala nokubala izihlahla, noma ukuhlunga imfucuza?|Ukutshala nokubala izihlahla|Ukuhlunga imfucuza
+q046|Imvula enkulu imboze umgwaqo wesigodi ngamanzi. Ungenzani?|Ngingafuna indlela ephakeme|Ngingabeka izinto phezulu|Ngingacabanga indlela yokukhipha amanzi|Ngingakhipha izingane nabantu abadala kuqala
+q047|Iqembu lakho lizovula itafula embukisweni wesikole. Ungathatha iyiphi ingxenye?|Ukwenza imikhiqizo|Ukubeka intengo nokuthengisa|Ukuhlobisa nophawu lwegama|Ukugcina imali nokubhala izimali
+q048|Ifoni ime isetshenziswa. Yini ongayenza kuqala?|Ngingayihlola ngokwami|Ngingabuza umnikazi wesitolo|Ngingafuna indlela encwadini noma kuvidiyo|Ngingakhumbula ukuthi yalungiswa kanjani ngesikhathi esedlule
+k_panchar|U-Raju nethayi elibhobokile|U-Raju wabona umalume wakhe elungisa ithayi elibhobokile okokuqala. Umoya waphuma ethayini, kwavela amabhamuza emanzini: imbobo yatholakala! U-Raju wahleka: "Into ephukile ngokwayo iyasho lapho kubuhlungu khona; okudingekayo wukwazi ukubuka." Kusukela ngalolo suku, u-Raju ubukisisa yonke into ephukile.
+k_bagiya|Ingadi kaMeena|UMeena watshala izitshalo ezine zikatamatisi ekhoneni legceke. Wayezinisela nsuku zonke futhi ezibala nsuku zonke. Ngezinyanga ezimbili kwaba notamatisi abaningi kangangokuthi umndeni wonke wadla, kwasala. Umama wathengisa abasele emakethe: kwaba yimali yokuqala kaMeena! UMeena wathi: "Okukhula kancane nsuku zonke kugcwalisa ubhasikidi ngolunye usuku."
+k_sabun|Insipho kaGeeta|UGeeta nogogo wakhe benza insipho nge-neem (isihlahla esiyikhambi). Amafutha, i-neem nokulinda kancane: ngosuku lwesithathu insipho yayilungile! U-anti wayihogela wacela izinsipho ezimbili. UGeeta wathi: "Ukwenza into esiyisebenzisa nsuku zonke nakho kuyikhono."
+k_naav|Isikebhe sika-Aamir|Imoto yokudlala ka-Aamir yayiphukile ibekiwe. Wakhipha injini yayo encane wayifaka esikebheni asenze ngebhokisi: isikebhe saqala ukuzihambela emanzini! Zonke izingane zazibukele. U-Aamir wathi: "Oqonda ulimi lwezingxenye wenza nezinto ezintsha zikhulume."

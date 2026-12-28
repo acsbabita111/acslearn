@@ -1,0 +1,13 @@
+{
+  "_note": "तय शब्दावली (फ़्रेंच, 25-Dec-2026): हिंदी शब्द आए तो फ़्रेंच पाठ में ज़रूरी शब्दों में से कोई एक हो। AI-मसौदा, फ़्रेंच भाषा-समिति की जाँच बाक़ी।",
+  "rules": [
+    {"hi": "पानी", "need": ["eau", "pluie", "arros", "irrig", "hydr"]},
+    {"hi": "मंडी", "need": ["marché", "mandi", "gros"]},
+    {"hi": "धंधा", "need": ["entreprise", "métier", "travail"]},
+    {"hi": "धंधे", "need": ["entreprise", "métier", "travail"]},
+    {"hi": "हुनर", "need": ["savoir-faire", "métier", "habile"]},
+    {"hi": "हाट", "need": ["marché", "foire"]},
+    {"hi": "टोली", "need": ["groupe", "équipe", "troupe"]}
+  ],
+  "exceptions": {}
+}

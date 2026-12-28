@@ -1,0 +1,2038 @@
+{
+ "_": "तगालोग पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → तगालोग (AI-मसौदा, तगालोग जानने वाले की जाँच बाक़ी)। latn = भाषा ख़ुद Latin अक्षरों में लिखी जाती है; \"same\" = दोनों भाषाओं के एक जैसे शब्द।",
+ "lang": "tl",
+ "script": "A-Za-z\\u00C0-\\u024F\\u0253\\u0257\\u1E00-\\u1EFF",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "New Zealand",
+  "Papua New Guinea",
+  "New Caledonia",
+  "Over The Top",
+  "Over-The-Top"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Tagapagtatag"
+  ],
+  "head": [
+   "Puno"
+  ],
+  "heads": [
+   "Mga Puno"
+  ],
+  "head office": [
+   "Punong Tanggapan"
+  ],
+  "admin": [
+   "admin"
+  ],
+  "legal head": [
+   "Puno ng Legal"
+  ],
+  "finance head": [
+   "Puno ng Pananalapi"
+  ],
+  "establishment head": [
+   "Puno ng Tauhan"
+  ],
+  "academic head": [
+   "Puno ng Pag-aaral"
+  ],
+  "examination head": [
+   "Puno ng Pagsusulit"
+  ],
+  "employment head": [
+   "Puno ng Hanapbuhay"
+  ],
+  "network head": [
+   "Puno ng Ugnayan"
+  ],
+  "system security head": [
+   "Puno ng Seguridad ng Sistema"
+  ],
+  "state head": [
+   "Puno ng Estado"
+  ],
+  "country head": [
+   "Puno ng Bansa"
+  ],
+  "continental head": [
+   "Puno ng Kontinente"
+  ],
+  "continental": [
+   "pangkontinente"
+  ],
+  "zonal": [
+   "pansona"
+  ],
+  "regional": [
+   "panrehiyon"
+  ],
+  "legal": [
+   "Legal"
+  ],
+  "finance": [
+   "pananalapi"
+  ],
+  "establishment": [
+   "tauhan"
+  ],
+  "academic": [
+   "pang-akademya"
+  ],
+  "examination": [
+   "pagsusulit"
+  ],
+  "employment": [
+   "hanapbuhay"
+  ],
+  "department": [
+   "department"
+  ],
+  "system security": [
+   "seguridad ng sistema"
+  ],
+  "system": [
+   "system"
+  ],
+  "security": [
+   "security"
+  ],
+  "call center": [
+   "Sentro ng Tawag"
+  ],
+  "content creator": [
+   "Tagalikha ng nilalaman"
+  ],
+  "course creator": [
+   "Tagalikha ng kurso"
+  ],
+  "creator": [
+   "creator"
+  ],
+  "social media manager": [
+   "Tagapamahala ng social media"
+  ],
+  "social media": [
+   "social media"
+  ],
+  "social": [
+   "panlipunan"
+  ],
+  "media": [
+   "midya"
+  ],
+  "manager": [
+   "Tagapamahala"
+  ],
+  "data entry operator": [
+   "Data Entry Operator"
+  ],
+  "operator": [
+   "tagapagpaandar"
+  ],
+  "officer": [
+   "opisyal"
+  ],
+  "referring officer": [
+   "Opisyal na nagrekomenda"
+  ],
+  "volunteer": [
+   "volunteer"
+  ],
+  "intern": [
+   "intern"
+  ],
+  "internship": [
+   "pagsasanay sa trabaho"
+  ],
+  "staff": [
+   "Kawani"
+  ],
+  "field staff": [
+   "Kawani sa larangan"
+  ],
+  "field": [
+   "larangan"
+  ],
+  "teacher": [
+   "Guro"
+  ],
+  "student": [
+   "Estudyante"
+  ],
+  "students": [
+   "Mga estudyante"
+  ],
+  "learner": [
+   "Mag-aaral"
+  ],
+  "employer": [
+   "Tagapag-empleyo"
+  ],
+  "employers": [
+   "Mga tagapag-empleyo"
+  ],
+  "vendor": [
+   "Tagatustos"
+  ],
+  "counselor": [
+   "Tagapayo"
+  ],
+  "counselling": [
+   "pagpapayo"
+  ],
+  "agent": [
+   "agent"
+  ],
+  "foreign agent": [
+   "Ahente sa ibang bansa"
+  ],
+  "foreign": [
+   "banyaga"
+  ],
+  "overseas": [
+   "sa ibang bansa"
+  ],
+  "agency": [
+   "ahensiya"
+  ],
+  "firm": [
+   "firm"
+  ],
+  "consultants": [
+   "mga konsultant"
+  ],
+  "worker": [
+   "manggagawa"
+  ],
+  "guardian": [
+   "Tagapag-alaga"
+  ],
+  "owner": [
+   "May-ari"
+  ],
+  "mentor": [
+   "tagagabay"
+  ],
+  "ustad": [
+   "Maestro ng kasanayan"
+  ],
+  "customer": [
+   "customer"
+  ],
+  "candidate": [
+   "kandidato"
+  ],
+  "publisher": [
+   "tagapaglathala"
+  ],
+  "writer": [
+   "manunulat"
+  ],
+  "script writer": [
+   "manunulat ng iskrip"
+  ],
+  "editor": [
+   "patnugot"
+  ],
+  "designer": [
+   "designer"
+  ],
+  "animator": [
+   "tagagawa ng animasyon"
+  ],
+  "artist": [
+   "artist"
+  ],
+  "entrepreneur": [
+   "Negosyante"
+  ],
+  "job seeker": [
+   "Naghahanap ng trabaho"
+  ],
+  "job seekers": [
+   "Mga naghahanap ng trabaho"
+  ],
+  "seeker": [
+   "naghahanap"
+  ],
+  "sweeper": [
+   "Tagalinis"
+  ],
+  "superior": [
+   "nakatataas"
+  ],
+  "immediate superior": [
+   "direktang nakatataas"
+  ],
+  "intermediary": [
+   "tagapamagitan"
+  ],
+  "minor": [
+   "menor de edad"
+  ],
+  "team": [
+   "Pangkat"
+  ],
+  "mitra": [
+   "katuwang"
+  ],
+  "finance mitra": [
+   "Katuwang sa Pananalapi"
+  ],
+  "digital mitra": [
+   "Katuwang na Digital"
+  ],
+  "bank mitra": [
+   "Katuwang ng Bangko"
+  ],
+  "center": [
+   "center"
+  ],
+  "centre": [
+   "centre"
+  ],
+  "workshop": [
+   "Talyer"
+  ],
+  "office": [
+   "office"
+  ],
+  "state": [
+   "state"
+  ],
+  "country": [
+   "Bansa"
+  ],
+  "metro": [
+   "metro"
+  ],
+  "metropolitan": [
+   "pangkalakhan"
+  ],
+  "town": [
+   "bayan"
+  ],
+  "village": [
+   "Nayon"
+  ],
+  "area": [
+   "Lugar"
+  ],
+  "india": [
+   "India"
+  ],
+  "global south": [
+   "Pandaigdigang Timog"
+  ],
+  "global": [
+   "Pandaigdig"
+  ],
+  "university": [
+   "Unibersidad"
+  ],
+  "shop": [
+   "tindahan"
+  ],
+  "lab": [
+   "laboratoryo"
+  ],
+  "platform": [
+   "plataporma"
+  ],
+  "platform fee": [
+   "bayad sa plataporma"
+  ],
+  "network": [
+   "network"
+  ],
+  "trust": [
+   "Trust"
+  ],
+  "trust policy": [
+   "patakaran sa tiwala"
+  ],
+  "bank": [
+   "bank"
+  ],
+  "police": [
+   "pulisya"
+  ],
+  "police verification": [
+   "beripikasyon ng pulisya"
+  ],
+  "dashboard": [
+   "dashboard"
+  ],
+  "panel": [
+   "panel"
+  ],
+  "login": [
+   "Mag-log in"
+  ],
+  "logout": [
+   "mag-log out"
+  ],
+  "password": [
+   "Password"
+  ],
+  "account": [
+   "account"
+  ],
+  "accounts": [
+   "kuwentahan"
+  ],
+  "email": [
+   "Email"
+  ],
+  "mobile": [
+   "Mobile"
+  ],
+  "inbox": [
+   "inbox"
+  ],
+  "spam": [
+   "spam"
+  ],
+  "session": [
+   "sesyon"
+  ],
+  "server": [
+   "server"
+  ],
+  "browser": [
+   "browser"
+  ],
+  "internet": [
+   "internet"
+  ],
+  "online": [
+   "online"
+  ],
+  "offline": [
+   "harapan"
+  ],
+  "website": [
+   "Website"
+  ],
+  "portal": [
+   "portal"
+  ],
+  "app": [
+   "app"
+  ],
+  "software": [
+   "software"
+  ],
+  "device": [
+   "device"
+  ],
+  "laptop": [
+   "laptop"
+  ],
+  "desktop": [
+   "desktop"
+  ],
+  "computer": [
+   "computer"
+  ],
+  "link": [
+   "link"
+  ],
+  "button": [
+   "button"
+  ],
+  "master button": [
+   "pangunahing button"
+  ],
+  "master": [
+   "pangunahin"
+  ],
+  "menu": [
+   "Menu"
+  ],
+  "page": [
+   "page"
+  ],
+  "form": [
+   "form"
+  ],
+  "format": [
+   "format"
+  ],
+  "font": [
+   "font"
+  ],
+  "code": [
+   "code"
+  ],
+  "referral code": [
+   "code ng referral"
+  ],
+  "referral": [
+   "referral"
+  ],
+  "click": [
+   "click"
+  ],
+  "copy": [
+   "kopyahin"
+  ],
+  "download": [
+   "I-download"
+  ],
+  "upload": [
+   "i-upload"
+  ],
+  "print": [
+   "i-print"
+  ],
+  "share": [
+   "ibahagi"
+  ],
+  "submit": [
+   "Isumite"
+  ],
+  "refresh": [
+   "i-refresh"
+  ],
+  "search": [
+   "search"
+  ],
+  "preview": [
+   "silipin"
+  ],
+  "free preview": [
+   "libreng silip"
+  ],
+  "status": [
+   "katayuan"
+  ],
+  "step": [
+   "hakbang"
+  ],
+  "mode": [
+   "paraan"
+  ],
+  "slot": [
+   "oras na nakalaan"
+  ],
+  "seat": [
+   "seat"
+  ],
+  "batch": [
+   "batch"
+  ],
+  "tag": [
+   "tag"
+  ],
+  "banner": [
+   "banner"
+  ],
+  "poster": [
+   "poster"
+  ],
+  "thumbnail": [
+   "thumbnail"
+  ],
+  "logo": [
+   "logo"
+  ],
+  "image": [
+   "larawan"
+  ],
+  "video": [
+   "video"
+  ],
+  "live video": [
+   "live na video"
+  ],
+  "voice": [
+   "voice"
+  ],
+  "recording": [
+   "rekording"
+  ],
+  "live": [
+   "live"
+  ],
+  "live class": [
+   "live na klase"
+  ],
+  "post": [
+   "post"
+  ],
+  "channel": [
+   "channel"
+  ],
+  "script": [
+   "iskrip"
+  ],
+  "prompt": [
+   "prompt"
+  ],
+  "tools": [
+   "mga kasangkapan"
+  ],
+  "robot": [
+   "robot"
+  ],
+  "check robot": [
+   "robot na tagasuri"
+  ],
+  "data": [
+   "data"
+  ],
+  "database": [
+   "imbakan ng datos"
+  ],
+  "record": [
+   "talaan"
+  ],
+  "log": [
+   "talaan ng gawain"
+  ],
+  "backup": [
+   "backup"
+  ],
+  "key": [
+   "susi"
+  ],
+  "access": [
+   "access"
+  ],
+  "permission": [
+   "pahintulot"
+  ],
+  "credentials": [
+   "detalye sa pag-log in"
+  ],
+  "hack": [
+   "pag-hack"
+  ],
+  "leak": [
+   "pagtagas"
+  ],
+  "block": [
+   "Block"
+  ],
+  "crash": [
+   "biglang paghinto"
+  ],
+  "patch": [
+   "ayos"
+  ],
+  "firewall": [
+   "firewall"
+  ],
+  "cyber": [
+   "cyber"
+  ],
+  "uptime": [
+   "oras na gumagana"
+  ],
+  "connectivity": [
+   "kakayahang kumonekta"
+  ],
+  "connection": [
+   "koneksyon"
+  ],
+  "control": [
+   "kontrol"
+  ],
+  "audit": [
+   "pagsusuri ng tala"
+  ],
+  "audit trail": [
+   "bakas ng pagsusuri"
+  ],
+  "trail": [
+   "bakas"
+  ],
+  "privacy": [
+   "pagkapribado"
+  ],
+  "privacy by design": [
+   "pagkapribado mula sa disenyo"
+  ],
+  "deploy": [
+   "ilunsad"
+  ],
+  "function": [
+   "gamit"
+  ],
+  "cloud": [
+   "cloud"
+  ],
+  "push": [
+   "push"
+  ],
+  "feature": [
+   "katangian"
+  ],
+  "flow": [
+   "daloy"
+  ],
+  "source": [
+   "Pinagmulan"
+  ],
+  "handover": [
+   "paglilipat ng gawain"
+  ],
+  "delegation": [
+   "pagpapasa ng kapangyarihan"
+  ],
+  "approval": [
+   "Pag-apruba"
+  ],
+  "approve": [
+   "Aprubahan"
+  ],
+  "approved": [
+   "Aprubado"
+  ],
+  "reject": [
+   "Tanggihan"
+  ],
+  "provisional": [
+   "pansamantala"
+  ],
+  "pending": [
+   "nakabinbin"
+  ],
+  "active": [
+   "Aktibo"
+  ],
+  "hold": [
+   "pagpigil"
+  ],
+  "un hold": [
+   "alisin ang pagpigil"
+  ],
+  "transfer": [
+   "Ilipat"
+  ],
+  "verification": [
+   "beripikasyon"
+  ],
+  "verify": [
+   "Beripikahin"
+  ],
+  "verified": [
+   "Beripikado"
+  ],
+  "verified badge": [
+   "Beripikadong Sagisag"
+  ],
+  "badge": [
+   "Sagisag"
+  ],
+  "golden pass": [
+   "Gintong Pass"
+  ],
+  "golden badge": [
+   "Gintong Sagisag"
+  ],
+  "golden": [
+   "ginto"
+  ],
+  "pass": [
+   "Pasado"
+  ],
+  "green tick": [
+   "Berdeng Tsek"
+  ],
+  "green": [
+   "green"
+  ],
+  "tick": [
+   "tsek"
+  ],
+  "yellow": [
+   "dilaw"
+  ],
+  "notice": [
+   "paunawa"
+  ],
+  "short notice": [
+   "maikling paunawa"
+  ],
+  "short": [
+   "maikli"
+  ],
+  "show cause": [
+   "paghingi ng paliwanag"
+  ],
+  "suspension": [
+   "suspensyon"
+  ],
+  "emergency suspension": [
+   "agarang suspensyon"
+  ],
+  "emergency": [
+   "emerhensiya"
+  ],
+  "rules": [
+   "Mga tuntunin"
+  ],
+  "terms": [
+   "mga kondisyon"
+  ],
+  "policy": [
+   "patakaran"
+  ],
+  "charter": [
+   "karta"
+  ],
+  "annexure": [
+   "kalakip"
+  ],
+  "article": [
+   "artikulo"
+  ],
+  "act": [
+   "batas"
+  ],
+  "agreement": [
+   "kasunduan"
+  ],
+  "compliance": [
+   "pagsunod"
+  ],
+  "license": [
+   "lisensiya"
+  ],
+  "copyright": [
+   "karapatang-ari"
+  ],
+  "moral rights": [
+   "karapatang moral"
+  ],
+  "moral": [
+   "moral"
+  ],
+  "rights": [
+   "mga karapatan"
+  ],
+  "integrity": [
+   "katapatan"
+  ],
+  "fairness": [
+   "pagkamakatarungan"
+  ],
+  "fraud": [
+   "panloloko"
+  ],
+  "complaint": [
+   "Reklamo"
+  ],
+  "disclaimer": [
+   "pagtatatuwa"
+  ],
+  "guarantee": [
+   "garantiya"
+  ],
+  "guaranteed": [
+   "garantisado"
+  ],
+  "warranty": [
+   "warranty"
+  ],
+  "official": [
+   "opisyal"
+  ],
+  "original": [
+   "Orihinal"
+  ],
+  "public": [
+   "pampubliko"
+  ],
+  "internal": [
+   "panloob"
+  ],
+  "technical": [
+   "teknikal"
+  ],
+  "norm": [
+   "pamantayan"
+  ],
+  "child labor": [
+   "paggawa ng bata"
+  ],
+  "minimum wage act": [
+   "Batas sa Pinakamababang Sahod"
+  ],
+  "minimum wage": [
+   "pinakamababang sahod"
+  ],
+  "minimum": [
+   "pinakamababa"
+  ],
+  "wage": [
+   "sahod"
+  ],
+  "human trafficking": [
+   "pangangalakal ng tao"
+  ],
+  "human": [
+   "tao"
+  ],
+  "trafficking": [
+   "ilegal na pangangalakal"
+  ],
+  "work from home": [
+   "trabaho sa bahay"
+  ],
+  "bypass": [
+   "pag-iwas sa daan"
+  ],
+  "shortcut": [
+   "madaling daan"
+  ],
+  "manual": [
+   "mano-mano"
+  ],
+  "designation": [
+   "Katungkulan"
+  ],
+  "role": [
+   "Papel"
+  ],
+  "fee": [
+   "bayad"
+  ],
+  "fees": [
+   "mga bayad"
+  ],
+  "paid": [
+   "Nabayaran"
+  ],
+  "free": [
+   "libre"
+  ],
+  "payment": [
+   "bayad"
+  ],
+  "refund": [
+   "refund"
+  ],
+  "commission": [
+   "komisyon"
+  ],
+  "royalty": [
+   "royalty"
+  ],
+  "revenue": [
+   "kita ng samahan"
+  ],
+  "income": [
+   "Kita"
+  ],
+  "stipend": [
+   "alawans"
+  ],
+  "fund": [
+   "fund"
+  ],
+  "gift": [
+   "regalo"
+  ],
+  "loan": [
+   "loan"
+  ],
+  "disbursement": [
+   "pagpapalabas ng pera"
+  ],
+  "slab": [
+   "antas ng halaga"
+  ],
+  "rate": [
+   "singil"
+  ],
+  "bill": [
+   "bill"
+  ],
+  "order": [
+   "order"
+  ],
+  "booking": [
+   "pagpapareserba"
+  ],
+  "cancel": [
+   "Kanselahin"
+  ],
+  "escrow": [
+   "perang nakatabi sa ikatlong panig"
+  ],
+  "cheque": [
+   "tseke"
+  ],
+  "passbook": [
+   "passbook"
+  ],
+  "processing": [
+   "processing"
+  ],
+  "advance": [
+   "paunang bayad"
+  ],
+  "split": [
+   "Paghahati"
+  ],
+  "empanelment": [
+   "pagkakatala bilang awtorisado"
+  ],
+  "course": [
+   "course"
+  ],
+  "class": [
+   "class"
+  ],
+  "lesson": [
+   "aralin"
+  ],
+  "module": [
+   "modyul"
+  ],
+  "content": [
+   "nilalaman"
+  ],
+  "material": [
+   "materyal"
+  ],
+  "study material": [
+   "materyal sa pag-aaral"
+  ],
+  "study": [
+   "pag-aaral"
+  ],
+  "notes": [
+   "mga tala"
+  ],
+  "coaching": [
+   "coaching"
+  ],
+  "training": [
+   "pagsasanay"
+  ],
+  "practical": [
+   "praktikal"
+  ],
+  "exam": [
+   "Pagsusulit"
+  ],
+  "test": [
+   "pagsusulit"
+  ],
+  "result": [
+   "resulta"
+  ],
+  "score": [
+   "Iskor"
+  ],
+  "grade": [
+   "grado"
+  ],
+  "fail": [
+   "bumagsak"
+  ],
+  "qualifying": [
+   "pasado"
+  ],
+  "certificate": [
+   "Sertipiko"
+  ],
+  "aptitude": [
+   "interes sa karera"
+  ],
+  "career": [
+   "career"
+  ],
+  "admission": [
+   "pagtanggap"
+  ],
+  "enrollment": [
+   "pagpapatala"
+  ],
+  "enrolled": [
+   "nakatala"
+  ],
+  "registration": [
+   "pagpaparehistro"
+  ],
+  "registrations": [
+   "mga pagpaparehistro"
+  ],
+  "register": [
+   "magparehistro"
+  ],
+  "registered": [
+   "nakarehistro"
+  ],
+  "apprenticeship": [
+   "pagiging aprentis"
+  ],
+  "placement": [
+   "paglalagay sa trabaho"
+  ],
+  "job": [
+   "Trabaho"
+  ],
+  "jobs": [
+   "mga trabaho"
+  ],
+  "joining": [
+   "pagsali"
+  ],
+  "work": [
+   "gawain"
+  ],
+  "tour": [
+   "pagbisita"
+  ],
+  "industrial tour": [
+   "Pagbisita sa Industriya"
+  ],
+  "industrial area": [
+   "pook pang-industriya"
+  ],
+  "industrial": [
+   "industrial"
+  ],
+  "business": [
+   "business"
+  ],
+  "project": [
+   "proyekto"
+  ],
+  "project report": [
+   "ulat ng proyekto"
+  ],
+  "bank finance ready": [
+   "handa para sa pautang ng bangko"
+  ],
+  "report": [
+   "ulat"
+  ],
+  "ready": [
+   "ready"
+  ],
+  "marketing": [
+   "marketing"
+  ],
+  "branding": [
+   "pagbuo ng tatak"
+  ],
+  "brand": [
+   "tatak"
+  ],
+  "packaging": [
+   "pagbabalot"
+  ],
+  "delivery": [
+   "paghahatid"
+  ],
+  "export": [
+   "pagluluwas"
+  ],
+  "listing": [
+   "paglilista"
+  ],
+  "rating": [
+   "rating"
+  ],
+  "star rating": [
+   "rating na bituin"
+  ],
+  "star": [
+   "bituin"
+  ],
+  "testimonials": [
+   "mga patotoo"
+  ],
+  "portfolio": [
+   "koleksiyon ng gawa"
+  ],
+  "ecosystem": [
+   "ecosystem"
+  ],
+  "blueprint": [
+   "plano"
+  ],
+  "mission": [
+   "misyon"
+  ],
+  "first customer mission": [
+   "Misyong Unang Kostumer"
+  ],
+  "first": [
+   "una"
+  ],
+  "recovery": [
+   "pagbangon"
+  ],
+  "turn key": [
+   "kumpletong gawa"
+  ],
+  "design": [
+   "disenyo"
+  ],
+  "electronics": [
+   "electronics"
+  ],
+  "digital": [
+   "digital"
+  ],
+  "analytics": [
+   "pagsusuri ng datos"
+  ],
+  "sector": [
+   "Sektor"
+  ],
+  "stand up india": [
+   "Stand Up India (programang pautang ng India)"
+  ],
+  "name": [
+   "Pangalan"
+  ],
+  "number": [
+   "number"
+  ],
+  "unique": [
+   "natatangi"
+  ],
+  "unique number": [
+   "natatanging bilang"
+  ],
+  "detail": [
+   "detalye"
+  ],
+  "details": [
+   "mga detalye"
+  ],
+  "history": [
+   "Kasaysayan"
+  ],
+  "action": [
+   "aksyon"
+  ],
+  "cycle": [
+   "siklo"
+  ],
+  "functioning": [
+   "paggana"
+  ],
+  "support": [
+   "suporta"
+  ],
+  "review": [
+   "pagsusuri"
+  ],
+  "version": [
+   "bersyon"
+  ],
+  "tier": [
+   "baitang"
+  ],
+  "best": [
+   "pinakamahusay"
+  ],
+  "immediate": [
+   "agaran"
+  ],
+  "final": [
+   "pangwakas"
+  ],
+  "lifetime": [
+   "habambuhay"
+  ],
+  "future": [
+   "Hinaharap"
+  ],
+  "other": [
+   "Iba pa"
+  ],
+  "english": [
+   "Ingles"
+  ],
+  "japanese": [
+   "Hapones"
+  ],
+  "roman capital": [
+   "malaking titik na Romano"
+  ],
+  "roman": [
+   "Romano"
+  ],
+  "capital": [
+   "malaking titik"
+  ],
+  "bracket": [
+   "panaklong"
+  ],
+  "square bracket": [
+   "kuwadradong panaklong"
+  ],
+  "square": [
+   "kuwadrado"
+  ],
+  "space": [
+   "puwang"
+  ],
+  "text": [
+   "teksto"
+  ],
+  "passport": [
+   "pasaporte"
+  ],
+  "voter": [
+   "botante"
+  ],
+  "masters": [
+   "masterado"
+  ],
+  "govt": [
+   "pamahalaan"
+  ],
+  "just in time": [
+   "sa tamang oras"
+  ],
+  "close up": [
+   "malapitan"
+  ],
+  "publish": [
+   "ilathala"
+  ],
+  "apply": [
+   "mag-aplay"
+  ],
+  "add": [
+   "Idagdag"
+  ],
+  "valid": [
+   "may bisa"
+  ],
+  "generation": [
+   "paglikha"
+  ],
+  "kind": [
+   "uri"
+  ],
+  "reason": [
+   "Dahilan"
+  ],
+  "purpose": [
+   "layunin"
+  ],
+  "type": [
+   "type"
+  ],
+  "label": [
+   "etiketa"
+  ],
+  "labels": [
+   "mga etiketa"
+  ],
+  "diagram": [
+   "dayagram"
+  ],
+  "element": [
+   "elemento"
+  ],
+  "sync": [
+   "pag-sync"
+  ],
+  "parse": [
+   "pagbasa ng code"
+  ],
+  "call": [
+   "call"
+  ],
+  "video call": [
+   "Video call"
+  ],
+  "registration no": [
+   "bilang ng pagpaparehistro"
+  ],
+  "reg no": [
+   "bilang ng pagpaparehistro"
+  ],
+  "data entry": [
+   "pagpasok ng datos"
+  ],
+  "entry": [
+   "tala"
+  ],
+  "voter id": [
+   "kard ng botante"
+  ],
+  "supersedes": [
+   "pumapalit sa"
+  ],
+  "original content only": [
+   "orihinal na nilalaman lamang"
+  ],
+  "only": [
+   "lamang"
+  ],
+  "institutional details": [
+   "detalye ng institusyon"
+  ],
+  "accreditations": [
+   "mga akreditasyon"
+  ],
+  "view": [
+   "Tingnan"
+  ],
+  "reg": [
+   "rehistro"
+  ],
+  "company": [
+   "kompanya"
+  ],
+  "international": [
+   "internasyonal"
+  ],
+  "driving licence": [
+   "lisensiya sa pagmamaneho"
+  ],
+  "licence": [
+   "lisensiya"
+  ],
+  "state / country head": [
+   "Puno ng Estado / Bansa"
+  ],
+  "admin dashboard": [
+   "dashboard ng tagapangasiwa"
+  ],
+  "volunteer dashboard": [
+   "dashboard ng boluntaryo"
+  ],
+  "founder dashboard": [
+   "dashboard ng tagapagtatag"
+  ],
+  "rm dashboard": [
+   "dashboard ng RM"
+  ],
+  "zm dashboard": [
+   "dashboard ng ZM"
+  ],
+  "at": [
+   "at"
+  ],
+  "may": [
+   "may"
+  ],
+  "press": [
+   "press"
+  ],
+  "south": [
+   "south"
+  ],
+  "driving": [
+   "driving"
+  ],
+  "show": [
+   "show"
+  ],
+  "of": [
+   "of"
+  ],
+  "open": [
+   "open"
+  ],
+  "money": [
+   "money"
+  ],
+  "file": [
+   "file"
+  ],
+  "home": [
+   "home"
+  ],
+  "kit": [
+   "kit"
+  ],
+  "save": [
+   "save"
+  ],
+  "edit": [
+   "edit"
+  ],
+  "and": [
+   "and"
+  ],
+  "city": [
+   "city"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "for",
+  "score",
+  "login",
+  "download",
+  "email",
+  "com",
+  "ID",
+  "original",
+  "normal",
+  "final",
+  "total",
+  "social",
+  "local",
+  "digital",
+  "capital",
+  "moral",
+  "global",
+  "marketing",
+  "status",
+  "robot",
+  "badge",
+  "menu",
+  "link",
+  "online",
+  "offline",
+  "spam",
+  "logo",
+  "script",
+  "software",
+  "hardware",
+  "e-mail",
+  "internet",
+  "site",
+  "web",
+  "app",
+  "data",
+  "an",
+  "on",
+  "tour",
+  "design",
+  "manual",
+  "revenue",
+  "date",
+  "real",
+  "base",
+  "escrow",
+  "banner",
+  "export",
+  "formal",
+  "table",
+  "note",
+  "use",
+  "some",
+  "come",
+  "fine",
+  "more",
+  "workshop",
+  "bank",
+  "minimum",
+  "video",
+  "panel",
+  "at",
+  "may",
+  "to",
+  "or",
+  "me",
+  "new",
+  "pin",
+  "label",
+  "in",
+  "address",
+  "dashboard",
+  "password"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Operator ng Call Center",
+  "Data Entry Operator": "Taga-encode ng datos",
+  "4th Grade Staff": "Kawaning ika-4 na antas",
+  "Marketing Manager": "Tagapamahala ng Marketing",
+  "Social Media Manager": "Tagapamahala ng Social Media",
+  "Sweeper": "Tagawalis",
+  "Company / Firm": "Kompanya / firma",
+  "International / MNC": "Internasyonal / MNC"
+ }
+}

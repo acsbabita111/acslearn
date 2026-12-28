@@ -89,8 +89,11 @@ var LSK="acs_dash_lang";
    (v1.2, Founder-नियम 15-Nov-2026) भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि
    (जो रूप दूसरे जैसा ही हो, वह दोबारा नहीं)। तीनों नाम साइट के 🌐 बटन की तालिका (acs-universal.js:
    ACS_LANG_DEVA, ACS_LANG_ROMAN, ACS_LANG_NAMES) से हूबहू; पहरा: dev_lang_switch_check.js। */
-var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"],["zh","चीनी","Chinese","中文"],["es","स्पेनिश","Spanish","Español"],["ar","अरबी","Arabic","العربية"]];
-var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js",zh:"/assets/i18n/panel_zh.js",es:"/assets/i18n/panel_es.js",ar:"/assets/i18n/panel_ar.js"};
+var LANGS=[["hi","हिन्दी","Hindi","हिन्दी"],["en","अंग्रेज़ी","English","English"],["kn","कन्नड","Kannada","ಕನ್ನಡ"],["bn","बांग्ला","Bengali","বাংলা"],["or","उड़िया","Odia","ଓଡ଼ିଆ"],["ur","उर्दू","Urdu","اردو"],["gu","गुजराती","Gujarati","ગુજરાતી"],["ta","तमिल","Tamil","தமிழ்"],["mr","मराठी","Marathi","मराठी"],["te","तेलुगु","Telugu","తెలుగు"],["ml","मलयालम","Malayalam","മലയാളം"],["as","असमिया","Assamese","অসমীয়া"],["pa","पंजाबी","Punjabi","ਪੰਜਾਬੀ"],["ne","नेपाली","Nepali","नेपाली"],["zh","चीनी","Chinese","中文"],["es","स्पेनिश","Spanish","Español"],["ar","अरबी","Arabic","العربية"],["fr","फ़्रेंच","French","Français"],["pt","पुर्तगाली","Portuguese","Português"],["ru","रूसी","Russian","Русский"],["id","इंडोनेशियाई","Indonesian","Bahasa Indonesia"],["de","जर्मन","German","Deutsch"],["ja","जापानी","Japanese","日本語"],["sd","सिंधी","Sindhi","سنڌي"],["fa","फ़ारसी","Persian","فارسی"],["he","हिब्रू","Hebrew","עברית"],["ps","पश्तो","Pashto","پښتو"],["si","सिंहली","Sinhala","සිංහල"],["ms","मलय","Malay","Bahasa Melayu"],["tr","तुर्की","Turkish","Türkçe"],["az","अज़रबैजानी","Azerbaijani","Azərbaycanca"],["kk","कज़ाख","Kazakh","Қазақша"],["uz","उज़्बेक","Uzbek","Oʻzbekcha"],["vi","वियतनामी","Vietnamese","Tiếng Việt"],["tl","तागालोग","Filipino","Filipino"],["sw","स्वाहिली","Swahili","Kiswahili"],["ha","हाउसा","Hausa","Hausa"],["so","सोमाली","Somali","Soomaali"],["yo","योरूबा","Yoruba","Yorùbá"],["zu","ज़ुलु","Zulu","isiZulu"],["am","अम्हारिक","Amharic","አማርኛ"],["ko","कोरियाई","Korean","한국어"],["th","थाई","Thai","ไทย"],["km","खमेर","Khmer","ខ្មែរ"],["my","बर्मी","Burmese","မြန်မာ"],["mai","मैथिली","Maithili","मैथिली"],["sa","संस्कृत","Sanskrit","संस्कृतम्"],["gom","कोंकणी","Konkani","कोंकणी"],["doi","डोगरी","Dogri","डोगरी"],["ks","कश्मीरी","Kashmiri","کٲشُر"],["mni","मणिपुरी","Manipuri","মৈতৈলোন্"],["brx","बोडो","Bodo","बर'"],["sat","संथाली","Santali","ᱥᱟᱱᱛᱟᱲᱤ"]];
+/* (28-Dec-2026) साइट GitHub Pages की 1 GB सीमा के पास है: बाद की 36 भाषाओं के बड़े पैक नई जगह (ffgpmt-org, मुंबई) से आते हैं।
+   फ़ाइलें repo में assets/i18n/ में ही रहती हैं (_config.yml उन्हें यहाँ प्रकाशित नहीं करता)। नई जगह बंद हो तो पन्ना हिंदी में खुलता है। */
+var NG="https://ffgpmt-org.web.app/assets/i18n/";
+var PACK={en:"/assets/i18n/panel_en.js",kn:"/assets/i18n/panel_kn.js",bn:"/assets/i18n/panel_bn.js",or:"/assets/i18n/panel_or.js",ur:"/assets/i18n/panel_ur.js",gu:"/assets/i18n/panel_gu.js",ta:"/assets/i18n/panel_ta.js",mr:"/assets/i18n/panel_mr.js",te:"/assets/i18n/panel_te.js",ml:"/assets/i18n/panel_ml.js",as:"/assets/i18n/panel_as.js",pa:"/assets/i18n/panel_pa.js",ne:"/assets/i18n/panel_ne.js",zh:"/assets/i18n/panel_zh.js",es:"/assets/i18n/panel_es.js",ar:"/assets/i18n/panel_ar.js",fr:NG+"panel_fr.js",pt:NG+"panel_pt.js",ru:NG+"panel_ru.js",id:NG+"panel_id.js",de:NG+"panel_de.js",ja:NG+"panel_ja.js",sd:NG+"panel_sd.js",fa:NG+"panel_fa.js",he:NG+"panel_he.js",ps:NG+"panel_ps.js",si:NG+"panel_si.js",ms:NG+"panel_ms.js",tr:NG+"panel_tr.js",az:NG+"panel_az.js",kk:NG+"panel_kk.js",uz:NG+"panel_uz.js",vi:NG+"panel_vi.js",tl:NG+"panel_tl.js",sw:NG+"panel_sw.js",ha:NG+"panel_ha.js",so:NG+"panel_so.js",yo:NG+"panel_yo.js",zu:NG+"panel_zu.js",am:NG+"panel_am.js",ko:NG+"panel_ko.js",th:NG+"panel_th.js",km:NG+"panel_km.js",my:NG+"panel_my.js",mai:NG+"panel_mai.js",sa:NG+"panel_sa.js",gom:NG+"panel_gom.js",doi:NG+"panel_doi.js",ks:NG+"panel_ks.js",mni:NG+"panel_mni.js",brx:NG+"panel_brx.js",sat:NG+"panel_sat.js"};
 /* (v1.9, बांग्ला ब-1) DEVC = "इस पाठ में हिंदी बची है?"। आम तौर पर देवनागरी-खंड का कोई भी चिह्न (DEVA)। जिस भाषा का अपना
    पूर्ण-विराम "।" है (पैक में dn:1: बांग्ला, असमिया, ओड़िया, पंजाबी), वहाँ "।" और "॥" नहीं गिने जाते (DEVL): वरना बदला हुआ
    पाठ "हिंदी" दिखता और उसका "।" "." में बदल जाता। भाषा बदलते ही useLang इसे दोबारा तय करता है। */
@@ -159,7 +162,7 @@ function fragSwap(t){
       okR=!(e<out.length&&devAt(out,e)&&devAt(k,k.length-1));
       /* जगह का नाम (पैक की G-सूची) वाक्य के बीच सिर्फ़ सूची-जैसी जगह पर: पहले ":" "," "·" "(" या शुरुआत,
          बाद में "," "·" ")" "।" "." या अंत। ("गया" जिला बदले, "भेजा गया" की क्रिया नहीं) */
-      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(\uff1a\uff0c\uff08])\s*$/.test(phx(out.slice(0,idx),vals)); okR=/^\s*($|[,\u00b7()\u0964.\uff0c\uff08\uff09\u3002])/.test(phx(out.slice(e),vals)); }   /* (v2.1) dv: निशान की जगह उसका पाठ देखकर */
+      if(okL&&okR&&GEO[k]){ okL=/(^|[:,\u00b7(\uff1a\uff0c\uff08\u1361\u1363-\u1366\u17d6\u104a])\s*$/.test(phx(out.slice(0,idx),vals)); okR=/^\s*($|[,\u00b7()\u0964.\uff0c\uff08\uff09\u3002\u1361-\u1364\u17d4\u104a\u104b])/.test(phx(out.slice(e),vals)); }   /* (v2.1) dv: निशान की जगह उसका पाठ देखकर */
       if(okL&&okR){ if(vals){ res+=out.slice(pos,idx)+"\uE000"+String.fromCharCode(0xE100+vals.length); vals.push(D[k]); } else res+=out.slice(pos,idx)+D[k]; pos=e; }
       idx=out.indexOf(k,e);
     }
@@ -211,6 +214,7 @@ function tplSwap(c, depth){
    strict = पूरा पाठ Latin का है (हिंदी से अनुवाद होकर नहीं आया): तब बदलाव तभी, जब बदलने के बाद कोई और English शब्द न बचे
    (बचे, तो वह किसी का नाम या data है: वैसा ही रहता है)। */
 var LX=null, LXRE=null, LKEEP={}, OWNRE=null, LPHR=[], LOWN=null;   /* LOWN (v2.6, स्पेनिश): भाषा ख़ुद Latin अक्षरों की है, तो तालिका के रूपों के शब्द उसके अपने हैं */
+function lowL(x){ return String(x).toLowerCase().replace(/i\u0307/g,"i"); }   /* तुर्की, अज़रबैजानी का बड़ा İ छोटा होकर दो चिह्न बनता है */
 function compileL(L, K, S, P){
   LX=null; LXRE=null; LKEEP={}; OWNRE=null; LPHR=P||[]; LOWN=null; if(!L||!S) return;
   var ks=Object.keys(L).sort(function(a,b){ return b.length-a.length; }), parts=[], i;
@@ -218,7 +222,7 @@ function compileL(L, K, S, P){
   for(i=0;i<ks.length;i++) parts.push(ks[i].replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&").replace(/ /g,"[ -]"));
   try{ OWNRE=new RegExp("["+S+"]"); LXRE=new RegExp("(^|[^A-Za-z0-9_@])("+parts.join("|")+")(?![A-Za-z0-9_@])","gi"); }catch(e){ LXRE=null; return; }
   LX=L; for(i=0;i<(K||[]).length;i++) LKEEP[K[i]]=1;
-  if(OWNRE.test("e")){ LOWN={}; for(i=0;i<ks.length;i++) (String(L[ks[i]]).toLowerCase().match(/[a-z\u00c0-\u024f]+/g)||[]).forEach(function(x){ LOWN[x]=1; }); }
+  if(OWNRE.test("e")){ LOWN={}; for(i=0;i<ks.length;i++) (lowL(L[ks[i]]).match(/[a-z\u00c0-\u02bc\u0300-\u036f\u1e00-\u1eff]+/g)||[]).forEach(function(x){ LOWN[x]=1; }); }
 }
 function lshield(t){
   var out=[], m, k, re;
@@ -245,8 +249,8 @@ function latinFix(t, strict){
     out+=t.slice(pos,a)+LX[k]; pos=b; hit=true; }
   if(!hit) return t;
   out+=t.slice(pos);
-  if(strict){ sh2=lshield(out); w=LOWN?/[A-Za-z\u00c0-\u024f][A-Za-z0-9\u00c0-\u024f]*/g:/[A-Za-z][A-Za-z0-9]*/g;
-    while((x=w.exec(out))){ if(x[0].length<2||inSh(sh2,x.index,x.index+x[0].length)||LKEEP[x[0]]===1||(LOWN&&LOWN[x[0].toLowerCase()]===1)||/[a-z][A-Z]/.test(x[0])) continue; return t; } }
+  if(strict){ sh2=lshield(out); w=LOWN?/[A-Za-z\u00c0-\u02bc\u0300-\u036f\u1e00-\u1eff][A-Za-z0-9\u00c0-\u02bc\u0300-\u036f\u1e00-\u1eff]*/g:/[A-Za-z][A-Za-z0-9]*/g;
+    while((x=w.exec(out))){ if(x[0].length<2||inSh(sh2,x.index,x.index+x[0].length)||LKEEP[x[0]]===1||(LOWN&&LOWN[lowL(x[0])]===1)||/[a-z][A-Z]/.test(x[0])) continue; return t; } }
   return out;
 }
 /* पूरा पाठ Latin का: पहले नाम-तालिका में ठीक वही नाम (देश, उदाहरण); नहीं, तो शब्द-तालिका (strict) */

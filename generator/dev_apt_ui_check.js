@@ -13,7 +13,7 @@ const w = { APT_STR: {} }; vm.createContext(w); w.window = w; vm.runInContext(rd
 LANGS.forEach((l) => { if (l !== "hi") vm.runInContext(rd("assets/apt_" + l + ".js"), w); const T = w.APT_STR[l] || {};
   KEYS.forEach((k) => { ck(l + "." + k, typeof T[k] === "string" && T[k].trim().length > 3 && T[k].indexOf("\u2014") < 0 && !/[<>]/.test(T[k]) && (l === "hi" || T[k] !== w.APT_STR.hi[k]), T[k]); });
   ck(l + ": तीन जवाब तीन अलग वाक्य", new Set([T.howYes, T.howNo, T.howDk]).size === 3);
-  const m = new RegExp("[{ ]" + l + ': "([a-z]{2})-[A-Z]{2}"').exec(ui); ck(l + ": आवाज़ का कोड अपनी भाषा का", !!m && m[1] === l && !seen[m[0]]); if (m) seen[m[0]] = 1; });
+  const m = new RegExp("[{ ]" + l + ': "([a-z]{2,3})-[A-Z]{2}"').exec(ui); ck(l + ": आवाज़ का कोड अपनी भाषा का", !!m && m[1] === (l === "tl" ? "fil" : l === "gom" ? "kok" : l) && !seen[m[0]]); if (m) seen[m[0]] = 1; });
 ck("पर्दे की फ़ाइल server से कुछ नहीं माँगती और कुछ नहीं रखती", !/fetch\(|XMLHttpRequest|httpsCallable|localStorage|sessionStorage/.test(ui));
 ["assets/aptitude-test.js", "assets/apt-session.js"].forEach((f) => ck(f + ": साझा पर्दा लगा है", /UI\.question\(/.test(rd(f)) && /UI\.say\(/.test(rd(f)) && /UI\.howTo\(/.test(rd(f))));
 /* v1.1: हर चित्र-id की फ़ोटो मौजूद, असली WebP, 90 KB से छोटी; फ़ालतू फ़ोटो नहीं; हर id के साथ रेखा-चित्र भी; वॉर्म-अप के सब चित्र-id जीवित */

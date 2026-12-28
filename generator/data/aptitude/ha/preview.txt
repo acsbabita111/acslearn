@@ -1,0 +1,56 @@
+# generator/data/aptitude/ha/preview.txt: v1.0 (27-Dec-2026) · हौसा · झलक के 48 प्रश्न + 4 कथाएँ
+# मूल: /assets/aptitude_data.js (हिंदी, q001 से q048) · पुल: English
+# AI-मसौदा: हौसा भाषा-समिति की जाँच बाक़ी
+# हर पंक्ति: id|प्रश्न|विकल्प…   और कथा: id|शीर्षक|पाठ
+q001|Buɗe kayan wasa ko agogo don ganin abin da ke ciki: yaya kuke ji?
+q002|Kula da mara lafiya ko dabba marar lafiya: yaya kuke ji?
+q003|Nemo sabuwar manhaja a waya da koyon ta gaba ɗaya: yaya kuke ji?
+q004|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Girki|Yin ɗinkin ado a yadi|Yin kayan wasa na katako|Yin mutum-mutumi na laka
+q005|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Gina bango da bulo|Gyara fitila ko fanka|Ɗinki da keke|Gano matsalar mota daga ƙararta
+q006|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Sayarwa da lissafi a shago|Ajiye kuɗi a asusu|Shirya biki ko taro|Neman sabuwar hanya da tuna ta
+q007|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Shuka iri da shuke-shuke|Kiwon kifi a tafki|Tatsar nono da kula da shanu|Sanin bishiyoyi da tsuntsayen daji
+q008|A wurin bikin baje koli, ina za ku fara zuwa: kallon injin babban lilo ko sauraron waƙoƙi a dandamali?|Kallon injin babban lilo|Sauraron waƙoƙi a dandamali
+q009|Wanne ya fi daɗi: ƙirga kuɗi da yin lissafi, ko aiki da inji?|Ƙirga kuɗi da yin lissafi|Aiki da inji
+q010|Ana ruwan sama kuma rufin makaranta ya fara yoyo. Me za ku yi?|Zan tsaya a ƙasa in duba inda yake yoyo|Zan ajiye kayan kowa a wuri mai kyau|Zan gudu in gaya wa malami|Zan yi tunani: yaya ake yin rufi mai ƙarfi?
+q011|Koya wa ƙananan yara ko nuna musu sabon abu: yaya kuke ji?
+q012|Yin sabon abu mai amfani daga tsofaffin kaya: yaya kuke ji?
+q013|Haɗa ƙungiya a wasa da jagorantar kowa zuwa nasara: yaya kuke ji?
+q014|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Yarinya mai koya wa yara|Yaro mai ɗaure rauni da bandeji|Wasan kwaikwayo a dandamali|Yarinya mai karanta labarai a lasifika
+q015|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Amfani da manhajojin waya|Haɗa wayoyin allon lantarki|Daidaita sassan inji|Rubuta lissafi a littafi
+q016|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Yarinya mai shuka iri|Yaro mai jera bulo|Yarinya mai ɗinkin ado|Yaro mai karanta labarai
+q017|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Tuƙa bas ko tarakta|Auna kaya da ciniki a kasuwa|Kiwon kaji|Yin taki daga shara
+q018|A wurin biki, wane aiki za ku ɗauka: ado ko abinci?|Kula da ado|Kula da abinci
+q019|Wanne ya fi kyau: zuwa sababbin wurare da bas da jirgin ƙasa, ko buɗe rumfa da sayarwa a wurin baje koli?|Zuwa sababbin wurare|Buɗe rumfa da sayarwa
+q020|An ba ku damar yin aiki na kwana ɗaya a baje kolin ƙauye. Wane aiki za ku zaɓa?|Kula da injin babban lilo|Lissafin kuɗin tikiti|Gabatar da shirin dandamali|Kula da kayan da suka ɓace da tsarin jama’a
+q021|Wanne ya fi daɗi: warware wuyar kacici-kacici ku kaɗai, ko tara kowa don yin aiki?|Warwarewa ni kaɗai|Tara kowa don yin aiki
+q022|Idan kun koyi yin wani abu, za ku ci gaba da yin sa ku kaɗai, ko za ku koya wa wasu ma?|Zan ƙara yi ni kaɗai|Zan koya wa wasu ma
+q023|Me kuka fi so: dabbobin gida, ko koguna, bishiyoyi da yanayi?|Dabbobin gida|Koguna, bishiyoyi da yanayi
+q024|Kun samu ₹100. Me za ku yi?|Zan ajiye a asusu|Zan sayi kaya in sayar|Zan sayi kayan aiki in yi wani abu|Zan sayi iri ko ’yan tsaki
+q025|Yin abubuwa kamar sabulu, launi ko turare a gida: yaya kuke ji?
+q026|Yin kayan wasa mai motsi da kansa: yaya kuke ji?
+q027|Kallon kayayyaki da taswirorin ƙasashe da yawa da koyon su: yaya kuke ji?
+q028|Zama a gaba wajen shirya ibada ko biki: yaya kuke ji?
+q029|Sauraron rigimar abokai biyu da yanke hukunci wanene yake da gaskiya: yaya kuke ji?
+q030|Rubuta labari ko waƙa: yaya kuke ji?
+q031|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Auna zafin jiki|Sanin ganyen magani da sunansu|Kula da shagon magani|Koyar da motsa jiki
+q032|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Noman gona da tarakta|Ban-ruwa da bututu|Noma da sayar da furanni|Kula da amyar zuma
+q033|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Gyaran makulli da mabuɗi|Gyaran keke|Ɗinka takalma da silifa|Walda
+q034|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Ɗaukar hoto|Ɗaukar bidiyo da gyara shi|Bugawa a kwamfuta|Fahimtar dokokin wasa
+q035|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Gyaran famfon hannu ko famfo|Kafa faifan hasken rana|Auna tanki ko rijiya|Haɗa fitilun ado
+q036|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Yin achar da siririn gurasar soyawa|Yin kayan zaƙi|Yin turaren wuta|Cika da auna fakiti
+q037|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Tara tsabar kuɗi da tambarin wasu ƙasashe|Dafa abincin wata ƙasa|Koyon sabon harshe|Neman ƙasashe a taswira
+q038|A cikin waɗannan, wanne kuke so ku yi da farko? Kuma wanne kuke so a ƙarshe?|Taimaka wa tsofaffi|Nuna wa mutane hanya|Hidima a wurin abincin kyauta na kowa|Jera ƙananan yara a layi
+q039|Wanne ya fi daɗi: yin mutum-mutumin wasa, ko yi masa fenti da ado?|Yin mutum-mutumin wasa|Yi masa fenti da ado
+q040|Wanne ya fi daɗi: yin sabulu ko sayar da sabulu?|Yin sabulu|Sayar da sabulu
+q041|Me za ku fara yi: hidima a bikin wurin ibada ko shirya filin wasa?|Hidima a bikin wurin ibada|Shirya filin wasa
+q042|Wanne ya fi kyau: ƙirƙirar sabon inji mai basira, ko kula da tsohon inji ya ci gaba da aiki?|Ƙirƙirar sabon inji mai basira|Kula da tsohon inji ya ci gaba da aiki
+q043|Wanne ya fi daɗi: duba littafin lissafi, ko ƙirga kaya da jera su a rumbu?|Duba littafin lissafi|Ƙirga kaya da jera su a rumbu
+q044|Wace hanyar bayani ta fi kyau: yin hotuna da bidiyo, ko koyarwa ido da ido?|Yin hotuna da bidiyo|Koyarwa ido da ido
+q045|Wanne ya fi kyau: shuka da ƙirga bishiyoyi, ko rarrabe shara?|Shuka da ƙirga bishiyoyi|Rarrabe shara
+q046|Ruwan sama mai yawa ya cika hanyar ƙauye da ruwa. Me za ku yi?|Zan nemi hanya mafi tudu|Zan ɗora kaya a sama|Zan yi tunanin hanyar fitar da ruwa|Zan fara fitar da yara da tsofaffi
+q047|Ƙungiyarku za ta buɗe rumfa a baje kolin makaranta. Wane ɓangare za ku ɗauka?|Yin kayan|Sa farashi da sayarwa|Ado da allon suna|Ajiye kuɗi da lissafi
+q048|Waya ta tsaya ana cikin amfani da ita. Me za ku fara yi?|Zan duba ta da kaina|Zan tambayi mai sayarwa|Zan nemi hanya a littafi ko bidiyo|Zan tuna yadda aka gyara ta a baya
+k_panchar|Raju da faci|A karon farko Raju ya ga kawunsa yana yin faci. Iska ta fita daga taya kuma kumfa ta taso a cikin ruwa: an gano ramin! Raju ya yi dariya: “Ashe kowane abu da ya lalace yana faɗar inda matsalarsa take da kansa; sai dai a iya kallo.” Tun daga ranar, Raju yana kallon kowane abu da ya lalace da kyau.
+k_bagiya|Lambun Meena|Meena ta shuka tumatir huɗu a kusurwar gida. Kullum tana ba su ruwa kuma tana ƙirga su. Bayan wata biyu, tumatir ya yi yawa har dukan gida suka ci kuma ya rage. Mama ta sayar da sauran a kasuwa: wannan shi ne kuɗin farko da Meena ta samu! Meena ta ce: “Abin da yake girma kaɗan-kaɗan kowace rana, wata rana yana cika kwando.”
+k_sabun|Sabulun Geeta|Geeta ta yi sabulun dogon yaro tare da kakarta. Mai, ganyen dogon yaro da ɗan jira: a rana ta uku, sabulu ya yi! Gwaggo ta shaƙa ta nemi sabulu biyu. Geeta ta ce: “Yin abin da ake amfani da shi kullum ma sana’ar hannu ce.”
+k_naav|Jirgin ruwan Aamir|Motar wasan Aamir ta lalace an ajiye ta. Ya cire ƙaramin injinta ya saka shi a jirgin da aka yi da akwati: jirgin ya fara tafiya da kansa a kan ruwa! Duk yara suna kallo. Aamir ya ce: “Wanda ya fahimci harshen sassan inji yana sa sababbin abubuwa ma su yi magana.”

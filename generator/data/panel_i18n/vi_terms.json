@@ -1,0 +1,2019 @@
+{
+ "_": "वियतनामी पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → वियतनामी (AI-मसौदा, वियतनामी जानने वाले की जाँच बाक़ी)। latn = भाषा ख़ुद Latin अक्षरों में लिखी जाती है; \"same\" = दोनों भाषाओं के एक जैसे शब्द।",
+ "lang": "vi",
+ "script": "A-Za-z\\u00C0-\\u024F\\u0253\\u0257\\u1E00-\\u1EFF",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "New Zealand",
+  "Papua New Guinea",
+  "New Caledonia",
+  "Over The Top",
+  "Over-The-Top"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Người sáng lập"
+  ],
+  "head": [
+   "Trưởng"
+  ],
+  "heads": [
+   "Các trưởng"
+  ],
+  "head office": [
+   "Trụ sở chính"
+  ],
+  "admin": [
+   "Quản trị viên"
+  ],
+  "legal head": [
+   "Trưởng pháp lý"
+  ],
+  "finance head": [
+   "Trưởng tài chính"
+  ],
+  "establishment head": [
+   "Trưởng nhân sự"
+  ],
+  "academic head": [
+   "Trưởng đào tạo"
+  ],
+  "examination head": [
+   "Trưởng khảo thí"
+  ],
+  "employment head": [
+   "Trưởng việc làm"
+  ],
+  "network head": [
+   "Trưởng mạng lưới"
+  ],
+  "system security head": [
+   "Trưởng an ninh hệ thống"
+  ],
+  "state head": [
+   "Trưởng bang"
+  ],
+  "country head": [
+   "Trưởng quốc gia"
+  ],
+  "continental head": [
+   "Trưởng châu lục"
+  ],
+  "continental": [
+   "châu lục"
+  ],
+  "zonal": [
+   "khu"
+  ],
+  "regional": [
+   "khu vực"
+  ],
+  "legal": [
+   "Pháp lý"
+  ],
+  "finance": [
+   "tài chính"
+  ],
+  "establishment": [
+   "nhân sự"
+  ],
+  "academic": [
+   "đào tạo"
+  ],
+  "examination": [
+   "khảo thí"
+  ],
+  "employment": [
+   "việc làm"
+  ],
+  "department": [
+   "phòng ban"
+  ],
+  "system security": [
+   "an ninh hệ thống"
+  ],
+  "system": [
+   "hệ thống"
+  ],
+  "security": [
+   "An ninh"
+  ],
+  "call center": [
+   "Tổng đài"
+  ],
+  "content creator": [
+   "Người tạo nội dung"
+  ],
+  "course creator": [
+   "Người soạn khóa học"
+  ],
+  "creator": [
+   "người tạo"
+  ],
+  "social media manager": [
+   "Quản lý mạng xã hội"
+  ],
+  "social media": [
+   "mạng xã hội"
+  ],
+  "social": [
+   "xã hội"
+  ],
+  "media": [
+   "truyền thông"
+  ],
+  "manager": [
+   "Người quản lý"
+  ],
+  "data entry operator": [
+   "Nhân viên nhập dữ liệu"
+  ],
+  "operator": [
+   "nhân viên vận hành"
+  ],
+  "officer": [
+   "cán bộ"
+  ],
+  "referring officer": [
+   "Cán bộ giới thiệu"
+  ],
+  "volunteer": [
+   "Tình nguyện viên"
+  ],
+  "intern": [
+   "Thực tập sinh"
+  ],
+  "internship": [
+   "kỳ thực tập"
+  ],
+  "staff": [
+   "Nhân viên"
+  ],
+  "field staff": [
+   "Nhân viên thực địa"
+  ],
+  "field": [
+   "thực địa"
+  ],
+  "teacher": [
+   "Giáo viên"
+  ],
+  "student": [
+   "Học sinh"
+  ],
+  "students": [
+   "Học sinh"
+  ],
+  "learner": [
+   "Người học"
+  ],
+  "employer": [
+   "Nhà tuyển dụng"
+  ],
+  "employers": [
+   "Các nhà tuyển dụng"
+  ],
+  "vendor": [
+   "Người bán"
+  ],
+  "counselor": [
+   "Người tư vấn"
+  ],
+  "counselling": [
+   "tư vấn"
+  ],
+  "agent": [
+   "đại lý"
+  ],
+  "foreign agent": [
+   "Đại lý việc làm nước ngoài"
+  ],
+  "foreign": [
+   "nước ngoài"
+  ],
+  "overseas": [
+   "ở nước ngoài"
+  ],
+  "agency": [
+   "công ty đại lý"
+  ],
+  "firm": [
+   "công ty"
+  ],
+  "consultants": [
+   "các nhà tư vấn"
+  ],
+  "worker": [
+   "người lao động"
+  ],
+  "guardian": [
+   "Người giám hộ"
+  ],
+  "owner": [
+   "Chủ"
+  ],
+  "mentor": [
+   "người hướng dẫn"
+  ],
+  "ustad": [
+   "Thầy dạy nghề"
+  ],
+  "customer": [
+   "khách hàng"
+  ],
+  "candidate": [
+   "ứng viên"
+  ],
+  "publisher": [
+   "nhà xuất bản"
+  ],
+  "writer": [
+   "người viết"
+  ],
+  "script writer": [
+   "người viết kịch bản"
+  ],
+  "editor": [
+   "biên tập viên"
+  ],
+  "designer": [
+   "nhà thiết kế"
+  ],
+  "animator": [
+   "người làm hoạt hình"
+  ],
+  "artist": [
+   "nghệ sĩ"
+  ],
+  "entrepreneur": [
+   "Chủ kinh doanh"
+  ],
+  "job seeker": [
+   "Người tìm việc"
+  ],
+  "job seekers": [
+   "Người tìm việc"
+  ],
+  "seeker": [
+   "người tìm"
+  ],
+  "sweeper": [
+   "Người quét dọn"
+  ],
+  "superior": [
+   "cấp trên"
+  ],
+  "immediate superior": [
+   "cấp trên trực tiếp"
+  ],
+  "intermediary": [
+   "người trung gian"
+  ],
+  "minor": [
+   "người chưa đủ tuổi"
+  ],
+  "team": [
+   "Nhóm"
+  ],
+  "mitra": [
+   "người đồng hành"
+  ],
+  "finance mitra": [
+   "Người đồng hành tài chính"
+  ],
+  "digital mitra": [
+   "Người đồng hành số"
+  ],
+  "bank mitra": [
+   "Đại diện ngân hàng"
+  ],
+  "center": [
+   "Trung tâm"
+  ],
+  "centre": [
+   "Trung tâm"
+  ],
+  "workshop": [
+   "Xưởng"
+  ],
+  "office": [
+   "Văn phòng"
+  ],
+  "state": [
+   "Bang"
+  ],
+  "country": [
+   "Quốc gia"
+  ],
+  "metro": [
+   "metro"
+  ],
+  "metropolitan": [
+   "thuộc thành phố lớn"
+  ],
+  "town": [
+   "thị trấn"
+  ],
+  "village": [
+   "Làng"
+  ],
+  "area": [
+   "Khu vực"
+  ],
+  "india": [
+   "Ấn Độ"
+  ],
+  "global south": [
+   "Nam bán cầu"
+  ],
+  "global": [
+   "Toàn cầu"
+  ],
+  "university": [
+   "Trường đại học"
+  ],
+  "shop": [
+   "cửa hàng"
+  ],
+  "lab": [
+   "phòng thực hành"
+  ],
+  "platform": [
+   "nền tảng"
+  ],
+  "platform fee": [
+   "phí nền tảng"
+  ],
+  "network": [
+   "mạng lưới"
+  ],
+  "trust": [
+   "Quỹ tín thác"
+  ],
+  "trust policy": [
+   "chính sách niềm tin"
+  ],
+  "bank": [
+   "ngân hàng"
+  ],
+  "police": [
+   "cảnh sát"
+  ],
+  "police verification": [
+   "xác minh của cảnh sát"
+  ],
+  "dashboard": [
+   "bảng điều khiển"
+  ],
+  "panel": [
+   "bảng"
+  ],
+  "login": [
+   "Đăng nhập"
+  ],
+  "logout": [
+   "đăng xuất"
+  ],
+  "password": [
+   "Mật khẩu"
+  ],
+  "account": [
+   "tài khoản"
+  ],
+  "accounts": [
+   "kế toán"
+  ],
+  "email": [
+   "Email"
+  ],
+  "mobile": [
+   "Di động"
+  ],
+  "inbox": [
+   "hộp thư đến"
+  ],
+  "spam": [
+   "thư rác"
+  ],
+  "session": [
+   "phiên"
+  ],
+  "server": [
+   "máy chủ"
+  ],
+  "browser": [
+   "trình duyệt"
+  ],
+  "internet": [
+   "internet"
+  ],
+  "online": [
+   "trực tuyến"
+  ],
+  "offline": [
+   "trực tiếp tại chỗ"
+  ],
+  "website": [
+   "Trang web"
+  ],
+  "portal": [
+   "cổng thông tin"
+  ],
+  "app": [
+   "ứng dụng"
+  ],
+  "software": [
+   "phần mềm"
+  ],
+  "device": [
+   "thiết bị"
+  ],
+  "laptop": [
+   "máy tính xách tay"
+  ],
+  "desktop": [
+   "máy tính để bàn"
+  ],
+  "computer": [
+   "máy tính"
+  ],
+  "link": [
+   "liên kết"
+  ],
+  "button": [
+   "nút"
+  ],
+  "master button": [
+   "nút chính"
+  ],
+  "master": [
+   "chính"
+  ],
+  "menu": [
+   "Menu"
+  ],
+  "page": [
+   "trang"
+  ],
+  "form": [
+   "biểu mẫu"
+  ],
+  "format": [
+   "định dạng"
+  ],
+  "font": [
+   "phông chữ"
+  ],
+  "code": [
+   "Mã"
+  ],
+  "referral code": [
+   "mã giới thiệu"
+  ],
+  "referral": [
+   "giới thiệu"
+  ],
+  "click": [
+   "bấm"
+  ],
+  "copy": [
+   "sao chép"
+  ],
+  "download": [
+   "Tải về"
+  ],
+  "upload": [
+   "tải lên"
+  ],
+  "print": [
+   "in"
+  ],
+  "share": [
+   "chia sẻ"
+  ],
+  "submit": [
+   "Nộp bài"
+  ],
+  "refresh": [
+   "tải lại"
+  ],
+  "search": [
+   "Tìm"
+  ],
+  "preview": [
+   "xem trước"
+  ],
+  "free preview": [
+   "xem trước miễn phí"
+  ],
+  "status": [
+   "trạng thái"
+  ],
+  "step": [
+   "bước"
+  ],
+  "mode": [
+   "chế độ"
+  ],
+  "slot": [
+   "khung giờ"
+  ],
+  "seat": [
+   "chỗ ngồi"
+  ],
+  "batch": [
+   "Nhóm"
+  ],
+  "tag": [
+   "thẻ"
+  ],
+  "banner": [
+   "biểu ngữ"
+  ],
+  "poster": [
+   "áp phích"
+  ],
+  "thumbnail": [
+   "ảnh thu nhỏ"
+  ],
+  "logo": [
+   "logo"
+  ],
+  "image": [
+   "hình ảnh"
+  ],
+  "video": [
+   "Video"
+  ],
+  "live video": [
+   "video trực tiếp"
+  ],
+  "voice": [
+   "giọng nói"
+  ],
+  "recording": [
+   "bản ghi"
+  ],
+  "live": [
+   "trực tiếp"
+  ],
+  "live class": [
+   "lớp trực tiếp"
+  ],
+  "post": [
+   "Vị trí"
+  ],
+  "channel": [
+   "kênh"
+  ],
+  "script": [
+   "kịch bản"
+  ],
+  "prompt": [
+   "câu lệnh"
+  ],
+  "tools": [
+   "công cụ"
+  ],
+  "robot": [
+   "robot"
+  ],
+  "check robot": [
+   "robot kiểm tra"
+  ],
+  "data": [
+   "Dữ liệu"
+  ],
+  "database": [
+   "cơ sở dữ liệu"
+  ],
+  "record": [
+   "hồ sơ"
+  ],
+  "log": [
+   "nhật ký"
+  ],
+  "backup": [
+   "bản sao lưu"
+  ],
+  "key": [
+   "khóa"
+  ],
+  "access": [
+   "quyền truy cập"
+  ],
+  "permission": [
+   "sự cho phép"
+  ],
+  "credentials": [
+   "thông tin đăng nhập"
+  ],
+  "hack": [
+   "xâm nhập trái phép"
+  ],
+  "leak": [
+   "rò rỉ"
+  ],
+  "block": [
+   "Block"
+  ],
+  "crash": [
+   "sập"
+  ],
+  "patch": [
+   "bản vá"
+  ],
+  "firewall": [
+   "tường lửa"
+  ],
+  "cyber": [
+   "không gian mạng"
+  ],
+  "uptime": [
+   "thời gian hoạt động"
+  ],
+  "connectivity": [
+   "khả năng kết nối"
+  ],
+  "connection": [
+   "kết nối"
+  ],
+  "control": [
+   "kiểm soát"
+  ],
+  "audit": [
+   "kiểm toán"
+  ],
+  "audit trail": [
+   "dấu vết kiểm toán"
+  ],
+  "trail": [
+   "dấu vết"
+  ],
+  "privacy": [
+   "quyền riêng tư"
+  ],
+  "privacy by design": [
+   "riêng tư ngay từ thiết kế"
+  ],
+  "deploy": [
+   "triển khai"
+  ],
+  "function": [
+   "chức năng"
+  ],
+  "cloud": [
+   "đám mây"
+  ],
+  "push": [
+   "gửi đi"
+  ],
+  "feature": [
+   "tính năng"
+  ],
+  "flow": [
+   "quy trình"
+  ],
+  "source": [
+   "Nguồn"
+  ],
+  "handover": [
+   "bàn giao"
+  ],
+  "delegation": [
+   "ủy quyền"
+  ],
+  "approval": [
+   "Phê duyệt"
+  ],
+  "approve": [
+   "Duyệt"
+  ],
+  "approved": [
+   "Đã duyệt"
+  ],
+  "reject": [
+   "Từ chối"
+  ],
+  "provisional": [
+   "tạm thời"
+  ],
+  "pending": [
+   "đang chờ"
+  ],
+  "active": [
+   "Đang hoạt động"
+  ],
+  "hold": [
+   "tạm dừng"
+  ],
+  "un hold": [
+   "bỏ tạm dừng"
+  ],
+  "transfer": [
+   "Chuyển việc"
+  ],
+  "verification": [
+   "xác minh"
+  ],
+  "verify": [
+   "Xác minh"
+  ],
+  "verified": [
+   "Đã xác minh"
+  ],
+  "verified badge": [
+   "Huy hiệu đã xác minh"
+  ],
+  "badge": [
+   "Huy hiệu"
+  ],
+  "golden pass": [
+   "Thẻ Vàng"
+  ],
+  "golden badge": [
+   "Huy hiệu Vàng"
+  ],
+  "golden": [
+   "vàng"
+  ],
+  "pass": [
+   "Đậu"
+  ],
+  "green tick": [
+   "Dấu tích xanh"
+  ],
+  "green": [
+   "Xanh lá"
+  ],
+  "tick": [
+   "dấu tích"
+  ],
+  "yellow": [
+   "vàng"
+  ],
+  "notice": [
+   "thông báo"
+  ],
+  "short notice": [
+   "thông báo ngắn hạn"
+  ],
+  "short": [
+   "ngắn"
+  ],
+  "show cause": [
+   "yêu cầu giải trình"
+  ],
+  "suspension": [
+   "đình chỉ"
+  ],
+  "emergency suspension": [
+   "đình chỉ khẩn cấp"
+  ],
+  "emergency": [
+   "khẩn cấp"
+  ],
+  "rules": [
+   "Quy định"
+  ],
+  "terms": [
+   "điều khoản"
+  ],
+  "policy": [
+   "chính sách"
+  ],
+  "charter": [
+   "hiến chương"
+  ],
+  "annexure": [
+   "phụ lục"
+  ],
+  "article": [
+   "điều"
+  ],
+  "act": [
+   "đạo luật"
+  ],
+  "agreement": [
+   "thỏa thuận"
+  ],
+  "compliance": [
+   "tuân thủ"
+  ],
+  "license": [
+   "giấy phép"
+  ],
+  "copyright": [
+   "bản quyền"
+  ],
+  "moral rights": [
+   "quyền nhân thân"
+  ],
+  "moral": [
+   "đạo đức"
+  ],
+  "rights": [
+   "quyền"
+  ],
+  "integrity": [
+   "sự liêm chính"
+  ],
+  "fairness": [
+   "sự công bằng"
+  ],
+  "fraud": [
+   "gian lận"
+  ],
+  "complaint": [
+   "Khiếu nại"
+  ],
+  "disclaimer": [
+   "lưu ý miễn trách"
+  ],
+  "guarantee": [
+   "cam đoan"
+  ],
+  "guaranteed": [
+   "được cam đoan"
+  ],
+  "warranty": [
+   "bảo hành"
+  ],
+  "official": [
+   "chính thức"
+  ],
+  "original": [
+   "Bản gốc"
+  ],
+  "public": [
+   "công khai"
+  ],
+  "internal": [
+   "nội bộ"
+  ],
+  "technical": [
+   "kỹ thuật"
+  ],
+  "norm": [
+   "chuẩn mực"
+  ],
+  "child labor": [
+   "lao động trẻ em"
+  ],
+  "minimum wage act": [
+   "Luật lương tối thiểu"
+  ],
+  "minimum wage": [
+   "lương tối thiểu"
+  ],
+  "minimum": [
+   "tối thiểu"
+  ],
+  "wage": [
+   "tiền công"
+  ],
+  "human trafficking": [
+   "buôn bán người"
+  ],
+  "human": [
+   "con người"
+  ],
+  "trafficking": [
+   "buôn bán trái phép"
+  ],
+  "work from home": [
+   "làm việc tại nhà"
+  ],
+  "bypass": [
+   "đi vòng"
+  ],
+  "shortcut": [
+   "lối tắt"
+  ],
+  "manual": [
+   "thủ công"
+  ],
+  "designation": [
+   "Chức danh"
+  ],
+  "role": [
+   "Vai trò"
+  ],
+  "fee": [
+   "phí"
+  ],
+  "fees": [
+   "các khoản phí"
+  ],
+  "paid": [
+   "Đã trả"
+  ],
+  "free": [
+   "miễn phí"
+  ],
+  "payment": [
+   "thanh toán"
+  ],
+  "refund": [
+   "Hoàn tiền"
+  ],
+  "commission": [
+   "hoa hồng"
+  ],
+  "royalty": [
+   "tiền bản quyền"
+  ],
+  "revenue": [
+   "doanh thu"
+  ],
+  "income": [
+   "Thu"
+  ],
+  "stipend": [
+   "trợ cấp"
+  ],
+  "fund": [
+   "quỹ"
+  ],
+  "gift": [
+   "quà tặng"
+  ],
+  "loan": [
+   "loan"
+  ],
+  "disbursement": [
+   "giải ngân"
+  ],
+  "slab": [
+   "bậc"
+  ],
+  "rate": [
+   "mức giá"
+  ],
+  "bill": [
+   "hóa đơn"
+  ],
+  "order": [
+   "đơn hàng"
+  ],
+  "booking": [
+   "đặt chỗ"
+  ],
+  "cancel": [
+   "Hủy"
+  ],
+  "escrow": [
+   "tài khoản ký quỹ"
+  ],
+  "cheque": [
+   "séc"
+  ],
+  "passbook": [
+   "sổ ngân hàng"
+  ],
+  "processing": [
+   "xử lý"
+  ],
+  "advance": [
+   "trả trước"
+  ],
+  "split": [
+   "Phần chia"
+  ],
+  "empanelment": [
+   "đưa vào danh sách ủy quyền"
+  ],
+  "course": [
+   "khóa học"
+  ],
+  "class": [
+   "Buổi học"
+  ],
+  "lesson": [
+   "bài học"
+  ],
+  "module": [
+   "học phần"
+  ],
+  "content": [
+   "nội dung"
+  ],
+  "material": [
+   "tài liệu"
+  ],
+  "study material": [
+   "tài liệu học tập"
+  ],
+  "study": [
+   "học"
+  ],
+  "notes": [
+   "ghi chú"
+  ],
+  "coaching": [
+   "luyện thi"
+  ],
+  "training": [
+   "huấn luyện"
+  ],
+  "practical": [
+   "thực hành"
+  ],
+  "exam": [
+   "Kỳ thi"
+  ],
+  "test": [
+   "bài kiểm tra"
+  ],
+  "result": [
+   "kết quả"
+  ],
+  "score": [
+   "Điểm số"
+  ],
+  "grade": [
+   "hạng"
+  ],
+  "fail": [
+   "không đạt"
+  ],
+  "qualifying": [
+   "đạt yêu cầu"
+  ],
+  "certificate": [
+   "Chứng chỉ"
+  ],
+  "aptitude": [
+   "sở thích nghề nghiệp"
+  ],
+  "career": [
+   "nghề nghiệp"
+  ],
+  "admission": [
+   "nhập học"
+  ],
+  "enrollment": [
+   "ghi danh"
+  ],
+  "enrolled": [
+   "đã ghi danh"
+  ],
+  "registration": [
+   "đăng ký"
+  ],
+  "registrations": [
+   "các lượt đăng ký"
+  ],
+  "register": [
+   "đăng ký"
+  ],
+  "registered": [
+   "đã đăng ký"
+  ],
+  "apprenticeship": [
+   "học việc"
+  ],
+  "placement": [
+   "bố trí việc làm"
+  ],
+  "job": [
+   "Đi làm"
+  ],
+  "jobs": [
+   "các việc làm"
+  ],
+  "joining": [
+   "tham gia"
+  ],
+  "work": [
+   "công việc"
+  ],
+  "tour": [
+   "chuyến tham quan"
+  ],
+  "industrial tour": [
+   "Tham quan công nghiệp"
+  ],
+  "industrial area": [
+   "khu công nghiệp"
+  ],
+  "industrial": [
+   "công nghiệp"
+  ],
+  "business": [
+   "Cơ sở kinh doanh"
+  ],
+  "project": [
+   "dự án"
+  ],
+  "project report": [
+   "báo cáo dự án"
+  ],
+  "bank finance ready": [
+   "sẵn sàng cho vay ngân hàng"
+  ],
+  "report": [
+   "báo cáo"
+  ],
+  "ready": [
+   "sẵn sàng"
+  ],
+  "marketing": [
+   "tiếp thị"
+  ],
+  "branding": [
+   "xây dựng thương hiệu"
+  ],
+  "brand": [
+   "thương hiệu"
+  ],
+  "packaging": [
+   "đóng gói"
+  ],
+  "delivery": [
+   "giao hàng"
+  ],
+  "export": [
+   "xuất khẩu"
+  ],
+  "listing": [
+   "đăng danh sách"
+  ],
+  "rating": [
+   "đánh giá"
+  ],
+  "star rating": [
+   "đánh giá sao"
+  ],
+  "star": [
+   "sao"
+  ],
+  "testimonials": [
+   "lời chứng thực"
+  ],
+  "portfolio": [
+   "hồ sơ năng lực"
+  ],
+  "ecosystem": [
+   "hệ sinh thái"
+  ],
+  "blueprint": [
+   "bản kế hoạch"
+  ],
+  "mission": [
+   "sứ mệnh"
+  ],
+  "first customer mission": [
+   "Sứ mệnh khách hàng đầu tiên"
+  ],
+  "first": [
+   "đầu tiên"
+  ],
+  "recovery": [
+   "phục hồi"
+  ],
+  "turn key": [
+   "trọn gói"
+  ],
+  "design": [
+   "thiết kế"
+  ],
+  "electronics": [
+   "điện tử"
+  ],
+  "digital": [
+   "số"
+  ],
+  "analytics": [
+   "phân tích"
+  ],
+  "sector": [
+   "Lĩnh vực"
+  ],
+  "stand up india": [
+   "Stand Up India (chương trình vay vốn của Ấn Độ)"
+  ],
+  "name": [
+   "Tên"
+  ],
+  "number": [
+   "số"
+  ],
+  "unique": [
+   "duy nhất"
+  ],
+  "unique number": [
+   "số duy nhất"
+  ],
+  "detail": [
+   "chi tiết"
+  ],
+  "details": [
+   "các chi tiết"
+  ],
+  "history": [
+   "Lịch sử"
+  ],
+  "action": [
+   "hành động"
+  ],
+  "cycle": [
+   "chu kỳ"
+  ],
+  "functioning": [
+   "hoạt động"
+  ],
+  "support": [
+   "hỗ trợ"
+  ],
+  "review": [
+   "xem xét"
+  ],
+  "version": [
+   "phiên bản"
+  ],
+  "tier": [
+   "cấp"
+  ],
+  "best": [
+   "tốt nhất"
+  ],
+  "immediate": [
+   "ngay lập tức"
+  ],
+  "final": [
+   "cuối cùng"
+  ],
+  "lifetime": [
+   "trọn đời"
+  ],
+  "future": [
+   "Tương lai"
+  ],
+  "other": [
+   "Khác"
+  ],
+  "english": [
+   "Tiếng Anh"
+  ],
+  "japanese": [
+   "Tiếng Nhật"
+  ],
+  "roman capital": [
+   "chữ Latinh in hoa"
+  ],
+  "roman": [
+   "chữ Latinh"
+  ],
+  "capital": [
+   "chữ in hoa"
+  ],
+  "bracket": [
+   "dấu ngoặc"
+  ],
+  "square bracket": [
+   "dấu ngoặc vuông"
+  ],
+  "square": [
+   "vuông"
+  ],
+  "space": [
+   "khoảng trống"
+  ],
+  "text": [
+   "văn bản"
+  ],
+  "passport": [
+   "hộ chiếu"
+  ],
+  "voter": [
+   "cử tri"
+  ],
+  "masters": [
+   "thạc sĩ"
+  ],
+  "govt": [
+   "chính phủ"
+  ],
+  "just in time": [
+   "đúng lúc cần"
+  ],
+  "close up": [
+   "cận cảnh"
+  ],
+  "publish": [
+   "đăng tải"
+  ],
+  "apply": [
+   "nộp đơn"
+  ],
+  "add": [
+   "Thêm"
+  ],
+  "valid": [
+   "hợp lệ"
+  ],
+  "generation": [
+   "tạo ra"
+  ],
+  "kind": [
+   "loại"
+  ],
+  "reason": [
+   "Lý do"
+  ],
+  "purpose": [
+   "mục đích"
+  ],
+  "type": [
+   "kiểu"
+  ],
+  "label": [
+   "nhãn"
+  ],
+  "labels": [
+   "các nhãn"
+  ],
+  "diagram": [
+   "sơ đồ"
+  ],
+  "element": [
+   "phần tử"
+  ],
+  "sync": [
+   "đồng bộ"
+  ],
+  "parse": [
+   "phân tích cú pháp"
+  ],
+  "call": [
+   "cuộc gọi"
+  ],
+  "video call": [
+   "Gọi video"
+  ],
+  "registration no": [
+   "số đăng ký"
+  ],
+  "reg no": [
+   "số đăng ký"
+  ],
+  "data entry": [
+   "nhập liệu"
+  ],
+  "entry": [
+   "mục nhập"
+  ],
+  "voter id": [
+   "thẻ cử tri"
+  ],
+  "supersedes": [
+   "thay thế"
+  ],
+  "original content only": [
+   "chỉ nội dung gốc"
+  ],
+  "only": [
+   "chỉ"
+  ],
+  "institutional details": [
+   "thông tin tổ chức"
+  ],
+  "accreditations": [
+   "sự công nhận"
+  ],
+  "view": [
+   "Xem"
+  ],
+  "reg": [
+   "đăng ký"
+  ],
+  "company": [
+   "công ty"
+  ],
+  "international": [
+   "quốc tế"
+  ],
+  "driving licence": [
+   "bằng lái xe"
+  ],
+  "licence": [
+   "giấy phép"
+  ],
+  "state / country head": [
+   "Trưởng bang / quốc gia"
+  ],
+  "admin dashboard": [
+   "bảng điều khiển quản trị"
+  ],
+  "volunteer dashboard": [
+   "bảng điều khiển tình nguyện viên"
+  ],
+  "founder dashboard": [
+   "bảng điều khiển người sáng lập"
+  ],
+  "rm dashboard": [
+   "bảng điều khiển RM"
+  ],
+  "zm dashboard": [
+   "bảng điều khiển ZM"
+  ],
+  "than": [
+   "than"
+  ],
+  "pin": [
+   "pin"
+  ],
+  "photo": [
+   "photo"
+  ],
+  "on": [
+   "on"
+  ],
+  "tin": [
+   "tin"
+  ],
+  "may": [
+   "may"
+  ],
+  "can": [
+   "can"
+  ],
+  "cho": [
+   "cho"
+  ],
+  "long": [
+   "long"
+  ],
+  "con": [
+   "con"
+  ],
+  "do": [
+   "do"
+  ],
+  "an": [
+   "an"
+  ],
+  "to": [
+   "to"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "for",
+  "score",
+  "login",
+  "download",
+  "email",
+  "com",
+  "ID",
+  "original",
+  "normal",
+  "final",
+  "total",
+  "social",
+  "local",
+  "digital",
+  "capital",
+  "moral",
+  "global",
+  "marketing",
+  "status",
+  "robot",
+  "badge",
+  "menu",
+  "link",
+  "online",
+  "offline",
+  "spam",
+  "logo",
+  "script",
+  "software",
+  "hardware",
+  "e-mail",
+  "internet",
+  "site",
+  "web",
+  "app",
+  "data",
+  "an",
+  "on",
+  "tour",
+  "design",
+  "manual",
+  "revenue",
+  "date",
+  "real",
+  "base",
+  "escrow",
+  "banner",
+  "export",
+  "formal",
+  "table",
+  "note",
+  "use",
+  "some",
+  "come",
+  "fine",
+  "more",
+  "to",
+  "tin",
+  "hai",
+  "do",
+  "an",
+  "em",
+  "video"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Nhân viên tổng đài",
+  "Data Entry Operator": "Nhân viên nhập liệu",
+  "4th Grade Staff": "Nhân viên hạng 4",
+  "Marketing Manager": "Quản lý Tiếp thị",
+  "Social Media Manager": "Quản lý Mạng xã hội",
+  "Sweeper": "Nhân viên vệ sinh",
+  "Company / Firm": "Công ty / hãng",
+  "International / MNC": "Quốc tế / MNC"
+ }
+}

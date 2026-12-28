@@ -28,7 +28,7 @@ const SCRIPTS = {
   Beng: /[\u0980-\u09FF]/, Guru: /[\u0A00-\u0A7F]/, Gujr: /[\u0A80-\u0AFF]/,
   Orya: /[\u0B00-\u0B7F]/, Taml: /[\u0B80-\u0BFF]/, Telu: /[\u0C00-\u0C7F]/,
   Knda: /[\u0C80-\u0CFF]/, Mlym: /[\u0D00-\u0D7F]/, Sinh: /[\u0D80-\u0DFF]/,
-  Thai: /[\u0E00-\u0E7F]/, Mymr: /[\u1000-\u109F]/, Khmr: /[\u1780-\u17FF]/,
+  Thai: /[\u0E00-\u0E7F]/, Olck: /[\u1C50-\u1C7F]/, Mymr: /[\u1000-\u109F]/, Khmr: /[\u1780-\u17FF]/,
   Ethi: /[\u1200-\u139F]/, Hang: /[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/, Hans: /[\u4E00-\u9FFF]/,
   Jpan: /[\u3040-\u30FF\u4E00-\u9FFF]/
 };
@@ -41,7 +41,7 @@ const SCRIPT_GFAM = {
   Beng: ["Noto+Sans+Bengali"], Guru: ["Noto+Sans+Gurmukhi"], Gujr: ["Noto+Sans+Gujarati"],
   Orya: ["Noto+Sans+Oriya"], Taml: ["Noto+Sans+Tamil"], Telu: ["Noto+Sans+Telugu"],
   Knda: ["Noto+Sans+Kannada"], Mlym: ["Noto+Sans+Malayalam"], Sinh: ["Noto+Sans+Sinhala"],
-  Thai: ["Noto+Sans+Thai"], Mymr: ["Noto+Sans+Myanmar"], Khmr: ["Noto+Sans+Khmer"],
+  Thai: ["Noto+Sans+Thai"], Olck: ["Noto+Sans+Ol+Chiki"], Mymr: ["Noto+Sans+Myanmar"], Khmr: ["Noto+Sans+Khmer"],
   Ethi: ["Noto+Sans+Ethiopic"], Hang: ["Noto+Sans+KR"], Hans: ["Noto+Sans+SC"], Jpan: ["Noto+Sans+JP"]
 };
 const DEVA = /[\u0900-\u0963\u0966-\u097F]/;  /* रिसाव-जाँच: । ॥ (U+0964/65) सब भारतीय लिपियाँ साझा करती हैं — छूट */

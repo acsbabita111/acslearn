@@ -1,0 +1,1473 @@
+# generator/data/aptitude/yo/udyam.txt: योरूबा: 1172 उद्यमों के नाम (संख्या|नाम) · नतीजे में दिखते हैं
+# मूल: /assets/udyam_data.js (हिंदी) · पुल: उसी नाम का English [ ] भाग · पैनल names (generator/data/panel_i18n/yo.json) से एक-शब्दावली · AI-मसौदा, योरूबा भाषा-समिति की जाँच बाक़ी
+1|Ìrẹsì
+2|Àlìkámà
+3|Àgbàdo/ọkà
+4|Ẹ̀wà oríṣiríṣi
+5|Irúgbìn òróró (ẹ̀wà sóyà, músítádì)
+6|Ìrèké/ṣúgà
+7|Òwú
+8|Òwú jute
+9|Tíì
+10|Kọfí
+11|Máńgòrò
+12|Ọ̀gẹ̀dẹ̀
+13|Èso àjàrà/wáìnì
+14|Èso ápù
+15|Èso ọsàn
+16|Èso píà
+17|Kajú/èkùrọ́
+18|Èso búlúbẹ́rì
+19|Tòmátò/ànàmọ́
+20|Ẹ̀fọ́ atasánsán
+21|Ọ̀sìn màlúù wàrà
+22|Ọ̀sìn ewúrẹ́/àgùntàn
+23|Ọ̀sìn adìyẹ
+24|Ọ̀sìn ẹlẹ́dẹ̀
+25|Ọ̀sìn ẹja
+26|Ọ̀sìn oyin
+27|Ọ̀sìn kòkòrò sílíkì/sílíkì
+28|Ìpèsè irun àgùntàn
+29|Irun llama/alpaca
+30|Edé/oúnjẹ inú òkun
+31|Ọ̀gbìn ọparun
+32|Oko igi teak
+33|Ọ̀gbìn igi rọ́bà
+34|Àgbọn
+35|Epo pupa
+36|Kòkó
+37|Gọ́ọ̀mù igi/oje igi
+38|Igi fún ìwé
+39|Igi gẹdú
+40|Kọ́ọ̀kì (èèpo igi)
+41|Ata iyèré
+42|Atalẹ̀ pupa/atalẹ̀
+43|Kádámọ́mù
+44|Sáfúrónì
+45|Ewé aloe vera/ewé oògùn
+46|Hẹ́ńpù ilé iṣẹ́
+47|Ọkà quinoa
+48|Ewé dídùn stevia
+49|Vanilla
+50|Iṣẹ́ àgbẹ̀ láìlo kẹ́míkà
+51|Ẹ̀rọ ìlọ ìrẹsì/ìyẹ̀fun
+52|Ilé ìfún òróró jíjẹ
+53|Ṣíṣe ọjà wàrà
+54|Ṣíṣe ẹran
+55|Ṣíṣe oúnjẹ inú òkun
+56|Ṣíṣe èso/ẹ̀fọ́
+57|Ṣíṣe ọtí wáìnì/bíà
+58|Ṣíṣe ṣokoléètì
+59|Ilé búrẹ́dì
+60|Oúnjẹ dídì
+61|Èso inú iyọ̀/jáàmù/ọbẹ̀ chutney
+62|Ṣíṣe atasánsán
+63|Ṣíṣe oúnjẹ ẹran/adìyẹ
+64|Ọ̀gbìn òdòdó fún òwò
+65|Ọ̀gbìn ìrẹsì àti ẹja papọ̀
+66|Iṣẹ́ òróró àfọwọ́fún láìlo ooru
+67|Ẹ̀wọ̀n ìpèsè òdòdó fún òwò
+# ── समूह 2 ──
+68|Òkúta irin/irin
+69|Èédú
+70|Wúrà
+71|Dáyámọ́ńdì
+72|Bàbà
+73|Lítíọ́mù
+74|Kóbáàtì
+75|Nííkẹ́ẹ̀lì
+76|Bauxite/alumíníọ̀mù
+77|Yùréníọ́mù
+78|Àlùmọ́nì ilẹ̀ tó ṣọ̀wọ́n
+79|Gíránáìtì/mábù
+80|Iyọ̀
+81|Fọ́sífétì
+82|Pọ́táàṣì
+83|Epo rọ̀bì
+84|Gáàsì àdánidá
+85|Gáàsì àdánidá olómi (LNG)
+86|Ilé ìfọ́ epo
+# ── समूह 13 ──
+87|Kẹ́míkà láti epo rọ̀bì
+# ── समूह 2 ──
+88|Gáàsì CNG/PNG
+# ── समूह 20 ──
+89|Ethanol/epo ohun ọ̀gbìn
+90|Epo dísù láti ara ohun ọ̀gbìn
+# ── समूह 2 ──
+91|Iṣẹ́ wíwa èédú
+92|Iṣẹ́ kànga epo
+# ── समूह 20 ──
+93|Agbára oòrùn
+94|Agbára afẹ́fẹ́
+95|Iná láti ara omi
+96|Agbára ooru inú ilẹ̀
+97|Gáàsì ìgbẹ́
+98|Agbára ìgbì omi
+99|Háídírójìn aláwọ̀ ewé
+100|Ìtọ́jú iná sínú bátìrì
+101|Ṣíṣe pánẹ́ẹ̀lì oòrùn
+102|Ṣíṣe ẹ̀rọ iná afẹ́fẹ́
+103|Omi mímu inú ìgò
+104|Ìtọ́jú/ìfọ̀mọ́ omi
+105|Ìtọ́jú omi ìdọ̀tí
+106|Ìdarí ìdọ̀tí
+107|Àtúnlò
+# ── समूह 13 ──
+108|Ṣíṣe pọ́límà àti résínì
+# ── समूह 2 ──
+110|Iṣẹ́ ìwádìí àti àwárí ìsàlẹ̀ òkun
+# ── समूह 3 ──
+111|Ṣíṣe irin
+112|Ọjà alumíníọ̀mù
+113|Ọjà bàbà/idẹ
+114|Àga àti tábìlì irin
+115|Páìpù ilé iṣẹ́ àti ohun ìsopọ̀
+116|Ilé alágbékalẹ̀ irin
+117|Wáyà àti okùn iná
+118|Dída irin/ilé ìdárin
+119|Ṣíṣe ohun láti irin pẹlẹbẹ
+120|Sípíríǹgì àti ohun ìdè
+121|Ẹ̀rọ oko/tirakítọ̀
+122|Ẹ̀rọ ilé kíkọ́
+123|Ẹ̀rọ ìwakùsà
+124|Ẹ̀rọ ìdìpọ̀
+125|Ẹ̀rọ ṣíṣe aṣọ
+126|Ẹ̀rọ ṣíṣe oúnjẹ
+128|Ẹ̀rọ ìtẹ̀wé ńlá
+129|Ẹ̀rọ omi àti mọ́tò
+130|Ẹ̀rọ amúnáwá
+131|Ṣíṣe ọkọ̀ ayọ́kẹ́lẹ́
+132|Ṣíṣe ọ̀kadà àti skútà
+133|Ṣíṣe ọkọ̀ akẹ́rù/bọ́ọ̀sì
+134|Ṣíṣe tirakítọ̀
+135|Ọkọ̀ iná (EV)
+136|Ẹ̀yà ara ọkọ̀
+137|Táyà àti rọ́bà
+138|Gíláàsì ọkọ̀
+139|Ẹ̀rọ iná ọkọ̀
+140|Ṣíṣe ọ̀kadà
+141|Ṣíṣe ọkọ̀ òfurufú
+142|Ṣíṣe ọkọ̀ òfurufú hẹlikọ́pítà
+143|Ṣíṣe dírónù
+# ── समूह 24 ──
+145|Ohun èlò ààbò orílẹ̀-èdè
+146|Ètò rédà/ìṣọ́
+# ── समूह 3 ──
+148|Ẹ̀yà ara ọkọ̀ òfurufú àti òfurufú jíjìn
+150|Kíkọ́ ọkọ̀ ojú omi
+151|Pẹpẹ epo inú òkun
+152|Ọkọ̀ abẹ́ omi
+153|Ọkọ̀ apẹja
+154|Ọkọ̀ ojú omi ìgbádùn/ọkọ̀ olówó iyebíye
+155|Ẹ̀rọ èbúté
+# ── समूह 8 ──
+156|Iṣẹ́ ọkọ̀ ojú omi
+# ── समूह 3 ──
+158|Àtúnṣe ọkọ̀ ojú omi
+159|Yíyàwòrán ọkọ̀ ojú omi
+160|Gíláàsì pẹlẹbẹ àti gíláàsì ilé iṣẹ́
+161|Fífi iná bo irin àti ìbòrí ojú irin
+162|Ṣíṣe fáíbà gíláàsì àti ohun alápapọ̀
+# ── समूह 4 ──
+163|Kíkọ́ ilé gbígbé
+164|Ilé alágbèékà
+165|Kíkọ́ ilé òwò
+166|Kíkọ́ ìlú kékeré
+167|Ilé olówó pọ́ọ́kú
+168|Ilé tí a ti ṣe sílẹ̀
+169|Ilé aláwọ̀ ewé
+170|Ìmọ̀ ẹ̀rọ ilé ọlọ́gbọ́n
+171|Yíyàwòrán àti ọ̀ṣọ́ inú ilé
+172|Ìtúnṣe àyíká àti àwòrán ọgbà
+173|Kíkọ́ ojú ọ̀nà
+174|Kíkọ́ ojú irin
+175|Ọkọ̀ ojú irin métírò
+176|Kíkọ́ pápákọ̀ òfurufú
+177|Èbúté/ibùdókọ̀ ojú omi
+178|Afárá àti afárá òkè
+179|Kíkọ́ ìdídò omi
+180|Páìpù omi ńlá
+181|Wáyà ìgbé iná
+182|Fífi òpó ìbánisọ̀rọ̀ sí
+183|Kíkọ́ ọ̀nà abẹ́ ilẹ̀
+184|Kíkọ́ ibi ìwakùsà abẹ́ ilẹ̀
+185|Páìpù epo àti gáàsì
+186|Kíkọ́ ọgbà iná oòrùn
+187|Fífi oko iná afẹ́fẹ́ sí
+188|Kíkọ́ ilé iṣẹ́ iná núkílíà
+189|Kíkọ́ ilé ìwòsàn
+190|Kíkọ́ pápá ìṣeré
+191|Kíkọ́ ọgbà ilé iṣẹ́
+192|Agbègbè ọrọ̀ ajé pàtàkì (SEZ)
+# ── समूह 5 ──
+193|Òwú rírán
+194|Fọ́nrán àtọwọ́dá
+195|Ṣíṣe irun àgùntàn
+196|Ṣíṣe sílíkì
+197|Ọjà jute
+198|Híhun aṣọ lọ́wọ́
+199|Híhun aṣọ àti ìbọ̀sẹ̀
+200|Ṣíṣe aṣọ dẹ́nímù
+201|Aṣọ iṣẹ́ pàtàkì
+202|Aṣọ ìṣègùn
+203|Aṣọ tí a ti rán sílẹ̀ (RMG)
+204|Aṣọ eré ìdárayá
+205|Aṣọ olówó iyebíye
+206|Aṣọ ìbílẹ̀
+207|Aṣọ ọmọdé
+208|Aṣọ iṣẹ́/aṣọ ìdánimọ̀
+209|Aṣọ ìgbéyàwó
+210|Ilé aṣọ ayàwòrán
+211|Orúkọ ọjà aṣọ orí ayélujára
+212|Aṣọ olówó pọ́ọ́kú kíákíá
+213|Ọjà awọ
+214|Ṣíṣe bàtà
+215|Ṣíṣe báàgì ọwọ́
+216|Gàárì àti ìjánu
+217|Jákẹ́ẹ̀tì/aṣọ awọ
+218|Bàtà eré ìdárayá
+219|Awọ àtọwọ́dá/PU
+220|Bàtà ìbílẹ̀
+221|Awọ dídára fún òkè òkun
+222|Iṣẹ́ ṣíṣe awọ
+223|Ohun ọ̀ṣọ́ wúrà
+224|Ohun ọ̀ṣọ́ dáyámọ́ńdì
+225|Ohun ọ̀ṣọ́ fàdákà
+226|Ohun ọ̀ṣọ́ àfarawé/ìgbàlódé
+227|Ṣíṣe aago
+228|Díńgí ojú/ohun ojú
+229|Ohun èlò báàgì ọwọ́
+230|Bọ́tìnnì/ohun ìdè aṣọ
+231|Ohun ọ̀ṣọ́ ẹ̀yà/ìbílẹ̀
+232|Gígé òkúta iyebíye
+# ── समूह 6 ──
+233|Oògùn orúkọ gbogbogbò
+234|Èròjà pàtàkì inú oògùn (API)
+235|Ṣíṣe àjẹsára
+236|Ìmọ̀ ẹ̀rọ alààyè/oògùn alààyè
+237|Oògùn ewé/Ayurveda
+238|Oògùn homeopathy
+239|Ohun èlò ìṣègùn
+240|Ẹ̀rọ àyẹ̀wò àìsàn
+241|Ohun èlò ilé ìwòsàn
+242|Ohun èlò iṣẹ́ abẹ
+243|Ilé ìwòsàn/ilé ìtọ́jú
+244|Ìtọ́jú ìṣègùn orí ayélujára
+245|Ìrìnàjò ìṣègùn
+246|Iṣẹ́ ìtọ́jú eyín
+247|Ìtọ́jú ojú
+248|Iṣẹ́ ìlera ọpọlọ
+249|Ìtọ́jú àgbàlagbà
+250|Iṣẹ́ ìlera nílé
+251|Iṣẹ́ ọkọ̀ aláìsàn
+252|Báńkì ẹ̀jẹ̀/pílásímà
+253|Ìmọ̀ ẹ̀rọ alààyè fún iṣẹ́ àgbẹ̀
+254|Ìmọ̀ ẹ̀rọ alààyè ilé iṣẹ́
+255|Ìmọ̀ ẹ̀rọ alààyè inú òkun
+256|Ṣíṣe ìṣù ẹran ara
+257|Ìtọ́jú pẹ̀lú jíìnì
+258|Àyẹ̀wò DNA
+# ── समूह 1 ──
+259|Oògùn kòkòrò alààyè
+260|Ajílẹ̀ alààyè
+# ── समूह 6 ──
+261|Ọ̀gbìn sẹ́ẹ̀lì
+262|Ìwádìí sẹ́ẹ̀lì ìpìlẹ̀
+263|Oògùn ẹran àti ìlera ẹran
+# ── समूह 20 ──
+264|Ìdarí ìdọ̀tí ìṣègùn àti ìdọ̀tí eléwu
+# ── समूह 7 ──
+265|Ṣíṣe sọ́fítíwíà
+266|Ṣíṣe áàpù fóònù
+267|Iṣẹ́ kọ̀ǹpútà kíláòdù
+# ── समूह 24 ──
+268|Ààbò ayélujára
+# ── समूह 7 ──
+269|Ọgbọ́n àtọwọ́dá àti ẹ̀kọ́ ẹ̀rọ (AI/ML)
+270|Blockchain
+271|Íńtánẹ́ẹ̀tì ti àwọn ohun èlò (IoT)
+272|Ojú ayé àfikún àti ojú ayé àtọwọ́dá (AR/VR)
+273|Géèmù
+274|Metaverse
+275|Ṣíṣe sẹmikọ́ńdọ́kítọ̀/chip
+276|Ṣíṣe kọ̀ǹpútà/kọ̀ǹpútà alágbèéká
+277|Ṣíṣe fóònù/fóònù ìgbàlódé
+278|Tẹlifíṣọ̀n/ẹ̀rọ iná ilé
+279|Ẹ̀rọ iná ilé iṣẹ́
+280|Pátákó ẹ̀rọ iná títẹ̀ (PCB)
+281|Ṣíṣe LED/ojú ìfihàn
+282|Ẹ̀yà ara ẹ̀rọ iná
+283|Ẹ̀rọ ìtẹ̀wé 3D
+284|Kọ̀ǹpútà kúántọ́mù
+285|Nẹ́tíwọ́ọ̀kì fóònù (4G/5G)
+286|Olùpèsè íńtánẹ́ẹ̀tì (ISP)
+287|Ìbánisọ̀rọ̀ sátẹ́láìtì
+288|Tẹlifíṣọ̀n okùn/pẹpẹ OTT (fídíò orí ayélujára)
+# ── समूह 10 ──
+289|Ìgbóhùnsáfẹ́fẹ́ rédíò
+# ── समूह 7 ──
+290|Nẹ́tíwọ́ọ̀kì okùn fáíbà
+291|Ẹ̀rọ ìbánisọ̀rọ̀
+292|Ibùdó ìpè/BPO (iṣẹ́ òwò fún ilé-iṣẹ́ mìíràn)
+# ── समूह 18 ──
+293|Ibùdó dátà
+# ── समूह 7 ──
+294|Wáyà abẹ́ òkun
+295|Pẹpẹ òwò orí ayélujára
+296|Ilé-iṣẹ́ ìpolówó díjítà
+# ── समूह 10 ──
+297|Ṣíṣẹ̀dá àkóónú
+# ── समूह 23 ──
+299|Ìmọ̀ ẹ̀rọ ìṣúná (fintech)
+# ── समूह 7 ──
+300|Pẹpẹ ìkànnì àjọlò
+301|Ẹ̀rọ ìwádìí ayélujára
+# ── समूह 10 ──
+302|Ìròyìn/agbéròyìnjáde díjítà
+# ── समूह 7 ──
+303|Pẹpẹ iṣẹ́ òmìnira
+304|Sọ́fítíwíà bí iṣẹ́ aláyálò (SaaS)
+305|Ilé iṣẹ́ ipa ìríran àti àwòrán kọ̀ǹpútà (VFX/CGI)
+# ── समूह 18 ──
+306|Ohun èlò ibùdó dátà
+307|Ohun èlò ìtutù àti iná ibùdó dátà
+# ── समूह 8 ──
+308|Ìrìnnà ọkọ̀ akẹ́rù
+309|Ìrìnnà bọ́ọ̀sì
+310|Iṣẹ́ takisí/ọkọ̀ èrò
+311|Kẹ̀kẹ́ ẹlẹ́sẹ̀ mẹ́ta oníná/kẹ̀kẹ́ márúwá
+312|Ìfiránṣẹ́ ọjà/dé ẹnu ọ̀nà
+313|Pípe ọkọ̀ (takisí orí áàpù)
+314|Ilé-iṣẹ́ ìrìnnà ẹrù
+315|Adìpọ̀ àti akólé kiri
+316|Yíyá ọkọ̀ lò
+317|Ọ̀wọ́ ọkọ̀ iná
+318|Ọkọ̀ ojú irin èrò
+319|Ọkọ̀ ojú irin ẹrù
+320|Iṣẹ́ ọkọ̀ ojú irin métírò
+321|Ṣíṣe ẹ̀rọ ọkọ̀ ojú irin
+322|Ìtọ́jú ojú irin
+323|Ọkọ̀ ojú irin eré
+# ── समूह 10 ──
+324|Oúnjẹ inú ọkọ̀ ojú irin
+325|Ìrìnàjò ìgbádùn ọkọ̀ ojú irin
+# ── समूह 8 ──
+326|Ọkọ̀ ojú irin fúyẹ́/trám
+327|Hyperloop
+328|Ìrìnnà ẹrù inú àpótí ńlá lójú omi
+329|Ọkọ̀ ojú omi ẹrù púpọ̀
+330|Iṣẹ́ èbúté
+# ── समूह 1 ──
+331|Iṣẹ́ ẹja pípa
+# ── समूह 8 ──
+332|Iṣẹ́ ọkọ̀ ojú omi arìnnà
+333|Ọkọ̀ ojú omi ìgbádùn
+334|Iṣẹ́ ọkọ̀ epo
+336|Ìpèsè ohun èlò fún ọkọ̀ ojú omi
+337|Iṣẹ́ gbígbẹ́ ìsàlẹ̀ omi
+338|Ọkọ̀ òfurufú èrò
+339|Ọkọ̀ òfurufú ẹrù
+340|Iṣẹ́ pápákọ̀ òfurufú
+341|Ìtọ́jú ọkọ̀ òfurufú
+342|Epo ọkọ̀ òfurufú
+343|Iṣẹ́ hẹlikọ́pítà
+344|Ìfiránṣẹ́ pẹ̀lú dírónù
+345|Ìdarí ìrìnnà òfurufú
+347|Yíyá ọkọ̀ òfurufú àdáni
+348|Ìtọ́jú ẹrù ní ilé ìkẹ́rù
+349|Ibi ìtọ́jú tútù
+350|Ìtọ́jú ọkà/ilé ọkà
+351|Iṣẹ́ fífi èéfín pa kòkòrò
+352|Ìmọ̀ ẹ̀rọ ìrìnnà ẹrù
+353|Ìdarí ẹ̀wọ̀n ìpèsè
+354|Ìyọ̀ǹda ẹrù ní aṣọ́bodè
+355|Ìṣètò gbígbé ẹrù
+356|Ìrìnnà ẹrù láti ọwọ́ ilé-iṣẹ́ kẹta (3PL)
+357|Dídì àti ìfiránṣẹ́ ọjà orí ayélujára
+358|Ìfiránṣẹ́ kíákíá àti ẹrù sí òkè òkun
+359|Ìrìnnà oògùn nínú òtútù
+# ── समूह 9 ──
+360|Ilé ìtajà ńlá/ilé ìtajà ńláńlá
+361|Ilé ìtajà ọjà kan pàtó
+362|Títa ọjà orí ayélujára
+363|Ilé ìtajà ńlá
+364|Ilé ìtajà kékeré àdúgbò
+365|Ẹ̀ka ilé oògùn/Jan Aushadhi (oògùn ìjọba olówó pọ́ọ́kú)
+366|Ilé epo/títa epo
+367|Títa ẹ̀rọ iná
+368|Títa aṣọ
+369|Títa ọkọ̀
+370|Òwò irè oko
+371|Òwò ọjà ilé iṣẹ́
+# ── समूह 14 ──
+372|Òwò ìkówọlé/ìkójáde
+# ── समूह 9 ──
+373|Òwò dáyámọ́ńdì/òkúta iyebíye
+# ── समूह 23 ──
+374|Ọjà pàṣípààrọ̀ ohun ọ̀gbìn àti àlùmọ́nì
+# ── समूह 9 ──
+375|Òwò irin
+376|Òwò kẹ́míkà
+377|Títa oúnjẹ ní oṣùwọ̀n
+378|Ìpín ọjà ẹ̀rọ iná
+379|Ìpín oògùn
+# ── समूह 23 ──
+380|Iṣẹ́ báńkì òwò
+381|Owó yíyá kékeré/MFI
+382|Iṣẹ́ báńkì ìdókòwò
+383|Ọjà ìdókòwò
+384|Owó ìdókòwò àpapọ̀
+385|Ìbánigbófò
+386|Owó ìfẹ̀yìntì
+387|Owó ìdókòwò fún òwò tuntun
+388|Ìdókòwò sí ilé-iṣẹ́ àdáni
+# ── समूह 9 ──
+390|Ilé àti ilẹ̀ ìgbé
+391|Ilé àti ilẹ̀ òwò
+392|Ilé àti ilẹ̀ ilé iṣẹ́
+# ── समूह 4 ──
+393|Ìdàgbàsókè ilẹ̀
+# ── समूह 23 ──
+394|Àpapọ̀ owó ìdókòwò ilé àti ilẹ̀ (REIT)
+# ── समूह 9 ──
+395|Ìdarí ilé àti ilẹ̀
+# ── समूह 7 ──
+396|Ìmọ̀ ẹ̀rọ ilé àti ilẹ̀ (proptech)
+# ── समूह 4 ──
+397|Ìmọ̀ràn ilé kíkọ́
+398|Ìṣètò ìlú
+399|Kíkọ́ ìlú ọlọ́gbọ́n
+# ── समूह 9 ──
+400|Ìdíyelé àti wíwọn ohun ìní
+401|Ibi iṣẹ́ àpapọ̀ àti ọ́fíìsì tí a ń bójú tó
+402|Yíyá ẹ̀rọ ilé iṣẹ́ àti ọ̀wọ́ ọkọ̀
+# ── समूह 10 ──
+403|Hòtẹ́ẹ̀lì/ibi ìsinmi
+404|Olùṣètò ìrìnàjò
+405|Ìrìnàjò onígboyà
+407|Ìrìnàjò àyíká
+408|Ìrìnàjò àṣà
+410|Ìrìnàjò ìgbádùn ojú omi
+411|Ìrìnàjò ìlera ara
+412|Ìrìnàjò oko/ìrìnàjò ọtí wáìnì
+413|Ilé oúnjẹ olówó ńlá
+414|Oúnjẹ ojú pópó/dhaba
+415|Ẹ̀ka ilé oúnjẹ kíákíá
+416|Iṣẹ́ ìpèsè oúnjẹ
+417|Ilé ìdáná orí ayélujára
+418|Áàpù ìfiránṣẹ́ oúnjẹ
+419|Ilé búrẹ́dì/ilé kọfí
+420|Ilé ọtí/pọ́ọ̀bù
+421|Ọkọ̀ oúnjẹ
+422|Ìpèsè oúnjẹ fún ilé-iṣẹ́ àti ilé ẹ̀kọ́
+423|Ṣíṣe fíìmù/sinimá
+424|Ṣíṣe ètò tẹlifíṣọ̀n
+425|Pẹpẹ fídíò orí ayélujára (OTT)
+426|Ṣíṣe orin
+428|Ọgbà ìgbádùn/ọgbà eré
+# ── समूह 22 ──
+429|Ìdánilárayá eré ìdárayá
+# ── समूह 10 ──
+430|Eré apanilẹ́rìn-ín/àwàdà orí ìtàgé
+431|Sẹ́kọ́ọ̀sì/eré orí ìtàgé
+# ── समूह 22 ──
+432|Ilé ẹ̀kọ́ àti ẹgbẹ́ ìdíje géèmù
+433|Líìgì àti ẹgbẹ́ kíríkẹ́ẹ̀tì
+434|Ìdarí ẹgbẹ́ àti líìgì bọ́ọ̀lù ẹlẹ́sẹ̀
+435|Líìgì àti ẹgbẹ́ bọ́ọ̀lù alápẹ̀rẹ̀
+436|Tẹ́nìsì
+437|Eré ìdárayá Olympics
+438|Ṣíṣe ohun èlò eré ìdárayá
+439|Ilé ẹ̀kọ́ eré ìdárayá
+440|Aṣaralóore eléré ìdárayá
+# ── समूह 11 ──
+442|Ilé ẹ̀kọ́ jẹ́lé-ó-sinmi/ilé eré
+443|Ilé ẹ̀kọ́ alákọ̀ọ́bẹ̀rẹ̀
+444|Ilé ẹ̀kọ́ girama
+445|Ilé ẹ̀kọ́ CBSE/ICSE
+446|Ilé ẹ̀kọ́ àgbáyé
+447|Ẹ̀kọ́ pàtàkì fún ọmọ aláìní pàtàkì
+448|Ẹ̀kọ́ nílé
+449|Ilé ẹ̀kọ́ orí ayélujára
+450|Ilé ẹ̀kọ́ onílé gbígbé
+451|Ilé ẹ̀kọ́ girama iṣẹ́ ọwọ́
+452|Kọ́lẹ́jì ìmọ̀ ẹ̀rọ
+453|Kọ́lẹ́jì ìṣègùn
+454|Ilé ẹ̀kọ́ òwò/MBA
+455|Ilé ẹ̀kọ́ òfin
+456|Kọ́lẹ́jì iṣẹ́ ọnà àti sáyẹ́ǹsì
+457|Kọ́lẹ́jì iṣẹ́ àgbẹ̀
+458|Kọ́lẹ́jì iṣẹ́ ọnà
+459|Kọ́lẹ́jì oògùn
+460|Ilé ẹ̀kọ́ àwòrán ilé
+461|Yunifásítì
+462|ITI/pọ́lítẹ́kíníìkì
+463|Ilé ẹ̀kọ́ kọ̀ǹpútà
+464|Ibùdó ìdàgbàsókè ìmọ̀ iṣẹ́
+465|Ilé ẹ̀kọ́ ọkọ̀ wíwà
+466|Ilé ẹ̀kọ́ ìṣaralóge/ìpara
+467|Ilé ẹ̀kọ́ oúnjẹ sísè/ìdáná
+468|Ilé ẹ̀kọ́ èdè
+469|Ilé ẹ̀kọ́ orin/ijó
+471|Ìdánilẹ́kọ̀ọ́ ìrìnnà òfurufú
+472|Ìmọ̀ ẹ̀rọ ẹ̀kọ́ (ed-tech)
+473|Kọ́ọ̀sì ńlá orí ayélujára fún gbogbo ènìyàn (MOOC)
+474|Áàpù kíkọ́ èdè
+475|Pẹpẹ ìmúrasílẹ̀ ìdánwò
+476|Ìdánilẹ́kọ̀ọ́ ilé-iṣẹ́ ńlá
+477|Ìwé ẹ̀rí iṣẹ́ amọṣẹ́
+478|Ẹ̀kọ́ kánkán lórí kíkọ kóòdù
+479|Kíkọ́ni orí ayélujára
+480|Áàpù ẹ̀kọ́ ọmọdé
+481|Pẹpẹ àyẹ̀wò ìmọ̀ iṣẹ́
+482|Ìwádìí àti ìdàgbàsókè oògùn
+483|Ìwádìí iṣẹ́ àgbẹ̀
+484|Ìwádìí òfurufú jíjìn
+485|Ìwádìí sáyẹ́ǹsì ohun èlò
+486|Yàrá ìwádìí AI/ML
+487|Ìwádìí ojú ọjọ́
+488|Ìwádìí òkun
+489|Ìwádìí ààbò orílẹ̀-èdè
+490|Ilé èrò/ìwádìí ìlànà
+491|Títẹ ìwé ẹ̀kọ́
+# ── समूह 12 ──
+492|Iṣẹ́ ọnà ọparun
+493|Iṣẹ́ amọ̀/seramíìkì
+494|Iṣẹ́ ọnà igi
+495|Híhun aṣọ/iṣẹ́ ọnà abẹ́rẹ́
+496|Kápẹ́ẹ̀tì/rọ́ọ̀gì
+497|Àwòrán ìbílẹ̀ (Madhubani, Warli)
+498|Iṣẹ́ ère gbígbẹ́
+499|Iṣẹ́ ọnà gíláàsì
+500|Iṣẹ́ ọnà òkúta
+501|Oníṣẹ́ ọwọ́ àbẹ́là/ọṣẹ
+# ── समूह 7 ──
+502|Yíya àwòrán gírífíìkì
+# ── समूह 5 ──
+503|Yíyàwòrán aṣọ
+# ── समूह 3 ──
+505|Yíyàwòrán ọjà ilé iṣẹ́
+506|Yíyàwòrán ọjà
+# ── समूह 10 ──
+507|Ilé iṣẹ́ àwòrán tó ń rìn
+508|Ilé iṣẹ́ fọ́tò
+509|Ṣíṣe fídíò
+# ── समूह 4 ──
+510|Àwòrán ilé kíkọ́
+# ── समूह 12 ──
+511|Yíyàwòrán UX/UI
+# ── समूह 10 ──
+512|Títẹ ìwé jáde
+513|Ìwé ìròyìn/jọ́nà
+514|Ìwé ìròyìn ojoojúmọ́
+516|Ṣíṣe ètò àfetígbọ́ (podcast)
+517|Fíìmù òtítọ́
+519|Ìwé àwòrán/manga
+# ── समूह 21 ──
+520|Títẹ ìwé ẹ̀sìn
+# ── समूह 12 ──
+521|Àkóónú ẹ̀kọ́
+# ── समूह 10 ──
+522|Ìdarí ilé ohun ìṣẹ̀ǹbáyé
+523|Ìrìnàjò ibi àjogúnbá
+524|Àjọ̀dún àṣà
+# ── समूह 12 ──
+525|Orin/ijó ìbílẹ̀
+526|Ìtọ́jú iṣẹ́ ọnà ìbílẹ̀
+527|Iṣẹ́ ìwádìí ohun àtijọ́
+528|Ilé àfihàn iṣẹ́ ọnà
+529|Òwò ohun àtijọ́
+530|Iṣẹ́ ìmúpadàbọ̀sípò
+531|Ètò pàṣípààrọ̀ àṣà
+# ── समूह 13 ──
+532|Kẹ́míkà ìpìlẹ̀
+533|Kẹ́míkà pàtàkì
+534|Kẹ́míkà iṣẹ́ àgbẹ̀
+535|Ọ̀dà àti ìbòrí
+536|Gọ́ọ̀mù àti ohun ìlẹ̀mọ́
+537|Ọjà rọ́bà
+538|Ọjà ike
+539|Ohun èlò pọ́límà/alápapọ̀
+540|Aró àti àwọ̀
+541|Gáàsì ilé iṣẹ́
+542|Ọṣẹ
+543|Ṣáńpù/ìtọ́jú irun
+544|Ìtọ́jú awọ ara/ohun ìpara
+545|Ọṣẹ ìfọyín/ìtọ́jú ẹnu
+546|Ọṣẹ ìfọṣọ
+547|Ohun ìfọ̀nù ilé
+548|Ọjà ọmọ ọwọ́
+549|Ìmọ́tótó obìnrin
+550|Lọ́fínńdà àti òórùn ara
+551|Ọjà ìmọ́tótó
+# ── समूह 1 ──
+552|Ṣíṣe oúnjẹ àti ohun èlò ẹran ọ̀sìn ilé
+# ── समूह 3 ──
+553|Ohun ìdìpọ̀ ìwé
+554|Ohun ìdìpọ̀ ike
+555|Ìgò gíláàsì fún ìdìpọ̀
+556|Agolo irin/tín
+557|Ohun ìdìpọ̀ rírọ̀
+558|Àpótí páálí oníhò
+559|Ohun ìdìpọ̀ tí kò ba àyíká jẹ́
+560|Dídì oògùn
+561|Dídì oúnjẹ
+562|Ohun ìdìpọ̀ olówó iyebíye
+# ── समूह 4 ──
+563|Sìmẹ́ǹtì
+564|Ọ̀pá irin/TMT
+565|Bíríkì/táìlì
+# ── समूह 2 ──
+566|Iyanrìn/òkúta wẹ́wẹ́
+# ── समूह 4 ──
+568|Gíláàsì ilé
+569|Páìpù PVC/CPVC
+570|Pákó plywood/MDF
+571|Táìlì amọ̀/dídán
+572|Ọjà ìdènà omi
+# ── समूह 3 ──
+573|Ìdìpọ̀ ilé iṣẹ́ àti ìdìpọ̀ ààbò
+# ── समूह 1 ──
+574|Iṣẹ́ igbó tó bófin mu
+575|Oje dídùn maple (àwòṣe Kánádà)
+576|Edé ńlá/oúnjẹ inú òkun
+# ── समूह 10 ──
+577|Iṣẹ́ fíìmù Hollywood
+# ── समूह 15 ──
+578|Iṣẹ́ òfurufú jíjìn àdáni
+# ── समूह 7 ──
+579|Àyíká òwò tuntun Silicon Valley
+# ── समूह 2 ──
+580|Fífọ́ àpáta fún gáàsì àdánidá
+# ── समूह 1 ──
+581|Ọ̀sìn ẹja salmon
+# ── समूह 24 ──
+582|Ààbò òfurufú
+# ── समूह 5 ──
+583|Iṣẹ́ awọ onírun (àwòṣe Kánádà)
+584|Ọjà olówó iyebíye (àwòṣe Faransé)
+# ── समूह 1 ──
+585|Ọtí wáìnì àti ṣàmúpéènì (àwòṣe Faransé àti Ítálì)
+# ── समूह 5 ──
+586|Aago/iṣẹ́ pípé Swítsàlandì
+# ── समूह 22 ──
+587|Eré ìdíje ọkọ̀ àti Formula One (F1)
+# ── समूह 5 ──
+588|Iṣẹ́ aṣọ ìgbàlódé (àwòṣe Milan àti Paris)
+# ── समूह 20 ──
+589|Iná núkílíà
+# ── समूह 6 ──
+590|Ìmúdọ̀tun oògùn (àwòṣe Swítsàlandì)
+# ── समूह 8 ──
+591|Ìrìnnà ẹrù èbúté Rotterdam
+# ── समूह 11 ──
+592|Fífi ìmọ̀ ìrànwọ́ àwùjọ/ẹ̀kọ́ Nordic ránṣẹ́ sí òkè òkun
+# ── समूह 10 ──
+594|Safari àti ìrìnàjò ẹranko igbó
+# ── समूह 14 ──
+595|Fífi kòkó àti kọfí ránṣẹ́ sí òkè òkun
+597|Fífi àlùmọ́nì pàtàkì ránṣẹ́ sí òkè òkun
+# ── समूह 23 ──
+598|Owó orí fóònù (àwòṣe Kẹ́ńyà)
+# ── समूह 10 ──
+599|Fíìmù Nollywood (àwòṣe Nàìjíríà)
+600|Orin Afrobeat (àwòṣe Nàìjíríà)
+# ── समूह 14 ──
+601|Fífi òdòdó ránṣẹ́ sí òkè òkun
+# ── समूह 1 ──
+602|Iṣẹ́ àgbẹ̀ ilẹ̀ koríko sàfánà
+# ── समूह 14 ──
+603|Òwò AfCFTA (àdéhùn òwò Áfíríkà)
+# ── समूह 10 ──
+604|Ìrìnàjò àyíká Amazon
+# ── समूह 14 ──
+605|Fífi sóyà àti ẹran màlúù ránṣẹ́ sí òkè òkun
+# ── समूह 1 ──
+606|Kíkọ́ orúkọ ọjà kọfí
+# ── समूह 14 ──
+607|Fífi ọkà quinoa ránṣẹ́ sí òkè òkun
+# ── समूह 2 ──
+608|Wíwa bàbà (àwòṣe Ṣílè àti Pèérù)
+609|Wíwa lítíọ́mù (àwòṣe Ṣílè àti Ajẹntínà)
+# ── समूह 3 ──
+610|Ṣíṣe ọkọ̀ òfurufú àgbègbè (àwòṣe Bràsíl)
+# ── समूह 8 ──
+611|Iṣẹ́ Ipa Odò Panama
+# ── समूह 1 ──
+613|Iṣẹ́ ọtí pisco àti rọ́ọ̀mù
+# ── समूह 14 ──
+614|Fífi ìmọ̀ ẹ̀rọ ìwakùsà ránṣẹ́ sí òkè òkun
+615|Fífi ọtí wáìnì ránṣẹ́ sí òkè òkun
+616|Fífi irun àgùntàn àti Merino ránṣẹ́ sí òkè òkun
+617|Fífi ẹran màlúù/ọ̀dọ́ àgùntàn ránṣẹ́ sí òkè òkun
+618|Fífi yùréníọ́mù ránṣẹ́ sí òkè òkun
+619|Fífi LNG (gáàsì olómi) ránṣẹ́ sí òkè òkun
+# ── समूह 2 ──
+620|Wíwa òkúta opal àti òkúta iyebíye
+# ── समूह 10 ──
+621|Ìrìnàjò ìṣẹ̀dá (àwòṣe Austrálíà)
+# ── समूह 1 ──
+622|Ọjà láti ara kangaróò
+# ── समूह 14 ──
+623|Fífi èso kiwi/wàrà New Zealand ránṣẹ́ sí òkè òkun
+# ── समूह 5 ──
+625|Ilé iṣẹ́ aṣọ aláwọ̀ ewé
+# ── समूह 14 ──
+626|Fífi tíì ránṣẹ́ sí òkè òkun
+# ── समूह 2 ──
+627|Wíwa òkúta iyebíye àti sàfáyà
+# ── समूह 14 ──
+628|Fífi kápẹ́ẹ̀tì ránṣẹ́ sí òkè òkun
+629|Fífi IT àti sọ́fítíwíà ránṣẹ́ sí òkè òkun
+630|Fífi oògùn ránṣẹ́ sí òkè òkun
+631|Iṣẹ́ fífi owó ránṣẹ́
+632|Títa iná omi sí òkè òkun
+633|Fífi aṣọ Pakistani ránṣẹ́ sí òkè òkun
+635|Fífi rọ́bà ránṣẹ́ sí òkè òkun
+# ── समूह 2 ──
+636|Wíwa tín (àwòṣe Indonéṣíà àti Màléṣíà)
+# ── समूह 14 ──
+638|Fífi ìrẹsì ránṣẹ́ sí òkè òkun
+# ── समूह 10 ──
+639|Ìrìnàjò erékùṣù àti etíkun (àwòṣe Bali)
+# ── समूह 1 ──
+642|Gígé àti òwò igi teak
+# ── समूह 5 ──
+643|Aṣọ Kàmùbódíà
+# ── समूह 2 ──
+644|Epo àti gáàsì (àwòṣe Gulf)
+# ── समूह 23 ──
+645|Ìṣúná Ìsìláàmù
+# ── समूह 9 ──
+646|Òwò wúrà (àwòṣe Dubai)
+# ── समूह 14 ──
+647|Fífi déètì ránṣẹ́ sí òkè òkun
+# ── समूह 1 ──
+649|Iṣẹ́ oúnjẹ halal
+# ── समूह 21 ──
+650|Ìrìnàjò Hajj/Umrah
+# ── समूह 9 ──
+651|Ilé àti ilẹ̀ (àwòṣe Dubai)
+# ── समूह 24 ──
+652|Iṣẹ́ ààbò orílẹ̀-èdè
+# ── समूह 14 ──
+653|Fífi kẹ́míkà epo rọ̀bì ránṣẹ́ sí òkè òkun
+# ── समूह 15 ──
+654|Ṣíṣe àwòṣe AI
+655|AI nínú ìtọ́jú ìlera
+656|AI nínú iṣẹ́ àgbẹ̀
+657|AI nínú ìṣúná
+658|Ìṣelọ́jà pẹ̀lú AI
+659|Ẹ̀kọ́ AI
+660|Iṣẹ́ òfin pẹ̀lú AI
+661|Ìgbanisíṣẹ́ pẹ̀lú AI
+662|Ọkọ̀ tó ń wa ara rẹ̀ (láìsí awakọ̀)
+663|Rọ́bọ́ọ̀tì AI
+664|Jíju ọkọ̀ sí òfurufú jíjìn fún òwò
+665|Ṣíṣe sátẹ́láìtì
+666|Ìrìnàjò ìgbádùn sí òfurufú jíjìn
+667|Wíwa ohun àlùmọ́nì lórí àpáta òfurufú
+668|Iṣẹ́ àgbẹ̀ ní òfurufú jíjìn
+669|Ètò ọrọ̀ ajé òṣùpá
+670|Ìrànlọ́wọ́ iṣẹ́ ìrìnàjò Mars
+671|Wíwo ayé láti òfurufú
+672|Iṣẹ́ GPS/ìtọ́sọ́nà ọ̀nà
+673|Ààbò òfurufú jíjìn
+674|Ẹran tí a gbìn ní yàrá ìwádìí
+675|Ọ̀gbìn alágbèékà
+676|Àtúntò jíìnì (CRISPR)
+677|Ìṣègùn ti ara ẹni kọ̀ọ̀kan
+678|Ẹ̀mí gígùn/dídènà ogbó
+679|Ọjà kòkòrò rere ara
+680|Ìmọ̀ ẹ̀dá alààyè àtọwọ́dá
+681|Ohun èlò láti ara alààyè
+682|Púrótéènì láti ara kòkòrò
+683|Oúnjẹ inú òkun láti ara sẹ́ẹ̀lì
+684|Ìdàpọ̀ núkílíà
+685|Ètò ọrọ̀ ajé háídírójìn
+686|Àmóníà bí epo
+687|Bátìrì alámọ̀ líle
+688|Ohun agbé-iná-láìsí-ìdènà
+689|Kíkó agbára jọ láti àyíká
+690|Irin aláwọ̀ ewé
+691|Sìmẹ́ǹtì aláwọ̀ ewé
+692|Mímú kábọ́ọ̀nù àti ìtọ́jú rẹ̀ (CCS)
+694|Lílo ọjà bí iṣẹ́ aláyálò
+# ── समूह 20 ──
+695|Àtúnlò ìdọ̀tí ẹ̀rọ iná
+696|Àtúnlò aṣọ
+697|Ìmọ̀ ẹ̀rọ ìdọ̀tí oúnjẹ
+698|Yíyọ irin láti ìdọ̀tí ìlú
+699|Ọjà tó lè jẹrà
+# ── समूह 15 ──
+700|Ètò ọrọ̀ ajé pínpín
+# ── समूह 20 ──
+701|Iṣẹ́ sísọ àlòkù di ọjà iyebíye
+702|Ìṣelọ́jà láìní ìdọ̀tí
+703|Ọjà tí kò fi kábọ́ọ̀nù kún afẹ́fẹ́
+# ── समूह 16 ──
+704|Ilé-iṣẹ́ òfin
+705|Iṣẹ́ òfin ilé-iṣẹ́ ńlá
+706|Iṣẹ́ ohun ìní ọpọlọ (IP)
+707|Iṣẹ́ ẹ̀tọ́ ìdásílẹ̀ àti àmì ọjà
+708|Ìlàjà àti ìṣulàjà
+709|Iṣẹ́ ìtẹ̀lé òfin àti ìlànà
+710|Iṣẹ́ akọ̀wé ilé-iṣẹ́ (CS)
+711|Àyẹ̀wò ẹ̀rí ìwà ọ̀daràn
+712|Iṣẹ́ òfin fún ilé-iṣẹ́ mìíràn (LPO)
+713|Iṣẹ́ wíwá ẹ̀rí díjítà
+714|Iṣẹ́ oníṣirò owó àgbà (CA)
+715|Ìmọ̀ràn owó orí (GST, owó orí owó wíwọlé)
+716|Iṣẹ́ àyẹ̀wò ìwé owó
+717|Iṣẹ́ àkọsílẹ̀ owó
+# ── समूह 10 ──
+718|Ṣíṣe owó oṣù òṣìṣẹ́
+719|Ìmọ̀ràn òwò
+720|Ìmọ̀ràn ìṣàkóso
+721|Iṣẹ́ ìmọ̀ràn ewu
+722|Ìmọ̀ràn àyíká, àwùjọ àti ìṣàkóso (ESG)
+723|Iṣẹ́ ìmọ̀ràn ilé-iṣẹ́ ńlá
+724|Ilé-iṣẹ́ ìgbanisíṣẹ́
+725|Wíwá ọ̀gá iṣẹ́/wíwá ọlọ́gbọ́n iṣẹ́
+726|Iṣẹ́ ìpèsè òṣìṣẹ́
+727|Iṣẹ́ ìgbanisíṣẹ́ ìgbà díẹ̀
+728|Pẹpẹ òṣìṣẹ́ iṣẹ́ kúkúrú
+731|Ìmọ̀ ẹ̀rọ ìdarí òṣìṣẹ́ (HRTech)
+# ── समूह 11 ──
+732|Iṣẹ́ ìdánwò àti ìdánwò ìrònú
+# ── समूह 10 ──
+733|Iṣẹ́ wíwá iṣẹ́ fún ẹni tó pàdánù iṣẹ́
+# ── समूह 17 ──
+734|Ìṣàkóso ìjọba
+735|Iṣẹ́ ìjọba ìbílẹ̀ ìlú
+736|Iṣẹ́ ìjọba orí ayélujára
+737|Ìṣàkóso owó ìjọba
+738|Ìrajà ìjọba
+739|Iṣẹ́ ìṣirò oníṣirò
+740|Iṣẹ́ ìkànìyàn
+741|Ìṣàkóso ìwé ìbánigbófò
+742|Àjọ alábòójútó ìlànà
+744|Àjọ tí kì í ṣe ti ìjọba (NGO)
+745|Àjọ aláàánú
+746|Òwò fún ire àwùjọ
+747|Àjọ olóore
+748|Àjọ ìrànwọ́ ènìyàn
+749|Ìdàgbàsókè àwùjọ
+750|Ìdàgbàsókè àgbáyé
+# ── समूह 21 ──
+751|Àjọ ẹ̀sìn
+752|Ilé ẹ̀sìn (tẹ́ńpìlì, mọ́sálásí, ṣọ́ọ̀ṣì, gurudwara)
+# ── समूह 10 ──
+754|Ìfọṣọ àti ìfọṣọ gbígbẹ
+755|Iṣẹ́ sàlọ́ọ̀nù àti ìṣaralóge
+756|Ibùdó spa àti ìlera
+757|Iṣẹ́ ìtọ́jú ẹran ọ̀sìn ilé
+758|Iṣẹ́ ìtọ́jú àti ìfọ̀nù ilé
+759|Iṣẹ́ ìtọ́jú ilé
+760|Iṣẹ́ ìṣètò ayẹyẹ
+761|Iṣẹ́ ìgbéyàwó
+762|Iṣẹ́ ìsìnkú
+# ── समूह 9 ──
+764|Títà ọjà ní ojú pópó
+# ── समूह 20 ──
+765|Kabadi (onígbá àlòkù)/kíkó ìdọ̀tí
+# ── समूह 12 ──
+766|Alágbẹ̀dẹ ìbílẹ̀
+767|Amọ̀kòkò ìbílẹ̀
+768|Aṣebàtà ìbílẹ̀
+# ── समूह 10 ──
+769|Alágbàfọ̀ ìbílẹ̀
+770|Onígbàjámọ̀ ìbílẹ̀
+# ── समूह 23 ──
+771|Yíyá owó lórí ohun ìdógò àti lórí wúrà
+# ── समूह 5 ──
+772|Ẹ̀rọ ìranwú (charkha) àti aṣọ òwú àfọwọ́hun (khadi)
+# ── समूह 12 ──
+773|Ṣíṣe ère/murti
+# ── समूह 18 ──
+774|Alágbàtà dátà
+775|Ìsàmì dátà (dátà fún kíkọ́ AI)
+776|Yíya àwòrán ètò ìwífún ilẹ̀ (GIS)
+777|Iṣẹ́ ìwífún ojú ilẹ̀
+778|Iṣẹ́ ìtúpalẹ̀ dátà
+779|Ìtúpalẹ̀ dátà òwò
+780|Ìwádìí ọjà
+781|Ìwádìí oníbàárà
+782|Pẹpẹ dátà ṣíṣí
+783|Rírí owó láti ara dátà
+# ── समूह 10 ──
+784|Ètò ọrọ̀ ajé olùdarí èrò orí ayélujára
+785|Ètò ọrọ̀ ajé olùṣẹ̀dá
+786|Nẹ́tíwọ́ọ̀kì ìṣelọ́jà YouTube (MCN)
+787|Fídíò ojú ẹsẹ̀
+788|Ìwé ìròyìn ímeèlì àti agbéròyìnjáde aláforúkọsílẹ̀
+789|Iṣẹ́ ìwé àfetígbọ́
+790|Fọ́tò àti fídíò fún títà
+791|Òwò olùṣẹ̀dá (títa ọjà orúkọ rẹ̀)
+792|Fífúnni ní àṣẹ lílo ohun díjítà
+793|Pẹpẹ ẹgbẹ́ olólùfẹ́
+# ── समूह 11 ──
+794|Ìwádìí ẹ̀kọ́
+# ── समूह 6 ──
+795|Ìwádìí ìṣègùn (CRO)
+# ── समूह 11 ──
+796|Ìwádìí àwùjọ
+# ── समूह 18 ──
+797|Ìwádìí èrò aráàlú/ìbéèrè
+798|Iṣẹ́ àsọtẹ́lẹ̀ ojú ọjọ́
+# ── समूह 23 ──
+799|Ìwádìí ìṣúná/atúpalẹ̀
+# ── समूह 11 ──
+800|Yàrá ìwádìí ilé iṣẹ́
+802|Ìwádìí ohun àtijọ́ inú ilẹ̀
+# ── समूह 18 ──
+803|Iṣẹ́ dátà òfurufú jíjìn
+# ── समूह 7 ──
+805|Yíyàwòrán sẹmikọ́ńdọ́kítọ̀ láìní ilé iṣẹ́
+806|Ṣíṣe sẹmikọ́ńdọ́kítọ̀ fún ilé-iṣẹ́ mìíràn
+807|Dídì àti ìdánwò chip (OSAT)
+808|Sọ́fítíwíà ìyàwòrán ẹ̀rọ iná aládàáṣe (EDA)
+809|Ẹ̀rọ ṣíṣe sẹmikọ́ńdọ́kítọ̀
+810|Chip ìrántí
+811|Sẹmikọ́ńdọ́kítọ̀ agbára (GaN, SiC)
+812|Sẹmikọ́ńdọ́kítọ̀ alápapọ̀
+813|Ìmọ̀ ẹ̀rọ ìmọ́lẹ̀/chip ìmọ́lẹ̀
+814|Chip kúántọ́mù
+# ── समूह 19 ──
+815|Rọ́bọ́ọ̀tì ilé iṣẹ́
+816|Rọ́bọ́ọ̀tì iṣẹ́ ìrànlọ́wọ́
+817|Rọ́bọ́ọ̀tì iṣẹ́ àgbẹ̀ (fífi dírónù fọ́n oògùn)
+818|Rọ́bọ́ọ̀tì ìṣègùn
+819|Rọ́bọ́ọ̀tì tó dà bí ènìyàn
+820|Rọ́bọ́ọ̀tì abẹ́ omi
+821|Rọ́bọ́ọ̀tì òfurufú jíjìn
+822|Rọ́bọ́ọ̀tì alábàáṣiṣẹ́ (cobot)
+823|Sọ́fítíwíà rọ́bọ́ọ̀tì/AI
+824|Iṣẹ́ ìtọ́jú rọ́bọ́ọ̀tì
+# ── समूह 3 ──
+825|Ìṣelọ́jà afikún/ìtẹ̀wé 3D
+# ── समूह 15 ──
+826|Ìmọ̀ ẹ̀rọ nano (ohun kékeré jọjọ)
+# ── समूह 19 ──
+827|Ilé iṣẹ́ ọlọ́gbọ́n (Industry 4.0)
+828|Iṣẹ́ àwòṣe ìbejì díjítà
+# ── समूह 3 ──
+829|Iṣẹ́ ẹ̀rọ ohun èlò ìgbàlódé
+830|Ìmọ̀ ẹ̀rọ pípé
+831|Ìṣelọ́jà kékeré
+832|Ìṣelọ́jà nínú yàrá mímọ́
+# ── समूह 7 ──
+833|Ẹ̀rọ iná tó ṣe é tẹ̀
+# ── समूह 15 ──
+834|Ìṣelọ́jà alààyè
+# ── समूह 20 ──
+835|Ìmọ̀ ẹ̀rọ ojú ọjọ́ (CleanTech)
+836|Ìjábọ̀ àyíká, àwùjọ àti ìṣàkóso (ESG)
+837|Iṣẹ́ ìṣirò kábọ́ọ̀nù
+838|Ìmọ̀ràn ewu ojú ọjọ́
+839|Iṣẹ́ ìdáàbòbò oríṣi ohun alààyè
+# ── समूह 23 ──
+840|Ìṣúná aláwọ̀ ewé
+# ── समूह 20 ──
+841|Ẹ̀wọ̀n ìpèsè alágbèéró
+# ── समूह 23 ──
+842|Ìbánigbófò ojú ọjọ́
+# ── समूह 20 ──
+843|Ìmọ̀ràn dídé òdo kábọ́ọ̀nù
+844|Ìtúpalẹ̀ dátà ojú ọjọ́
+845|Ọ̀gbìn ewé òkun
+847|Iṣẹ́ wíwo òkun
+# ── समूह 2 ──
+848|Wíwa àlùmọ́nì ní ìsàlẹ̀ òkun
+# ── समूह 20 ──
+849|Agbára àtúnlò láti òkun
+850|Agbára afẹ́fẹ́ inú òkun
+852|Ìmọ̀ ẹ̀rọ yíyọ iyọ̀ kúrò nínú omi
+853|Kíkó ike kúrò nínú òkun
+855|Òwò àti alágbàtà káríídìtì kábọ́ọ̀nù
+# ── समूह 21 ──
+856|Ìwòràwọ̀ àti Jyotish (ìwòràwọ̀ Íńdíà)
+857|Vastu/feng shui (ètò ilé ìbílẹ̀)
+858|Káàdì tarot/ìwòṣẹ́ nọ́ńbà
+859|Iṣẹ́ ìrìnàjò ẹ̀sìn
+860|Ohun ìjọsìn puja/agarbatti (tùràrí)
+861|Iṣẹ́ yoga/àṣàrò
+862|Ìṣètò ìrìnàjò ìjọsìn
+863|Ṣíṣe áàpù ẹ̀sìn
+864|Ibùdó ìsinmi ẹ̀mí
+865|Ìdarí tẹ́ńpìlì/ṣọ́ọ̀ṣì
+# ── समूह 22 ──
+866|Ìdarí eré ìdárayá
+867|Ẹ̀tọ́ ìgbóhùnsáfẹ́fẹ́ eré ìdárayá
+868|Ìṣètò ìdíje eré ìdárayá
+869|Ìṣojú eléré ìdárayá
+870|Eré ìdárayá àfinúrò
+871|Ìtúpalẹ̀ eré ìdárayá
+872|Iṣẹ́ eré ìdárayá onígboyà
+873|Ìdíje ńlá géèmù orí ayélujára
+874|Ìdarí ibi eré ìdárayá
+# ── समूह 23 ──
+876|Ìbánigbófò ìlera
+877|Ìbánigbófò fún ilé-iṣẹ́ ìbánigbófò
+878|Ìbánigbófò iṣẹ́ àgbẹ̀ (ìbánigbófò irè oko)
+879|Ìbánigbófò ojú omi
+880|Ìmọ̀ ẹ̀rọ ìbánigbófò (InsurTech)
+881|Iṣẹ́ owó kírípútò
+882|Ìdarí ohun ìní díjítà
+883|Ìdarí ọrọ̀
+884|Iṣẹ́ ìdarí ọrọ̀ ẹbí
+885|Ìṣúná inú áàpù mìíràn
+886|Báńkì orí ayélujára nìkan
+887|Rà báyìí, san lẹ́yìn náà (BNPL)
+888|Pẹpẹ ìdókòwò kékeré
+889|Pẹpẹ ìkówójọ lọ́wọ́ ọ̀pọ̀ ènìyàn
+890|Ìmọ̀ ẹ̀rọ ìṣúná Ìsìláàmù
+# ── समूह 24 ──
+891|Iṣẹ́ ààbò ibi
+892|Ilé-iṣẹ́ ààbò àdáni
+893|Ètò ìṣọ́ oníná
+894|Ètò ìdarí ìwọlé
+895|Iṣẹ́ ààbò iná
+896|Iṣẹ́ ìmúpadàbọ̀ lẹ́yìn àjálù
+897|Ìdáhùn sí ìkọlù ayélujára
+898|Ìdarí pàjáwìrì
+899|Ìmọ̀ràn ààbò
+900|Iṣẹ́ ààbò pẹ̀lú ẹ̀rí ìwà ọ̀daràn
+# ── समूह 3 ──
+901|Ìṣelọ́jà fúyẹ́ Ṣáínà
+902|Ìṣelọ́jà ńlá Ṣáínà
+# ── समूह 7 ──
+903|Ẹ̀rọ iná Ṣáínà
+# ── समूह 20 ──
+904|Ṣíṣe ẹ̀rọ oòrùn Ṣáínà
+# ── समूह 3 ──
+905|Ṣíṣe ọkọ̀ iná Ṣáínà
+# ── समूह 1 ──
+906|Ọ̀gbìn ìrẹsì Ṣáínà (ìrẹsì alárà méjì)
+# ── समूह 12 ──
+908|Iṣẹ́ ọparun Ṣáínà
+# ── समूह 7 ──
+909|Òwò orí ayélujára Ṣáínà (títà ojú ẹsẹ̀)
+# ── समूह 14 ──
+910|Ìṣelọ́jà Bẹ́líìtì-àti-Ọ̀nà ti Ṣáínà
+# ── समूह 7 ──
+911|Iṣẹ́ iná Japan
+# ── समूह 19 ──
+912|Rọ́bọ́ọ̀tì Japan
+# ── समूह 1 ──
+913|Ìmọ̀ ẹ̀rọ iṣẹ́ àgbẹ̀ Japan
+# ── समूह 3 ──
+914|Ètò ìṣelọ́jà Toyota (ìṣelọ́jà láìfi nǹkan ṣòfò)
+# ── समूह 1 ──
+915|Iṣẹ́ oúnjẹ Japan
+# ── समूह 7 ──
+916|Ẹ̀rọ iná Gúúsù Kòríà
+# ── समूह 3 ──
+917|Kíkọ́ ọkọ̀ ojú omi Gúúsù Kòríà
+# ── समूह 10 ──
+918|Iṣẹ́ àṣà Gúúsù Kòríà (K-Culture)
+# ── समूह 3 ──
+919|Iṣẹ́ irin Gúúsù Kòríà
+# ── समूह 7 ──
+920|Ìmọ̀ ẹ̀rọ ojú ìfihàn Gúúsù Kòríà
+921|Ẹ̀rọ iná Vietnam
+# ── समूह 5 ──
+922|Iṣẹ́ aṣọ Vietnam
+# ── समूह 1 ──
+923|Iṣẹ́ kọfí Vietnam
+924|Edé àti oúnjẹ inú òkun Vietnam
+# ── समूह 12 ──
+925|Ètò ọrọ̀ ajé ọparun Vietnam
+# ── समूह 23 ──
+926|Ibùdó ìṣúná Singapore
+# ── समूह 8 ──
+927|Ibùdó ìrìnnà ẹrù Singapore
+# ── समूह 6 ──
+928|Ibùdó ìmọ̀ ìṣègùn Singapore
+# ── समूह 11 ──
+929|Fífi ẹ̀kọ́ Singapore ránṣẹ́ sí òkè òkun
+# ── समूह 17 ──
+930|Orílẹ̀-èdè ọlọ́gbọ́n Singapore
+# ── समूह 10 ──
+931|Iṣẹ́ ìrìnàjò ìgbádùn Tailandi
+# ── समूह 1 ──
+932|Iṣẹ́ oúnjẹ Tailandi
+# ── समूह 3 ──
+933|Iṣẹ́ ọkọ̀ Tailandi
+# ── समूह 1 ──
+934|Iṣẹ́ rọ́bà Tailandi
+# ── समूह 5 ──
+935|Òkúta iyebíye àti ohun ọ̀ṣọ́ Tailandi
+# ── समूह 1 ──
+936|Ọ̀sìn màlúù wàrà Austrálíà (orí pápá koríko)
+937|Iṣẹ́ irun àgùntàn Austrálíà (Merino)
+938|Iṣẹ́ ẹran màlúù Austrálíà
+# ── समूह 2 ──
+939|Ìmọ̀ ẹ̀rọ ìwakùsà Austrálíà
+# ── समूह 1 ──
+940|Iṣẹ́ ọtí wáìnì Austrálíà
+941|Aquaponics (ẹja àti ẹ̀fọ́ papọ̀)
+942|Iṣẹ́ àgbẹ̀ pípé (àwòṣe Éṣíà)
+943|Iṣẹ́ àgbẹ̀ aládéhùn (àwòṣe Tailandi àti Vietnam)
+# ── समूह 14 ──
+944|Agbègbè ìṣelọ́jà fún òkè òkun (àwòṣe Ṣáínà àti Vietnam)
+# ── समूह 3 ──
+945|Kaizen (ìtẹ̀síwájú nígbà gbogbo)
+# ── समूह 10 ──
+947|Tẹ́tẹ́ àti lọ́tìrì
+948|Títẹ àwòrán sí ara àti iṣẹ́ ọnà ara
+950|Iṣẹ́ wíwá ọkọ tàbí aya àti ìbádọ́rẹ̀ẹ́
+# ── समूह 1 ──
+951|Ọ̀gbìn olú àti òwò rẹ̀
+# ── समूह 7 ──
+952|Ibùdó iṣẹ́ díjítà
+# ── समूह 1 ──
+953|Àlùbọ́sà àti ata ilẹ̀
+954|Ẹ̀fọ́ tútù (parwal, ilá, ìgbá, igbá gígùn)
+955|Kọlifláwà àti kábéèjì
+956|Ẹ̀wà tútù àti ẹ̀wà alárọ̀
+957|Iṣu ẹsẹ̀ erin àti kókò
+958|Èso litchi (Shahi àti China)
+959|Gúáfà àti ìbẹ́pẹ
+960|Makhana (èso fox nut, tútù àti yíyan)
+961|Atasánsán (atalẹ̀ pupa, atalẹ̀, kọriáńdà, ata)
+962|Ajílẹ̀ ekòló àti ìgbẹ́ màlúù gbígbẹ
+963|Iṣẹ́ oko (ìkórè, ìtúngbìn) àti fífọ́n oògùn kòkòrò
+964|Páìpù ìbomirin, ètò ìkán omi àti ìfọ́n omi
+965|Ẹ̀rọ agékoríko (ti ọwọ́ àti ti iná)
+966|Ohun ìjẹun, ìmumi àti ìmúgbóná òròmọdìyẹ
+967|Ìbòrí ilé ọ̀gbìn ike, àwọ̀n ìbòòji (shade net) àti ìbòlẹ̀ ike
+968|Ohun ìdánwò ilẹ̀ àti òṣùwọ̀n pH
+969|Àpò irúgbìn ẹ̀fọ́ alárà méjì àti ti ìbílẹ̀
+970|Oúnjẹ ẹja, ẹfun adágún àti oògùn
+971|Ẹ̀rọ ìgbẹ oòrùn (fún èso, ẹ̀fọ́, olú àti ẹja)
+972|Yàrá tútù oòrùn (ìtọ́jú tútù kékeré)
+973|Pakúté kòkòrò oòrùn (iná oòrùn) àti pakúté pheromone (òórùn)
+974|Ẹ̀rọ ọgbà iná oòrùn (ààbò oko)
+975|Ọ̀gbìn azolla (oúnjẹ ẹran) àti koríko inú omi
+976|Èso ọ̀pọ̀tọ́
+977|Ọ̀pẹ̀yìnbó
+978|Èso pomegranate
+979|Èso gooseberry Íńdíà (aonla)
+980|Èso píìṣì
+981|Èso àjàgbọn
+982|Èso jackfruit
+983|Èso kiwi
+984|Igi déètì (khajoor)
+985|Èso apirikọ́tì
+986|Èso chironji
+987|Èso chilgoza (èso igi páìnì)
+988|Èso sapota (chiku)
+989|Tapioca (gbágùúdá)
+990|Èso píà òyìnbó
+991|Èso jujube Íńdíà (ber)
+992|Òdòdó mahua
+993|Èso custard apple (sitafal)
+994|Èso sitirọ́bẹ́rì
+# ── समूह 2 ──
+995|Ìpèsè amọ̀ àti iyẹ̀pẹ̀ ìkúnlẹ̀
+996|Ẹfun, surkhi (lẹ́búlẹ́bú bíríkì) àti ohun ìkunlé funfun
+# ── समूह 4 ──
+997|Bíríkì ilẹ̀ àti táìlì asopọ̀
+998|Ilé páànù, páànù aláwọ̀ àti páànù asbestos
+# ── समूह 1 ──
+999|Sattu ẹ̀wà àti àgbàdo (tí a ṣe nílé)
+1000|Katarni chura (ìrẹsì pẹlẹbẹ) àti murhi (ìrẹsì yíyan)
+1001|Ṣúgà ìrèké ìbílẹ̀ (gbòǹgbò àti lúlọ̀)
+1002|Papad (ìpẹ́kẹ́rẹ́ ẹ̀wà), adauri (wadi) àti tilauri
+1003|Thekua, khaja àti anarsa (oúnjẹ dídùn ìbílẹ̀)
+1004|Tilkut àti lai (chura, murhi, irúgbìn sesame)
+1005|Oúnjẹ dídùn: gujiya (pidkiya), peda àti laddu
+1006|Ìpanu makhana yíyan àti ìpanu oníyọ̀
+# ── समूह 12 ──
+1007|Àwo àti abọ́ ewé (ewé sal, ewé ọ̀gẹ̀dẹ̀, páálí)
+1008|Ìgbálẹ̀ (ti koríko àti ti ọ̀pá àgbọn)
+# ── समूह 3 ──
+1009|Ìwé àkọsílẹ̀, rẹ́jísítà àti ìwé iṣẹ́ ilé ẹ̀kọ́
+1010|Ṣọ́ọ̀kì (fún síléètì àti pátákó) àti ànukò
+# ── समूह 12 ──
+1011|Fìtílà, dhoop (tùràrí) àti ìkòkò òdòdó láti ìgbẹ́ màlúù
+# ── समूह 1 ──
+1012|Núdùlù, sewai (okùn wíwẹ́) àti pásítà (ilé iṣẹ́ kékeré)
+1013|Ẹran sóyà (Nutrela) àti tofu (wàrà líle sóyà)
+1014|Yìnyín ńlá (ilé iṣẹ́ yìnyín), áísìkírímù àti kulfi
+# ── समूह 3 ──
+1015|Ìṣó irin, wáyà ẹlẹ́gùn-ún (wáyà ọgbà) àti àwọ̀n irin
+# ── समूह 5 ──
+1016|Tapólì, aṣọ àgọ́ àti shamiana (àgọ́ ayẹyẹ) tí a ti rán
+# ── समूह 3 ──
+1017|Ẹ̀gbà òdòdó, ìdì òdòdó àti agarbatti (tùràrí) òdòdó gbígbẹ
+1018|Ife páálí, gíláàsì àlòsọnù àti àwo oúnjẹ
+1019|Àpótí ìkó èso àti ẹ̀fọ́ (ike àti igi)
+1020|Lébẹ́ẹ̀lì ọjà, sítíkà barcode àti téèpù ìdìpọ̀
+# ── समूह 1 ──
+1021|Àkàrà òyìnbó, kọ́ọ̀pù kéèkì àti ṣokoléètì ilé (àwọn obìnrin alákàrà)
+# ── समूह 12 ──
+1022|Rakhi (okùn ọwọ́ arákùnrin), toran, bandanwar (ọ̀ṣọ́ ilẹ̀kùn) àti ọ̀ṣọ́ ọdún àfọwọ́ṣe
+# ── समूह 1 ──
+1023|Oúnjẹ aṣaralóore ọmọdé: sattu (ìyẹ̀fun ẹ̀wà yíyan), ògì ragi àti ọkà abẹ́lé
+# ── समूह 4 ──
+1024|Bíríkìlà
+1025|Oníṣẹ́ táìlì àti mábù
+1026|Onípáìpù omi (fífi ẹ̀rọ omi àti páìpù sí)
+1027|Káfíńtà (fífi ilẹ̀kùn àti fèrèsé sí)
+1028|Ajórin (ilẹ̀kùn irin àti gíríìlì)
+1029|Oníṣẹ́ páálí ìkọ́lé àti dídì ọ̀pá irin
+1030|Oníṣẹ́ POP (ẹfun jípísọ́mù) àti àjà afẹ̀
+1031|Onímọ̀ ẹ̀rọ kànga gbígbẹ́ àti ẹ̀rọ omi ọlọ́wọ́
+1032|Fífi gíláàsì àti alumíníọ̀mù sí
+1033|Oníṣẹ́ àtẹ̀gùn ìkọ́lé (ìpele Gulf àti òkè òkun)
+1034|Onípáìpù ilé iṣẹ́ àti ajórin TIG/MIG
+1035|Onímọ̀ ẹ̀rọ HVAC (ẹ̀rọ amúlétutù àárín àti ẹ̀rọ omi tútù)
+# ── समूह 24 ──
+1036|Olùdarí ààbò ilé iṣẹ́ àti olùrànlọ́wọ́ ààbò iná
+# ── समूह 4 ──
+1037|Oníṣẹ́ páátíkó jípísọ́mù, ògiri gbígbẹ àti ìdènà ooru
+1038|Oníṣẹ́ irin ìkọ́lé àti akunlé ilé iṣẹ́ (fífọ́n iyanrìn)
+# ── समूह 5 ──
+1039|Aránṣọ obìnrin (búláòsì, súùtù, lehenga)
+1040|Aránṣọ ọkùnrin (ṣẹ́ẹ̀tì, ṣòkòtò, kurta)
+1041|Iṣẹ́ ọnà abẹ́rẹ́, pico (etí aṣọ) àti fall (ìsàlẹ̀ sáàrì) lórí aṣọ
+1042|Sáàrì, dupatta (ìborùn) àti aṣọ sílíkì Bhagalpur
+1043|Pẹtikóòtù, aṣọ alẹ́ àti kurti tí a ti rán
+1044|Àwọ̀n ẹ̀fọn, bẹ́ẹ̀dì àti ìbora òwú (gbígbọ̀n àti fífi òwú kún)
+1045|Rírán kọ́tìnì, ìbò àga, aṣọ tábìlì àti ìbò fìríìjì
+# ── समूह 6 ──
+1046|Ìtọ́jú ara àti ìwọ́ra egungun (nílé)
+1047|Yàrá àyẹ̀wò ìṣègùn àti gbígba ẹ̀jẹ̀ nílé
+1048|Dókítà ẹran àti Pashu Mitra (olùrànlọ́wọ́ ẹran: gbígbin oyún, àjẹsára)
+# ── समूह 7 ──
+1049|Àtúnṣe ẹ̀rọ ìtẹ̀wé àti fọ́tòkọ́pì, kíkún tónà
+1050|Títẹ̀wé Hindi àti Gẹ̀ẹ́sì, ìkọsílẹ̀ dátà àti DTP
+1051|Fọ́tòkọ́pì, ìtẹ̀wé, ìbòwé ike àti ìdìwé onírin
+# ── समूह 8 ──
+1052|Ọkọ̀ akẹ́rù kékeré: pickup, Magic àti Chhota Hathi (gbígbé ẹrù)
+1053|Awakọ̀ òwò àgbáyé (Gulf àti òkè òkun)
+1054|Atúlẹ̀kẹ̀ àti alárù (ìkó àti ìsọ̀ ẹrù)
+1055|Awakọ̀ bọ́ọ̀sì àti ọkọ̀ ilé ẹ̀kọ́
+1056|Ilé àtúnṣe ara ọkọ̀, títún ibi tó wọ̀ ṣe àti kíkùn
+1057|Oníná ọkọ̀ àti gbígba bátìrì ọkọ̀ sí iná
+1058|Fífi ìbò àga, ìbòrí àti awọ rexine sí ọkọ̀
+1059|Ṣíṣe nọ́ńbà ọkọ̀ (HSRP) àti sítíkà radium (tó ń tàn)
+1060|Ọkọ̀ afàjọ̀ àti ìrànlọ́wọ́ ojú ọ̀nà
+1061|Fífi ẹ̀rọ gáàsì CNG sí ọkọ̀ àti ìtọ́jú rẹ̀
+1062|Iṣẹ́ ìwọ̀n ẹrù ní dharamkanta (òṣùwọ̀n ọkọ̀ akẹ́rù oníná)
+1063|Aṣàyàn, adìpọ̀ àti olùrànlọ́wọ́ ìkànjà ní ilé ìkẹ́rù (iṣẹ́ àṣíkiri)
+# ── समूह 9 ──
+1064|Yàrá àyálé àti ilé àlejò kékeré (fún akẹ́kọ̀ọ́ àti òṣìṣẹ́)
+1065|Ilé àyálé àti ilé ẹbí
+1066|PG (yàrá àlejò) àti hósítẹ́ẹ̀lì (pẹ̀lú oúnjẹ)
+1067|Yíyá gbọ̀ngàn ìgbéyàwó àti gbọ̀ngàn àwùjọ
+1068|Yíyá adágún àti oko èso (máńgòrò, litchi)
+1069|Fáànù òkè, fáànù tábìlì àti fáànù afúnnájáde
+1070|Ẹ̀rọ atutù afẹ́fẹ́, amúyàrágbóná àti ẹ̀rọ omi gbígbóná
+1071|Fìríìjì, ẹ̀rọ ìfọṣọ àti AC
+1072|Ẹ̀rọ ìlọta, ààrò iná induction àti áyọ̀nù iná
+1073|Ẹ̀rọ amúnádúró, MCB àti pátákó ìfàgùn iná
+1074|Asẹ́ omi RO àti kátíríìjì asẹ́
+1075|Ẹ̀rọ ìránṣọ (ti ẹsẹ̀ àti ti mọ́tò) àti ẹ̀rọ overlock
+1076|Ẹ̀rọ ìka ọwọ́ àti ẹ̀rọ ìtẹ̀wé gbígbóná (fún CSC)
+1077|Ẹ̀rọ gbohùngbohùn, máíkì àti ẹ̀rọ amóhùnga
+1078|Ọjà ẹ̀fọ́, ànàmọ́ àti àlùbọ́sà oṣùwọ̀n
+1079|Ọjà èso oṣùwọ̀n (máńgòrò, litchi, ọ̀gẹ̀dẹ̀, ápù)
+1080|Ìpèsè wàrà, paneer àti khoa oṣùwọ̀n (ọjà wàrà)
+1081|Atajà oṣùwọ̀n irinṣẹ́, pákó plywood àti ohun ìkọ́lé
+1082|FPO (ẹgbẹ́ àgbẹ̀) àti ibùdó ìrajà púpọ̀ Jeevika (ẹgbẹ́ obìnrin)
+1083|Àgò ẹja, ẹja ọ̀ṣọ́ àti asẹ́
+# ── समूह 10 ──
+1084|Aya àwòrán mehndi (làálì) (iṣẹ́ nílé)
+1085|Oúnjẹ ilé tútù nínú àpótí àti àwo oúnjẹ Didi-ki-Rasoi (ìdáná àwọn obìnrin)
+# ── समूह 8 ──
+1086|Onímọ̀ ẹ̀rọ ọ̀kadà (ọ̀kadà àti skútà)
+# ── समूह 10 ──
+1087|Àtúnṣe fáànù, ẹ̀rọ atutù àti ẹ̀rọ amúgbóná
+1088|Àtúnṣe ẹ̀rọ ìfọṣọ àti máíkíríwéèfù
+1089|Fífi àti àtúnṣe asẹ́ omi RO
+1090|Fífi àti àtúnṣe tẹlifíṣọ̀n (LED, LCD) àti DTH
+1091|Àtúnṣe àti ìtọ́jú ẹ̀rọ ìránṣọ
+1092|Fífi àti àtúnṣe ìńfátà àti bátìrì
+# ── समूह 14 ──
+1093|Ìtọ́sọ́nà iṣẹ́ òkè òkun àti ìrìnàjò láìléwu
+# ── समूह 10 ──
+1094|Ọ̀ṣọ́ òdòdó ìgbéyàwó àti mandap (àgọ́ ìgbéyàwó)
+1095|Iṣẹ́ ẹgbẹ́ olórin ìgbéyàwó, fèrè shehnai, ẹṣin àti kẹ̀kẹ́ ẹṣin
+1096|Títẹ káàdì ìgbéyàwó, asia ìpolówó, flex àti ìtẹ̀wé screen
+1097|Amọ̀nà arìnrìn-àjò (ibi ìjọsìn, ìtàn àti ọ̀nà Búdà)
+1098|Aṣojú ìrìnàjò (tíkẹ́ẹ̀tì ọkọ̀ ojú irin, bọ́ọ̀sì àti òfurufú)
+1099|Ọkọ̀ ojú omi odò àti ìrìnàjò odò
+# ── समूह 16 ──
+1100|Iṣẹ́ ìmọ̀ òfin àti olùrànlọ́wọ́ òfin ọ̀fẹ́ (PLV)
+# ── समूह 24 ──
+1101|Iṣẹ́ ìrànwọ́ ọ̀fẹ́ ní ìgbà omíyalé àti àjálù
+# ── समूह 1 ──
+1102|Gaushala (ilé ìtọ́jú màlúù) àti ìtọ́jú ẹran tó ṣáko
+# ── समूह 10 ──
+1103|Ilé ìtẹ̀wé offset (ìwé, pósítà, kàlẹ́ńdà)
+1104|Títẹ káàdì ìbẹ̀wò, ìwé owó, ìwé ẹ̀rí ìsanwó àti ìwé ìpolówó
+1105|Títẹ àwòrán sí tíṣẹ́ẹ̀tì, ife, fìlà àti káàdì ìdánimọ̀ (sublimation)
+1106|Dídì ìwé, ìbòwé ike àti ìtẹ̀wé wúrà
+1107|Kíkọ ìpolówó sí ògiri (àwòrán ògiri) àti iṣẹ́ akunlé
+1108|Ìtumọ̀ èdè ìbílẹ̀ àti ohùn sísọ (Maithili, Bhojpuri, Angika, Magahi)
+1109|Kíkọ àkóónú àti ìjábọ̀ iṣẹ́ ìjọba (DPR)
+1110|Alásè àgbáyé, alákàrà àti olùrànlọ́wọ́ ìdáná
+1111|Iṣẹ́ fífọ àti ìtọ́jú àgò ẹja
+1112|Iṣẹ́ àtúnṣe aago, díńgí ojú àti agboòrùn
+1113|Àtúnṣe síìpù àpótí ìrìnàjò, báàgì onítáyà àti báàgì ilé ẹ̀kọ́
+1114|Pípọ́n ọ̀bẹ, sísọ́ọ̀sì àti dòjé (sikligar)
+1115|Ayẹyẹ ọjọ́ ìbí ọmọdé, ọ̀ṣọ́ bàlúùnù àti eré idán
+# ── समूह 11 ──
+1116|Olùkọ́ ilé (kíláàsì 1 sí 12)
+1117|Olùkọ́ Gẹ̀ẹ́sì sísọ (fún òṣìṣẹ́ abúlé àti àṣíkiri)
+1118|Olùkọ́ ìránṣọ, iṣẹ́ ọnà abẹ́rẹ́ àti ìṣaralóge
+# ── समूह 22 ──
+1119|Olùkọ́ eré ìdárayá àti ara (eré sísá fún ológun àti ọlọ́pàá)
+# ── समूह 11 ──
+1120|Ilé ìkàwé àti yàrá ìkẹ́kọ̀ọ́
+# ── समूह 12 ──
+1121|Ère àti ọ̀ṣọ́ amọ̀ sísun
+1122|Apẹ̀rẹ̀ ọparun: àwo ìfẹ́kà, agbọ̀n ńlá (daura) àti agbọ̀n
+1123|Abẹ̀bẹ̀ ọwọ́ ọparun (bena), ẹní àti àkàbà
+1124|Àpótí, ohun ìṣeré àti ọ̀ṣọ́ koríko sikki
+1125|Ibùsùn igi charpai (khatiya), chowki (àga pẹlẹbẹ) àti peedha (àpótí ìjókòó)
+1126|Iṣẹ́ ọnà Tikuli àti Manjusha (Bhagalpur)
+1127|Àwọ̀n ìlẹ̀kẹ̀, òwú àti makirámé fún ògiri àti pọ́ọ̀sì
+# ── समूह 20 ──
+1128|Fìtílà oòrùn, iná ilé oòrùn àti iná ojú pópó
+1129|Ìńfátà, UPS àti bátìrì oòrùn
+1130|Fífọ pánẹ́ẹ̀lì oòrùn àti ìtọ́jú ọdọọdún (AMC)
+# ── समूह 16 ──
+1131|Ìmọ̀ràn òfin (agbẹjọ́rò, olùrànlọ́wọ́ òfin)
+1132|Ìforúkọsílẹ̀ ilẹ̀, ìyípadà orúkọ onílẹ̀ (dakhil-kharij) àti akọ̀wé ìwé ilẹ̀ (katib)
+1133|Agbẹjọ́rò ẹjọ́ aráàlú àti àríyànjiyàn ilẹ̀
+1134|Agbẹjọ́rò ẹjọ́ ọ̀daràn àti ìdúró fún ẹni
+1135|Nótárì, ìwé ìbúra àti atajà ìwé òǹtẹ̀
+1136|Agbẹjọ́rò òfin òṣìṣẹ́ (ilé ẹjọ́ òṣìṣẹ́), PF (owó ìfẹ̀yìntì) àti owó gbà-máà-bínú
+1137|Kíkọ àdéhùn ìyálé, ìwé ìhágún àti àdéhùn àjọṣòwò
+1138|Iṣẹ́ ìgbéyàwó ilé ẹjọ́ àti ìforúkọsílẹ̀ ìgbéyàwó
+# ── समूह 17 ──
+1139|Ìtọ́sọ́nà ètò ìjọba àti owó ìrànwọ́
+1140|Ìtọ́sọ́nà ọ̀fẹ́ láti ọ̀dọ̀ òṣìṣẹ́ àti olùkọ́ tó ti fẹ̀yìntì
+1141|Iṣẹ́ ìforúkọsílẹ̀ àti àtúnṣe MSME (Udyam)
+1142|Iṣẹ́ ìwé àṣẹ ṣọ́ọ̀bù àti ilé-iṣẹ́ (gumashta) àti ìwé àṣẹ òwò
+1143|Ìforúkọsílẹ̀ káàdì E-Shram, káàdì òṣìṣẹ́ àti káàdì ìlera Ayushman Bharat
+1144|Iṣẹ́ orí ayélujára fún ìwé ẹ̀rí ìran, owó, ibùgbé, ìbí àti ikú, àti káàdì oúnjẹ
+1145|Iṣẹ́ ìjábọ̀ iṣẹ́ (DPR) fún Bihar Udyami Yojana àti òwò tuntun
+1146|Olùdámọ̀ràn ìforúkọsílẹ̀ NGO Darpan, 12A, 80G àti CSR-1
+# ── समूह 20 ──
+1147|Fífọ kòtò ìgbọ̀nsẹ̀ (ọkọ̀ àti ẹ̀rọ)
+1148|Pípa kòkòrò (ikán, ẹ̀fọn, eku àti kòkòrò)
+1149|Fífi ètò ìkó omi òjò sí
+1150|Fífọ kòtò omi, adágún àti orísun omi (yíyọ ẹrẹ̀)
+# ── समूह 21 ──
+1151|Pandit, purohit (àlùfáà Híńdù), màúláwì, pádírì (ìjọsìn àti ìsìn)
+# ── समूह 22 ──
+1152|Ife ẹ̀yẹ, àmì ẹ̀yẹ, asà àti ẹ̀bùn eré ìdárayá
+# ── समूह 23 ──
+1153|Ìmọ̀ràn ìṣúná, owó yíyá báńkì àti owó yíyá ẹgbẹ́ ìrànra-ẹni-lọ́wọ́ (SHG)
+1154|Ṣíṣe fáìlì owó yíyá Mudra, PMEGP àti KCC (káàdì owó yíyá àgbẹ̀)
+1155|Olùdámọ̀ràn owó yíyá kékeré àti ìsopọ̀ ẹgbẹ́ Jeevika (SHG) mọ́ báńkì
+1156|Aṣojú àkáǹtì ìfowópamọ́ ilé ìfìwéránṣẹ́, Sukanya Samriddhi (fún ọmọbìnrin) àti PPF
+1157|Àyẹ̀wò máàkì CIBIL (ìtàn gbèsè) àti ìmọ̀ràn àtúntò owó yíyá
+1158|Ibùdó fífi owó ránṣẹ́ (DMT), owó iná àti ìrajà FASTag (owó ojú ọ̀nà)
+# ── समूह 4 ──
+1159|Oníná (wáyà àti fífi iná sí ilé àti ṣọ́ọ̀bù)
+# ── समूह 10 ──
+1160|Àtúnṣe fóònù (fóònù ìgbàlódé)
+# ── समूह 7 ──
+1161|Fífi àti àtúnṣe kọ̀ǹpútà, kọ̀ǹpútà alágbèéká àti nẹ́tíwọ́ọ̀kì
+# ── समूह 10 ──
+1162|Onímọ̀ ẹ̀rọ iná (àtúnṣe LED, ṣájà àti ẹ̀rọ iná kéékèèké)
+1163|Àtúnṣe fìríìjì àti AC, àti kíkún gáàsì
+# ── समूह 8 ──
+1164|Ilé àtúnṣe ọkọ̀ ẹlẹ́sẹ̀ mẹ́rin (ọkọ̀ ayọ́kẹ́lẹ́, jíìpù)
+1165|Lílẹ táyà, fífi afẹ́fẹ́ kún àti pípààrọ̀ táyà
+1166|Fífọ ọkọ̀ (ọ̀kadà àti ọkọ̀ ayọ́kẹ́lẹ́)
+# ── समूह 4 ──
+1167|Yíyá àti wíwa JCB, kíréènì, ẹ̀rọ ìpòpọ̀ àti ẹ̀rọ ilé kíkọ́
+# ── समूह 1 ──
+1168|Iṣẹ́ yíyá tirakítọ̀ àti ẹ̀rọ oko
+# ── समूह 8 ──
+1169|Kẹ̀kẹ́ ẹṣin (tonga), kẹ̀kẹ́ màlúù àti ìrìnnà ẹran
+# ── समूह 10 ──
+1170|Alágbẹ̀dẹ kọ́kọ́rọ́ (ṣíṣe kọ́kọ́rọ́ àti àtúnṣe àgádágodo)
+# ── समूह 12 ──
+1171|Ṣíṣe àti àtúnṣe ohun èlò orin
+# ── समूह 22 ──
+1172|Olùkọ́ jíìmù àti ìlera ara
+# ── समूह 10 ──
+1173|Iṣẹ́ ìtọ́jú ọmọ (olùtọ́jú ọmọ àti ilé ìtọ́jú ọmọ)
+# ── समूह 6 ──
+1174|Ìmọ̀ràn oúnjẹ àti aṣaralóore (onímọ̀ oúnjẹ)
+# ── समूह 10 ──
+1175|Fífi férémù sí fọ́tò àti fífi gíláàsì sí
+# ── समूह 12 ──
+1176|Ṣíṣe ohun ìṣeré (igi àti àfọwọ́ṣe)
+1177|Ẹní koríko àti ewé, àti aṣọ ìbòjú khas (vetiver)
+1178|Ṣíṣe búrọ́ọ̀ṣì lọ́wọ́
+# ── समूह 5 ──
+1179|Ẹní àti okùn èèpo àgbọn (fọ́nrán àgbọn)
+# ── समूह 12 ──
+1180|Híhun àwọ̀n ẹja
+# ── समूह 5 ──
+1181|Títẹ àwòrán sí aṣọ pẹ̀lú igi àti pípa láró lọ́wọ́
+1182|Ṣíṣe àti fífi irun àtọwọ́dá
+1183|Ṣíṣe agboòrùn
+# ── समूह 12 ──
+1184|Òòyà àti iṣẹ́ ọnà ìwo àti egungun (láti ara ẹran tó ti kú)
+# ── समूह 13 ──
+1185|Ṣíṣe ìṣáná
+# ── समूह 3 ──
+1186|Ṣíṣe pẹ́ńsù àti ohun ìkọ̀wé
+# ── समूह 1 ──
+1187|Kíkó igi ìdáná àti ohun igbó kéékèèké
+1188|Neera (oje ọ̀pẹ tútù láìní ọtí) àti ṣúgà ọ̀pẹ
+# ── समूह 10 ──
+1189|Ṣíṣe òǹtẹ̀ rọ́bà
+# ── समूह 8 ──
+1190|Iṣẹ́ awakọ̀ (awakọ̀ ọkọ̀ àdáni àti ti yíyá)
+# ── समूह 10 ──
+1191|Alásè ilé
+1192|Ìsọ̀ tíì
+# ── समूह 9 ──
+1193|Oníwàrà (gbígbé wàrà dé ẹnu ọ̀nà)
+# ── समूह 10 ──
+1194|Atajà ìwé ìròyìn (dé ẹnu ọ̀nà)
+# ── समूह 9 ──
+1195|Ilé ìtajà ẹran àti adìyẹ (apẹran)
+# ── समूह 1 ──
+1196|Darandaran (iṣẹ́ jíjẹ koríko ẹran)
+# ── समूह 10 ──
+1197|Aṣojúlóge (ìyàwó àti ayẹyẹ)
+1198|Yíyá àgọ́, iná, ẹ̀rọ ohùn àti DJ
+# ── समूह 8 ──
+1199|Onímọ̀ ẹ̀rọ tirakítọ̀ àti ẹ̀rọ ńlá (JCB)
+# ── समूह 12 ──
+1200|Ṣíṣe àga igi (ibùsùn, kọ́bọ́ọ̀dù, tábìlì àti àga)
+1201|Dídán igi àga àti ilẹ̀kùn
+# ── समूह 5 ──
+1202|Ṣíṣe àti àtúnṣe àga sófà
+# ── समूह 4 ──
+1203|Lílọ àti dídán ilẹ̀ (mábù, móséékì)
+# ── समूह 5 ──
+1204|Ṣíṣe ẹ̀gbà ọwọ́ gíláàsì
+# ── समूह 12 ──
+1205|Ṣíṣe òdòdó àtọwọ́dá láti ìwé àti aṣọ
+# ── समूह 5 ──
+1206|Ṣíṣe ewé fàdákà àti wúrà fẹ́lẹ́fẹ́lẹ́ (varq)
+# ── समूह 1 ──
+1207|Ọ̀gbìn àti ìkójọ lac (oje kòkòrò)
+# ── समूह 4 ──
+1208|Òṣìṣẹ́ ilé kíkọ́ (owó ojoojúmọ́)
+# ── समूह 9 ──
+1209|Kẹ̀kẹ́ ẹ̀fọ́ àti èso (títà)
+# ── समूह 10 ──
+1210|Kẹ̀kẹ́ àti ìsọ̀ momos (dọ́mpílìnì)
+1211|Kẹ̀kẹ́ pani puri (golgappa, puchka)
+# ── समूह 1 ──
+1212|Olùtọ́jú ọgbà (ìtọ́jú ojoojúmọ́)
+1213|Agungi àgbọn (jíja àgbọn)
+# ── समूह 21 ──
+1214|Ẹgbẹ́ kirtan / bhajan / qawwali (iṣẹ́ orin ìsìn)
+# ── समूह 8 ──
+1215|Iṣẹ́ ọ̀kadà (táksì alùpùpù)

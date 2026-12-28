@@ -144,9 +144,9 @@ function noErr(c, where) { const e = c.errors.splice(0); return ck(where + " : �
    मराठी के आम शब्दों (हिंदी में नहीं आते) से पहचानती हैं। बाक़ी भाषाओं में यह own() ही है। */
 const MRK = /(^|[^\u0900-\u097F])(आहे|आहेत|आणि|नाही|करा|तुमचा|तुमची|तुमचे|तुमच्या|अहवाल|क्रमांक|येते|केले|झाले|पर्यंत|मध्ये)(?![\u0900-\u097F])/;
 const LATN = LI.script === "Latn";   /* (24-Dec-2026, स्पेनिश) English भी Latin में है: "इसी भाषा का पाठ?" इस भाषा के अपने चिह्नों से (¿ ¡ á ñ ...) */
-const ownL = t => DVL ? MRK.test(String(t)) : LATN ? /[¿¡áéíóúñ]/i.test(String(t)) : own(t);
+const ownL = t => DVL ? MRK.test(String(t)) : LATN ? (LG === "fr" ? /[àâçéèêëîïôùûœ\u00A0]/i : /[¿¡áéíóúñ]/i).test(String(t)) : own(t);
 const ownX = t => LATN ? ownL(t) : own(t);
-const own = t => { for (let i = 0; i < t.length; i++) { const sc = require("./lib_apt_langs.js").scriptOf(t.codePointAt(i)); if (sc === LI.script) return true; } return false; };
+const own = t => { for (let i = 0; i < t.length; i++) { const sc = require("./lib_apt_langs.js").scriptOf(t.codePointAt(i), LI.script); if (sc === LI.script) return true; } return false; };
 
 /* ───────────── S: स्थिर जाँच ───────────── */
 function staticSuite() {
@@ -156,7 +156,7 @@ function staticSuite() {
   let P = null; try { P = m && JSON.parse(m[1]); } catch (e) {}
   if (!ck("S2 पैक पढ़ने-योग्य JSON, भाषा-कोड सही", !!P && P.lang === LG)) return;
   { /* SR (v2.4, Founder का आदेश 18-Nov-2026) एकरूपता: भारतीय भाषा में हर भूमिका के नाम के साथ English भी, कोष्ठक में */
-    const badR = ((MX && MX.cards) || []).map(c => c.public_label || c.label).filter(k => { const v = (P.D || {})[k]; return !(typeof v === "string" && (/\S\s\([A-Za-z][A-Za-z -]*\)\s*$/.test(v) || (LI.script === "Hans" && /\S（[A-Za-z][A-Za-z -]*）\s*$/.test(v)))); });
+    const badR = ((MX && MX.cards) || []).map(c => c.public_label || c.label).filter(k => { const v = (P.D || {})[k]; return !(typeof v === "string" && (/\S\s\([A-Za-z][A-Za-z -]*\)\s*$/.test(v) || ((LI.script === "Hans" || LI.script === "Jpan") && /\S（[A-Za-z][A-Za-z -]*）\s*$/.test(v)))); });
     ck("SR हर भूमिका के नाम में स्थानीय नाम के साथ English भी (कोष्ठक में)", ((MX && MX.cards) || []).length >= 14 && badR.length === 0, badR.join(" ‖ "));
     ck("SR लॉगिन का माथा इस भाषा में है", typeof (P.D || {})["सुंदर भविष्य के लिए मुफ़्त ऑनलाइन कोर्स से हुनर और भाषा सीखें!"] === "string" && !/अप्लाइड कंप्यूटर स्कूल से जुड़ें/.test(rd("dashboard/index.html"))); }
   if (TERMS) { /* SL (v1.7) शब्द-नियम: नियम-पत्रों के पाठ में और पैक के हर मान में छूट-सूची के बाहर English शब्द नहीं */
@@ -207,7 +207,7 @@ function staticSuite() {
   ck("S4 पैक के हर मान में देवनागरी, लंबी रेखा और टूटा अक्षर शून्य", vals.every(v => !DEV.test(v) && !/[\u2014\u2013\uFFFD]/.test(v)), vals.filter(v => DEV.test(v) || /[\u2014\u2013\uFFFD]/.test(v)).slice(0, 5).join(" | "));
   ck("S5 पैक के हर मान में अपनी लिपि (" + LI.script + ") का अक्षर (सिर्फ़ brand का नाम हो तो रोमन ही)", vals.every(v => own(v) || !/\p{L}/u.test(PL.noBrand(v))), vals.filter(v => !own(v) && /\p{L}/u.test(PL.noBrand(v))).slice(0, 8).join(" | "));
   /* (24-Dec-2026, चीनी) भारत के बाहर की भाषा में भारतीय पते, सरकारी नाम और brand रोमन में रहते हैं: वही सूची जो पैक का generator मानता है (latin_ok) */
-  const LOKR = (LI.script === "Hans" || LI.script === "Latn" || LG === "ar") ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
+  const LOKR = (LI.script === "Hans" || LI.script === "Jpan" || LI.script === "Cyrl" || LI.script === "Latn" || ["ar", "sd", "fa", "he", "ps", "si", "am", "ko", "th", "km", "my", "mai", "sa", "gom", "doi", "ks", "mni", "brx", "sat"].indexOf(LG) >= 0) ? ["AI"].concat(JSON.parse(rd("generator/data/panel_i18n/" + LG + ".json")).latin_ok || []) : ["AI"];
   { const bad = []; for (const [h, v] of Object.entries(P.D).concat(P.T)) for (const x of PL.parity(LG, h, v, LOKR, TERMS)) bad.push(x + ": " + h);
     ck("S6 हर अनुवाद हिंदी मूल से मिलता है (अंक, {n}, चिह्न, emoji, रोमन शब्द, विराम)", bad.length === 0, bad.length + ": " + bad.slice(0, 5).join(" ‖ ")); }
   { const sp = Object.keys(P.D).filter(h => { const a = EP.D[h], b = P.D[h]; return /^\s*/.exec(a)[0] !== /^\s*/.exec(b)[0] || /\s*$/.exec(a)[0] !== /\s*$/.exec(b)[0]; });
@@ -290,7 +290,7 @@ async function loginSuite() {
   if (ck("L6 नियम-परदा खुला", !!$("rulesGate"))) {
     const gt = $("rulesGate").textContent;
 const gh = $("rulesGateHi"), gl = $("rulesGateLink");
-    ck("L6 नियम-परदा इसी भाषा में: देवनागरी शून्य, English का वाक्य नहीं, अपनी लिपि में", !DEV.test(gt) && own(gt) && !/The rules letter has changed|Continue|I have read/.test(gt) && own($("rulesGateOk").textContent) && own(gl.textContent), gt.slice(0, 160));
+    ck("L6 नियम-परदा इसी भाषा में: देवनागरी शून्य, English का वाक्य नहीं, अपनी लिपि में", !DEV.test(gt) && own(gt) && !/The rules letter has changed|Continue\b|I have read/.test(gt) && own($("rulesGateOk").textContent) && own(gl.textContent), gt.slice(0, 160));
     ck("L6 परदे पर क़ानूनी पंक्ति (इसी भाषा में) और हिंदी नियम-पत्र की कड़ी", !!gh && gh.getAttribute("href") === "/rules-consent-learner.html" && own(gh.textContent) && $("rulesGateNote").textContent.indexOf(c.w.ACS_PANEL_I18N.tr("क़ानूनी रूप से हिंदी नियम-पत्र ही मान्य है।")) === 0, gh && (gh.getAttribute("href") + " | " + $("rulesGateNote").textContent));
     await waitFor(c, () => gl.getAttribute("href") === "/" + RLG(LF) + "/" + LF, 3000);
     if (OWNR(LF)) ck("L6 परदे की नियम-पत्र वाली कड़ी इसी भाषा के नियम-पत्र पर", gl.getAttribute("href") === "/" + LG + "/" + LF && gl.textContent === c.w.ACS_PANEL_I18N.tr("नियम-पत्र पढ़ें ↗") && own(gl.textContent) && c.fetched.indexOf("/" + LG + "/" + LF) > -1, gl.getAttribute("href") + " | " + gl.textContent);
@@ -712,7 +712,7 @@ async function dashSuite() {
     { const mk = t => { const e = c.d.createElement("p"); e.textContent = t; c.d.body.appendChild(e); return e; };
       const e1 = mk("Manager"), e2 = mk("Rajesh Manager"), e3 = mk("Sharma Computer Centre"), e4 = mk("Applied Computer School"), e5 = c.d.createElement("p"); e5.setAttribute("data-i18n-user", "1"); e5.textContent = "Manager"; c.d.body.appendChild(e5);
       c.w.ACS_PANEL_I18N.walk(c.d.body);
-      ck("D इंजन : पन्ने का अपना Latin शब्द इसी भाषा में (\"Manager\")", own(e1.textContent) && (LI.script === "Latn" ? !/Manager/.test(e1.textContent) : !/[A-Za-z]/.test(e1.textContent)), e1.textContent);
+      ck("D इंजन : पन्ने का अपना Latin शब्द इसी भाषा में (\"Manager\")", own(e1.textContent) && (LI.script === "Latn" ? (LG === "de" || !/Manager/.test(e1.textContent)) : !/[A-Za-z]/.test(e1.textContent)), e1.textContent);
       ck("D इंजन : जिस Latin पाठ में अनजान शब्द भी हो (किसी का नाम, संस्था का नाम), वह अक्षर-अक्षर वैसा ही रहता है", e2.textContent === "Rajesh Manager" && e3.textContent === "Sharma Computer Centre", e2.textContent + " | " + e3.textContent);
       ck("D इंजन : brand का नाम और उपयोगकर्ता का भरा पाठ (data-i18n-user) वैसा ही", e4.textContent === "Applied Computer School" && e5.textContent === "Manager", e4.textContent + " | " + e5.textContent);
       [e1, e2, e3, e4, e5].forEach(e => e.remove()); }
@@ -810,10 +810,10 @@ async function dashSuite() {
         const sent = DC.cert_sentence.split(/\{[a-z]+\}/).map(z => z.trim()).filter(Boolean), missS = sent.filter(z => J.indexOf(" " + z.split(" ")[0] + " ") < 0 && J.indexOf(z.split(" ")[0]) < 0);
         ck("D student : प्रमाणपत्र इस भाषा + English में (" + half + " पंक्तियाँ): हर पक्की पंक्ति इसी भाषा की, नीचे English पंक्तियाँ, वाक्य साँचे से भरा ({खाना} नहीं बचा), देवनागरी शून्य, फ़ाइल सहेजी",
           okK && okH && half > 30 && Number.isInteger(half) && JSON.stringify(t1) === JSON.stringify(t2) && !tK.some(t => DEV.test(t)) && !tK.some(t => /[{}]/.test(t)) && missF.length === 0 && missE.length === 0 && missS.length === 0 &&
-          J.indexOf(" has passed the online examination for ") > -1 && t2.filter(own).length >= 20 && k.saved.length === 1 && k.saved[0] === h.saved[0] && !!k.saved[0],
-          "बटन " + okK + "/" + okH + " · पंक्तियाँ " + core.length + " (छाप " + (tK.length - core.length) + ") · दोनों दौर एक-जैसे: " + (JSON.stringify(t1) === JSON.stringify(t2)) + " · पक्की पंक्तियाँ नहीं मिलीं: " + missF.concat(missE, missS).slice(0, 4).join(" | ") + " · " + tK.filter(t => DEV.test(t) || /[{}]/.test(t)).slice(0, 2).join(" | "));
+          J.indexOf(" has passed the online examination for ") > -1 && t2.filter(own).length >= (/^(ja|th)$/.test(LG) ? 12 : 20) /* जापानी और थाई में शब्दों के बीच जगह नहीं होती, इसलिए टुकड़े कम */ && k.saved.length === 1 && k.saved[0] === h.saved[0] && !!k.saved[0],
+          "बटन " + okK + "/" + okH + " · पंक्तियाँ " + core.length + " (छाप " + (tK.length - core.length) + ") · इस भाषा की पंक्तियाँ: " + t2.filter(own).length + " · फ़ाइल: " + k.saved.join(",") + " / " + h.saved.join(",") + " · दोनों दौर एक-जैसे: " + (JSON.stringify(t1) === JSON.stringify(t2)) + " · पक्की पंक्तियाँ नहीं मिलीं: " + missF.concat(missE, missS).slice(0, 4).join(" | ") + " · " + tK.filter(t => DEV.test(t) || /[{}]/.test(t)).slice(0, 2).join(" | "));
         const want = [FILL(DC.cert_issued, { issued: "", valid: "" }).split(" ")[0]], dts = t2.filter(z => /^\d{1,2}$/.test(z)).length;
-        ck("D student : प्रमाणपत्र पर परीक्षा की तिथि इसी भाषा के महीने के साथ, और जारी-पंक्ति इसी भाषा में", ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"].some(m => own(TRK(m)) && J.indexOf(" " + TRK(m) + " ") > -1) && J.indexOf(want[0]) > -1 && dts >= 1, J.slice(0, 400));
+        ck("D student : प्रमाणपत्र पर परीक्षा की तिथि इसी भाषा के महीने के साथ, और जारी-पंक्ति इसी भाषा में", ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"].some(m => own(TRK(m)) && (J.indexOf(" " + TRK(m) + " ") > -1 || (LG === "uz" && J.indexOf("-" + TRK(m) + " ") > -1) || (LG === "ja" && J.indexOf("年" + TRK(m)) > -1))) && J.indexOf(want[0]) > -1 && (dts >= 1 || (LG === "ja" && /年\d{1,2}月\d{1,2}日/.test(J))), J.slice(0, 400));
         ck("D student : English पैनल का प्रमाणपत्र सिर्फ़ English में (इस भाषा का एक भी अक्षर नहीं), पहले जैसा", tH.length > 30 && !tH.some(ownX) && !tH.some(t => DEV.test(t)) && tH.indexOf("This is to certify that") > -1, tH.filter(ownX).slice(0, 2).join(" | "));
         /* करियर रिपोर्ट की जाँच-पंक्ति: पन्ने पर, छपाई में, WhatsApp के संदेश में */
         const wantNo = FILL(DC.report_valid, { no: "ACS-R-2026-0007", date: "12.11.2031" }), noEl = k.d.getElementById("apt-old-no");

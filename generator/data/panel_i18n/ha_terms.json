@@ -1,0 +1,1985 @@
+{
+ "_": "हौसा पैनल का शब्द-नियम (27-Dec-2026)। terms = English शब्द → हौसा (AI-मसौदा, हौसा जानने वाले की जाँच बाक़ी)। latn = भाषा ख़ुद Latin अक्षरों में लिखी जाती है; \"same\" = दोनों भाषाओं के एक जैसे शब्द।",
+ "lang": "ha",
+ "script": "A-Za-z\\u00C0-\\u024F\\u0253\\u0257\\u1E00-\\u1EFF",
+ "block": "0041",
+ "keep": [
+  "ACSAARTHI",
+  "ACSLearnGlobalClub",
+  "CareWorld",
+  "JCB",
+  "ACS",
+  "FFGPMTrust",
+  "FFGPM",
+  "FFGPMT",
+  "WhatsApp",
+  "Razorpay",
+  "Firebase",
+  "Firestore",
+  "GitHub",
+  "Brevo",
+  "Chrome",
+  "Edge",
+  "Google",
+  "Android",
+  "YouTube",
+  "Facebook",
+  "Instagram",
+  "LinkedIn",
+  "Telegram",
+  "Aadhaar",
+  "UNCITRAL",
+  "OTP",
+  "PDF",
+  "QR",
+  "ID",
+  "RM",
+  "ZM",
+  "HQ",
+  "AI",
+  "MB",
+  "KB",
+  "PNG",
+  "JPG",
+  "SVG",
+  "DCA",
+  "POCSO",
+  "POSH",
+  "DPDP",
+  "ISO",
+  "CEFR",
+  "NCERT",
+  "MSME",
+  "NBFC",
+  "CSR",
+  "PMMY",
+  "PMEGP",
+  "KPI",
+  "SOP",
+  "IP",
+  "API",
+  "SDK",
+  "PIN",
+  "MBA",
+  "BCA",
+  "BTech",
+  "PhD",
+  "RA",
+  "IST",
+  "GST",
+  "KYC",
+  "DSA",
+  "DEO",
+  "BC",
+  "ANM",
+  "ASHA",
+  "SBI",
+  "PAN",
+  "IT",
+  "WiFi",
+  "DD",
+  "MM",
+  "YYYY",
+  "Version",
+  "Auth",
+  "UID",
+  "EV",
+  "HR",
+  "MTech",
+  "MCA",
+  "MCom",
+  "LLB",
+  "BBA",
+  "BSc",
+  "MSc",
+  "BA",
+  "MA",
+  "BEd",
+  "MEd",
+  "BCom",
+  "MBBS",
+  "ITI",
+  "UG",
+  "PG",
+  "MNC",
+  "NGO",
+  "eMigrate",
+  "Udyam",
+  "UPI",
+  "Python",
+  "Vani",
+  "Bhashini",
+  "Chautham",
+  "Khagaria",
+  "Lekhpal",
+  "Panchayat",
+  "Tehsil",
+  "Mudra",
+  "Trust",
+  "Unlisted",
+  "PAGE",
+  "CONTENT",
+  "email",
+  "Email",
+  "SNS",
+  "OK",
+  "SAARC",
+  "Bihar",
+  "India",
+  "rfnd",
+  "USA",
+  "Pvt",
+  "Ltd"
+ ],
+ "keep_phrases": [
+  "Applied Computer School",
+  "From Village to World",
+  "ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar",
+  "ACS EXAM",
+  "ACS Building, Vidyarthi Nagar, Chautham, Khagaria, Bihar",
+  "Rajesh Kumar",
+  "Gyan Jyoti",
+  "Sharma Electronics",
+  "Sharma Overseas Consultants",
+  "Show-Cause",
+  "Stand-Up India",
+  "Jan Samarth",
+  "Voter-ID",
+  "Shop-License",
+  "Bank-Mitra",
+  "Golden Pass",
+  "rules v5",
+  "Voter-ID/Pan",
+  "PMMY/Mudra",
+  "ID-Hold",
+  "Work-Hold",
+  "Digital Mitra",
+  "Didi-ki-Rasoi",
+  "script/event/href/image",
+  "App pinning",
+  "AI Digital Master",
+  "E-Way Bill",
+  "Shop and Establishment",
+  "Pashu Mitra",
+  "Bank Mitra",
+  "AI Digital Mitra",
+  "Freedom Fighter Gangadhar Prasad Memorial Trust",
+  "New Zealand",
+  "Papua New Guinea",
+  "New Caledonia",
+  "Over The Top",
+  "Over-The-Top"
+ ],
+ "keep_any_case": [
+  "rm",
+  "zm",
+  "hq"
+ ],
+ "drop_ok": [
+  "transaction",
+  "teams",
+  "record",
+  "phd",
+  "nominee",
+  "setup",
+  "th",
+  "failure",
+  "interest",
+  "card",
+  "update",
+  "recorded",
+  "subscriber",
+  "date",
+  "of",
+  "birth",
+  "s",
+  "mother",
+  "father",
+  "cert",
+  "order",
+  "allow",
+  "roles",
+  "init",
+  "africa",
+  "north",
+  "south",
+  "america",
+  "europe",
+  "asia",
+  "oceania",
+  "antarctica",
+  "pin",
+  "administrator",
+  "machinery",
+  "raw",
+  "ai",
+  "usa",
+  "reg"
+ ],
+ "after_person": [],
+ "tidy_endings": [],
+ "skip_keys": [
+  "cert_details",
+  "प्रमाणपत्र नं / Certificate No",
+  "मान्यता एवं पंजीकरण / Registrations & Accreditations",
+  "मुख्यालय / Head Office: ACS Building, Vidyarthi Nagar, Karua-Javahartola Road, Chautham, Khagaria, Bihar - 851201"
+ ],
+ "keep_in": {
+  "cert-order त्रुटि:": [
+   "cert"
+  ],
+  "cert-no टकराव — office से संपर्क करें (orderId: {0})": [
+   "cert",
+   "no"
+  ],
+  "⚠️ designation_matrix.js लोड नहीं हुआ — कृपया assets फ़ोल्डर जाँचें।": [
+   "assets"
+  ],
+  "toUid व until (YYYY-MM-DD) अनिवार्य।": [
+   "until"
+  ],
+  "Firebase तैयार नहीं है (SDK लोड नहीं हुआ या init विफल)।": [
+   "init"
+  ],
+  "action = set या cancel।": [
+   "action",
+   "set",
+   "cancel"
+  ],
+  "slug ख़ाली": [
+   "slug"
+  ],
+  "teams-record नहीं मिला: {0}": [
+   "teams",
+   "record"
+  ],
+  "type = work या id": [
+   "type",
+   "work",
+   "id"
+  ],
+  "roomId, lang, audioB64 चाहिए": [
+   "lang"
+  ],
+  "sdp ग़लत/बहुत बड़ा": [
+   "sdp"
+  ],
+  "cert-order त्रुटि: {0}": [
+   "cert"
+  ],
+  "cert-भुगतान त्रुटि: {0}": [
+   "cert"
+  ],
+  "until आने वाली तारीख़ हो।": [
+   "until"
+  ],
+  "action approve या reject ही हो सकता है": [
+   "action",
+   "approve",
+   "reject"
+  ],
+  "cycle सात में से एक हो": [
+   "cycle"
+  ],
+  "email व pdfBase64 ज़रूरी": [
+   "email"
+  ],
+  "email व regNo ज़रूरी": [
+   "email"
+  ],
+  "purpose गलत": [
+   "purpose"
+  ],
+  "tier गलत (village/town/metro)": [
+   "tier",
+   "village",
+   "town",
+   "metro"
+  ],
+  "roomId व सही kind चाहिए": [
+   "kind"
+  ],
+  "email ज़रूरी": [
+   "email"
+  ],
+  "email व role ज़रूरी हैं": [
+   "email",
+   "role"
+  ]
+ },
+ "particles": {},
+ "suffix_forms": {},
+ "terms": {
+  "founder": [
+   "Wanda ya kafa"
+  ],
+  "head": [
+   "Shugaba"
+  ],
+  "heads": [
+   "Shugabanni"
+  ],
+  "head office": [
+   "Babban ofis"
+  ],
+  "admin": [
+   "admin"
+  ],
+  "legal head": [
+   "Shugaban sashen doka"
+  ],
+  "finance head": [
+   "Shugaban kuɗi"
+  ],
+  "establishment head": [
+   "Shugaban ma’aikata"
+  ],
+  "academic head": [
+   "Shugaban karatu"
+  ],
+  "examination head": [
+   "Shugaban jarabawa"
+  ],
+  "employment head": [
+   "Shugaban ayyukan yi"
+  ],
+  "network head": [
+   "Shugaban haɗin kai"
+  ],
+  "system security head": [
+   "Shugaban tsaron tsari"
+  ],
+  "state head": [
+   "Shugaban jiha"
+  ],
+  "country head": [
+   "Shugaban ƙasa na ACS"
+  ],
+  "continental head": [
+   "Shugaban nahiya"
+  ],
+  "continental": [
+   "na nahiya"
+  ],
+  "zonal": [
+   "na shiyya"
+  ],
+  "regional": [
+   "na yanki"
+  ],
+  "legal": [
+   "Shari’a"
+  ],
+  "finance": [
+   "kuɗi"
+  ],
+  "establishment": [
+   "harkokin ma’aikata"
+  ],
+  "academic": [
+   "na karatu"
+  ],
+  "examination": [
+   "jarabawa"
+  ],
+  "employment": [
+   "aikin yi"
+  ],
+  "department": [
+   "sashe"
+  ],
+  "system security": [
+   "tsaron tsari"
+  ],
+  "system": [
+   "tsari"
+  ],
+  "security": [
+   "Tsaro"
+  ],
+  "call center": [
+   "Cibiyar kira"
+  ],
+  "content creator": [
+   "Mai ƙirƙirar abun ciki"
+  ],
+  "course creator": [
+   "Mai tsara kwas"
+  ],
+  "creator": [
+   "mai ƙirƙira"
+  ],
+  "social media manager": [
+   "Manajan kafofin sada zumunta"
+  ],
+  "social media": [
+   "kafofin sada zumunta"
+  ],
+  "social": [
+   "na zamantakewa"
+  ],
+  "media": [
+   "kafofin labarai"
+  ],
+  "manager": [
+   "Manaja"
+  ],
+  "data entry operator": [
+   "Mai shigar da bayanai"
+  ],
+  "operator": [
+   "mai aiki da na’ura"
+  ],
+  "officer": [
+   "jami’i"
+  ],
+  "referring officer": [
+   "Jami’in da ya ba da shaida"
+  ],
+  "volunteer": [
+   "Mai aikin sa kai"
+  ],
+  "intern": [
+   "Mai koyon aiki"
+  ],
+  "internship": [
+   "horon aiki"
+  ],
+  "staff": [
+   "Ma’aikata"
+  ],
+  "field staff": [
+   "Ma’aikacin waje"
+  ],
+  "field": [
+   "filin aiki"
+  ],
+  "teacher": [
+   "Malami"
+  ],
+  "student": [
+   "Ɗalibi"
+  ],
+  "students": [
+   "Ɗalibai"
+  ],
+  "learner": [
+   "Mai koyo"
+  ],
+  "employer": [
+   "Mai ɗaukar aiki"
+  ],
+  "employers": [
+   "Masu ɗaukar aiki"
+  ],
+  "vendor": [
+   "Mai sayarwa"
+  ],
+  "counselor": [
+   "Mai ba da shawara"
+  ],
+  "counselling": [
+   "ba da shawara"
+  ],
+  "agent": [
+   "wakili"
+  ],
+  "foreign agent": [
+   "Wakilin aikin ƙasashen waje"
+  ],
+  "foreign": [
+   "na ƙasar waje"
+  ],
+  "overseas": [
+   "ƙasashen waje"
+  ],
+  "agency": [
+   "hukumar wakilci"
+  ],
+  "firm": [
+   "kamfani"
+  ],
+  "consultants": [
+   "masu shawara"
+  ],
+  "worker": [
+   "ma’aikaci"
+  ],
+  "guardian": [
+   "Mai kula"
+  ],
+  "owner": [
+   "Mai shi"
+  ],
+  "mentor": [
+   "jagora"
+  ],
+  "ustad": [
+   "Malamin sana’a"
+  ],
+  "customer": [
+   "abokin ciniki"
+  ],
+  "candidate": [
+   "mai neman gurbi"
+  ],
+  "publisher": [
+   "mai wallafa"
+  ],
+  "writer": [
+   "marubuci"
+  ],
+  "script writer": [
+   "marubucin rubutun shiri"
+  ],
+  "editor": [
+   "mai tacewa"
+  ],
+  "designer": [
+   "mai zane"
+  ],
+  "animator": [
+   "mai yin hoton motsi"
+  ],
+  "artist": [
+   "mai fasaha"
+  ],
+  "entrepreneur": [
+   "Ɗan kasuwa"
+  ],
+  "job seeker": [
+   "Mai neman aiki"
+  ],
+  "job seekers": [
+   "Masu neman aiki"
+  ],
+  "seeker": [
+   "mai nema"
+  ],
+  "sweeper": [
+   "Mai shara"
+  ],
+  "superior": [
+   "na gaba"
+  ],
+  "immediate superior": [
+   "na gaba kai tsaye"
+  ],
+  "intermediary": [
+   "ɗan tsakani"
+  ],
+  "minor": [
+   "wanda bai kai shekaru ba"
+  ],
+  "team": [
+   "Ƙungiya"
+  ],
+  "mitra": [
+   "abokin taimako"
+  ],
+  "finance mitra": [
+   "Abokin kuɗi"
+  ],
+  "digital mitra": [
+   "Abokin dijital"
+  ],
+  "bank mitra": [
+   "Wakilin banki"
+  ],
+  "center": [
+   "Cibiya"
+  ],
+  "centre": [
+   "Cibiya"
+  ],
+  "workshop": [
+   "Wurin koyon aiki"
+  ],
+  "office": [
+   "Ofis"
+  ],
+  "state": [
+   "Jiha"
+  ],
+  "country": [
+   "Ƙasa"
+  ],
+  "metro": [
+   "metro"
+  ],
+  "metropolitan": [
+   "na babban birni"
+  ],
+  "town": [
+   "gari"
+  ],
+  "village": [
+   "Ƙauye"
+  ],
+  "area": [
+   "Yanki"
+  ],
+  "india": [
+   "Indiya"
+  ],
+  "global south": [
+   "Kudancin Duniya"
+  ],
+  "global": [
+   "Na duniya"
+  ],
+  "university": [
+   "Jami’a"
+  ],
+  "shop": [
+   "shago"
+  ],
+  "lab": [
+   "ɗakin gwaji"
+  ],
+  "platform": [
+   "dandali"
+  ],
+  "platform fee": [
+   "kuɗin dandali"
+  ],
+  "network": [
+   "hanyar sadarwa"
+  ],
+  "trust": [
+   "Amana"
+  ],
+  "trust policy": [
+   "manufar amana"
+  ],
+  "bank": [
+   "banki"
+  ],
+  "police": [
+   "’yan sanda"
+  ],
+  "police verification": [
+   "tantancewar ’yan sanda"
+  ],
+  "dashboard": [
+   "allon aiki"
+  ],
+  "panel": [
+   "sashen allo"
+  ],
+  "login": [
+   "Shiga asusu"
+  ],
+  "logout": [
+   "fita"
+  ],
+  "password": [
+   "Kalmar sirri"
+  ],
+  "account": [
+   "asusu"
+  ],
+  "accounts": [
+   "lissafin kuɗi"
+  ],
+  "email": [
+   "Imel"
+  ],
+  "mobile": [
+   "Waya"
+  ],
+  "inbox": [
+   "akwatin saƙo"
+  ],
+  "spam": [
+   "saƙon banza"
+  ],
+  "session": [
+   "zama"
+  ],
+  "server": [
+   "sabar"
+  ],
+  "browser": [
+   "burauza"
+  ],
+  "internet": [
+   "intanet"
+  ],
+  "online": [
+   "ta intanet"
+  ],
+  "offline": [
+   "ido da ido"
+  ],
+  "website": [
+   "Shafin intanet"
+  ],
+  "portal": [
+   "ƙofar intanet"
+  ],
+  "app": [
+   "manhaja"
+  ],
+  "software": [
+   "manhajar kwamfuta"
+  ],
+  "device": [
+   "na’ura"
+  ],
+  "laptop": [
+   "laptop"
+  ],
+  "desktop": [
+   "kwamfutar tebur"
+  ],
+  "computer": [
+   "kwamfuta"
+  ],
+  "link": [
+   "hanyar haɗi"
+  ],
+  "button": [
+   "maɓalli"
+  ],
+  "master button": [
+   "babban maɓalli"
+  ],
+  "master": [
+   "babba"
+  ],
+  "menu": [
+   "Menu"
+  ],
+  "page": [
+   "shafi"
+  ],
+  "form": [
+   "fom"
+  ],
+  "format": [
+   "tsarin rubutu"
+  ],
+  "font": [
+   "nau’in rubutu"
+  ],
+  "code": [
+   "Lamba"
+  ],
+  "referral code": [
+   "lambar gayyata"
+  ],
+  "referral": [
+   "gayyata"
+  ],
+  "click": [
+   "danna"
+  ],
+  "copy": [
+   "kwafa"
+  ],
+  "download": [
+   "Sauke"
+  ],
+  "upload": [
+   "ɗora"
+  ],
+  "print": [
+   "buga"
+  ],
+  "share": [
+   "share"
+  ],
+  "submit": [
+   "Miƙa"
+  ],
+  "refresh": [
+   "sabunta shafi"
+  ],
+  "search": [
+   "Bincika"
+  ],
+  "preview": [
+   "dubawa kafin"
+  ],
+  "free preview": [
+   "dubawa kyauta"
+  ],
+  "status": [
+   "matsayi"
+  ],
+  "step": [
+   "mataki"
+  ],
+  "mode": [
+   "yanayi"
+  ],
+  "slot": [
+   "lokacin da aka ware"
+  ],
+  "seat": [
+   "kujera"
+  ],
+  "batch": [
+   "Rukuni"
+  ],
+  "tag": [
+   "alama"
+  ],
+  "banner": [
+   "tuta"
+  ],
+  "poster": [
+   "fosta"
+  ],
+  "thumbnail": [
+   "ƙaramin hoto"
+  ],
+  "logo": [
+   "tambari"
+  ],
+  "image": [
+   "hoto"
+  ],
+  "video": [
+   "Bidiyo"
+  ],
+  "live video": [
+   "bidiyo kai tsaye"
+  ],
+  "voice": [
+   "murya"
+  ],
+  "recording": [
+   "naɗa"
+  ],
+  "live": [
+   "kai tsaye"
+  ],
+  "live class": [
+   "aji kai tsaye"
+  ],
+  "post": [
+   "Muƙami"
+  ],
+  "channel": [
+   "tasha"
+  ],
+  "script": [
+   "rubutun shiri"
+  ],
+  "prompt": [
+   "umarni"
+  ],
+  "tools": [
+   "kayan aiki"
+  ],
+  "robot": [
+   "mutum-mutumi"
+  ],
+  "check robot": [
+   "mutum-mutumin bincike"
+  ],
+  "data": [
+   "Bayanai"
+  ],
+  "database": [
+   "rumbun bayanai"
+  ],
+  "record": [
+   "rikodi"
+  ],
+  "log": [
+   "littafin rajista"
+  ],
+  "backup": [
+   "kwafin ajiya"
+  ],
+  "key": [
+   "maɓalli"
+  ],
+  "access": [
+   "samun dama"
+  ],
+  "permission": [
+   "izini"
+  ],
+  "credentials": [
+   "bayanan shiga"
+  ],
+  "hack": [
+   "kutse"
+  ],
+  "leak": [
+   "fallasa"
+  ],
+  "block": [
+   "Block"
+  ],
+  "crash": [
+   "faɗuwa"
+  ],
+  "patch": [
+   "faci"
+  ],
+  "firewall": [
+   "katangar tsaro"
+  ],
+  "cyber": [
+   "na yanar gizo"
+  ],
+  "uptime": [
+   "lokacin aiki"
+  ],
+  "connectivity": [
+   "haɗuwa"
+  ],
+  "connection": [
+   "haɗi"
+  ],
+  "control": [
+   "iko"
+  ],
+  "audit": [
+   "bincike"
+  ],
+  "audit trail": [
+   "sawun bincike"
+  ],
+  "trail": [
+   "sawu"
+  ],
+  "privacy": [
+   "sirri"
+  ],
+  "privacy by design": [
+   "sirri tun daga tsari"
+  ],
+  "deploy": [
+   "ƙaddamar"
+  ],
+  "function": [
+   "aiki"
+  ],
+  "cloud": [
+   "gajimare"
+  ],
+  "push": [
+   "tura"
+  ],
+  "feature": [
+   "fasali"
+  ],
+  "flow": [
+   "jerin aiki"
+  ],
+  "source": [
+   "Tushe"
+  ],
+  "handover": [
+   "miƙa aiki"
+  ],
+  "delegation": [
+   "wakilta"
+  ],
+  "approval": [
+   "Amincewa"
+  ],
+  "approve": [
+   "Amince"
+  ],
+  "approved": [
+   "An amince"
+  ],
+  "reject": [
+   "Ƙi"
+  ],
+  "provisional": [
+   "na wucin gadi"
+  ],
+  "pending": [
+   "ana jira"
+  ],
+  "active": [
+   "Yana aiki"
+  ],
+  "hold": [
+   "dakatarwa"
+  ],
+  "un hold": [
+   "cire dakatarwa"
+  ],
+  "transfer": [
+   "Canja wuri"
+  ],
+  "verification": [
+   "tantancewa"
+  ],
+  "verify": [
+   "Tantance"
+  ],
+  "verified": [
+   "An tantance"
+  ],
+  "verified badge": [
+   "Bajon da aka tantance"
+  ],
+  "badge": [
+   "Baji"
+  ],
+  "golden pass": [
+   "Izinin Zinariya"
+  ],
+  "golden badge": [
+   "Bajon Zinariya"
+  ],
+  "golden": [
+   "na zinariya"
+  ],
+  "pass": [
+   "An ci"
+  ],
+  "green tick": [
+   "Koren alamar daidai"
+  ],
+  "green": [
+   "Kore"
+  ],
+  "tick": [
+   "alamar daidai"
+  ],
+  "yellow": [
+   "rawaya"
+  ],
+  "notice": [
+   "sanarwa"
+  ],
+  "short notice": [
+   "sanarwar gajeren lokaci"
+  ],
+  "short": [
+   "gajere"
+  ],
+  "show cause": [
+   "neman bayani"
+  ],
+  "suspension": [
+   "dakatar da aiki"
+  ],
+  "emergency suspension": [
+   "dakatarwar gaggawa"
+  ],
+  "emergency": [
+   "gaggawa"
+  ],
+  "rules": [
+   "Ƙa’idoji"
+  ],
+  "terms": [
+   "sharuɗa"
+  ],
+  "policy": [
+   "manufa"
+  ],
+  "charter": [
+   "kundin ƙa’ida"
+  ],
+  "annexure": [
+   "ƙarin bayani"
+  ],
+  "article": [
+   "sashi"
+  ],
+  "act": [
+   "doka"
+  ],
+  "agreement": [
+   "yarjejeniya"
+  ],
+  "compliance": [
+   "bin doka"
+  ],
+  "license": [
+   "lasisi"
+  ],
+  "copyright": [
+   "haƙƙin mallaka"
+  ],
+  "moral rights": [
+   "haƙƙin ɗabi’a"
+  ],
+  "moral": [
+   "na ɗabi’a"
+  ],
+  "rights": [
+   "haƙƙoƙi"
+  ],
+  "integrity": [
+   "gaskiya"
+  ],
+  "fairness": [
+   "adalci"
+  ],
+  "fraud": [
+   "zamba"
+  ],
+  "complaint": [
+   "Ƙorafi"
+  ],
+  "disclaimer": [
+   "sanarwar kariya"
+  ],
+  "guarantee": [
+   "tabbaci"
+  ],
+  "guaranteed": [
+   "mai tabbaci"
+  ],
+  "warranty": [
+   "garanti"
+  ],
+  "official": [
+   "na hukuma"
+  ],
+  "original": [
+   "Asali"
+  ],
+  "public": [
+   "na jama’a"
+  ],
+  "internal": [
+   "na cikin gida"
+  ],
+  "technical": [
+   "na fasaha"
+  ],
+  "norm": [
+   "ma’auni"
+  ],
+  "child labor": [
+   "bautar da yara"
+  ],
+  "minimum wage act": [
+   "Dokar mafi ƙarancin albashi"
+  ],
+  "minimum wage": [
+   "mafi ƙarancin albashi"
+  ],
+  "minimum": [
+   "mafi ƙaranci"
+  ],
+  "wage": [
+   "albashi"
+  ],
+  "human trafficking": [
+   "safarar mutane"
+  ],
+  "human": [
+   "ɗan adam"
+  ],
+  "trafficking": [
+   "safarar haram"
+  ],
+  "work from home": [
+   "aiki daga gida"
+  ],
+  "bypass": [
+   "kewaye hanya"
+  ],
+  "shortcut": [
+   "gajeriyar hanya"
+  ],
+  "manual": [
+   "da hannu"
+  ],
+  "designation": [
+   "Muƙami"
+  ],
+  "role": [
+   "Rawa"
+  ],
+  "fee": [
+   "kuɗi"
+  ],
+  "fees": [
+   "kuɗaɗe"
+  ],
+  "paid": [
+   "An biya"
+  ],
+  "free": [
+   "kyauta ne"
+  ],
+  "payment": [
+   "biya"
+  ],
+  "refund": [
+   "Mayarwa"
+  ],
+  "commission": [
+   "la’ada"
+  ],
+  "royalty": [
+   "kason mai ƙirƙira"
+  ],
+  "revenue": [
+   "kuɗin shiga"
+  ],
+  "income": [
+   "Samu"
+  ],
+  "stipend": [
+   "alawus"
+  ],
+  "fund": [
+   "asusun kuɗi"
+  ],
+  "gift": [
+   "kyauta"
+  ],
+  "loan": [
+   "rance"
+  ],
+  "disbursement": [
+   "fitar da kuɗi"
+  ],
+  "slab": [
+   "matakin farashi"
+  ],
+  "rate": [
+   "farashi"
+  ],
+  "bill": [
+   "takardar kuɗi"
+  ],
+  "order": [
+   "oda"
+  ],
+  "booking": [
+   "ajiye wuri"
+  ],
+  "cancel": [
+   "Soke"
+  ],
+  "escrow": [
+   "kuɗin ajiyar amana"
+  ],
+  "cheque": [
+   "cak"
+  ],
+  "passbook": [
+   "littafin banki"
+  ],
+  "processing": [
+   "aiwatarwa"
+  ],
+  "advance": [
+   "kuɗin gaba"
+  ],
+  "split": [
+   "Rabo"
+  ],
+  "empanelment": [
+   "shiga jerin masu izini"
+  ],
+  "course": [
+   "kwas"
+  ],
+  "class": [
+   "Aji"
+  ],
+  "lesson": [
+   "darasi"
+  ],
+  "module": [
+   "sashen kwas"
+  ],
+  "content": [
+   "abun ciki"
+  ],
+  "material": [
+   "kayan karatu"
+  ],
+  "study material": [
+   "kayan koyo"
+  ],
+  "study": [
+   "karatu"
+  ],
+  "notes": [
+   "bayanan rubutu"
+  ],
+  "coaching": [
+   "koyarwar ƙari"
+  ],
+  "training": [
+   "horo"
+  ],
+  "practical": [
+   "aikin hannu"
+  ],
+  "exam": [
+   "Jarabawa"
+  ],
+  "test": [
+   "gwaji"
+  ],
+  "result": [
+   "sakamako"
+  ],
+  "score": [
+   "Maki"
+  ],
+  "grade": [
+   "daraja"
+  ],
+  "fail": [
+   "faɗuwa"
+  ],
+  "qualifying": [
+   "na cancanta"
+  ],
+  "certificate": [
+   "Takardar shaida"
+  ],
+  "aptitude": [
+   "sha’awar sana’a"
+  ],
+  "career": [
+   "sana’a"
+  ],
+  "admission": [
+   "shiga makaranta"
+  ],
+  "enrollment": [
+   "rajistar kwas"
+  ],
+  "enrolled": [
+   "an shigar"
+  ],
+  "registration": [
+   "rajista"
+  ],
+  "registrations": [
+   "rajistoci"
+  ],
+  "register": [
+   "yi rajista"
+  ],
+  "registered": [
+   "an yi rajista"
+  ],
+  "apprenticeship": [
+   "koyon sana’a"
+  ],
+  "placement": [
+   "samar da aiki"
+  ],
+  "job": [
+   "Aiki"
+  ],
+  "jobs": [
+   "ayyuka"
+  ],
+  "joining": [
+   "shiga"
+  ],
+  "work": [
+   "aiki"
+  ],
+  "tour": [
+   "ziyara"
+  ],
+  "industrial tour": [
+   "Ziyarar masana’antu"
+  ],
+  "industrial area": [
+   "yankin masana’antu"
+  ],
+  "industrial": [
+   "na masana’antu"
+  ],
+  "business": [
+   "Sana’a"
+  ],
+  "project": [
+   "shiri"
+  ],
+  "project report": [
+   "rahoton shiri"
+  ],
+  "bank finance ready": [
+   "a shirye don rancen banki"
+  ],
+  "report": [
+   "rahoto"
+  ],
+  "ready": [
+   "a shirye"
+  ],
+  "marketing": [
+   "tallata kaya"
+  ],
+  "branding": [
+   "gina suna"
+  ],
+  "brand": [
+   "alama"
+  ],
+  "packaging": [
+   "marufi"
+  ],
+  "delivery": [
+   "kai kaya"
+  ],
+  "export": [
+   "fitar da kaya waje"
+  ],
+  "listing": [
+   "jerawa"
+  ],
+  "rating": [
+   "kimantawa"
+  ],
+  "star rating": [
+   "kimar tauraro"
+  ],
+  "star": [
+   "tauraro"
+  ],
+  "testimonials": [
+   "shaidu"
+  ],
+  "portfolio": [
+   "tarin ayyuka"
+  ],
+  "ecosystem": [
+   "tsarin haɗin gwiwa"
+  ],
+  "blueprint": [
+   "taswirar tsari"
+  ],
+  "mission": [
+   "manufa"
+  ],
+  "first customer mission": [
+   "Shirin abokin ciniki na farko"
+  ],
+  "first": [
+   "na farko"
+  ],
+  "recovery": [
+   "farfaɗowa"
+  ],
+  "turn key": [
+   "cikakken shiri"
+  ],
+  "design": [
+   "zane"
+  ],
+  "electronics": [
+   "kayan lantarki"
+  ],
+  "digital": [
+   "na dijital"
+  ],
+  "analytics": [
+   "nazarin bayanai"
+  ],
+  "sector": [
+   "Fanni"
+  ],
+  "stand up india": [
+   "Stand Up India (shirin rance na Indiya)"
+  ],
+  "name": [
+   "Suna"
+  ],
+  "number": [
+   "lamba"
+  ],
+  "unique": [
+   "na musamman"
+  ],
+  "unique number": [
+   "lamba ta musamman"
+  ],
+  "detail": [
+   "cikakken bayani"
+  ],
+  "details": [
+   "cikakkun bayanai"
+  ],
+  "history": [
+   "Tarihi"
+  ],
+  "action": [
+   "mataki"
+  ],
+  "cycle": [
+   "zagaye"
+  ],
+  "functioning": [
+   "gudanar da aiki"
+  ],
+  "support": [
+   "tallafi"
+  ],
+  "review": [
+   "sake dubawa"
+  ],
+  "version": [
+   "sigar"
+  ],
+  "tier": [
+   "mataki"
+  ],
+  "best": [
+   "mafi kyau"
+  ],
+  "immediate": [
+   "nan take"
+  ],
+  "final": [
+   "na ƙarshe"
+  ],
+  "lifetime": [
+   "na tsawon rai"
+  ],
+  "future": [
+   "Gaba"
+  ],
+  "other": [
+   "Wani"
+  ],
+  "english": [
+   "Turanci"
+  ],
+  "japanese": [
+   "Japananci"
+  ],
+  "roman capital": [
+   "manyan harufan Roman"
+  ],
+  "roman": [
+   "Rumawa"
+  ],
+  "capital": [
+   "babban harafi"
+  ],
+  "bracket": [
+   "baka"
+  ],
+  "square bracket": [
+   "bakan murabba’i"
+  ],
+  "square": [
+   "murabba’i"
+  ],
+  "space": [
+   "fili"
+  ],
+  "text": [
+   "rubutu"
+  ],
+  "passport": [
+   "fasfo"
+  ],
+  "voter": [
+   "mai zaɓe"
+  ],
+  "masters": [
+   "digiri na biyu"
+  ],
+  "govt": [
+   "gwamnati"
+  ],
+  "just in time": [
+   "a daidai lokaci"
+  ],
+  "close up": [
+   "hoton kusa"
+  ],
+  "publish": [
+   "wallafa"
+  ],
+  "apply": [
+   "nemi gurbi"
+  ],
+  "add": [
+   "Ƙara"
+  ],
+  "valid": [
+   "mai inganci"
+  ],
+  "generation": [
+   "samarwa"
+  ],
+  "kind": [
+   "iri"
+  ],
+  "reason": [
+   "Dalili"
+  ],
+  "purpose": [
+   "dalilin yi"
+  ],
+  "type": [
+   "nau’i"
+  ],
+  "label": [
+   "lakabi"
+  ],
+  "labels": [
+   "lakubba"
+  ],
+  "diagram": [
+   "zanen bayani"
+  ],
+  "element": [
+   "abu"
+  ],
+  "sync": [
+   "daidaita bayanai"
+  ],
+  "parse": [
+   "karanta lamba"
+  ],
+  "call": [
+   "kira"
+  ],
+  "video call": [
+   "Kiran bidiyo"
+  ],
+  "registration no": [
+   "lambar rajista"
+  ],
+  "reg no": [
+   "lambar rajista"
+  ],
+  "data entry": [
+   "shigar da bayanai"
+  ],
+  "entry": [
+   "shigarwa"
+  ],
+  "voter id": [
+   "katin zaɓe"
+  ],
+  "supersedes": [
+   "ya maye gurbin"
+  ],
+  "original content only": [
+   "abun ciki na asali kawai"
+  ],
+  "only": [
+   "kawai"
+  ],
+  "institutional details": [
+   "bayanan cibiya"
+  ],
+  "accreditations": [
+   "amincewar hukuma"
+  ],
+  "view": [
+   "Kalla"
+  ],
+  "reg": [
+   "rajista"
+  ],
+  "company": [
+   "kamfani"
+  ],
+  "international": [
+   "na ƙasa da ƙasa"
+  ],
+  "driving licence": [
+   "lasisin tuƙi"
+  ],
+  "licence": [
+   "lasisi"
+  ],
+  "state / country head": [
+   "Shugaban jiha / ƙasa"
+  ],
+  "admin dashboard": [
+   "allon aikin mai gudanarwa"
+  ],
+  "volunteer dashboard": [
+   "allon aikin mai aikin sa kai"
+  ],
+  "founder dashboard": [
+   "allon aikin wanda ya kafa"
+  ],
+  "rm dashboard": [
+   "allon aikin RM"
+  ],
+  "zm dashboard": [
+   "allon aikin ZM"
+  ],
+  "may": [
+   "may"
+  ],
+  "can": [
+   "can"
+  ]
+ },
+ "latn": 1,
+ "same": [
+  "for",
+  "score",
+  "login",
+  "download",
+  "email",
+  "com",
+  "ID",
+  "original",
+  "normal",
+  "final",
+  "total",
+  "social",
+  "local",
+  "digital",
+  "capital",
+  "moral",
+  "global",
+  "marketing",
+  "status",
+  "robot",
+  "badge",
+  "menu",
+  "link",
+  "online",
+  "offline",
+  "spam",
+  "logo",
+  "script",
+  "software",
+  "hardware",
+  "e-mail",
+  "internet",
+  "site",
+  "web",
+  "app",
+  "data",
+  "an",
+  "on",
+  "tour",
+  "design",
+  "manual",
+  "revenue",
+  "date",
+  "real",
+  "base",
+  "escrow",
+  "banner",
+  "export",
+  "formal",
+  "table",
+  "note",
+  "use",
+  "some",
+  "come",
+  "fine",
+  "more",
+  "to",
+  "or",
+  "in",
+  "at",
+  "bank",
+  "yes"
+ ],
+ "english": [
+  "the",
+  "of",
+  "and",
+  "for",
+  "with",
+  "your",
+  "you",
+  "is",
+  "are",
+  "not",
+  "to",
+  "by",
+  "from",
+  "please",
+  "this",
+  "that",
+  "will",
+  "be",
+  "can",
+  "on",
+  "in",
+  "at",
+  "it",
+  "or",
+  "was",
+  "were",
+  "have",
+  "an",
+  "its",
+  "their",
+  "they",
+  "who",
+  "what",
+  "when",
+  "where",
+  "how",
+  "why",
+  "which",
+  "then",
+  "than",
+  "after",
+  "before",
+  "until",
+  "only",
+  "new",
+  "old",
+  "more",
+  "less",
+  "all",
+  "any",
+  "each",
+  "every",
+  "other",
+  "yes",
+  "done",
+  "here",
+  "there",
+  "now",
+  "today",
+  "day",
+  "days",
+  "week",
+  "weeks",
+  "month",
+  "months",
+  "year",
+  "years",
+  "open",
+  "close",
+  "save",
+  "back",
+  "next",
+  "previous",
+  "start",
+  "end",
+  "choose",
+  "select",
+  "write",
+  "enter",
+  "change",
+  "edit",
+  "delete",
+  "remove",
+  "send",
+  "receive",
+  "show",
+  "hide",
+  "wait",
+  "press",
+  "tap",
+  "click",
+  "see",
+  "read",
+  "learn",
+  "earn",
+  "money",
+  "price",
+  "amount",
+  "date",
+  "time",
+  "minute",
+  "minutes",
+  "hour",
+  "hours",
+  "second",
+  "seconds",
+  "address",
+  "city",
+  "district",
+  "pin",
+  "father",
+  "mother",
+  "birth",
+  "age",
+  "gender",
+  "male",
+  "female",
+  "photo",
+  "document",
+  "documents",
+  "file",
+  "files",
+  "list",
+  "table",
+  "row",
+  "question",
+  "questions",
+  "answer",
+  "answers",
+  "wrong",
+  "right",
+  "correct",
+  "failed",
+  "success",
+  "successful",
+  "loading",
+  "ready",
+  "again",
+  "later",
+  "soon",
+  "yet",
+  "still",
+  "already",
+  "also",
+  "must",
+  "should",
+  "may",
+  "need",
+  "needed",
+  "required",
+  "optional"
+ ],
+ "paren_ok": [
+  "ACS Team",
+  "Academic Head",
+  "Center",
+  "Continental Head",
+  "Counselor",
+  "Employer",
+  "Employment Head",
+  "Entrepreneur",
+  "Establishment Head",
+  "Examination Head",
+  "Finance Head",
+  "Finance Mitra",
+  "Foreign Agent",
+  "Founder",
+  "HQ Administrator",
+  "Job-seeker",
+  "Legal Head",
+  "Network Head",
+  "Regional Manager",
+  "Student",
+  "System Security Head",
+  "Teacher",
+  "Ustad",
+  "Vendor",
+  "Volunteer",
+  "Workshop",
+  "refund",
+  "Country Head"
+ ],
+ "options": {
+  "Call Center Operator": "Mai amsa kira",
+  "Data Entry Operator": "Mai shigar da bayanai",
+  "4th Grade Staff": "Ma’aikacin mataki na 4",
+  "Marketing Manager": "Manajan Talla",
+  "Social Media Manager": "Manajan Sada Zumunta",
+  "Sweeper": "Mai shara",
+  "Company / Firm": "Kamfani / hukuma",
+  "International / MNC": "Na ƙasa da ƙasa / MNC"
+ }
+}
