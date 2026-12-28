@@ -43,7 +43,7 @@ ck("खोज-हिस्से में कोई अक्षर 16px से
 ck("खोज-हिस्से और net-khoj.js के हिंदी पाठ में चौकोर कोष्ठक नहीं", !/[\[\]]/.test(blk.replace(/<[^>]+>/g, "")) && !(rd("assets/net-khoj.js").match(/"[^"\n]*[ऀ-ॿ][^"\n]*"/g) || []).some((x) => /[\[\]]/.test(x)));
 const NK = rd("assets/net-khoj.js");
 ck("net-khoj.js: ES5 (Android 8): const/let/=>/`/class नहीं", !/\b(const|let|class)\s|=>|`/.test(NK.replace(/\/\*[\s\S]*?\*\//g, "")));
-ck("net-khoj.js: project का नाम acs-config.js से, fallback साथ", /ACS_CONFIG/.test(NK) && /acslearn-platform/.test(NK) && /searchPublicListings/.test(NK));
+ck("net-khoj.js: project का नाम acs-config.js से, fallback साथ", /ACS_CONFIG/.test(NK) && /server-446565709235/.test(NK) && /searchPublicListings/.test(NK));
 
 /* ── नक़ली browser ── */
 class Loader extends ResourceLoader {
@@ -69,7 +69,7 @@ async function openNet(serve) {
   const calls = [];
   const dom = new JSDOM(html, { url: "https://acslearn.com/hi/network.html", runScripts: "dangerously", resources: new Loader(), virtualConsole: vc, pretendToBeVisual: true,
     beforeParse(w) {
-      w.ACS_CONFIG = { firebase: { projectId: "acslearn-platform" } };
+      w.ACS_CONFIG = { firebase: { projectId: "ffgpmt-org" } };
       w.fetch = function (url, o) {
         const body = JSON.parse(o.body); calls.push({ url: url, data: body.data });
         if (w.__DOWN) return Promise.reject(new Error("offline"));
@@ -95,7 +95,7 @@ function pick(c, id, v) { const s = c.d.getElementById(id); s.value = v; s.dispa
   let c = await openNet(fakeServer(rows, counts));
   const t0 = txt(c), first = c.calls[0] || { data: {} };
   ck("पेज खुलते ही एक खोज: देश भारत, बाक़ी ख़ाली, पन्ना 0", c.calls.length === 1 && first.data.country === "in" && !first.data.role && !first.data.state && first.data.page === 0
-    && /cloudfunctions\.net\/searchPublicListings$/.test(first.url) && /^https:\/\/us-central1-acslearn-platform\./.test(first.url), JSON.stringify(c.calls));
+    && /\/searchPublicListings$/.test(first.url) && /^https:\/\/server-446565709235\.asia-south1\.run\.app\//.test(first.url), JSON.stringify(c.calls));
   const nums = Array.prototype.map.call(c.d.querySelectorAll(".net-n"), (e) => e.textContent).join(",");
   ck("server की गिनती आने पर भी ऊपर की पट्टी वही (सूचियों की गिनती, JS कुछ नहीं बदलता, कोई ग़लती नहीं)", nums === GI.map((x) => x.n).join(",") && !c.d.getElementById("nDesh"), nums);
   const card1 = c.d.querySelector(".nk-card");

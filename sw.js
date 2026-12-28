@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v1005';  // 2026-12-24 अरबी (ar) पैनल, नियम-पत्र और करियर टेस्ट: panel_ar.js, panel_i18n.js (भाषा-सूची), apt_ar.js, apt_session_ar.js, apt_udyam_ar.js, apt_srv_ar.js, links.js, apt-ui.js (आवाज़ ar-SA) : cache-first असेट
+const CACHE_VERSION = 'v1014';  // 2026-12-28 लॉगिन, रजिस्ट्रेशन, पैनल, परीक्षा, करियर टेस्ट, प्रमाणपत्र की जाँच और संपर्क-फ़ॉर्म अब नए सर्वर (ffgpmt-org, मुंबई) से; पन्नों के पते वही: acs-config.js, dashboard.js, google-join.js, apt-pay.js, apt-live-count.js, net-*.js, acs-raay.js, appcheck-config.js : cache-first असेट
+// पिछला 'v1005';  // 2026-12-24 अरबी (ar) पैनल, नियम-पत्र और करियर टेस्ट: panel_ar.js, panel_i18n.js (भाषा-सूची), apt_ar.js, apt_session_ar.js, apt_udyam_ar.js, apt_srv_ar.js, links.js, apt-ui.js (आवाज़ ar-SA) : cache-first असेट
 // पिछला 'v1004';  // 2026-12-24 स्पेनिश (es) पैनल, नियम-पत्र और करियर टेस्ट: panel_es.js, panel_i18n.js v2.6, apt_es.js, apt_session_es.js, apt_udyam_es.js, apt_srv_es.js, links.js, apt-ui.js (आवाज़ es-ES) : cache-first असेट
 // पिछला 'v1003';  // 2026-12-24 चीनी (zh) पैनल, नियम-पत्र और करियर टेस्ट: panel_zh.js, panel_i18n.js v2.5, apt_zh.js, apt_session_zh.js, apt_udyam_zh.js, apt_srv_zh.js, links.js, apt-ui.js (आवाज़ zh-CN) : cache-first असेट
 // पिछला 'v1002';  // 2026-12-24 करियर टेस्ट में फ़ोटो जैसे 104 चित्र (assets/apt-photo/), न खुलें तो वही रेखा-चित्र: aptitude_art.js v6.0, apt-ui.js v1.1, aptitude-test.js, apt-session.js, aptitude-test.css, aptitude_data.js (4 चित्र-id) : cache-first असेट

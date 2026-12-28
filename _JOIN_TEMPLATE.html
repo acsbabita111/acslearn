@@ -18,12 +18,12 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-functions-compat.js"></script>
 <script>
   var firebaseConfig = {
-    apiKey: "AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",
-    authDomain: "acslearn-platform.firebaseapp.com",
-    projectId: "acslearn-platform",
-    storageBucket: "acslearn-platform.firebasestorage.app",
-    messagingSenderId: "435395814481",
-    appId: "1:435395814481:web:655f99452a90f8efbc4470"
+    apiKey: "AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk",
+    authDomain: "ffgpmt-org.firebaseapp.com",
+    projectId: "ffgpmt-org",
+    storageBucket: "ffgpmt-org.firebasestorage.app",
+    messagingSenderId: "446565709235",
+    appId: "1:446565709235:web:9ff464d542441b71ca07c6"
   };
   try { firebase.initializeApp(firebaseConfig); } catch(e) { console.error('Firebase init विफल:', e); }
 </script>
@@ -210,7 +210,7 @@
     if(ok) document.body.classList.add('gj-mode');
     if(ok){
       /* (17-Dec-2026) Google-बटन तेज़: Firebase के हिस्से और Google के सर्वर से जुड़ाव बटन दबने से पहले ही तैयार */
-      ['https://www.gstatic.com','https://accounts.google.com','https://apis.google.com','https://acslearn-platform.firebaseapp.com','https://us-central1-acslearn-platform.cloudfunctions.net'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
+      ['https://www.gstatic.com','https://accounts.google.com','https://apis.google.com','https://ffgpmt-org.firebaseapp.com','https://server-446565709235.asia-south1.run.app'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
       ['app','auth','functions'].forEach(function(m){ var l=document.createElement('link'); l.rel='modulepreload'; l.href='https://www.gstatic.com/firebasejs/10.12.2/firebase-'+m+'.js'; document.head.appendChild(l); });
     }
   }catch(e){} })();

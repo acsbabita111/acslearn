@@ -19,8 +19,8 @@
    ============================================================ */
 const app = document.getElementById("nvApp"), TEL = document.getElementById("nvT");
 const FB = "https://www.gstatic.com/firebasejs/10.12.2/";
-const CFG = { apiKey: "AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM", authDomain: "acslearn-platform.firebaseapp.com", projectId: "acslearn-platform",
-  storageBucket: "acslearn-platform.firebasestorage.app", messagingSenderId: "435395814481", appId: "1:435395814481:web:655f99452a90f8efbc4470" };
+const CFG = { apiKey: "AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk", authDomain: "ffgpmt-org.firebaseapp.com", projectId: "ffgpmt-org",
+  storageBucket: "ffgpmt-org.firebasestorage.app", messagingSenderId: "446565709235", appId: "1:446565709235:web:9ff464d542441b71ca07c6" };
 const MAXB = 2 * 1024 * 1024, IDLE_MS = 10 * 60 * 1000, RESEND_S = 600;
 const esc = (v) => String(v === null || v === undefined ? "" : v).replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
 const fmt = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (o[k] === undefined ? m : o[k]));
@@ -91,7 +91,7 @@ async function main() {
     if (S.fb) return S.fb;
     const [AP, A, F] = await Promise.all([import(FB + "firebase-app.js"), import(FB + "firebase-auth.js"), import(FB + "firebase-functions.js")]);
     const fa = AP.getApps().length ? AP.getApp() : AP.initializeApp(CFG);
-    const auth = A.getAuth(fa), fns = F.getFunctions(fa, "us-central1");
+    const auth = A.getAuth(fa), fns = F.getFunctions(fa, "https://server-446565709235.asia-south1.run.app");
     await new Promise((res) => { const un = A.onAuthStateChanged(auth, () => { un(); res(); }); });
     S.fb = { A, F, auth, call: (n) => F.httpsCallable(fns, n, { timeout: 120000 }) };
     return S.fb;

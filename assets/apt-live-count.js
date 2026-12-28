@@ -13,7 +13,7 @@
     if (!me) return;
     var lang = me.getAttribute("data-apt-lang") || "", baked = me.getAttribute("data-apt-baked") || "";
     if (!/^[a-z]{2,3}$/.test(lang) || !/^[0-9][0-9,]*$/.test(baked)) return;
-    var URL = "https://us-central1-acslearn-platform.cloudfunctions.net/aptGate";
+    var URL = "https://server-446565709235.asia-south1.run.app/aptGate";
     var KEY = "acs_aptc_" + lang, TTL = 6 * 3600 * 1000;
 
     /* भारतीय अल्पविराम: 3467 → 3,467 · 22729 → 22,729 · 1234567 → 12,34,567 (build का toLocaleString("en-IN") जैसा) */

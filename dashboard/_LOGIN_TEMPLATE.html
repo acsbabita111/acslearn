@@ -2,7 +2,7 @@
 <html lang="hi">
 <head>
 <script>/* (17-Dec-2026) Google से लौटने पर तेज़: server और Firebase से जुड़ाव पहले ही तैयार */
-try{ if(/[?&]go=1/.test(location.search)){ ['https://www.gstatic.com','https://us-central1-acslearn-platform.cloudfunctions.net','https://identitytoolkit.googleapis.com','https://securetoken.googleapis.com'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
+try{ if(/[?&]go=1/.test(location.search)){ ['https://www.gstatic.com','https://server-446565709235.asia-south1.run.app','https://identitytoolkit.googleapis.com','https://securetoken.googleapis.com'].forEach(function(h){ var l=document.createElement('link'); l.rel='preconnect'; l.href=h; if(h.indexOf('gstatic')>-1) l.crossOrigin=''; document.head.appendChild(l); });
   ['/assets/google-join.js','/assets/rules-gate.js'].forEach(function(h){ var l=document.createElement('link'); l.rel='modulepreload'; l.href=h; document.head.appendChild(l); }); } }catch(e){}
 </script>
 <meta charset="UTF-8"/>
@@ -411,9 +411,9 @@ import { getAuth, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/fir
 import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js";
 
-const app = initializeApp({apiKey:"AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",authDomain:"acslearn-platform.firebaseapp.com",projectId:"acslearn-platform",storageBucket:"acslearn-platform.firebasestorage.app",messagingSenderId:"435395814481",appId:"1:435395814481:web:655f99452a90f8efbc4470"});
+const app = initializeApp({apiKey:"AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk",authDomain:"ffgpmt-org.firebaseapp.com",projectId:"ffgpmt-org",storageBucket:"ffgpmt-org.firebasestorage.app",messagingSenderId:"446565709235",appId:"1:446565709235:web:9ff464d542441b71ca07c6"});
 const auth = getAuth(app), db = getFirestore(app);
-const functions = getFunctions(app, "us-central1");
+const functions = getFunctions(app, "https://server-446565709235.asia-south1.run.app");
 const fnReqOtp = httpsCallable(functions, "requestLoginOtp");
 /* (v1.1.3, Google Join; चौथा ऑडिट) हर लॉगिन का session server का gjLogin बनाता है। OTP वाली भूमिका में वही server
    OTP भी जाँचता है (office का verifyLoginOtp अब यहाँ नहीं): सबूत sessions/{uid} में, browser में नहीं। */

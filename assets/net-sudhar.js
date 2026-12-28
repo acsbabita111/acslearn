@@ -22,11 +22,11 @@ if (box) {
       import("https://www.gstatic.com/firebasejs/10.12.0/firebase-functions.js"),
       import("https://www.gstatic.com/firebasejs/10.12.0/firebase-app-check.js")
     ]).then(([A, F, C]) => {
-      const cfg = { apiKey: "AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM", authDomain: "acslearn-platform.firebaseapp.com", projectId: "acslearn-platform",
-        storageBucket: "acslearn-platform.firebasestorage.app", messagingSenderId: "435395814481", appId: "1:435395814481:web:655f99452a90f8efbc4470" };
+      const cfg = { apiKey: "AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk", authDomain: "ffgpmt-org.firebaseapp.com", projectId: "ffgpmt-org",
+        storageBucket: "ffgpmt-org.firebasestorage.app", messagingSenderId: "446565709235", appId: "1:446565709235:web:9ff464d542441b71ca07c6" };
       const app = A.getApps().length ? A.getApp() : A.initializeApp(cfg);
       C.initializeAppCheck(app, { provider: new C.ReCaptchaEnterpriseProvider(AC_KEY), isTokenAutoRefreshEnabled: true });
-      return F.httpsCallable(F.getFunctions(app, "us-central1"), "submitContactMessage");
+      return F.httpsCallable(F.getFunctions(app, "https://server-446565709235.asia-south1.run.app"), "submitContactMessage");
     });
     callP.catch(() => { callP = null; });
     return callP;

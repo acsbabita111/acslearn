@@ -116,15 +116,15 @@ function srvErr(e) {
   "use strict";
 
   var app = initializeApp({
-    apiKey: "AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",
-    authDomain: "acslearn-platform.firebaseapp.com",
-    projectId: "acslearn-platform",
-    storageBucket: "acslearn-platform.firebasestorage.app",
-    messagingSenderId: "435395814481",
-    appId: "1:435395814481:web:655f99452a90f8efbc4470"
+    apiKey: "AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk",
+    authDomain: "ffgpmt-org.firebaseapp.com",
+    projectId: "ffgpmt-org",
+    storageBucket: "ffgpmt-org.firebasestorage.app",
+    messagingSenderId: "446565709235",
+    appId: "1:446565709235:web:9ff464d542441b71ca07c6"
   });
   var auth = getAuth(app);
-  var functions = getFunctions(app, "us-central1");
+  var functions = getFunctions(app, "https://server-446565709235.asia-south1.run.app");
 
   function loadRazorpay() {
     return new Promise(function (res, rej) {

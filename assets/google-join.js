@@ -34,7 +34,7 @@ import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebase
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js";
 
-const CFG = { apiKey: "AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM", authDomain: "acslearn-platform.firebaseapp.com", projectId: "acslearn-platform", storageBucket: "acslearn-platform.firebasestorage.app", messagingSenderId: "435395814481", appId: "1:435395814481:web:655f99452a90f8efbc4470" };
+const CFG = { apiKey: "AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk", authDomain: "ffgpmt-org.firebaseapp.com", projectId: "ffgpmt-org", storageBucket: "ffgpmt-org.firebasestorage.app", messagingSenderId: "446565709235", appId: "1:446565709235:web:9ff464d542441b71ca07c6" };
 export const LEARNERS = ["student", "jobseeker", "entrepreneur"];
 
 function fb() { return getApps().length ? getApp() : initializeApp(CFG); }
@@ -92,7 +92,7 @@ export async function currentGoogleUser() {
   return (u && (u.providerData || []).some(function (p) { return p && p.providerId === "google.com"; })) ? u : null;
 }
 
-function fn(name) { return httpsCallable(getFunctions(fb(), "us-central1"), name); }
+function fn(name) { return httpsCallable(getFunctions(fb(), "https://server-446565709235.asia-south1.run.app"), name); }
 /* ui = सहमति की पंक्ति कहाँ दिखी ("login" या "join"); "" = कोई नया रजिस्ट्रेशन नहीं (जैसे पैनल से भूमिका बदलकर आए) */
 export async function callEnter(hint, ui) {
   const d = { lang: panelLang(), hint: (LEARNERS.indexOf(String(hint || "")) > -1) ? String(hint) : "" };

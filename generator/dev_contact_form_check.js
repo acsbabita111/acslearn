@@ -42,7 +42,7 @@ async function runPage(file) {
   const raw = formScript(html);
   if (!ck(file + ": contact का module-script मिला", !!raw)) return;
   ck(file + ": पन्ना database में ख़ुद नहीं लिखता (Firestore का import नहीं, addDoc नहीं)", !/firebase-firestore\.js/.test(raw) && !/addDoc|collection\(/.test(raw));
-  ck(file + ": App Check (reCAPTCHA Enterprise) और server-function submitContactMessage", /initializeAppCheck\(app, \{ provider: new ReCaptchaEnterpriseProvider\(AC_KEY\)/.test(raw) && /httpsCallable\(getFunctions\(app, "us-central1"\), "submitContactMessage"\)/.test(raw));
+  ck(file + ": App Check (reCAPTCHA Enterprise) और server-function submitContactMessage", /initializeAppCheck\(app, \{ provider: new ReCaptchaEnterpriseProvider\(AC_KEY\)/.test(raw) && /httpsCallable\(getFunctions\(app, "https:\/\/server-446565709235\.asia-south1\.run\.app"\), "submitContactMessage"\)/.test(raw));
   ck(file + ": App Check key की फ़ाइल head में लदती है", /<script src="\/assets\/appcheck-config\.js"><\/script>/.test(html.slice(0, html.indexOf("</head>"))));
   const code = raw.replace(/^\s*import[^\n]*\n/gm, "");
   ck(file + ": खानों की अधिकतम लंबाई (पन्ने का HTML: नाम 80, मोबाइल 10, संदेश 1000)",

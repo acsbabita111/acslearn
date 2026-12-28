@@ -339,9 +339,9 @@ import { getAuth, signOut, onAuthStateChanged } from "https://www.gstatic.com/fi
 import { getFirestore, doc, getDoc, getDocs, collection, query, where, onSnapshot, orderBy, limit, startAfter } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { getFunctions, httpsCallable as fbCallable } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-functions.js";
 
-const app = initializeApp({apiKey:"AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM",authDomain:"acslearn-platform.firebaseapp.com",projectId:"acslearn-platform",storageBucket:"acslearn-platform.firebasestorage.app",messagingSenderId:"435395814481",appId:"1:435395814481:web:655f99452a90f8efbc4470"});
+const app = initializeApp({apiKey:"AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk",authDomain:"ffgpmt-org.firebaseapp.com",projectId:"ffgpmt-org",storageBucket:"ffgpmt-org.firebasestorage.app",messagingSenderId:"446565709235",appId:"1:446565709235:web:9ff464d542441b71ca07c6"});
 const auth = getAuth(app), db = getFirestore(app);
-const functions = getFunctions(app, "us-central1");
+const functions = getFunctions(app, "https://server-446565709235.asia-south1.run.app");
 const $ = (id)=>document.getElementById(id);
 /* (v6.56.0, 10-Dec-2026, भुगतान-द्वार ऑडिट, Founder: "सभी 14 भाषा पेमेंट गेट सही है ? सभी को चेक करो"): Razorpay की खिड़की पन्ने के
    बाहर खुलती है, इसलिए पैनल-इंजन उसका पाठ नहीं बदल पाता। Razorpay को दिया हमारा नाम और विवरण पैनल की चुनी भाषा में (हिंदी पैनल में वैसा ही)। */

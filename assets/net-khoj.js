@@ -15,8 +15,8 @@
   "use strict";
   if (typeof document === "undefined") return;
   var C = G.ACS_CONFIG || {};
-  var PID = (C.firebase && C.firebase.projectId) || "acslearn-platform";
-  var FN = "https://us-central1-" + PID + ".cloudfunctions.net/searchPublicListings";
+  var PID = (C.firebase && C.firebase.projectId) || "ffgpmt-org";
+  var FN = "https://server-446565709235.asia-south1.run.app/searchPublicListings";
   var LG = String((document.documentElement && document.documentElement.getAttribute("lang")) || "hi").slice(0, 2);
   var TXT = {
     hi: { center: "🏫 केंद्र", workshop: "🔧 वर्कशॉप", teacher: "👨‍🏫 शिक्षक की online कक्षा", ustad: "🛠️ उस्ताद की online कक्षा",

@@ -13,8 +13,8 @@
   var SERVER = false;   /* ⚠️ Firebase-दौर तक false */
   var VER = "1.0", LS_V = "acs_raay_v1", LS_D = "acs_dev_v1";
   var C = G.ACS_CONFIG || {};
-  var PID = (C.firebase && C.firebase.projectId) || "acslearn-platform";
-  var FN = "https://us-central1-" + PID + ".cloudfunctions.net/pageVote";
+  var PID = (C.firebase && C.firebase.projectId) || "ffgpmt-org";
+  var FN = "https://server-446565709235.asia-south1.run.app/pageVote";
   var WA = (C.org && C.org.whatsapp) || "https://wa.me/919431210092";
 
   function css() {

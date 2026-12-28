@@ -490,12 +490,12 @@ const VERIFY_JS =
 'import { initializeApp, getApps, getApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";\n' +
 'import { getFunctions, httpsCallable } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-functions.js";\n' +
 'import { initializeAppCheck, ReCaptchaEnterpriseProvider } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app-check.js";\n' +
-'const cfg = { apiKey:"AIzaSyCpn4m76f-hIFgiWKoWAPYgD8lBmJaO-PM", authDomain:"acslearn-platform.firebaseapp.com", projectId:"acslearn-platform", storageBucket:"acslearn-platform.firebasestorage.app", messagingSenderId:"435395814481", appId:"1:435395814481:web:655f99452a90f8efbc4470" };\n' +
+'const cfg = { apiKey:"AIzaSyDlcEqw23EkEGbfFi96lG8e_UsGVjL90Zk", authDomain:"ffgpmt-org.firebaseapp.com", projectId:"ffgpmt-org", storageBucket:"ffgpmt-org.firebasestorage.app", messagingSenderId:"446565709235", appId:"1:446565709235:web:9ff464d542441b71ca07c6" };\n' +
 'const app = getApps().length ? getApp() : initializeApp(cfg);\n' +
 '/* App Check (ऑडिट K3A-H08): server का certVerify सही App Check token के बिना जवाब नहीं देता। key का घर: /assets/appcheck-config.js */\n' +
 'const AC_KEY = String(window.ACS_APPCHECK_SITE_KEY || "");\n' +
 'if (AC_KEY) initializeAppCheck(app, { provider: new ReCaptchaEnterpriseProvider(AC_KEY), isTokenAutoRefreshEnabled: true });\n' +
-'const certVerify = httpsCallable(getFunctions(app, "us-central1"), "certVerify");\n' +
+'const certVerify = httpsCallable(getFunctions(app, "https://server-446565709235.asia-south1.run.app"), "certVerify");\n' +
 'const $ = function (id) { return document.getElementById(id); };\n' +
 'function esc(s) { return String(s === undefined || s === null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }\n' +
 'function day(s) { var p = String(s || "").split("-"); return p.length === 3 ? p[2] + "." + p[1] + "." + p[0] : "-"; }\n' +

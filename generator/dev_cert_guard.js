@@ -17,7 +17,7 @@ function has(f) { return fs.existsSync(path.join(ROOT, f)); }
 console.log("1. जाँच वाला पन्ना (/verify/)");
 var v = rd("verify/index.html");
 ok(/generator|build_specials/.test(v.slice(0, 600)) && /build_specials/.test(v.slice(0, 900)) || /generator-निर्मित|generator/.test(v.slice(0, 400)), "पन्ना यंत्र से बना है (हाथ से नहीं)");
-ok(/httpsCallable\(getFunctions\(app, "us-central1"\), "certVerify"\)/.test(v), "जाँच server के certVerify से होती है");
+ok(/httpsCallable\(getFunctions\(app, "https:\/\/server-446565709235\.asia-south1\.run\.app"\), "certVerify"\)/.test(v), "जाँच server के certVerify से होती है");
 ok(!/firebase-firestore\.js/.test(v) && !/getDoc\(/.test(v) && !/collection\(/.test(v), "पन्ना प्रमाणपत्र का रिकॉर्ड सीधे नहीं पढ़ता (वह रास्ता server के नियमों से बंद है)");
 ok(/ऑनलाइन जाँच प्रमाण पत्र जारी होने से 5 साल तक होती है।/.test(v) && /₹1000 देकर जाँच की अवधि 5 साल बढ़ा सकता है।/.test(v) && /1 साल तक की देर पर ₹500 और उससे ज़्यादा देर पर ₹1000।/.test(v) && /हर अनुरोध पर ₹2000/.test(v), "पन्ने पर चारों नियम लिखे हैं: 5 साल, ₹1000, देर का शुल्क, ₹2000");
 ok(/इसका फ़ॉर्म इसी पन्ने पर जल्द जुड़ेगा।/.test(v), "₹2000 वाली जाँच का फ़ॉर्म अभी नहीं है, और पन्ना यह साफ़ कहता है (मरा बटन नहीं)");
