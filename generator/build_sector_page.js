@@ -1,4 +1,7 @@
 /* ============================================================
+   build_sector_page.js v1.3 (28-Dec-2026, Founder ने ऑडिट का होल 5 सुधारने को कहा): हर सेक्टर-कार्ड में एक बंद पंक्ति
+        «इस सेक्टर के N उद्यम»; खोलने पर उस सेक्टर के हर उद्यम के पन्ने की सीधी कड़ी (JavaScript के बिना, Google के लिए भी)।
+        /udyam/ पर पूरी सूची नहीं लौटी (Founder 15-Dec: «नीचे की अनावश्यक सूची लटक रही है, ख़त्म करो»)।
    build_sector_page.js v1.2 (02-Dec-2026: हर सेक्टर में जल्द-कोर्स का नाम ज़रूरी, न हो तो पन्ना नहीं बनता) · v1.1 (सर्वे-पट्टी का शब्द data से) · v1.0 (परत-4, 02-Dec-2026)
    Founder: "इस सूची को वेबसाइट पर आम पब्लिक को हमेशा दिखाना है।"
    बनाता है: /sector.html  ("24 सेक्टर: एक नज़र में")
@@ -22,7 +25,7 @@ const { noDashHtml, dashesInReaderText } = require("./lib_nodash.js");
 const SM = require("./data/sector_master.js");
 const TAX = require("./data/network/taxonomy.js");
 const OUT = "sector.html";
-const VER = "v1.2";
+const VER = "v1.3";
 const WA = "919431210092";
 
 let FAIL = 0;
@@ -91,6 +94,16 @@ function mustExist(u, why) {
 const TH = ["c0", "c1", "c2"];
 function waLink(text) { return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
 
+/* v1.3: उद्यमों की सीधी कड़ियाँ (घर: assets/udyam_data.js) */
+const UDY = runBrowserFile("assets/udyam_data.js", "ALL_SECTORS"), UBY = {};
+if (!Array.isArray(UDY) || !UDY.length) throw new Error("udyam_data.js से सूची नहीं मिली");
+{ const seen = new Set(); for (const u of UDY) { if (!u.intro || seen.has(u.intro)) fail("उद्यम " + u.n + " की कड़ी नहीं या दोहरी"); seen.add(u.intro); mustExist(u.intro, "उद्यम " + u.n); (UBY[u.mg] = UBY[u.mg] || []).push(u); } }
+const uName = t => String(t).replace(/\[/g, "(").replace(/\]/g, ")").replace(/\s+/g, " ").trim();
+function udyList(mg) {
+  const L = UBY[mg] || []; if (!L.length) { fail("सेक्टर " + mg + " में उद्यम नहीं"); return ""; }
+  return '<details class="sm-ud"><summary>🏭 इस सेक्टर के ' + num(L.length) + ' उद्यम <span class="ar" aria-hidden="true">▾</span></summary><ul>' +
+    L.map(u => '<li><a href="' + esc(u.intro) + '">' + esc(uName(u.name)) + "</a></li>").join("") + "</ul></details>";
+}
 function sectorCard(mg, i) {
   const s = MG[mg];
   const name = s.e + " " + s.n;
@@ -131,7 +144,7 @@ function sectorCard(mg, i) {
   }
   return '<article class="sm-card ' + TH[i % 3] + '" id="s' + mg + '">' +
     '<h3 class="sm-head"><span class="sm-n">' + mg + '</span> ' + esc(name) + ' <small>(' + esc(s.en) + ')</small></h3>' +
-    '<div class="sm-body"><p class="sm-lbl">🤝 नेटवर्क</p>' + net + courses + '<div class="sm-nx">' + next + "</div></div></article>";
+    '<div class="sm-body"><p class="sm-lbl">🤝 नेटवर्क</p>' + net + courses + udyList(mg) + '<div class="sm-nx">' + next + "</div></div></article>";
 }
 
 const KEYS = Object.keys(MG).map(Number).sort((a, b) => a - b);
@@ -191,6 +204,11 @@ const CSS = "<style>" +
   ".sm-next{font-weight:800;color:#0B1F3A;background:#FFF8E1;border:2px solid #F9A825;border-radius:12px;padding:8px 12px;max-width:400px;width:100%}" +
   ".sm-nx{margin-top:auto;width:100%;display:flex;flex-direction:column;align-items:center}" +
   ".sm-wa{display:inline-block;margin-top:8px;background:#2E7D32;color:#fff;font-size:17px;font-weight:800;padding:10px 18px;border-radius:999px;text-decoration:none;box-shadow:0 4px 10px rgba(11,31,58,.2)}" +
+  ".sm-ud{width:100%;margin:12px 0 4px;border:2px solid #A5D6A7;border-bottom:4px solid #2E7D32;border-radius:12px;background:#F1F8E9}" +
+  ".sm-ud>summary{cursor:pointer;list-style:none;padding:11px 10px;font-size:18px;font-weight:900;color:#1b5e20;line-height:1.5}.sm-ud>summary::-webkit-details-marker{display:none}" +
+  ".sm-ud .ar{font-size:22px;display:inline-block;margin-left:4px}.sm-ud[open] .ar{transform:rotate(180deg)}" +
+  ".sm-ud ul{list-style:none;margin:0;padding:0 10px 10px}.sm-ud li{border-top:1px solid #C8E6C9}" +
+  ".sm-ud a{display:block;padding:11px 4px;font-size:17px;line-height:1.5;font-weight:700;color:#1565C0;text-decoration:none}" +
   ".sm-note{background:#fff;border:2px solid #CBD5E1;border-radius:16px;padding:12px 14px;margin:18px auto 6px;max-width:820px;text-align:center}" +
   ".sm-note p{font-size:17px;line-height:1.7;margin:6px 0;text-align:center}" +
   ".sm-cross{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:14px auto 4px}" +
@@ -264,6 +282,7 @@ const vis = CONTENT.replace(/<style>[\s\S]*?<\/style>/g, "").replace(/<[^>]*>/g,
 if (/[\[\]]/.test(vis)) fail("चौकोर कोष्ठक दिखने वाले पाठ में");
 if (/\bundefined\b|\bnull\b|NaN/.test(vis)) fail("undefined/null/NaN पाठ में");
 (CSS.match(/font-size:\s*(\d+)px/g) || []).forEach(x => { const n = +x.replace(/\D/g, ""); if (n < 16) fail("फ़ॉन्ट " + n + "px (16 से कम)"); });
+if ((p.match(/<li><a href="\/udyam\//g) || []).length !== UDY.length) fail("उद्यम-कड़ियाँ " + UDY.length + " नहीं बनीं");
 if ((p.match(/class="sm-card /g) || []).length !== 24) fail("24 कार्ड नहीं बने");
 ["/hunar.html", "/bhasha.html", "/hi/network.html", "/udyam/", "/registration-guide.html"].forEach(u => mustExist(u, "नीचे की कड़ी"));
 if (FAIL) { console.log("⛔ build_sector_page: " + FAIL + " होल; पन्ना नहीं लिखा"); process.exit(1); }

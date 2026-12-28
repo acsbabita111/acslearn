@@ -67,17 +67,18 @@ console.log("-- अ) उद्यम की पूरी सूची");
   const A = new Function(rd("assets/udyam_data.js") + ";return ALL_SECTORS;")();
   const page = rd("udyam/index.html");
   const a = page.indexOf("UDYAM-SUCHI:START"), b = page.indexOf("UDYAM-SUCHI:END");
-  const blk = a > -1 && b > a ? page.slice(a, b) : "";
+  /* 28-Dec-2026: पूरी सूची अब /sector.html के 24 कार्डों में है (build_sector_page.js v1.3); /udyam/ पर Founder (15-Dec) के कहने से नहीं */
+  const secPage = rd("sector.html"), blk = secPage.slice(secPage.indexOf('<div class="sm-grid">'), secPage.indexOf('<div class="sm-note">'));
   ck("सूची का हिस्सा ठीक एक बार (START/END)", page.split("UDYAM-SUCHI:START").length === 2 && page.split("UDYAM-SUCHI:END").length === 2);
-  const hrefs = (blk.match(/<li><a href="([^"]+)"/g) || []).map((x) => x.slice(13, -1));
+  const hrefs = (blk.match(/<li><a href="(\/udyam\/[^"]+)"/g) || []).map((x) => x.slice(13, -1));
   const want = A.map((s) => s.intro), ws = new Set(want), hs = new Set(hrefs);
   ck("हर उद्यम की कड़ी ठीक एक बार (" + A.length + ")", hrefs.length === A.length && hs.size === hrefs.length && want.every((u) => hs.has(u)) && hrefs.every((u) => ws.has(u)),
     "कड़ियाँ " + hrefs.length + ", अलग " + hs.size + ", छूटे " + want.filter((u) => !hs.has(u)).slice(0, 3));
-  const det = blk.split('<details class="us-d">').slice(1);
+  const det = blk.split('<details class="sm-ud">').slice(1);
   const mgCount = {}; A.forEach((s) => { mgCount[s.mg] = (mgCount[s.mg] || 0) + 1; });
   ck("24 सेक्टर, और हर सेक्टर की लिखी गिनती = उसकी कड़ियाँ = data की गिनती",
-    det.length === 24 && det.every((d, i) => { const m = /<span class="us-c">(\d+) उद्यम<\/span>/.exec(d); const n = (d.match(/<li><a href="/g) || []).length; return m && +m[1] === n && n === mgCount[i + 1]; }));
-  ck("शीर्षक में असली गिनती (" + A.length + "), हाथ का अंक नहीं", blk.indexOf("सभी " + A.length + " उद्यमों की पूरी सूची") > -1);
+    det.length === 24 && det.every((d, i) => { const m = /इस सेक्टर के (\d+) उद्यम/.exec(d); const n = (d.match(/<li><a href="/g) || []).length; return m && +m[1] === n && n === mgCount[i + 1]; }));
+  ck("«अपना उद्यम शुरू करें» पन्ने से सूची तक कड़ी", rd("udyam-shuruat.html").indexOf('href="/sector.html"') > -1);
   /* 29-Nov-2026 (सेक्टर-सुधार): जुड़वाँ नंबर का पुराना पता अब redirect-पर्ची है (build_moved_stubs.js); वह सूची में नहीं आता */
   const files = fs.readdirSync(path.join(ROOT, "udyam")).filter((f) => f.endsWith(".html") && f !== "index.html" && f !== "wiki.html")
     .filter((f) => fs.readFileSync(path.join(ROOT, "udyam", f), "utf8").indexOf("ACS redirect-पर्ची") < 0).map((f) => "/udyam/" + f);
@@ -85,8 +86,6 @@ console.log("-- अ) उद्यम की पूरी सूची");
   const vis = blk.replace(/<style>[\s\S]*?<\/style>/, "");
   ck("दिखने वाले पाठ में चौकोर कोष्ठक नहीं; कोई अक्षर 16px से छोटा नहीं", !/[\[\]]/.test(vis) && (blk.match(/font-size:\s*(\d+)px/g) || []).every((x) => +x.replace(/\D/g, "") >= 16));
   ck("सूची JavaScript के बिना पन्ने में ही है (script के भीतर नहीं)", a > -1 && !/<script[\s>]/.test(blk));
-  ck("कार्डों से पहले \"पूरी सूची देखें\" की कड़ी (#puri-suchi) ठीक एक बार, असली गिनती के साथ", page.split("UDYAM-SUCHI-KADI:START").length === 2 && page.split('href="#puri-suchi"').length === 2
-    && page.indexOf("सभी " + A.length + " उद्यमों की पूरी सूची देखें") > -1 && page.indexOf("UDYAM-SUCHI-KADI:START") < page.indexOf('id="sectorGrid"') && page.indexOf('id="puri-suchi"') > page.indexOf('id="sectorGrid"'));
 }
 
 /* ================= आ) 404 का पुराना-पता नक़्शा ================= */

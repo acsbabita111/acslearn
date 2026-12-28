@@ -102,7 +102,7 @@ function walk(dir, out) {
   return out;
 }
 const coursePages = walk(path.join(ROOT, "courses"), [])
-  .filter(p => fs.readFileSync(p, "utf8").includes("/assets/acs-universal.js"))
+  .filter(p => { const t = fs.readFileSync(p, "utf8"); return t.includes("/assets/acs-universal.js") || t.includes("/assets/chitra-kors/"); }) /* v2.10 (28-Dec-2026): चित्र-आवाज़ वाले कोर्स के पन्ने (अपना हल्का ढाँचा) भी; पहले ये 98 पते हाथ से जुड़े थे और generator चलाते ही हट जाते */
   .map(p => "/" + path.relative(ROOT, p).split(path.sep).join("/"))
   .filter(u => u !== "/courses/hi/index.html") /* main-सूची में पहले से */
   .sort();

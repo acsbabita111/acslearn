@@ -16,3 +16,6 @@ exclude:
   # 27-Nov-2026 (खेप SEO-सफ़ाई v2): चित्रों के स्रोत का खाता। GitHub इसे अपने-आप एक पन्ना (…/img/SOURCES.html) बना रहा था।
   # चित्र Pixabay के (श्रेय ज़रूरी नहीं) और ACS के अपने हैं; खाता repo में रहता है, साइट का कोई पन्ना इसे नहीं माँगता।
   - courses/hi/digital-mitra-basic/img/SOURCES.md
+  # 28-Dec-2026 (Founder: ऑडिट का होल 3): काम की डायरी साइट पर /CHANGELOG-live.md और /CHANGELOG-live.html बनकर खुल रही थी।
+  # repo में रहती है: नई चैट इसे GitHub से पढ़े (https://raw.githubusercontent.com/acsbabita111/acslearn/main/CHANGELOG-live.md)।
+  - CHANGELOG-live.md

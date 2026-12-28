@@ -463,6 +463,14 @@ build({out:"career.html", ver:"v1.7.2", foot:[FABSCRIPT,LIVECOUNT],
  '</div>'+SLOT+
  cross([["/bhasha.html","🗣️ नई भाषा सीखें"],["/hunar.html","🛠️ नया हुनर सीखें"],["/udyam-shuruat.html","🏭 अपना उद्यम शुरू करें"]]))
 });
+/* 28-Dec-2026 (Founder: ऑडिट का होल 5): साइट के 45 भाषा-होम की सीधी कड़ियाँ, एक बंद पंक्ति में। नामों का घर: assets/acs-universal.js */
+const SITE_LANGS=(function(){
+ const u=fs.readFileSync(path.join(ROOT,"assets/acs-universal.js"),"utf8"),g=v=>{const m=new RegExp("var "+v+"\\s*=\\s*(\\{[^}]*\\})").exec(u);if(!m)throw new Error(v+" नहीं मिला");return new Function("return "+m[1])();};
+ const N=g("ACS_LANG_NAMES"),H=g("ACS_LANG_HOMES"),C=["hi"].concat(Object.keys(H));
+ for(const c of C){if(!N[c])throw new Error("भाषा-नाम नहीं: "+c);if(c!=="hi"&&!fs.existsSync(path.join(ROOT,c,"index.html")))throw new Error("भाषा-होम नहीं: "+c);}
+ return '<style>.sl-d{max-width:860px;margin:14px auto;border:2px solid #1565C0;border-bottom-width:5px;border-radius:14px;background:#EEF4FF}.sl-d>summary{cursor:pointer;list-style:none;padding:14px 12px;font-size:19px;font-weight:900;color:#0B1F3A;text-align:center;line-height:1.5}.sl-d>summary::-webkit-details-marker{display:none}.sl-d .ar{font-size:23px;display:inline-block;margin-left:6px;color:#1565C0}</style><details class="sl-d"><summary>🌐 साइट '+C.length+' भाषाओं में: अपनी चुनें <span class="ar" aria-hidden="true">▾</span></summary><div style="padding:4px 12px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center">'+
+  C.map(c=>'<a href="'+(c==="hi"?"/":"/"+c+"/")+'" lang="'+c+'" dir="auto" style="display:inline-block;padding:10px 16px;border:2px solid #1565C0;border-bottom-width:4px;border-radius:12px;background:#fff;color:#0B1F3A;font-size:18px;font-weight:700;text-decoration:none">'+N[c]+'</a>').join("")+'</div></details>';
+})();
 /* ================= पेज-2: भाषा ================= */
 build({out:"bhasha.html",ver:"v1.9",ld:BH_LD,
  title:"नई भाषा सीखें — हिंदी से दुनिया की भाषाएँ, प्रमाणपत्र कोर्स | ACS",
@@ -478,6 +486,7 @@ build({out:"bhasha.html",ver:"v1.9",ld:BH_LD,
  sec("🌍 अपना समूह चुनिए",'<div id="bhGroups" style="text-align:center">'+
   '<p style="font-size:17px">समूह-सूची खुल रही है…</p></div>'+
   CTA("/courses/hi/","📚 सभी भाषाओं की पूरी सूची →","#1565C0")+BH_LIST_HTML)+
+ SITE_LANGS+
  sec("👤 किसे सीखना चाहिए?",
   P('जो <b>विदेश में काम</b> करना चाहते हैं (खाड़ी देश, जापान, कोरिया, यूरोप…) · जो <b>अपने ही देश में</b> पर्यटक-ग्राहक से ज़्यादा कमाना चाहते हैं · जो विद्यार्थी आगे पढ़ाई बाहर करना चाहते हैं। सफलता का सूत्र: <b>1 हुनर + 1 ग़ैर-देवनागरी भाषा</b> = देश-विदेश में जॉब की संभावना कई गुना।'))+
  sec("📖 कैसे सिखाते हैं?",
@@ -519,6 +528,7 @@ build({out:"udyam-shuruat.html",ver:"v1.11",nodash:true,
  sec("1️⃣ पहले चुनो: "+U_TOTAL+" उद्यमों की सूची",
   P('खेती से रोबोटिक्स तक, 24 सेक्टरों में '+U_TOTAL+' उद्यम हैं। हर उद्यम का अपना परिचय-पेज है: बाज़ार, कमाई-सीढ़ी, बड़े नाम, सरकारी योजनाएँ और सफलता-सूत्र।')+
   CTA("/udyam/","🌍 "+U_TOTAL+" उद्यमों की सूची खोलें →","#1565C0")+
+  CTA("/sector.html","📋 24 सेक्टर में हर उद्यम का नाम देखें →","#2E7D32")+
   P('किधर जाना है, यह समझ न आए? पहले <a href="/career.html" style="color:#1565C0;font-weight:700">अभिरुचि-टेस्ट</a> दो। मन की रुचि ख़ुद रास्ता दिखाएगी।'))+
  sec("2️⃣ फिर सीखो: मुफ़्त कोर्स",
   P('चुने हुए उद्यम का हुनर-कोर्स मुफ़्त पढ़ो: पाठ, चित्र, परीक्षा और प्रमाणपत्र। हर बड़े कोर्स के अंत में <b>bank-ready project report</b> बनाने का module है। यह वही काग़ज़ है, जो बैंक माँगता है।')+
