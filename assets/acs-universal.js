@@ -1,4 +1,5 @@
 /* ============================================================
+   acs-universal.js v3.3 (28-Dec-2026, Founder: कम पढ़े लोगों को पीछे लिखा छाया-नाम समझ नहीं आता): 🌐 सूची के हर बटन पर तीन साफ़ नाम, ऊपर-नीचे: अपनी लिपि, हिंदी, English। छाया-नाम हटा।
    acs-universal.js v3.2 (16-Dec-2026, हिंदी से English राह: भाषा-पन्नों पर नीति-पन्नों की कड़ियाँ /en/…; 🌐 से चुनी भाषा "हाथ से चुनी" भी लिखी जाती है, acs_dash_lang_hand) · v3.1 (10-Dec-2026, पैनल-ऑडिट v1.2: English-पन्ना और ?…/#… साथ) · v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा (फ़ाइल के अंत में): यूजर की चुनी भाषा, फिर मोबाइल की भाषा,
        English मोबाइल वाले भारतीय से जगह पूछकर राज्य की भाषा, वरना English (Founder 10-Dec-2026)। 🌐 सूची से चुनी भाषा याद रहती है।
    acs-universal.js v2.11 (06-Dec-2026, Google Search Console की 06-Dec की सूचियाँ):
@@ -197,17 +198,17 @@ function acsLangFill(p){
     var rn=(typeof ACS_LANG_ROMAN!=="undefined" && ACS_LANG_ROMAN[c]) ? ACS_LANG_ROMAN[c] : "";
     var dv=(typeof ACS_LANG_DEVA!=="undefined" && ACS_LANG_DEVA[c] && ACS_LANG_DEVA[c]!==n) ? ACS_LANG_DEVA[c] : "";
     h+='<a href="'+acsLangHome(c)+'" data-lang="'+c+'"'+(c===cur?' class="on" aria-current="true"':'')+'>'
-      +(dv?'<svg class="w" aria-hidden="true" focusable="false" viewBox="0 0 100 40" preserveAspectRatio="none"><text x="50" y="31" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs" lang="hi">'+dv+'</text></svg>':'')
-      +'<span lang="'+c+'" dir="auto">'+n+'</span>'
+      +'<span lang="'+c+'" dir="auto"'+(/^\S{11,}$/.test(n)?' class="l"':'')+'>'+n+'</span>'
+      +(dv?'<b lang="hi" dir="ltr">'+dv+'</b>':'')
       +((rn && rn.toLowerCase()!==n.toLowerCase())?'<small lang="en" dir="ltr">'+rn+'</small>':'')+'</a>'; }   /* नाम पहले से वही रोमन हो (English, Hausa, Filipino) तो दोबारा नहीं */
   var st=document.createElement("style");
-  st.textContent=".acs-langs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:1000px;margin:0 auto;padding:4px 0}"
-    +".acs-langs a{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;font-size:17px;line-height:1.3;padding:6px 14px;min-height:48px;border-radius:22px;border:1.5px solid #c9d3e0;background:#F5F7FA;color:#0B1F3A;font-weight:700;text-decoration:none;letter-spacing:0}"
-    +".acs-langs a{position:relative;overflow:hidden}.acs-langs a span,.acs-langs a small{position:relative;z-index:1}"
-    +".acs-langs a svg.w{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none}"
-    +".acs-langs a svg.w text{font:400 34px 'Noto Sans Devanagari','Nirmala UI','Mangal','Kohinoor Devanagari',sans-serif;fill:#D81B60;fill-opacity:.16;stroke:none}"
-    +".acs-langs a small{font-size:13px;line-height:1.2;font-weight:600;color:#2E7D32;font-family:Inter,sans-serif}.acs-langs a.on small{color:#0B1F3A}"
-    +".acs-langs a.on{background:#F9A825;border-color:#F9A825}.acs-langs a:focus-visible{outline:3px solid #1565C0;outline-offset:2px}";
+  st.textContent=".acs-langs{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:1160px;margin:0 auto;padding:2px 0}"
+    +".acs-langs a{box-sizing:border-box;width:calc((100% - 10px)/3);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2px;min-height:48px;border-radius:9px;border:1.5px solid #1565C0;background:#fff;color:#0B1F3A;text-decoration:none;letter-spacing:0;overflow-wrap:anywhere}"
+    +"@media(min-width:600px){.acs-langs a{width:108px}}"
+    +".acs-langs a span{font-size:16px;line-height:1.2;font-weight:800}.acs-langs a span.l{letter-spacing:-1px;font-weight:600}"
+    +".acs-langs a b{font:700 16px/1.2 'Noto Sans Devanagari','Nirmala UI','Mangal','Kohinoor Devanagari',sans-serif;color:#1565C0}"
+    +".acs-langs a small{font-size:16px;line-height:1.15;font-weight:500;color:#2E7D32;font-family:Inter,sans-serif}.acs-langs a.on b,.acs-langs a.on small{color:#0B1F3A}"
+    +".acs-langs a.on{background:#F9A825;border-color:#0B1F3A}.acs-langs a:focus-visible{outline:3px solid #0B1F3A;outline-offset:1px}";
   document.head.appendChild(st);
   var d=document.createElement("div"); d.className="acs-langs"; d.setAttribute("role","navigation"); d.innerHTML=h;
   d.addEventListener("click",function(e){ var a=e.target&&e.target.closest?e.target.closest("a[data-lang]"):null; if(a) acsLangGo(a.getAttribute("data-lang"), e); });

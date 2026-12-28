@@ -4,7 +4,7 @@
    जाँचता है: बटन दबे → पट्टी खुले → सूची में हर live भाषा (अभी 45) → नाम दबे → सही पता खुले।
    v1.1: acs-translate.js की भाषा-पहचान भी (हर भाषा-होम पर अपनी भाषा पहचानी और याद रखी जाए)।
    v1.2: हर बटन में रोमन नाम भी हो (छोटे हरे अक्षर) : Founder का नियम, 12-Nov।
-   v1.3: हर बटन की पृष्ठभूमि पर देवनागरी छाया-नाम (हल्का गुलाबी भरा अक्षर) : Founder का नियम, 12-Nov।
+   v1.x (28-Dec-2026): छाया-नाम हटा, हर बटन पर तीन साफ़ नाम। पहले v1.3: हर बटन की पृष्ठभूमि पर देवनागरी छाया-नाम (हल्का गुलाबी भरा अक्षर) : Founder का नियम, 12-Nov।
    v1.4 (Founder-नियम, 15-Nov): भाषा के हर बटन पर नाम तीनों रूप में, हमेशा: देवनागरी · रोमन · अपनी लिपि।
         इसलिए पैनल की भाषा-पट्टी (assets/panel_i18n.js की LANGS) भी: उसके तीनों नाम इसी तालिका से हूबहू, और बटन पर
         तीनों छपें (जो रूप दूसरे जैसा हो, वह दोबारा नहीं)।
@@ -63,9 +63,9 @@ function world(pathname) {
   const DV = vm.runInContext("ACS_LANG_DEVA", w.ctx);
   ck("हर भाषा का देवनागरी नाम (सिर्फ़ देवनागरी अक्षर)", all.every(c => /^[\u0900-\u097F]+( [\u0900-\u097F]+)*$/.test(DV[c] || "")), all.filter(c => !/^[\u0900-\u097F]+( [\u0900-\u097F]+)*$/.test(DV[c] || "")).join(","));
   const needD = all.filter(c => DV[c] !== N[c]);   /* हिन्दी, मराठी, नेपाली : अपना नाम ही देवनागरी है, छाया दोबारा नहीं */
-  ck("हर बटन की पृष्ठभूमि में देवनागरी छाया-नाम (" + needD.length + ")", needD.every(c => html.indexOf('lang="hi">' + DV[c] + "</text></svg>") > -1) && (html.match(/<svg class="w" aria-hidden="true"/g) || []).length === needD.length,
-    needD.filter(c => html.indexOf('lang="hi">' + DV[c] + "</text></svg>") < 0).join(",") + " गिनती " + (html.match(/<svg class="w"/g) || []).length);
-  ck("छाया-नाम हल्के गुलाबी भरे अक्षर में (रेखा नहीं), पूरे बटन पर, और दबाने में आड़े नहीं", /svg\.w text\{[^}]*fill:#D81B60;fill-opacity:\.(0[5-9]|1\d|2[0-5]?);stroke:none\}/.test(U) && /preserveAspectRatio="none"/.test(U) && /svg\.w\{[^}]*pointer-events:none/.test(U));
+  ck("हर बटन पर साफ़ हिंदी नाम, अपनी लिपि के ठीक नीचे (" + needD.length + ")", needD.every(c => html.indexOf('<b lang="hi" dir="ltr">' + DV[c] + "</b>") > -1) && (html.match(/<b lang="hi"/g) || []).length === needD.length,
+    needD.filter(c => html.indexOf('>' + DV[c] + "</b>") < 0).join(","));
+  ck("पीछे लिखा छाया-नाम नहीं (Founder 28-Dec-2026: कम पढ़े लोगों को समझ नहीं आता), कोई अक्षर 16px से छोटा नहीं", html.indexOf('<svg class="w"') < 0 && U.indexOf("svg.w") < 0 && (U.slice(U.indexOf("function acsLangFill("), U.indexOf("function acsLangToggle(")).match(/font-size:(\d+)px/g) || []).every(x => +x.replace(/\D/g, "") >= 16));
   ck("हर कड़ी का href उस भाषा का होम", all.every(c => html.indexOf('href="' + (c === "hi" ? "/" : "/" + c + "/") + '" data-lang="' + c + '"') > -1));
   vm.runInContext("acsLangToggle()", w.ctx);
   ck("दोबारा दबने पर पट्टी बंद, सूची दोबारा नहीं बनी", w.panel.cls.open === false && w.panel.kids.length === 1);

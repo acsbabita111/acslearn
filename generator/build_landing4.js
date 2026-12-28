@@ -466,10 +466,10 @@ build({out:"career.html", ver:"v1.7.2", foot:[FABSCRIPT,LIVECOUNT],
 /* 28-Dec-2026 (Founder: ऑडिट का होल 5): साइट के 45 भाषा-होम की सीधी कड़ियाँ, एक बंद पंक्ति में। नामों का घर: assets/acs-universal.js */
 const SITE_LANGS=(function(){
  const u=fs.readFileSync(path.join(ROOT,"assets/acs-universal.js"),"utf8"),g=v=>{const m=new RegExp("var "+v+"\\s*=\\s*(\\{[^}]*\\})").exec(u);if(!m)throw new Error(v+" नहीं मिला");return new Function("return "+m[1])();};
- const N=g("ACS_LANG_NAMES"),H=g("ACS_LANG_HOMES"),C=["hi"].concat(Object.keys(H));
+ const N=g("ACS_LANG_NAMES"),H=g("ACS_LANG_HOMES"),D=g("ACS_LANG_DEVA"),R=g("ACS_LANG_ROMAN"),C=["hi"].concat(Object.keys(H));
  for(const c of C){if(!N[c])throw new Error("भाषा-नाम नहीं: "+c);if(c!=="hi"&&!fs.existsSync(path.join(ROOT,c,"index.html")))throw new Error("भाषा-होम नहीं: "+c);}
  return '<style>.sl-d{max-width:860px;margin:14px auto;border:2px solid #1565C0;border-bottom-width:5px;border-radius:14px;background:#EEF4FF}.sl-d>summary{cursor:pointer;list-style:none;padding:14px 12px;font-size:19px;font-weight:900;color:#0B1F3A;text-align:center;line-height:1.5}.sl-d>summary::-webkit-details-marker{display:none}.sl-d .ar{font-size:23px;display:inline-block;margin-left:6px;color:#1565C0}</style><details class="sl-d"><summary>🌐 साइट '+C.length+' भाषाओं में: अपनी चुनें <span class="ar" aria-hidden="true">▾</span></summary><div style="padding:4px 12px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center">'+
-  C.map(c=>'<a href="'+(c==="hi"?"/":"/"+c+"/")+'" lang="'+c+'" dir="auto" style="display:inline-block;padding:10px 16px;border:2px solid #1565C0;border-bottom-width:4px;border-radius:12px;background:#fff;color:#0B1F3A;font-size:18px;font-weight:700;text-decoration:none">'+N[c]+'</a>').join("")+'</div></details>';
+  C.map(c=>'<a href="'+(c==="hi"?"/":"/"+c+"/")+'" lang="'+c+'" dir="auto" style="display:inline-block;padding:10px 16px;border:2px solid #1565C0;border-bottom-width:4px;border-radius:12px;background:#fff;color:#0B1F3A;font-size:18px;line-height:1.4;font-weight:800;text-align:center;text-decoration:none">'+N[c]+(D[c]!==N[c]?'<b lang="hi" style="display:block;font-size:17px;color:#1565C0">'+D[c]+'</b>':'')+(R[c].toLowerCase()!==N[c].toLowerCase()?'<small lang="en" style="display:block;font-size:16px;color:#2E7D32">'+R[c]+'</small>':'')+'</a>').join("")+'</div></details>';
 })();
 /* ================= पेज-2: भाषा ================= */
 build({out:"bhasha.html",ver:"v1.9",ld:BH_LD,
