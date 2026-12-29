@@ -1,4 +1,4 @@
-/* dev_courses_page_check.js v2.1 (13-Dec-2026: तीसरा बटन "स्कूल की पढ़ाई" : 35 विषय-कार्ड पन्ने में पहले से लिखे, हर कार्ड जीवित विषय-पन्ने पर, बटन दबाने पर वही खंड) · v2.0 (10-Dec-2026: पन्ना साफ़ रूप में: दो बटन, समूह से भाषाएँ, हुनर; कार्ड का नाम BhashaKhoj.coreHi/coreEn से; t3 अब सिर्फ़ चेतावनी) · v1.4 (24-Nov-2026: गिनती में सिर्फ़ भाषाएँ; ऊपर का बड़ा अंक, title, og:title, ItemList, description और लिपि-गिनती data से) · v1.3 (24-Nov-2026: भाषा-खोज के दो नए असेट पन्ने के script-क्रम में; असली mount + "japani" खोज नक़ली-DOM में; हर भाषा-कार्ड #shuru पर) · v1.2 (13-Sep-2026 रात: आलसी-render + 50-खेप जाँच, ऑडिट H1) · v1.1 (13-Sep-2026: तीन-लिपि कार्ड नियम t3/seal + नाम-एकरूपता + ACS-टैग निषेध) · v1.0 (10-Sep-2026) — /courses/hi/ पेज का असली-render check-robot
+/* dev_courses_page_check.js v2.2 (29-Dec-2026: तीन परदे "kp"; स्कूल मदद में generator/data/madad_sites.js की हर साइट का कार्ड, खोज, हर कक्षा में कार्ड) · v2.1 (13-Dec-2026: तीसरा बटन "स्कूल की पढ़ाई" : 35 विषय-कार्ड पन्ने में पहले से लिखे, हर कार्ड जीवित विषय-पन्ने पर, बटन दबाने पर वही खंड) · v2.0 (10-Dec-2026: पन्ना साफ़ रूप में: दो बटन, समूह से भाषाएँ, हुनर; कार्ड का नाम BhashaKhoj.coreHi/coreEn से; t3 अब सिर्फ़ चेतावनी) · v1.4 (24-Nov-2026: गिनती में सिर्फ़ भाषाएँ; ऊपर का बड़ा अंक, title, og:title, ItemList, description और लिपि-गिनती data से) · v1.3 (24-Nov-2026: भाषा-खोज के दो नए असेट पन्ने के script-क्रम में; असली mount + "japani" खोज नक़ली-DOM में; हर भाषा-कार्ड #shuru पर) · v1.2 (13-Sep-2026 रात: आलसी-render + 50-खेप जाँच, ऑडिट H1) · v1.1 (13-Sep-2026: तीन-लिपि कार्ड नियम t3/seal + नाम-एकरूपता + ACS-टैग निषेध) · v1.0 (10-Sep-2026) — /courses/hi/ पेज का असली-render check-robot
    जन्म-कारण: ALL27-शृंखला की courses_data में `}, , {` ख़ाली-slot (PJ138 हटाते-सरकाते छूटा) —
    node --check इसे वैध मानता है, data-गिनती वाले यंत्र इसे छोड़ देते हैं, पर browser में
    kkbCourse() की for-loop `undefined.id` पर टूटती है → renderBhasha रुका → init() अधूरा →
@@ -78,7 +78,7 @@ const W = name => (typeof fakeWin[name] === "function") ? fakeWin[name] : null;
 const chips = h => (String(h || "").match(/class="bh-chip[" ]/g) || []).length;
 const S = id => store[id] || mkEl(id);
 /* तीन बटन (v2.1): पहले कोई खंड खुला नहीं; भाषा दबाओ = भाषा-खंड; हुनर दबाओ = हुनर-खंड; स्कूल दबाओ = स्कूल-खंड */
-ok((html.match(/class="cx-big cx-big-/g) || []).length === 3, "बड़े बटन ठीक तीन नहीं");
+ok((html.match(/<section class="kp kp[123]">/g) || []).length === 3 && (html.match(/class="kp-b"/g) || []).length === 3, "परदे/बटन ठीक तीन नहीं");
 ok(!S("sec0").classList.contains("active") && !S("sec6").classList.contains("active") && !S("sec7").classList.contains("active"), "पन्ना खुलते ही कोई खंड खुला (पहले सिर्फ़ तीन बटन)");
 ok(W("goTab"), "goTab नहीं"); if (W("goTab")) { try { W("goTab")(0); } catch (e) { ok(false, "goTab(0) टूटा: " + e.message); } }
 ok(S("sec0").classList.contains("active") && !S("sec6").classList.contains("active"), "भाषा बटन: भाषा-खंड नहीं खुला");
@@ -119,7 +119,13 @@ if (W("goTab")) { try { W("goTab")(7); } catch (e) { ok(false, "goTab(7) टू�
 ok(S("sec7").classList.contains("active") && !S("sec0").classList.contains("active") && !S("sec6").classList.contains("active"), "स्कूल बटन: स्कूल-खंड नहीं खुला");
 ok(S("tab7").getAttribute("aria-pressed") === "true", "स्कूल बटन: aria-pressed ठीक नहीं");
 /* स्कूल-खंड में सबसे ऊपर शिक्षा मंत्रालय का मुफ़्त पोर्टल (Founder 13-Dec-2026: "examprepkaro.education.gov.in इसको भी अकेडमिक वाले पेज में जोड़ देना") */
-ok(/<div class="sec" id="sec7"><a class="cx-ext" href="https:\/\/examprepkaro\.education\.gov\.in\/hi\/" target="_blank" rel="noopener">/.test(html), "स्कूल-खंड में Exam Prep Karo (शिक्षा मंत्रालय) की कड़ी सबसे ऊपर नहीं");
+{ const MS = require("./data/madad_sites.js"), mc = html.match(/<article class="md-c"[\s\S]*?<\/article>/g) || [];
+  ok(MS.length >= 30 && mc.length === MS.length, "मदद-कार्ड " + mc.length + " ≠ madad_sites.js " + MS.length);
+  MS.forEach((x, i) => { const c = mc[i] || ""; ok(c.indexOf('href="' + x.u + '" target="_blank" rel="noopener"') > -1 && c.indexOf(x.hi) > -1 && c.indexOf(x.p) > -1, "मदद-कार्ड अधूरा: " + x.s);
+    ok(x.np ? c.indexOf('class="md-p"') > -1 : c.indexOf("/assets/madad-photo/" + x.s + ".webp") > -1 && fs.existsSync(path.join(ROOT, "assets/madad-photo", x.s + ".webp")), "मदद-तस्वीर नहीं: " + x.s);
+    ok(x.p.split(/\s+/).length <= 26, "परिचय लंबा: " + x.s); });
+  "abcdefgw".split("").forEach(k => ok(MS.filter(x => x.l.indexOf(k) > -1).length >= 5 && html.indexOf('data-l="' + k + '">') > -1, "कक्षा-बटन " + k + " में 5 से कम साइट"));
+  ok(/id="mdKhoj"/.test(html) && MS[0].s === "examprep", "मदद की खोज नहीं / Exam Prep Karo सबसे पहले नहीं"); }
 { const SCH = require("./data/school_subjects.js"), SL = require(path.join(ROOT, "assets", "subject_slugs.js"));
   const g7 = (html.match(/<div class="bh-chips cx-hgrid" id="grid7">([\s\S]*?)<\/div><\/div>/) || [])[1] || "";
   const cards = g7.match(/<a class="bh-chip[^>]*>[\s\S]*?<\/a>/g) || [];

@@ -151,7 +151,7 @@ ok(iC > 0 && iC < iD && iD < iE && iE < iI, "script-क्रम (courses_data �
 ok(/id="bhashaSearch"[^>]*aria-label="[^"]+"/.test(html), "खोज-डिब्बे का नाम (aria-label) नहीं");
 ok(/id="bhashaSearch"[^>]*type="search"|type="search"[^>]*id="bhashaSearch"/.test(html), "खोज-डिब्बा type=search नहीं (मोबाइल पर खोज-बटन)");
 /* 13-Dec-2026 (Founder: "तीसरा बड़ा बटन"): अब तीन बड़े बटन: भाषा कोर्स, हुनर कोर्स, स्कूल की पढ़ाई */
-ok((html.match(/class="cx-big /g) || []).length === 3 && html.indexOf('onclick="goTab(0)"') > -1 && html.indexOf('onclick="goTab(6)"') > -1 && html.indexOf('onclick="goTab(7)"') > -1, "तीन बड़े बटन (भाषा कोर्स, हुनर कोर्स, स्कूल की पढ़ाई) नहीं");
+ok((html.match(/class="kp-b"/g) || []).length === 3 && html.indexOf('onclick="goTab(0)"') > -1 && html.indexOf('id="tab6" href="/hunar.html"') > -1 && html.indexOf('onclick="goTab(7)"') > -1, "तीन बड़े बटन (भाषा कोर्स, हुनर कोर्स, स्कूल की पढ़ाई) नहीं");
 ok(html.indexOf("🌍 सब 130") < 0 && html.indexOf("135 भाषाओं का पूरा कोर्स") < 0, "पुरानी गिनती (130/135) बची");
 /* v1.1: भाषा = कड़ी /courses/hi/bhasha/ के नीचे; कैथी और तिरहुता लिपि-कोर्स अलग (Founder: "अब 130 भाषा का कोई लॉजिक नहीं") */
 const langs = list.filter(c => /^\/courses\/hi\/bhasha\//.test(c.url || "")), lipiN = list.length - langs.length;

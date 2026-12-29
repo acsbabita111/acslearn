@@ -50,11 +50,11 @@ function cxOpenGroup(gi){
 function cxCloseGroup(){
   var v=document.getElementById('bhGroupView'), host=document.getElementById('bhashaGroups'); if(!v||!host) return;
   v.style.display='none'; v.innerHTML=''; host.style.display='';
-  try{ document.getElementById('tab0').scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
+  try{ document.getElementById('sec0').scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
 }
 window.cxOpenGroup=cxOpenGroup; window.cxCloseGroup=cxCloseGroup;
 /* /courses/hi/#g0 … #g7: भाषा खोलो और वही समूह */
-function bhGoHash(){ var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
+function bhGoHash(){ if(location.hash==='#hunar'){ window.goTab(6); return; } var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
 window.addEventListener('hashchange',bhGoHash);
 /* bhasha-khoj.js v1.1 के शब्द (o.T): हिंदी पन्ने पर हूबहू वही जो engine के अपने हैं; English पन्ने पर अनुवाद-फ़ाइल से English */
 var BK_T={hiT:'🙂 हिंदी तो आप जानते हो!',hiTip:'यहाँ हिंदी से <b>दूसरी भाषा</b> सीखते हैं। जैसे: <b>अंग्रेज़ी</b>, <b>अरबी</b>, <b>जापानी</b>। उसका नाम लिखो।',one:'भाषा मिली',many:'भाषाएँ मिलीं',best:' · सबसे सही सबसे ऊपर',more:'और {n} भाषाएँ दिखाओ ⬇',none:'😕 "{q}" नाम की भाषा नहीं मिली।',tryTip:'ऐसे लिखकर देखो: <b>जापानी</b>, <b>japani</b>, <b>Japan</b> या देश का नाम।',sug:'क्या आप इनमें से कोई खोज रहे हो? 👇',waMsg:'नमस्ते ACS, मुझे यह भाषा सीखनी है: ',wa:'💬 यह भाषा हमें बताओ (व्हाट्सऐप)'};
@@ -85,6 +85,7 @@ window.goTab=function(n){
     if(s) s.classList.toggle('active',i===n);
     if(t){ t.classList.toggle('active',i===n); t.setAttribute('aria-pressed',i===n?'true':'false'); }
   });
+  try{ if(window.ACS_KP_CHUP) window.ACS_KP_CHUP(); document.getElementById('sec'+n).scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
 };
 // NAV (पुराना ढाँचा: script.js का menu-panel)
 function openMenu(){var p=document.getElementById('menuPanel'),o=document.getElementById('menuOverlay');if(p)p.classList.add('open');if(o)o.classList.add('open');}
@@ -93,6 +94,81 @@ window.openMenu=openMenu; window.closeMenu=closeMenu;
 function toggleTranslate(){var p=document.getElementById('translatePanel');if(p)p.classList.toggle('open');}
 window.toggleTranslate=toggleTranslate;
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'hi',includedLanguages:'en,hi,kn,mr,te,ta,bn,gu,pa,ur'},'google_translate_element');};
+/* 3 परदे बोलते हैं (29-Dec-2026): 🔊 या फ़ोटो छुओ तो वही बात बोले; एक बार छूने के बाद अगला परदा आते ही ख़ुद बोले; 🔊 दोबारा = चुप।
+   ब्राउज़र पहली छुअन से पहले बोलने नहीं देता। उस भाषा की आवाज़ फ़ोन में न हो, तो 🔊 नहीं दिखता (ग़लत भाषा की आवाज़ कभी नहीं)। */
+(function(){
+  var S=[].slice.call(document.querySelectorAll('.kp')||[]), y=window.speechSynthesis, L=PG_EN?'en':'hi', on=false, now=null, made=false;
+  if(!S.length) return;
+  function hd(){ var h=document.querySelector('.acs-nav'); if(h&&h.offsetHeight) document.documentElement.style.setProperty('--hd',h.offsetHeight+'px'); }
+  hd(); window.addEventListener('load',hd); window.addEventListener('resize',hd);
+  function voice(){ var v=(y&&y.getVoices())||[]; for(var i=0;i<v.length;i++) if(String(v[i].lang).toLowerCase().slice(0,2)===L) return v[i]; return null; }
+  function light(k){ S.forEach(function(x){ var b=x.querySelector('.kp-s'); if(b) b.classList.toggle('on',x===k); }); }
+  function chup(){ on=false; now=null; if(y) y.cancel(); light(null); }
+  function bolo(k){
+    var v=voice(); if(!v) return; y.cancel(); now=k; light(k);
+    var u=new SpeechSynthesisUtterance(k.querySelector('.kp-n').textContent+'. '+k.querySelector('h2').textContent);
+    u.voice=v; u.lang=v.lang; u.rate=0.9; u.onend=u.onerror=function(){ if(now===k) light(null); }; y.speak(u);
+  }
+  window.ACS_KP_CHUP=chup;
+  function make(){
+    if(made||!y||!window.SpeechSynthesisUtterance||!voice()) return; made=true;
+    S.forEach(function(k){
+      var b=document.createElement('button'); b.type='button'; b.className='kp-s'; b.textContent='\ud83d\udd0a'; b.setAttribute('aria-label','\ud83d\udd0a '+k.querySelector('h2').textContent);
+      b.onclick=function(e){ e.stopPropagation(); if(b.classList.contains('on')) chup(); else { on=true; bolo(k); } };
+      k.appendChild(b);
+      k.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('.kp-b')) return; on=true; bolo(k); });
+    });
+  }
+  make(); if(y&&y.addEventListener) y.addEventListener('voiceschanged',make);
+  if(!('IntersectionObserver' in window)) return;
+  var phone=window.matchMedia&&window.matchMedia('(max-width:819px)').matches;
+  var o=new IntersectionObserver(function(l){ l.forEach(function(x){ if(!x.isIntersecting) return; x.target.classList.add('dik'); if(on&&phone&&x.intersectionRatio>=0.6&&now!==x.target) bolo(x.target); }); },{threshold:[0.25,0.6]});
+  S.forEach(function(k){ k.classList.add('js'); o.observe(k); });
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) chup(); });
+})();
+/* मदद की साइटें: कक्षा चुनो या खोजो; 🔊 कार्ड की बात सुनाए। खोज हिंदी, रोमन और ग़लत वर्तनी तीनों समझती है (शब्द का व्यंजन-ढाँचा) */
+(function(){
+  var B=[].slice.call(document.querySelectorAll('.md-lv button')||[]), C=[].slice.call(document.querySelectorAll('.md-c')||[]), y=window.speechSynthesis, L=PG_EN?'en':'hi', made=false, cur=null;
+  var I=document.getElementById('mdKhoj'), X=document.getElementById('mdMita'), N=document.getElementById('mdNahi'), K=document.getElementById('mdKitab'), G=document.getElementById('gridS'), lev='a';
+  if(!C.length||!I||!G) return;
+  var M={'\u0915':'k','\u0916':'k','\u0917':'g','\u0918':'g','\u0919':'n','\u091a':'c','\u091b':'c','\u091c':'j','\u091d':'j','\u091e':'n','\u091f':'t','\u0920':'t','\u0921':'d','\u0922':'d','\u0923':'n','\u0924':'t','\u0925':'t','\u0926':'d','\u0927':'d','\u0928':'n','\u092a':'p','\u092b':'f','\u092c':'b','\u092d':'b','\u092e':'m','\u092f':'y','\u0930':'r','\u0932':'l','\u0935':'v','\u0936':'s','\u0937':'s','\u0938':'s','\u0939':'h','\u0902':'n','\u0901':'n'};
+  function sk(w){ var o='',i,ch; w=String(w).toLowerCase();
+    if(/[\u0900-\u097f]/.test(w)){ for(i=0;i<w.length;i++){ ch=w.charAt(i); if(M[ch]) o+=M[ch]; else if(i===0&&/[\u0905-\u0914]/.test(ch)) o+='a'; } }
+    else { w=w.replace(/[^a-z0-9]/g,''); o=w.replace(/^[aeiou]+/,'a').replace(/sh/g,'s').replace(/ch+/g,'c').replace(/ph/g,'f').replace(/([kgtdbj])h/g,'$1').replace(/w/g,'v').replace(/z/g,'j').replace(/q/g,'k').replace(/x/g,'ks'); o=o.charAt(0)+o.slice(1).replace(/[aeiouy]/g,''); }
+    return o.replace(/(.)\1+/g,'$1'); }
+  function near(a,b){ if(Math.abs(a.length-b.length)>1) return false; var i=0; while(i<a.length&&i<b.length&&a.charAt(i)===b.charAt(i)) i++; return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i); }
+  function words(t){ return String(t).toLowerCase().split(/[\s,.()\-:\u0964?]+/).filter(Boolean); }
+  var D=C.map(function(c){ var n=words(c.querySelector('h3').textContent), r=words(c.getAttribute('data-q')||''), p=words(c.querySelector('p').textContent); return {c:c,w:n.map(function(x){return [x,sk(x),3];}).concat(r.map(function(x){return [x,sk(x),2];}),p.map(function(x){return [x,sk(x),1];}))}; });
+  function score(d,q){ var s=0; q.forEach(function(t){ var k=sk(t), best=0; d.w.forEach(function(w){ var v=0;
+      if(w[0]===t) v=10*w[2]; else if(t.length>1&&w[0].indexOf(t)===0) v=8*w[2]; else if(k.length>1&&w[1]===k) v=6*w[2]; else if(k.length>2&&w[1].indexOf(k)===0) v=4*w[2]; else if(k.length>3&&w[1].length>3&&w[1].charAt(0)===k.charAt(0)&&near(w[1],k)) v=2*w[2];
+      if(v>best) best=v; }); s+=best; }); return s; }
+  function show(){ var q=words(I.value), n=0, bk=false;
+    X.style.display=I.value?'':'none';
+    B.forEach(function(b){ var o=!q.length&&b.getAttribute('data-l')===lev; b.classList.toggle('on',o); b.setAttribute('aria-pressed',o?'true':'false'); });
+    var R=D.map(function(d,i){ return {c:d.c,i:i,s:q.length?score(d,q):(d.c.getAttribute('data-l').indexOf(lev)>-1?1:0)}; });
+    if(q.length){ var top=Math.max.apply(null,R.map(function(r){return r.s;})); R.forEach(function(r){ if(r.s<top*0.34) r.s=0; }); R.sort(function(a,b){ return b.s-a.s||a.i-b.i; }); }
+    R.forEach(function(r){ r.c.classList.toggle('x',!r.s); if(r.s) n++; G.appendChild(r.c); });
+    N.hidden=n>0; bk=!q.length&&'abc'.indexOf(lev)>-1; if(K) K.classList.toggle('x',!bk);
+    hush(); }
+  function hush(){ if(cur){ y.cancel(); cur.classList.remove('on'); cur=null; } }
+  B.forEach(function(b){ b.onclick=function(){ lev=b.getAttribute('data-l'); I.value=''; show(); }; });
+  I.addEventListener('input',show); X.onclick=function(){ I.value=''; show(); I.focus(); };
+  I.addEventListener('keydown',function(e){ if(e.key==='Enter'){ I.blur(); var f=G.querySelector('.md-c:not(.x)'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'}); } });
+  show();
+  function voice(){ var v=(y&&y.getVoices())||[]; for(var i=0;i<v.length;i++) if(String(v[i].lang).toLowerCase().slice(0,2)===L) return v[i]; return null; }
+  function make(){
+    if(made||!y||!window.SpeechSynthesisUtterance||!voice()) return; made=true;
+    C.forEach(function(c){
+      var b=document.createElement('button'), n=c.querySelector('h3').textContent; b.type='button'; b.className='kp-s md-s'; b.textContent='\ud83d\udd0a'; b.setAttribute('aria-label','\ud83d\udd0a '+n);
+      b.onclick=function(){ var was=cur===b; if(window.ACS_KP_CHUP) window.ACS_KP_CHUP(); y.cancel(); if(cur) cur.classList.remove('on'); cur=null; if(was) return;
+        var v=voice(); if(!v) return;
+        var u=new SpeechSynthesisUtterance(n.replace(/\s*\([^)]*\)/g,'')+'. '+c.querySelector('b').textContent+'. '+c.querySelector('p').textContent.replace(/\s*\([^)]*\)/g,''));
+        u.voice=v; u.lang=v.lang; u.rate=0.9; u.onend=u.onerror=function(){ b.classList.remove('on'); if(cur===b) cur=null; }; cur=b; b.classList.add('on'); y.speak(u); };
+      c.appendChild(b);
+    });
+  }
+  make(); if(y&&y.addEventListener) y.addEventListener('voiceschanged',make);
+})();
 // INIT (एक बार)
 function init(){
   if(window.__acsInitDone) return;

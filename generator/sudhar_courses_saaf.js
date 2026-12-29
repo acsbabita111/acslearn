@@ -43,7 +43,16 @@ const CARDS = SCHOOL.map(x => {
   return '<a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/' + slug + '.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">' + escH(x.hi) + '</span><span class="cx-tag">NCERT किताब</span></a>';
 }).join("");
 if ((MAIN0.match(/<!--SCHOOL-CARDS-->/g) || []).length !== 1) throw new Error("main.html में <!--SCHOOL-CARDS--> ठीक एक बार नहीं");
-const MAIN = MAIN0.replace("<!--SCHOOL-CARDS-->", () => CARDS);
+/* v1.2: मदद की साइटें (एकमात्र घर generator/data/madad_sites.js; तस्वीर assets/madad-photo/<slug>.webp, बिना तस्वीर कोई कार्ड नहीं) */
+const MADAD = require("./data/madad_sites.js"), seenU = {};
+const MCARDS = MADAD.map(x => {
+  if (!x.np && !fs.existsSync(path.join(ROOT, "assets/madad-photo", x.s + ".webp"))) throw new Error("तस्वीर नहीं: " + x.s);
+  if (!/^https:\/\//.test(x.u) || seenU[x.u] || !/^[a-gw]+$/.test(x.l) || !x.hi || !x.k || !x.p) throw new Error("madad_sites: " + x.s); seenU[x.u] = 1;
+  return '<article class="md-c" data-l="' + x.l + '" data-q="' + escH(x.q || "") + '">' + (x.np ? '<div class="md-p" aria-hidden="true">' + escH(x.hi.replace(/\s*\([^)]*\)/, "")) + '</div>' : '<img src="/assets/madad-photo/' + x.s + '.webp" width="720" height="480" alt="" loading="lazy">') +
+    '<div class="md-t"><h3>' + escH(x.hi) + '</h3><b>' + escH(x.k) + '</b><p>' + escH(x.p) + '</p><a href="' + escH(x.u) + '" target="_blank" rel="noopener">🌐 साइट खोलो</a></div></article>';
+}).join("\n");
+if ((MAIN0.match(/<!--MADAD-CARDS-->/g) || []).length !== 1) throw new Error("main.html में <!--MADAD-CARDS--> ठीक एक बार नहीं");
+const MAIN = MAIN0.replace("<!--SCHOOL-CARDS-->", () => CARDS).replace("<!--MADAD-CARDS-->", () => MCARDS);
 const CSS = LF(fs.readFileSync(path.join(D, "saaf.css"), "utf8"));
 const JS = LF(fs.readFileSync(path.join(D, "script.html"), "utf8"));
 const before = s, already = MARK_RE.test(s);
@@ -79,6 +88,19 @@ if (!already) {
   cut(TOAST, "\n</style>", TOAST + CSS.replace(/\n$/, ""), "नया रूप (CSS) data से", true);
   cut("<!-- data: भाषा-समूह और हुनर (courses_data.js)", "\n\n  </main>", DATA_JS, "data-script data से", true);
 }
+/* v1.2 (29-Dec-2026, Founder 18:49: सब पन्ने एक जैसे): ऊपर होम वाली एक ही तिरंगा पट्टी (home.css), काली पट्टी नहीं */
+if (!/<header class="acs-nav ek-patti">/.test(s)) {
+  const fb = (s.match(/\n<div class="acs-freebar">[\s\S]*?<\/div>/) || [])[0];
+  if (!fb) { console.log("FAIL नारे की पट्टी"); bad++; } else {
+    rep(fb, "", "नारे की पट्टी हटी"); rep('<header class="acs-nav">', '<header class="acs-nav ek-patti">', "header");
+    rep('\n    <div class="acs-navbtns">', fb.replace(/\n/g, "\n    ") + '\n    <div class="acs-navbtns">', "नारा पट्टी के भीतर");
+  }
+}
+const HOMECSS = '<link rel="stylesheet" href="/assets/home.css?v=' + require("crypto").createHash("sha256").update(LF(fs.readFileSync(path.join(ROOT, "assets/home.css"), "utf8"))).digest("hex").slice(0, 8) + '"/>';
+if (/<link rel="stylesheet" href="\/assets\/home\.css\?v=[^>]*>/.test(s)) s = s.replace(/<link rel="stylesheet" href="\/assets\/home\.css\?v=[^>]*>/, HOMECSS);
+else rep('<link rel="stylesheet" href="/acs-universal.css"/>', '<link rel="stylesheet" href="/acs-universal.css"/>\n  ' + HOMECSS, "home.css");
+{ const n = (fs.readFileSync(path.join(ROOT, "assets/udyam_data.js"), "utf8").match(/"?\bn"?:\s*\d+/g) || []).length;   /* गिनती data से मिले */
+  if (MAIN0.indexOf(n + " उद्यम") < 0) { console.log("FAIL उद्यम-गिनती: data में " + n); bad++; } }
 if (bad) { console.log("कुछ नहीं लिखा।"); process.exit(1); }
 /* जाँच: हर inline script की syntax; पुराने टैब/भाषण के निशान शून्य */
 for (const sc of (s.match(/<script>[\s\S]*?<\/script>/g) || [])) {
@@ -90,4 +112,4 @@ if (gone.length) { console.log("FAIL पुराने निशान बच�
 if (s === before) { console.log("पहले से: courses/hi/index.html साफ़ रूप में है (data से मेल)"); process.exit(0); }
 if (CHECK) { console.log("FAIL: courses/hi/index.html बासी है, data से मेल नहीं (node generator/sudhar_courses_saaf.js चलाएँ)"); process.exit(1); }
 if (crlf) s = s.replace(/\n/g, "\r\n");
-fs.writeFileSync(F, s); console.log("✅ लिखा: courses/hi/index.html (साफ़ रूप v1.1, तीन बटन)");
+fs.writeFileSync(F, s); console.log("✅ लिखा: courses/hi/index.html (साफ़ रूप v1.2, तीन परदे)");

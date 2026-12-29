@@ -64,6 +64,7 @@
   
   <link rel="stylesheet" href="/style.css"/>
   <link rel="stylesheet" href="/acs-universal.css"/>
+  <link rel="stylesheet" href="/assets/home.css?v=1684dd95"/>
 </head>
 
 
@@ -74,22 +75,22 @@
 
   
   <div class="tiranga-bar"></div>
-<header class="acs-nav">
+<header class="acs-nav ek-patti">
   <div class="acs-nav-in">
     <a class="acs-brand" href="/en/">
       <span class="mark"><img id="acsLogo" src="/logo.png" alt="ACS logo" onerror="this.replaceWith(document.createTextNode('ACS'))"></span>
       <span class="name" id="acsName">Applied Computer School®</span>
     </a>
+    <div class="acs-freebar">
+      <b id="acsTagline">In your own language, from villages to the Global South!</b>
+      <small id="acsOrigLang">Original language: Hindi</small>
+    </div>
     <div class="acs-navbtns">
       <button class="acs-navbtn" type="button" onclick="acsLangToggle()"><span class="e globe">🌐</span><span id="acsBtnLang">Language</span></button>
       <button class="acs-navbtn" type="button" onclick="acsOpenMenu()"><span class="e">☰</span><span id="acsBtnMenu">Menu</span></button>
     </div>
   </div>
 </header>
-<div class="acs-freebar">
-  <b id="acsTagline">In your own language, from villages to the Global South!</b>
-  <small id="acsOrigLang">Original language: Hindi</small>
-</div>
 <div class="acs-translate-panel" id="acsTranslatePanel">
   <div id="google_translate_element"></div>
 </div>
@@ -105,13 +106,13 @@
     
 <div id="coursesApp">
 
-<div class="cx-wrap">
+<div class="kp-in" role="group" aria-label="Choose a course type">
   <h1 class="cx-sr">Courses</h1>
-  <div class="cx-two" role="group" aria-label="Choose a course type">
-    <button type="button" class="cx-big cx-big-bh" id="tab0" aria-pressed="false" aria-controls="sec0" onclick="goTab(0)"><span class="cx-bemo" aria-hidden="true">🗣️</span>Language courses</button>
-    <button type="button" class="cx-big cx-big-hu" id="tab6" aria-pressed="false" aria-controls="sec6" onclick="goTab(6)"><span class="cx-bemo" aria-hidden="true">🛠️</span>Skill courses</button>
-    <button type="button" class="cx-big cx-big-sk" id="tab7" aria-pressed="false" aria-controls="sec7" onclick="goTab(7)"><span class="cx-bemo" aria-hidden="true">📖</span>School studies</button>
-  </div>
+  <section class="kp kp1"><img src="/assets/kors-photo/bhasha.webp" width="1400" height="1050" alt="" fetchpriority="high"><div class="kp-t"><b class="kp-n">415 languages</b><h2>Learn to speak a language</h2><button type="button" class="kp-b" id="tab0" aria-pressed="false" aria-controls="sec0" onclick="goTab(0)">💬 Choose a language</button></div></section>
+  <section class="kp kp2"><img src="/assets/kors-photo/udyam.webp" width="1400" height="788" alt="" loading="lazy"><div class="kp-t"><b class="kp-n">1172 enterprises</b><h2>Learn an enterprise skill</h2><a class="kp-b" id="tab6" href="#hunar">🛠️ Start a course</a></div></section>
+  <section class="kp kp3"><img src="/assets/kors-photo/school.webp" width="1400" height="1050" alt="" loading="lazy"><div class="kp-t"><b class="kp-n">School help</b><h2>Free government exam prep</h2><button type="button" class="kp-b" id="tab7" aria-pressed="false" aria-controls="sec7" onclick="goTab(7)">🎯 Prepare for exams</button></div></section>
+</div>
+<div class="cx-wrap">
   <div class="sec" id="sec0">
     <div class="bk-box cx-khoj" id="bhKhoj">
       <div class="bk-field"><input type="search" class="bk-input" id="bhashaSearch" placeholder="🔍 Type a language name" aria-label="Type a language name" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="bhKhojOut"/><button type="button" class="bk-clear" id="bhKhojClear" aria-label="Clear search" style="display:none">✕</button></div>
@@ -120,7 +121,49 @@
     <div id="bhBrowse"><div id="bhashaGroups"></div><div id="bhGroupView" style="display:none"></div></div>
   </div>
   <div class="sec" id="sec6"><div class="bh-chips cx-hgrid" id="grid6"></div></div>
-  <div class="sec" id="sec7"><a class="cx-ext" href="https://examprepkaro.education.gov.in/" target="_blank" rel="noopener"><span class="cx-ext-emo" aria-hidden="true">🎯</span><span class="cx-ext-name">Exam Prep Karo</span><span class="cx-ext-sub">Free exam preparation by the Ministry of Education, Government of India</span><span class="cx-ext-sub">From Class 9 to graduation</span><span class="cx-tag">External government website</span></a><div class="bh-chips cx-hgrid" id="grid7"><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/social-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Social Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/english.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">English</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/art-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Art Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/computer-ai.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Computers and AI</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/vocational-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Vocational Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physics.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/chemistry.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Chemistry</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/biology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Biology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-standard.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Standard)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-advanced.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Advanced)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-optional.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Optional)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/computer-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Computer Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/information-technology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Information Technology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/electronics-hardware.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Electronics and Hardware</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/accountancy.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Accountancy</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/business-studies.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Business Studies</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/economics.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Economics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/entrepreneurship.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Entrepreneurship</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/history.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">History</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/geography.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Geography</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/political-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Political Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/sociology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Sociology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/psychology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Psychology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/philosophy.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Philosophy</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/home-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Home Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/painting.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Painting</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/music.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Music</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/agriculture.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Agriculture</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/design-thinking-innovation.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Design Thinking and Innovation</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/transport-associate.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Transport Associate</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-trainer.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Activity Trainer</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-education-wellness.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Education and Wellness</span><span class="cx-tag">NCERT books</span></a></div></div>
+  <div class="sec" id="sec7"><div class="bk-field md-k"><input type="search" class="bk-input" id="mdKhoj" placeholder="🔍 What do you need? e.g. railway" aria-label="Search for help" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="gridS"/><button type="button" class="bk-clear" id="mdMita" aria-label="Clear search" style="display:none">✕</button></div>
+<div class="md-lv" role="group" aria-label="Choose your class"><button type="button" data-l="a">Class 6-8</button><button type="button" data-l="b">Class 9-10</button><button type="button" data-l="c">Class 11-12</button><button type="button" data-l="d">College</button><button type="button" data-l="e">PhD</button><button type="button" data-l="f">Government jobs</button><button type="button" data-l="g">Scholarships</button><button type="button" data-l="w">World's big names</button></div>
+<div class="md-g" id="gridS"><article class="md-c" data-l="bcd" data-q="exam prep taiyari coaching pariksha engineering doctor cuet net"><img src="/assets/madad-photo/examprep.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Exam Prep Karo</h3><b>Government of India</b><p>Free preparation for big exams like JEE and NEET. Take tests at home.</p><a href="https://examprepkaro.education.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abc" data-q="video kitab book padhai school lesson"><img src="/assets/madad-photo/diksha.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>DIKSHA</h3><b>Government of India and NCERT</b><p>School books, videos and practice. All free.</p><a href="https://diksha.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="ab" data-q="aissee fauj army nda officer sena military"><img src="/assets/madad-photo/sainik.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Sainik School</h3><b>Government of India</b><p>Admission form for Class 6 and 9. A path to becoming an officer in the forces.</p><a href="https://exams.nta.nic.in/sainik-school-society/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="ab" data-q="jnv jnvst jawahar hostel residential school 6 9"><div class="md-p" aria-hidden="true">Navodaya Vidyalaya</div><div class="md-t"><h3>Navodaya Vidyalaya</h3><b>Government of India</b><p>Admission to Class 6 and 9 through a test. Free study, stay and food.</p><a href="https://navodaya.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="ag" data-q="nmmss scholarship chhatravritti vajifa paisa merit garib 8"><div class="md-p" aria-hidden="true">NMMS scholarship</div><div class="md-t"><h3>NMMS scholarship</h3><b>Government of India</b><p>Take a test in Class 8. If selected, you get money to study from Class 9 to 12.</p><a href="https://dsel.education.gov.in/scheme/nmmss" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="ab" data-q="rms cet rashtriya fauj army sena hostel"><img src="/assets/madad-photo/rms.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Rashtriya Military Schools</h3><b>Government of India, Ministry of Defence</b><p>Admission to Class 6 and 9 through a test. Stay there and study up to Class 12.</p><a href="https://www.rashtriyamilitaryschools.edu.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abcg" data-q="shreshtha sc dnt dalit hostel free school nets"><img src="/assets/madad-photo/shreshta.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>SHRESHTA</h3><b>Government of India</b><p>For SC and DNT children: good boarding schools in Class 9 and 11, paid for by the government.</p><a href="https://exams.nta.nic.in/shreshta/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abc" data-q="kitab book pdf textbook pustak"><img src="/assets/madad-photo/ncert.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>NCERT books</h3><b>Government of India</b><p>The real Class 1 to 12 books on your phone. In Hindi too, free.</p><a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abc" data-q="tv radio channel evidya swayam prabha television"><img src="/assets/madad-photo/pmevidya.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>PM e-VIDYA</h3><b>Government of India</b><p>No internet? Study school lessons by TV and radio too.</p><a href="https://pmevidya.education.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abcg" data-q="science vigyan award inam idea model project"><img src="/assets/madad-photo/manak.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>INSPIRE MANAK</h3><b>Government of India</b><p>Think of a new science idea and send it through your school. Win an award if chosen.</p><a href="https://www.inspireawards-dst.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="bc" data-q="math ganit vigyan science imo competition"><img src="/assets/madad-photo/olympiad.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Science and Maths Olympiads</h3><b>Homi Bhabha Centre, TIFR</b><p>The biggest school contest in maths and science. Winners represent India abroad.</p><a href="https://olympiads.hbcse.tifr.res.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="bc" data-q="open school khula vidyalaya fail matric inter 10 12 drop"><div class="md-p" aria-hidden="true">NIOS open school</div><div class="md-t"><h3>NIOS open school</h3><b>Government of India</b><p>Left school? Study from home and pass Class 10 and 12.</p><a href="https://www.nios.ac.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abcdeg" data-q="scholarship chhatravritti vajifa paisa national portal"><img src="/assets/madad-photo/nsp.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>National Scholarship Portal</h3><b>Government of India</b><p>Money from the government to study. From school to PhD, apply here.</p><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdf" data-q="sathi iit kanpur coaching taiyari bank railway ssc cuet clat"><div class="md-p" aria-hidden="true">SATHEE</div><div class="md-t"><h3>SATHEE</h3><b>IIT Kanpur and Government of India</b><p>Taught by IIT teachers. Free preparation for JEE, NEET, SSC, railway and bank exams.</p><a href="https://sathee.iitk.ac.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cde" data-q="form admit card result neet jee cuet csir net jrf doctor engineer"><img src="/assets/madad-photo/nta.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>NTA</h3><b>Government of India</b><p>Forms, admit cards and results for JEE, NEET, CUET and UGC-NET.</p><a href="https://nta.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="bcdf" data-q="digi locker kagaz marksheet document certificate aadhaar"><img src="/assets/madad-photo/digilocker.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>DigiLocker</h3><b>Government of India</b><p>Keep your marksheet and important papers safe on your phone.</p><a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cde" data-q="online course college university mooc"><img src="/assets/madad-photo/swayam.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>SWAYAM</h3><b>Government of India</b><p>Courses of India's top colleges at home. Learning is free.</p><a href="https://swayam.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="de" data-q="iit engineering course video lecture"><img src="/assets/madad-photo/nptel.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>NPTEL</h3><b>IITs and IISc</b><p>The IIT classroom in your home. Learning is free; the certificate exam has a fee.</p><a href="https://nptel.ac.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="bcde" data-q="library pustakalaya kitab book national digital"><img src="/assets/madad-photo/ndli.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>National Digital Library</h3><b>Government of India and IIT Kharagpur</b><p>A huge house of books on your phone. From school to research.</p><a href="https://ndl.iitkgp.ac.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cd" data-q="lab prayogshala experiment science practical virtual"><img src="/assets/madad-photo/vlab.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Virtual Labs</h3><b>Government of India</b><p>No lab in your school? Do experiments on a phone or computer.</p><a href="https://www.vlab.co.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdg" data-q="loan udhar karz bscc 7 nishchay student credit card bihar kyp"><img src="/assets/madad-photo/bscc.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Bihar Student Credit Card</h3><b>Government of Bihar</b><p>Up to four lakh rupees to study after Class 12. It is a loan and must be paid back.</p><a href="https://www.7nishchay-yuvaupmission.bihar.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdg" data-q="loan education vidya lakshmi bank karz"><div class="md-p" aria-hidden="true">PM Vidyalaxmi</div><div class="md-t"><h3>PM Vidyalaxmi</h3><b>Government of India</b><p>Got into a good college? An education loan with no security and no guarantor. It must be paid back.</p><a href="https://pmvidyalaxmi.co.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="df" data-q="apprentice iti naps stipend kaam training company job"><div class="md-p" aria-hidden="true">Apprenticeship India</div><div class="md-t"><h3>Apprenticeship India</h3><b>Government of India</b><p>Learn work in a company and get paid every month while learning. Class 10 pass and ITI too.</p><a href="https://www.apprenticeshipindia.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdf" data-q="hunar kaushal pmkvy training center course job"><div class="md-p" aria-hidden="true">Skill India Digital Hub</div><div class="md-t"><h3>Skill India Digital Hub</h3><b>Government of India</b><p>Learn a hands-on skill. Find online courses and a centre near you.</p><a href="https://www.skillindiadigital.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="df" data-q="ias ips collector dm sp nda cds officer civil services"><img src="/assets/madad-photo/upsc.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>UPSC</h3><b>Government of India</b><p>Exams to become a collector (IAS), police officer (IPS) or military officer.</p><a href="https://www.upsc.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="f" data-q="bihar officer sdm dsp teacher tre shikshak naukri"><img src="/assets/madad-photo/bpsc.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>BPSC</h3><b>Government of Bihar</b><p>Exams to become an officer or a teacher in Bihar.</p><a href="https://bpsc.bihar.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="f" data-q="dak post office dakghar postman gramin naukri job"><img src="/assets/madad-photo/gds.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Gramin Dak Sevak (GDS)</h3><b>India Post</b><p>Work in a village post office. Apply here when posts open.</p><a href="https://www.indiapost.gov.in/gdsonlineengagement" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="f" data-q="gd mts cgl chsl constable bsf crpf cisf clerk naukri staff selection job"><div class="md-p" aria-hidden="true">SSC</div><div class="md-t"><h3>SSC</h3><b>Government of India</b><p>Forms for central government office and security force jobs. Class 10 pass can apply too.</p><a href="https://ssc.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="f" data-q="rail train group d ntpc alp naukri job railway"><div class="md-p" aria-hidden="true">Railway jobs (RRB)</div><div class="md-t"><h3>Railway jobs (RRB)</h3><b>Indian Railways</b><p>Apply here for railway jobs. Class 10 pass and ITI too.</p><a href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="f" data-q="army sena fauj bharti soldier jawan agnipath join"><div class="md-p" aria-hidden="true">Agniveer, Indian Army</div><div class="md-t"><h3>Agniveer, Indian Army</h3><b>Indian Army</b><p>Dates and forms to join the Army. Never pay any agent.</p><a href="https://www.joinindianarmy.nic.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="de" data-q="university college fake farzi nakli vishwavidyalaya phd"><img src="/assets/madad-photo/ugc.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>UGC</h3><b>Government of India</b><p>Is a college real or fake? Check here before you join.</p><a href="https://www.ugc.gov.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="e" data-q="phd thesis shodh research inflibnet"><img src="/assets/madad-photo/shodhganga.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Shodhganga</h3><b>Government of India</b><p>Read lakhs of Indian PhD theses free. Helps you choose your topic.</p><a href="https://shodhganga.inflibnet.ac.in/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abcw" data-q="khan academy math ganit maths video khaan"><img src="/assets/madad-photo/khan.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Khan Academy</h3><b>A non-profit from the USA</b><p>Maths from the very start, in Hindi. Free videos and practice.</p><a href="https://hi.khanacademy.org/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="abcw" data-q="science vigyan game khel experiment simulation physics chemistry"><img src="/assets/madad-photo/phet.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>PhET</h3><b>University of Colorado, USA</b><p>Science and maths experiments that feel like games. Free.</p><a href="https://phet.colorado.edu/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="dew" data-q="mit engineering america lecture ocw"><img src="/assets/madad-photo/mit.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>MIT OpenCourseWare</h3><b>MIT, USA</b><p>Free classes of the world's most famous technical college. In English.</p><a href="https://ocw.mit.edu/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="dew" data-q="harward university america computer cs50"><img src="/assets/madad-photo/harvard.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Harvard free courses</h3><b>Harvard University, USA</b><p>Harvard's free online courses. In English. A certificate may cost money.</p><a href="https://pll.harvard.edu/catalog/free" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="dfw" data-q="computer ai excel windows office software"><img src="/assets/madad-photo/microsoft.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Microsoft Learn</h3><b>Microsoft, USA</b><p>Learn computer and AI work. Learning is free.</p><a href="https://learn.microsoft.com/en-us/training/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdfw" data-q="ai computer cyber security data job skill"><img src="/assets/madad-photo/ibm.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>IBM SkillsBuild</h3><b>IBM, USA</b><p>Courses in AI and cyber security. Fully free.</p><a href="https://skillsbuild.org/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdfw" data-q="network internet computer cyber security netacad"><img src="/assets/madad-photo/cisco.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>Cisco Networking Academy</h3><b>Cisco, USA</b><p>Learn internet and network work. Free online courses.</p><a href="https://www.netacad.com/" target="_blank" rel="noopener">🌐 Open the site</a></div></article>
+<article class="md-c" data-l="cdw" data-q="coding programming website app computer python code"><img src="/assets/madad-photo/freecodecamp.webp" width="720" height="480" alt="" loading="lazy"><div class="md-t"><h3>freeCodeCamp</h3><b>A non-profit from the USA</b><p>Learn to make websites and apps. The certificate is free too. In English.</p><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener">🌐 Open the site</a></div></article></div><p class="md-0" id="mdNahi" aria-live="polite" hidden>Not found. Type a short word, e.g. navodaya, loan, army</p><p class="md-n">These sites do not belong to ACS. The button opens their own website.</p>
+<div id="mdKitab"><h2 class="cx-kh">School books</h2><div class="bh-chips cx-hgrid" id="grid7"><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/social-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Social Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/english.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">English</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/art-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Art Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/computer-ai.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Computers and AI</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/vocational-education.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Vocational Education</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physics.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/chemistry.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Chemistry</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/biology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Biology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-standard.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Standard)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-advanced.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Advanced)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/maths-optional.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Mathematics (Optional)</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/computer-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Computer Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/information-technology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Information Technology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/electronics-hardware.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Electronics and Hardware</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/accountancy.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Accountancy</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/business-studies.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Business Studies</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/economics.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Economics</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/entrepreneurship.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Entrepreneurship</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/history.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">History</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/geography.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Geography</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/political-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Political Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/sociology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Sociology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/psychology.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Psychology</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/philosophy.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Philosophy</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/home-science.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Home Science</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/painting.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Painting</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/music.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Music</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/agriculture.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Agriculture</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/design-thinking-innovation.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Design Thinking and Innovation</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/transport-associate.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Transport Associate</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-trainer.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Activity Trainer</span><span class="cx-tag">NCERT books</span></a><a class="bh-chip bh-chip-full lang-card cx-card" href="/courses/hi/subject/physical-education-wellness.html"><span class="lc-seal" aria-hidden="true">📘</span><span class="cx-name">Physical Education and Wellness</span><span class="cx-tag">NCERT books</span></a></div></div></div>
 </div>
 </div>
 
@@ -349,6 +392,67 @@
 .cx-tag{align-self:center;margin-top:4px;padding:2px 12px;border-radius:999px;background:#FFF8E1;border:1px solid #F9A825;color:#0B1F3A;font-size:16px;font-weight:700}
 #bhGroupView,.cx-two,#bhKhojOut,#bhashaSearch{scroll-margin-top:110px}
 @media(prefers-reduced-motion:reduce){.cx-big,.cx-gcard{transition:none}}
+
+main#main{padding:0!important;margin:0!important;max-width:none!important}
+.trust-strip,.acs-wa,.whatsapp-float,.acs-fab,.udy-float{display:none!important}
+.kp-in{position:relative;background:#0B1F3A}
+.kp{position:relative;display:flex;align-items:flex-end;justify-content:center;min-height:calc(100vh - var(--hd,112px));min-height:calc(100svh - var(--hd,112px));overflow:hidden;background:#0B1F3A;cursor:pointer;scroll-margin-top:var(--hd,112px)}
+.kp+.kp{border-top:6px solid #F9A825}
+.kp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:kpz 16s ease-in-out infinite alternate}
+.kp1>img{object-position:50% 40%}.kp2>img{object-position:64% 50%}.kp3>img{object-position:44% 60%}
+@keyframes kpz{to{transform:scale(1.08)}}
+.kp:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,0) 34%,rgba(11,31,58,.74) 64%,rgba(11,31,58,.96) 100%)}
+.kp-t{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;max-width:640px;padding:20px 18px 28px;text-align:center;color:#fff}
+.kp-n{background:#F9A825;color:#0B1F3A;border-radius:999px;padding:6px 26px;font-size:clamp(30px,8.6vw,40px);font-weight:900;line-height:1.35}
+.kp h2{margin:0;color:#fff;font-size:clamp(30px,8.8vw,46px);font-weight:900;line-height:1.3;text-shadow:0 3px 14px rgba(0,0,0,.6)}
+.kp-b{display:flex;align-items:center;justify-content:center;width:100%;max-width:520px;min-height:68px;padding:8px 14px;border:0;border-radius:22px;background:#2E7D32;color:#fff;font-family:inherit;font-size:clamp(23px,6.4vw,30px);font-weight:900;line-height:1.3;text-decoration:none;cursor:pointer;box-shadow:0 7px 0 #1b5420,0 16px 26px rgba(0,0,0,.4)}
+.kp-b:active{transform:translateY(6px);box-shadow:0 1px 0 #1b5420}
+.kp-b:focus-visible,.kp-s:focus-visible{outline:4px solid #F9A825;outline-offset:3px}
+.kp-s{position:absolute;z-index:4;top:16px;inset-inline-end:16px;width:60px;height:60px;border:0;border-radius:50%;background:#fff;font-size:28px;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.45)}
+.kp-s.on{background:#F9A825;animation:kps .7s ease-in-out infinite alternate}
+@keyframes kps{to{transform:scale(1.14)}}
+.kp.js .kp-n,.kp.js h2,.kp.js .kp-b{opacity:0;translate:0 46px}
+.kp.js.dik .kp-n,.kp.js.dik h2,.kp.js.dik .kp-b{opacity:1;translate:0 0;transition:opacity .6s,translate .7s cubic-bezier(.2,1.4,.4,1)}
+.kp.js.dik h2{transition-delay:.16s}.kp.js.dik .kp-b{transition-delay:.32s}
+.cx-wrap{padding:0 14px;max-width:1240px}
+.cx-wrap .sec{padding:26px 0 60px;scroll-margin-top:var(--hd,112px)}
+.cx-kh{margin:10px 0 6px;font-size:28px;font-weight:900;color:#0B1F3A;text-align:center}
+@media(min-width:820px){
+  .kp-in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .kp{min-height:max(420px,calc(100vh - var(--hd,86px)))}
+  .kp+.kp{border-top:0;border-inline-start:6px solid #F9A825}
+  .kp1>img{object-position:50% 40%}.kp2>img{object-position:67% 50%}.kp3>img{object-position:42% 60%}
+  .kp-t{gap:18px;padding:22px 20px 40px}.kp-n{font-size:clamp(28px,2.9vw,46px)}.kp h2{font-size:clamp(27px,2.8vw,46px)}.kp-b{min-height:76px;font-size:clamp(22px,2vw,32px)}
+}
+@media(prefers-reduced-motion:reduce){.kp>img,.kp-s.on{animation:none}.kp.js .kp-n,.kp.js h2,.kp.js .kp-b{opacity:1;translate:none;transition:none}}
+
+.cx-wrap{max-width:none}.cx-wrap #sec0,.cx-wrap #sec6,#mdKitab,.md-k,.md-lv{max-width:1100px;margin-inline:auto}
+.md-k{position:relative;max-width:640px;margin-bottom:18px}
+.md-lv{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:22px}
+.md-lv button{min-height:50px;padding:6px 16px;border:3px solid #0B1F3A;border-radius:999px;background:#fff;color:#0B1F3A;font-family:inherit;font-size:19px;font-weight:900;cursor:pointer}
+.md-lv button.on{background:#F9A825}
+.md-g{display:flex;flex-direction:column;margin:0 -14px}
+.md-c{position:relative;display:flex;flex-direction:column;min-height:calc(100vh - var(--hd,112px));min-height:calc(100svh - var(--hd,112px));background:#0B1F3A;border-top:6px solid #F9A825;scroll-margin-top:var(--hd,112px)}
+.md-c.x,#mdKitab.x{display:none}
+.md-c>img,.md-c>.md-p{display:block;flex:0 0 auto;width:100%;height:auto;aspect-ratio:3/2;max-height:48svh;object-fit:cover;object-position:50% 0;background:#fff}
+.md-c>.md-p{display:flex;align-items:center;justify-content:center;padding:20px;background:#1565C0;color:#fff;font-size:clamp(34px,10vw,64px);font-weight:900;line-height:1.3;text-align:center}
+.md-t{flex:1 1 50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:18px 18px 24px;color:#fff;text-align:center}
+.md-t h3{margin:0;color:#fff;font-size:clamp(25px,7.2vw,42px);font-weight:900;line-height:1.3}
+.md-t b{color:#F9A825;font-size:20px;font-weight:800;line-height:1.4}
+.md-t p{margin:0;max-width:620px;color:#fff;font-size:clamp(20px,5.8vw,28px);font-weight:600;line-height:1.5}
+.md-t a{display:flex;align-items:center;justify-content:center;width:100%;max-width:420px;min-height:60px;margin-top:6px;border-radius:20px;background:#2E7D32;color:#fff;font-size:24px;font-weight:900;text-decoration:none;box-shadow:0 6px 0 #1b5420}
+.md-t a:active{transform:translateY(5px);box-shadow:0 1px 0 #1b5420}
+.md-t a:focus-visible,.md-lv button:focus-visible{outline:4px solid #F9A825;outline-offset:3px}
+.md-0{margin:10px auto 30px;text-align:center;font-size:23px;font-weight:800;color:#0B1F3A}
+.md-n{margin:26px 0 30px;text-align:center;font-size:18px;font-weight:700;color:#0B1F3A}
+@media(max-height:660px) and (max-width:819px){.md-c>img,.md-c>.md-p{max-height:34svh}.md-t{gap:6px;padding:12px 16px 18px}.md-t h3{font-size:25px}.md-t p{font-size:20px}}
+@media(min-width:820px){
+  .md-c{flex-direction:row;min-height:0;height:max(400px,calc(100vh - var(--hd,86px)));max-height:760px}
+  .md-c:nth-child(even){flex-direction:row-reverse}
+  .md-c>img,.md-c>.md-p{height:100%;max-height:none;aspect-ratio:auto;width:50%;object-fit:contain;object-position:50% 50%;background:#e8edf4}
+  .md-c>.md-p{background:#1565C0}
+  .md-t{gap:18px;padding:30px 5%}
+}
 </style>
 
 
@@ -405,7 +509,7 @@ function cxOpenGroup(gi){
 function cxCloseGroup(){
   var v=document.getElementById('bhGroupView'), host=document.getElementById('bhashaGroups'); if(!v||!host) return;
   v.style.display='none'; v.innerHTML=''; host.style.display='';
-  try{ document.getElementById('tab0').scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
+  try{ document.getElementById('sec0').scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
 }
 window.cxOpenGroup=cxOpenGroup; window.cxCloseGroup=cxCloseGroup;
  
@@ -440,6 +544,7 @@ window.goTab=function(n){
     if(s) s.classList.toggle('active',i===n);
     if(t){ t.classList.toggle('active',i===n); t.setAttribute('aria-pressed',i===n?'true':'false'); }
   });
+  try{ if(window.ACS_KP_CHUP) window.ACS_KP_CHUP(); document.getElementById('sec'+n).scrollIntoView({behavior:'smooth',block:'start'}); }catch(e){}
 };
 
 function openMenu(){var p=document.getElementById('menuPanel'),o=document.getElementById('menuOverlay');if(p)p.classList.add('open');if(o)o.classList.add('open');}
@@ -448,6 +553,80 @@ window.openMenu=openMenu; window.closeMenu=closeMenu;
 function toggleTranslate(){var p=document.getElementById('translatePanel');if(p)p.classList.toggle('open');}
 window.toggleTranslate=toggleTranslate;
 window.googleTranslateElementInit=function(){new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'en,hi,kn,mr,te,ta,bn,gu,pa,ur'},'google_translate_element');};
+ 
+(function(){
+  var S=[].slice.call(document.querySelectorAll('.kp')||[]), y=window.speechSynthesis, L=PG_EN?'en':'hi', on=false, now=null, made=false;
+  if(!S.length) return;
+  function hd(){ var h=document.querySelector('.acs-nav'); if(h&&h.offsetHeight) document.documentElement.style.setProperty('--hd',h.offsetHeight+'px'); }
+  hd(); window.addEventListener('load',hd); window.addEventListener('resize',hd);
+  function voice(){ var v=(y&&y.getVoices())||[]; for(var i=0;i<v.length;i++) if(String(v[i].lang).toLowerCase().slice(0,2)===L) return v[i]; return null; }
+  function light(k){ S.forEach(function(x){ var b=x.querySelector('.kp-s'); if(b) b.classList.toggle('on',x===k); }); }
+  function chup(){ on=false; now=null; if(y) y.cancel(); light(null); }
+  function bolo(k){
+    var v=voice(); if(!v) return; y.cancel(); now=k; light(k);
+    var u=new SpeechSynthesisUtterance(k.querySelector('.kp-n').textContent+'. '+k.querySelector('h2').textContent);
+    u.voice=v; u.lang=v.lang; u.rate=0.9; u.onend=u.onerror=function(){ if(now===k) light(null); }; y.speak(u);
+  }
+  window.ACS_KP_CHUP=chup;
+  function make(){
+    if(made||!y||!window.SpeechSynthesisUtterance||!voice()) return; made=true;
+    S.forEach(function(k){
+      var b=document.createElement('button'); b.type='button'; b.className='kp-s'; b.textContent='\ud83d\udd0a'; b.setAttribute('aria-label','\ud83d\udd0a '+k.querySelector('h2').textContent);
+      b.onclick=function(e){ e.stopPropagation(); if(b.classList.contains('on')) chup(); else { on=true; bolo(k); } };
+      k.appendChild(b);
+      k.addEventListener('click',function(e){ if(e.target.closest&&e.target.closest('.kp-b')) return; on=true; bolo(k); });
+    });
+  }
+  make(); if(y&&y.addEventListener) y.addEventListener('voiceschanged',make);
+  if(!('IntersectionObserver' in window)) return;
+  var phone=window.matchMedia&&window.matchMedia('(max-width:819px)').matches;
+  var o=new IntersectionObserver(function(l){ l.forEach(function(x){ if(!x.isIntersecting) return; x.target.classList.add('dik'); if(on&&phone&&x.intersectionRatio>=0.6&&now!==x.target) bolo(x.target); }); },{threshold:[0.25,0.6]});
+  S.forEach(function(k){ k.classList.add('js'); o.observe(k); });
+  document.addEventListener('visibilitychange',function(){ if(document.hidden) chup(); });
+})();
+ 
+(function(){
+  var B=[].slice.call(document.querySelectorAll('.md-lv button')||[]), C=[].slice.call(document.querySelectorAll('.md-c')||[]), y=window.speechSynthesis, L=PG_EN?'en':'hi', made=false, cur=null;
+  var I=document.getElementById('mdKhoj'), X=document.getElementById('mdMita'), N=document.getElementById('mdNahi'), K=document.getElementById('mdKitab'), G=document.getElementById('gridS'), lev='a';
+  if(!C.length||!I||!G) return;
+  var M={'\u0915':'k','\u0916':'k','\u0917':'g','\u0918':'g','\u0919':'n','\u091a':'c','\u091b':'c','\u091c':'j','\u091d':'j','\u091e':'n','\u091f':'t','\u0920':'t','\u0921':'d','\u0922':'d','\u0923':'n','\u0924':'t','\u0925':'t','\u0926':'d','\u0927':'d','\u0928':'n','\u092a':'p','\u092b':'f','\u092c':'b','\u092d':'b','\u092e':'m','\u092f':'y','\u0930':'r','\u0932':'l','\u0935':'v','\u0936':'s','\u0937':'s','\u0938':'s','\u0939':'h','\u0902':'n','\u0901':'n'};
+  function sk(w){ var o='',i,ch; w=String(w).toLowerCase();
+    if(/[\u0900-\u097f]/.test(w)){ for(i=0;i<w.length;i++){ ch=w.charAt(i); if(M[ch]) o+=M[ch]; else if(i===0&&/[\u0905-\u0914]/.test(ch)) o+='a'; } }
+    else { w=w.replace(/[^a-z0-9]/g,''); o=w.replace(/^[aeiou]+/,'a').replace(/sh/g,'s').replace(/ch+/g,'c').replace(/ph/g,'f').replace(/([kgtdbj])h/g,'$1').replace(/w/g,'v').replace(/z/g,'j').replace(/q/g,'k').replace(/x/g,'ks'); o=o.charAt(0)+o.slice(1).replace(/[aeiouy]/g,''); }
+    return o.replace(/(.)\1+/g,'$1'); }
+  function near(a,b){ if(Math.abs(a.length-b.length)>1) return false; var i=0; while(i<a.length&&i<b.length&&a.charAt(i)===b.charAt(i)) i++; return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i); }
+  function words(t){ return String(t).toLowerCase().split(/[\s,.()\-:\u0964?]+/).filter(Boolean); }
+  var D=C.map(function(c){ var n=words(c.querySelector('h3').textContent), r=words(c.getAttribute('data-q')||''), p=words(c.querySelector('p').textContent); return {c:c,w:n.map(function(x){return [x,sk(x),3];}).concat(r.map(function(x){return [x,sk(x),2];}),p.map(function(x){return [x,sk(x),1];}))}; });
+  function score(d,q){ var s=0; q.forEach(function(t){ var k=sk(t), best=0; d.w.forEach(function(w){ var v=0;
+      if(w[0]===t) v=10*w[2]; else if(t.length>1&&w[0].indexOf(t)===0) v=8*w[2]; else if(k.length>1&&w[1]===k) v=6*w[2]; else if(k.length>2&&w[1].indexOf(k)===0) v=4*w[2]; else if(k.length>3&&w[1].length>3&&w[1].charAt(0)===k.charAt(0)&&near(w[1],k)) v=2*w[2];
+      if(v>best) best=v; }); s+=best; }); return s; }
+  function show(){ var q=words(I.value), n=0, bk=false;
+    X.style.display=I.value?'':'none';
+    B.forEach(function(b){ var o=!q.length&&b.getAttribute('data-l')===lev; b.classList.toggle('on',o); b.setAttribute('aria-pressed',o?'true':'false'); });
+    var R=D.map(function(d,i){ return {c:d.c,i:i,s:q.length?score(d,q):(d.c.getAttribute('data-l').indexOf(lev)>-1?1:0)}; });
+    if(q.length){ var top=Math.max.apply(null,R.map(function(r){return r.s;})); R.forEach(function(r){ if(r.s<top*0.34) r.s=0; }); R.sort(function(a,b){ return b.s-a.s||a.i-b.i; }); }
+    R.forEach(function(r){ r.c.classList.toggle('x',!r.s); if(r.s) n++; G.appendChild(r.c); });
+    N.hidden=n>0; bk=!q.length&&'abc'.indexOf(lev)>-1; if(K) K.classList.toggle('x',!bk);
+    hush(); }
+  function hush(){ if(cur){ y.cancel(); cur.classList.remove('on'); cur=null; } }
+  B.forEach(function(b){ b.onclick=function(){ lev=b.getAttribute('data-l'); I.value=''; show(); }; });
+  I.addEventListener('input',show); X.onclick=function(){ I.value=''; show(); I.focus(); };
+  I.addEventListener('keydown',function(e){ if(e.key==='Enter'){ I.blur(); var f=G.querySelector('.md-c:not(.x)'); if(f) f.scrollIntoView({behavior:'smooth',block:'start'}); } });
+  show();
+  function voice(){ var v=(y&&y.getVoices())||[]; for(var i=0;i<v.length;i++) if(String(v[i].lang).toLowerCase().slice(0,2)===L) return v[i]; return null; }
+  function make(){
+    if(made||!y||!window.SpeechSynthesisUtterance||!voice()) return; made=true;
+    C.forEach(function(c){
+      var b=document.createElement('button'), n=c.querySelector('h3').textContent; b.type='button'; b.className='kp-s md-s'; b.textContent='\ud83d\udd0a'; b.setAttribute('aria-label','\ud83d\udd0a '+n);
+      b.onclick=function(){ var was=cur===b; if(window.ACS_KP_CHUP) window.ACS_KP_CHUP(); y.cancel(); if(cur) cur.classList.remove('on'); cur=null; if(was) return;
+        var v=voice(); if(!v) return;
+        var u=new SpeechSynthesisUtterance(n.replace(/\s*\([^)]*\)/g,'')+'. '+c.querySelector('b').textContent+'. '+c.querySelector('p').textContent.replace(/\s*\([^)]*\)/g,''));
+        u.voice=v; u.lang=v.lang; u.rate=0.9; u.onend=u.onerror=function(){ b.classList.remove('on'); if(cur===b) cur=null; }; cur=b; b.classList.add('on'); y.speak(u); };
+      c.appendChild(b);
+    });
+  }
+  make(); if(y&&y.addEventListener) y.addEventListener('voiceschanged',make);
+})();
 
 function init(){
   if(window.__acsInitDone) return;

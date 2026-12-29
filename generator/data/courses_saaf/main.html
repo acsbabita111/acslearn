@@ -1,15 +1,15 @@
 <div id="coursesApp">
-<!-- courses-saaf v1.1 (13-Dec-2026, Founder: तीसरा बड़ा बटन "स्कूल की पढ़ाई"; v1.0 10-Dec-2026: दो बड़े बटन, कोई लंबा वाक्य नहीं, बड़े साफ़ कार्ड)।
+<!-- courses-saaf v1.2 (29-Dec-2026, Founder 18:49: होम जैसे 3 कार्ड: भाषा 415, उद्यम 1172, स्कूल मदद "एग्ज़ाम प्रेप करो" और सब सरकारी सूची; लैपटॉप पर पूरे पन्ने पर, फ़ोन में एक परदा = एक बात = एक आवाज़; v1.1 13-Dec-2026, Founder: तीसरा बड़ा बटन "स्कूल की पढ़ाई"; v1.0 10-Dec-2026: दो बड़े बटन, कोई लंबा वाक्य नहीं, बड़े साफ़ कार्ड)।
      भाषा दबाओ: भाषा के समूह; समूह दबाओ: उस समूह की भाषाएँ। हुनर दबाओ: हुनर के कोर्स। स्कूल दबाओ: कक्षा 6-12 के 35 विषय।
      स्कूल-खंड में सबसे ऊपर शिक्षा मंत्रालय का मुफ़्त पोर्टल Exam Prep Karo (Founder 13-Dec-2026 21:57; PIB 04-Dec-2026 से जाँचा)।
      स्रोत: generator/data/courses_saaf/ (विषय-कार्ड generator/data/school_subjects.js से, यंत्र generator/sudhar_courses_saaf.js) -->
-<div class="cx-wrap">
+<div class="kp-in" role="group" aria-label="कोर्स चुनें">
   <h1 class="cx-sr">कोर्स</h1>
-  <div class="cx-two" role="group" aria-label="कोर्स चुनें">
-    <button type="button" class="cx-big cx-big-bh" id="tab0" aria-pressed="false" aria-controls="sec0" onclick="goTab(0)"><span class="cx-bemo" aria-hidden="true">🗣️</span>भाषा कोर्स</button>
-    <button type="button" class="cx-big cx-big-hu" id="tab6" aria-pressed="false" aria-controls="sec6" onclick="goTab(6)"><span class="cx-bemo" aria-hidden="true">🛠️</span>हुनर कोर्स</button>
-    <button type="button" class="cx-big cx-big-sk" id="tab7" aria-pressed="false" aria-controls="sec7" onclick="goTab(7)"><span class="cx-bemo" aria-hidden="true">📖</span>स्कूल की पढ़ाई</button>
-  </div>
+  <section class="kp kp1"><img src="/assets/kors-photo/bhasha.webp" width="1400" height="1050" alt="" fetchpriority="high"><div class="kp-t"><b class="kp-n">415 भाषाएँ</b><h2>भाषा बोलना सीखो</h2><button type="button" class="kp-b" id="tab0" aria-pressed="false" aria-controls="sec0" onclick="goTab(0)">💬 भाषा चुनो</button></div></section>
+  <section class="kp kp2"><img src="/assets/kors-photo/udyam.webp" width="1400" height="788" alt="" loading="lazy"><div class="kp-t"><b class="kp-n">1172 उद्यम</b><h2>उद्यम का हुनर सीखो</h2><a class="kp-b" id="tab6" href="/hunar.html">🛠️ कोर्स शुरू करो</a></div></section>
+  <section class="kp kp3"><img src="/assets/kors-photo/school.webp" width="1400" height="1050" alt="" loading="lazy"><div class="kp-t"><b class="kp-n">स्कूल मदद</b><h2>सरकारी मुफ़्त तैयारी</h2><button type="button" class="kp-b" id="tab7" aria-pressed="false" aria-controls="sec7" onclick="goTab(7)">🎯 एग्ज़ाम प्रेप करो</button></div></section>
+</div>
+<div class="cx-wrap">
   <div class="sec" id="sec0">
     <div class="bk-box cx-khoj" id="bhKhoj">
       <div class="bk-field"><input type="search" class="bk-input" id="bhashaSearch" placeholder="🔍 भाषा का नाम लिखो" aria-label="भाषा का नाम लिखो" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="bhKhojOut"/><button type="button" class="bk-clear" id="bhKhojClear" aria-label="खोज मिटाओ" style="display:none">✕</button></div>
@@ -18,6 +18,9 @@
     <div id="bhBrowse"><div id="bhashaGroups"></div><div id="bhGroupView" style="display:none"></div></div>
   </div>
   <div class="sec" id="sec6"><div class="bh-chips cx-hgrid" id="grid6"></div></div>
-  <div class="sec" id="sec7"><a class="cx-ext" href="https://examprepkaro.education.gov.in/hi/" target="_blank" rel="noopener"><span class="cx-ext-emo" aria-hidden="true">🎯</span><span class="cx-ext-name">एग्ज़ाम प्रेप करो (Exam Prep Karo)</span><span class="cx-ext-sub">शिक्षा मंत्रालय, भारत सरकार: परीक्षा-तैयारी मुफ़्त</span><span class="cx-ext-sub">कक्षा 9 से स्नातक तक</span><span class="cx-tag">बाहरी सरकारी वेबसाइट</span></a><div class="bh-chips cx-hgrid" id="grid7"><!--SCHOOL-CARDS--></div></div>
+  <div class="sec" id="sec7"><div class="bk-field md-k"><input type="search" class="bk-input" id="mdKhoj" placeholder="🔍 क्या चाहिए? जैसे: रेलवे" aria-label="मदद खोजो" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-controls="gridS"/><button type="button" class="bk-clear" id="mdMita" aria-label="खोज मिटाओ" style="display:none">✕</button></div>
+<div class="md-lv" role="group" aria-label="अपनी कक्षा चुनो"><button type="button" data-l="a">कक्षा 6-8</button><button type="button" data-l="b">कक्षा 9-10</button><button type="button" data-l="c">कक्षा 11-12</button><button type="button" data-l="d">कॉलेज</button><button type="button" data-l="e">पीएचडी</button><button type="button" data-l="f">सरकारी नौकरी</button><button type="button" data-l="g">छात्रवृत्ति</button><button type="button" data-l="w">दुनिया के बड़े नाम</button></div>
+<div class="md-g" id="gridS"><!--MADAD-CARDS--></div><p class="md-0" id="mdNahi" aria-live="polite" hidden>यह नहीं मिला। छोटा शब्द लिखो, जैसे: नवोदय, लोन, सेना</p><p class="md-n">ये साइटें ACS की नहीं हैं। बटन दबाने पर उनकी अपनी साइट खुलेगी।</p>
+<div id="mdKitab"><h2 class="cx-kh">स्कूल की किताबें</h2><div class="bh-chips cx-hgrid" id="grid7"><!--SCHOOL-CARDS--></div></div></div>
 </div>
 </div>
