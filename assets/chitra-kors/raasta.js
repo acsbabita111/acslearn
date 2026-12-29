@@ -2,6 +2,8 @@
 (function () {
   "use strict";
   var d = document, L = (d.documentElement.lang || "hi").slice(0, 2);
+  /* (29-Dec-2026) course ka pehla panna: saari site jaisi upar-neeche ki patti */
+  if (/\/two-wheeler\/(index\.html)?$/.test(location.pathname) && !d.querySelector("header.acs-nav")) { var ps = d.createElement("script"); ps.src = "/assets/acs-patti.js"; d.head.appendChild(ps); }
   var T = { hi: ["परीक्षा से बाहर जाना है?", "आपके जवाब इसी फ़ोन में सुरक्षित हैं। समय चलता रहेगा।", "▶ परीक्षा जारी रखो", "बाहर"], en: ["Leave the exam?", "Your answers are safe on this phone. The time keeps running.", "▶ Go on with the exam", "Exit"], gu: ["પરીક્ષામાંથી બહાર જવું છે?", "તમારા જવાબ આ જ ફોનમાં સુરક્ષિત છે. સમય ચાલતો રહેશે.", "▶ પરીક્ષા ચાલુ રાખો", "બહાર"] }[L] || null;
   if (!T) return;
   d.addEventListener("click", function (e) {

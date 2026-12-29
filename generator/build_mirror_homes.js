@@ -285,7 +285,7 @@ if (U.indexOf("ACS_LANG_HOMES") === -1) {
     console.log("universal: ACS_LANG_HOMES ×" + (ORDER.length+1) + " नई ✅");
   }
   A(tableKeys(U) === WANT_KEYS, "u-table-keys");
-  ["ACS_LANG_HOMES[seg0]","mirror-skip बंद","var mlang","Refund Policy</a>",
+  ["ACS_LANG_HOMES[seg0]","mirror-skip बंद","var mlang","function acsPatti(",
    'if(lang!=="mirror"){ lg2.innerHTML','ACS_LANG_HOMES[segH]'].forEach((m,i)=>A(U.indexOf(m)>-1, "u-verify-"+i));
   /* v1.2: universal का संस्करण v2.2 या नया (v2.3 = runtime-i18n दौर) — "ठीक v2.2" वाली पुरानी जाँच हर नए दौर पर गिरती थी */
   { const uv = U.match(/v2\.(\d+)/); A(uv && +uv[1] >= 2, "u-verify-ver"); }

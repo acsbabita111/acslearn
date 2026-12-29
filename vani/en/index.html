@@ -392,5 +392,6 @@ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const micBtn=$('micBtn'),chint=$('chint');let rec=null,listening=false;
 if(SR){chint.textContent='Tap the mic and speak, or type. (Works best in Chrome)';micBtn.onclick=()=>{if(listening){rec&&rec.stop();return;}rec=new SR();rec.lang=byCode(myLangCode).bcp;rec.interimResults=false;rec.onstart=()=>{listening=true;micBtn.classList.add('live');};rec.onresult=ev=>send(ev.results[0][0].transcript);rec.onerror=()=>{chint.textContent='Mic not available for this language — please type instead.';};rec.onend=()=>{listening=false;micBtn.classList.remove('live');};rec.start();};}else{micBtn.style.display='none';chint.textContent='Mic not available here — type to send, everything else works live.';}
 </script>
+<script src="/assets/acs-patti.js" defer></script>
 </body>
 </html>

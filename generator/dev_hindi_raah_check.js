@@ -143,11 +143,11 @@ for (const k of ['refund', 'privacy', 'terms']) {
   else ok('en/' + k + '.html');
 }
 const UNI = fs.readFileSync(path.join(ROOT, 'assets/acs-universal.js'), 'utf8');
-const uniHi = (UNI.match(/data-href-en="\/en\/(refund|privacy|terms)\.html"/g) || []).length;
-const uniEn = (UNI.match(/'<a href="\/en\/refund\.html">/g) || []).length;
-const uniOld = (UNI.match(/'<a href="\/refund\.html">💳 '\+OWNL|'<a href="\/refund\.html">💳 Refund/g) || []).length;
-if (uniHi === 3 && uniEn === 2 && uniOld === 0 && /localStorage\.setItem\("acs_dash_lang_hand", c\)/.test(UNI)) ok('acs-universal.js: footer की नीति-कड़ियाँ + हाथ से चुनी भाषा');
-else bad('acs-universal.js: footer नीति-कड़ियाँ (हिंदी data-href-en ×' + uniHi + ', दूसरी भाषा /en/ ×' + uniEn + ', पुरानी ×' + uniOld + ')');
+/* (29-Dec-2026) नीचे की दो लाइन acsPatti बनाता है: हिंदी पर वही पता और data-href-en, बाक़ी भाषाओं पर /en/ */
+const uniHi = (UNI.match(/"\/en\/(refund|privacy|terms)\.html"\]/g) || []).length;
+const uniEn = (UNI.match(/nq\+"\/(refund|privacy|terms)\.html"/g) || []).length;
+if (uniHi === 3 && uniEn === 3 && /nq=lang==="hi"\?"":"\/en"/.test(UNI) && /setAttribute\("data-href-en",x\[2\]\)/.test(UNI) && /localStorage\.setItem\("acs_dash_lang_hand", c\)/.test(UNI)) ok('acs-universal.js: नीचे की नीति-कड़ियाँ + हाथ से चुनी भाषा');
+else bad('acs-universal.js: नीचे की नीति-कड़ियाँ (data-href-en ×' + uniHi + ', /en/ ×' + uniEn + ')');
 const EXS = fs.readFileSync(path.join(ROOT, 'assets/exam-session.js'), 'utf8');
 /* (16-Dec-2026, फ़ीस-नियम muft-pariksha-v1) परीक्षा मुफ़्त: ₹100 वाला बटन और उसकी वापसी-नीति कड़ी परदे से हटी।
    नियम अब: अगर कोई refund कड़ी है तो उसमें data-href-en हो; refund कड़ी न हो तो ठीक। */

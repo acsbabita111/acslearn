@@ -30,3 +30,6 @@
 .ck-hide{display:none}
 .ck-photo-img{width:96px;height:auto;border:1.5px solid #CBD5E1;border-radius:8px;margin:8px 12px 0 0;vertical-align:middle}
 #ck-photo-prev{margin-top:8px}
+
+/* (29-Dec-2026) गहरे परदे पर गहरा शीर्षक नहीं दिखता था */
+main#acs-content{background:#F5F7FA}

@@ -1,5 +1,5 @@
 /* ============================================================
-   acs-universal.css v1.4 — header + menu + footer (हर पेज एक-समान)
+   acs-universal.css v2.0 — header + menu + footer (हर पेज एक-समान)
    v1.4 (09-Nov-2026): छपाई-सुधार: तैरते ⬆/← बटन (.udy-float) print में छिपें
    v1.2: freebar तिरंगा (ऊपर सुनहरा · बीच सफेद · नीचे हरा) — Founder-आदेश;
          footer अपरिवर्तित।
@@ -8,67 +8,91 @@
      (पुराने pages का अपना design सुरक्षित रहे)।
    • मान config से भी लगते हैं (acs-universal.js), ये fallback।
    ============================================================ */
-:root{ --navy:#0B1F3A; --blue:#1565C0; --gold:#F9A825; --green:#2E7D32; --offwhite:#F5F7FA; }
+:root{ --acs-patti:2; --navy:#0B1F3A; --blue:#1565C0; --gold:#F9A825; --green:#2E7D32; --offwhite:#F5F7FA; }
 
-.tiranga-bar{ height:5px; background:linear-gradient(90deg,#FF9933 0 33.33%, #ffffff 33.33% 66.66%, #138808 66.66% 100%); }
+/* v2.0 (29-Dec-2026, Founder 19:30, 19:54): ऊपर एक ही सफ़ेद पट्टी, सब पन्नों पर एक जैसी (नमूना: examprepkaro.education.gov.in की सफ़ाई)।
+   बाएँ नाम, बीच में छह काम, दाएँ भाषा, लॉगिन, रजिस्ट्रेशन, ☰। तिरंगा सबसे ऊपर पतली लाइन। पन्नों के HTML में कुछ नहीं बदला:
+   काम के नाम और बटन acs-universal.js (acsPatti) भरता है; ऊँचाई पहले से पक्की है, इसलिए पन्ना उछलता नहीं। */
+.tiranga-bar, .acs-freebar{ display:none !important; }
+header.acs-nav{ position:sticky; top:0; z-index:50; box-sizing:border-box; height:60px; margin:0; padding:0; display:block; background:#fff !important; color:#0B1F3A;
+  border-top:4px solid; border-image:linear-gradient(90deg,#F9A825 0 33.33%,#fff 33.33% 66.66%,#138808 66.66%) 1; box-shadow:0 1px 6px rgba(11,31,58,.18); letter-spacing:0; text-align:start; }
+header.acs-nav *{ box-sizing:border-box; }
+header.acs-nav .acs-nav-in{ height:100%; max-width:1540px; margin:0 auto; padding:0 10px; display:flex; align-items:center; justify-content:space-between; gap:8px; }
+header.acs-nav a, header.acs-nav button{ font-family:inherit; text-decoration:none; line-height:1.3; margin:0; letter-spacing:0; cursor:pointer; }
+header.acs-nav .acs-brand{ display:flex; align-items:center; gap:8px; flex:0 1 auto; min-width:0; color:#0B1F3A; }
+header.acs-nav .acs-brand .mark{ width:42px; height:42px; border-radius:50%; background:none; flex:0 0 auto; overflow:hidden; display:grid; place-items:center; color:#0B1F3A; font-weight:800; }
+header.acs-nav .acs-brand .mark img{ width:42px; height:42px; object-fit:contain; display:block; }
+header.acs-nav .acs-nt{ display:block; min-width:0; }
+header.acs-nav .acs-brand .name{ display:block; font-weight:800; font-size:16px; line-height:1.2; color:#0B1F3A; min-width:0; }
+.acs-lnk, header.acs-nav .acs-tag{ display:none; }
+header.acs-nav .acs-navbtns{ display:flex; align-items:center; gap:6px; flex:0 0 auto; }
+header.acs-nav .acs-navbtn{ display:flex; flex-direction:row; align-items:center; justify-content:center; gap:5px; min-width:0; min-height:42px; max-width:none; padding:0 9px;
+  background:#fff; border:1px solid #cdd6e3; border-radius:12px; color:#0B1F3A; font-size:16px; font-weight:700; white-space:nowrap; text-align:center; }
+header.acs-nav .acs-navbtn .e{ font-size:18px; }
+header.acs-nav .acs-navbtn .e.globe{ display:none; }
+header.acs-nav #acsBtnMenu, header.acs-nav #ekLog .e{ display:none; }
+header.acs-nav .acs-navbtn.p1, header.acs-nav #ekLog{ background:#0B1F3A; border-color:#0B1F3A; color:#fff; box-shadow:0 3px 0 #050f1e; }
+header.acs-nav .acs-navbtn.p2{ display:none; background:#2E7D32; border-color:#2E7D32; color:#fff; box-shadow:0 3px 0 #1b5220; }
+header.acs-nav a:focus-visible, header.acs-nav button:focus-visible{ outline:3px solid #F9A825; outline-offset:2px; }
+header.acs-nav .acs-nk{ display:none; }
+@media(max-width:600px){ header.acs-nav.chhoti .acs-brand .name{ display:none; } header.acs-nav.chhoti .acs-nk{ display:block; font-size:20px; font-weight:800; color:#0B1F3A; } header.acs-nav .acs-navbtn.gol .e.globe{ display:inline; } header.acs-nav .acs-navbtn.gol .e.globe + span{ display:none; } }
+@media(min-width:601px){ header.acs-nav .acs-brand{ flex-shrink:0; } header.acs-nav .acs-brand .name{ font-size:18px; white-space:nowrap; } header.acs-nav .acs-navbtn .e.globe{ display:inline; } }
+@media(min-width:900px){ header.acs-nav .acs-navbtn.p2{ display:flex; } }
+@media(min-width:1200px){
+  header.acs-nav{ height:72px; }
+  header.acs-nav .acs-nav-in{ padding:0 20px; gap:14px; }
+  header.acs-nav .acs-brand .mark, header.acs-nav .acs-brand .mark img{ width:48px; height:48px; }
+  .acs-lnk{ display:flex; align-items:center; gap:18px; flex:0 1 auto; }
+  .acs-lnk a{ color:#0B1F3A; font-size:17px; font-weight:600; white-space:nowrap; padding:6px 0 4px; border-bottom:3px solid transparent; }
+  .acs-lnk a:hover{ color:#1565C0; }
+  .acs-lnk a.on{ color:#1565C0; border-bottom-color:#F9A825; }
+  header.acs-nav .acs-navbtns{ gap:10px; }
+  header.acs-nav .acs-navbtn{ padding:0 14px; min-height:44px; }
+  header.acs-nav.tang .acs-lnk{ gap:12px; } header.acs-nav.tang .acs-lnk a, header.acs-nav.tang .acs-navbtn{ font-size:16px; } header.acs-nav.tang .acs-navbtn{ padding:0 9px; } header.acs-nav.tang .acs-nav-in{ padding:0 12px; }
+  header.acs-nav.tang2 .acs-navbtn.p2{ display:none; }
+  header.acs-nav.tang3 .acs-lnk{ display:none; }
+}
+@media(min-width:1500px){
+  .acs-lnk{ gap:28px; } .acs-lnk a{ font-size:18px; }
+  header.acs-nav .acs-brand .name{ font-size:20px; }
+  header.acs-nav .acs-navbtn{ padding:0 20px; font-size:18px; }
+  header.acs-nav:not(.tang0) .acs-tag{ display:block; font-size:16px; font-weight:500; line-height:1.35; color:#44546a; white-space:nowrap; }
+}
 
-header.acs-nav{ position:sticky; top:0; z-index:50; background:var(--navy); color:#fff; }
-.acs-nav-in{ display:flex; align-items:center; gap:10px; max-width:1100px; margin:0 auto; padding:12px 16px; }
-.acs-brand{ display:flex; align-items:center; gap:11px; flex:1; min-width:0; color:#fff; text-decoration:none; }
-.acs-brand .mark{ width:46px; height:46px; border-radius:10px; flex:0 0 auto; overflow:hidden;
-  background:linear-gradient(135deg,var(--gold),#ffcf4d); color:var(--navy);
-  display:grid; place-items:center; font-weight:800; font-size:18px; }
-.acs-brand .mark img{ width:100%; height:100%; object-fit:cover; display:block; }
-.acs-brand .name{ font-weight:800; font-size:19px; line-height:1.2; color:#fff; }
-.acs-navbtns{ display:flex; gap:8px; flex:0 0 auto; }
-.acs-navbtn{ background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.18); color:#fff;
-  border-radius:12px; min-width:58px; padding:8px 8px 6px; cursor:pointer; text-align:center;
-  display:flex; flex-direction:column; align-items:center; gap:2px; font-size:13px; font-weight:600; font-family:inherit; }
-.acs-navbtn .e{ font-size:18px; }
-.acs-navbtn .e.globe{ color:#5aa9ff; }
-.acs-navbtn:focus-visible{ outline:3px solid var(--gold); outline-offset:2px; }
-
-.acs-freebar{ background:linear-gradient(180deg,#ffc24d 0%, #F9A825 24%, #ffffff 42%, #ffffff 58%, #2fa04a 76%, #138808 100%); color:var(--navy); text-align:center;
-  padding:5px 16px; line-height:1.18; box-shadow:inset 0 2px 0 rgba(255,255,255,.55), 0 4px 12px rgba(0,0,0,.28); }
-.acs-freebar b{ font-size:clamp(14px,4.4vw,21px); font-weight:800; white-space:nowrap; line-height:1.18; }
-/* 21-Nov-2026 (खेप M-1): हिंदी का वाक्य एक पंक्ति में रहता है; दूसरी भाषाओं का वाक्य लंबा है, वह छोटे फ़ोन पर पन्ने से बाहर जाता था, इसलिए वहाँ दो पंक्तियों की छूट */
-html:not([lang="hi"]) .acs-freebar b{ white-space:normal; }
-.acs-freebar small{ display:block; font-size:13px; opacity:.85; margin-top:1px; line-height:1.18; color:var(--navy);  text-shadow:0 1px 2px rgba(255,255,255,.75);}
-
+/* 🌐 भाषा-सूची: पट्टी के ठीक नीचे खुले, पन्ना कहीं भी खिसका हो */
 .acs-translate-panel{ display:none; background:#fff; padding:10px 16px; border-bottom:2px solid var(--gold); }
-.acs-translate-panel.open{ display:block; }
+.acs-translate-panel.open{ display:block; position:fixed; left:0; right:0; top:60px; max-height:calc(100vh - 60px); max-height:calc(100dvh - 60px); overflow:auto; z-index:49; box-shadow:0 12px 24px rgba(11,31,58,.25); }
+@media(min-width:1200px){ .acs-translate-panel.open{ top:72px; max-height:calc(100vh - 72px); } }
 
-.acs-scrim{ position:fixed; inset:0; background:rgba(0,0,0,.5); opacity:0; visibility:hidden; transition:.25s; z-index:70; }
+/* ☰ मेन्यू v2.0 (29-Dec-2026, Founder 20:10): सब पन्नों पर एक ही रूप। पट्टी के ठीक नीचे खुलता है; दसों काम दो-दो के बड़े खानों में,
+   लॉगिन सबसे नीचे। खानों की ऊँचाई परदे से बँटती है, इसलिए सब एक साथ दिखता है, खिसकाना नहीं पड़ता। */
+.acs-scrim{ position:fixed; inset:0; background:rgba(11,31,58,.55); opacity:0; visibility:hidden; transition:.2s; z-index:48; }
 .acs-scrim.open{ opacity:1; visibility:visible; }
-.acs-drawer{ position:fixed; top:0; right:0; height:100%; height:100dvh; width:84%; max-width:330px; background:var(--navy);
-  color:#fff; z-index:9999; transform:translateX(105%); transition:transform .28s; padding:18px;
-  padding-bottom:calc(18px + env(safe-area-inset-bottom, 0px)); overflow:hidden; display:flex; flex-direction:column; }
-/* (18-Nov-2026, Founder का आदेश) मेन्यू खुलते ही नीचे का लॉगिन बटन हमेशा दिखे: सूची अपने भीतर खिसकती है, बटन नीचे टिका रहता है */
-.acs-drawer #acsMenuList{ flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; }
-.acs-drawer h4, .acs-drawer a.login{ flex:0 0 auto; }
-@media (max-height:740px){ .acs-drawer{ padding-top:12px; } .acs-drawer #acsMenuList a{ min-height:44px; padding-top:4px; padding-bottom:4px; line-height:1.35; } .acs-drawer h4{ margin-bottom:4px; } }
-.acs-drawer.open{ transform:translateX(0); }
-.acs-drawer h4{ color:var(--gold); font-size:14px; letter-spacing:.6px; margin:6px 6px 12px; }
-.acs-drawer a{ display:flex; align-items:center; gap:14px; padding:13px 12px; border-radius:12px;
-  font-size:18px; font-weight:600; color:#fff; text-decoration:none; }
-.acs-drawer a:hover{ background:rgba(255,255,255,.08); }
-.acs-drawer a.login{ background:var(--gold); color:var(--navy); margin-top:10px; font-weight:800; justify-content:center; }
-.acs-drawer a .e{ font-size:22px; width:28px; text-align:center; }
-.acs-drawer .close{ position:absolute; top:8px; right:10px; min-width:44px; min-height:44px; background:none; border:none; color:#fff; font-size:26px; cursor:pointer; }
+nav.acs-drawer{ position:fixed; z-index:49; top:60px; right:0; left:0; bottom:0; width:auto; max-width:none; height:auto; box-sizing:border-box; margin:0; padding:10px 10px calc(12px + env(safe-area-inset-bottom,0px)); background:#F5F7FA; color:#0B1F3A;
+  display:flex; flex-direction:column; gap:9px; overflow:hidden; opacity:0; visibility:hidden; transform:translateY(-14px); transition:opacity .18s,transform .18s,visibility .18s; letter-spacing:0; }
+nav.acs-drawer.open{ opacity:1; visibility:visible; transform:none; }
+nav.acs-drawer > .close, nav.acs-drawer > h4{ display:none; }
+nav.acs-drawer #acsMenuList{ flex:1 1 0; min-height:0; margin:0; padding:0; overflow:visible; display:grid; grid-template-columns:1fr 1fr; grid-auto-rows:minmax(0,1fr); gap:8px; }
+nav.acs-drawer #acsMenuList a{ box-sizing:border-box; min-width:0; min-height:0; margin:0; padding:2px 3px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; border-radius:14px; border:1.5px solid #cdd6e3; background:#fff; color:#0B1F3A; font-size:18px; line-height:1.25; font-weight:700; text-align:center; text-decoration:none; overflow-wrap:anywhere; box-shadow:0 2px 0 #cdd6e3; }
+nav.acs-drawer #acsMenuList a .e{ width:auto; font-size:26px; line-height:1.15; }
+nav.acs-drawer #acsMenuList a:hover{ border-color:#1565C0; background:#fff; } nav.acs-drawer #acsMenuList a.on{ border-color:#F9A825; box-shadow:0 3px 0 #F9A825; }
+nav.acs-drawer a.login{ flex:0 0 auto; box-sizing:border-box; min-height:52px; margin:0; padding:4px 12px; display:flex; align-items:center; justify-content:center; gap:8px; border-radius:14px; background:#0B1F3A; color:#fff; font-size:19px; font-weight:800; text-decoration:none; }
+nav.acs-drawer a.login .e{ width:auto; font-size:20px; }
+nav.acs-drawer a:focus-visible{ outline:3px solid #F9A825; outline-offset:1px; }
+@media(max-height:560px){ nav.acs-drawer{ gap:6px; padding:6px 8px; } nav.acs-drawer #acsMenuList{ gap:6px; } nav.acs-drawer #acsMenuList a{ flex-direction:row; gap:8px; font-size:17px; } nav.acs-drawer #acsMenuList a .e{ font-size:20px; } nav.acs-drawer a.login{ min-height:44px; } }
+@media(max-height:400px){ nav.acs-drawer #acsMenuList{ grid-template-columns:repeat(4,1fr); } nav.acs-drawer #acsMenuList a{ font-size:16px; } }
+@media(min-width:601px){ nav.acs-drawer{ left:auto; right:12px; bottom:auto; width:440px; height:min(600px,calc(100vh - 72px)); border-radius:0 0 18px 18px; box-shadow:0 18px 40px rgba(11,31,58,.35); } [dir="rtl"] nav.acs-drawer{ right:auto; left:12px; } }
+@media(min-width:1200px){ nav.acs-drawer{ top:72px; height:min(600px,calc(100vh - 84px)); } }
 
-footer.acs-footer{ background:#081527; color:#9fb3d6; padding:40px 0 30px; }
-footer.acs-footer .wrap{ max-width:1100px; margin:0 auto; padding:0 20px; text-align:center; }
-footer.acs-footer h5{ color:#fff; font-size:18px; margin-bottom:10px; }
-footer.acs-footer p{ font-size:16px; }
-footer.acs-footer a{ color:#9fb3d6; text-decoration:none; }
-.acs-fmenu{ display:flex; flex-wrap:wrap; justify-content:center; gap:10px 18px; margin:22px 0 4px; }
-.acs-fmenu a{ display:inline-flex; align-items:center; gap:6px; color:#cdd8ea; font-size:16px; font-weight:600; }
-.acs-fmenu a:hover{ color:var(--gold); }
-.acs-fblock{ margin-top:20px; }
-.acs-fblock b{ display:block; color:#fff; font-size:16px; margin-bottom:6px; }
-.acs-fblock p{ margin:2px 0; }
-.acs-warn{ margin-top:12px; color:var(--gold); font-size:15px; }
-.acs-fbottom{ border-top:1px solid rgba(255,255,255,.12); margin-top:22px; padding-top:16px; font-size:14px; text-align:center; }
+/* v2.0 (29-Dec-2026, Founder 19:54): नीचे सिर्फ़ दो लाइन; फ़ोन, पता, संस्था का ब्योरा संपर्क-पन्ने पर। */
+footer.acs-footer{ background:#081527; color:#cdd8ea; padding:16px 14px 18px; margin:0; text-align:center; letter-spacing:0; }
+footer.acs-footer .wrap{ max-width:1100px; margin:0 auto; padding:0; text-align:center; }
+footer.acs-footer .wrap > *{ display:none !important; }
+footer.acs-footer .wrap > .acs-do{ display:block !important; margin:0; padding:0; border:0; font-size:16px; line-height:1.9; color:#cdd8ea; }
+footer.acs-footer .acs-do a{ color:#fff; font-weight:600; text-decoration:none; display:inline-block; padding:0 9px; }
+footer.acs-footer .acs-do a:hover{ color:var(--gold); }
+footer.acs-footer .acs-do .chhota{ display:none; }
+@media(max-width:480px){ footer.acs-footer .acs-do a{ padding:0 6px; } footer.acs-footer .acs-do span{ display:inline-block; } footer.acs-footer .acs-do .lamba{ display:none; } footer.acs-footer .acs-do span.chhota{ display:inline-block; } }
 
 .acs-wa{ position:fixed; right:16px; bottom:20px; width:58px; height:58px; border-radius:50%;
   background:#25D366; display:grid; place-items:center; z-index:40; box-shadow:0 8px 22px rgba(37,211,102,.5); }
@@ -96,3 +120,29 @@ footer.acs-footer a{ color:#9fb3d6; text-decoration:none; }
 .acs-sb a:focus-visible{outline:3px solid #0B1F3A;outline-offset:2px}
 @media(max-width:380px){.acs-sb a{font-size:16px}}
 @media print{.acs-sb{display:none}}
+
+/* v2.0 (29-Dec-2026, Founder 20:04): "आज ही ACS से जुड़िए", मेन्यू के दसों पन्नों के नीचे (acs-universal.js का acsJudo) */
+.acs-judo{ position:relative; box-sizing:border-box; background:#fff; color:#0B1F3A; min-height:min(720px,calc(100vh - 72px)); padding:48px 16px 56px; display:flex; flex-direction:column; align-items:center; justify-content:center; overflow:hidden; text-align:center; letter-spacing:0; }
+.acs-judo h2{ position:relative; z-index:2; margin:0 0 34px; font-size:clamp(30px,4vw,56px); line-height:1.35; font-weight:900; color:#0B1F3A; }
+.acs-judo .jb{ position:relative; z-index:2; width:100%; max-width:430px; display:flex; flex-direction:column; gap:12px; }
+.acs-judo .jb a{ display:flex; align-items:center; justify-content:center; min-height:66px; padding:6px 14px; border-radius:12px; background:#1565C0; color:#fff; font-size:22px; line-height:1.35; font-weight:800; text-decoration:none; box-shadow:0 5px 0 #0c4488; }
+.acs-judo .jb a:hover{ background:#0f55a6; } .acs-judo .jb a:active{ transform:translateY(4px); box-shadow:0 1px 0 #0c4488; }
+.acs-judo .jb a:focus-visible{ outline:3px solid #F9A825; outline-offset:3px; }
+.acs-judo svg{ position:absolute; z-index:1; }
+.acs-judo .j1{ width:250px; left:calc(50% - 345px); top:calc(50% - 90px); } .acs-judo .j2{ width:300px; left:calc(50% + 60px); bottom:18px; }
+@media(max-width:700px){ .acs-judo{ padding-bottom:120px; } .acs-judo .j1{ width:170px; left:-60px; top:calc(50% - 110px); } .acs-judo .j2{ width:190px; left:auto; right:6px; bottom:8px; } }
+@media print{ .acs-judo{ display:none; } }
+/* पुरानी अपनी पट्टी वाले पन्ने: नई पट्टी लगते ही पुरानी हटे (acs-patti.js) */
+header.acs-nav ~ nav.navbar, header.acs-nav ~ header.topbar, header.acs-nav ~ nav.raasta, header.acs-nav ~ footer.footer-main, header.acs-nav ~ footer.site-footer, header.acs-nav ~ .tricolor{ display:none !important; }
+/* फ़ोन पर तैरते बटन नीचे की दो लाइन को न ढकें */
+@media(max-width:700px){ body.acs-neeche .acs-wa, body.acs-neeche .whatsapp-float, body.acs-neeche .udy-float{ opacity:0 !important; pointer-events:none !important; } }
+body.apt-app .acs-judo{ display:none; }
+body.acs-menu .acs-wa, body.acs-menu .whatsapp-float, body.acs-menu .udy-float{ opacity:0 !important; pointer-events:none !important; }
+@media(max-height:400px){ nav.acs-drawer, [dir="rtl"] nav.acs-drawer{ left:8px; right:8px; width:auto; height:calc(100vh - 66px); } }
+@media(min-width:1540px){ nav.acs-drawer{ right:calc((100vw - 1540px)/2 + 8px); } [dir="rtl"] nav.acs-drawer{ right:auto; left:calc((100vw - 1540px)/2 + 8px); } }
+
+/* तैरते बटनों का साझा रूप: जिन पन्नों पर अपना रूप नहीं था, वहाँ ये footer के नीचे बिखरते थे (29-Dec-2026) */
+:where(.udy-float){position:fixed;left:14px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:1300}
+:where(.udy-fbtn){width:52px;height:52px;border-radius:50%;border:none;cursor:pointer;background:#0B1F3A;color:#F5F7FA;font-size:24px;font-weight:700;line-height:52px;text-align:center;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
+:where(.acs-wa){position:fixed;right:16px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.27);z-index:1300}
+a.udy-fbtn{color:#F5F7FA;text-decoration:none}

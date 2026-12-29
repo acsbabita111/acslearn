@@ -1,4 +1,5 @@
 /* ============================================================
+   acs-universal.js v4.0 (29-Dec-2026, Founder 19:54): सब पन्नों पर ऊपर एक-सी पट्टी, नीचे सिर्फ़ दो लाइन (function acsPatti)।
    acs-universal.js v3.3 (28-Dec-2026, Founder: कम पढ़े लोगों को पीछे लिखा छाया-नाम समझ नहीं आता): 🌐 सूची के हर बटन पर तीन साफ़ नाम, ऊपर-नीचे: अपनी लिपि, हिंदी, English। छाया-नाम हटा।
    acs-universal.js v3.2 (16-Dec-2026, हिंदी से English राह: भाषा-पन्नों पर नीति-पन्नों की कड़ियाँ /en/…; 🌐 से चुनी भाषा "हाथ से चुनी" भी लिखी जाती है, acs_dash_lang_hand) · v3.1 (10-Dec-2026, पैनल-ऑडिट v1.2: English-पन्ना और ?…/#… साथ) · v3.0 (10-Dec-2026, पैनल-ऑडिट v1.1): अपने-आप भाषा (फ़ाइल के अंत में): यूजर की चुनी भाषा, फिर मोबाइल की भाषा,
        English मोबाइल वाले भारतीय से जगह पूछकर राज्य की भाषा, वरना English (Founder 10-Dec-2026)। 🌐 सूची से चुनी भाषा याद रहती है।
@@ -87,7 +88,7 @@ function acsUniversalInit(){
   try{
     var mlang = (lang==="mirror") ? "en" : lang;
     var items = (L.build ? L.build(mlang) : (L.menu||[]));
-    var login = L.login||{icon:"🔑",href:"/dashboard/",label:{hi:"लॉगिन / डैशबोर्ड",en:"Login / Dashboard"}};
+    var login = L.login||{icon:"🔑",href:"/dashboard/",label:{hi:"लॉगिन",en:"Log in"}};
     var dl=document.getElementById("acsMenuList"), fm=document.getElementById("acsFooterMenu");
     /* साइट-व्यापी दोहरा-मेनू bug (31-Jul, Founder-टोका salah.html पर) — जड़: कई generator (udyam/lesson/
        special-पेज) #acsMenuList/#acsFooterMenu में मेनू पहले से बेक कर देते हैं, फिर यह runtime-कोड
@@ -106,20 +107,9 @@ function acsUniversalInit(){
       if(fm && fmEmpty){ var b=document.createElement("a"); b.href=href;
         b.innerHTML="<span>"+m.icon+"</span>"+label; fm.appendChild(b); }
     });
-    /* legal-पंक्ति (काम-11-पूर्व, 19-Jul-2026): Razorpay-अनुपालन — refund/privacy/terms हर पेज के footer से */
-    if(fm){ var lgl=document.createElement("div"); lgl.className="acs-flegal";
-      lgl.style.cssText="margin-top:10px;font-size:16px;line-height:1.8";
-      /* v3.2 (16-Dec-2026, Founder: भाषा का पन्ना हिंदी पर न ले जाए): हिंदी के सिवा हर भाषा में नीति-पन्ने English के (/en/…);
-         हिंदी पन्ने पर data-href-en: पैनल (लॉगिन-पन्ना) दूसरी भाषा में हो, तो पैनल-इंजन कड़ी English पन्ने पर बदल देता है */
-      lgl.innerHTML = (lang==="hi")
-        ? '<a href="/refund.html" data-href-en="/en/refund.html">💳 रिफंड (Refund) नीति</a> · <a href="/privacy.html" data-href-en="/en/privacy.html">🔒 निजता (Privacy) नीति</a> · <a href="/terms.html" data-href-en="/en/terms.html">📜 नियम व शर्तें (Terms)</a>'
-        : (OWNL && OWNL.refund && OWNL.privacy && OWNL.terms)
-        ? '<a href="/en/refund.html">💳 '+OWNL.refund+'</a> · <a href="/en/privacy.html">🔒 '+OWNL.privacy+'</a> · <a href="/en/terms.html">📜 '+OWNL.terms+'</a>'
-        : '<a href="/en/refund.html">💳 Refund Policy</a> · <a href="/en/privacy.html">🔒 Privacy Policy</a> · <a href="/en/terms.html">📜 Terms</a>';
-      fm.parentNode.insertBefore(lgl, fm.nextSibling); }
     var lg2=document.getElementById("acsLogin");
     if(lg2){ lg2.href=(login.href||"/dashboard/")+(lang==="en"?"?lang=en":(lang==="mirror"?"?lang="+(OWNL?seg0:"en"):""));
-      if(lang!=="mirror"){ lg2.innerHTML='<span class="e">'+(login.icon||"🔑")+'</span> '+((login.label&&(login.label[lang]||login.label.hi))||"Login / Dashboard"); } }
+      if(lang!=="mirror"){ lg2.innerHTML='<span class="e">'+(login.icon||"🔑")+'</span> '+((login.label&&(login.label[lang]||login.label.hi))||"Log in"); } }
     /* v2.8: पन्ने में पहले से लिखे English नाम (पढ़ने वाली मशीन के लिए) भी उसी भाषा में */
     if(OWNL){
       [["Menu","menu"],["Close","close"],["Footer menu","footer"],["Contact on WhatsApp","wa"]].forEach(function(p){
@@ -128,6 +118,101 @@ function acsUniversalInit(){
       if(OWNL.logo){ var im=document.querySelectorAll('img[alt="ACS logo"]'), j; for(j=0;j<im.length;j++) im[j].setAttribute("alt", OWNL.logo); }
     }
   }catch(e){}
+  try{ acsPatti(lang, seg0, OWNL, STR); }catch(e){ try{ console.log("acsPatti:", e); }catch(x){} }
+}
+/* ============================================================
+   v4.0 (29-Dec-2026, Founder 19:30 और 19:54): ऊपर की एक-सी पट्टी और नीचे की दो लाइन, हर पन्ने पर।
+   ऊपर: नाम · छह काम (links.js का patti_nav) · भाषा · लॉगिन · रजिस्ट्रेशन · ☰। नीचे: संपर्क, रिफंड, निजता, नियम; © और मूल भाषा।
+   पन्ने में पहले से जो पुरानी पट्टी लिखी है, वही यहाँ नए रूप में बदलती है; इसलिए हज़ारों पन्ने छूने नहीं पड़ते।
+   ============================================================ */
+function acsPatti(lang, seg, OWNL, STR){
+  var L=window.ACS_LINKS||{}, d=document, nav=d.querySelector("header.acs-nav"), W=(L.patti&&L.patti[seg])||null, en=(lang!=="hi");
+  function el(t,c,x){ var e=d.createElement(t); if(c) e.className=c; if(x) e.textContent=x; return e; }
+  function menu(k){ var m=(L.menu||[]).filter(function(x){ return x.key===k; })[0]||{}; return (lang==="mirror" && m.href_lang && m.href_lang[seg]) || (en ? (m.href_en||m.href) : m.href); }
+  function word(k,hi,eng){ return (OWNL&&OWNL[k]) || (en?eng:hi); }
+  /* पुराना रूप फ़ोन में सहेजा हो तो नया उसी समय मँगाओ */
+  if(nav && window.getComputedStyle && getComputedStyle(d.documentElement).getPropertyValue("--acs-patti").trim()!=="2" && !window.ACS_SEG){ var cs=el("link"); cs.rel="stylesheet"; cs.href="/acs-universal.css?v=patti2"; d.head.appendChild(cs); }
+  if(nav && !nav.getAttribute("data-p")){
+    nav.setAttribute("data-p","1");
+    var inn=nav.querySelector(".acs-nav-in"), brand=nav.querySelector(".acs-brand"), btns=nav.querySelector(".acs-navbtns"), nm=brand&&brand.querySelector(".name");
+    if(brand) brand.setAttribute("href", lang==="hi" ? "/" : "/"+seg+"/");
+    /* नाम के नीचे नारा: सिर्फ़ चौड़े परदे पर; हिंदी और English में */
+    var tg=((window.ACS_CONFIG||{}).org||{})[lang==="en"?"tagline_en":"tagline_hi"];
+    if(nm && tg && lang!=="mirror"){ var bx=el("span","acs-nt"); nm.parentNode.insertBefore(bx,nm); bx.appendChild(nm); bx.appendChild(el("span","acs-tag",tg)); }
+    /* छह काम */
+    var P=location.pathname, lk=el("nav","acs-lnk"); lk.setAttribute("aria-label", "ACS");
+    (L.patti_nav||[]).forEach(function(m){
+      var a=el("a","", W&&m.w!=null ? W[m.w] : (OWNL&&OWNL[m.key]) || (en?m.en:m.hi));
+      a.href = m.key==="career" ? (menu("salah")||m.href) : m.key==="mission"||m.key==="contact" ? (menu(m.key)||m.href) : (en?m.href_en:m.href);
+      if(acsPattiOn(m.key,P,location.hash)){ a.className="on"; a.setAttribute("aria-current","page"); }
+      lk.appendChild(a); });
+    inn.insertBefore(lk, btns);
+    /* दाएँ के बटन */
+    var out=d.getElementById("ekLog"), cur=(typeof ACS_LANG_NAMES!=="undefined"&&ACS_LANG_NAMES[acsLangCur()])||STR.btnLang;
+    if(acsLangCur()==="hi") cur="हिंदी";
+    while(btns.firstChild) btns.removeChild(btns.firstChild);
+    var b=el("button","acs-navbtn lng"+(lang==="hi"?"":" gol")); b.type="button"; b.onclick=function(){ acsLangToggle(); }; b.setAttribute("aria-label", STR.btnLang+": "+cur);
+    b.innerHTML='<span class="e globe" aria-hidden="true">🌐</span>'; b.appendChild(el("span","",cur+" ▾")); b.setAttribute("translate","no"); btns.appendChild(b);
+    if(!out){ out=el("a","acs-navbtn p1", W?W[4]:(en?"Log in":"लॉगिन")); out.href="/dashboard/"+(lang==="en"?"?lang=en":lang==="mirror"?"?lang="+(OWNL?seg:"en"):""); }
+    btns.appendChild(out);
+    var r=el("a","acs-navbtn p2", word("register","रजिस्ट्रेशन","Register")); r.href=menu("register")||"/registration-guide.html"; btns.appendChild(r);
+    var m=el("button","acs-navbtn mnu"); m.type="button"; m.onclick=function(){ acsOpenMenu(); }; m.setAttribute("aria-label", (OWNL&&OWNL.menu)||STR.btnMenu); m.innerHTML='<span class="e" aria-hidden="true">☰</span>'; btns.appendChild(m);
+    if(brand && lang!=="hi"){ nav.classList.add("chhoti"); var nk=el("span","acs-nk","ACS®"); nk.setAttribute("translate","no"); nm.parentNode.insertBefore(nk,nm); }   /* फ़ोन पर लंबा रोमन नाम तीन लाइन में टूटता था; पूरा नाम लोगो में है */
+    /* किसी भाषा के शब्द लंबे हों तो: पहले नारा हटे, फिर अक्षर थोड़े पास, फिर रजिस्ट्रेशन ☰ में, आख़िर में छह काम ☰ में */
+    var fit=function(){ var c=["tang0","tang","tang2","tang3"], i; for(i=0;i<4;i++) nav.classList.remove(c[i]);
+      for(i=0;i<4 && inn.scrollWidth>inn.clientWidth+1;i++) nav.classList.add(c[i]); };
+    fit(); window.addEventListener("resize",fit); if(d.fonts&&d.fonts.ready) d.fonts.ready.then(fit);
+    window.addEventListener("hashchange",function(){ var i,q=lk.children,K=L.patti_nav||[]; for(i=0;i<q.length;i++) q[i].className=acsPattiOn(K[i].key,location.pathname,location.hash)?"on":""; });
+  }
+  try{ acsJudo(lang, seg, W, OWNL); }catch(e){}
+  /* ☰ मेन्यू (Founder 20:10): हर पन्ने पर एक ही सूची, एक ही रूप; पन्ने में पहले से लिखी पुरानी सूची हटाकर */
+  var dl=d.getElementById("acsMenuList");
+  if(dl && L.menu){
+    while(dl.firstChild) dl.removeChild(dl.firstChild);
+    L.menu.forEach(function(m){ var a=el("a",""), h=m.key==="home"?(lang==="hi"?"/":"/"+seg+"/"):menu(m.key), e=el("span","e",m.icon); e.setAttribute("aria-hidden","true");
+      a.href=h; a.appendChild(e); a.appendChild(el("span","",word(m.key,m.label,m.label_en||m.label))); if(h===location.pathname) a.className="on";
+      a.onclick=function(){ acsCloseMenu(); }; dl.appendChild(a); });
+  }
+  /* (Founder 20:19) "लॉगिन / डैशबोर्ड" नहीं, सिर्फ़ "लॉगिन" */
+  var lgn=d.getElementById("acsLogin");
+  if(lgn){ while(lgn.firstChild) lgn.removeChild(lgn.firstChild); lgn.appendChild(el("span","e","🔑")); lgn.appendChild(el("span","",W?W[4]:(en?"Log in":"लॉगिन"))); }
+  /* नीचे की दो लाइन दिखें तो फ़ोन के तैरते बटन हटें */
+  var ft=d.querySelector("footer.acs-footer");
+  if(ft && window.IntersectionObserver && !ft._o){ ft._o=new IntersectionObserver(function(l){ d.body.classList.toggle("acs-neeche", l[l.length-1].isIntersecting); }); ft._o.observe(ft); }
+  var w=d.querySelector("footer.acs-footer .wrap");
+  if(w){
+    var or=d.getElementById("acsOrigLang"), org=(W&&W[5])||(or&&or.textContent)||STR.orig, nmT=(d.getElementById("acsName")||{}).textContent||"Applied Computer School®";
+    while(w.firstChild) w.removeChild(w.firstChild);
+    var PM=L.patti_mool||{}, MH=PM.hi||{}, ME=PM.en||{}, p1=el("div","acs-do"), p2=el("div","acs-do"), nq=lang==="hi"?"":"/en";
+    [[menu("contact"),word("contact","संपर्क","Contact")],[nq+"/refund.html",word("refund",MH.refund,ME.refund),"/en/refund.html"],[nq+"/privacy.html",word("privacy",MH.privacy,ME.privacy),"/en/privacy.html"],[nq+"/terms.html",word("terms",MH.terms,ME.terms),"/en/terms.html"]].forEach(function(x){
+      var a=el("a","",x[1]); a.href=x[0]; if(lang==="hi"&&x[2]) a.setAttribute("data-href-en",x[2]); p1.appendChild(a); });
+    var yr="© "+new Date().getFullYear()+" "; p2.appendChild(el("span",lang==="hi"?"":"lamba",yr+nmT.trim())); if(lang!=="hi") p2.appendChild(el("span","chhota",yr+"ACS®")); p2.appendChild(d.createTextNode(" · ")); p2.appendChild(el("span","",org.trim()));
+    w.appendChild(p1); w.appendChild(p2);
+  }
+}
+/* (29-Dec-2026, Founder 20:04) "आज ही ACS से जुड़िए": मेन्यू के दसों पन्नों के नीचे, हर भाषा में। चार बटन सीधे उसी भूमिका के फ़ॉर्म पर।
+   चित्र ACS का अपना रेखा-चित्र है (गियर, रिंच, पौधा)। */
+function acsJudo(lang, seg, W, OWNL){
+  var P=location.pathname.replace(/index\.html$/,""), d=document, f=d.querySelector("footer.acs-footer");
+  if(!f || d.querySelector(".acs-judo") || !/^\/([a-z]{2,3}\/)?$|\/(mission|career|network)\.html$|^\/registration-guide\.html$|^\/udyam\/$|^\/[a-z]{2,3}\/industries\/$|^\/courses\/[a-z]{2,3}\/$|^\/([a-z]{2,3}\/)?verify\/$|^\/vani\/([a-z]{2,3}\/)?$|^\/contact\/[a-z]{2,3}\/$/.test(P)) return;
+  var T = (W&&W[6]) || ((window.ACS_LINKS||{}).patti_mool||{})[lang==="hi"?"hi":"en"].judo;
+  var K=["student","teacher","ustad","workshop"], q=lang==="hi"?"":"&lang="+(lang==="en"?"en":seg), s=d.createElement("section"), h=d.createElement("h2"), b=d.createElement("div"), i, a;
+  s.className="acs-judo"; h.textContent=T[0]; b.className="jb";
+  s.innerHTML='<svg class="j1" viewBox="0 0 240 240" aria-hidden="true"><g fill="none" stroke="#F9A825" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="11" d="M104 18l31-3 6 27 22 9 24-16 21 23-14 24 9 21 28 6-1 32-28 6-9 21 16 25-23 21-24-15-21 9-6 28-32-1-6-27-21-10-25 15-21-23 15-24-9-21-28-7 1-31 28-6 9-22-15-24 22-22 24 15 22-9z"/><circle stroke-width="9" cx="119" cy="119" r="46"/><path stroke-width="6" d="M84 118c2-24 24-39 45-34M154 122c-3 21-22 35-42 32"/></g></svg>'
+    +'<svg class="j2" viewBox="0 0 300 190" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#1565C0" stroke-width="8" d="M22 158l104-86c-7-24 9-48 36-47l-19 25 10 17 21 2 16-26c13 24-3 49-28 51l-104 88c-15 11-46-8-36-24z"/><path stroke="#2E7D32" stroke-width="7" d="M150 178c42 8 92 6 138-3M222 174c-2-30 1-52 6-74M226 128c-27 2-41-11-42-34 25-2 40 10 42 34zM228 104c1-26 16-41 42-41 1 27-15 42-42 41z"/></g></svg>';
+  s.insertBefore(h,s.firstChild);
+  for(i=0;i<4;i++){ a=d.createElement("a"); a.href="/join.html?role="+K[i]+q; a.textContent=T[i+1]; b.appendChild(a); }
+  s.appendChild(b); f.parentNode.insertBefore(s,f);
+}
+/* पट्टी में कौन-सा काम चालू है */
+function acsPattiOn(k,P,h){
+  if(k==="career") return /\/career\.html$/.test(P);
+  if(k==="mission") return /\/mission\.html$/.test(P);
+  if(k==="contact") return P.indexOf("/contact/")===0;
+  if(k==="school") return /^\/courses\/(hi|en)\/$/.test(P) && h==="#school";
+  if(k==="hunar") return P==="/hunar.html" || (/^\/courses\/(hi|en)\/$/.test(P) && h==="#hunar") || (/^\/courses\/(hi|en|gu)\/./.test(P) && !/\/bhasha\//.test(P));
+  if(k==="bhasha") return P==="/bhasha.html" || /^\/courses\/hi\/bhasha\//.test(P);
+  return false;
 }
 /* नीचे-load होने वाली scripts (links/config) चलने के बाद ही init —
    script-क्रम से आज़ाद (चाहे universal ऊपर जुड़ा हो या नीचे) */
@@ -142,10 +227,14 @@ if (document.readyState === "loading") {
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", fill); else fill();
 })();
 
-function acsOpenMenu(){ var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");
-  if(d)d.classList.add("open"); if(s)s.classList.add("open"); }
-function acsCloseMenu(){ var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim");
-  if(d)d.classList.remove("open"); if(s)s.classList.remove("open"); }
+/* v4.0: ☰ वही बटन खोलता और बंद करता है (खुला हो तो ✕) */
+function acsMenuSet(on){ var d=document.getElementById("acsDrawer"),s=document.getElementById("acsScrim"),b=document.querySelector("header.acs-nav .mnu"),p=document.getElementById("acsTranslatePanel");
+  if(d) d.classList.toggle("open",on); if(s) s.classList.toggle("open",on);
+  if(b){ b.firstChild.textContent = on?"✕":"☰"; b.setAttribute("aria-expanded", on?"true":"false"); }
+  if(document.body) document.body.classList.toggle("acs-menu",on);
+  if(on && p) p.classList.remove("open"); }
+function acsOpenMenu(){ var d=document.getElementById("acsDrawer"); acsMenuSet(!(d&&d.classList.contains("open"))); }
+function acsCloseMenu(){ acsMenuSet(false); }
 /* ---------- 🌐 भाषा-सूची (v2.4, 12-Nov-2026) ----------
    बटन दबे → पट्टी खुले → उसमें हर live भाषा का नाम (उसकी अपनी लिपि में)।
    नाम दबे → वही पेज उस भाषा में खुले, अगर वह सचमुच बना है (पता-नियम: पते में सिर्फ़ भाषा-खंड बदलता है);
@@ -161,6 +250,7 @@ function acsCloseMenu(){ var d=document.getElementById("acsDrawer"),s=document.g
 function acsLangCur(){ var s=acsPathLang(); return ACS_LANG_HOMES[s] ? s : "hi"; }   /* v2.9 */
 /* v2.9 (function hoisting से acsUniversalInit भी इसे बुलाता है): पन्ने की भाषा पते से (पहला हिस्सा, या /courses/en/ जैसे पते में दूसरा) */
 function acsPathLang(){
+  if(typeof window!=="undefined" && window.ACS_SEG) return window.ACS_SEG;   /* v4.0: पैनल वाले पन्ने (रजिस्ट्रेशन), जहाँ भाषा पते में नहीं: acs-patti.js बताता है */
   var s=(location.pathname||"").split("/"), a=s[1]||"", b=s[2]||"";
   if(a==="en"||ACS_LANG_HOMES[a]) return a;
   if(a==="hi") return "hi";
@@ -216,6 +306,7 @@ function acsLangFill(p){
 }
 function acsLangToggle(){ var p=document.getElementById("acsTranslatePanel"); if(!p) return;
   if(!p.getAttribute("data-filled") && typeof ACS_LANG_NAMES!=="undefined") acsLangFill(p);
+  if(typeof acsCloseMenu==="function") acsCloseMenu();
   p.classList.toggle("open"); }
 document.addEventListener("keydown",function(e){ if(e.key==="Escape") acsCloseMenu(); });
 

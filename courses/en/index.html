@@ -64,7 +64,7 @@
   
   <link rel="stylesheet" href="/style.css"/>
   <link rel="stylesheet" href="/acs-universal.css"/>
-  <link rel="stylesheet" href="/assets/home.css?v=1684dd95"/>
+  <link rel="stylesheet" href="/assets/home.css?v=6a85e5c3"/>
 </head>
 
 
@@ -513,7 +513,7 @@ function cxCloseGroup(){
 }
 window.cxOpenGroup=cxOpenGroup; window.cxCloseGroup=cxCloseGroup;
  
-function bhGoHash(){ if(location.hash==='#hunar'){ window.goTab(6); return; } var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
+function bhGoHash(){ if(location.hash==='#hunar'){ window.goTab(6); return; } if(location.hash==='#school'){ window.goTab(7); return; } var m=/^#g(\d+)$/.exec(location.hash||''); if(!m) return; window.goTab(0); cxOpenGroup(+m[1]); }
 window.addEventListener('hashchange',bhGoHash);
  
 var BK_T={hiT:'🙂 These courses are taught in Hindi!',hiTip:'Here you learn <b>another language</b> through Hindi. For example: <b>English</b>, <b>Arabic</b>, <b>Japanese</b>. Type its name.',one:'language found',many:'languages found',best:' · best match first',more:'Show {n} more languages ⬇',none:'😕 No language named "{q}" was found.',tryTip:'Try typing like this: <b>Japanese</b>, <b>japani</b>, <b>Japan</b> or a country name.',sug:'Are you looking for one of these? 👇',waMsg:'Hello ACS, I want to learn this language: ',wa:'💬 Tell us this language (WhatsApp)'};
