@@ -496,27 +496,7 @@ build({out:"bhasha.html",ver:"v1.9",ld:BH_LD,
  '</div>'+SLOT+
  cross([["/career.html","🧭 अपना करियर चुनें"],["/hunar.html","🛠️ नया हुनर सीखें"],["/udyam-shuruat.html","🏭 अपना उद्यम शुरू करें"]])
 });
-/* ================= पेज-3: हुनर ================= */
-build({out:"hunar.html",ver:"v1.9",ld:HN_LD,
- title:"नया हुनर सीखें — मुफ़्त हुनर-कोर्स, परीक्षा व प्रमाणपत्र | ACS",
- desc:"वेल्डिंग से Python तक — पूरे हुनर-कोर्स हिंदी में: पाठ, चित्र, वीडियो, quiz, ऑनलाइन परीक्षा और प्रमाणपत्र। पढ़ाई मुफ़्त, अपने फ़ोन पर।",
- foot:['<script src="/assets/courses_data.js"></scr'+'ipt>','<script>(function(){try{var A=[].concat(typeof SELF_EMP_COURSES!=="undefined"?SELF_EMP_COURSES:[],typeof PRIVATE_JOB_COURSES!=="undefined"?PRIVATE_JOB_COURSES:[],typeof GOVT_JOB_COURSES!=="undefined"?GOVT_JOB_COURSES:[],typeof GOVT_SCHOLAR_COURSES!=="undefined"?GOVT_SCHOLAR_COURSES:[],typeof ACADEMIC_COURSES!=="undefined"?ACADEMIC_COURSES:[]);var seen={},R=[];A.forEach(function(c){if(!c||!c.url)return;var u=String(c.url);if(u.indexOf("/bhasha/")>-1||u.indexOf("/courses/")!==0)return;if(seen[u])return;seen[u]=1;R.push(c);});\n/* Founder-क्रम (08-Nov; 02-Dec: सिलाई के दोनों कोर्स प्रिंटर के नीचे, वेल्डिंग के ऊपर): 14 कोर्स इसी क्रम में; नया कोर्स जुड़े तो सूची-अंत में अपने-आप */\nvar ORD=["digital-mitra-basic","first-code","/digital/ecom","/digital/dca","ai-digital-master","vocational/printer","silai-katai-dress-making","silai-vyavsay-boutique","/welding/","two-wheeler","four-wheeler-driver","mushroom-cultivation-marketing","kaithi-lipi","tirhuta-lipi"];\nR.sort(function(a,b){function k(c){var u=String(c.url);for(var i=0;i<ORD.length;i++){if(u.indexOf(ORD[i])>-1)return i;}return 99;}return k(a)-k(b);});\nvar box=document.getElementById("hnList");if(box&&R.length){var h="";\n/* 3D रंगीन बटन — नीला/सुनहरा/हरा बारी-बारी (कार्ड-रूप नियम) */\nvar TH=[["#1565C0","#0B1F3A","#fff","rgba(255,255,255,.88)"],["#F9A825","#c47f12","#0B1F3A","#5a4100"],["#2E7D32","#1b5e20","#fff","rgba(255,255,255,.88)"]];\nR.forEach(function(c,i){var nm=(c.t2&&c.t2[0])?c.t2[0]:(c.name_hi||"");var t=TH[i%3];\nh+=\'<a href="\'+c.url+\'" style="display:flex;flex-direction:column;justify-content:center;margin:0;background:\'+t[0]+\';color:\'+t[2]+\';border:0;border-bottom:5px solid \'+t[1]+\';border-radius:14px;padding:14px 16px;text-decoration:none;font-size:18px;font-weight:800;box-shadow:0 4px 12px rgba(11,31,58,.22);text-align:center">\'+nm+\' <span style="display:block;margin-top:4px;color:\'+t[3]+\';font-size:16px;font-weight:700">(\'+(c.lessons||"")+\' पाठ · मुफ़्त)</span></a>\';});\nbox.innerHTML=h;}}catch(e){}})();</scr'+'ipt>'],
- content:
- h1("🛠️","नया हुनर सीखें")+WRAP_S+
- P('<b>डिग्री नौकरी नहीं देती — हुनर देता है।</b> हाथ का हुनर वह पूँजी है जो न चोरी होती है, न पुरानी पड़ती है। गाँव में रहो या विदेश जाओ — हुनरमंद आदमी कभी ख़ाली नहीं बैठता।')+
- stepSVG("मुफ़्त पढ़ो","परीक्षा दो","प्रमाणपत्र पाओ")+
- sec("🎁 हर कोर्स में क्या मिलेगा?",
-  P('• सरल हिंदी में सैकड़ों <b>चित्रमय पाठ</b> — कक्षा-6 जैसी भाषा।<br>• हर पाठ पर रेखा-चित्र, वीडियो-राह और <b>quiz (क्विज़)</b>।<br>• अंत में <b>ऑनलाइन परीक्षा</b> (120 सवाल) और पास होने पर प्रमाणपत्र — QR से दुनिया में कहीं भी जाँच।<br>• पढ़ाई <b>पूरी मुफ़्त</b>, बिना login, अपने फ़ोन पर — रात में भी, खेत से भी।'))+
- sec("👤 किसे करना चाहिए?",
-  P('10 साल से ऊपर कोई भी — स्कूल का बच्चा, काम खोजता जवान, या अपनी दुकान/उद्यम का सपना देखने वाला। हर कोर्स की सीढ़ी प्रशिक्षु से मालिक तक जाती है।'))+
- sec("✅ तैयार हुनर-कोर्स — अभी शुरू करें",
-  HN_GRID_CSS+'<div id="hnList">'+HN_LIST_HTML+'</div>'+
-  CTA("/courses/hi/","🛠️ सभी कोर्स-टैब देखें →","#1565C0"))+
- sec("🎓 आगे की राह",
-  P('एकेडमिक पढ़ाई (वर्ग 6 से आगे) और सरकारी/प्राइवेट नौकरी की तैयारी भी उसी कोर्स-पेज के टैबों में है — ऊपर वाले बटन से।'))+
- '</div>'+SLOT+
- cross([["/career.html","🧭 अपना करियर चुनें"],["/bhasha.html","🗣️ नई भाषा सीखें"],["/udyam-shuruat.html","🏭 अपना उद्यम शुरू करें"]])
-});
+/* पेज-3 (hunar.html): 29-Dec-2026 से generator/build_hunar.js बनाता है */
 /* ================= पेज-4: उद्यम ================= */
 build({out:"udyam-shuruat.html",ver:"v1.11",nodash:true,
  title:"अपना उद्यम शुरू करें: "+U_TOTAL+" उद्यमों की पूरी जानकारी, मुफ़्त | ACS",

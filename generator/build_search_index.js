@@ -33,9 +33,11 @@ function build() {
     const j = JSON.parse(k[1]); out.push(["b", j.hi, j.en, u, "spoken learn सीखें बोलना कोर्स course"]); n.b++;
   }
   const hunarSet = new Set(locs("hunar")), COURSES = allCourses();
-  const hn = fs.readFileSync(path.join(ROOT, "hunar.html"), "utf8"), b0 = hn.indexOf('<div id="hnList">'), box = hn.slice(b0, hn.indexOf("</div>", b0));
-  if (b0 < 0) throw new Error("hunar.html में हुनर-सूची (hnList) नहीं मिली");
-  for (const m of box.matchAll(/<a href="(\/courses\/[^"]+)"[^>]*>([\s\S]*?)<span/g)) {
+  /* v1.2 (29-Dec-2026): नाम अब सीधे courses_data.js से (पहले hunar.html के डिब्बे से; उस पन्ने का रूप बदल गया)। क्रम वही पुराना */
+  const HO = ["digital-mitra-basic", "first-code", "/digital/ecom", "/digital/dca", "ai-digital-master", "vocational/printer", "silai-katai-dress-making", "silai-vyavsay-boutique", "/welding/", "two-wheeler", "four-wheeler-driver", "mushroom-cultivation-marketing", "kaithi-lipi", "tirhuta-lipi"], hs = {};
+  const HL = COURSES.filter(c => c && c.url && String(c.url).indexOf("/courses/") === 0 && String(c.url).indexOf("/bhasha/") < 0 && !hs[c.url] && (hs[c.url] = 1)).map((c, i) => { const k = HO.findIndex(o => String(c.url).indexOf(o) > -1); return [k < 0 ? 99 : k, i, c]; }).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => [0, x[2].url, String((x[2].t2 && x[2].t2[0]) || x[2].name_hi || "").replace(/\[/g, "(").replace(/\]/g, ")")]);
+  if (!HL.length) throw new Error("courses_data.js में हुनर-कोर्स नहीं मिले");
+  for (const m of HL) {
     const canon = m[1].replace(/index\.html$/, "");
     if (!hunarSet.has(canon)) throw new Error("हुनर-कोर्स sitemap में नहीं: " + m[1]);
     const c = COURSES.find(x => x.url === m[1] || x.url === canon);
