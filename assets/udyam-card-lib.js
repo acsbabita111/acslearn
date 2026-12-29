@@ -1,4 +1,4 @@
-/* udyam-card-lib.js v2.1 · 29-Dec-2026 (Founder 22:08, 22:11): उद्यम-परिचय का पाठ → आवाज़ वाले कार्ड। एक कार्ड = 25 से 45 शब्द, कुल 35 तक।
+/* udyam-card-lib.js v2.2 · 29-Dec-2026 (Founder 22:08, 22:11): उद्यम-परिचय का पाठ → आवाज़ वाले कार्ड। एक कार्ड = 25 से 45 शब्द, कुल 35 तक।
    कोई नया तथ्य नहीं: हर शब्द उसी पन्ने के पाठ से। जो कार्ड में नहीं आया, वह नीचे "पूरा पाठ" में बंद रहता है।
    कार्ड पन्ने पर खुलते समय बनते हैं (पन्ने में पाठ दो बार नहीं; साइट 1 GB की सीमा में रहे)। यही फ़ाइल generator/build_udyam_card.js भी चलाता है: वहाँ हर कार्ड की गिनती पहले ही जाँची जाती है। */
 (function () {
@@ -65,10 +65,17 @@ function aasan(t, s) {
   return t.trim().split("\n").map((l) => { if (l === "p") return P; const a = l.split("|"), st = /^s\d$/.test(a[0]) ? +a[0][1] : 0; return Object.assign({ k: st ? "s" : a[0], i: st ? "🪜" : a[1], t: a[st ? 1 : 2], L: [a[st ? 2 : 3]] }, st ? { step: st, lagat: LG[st] } : {}); }).filter(Boolean);
 }
 /* पन्ने का पूरा डिब्बा: s = पूरे पाठ का HTML, o = {n, naam, e, saral} */
+/* v2.2: जिन योजनाओं के नाम कार्डों में हैं पर दिसंबर 2026 में खुले होने की पुष्टि नहीं, उनकी सच्ची हालत: एक ही जगह, यहीं बदलो।
+   स्रोत: PIB 16-09-2026 (विश्वकर्मा: 30 लाख का लक्ष्य पूरा); पीएमएफएमई 30-09-2026 तक, आगे की सूचना नहीं मिली; पीएमईजीपी 31-03-2026 के बाद की मंज़ूरी बाक़ी। */
+const YOJANA = [[/विश्वकर्मा/, "पीएम विश्वकर्मा में तीस लाख नाम पूरे हो चुके हैं।"], [/पीएमएफएमई|PMFME/i, "पीएमएफएमई की तारीख़ सितंबर 2026 में निकल गई।"], [/पीएमईजीपी|PMEGP/i, "पीएमईजीपी की आगे की मंज़ूरी बाक़ी है।"]];
+const yojana = (C) => { const t = C.map((c) => c.L.join(" ")).join(" "), y = YOJANA.filter((x) => x[0].test(t)).map((x) => x[1]);
+  if (!y.length) return; let i = -1; C.forEach((c, k) => { if (YOJANA.some((x) => x[0].test(c.L.join(" ")))) i = k; });
+  C.splice(i + 1, 0, { k: "k", i: "⏳", t: "योजना अभी खुली है?", L: [y.join(" "), "पहले जन सेवा केंद्र या ज़िला उद्योग केंद्र से पूछो कि नया नाम अभी लिखा जा रहा है या नहीं।"] }); };
 function deck(s, o) {
   const C = o.saral ? aasan(o.saral, s) : cards(s, o.e), m = s.match(/<section class="udy-sec udy-naam">([\s\S]*?)<\/section>/);
   if (m) { const N = [...m[1].matchAll(/<li><b>([^<]+)<\/b>/g)].map((x) => x[1]), a = [...m[1].matchAll(/<a [^>]*href="(https:[^"]+)"[^>]*>([^<]+)<\/a>/g)];
     if (N.length && a.length) C.splice(Math.min(4, C.length), 0, { k: "a", i: "🏆", t: "इस धंधे के बड़े नाम", L: [N.join(", ")], srot: '<p class="uk-l">यह रैंकिंग नहीं है। नाम यहाँ से: ' + a.map((y) => '<a href="' + y[1] + '" target="_blank" rel="noopener">' + y[2] + "</a>").join(", ") + "</p>" }); }
+  yojana(C);
   const n = C.length + 1, wa = "https://wa.me/919431210092?text=" + encodeURIComponent("मुझे " + o.naam + " (U" + ("000" + o.n).slice(-4) + ") के बारे में और जानकारी चाहिए");
   const last = `<section class="uk-c h" aria-label="कार्ड ${n}"><div class="uk-g"><span class="uk-i">🚀</span></div><div class="uk-t"><small></small><h2>अब क्या करो</h2><p>पहले जानो कि यह काम तुम्हारे लिए सही है या नहीं।</p><p class="uk-a"><a class="b1" href="/career.html">करियर टेस्ट दो</a><a class="b2" href="${wa}" target="_blank" rel="noopener">💬 WhatsApp पर पूछो</a></p></div><div class="uk-n"><button type="button" class="uk-s">🔊 सुनो</button><span>${n} / ${n}</span></div></section>`;
   return { C, n, html: `<p class="uk-top"><button type="button" class="uk-all">▶ सब सुनो</button></p><div class="uk-d">\n` + C.map((c, i) => kard(c, i, n)).join("\n") + "\n" + last + `\n</div><p class="uk-nav"><button type="button" class="uk-p" aria-label="पिछला कार्ड">◀</button><b>1 / ${n}</b><button type="button" class="uk-x" aria-label="अगला कार्ड">▶</button></p>` };

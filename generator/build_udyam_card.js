@@ -1,4 +1,4 @@
-/* build_udyam_card.js v2.1 · 29-Dec-2026 (Founder 22:08, 22:11): हर हिंदी उद्यम-परिचय = आवाज़ वाले कार्ड (25 से 45 शब्द)।
+/* build_udyam_card.js v2.2 · 29-Dec-2026 (Founder 22:08, 22:11): हर हिंदी उद्यम-परिचय = आवाज़ वाले कार्ड (25 से 45 शब्द)।
    पन्ने में सिर्फ़ कार्ड की जगह और पूरा पाठ; कार्ड assets/udyam-card-lib.js उसी पाठ से बनाती है। यह यंत्र हर पन्ने के कार्ड यहीं बनाकर गिनता है।
    build_bade_naam.js के बाद चलाओ। दोबारा चलाने पर वही नतीजा। --check = सिर्फ़ जाँच */
 "use strict";
@@ -6,7 +6,7 @@ const fs = require("fs"), path = require("path"), B = require("./lib_bade_naam.j
 const HERO = (() => { const w = {}; new Function("window", fs.readFileSync(path.join(B.ROOT, "assets/udyam_hero_data.js"), "utf8"))(w); return w.ACS_UDYAM_HERO || {}; })();
 const HEAD = '<link rel="stylesheet" href="/assets/udyam-card.css">\n<script src="/assets/udyam-card-lib.js" defer></script>\n<script src="/assets/udyam-card.js" defer></script>\n', HEAD0 = '<link rel="stylesheet" href="/assets/udyam-card.css">\n<script src="/assets/udyam-card.js" defer></script>\n';
 const A = "<!-- KARD-START (generator/build_udyam_card.js) -->", Z = "<!-- KARD-END -->", D1 = '<details class="uk-pura" open><summary>📖 पूरा पाठ पढ़ो</summary>\n', D0 = D1.replace(" open", ""), D2 = "</details><!-- PURA-END -->\n";
-const SR = Object.assign({}, require("./data/udyam_saral_1.js"), require("./data/udyam_saral_2.js"));   /* हाथ से लिखे आसान कार्ड; खाना: रंग|चिह्न|शीर्षक|बात */
+const SR = Object.assign({}, ...fs.readdirSync(path.join(__dirname, "data")).filter((f) => /^udyam_saral_\d+\.js$/.test(f)).map((f) => require("./data/" + f)));   /* हाथ से लिखे आसान कार्ड; खाना: रंग|चिह्न|शीर्षक|बात */
 let bad = 0, haath = 0, chg = 0, tot = 0, mn = 99, mx = 0;
 for (const x of B.A) {
   const f = path.join(B.ROOT, x.intro); let s = fs.readFileSync(f, "utf8"); const o = s;
