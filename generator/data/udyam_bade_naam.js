@@ -1,4 +1,4 @@
-/* udyam_bade_naam.js (परत-3): हर उद्यम के अपने बड़े नाम। v1.3 · 29-Dec-2026 (Founder 22:00: एक ही सेक्टर के अलग-अलग उद्यम का अलग संसार है)
+/* udyam_bade_naam.js (परत-3): हर उद्यम के अपने बड़े नाम। v1.4 · 29-Dec-2026 (Founder 22:00: एक ही सेक्टर के अलग-अलग उद्यम का अलग संसार है)
    नियम: नाम सिर्फ़ तब, जब srot (पता) पर वह नाम लिखा मिला हो; saboot = उस पन्ने में लिखे नाम, जैसे वहाँ लिखे हैं।
    अंदाज़ या याद से कोई नाम नहीं। khet = इस धंधे का शब्द, जो उद्यम के नाम में भी हो और srot के शीर्षक में भी।
    नई सूची जोड़ने के बाद: node generator/build_bade_naam.js और node generator/dev_bade_naam_check.js */
@@ -111,5 +111,23 @@ module.exports = [
   naam: [["पॉलीकैब", "Polycab India"], ["फ़िनोलेक्स केबल्स", "Finolex Cables"], ["हैवेल्स", "Havells India"], ["केईआई", "KEI Industries"], ["आरआर केबल", "RR Kabel"], ["वी गार्ड", "V-Guard Industries"]] },
 { id: "sariya", udyam: [564], khet: ["TMT"], hi: "सरिया", en: "TMT bars", janch: "दिसंबर 2026",
   srot: [{ u: "https://bricknbolt.com/blogs-and-articles/construction-guide/best-tmt-bar-in-india/", t: "Best TMT Bar in India", saboot: "Tata Tiscon 500 SD, Jindal Panther Fe 550 D TMT Bars, JSW Neosteel 500D, SAIL TMT Bars, Kamdhenu TMT Bars, Essar TMT Bars, Agni Steel TMT Rods, SRMB Steel TMT Bar" }],
-  naam: [["टाटा टिस्कॉन", "Tata Tiscon"], ["सेल", "SAIL"], ["जेएसडब्ल्यू नियोस्टील", "JSW Neosteel"], ["जिंदल पैंथर", "Jindal Panther"], ["कामधेनु", "Kamdhenu"], ["एसआरएमबी", "SRMB Steel"], ["अग्नि स्टील", "Agni Steel"]] }
+  naam: [["टाटा टिस्कॉन", "Tata Tiscon"], ["सेल", "SAIL"], ["जेएसडब्ल्यू नियोस्टील", "JSW Neosteel"], ["जिंदल पैंथर", "Jindal Panther"], ["कामधेनु", "Kamdhenu"], ["एसआरएमबी", "SRMB Steel"], ["अग्नि स्टील", "Agni Steel"]] },
+{ id: "cement", udyam: [563], khet: ["Cement"], hi: "सीमेंट", en: "cement", janch: "दिसंबर 2026",
+  srot: [{ u: "https://godigit.com/business-insurance/guides/top-cement-companies-in-india", t: "Top Cement Companies in India", saboot: "UltraTech Cement Ltd, Ambuja Cements Ltd, ACC Ltd, Shree Cement Ltd, Dalmia Bharat Ltd, HeidelbergCement India Ltd" }, { u: "https://www.constructionworld.in/amp/cement-news/india---s-top-10-best-cement-companies/31669", t: "India’s Top 10 Best Cement Companies", saboot: "Ultratech Cement, JK Lakshmi Cement" }],
+  naam: [["अल्ट्राटेक सीमेंट", "UltraTech Cement"], ["अंबुजा सीमेंट", "Ambuja Cements"], ["एसीसी", "ACC"], ["श्री सीमेंट", "Shree Cement"], ["डालमिया भारत", "Dalmia Bharat"], ["जेके लक्ष्मी सीमेंट", "JK Lakshmi Cement"], ["हाइडलबर्ग सीमेंट", "HeidelbergCement India"]] },
+{ id: "rang", udyam: [535], khet: ["Paint"], hi: "रंग", en: "paints", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.tpointtech.com/top-10-paint-companies-in-india", t: "Top 10 Paint Companies in India", saboot: "Asian paints, Berger paints India ltd., Kansai Nerolac Paints, Akzo Nobel paints India, Indigo paint, Nippon India" }],
+  naam: [["एशियन पेंट्स", "Asian paints"], ["बर्जर पेंट्स", "Berger paints"], ["कंसाई नेरोलैक", "Kansai Nerolac Paints"], ["एक्ज़ो नोबेल", "Akzo Nobel"], ["इंडिगो पेंट्स", "Indigo paint"], ["निप्पॉन इंडिया", "Nippon India"]] },
+{ id: "detergent", udyam: [546], khet: ["Detergent"], hi: "कपड़ा धोने के पाउडर", en: "detergents", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.paisawapas.com/blog/best-detergent-powder-brands-in-india/", t: "10 Best Detergent Powder Brands In India", saboot: "Surf Excel, Ariel, Rin, Tide, Ghadi, Nirma, Presto, Henko, Wheel, Sunlight" }],
+  naam: [["सर्फ़ एक्सेल", "Surf Excel"], ["एरियल", "Ariel"], ["घड़ी", "Ghadi"], ["निरमा", "Nirma"], ["टाइड", "Tide"], ["रिन", "Rin"], ["व्हील", "Wheel"], ["हेंको", "Henko"]] },
+{ id: "manjan", udyam: [545], khet: ["Toothpaste"], hi: "टूथपेस्ट", en: "toothpaste", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.cashaly.com/blog/best-toothpaste-brands-in-india", t: "10 Best Toothpaste Brands In India", saboot: "Colgate, Pepsodent, Sensodyne Toothpaste, Himalaya Herbal Toothpaste, Sensora Toothpaste, Dabur Red Toothpaste, Patanjali Dant Kanti, Vicco Vajradanti Toothpaste, Oral-B Toothpaste" }],
+  naam: [["कोलगेट", "Colgate"], ["पेप्सोडेंट", "Pepsodent"], ["डाबर रेड", "Dabur Red"], ["पतंजलि दंत कांति", "Patanjali Dant Kanti"], ["विको वज्रदंती", "Vicco Vajradanti"], ["सेंसोडाइन", "Sensodyne"], ["हिमालया", "Himalaya"]] },
+{ id: "bima", udyam: [385], khet: ["Insurance"], hi: "जीवन बीमा", en: "life insurance", janch: "दिसंबर 2026",
+  srot: [{ u: "https://en.wikipedia.org/wiki/Life_insurance_in_India", t: "Life insurance in India", saboot: "Life Insurance Corporation of India, HDFC Life, ICICI Prudential Life Insurance, Bajaj Allianz Life Insurance, Kotak Life Insurance, SBI Life Insurance Company, Max Life Insurance" }],
+  naam: [["एलआईसी", "Life Insurance Corporation of India"], ["एसबीआई लाइफ़", "SBI Life"], ["एचडीएफ़सी लाइफ़", "HDFC Life"], ["आईसीआईसीआई प्रूडेंशियल", "ICICI Prudential Life"], ["कोटक लाइफ़", "Kotak Life"]] },
+{ id: "agarbatti", udyam: [860], khet: ["Agarbatti"], hi: "अगरबत्ती", en: "agarbatti (incense sticks)", janch: "दिसंबर 2026",
+  srot: [{ u: "https://marketingmind.in/top-10-best-incense-sticks-agarbatti-brands-in-india", t: "Top 10 Best Incense Sticks (Agarbatti) Brands In India", saboot: "Cycle Pure Agarbatti, tataf, Nandi Incense Sticks" }, { u: "https://cashkaro.com/blog/best-agarbatti-brands-in-india/197170", t: "13 Best Agarbatti Brands in India", saboot: "Mangaldeep, Cycle Pure" }, { u: "https://en.avtotachki.com/12-luchshih-brendov-agarbatti-v-indii/", t: "Top 12 Agarbatti Brands in India", saboot: "Shubhanjali, Nandi, Kalpana, Hari Darshan, Nag Champa" }],
+  naam: [["साइकिल प्योर", "Cycle Pure"], ["मंगलदीप", "Mangaldeep"], ["नंदी", "Nandi"], ["कल्पना", "Kalpana"], ["हरि दर्शन", "Hari Darshan"]] }
 ];
