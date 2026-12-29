@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-14-12",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "OwE_muB-xI0",
+   "title": "Fast Charging Powerbanks -  boAt EnergyShroom PB300 & 400 starting at only Rs.999/-",
+   "channel": "Venom's Tech",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "K7m6oI7sD0o",
+   "title": "[NEW 2026]🔥Best Power Bank 20000mah 2027⚡Best Powerbank Under 1000 - 2000",
+   "channel": "TechRX",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "yzv5MNPwnzY",
+   "title": "Top Solar Power Bank 🔥😍& Emergency Light Unboxing & Review | Gadgets Under ₹500",
+   "channel": "Ankit’s Unboxing",
+   "duration_sec": 285,
+   "made_for_kids": false
+  },
+  {
+   "id": "vsYOkpVQ1Es",
+   "title": "EVEREADY DL282 Boomray Torch + 6W Sidelight Built-in Bluetooth Speaker music player , Powerbank, ",
+   "channel": "The Malik Studio",
+   "duration_sec": 568,
+   "made_for_kids": false
+  },
+  {
+   "id": "jpAt4GNqFjE",
+   "title": "Best Power Bank 20000mAh 2026 under 1000 & 2000 🔥 Best 20000 mAh PowerBank in India 🔥 BBD & GIF Sale",
+   "channel": "KK World",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q8Ogy1L4OHs",
+   "title": "Most Powerful ”POWERBANK” - Ambrane PowerHub 300 Review🔥",
+   "channel": "IE Tech",
+   "duration_sec": 369,
+   "made_for_kids": false
+  },
+  {
+   "id": "R3vecUUC-qk",
+   "title": "Testing Gadget EP #2 | Viral Multifunction Led Torch Flashlight With Powerbank and Tools",
+   "channel": "BR Tech Films",
+   "duration_sec": 309,
+   "made_for_kids": false
+  },
+  {
+   "id": "Tbx9v6AIMiA",
+   "title": "Unboxing Best Brightness Torch  🔦 | Hammer Torch Led Flashlight With⚡️PowerBank",
+   "channel": "SMART WATCH CLUB",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "hSNIoipm1sI",
+   "title": "एक टॉर्च में Speaker, FM और Powerbank! 😱 Eveready DL282 Boomray",
+   "channel": "Tanu Superstar",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "OLPxl4d2nbw",
+   "title": "How To Buy A Perfect Powerbank ⚡⚡⚡ Powerbank Buying Guide 2019",
+   "channel": "Trakin Tech",
+   "duration_sec": 474,
+   "made_for_kids": false
+  }
+ ]
+}

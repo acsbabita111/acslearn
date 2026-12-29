@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-03",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "k25Bjrk4-vo",
+   "title": "Golden Hour #shorts#viralvideo#viral#viralshort#short#traffic#awareness#accident#trafficrules",
+   "channel": "Trending couple Creations",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "lfarCHbDN0Y",
+   "title": "Khan Sir के Accident के बाद Golden Hour क्यों है इतना जरूरी? | Road Safety | Fit Tak",
+   "channel": "Fit Tak",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "hZuklejZq_E",
+   "title": "Why Is the First Hour After an Accident Called the Golden Hour?",
+   "channel": "MUNSIF TV INDIA",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "klI9Lme13HU",
+   "title": "Accident Golden Hour क्या होता है? जानिए ज़िंदगी बचाने का असली समय! #police #GoldenHour #Accident",
+   "channel": "Police Wala Sunil",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "KUh4VnZdzxU",
+   "title": "Aaj Toh Accident ho Jata💸👑",
+   "channel": "Romeo Vlog",
+   "duration_sec": 127,
+   "made_for_kids": false
+  }
+ ]
+}

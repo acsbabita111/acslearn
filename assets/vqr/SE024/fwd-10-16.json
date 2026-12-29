@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-10-16",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "WuGdTQv8yrQ",
+   "title": "Vechile Inspection checklist as per inspection checklist ।। how to do check vechiles & docouments",
+   "channel": "Safe to india",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "MhofO7lVoyc",
+   "title": "🚗 Class 4 Pre Trip Inspection Full Guide | ICBC Road Test in Hindi",
+   "channel": "Manjhu vlogs",
+   "duration_sec": 580,
+   "made_for_kids": false
+  },
+  {
+   "id": "knsEuCPUIjY",
+   "title": "PDI kaise karte hain | Pre delivery inspection car Fronx | Inspection kaise karein",
+   "channel": "MotorVerse",
+   "duration_sec": 491,
+   "made_for_kids": false
+  },
+  {
+   "id": "VWbf6O1NY6g",
+   "title": "Spinny Inspection | Spinny Full Process to Inspect Car | Verna Car Inspection by Chhora Gudgamewala",
+   "channel": "Mr.Rider10x",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "hINFPIPNYh8",
+   "title": "Top 5 Things to Check During New Car Delivery ⚡Checks You Can’t Skip",
+   "channel": "Trakin Auto",
+   "duration_sec": 331,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-11-03",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dREH1gDg3vE",
+   "title": "4 important driving tips for rainy condition || बारिश में इन 4 बातों का रखे ध्यान !",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "lE7nuwKYTp4",
+   "title": "Rain Driving Tips For Beginners| बारिश में Car चलाते समय इन बातों का रखें ध्यान ",
+   "channel": "DriveSkill20",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZQMFP2EZGdE",
+   "title": "RAIN DRIVING TIPS for beginners in hindi | part 01",
+   "channel": "Learn to turn 2.0",
+   "duration_sec": 421,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mds3ydxfN08",
+   "title": "How To Drive Safely In HEAVY RAIN At Night - Real Life Practical Tips✅",
+   "channel": "Arka Choudhury",
+   "duration_sec": 512,
+   "made_for_kids": false
+  },
+  {
+   "id": "tRSZs8UyIMg",
+   "title": "Top 10 Monsoon Driving Tips for Maximum Safety! 🌧️ Drive Like a Pro in the Rain⚡🚘",
+   "channel": "Trakin Auto",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "wTh7DLx5XQ0",
+   "title": "Basic Tips To Drive In Rain | अब बारिश में गाड़ी चलाने से दर नहीं लगेगा",
+   "channel": "Lokesh R : SimplyDrive",
+   "duration_sec": 549,
+   "made_for_kids": false
+  },
+  {
+   "id": "YfBg_xRbAPg",
+   "title": "बारिश में Car कैसे चलाएं? | Complete Rain Driving Guide | 90% लोग करते हैं ये गलतियाँ!",
+   "channel": "Drive Sense",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "MYay35PD0Yk",
+   "title": "How to Drive a Car in Rainy Season || बारिश में कार कैसे चलाये || In Night || Karunesh Kaushal",
+   "channel": "karunesh kaushal",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "3YWmzOWlcs4",
+   "title": "🚗रास्ते डूब चुकें हैं | कार कैसे निकाले | Rain Driving Tips | YouTube Video | Amrit Drive Master ",
+   "channel": "Amrit Drive Master ",
+   "duration_sec": 538,
+   "made_for_kids": false
+  },
+  {
+   "id": "OMcGL2xty2k",
+   "title": "Driving tips || ट्रैफिक में गाड़ी कैसे चलाएं ? || How to Drive in Rain Part-2",
+   "channel": "PB10NBWale",
+   "duration_sec": 532,
+   "made_for_kids": false
+  }
+ ]
+}

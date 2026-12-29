@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-12-06",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-589ugEH2Ok",
+   "title": "कितनी शराब पीकर चला सकते है गाड़ी / DRINK AND DRIVE",
+   "channel": "Advocate Yogesh Aggarwal",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "jJNJ94axV00",
+   "title": "ALCOHOL BODY KE ANDAR KYA KARTI HAI? | Effects of Alcohol on the Human Body | Explained by Doctor",
+   "channel": "Dr Himmat",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "xdXExRV_INU",
+   "title": "शराब पीकर गाड़ी चलाने की सजा || punishment for drunk and drive|| sec 185 of mv act",
+   "channel": "Advocate Deepa Pandey",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "8FbbjK3DoFA",
+   "title": "When drink and drive case in court ।। drink and drive case",
+   "channel": "Om Prakash Shandilya : Advocate",
+   "duration_sec": 397,
+   "made_for_kids": false
+  },
+  {
+   "id": "bhUXazKEETc",
+   "title": "Drunk & Drive । शराब पीकर गाड़ी चलाने पर कितनी सज़ा व क्या हैं बचाव ।कितनी शराब पीकर चला सकते हैं गाड़ी",
+   "channel": "Chaudhari Legal Associate",
+   "duration_sec": 519,
+   "made_for_kids": false
+  }
+ ]
+}

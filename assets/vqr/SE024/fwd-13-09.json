@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-09",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "U-rCI2DO5Ho",
+   "title": "⚡बिजली का झटका लगने पर क्या करें? | Electric Shock First Aid | प्राथमिक उपचार | एम्स नई दिल्ली",
+   "channel": "AIIMS Telemedicine",
+   "duration_sec": 200,
+   "made_for_kids": false
+  },
+  {
+   "id": "-iTOEo4v6B4",
+   "title": "First Aid Treatment of Electric Shock / Electric Shock लगने पर क्या करे",
+   "channel": "HEALTH TUTORIAL",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "e3JSYMsEssc",
+   "title": "Electric Shock Treatment Hindi | Primary Treatment of Shock | Health Tips",
+   "channel": "Gyanear",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "GI2ubWjZwvI",
+   "title": "First Aid Tips in Hindi | Burns, Cuts और Fracture का तुरंत इलाज़ | GD Goenka Healthcare Academy",
+   "channel": "GD Goenka Healthcare",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "GlyMMTOb2KE",
+   "title": "SHOCK में क्या करना चाहिए | FIRST AID IN SHOCK  HINDI | शॉक का प्राथमिक उपचार",
+   "channel": "MY STUDENT SUPPORT SYSTEM",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "5a-sFI45D8U",
+   "title": "First Aid for Electric Shock (Hindi) | बिजली का झटका लगने पर प्राथमिक उपचार",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 305,
+   "made_for_kids": false
+  },
+  {
+   "id": "Adez-iY2koU",
+   "title": "Cardiogenic shock & Obstructive shock in Hindi/Urdu by first aid for USMLE step 1",
+   "channel": "Dr Aquib",
+   "duration_sec": 348,
+   "made_for_kids": false
+  }
+ ]
+}

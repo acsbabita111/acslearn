@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-14",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "RDS2KXw7MDM",
+   "title": "car first aid kit में क्या क्या होता है / how to use first aid kit  #car",
+   "channel": "Car bike guru",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "FzkHOxX_IZ8",
+   "title": "फर्स्ट एड किट की 20 ज़रूरी चीज़ें | First Aid Kit Items in Hindi & English for Kids Learning",
+   "channel": "Divya Study Class Hindi",
+   "duration_sec": 288,
+   "made_for_kids": true
+  },
+  {
+   "id": "bELL6DOIl2M",
+   "title": "First aid kit medicine list || Itom list of first aid box",
+   "channel": "Aquib Wood",
+   "duration_sec": 248,
+   "made_for_kids": false
+  },
+  {
+   "id": "HwTNT8ap854",
+   "title": "FIRST AID KIT | Ep 314 | How to make first aid kit at home DIY | Aayu and Pihu Show",
+   "channel": "Aayu and Pihu Show",
+   "duration_sec": 512,
+   "made_for_kids": false
+  }
+ ]
+}

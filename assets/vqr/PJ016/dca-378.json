@@ -2,8 +2,8 @@
  "course_id": "PJ016",
  "lesson_id": "dca-378",
  "language": "hi",
- "checked_on": "2026-12-10",
- "expires_on": "2027-01-09",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -49,7 +49,7 @@
   {
    "id": "Vkw7b62YqMg",
    "title": "In Hindi how to add or remove correspondences from file in e-office",
-   "channel": "M Lanjewar eoffice",
+   "channel": "M Lanjewar e-office",
    "duration_sec": 230,
    "made_for_kids": false
   },
@@ -72,13 +72,6 @@
    "title": "फाइल सिस्टम (File System) क्या है? | Computer Knowledge  | Complete Quick Revision in Hindi",
    "channel": "Rajasthan Research Academy",
    "duration_sec": 590,
-   "made_for_kids": false
-  },
-  {
-   "id": "y0CVkbMYl-Q",
-   "title": "How to File NIL Return in GST | GST Nil Return Filing | How to File GSTR 3b & GSTR 1 Nil Return",
-   "channel": "MyOnlineCA",
-   "duration_sec": 307,
    "made_for_kids": false
   }
  ]

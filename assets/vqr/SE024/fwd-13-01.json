@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-01",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gYNB7fr4Bm4",
+   "title": "How to Deal with Minor Road Accident in India | After accident checklist",
+   "channel": "CarSutra",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "V9HQ68y1oIY",
+   "title": "Accident Hone Par Kya Kare | Accident Law in India | Bike accident law | Car Accident law |",
+   "channel": "Legal Special",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "qO21TqYsl3w",
+   "title": "सड़क दुर्घटना के बाद क्या करें? | सुरक्षा, FIR, Insurance और MACT Claim",
+   "channel": "Vidhan ka Gyan",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "9DYehAJ4aVs",
+   "title": "गाड़ी का Accident हो गया तो सबसे पहले क्या करोगे ?",
+   "channel": "Mechanical Jugadu",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "LvEGcUbkkcg",
+   "title": "What to do after  Road Accident by Your Vehicle? 🚗 Legal Steps & Insurance Claims I Road Accident?",
+   "channel": "Online Legal Advice",
+   "duration_sec": 523,
+   "made_for_kids": false
+  },
+  {
+   "id": "hAt2OyF_LiA",
+   "title": "आपकी गाड़ी से गलती से एक्सीडेंट हो जाए तब क्या करें!What to do if your car has an accident!By Kkrm",
+   "channel": "Kanoon Ki Roshni Mein",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "tzAWnPEbQQA",
+   "title": "सड़क दुर्घटना में कैसे मुआवजा प्राप्त किया जा सकता है? how compensation is claimed in road accident",
+   "channel": "Parameter of law",
+   "duration_sec": 363,
+   "made_for_kids": false
+  },
+  {
+   "id": "5JFpMQIFzl4",
+   "title": "रोड एक्सीडेंट के क्लेम और FIR | Road Accident Claim and FIR Cases | MACT Cases",
+   "channel": "Century Law Firm",
+   "duration_sec": 361,
+   "made_for_kids": false
+  }
+ ]
+}

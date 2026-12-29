@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-12-09",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "UCzNb8SA0wY",
+   "title": "7 steps में गर्दन का दर्द ठीक करें। Dr. Harish Grover",
+   "channel": "Dr. Harish Grover",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "4cB48d1L570",
+   "title": "सर्वाइकल पेन (Cervical Pain) दूर करने के 10 सफल उपाय | Swami Ramdev",
+   "channel": "I Support Baba Ramdev",
+   "duration_sec": 245,
+   "made_for_kids": false
+  },
+  {
+   "id": "3gTU2SUEMDs",
+   "title": "सर्वाइकल स्पोंडिलोसिस का सही इलाज हिंदी में | Cervical spondylosis Treatment in Delhi NCR #neckpain",
+   "channel": "Dr Hitesh Garg - Spine Surgeon in India",
+   "duration_sec": 288,
+   "made_for_kids": false
+  }
+ ]
+}

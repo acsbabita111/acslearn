@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-10-08",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IktvAjOuEgk",
+   "title": "बैटरी निकालने और लगाने का सही तरीका क्या हैं? | पहले बैटरी का कौन सा टर्मिनल निकाले और लगाए?",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "cg7bubZzJBc",
+   "title": "How to Check Car Battery & Alternator || Car के Battery और Alternator को घर पर कैसे Check करना है?",
+   "channel": "Unique Advise Master",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gwd1Cj7r0dY",
+   "title": "Car चलते चलते बंद हो जाती है🙄? Car battery loose terminal problem |",
+   "channel": "Auto Tales",
+   "duration_sec": 520,
+   "made_for_kids": false
+  },
+  {
+   "id": "nwH4YexHLcI",
+   "title": "How To Replace Car Battery Old Terminal At Home🤗Under Rs 100😍Battery Life And Performance Increase",
+   "channel": "Manish Auto Garage",
+   "duration_sec": 484,
+   "made_for_kids": false
+  }
+ ]
+}

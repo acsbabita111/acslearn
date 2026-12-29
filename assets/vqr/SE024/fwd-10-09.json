@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-10-09",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kLVW2vLh-ZY",
+   "title": "Car Wiper Water Not Spray Problem | Windshield Water Not Working | पानी Spray नहीं हो रहा | Fix",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "aaCj-dci9f4",
+   "title": "Tata nexon ke wiper me pani kaise dale | Windshield washer fluid | Ranjay Jaiswal2",
+   "channel": "Ranjay Jaiswal2",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "KI2II2N1qos",
+   "title": "Grand i10 Nios Wiper and Washer Controls Tutorial in Hindi | Nikit Sharma",
+   "channel": "Nikit Sharma",
+   "duration_sec": 414,
+   "made_for_kids": false
+  },
+  {
+   "id": "MP-iVpLfl0w",
+   "title": "Car Wiper Not Cleaning Properly and Creating Noise 🚗Wiper Jumping on Windshield! 🔧💡Solution in Hindi",
+   "channel": "Bike And Car Care",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "2Tc611lBqKw",
+   "title": "Tata Punch Wiper Control Features and How it Works I Hidden Feature I @TravelwithAnindya I Hindi",
+   "channel": "Travel with Anindya",
+   "duration_sec": 412,
+   "made_for_kids": false
+  }
+ ]
+}

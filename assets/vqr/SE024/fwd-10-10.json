@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-10-10",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "u4IsKizha2k",
+   "title": "car Coolant leak under engine in Hindi 2023",
+   "channel": "Behind The Truck Life ",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "u0zG2-eaU_M",
+   "title": "IS Your Car LEAKING Coolant? कूलेंट लीकेज की समस्या",
+   "channel": "Me and My Cars",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "iLHFpDktus4",
+   "title": "water leaking problem solved || अपनी कार में पानी के रिसाव की समस्या को कैसे ठीक करें",
+   "channel": "Magician Motors",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "Qnc483Mitek",
+   "title": "Car coolant leakage problem | car radiator leakage Reason | coolant कहां से leak हो रहा है पता करे ?",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "sM5JB-ID9lA",
+   "title": "Oil Leaking Under Your Car ? ( Find Oil Leaks and Fix It )",
+   "channel": "Car Care Secret",
+   "duration_sec": 386,
+   "made_for_kids": false
+  }
+ ]
+}

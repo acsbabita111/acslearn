@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-07",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8jots8zXvMs",
+   "title": "Kisi Ko Heart Attack Aaye To Kya Kare? 5 Step First Aid Aur CPR | हार्ट अटैक फर्स्ट एड",
+   "channel": "Arshid Hussain | Health in Hindi",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xz5GihmL8d0",
+   "title": "First Aid- 7 Steps to recovery position (Hindi) | प्राथमिक उपचार - रिकवरी पोज़ीशन देने के 7 कदम",
+   "channel": "Pratham Open School Hindi",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "nHMVCgG9R9Q",
+   "title": "Emergency First Aid: DRAB Method , Learn Recovery Position: बेहोश व्यक्ति की जान कैसे बचाएं? Hindi",
+   "channel": "Helping Life",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "R7ahi6nhIV8",
+   "title": "Want to Save a Life? WATCH This Recovery Position Tutorial Now!",
+   "channel": "Medikal Guruji",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

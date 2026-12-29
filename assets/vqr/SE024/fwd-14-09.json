@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-14-09",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Vc7ZqtGNmTY",
+   "title": "😡Why DON'T YOU Learn to use Fire Extinguisher?",
+   "channel": "Professor Of How",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "65oXtNexejM",
+   "title": "Fire Ball || How To use Fire Ball in hindi || Fire Extinguisher Use || Fire safety hanumangarh",
+   "channel": "SMG Fire And Safety Institute",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "8wKm16MF0k8",
+   "title": "क्या 🔥Fire Extinguishers सच में आग बुझा पाएँगे या देंगे धोखा❌ !! Which One Works Best ?",
+   "channel": "FWS",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "NoHwOZzGtOQ",
+   "title": "How to use Fire Extinguisher in Hindi. फायर एक्सटिंग्विशर का प्रयोग कैसे करते हैं।",
+   "channel": "SKILL INDIA FROM GOVT I.T.I NURPUR ",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "LRLzdshHlzs",
+   "title": "Car Fire Emergency: How to Use a Fire Extinguisher to Save Your Vehicle 🚗🔥”",
+   "channel": "MotorCruz",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "ouO_euescDA",
+   "title": "फायर सिलेंडर (अग्निशामक यंत्र) से जुड़ी जानकारी || A B C D Fire Extinguisher works and uses",
+   "channel": "Electrical Dost",
+   "duration_sec": 499,
+   "made_for_kids": false
+  }
+ ]
+}

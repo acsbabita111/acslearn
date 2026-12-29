@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-11-10",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oqymja1A8Ng",
+   "title": "Clutch Control on a Hill | Uphill Driving in Traffic | चड़ाई पर गाड़ी कैसे उठाये? [#2021]",
+   "channel": "Drive Sense",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "G6WgM-5jEyw",
+   "title": "Uphill Driving | Ghat Par Gadi Kaise Chalaye | How to Pick a Car on Incline (Hindi)",
+   "channel": "Auto IQ",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "xE-0wF5r1fw",
+   "title": "चढ़ाई पर गाड़ी बन्द हो जाएं तो क्या करें || Uphill Road Par Gadi Kaise Age Badhaye || Uphill Driving",
+   "channel": "Mr Arvind Tiwari",
+   "duration_sec": 198,
+   "made_for_kids": false
+  },
+  {
+   "id": "nzYa32Dj5Us",
+   "title": "Mastering Slope Driving 🔥 With Foot Movement |  सबसे आसान तरीका 🤜🤛",
+   "channel": "Mechanical Jugadu",
+   "duration_sec": 572,
+   "made_for_kids": false
+  },
+  {
+   "id": "O082eJhRcR4",
+   "title": "HOW TO DRIVE A CAR ON MOUNTAINS | पहाड़ों पर कार कैसे चलाएं | #drivingtips #hilldriving #lifehacks",
+   "channel": "Utkarsh Verma",
+   "duration_sec": 506,
+   "made_for_kids": false
+  },
+  {
+   "id": "PHxm9eiznAc",
+   "title": "||चढ़ाई पर CARकैसे चढ़ाएं || Up hill driving #driveguru43",
+   "channel": "Drive guru 43",
+   "duration_sec": 321,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-13-11",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "cAEBSeSiLFU",
+   "title": "Burn First Aid: What to Do in the First 20 Minutes | Jaan Bachayega India Ep 1",
+   "channel": "Health beats by Biswa",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "j6ad_R8A8ys",
+   "title": "जल जाने पर तुरंत क्या करें? | First Aid for Burns in Hindi | Dr. Preeti Yadav",
+   "channel": "The Healthcare Today",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "Op1NCVFAsrY",
+   "title": "रासायनिक जलन पर प्राथमिक उपचार | Chemical Burn First Aid Training (Hindi)",
+   "channel": "SAFI India",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "GI2ubWjZwvI",
+   "title": "First Aid Tips in Hindi | Burns, Cuts और Fracture का तुरंत इलाज़ | GD Goenka Healthcare Academy",
+   "channel": "GD Goenka Healthcare",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "IH2_jI-VTZ4",
+   "title": "🔥 जलने पर तुरंत क्या करें? | Burn First Aid in Hindi | हर घर के लिए ज़रूरी जानकारी",
+   "channel": "Swetank Raj",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "0DgVWnDiB5c",
+   "title": "Firstaid in Burn || burn first aid || firstaid series 2020 || we therapist || Hindi therapy video",
+   "channel": "We Therapist",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "cpOY9zKbUgU",
+   "title": "Burn Injury Explained | Types, Degrees & First Aid (Hindi)",
+   "channel": "Ortho Sujeet ",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "ULwyesQ7hWQ",
+   "title": "Burn First Aid Explained in Urdu | Emergency Burn Treatment | Medical & First Aid Guide|MediCore ",
+   "channel": "MediCore",
+   "duration_sec": 310,
+   "made_for_kids": false
+  }
+ ]
+}

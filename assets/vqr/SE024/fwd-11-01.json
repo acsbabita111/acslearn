@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-11-01",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dlk6uZWMHTU",
+   "title": "How To Drive At Night || रात में गाड़ी कैसे चलाएं || Raat Me Car Chalana सीखें",
+   "channel": "Mr Arvind Tiwari",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "WjyB-WL8FiI",
+   "title": "Only Expert Drivers do this in Night.रात को गाड़ी चलाते समय ये गलती ना करे.?Motozip.",
+   "channel": "THE MOTOZIP",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "sBS9_UY6pbU",
+   "title": "अब रात मे Car चलाने से डर नहीं लगेगा Night Driving Lesson",
+   "channel": "Lokesh R : SimplyDrive",
+   "duration_sec": 292,
+   "made_for_kids": false
+  },
+  {
+   "id": "pMe6kslXXkM",
+   "title": "रात मे हाईवे पर गाड़ी कैसे चलाये!Night Highway Driving Tips in Hindi! Beginners Guide...",
+   "channel": "The driving school ",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "N0mE_jS0gPM",
+   "title": "Master the night driving | Make Your Night Driving More Enjoyable with These Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 449,
+   "made_for_kids": false
+  },
+  {
+   "id": "fo4wXuU9qBA",
+   "title": "||Night Drive  करते समय 4 बातों का ध्यान रखना बहुत जरूरी|| #driveguru43 Night drive",
+   "channel": "Drive guru 43",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "13z48zRSuTQ",
+   "title": "🌙 रात में पहली बार Car कैसे चलाएं? 🚗 | Night Driving Tips for Beginners | रात में Driving सीखें",
+   "channel": "Car knowledge By Rahul",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "dfPlGA6b8ik",
+   "title": "रात्री डोळ्यावर अंधारी नाही येणार | Avoid headlight glare | Night driving tips | TRD Marathi",
+   "channel": "The Right Drive Marathi",
+   "duration_sec": 480,
+   "made_for_kids": false
+  }
+ ]
+}

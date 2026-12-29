@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-12-07",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ayo5A09xs8U",
+   "title": "Saudi Arabia Driving License Medical 👁️ | Eye Test Full Reality! #drivingpermit #firozkavlog",
+   "channel": "FirozKaVlog ",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "YbcjfVOjzWA",
+   "title": "Medical certificate form 1A for driving licence | How to fill medical certificate form 1A | New 2025",
+   "channel": "FormGuru",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "X9ARAub9szU",
+   "title": "Driving Licence Medical Certificate Rules | Medical Certificate Form 1A किसके लिए जरूरी है? ",
+   "channel": "Transport Solution",
+   "duration_sec": 445,
+   "made_for_kids": false
+  },
+  {
+   "id": "BXWBXoEniE0",
+   "title": "Driving Licence Form 1A Medical Certificate कैसे बनवाएं? | पूरा Process 2026",
+   "channel": "Sarkari Work",
+   "duration_sec": 415,
+   "made_for_kids": false
+  }
+ ]
+}

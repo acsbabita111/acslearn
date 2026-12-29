@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-14-05",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pwnVPfmIPGw",
+   "title": "Vadodra SHOCKING Car Crash Case!",
+   "channel": "Dhruv Rathee Shorts",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "8YOp3Qzyktw",
+   "title": "This is What you should Do ✅ if your CAR BREAKDOWN in HIGHWAY/EXPRESSWAY | Himanshu Kathayat",
+   "channel": "Himanshu Kathayat",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "7zihq51hxp0",
+   "title": "Raat ke 10 baje car fail ho gayi 😱 | Car Breakdown Vlog in Hindi | Night Drive Problem",
+   "channel": "Shriraj Kasbe Vlogs ",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "YwwPA7yubq8",
+   "title": "Achi Khasi Car Raat Ko Dhokha De Gayi! 🚗❌ Breakdown Experience",
+   "channel": "Rehnzy",
+   "duration_sec": 341,
+   "made_for_kids": false
+  }
+ ]
+}

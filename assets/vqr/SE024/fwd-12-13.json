@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-12-13",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "67JsEk13tuw",
+   "title": "Left Right Side Judgment कैसे लें? 🚗 2 आसान Tricks | Driving Tips | EP 2/5",
+   "channel": "SiddhiVinayak Driving Tips",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "xRDLrH4UMDU",
+   "title": "🔥 चढ़ाई पर Car पीछे क्यों जाती है? Slope Driving सीखें बिल्कुल आसान तरीके से | Slope Driving Tips",
+   "channel": "Driving Dynamic",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "WQN0R8HS6Ok",
+   "title": "नए Drivers भी 5 मिनट में सीख जाएंगे Reverse Driving | Reverse Parking आसान तरीका",
+   "channel": "Drive Sense",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "pFQvi9HgM-E",
+   "title": "New Drivers की ये 10 गलत आदतें आपको Skilled Driver नहीं बनने देंगी! | Driving Tips Hindi #driving",
+   "channel": "Drive Sense",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

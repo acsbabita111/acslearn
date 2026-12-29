@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-11-12",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "iQDD8W7yYmU",
+   "title": "How to ride a bike on Highway | Highway per bike kaise chalaye | Beginners Bike learning | Ep10",
+   "channel": "Awesome Tech Rider",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "NS9eKPw0OCY",
+   "title": "Highway Driving Tips for Beginners: Lane discipline, overtaking ,Emergency preparedness I",
+   "channel": "Drive To Explore 2.0",
+   "duration_sec": 329,
+   "made_for_kids": false
+  },
+  {
+   "id": "7T43tzUByfE",
+   "title": "10 Highway Rules That Will Save Your Life! (For New Drivers)",
+   "channel": "Trakin Auto",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "7jVNRYTQkP0",
+   "title": "Highway Par Car Kaise Chalaye | हाईवे पर कार कैसे चलाएं | Highway Driving Tips",
+   "channel": "Drive Sense",
+   "duration_sec": 315,
+   "made_for_kids": false
+  },
+  {
+   "id": "KYkkkUT3F0k",
+   "title": "highway par car kaise chalaye | First Time Highway Driving tips for Beginners",
+   "channel": "Drive Sense",
+   "duration_sec": 578,
+   "made_for_kids": false
+  },
+  {
+   "id": "6_H-ZXJYx0w",
+   "title": "Highway Driving ke Sare Mantra | Highway Driving Tips for New Drivers | बिना डरे हाइवै पर चलो",
+   "channel": "Drive Sense",
+   "duration_sec": 599,
+   "made_for_kids": false
+  },
+  {
+   "id": "pMe6kslXXkM",
+   "title": "रात मे हाईवे पर गाड़ी कैसे चलाये!Night Highway Driving Tips in Hindi! Beginners Guide...",
+   "channel": "The driving school ",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "DoTKrif9qgw",
+   "title": "Driving On The Highway For Beginners - Tips To Keep You Safe!",
+   "channel": "Drive Sense",
+   "duration_sec": 518,
+   "made_for_kids": false
+  },
+  {
+   "id": "usiGBVEJz3s",
+   "title": "हाईवे पर कार चलाते समय कौन-कौन सी सावधानियां रखनी चाहिए? | Highway Driving Tips",
+   "channel": "Learning To Drive!!!!!",
+   "duration_sec": 582,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-11-05",
+ "language": "hi",
+ "checked_on": "2026-12-30",
+ "expires_on": "2027-01-29",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "lqRsj4ZJCP8",
+   "title": "Winter Fog Driving Tips: कोहरे में गाड़ी कैसे चलाएं, Low Visibility में कैसे चलाएं | Boldsky",
+   "channel": "Boldsky",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "PT3IbyJkSrM",
+   "title": "Fog Driving Tips in Hindi | Sardi Mein Kohre Se Bachne Ke Rules | Car Truck Bus Safety ",
+   "channel": "Indian Automobile Engineer",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "jJcHweZy6AY",
+   "title": "कोहरे में कार चलते वक्त कौन-कौन सी सावधानियां रखें | Fog Driving Tips | कौन सी लाइट ऑन करें",
+   "channel": "Car knowledge By Rahul",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "e6FJIbob6iw",
+   "title": "🚗 Windshield Fog हटाने का सही तरीका | Safe Driving Tips🔥",
+   "channel": "Learn And Drive",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "zORvJcWu500",
+   "title": "कोहरे में सुरक्षित ड्राइविंग कैसे करें || How To Drive Car In Dense Fog",
+   "channel": "VAHAN GYAN",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "C39IwavW8OQ",
+   "title": "घने कोहरे में भूलकर भी न करें ये गलतियां 🚗 Fog Driving Golden Rules in Hindi | On The Royal Highway ",
+   "channel": "On The Royal Highway",
+   "duration_sec": 390,
+   "made_for_kids": false
+  },
+  {
+   "id": "ydt98mCH7n0",
+   "title": "Fog में car driving है Risky... किन बातों का रखे ध्यान @Drivewithankit",
+   "channel": "Drive with ankit",
+   "duration_sec": 439,
+   "made_for_kids": false
+  },
+  {
+   "id": "18Onijgfjas",
+   "title": "Fog Driving: Yeh 5 Galtiyan Mat Karna! | Delhi Entry Rules Par Baat",
+   "channel": "DriveWithPritish",
+   "duration_sec": 359,
+   "made_for_kids": false
+  },
+  {
+   "id": "TXF3muOjwP0",
+   "title": "How to drive safely in fog? | घने कोहरे में कार कैसे चलाएं? winter car driving tips|Saini car drive",
+   "channel": "Saini car drive with susheel ",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "67DIgNT9hc4",
+   "title": "कोहरे (Fog) में गाड़ी कैसे चलाएं? | Fog Driving Safety Tips in Hindi | The Driving Coach",
+   "channel": "The Driving Coach",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}
