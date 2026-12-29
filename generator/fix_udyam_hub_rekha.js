@@ -34,7 +34,7 @@ function scripts(s, fn) {   /* script के भीतर के वाक्य
 
 /* ---------- हिंदी पन्ना ---------- */
 function hindi(s) {
-  const P = "udyam/index.html";
+  const P = "udyam-yatra.html";
   s = rep(s, "<title>उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®</title>",
     "<title>उद्यम केंद्र: " + NF + " उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®</title>", 1, P);
   s = rep(s, '<meta property="og:title" content="उद्यम — 950+ उद्यम, स्वरोजगार से सरकारी नौकरी तक | Applied Computer School®"/>',
@@ -73,7 +73,7 @@ function pscNames(js, P) {
 
 /* ---------- English पन्ना ---------- */
 function english(s, hiFixed) {
-  const P = "en/industries/index.html";
+  const P = "en/udyam-yatra.html";
   s = rep(s, '<meta name="description" content="ACS Enterprises: 950+ enterprise opportunities, self-employment, government jobs, private jobs and local jobs."/>',
     '<meta name="description" content="ACS Enterprises: ' + NF + ' enterprise opportunities, self-employment, government jobs, private jobs and local jobs."/>', 1, P);
   s = rep(s, "<title>Enterprises: 950+ Enterprise Opportunities | Applied Computer School</title>",
@@ -97,7 +97,7 @@ function english(s, hiFixed) {
   return s;
 }
 
-const PH = path.join(ROOT, "udyam", "index.html"), PE = path.join(ROOT, "en", "industries", "index.html");
+const PH = path.join(ROOT, "udyam-yatra.html"), PE = path.join(ROOT, "en", "udyam-yatra.html");
 const h0 = fs.readFileSync(PH, "utf8"), e0 = fs.readFileSync(PE, "utf8");
 const h1 = noDashHtml(hindi(h0));
 const e1 = noDashHtml(english(e0, h1));

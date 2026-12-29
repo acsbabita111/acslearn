@@ -10,7 +10,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const CHECK = process.argv.includes("--check");
 const MARK = "/* init-ek-baar v1.0 (generator/sudhar_init_ek_baar.js) */";
-const PAGES = ["udyam/index.html", "en/industries/index.html"];
+const PAGES = ["udyam-yatra.html", "en/udyam-yatra.html"];
 /* पुराना ढाँचा: DOMContentLoaded में 4 काम, फिर वही 4 काम सीधे (हिंदी में 2 space, English में 1 space) */
 const OLD = /document\.addEventListener\('DOMContentLoaded',function\(\)\{\n( {1,2})initStateDropdowns\(\);\n\1initStateJobDropdown\(\);\n\1initEmbassyDropdown\(\);\n\1renderSectors\(\);\n\}\);\ninitStateDropdowns\(\);\ninitStateJobDropdown\(\);\ninitEmbassyDropdown\(\);\nrenderSectors\(\);\n/g;
 const NEW = MARK + "\n" +

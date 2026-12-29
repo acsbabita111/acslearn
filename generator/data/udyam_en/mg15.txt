@@ -1,0 +1,44 @@
+578|Build rockets, satellites or services as a private firm.|Begin with student kits, software or parts.
+654|Build AI models for real tasks.|Learn Python and train one small model.
+655|Use AI to help doctors.|Work with doctors; AI must not decide alone.
+656|Use AI to help farmers with crop and weather advice.|Test one crop in one village.
+657|Use AI for banking and fraud checks.|Learn data privacy and finance rules.
+658|Use AI to find faults and save power in factories.|Start with a camera check on one product.
+659|Use AI to help teachers and learners.|Keep a teacher in control and protect children's data.
+660|Use AI to read and sort legal papers.|Let a lawyer check every result.
+661|Use AI to match people and jobs.|Test for unfair bias before use.
+662|Build self-driving systems.|Begin with small robots and simulation.
+663|Give robots the power to see and learn.|Build a line-following robot, then add a camera.
+664|Launch satellites for customers.|Enter through parts, software or safety work.
+665|Make satellites and their parts.|Learn electronics and vibration testing.
+666|Take people to the edge of space.|A very costly early field; begin with space education.
+667|Bring minerals from asteroids, still an idea.|Treat it as study, not as income.
+668|Grow food in space-like conditions.|Learn hydroponics on earth first.
+669|Plan services for work on the moon.|Follow research and student contests.
+670|Support future Mars missions.|Learn robotics, food or habitat science.
+671|Use satellite pictures for farms, water and cities.|Make one crop map from free images.
+672|Make tools that use location signals.|Build tracking for one transporter.
+673|Protect space systems for a country.|Work only through government programmes.
+674|Grow meat from cells without slaughter.|Learn food science; approval is needed.
+675|Grow leafy food in stacked indoor racks.|Set up one rack and count power cost.
+676|Edit genes for health and farming.|Study biology; the law is strict.
+677|Match treatment to each patient's body.|Work with hospitals and labs.
+678|Help people stay healthy for longer.|Avoid miracle claims; teach proven habits.
+679|Make products from helpful microbes.|Begin with safe fermented foods.
+680|Design living cells to make useful things.|Join a college lab.
+681|Make materials from plants instead of oil.|Make one item from farm waste.
+682|Grow insects for animal feed.|Try a small black-soldier-fly unit.
+683|Grow seafood from cells.|Follow research and food approval.
+684|Make power by joining atoms, still in research.|Study physics or engineering.
+685|Use hydrogen as clean fuel.|Learn gas safety and electrolysis basics.
+686|Use ammonia as fuel for ships and power.|It is toxic; enter only through trained industry.
+687|Make safer solid batteries.|Learn battery testing first.
+688|Make wires that carry power without loss.|Follow a research path.
+689|Catch small energy from motion, heat and light.|Build a tiny sensor that needs no battery.
+690|Make steel with less carbon.|Learn scrap-based and hydrogen steel.
+691|Make cement with less carbon.|Test blocks with fly ash and slag.
+692|Catch carbon gas and store it.|Study chemical engineering and safety.
+694|Rent the use of a product instead of selling it.|Offer one machine on monthly fee with service.
+700|Share cars, tools and rooms for a fee.|Start a tool library in your area.
+826|Use very tiny particles in coatings, cloth and medicine.|Learn lab safety and testing.
+834|Make goods with living cells and microbes.|Train in fermentation.

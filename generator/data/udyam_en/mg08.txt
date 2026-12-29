@@ -1,0 +1,71 @@
+156|Give ships agency, crew and supply services.|Work with a port agent to learn papers.
+308|Carry goods by truck.|Start as a driver or booking agent before buying a truck.
+309|Run buses on routes or for hire.|Learn route permits and begin with contract trips.
+310|Run taxis for daily trips and airport drops.|Get a commercial licence and keep the car clean.
+311|Run an e-rickshaw or auto.|Rent one for a month to see real daily income.
+312|Deliver parcels from hub to door.|Begin with a bike and one delivery company.
+313|Drive or manage cars on app taxi platforms.|Count fuel, commission and hours before a car loan.
+314|Move and store goods for companies.|Begin as a transport broker with trusted trucks.
+315|Pack and shift homes and offices.|Learn careful packing and give a written list.
+316|Rent cars by day or month.|Start with one insured car and a clear agreement.
+317|Run electric vehicles for delivery or staff travel.|Fix charging points before buying vehicles.
+318|Passenger trains are run by railways and approved operators.|Look for station, catering or cleaning contracts.
+319|Move goods by rail.|Learn wagon booking and serve small factories.
+320|Metro trains are run by city companies.|Look for jobs or service contracts.
+321|Make rail parts and coaches.|Become an approved vendor of one small part.
+322|Maintain tracks, signals and coaches.|Get rail-safety training and join a contractor.
+323|High-speed trains run on special tracks.|Build skill in signalling, civil or electrical work.
+326|Trams and light rail serve busy city roads.|Learn operations or maintenance.
+327|Hyperloop is a test-stage idea of very fast tube travel.|Follow it as research, not as a ready business.
+328|Move goods in containers by sea.|Work with a freight forwarder first.
+329|Ship grain, coal and ore in bulk.|Learn chartering terms and cargo papers.
+330|Load, unload and store cargo at ports.|Train in crane or yard work.
+332|Run ferries across rivers and sea.|Follow load limits and keep life jackets for all.
+333|Run holiday ships or serve on them.|Take hotel and sea-safety training.
+334|Move oil by sea in tankers.|A sailor's certificate and tanker training are needed.
+336|Supply food, tools and spares to ships.|Tie up with ship agents at one port.
+337|Remove mud and sand from rivers and ports.|Begin with pond and canal work under permit.
+338|Run passenger flights.|Enter through ground service, cabin or ticket work.
+339|Fly cargo quickly between cities.|Learn air-cargo booking and packing rules.
+340|Run airport services on the ground.|Train in ground handling and safety.
+341|Check and repair aircraft.|A licensed engineer course is needed.
+342|Store and supply fuel to aircraft.|Learn fuel safety with an approved company.
+343|Fly helicopters for travel, rescue and work.|A licence is needed; support jobs are open too.
+344|Deliver small goods by drone.|Get a pilot certificate and follow no-fly zones.
+345|Guide aircraft safely in the sky.|This is a trained government or licensed job.
+347|Arrange private jets for hire.|Begin as a booking agent for licensed operators.
+348|Store goods for traders and companies.|Rent a dry, safe shed and keep exact stock records.
+349|Keep food fresh in cold rooms.|Check power backup and seasonal demand.
+350|Store grain safe from water and insects.|Learn moisture testing before storing for others.
+351|Treat stores and cargo against insects.|A licence and gas training are a must; the gas can kill.
+352|Make tools that track trucks and stock.|Solve one problem for a local transporter.
+353|Plan the flow of goods from maker to buyer.|Map one shop's supply and remove delay.
+354|Clear import and export goods at customs.|Work with a licensed broker and pass the exam.
+355|Arrange transport of goods across countries.|Learn papers, rates and insurance in a forwarding office.
+356|Store, pack and deliver for other companies.|Begin with one online seller.
+357|Pack and send orders for online shops.|Offer pick, pack and return service to five sellers.
+358|Send parcels fast at home and abroad.|Take a franchise and learn banned items.
+359|Move medicines at the right temperature.|Learn data loggers and drug-transport rules.
+591|Study how Rotterdam port moves goods with little delay.|Use its lesson: good papers, planning and tracking.
+611|Study the Panama Canal and services for passing ships.|Learn ship agency and canal rules.
+927|Study Singapore as a hub that links many routes.|Learn trans-shipment and digital papers.
+1052|Carry small loads in town with a pickup.|Join two shops for daily trips.
+1053|Drive commercially in the Gulf or other countries.|Use only registered recruiters and learn that country's licence rules.
+1054|Carry and load goods by cart or hand.|Lift with your legs and agree the rate first.
+1055|Drive school buses and vans.|Keep speed low, papers valid and an attendant on board.
+1056|Repair dents and paint vehicles.|Learn putty, masking and spray with a mask on.
+1057|Repair vehicle wiring and charge batteries.|Learn with a tester and avoid sparks near batteries.
+1058|Fit seat covers, hoods and rexine.|Cut from paper patterns before cloth.
+1059|Make number plates and stickers.|High-security plates need approval; start with stickers.
+1060|Tow broken vehicles and help on the road.|Share your number with garages and dhabas.
+1061|Fit and service CNG kits.|Only approved workshops may fit them; get certified.
+1062|Weigh trucks on an electronic scale.|Choose a busy road and get the scale stamped.
+1063|Pick, pack and count goods in warehouses.|Learn barcode scanners and safe lifting.
+1086|Repair bikes and scooters.|Learn service, brakes and chain on ten vehicles.
+1164|Repair cars and jeeps.|Work in a garage for a year and buy tools slowly.
+1165|Fix punctures and change tyres.|Set up on a busy road with a small compressor.
+1166|Wash bikes and cars.|Reuse water and offer monthly plans.
+1169|Carry people or goods with animal carts.|Do not overload; give water, rest and shade.
+1190|Drive cars for families and companies.|Keep a clean licence record and be on time.
+1199|Repair tractors and heavy machines.|Learn hydraulics and engines in a service centre.
+1215|Carry one passenger on a bike as a taxi.|Check if bike taxis are legal in your city, and carry a second helmet.

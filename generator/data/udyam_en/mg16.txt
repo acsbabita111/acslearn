@@ -1,0 +1,23 @@
+704|Run a firm of lawyers.|Qualify and practise under a senior first.
+705|Give legal help to companies.|Specialise in contracts for small firms.
+706|Protect ideas, brands and creative work.|Learn trademark filing with an expert.
+707|File patents and trademarks.|Pass the agent exam where needed.
+708|Settle disputes without a long court case.|Get mediator training and stay neutral.
+709|Help firms follow the law.|Make a monthly checklist for one small factory.
+710|Keep company records and filings.|Qualify as a company secretary or assist one.
+711|Find facts in fraud and accident cases.|Learn evidence handling and work within the law.
+712|Do legal research and papers for other firms.|Begin with document review.
+713|Find and sort digital evidence.|Learn data tools and strict privacy.
+714|Check accounts and advise on tax as a CA.|Join the course and train under a CA.
+715|File GST and income tax for people and shops.|Learn on ten simple returns with an expert.
+716|Check whether accounts are true.|Work as an audit assistant first.
+717|Keep daily accounts for shops.|Learn one accounting tool and serve three shops.
+1100|Help villagers know their legal rights.|Take para-legal training at the legal services office.
+1131|Give legal advice.|Only a registered lawyer can represent; para-legals can guide.
+1132|Write land deeds and help with registry and mutation.|Get the deed-writer licence and check papers twice.
+1133|Fight land and civil cases as an advocate.|Enrol with the bar and learn land records.
+1134|Handle criminal and bail matters as an advocate.|Practise under a senior and guard client secrets.
+1135|Do notary, affidavit and stamp work.|A government licence is needed.
+1136|Help workers with wages, PF and compensation.|Learn labour law and keep written proof.
+1137|Write rent papers, wills and partnership deeds.|Use a lawyer-checked format.
+1138|Help couples register their marriage.|Check age and free consent; refuse any forced case.

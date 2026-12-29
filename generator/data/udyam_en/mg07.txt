@@ -1,0 +1,59 @@
+265|Write software for businesses.|Build one small tool for a shop near you.
+266|Make apps for phones.|Make one simple app and let 20 people test it.
+267|Help firms run their work on online servers.|Learn one cloud service and host your own site.
+269|Teach computers to find patterns and predict.|Learn Python and solve one real problem with open data.
+270|Build shared digital records that are hard to change.|Learn the basics and stay away from get-rich-quick coins.
+271|Connect machines and sensors to the internet.|Build a water-tank alarm and sell five.
+272|Make virtual and mixed-reality experiences.|Create one training scene for a school or factory.
+273|Make games for phones and computers.|Finish one tiny game before a big one.
+274|Build shared 3D online spaces.|Learn 3D design; demand is still uncertain.
+275|Make computer chips in very costly plants.|Enter through electronics study, testing or supply.
+276|Assemble and sell computers and laptops.|Assemble desktops for schools with a clear warranty.
+277|Make or assemble mobile phones.|Learn repair, then parts and assembly.
+278|Make TVs and home electronics.|Begin with LED TV assembly from legal kits.
+279|Make control panels and electronics for factories.|Repair panels and learn wiring diagrams.
+280|Make circuit boards.|Start with design and small prototype orders.
+281|Make LED lights and displays.|Assemble bulbs and tubes, and test each one.
+282|Make or sell resistors, chips and connectors.|Open a parts shop for repairers and students.
+283|Make or service 3D printers.|Assemble one printer and offer local service.
+284|Build computers that use quantum physics.|Learn the maths and free online simulators.
+285|Build and maintain mobile networks.|Train in tower and fibre work.
+286|Give internet to homes and shops.|Begin as a local partner of a licensed provider.
+287|Send signals through satellites.|Learn dish fitting and service first.
+288|Run a cable network or a video platform.|Start with a local cable partner and own local shows.
+290|Lay and join fibre cable.|Learn fibre splicing; it is a paid skill.
+291|Make or sell telecom equipment.|Supply routers and cables with setup help.
+292|Answer calls and do office work for companies.|Begin with a five-seat team and one client.
+294|Lay and repair sea cables that carry the internet.|Enter through marine or fibre skills.
+295|Run an online marketplace.|Begin with one town and one kind of product.
+296|Promote businesses online.|Get real results for one shop and show the numbers.
+300|Build an online community platform.|Start with a small group that has one common need.
+301|Build a tool that finds information.|Make a search page for one topic or town.
+303|Connect freelancers and clients.|Begin by managing ten trusted freelancers yourself.
+304|Sell software by monthly fee.|Solve one repeated problem and charge the first five users.
+305|Make visual effects and computer graphics for film.|Build a one-minute showreel.
+396|Use technology for renting, selling and managing property.|Make a verified rental list for one area.
+502|Design logos, posters and social posts.|Make ten sample designs and offer one free trial.
+579|Learn how Silicon Valley start-ups grow: small team, fast tests, investors.|Talk to 20 users before writing code.
+805|Design chips and let others make them.|Learn digital design with free tools.
+806|Make chips designed by other firms.|Aim for technician or process training.
+807|Pack and test chips.|Learn electronics testing and cleanroom rules.
+808|Make software used to design chips.|Learn both coding and circuits.
+809|Make or service machines used in chip plants.|Train in vacuum and precision systems.
+810|Make chips that store data.|Study electronics; begin in testing or repair.
+811|Make chips that control high power for vehicles and solar.|Learn power electronics and heat design.
+812|Make chips from special materials for radio and light.|Enter through a research lab.
+813|Make chips that use light to carry data.|Learn optics and fibre testing.
+814|Make chips for quantum computers.|Follow a physics research path.
+833|Make bendable screens, sensors and wearables.|Build a simple wearable sensor.
+903|Make electronics at speed as in China: close parts supply and many units.|Find a parts cluster and learn sourcing.
+909|Sell products live on video as in China.|Do one honest live sale of a local product each week.
+911|Make reliable electrical goods as in Japan.|Learn testing and long-life design.
+916|Make phones and electronics as in South Korea.|Learn quality checks and brand service.
+920|Make advanced screens as in South Korea.|Train in display repair and testing.
+921|Assemble electronics for world brands as in Vietnam.|Learn assembly-line standards.
+952|Give online forms, bills, printing and digital services to people.|Begin with a computer, printer and a clear price list.
+1049|Repair printers and copiers and refill toner.|Learn on two old machines and visit nearby offices.
+1050|Type, enter data and design pages in Hindi and English.|Reach steady typing speed and finish work on time.
+1051|Copy, print, laminate and bind.|Set up near a school or office.
+1161|Install and repair computers and networks.|Practise formatting, cabling and data backup.

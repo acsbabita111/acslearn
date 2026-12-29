@@ -10,7 +10,7 @@
    ============================================================ */
 "use strict";
 const fs = require("fs"), path = require("path");
-const F = path.join(__dirname, "..", "udyam", "index.html"), CHECK = process.argv.includes("--check");
+const F = path.join(__dirname, "..", "udyam-yatra.html"), CHECK = process.argv.includes("--check");
 let s = fs.readFileSync(F, "utf8"); const s0 = s;
 const PAIRS = [
   ["window.addEventListener('scroll',()=>document.getElementById('scrollTop').classList.toggle('show',window.scrollY>300));",

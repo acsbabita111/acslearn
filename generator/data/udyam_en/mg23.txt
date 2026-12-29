@@ -1,0 +1,40 @@
+299|Make digital tools for payment and money.|Solve one small shop's payment problem.
+374|Trade goods on an exchange.|Learn on paper first; losses can be heavy.
+380|Banking needs a government licence.|Begin as a bank's business correspondent.
+381|Give small loans under licence.|Work with a registered lender and treat people fairly.
+382|Help big firms raise money.|Study finance and join as an analyst.
+383|Stock exchanges are run under a regulator.|Take the market exam and join a broker.
+384|Sell mutual funds as a registered distributor.|Pass the exam and explain the risk.
+385|Sell insurance as a licensed agent.|Explain what is not covered.
+386|Manage retirement money under law.|Learn pension schemes and help workers join.
+387|Invest in new companies.|Work with a fund; most start-ups fail.
+388|Buy and improve companies with investors' money.|Gain finance and operating experience.
+394|Let people invest in property in small parts.|Learn the regulator's rules.
+598|Run phone-based money service as in Kenya.|Become an agent of a licensed company.
+645|Give finance by Islamic rules, without interest.|Study with qualified scholars.
+771|Lend against gold under licence.|Test purity and return gold safely.
+799|Study firms and markets for investors.|Write honest reports and get registered.
+840|Fund clean energy and green work.|Learn green loan schemes.
+842|Insure against flood, drought and storm.|Work as an agent and explain claims.
+876|Sell health insurance.|Explain waiting time and network hospitals.
+877|Insure insurance companies.|Study risk maths and join a firm.
+878|Help farmers insure crops.|Learn cut-off dates and claim steps.
+879|Insure ships and cargo.|Learn cargo papers.
+880|Make insurance simple with technology.|Fix one step, such as claim photos.
+881|Work with digital coins only where the law allows.|Teach people to spot fraud; never promise profit.
+882|Manage digital assets for others under licence.|Check the law and security first.
+883|Plan money for families.|Register as an adviser and put the client first.
+884|Manage all affairs of a rich family.|Needs trust, law and finance experience.
+885|Add payments or loans inside other apps.|Partner with a licensed bank.
+886|Run a bank-like app with a partner bank.|Licence or partner is a must.
+887|Let buyers pay later in parts.|Check ability to pay and show all charges.
+888|Help people invest very small sums.|Registration comes first.
+889|Collect small money from many people for a cause.|Verify each cause and show how money is used.
+890|Make digital finance by Islamic rules.|Work with scholars and a licensed partner.
+926|Study Singapore as a money centre.|Learn compliance and honest records.
+1153|Guide people and groups to bank loans.|Take no advance fee; only the bank decides.
+1154|Prepare Mudra, PMEGP and KCC loan files.|Keep papers complete and figures true.
+1155|Link women's groups with banks.|Help one group keep perfect books.
+1156|Work as an agent for post office savings.|Take official agency and give receipts.
+1157|Explain credit scores and loan options.|No one can erase true bad records; say so.
+1158|Send money, pay bills and recharge FASTag.|Use an authorised company and guard PINs.

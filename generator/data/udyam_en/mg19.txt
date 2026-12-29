@@ -1,0 +1,13 @@
+815|Make and fit robots for factories.|Learn PLC and robot-arm safety.
+816|Make robots that clean, serve or guide.|Build one simple serving robot.
+817|Spray and map farms with drones and robots.|Get a drone pilot certificate.
+818|Make robots that help surgeons and patients.|Work with doctors and strict tests.
+819|Build robots shaped like people.|Learn motors, balance and coding.
+820|Build robots that work under water.|Make a small camera robot for ponds.
+821|Build robots for space.|Join student rover contests.
+822|Fit robots that work safely next to people.|Learn sensors and risk checks.
+823|Write the software that runs robots.|Learn ROS and simulation.
+824|Maintain and repair robots.|Train as a service technician.
+827|Connect machines so a factory runs smartly.|Fit sensors on one machine and show the saving.
+828|Make a digital copy of a machine or building.|Model one machine and compare with reality.
+912|Study Japan's careful, reliable robots.|Copy the habit: test, record, improve.

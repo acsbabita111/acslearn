@@ -12,7 +12,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const PAGE = path.join(ROOT, "udyam", "index.html");
+const PAGE = path.join(ROOT, "udyam-yatra.html");
 const SRC = path.join(__dirname, "data", "udyam_game_src.html");
 const CHECK = process.argv.includes("--check");
 const S = "<!-- UDYAM-GAME:START (generator/build_udyam_game.js से बना; हाथ से न बदलें) -->";

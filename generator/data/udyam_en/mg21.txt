@@ -1,0 +1,16 @@
+520|Publish religious books and calendars.|Check text with scholars and respect all faiths.
+650|Help pilgrims go for Hajj and Umrah.|Work only with approved operators.
+751|Serve people through a faith group.|Keep open accounts and help all.
+752|Manage a temple, mosque, church or gurdwara.|Learn trust rules and crowd safety.
+856|Give astrology readings, which many people treat as belief.|Be honest that it is belief, not science, and never frighten people.
+857|Advise on Vastu and Feng Shui as traditional belief.|Suggest free or low-cost changes and make no promises.
+858|Offer tarot and number readings as belief and leisure.|Never advise on health, money or law.
+859|Plan trips to holy places.|Begin with one route and honest costs.
+860|Make and sell incense and puja goods.|Start with hand-rolled incense in small packs.
+861|Teach yoga and meditation.|Take certified training and ask about health issues.
+862|Manage crowds, stay and water for pilgrims.|Learn first aid and queue planning.
+863|Make apps for prayer, books and calendars.|Get correct text and avoid heavy ads.
+864|Run a quiet retreat centre.|Begin with weekend stays.
+865|Manage the daily work of a holy place.|Keep records of donations and staff.
+1151|Perform worship and rites.|Learn correct rites and take fair fees.
+1214|Sing devotional songs in a group.|Practise weekly and follow noise timing.

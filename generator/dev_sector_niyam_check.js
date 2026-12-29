@@ -42,7 +42,7 @@ console.log("-- आ) सूची हर जगह एक जैसी");
   ck("हिंदी और English, दोनों उद्यम-पन्ने generator से ताज़ा (सेक्टर-बटन, पूरी सूची, गिनती)", r.status === 0, (r.stdout || "") + (r.stderr || ""));
   const cnt = {}; D.CARDS.forEach((c) => { cnt[c.mg] = (cnt[c.mg] || 0) + 1; });
   const total = D.CARDS.length;
-  for (const [lang, file, all] of [["hi", "udyam/index.html", "सब"], ["en", "en/industries/index.html", "All"]]) {
+  for (const [lang, file, all] of [["hi", "udyam-yatra.html", "सब"], ["en", "en/udyam-yatra.html", "All"]]) {
     const page = rd(file), a = page.indexOf("/* UDYAM-MG:START"), b = page.indexOf("/* UDYAM-MG:END */"), blk = a > -1 && b > a ? page.slice(a, b) : "";
     const rows = [...blk.matchAll(/\{id:(\d+),name:'([^']*)'\}/g)].map((m) => [+m[1], m[2]]);
     const want = (id) => (id === 25 ? N25.e + " " + (lang === "en" ? N25.en : N25.n) : D.MG[id].e + " " + (lang === "en" ? D.MG[id].en : D.MG[id].n) + " (" + cnt[id] + ")");
@@ -55,8 +55,8 @@ console.log("-- आ) सूची हर जगह एक जैसी");
       : page.indexOf('id="sectorCount">सभी ' + total + " उद्यम</div>") > -1 && page.indexOf("filtered.length===" + total + "?'सभी " + total + " उद्यम'") > -1;
     ck(file + ": कुल गिनती तीनों जगह असली (" + total + ")", c3);
   }
-  if (!rd("udyam/index.html").includes("UDYAM-GAME:START")) { /* हिंदी पन्ने की पूरी सूची (गेम वाले पन्ने पर सूची दिखती ही नहीं: 15-Dec-2026): हर सेक्टर के नीचे ठीक एक «उपरोक्त में कोई नहीं», और 25वाँ ख़ाली कार्ड */
-    const page = rd("udyam/index.html"), a = page.indexOf("UDYAM-SUCHI:START"), b = page.indexOf("UDYAM-SUCHI:END"), blk = a > -1 && b > a ? page.slice(a, b) : "";
+  if (!rd("udyam-yatra.html").includes("UDYAM-GAME:START")) { /* हिंदी पन्ने की पूरी सूची (गेम वाले पन्ने पर सूची दिखती ही नहीं: 15-Dec-2026): हर सेक्टर के नीचे ठीक एक «उपरोक्त में कोई नहीं», और 25वाँ ख़ाली कार्ड */
+    const page = rd("udyam-yatra.html"), a = page.indexOf("UDYAM-SUCHI:START"), b = page.indexOf("UDYAM-SUCHI:END"), blk = a > -1 && b > a ? page.slice(a, b) : "";
     const det = blk.split('<details class="us-d">').slice(1), i25 = blk.indexOf('<details class="us-d us-25">');
     const body = det.map((d, i) => (i === det.length - 1 && i25 > -1 ? d.slice(0, d.indexOf('<details class="us-d us-25">')) : d));
     ck("पूरी सूची: 24 सेक्टर, हर एक के सबसे नीचे ठीक एक «" + LIB.NONE_NAME + "» (कार्डों के बाद)", det.length === 24 && body.every((d) => (d.match(/<li class="us-none">/g) || []).length === 1 && d.lastIndexOf('<li class="us-none">') > d.lastIndexOf("<li><a href=") && d.indexOf(N0.name) > -1));
@@ -119,7 +119,7 @@ console.log("-- आ-2) एक ही भाषा, अपने-आप अपड
   const hunar = all.filter((c) => c.url && !kk[c.id] && !seen[c.url] && (seen[c.url] = 1));
   ck("कोर्स-सूची का पन्ना: हुनर के तैयार कोर्स की हाथ की सूची (READY_IDS) नहीं रही; नियम data से (" + hunar.length + " कोर्स)", cp2.indexOf("READY_IDS = [") === -1 && cp2.indexOf("READY_IDS.map") === -1 && cp2.indexOf("!kk[c.id] && !seen[c.url]") > -1 && hunar.length >= 10);
   /* उद्यम-पन्ना: कार्ड की कोर्स-कड़ियाँ निकली सूची से */
-  const up = rd("udyam/index.html"), ks = up.slice(up.indexOf("const UDY_K="), up.indexOf("/* UDYAM-MG:END */")), UK = new Function(ks + ";return {UDY_K:UDY_K,f:udyCourseLinks};")();
+  const up = rd("udyam-yatra.html"), ks = up.slice(up.indexOf("const UDY_K="), up.indexOf("/* UDYAM-MG:END */")), UK = new Function(ks + ";return {UDY_K:UDY_K,f:udyCourseLinks};")();
   const ukBad = Object.keys(X.card).filter((n) => { const e = X.card[n], k = UK.UDY_K[n]; return !k || k.k !== e.k || (k.l || "") !== (e.l || "") || k.c.map((c) => c[1]).join() !== e.c.map((c) => c[3]).join(); });
   const multi = Object.keys(X.card).find((n) => X.card[n].c.length > 1);
   ck("उद्यम-पन्ना: कार्ड की कोर्स-कड़ियाँ निकली सूची से (" + Object.keys(UK.UDY_K).length + " कार्ड); कई कोर्स वाले कार्ड पर हर कोर्स की अपनी कड़ी; साँचे में हाथ की कड़ी नहीं",

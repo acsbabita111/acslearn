@@ -65,7 +65,7 @@ console.log("-- अ) उद्यम की पूरी सूची");
   const r = cp.spawnSync(process.execPath, [path.join(__dirname, "build_udyam_suchi.js"), "--check"], { encoding: "utf8" });
   ck("generator ताज़ा: build_udyam_suchi.js --check", r.status === 0, (r.stdout || "") + (r.stderr || ""));
   const A = new Function(rd("assets/udyam_data.js") + ";return ALL_SECTORS;")();
-  const page = rd("udyam/index.html");
+  const page = rd("udyam-yatra.html");
   const a = page.indexOf("UDYAM-SUCHI:START"), b = page.indexOf("UDYAM-SUCHI:END");
   /* 28-Dec-2026: पूरी सूची अब /sector.html के 24 कार्डों में है (build_sector_page.js v1.3); /udyam/ पर Founder (15-Dec) के कहने से नहीं */
   const secPage = rd("sector.html"), blk = secPage.slice(secPage.indexOf('<div class="sm-grid">'), secPage.indexOf('<div class="sm-note">'));
@@ -145,7 +145,7 @@ console.log("-- इ) कूड़ा-पहरा (प्रकाशित ह�
 {
   const rootFiles = PUB.filter((f) => f.indexOf("/") === -1);
   const ROOT_OK = new Set(["CNAME", "robots.txt", "manifest.json", "logo.png", "sw.js", "script.js", "style.css", "acs-style.css", "acs-universal.css",
-    "sitemap.xml", "sitemap-core.xml", "sitemap-udyam.xml", "sitemap-bhasha.xml", "sitemap-hunar.xml", "sitemap-network.xml"]);
+    "sitemap.xml", "sitemap-core.xml", "sitemap-udyam.xml", "sitemap-udyam-en.xml", "sitemap-bhasha.xml", "sitemap-hunar.xml", "sitemap-network.xml"]);
   const strange = rootFiles.filter((f) => !f.endsWith(".html") && !ROOT_OK.has(f));
   ck("जड़ में सिर्फ़ जानी-पहचानी फ़ाइलें (पन्ने, sitemap, sw.js, script.js, तीन CSS, logo …)", strange.length === 0, "अनजान: " + strange.join(", "));
   const twin = rootFiles.filter((f) => /\.(js|json)$/.test(f) && PUBSET.has("assets/" + f));

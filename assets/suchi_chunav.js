@@ -290,7 +290,7 @@
         h += '<button type="button" class="s4-it" data-c="' + esc(x.c) + '">' + NM(x.h, x.e) +
           (al ? '<span class="s4-m">' + TT("alt") + ": " + NM(al.h, al.e) + "</span>" : "") +
           '<span class="s4-m">' + TT("num") + " " + esc(x.c) + " · <span>" + esc(m[0]) + "</span>" + kd + "</span></button>" +
-          (x.slug ? '<div class="s4-m" style="margin:-2px 0 4px 8px"><a href="/udyam/' + esc(x.slug) + '.html" target="_blank" rel="noopener">' + TT("about") + " ↗</a></div>" : "");
+          (x.slug ? '<div class="s4-m" style="margin:-2px 0 4px 8px"><a href="' + (/^hi/i.test(document.documentElement.lang || "hi") ? "" : "/en") + '/udyam/' + esc(x.slug) + '.html" target="_blank" rel="noopener">' + TT("about") + " ↗</a></div>" : "");
       }
       if (out.length > n) h += '<button type="button" class="s4-more">' + TT("more") + "</button>";
       L.innerHTML = h;

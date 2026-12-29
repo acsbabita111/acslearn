@@ -1,0 +1,60 @@
+442|Run a play school for small children.|Make rooms safe and hire caring trained staff.
+443|Run a primary school.|Learn recognition rules and visit three good schools.
+444|Run a secondary school.|You need approved land, teachers and labs.
+445|Run a school linked to CBSE or ICSE.|Read the board's affiliation rules first.
+446|Run a school with an international course.|Study the course body's rules and costs.
+447|Teach children with special needs.|Take recognised training and work with parents.
+448|Support families who teach at home.|Make weekly plans and check local law.
+449|Teach school lessons online.|Start with one subject and a small group.
+450|Run a school with a hostel.|Child safety, food and wardens come first.
+451|Teach school lessons with a job skill.|Add one real workshop skill.
+452|Run or support an engineering college.|Approval is needed; begin with labs or coaching.
+453|Run a medical college with a hospital.|This needs very large funds and strict approval.
+454|Run a business school.|Begin with short practical courses.
+455|Run a law school.|Approval of the bar body is needed.
+456|Run an arts and science college.|Link with a university before admissions.
+457|Teach farming and farm science.|Start with training on a model farm.
+458|Teach drawing, sculpture and design.|Open a weekend art class.
+459|Run a pharmacy college.|Approval and labs are needed.
+460|Teach architecture.|Approval is needed; begin with drawing and software classes.
+461|Run a university under law.|Study the act; begin with a good college.
+462|Run an ITI or polytechnic.|Choose trades that local firms need and get affiliation.
+463|Teach computer skills.|Teach ten learners on five computers.
+464|Train people for jobs.|Pick one skill and tie up with employers.
+465|Teach driving.|Get a licence, dual controls and a patient trainer.
+466|Teach beauty and hair skills.|Train on real models with hygiene rules.
+467|Teach cooking.|Offer a weekend class of six people.
+468|Teach languages.|Run a free first class to win trust.
+469|Teach music or dance.|Begin at home with small groups.
+471|Train people for airline and airport work.|Approval is needed; never promise jobs.
+472|Use technology to improve learning.|Fix one real problem of one school.
+473|Offer online courses for many learners.|Record one short course and improve from feedback.
+474|Make an app to learn a language.|Test with cards and WhatsApp first.
+475|Help students prepare for tests online.|Make 100 good questions with clear answers.
+476|Train company staff.|Offer one half-day session on one skill.
+477|Test skills and give certificates.|Fair exams and clear standards matter more than paper.
+478|Teach coding in a short intensive course.|Make learners finish a real project.
+479|Teach students online one to one.|Begin with two students and regular reports.
+480|Make learning apps for children.|No ads, no data tracking; ask parents.
+481|Test job skills online.|Build one fair test with an expert.
+482|Find and test new medicines.|Study pharmacy and join a lab.
+483|Improve seeds, soil and farm methods.|Run a neat field trial with a college.
+484|Study space and build space tools.|Join a science club and learn coding and physics.
+485|Find new and better materials.|Learn testing machines in a lab.
+486|Do research on artificial intelligence.|Repeat one published result on your own.
+487|Study weather and climate change.|Learn data work with free climate data.
+488|Study the sea and its life.|Volunteer on coast surveys.
+489|Defence research is done in government and approved labs.|Study science and apply through official notices.
+490|Study policy and advise leaders.|Write one clear paper on a local issue.
+491|Publish research papers and books.|Learn editing and honest peer review.
+592|Study how Nordic countries teach and care for people.|Bring one idea, such as learning by play, to your school.
+732|Run exams and mind-skill tests.|Use trained experts and keep results private.
+794|Do research in colleges.|Assist a professor and learn data and writing.
+796|Study society through surveys and interviews.|Do one village survey with consent.
+800|Solve problems for industry in a lab.|Offer testing to small factories.
+802|Search and study old sites.|Digging needs permission; join an official team.
+929|Study how Singapore draws foreign students.|Focus on quality and trust.
+1116|Teach Class 1 to 12 students at home.|Begin with one subject and monthly tests.
+1117|Teach spoken English for daily work.|Teach 20 useful sentences each week.
+1118|Teach sewing, embroidery or beauty work.|Begin with five learners and real orders.
+1120|Run a library or quiet reading room.|Good light, water and silence are enough to begin.

@@ -1,0 +1,63 @@
+163|Build houses from foundation to finish for families.|Work under a mason or contractor and learn cost per square foot.
+164|Build apartment blocks and sell or hand over flats.|Begin with small contracts; approvals come before digging.
+165|Build shops, offices and halls.|Start with repair and renovation of shops.
+166|Plan and build whole colonies with roads, water and light.|Learn land papers and approvals with an experienced developer.
+167|Build low-cost homes that are strong and small.|Study government housing schemes and simple designs.
+168|Make house parts in a factory and fit them on site.|Try one small prefab room or office cabin.
+169|Build homes that save power, water and material.|Add daylight, airflow and rainwater storage to one house.
+170|Fit smart lights, locks, cameras and sensors in homes.|Set up your own home first as a demo.
+171|Plan and decorate rooms for homes and shops.|Do one room on a small budget and take before-and-after photos.
+172|Design and plant gardens for homes, schools and hotels.|Learn local plants that need little water.
+173|Build and repair roads and lanes.|Begin with village lane contracts and quality tests.
+174|Lay tracks and build stations and bridges for railways.|Enter as a labour or material subcontractor.
+175|Build metro lines and stations.|Get a skill in rebar, survey or safety and join a contractor.
+176|Build runways, terminals and hangars.|Supply material or skilled teams to the main builder.
+177|Build docks, jetties and breakwaters.|Learn marine concrete and diving support.
+178|Build bridges and flyovers.|Train in shuttering, steel fixing and load safety.
+179|Build dams and water barriers.|Join as a survey, concrete or safety worker.
+180|Lay pipelines for drinking water and farms.|Learn pipe joining and pressure testing.
+181|Put up towers and wires that carry power.|Take height-safety training before climbing.
+182|Install and maintain mobile towers.|Learn climbing safety and basic electrical work.
+183|Dig and line tunnels for roads, rail and water.|Work with a tunnelling crew; air and roof safety come first.
+184|Build shafts and roads inside mines.|Get mine-safety training and join a licensed firm.
+185|Lay oil and gas pipelines.|Become a certified pipe welder or fitter.
+186|Build solar power fields.|Learn panel mounting and wiring on a rooftop job.
+187|Put up wind turbines.|Get height and crane safety training.
+188|Nuclear plants are built by governments and approved firms.|Aim for certified welding, civil or quality jobs.
+189|Build hospitals with clean rooms, lifts and gas lines.|Start with clinic repair and hygiene-friendly finishes.
+190|Build stadiums and sports grounds.|Begin with school grounds and small courts.
+191|Develop land with roads, power and sheds for factories.|Study one successful industrial estate and its rules.
+192|Develop special zones with easier rules for exporters.|Learn the zone law and offer services to units inside.
+393|Turn raw land into ready plots with roads and drains.|Check title, land use and approvals before any payment.
+397|Advise owners on cost, design, contractor and quality.|Keep a cost record of five local projects.
+398|Plan how towns use land, roads, water and parks.|Study planning and learn mapping software.
+399|Use technology to improve city light, traffic, water and waste.|Solve one small problem for a ward office.
+510|Design buildings that are safe, useful and good-looking.|A degree and registration are needed in most countries; begin as a draughtsman.
+563|Make or sell cement.|Start as a dealer and keep bags dry.
+564|Make or sell steel bars for buildings.|Learn bar grades and sell with test papers.
+565|Make bricks and tiles.|Try fly-ash or cement bricks, which need no burning.
+568|Supply and fit glass for buildings.|Learn cutting, safe carrying and tempered glass rules.
+569|Make or sell PVC and CPVC pipes.|Begin as a dealer and train plumbers to fit them.
+570|Make or sell plywood and boards.|Learn grades and water resistance from a dealer.
+571|Make or sell floor and wall tiles.|Open with samples and tie up with tile masons.
+572|Sell and apply waterproofing for roofs and bathrooms.|Fix three leaking roofs and give a written guarantee.
+997|Make paver blocks and interlocking tiles.|Start with rubber moulds and a small vibrating table.
+998|Supply and fit roofing sheets and sheds.|Avoid asbestos dust; offer colour-coated steel instead.
+1024|Build walls, plaster and floors as a mason.|Work with a skilled mason and master level, line and mix.
+1025|Lay tiles and marble neatly.|Practise cutting and levelling on a small bathroom.
+1026|Fit and repair taps, pipes and tanks.|Learn PVC joining and leak finding with a plumber.
+1027|Make and fit doors, windows and shelves.|Learn measuring and joints before power tools.
+1028|Weld gates, grills and frames.|Use a helmet, gloves and shoes from the first day.
+1029|Fix shuttering and tie steel bars for concrete.|Learn to read bar drawings and check supports.
+1030|Do POP work and false ceilings.|Practise a plain ceiling before fancy designs.
+1031|Drill borewells and repair hand pumps.|Learn pump parts and test water after repair.
+1032|Fit glass and aluminium doors, windows and partitions.|Learn accurate measuring; cut glass cannot be joined.
+1033|Put up safe scaffolding for building work, also abroad.|Take a recognised scaffolding course and always clip your belt.
+1034|Fit factory pipes and do TIG and MIG welding.|Pass a welding test and keep your certificate.
+1035|Install and service central air-conditioning.|Start with split ACs, then learn chillers and gas safety.
+1037|Fit gypsum boards, drywall and insulation.|Learn framing and joint finishing on one wall.
+1038|Fix steel bars and paint industrial surfaces.|Wear a proper mask for blasting and painting.
+1159|Wire homes and shops and fix electrical faults.|Learn with a licensed electrician; switch off and test before touching.
+1167|Hire out and operate JCBs, cranes and mixers.|Get operator training and a licence before you drive.
+1203|Grind and polish marble and mosaic floors.|Rent a machine for the first jobs and control dust with water.
+1208|Do daily building work such as carrying, digging and mixing.|Register for a labour card, wear a helmet and learn one trade while working.

@@ -261,8 +261,10 @@ function acsLangHome(c){ return c==="hi" ? "/" : "/"+c+"/"; }
 function acsLangTargets(c){
   var P=location.pathname||"/", seg=P.split("/"), i, at=-1, out=[];
   for(i=1;i<seg.length;i++){ if(seg[i]==="hi"||ACS_LANG_HOMES[seg[i]]){ at=i; break; } }
+  if(/^\/en\/industries\/(index\.html)?$/.test(P) && c==="hi") return ["/udyam/"];
   if(at===1 && seg[1]!=="hi"){ var r=seg.slice(2).join("/"); out.push(c==="hi" ? "/"+r : "/"+c+"/"+r); }   /* /te/x → /x या /ko/x */
   else if(at>=1){ var s2=seg.slice(); s2[at]=c; out.push(s2.join("/")); }                                 /* /courses/hi/x → /courses/te/x */
+  else if(c==="en" && /^\/udyam\/(index\.html)?$/.test(P)){ out.push("/en/industries/"); }   /* उद्यम का मुख्य पन्ना: English पता अलग */
   else if(c!=="hi"){ out.push("/"+c+P); }                                                                 /* /career.html → /te/career.html */
   return out;
 }
@@ -274,7 +276,9 @@ function acsLangGo(c, ev){
     var pp=document.getElementById("acsTranslatePanel"); if(pp&&pp.classList) pp.classList.remove("open");
     return false;
   }
-  var home=acsLangHome(c), list=acsLangTargets(c).filter(function(u){ return u!==home; }), i=0;
+  var home=acsLangHome(c), list=acsLangTargets(c), i=0;
+  if(c!=="hi" && c!=="en" && /\/(udyam|industries)(\/|-)/.test(location.pathname||"")) list=list.concat(/\/udyam\/$/.test(location.pathname) ? ["/en/industries/"] : acsLangTargets("en"));   /* 29-Dec-2026, Founder 21:45: उद्यम के पन्ने बाक़ी भाषाओं में न हों तो English में, होम पर नहीं */
+  list=list.filter(function(u){ return u!==home; });
   function next(){
     if(i>=list.length || typeof fetch!=="function"){ location.href=home; return; }
     var u=list[i++];
@@ -466,7 +470,7 @@ document.addEventListener("keydown",function(e){ if(e.key==="Escape") acsCloseMe
       bTop.onclick=function(){ try{window.scrollTo({top:0,behavior:"smooth"});}catch(e){window.scrollTo(0,0);} };
       var bBack = document.createElement("a");
       bBack.className="udy-fbtn"; bBack.textContent="←";
-      bBack.href = isUdyam ? "/udyam/" : (fbOwn ? "/"+fbSeg+"/" : "/"); bBack.setAttribute("aria-label", fbBack); bBack.title = fbBack;
+      bBack.href = /^\/en\/udyam\/.+/.test(P) ? "/en/industries/" : isUdyam ? "/udyam/" : (fbOwn ? "/"+fbSeg+"/" : "/"); bBack.setAttribute("aria-label", fbBack); bBack.title = fbBack;
       bBack.onclick=function(ev){ if(history.length>1){ ev.preventDefault(); history.back(); } };
       fw.appendChild(bTop); if(!isHome) fw.appendChild(bBack);
       document.body.appendChild(fw);

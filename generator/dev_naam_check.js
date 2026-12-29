@@ -81,7 +81,7 @@ ok(bad.filter(b => b[0].startsWith("N3")).length === 0, "N3 पुराना �
 /* N4 नया नाम अपनी जगह */
 function rd(p) { try { return fs.readFileSync(path.join(ROOT, p), "utf8"); } catch (e) { return ""; } }
 function cnt(s, t) { return s.split(t).length - 1; }
-const U = rd("udyam/index.html");
+const U = rd("udyam-yatra.html");
 ok(cnt(U, NAYA) >= 5, "N4 /udyam/ पन्ने पर «उद्यम यात्रा» 5 से कम बार (" + cnt(U, NAYA) + ")");
 ok(U.indexOf("शून्य से शिखर तक: उद्यम यात्रा") > -1, "N4 /udyam/ की सीढ़ी पर «शून्य से शिखर तक: उद्यम यात्रा» नहीं");
 ok(U.indexOf("ग्लोबल साउथ के युवाओं को समर्पित उद्यम यात्रा") > -1, "N4 /udyam/ पर «ग्लोबल साउथ के युवाओं को समर्पित उद्यम यात्रा» नहीं");

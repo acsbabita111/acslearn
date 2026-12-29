@@ -1,0 +1,23 @@
+87|Make basic chemicals from oil and gas.|Enter through plant operation, lab or supply work.
+108|Make plastic granules and resins.|Begin with recycled granules.
+532|Make common chemicals for industry.|Start as a licensed trader; storage safety first.
+533|Make special chemicals in small lots.|Learn one product with a chemist.
+534|Make or sell fertiliser and crop protection.|Take a licence and teach safe dose.
+535|Make paints and coatings.|Begin with wall putty and distemper.
+536|Make glues for wood, paper and shoes.|Test strength with local carpenters.
+537|Make rubber mats, seals and parts.|Start with moulded parts for local machines.
+538|Make plastic buckets, caps and parts.|Buy one small moulding machine after orders.
+539|Make fibre and resin composites.|Make tanks or sheets and wear a mask.
+540|Make colours for cloth, paint and paper.|Trade first; avoid banned dyes and treat waste water.
+541|Supply oxygen, nitrogen and other gases.|A licence and cylinder training are a must.
+542|Make bath and laundry soap.|Learn the exact recipe and test skin safety.
+543|Make shampoo and hair oil.|Get a cosmetic licence and make small batches.
+544|Make creams and cosmetics.|Use approved ingredients and a clean room.
+545|Make toothpaste and tooth powder.|Follow cosmetic rules and test each batch.
+546|Make washing powder and liquid.|Start with liquid detergent and use gloves.
+547|Make floor, glass and toilet cleaners.|Never mix acid and bleach; label clearly.
+548|Make baby powder, wipes and care goods.|Safety tests come before sale.
+549|Make sanitary pads.|Keep the room clean and teach safe disposal.
+550|Make perfume, attar and deodorant.|Begin with alcohol-free attar in small bottles.
+551|Make tissue, napkins and hygiene goods.|Cut and pack from big rolls first.
+1185|Make matchboxes.|A licence is needed, and children must never work here.

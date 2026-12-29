@@ -1,0 +1,51 @@
+89|Make ethanol fuel from cane, maize or waste.|A licence is needed; start with crop supply.
+90|Make biodiesel from used oil and seeds.|Collect used cooking oil from hotels first.
+93|Install and run solar power.|Do rooftop jobs with a trained electrician.
+94|Build and run wind power.|Check wind data, then train in service.
+95|Make power from flowing water.|Study a small stream project with an engineer.
+96|Use heat from the earth for power and warmth.|Learn site study and drilling support.
+97|Make cooking gas from dung and waste.|Build one home plant and keep flames away.
+98|Make power from sea tides.|An early field; join coastal research.
+99|Make hydrogen with clean power.|Learn electrolysis and gas safety.
+100|Store power in large batteries.|Learn battery testing and fire safety.
+101|Make solar panels.|Begin with small panels from bought cells.
+102|Make parts for wind turbines.|Supply one part or do blade repair.
+103|Pack safe drinking water.|A food licence, standard mark and lab tests are needed.
+104|Clean water for homes and factories.|Learn testing and small RO plants.
+105|Clean waste water before release.|Train as a plant operator.
+106|Collect, sort and process waste.|Serve 50 homes with separate wet and dry waste.
+107|Recycle paper, plastic, glass and metal.|Learn grades and find a steady buyer.
+264|Handle hospital and hazardous waste.|Only authorised units may do this; training is a must.
+589|Nuclear power is run by governments and licensed firms.|Study engineering or safety and apply officially.
+695|Recycle old electronics.|Get authorisation; never burn wires.
+696|Turn old clothes into fibre and new goods.|Sort clothes and make cleaning cloths.
+697|Turn food waste into feed, gas or compost.|Collect from five hotels daily.
+698|Recover metal from city waste.|Begin with legal scrap sorting.
+699|Make goods that rot safely in soil.|Test how long your item takes to break down.
+701|Turn waste into better products.|Make bags or decor from old cloth.
+702|Run a factory with almost no waste.|Weigh your waste for a month.
+703|Make goods with a low carbon effect.|Measure before you claim.
+765|Collect and sell scrap from homes.|Use gloves, fair weights and a fixed route.
+835|Build tools that reduce climate harm.|Pick one: power, water, waste or farming.
+836|Prepare environment and social reports for firms.|Learn the reporting format.
+837|Count a firm's carbon output.|Learn the standard method and do one shop.
+838|Tell firms how climate can hurt them.|Map flood and heat risk for one site.
+839|Protect plants and animals for income.|Start a native plant nursery.
+841|Make supply chains cleaner and fairer.|Check one supplier's transport and labour.
+843|Help firms plan zero net carbon.|Begin with power saving.
+844|Use climate data to guide choices.|Learn Python and free climate data.
+845|Grow seaweed for food, feed and gel.|Learn with coastal growers and permits.
+847|Measure the sea with buoys and sensors.|Train in marine instruments.
+849|Make power from waves and tides.|Follow pilot projects.
+850|Build wind power at sea.|Get sea-safety and turbine training.
+852|Turn sea water into fresh water.|Learn RO and safe salt disposal.
+853|Remove plastic from rivers and sea.|Trap waste in one drain before the river.
+855|Trade carbon credits.|Learn the standards; beware of fake credits.
+904|Study how China makes solar goods at low cost.|Learn sourcing and quality tests.
+1128|Sell and fit solar lamps and street lights.|Offer service after sale.
+1129|Sell inverters, UPS and solar batteries.|Work out load before advising.
+1130|Clean and maintain solar panels.|Clean in the cool morning and use a safety belt.
+1147|Empty septic tanks with a tanker.|No one should ever enter a tank; gas kills.
+1148|Control termites, rats and mosquitoes.|Take a licence and keep children and pets away.
+1149|Fit rainwater harvesting systems.|Fit one roof filter and tank.
+1150|Clean drains, ponds and water sources.|Use machines, and never send a person into a closed drain.

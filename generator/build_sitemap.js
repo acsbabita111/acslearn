@@ -66,7 +66,7 @@ const main = [
   "/", "/hi/mission.html", "/udyam/", "/courses/hi/",
   "/join.html", "/verify/", "/hi/network.html", "/vani/", "/contact/hi/",
   "/career-kit.html", "/career.html", /* (28-Dec-2026) करियर टेस्ट का एक ही पन्ना: /career.html; aptitude-test.html रास्ता है, सूची में नहीं */
-  "/bhasha.html", "/hunar.html", "/udyam-shuruat.html" /* v2.2: तीन hub-पेज */, "/sector.html" /* v2.9 (02-Dec-2026): 24 सेक्टर एक नज़र में */
+  "/bhasha.html", "/hunar.html", "/udyam-shuruat.html", "/udyam-yatra.html", "/en/udyam-yatra.html" /* v2.2: तीन hub-पेज */, "/sector.html" /* v2.9 (02-Dec-2026): 24 सेक्टर एक नज़र में */
 ].concat([
   "/registration-guide.html",
   "/refund.html", "/privacy.html", "/terms.html",
@@ -129,6 +129,7 @@ const network = NW.pageUrls(NW.loadRecords()).filter(u => fs.existsSync(path.joi
 const SECTIONS = [
   ["sitemap-core.xml",   main],
   ["sitemap-udyam.xml",  intros],
+  ["sitemap-udyam-en.xml", intros.map(u => "/en" + u).filter(u => fs.existsSync(path.join(ROOT, u.slice(1))))],   /* 29-Dec-2026: 1172 English परिचय (build_udyam_24.js) */
   ["sitemap-bhasha.xml", bhasha],
   ["sitemap-hunar.xml",  hunar],
   ["sitemap-network.xml", network]

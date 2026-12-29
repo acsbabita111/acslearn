@@ -1,0 +1,36 @@
+233|Make or distribute low-cost generic medicines.|A drug licence and a pharmacist are needed; begin with distribution.
+234|Make the active chemicals used in medicines.|Enter through a lab job in quality or production.
+235|Vaccine making is done in highly controlled licensed plants.|Train in microbiology, cold chain or quality work.
+236|Use living cells to make medicines.|Study biotechnology and begin in a lab.
+237|Make herbal and Ayurvedic products.|Work with a qualified expert and get the right licence.
+238|Make or sell homeopathic products.|Take a licence and never promise a cure.
+239|Make or supply devices such as thermometers and wheelchairs.|Start with supply and repair of simple devices.
+240|Make or service test machines used in labs.|Learn calibration and service first.
+241|Supply beds, gloves, syringes and linen to hospitals.|List what five clinics buy every month.
+242|Make surgical tools of fine steel.|Learn forging and polishing in a tool cluster.
+243|Run a clinic or hospital with qualified staff.|A registered doctor and permits come first; begin small.
+244|Connect patients to doctors by phone or video.|Partner with registered doctors and protect patient data.
+245|Help patients who travel for treatment.|Tie up with approved hospitals and give written costs.
+246|Run a dental clinic.|Only a qualified dentist can treat; others can manage or supply.
+247|Give eye tests, glasses and eye care.|Work with a trained optometrist and refer serious cases.
+248|Give counselling and mental health support.|Get proper training and refer urgent cases to a hospital.
+249|Care for older people at home or in a centre.|Learn first aid, lifting and gentle communication.
+250|Send nurses and helpers to patients at home.|Verify every worker and keep a doctor on call.
+251|Run ambulances for emergencies.|Learn permits, first aid and vehicle equipment rules.
+252|Run or support a blood bank.|A licence is a must; begin by organising donor camps.
+253|Improve crops through tissue culture and gene science.|Learn plant tissue culture in a small lab.
+254|Use microbes and enzymes for industry.|Work in a fermentation lab first.
+255|Find useful products in sea life, such as algae.|Begin with seaweed or algae products.
+256|Grow human tissue for treatment and research.|Study biology and join a research lab.
+257|Treat disease by correcting genes.|This is hospital research; enter through science study.
+258|Test DNA for health, farming or legal need.|Work with an accredited lab and guard privacy.
+261|Grow cells in labs for research and medicine.|Learn sterile work with a trained team.
+262|Study stem cells for future treatment.|Join approved research; avoid clinics that promise miracle cures.
+263|Make or supply medicines for animals.|Take a licence and work with a vet.
+590|Develop new medicines on the Swiss model.|Build skill in chemistry, trials or data.
+795|Run medical trials safely for drug makers.|Learn good clinical practice and ethics rules.
+928|Study Singapore's cluster of labs, hospitals and drug firms.|Use its idea: work close to a college and a hospital.
+1046|Give physiotherapy and joint care at home.|A qualified physiotherapist must plan treatment; learn helper skills first.
+1047|Collect blood samples at home for a lab.|Train in safe sample taking and tie up with a certified lab.
+1048|Treat animals, vaccinate and give artificial insemination.|Take official training; only a vet may prescribe.
+1174|Guide people on daily food and nutrition.|Study dietetics and send sick people to a doctor.

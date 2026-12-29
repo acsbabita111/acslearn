@@ -1,7 +1,8 @@
 /* sw.js — ACS service-worker (network-first HTML · cache-first असेट · offline.html)
    ⚠️ CSS/JS बदलें तो CACHE_VERSION ज़रूर बढ़ाएँ। पूरा version-इतिहास CHANGELOG-sw.md में (13-Sep ऑडिट H7: 133 KB → छोटा, हर version-जाँच पर हल्का download)। */
 /* v724: 20-Oct लाल10-स खेप-1 — kkb Cyrillic-5 (ba sah bua tyv kjh) असली-content regen */
-const CACHE_VERSION = 'v1040';  // 2026-12-29 सब पन्नों पर ऊपर एक-सी पट्टी, एक ही मेन्यू, नीचे दो लाइन; मेन्यू-पन्नों पर "ACS से जुड़िए"
+const CACHE_VERSION = 'v1042';  // 2026-12-29 उद्यम पन्ना 24 कार्ड में, 1172 उद्यम हिंदी और English दोनों में, सेक्टर की साझा कंपनी-सूची हटी
+// पिछला 'v1040'  // 2026-12-29 सब पन्नों पर ऊपर एक-सी पट्टी, एक ही मेन्यू, नीचे दो लाइन
 // पिछला 'v1022'  // 2026-12-28 login किए हुए व्यक्ति को करियर पन्ने पर 10 टेस्ट वाला हिस्सा पल भर नहीं चमकता + सलाह = करियर टेस्ट का वही पन्ना
 // पिछला 'v1020'  // 2026-12-28 करियर टेस्ट का एक ही पन्ना (दीदी की बातचीत + 10 टेस्ट की तुलना) + "काम भेजो, जाँच पाओ" बड़े पैनल के अंदर
 // पिछला 'v1018';  // 2026-12-28 भारत की 8 और भाषाएँ (अब 53) + होम पर सिर्फ़ 3 काम, नई तिरंगा पट्टी, खेल वाला शीर्षक : cache-first असेट
@@ -168,6 +169,11 @@ const PRECACHE_URLS = [
   '/acs-style.css',
   '/assets/acs-universal.js',
   '/assets/acs-patti.js',
+  '/assets/udyam24.css',
+  '/assets/udyam24.js',
+  '/assets/udyam-card.css',
+  '/assets/udyam-card-lib.js',
+  '/assets/udyam-card.js',
   '/script.js',
   '/logo.png',
   '/assets/acs-config.js',

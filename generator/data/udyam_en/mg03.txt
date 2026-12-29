@@ -1,0 +1,79 @@
+111|Make or roll steel into bars, sheets and shapes.|Start as a steel trader or fabricator to learn grades.
+112|Make aluminium windows, utensils, ladders and frames.|Begin with door and window work using ready sections.
+113|Make copper and brass fittings, utensils and parts.|Learn casting and polishing in a working unit.
+114|Make steel beds, almirahs, racks and chairs.|Start with orders for school desks and shop racks.
+115|Make or supply pipes, bends and joints for factories.|Learn sizes and pressure ratings while trading.
+116|Build steel sheds, frames, stairs and towers.|Learn welding and drawing reading, and wear full safety gear.
+117|Make electric wire and cable to safety standards.|Begin as a dealer and learn the standard mark rules.
+118|Melt metal and pour it into moulds to make parts.|Work in a foundry first; hot metal needs strict safety.
+119|Cut, bend and join sheet metal into boxes, ducts and panels.|Start with one bending machine and local job work.
+120|Make springs, bolts, nuts and screws.|Find one factory that needs a regular size.
+121|Make ploughs, trolleys, threshers and tractor tools.|Repair farm tools first and note what breaks.
+122|Make mixers, hoists and small building machines.|Begin with repair and hire of concrete mixers.
+123|Make or repair machines used in mines.|Supply spare parts to nearby quarries.
+124|Make machines that fill, seal and label packs.|Start with small hand-operated sealing machines.
+125|Make and repair looms, knitting and sewing machine parts.|Work with weavers and fix their common faults.
+126|Make grinders, fryers, dryers and other food machines.|Use food-grade steel and test with one food unit.
+128|Make or service printing and cutting machines.|Learn service work in local presses first.
+129|Make or repair water pumps and motors.|Start with motor rewinding and pump repair.
+130|Assemble, sell or rent generators.|Begin with repair and rental for events.
+131|Make cars, or parts and sub-assemblies for car makers.|Enter as a small parts supplier to a bigger vendor.
+132|Make scooters and motorcycles, or assemble kits.|Begin with parts, repair or electric conversion where legal.
+133|Make trucks and buses or build bodies on chassis.|Start with body building and repair work.
+134|Make tractors or their parts for farms.|Supply one part, such as a hitch or seat.
+135|Make electric vehicles, batteries or chargers.|Begin with e-rickshaw or scooter service and battery testing.
+136|Make spare parts for vehicles.|Pick one fast-moving part and match its quality.
+137|Make or retread tyres and rubber parts.|Start with retreading or moulded rubber parts.
+138|Make and fit windscreens and vehicle glass.|Begin with a mobile glass-fitting service.
+139|Make vehicle lights, sensors, horns and wiring.|Repair wiring sets to learn common faults.
+140|Build motorcycles and custom bikes.|Learn frame, engine and road-law limits before changing any bike.
+141|Make aircraft or their parts under strict approval.|Enter with precision parts and quality training.
+142|Make helicopters or serve their makers.|Train in aviation maintenance or composites.
+143|Design, build and repair drones.|Build one small drone and learn the flying rules.
+148|Make exact parts for aircraft and rockets.|Learn CNC work and quality records.
+150|Build ships and barges.|Begin with welding, painting or fitting in a shipyard.
+151|Build and maintain sea oil platforms.|Get sea-safety and welding certificates first.
+152|Submarine work is done by navies and approved yards.|Aim for a skilled job or an approved supply contract.
+153|Build fishing boats of wood, fibre or steel.|Start with repair and fibre coating of small boats.
+154|Build yachts and pleasure boats.|Learn fibre work and interior finishing.
+155|Make cranes, conveyors and loaders for ports.|Begin with spare parts and maintenance.
+158|Repair, clean and paint ships.|Take safety training and join a dock contractor.
+159|Design ships and boats on paper and computer.|Learn design software and basic boat stability.
+160|Make window glass and industrial glass.|Start with cutting, edging and tempering orders.
+161|Coat metal with chrome, zinc or powder paint.|Begin with powder coating and plan safe waste handling.
+162|Make fibreglass tanks, sheets and strong light parts.|Learn moulding with one simple product and wear a mask.
+505|Design how factory products look, work and are made.|Redesign one common tool and show the improvement.
+506|Turn an idea into a useful, buildable product.|Make a cheap model and let ten people try it.
+553|Make paper bags, boxes and wraps.|Start with paper bags for sweet and medicine shops.
+554|Make plastic pouches, bottles and tubs.|Learn recycling and plastic rules in your state.
+555|Make or supply glass bottles and jars.|Trade bottles for honey and pickle makers first.
+556|Make metal cans and tins for food and paint.|Find a steady buyer before buying a machine.
+557|Make printed film and pouches for snacks and spices.|Begin as a printer's agent for small brands.
+558|Make corrugated boxes for shops and online sellers.|Start with cutting and stitching ready sheets.
+559|Make packs from paper, leaf, bagasse and other natural material.|Replace one plastic item for a local eatery.
+560|Make clean packs for medicines.|Learn drug-packing rules; hygiene checks are strict.
+561|Make safe packs for food.|Use only food-grade material and keep test papers.
+562|Make gift boxes and premium packs.|Design three sample boxes for weddings and sweets.
+573|Make crates, foam and wraps that protect goods in transit.|Ask movers and factories what breaks most.
+610|Study the Brazil model of building smaller aircraft for short routes.|Enter through parts, repair or design skills.
+825|Print parts and models layer by layer from a computer file.|Start with one desktop printer and local model orders.
+829|Develop strong, light or heat-proof materials.|Study materials testing and work with a college lab.
+830|Make parts with very exact sizes.|Learn measuring tools and CNC programming.
+831|Make very small parts for watches, phones and medical tools.|Train in micro-machining before buying machines.
+832|Make products in dust-free rooms.|Learn cleanroom clothing and air-control rules.
+901|Make toys, household goods and small items at scale as in China.|Copy the method, not the brand: one product, many units.
+902|Make heavy machines and steel structures as in China.|Begin with fabrication for bigger firms.
+905|Study how China makes electric vehicles with close battery supply.|Start with charger or battery-pack service.
+914|Use the Toyota way: no waste, right quantity, steady quality.|Remove one waste from your own workshop this week.
+917|Build ships in blocks as in South Korea.|Learn block welding and lifting safety.
+919|Make high-grade steel as in South Korea.|Learn quality testing in a steel unit.
+933|Make vehicle parts and assemble cars as in Thailand.|Join the supply chain with one pressed or moulded part.
+945|Improve work a little every day with the whole team.|Hold a five-minute daily talk and fix one small problem.
+1009|Make school notebooks and registers.|Start before the school season with ruled paper from a mill.
+1010|Make chalk and dusters for schools.|Use a small mould set and dust-less chalk mix.
+1015|Make nails, barbed wire and mesh.|Buy one used machine and sell to hardware shops.
+1017|Make garlands, bouquets and incense from dried flowers.|Tie up with a temple or hall for used flowers.
+1018|Make paper cups, plates and food boxes.|Compare machine cost with local daily demand first.
+1019|Make packing crates for fruit and vegetables.|Ask traders for the exact size they use.
+1020|Print labels, barcode stickers and packing tape.|Begin with a small label printer for local brands.
+1186|Make pencils and simple stationery.|Assemble from ready wood slats and leads first.

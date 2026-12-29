@@ -1,0 +1,48 @@
+/* udyam-card.css v1.0 (29-Dec-2026): उद्यम के आवाज़ वाले कार्ड। फ़ोन: एक परदा = एक कार्ड; लैपटॉप: पूरे पन्ने पर। */
+.uk{--c:#1565C0;margin:18px 0;min-height:560px}
+.uk *{box-sizing:border-box}
+body.uk-on .lsn-wrap{max-width:1560px!important;width:auto}body.uk-on .lsn-head,.uk-pura{max-width:900px;margin-left:auto!important;margin-right:auto!important}
+.uk-top{text-align:center;margin:0 0 14px!important}
+.uk button{font-family:inherit;font-weight:700;font-size:20px;line-height:1.2;border:0;cursor:pointer;min-height:52px;border-radius:14px;padding:10px 24px}
+.uk-all{background:#2E7D32;color:#fff;font-size:21px!important;box-shadow:0 4px 0 #1B5E20}
+.uk-all:active{transform:translateY(3px);box-shadow:0 1px 0 #1B5E20}
+.uk-d{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px}
+.uk-c{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 5px 18px rgba(11,31,58,.14);color:#0B1F3A;text-align:left}
+.uk-c.a{--c:#1565C0}.uk-c.s,.uk-c.p{--c:#F9A825}.uk-c.y{--c:#0B1F3A}.uk-c.h{--c:#2E7D32}.uk-c.k{--c:#B3261E}
+.uk-g{background:var(--c);min-height:124px;display:flex;align-items:center;justify-content:center;gap:14px;padding:12px}
+.uk-i{width:92px;height:92px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:52px;line-height:1}
+.uk-b{color:#0B1F3A;font-size:24px;line-height:1.3;max-width:160px}
+.uk-st{display:flex;align-items:flex-end;gap:7px;height:104px}
+.uk-st i{width:52px;border-radius:9px 9px 0 0;background:rgba(255,255,255,.5);font-style:normal;font-size:34px;line-height:1;display:block;position:relative;text-align:center}
+.uk-st i:nth-child(1){height:20px}.uk-st i:nth-child(2){height:36px}.uk-st i:nth-child(3){height:52px}.uk-st i:nth-child(4){height:66px}
+.uk-st i.h{background:#fff}.uk-st i.on{background:#0B1F3A}
+.uk-st i.on{text-indent:0}.uk-st i.on{padding:0}.uk-st i.on{overflow:visible;line-height:0;padding-top:0}
+.uk-t{flex:1;padding:14px 18px 6px}
+.uk-t small{display:block;font-size:17px;font-weight:700;color:#475569;min-height:0}
+.uk-t h2{margin:2px 0 8px!important;font-size:25px!important;line-height:1.35;color:#0B1F3A;font-weight:800;text-align:left}
+.uk-t p{margin:0 0 9px;font-size:20px;line-height:1.6;text-align:left}
+.uk-t p.uk-l{font-size:17px;color:#334155;font-weight:600}
+.uk-n{display:flex;align-items:center;justify-content:space-between;padding:6px 18px 16px;font-size:17px;color:#475569}
+.uk .uk-s{background:#E8F0FB;color:#0B1F3A;border:2px solid #1565C0}
+.uk-c.bol{outline:5px solid #F9A825}
+.uk-a{display:flex;flex-direction:column;gap:10px}
+.uk-a a{display:block;text-align:center;text-decoration:none;font-weight:800;border-radius:14px;padding:13px 10px}
+.uk-a .b1{background:#1565C0;color:#fff}.uk-a .b2{border:2px solid #2E7D32;color:#1B5E20;background:#fff}
+.uk-nav{display:none}
+.uk-en{text-align:center;font-size:18px;margin:14px 0}
+.uk-pura{margin:22px 0;border:2px solid #CBD5E1;border-radius:16px;background:#fff;padding:0 14px}
+.uk-pura>summary{font-size:21px;font-weight:800;color:#0B1F3A;padding:15px 6px;cursor:pointer}
+@media(max-width:760px){
+body.uk-on .udy-float,body.uk-on .acs-wa,body.uk-on .whatsapp-float{display:none!important}
+.uk-d{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 14px;scrollbar-width:none;overscroll-behavior-x:contain}
+.uk-d::-webkit-scrollbar{display:none}
+.uk-c{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;min-height:430px}
+.uk-n span{display:none}.uk .uk-s{width:100%;background:#1565C0;color:#fff}
+.uk-nav{display:flex;align-items:center;justify-content:space-between;margin:0!important;font-size:20px}
+.uk-nav button{background:#0B1F3A;color:#fff;min-width:84px;font-size:24px}
+.uk-nav button:disabled{opacity:.3}
+}
+.uk .uk-c{padding:0;margin:0}.uk .uk-n button{flex:0 0 auto}
+.uk-t ol{margin:0;padding-left:28px;font-size:19px}
+body.u4p.uk-on main{max-width:1560px}body.u4p.uk-on .u4h,body.u4p.uk-on main>nav,body.u4p.uk-on .u4b{max-width:900px;margin-left:auto;margin-right:auto}
+@media(max-width:760px){.uk .uk-n button{flex:1 1 auto}}

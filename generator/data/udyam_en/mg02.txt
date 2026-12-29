@@ -1,0 +1,35 @@
+68|Mine or trade iron ore and supply it to steel makers.|Begin with ore transport or trading; mining needs a government lease.
+69|Mine, transport or trade coal for power, brick and factory use.|Start with licensed transport or supply to small users.
+70|Work in gold mining, refining or testing.|Learn gold testing and hallmark rules before you trade.
+71|Mine, sort or trade rough diamonds with legal papers.|Learn sorting and grading, and buy only certified stones.
+72|Mine or trade copper ore and metal for wires and machines.|Begin with legal copper scrap to learn grades and prices.
+73|Find, mine or process lithium for batteries.|Study battery supply chains; mining itself needs large money and permits.
+74|Trade or refine cobalt used in batteries and strong metals.|Learn origin checks, as buyers ask for child-labour-free proof.
+75|Mine, refine or supply nickel for steel, plating and batteries.|Start by supplying plating shops with small tested lots.
+76|Mine bauxite or make aluminium from it.|Begin with aluminium scrap or sheet trading.
+77|Uranium is a nuclear mineral handled only by governments and licensed bodies.|Look for a job or a supply contract with a licensed body; private trade is not allowed in many countries.
+78|Find, separate and supply rare earths used in magnets and electronics.|Begin with learning magnet and e-waste recovery.
+79|Quarry, cut, polish and sell granite and marble.|Start as a dealer with samples before a cutting machine.
+80|Make salt from sea or brine and pack it clean.|Learn iodising and food rules for table salt.
+81|Mine or trade phosphate for fertiliser.|Begin as a licensed fertiliser dealer.
+82|Supply potash fertiliser to farms and makers.|Learn soil needs and dealer licence rules.
+83|Work in the search, drilling and supply of crude oil.|Enter through a skill such as welding, safety or drilling help.
+84|Produce, move and supply natural gas.|Learn gas safety and pipeline fitting first.
+85|Cool gas into liquid, ship it and turn it back to gas.|Start with a job or service in cold equipment and safety.
+86|Turn crude oil into petrol, diesel, wax and other products.|Enter through maintenance, lab or supply contracts.
+88|Supply CNG for vehicles and piped gas for homes.|Train in gas fitting and leak testing, then work with the local gas company.
+91|Give coal mines drilling, transport, repair and safety services.|Choose one service and learn mine safety rules.
+92|Service oil wells: cleaning, repair, testing and supplies.|Get safety training and begin under an experienced contractor.
+110|Explore the deep sea for science, minerals and mapping.|Learn diving support, sensors or marine data work first.
+566|Supply sand and crushed stone to builders.|Buy only from legal quarries and keep the transit slip.
+580|Release gas from hard rock with water pressure, where permitted.|Study water and safety rules; many places restrict it.
+608|Mine and process copper as large mines in Chile and Peru do.|Learn mine geology or machine operation as a skill.
+609|Take lithium from salt lakes, as in Chile and Argentina.|Study brine processing and water impact before any plan.
+620|Find, cut and sell opals and other gems.|Learn cutting on low-cost stones first.
+627|Mine and trade sapphires and coloured gems.|Get each stone tested by a lab before buying.
+636|Mine and smelt tin as in Indonesia and Malaysia.|Begin with solder and tin trading for repair shops.
+644|Work in oil and gas on the Gulf model, from drilling to supply.|Get a trade skill and a safety card, and go only through legal recruiters.
+848|Collect minerals from the deep sea floor, still at an early stage.|Follow the rules of the sea authority; begin with research support.
+939|Supply modern mine tools, sensors and software as in Australia.|Offer one simple tool, such as dust or truck tracking.
+995|Supply clay and filling soil for houses and roads.|Get digging permission and agree price per trip.
+996|Supply lime, brick powder and whitewash to homes and masons.|Store lime dry and tell users to protect eyes and hands.

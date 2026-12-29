@@ -161,7 +161,7 @@ function checkRobot(bodyHtml){
 /* ---------- पेज-body बनाना ---------- */
 /* MG-साझा-हिस्से — v1.2 (23-Jul काम-4ख ढाँचा): ये keys पहले उद्यम-विशेष (udy.parts) में खोजे जाते हैं;
    न मिलें तो MG_INTRO से (साझा-रूप) लिए जाते हैं — ताकि 24 MG × 1 रिसर्च से 950 उद्यम ढके जा सकें। */
-const MG_SHARED_KEYS = ["bazar", "leaders"];
+const MG_SHARED_KEYS = [];   /* 29-Dec-2026 (Founder 22:00): सेक्टर की साझा सूची बंद। हर उद्यम की अपनी सूची: data/udyam_bade_naam.js, build_bade_naam.js इसके बाद चलाओ */
 
 /* v1.2 (30-Nov-2026, Founder: "सभी होल बंद करो"): छोटी साझा झलक।
    पूरी साझा झलक (बाज़ार + बड़े नाम) जोड़ने से पन्ना 4,800 शब्द पार करे, या प्रविष्टि पर mg_saajha:false हो,
@@ -212,7 +212,7 @@ function buildCtaAfter(n, udy, K){
   } else if (K && K.many){
     map["lscale"] = K.many.map((x) => ctaHtml(x.name + " (मुफ़्त कोर्स)", x.url, "📚")).join("");
   }
-  map["yojana"] = ctaHtml("कोर्स में रजिस्ट्रेशन करें", "/join.html", "📝");
+  map["yojana"] = ctaHtml("रजिस्ट्रेशन करें", "/join.html", "📝");
   return map;
 }
 
@@ -254,7 +254,7 @@ function buildBody(n, udy, lvl){
     '<p class="lsn-meta">उद्यम-सूची क्रमांक ' + n + " · " + udy.title_note + " · मुफ़्त परिचय, बिना login</p>\n" +
     "</header>\n\n" +
     mgBlock + secsHtml + "\n\n" +
-    '<section class="udy-sec udy-demand">\n<h2>यह कोर्स पसंद है?</h2>\n' +
+    '<section class="udy-sec udy-demand">\n<h2>यह उद्यम पसंद है?</h2>\n' +
     "<p>अगर यह परिचय आपको उपयोगी लगा तो हमें लिखें। हम इस उद्यम पर और content बढ़ाएँगे।</p>\n" +
     '<p><a class="lsn-vidbtn" href="https://wa.me/919431210092?text=' +
       encodeURIComponent("मुझे " + udy.title_hi.replace(/\(.*?\)/g, "").trim() + " (n" + n + ") के बारे में और जानकारी चाहिए") +

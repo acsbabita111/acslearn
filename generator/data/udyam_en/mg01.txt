@@ -1,0 +1,160 @@
+1|Grow paddy, dry it, mill it and sell rice to homes, shops and traders.|Spend one full season with an experienced farmer and test the soil before you rent land.
+2|Grow wheat and sell it as grain or as fresh flour from a small mill.|Learn the right sowing time and seed for your area from the nearest farm office.
+3|Grow maize for grain, sweet corn, popcorn or animal feed.|Ask a feed mill or poultry farm what quality and moisture it buys.
+4|Grow pulses such as lentil, gram and pigeon pea, and clean, split and pack them.|Start with one pulse that already grows well near you.
+5|Grow soybean or mustard and sell the seed or the pressed oil.|Compare the price of seed with the price of oil before you choose.
+6|Grow sugarcane and sell it to a mill, a juice seller or a jaggery maker.|Fix your buyer before planting, because cut cane loses value fast.
+7|Grow cotton and sell clean, dry fibre to ginning mills.|Learn pest checks and clean picking on a small plot first.
+8|Grow jute, soak and strip the fibre, and sell it for bags, ropes and mats.|Check that you have enough clean water for soaking the stems.
+9|Grow or pack tea leaves and sell them loose or in small packets.|If you do not own a garden, begin by blending and packing tea bought from a trusted supplier.
+10|Grow coffee, or roast, grind and pack beans for homes and cafes.|Learn roasting in small batches and note the taste each time.
+11|Grow mangoes, or lease an orchard, and sell the fruit fresh or as pulp and pickle.|Work one season with an orchard keeper to learn picking and packing.
+12|Grow bananas, ripen them safely and supply shops, hotels and markets.|Buy healthy tissue-culture plants and protect them from strong wind.
+13|Grow grapes for eating, raisins, juice or, where the law allows, wine.|Learn pruning from a vineyard before you spend on wires and posts.
+14|Grow apples in cool areas and grade, store and sell them.|Check that your area has enough cold days for apple trees.
+15|Grow lemon, orange or sweet lime for fresh sale, juice and pickle.|Plant a few trees of two kinds and see which suits your soil.
+16|Grow avocado, a high-value fruit bought by hotels, cafes and city shops.|Ask a nursery for grafted plants and check drainage, as roots hate standing water.
+17|Grow or process cashew and other nuts, then roast, flavour and pack them.|Begin with buying, roasting and packing before you plant trees.
+18|Grow blueberries in pots or beds with acidic soil and careful watering.|Test ten plants for one season before a bigger order.
+19|Grow tomato and potato for daily markets, or store and process them.|Plant in stages so that all the crop does not come on one day.
+20|Grow spice vegetables such as chilli, garlic, ginger and coriander leaf.|Sell to nearby food stalls first; they buy every day.
+21|Keep cows or buffaloes and sell milk, curd, ghee and manure.|Start with one or two healthy animals and arrange fodder before buying.
+22|Raise goats or sheep for meat, milk and breeding stock.|Begin with a small healthy group, a dry shed and a vaccination plan.
+23|Raise broilers for meat or layers for eggs.|Visit a running farm and learn heat, feed and vaccine care for the first weeks.
+24|Raise pigs for meat and sell piglets to other farmers.|Check local demand and rules, then start with two or three healthy animals.
+25|Raise fish in ponds or tanks and sell them fresh.|Test the pond water and buy seed fish from a trusted hatchery.
+26|Keep bee boxes for honey, wax and crop pollination.|Take a short beekeeping training and begin with a few boxes near flowers.
+27|Rear silkworms, sell cocoons or reel raw silk.|Grow mulberry or the right host plant first; worms eat fresh leaves daily.
+28|Shear sheep, sort and clean wool, and sell it to spinners.|Learn clean shearing, because dirty wool gets a low price.
+29|Keep llamas or alpacas and sell their soft fibre to yarn makers.|Check if the animal is allowed and suited to your climate before anything else.
+30|Farm or trade shrimp and other seafood, kept cold from water to buyer.|Learn water testing and ice handling with a working farm or dock.
+31|Grow bamboo and sell poles, shoots and craft material.|Ask local craftsmen and builders which kind of bamboo they need.
+32|Plant teak for timber, with other crops between the rows in the early years.|Plan other income first, because teak takes many years.
+33|Tap rubber trees and sell latex or dried sheets.|Learn tapping from a skilled tapper; a wrong cut harms the tree.
+34|Grow coconuts and sell the nut, water, oil, coir and shell.|Begin with one product, such as tender coconut or fresh oil.
+35|Grow oil palm and sell fresh fruit to an oil mill.|Make sure a mill is close, as the fruit must be pressed quickly.
+36|Grow cocoa, ferment and dry the beans, and sell to chocolate makers.|Practise fermenting a small lot; it decides taste and price.
+37|Collect natural gum and resin and sell them for food, glue and medicine.|Ask the forest office about collection rules before you go in.
+38|Grow fast trees such as eucalyptus and poplar for paper mills.|Talk to a mill about its price and pick-up distance first.
+39|Buy, saw, season and sell legal timber to builders and carpenters.|Learn which trees need a cutting or transport permit.
+40|Make and sell cork products such as stoppers, boards and coasters.|Start with finished cork sheets and make small items for shops.
+41|Grow black pepper on support trees and sell dried corns.|Plant vines in shade next to trees you already have.
+42|Grow turmeric and ginger, then clean, dry and grind them.|Sell half fresh and half dried to learn which earns more.
+43|Grow cardamom in cool shade and dry the pods carefully.|Learn drying, because green colour brings a better price.
+44|Grow saffron from corms in cold fields or controlled rooms.|Trial a small tray first; corms are costly.
+45|Grow aloe vera and herbs and sell fresh leaf, gel or dried plants.|Find a buyer in writing before planting a full field.
+46|Grow low-drug hemp for fibre, seed and building material.|Check the law and licence first; in many places it is controlled.
+47|Grow quinoa, clean off its bitter coat and sell it as a health grain.|Try a small dry-season plot and a simple washing method.
+48|Grow stevia and sell dried leaves for natural sweetener.|Buy healthy plants and test how your soil drains.
+49|Grow vanilla vines, pollinate flowers by hand and cure the pods.|Learn hand pollination from a grower before planting many vines.
+50|Grow food without chemical inputs and sell it to families who ask for it.|Keep a farm diary from day one; certification needs records.
+51|Run a mill that turns grain into rice or flour for farmers and shops.|Begin with custom milling for neighbours to keep stock cost low.
+52|Press oilseeds and sell filtered, packed cooking oil.|Start with one seed and get a food licence before selling.
+53|Turn milk into paneer, curd, ghee, khoa and flavoured milk.|Make one product well and keep every vessel clean.
+54|Cut, clean, chill and pack meat for shops and kitchens.|Learn hygiene rules and arrange a legal slaughter source.
+55|Clean, freeze, dry or pack fish and shrimp for sale far away.|Learn cold storage first; quality is lost in hours.
+56|Turn fruit and vegetables into juice, pulp, chips, jam and dried slices.|Pick one seasonal crop that goes to waste near you.
+57|Make wine or beer in a licensed unit for legal sale to adults.|Ask the excise office first; this work is banned in some places.
+58|Make chocolates, bars and gift boxes.|Learn tempering at home and sell small boxes on festivals.
+59|Bake bread, buns, biscuits and cakes for daily sale.|Perfect one bread and one biscuit before adding more.
+60|Clean, cut, freeze and pack vegetables, snacks or ready meals.|Check power supply and freezer cost before buying stock.
+61|Make pickles, chutneys and preserves in clean jars.|Use one family recipe, test its shelf life and label the date.
+62|Clean, dry, grind and pack spices.|Start with turmeric, chilli and coriander from a trusted farmer.
+63|Mix balanced feed for cattle and poultry.|Learn the feed formula from an expert and test on a few animals.
+64|Grow cut flowers such as rose, marigold and gerbera for markets and events.|Ask flower sellers which days they need most stock.
+65|Raise fish in flooded paddy fields and earn from both.|Make a small trench in one field and avoid chemicals there.
+66|Press seeds slowly in small batches for fresh, high-value oil.|Let customers see the pressing; it builds trust.
+67|Collect flowers from growers and deliver them fresh to shops and events.|Learn cooling, wrapping and early-morning delivery timing.
+259|Make natural pest-control products from neem, fungi or bacteria.|Learn from a farm-science centre and check registration rules.
+260|Make biofertiliser with helpful microbes for better soil.|Begin as a dealer, then learn clean lab production.
+331|Catch, sort and sell fish from river, lake or sea.|Join an experienced crew, wear a life jacket and check fishing rules.
+552|Make food, treats, collars and beds for pets.|Start with simple accessories and learn food safety before treats.
+574|Work in legally licensed medical or industrial cannabis, only where the law allows.|Read your country's law first; without a licence this is a crime.
+575|Collect maple sap and boil it into syrup, as done in Canada.|Study a sugar-maple farm; it needs the right trees and cold nights.
+576|Supply live or frozen lobster and premium seafood to restaurants.|Learn live transport and cold chain with one small order.
+581|Raise salmon in cold clean water and sell it fresh or smoked.|Check water temperature and permits before any spending.
+585|Make or trade wine and sparkling wine on the French and Italian model.|Learn tasting and storage, and sell only with a liquor licence.
+602|Farm drought-tough crops and cattle in dry grassland areas.|Begin with sorghum or millet and a plan to store rainwater.
+606|Build your own coffee brand: beans, pack, name and story.|Test three small packs with 20 customers before printing many.
+613|Make or trade pisco and rum with a proper licence.|Check liquor law first; begin by learning tasting and trade rules.
+622|Trade legal products from Australia's managed kangaroo harvest.|Check wildlife trade rules in both countries before buying.
+642|Harvest and trade legal teak for furniture and boats.|Ask for origin papers with every log.
+649|Make or supply food prepared by halal rules.|Learn the rules from a recognised halal body and get certified.
+906|Grow high-yield hybrid rice with careful water and nursery care.|Buy new hybrid seed each season and compare it on a small plot.
+913|Use Japanese-style farm technology: sensors, small machines and neat greenhouses.|Try one sensor or one small tool and measure the saving.
+915|Make or sell Japanese-style foods such as noodles, tofu and sauces.|Learn one dish or product and test it with local cafes.
+923|Grow, roast and trade coffee as farmers in Vietnam do.|Study strong robusta coffee and sell small roasted packs.
+924|Farm and process shrimp for sale and export on the Vietnam model.|Learn pond hygiene, as disease is the main risk.
+932|Make sauces, snacks and ready foods inspired by Thailand's food trade.|Start with one sauce and one snack in small packs.
+934|Tap, dry and trade natural rubber on the Thailand model.|Learn grading of rubber sheets from a buyer.
+936|Run a dairy where cows graze on good pasture, as in Australia.|Plant improved grass on a small plot before adding animals.
+937|Raise merino sheep for very fine wool.|Learn breeding and wool grading before you buy costly animals.
+938|Raise beef cattle on open range where it is legal.|Check the law on cattle and slaughter in your area first.
+940|Grow grapes and make wine on the Australian model.|Work one harvest at a vineyard before planning your own.
+941|Raise fish and vegetables together, with fish water feeding the plants.|Build one small tank-and-tray set and run it for a season.
+942|Use sensors, maps and drones to give each plot only what it needs.|Offer a simple field-mapping service to a few farmers.
+943|Grow crops under a written agreement with a company that buys them.|Read price, quality and payment terms with someone you trust.
+951|Grow oyster or button mushrooms in a clean dark room and sell them fresh.|Begin with ten bags at home and learn to stop mould.
+953|Grow onion and garlic, cure them well and store for a better price.|Learn drying and airy storage before planting more.
+954|Grow daily vegetables such as okra, brinjal and gourds.|Plant three kinds and sell at the nearest market yourself.
+955|Grow cauliflower and cabbage for the cool season.|Raise a healthy nursery and plant in two or three batches.
+956|Grow green peas and beans and sell them fresh or shelled.|Pick young pods in the morning and sell the same day.
+957|Grow elephant foot yam and taro, which keep longer than leafy crops.|Start with clean seed tubers on well-drained land.
+958|Grow litchi and sell the fruit within hours of picking.|Fix buyers and boxes before harvest, as litchi spoils fast.
+959|Grow guava and papaya for quick, regular fruit income.|Plant papaya for early cash while guava trees grow.
+960|Grow fox nuts in ponds, or roast, grade and pack popped makhana.|Begin with grading and packing before pond farming.
+961|Grow and sell turmeric, ginger, coriander and chilli.|Dry on clean sheets, never on bare ground.
+962|Make vermicompost and cow-dung cakes from farm waste.|Start one shaded bed with the right worms and dry leaves.
+963|Offer harvesting, transplanting and spraying work as a team.|Use gloves and masks for spraying and agree the rate in advance.
+964|Sell and fit pipes, drip lines and sprinklers for farms.|Learn fitting on one demo plot and ask about subsidy rules.
+965|Sell and repair manual or electric chaff cutters.|Show every buyer safe use; blades injure careless hands.
+966|Sell feeders, drinkers and heaters to poultry farms.|List the farms within 20 km and ask what breaks most.
+967|Sell greenhouse sheet, shade net and mulch film with fitting.|Learn correct thickness and life of each sheet.
+968|Sell soil-test kits, or test soil and explain the result.|Practise on ten fields and compare with a lab report.
+969|Produce or sell packets of vegetable seed.|Buy from licensed firms and note how many seeds sprout.
+970|Sell fish feed, pond lime and approved fish medicine.|Learn dose and water testing so that farmers trust you.
+971|Make or sell solar dryers for fruit, vegetables, mushroom and fish.|Dry one local crop yourself and show the result.
+972|Run or sell small solar cold rooms that save fresh produce.|Rent space by the crate to test real demand.
+973|Sell solar light traps and pheromone traps that cut pesticide use.|Put one trap in a field and count insects for a week.
+974|Fit solar fences that keep animals out with a safe pulse.|Learn earthing and legal energisers; never use mains power.
+975|Grow azolla and hydroponic fodder as cheap green feed.|Make one small tank and feed it slowly to your own animals.
+976|Grow figs and sell them fresh or dried.|Take cuttings from a good tree and learn slow drying.
+977|Grow pineapple for fresh sale, juice and slices.|Use healthy suckers and stagger the planting.
+978|Grow pomegranate for a strong fresh-fruit market.|Learn drip watering and disease control first.
+979|Grow Indian gooseberry for candy, juice, powder and pickle.|Process a small lot at home before planting many trees.
+980|Grow peaches in cool hills and sell them quickly.|Choose a low-chill kind if winters are short.
+981|Collect or grow tamarind and sell pulp and paste.|Clean, seed and pack one lot for grocery shops.
+982|Sell jackfruit raw as a vegetable, ripe, or as chips.|Begin with cutting and packing raw jackfruit for busy homes.
+983|Grow kiwi on strong supports in cool areas.|Plant both male and female vines or there will be no fruit.
+984|Grow date palms in hot dry areas or pack good dates.|Start with cleaning and packing while the trees grow.
+985|Grow apricots and sell fresh, dried or as oil.|Learn sun-drying with clean covered trays.
+986|Collect chironji seeds, shell them and sell to sweet makers.|Follow forest rules and learn safe shelling.
+987|Collect and grade chilgoza pine nuts from hill forests.|Leave enough cones for new trees and use safe climbing tools.
+988|Grow sapota for fresh sale, shakes and dried slices.|Plant grafted trees and sell shade-loving crops between them.
+989|Grow tapioca for food, chips and starch.|Learn safe cooking, as raw tapioca can be harmful.
+990|Grow pears in cool areas and pack them for city markets.|Pick firm fruit and use soft packing.
+991|Grow ber for fresh sale, drying and candy.|Prune every year; new shoots carry the fruit.
+992|Collect mahua flowers and seeds for food and oil.|Dry flowers on clean sheets and learn local rules on their use.
+993|Grow custard apple and sell the fruit or frozen pulp.|Learn hand pollination to get more fruit.
+994|Grow strawberries in raised beds for fresh sale.|Try 200 plants with mulch and sell in small boxes.
+999|Roast and grind gram and maize into fresh sattu.|Make five kilos, pack it clean and ask for feedback.
+1000|Make and pack scented flattened rice and puffed rice.|Buy good paddy and keep the packs airtight.
+1001|Boil cane juice into clean jaggery blocks and powder.|Work one season at a jaggery unit to learn heat control.
+1002|Make papad and sun-dried wadi at home and sell them in packs.|Dry under a net so that dust stays away.
+1003|Make traditional sweets such as thekua, khaja and anarsa.|Fix one recipe by weight so that taste never changes.
+1004|Make tilkut and lai from sesame, flattened and puffed rice.|Start a month before the winter festival season.
+1005|Make gujiya, peda and laddu for festivals and shops.|Use fresh ingredients and write the date on every box.
+1006|Roast and flavour makhana and namkeen in small packs.|Test three flavours with free samples.
+1012|Make noodles, vermicelli and pasta in a small unit.|Learn drying, because wet noodles spoil.
+1013|Make soya chunks and tofu, a low-cost protein food.|Begin with fresh tofu for nearby shops and gyms.
+1014|Make ice slabs, ice cream or kulfi.|Use safe water only and check power cuts in your area.
+1021|Bake cakes, cupcakes and chocolates at home on order.|Take photos of your first ten cakes and share them nearby.
+1023|Make sattu, ragi malt and cereal for children.|Ask a nutrition worker to check the mix, and list all ingredients.
+1102|Run a shelter for cattle and stray animals with care and feed.|Arrange a vet, fodder and steady donors before taking animals.
+1168|Rent out tractors and farm machines with an operator.|Begin as an agent for owners before buying a machine.
+1187|Collect firewood and small forest produce for sale.|Ask the forest office what is allowed and take only fallen wood.
+1188|Sell fresh palm sap and palm jaggery in clean packs.|Keep sap cold and sell the same morning so that it does not ferment.
+1196|Take cattle and goats to graze for several owners.|Agree the monthly rate and the grazing area in writing.
+1207|Raise lac insects on host trees and sell lac.|Learn the season cycle from a lac grower.
+1212|Look after home and office gardens every day or week.|Learn watering, pruning and pest care for ten common plants.
+1213|Climb palms and pluck coconuts for owners.|Use a climbing machine and safety belt, and learn from a trained climber.

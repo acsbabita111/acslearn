@@ -78,7 +78,7 @@ console.log("जाँच-1 hreflang: " + hrefPages + " पेज, " + hrefTotal
 /* ---- जाँच-2: sitemap-अखंडता ---- */
 const idx = fs.readFileSync(path.join(ROOT, "sitemap.xml"), "utf8");
 if (!idx.includes("<sitemapindex")) FAIL("sitemap.xml sitemapindex नहीं है");
-const kids = [...idx.matchAll(/<loc>https:\/\/acslearn\.com\/(sitemap-[a-z]+\.xml)<\/loc>/g)].map(m => m[1]);
+const kids = [...idx.matchAll(/<loc>https:\/\/acslearn\.com\/(sitemap-[a-z-]+\.xml)<\/loc>/g)].map(m => m[1]);
 if (kids.length < 2) FAIL("sitemapindex में खंड-फ़ाइलें नहीं मिलीं");
 const seen = new Map(); let urlTotal = 0, deadLoc = 0;
 for (const k of kids) {

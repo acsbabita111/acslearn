@@ -1,0 +1,16 @@
+293|Run a building full of computers that store data.|Train as a data-centre technician.
+306|Build racks, cabling and floors for data centres.|Learn structured cabling.
+307|Supply cooling and power for data centres.|Train in HVAC, UPS and generators.
+774|Collect and sell lawful data.|Read privacy law first; consent is a must.
+775|Label pictures, text and sound to teach AI.|Do sample tasks and check quality.
+776|Make digital maps.|Learn free GIS software and map your village.
+777|Give location-based reports and services.|Solve one need, such as shop or road mapping.
+778|Turn data into useful answers.|Analyse one shop's sales in a spreadsheet.
+779|Make dashboards for managers.|Build one clear page with five numbers.
+780|Study markets for companies.|Interview 30 buyers and write one page.
+781|Study what customers want and why.|Learn honest survey questions.
+782|Share public data for all to use.|Clean and publish one open data set.
+783|Earn from data a firm already has, legally.|Remove personal details first.
+797|Run polls and surveys.|Learn fair sampling; publish the method.
+798|Forecast weather for farms, sea and events.|Study local data and share alerts from official sources.
+803|Sell useful information from satellite data.|Start with free images and one farm client.

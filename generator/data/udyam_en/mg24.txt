@@ -1,0 +1,17 @@
+145|Defence goods are made only with a government licence.|Begin as an approved supplier of cloth, boots or parts.
+146|Make or service radar and watch systems.|Learn CCTV and electronics; defence work needs approval.
+268|Protect computers and data from attack.|Learn network basics and test only with permission.
+582|Make aircraft and systems for defence.|Enter through precision parts and approval.
+652|Supply goods and services to armed forces.|Register as a vendor and start with simple items.
+891|Guard homes, shops and sites.|Verify and train each guard.
+892|Run a licensed security agency.|Get the licence, uniform and insurance.
+893|Fit CCTV and alarms.|Fit your first four-camera set neatly and respect privacy.
+894|Fit door locks, cards and fingerprint entry.|Learn one brand and offer service.
+895|Sell and service fire extinguishers and alarms.|Get certified and check refills on time.
+896|Help firms work again after a disaster.|Make a simple backup plan for one office.
+897|Help firms after a computer attack.|Learn evidence and recovery steps.
+898|Plan and manage emergencies.|Take disaster training and run one drill.
+899|Advise on safety of places and people.|Survey one site and write a report.
+900|Study crime evidence for police and courts.|A science degree and official role are needed.
+1036|Watch safety and fire risk at worksites.|Take a recognised safety course.
+1101|Help people in floods and disasters.|Learn rescue and first aid with the official team.

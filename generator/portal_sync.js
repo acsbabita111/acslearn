@@ -51,6 +51,9 @@ const STEPS = [
   ["निकली सूची", "build_suchi_index.js", [], true],
   ["कार्ड के परिचय-पन्ने", "build_udyam_intro_pages.js", [], false],          /* उद्यम-पन्ने से पहले: वह हर कार्ड का पन्ना जाँचता है */
   ["उद्यम-पन्ने (हिंदी, English)", "build_udyam_suchi.js", [], true],
+  ["उद्यम के अपने बड़े नाम", "build_bade_naam.js", [], true],
+  ["उद्यम के आवाज़ वाले कार्ड", "build_udyam_card.js", [], true],
+  ["उद्यम के 24 कार्ड और English परिचय", "build_udyam_24.js", [], true],
   ["सेवा-वस्तु की नंबर-सूची (रजिस्ट्रेशन के चार डिब्बे)", "build_suchi.js", [], true],   /* 29-Nov-2026: नंबर-कतार बदले तो यह भी */
   ["रजिस्ट्रेशन का सेक्टर-खाना", "build_sector_khana.js", [], true]
 ].concat(panelLangs.map((l) => ["पैनल का भाषा-पैक " + l, "build_panel_i18n.js", [l], true]))

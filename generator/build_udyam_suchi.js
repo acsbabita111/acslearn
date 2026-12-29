@@ -24,7 +24,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
 const LIBS = require("./lib_sector.js");   /* v1.3: निकली सूची (कार्ड → उसके चालू कोर्स) */
 const { noDash, dashesInReaderText } = require("./lib_nodash.js");   /* v1.4 */
-const PAGE = path.join(ROOT, "udyam", "index.html");
+const PAGE = path.join(ROOT, "udyam-yatra.html");
 const CHECK = process.argv.includes("--check");
 const START = "<!-- UDYAM-SUCHI:START (generator/build_udyam_suchi.js से बना; हाथ से न बदलें) -->";
 const END = "<!-- UDYAM-SUCHI:END -->";
@@ -246,21 +246,21 @@ let next = place(src, START, END, gameMode ? START + "\n" + END + "\n" : html, A
 next = place(next, K_START, K_END, kadi, K_ANCHOR, false);
 next = placeCourseCall(counts(placeMg(next, "hi"), n, "hi"));
 /* ---------- English पन्ना ---------- */
-const PAGE_EN = path.join(ROOT, "en", "industries", "index.html");
+const PAGE_EN = path.join(ROOT, "en", "udyam-yatra.html");
 const srcEn = fs.readFileSync(PAGE_EN, "utf8");
 const nextEn = counts(placeMg(srcEn, "en"), n, "en");
-for (const [nm2, txt] of [["udyam/index.html", next], ["en/industries/index.html", nextEn]]) {
+for (const [nm2, txt] of [["udyam-yatra.html", next], ["en/udyam-yatra.html", nextEn]]) {
   const sc = txt.slice(txt.indexOf("UDYAM-MG:START"), txt.indexOf("/* UDYAM-MG:END */"));
   try { new Function("renderSectors", "activeMG", "searchQ", "document", sc.slice(sc.indexOf("\n") + 1)); } catch (e) { stop(nm2 + ": बने हुए JS में गड़बड़ी: " + e.message); }
   if ((sc.match(/\{id:\d+,name:'/g) || []).length !== 25) stop(nm2 + ": सेक्टर-बटन ठीक 25 नहीं (24 + «उपरोक्त में कोई नहीं»)");
   rekhaDwar(nm2, txt);
 }
 if (CHECK) {
-  if (next !== src) stop("--check: udyam/index.html बासी है (generator चलाएँ)");
-  if (nextEn !== srcEn) stop("--check: en/industries/index.html बासी है (generator चलाएँ)");
-  console.log("🏁 --check पास: udyam/index.html और en/industries/index.html ताज़ा हैं (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»)।");
+  if (next !== src) stop("--check: udyam-yatra.html बासी है (generator चलाएँ)");
+  if (nextEn !== srcEn) stop("--check: en/udyam-yatra.html बासी है (generator चलाएँ)");
+  console.log("🏁 --check पास: udyam-yatra.html और en/udyam-yatra.html ताज़ा हैं (" + n + " उद्यम, 24 सेक्टर + «उपरोक्त में कोई नहीं»)।");
 } else {
-  for (const [P, a, b, nm2] of [[PAGE, src, next, "udyam/index.html"], [PAGE_EN, srcEn, nextEn, "en/industries/index.html"]]) {
+  for (const [P, a, b, nm2] of [[PAGE, src, next, "udyam-yatra.html"], [PAGE_EN, srcEn, nextEn, "en/udyam-yatra.html"]]) {
     if (a === b) console.log("✅ पहले जैसा: " + nm2);
     else { fs.writeFileSync(P, b); console.log("✅ लिखा: " + nm2 + " (" + a.length + " → " + b.length + " अक्षर)"); }
   }

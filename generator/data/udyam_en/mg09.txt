@@ -1,0 +1,51 @@
+360|Run a large self-service shop for daily needs.|Start with a small, clean self-service store.
+361|Run a shop for one kind of product.|Know your one product better than any other shop.
+362|Sell goods online to customers' homes.|List five products and reply to every message.
+363|Run a big shop with many sections.|Learn stock and staff control in one section first.
+364|Run a small shop open long hours.|Choose a spot near homes or a bus stop.
+365|Run a medicine shop or low-cost generic store.|A pharmacist and drug licence are needed.
+366|Sell petrol and diesel under a company licence.|Watch for official dealer notices only; beware of fake agents.
+367|Sell phones, TVs and home electronics.|Offer good service after the sale.
+368|Sell clothes in a shop.|Buy small lots and repeat what sells.
+369|Sell new or used vehicles.|Begin with checked used bikes and clean papers.
+370|Buy and sell grain, spices and other farm goods.|Learn mandi licence, grading and moisture.
+371|Sell tools and parts to factories.|Deliver one urgent item faster than others.
+373|Trade diamonds and gems.|Learn grading and deal only with certified stones.
+375|Buy and sell steel.|Learn sizes, grades and daily rates.
+376|Sell chemicals to industry.|Learn storage rules and take the needed licence.
+377|Supply food goods to shops in bulk.|Serve 20 shops on a fixed weekly route.
+378|Supply electronics from makers to shops.|Become a sub-dealer in one district.
+379|Supply medicines to chemists.|Take a wholesale drug licence and keep cold items cold.
+390|Help people buy, sell and rent homes.|Verify papers and register where the law asks.
+391|Deal in shops and offices.|Make a true list of vacant shops in one market.
+392|Deal in factory land and sheds.|Learn zoning, power load and road access.
+395|Look after property for owners.|Begin with five rented houses and monthly reports.
+400|Measure and value land and buildings.|Get survey or valuer training and registration.
+401|Rent desks and small offices.|Turn one good room into ten desks.
+402|Rent out machines and vehicles to firms.|Start with one machine that is hired often.
+646|Trade gold as in Dubai, with purity and papers.|Learn refining, hallmark and customs law.
+651|Deal in property as in Dubai.|Learn licensed-agent rules and escrow safety.
+764|Sell food or goods from a street stall.|Get a vendor card and keep one place and time.
+1064|Rent rooms to students and workers.|Give water, light, a lock and clear rules.
+1065|Rent out houses and family flats.|Make a written agreement and check identity.
+1066|Run a hostel with meals.|Food, cleanliness and safety bring word of mouth.
+1067|Rent a hall for weddings and events.|Plan parking, water, toilets and fire safety.
+1068|Take a pond or orchard on lease and sell the harvest.|Write the lease and count the trees first.
+1069|Sell ceiling, table and exhaust fans.|Stock before summer and offer fitting.
+1070|Sell coolers, heaters and geysers.|Buy by season and explain safe use.
+1071|Sell fridges, washing machines and ACs.|Tie up with a trained technician.
+1072|Sell mixers, induction stoves and irons.|Show each one working in the shop.
+1073|Sell stabilisers, switches and extension boards.|Sell only standard-marked goods.
+1074|Sell water purifiers and filters.|Test the customer's water before advising.
+1075|Sell sewing and overlock machines.|Give the buyer one free lesson.
+1076|Sell fingerprint devices and small printers to service centres.|Help with drivers and setup.
+1077|Sell or rent loudspeakers, mikes and amplifiers.|Follow noise limits and timings.
+1078|Sell vegetables, potatoes and onions in bulk.|Reach the market early and learn grading.
+1079|Sell fruit in bulk.|Never use banned ripening chemicals.
+1080|Supply milk, paneer and khoa in bulk.|Test milk daily and use clean cans.
+1081|Sell hardware, plywood and building material.|Give credit only with a limit and a record.
+1082|Run a farmers' group centre for buying and selling together.|Form a group and sell one crop jointly.
+1083|Sell aquariums, fish and filters.|Teach buyers water change and feeding.
+1193|Deliver milk to homes every morning.|Be on time, measure honestly and keep cans clean.
+1195|Sell fresh meat and chicken.|Get a licence and keep tools and floor clean.
+1209|Sell vegetables and fruit from a cart.|Buy fresh each morning and choose a fixed lane.

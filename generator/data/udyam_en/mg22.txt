@@ -1,0 +1,23 @@
+429|Run sports shows and leagues for the public.|Hold one local cup with a clear budget.
+432|Train and run video-game teams.|Set play limits and keep study first.
+433|Run a cricket club or league.|Start with a weekend tennis-ball league.
+434|Run a football club.|Form an under-15 team and a safe ground.
+435|Run a basketball club.|Use a school court in the evening.
+436|Teach and run tennis.|Rent a court and coach six learners.
+437|Train players for Olympic sports.|Pick one sport and a certified coach.
+438|Make bats, balls, nets and gear.|Repair gear first, then make one item.
+439|Run a sports academy.|A good coach matters more than a big building.
+440|Make or sell sports food.|Avoid banned drugs and false claims.
+587|Work in motor racing.|Begin with karting or racing mechanics.
+866|Manage teams, players and grounds.|Volunteer at events and learn planning.
+867|Buy and sell rights to show sport.|Learn contracts in a media firm.
+868|Organise sports events.|Plan first aid, water and time.
+869|Represent players in deals.|Know contract law and put the player first.
+870|Fantasy sport with money is banned or restricted in many places.|Check the law first; choose free skill games.
+871|Use data to improve sport.|Record and study one local team.
+872|Run climbing, rafting and flying sports.|Certified staff and insurance are a must.
+873|Run video-game contests.|Hold a small free contest and set age rules.
+874|Run a stadium or ground.|Keep bookings, light and toilets in order.
+1119|Train youth for army and police running tests.|Train safely in the morning and raise distance slowly.
+1152|Make trophies, medals and shields.|Take school orders before sports day.
+1172|Train people in a gym.|Get certified and never sell steroids.
