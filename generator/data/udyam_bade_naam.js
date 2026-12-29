@@ -1,4 +1,4 @@
-/* udyam_bade_naam.js (परत-3): हर उद्यम के अपने बड़े नाम। v1.2 · 29-Dec-2026 (Founder 22:00: एक ही सेक्टर के अलग-अलग उद्यम का अलग संसार है)
+/* udyam_bade_naam.js (परत-3): हर उद्यम के अपने बड़े नाम। v1.3 · 29-Dec-2026 (Founder 22:00: एक ही सेक्टर के अलग-अलग उद्यम का अलग संसार है)
    नियम: नाम सिर्फ़ तब, जब srot (पता) पर वह नाम लिखा मिला हो; saboot = उस पन्ने में लिखे नाम, जैसे वहाँ लिखे हैं।
    अंदाज़ या याद से कोई नाम नहीं। khet = इस धंधे का शब्द, जो उद्यम के नाम में भी हो और srot के शीर्षक में भी।
    नई सूची जोड़ने के बाद: node generator/build_bade_naam.js और node generator/dev_bade_naam_check.js */
@@ -85,10 +85,31 @@ module.exports = [
 { id: "petrol", udyam: [366], khet: ["Fuel", "Petrol"], hi: "पेट्रोल पंप", en: "petrol pumps", janch: "दिसंबर 2026",
   srot: [{ u: "https://www.mordorintelligence.com/industry-reports/india-fuel-station-market/companies", t: "India Fuel Station Companies", saboot: "Indian Oil Corporation Ltd, Bharat Petroleum Corp Ltd, Hindustan Petroleum Corporation Limited, Nayara Energy Limited, Reliance Industries Limited" }, { u: "https://www.outlookbusiness.com/news/indias-petrol-pump-count-crosses-1-lakh-doubles-in-a-decade", t: "India's Petrol Pump Count Crosses 1 Lakh", saboot: "Nayara Energy Ltd, Reliance Industries Ltd and BP, Shell" }],
   naam: [["इंडियन ऑयल", "Indian Oil Corporation"], ["भारत पेट्रोलियम", "Bharat Petroleum"], ["हिंदुस्तान पेट्रोलियम", "Hindustan Petroleum"], ["नायरा एनर्जी", "Nayara Energy"], ["रिलायंस", "Reliance Industries"], ["शेल", "Shell"]] },
-{ id: "delivery", udyam: [312], khet: ["Delivery"], hi: "सामान पहुँचाने", en: "parcel delivery", janch: "दिसंबर 2026",
+{ id: "delivery", udyam: [312, 358], khet: ["Delivery", "Courier"], hi: "सामान पहुँचाने", en: "parcel delivery", janch: "दिसंबर 2026",
   srot: [{ u: "https://www.clickpost.ai/blog/tie-up-courier-company", t: "Best Courier and Delivery Services Companies in India", saboot: "Blue Dart Express, DTDC, India Post, Delhivery, Shadowfax" }],
   naam: [["भारतीय डाक", "India Post"], ["डेल्हीवरी", "Delhivery"], ["ब्लू डार्ट", "Blue Dart Express"], ["डीटीडीसी", "DTDC"], ["शैडोफ़ैक्स", "Shadowfax"]] },
 { id: "copy", udyam: [1009], khet: ["Notebook"], hi: "कॉपी और रजिस्टर", en: "notebooks", janch: "दिसंबर 2026",
   srot: [{ u: "https://www.industrybuying.com/articles/best-notebook-brands-in-india", t: "Best Notebook Brands in India", saboot: "Classmate, Navneet, Unigo, Mead, Camlin, Luxor, Paperkraft" }, { u: "https://www.kenresearch.com/industry-reports/india-exercise-notebook-market", t: "India Exercise Notebook Market", saboot: "ITC Limited, Navneet Education Limited, Sundaram Multi Pap Limited, DOMS Industries Limited and Kokuyo Camlin Limited" }],
-  naam: [["क्लासमेट", "Classmate"], ["नवनीत", "Navneet"], ["कैमलिन", "Camlin"], ["डोम्स", "DOMS Industries"], ["सुंदरम", "Sundaram Multi Pap"], ["लक्सर", "Luxor"]] }
+  naam: [["क्लासमेट", "Classmate"], ["नवनीत", "Navneet"], ["कैमलिन", "Camlin"], ["डोम्स", "DOMS Industries"], ["सुंदरम", "Sundaram Multi Pap"], ["लक्सर", "Luxor"]] },
+{ id: "tyre", udyam: [137], khet: ["Tyre"], hi: "टायर", en: "tyres", janch: "दिसंबर 2026",
+  srot: [{ u: "https://mbaskool.com/business-lists/top-brands/16356-top-10-tyre-companies-in-india-2016.html", t: "Top 10 Tyre Companies in India", saboot: "MRF, Apollo Tyres, Balkrishna, JK Tyre, Ceat & TVS Tyres along with companies like Goodyear, PTL Enterprises, Dunlop and Govind Rubber" }, { u: "https://tickertape.in/stocks/collections/tyre-stocks", t: "Best Tyre Stocks in India", saboot: "MRF Limited, Apollo Tyres, CEAT Ltd, JK Tyre & Industries, and Balkrishna Industries" }],
+  naam: [["एमआरएफ़", "MRF"], ["अपोलो टायर्स", "Apollo Tyres"], ["सीएट", "CEAT"], ["जेके टायर", "JK Tyre"], ["बालकृष्ण इंडस्ट्रीज़", "Balkrishna Industries"], ["टीवीएस टायर्स", "TVS Tyres"], ["गुडइयर", "Goodyear"]] },
+{ id: "pipe", udyam: [569], khet: ["Pipe"], hi: "प्लास्टिक पाइप", en: "PVC pipes", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.exportersindia.com/blog/top-10-pvc-pipe-manufacturing-companies-in-india.htm", t: "Top 10 PVC Pipe Companies In India", saboot: "Supreme Industries Ltd., Astral Pipes, Vectus Industries, Finolex Pipes, Ashirvad Pipes Pvt. Ltd., Apollo Pipes Ltd., Kisan Group, Dutron Pipes" }],
+  naam: [["सुप्रीम इंडस्ट्रीज़", "Supreme Industries"], ["एस्ट्रल पाइप्स", "Astral Pipes"], ["फ़िनोलेक्स पाइप्स", "Finolex Pipes"], ["आशीर्वाद पाइप्स", "Ashirvad Pipes"], ["अपोलो पाइप्स", "Apollo Pipes"], ["वेक्टस", "Vectus Industries"], ["किसान ग्रुप", "Kisan Group"], ["ड्यूट्रॉन पाइप्स", "Dutron Pipes"]] },
+{ id: "plywood", udyam: [570], khet: ["Plywood"], hi: "प्लाईवुड", en: "plywood", janch: "दिसंबर 2026",
+  srot: [{ u: "https://okcredit.in/blog/plywood-manufacturers-in-india", t: "Plywood Manufacturers In India", saboot: "Century Plyboards India Ltd, Kitply Industries, Greenply Industries, SRG Ply & Boards, and Western India Plywood Ltd" }, { u: "https://www.housegyan.com/blog/top-plywood-companies-in-india", t: "Top 10 Plywood Companies in India", saboot: "CenturyPly, Greenply, Kitply, and Duroply, Merino" }],
+  naam: [["सेंचुरी प्लाई", "Century Plyboards"], ["ग्रीनप्लाई", "Greenply Industries"], ["किटप्लाई", "Kitply Industries"], ["ड्यूरोप्लाई", "Duroply"], ["वेस्टर्न इंडिया प्लाईवुड", "Western India Plywood"], ["एसआरजी प्लाई", "SRG Ply & Boards"]] },
+{ id: "solar", udyam: [101], khet: ["Solar"], hi: "सोलर पैनल", en: "solar panels", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.dqindia.com/semiconductors/top-20-solar-panel-companies-and-manufacturers-in-india-12775449", t: "Top 20 solar panel companies in India", saboot: "Waaree Energies, Goldi Solar, Vikram Solar, Avaada Electro, Premier Energies, Rayzon Solar, Emmvee Photovoltaic Power, Adani Solar, ReNew and Insolation Energy" }],
+  naam: [["वारी एनर्जीज़", "Waaree Energies"], ["गोल्डी सोलर", "Goldi Solar"], ["विक्रम सोलर", "Vikram Solar"], ["अवाडा इलेक्ट्रो", "Avaada Electro"], ["प्रीमियर एनर्जीज़", "Premier Energies"], ["रेज़ोन सोलर", "Rayzon Solar"], ["एमवी", "Emmvee Photovoltaic Power"], ["अदाणी सोलर", "Adani Solar"], ["रिन्यू", "ReNew"], ["इंसोलेशन एनर्जी", "Insolation Energy"]] },
+{ id: "pankha", udyam: [1069], khet: ["Fan"], hi: "पंखे", en: "fans", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.tofler.in/blog/?p=5350", t: "10 Best Ceiling Fan Brands In India", saboot: "Activa Ceiling Fan, Luminous Ceiling Fan, Orpat Ceiling Fan, Havells Ceiling Fan, Khaitan Ceiling Fan, Orient Ceiling Fan, Bajaj Ceiling Fan, Crompton Ceiling Fan, Atomberg Ceiling Fan, Candes Ceiling Fan" }],
+  naam: [["क्रॉम्पटन", "Crompton"], ["हैवेल्स", "Havells"], ["ओरिएंट", "Orient"], ["बजाज", "Bajaj"], ["खेतान", "Khaitan"], ["एटमबर्ग", "Atomberg"], ["ओरपैट", "Orpat"], ["ल्यूमिनस", "Luminous"]] },
+{ id: "taar", udyam: [117], khet: ["Cable"], hi: "बिजली के तार", en: "wires and cables", janch: "दिसंबर 2026",
+  srot: [{ u: "https://www.mordorintelligence.com/industry-reports/india-wire-and-cable-market/companies", t: "Top India Wire And Cable Companies", saboot: "Finolex Cables Ltd, V-Guard Industries Ltd, Havells India Ltd, Polycab India Ltd, KEI Industries Ltd, RR Kabel Ltd" }],
+  naam: [["पॉलीकैब", "Polycab India"], ["फ़िनोलेक्स केबल्स", "Finolex Cables"], ["हैवेल्स", "Havells India"], ["केईआई", "KEI Industries"], ["आरआर केबल", "RR Kabel"], ["वी गार्ड", "V-Guard Industries"]] },
+{ id: "sariya", udyam: [564], khet: ["TMT"], hi: "सरिया", en: "TMT bars", janch: "दिसंबर 2026",
+  srot: [{ u: "https://bricknbolt.com/blogs-and-articles/construction-guide/best-tmt-bar-in-india/", t: "Best TMT Bar in India", saboot: "Tata Tiscon 500 SD, Jindal Panther Fe 550 D TMT Bars, JSW Neosteel 500D, SAIL TMT Bars, Kamdhenu TMT Bars, Essar TMT Bars, Agni Steel TMT Rods, SRMB Steel TMT Bar" }],
+  naam: [["टाटा टिस्कॉन", "Tata Tiscon"], ["सेल", "SAIL"], ["जेएसडब्ल्यू नियोस्टील", "JSW Neosteel"], ["जिंदल पैंथर", "Jindal Panther"], ["कामधेनु", "Kamdhenu"], ["एसआरएमबी", "SRMB Steel"], ["अग्नि स्टील", "Agni Steel"]] }
 ];
