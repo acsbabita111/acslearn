@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build_mission.js v1.1 से बना, हाथ से न बदलें -->
+<!-- build_mission.js v1.3 से बना, हाथ से न बदलें -->
 <html lang="hi">
 <head>
 <meta charset="UTF-8" />
@@ -49,6 +49,20 @@ main{padding:0!important;margin:0!important;max-width:none!important}
 .mi.js .no,.mi.js h2,.mi.js p,.mi.js .bb{opacity:0;transform:translateY(46px)}
 .mi.js.on .no,.mi.js.on h2,.mi.js.on p,.mi.js.on .bb{opacity:1;transform:none;transition:opacity .6s,transform .7s cubic-bezier(.2,1.4,.4,1)}
 .mi.js.on h2{transition-delay:.16s}.mi.js.on p{transition-delay:.28s}.mi.js.on .bb{transition-delay:.4s}html{scroll-behavior:smooth}
+.kaam.yaad{display:block;border:0;border-top:6px solid #F9A825;border-radius:0;box-shadow:none;margin:0;padding:34px 12px 40px;background:#F5F7FA;color:#0B1F3A;min-height:0;overflow:visible}
+.yaad .kt{position:relative;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:1000px;margin:0 auto 26px;padding:0;text-align:center}
+.yaad .kt p{margin:0;background:#F9A825;color:#0B1F3A;border-radius:999px;padding:6px 24px;font-size:clamp(20px,5.6vw,30px);font-weight:900;line-height:1.4}
+.yaad .kt h2{margin:0;color:#0B1F3A;font-size:clamp(34px,10vw,72px);font-weight:900;line-height:1.28}
+.yaad .suno{position:static;inset:auto;width:56px;height:56px;font-size:26px}
+.yaad .al{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1300px;margin:0 auto}
+.yaad .al button{display:block;margin:0;padding:7px;border:0;border-radius:12px;background:#fff;box-shadow:0 6px 16px rgba(11,31,58,.24);cursor:pointer;width:100%}
+.yaad .al button:nth-child(5n+1){grid-column:span 2}
+.yaad .al img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:7px}
+.bd{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;background:rgba(6,17,34,.96)}
+.bd.on{display:flex}.bd img{max-width:100vw;max-height:calc(100vh - 170px);width:min(100vw,1100px);object-fit:contain}
+.bd button{position:absolute;width:68px;height:68px;border:0;border-radius:50%;background:#F9A825;color:#0B1F3A;font-size:34px;font-weight:900;line-height:1;cursor:pointer}
+.bd .x{top:12px;inset-inline-end:12px;background:#fff}.bd .p{bottom:12px;left:18px}.bd .n{bottom:12px;right:18px}
+@media(min-width:820px){.yaad .al{grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:18px}.yaad .al button:nth-child(5n+1){grid-row:span 2}.yaad .al button:nth-child(10n+6){grid-column:3/span 2}.yaad .al button{padding:10px}.kaam.yaad{padding:54px 28px 60px}.bd .p{bottom:calc(50% - 34px)}.bd .n{bottom:calc(50% - 34px)}.bd img{max-height:94vh;max-width:calc(100vw - 220px)}}
 .acs-wa,.acs-fab,.udy-float{display:none!important}
 @media(min-width:820px){.mi.kaam{min-height:calc(100vh - 86px)}.mi .bb{flex-direction:row;max-width:860px;justify-content:center}.mi .kb{flex:0 1 420px;min-height:80px}.mi .kt{padding-bottom:40px;gap:20px}.mi .no{width:70px;height:70px;line-height:70px;font-size:40px}}
 @media(max-height:560px){.mi .no{display:none}.mi h2{font-size:32px}}
@@ -83,7 +97,60 @@ main{padding:0!important;margin:0!important;max-width:none!important}
 <section class="mi mi1 kaam" id="k1"><img src="/assets/mission-photo/1.webp" width="1100" height="619" alt="" loading="lazy"><div class="kt"><span class="no" aria-hidden="true">1</span><h2>अपना काम पहचानो</h2><div class="bb"><a class="kb" href="/career.html">🧭 टेस्ट शुरू करो</a></div></div></section>
 <section class="mi mi2 kaam" id="k2"><img src="/assets/mission-photo/2.webp" width="1100" height="619" alt="" loading="lazy"><div class="kt"><span class="no" aria-hidden="true">2</span><h2>हुनर और भाषा सीखो</h2><div class="bb"><a class="kb" href="/hunar.html">🛠️ हुनर सीखो</a><a class="kb" href="/bhasha.html">💬 भाषा सीखो</a></div></div></section>
 <section class="mi mi3 kaam" id="k3"><img src="/assets/mission-photo/3.webp" width="1100" height="619" alt="" loading="lazy"><div class="kt"><span class="no" aria-hidden="true">3</span><h2>अपना उद्यम शुरू करो</h2><div class="bb"><a class="kb" href="/udyam/">🏭 उद्यम शुरू करो</a></div></div></section>
-<script>(function(){var s=document.querySelectorAll(".mi");if(!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");o.unobserve(x.target)}})},{threshold:.3});s.forEach(function(x){x.classList.add("js");o.observe(x)})})()</script>
+<section class="kaam yaad"><div class="kt"><p>8 फरवरी 2011 से</p><h2>हमारा 15 साल का सफ़र</h2></div>
+<div class="al">
+<button type="button"><img src="/gallery/applied_computer_school_51.jpg" width="800" height="600" alt="15वीं वर्षगाँठ, 8 फरवरी 2026" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_02.jpg" width="800" height="600" alt="लैब में पढ़ाई" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_16.jpg" width="800" height="600" alt="क्लास में छात्राएँ" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_23.jpg" width="800" height="600" alt="केक समारोह" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_15.jpg" width="800" height="600" alt="बगीचे में समूह" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_09.jpg" width="800" height="600" alt="कुशल युवा कार्यक्रम, बैच अक्टूबर 2021" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_11.jpg" width="800" height="600" alt="लैब में छात्राएँ" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_26.jpg" width="800" height="600" alt="क्लास में लिखते हुए" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_39.jpg" width="800" height="600" alt="दीक्षांत समारोह" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_22.jpg" width="800" height="600" alt="किताब वितरण" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_38.jpg" width="800" height="600" alt="उद्घाटन" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_04.jpg" width="800" height="600" alt="हेडफ़ोन के साथ छात्रा" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_17.jpg" width="800" height="600" alt="मैदान में क़तार" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_12.jpg" width="800" height="600" alt="लैब की लंबी क़तार" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_05.jpg" width="800" height="600" alt="बिहार कौशल विकास मिशन की छात्रा" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_30.jpg" width="800" height="600" alt="प्रमाण पत्र बैच" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_34.jpg" width="800" height="600" alt="लैब में पढ़ाई" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_31.jpg" width="800" height="600" alt="किताब वितरण" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_28.jpg" width="800" height="600" alt="समारोह और मंच" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_36.jpg" width="800" height="600" alt="जन्मदिन का केक" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_27.jpg" width="800" height="600" alt="नया साल 2019 समारोह" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_01.jpg" width="800" height="600" alt="कंप्यूटर लैब" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_19.jpg" width="800" height="600" alt="प्रशिक्षण की क़तार" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_41.jpg" width="800" height="600" alt="दीक्षांत समारोह" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_08.jpg" width="800" height="600" alt="क्लास में शिक्षक" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_25.jpg" width="800" height="600" alt="बैच मई 2022" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_03.jpg" width="800" height="600" alt="लैब में पढ़ाई" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_33.jpg" width="800" height="600" alt="कौशल केंद्र" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_18.jpg" width="800" height="600" alt="क्लास की सेल्फ़ी" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_13.jpg" width="800" height="600" alt="Certiport परीक्षा केंद्र का प्रमाण पत्र" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_07.jpg" width="800" height="600" alt="कुशल युवा कार्यक्रम बैच" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_37.jpg" width="800" height="600" alt="लैब में पढ़ाई" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_29.jpg" width="800" height="600" alt="क्लास हॉल" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_35.jpg" width="800" height="600" alt="किताब वितरण" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_14.jpg" width="800" height="600" alt="लैब में छात्राएँ" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_10.jpg" width="800" height="600" alt="कुशल युवा कार्यक्रम बैच" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_20.jpg" width="800" height="600" alt="बैच सितंबर 2021" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_21.jpg" width="800" height="600" alt="प्रशिक्षण की क़तार" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_24.jpg" width="800" height="600" alt="कंप्यूटर पर काम" loading="lazy"></button>
+<button type="button"><img src="/gallery/applied_computer_school_40.jpg" width="800" height="600" alt="बैच अगस्त 2025" loading="lazy"></button>
+</div></section>
+<div class="bd" role="dialog" aria-modal="true" aria-label="हमारा 15 साल का सफ़र"><img alt=""><button type="button" class="p" aria-label="पिछली फ़ोटो">‹</button><button type="button" class="n" aria-label="अगली फ़ोटो">›</button><button type="button" class="x" aria-label="बंद करो">✕</button></div>
+<script>(function(){var s=document.querySelectorAll(".mi");if(!("IntersectionObserver" in window))return;var o=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");o.unobserve(x.target)}})},{threshold:.3});s.forEach(function(x){x.classList.add("js");o.observe(x)})})();
+(function(){var a=[].slice.call(document.querySelectorAll(".al button")),d=document.querySelector(".bd"),g=d.querySelector("img"),i=0,x0=null,last;
+function show(n){i=(n+a.length)%a.length;var m=a[i].querySelector("img");g.src=m.getAttribute("src");g.alt=m.alt}
+function shut(){if(!d.classList.contains("on"))return;d.classList.remove("on");document.documentElement.style.overflow="";if(last)last.focus({preventScroll:true})}
+a.forEach(function(b,n){b.onclick=function(){last=b;show(n);d.classList.add("on");document.documentElement.style.overflow="hidden";d.querySelector(".x").focus()}});
+d.querySelector(".x").onclick=shut;d.querySelector(".p").onclick=function(){show(i-1)};d.querySelector(".n").onclick=function(){show(i+1)};
+d.onclick=function(v){if(v.target===d)shut()};
+document.addEventListener("keydown",function(v){if(!d.classList.contains("on"))return;if(v.key==="Escape")shut();if(v.key==="ArrowLeft")show(i-1);if(v.key==="ArrowRight")show(i+1)});
+d.addEventListener("touchstart",function(v){x0=v.changedTouches[0].clientX},{passive:true});
+d.addEventListener("touchend",function(v){if(x0===null)return;var w=v.changedTouches[0].clientX-x0;x0=null;if(Math.abs(w)>45)show(i+(w<0?1:-1))},{passive:true})})()</script>
 </main>
 
 <footer class="acs-footer" id="contact">
