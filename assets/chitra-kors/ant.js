@@ -29,34 +29,33 @@
     "#vAnt .bt{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:80px;padding:10px 14px;border-radius:20px;font:800 25px/1.25 var(--font);text-decoration:none;cursor:pointer;color:#fff;background:#0E7A3F;box-shadow:0 6px 0 #07502A}#vAnt .bt i{font-style:normal;font-size:36px;line-height:1;animation:antU .8s ease-in-out infinite alternate}#vAnt .bt:active{transform:translateY(5px);box-shadow:none}" +
     "#vAnt .c1 .bt{background:#1565C0;box-shadow:0 6px 0 #0B1F3A}#vAnt .c3 .bt{background:var(--gold);color:var(--navy);box-shadow:0 6px 0 #B56F00}" +
     "@keyframes antU{from{transform:translateX(-6px)}to{transform:translateX(5px)}}@media(prefers-reduced-motion:reduce){#vAnt .bt i{animation:none}}@media(max-height:640px){#vAnt .ck{gap:16px;padding:16px 14px}#vAnt .ck .ic{font-size:64px}#vAnt .ck p{font-size:25px}}" +
-    "#vAnt .ck.us{display:block;border:0;padding:0;background:none}#vAnt .ck.us[hidden]{display:none}#vAnt .ck.us .ust{margin:0 0 18px}#vAnt a.nx{display:flex;align-items:center;justify-content:center;min-height:72px;border-radius:18px;background:var(--navy);color:#fff;font-size:24px;font-weight:800;text-decoration:none}" +
+    "#vAnt .c4 .bt{background:var(--gold);color:var(--navy);box-shadow:0 6px 0 #B56F00}" +
     "#vAnt .rw{display:grid;grid-template-columns:72px 1fr 1fr;gap:10px;margin-top:16px}#vAnt .rw>*{min-height:64px;margin:0;font-size:21px;font-weight:800;border-radius:16px;font-family:var(--font);cursor:pointer}#vAnt .rw .pv,#vAnt .rw .sy{background:#fff;border:2px solid var(--navy);color:var(--navy)}#vAnt .rw .sy.on{background:#FFF3D6}#vAnt .rw .fw{background:var(--navy);border:0;color:#fff}#vAnt .rw.z{grid-template-columns:72px 1fr}#vAnt .rw.z .fw,#vAnt .rw.z .sy{display:none}#vAnt .bk{width:100%;margin-top:0}#vAnt .rw:not(.z) .bk{display:none}" +
     "#antGo{width:100%;margin-top:8px;font-size:22px;min-height:60px}";
   document.head.appendChild(st);
   var v = document.createElement("section"); v.id = "vAnt"; v.hidden = true;
   /* ek parda = ek card = ek sandesh = ek button */
   var ic = ["💬", "📤", "🛠️", "🤝", "🌍"], h = [wa(name + "\n" + t.rai), "#", wa(name + "\n" + t.kami + "\n" + t.no), L === "hi" ? NET : NET_EN];
-  v.innerHTML = '<div class="dt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>' + t.l.map(function (s, i) {
+  v.innerHTML = '<div class="dt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>' + t.l.map(function (s, i) {
     return '<div class="ck c' + i + (i > 3 ? " ft" : "") + '" hidden><span class="ic" aria-hidden="true">' + ic[i] + "</span><p>" + s + "</p>" +
-      (i < 4 ? '<a class="bt" href="' + h[i] + '"' + (i === 1 ? ' role="button"' : ' target="_blank" rel="noopener"') + '><i aria-hidden="true">👉</i><span>' + t.b[i] + "</span></a>" : "") + "</div>";
-  }).join("") + '<div class="ck us" hidden><div id="ustJ"></div><a class="nx" href="' + (C.next || "./") + '">' + (C.next ? t.next + " " + C.nextNo + " →" : t.all) + '</a></div>' +
+      (i < 4 ? '<a class="bt" href="' + h[i] + '"' + (i === 1 ? ' role="button"' : ' target="_blank" rel="noopener"') + '><i aria-hidden="true">👉</i><span>' + t.b[i] + "</span></a>" : '<a class="bt nx" href="' + (C.next || "./") + '">' + (C.next ? t.next + " " + C.nextNo + " →" : t.all) + "</a>") + "</div>";
+  }).join("") +
     '<div class="rw"><button class="pv" id="antPv" type="button" aria-label="←">◀</button><button class="sy" id="antSay" type="button"></button><button class="fw" id="antFw" type="button">' + t.go + '</button><button class="sm bk" id="antBack" type="button">' + t.back + "</button></div>";
   $("vQuiz").parentNode.insertBefore(v, $("vQuiz").nextSibling);
-  var SAYU = null, cs = v.querySelectorAll(".ck"), ds = v.querySelectorAll(".dt i"), say = $("antSay"), rw = v.querySelector(".rw"), at = 0, tm = 0;
+  var cs = v.querySelectorAll(".ck"), ds = v.querySelectorAll(".dt i"), say = $("antSay"), rw = v.querySelector(".rw"), at = 0, tm = 0;
   function stop() { tk++; clearTimeout(tm); A.pause(); say.textContent = t.say; say.classList.remove("on"); }
   function speak() {
     stop(); var my = tk, i = at; say.textContent = t.stop; say.classList.add("on");
     A.src = (window.ACS_AUD && window.ACS_AUD["ant-" + (i + 1)]) || BASE + "sab/ant-" + (i + 1) + ".mp3";
-    A.onended = function () { if (my !== tk) return; say.textContent = t.say; say.classList.remove("on"); tm = setTimeout(function () { if (my === tk && !document.hidden) show(i + 1); }, 8000); };
+    A.onended = function () { if (my !== tk) return; say.textContent = t.say; say.classList.remove("on"); tm = setTimeout(function () { if (my === tk && !document.hidden && i < 4) show(i + 1); }, 8000); };
     A.onerror = function () { if (my === tk) stop(); };
     var p = A.play(); if (p && p.catch) p.catch(function () { if (my === tk) stop(); });
   }
   function show(n) {
-    if (UH) UH(); stop(); at = n; for (var i = 0; i < 6; i++) { cs[i].hidden = i !== n; ds[i].className = i <= n ? "on" : ""; }
-    rw.classList.toggle("z", n === 5); $("antPv").style.visibility = n ? "" : "hidden"; window.scrollTo(0, 0);
-    if (n < 5) speak(); else if (SAYU) SAYU();
+    stop(); at = n; for (var i = 0; i < 5; i++) { cs[i].hidden = i !== n; ds[i].className = i <= n ? "on" : ""; }
+    rw.classList.toggle("z", n === 4); $("antPv").style.visibility = n ? "" : "hidden"; window.scrollTo(0, 0);
+    speak();
   }
-  var UH = null;
   function foot(x) { var f = document.querySelector(".foot"); if (f) f.hidden = !!x; }
   function open() {
     if (window.ACS_STOP) window.ACS_STOP();
@@ -64,7 +63,7 @@
   }
   say.onclick = function () { if (say.classList.contains("on")) stop(); else speak(); };
   $("antPv").onclick = function () { show(Math.max(0, at - 1)); };
-  $("antFw").onclick = function () { show(Math.min(5, at + 1)); };
+  $("antFw").onclick = function () { show(Math.min(4, at + 1)); };
   $("antBack").onclick = function () { stop(); v.hidden = true; foot(0); $("qBack2").click(); };
   var bs = v.querySelectorAll(".bt"); for (var i = 0; i < 4; i++) bs[i].addEventListener("click", stop);
   bs[1].addEventListener("click", function (e) {
@@ -72,23 +71,8 @@
     if (navigator.share) navigator.share({ title: M.lesson, text: m, url: u }).catch(function () { });
     else window.open("https://wa.me/?text=" + encodeURIComponent(m + "\n" + u), "_blank", "noopener");
   });
-  /* ustad ke saath padho: ek line ka drop-down, chunte hi naam bolta hai */
-  var UL = $("ustL"), J = $("ustJ");
-  if (UL) {
-    var UT = JSON.parse(UL.getAttribute("data-t")), as = UL.querySelectorAll("a"), d = document.createElement("div"); d.className = "ust";
-    d.innerHTML = '<h2>📖 ' + UT.h + "<small>" + as.length + " " + UT.p + '</small></h2><select aria-label="' + UT.h + '"></select><a class="kh" target="_blank" rel="noopener">' + UT.b.replace("📖", "👉") + '</a><button class="sn" type="button">' + t.say + "</button>";
-    var se = d.querySelector("select"), kh = d.querySelector(".kh"), sn = d.querySelector(".sn"), GA = new Audio();
-    for (var j = 0; j < as.length; j++) { var o = document.createElement("option"); o.value = j; o.textContent = (j + 1) + ". " + as[j].textContent; se.appendChild(o); }
-    var hush = function () { GA.pause(); sn.classList.remove("on"); sn.textContent = t.say; };
-    var play = function (u, on) { stop(); hush(); GA.src = u; if (on) { sn.classList.add("on"); sn.textContent = t.stop; } var p = GA.play(); if (p && p.catch) p.catch(hush); };
-    var pick = function () { kh.href = as[+se.value].href; };
-    GA.onended = GA.onerror = hush; pick();
-    se.onchange = function () { pick(); play(window.ACS_GHAR + "hi/awaz/ust/" + as[+se.value].getAttribute("data-k") + ".mp3"); };
-    sn.onclick = function () { if (sn.classList.contains("on")) hush(); else play(BASE + "sab/ust.mp3", 1); };
-    kh.addEventListener("click", function () { stop(); hush(); });
-    UH = hush; $("antBack").addEventListener("click", hush); se.addEventListener("focus", stop);
-    J.appendChild(d); SAYU = function () { play(BASE + "sab/ust.mp3", 1); };
-  }
+  /* ustad wale paath: yahan nahin dikhte (Founder 29-Dec-2026: pehle online course aur pariksha, uske baad ustad); kors ke panne par hain */
+  var UL = $("ustL"); if (UL) { UL.hidden = true; if (UL.previousElementSibling) UL.previousElementSibling.hidden = true; }
   var g = document.createElement("button"); g.id = "antGo"; g.type = "button"; g.className = "say"; g.textContent = t.go; g.onclick = open;
   $("score").parentNode.insertBefore(g, $("score").nextSibling);
   if ($("nextLesson")) $("nextLesson").hidden = true, $("nextLesson").style.display = "none";

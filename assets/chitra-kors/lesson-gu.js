@@ -8,7 +8,7 @@
   var D = window.ACS_DATA;
   if (!D) { $("err").hidden = false; return; }
   var M = D.meta, UNIT = M.unit || "ચિત્ર";
-  var MODE = window.ACS_MODE || {}, REVIEW = !!MODE.review;
+  var MODE = window.ACS_MODE || {}, REVIEW = !!MODE.review, EK = !REVIEW; /* EK: neeche sirf ek button (Founder 29-Dec-2026) */
   var KEY = "acs-" + M.key + (REVIEW ? "-jaanch-" + (MODE.id || "1") : "-pos");
 
   var LOGO = "/assets/chitra-kors/acs-logo.webp", BASE = window.ACS_BASE || "awaz/";
@@ -95,6 +95,7 @@
   function finish() { if (REVIEW) showSum(); else if (M.intro) location.href = "path-01.html"; else startQuiz(); }
 
   function init(d) {
+    $("say").setAttribute("data-t", $("say").textContent);
     T = d.items; CATS = d.cats; DUR = d.dur || {};
     S = [{ k: "title" }].concat(T.map(function (t) { return { k: "tool", t: t }; })).concat([{ k: "end" }]);
     deck.innerHTML = titleHTML(M) + T.map(slideHTML).join("") + endHTML();
@@ -105,16 +106,27 @@
       var list = T.filter(function (t) { return t.g === i; });
       g += '<button class="g" type="button" data-first="' + list[0].n + '" data-g="' + i + '"><span>' + esc(c) + "</span><b>" + list.length + " " + esc(UNIT) + "</b></button>";
     });
+    if (EK) g += '<button class="g" type="button" data-first="' + (S.length - 1) + '"><span>' + esc($("toQuiz").textContent) + "</span></button>";
     $("groups").innerHTML = g;
     cur = Math.min(S.length - 1, Math.max(0, parseInt(ls(KEY), 10) || 0));
     if (REVIEW) for (var n in RV) paintRv(+n);
     requestAnimationFrame(function () { realign(); update(); });
     bind();
-    var c0 = document.createElement("button"); c0.type = "button"; c0.className = "say cta0"; c0.textContent = document.querySelector("#sTitle .tbtn").textContent; c0.onclick = function () { document.querySelector("#sTitle .tbtn").click(); }; $("ctl").querySelector(".wrap").appendChild(c0);
+    if (EK) ekBanao();
     if (REVIEW) toast("દરેક ચિત્ર જુઓ અને ✔ કે ✘ દબાવો", 5000);
   }
 
   
+  /* ek hi button: ruka ho to "suno", chalte samay wahi button aadha ◀ aadha ▶ */
+  function ekBanao() {
+    document.body.classList.add("ek");
+    var w = document.createElement("div"); w.className = "ekb";
+    w.innerHTML = '<button class="say ek1" id="ek1" type="button"></button><div class="ek2"><button id="ekP" type="button" aria-label="પાછલું">◀</button><button id="ekN" type="button" aria-label="આગળનું">▶</button></div>';
+    $("ctl").querySelector(".wrap").appendChild(w);
+    $("ek1").onclick = enterCine;
+    $("ekP").onclick = function () { cineGo(-1); };
+    $("ekN").onclick = function () { if (cur === S.length - 1) { exitCine(); finish(); } else cineGo(1); };
+  }
   var warmed = {};
   function warm() {
     var step = function (i) {
@@ -142,7 +154,8 @@
     $("prog").style.width = (t ? t.n / T.length * 100 : (k === "title" ? 0 : 100)) + "%";
     $("grpBtn").textContent = (t ? CATS[t.g] : "ભાગ પસંદ કરો") + " ▾";
     $("prev").disabled = cur === 0;
-    $("next").disabled = cur === S.length - 1; document.body.classList.toggle("atstart", k === "title");
+    $("next").disabled = cur === S.length - 1; document.body.classList.toggle("atstart", k === "title"); document.body.classList.toggle("atend", k === "end");
+    if (EK) { $("ek1").textContent = k === "title" ? document.querySelector("#sTitle .tbtn").textContent : $("say").getAttribute("data-t"); $("ekP").disabled = cur === 0; }
     ls(KEY, String(cur));
   }
   function realign() { 
@@ -230,19 +243,19 @@
     var f = document.exitFullscreen || document.webkitExitFullscreen;
     if (fsEl() && f) { try { var p = f.call(document); if (p && p.catch) p.catch(function () { }); } catch (e) { } }
   }
-  function showCtl() { document.body.classList.add("showctl"); armHide(); }
+  function showCtl() { if (EK) return; document.body.classList.add("showctl"); armHide(); }
   function hideCtl() { clearTimeout(hideT); document.body.classList.remove("showctl"); }
   function armHide() { clearTimeout(hideT); if (cine && playing) hideT = setTimeout(hideCtl, 4000); }
   function enterCine() {
     cine = true; fsWas = false; setAuto(true);
     document.body.classList.add("cine"); hideCtl();
     fsOn(); realign();
-    toast("બટન જોવા માટે સ્ક્રીનને અડો કે કોઈ બટન દબાવો", 4000);
+    toast(EK ? "રોકવા માટે ચિત્રને અડો" : "બટન જોવા માટે સ્ક્રીનને અડો કે કોઈ બટન દબાવો", 4000);
     sayCur();
   }
   function exitCine() {
     if (!cine) { setAuto(false); return; }
-    cine = false; clearTimeout(swT); hideCtl(); setAuto(false); stop();
+    cine = false; if (EK) $("toast").hidden = true; clearTimeout(swT); hideCtl(); setAuto(false); stop();
     document.body.classList.remove("cine");
     fsOff(); realign(); update();
   }
@@ -379,9 +392,10 @@
       var a = e.target.closest ? e.target.closest("[data-act]") : null;
       if (a) {
         var act = a.getAttribute("data-act");
-        if (act === "start") { setAuto(false); stop(); go(1); } else if (act === "quiz") startQuiz(); else finish();
+        if (act === "start" && EK) enterCine(); else if (act === "start") { setAuto(false); stop(); go(1); } else if (act === "quiz") startQuiz(); else finish();
         return;
       }
+      if (cine && EK) { exitCine(); return; }
       if (cine) { if (document.body.classList.contains("showctl")) hideCtl(); else showCtl(); }
     });
     document.addEventListener("keydown", function (e) {
@@ -392,7 +406,7 @@
         showCtl();
         if (e.key === "ArrowRight") cineGo(1);
         else if (e.key === "ArrowLeft") cineGo(-1);
-        else if (e.key === " " || e.key === "Spacebar") { e.preventDefault(); $("say").click(); }
+        else if (e.key === " " || e.key === "Spacebar") { e.preventDefault(); if (EK) exitCine(); else $("say").click(); }
         return;
       }
       if (e.key === "ArrowRight") { setAuto(false); go(cur + 1); }
@@ -401,7 +415,7 @@
     $("grpBtn").onclick = function () {
       var gs = $("groups").children;
       for (var i = 0; i < gs.length; i++) gs[i].classList.toggle("cur", !!curTool() && +gs[i].getAttribute("data-g") === curTool().g);
-      $("sheet").hidden = false; $("sheetClose").focus();
+      $("sheet").hidden = false; $("sheetClose").focus({ preventScroll: true });
     };
     $("sheetClose").onclick = closeSheet;
     $("sheet").addEventListener("click", function (e) { if (e.target === $("sheet")) closeSheet(); });

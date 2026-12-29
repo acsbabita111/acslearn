@@ -199,3 +199,18 @@ body.cine .pic{--h:84px;height:auto}
 body.cine .pic .lg{left:12px;top:12px;width:62px;height:62px}
 body.cine .pic .lgn{left:84px;top:12px;height:62px}
 @media (orientation:landscape){body.cine .pic{--h:0px}body.cine .pic .lgn{right:auto;max-width:calc(50vw - 25vh - 90px);font-size:clamp(18px,2.2vw,28px);line-height:1.12}}
+
+/* neeche sirf ek button (Founder 29-Dec-2026): ruka ho to "suno"; chalte samay wahi button aadha ◀ aadha ▶ */
+body.ek{padding-bottom:124px}
+body.ek .ctl .row,.ek2,body.ek.cine .ek1,body.ek.atend:not(.cine) .ctl{display:none}
+.ek1{width:100%;font-size:29px;min-height:76px;animation:ctaP 1.6s ease-in-out infinite}
+body.ek.cine .ctl{display:block}
+body.ek.cine .ek2{display:flex;border-radius:16px;border:3px solid var(--navy);background:var(--gold);box-shadow:0 4px 0 var(--navy);overflow:hidden}
+.ek2 button{flex:1;min-height:70px;border:0;background:none;color:var(--navy);font-size:36px;font-weight:800;line-height:1}
+.ek2 button+button{border-left:3px solid var(--navy)}
+.ek2 button:active{background:#D98F0B}
+.ek2 button:disabled{opacity:.3}
+body.ek.cine .deck{bottom:104px}
+@media (max-height:480px){body.ek{padding-bottom:84px}body.ek .ctl{padding:5px 0 8px}.ek1{min-height:52px;font-size:24px}.ek2 button{min-height:46px;font-size:28px}body.ek.cine .deck{bottom:72px}}
+@media (prefers-reduced-motion:reduce){.ek1{animation:none}}
+.endc .say,.endc .sm{color:var(--navy)}
