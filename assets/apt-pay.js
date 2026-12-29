@@ -418,6 +418,14 @@ function srvErr(e) {
     if (seenUid && (!user || user.uid !== seenUid)) { location.reload(); return; }   /* (v2.17, S14) लॉगआउट या दूसरा खाता: पिछले खाते का नतीजा पन्ने पर न रहे */
     if (user) seenUid = user.uid;
     previewHide(!!user);
+    /* (29-Dec-2026, Founder 07:23) ऊपर का छोटा बटन: लॉगिन, या लॉगिन होने पर लॉगआउट */
+    var lb = document.getElementById("ekLog");
+    if (lb) {
+      if (user) {
+        lb.lastChild.textContent = lb.getAttribute("data-out");
+        lb.onclick = function (e) { e.preventDefault(); try { ["acs_sid", "acs_otp_sid", "acs_cur_acct", "acs_apt_li"].forEach(function (k) { localStorage.removeItem(k); }); } catch (eL) {} rulesOut(); };
+      } else { lb.lastChild.textContent = lb.getAttribute("data-in"); lb.onclick = null; }
+    }
     if (user) { rulesFirst(function () { gate(false); retryPending(); }); }
     else if (window.ACS_APT_SESSION && window.ACS_APT_SESSION.showBuy) {
       window.ACS_APT_SESSION.showBuy();

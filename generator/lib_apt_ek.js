@@ -28,6 +28,17 @@ function strings(l) {
   return T;
 }
 function once(s, a, b, m) { const n = s.split(a).length - 1; if (n !== 1) throw new Error("lib_apt_ek: " + m + " " + n + " बार मिला"); return s.replace(a, () => b); }
+/* (29-Dec-2026, Founder 07:23) भाषा और मेन्यू के बगल में छोटा लॉगिन बटन; लॉगिन होने पर वही "लॉगआउट"। शब्द पैनल के अपने अनुवाद से */
+function logBtn(l) {
+  let R = ["लॉगिन", "लॉगआउट"];
+  if (l !== "hi") {
+    const w = {}; w.window = w; require("vm").runInNewContext(rd(path.join(ROOT, "assets/i18n/panel_" + l + ".js")), w);
+    const D = w.ACS_PANEL_PACKS[l].D; R = [D["लॉगिन"], D["बाहर निकलें (Logout)"]];
+    const m = /^(.*?)\s*\((.+)\)$/.exec(R[1] || ""); if (m) R[1] = m[1].length > 9 ? m[2] : m[1];   /* छोटा बटन: लंबे वाक्य की जगह कोष्ठक वाला छोटा शब्द */
+  }
+  R.forEach(x => { if (!x || /[<>"]/.test(x)) throw new Error("lib_apt_ek " + l + ": लॉगिन बटन के शब्द नहीं"); });
+  return '<a class="acs-navbtn" id="ekLog" href="/dashboard/" data-in="' + R[0] + '" data-out="' + R[1] + '"><span class="e">🔑</span><span>' + R[0] + '</span></a><script>try{if(localStorage.getItem("acs_apt_li")==="1"){var b=document.getElementById("ekLog");b.lastChild.textContent=b.getAttribute("data-out")}}catch(e){}</script>';
+}
 function ekPage(html, l) {
   const T = strings(l), S = "<!-- PAGE-CONTENT-START -->", E = "<!-- PAGE-CONTENT-END -->", i = html.indexOf(S), j = html.indexOf(E);
   if (i < 0 || j < i) throw new Error("lib_apt_ek: PAGE-CONTENT निशान नहीं (" + l + ")");
@@ -42,7 +53,7 @@ function ekPage(html, l) {
   /* ऊपर एक ही तिरंगा पट्टी (होम वाली) */
   const fb = (html.match(/\n<div class="acs-freebar">[\s\S]*?<\/div>/) || [])[0]; if (!fb) throw new Error("lib_apt_ek: नारे की पट्टी नहीं");
   html = once(html, fb, "", "पट्टी"); html = once(html, '<header class="acs-nav">', '<header class="acs-nav ek-patti">', "header");
-  html = once(html, '\n    <div class="acs-navbtns">', fb.replace(/\n/g, "\n    ") + '\n    <div class="acs-navbtns">', "acs-navbtns");
+  html = once(html, '\n    <div class="acs-navbtns">', fb.replace(/\n/g, "\n    ") + '\n    <div class="acs-navbtns">\n      ' + logBtn(l), "acs-navbtns");
   html = once(html, '<link rel="stylesheet" href="/assets/aptitude-test.css">', ["home", "aptitude-test", "apt-cr", "apt-baat"].map(f => '<link rel="stylesheet" href="/assets/' + f + ".css?v=" + ver("assets/" + f + ".css") + '">').join("\n"), "css");
   const js = JSON.stringify(T).replace(/</g, "\\u003c");
   html = once(html, '<script src="/assets/aptitude-test.js" defer></script>', "<script>window.BT_S=" + js + ';window.BT_Q="' + (l === "hi" ? "" : "?lang=" + l) + '";</script>\n<script src="/assets/apt-baat.js" defer></script>\n<script src="/assets/aptitude-test.js" defer></script>', "engine");
