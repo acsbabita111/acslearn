@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-10",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "jTGvoItBRck",
+   "title": "Hazardous Goods Carrying Vehicle Driving Licence / हानिकारक माल परिवहन हेतु लाइसेन्स कैसे बनाए",
+   "channel": "MVI Kailash",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "kpiIbmJuquA",
+   "title": "Hazardous Waste Explained in Hindi | Types, Examples & Characteristics | Environmental Science ",
+   "channel": "SHIKSHAN SARTHI HINDI",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "mQTwLahNAwg",
+   "title": "Dangerous Goods / DG Cargo क्या है? 🚨 Full Practical Guide in Hindi | Shipping & Logistics",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "RZ4KAO54FZo",
+   "title": "Russia Chemical Export PART 17 | SDS, GHS, UN Classification & Dangerous Goods Shipping in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "Poy15xN1bcA",
+   "title": "Chemical Label पढ़ना सीखें! | GHS Hazard Pictograms Explained in Hindi | Hazard Pictogram Symbols",
+   "channel": "Fire Safety Academy",
+   "duration_sec": 598,
+   "made_for_kids": false
+  }
+ ]
+}

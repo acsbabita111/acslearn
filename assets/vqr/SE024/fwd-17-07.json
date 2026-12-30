@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-17-07",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GzLm_cGtj-c",
+   "title": "Onelap Tyrechek Tyre Pressure Gauge Review 2025 | Best Digital Gauge for Car & Bike in India",
+   "channel": "Pawan Kaimriwala",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "M2ODDj2g8Q4",
+   "title": "Correct Tyre Pressure In Winter and Summer Season | Correct Tyre Pressure for Car",
+   "channel": "Knowledge & Guidance",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "KinycjIlLHA",
+   "title": "[TOP 3]🔥Best Tyre Inflator for Car in India 2027🔥Best Air Pump For Car🔥Best Car & Bike Tyre Inflator",
+   "channel": "TechRx 360",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "UHq9Zk8KEtU",
+   "title": "How Low Tyre Pressure Effects on Your Vehicle | Tyre में हवा कम होने से भारी नुक्सान होता हैं |",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 298,
+   "made_for_kids": false
+  },
+  {
+   "id": "XSWfnKVYuwk",
+   "title": "How Does Tyre Pressure Affects The Mileage Of Bike, Car & Scooter? | Under Inflated Tyres | Hindi",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "4ZJczBviXhI",
+   "title": "Good Air Pressure Increases your Vehicle Mileage| Good Air Pressure in Activa 4G, 5G and 6G Scooter",
+   "channel": "Mr Auto",
+   "duration_sec": 393,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-07",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Lsw4XJ5NSP0",
+   "title": "DL, RC, Insurance और PUC क्या होते हैं? | Vehicle Documents Explained | DL vs RC vs Insurance vs PUC",
+   "channel": "Transport Gyan",
+   "duration_sec": 297,
+   "made_for_kids": false
+  },
+  {
+   "id": "uce_-niZUiw",
+   "title": "Vehicle Fitness Certificate Download Online in 2025| Gadi ka Fitness Certificate kaise download Kare",
+   "channel": "Technical Alokji",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "_lc6bk0SPWg",
+   "title": "PUC Certificate क्या होता है? | PUC Certificate कहां से बनवाते है? | PUC Certificate Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "1aWh-kfvGp4",
+   "title": "PUC में बड़ा बदलाव! अब OTP के बिना नहीं बनेगा सर्टिफिकेट",
+   "channel": "ONTV News",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "tr0os-nqHiw",
+   "title": "PUC Certificate Online 2026 | PUC Certificate Download Kaise Kare | Pollution Certificate",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "w6mQ6KnfvGw",
+   "title": "Download PUC Certificate Online || Vehicle Pollution Certificate Kaise Download Karen || PUCC ||",
+   "channel": "Technical Step",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "7R8VpPeW2Kw",
+   "title": "PUC Certificate Download | Pollution Certificate kaise download kare | PUC Kaise download kare",
+   "channel": "Ashu Online Wale",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "s6Dn3h4ihiE",
+   "title": "PUC Certificate Online Kaise Banaye। PUC Certificate Download Kaise। Pollution Certificate 2026",
+   "channel": "Sarkari Track",
+   "duration_sec": 299,
+   "made_for_kids": false
+  },
+  {
+   "id": "ARaGMuqbXAA",
+   "title": "PUC Certificate Online Kaise Banaye। PUC Certificate Download Kaise। Pollution Certificate 2024",
+   "channel": "Sarkari Track",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "S1RbTT7Q0Gk",
+   "title": "PUC Certificate Kaise Banaye | Pollution Certificate Apply Online 2026 | PUC Certificate Download",
+   "channel": "SMART CSC HELP",
+   "duration_sec": 402,
+   "made_for_kids": false
+  }
+ ]
+}

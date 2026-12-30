@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-05",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "luupvHsO_vQ",
+   "title": "थर्ड पार्टी और कॉम्प्रिहेंसिव इंश्योरेंस में क्या अंतर है || Third Party vs Comprehensive Insurance",
+   "channel": "Market Vani",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "E_qdqeyLxN8",
+   "title": "Comprehensive Vs 3rd Party Insurance || Best Car Insurance - 2",
+   "channel": "Saral Agarwal - Finance - Investor Gurukul",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "j9u6wUeVxuI",
+   "title": "comprehensive or third party insurance mein kya antar hai | third party or comprehensive insurance",
+   "channel": "UPCOMING WORLD TECH",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "LY6m8U0SnPs",
+   "title": "Third Party vs Comprehensive vs Own Damage | Car Insurance में कौन सा Cover करता है?",
+   "channel": "Insurance with Akash",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "diSzH3ToHF0",
+   "title": "थर्ड पार्टी बीमा क्या है? What is Third Party vs Comprehensive Insurance for Car Comparison in hindi",
+   "channel": "Jaruri Jankari",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "S3Subi6rN04",
+   "title": "what is own damage insurance, comprehensive insurance and third party insurance",
+   "channel": "Vijay Solutions",
+   "duration_sec": 303,
+   "made_for_kids": false
+  },
+  {
+   "id": "wGyFYG2P1fg",
+   "title": "Bike Insurance: Third Party vs Comprehensive! Kaunsa Plan Best Hai?",
+   "channel": "Policybazaar",
+   "duration_sec": 532,
+   "made_for_kids": false
+  },
+  {
+   "id": "DxZKGM5g95o",
+   "title": "कौन  सा  INSURANCE  सही  है  आपके  BIKE  लिए ?Comprehensive Vs Third party insurance |",
+   "channel": "Adventure with Vinod",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "W1hFgPOiB50",
+   "title": "Own Damage Vs Comprehensive Car Insurance🔥 Difference & Benefits #carinsurancetips #carpolicy",
+   "channel": "Sunny Forever",
+   "duration_sec": 330,
+   "made_for_kids": false
+  },
+  {
+   "id": "tj9hE-gQ9NQ",
+   "title": "Third Party vs Comprehensive Car Insurance 2026 | Best car insurance। Best Car insurance for car ",
+   "channel": "Shubham Auto & Finance ",
+   "duration_sec": 367,
+   "made_for_kids": false
+  }
+ ]
+}

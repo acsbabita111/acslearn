@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-18-08",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FrGVWxc3k9I",
+   "title": "Payment Fraud ₹5,022 करोड़ पार: RBI Data | UPI Fraud से कैसे बचें, धोखा हो तो क्या करें (Hindi)",
+   "channel": "BeFinPro",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "B11ugDjsiV8",
+   "title": "UPI फ्रॉड से कैसे बचें? 7 सबसे आम स्कैम और बचाव | पूरी गाइड | समझो ज़रा",
+   "channel": "Samjho Zara",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "caMk_TXAcPc",
+   "title": "Cyber Fraud के बाद पैसा वापस आता है क्या ? Amit Dubey | Hacker | Online Fraud | BOLE BHARAT",
+   "channel": "Bole Bharat",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "FsWIbyWVWzw",
+   "title": "UPI फ्रॉड के 7 तरीके और उनसे बचाव — पूरी गाइड | Sudhir Jar",
+   "channel": "Sudhir Jar",
+   "duration_sec": 221,
+   "made_for_kids": false
+  },
+  {
+   "id": "mNk3zUqRN2I",
+   "title": "ऑनलाइन फ्रॉड हो गया तो क्या करें? शिकायत कैसे करें | बचाव और उपाय हिंदी में।#onlinefrauds",
+   "channel": "Technical dev",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "XAJkfEmp7dk",
+   "title": "₹5,000 Ke Fake SMS Se ₹25,000 Ka Scam! 😨 Kya Aap QR Scan Karoge? #shorts",
+   "channel": "monkeypravachan",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "oiHBdCF4v9k",
+   "title": "UPI Fraud कैसे होता है? RBI की चेतावनी और बचाव का सच",
+   "channel": "ArthVanta Finance",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "1lpXHfXBT60",
+   "title": "ALERT: UPI Fraud Ka Naya Tarika Exposed |  Bachao Apna Paisa | Yeh UPI Scam 2026 mein sabse zyada |",
+   "channel": "Knowledge AI",
+   "duration_sec": 599,
+   "made_for_kids": false
+  },
+  {
+   "id": "EoIPmABtpmM",
+   "title": "UPI Fraud se Kaise Bachein — 7 Scams aur Bachav | Paisa Formula",
+   "channel": "Paisa Formula",
+   "duration_sec": 535,
+   "made_for_kids": false
+  },
+  {
+   "id": "7gDE75irPCE",
+   "title": "Online Banking Fraud: नेट और फोन बैंकिंग को कैसे करें सिक्योर? जान लीजिए फ्रॉड से बचने के 5 तरीके",
+   "channel": "News State",
+   "duration_sec": 368,
+   "made_for_kids": false
+  }
+ ]
+}

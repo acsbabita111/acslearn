@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-13",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "PwHYMM9lbpM",
+   "title": "Delivery challan e-way bill generation 2025 | How to make e-way bill with delivery challan",
+   "channel": "Maurya AFT Classes",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "eXKRXcZFgUU",
+   "title": "E Way Bill Kaise Banaye | e-way bill kaise generate karen | How to Generate Eway Bill",
+   "channel": "V.K TAX CONSULTANCY",
+   "duration_sec": 157,
+   "made_for_kids": false
+  },
+  {
+   "id": "HP7ey3Q6kj4",
+   "title": "E-Way Bill और इनवॉइस में क्या फर्क है? जानिए पूरी डिटेल",
+   "channel": "KAITH INSTITUTE",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZL3IKrN3SuE",
+   "title": "How to Generate E Way Bill (Detailed) | E Way Bill Kaise Banaye | How to Generate Eway Bill #eway",
+   "channel": "BRIGHT E-LEARNING",
+   "duration_sec": 236,
+   "made_for_kids": false
+  },
+  {
+   "id": "sJuE7Xy-MYk",
+   "title": "Bill from dispatch from e way bill | Bill to ship to e way bill | E-Invoice | E-Way Bill | GST | Tax",
+   "channel": "Accountrix",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "3Sf4hqiFH8A",
+   "title": "How to Update Part B of E Way Bill l How to update Vehicle number in E way Bill l",
+   "channel": "General knowledge ki Duniya",
+   "duration_sec": 222,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wz5NO7PWjxk",
+   "title": "Make Sales Bill with E-invoice & E-way Bill in Tally Prime 6.0 #tallymarks #gstbilling #gstfiling",
+   "channel": "Dhruv Pandey",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "F5YnYm_-CV4",
+   "title": "Multi Vehicle E Way Bill Kaise Banaye | One E way Bill Multi Vehicle Update |Multivehicle Eway Bill",
+   "channel": "BRIGHT E-LEARNING",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "SaM-UgZt2Qg",
+   "title": "e-Way Bill क्या होता है? | What is e-Way Bill in Hindi? | E-way Bill Use? E-way Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "-jTkjCRhT-c",
+   "title": "Generate E-Way bill in Tally Prime | Tally Prime mei  E-Way bill  बनाये",
+   "channel": "Kaur Studio",
+   "duration_sec": 338,
+   "made_for_kids": false
+  }
+ ]
+}

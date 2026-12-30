@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-03",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "2bL87XDscoM",
+   "title": "commercial driving licence kaise banaye  (how to DL four transport)in Hindi",
+   "channel": "Ankit D'Souza",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "PYWioKx0UaQ",
+   "title": "जानो Commercial और Transport Licence क्या होता है ? और इससे कौन कौन सी गाड़ी चलाई जा सकती है ?",
+   "channel": "Technical Alokji",
+   "duration_sec": 215,
+   "made_for_kids": false
+  },
+  {
+   "id": "8uYWO3fisps",
+   "title": "जानिए OLA, UBER और Taxi चलाने के लिए कौन सा Driving Licence बनेगा | Driving Licence For Taxi India 🔥",
+   "channel": "Transport Gyan",
+   "duration_sec": 242,
+   "made_for_kids": false
+  },
+  {
+   "id": "9xgf1nl2OSw",
+   "title": "Types of Driving licence in India | जानिए भारत में ड्राइविंग लाइसेंस कितने प्रकार के होते है 🔥",
+   "channel": "Technical Alokji",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "-cTnTYythTU",
+   "title": "जानो Bus और Truck चलाने के लिए कौन सा Driving Licence बनवाए ? | Bus & Truck driving licence in India",
+   "channel": "Technical Alokji",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "hSvIvvFJN6U",
+   "title": "types of driving licence in india||driving licence||vehicle categories related to driving license",
+   "channel": "Technical MK Dear",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "erz4lt0tiko",
+   "title": "LMV Licence से बाईक और कमर्शियल गाड़ियां चला सकते हैं ? | Can I drive Commercial Vehicle form Lmv DL",
+   "channel": "Transport Gyan",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bch9s-dgMFc",
+   "title": "Transport (Commercial) Driving License in CG Complete Information कैसे बनवाएं? पूरी जानकारी",
+   "channel": "Excellent Sunil Sir",
+   "duration_sec": 322,
+   "made_for_kids": false
+  },
+  {
+   "id": "6v0SRxH8Jgs",
+   "title": "Non-TR licence transfer to TR licence || Non TR LMV licence convert to TR licence",
+   "channel": "Techno Shahin",
+   "duration_sec": 574,
+   "made_for_kids": false
+  },
+  {
+   "id": "-9HfBDch-YY",
+   "title": "2026 में ड्राइविंग लाइसेंस बनाने के लिए कौन कौन से दस्तावेज होने चाहिए ? | DL Making Documents India",
+   "channel": "Technical Alokji",
+   "duration_sec": 345,
+   "made_for_kids": false
+  }
+ ]
+}

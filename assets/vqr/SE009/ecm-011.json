@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-011",
  "language": "hi",
- "checked_on": "2026-12-11",
- "expires_on": "2027-01-10",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -14,7 +14,7 @@
   {
    "id": "mQIANZXfDio",
    "title": "5 Business Ideas for Recurring Income | Business for 2027 #business #AshishAgarwal",
-   "channel": "Ashish Agarwal | Business & Franchise Mentor",
+   "channel": "Ashish Kumar Agarwal - Franchise Batao",
    "duration_sec": 125,
    "made_for_kids": false
   },

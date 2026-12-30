@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-02",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "v5xyd5q7oDI",
+   "title": "LMV Licence से कौन कौन सी गाड़ी चला सकते हैं ? | LMV Vehicle List in India | LMV-NT Vehicle list ",
+   "channel": "Transport Gyan",
+   "duration_sec": 185,
+   "made_for_kids": false
+  },
+  {
+   "id": "QiWH1PM_SMg",
+   "title": "जानिए LMV-TR Licence से कौन-कौन सी गाड़ियां चला सकते हैं | Vehicle List for LMV-TR Licence in India",
+   "channel": "Transport Gyan",
+   "duration_sec": 199,
+   "made_for_kids": false
+  },
+  {
+   "id": "hSvIvvFJN6U",
+   "title": "types of driving licence in india||driving licence||vehicle categories related to driving license",
+   "channel": "Technical MK Dear",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "9xgf1nl2OSw",
+   "title": "Types of Driving licence in India | जानिए भारत में ड्राइविंग लाइसेंस कितने प्रकार के होते है 🔥",
+   "channel": "Technical Alokji",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "TdSb5Kq5Gvs",
+   "title": "LMV vs HMV Licence: कौन-सा Driver कौन-सी गाड़ी चला सकता है? | TruckMitr",
+   "channel": "TruckMitr_Official",
+   "duration_sec": 125,
+   "made_for_kids": false
+  },
+  {
+   "id": "VB5Lc97A4cE",
+   "title": "What is LMV Licence | LMV लाइसेंस से कौन कौन गाड़ी चला सकते है ? Transport or Non Transport |",
+   "channel": "MOTO 89T",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "CgKHDQscZBQ",
+   "title": "Lmv , Mcwg Driving License पर कौन कौन से वाहन चला सकते है? | lmv vehicle,  mcwg vehicle | 2023 |",
+   "channel": "itz Deepak",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "6MwjNAdxFes",
+   "title": "LMV Licence से कौन-कौन सी गाड़ियां चला सकते हैं? 🚗 | LMV 7500kg Vehicle List | LMV Licence Rules ",
+   "channel": "Transport Gyan",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "fL2aSp5Ccf4",
+   "title": "जानो LMV Licence से कौन कौन सी गाड़ी चला सकते हैं ? | LMV Vehicle List 2026 in India | LMV Licence ",
+   "channel": "Transport Gyan",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "R0KCttBEGSI",
+   "title": "Driving Licence Categories Explained | LMV, MCWG, TRANS, HMV Licence | Types of Driving Licence 2026",
+   "channel": "Technical Alokji",
+   "duration_sec": 396,
+   "made_for_kids": false
+  }
+ ]
+}

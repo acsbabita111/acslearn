@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-18-04",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1unw6vNiFjM",
+   "title": "how to download offline maps on google maps | google map offline kaise use kare | google map offline",
+   "channel": "SkyTech Ankit",
+   "duration_sec": 145,
+   "made_for_kids": false
+  },
+  {
+   "id": "zXClk-b319w",
+   "title": "Google Maps Offline Kaise Download Kare | How To Download Offline Map on Google",
+   "channel": "Digital Pundit",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "zzYE03g0qQ0",
+   "title": "How To Download Offline Maps On Google Map | Ofline Map Kaise Download Kare | Google Map Tricks 2026",
+   "channel": "KK Tips 777",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "oG8l4avltPY",
+   "title": "google maps offline navigation | offline google maps | offline map kaise use karte hain | #map ",
+   "channel": "RM RAJU Tech",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "O9sEiJlz714",
+   "title": "बिना इंटरनेट मैप कैसे चलाएं? | Organic Maps App Full Guide (Offline GPS)",
+   "channel": "Technical Toss",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "Dl2JMN83OHU",
+   "title": "🔥 Google Maps Offline Map Kaise Download Kare? | Bina Internet Google Map Kaise Chalaye 2026",
+   "channel": "Mobile Tech Chetu",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "eK_LAVNmdUk",
+   "title": "How to Use Google Maps Without Internet | Offline Maps Tutorial",
+   "channel": "Gaddibaaz",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "KTHxMlS7V7E",
+   "title": "Google map offline use kaise kare 2026 | how to download offline map on Google maps | Offline map ",
+   "channel": "Techjagdish Help",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "QfP72Z6LuPE",
+   "title": "offline map and alpine quest ki setting /offline map kaise download karen",
+   "channel": "Map learning",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "8Dix5sYE_Yw",
+   "title": "Offline Map App | Internet Ke Baghair Maps Kaise Use Karein? | Best Offline Maps 2026",
+   "channel": "Anwar Said Official",
+   "duration_sec": 206,
+   "made_for_kids": false
+  }
+ ]
+}

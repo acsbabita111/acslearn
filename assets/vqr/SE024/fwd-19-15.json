@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-15",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vRr-rWhbM-I",
+   "title": "How to Get International Driving Licence in India - इंटरनेशनल ड्राइविंग लाइसेंस बनवाने का प्रोसेस",
+   "channel": "ISHAN LLB",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "-ld03CjwbZk",
+   "title": "Getting International Drivers Permit in India || Complete Guide on International Drivers Permit",
+   "channel": "PRATIK JAIN vlogs",
+   "duration_sec": 348,
+   "made_for_kids": false
+  },
+  {
+   "id": "PGfTGXcc1ZQ",
+   "title": "How to Get International Driving Licence in India? International driving permit",
+   "channel": "Pratik Jain SHORTS -Travel",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "nDXG20sMPog",
+   "title": "ऐसे बनवाएं International Driving Permit | How to apply International Driving Permit Online in 2025",
+   "channel": "Transport Gyan",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "l0GLWZJYiRs",
+   "title": "International Driving Permit (IDP) Online Apply Kaise Kare 2026 | घर बैठे IDP License बनाएं #idp",
+   "channel": "License Guru",
+   "duration_sec": 447,
+   "made_for_kids": false
+  },
+  {
+   "id": "lDINfNlvR5w",
+   "title": "How to Get International Driving Licence (IDP) in India | International Driving Permit",
+   "channel": "Veggie Wander",
+   "duration_sec": 478,
+   "made_for_kids": false
+  },
+  {
+   "id": "IjeZezTUdAU",
+   "title": "International Driving License India 🇮🇳 | How to Apply IDP on Parivahan vs Online (I Tried Both)",
+   "channel": "Binge & Beyond",
+   "duration_sec": 579,
+   "made_for_kids": false
+  },
+  {
+   "id": "tOJO6awR1GE",
+   "title": "international driving licence online apply | international driving permit | apply for idp online",
+   "channel": "Parashar Online",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "eNMJbciclUY",
+   "title": "धोका है International Driving Licence ।  कसम से। #AGBG",
+   "channel": "Gagan Choudhary",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "gT9ycoXqiis",
+   "title": "International Driving License Kaise Banwaye? IDA Card Unboxing & Guide | How to Apply 2025 IDA",
+   "channel": "Happiest Life by Akshat",
+   "duration_sec": 580,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-20-07",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hJcOOsUUSUE",
+   "title": "Eeco Car Taxi Business ॥ पुरानी ईको कार से टैक्सी बिजनेस ॥ @AllrounderRampuri",
+   "channel": "Allrounder Rampuri",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "JCfud2gPk3s",
+   "title": "Taxi Business Course in Hindi - How to Start a Taxi Business? | Now in Financial Freedom App",
+   "channel": "Boss Wallah (Hindi)",
+   "duration_sec": 164,
+   "made_for_kids": false
+  },
+  {
+   "id": "pLl8tqFLWBQ",
+   "title": "🚖 Taxi Business कैसे शुरू करें? | Investment, खर्च और कमाई 💰 | Cab Service Business 2026",
+   "channel": "Indian Travel Online",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "xP5kioKLPuM",
+   "title": "2 Ertiga लेकर Travelling Business शुरू करें? पूरा हिसाब समझिए | Cab Business ",
+   "channel": "Asli Tijori ",
+   "duration_sec": 545,
+   "made_for_kids": false
+  },
+  {
+   "id": "NZEwTGjMLjo",
+   "title": "Taxi Business Plan 2026: पुरानी गाड़ी vs नई गाड़ी? 🚖 | ₹5 लाख का निवेश और ₹80,000 कमाई! 💸",
+   "channel": "MANOJ BASVAL",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "JyEhxhDF5sI",
+   "title": "Taxi Business में ग्राहक कैसे बढ़ाएं? 🚖 | 10 Powerful Tips to Get More Taxi Bookings | Cab Business",
+   "channel": "Indian Travel Online",
+   "duration_sec": 427,
+   "made_for_kids": false
+  },
+  {
+   "id": "HJZZmYzM_4o",
+   "title": "Ertiga CNG Tour & Travels Business Reality ⚠️ | 13 लाख लगाने से पहले ये गणित देख लो!",
+   "channel": "PaisaWise",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "x6O3lYOYulM",
+   "title": "🚀 Rapido Jaisa Bike Taxi App Kaise Launch Karein? | Complete Business Guide",
+   "channel": "Maxify Solution",
+   "duration_sec": 516,
+   "made_for_kids": false
+  }
+ ]
+}

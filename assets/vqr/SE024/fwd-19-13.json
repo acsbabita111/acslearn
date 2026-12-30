@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-13",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "FFA5RbWbHy4",
+   "title": "Hit and Run Law: हिट एंड रन पर अब नहीं होगी सजा! सरकार ने बनाया ये बड़ा प्‍लान। Truck Driver Protest",
+   "channel": "Amar Ujala",
+   "duration_sec": 203,
+   "made_for_kids": false
+  },
+  {
+   "id": "WVNNAvu3oCY",
+   "title": "Truck Drivers Strike: Hit and Run Law से एक्सीडेंट पर सजा से ऐसे बचें | Transporter | वनइंडिया हिंदी",
+   "channel": "Oneindia Hindi | वनइंडिया हिंदी",
+   "duration_sec": 187,
+   "made_for_kids": false
+  },
+  {
+   "id": "yeH3YSCgwjc",
+   "title": "Hit and Run New Law: हिट एंड रन के नए कानून से आप पर क्या पड़ेगा असर? Truck Driver Strike",
+   "channel": "Amar Ujala",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "0Pcgl5_Er6c",
+   "title": "हिट एंड रन का दावा कहाँ और कैसे करें? | Motor Vehicles Act | MACT-HI-084",
+   "channel": "SANJAY GOEL- LEGAL RESEARCH ",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "OwcbbWvHzh0",
+   "title": "Hit And Run Law: सड़कों पर Truck Driver, मोदी सरकार के खिलाफ गुस्सा | Hit And Run Law क्या है !",
+   "channel": "APR NEWS",
+   "duration_sec": 170,
+   "made_for_kids": false
+  },
+  {
+   "id": "NNqUP5yDRNQ",
+   "title": "Truck Drivers Strike: Hit And Run Law पर ट्रक ड्राइवरों को बड़ी राहत! नए कानून पर आया अब बड़ा अपडेट",
+   "channel": "Amar Ujala",
+   "duration_sec": 212,
+   "made_for_kids": false
+  },
+  {
+   "id": "a5ETr903W6w",
+   "title": "हिट एंड रन में मृत्यु पर कितना मुआवज़ा मिलता है? | Motor Vehicles Act | MACT-HI-082",
+   "channel": "SANJAY GOEL- LEGAL RESEARCH ",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "uJXK3xii0qc",
+   "title": "Hit and Run Law: एक्सीडेंट के बाद ऐसे बचेंगे ड्राइवर कड़ी सजा से, विशेषज्ञ की राय",
+   "channel": "Webdunia Hindi",
+   "duration_sec": 278,
+   "made_for_kids": false
+  },
+  {
+   "id": "YoLhYACV_i4",
+   "title": "'हिट एंड रन' कानून में कैसा बदलाव, ड्राइवर्स आखिर क्यों कर रहे प्रदर्शन? What is Hit and Run New Law",
+   "channel": "Amar Ujala Jammu and Kashmir",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "h7C1dIivPVI",
+   "title": "Hit and Run Law Explained in Hindi | Accident करके भागे तो क्या होगा? | BNS New Law",
+   "channel": "Law Gyaan AI",
+   "duration_sec": 381,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-18-13",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "C2Hs3J7UKRs",
+   "title": "✅ “Dashcam के फायदे 😱 एक छोटी डिवाइस जो आपकी कार बचाएगी!”",
+   "channel": "SOUND ADDICT",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "maF2PLvKF4k",
+   "title": "Best Budget Car Dashcam 2026",
+   "channel": "Indian Drive Guide",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "Y1r9fYeCLZA",
+   "title": "Stop🛑Best DashCam For Cars India 2026🔥Best Car DashCam 2026 Under ₹3000 - ₹5000",
+   "channel": "TechRx 360",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "eJRaOX5ZL8o",
+   "title": "[TOP 3]🔥Best DashCam For Cars India 2026 | Best Car DashCam 2026 Under ₹2000 - ₹5000",
+   "channel": "TechRx 360",
+   "duration_sec": 263,
+   "made_for_kids": false
+  },
+  {
+   "id": "3QW_WH0P1a0",
+   "title": "Dash Cam क्या होता है? Dash Cam क्यों लगाना चाहिये ? How Does a Dash Cam Work?",
+   "channel": "My Motor Talks",
+   "duration_sec": 564,
+   "made_for_kids": false
+  }
+ ]
+}

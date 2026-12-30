@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-08",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_rSvcAudJps",
+   "title": "🚛 How to Apply for Vehicle Permit Online in India 2026 | Vehicle Permit Online Apply",
+   "channel": "Tech Guru SAURABH",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "l15-dmX_bRw",
+   "title": "How To Download Vehicle Permit Online 2025 || वाहन परमिट डाउनलोड कैसे करें",
+   "channel": "Tech Guru SAURABH",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "u-iHMKSycak",
+   "title": "How to Apply for a Commercial Vehicle Permit Online 2026 | Truck, Taxi, New Permit Kaise Banaye ",
+   "channel": "My Karyalay ",
+   "duration_sec": 253,
+   "made_for_kids": false
+  },
+  {
+   "id": "vDz37ZSwQX8",
+   "title": "🚛All India Permit for Commercial Vehicle 🚛 || National Permit Kaise Apply Kare #techgurusaurabh",
+   "channel": "Tech Guru SAURABH",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "2fB6t-gITeQ",
+   "title": "18,500 KG तक Permit से राहतलेकिन इन गाड़ियों को नहीं मिलेगी छूट ! | TRANSPORT TV | V-5678",
+   "channel": "TRANSPORT TV",
+   "duration_sec": 568,
+   "made_for_kids": false
+  },
+  {
+   "id": "FucLSWi-4Vk",
+   "title": "temporary permit for commercial vehicle | vehicle temporary permit online | temporary permit apply",
+   "channel": "Vehicle Tv",
+   "duration_sec": 387,
+   "made_for_kids": false
+  },
+  {
+   "id": "alc3wpDjh-k",
+   "title": "How to Pay National Permit Fee Online 2023 || नेशनल परमिट अप्लाई करना सीखें | National Permit Online",
+   "channel": "Tech Guru SAURABH",
+   "duration_sec": 336,
+   "made_for_kids": false
+  },
+  {
+   "id": "qYdwTQhDV2Q",
+   "title": "vehicle permit kya hota hai, वाहन परमिट क्या होता है क्यों जरूरी है?",
+   "channel": "Sanjit Kumar",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "8oi4cjksTXU",
+   "title": "Commercial car road tax / Commercial vehicle  permit / All india permit / Ncr permit / state tax ",
+   "channel": "Darsh Tech",
+   "duration_sec": 415,
+   "made_for_kids": false
+  },
+  {
+   "id": "VOQLzX3OcZo",
+   "title": "🚖 NCR Permit vs All India Permit – पूरा फर्क समझो | सही जानकारी पाओ",
+   "channel": "Manoj Basval",
+   "duration_sec": 418,
+   "made_for_kids": false
+  }
+ ]
+}

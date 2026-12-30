@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-17",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "rVsEJUXRkM0",
+   "title": "#Chandigarh #Canada #Poland #Visa #WorkPermit #LMIA New Job Scam, Original Documents & Payment Wapis",
+   "channel": "𝙅𝙖𝙩𝙞𝙣𝙙𝙚𝙧 𝙎𝙖𝙗𝙝𝙖𝙧𝙬𝙖𝙡 𝙃𝙚𝙡𝙥𝙡𝙞𝙣𝙚 (𝗖𝗵𝗮𝗻𝗱𝗶𝗴𝗮𝗿𝗵)",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "caMk_TXAcPc",
+   "title": "Cyber Fraud के बाद पैसा वापस आता है क्या ? Amit Dubey | Hacker | Online Fraud | BOLE BHARAT",
+   "channel": "Bole Bharat",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "H83i6VtR1aY",
+   "title": "Top 5 Import-Export Frauds Every Trader Must Know!!!",
+   "channel": "Exim Titans",
+   "duration_sec": 153,
+   "made_for_kids": false
+  }
+ ]
+}

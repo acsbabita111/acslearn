@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-04",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "A-oySiP-x5E",
+   "title": "Registration certificate kya hota hai | RC | RC की पूरी जानकारी | Hindi",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "PiiRslkfUK8",
+   "title": "You Must Verify These Points After Receiving Your Vehicle's Original Registration Certificate (RC)",
+   "channel": "MECHANICAL TECH HINDI",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "6mRcX4dT1wA",
+   "title": "RC Print Portal 2024 | Vehicle Registration Certificate Download Online | Download RC Online",
+   "channel": "Bharat Seva Agency",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "glBlI2DvM8k",
+   "title": "How To Download Vehicle RC Online | How To Download Vehicle Registration Certificate | Rc Download",
+   "channel": "SGS EDUCATION",
+   "duration_sec": 193,
+   "made_for_kids": false
+  },
+  {
+   "id": "RFo5avU5vIk",
+   "title": "ये Document नही तो RC होगा Suspend | New Rules for Registration Certificate Suspension 2020",
+   "channel": "Technical Alokji",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "JzpuzZ3veoI",
+   "title": "Bike Ki (RC) registration certificate कितने दिन में आती है",
+   "channel": "Sudhir k vlogs",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "74J6GXam-Dc",
+   "title": "RC क्या होती है? | What RC in Vehicle? | Vehicle Registration Certificate Explained in Hindi ",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "cRar8VuQNi4",
+   "title": "How to Renew Vehicle RC (Registration Certificate) in Himachal Pradesh | Renewal of Registration |RC",
+   "channel": "Cosmic Shower",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "hsMqydevAqU",
+   "title": "registration certificate validity | rc kya hota hai | Re - Registration | In Hindi",
+   "channel": "Mechanical Amaan Official",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "z7dLB3G-2gM",
+   "title": "How to Get Duplicate Vehicle Registration Certificate | Full Guide in Hindi",
+   "channel": "ISHAN LLB",
+   "duration_sec": 409,
+   "made_for_kids": false
+  }
+ ]
+}

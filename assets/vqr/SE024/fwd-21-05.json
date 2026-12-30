@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-21-05",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qcOvTehdr9s",
+   "title": "Europe Driving Jobs for Indians 🇪🇺 | High Salary + Benefits | Truck Driver Jobs 2026",
+   "channel": "Public Engine",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "_dxEhDkx2nw",
+   "title": "Europe ki Kis company mai truck trailer training available hai #europedriver",
+   "channel": "Mr Singh Vlog",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "Wiyq0MVN-go",
+   "title": "INDIA से EUROPE Truck Driver कैसे बनें? | Salary, Visa & Life Reality 🇮🇳🚛🇪🇺#europe #famouskaro53 ",
+   "channel": "Famous karo",
+   "duration_sec": 425,
+   "made_for_kids": false
+  },
+  {
+   "id": "D67TSTrxnGY",
+   "title": "India 🇮🇳Se Europe🇪🇺🇱🇹🇫🇷🇩🇪🚛 Truck Driver Kaise Bane? 🚛🇪🇺STEP by STEP process",
+   "channel": "EURO  TRUCKING  🇮🇳 INDIAN VIBES ",
+   "duration_sec": 517,
+   "made_for_kids": false
+  },
+  {
+   "id": "MN3DDQCMTtw",
+   "title": "Truck Driver Salary in Germany 🇩🇪 2026 | €3000–€4000| Gaurav Bhardwaj",
+   "channel": "Gaurav Bhardwaj",
+   "duration_sec": 571,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-01",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uPZvMjSlIOY",
+   "title": "🏴‍☠️Piracy Watch on Cargo Ship😱🚢 🏴‍☠️Pirate Boat 🌊#piracywatch #pirates #pirateboat #lifeatsea #ship",
+   "channel": "Naim Beyond the Blue🌊⚓",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "9lpiCmlOD4A",
+   "title": "TVS King Kargo HD CNG | Cargo 3 Wheeler 🔥",
+   "channel": "Sonu Ali Vlogs",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "HE7u-VoynAc",
+   "title": "LNG Loading Procedure Complete Guide | LNG Tanker Cargo Operation Explained in Hindi | Merchant Navy",
+   "channel": "The Genius Workers",
+   "duration_sec": 409,
+   "made_for_kids": false
+  },
+  {
+   "id": "mQTwLahNAwg",
+   "title": "Dangerous Goods / DG Cargo क्या है? 🚨 Full Practical Guide in Hindi | Shipping & Logistics",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "MzcRfVUq60I",
+   "title": "DANGEROUS GOODS | Air Hostess Training | Cargo Job | IATA Dangerous Goods | Marine Dangerous Goods",
+   "channel": "TheTourismSchool",
+   "duration_sec": 420,
+   "made_for_kids": false
+  },
+  {
+   "id": "QHBtW8mKyC4",
+   "title": "How To Drive A Auto ? ऑटो कैसे चलाते हैं💥 Bajaj Maxima XL Cargo Diesel 2024 ||",
+   "channel": "STAR RIDES ",
+   "duration_sec": 426,
+   "made_for_kids": false
+  },
+  {
+   "id": "BezMoBVbbYk",
+   "title": "Air Cargo Logistics कैसे काम करती है? ✈️ Airport से Delivery तक पूरी कहानी | Air Freight Explained",
+   "channel": "Supply Chain Guide",
+   "duration_sec": 443,
+   "made_for_kids": false
+  }
+ ]
+}

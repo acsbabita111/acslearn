@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-11",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wdOtmRKcooo",
+   "title": "Must Know 10 Rights When Traffic Police Stopped You || जानिए 10 अधिकार जब ट्रैफिक पुलिस ने आपको रोका",
+   "channel": "Lead India Law",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "B0Q8cn1llQ4",
+   "title": "Traffic Police checking Rules In Hindi",
+   "channel": "Legal Lions",
+   "duration_sec": 224,
+   "made_for_kids": false
+  },
+  {
+   "id": "ahWSe9Un_kw",
+   "title": "Right And Laws Related To Traffic Police In India?",
+   "channel": "Lead India Law",
+   "duration_sec": 309,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-17-08",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "3BuPTF2o0ig",
+   "title": "AC ON vs. AC OFF Mileage Test #cars24",
+   "channel": "Cars24",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "AdM_SfObRuk",
+   "title": "AC चलाने पर कितना माइलेज कम होता है ? ll AC चलाने पर सिटी मे माइलेज कम मिलेगा या हाईवे पर ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 226,
+   "made_for_kids": false
+  },
+  {
+   "id": "sF7Jrz7dQK8",
+   "title": "CAR AC ON करने पर POWER कम और MILEAGE DROP क्यों होता है?",
+   "channel": "Auto Tales",
+   "duration_sec": 270,
+   "made_for_kids": false
+  },
+  {
+   "id": "zUYOWSKVplQ",
+   "title": "खड़ी गाड़ी में AC चलाने से क्या नुकसान ? ll खड़ी गाड़ी में AC चलाने पर कितना फ्यूल लगेगा ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 144,
+   "made_for_kids": false
+  },
+  {
+   "id": "pYXkbVrcZ2g",
+   "title": "Maruti Suzuki Alto 800 AC On Karke City Me Mileage Test⛽ | Alto Lxi AC On City Me Mileage Test",
+   "channel": "Prio Rider",
+   "duration_sec": 511,
+   "made_for_kids": false
+  },
+  {
+   "id": "JfCBCibjvO4",
+   "title": "Ac Fan Speed Effect On Car Mileage |क्या AC fan speed कार का माइलेज को कम करती है? |Tips & Tricks|",
+   "channel": "Motonomics",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "p5ARzc5jJpo",
+   "title": "क्या AC की fan speed कार का माइलेज को कम करती है ?Does AC fan speed affect mileage of the car?",
+   "channel": "Knowledge Kingdom",
+   "duration_sec": 350,
+   "made_for_kids": false
+  },
+  {
+   "id": "EA9lvoqUl54",
+   "title": "Increase Car AC Cooling Try This Secret Hack 🤫 बेवजा Gas TopUp से बचें",
+   "channel": "Technical Gyan",
+   "duration_sec": 585,
+   "made_for_kids": false
+  },
+  {
+   "id": "aDvVANG2lWg",
+   "title": "Car AC Use Tips In Summer || गर्मियों में Car जल्दी ठंडा करें || माइलेज ड्रॉप नहीं होगा AC के साथ भी",
+   "channel": "Technical Gyan",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "YA_2Gi_yMno",
+   "title": "Bike 70 KM aur Car Sirf 20 KM?! Car Mein Itna Petrol Jaata Kahan Hai? | 3D Animation Layer by layer ",
+   "channel": "layer by layer",
+   "duration_sec": 511,
+   "made_for_kids": false
+  }
+ ]
+}

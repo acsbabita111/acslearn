@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-17-04",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "epub_XBFWOQ",
+   "title": "What is Engine Braking & It's Use ⚠️ इसीलिए Brake Pad Fail हो जाते है 😱 l Alto CNG #sunnyforever",
+   "channel": "Sunny Forever",
+   "duration_sec": 205,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fbn521v37CE",
+   "title": "इमरजेंसी में इंजन ब्रेकिंग सही या गलत 🤔 engine braking emergency condition good or bad ?",
+   "channel": "CAR POINT HINDI",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "IFrfkwJ-BbI",
+   "title": "Engine Braking vs Normal Braking | Kaunsa Better Hai? Downhill Me Engine Braking Kaise Use Kare?",
+   "channel": "Innovative Iraada",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "a3IXFgmpBjs",
+   "title": "Engine Braking & Rev Matching: Everything You Need To Know",
+   "channel": "Kabir Rides",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "ulXyifUj40s",
+   "title": "engine braking explained in hindi || how to stop a car without brakes😃😍",
+   "channel": "BHOLA MechTech",
+   "duration_sec": 344,
+   "made_for_kids": false
+  },
+  {
+   "id": "YjZMfMypDUE",
+   "title": "What actually happens during engine braking and how it works? | Engine Braking Explained",
+   "channel": "Cars Explained",
+   "duration_sec": 485,
+   "made_for_kids": false
+  },
+  {
+   "id": "KKvPLPQRjTA",
+   "title": "engine braking || stopping car without brake || drive with ankit",
+   "channel": "Drive with ankit",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "nH3KUUQ_Jvc",
+   "title": "How To Use Engine Braking In Downhill | HILL में इंजन ब्रैकिंग का प्रयोग कैसे करे?",
+   "channel": "Sonal Singh",
+   "duration_sec": 398,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-18-02",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tRDDgRqGVh8",
+   "title": "Google map per traffic kaise dekhen | How to see traffic updates on Google map",
+   "channel": "Tonger Technical",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "0gnOciOAkEs",
+   "title": "Google Maps Me Traffic Kaise Check Karein | How To Check Traffic on Google Maps",
+   "channel": "Techno Akshay",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "6uCKL7zX9Z4",
+   "title": "घर बैठे Google Maps से कैसे देखें किस रास्ते पर कितना ट्रैफिक है? 🚦📱 | जाम से बचने का आसान तरीका!",
+   "channel": "HI-TECH SUPPORT INFORMATION",
+   "duration_sec": 197,
+   "made_for_kids": false
+  },
+  {
+   "id": "tk5BTgHlpiY",
+   "title": "Google Maps Live Traffic Explained In Hindi...गूगल मैप  लाइव ट्रैफिक के बारे में जानिये।🔥🔥",
+   "channel": "Tech Jitender",
+   "duration_sec": 207,
+   "made_for_kids": false
+  },
+  {
+   "id": "12pViF9YMCE",
+   "title": "Google map me traffic kaise dekhe | How to use google maps to avoid traffic",
+   "channel": "Mobile 17",
+   "duration_sec": 208,
+   "made_for_kids": false
+  },
+  {
+   "id": "aJw81rcGOQI",
+   "title": "Google map par traffic kaise dekhe | Mobile phone par traffic jam kaise dekhe",
+   "channel": "Tonger Technical",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bez1eUjYqX4",
+   "title": "Google Map Ko Kaise Pata Chalta Hai Traffic Jam? | Live Traffic Tracking Explained in Hindi",
+   "channel": "POCKET GK 5G",
+   "duration_sec": 353,
+   "made_for_kids": false
+  }
+ ]
+}

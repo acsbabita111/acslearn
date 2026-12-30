@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-18-01",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "zEWYhoxz_2o",
+   "title": "How GPS works? #physics #gps #satellites #storywise #jee #neet #educational #coordinategeometry",
+   "channel": "Storywise",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "WW4ME4etJ2A",
+   "title": "Bird's Magical GPS #dharmendrasir #gyrussulcus #upsc #science #nanotechnology #quantumphysics",
+   "channel": "GYRUS SULCUS",
+   "duration_sec": 167,
+   "made_for_kids": false
+  },
+  {
+   "id": "CtVK2WQ0oLA",
+   "title": "GPS कैसे काम करता है? How does GPS work?",
+   "channel": "The Mystica Land",
+   "duration_sec": 375,
+   "made_for_kids": false
+  },
+  {
+   "id": "yh73ip84M4I",
+   "title": "GPS Navigation Explained (Private Pilot Ground Lesson 38)",
+   "channel": "Free Pilot Training",
+   "duration_sec": 474,
+   "made_for_kids": false
+  },
+  {
+   "id": "nfYLyYtmzW0",
+   "title": "google map se rasta kaise dekhe | google map kaise use kare | map se rasta kaise dekhe",
+   "channel": "Manish4u",
+   "duration_sec": 455,
+   "made_for_kids": false
+  }
+ ]
+}

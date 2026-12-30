@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-17",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Yw4IfkR9owo",
+   "title": "Import शुरू करने से पहले क्या-क्या Check करें? | Complete Import Checklist | Import Export in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "fkNRzivBZ50",
+   "title": "Container Condition Guide क्या होता है? | Container Inspection & Safety Complete Guide in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 458,
+   "made_for_kids": false
+  },
+  {
+   "id": "SwGyBTyOK2I",
+   "title": "Cargo Damage Claim कैसे करें? | कार्गो डैमेज क्लेम Complete Process | Shipping & Logistics Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 502,
+   "made_for_kids": false
+  }
+ ]
+}

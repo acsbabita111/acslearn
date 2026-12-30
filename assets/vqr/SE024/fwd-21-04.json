@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-21-04",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "u3xGko-sjxg",
+   "title": "Dubai House Driver Jobs।। दुबई में हाउस ड्राइवर जॉब कैसी है।।",
+   "channel": "DBK DUBAI",
+   "duration_sec": 149,
+   "made_for_kids": false
+  },
+  {
+   "id": "raXtkO9i07Q",
+   "title": "दुबई में हाउस ड्राईवर जॉब कैसा है।।Dubai House Driver Job facilities।।",
+   "channel": "DBK DUBAI",
+   "duration_sec": 260,
+   "made_for_kids": false
+  },
+  {
+   "id": "FPjyeggHXIk",
+   "title": "Driver Starting Salary In Dubai।। दुबई में ड्राइवर की सैलेरी कितनी होती हैं।। ड्राइवर जॉब अपडेट।।",
+   "channel": "DBK DUBAI",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "ViBOCcYeO38",
+   "title": "Visa Cost of Dubai Driver।। दुबई में ड्राइवर की वीजा के लिए कितना पैसा लगेगा।। दुबई ड्राइवर जॉब।।",
+   "channel": "DBK DUBAI",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "VeowOu1XZBo",
+   "title": "सऊदी में न्यू ड्राइवर पहला दिन | Saudi New House Driver Training | Gulf Jobs | ‎@SadreExplore",
+   "channel": "Sadre Explore",
+   "duration_sec": 451,
+   "made_for_kids": false
+  },
+  {
+   "id": "jiPeB-8sZLM",
+   "title": "कुवैत में हाऊस ड्राइवर की हालत एक हफ्ते बाद ,KUWAIT house driver after one week , #kuwaithousedriver",
+   "channel": "Desi on Cloud",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "lXqVnGPjJhI",
+   "title": "गल्फ हाउस ड्राईवर अरबी भाषा | House driver life in gulf country | हिंदी से अरबी सीखें #saudiarabia",
+   "channel": "Ahmad Pardesi",
+   "duration_sec": 418,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ghf7BlUI6dk",
+   "title": "दुबई में हाउस ड्राइवर की जॉब कैसे मिलती हैं।।Dubai House Driver Job update",
+   "channel": "DBK DUBAI",
+   "duration_sec": 323,
+   "made_for_kids": false
+  }
+ ]
+}

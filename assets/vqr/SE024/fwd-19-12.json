@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-12",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oj-e5C2uoOk",
+   "title": "Detailed Accident Report क्यों ज़रूरी है? | Supreme Court | MACT-HI-074",
+   "channel": "SANJAY GOEL- LEGAL RESEARCH ",
+   "duration_sec": 235,
+   "made_for_kids": false
+  },
+  {
+   "id": "TEbpg11hbnI",
+   "title": "Road Accident Case Investigation | FIR से Chargesheet तक पूरी प्रक्रिया | BNS 2023 | FAR, DAR, IAR ",
+   "channel": "LAW SHORTS",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "cDyenjQ6WT8",
+   "title": "Motor Accident Claim Case Procedure | मोटर एक्सिडेंट क्लेम केस की प्रक्रिया",
+   "channel": "Kanuni Salahkar by Adv Karan Singh",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "Fw9-QX_7QPE",
+   "title": "Accident Death Par Compensation Kaise Milega? | MACT Claim Process in Hindi",
+   "channel": "Nyay Gyan",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "wKWQ5PsZCLs",
+   "title": "Road Accident Claim In India ll Process ll Court Case ll Claim Recovery ll All Information",
+   "channel": "Samajik Jankari",
+   "duration_sec": 317,
+   "made_for_kids": false
+  },
+  {
+   "id": "gdQujylhWhY",
+   "title": "Motor Accident Case Procedure | Motor Accident Compensation | Car Accident Claim Process",
+   "channel": "Legal Netaji",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "nPMjVQjhDcY",
+   "title": "MACT Case Kaise File Kare? Accident Compensation Process + Sarla Verma Calculator Explained in Hindi",
+   "channel": "Kanoon Simple Hai | Adv. Parth Soni",
+   "duration_sec": 536,
+   "made_for_kids": false
+  },
+  {
+   "id": "oV_9vpfgjSo",
+   "title": "Blinkit insurance claim process || blinkit accident claim",
+   "channel": "Tech DP",
+   "duration_sec": 344,
+   "made_for_kids": false
+  }
+ ]
+}

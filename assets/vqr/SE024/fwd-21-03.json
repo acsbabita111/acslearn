@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-21-03",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "YdCcAF57Q-s",
+   "title": "Mobile Crane Training के बाद Gulf में Job कहाँ मिलती है? | Saudi Arabia, UAE, Oman, Qatar, Kuwait",
+   "channel": "KRISHNA  TECHNICAL TRAINING CENTRE ",
+   "duration_sec": 152,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ld5IbEvDIpU",
+   "title": "सऊदी दुबई कतर ड्राइवर जॉब की पूरी सच्चाई | सैलरी, ड्यूटी, खर्च, फायदा–नुकसान | Doha Qatar Full Guide",
+   "channel": "Shivpoojan,Barabanki",
+   "duration_sec": 182,
+   "made_for_kids": false
+  },
+  {
+   "id": "zzMNSe47XPc",
+   "title": "saudi jobs 2021 |mason job| |labour job| |heavy driver job| |shuttering carpenter job| |Apple Now|",
+   "channel": "Er Consultancy for gulf jobs",
+   "duration_sec": 171,
+   "made_for_kids": false
+  },
+  {
+   "id": "3tJmQaHzpi4",
+   "title": "Indian Car Driver salary in Germany,Visa Details,2025_26",
+   "channel": "Jobs info career",
+   "duration_sec": 155,
+   "made_for_kids": false
+  }
+ ]
+}

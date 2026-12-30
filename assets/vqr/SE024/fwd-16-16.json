@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-16",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kq9t4DAprMU",
+   "title": "पिकअप से कमाने के 5 तरीके | pickup se kamane ke tarike | pickup business ideas",
+   "channel": "Kishan Patwa",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "MUZyT7Z62pU",
+   "title": "PickUp की असली कमाई कितनी होती हैं The Economics of PickUp Business ₹50 से कितनीकमाई#businessmindset",
+   "channel": "Uplaksh Tiwary",
+   "duration_sec": 143,
+   "made_for_kids": false
+  },
+  {
+   "id": "poz4d7Dq8eY",
+   "title": "How to Start Transport Business?  Packers and Movers, Trucks Pickup बिजनेस  [Hindi] Full  Support",
+   "channel": "G7 Smart Logistics, G7 Group, Packers Movers App",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "ncNJ6-yVVg4",
+   "title": "Bolero Pickup ka business kaise kare? | Bolero Pickup Se paise kaise kamaye? | Investment? | Profit ",
+   "channel": "Information Tv हिन्दी",
+   "duration_sec": 328,
+   "made_for_kids": false
+  },
+  {
+   "id": "8s54HzwtPTM",
+   "title": "छोटे ट्रक से बिजनेस शुरू करें और कमाएं ज्यादा पैसा 🤑 पूरी जानकारी|पिकअप #business #transport #truck",
+   "channel": "KISHOR BUSINESS ",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZLTZ81nz1E",
+   "title": "Transport Business Ke Liye Kaunsi Gadi Best Hai? | Tata Ace vs Bolero Pickup | Gadi Ka Sahi Chunav",
+   "channel": "TRANSPORT TANTRA ",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "SJXrhr9GpAQ",
+   "title": "5 बाते जानलों पिकअप से ज्यादा पैसा कैसे कमाया जाता हैं",
+   "channel": "Hello Auto",
+   "duration_sec": 372,
+   "made_for_kids": false
+  },
+  {
+   "id": "NacS_VEf42w",
+   "title": "पिकअप गाड़ी है? इन 10 तरीकों से शुरू करें कमाई #businessideas #pickup ",
+   "channel": "Businessman Bano",
+   "duration_sec": 308,
+   "made_for_kids": false
+  },
+  {
+   "id": "ty97bWBTG6U",
+   "title": "पिकअप ट्रक का बिज़नेस कैसे करे । how to start puckup business । picup truck se paise kaise kamaye ।",
+   "channel": "Raoji Akash",
+   "duration_sec": 564,
+   "made_for_kids": false
+  },
+  {
+   "id": "mo4QzLvsJqc",
+   "title": "Tractor Business VS Pickup Business – कौनसा business बेस्ट है?",
+   "channel": "KISHOR BUSINESS ",
+   "duration_sec": 438,
+   "made_for_kids": false
+  }
+ ]
+}

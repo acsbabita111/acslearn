@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-16-15",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Gc9ZwYbDyhk",
+   "title": "Transport में Transit Insurance कैसे होता है? और Transporter की कितनी Liability होती है?",
+   "channel": "INDIAN TRANSPORT ACADEMY",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "ILPPHoK8tm0",
+   "title": "Transit Goods Damage हो जाए तो उसका Cost कोन Suffer करता है?",
+   "channel": "EXIM Experts",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "SwGyBTyOK2I",
+   "title": "Cargo Damage Claim कैसे करें? | कार्गो डैमेज क्लेम Complete Process | Shipping & Logistics Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "58Jyf38Fo7s",
+   "title": "Canada Export  | Cargo Damage & Marine Insurance Claim in Hindi | Part 25",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 360,
+   "made_for_kids": false
+  },
+  {
+   "id": "wb-b4omWfO0",
+   "title": "Import Export में Insurance Company की Role क्या है? | Marine Cargo Insurance & Claim Process |Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "cLN66ze92IU",
+   "title": "Australia Export  | Cargo Insurance, Risk Management & Claim Settlement in Hindi | Part 26",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 428,
+   "made_for_kids": false
+  },
+  {
+   "id": "d-l-0JioETs",
+   "title": "Insurance Claim Documents कौन-कौन से होते हैं?|Cargo Insurance Claim Complete Process|Import Export",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "iD7LWBt9tbc",
+   "title": "Singapore Export Part 14 | Cargo Insurance, Damage Claims & Incoterms in Hindi",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 527,
+   "made_for_kids": false
+  },
+  {
+   "id": "dZL5fu6tWO8",
+   "title": "Transit Insurance Meaning in hindi. Transit Insurance kya hai? ट्रांजिट बीमा क्या है? Benefits of",
+   "channel": "Marine World",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "ckJr9aI0eHk",
+   "title": "UK Shipment Delay, Cargo Damage & Insurance Claim | India to UK Export in Hindi | Part 27",
+   "channel": "GlobalTech Infosystems",
+   "duration_sec": 515,
+   "made_for_kids": false
+  }
+ ]
+}

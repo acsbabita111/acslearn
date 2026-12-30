@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-20-09",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kq9t4DAprMU",
+   "title": "पिकअप से कमाने के 5 तरीके | pickup se kamane ke tarike | pickup business ideas",
+   "channel": "Kishan Patwa",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "oT0o0rGoPw4",
+   "title": "Top -5 Best Small Commercial Vehicles | Best Trucks 2024 | हिंदी में",
+   "channel": "91Trucks",
+   "duration_sec": 168,
+   "made_for_kids": false
+  },
+  {
+   "id": "v9rpQ-lsz7w",
+   "title": "सिर्फ 1 Pickup से करोड़ों का बिजनेस? (Investment & Real Profit)",
+   "channel": "MS Wealth Builder",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "8s54HzwtPTM",
+   "title": "छोटे ट्रक से बिजनेस शुरू करें और कमाएं ज्यादा पैसा 🤑 पूरी जानकारी|पिकअप #business #transport #truck",
+   "channel": "KISHOR BUSINESS ",
+   "duration_sec": 345,
+   "made_for_kids": false
+  },
+  {
+   "id": "I5dYFhOJU_E",
+   "title": "Bolero Pickup में 1 गलत Body लगवाकर मालिक कैसे डूबता है? | 5 Body का सामान और असली कमाई",
+   "channel": "ProfitMantra",
+   "duration_sec": 484,
+   "made_for_kids": false
+  },
+  {
+   "id": "zZLTZ81nz1E",
+   "title": "Transport Business Ke Liye Kaunsi Gadi Best Hai? | Tata Ace vs Bolero Pickup | Gadi Ka Sahi Chunav",
+   "channel": "TRANSPORT TANTRA ",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "ts9PPKYEVMM",
+   "title": "NEW MAHINDRA SUPRO PROFIT TRUCK MINI 2026💸|| पैसे कमाने की ULTIMATE MACHINE🔥|| FULL REVIEW✅",
+   "channel": "The Car Crew",
+   "duration_sec": 378,
+   "made_for_kids": false
+  },
+  {
+   "id": "EiHUupgegxk",
+   "title": "Top 5 Pickup Trucks in India | Best pickup truck in india | Pickup Truck Price | Bolero pickup",
+   "channel": "Welcome Auto",
+   "duration_sec": 502,
+   "made_for_kids": false
+  }
+ ]
+}

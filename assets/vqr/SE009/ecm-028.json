@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-028",
  "language": "hi",
- "checked_on": "2026-12-11",
- "expires_on": "2027-01-10",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -27,7 +27,7 @@
   },
   {
    "id": "H8TdxB4jcLY",
-   "title": "AI से सही जानकारी कैसे निकालें? 💡 (100% Working Smart Trick) #gemini #shorts",
+   "title": "AI से सही जानकारी कैसे निकालें? 💡 (99% Working Smart Trick) #gemini #shorts",
    "channel": "Aasan Tech & AI",
    "duration_sec": 127,
    "made_for_kids": false

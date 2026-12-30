@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-18",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "i1-2bX5v4zk",
+   "title": "ROLLER CHECKLIST | Safety checklist and fillup process in Hindi | safety checklist in hindi |",
+   "channel": "SAFETY FOR ALL 01",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "WuGdTQv8yrQ",
+   "title": "Vechile Inspection checklist as per inspection checklist ।। how to do check vechiles & docouments",
+   "channel": "Safe to india",
+   "duration_sec": 243,
+   "made_for_kids": false
+  },
+  {
+   "id": "ocMriOJUQZQ",
+   "title": "Delhi Police Constable DV & Medical Documents 2026 |Attestation Form, Pendrive & Full File Checklist",
+   "channel": "Exam se Joining Tak Vlogs ",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "JhjisIBE55A",
+   "title": "RSSB Driver DV 2026 | 4508 Candidates की List में Roll Number से Date और Time कैसे देखें?",
+   "channel": "The Exam Desk हिंदी",
+   "duration_sec": 186,
+   "made_for_kids": false
+  },
+  {
+   "id": "6hOEATcwEh8",
+   "title": "Job Application Documents Checklist 2026 | Fresher & Experienced के लिए जरूरी/important Documents",
+   "channel": "RJ Services Official",
+   "duration_sec": 323,
+   "made_for_kids": false
+  },
+  {
+   "id": "khONzF-orbk",
+   "title": "Poland Visa Checklist 2026 🔥 Important Points 7, 8 & 9 Explained | Poland Work Visa Documents Guide",
+   "channel": "A2Z POLAND ",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "ffk8fXZDoac",
+   "title": "Poland Work Visa New Checklist for Warehouse Jobs || Complete Embassy Guide  #polandjobs #workpermit",
+   "channel": "Mukesh Traveller Expert ",
+   "duration_sec": 529,
+   "made_for_kids": false
+  },
+  {
+   "id": "hINFPIPNYh8",
+   "title": "Top 5 Things to Check During New Car Delivery ⚡Checks You Can’t Skip",
+   "channel": "Trakin Auto",
+   "duration_sec": 331,
+   "made_for_kids": false
+  }
+ ]
+}

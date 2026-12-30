@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-17-02",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "CIIAXnbvi1o",
+   "title": "गाड़ी का माइलेज और पेट्रोल खर्च कैसे निकालें? | How to Calculate Petrol Cost by Mileage",
+   "channel": "SMART STUDY CLASSES",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ad64H5xKC1Y",
+   "title": "Car Fuel Analysis in Hindi | Petrol vs Diesel | Running Cost Calculation !!",
+   "channel": "Investing Wisdom - Pranjal",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "QaXqSMRGegs",
+   "title": "Petrol vs CNG Cost Calculation in Hindi - Mileage, Breakeven & Full Cost Analysis",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 596,
+   "made_for_kids": false
+  },
+  {
+   "id": "vKaDv5d6gjc",
+   "title": "CNG vs Petrol Car Comparison - Cost Calculator, Mileage, Maintenance, Engine, Price in Hindi",
+   "channel": "My Motor Talks",
+   "duration_sec": 357,
+   "made_for_kids": false
+  },
+  {
+   "id": "LGPhzkMtRcY",
+   "title": "EV vs CNG vs Petrol Cars 2026 – Kaunsi Car Lena Best Hai? Running Cost Truth",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 429,
+   "made_for_kids": false
+  },
+  {
+   "id": "CS2T1ra2ljg",
+   "title": "Petrol vs CNG Car Comparison | Cost Calculator | Hindi",
+   "channel": "Kilometers Unlimited",
+   "duration_sec": 400,
+   "made_for_kids": false
+  },
+  {
+   "id": "dQd3Y1Etvfs",
+   "title": "Petrol VS Electric Car | Real Calculation on EV vs PETROL | Maintenance - Resale - Charging",
+   "channel": "Car Guide Media",
+   "duration_sec": 427,
+   "made_for_kids": false
+  }
+ ]
+}

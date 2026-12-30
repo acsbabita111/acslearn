@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-20-13",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "U4KMdx31GvU",
+   "title": "Electric Taxi se kitni hogi income driver ne btaya #Electric #taxi #delhincr #greensm #yt #ytshorts",
+   "channel": "Ride with Bhawna",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "RBtXfUd0dkw",
+   "title": "How to more earning in Rapido #rapidobiketaxijob",
+   "channel": "Mishra sir vlog",
+   "duration_sec": 142,
+   "made_for_kids": false
+  },
+  {
+   "id": "JNrEGN5HyI0",
+   "title": "Very Simple & Automated Income/Expense Tracker in Excel | Manage Your Finances Effortlessly",
+   "channel": "Deepak EduWorld",
+   "duration_sec": 577,
+   "made_for_kids": false
+  },
+  {
+   "id": "MZFg0m3snkY",
+   "title": "Paise ka hisab rakhne wala app | Day to day expenses app kaise use kare ",
+   "channel": "AK Online Support",
+   "duration_sec": 396,
+   "made_for_kids": false
+  }
+ ]
+}

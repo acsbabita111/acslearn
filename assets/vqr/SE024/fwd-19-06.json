@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-19-06",
+ "language": "hi",
+ "checked_on": "2026-12-31",
+ "expires_on": "2027-01-30",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6ndAjYo9AYw",
+   "title": "Car Insurance Claim Process in Hindi  / Motor Insurance Claim Process",
+   "channel": "Pal Family ",
+   "duration_sec": 258,
+   "made_for_kids": false
+  },
+  {
+   "id": "tMzsxELuLPo",
+   "title": "Small Scratch / Dents के लिए INSURANCE CLAIM करना चाहिए या नहीं ❓️#insurancetips #insuranceclaims",
+   "channel": "Sunny Forever",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "Vn7RSpmrv7o",
+   "title": "गाड़ी का एक्सीडेंट हो गया है इंश्योरेंस क्लेम कैसे करे | Procedure of Insurance",
+   "channel": "Rakesh Singh Bhadoria",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "4SmHhkEWl6U",
+   "title": "Car Insurance Claim Kab Lena Chahiye? Claim After Car Accident - Dent, Minor Damage, Total Loss?",
+   "channel": "Sahi Gaadi",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "pJQM9_njSFk",
+   "title": "How to Claim CAR INSURANCE in India 2026 | Step-by-Step Claim Process | Gurleen Kaur Tikku",
+   "channel": "Gurleen Kaur Tikku",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "vaqXSXxP08U",
+   "title": "United India Insurance Motor Claim Intimation Process | गाड़ी का क्लेम कैसे करें? | Motor Insurance",
+   "channel": "INSURANCE GURU",
+   "duration_sec": 394,
+   "made_for_kids": false
+  },
+  {
+   "id": "RqbhoTP4oNM",
+   "title": "एक्सीडेंट होने पर भी नही मिलेगा इन्सुरेंस क्लेम || Accident Claim Kaise Milta Hai || @FAXINDIA",
+   "channel": "FAX INDIA",
+   "duration_sec": 402,
+   "made_for_kids": false
+  },
+  {
+   "id": "PaF1--cQlIA",
+   "title": "Total Loss + Loan वाली Gadi? Repair कराओ Full Claim से 💪🏾😱 Super Strong Tips हिंदी 💪🏾",
+   "channel": "UC Technical",
+   "duration_sec": 530,
+   "made_for_kids": false
+  }
+ ]
+}
