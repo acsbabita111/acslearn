@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-058",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pyNmVxvmAVI",
+   "title": "AI झूठ क्यों बोलता है? और RAG इसे कैसे ठीक करता है! (Easy Hindi Guide)",
+   "channel": "SignalFlow Hindi",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "UiODdfFN6lw",
+   "title": "RAG में AI गलत जवाब क्यों देता है? | RAG Problems & Solutions in Hindi",
+   "channel": "TechSeekho Lab",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "V2JAUt6Jmk0",
+   "title": "AI Hallucination क्या है? AI गलत जवाब क्यों देता है | Hindi",
+   "channel": "Riveline Softtech Pvt Ltd",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "yEma1dPTtWk",
+   "title": "AI इतने Confidence से गलत जवाब क्यों देता है? | AI Hallucination",
+   "channel": "Jigyascope",
+   "duration_sec": 121,
+   "made_for_kids": false
+  },
+  {
+   "id": "xpxrzyaftig",
+   "title": "AI Hallucination क्या है? | AI गलत जवाब क्यों देता है? | AI for Engineers™ Episode 7",
+   "channel": "Suresh Patel",
+   "duration_sec": 405,
+   "made_for_kids": false
+  },
+  {
+   "id": "7E_qgUMffPQ",
+   "title": "AI गलत जवाब क्यों देता है? | PRATHAM के साथ AI Hallucination का सच",
+   "channel": "prathamailabs",
+   "duration_sec": 354,
+   "made_for_kids": false
+  },
+  {
+   "id": "SlChrJuJrBo",
+   "title": "AI जवाब कैसे देता है? 🤖 गलत जवाब भी इतने भरोसे से क्यों बोलता है? | AI Explained Hindi",
+   "channel": "Desi Guruji",
+   "duration_sec": 464,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPt8E1wZwss",
+   "title": "AI गलत जवाब क्यों देता है? 🤯 | AI Hallucination, RAG & AI Agents Explained in Hindi | Day 6",
+   "channel": "AI Brief with Tanmeet Chattha",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "KbUqi7NTX8s",
+   "title": "ChatGPT गलत जवाब क्यों देता है? AI Hallucination आसान हिंदी में",
+   "channel": "BrainBytesIN",
+   "duration_sec": 463,
+   "made_for_kids": false
+  },
+  {
+   "id": "1DGZZ3S3caI",
+   "title": "AI कभी-कभी गलत जवाब क्यों देता है? 🤯 AI Hallucination क्या है?#ai",
+   "channel": "Tech Ki Notebook",
+   "duration_sec": 379,
+   "made_for_kids": false
+  }
+ ]
+}

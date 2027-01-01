@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-017",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "_rt1bp5cIgg",
+   "title": "🍄‍🟫मशरूम बीज बनाने का आसान फार्मूला/Mushroom Spawn at Home #mushroom #mushroomspawn #mushroomfarming",
+   "channel": "Deepak Pahan",
+   "duration_sec": 287,
+   "made_for_kids": false
+  },
+  {
+   "id": "AymEmnspKoI",
+   "title": "Best Quality Spawn कहाँ से खरीदे? #krishizone #oystermushroom #mushroomspawn ",
+   "channel": "KrishiZone",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "gzNejZXXiTU",
+   "title": "Krishi Mela Bilaspur।मशरुम का स्पान यहां मिलेगा?।Paddy Straw Mushroom Cultivation। Pairaputu",
+   "channel": "omprakash ausar",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "rHJld4bxW6o",
+   "title": "मशरूम का बीज घर पर कैसे बनाएं पूरी जानकारी|mushroom ka bij kaise banta hai|mushroom ka bij video ",
+   "channel": " Dhanesh Maurya Vlogs ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "VVu9p9JR4BM",
+   "title": "सही mushroom के बीज की पेहचान कैसे करे ? mushroom spawn quality|mushroom beej|",
+   "channel": "REWA MUSHROOM FARM & KITCHEN",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "29qlDyuemhE",
+   "title": "Oyster mushroom spawn in West Bengal price only rs 55/- per kg. Oyster mushroom cultivation.",
+   "channel": "Purushottam Mushroom ",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "mmHtmgo0iok",
+   "title": "paddy straw mushroom spawn kaha milega / mushroom spawn kaise milega ?",
+   "channel": "Patel mashroom & farming ",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "oIN9Ex5p-mc",
+   "title": "मशरुम का बीज कितने दिन तक रख सकते है , सही पहचान कैसे करें ? Mushroom Spawn Life",
+   "channel": "Business For You",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "XhkVR0vlGaY",
+   "title": "मशरुम का बीज, कम्पोस्ट और मशरुम का सभी मटेरियल यहाँ से मगायें, आल इंडिया सर्विस है #Mushroom",
+   "channel": "Business For You",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "yelODX0invU",
+   "title": "मशरूम का बीज घर पर ऐसे तैयार करें | How to make mushroom seed | mashroom seed | mushroom Ki Kheti",
+   "channel": "ABC INDIA",
+   "duration_sec": 393,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-091",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "5G8yfuoc7OQ",
+   "title": "चूहे मशरूम शेड में क्या हानि पहुचाते है? || Problems & Solutions in Oyster, Milky & Paddy Mushrooms",
+   "channel": "GBS Mushrooms And Agrobusinesses Pvt. Ltd.",
+   "duration_sec": 179,
+   "made_for_kids": false
+  },
+  {
+   "id": "M7JDQBGTEZw",
+   "title": "बस एक चम्मच… ड्रेन फ्लाई गायब! जानें घर पर सबसे आसान तरीका😱 bathroom drain fly solution",
+   "channel": "Glow with छोटी si Rasoi",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "-LUyaN4jH5E",
+   "title": "How to trap Mushroom fly| Amazing yellow sticky trap for mushroom pest control",
+   "channel": "Theavy Mori Ny",
+   "duration_sec": 503,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-056",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "JFF9rgcf5TM",
+   "title": "कृषि क्षेत्र को मिला AI टूल...कृषि समस्याओं के लिए होगा यूजफुल!",
+   "channel": "DD News UP",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "luXWt6URFzw",
+   "title": "कैसे करें आलू की खेती, एक्सपर्ट ने बताया बुवाई का सही समय और तरीका |Kisaan Connection|Potato Farming",
+   "channel": "Gaon Connection TV",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "8GBho6Ybf54",
+   "title": "Sarson Ki Kheti Ka Complete Guide 🌱 | Jutai, Khad, Beej Upchar, Buwai Aur Sinchai | Mustard Farming",
+   "channel": "Ai Kisan Guru",
+   "duration_sec": 153,
+   "made_for_kids": false
+  },
+  {
+   "id": "jFEkhYUOhxU",
+   "title": "मूँगफली की खेती से 20 क्विंटल का ऑर्डर 🥜 |रघु और राधा की मेहनGroundnut Farming Story | JD Village AI",
+   "channel": "JD Village Ai",
+   "duration_sec": 162,
+   "made_for_kids": false
+  },
+  {
+   "id": "PIo681Tj3o8",
+   "title": "Agriculture AI Application | खेती किसानी की हर समस्या का समाधान करेगा ये खास AI App | Krishi 24/7",
+   "channel": "Krishi Jagran",
+   "duration_sec": 415,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-052",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ZGoA_0gFmok",
+   "title": "DECODE | क्या AI ब्लैकमेलर बन सकता है? जानिए पूरी मामला | Sudhir Chaudhary",
+   "channel": "DD News",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZRM_5S1QI4E",
+   "title": "AI Generated पेपर का सच? | UP TGT-PGT परीक्षा पर गहरा संकट",
+   "channel": "UP Utkarsh ",
+   "duration_sec": 500,
+   "made_for_kids": false
+  }
+ ]
+}

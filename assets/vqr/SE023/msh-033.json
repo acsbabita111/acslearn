@@ -1,0 +1,64 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-033",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ygrt_M_toW0",
+   "title": "मशरूम का बिजनेस कैसे शुरू करें ? | Mushroom Ka Business kaise hota hai | Mushroom ki Kheti",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "xClCNBaJiF8",
+   "title": "Mushroom Farming Business 2026 | मशरूम फार्मिंग बिजनेस | Complete Guide",
+   "channel": "Business Guru - Learn Before You Invest",
+   "duration_sec": 192,
+   "made_for_kids": false
+  },
+  {
+   "id": "rHJld4bxW6o",
+   "title": "मशरूम का बीज घर पर कैसे बनाएं पूरी जानकारी|mushroom ka bij kaise banta hai|mushroom ka bij video ",
+   "channel": " Dhanesh Maurya Vlogs ",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "c89qGT4CKMI",
+   "title": "How to Start Mushroom Farming Business? – [Hindi] – Quick Support",
+   "channel": "Quick Support",
+   "duration_sec": 584,
+   "made_for_kids": false
+  },
+  {
+   "id": "GOcpp76DfH0",
+   "title": "Button Mushroom Cultivation At Home (IN HINDI) Mushroom Farming",
+   "channel": "Mission Gardening",
+   "duration_sec": 492,
+   "made_for_kids": false
+  },
+  {
+   "id": "YTOCFvzUWkM",
+   "title": "Oyster Mushroom Farming Business | Oyster Mushroom Cultivation | Business Idea |",
+   "channel": "Entrepreneur India TV",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "zdFMQdi2uAs",
+   "title": "#mushroom Compost तैयार करने का सबसे बेस्ट तरीका - 9 किलो कम्पोस्ट BAG से 2.5 -3.5 किलो मशरूम उगाएं",
+   "channel": "Hill Agro Mushrooms",
+   "duration_sec": 497,
+   "made_for_kids": false
+  }
+ ]
+}

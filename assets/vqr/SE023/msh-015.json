@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-015",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mot-t9Q9zDw",
+   "title": "Button Mushroom Pinhead Growth Guide, Temperature बटन मशरूम पिनहेड ग्रोथ गाइड - विशेष जानकारी 2026",
+   "channel": "Apna Business",
+   "duration_sec": 140,
+   "made_for_kids": false
+  },
+  {
+   "id": "kgGZTymYG2g",
+   "title": "🍄 Mushroom Hut Temperature 18-19°C | Bags का Temperature 21°C क्यों? 🌡️ | Button Mushroom Farming",
+   "channel": "Chandra Kumar",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "9epsALJZrfI",
+   "title": "Button Mushroom Spawning के बाद Bag कितने दिन बंद रखें? 🍄 | Spawn Run, Casing & Pinning का सही समय**",
+   "channel": "Smart Farming India",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "3viR5No5c7k",
+   "title": "Button mushroom farming temprature | मशरूम की खेती में Temperature Control कैसे करें | Full Guide ",
+   "channel": "R-Agro ",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "9e7DJt6eOPs",
+   "title": "\"Mushroom Bags ka Sahi Temperature क्या होना चाहिए?4 दिन बाद Mycelium Growth Check @A1organicFarming",
+   "channel": "A1 organic Farming",
+   "duration_sec": 246,
+   "made_for_kids": false
+  },
+  {
+   "id": "dCiod2UlqbM",
+   "title": "12 Mahine Mushroom Ki Kheti Bina AC Kaise Kare? #Button #oyster ",
+   "channel": "Business For You",
+   "duration_sec": 138,
+   "made_for_kids": false
+  },
+  {
+   "id": "K4cWpKcZz2k",
+   "title": "7 दिन में मशरूम तैयार! 🍄Casing के बाद Production शुरूTemperature और Humidity का सही तरीका",
+   "channel": "S.K Farming New Formula",
+   "duration_sec": 160,
+   "made_for_kids": false
+  },
+  {
+   "id": "5ECKA3gAmc0",
+   "title": "श्वेत बटन मशरूम (खुम्ब) कैसे उगाये//Mushroom Cultivation Full Training in Hindi",
+   "channel": "Indian Gardening",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "gkZfFtNeUXA",
+   "title": "मशरूम की खेती से कितना कमा सकते हैं ? खर्च और लाभ की पूरी जानकारी, Profit, Loss of  mushroom farming",
+   "channel": "Technical Farming",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "h7CZL_z3tGk",
+   "title": "गरमी में उगायें मिल्की मशरूम || Milky Mushroom cultivation in summer season",
+   "channel": "Bihar Agricultural University Sabour",
+   "duration_sec": 587,
+   "made_for_kids": false
+  }
+ ]
+}

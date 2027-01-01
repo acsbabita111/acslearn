@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-077",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "nZNBXPNXvQ8",
+   "title": "आज मशरूम कम्पोस्ट की तीसरी पलटी लगाई 🍄 | तीसरी पलटी क्यों जरूरी है? | Button Mushroom Compost",
+   "channel": "A1 organic Farming",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "oIN9Ex5p-mc",
+   "title": "मशरुम का बीज कितने दिन तक रख सकते है , सही पहचान कैसे करें ? Mushroom Spawn Life",
+   "channel": "Business For You",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "Z5YM8KRQvh4",
+   "title": "Mushroom Training Demo Video-2)🍄 बटन मशरूम के Compost के लिए ढेर कैसे तैयार करते है ?",
+   "channel": "Atul Dubey Gaaywala",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "iRLFxboZDSI",
+   "title": "Compost में सफेद Mycelium क्यों दिखता है? 😱 | Button Mushroom Compost का सही Sign",
+   "channel": "Smart Farming India",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "KmBS59JHsAc",
+   "title": "Button Mushroom Compost की चौथी पलटाई | Gypsum Mixing + Bleaching से Sanitization | Step by Step",
+   "channel": "Smart Farming India",
+   "duration_sec": 547,
+   "made_for_kids": false
+  },
+  {
+   "id": "YIDFYZ-tzD0",
+   "title": "घर पर बटन मशरूम का कम्पोस्ट कैसे बनाएं? | कम खर्च में हाई-क्वालिटी कम्पोस्ट तैयार करें",
+   "channel": "A1 organic Farming",
+   "duration_sec": 508,
+   "made_for_kids": false
+  },
+  {
+   "id": "KJv2EEedhc4",
+   "title": "बटन मशरूम कम्पोस्ट बनाने का पूरा तरीका 🍄 | Button Mushroom Compost Formula & Long Method",
+   "channel": "Pankaj Niranya | Abhay Mushroom Farm\n\n",
+   "duration_sec": 452,
+   "made_for_kids": false
+  },
+  {
+   "id": "LxguKhw9FLY",
+   "title": "Mushroom Compost 3rd Flipping (तीसरी पलटाई) | Temperature & Water Spray Process | Mushroom farming",
+   "channel": "Ram Mushroom Farming",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "vRLb8IJrizg",
+   "title": "आज मशरूम कम्पोस्ट की दूसरी पलटी लगाई 4 दिन बाद | Compost का Temperature कितना रहा? | Button Mushroom",
+   "channel": "A1 organic Farming",
+   "duration_sec": 314,
+   "made_for_kids": false
+  },
+  {
+   "id": "MFY3ieIOmxc",
+   "title": "घर पर Button Mushroom Compost कैसे बनाएं? 🍄 | पूरा तरीका + खर्च | Button Mushroom Farming ",
+   "channel": "A1 organic Farming",
+   "duration_sec": 585,
+   "made_for_kids": false
+  }
+ ]
+}

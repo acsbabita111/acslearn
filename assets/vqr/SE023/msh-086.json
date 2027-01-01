@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-086",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ELSfYcGCmX8",
+   "title": "mushroom growing room ko kaise traet kre",
+   "channel": "Yuvika Mushrooms",
+   "duration_sec": 184,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rh4yWdPL7XA",
+   "title": "How to prepare room for mushroom ( in 5 steps)/मशरूम के लिए कमरा कैसे तैयार करें (5 चरणों में)  ",
+   "channel": "Yash Agrihub ",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "36AZzDmvwIU",
+   "title": "1500 Bags Mushroom Room: PUF पैनल, रैक और ढलाई का पूरा खर्च",
+   "channel": "Aj Expert India ",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "cEI2fJ_Gy18",
+   "title": "🍄 Mushroom Room Sanitization के बाद चूने का छिड़काव क्यों जरूरी है? | Room Hygiene & Biosecurity 🌱",
+   "channel": "Chandra Kumar",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "ynQQ5IkBb6I",
+   "title": "मशरुम की फसल होने के बाद कमरे को कैसे साफ किया जाता है/mushroom farm cleaning video/oyster mushroom",
+   "channel": "REWA MUSHROOM FARM & KITCHEN",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "6TI-iqS6T0E",
+   "title": "मशरूम उत्पादन से पहले रूम को ट्रीटमेंट कैसे करें? | mushroom room treatment Step by Step Guide",
+   "channel": "Kisan mitan mushroom ",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "AN4vlusYkFs",
+   "title": "Button Mushroom Room Preparation: बैग रखने से पहले ये 3 गलतियां न करें",
+   "channel": "Aj Expert India ",
+   "duration_sec": 353,
+   "made_for_kids": false
+  },
+  {
+   "id": "OUD5kFHKwg4",
+   "title": "Oyster Mushroom Farming: Using Formalin for Room Sterilization/Disinfection",
+   "channel": "The MUSHROOMERS",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "VQV2PgQE0Bk",
+   "title": "मटर मशरूम की सब्ज़ी इस तरीके से बनाएंगे मटन-चिकन भी भूल जाएंगे | Matar Mushroom Recipe | Chef Ashok",
+   "channel": "Cooking With Chef Ashok",
+   "duration_sec": 366,
+   "made_for_kids": false
+  },
+  {
+   "id": "stvMrVPwJQc",
+   "title": "सर्दियों में मशरुम मसाला की ऐसी रेसिपी की नॉन वेग भी फ़ैल हो जायेगा -PRESSURE COOKER MUSHROOM MASALA",
+   "channel": "bharatzkitchen HINDI",
+   "duration_sec": 419,
+   "made_for_kids": false
+  }
+ ]
+}

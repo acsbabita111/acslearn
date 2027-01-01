@@ -1,0 +1,43 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-069",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "af4c42geZTk",
+   "title": "Farmer Id Registration Online 2026 | farmer id kaise banaye | agristack farmer registry",
+   "channel": "Mr Miush ",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "WKVcEV3gRP4",
+   "title": "Farmer Id Registration Online l Farmer Registry Kaise Kare l फार्मर आईडी कैसे बनाएं",
+   "channel": "MICRO ONLINE  SERVICE  ASHTA",
+   "duration_sec": 361,
+   "made_for_kids": false
+  },
+  {
+   "id": "Gonw1C-8VEM",
+   "title": "Farmer ID Registration Online 📢|| Farmer ID Kaise Banaye | Farmer ID Kaise Online Kiya Jata Hai",
+   "channel": "Govtech",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "enPRcnAiS5k",
+   "title": "farmer id registration online 2026 | farmer id kaise banaye emitra se | farmer id online apply 2026",
+   "channel": "Emitra Training Course",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

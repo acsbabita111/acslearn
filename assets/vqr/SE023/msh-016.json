@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-016",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "IBFMW9oYb6E",
+   "title": "बटन मशरुम के कम्पोस्ट में मुर्गी की खाद ना मिलाएं तो क्या होगा ? Button Mushroom Compost",
+   "channel": "Business For You",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "icj7UAZYJ4A",
+   "title": "Button Mushroom Compost में Gypsum क्या है? 🍄 | Gypsum डालने के फायदे | Mushroom Farming",
+   "channel": "Smart Farming India",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "XhkVR0vlGaY",
+   "title": "मशरुम का बीज, कम्पोस्ट और मशरुम का सभी मटेरियल यहाँ से मगायें, आल इंडिया सर्विस है #Mushroom",
+   "channel": "Business For You",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "HwdvfvLCqhc",
+   "title": "मशरूम का खाद कैसे बनाएं ||Mushroom Compost|| मशरूम की खाद बनाने की सबसे आसान विधि #mushroomcomposts",
+   "channel": "Krishi Dhara ",
+   "duration_sec": 388,
+   "made_for_kids": false
+  },
+  {
+   "id": "dxbAsOtTU4Y",
+   "title": "मशरूम यूनिट लगाओ, 50% सब्सिडी पाओ || Mushroom Farming | Subsidy on Mushroom Farming ||",
+   "channel": "Farming And Health",
+   "duration_sec": 550,
+   "made_for_kids": false
+  },
+  {
+   "id": "7le36gaG6po",
+   "title": "Button Mushroom Compost Cost | 100 kg भूसे की खाद की लागत ",
+   "channel": "Majedar Target",
+   "duration_sec": 304,
+   "made_for_kids": false
+  },
+  {
+   "id": "b_KZWTKixfk",
+   "title": "mushroom compost banane ki vidhi || mushroom compost || mushroom compost making at home",
+   "channel": "Basic Farming",
+   "duration_sec": 422,
+   "made_for_kids": false
+  },
+  {
+   "id": "zdFMQdi2uAs",
+   "title": "#mushroom Compost तैयार करने का सबसे बेस्ट तरीका - 9 किलो कम्पोस्ट BAG से 2.5 -3.5 किलो मशरूम उगाएं",
+   "channel": "Hill Agro Mushrooms",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "DhEVJ6E2IJ8",
+   "title": "मशरूम की खेती कैसे करें, mushroom ki kheti / ghar par mushroom kaise ugaye in hindi",
+   "channel": "Pankaj Maurya Yt",
+   "duration_sec": 507,
+   "made_for_kids": false
+  },
+  {
+   "id": "h8-iAWkYFys",
+   "title": "Mushroom Compost Kaise Banaye? 🍄 | मशरूम कम्पोस्ट बनाने का पूरा तरीका | Mushroom Farming",
+   "channel": "Bhartiya kisan (कृषि)",
+   "duration_sec": 338,
+   "made_for_kids": false
+  }
+ ]
+}

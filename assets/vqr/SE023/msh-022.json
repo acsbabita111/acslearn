@@ -1,0 +1,43 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-022",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "N1KEENwbm0c",
+   "title": "Oyster mushrooms kaha beche? - Part -1 ||  Team GBS ",
+   "channel": "GBS Mushrooms And Agrobusinesses Pvt. Ltd.",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "gkZfFtNeUXA",
+   "title": "मशरूम की खेती से कितना कमा सकते हैं ? खर्च और लाभ की पूरी जानकारी, Profit, Loss of  mushroom farming",
+   "channel": "Technical Farming",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "R3NtX1K3WzY",
+   "title": "कम लागत से मशरूम की खेती कैसे करें, मशरूम की निशुल्क ट्रेनिंग यहाँ मिलेगी  ||Mushroom Farming ||",
+   "channel": "Krishi Dhara ",
+   "duration_sec": 457,
+   "made_for_kids": false
+  },
+  {
+   "id": "zkUOhaZc-NM",
+   "title": "पूर्णिया के किसान की सफलता की कहानी | मशरूम की खेती से उत्पादन से लेकर बाजार तक का पूरा सफर।",
+   "channel": "Koshi Simanchal News",
+   "duration_sec": 447,
+   "made_for_kids": false
+  }
+ ]
+}

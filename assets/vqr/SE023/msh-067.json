@@ -1,0 +1,36 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-067",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ygrt_M_toW0",
+   "title": "मशरूम का बिजनेस कैसे शुरू करें ? | Mushroom Ka Business kaise hota hai | Mushroom ki Kheti",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "gkZfFtNeUXA",
+   "title": "मशरूम की खेती से कितना कमा सकते हैं ? खर्च और लाभ की पूरी जानकारी, Profit, Loss of  mushroom farming",
+   "channel": "Technical Farming",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "YTOCFvzUWkM",
+   "title": "Oyster Mushroom Farming Business | Oyster Mushroom Cultivation | Business Idea |",
+   "channel": "Entrepreneur India TV",
+   "duration_sec": 471,
+   "made_for_kids": false
+  }
+ ]
+}

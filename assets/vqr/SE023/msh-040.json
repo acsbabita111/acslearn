@@ -1,0 +1,64 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-040",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "sVB6lNjvzMg",
+   "title": "Artificial Intelligence | AI को किसान कैसे समझ सकते हैं, क्या होंगे इसके फायदे? | Agriculture",
+   "channel": "DD Kisan",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "SgcDA9PK5UU",
+   "title": "AI की सीमा || आचार्य प्रशांत",
+   "channel": "आचार्य प्रशान्त - Acharya Prashant",
+   "duration_sec": 141,
+   "made_for_kids": false
+  },
+  {
+   "id": "o4iZaasAXTU",
+   "title": "राहुल और गौरी ने उगाया 50 क्विंटल शलगम 😱 | 1 महीने की शलगम खेती | Rahul Gauri AI Story",
+   "channel": "Rahul Boy Ai",
+   "duration_sec": 169,
+   "made_for_kids": false
+  },
+  {
+   "id": "39IfFawewqg",
+   "title": "AI vs Kisaan: Kya AI Se Kheti Badal Jayegi? | AI vs Farmer Hindi",
+   "channel": "funny snake shorts",
+   "duration_sec": 313,
+   "made_for_kids": false
+  },
+  {
+   "id": "Uj9QR3TJPYI",
+   "title": "Google Flow छोड़ो! 😱 ये FREE AI Tool Unlimited Long Video बनाता है | image to video ai free 🔥",
+   "channel": "Arvind zone Extra",
+   "duration_sec": 540,
+   "made_for_kids": false
+  },
+  {
+   "id": "gRDEN_fM2tM",
+   "title": "ai se video kaise banaye | ai video kaise banaye | Ai story video kaise banaye | Ai video generator",
+   "channel": "Creator Search 2.0",
+   "duration_sec": 302,
+   "made_for_kids": false
+  },
+  {
+   "id": "jtdTutAyJ6Q",
+   "title": "AI बताएगा खेत में कब और क्या बोना है? 😱 | Future Farming का Science",
+   "channel": "kisan tech",
+   "duration_sec": 479,
+   "made_for_kids": false
+  }
+ ]
+}

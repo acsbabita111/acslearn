@@ -1,0 +1,78 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-089",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "-o2VsHq-RSM",
+   "title": "मशरुम फार्म के लिए Thermometer और Humidity मीटर कितने का आता है और कहाँ से खरीदें",
+   "channel": "Business For You",
+   "duration_sec": 250,
+   "made_for_kids": false
+  },
+  {
+   "id": "SA45S-D8y90",
+   "title": "How To Control Humidity In Mushroom Farming | Oyster Mushroom Me 90% Nami Maintain Kaise Kare",
+   "channel": "Ram Mushroom Farming",
+   "duration_sec": 174,
+   "made_for_kids": false
+  },
+  {
+   "id": "2IIWrT5BZzk",
+   "title": "HUMIDITY METER | HYGROMETER | Humidity Meter With Digital CLOCK #hygrometer #humidity #digitalclock",
+   "channel": "Yantra Gyan",
+   "duration_sec": 172,
+   "made_for_kids": false
+  },
+  {
+   "id": "MJQoF8_kDkc",
+   "title": "मशरूम के झोपड़ी का तापमान कैसे मेंटेन करें?#How to maintain the temperature of a mushroom hut?",
+   "channel": "krishak mushroom farming and Trainig centar ",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "-wISRRbs8tY",
+   "title": "Htc -1 | clock | Humidity | temprature",
+   "channel": "My Mechanical Support",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "p_4tPPTVMvA",
+   "title": "How to increase temprature in mushroom farm🍄फार्म में टेंपरेचरorह्यूमिडिटी बढ़ानेका सबसे सस्ता तरीका",
+   "channel": "S.K Farming New Formula",
+   "duration_sec": 599,
+   "made_for_kids": false
+  },
+  {
+   "id": "uWFyQgTRDfU",
+   "title": "TEMPERATURE and HUMIDITY meter / HYGROMETER",
+   "channel": "Rishabh Poonia",
+   "duration_sec": 487,
+   "made_for_kids": false
+  },
+  {
+   "id": "nKlDwCHL6jA",
+   "title": "Oyster Mushroom Bag Check | 20 Din Baad Temperature, Humidity & Disease Kaise Pahchane?",
+   "channel": "Ram Mushroom Farming",
+   "duration_sec": 395,
+   "made_for_kids": false
+  },
+  {
+   "id": "PXUTpy09Ftk",
+   "title": "गर्मी में मशरुम Temperature & Humidity कैसे कंट्रोल करें #Mushroomtemperature",
+   "channel": "Business For You",
+   "duration_sec": 370,
+   "made_for_kids": false
+  }
+ ]
+}

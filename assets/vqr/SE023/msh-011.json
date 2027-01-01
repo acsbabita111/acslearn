@@ -1,0 +1,36 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-011",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "oIN9Ex5p-mc",
+   "title": "मशरुम का बीज कितने दिन तक रख सकते है , सही पहचान कैसे करें ? Mushroom Spawn Life",
+   "channel": "Business For You",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "iAZcJPHB5t8",
+   "title": "🍄मशरूम बैग खराब क्यों होते हैं ? 🥹 एक ही वीडियो में पूरी जानकारी ll",
+   "channel": "Shivdayal Mani",
+   "duration_sec": 295,
+   "made_for_kids": false
+  },
+  {
+   "id": "wDAzNzWFHp0",
+   "title": "MYCELIUM सही तारिकेसे RUN ना होने के 10 कारण | Oyster Mushroom Cultivation Tip | KrishiZone",
+   "channel": "KrishiZone",
+   "duration_sec": 577,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-004",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "qHdzFgIuFLA",
+   "title": "\"Button Mushroom Mycelium Fast कैसे करें? | Mycelium Slow होने के कारण और Solutions\" #mushroom ",
+   "channel": "sohan mushroom farming",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "hHuQeYKrPA0",
+   "title": "Visit in Mycelium growing room | Temperature control for Mycelium run| Oyster Mushroom cultivation",
+   "channel": "The MUSHROOMERS",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "9LxSP0UtzQs",
+   "title": "क्या मशरूम से बनी ईंट खुद को Repair कर सकती है? 😱 | Self-Healing Brick #Mushroom#shorts 👍🙏",
+   "channel": "p.k.engineering process ",
+   "duration_sec": 130,
+   "made_for_kids": false
+  },
+  {
+   "id": "4ErzBTAWR8k",
+   "title": "Pinning बननी शुरू कैसे होती है ? Mushroom Farming #ruralstory",
+   "channel": "Rural Story",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "61jf2PCQMNc",
+   "title": "Button Mushroom Cultivation : Day 5 After Casing | Mycelium Running Progress #buttonMushroom#farmer",
+   "channel": "Kaise Banta Hai ",
+   "duration_sec": 342,
+   "made_for_kids": false
+  },
+  {
+   "id": "RZ5t6y4sgpE",
+   "title": "Life Cycle Of Oyster Mushroom Bag",
+   "channel": "KrishiZone",
+   "duration_sec": 542,
+   "made_for_kids": false
+  }
+ ]
+}

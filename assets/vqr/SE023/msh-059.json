@@ -1,0 +1,36 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-059",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wTM2R8_RveU",
+   "title": "UGC NET Answer Key 2026 December | How to Check UGC NET Answer Key | UGC NET Answer Key Kaise Dekhe",
+   "channel": "ANKUSH A2Z KNOWLEDGE",
+   "duration_sec": 180,
+   "made_for_kids": false
+  },
+  {
+   "id": "r5XJMmJSFrc",
+   "title": "UGC NET December 2026 Answer Key OUT 🔴 | Check in 5 Minutes Using AI | अपना Score कैसे निकालें?",
+   "channel": "Jitendra Talks ",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPt8E1wZwss",
+   "title": "AI गलत जवाब क्यों देता है? 🤯 | AI Hallucination, RAG & AI Agents Explained in Hindi | Day 6",
+   "channel": "AI Brief with Tanmeet Chattha",
+   "duration_sec": 442,
+   "made_for_kids": false
+  }
+ ]
+}

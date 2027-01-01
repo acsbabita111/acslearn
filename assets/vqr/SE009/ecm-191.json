@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-191",
  "language": "hi",
- "checked_on": "2026-12-13",
- "expires_on": "2027-01-12",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -27,7 +27,7 @@
   },
   {
    "id": "r7nHeJu4j1k",
-   "title": "क्या DMart का बिज़नेस मॉडल फेल होने वाला है? | Quick Commerce Reality",
+   "title": "सबको लगा DMart खत्म हो गया… पर असली खेल अभी शुरू हुआ है! | DMart vs Blinkit ",
    "channel": "StratOps",
    "duration_sec": 571,
    "made_for_kids": false
@@ -37,13 +37,6 @@
    "title": "ई-कॉमर्स क्या है? |E-Commerce in hindi | Type of E-commerce | What is E-commerce in hindi #Ecommerce",
    "channel": "Study Point With KK",
    "duration_sec": 483,
-   "made_for_kids": false
-  },
-  {
-   "id": "-zxMEyAKetE",
-   "title": "10 min Delivery Secret Business Model | The Economics of Quick Commerce",
-   "channel": "AK Raj Finance",
-   "duration_sec": 364,
    "made_for_kids": false
   }
  ]

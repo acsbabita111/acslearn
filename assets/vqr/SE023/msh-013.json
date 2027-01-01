@@ -1,0 +1,50 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-013",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "icj7UAZYJ4A",
+   "title": "Button Mushroom Compost में Gypsum क्या है? 🍄 | Gypsum डालने के फायदे | Mushroom Farming",
+   "channel": "Smart Farming India",
+   "duration_sec": 181,
+   "made_for_kids": false
+  },
+  {
+   "id": "cEI2fJ_Gy18",
+   "title": "🍄 Mushroom Room Sanitization के बाद चूने का छिड़काव क्यों जरूरी है? | Room Hygiene & Biosecurity 🌱",
+   "channel": "Chandra Kumar",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "kwlhvUEubYI",
+   "title": "Mushrooms Benefits in Winter: सर्दियों में मशरूम खाने से मिलेंगे ये 5 चमत्कारी फायदे | #local18",
+   "channel": "News18 India",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "xZ5_N0R4Big",
+   "title": "मशरूम की खेती में शुरू से लास्ट तक यूज होने वाली 5 दवाइयां #यह_दवाइयां_रामबाण_है #button #mushroom",
+   "channel": "S.K Farming New Formula",
+   "duration_sec": 385,
+   "made_for_kids": false
+  },
+  {
+   "id": "QDkqWfpVZoc",
+   "title": "Button Mushroom / Canned Mushroom/डिब्बे वाले मशरुम की बहुत ही टेस्टी सब्जी / Mushroom Masala Recipe",
+   "channel": "Neha Chetna's Kitchen ",
+   "duration_sec": 464,
+   "made_for_kids": false
+  }
+ ]
+}

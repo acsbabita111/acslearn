@@ -1,0 +1,85 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-079",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vvxPapzVAyM",
+   "title": "मशरुम फार्मिंग में केसिंग मिटटी कैसे तैयार करे| mushroom farming casing preparation method",
+   "channel": "India Farming Management",
+   "duration_sec": 271,
+   "made_for_kids": false
+  },
+  {
+   "id": "I2QA1BE4y5k",
+   "title": "बटन मशरूम 🍄 के बैग में मायसेलियम होने के बाद केसिंग कैसे किया जाता है सीखिए l Gaurav Mushroom Vlogs",
+   "channel": "Gaurav Raj Vlogs ",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "Bub8tQl5SMc",
+   "title": "\"Button Mushroom के लिए Casing Soil कैसे बनाएं | Coco Peat, Cow Dung, Lime, Gypsum की सही Matra\"",
+   "channel": "sohan mushroom farming",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "3-OzkcoVLkY",
+   "title": "Button Mushroom Cultivation : Casing करने के बाद ध्यान देने यौग्य बातें | Instructions After Casing",
+   "channel": "Kaise Banta Hai ",
+   "duration_sec": 281,
+   "made_for_kids": false
+  },
+  {
+   "id": "IiZVP89Xnf8",
+   "title": "आठवें दिन Ruffling कैसे करें? पूरी process 🍄 Mushroom Farming Tips",
+   "channel": "Chandra Kumar",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "z8NmEvXmEog",
+   "title": "बटन मशरूम में केसिंग के बाद पानी कैसे दें? 💦 | सही तरीका जानिए | Button Mushroom Farming ",
+   "channel": "A1 organic Farming",
+   "duration_sec": 501,
+   "made_for_kids": false
+  },
+  {
+   "id": "vt8JA6GhcdQ",
+   "title": "Casing Soil Preparation for Button Mushroom Farming || Hi Tech AC Mushroom Farm with देसी जुगाड़.",
+   "channel": "Apna Business",
+   "duration_sec": 419,
+   "made_for_kids": false
+  },
+  {
+   "id": "zHDEzS7pvPc",
+   "title": "बटन मशरूम की केसिंग मिट्टी कैसे तैयार करें? | Casing Soil बनाने का सही तरीका | पूरी जानकारी A to Z",
+   "channel": "S1 organic mushroom farm",
+   "duration_sec": 515,
+   "made_for_kids": false
+  },
+  {
+   "id": "DDrXEKl33rQ",
+   "title": "🍄 बटन मशरूम में केसिंग कैसे करें? | Casing करने का सही तरीका | Button Mushroom Farming ",
+   "channel": "A1 organic Farming",
+   "duration_sec": 396,
+   "made_for_kids": false
+  },
+  {
+   "id": "Ij10iBO8s7A",
+   "title": "Button Mushroom Casing Soil Preparation | Best Casing Mix for High Yield 🍄",
+   "channel": "MASTER ADITIYA",
+   "duration_sec": 319,
+   "made_for_kids": false
+  }
+ ]
+}

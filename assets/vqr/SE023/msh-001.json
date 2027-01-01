@@ -2,14 +2,63 @@
  "course_id": "SE023",
  "lesson_id": "msh-001",
  "language": "hi",
- "checked_on": "2026-12-02",
- "expires_on": "2027-01-01",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
  "check_basis": "metadata_only",
  "order_by": "ACS",
  "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
- "list": [],
- "expired": true
+ "list": [
+  {
+   "id": "yKwN9gr6ba4",
+   "title": "जंगली मशरूम में छिपा गुणों का खजाना [The Benefits of Medicinal Mushrooms]",
+   "channel": "DW हिन्दी",
+   "duration_sec": 249,
+   "made_for_kids": false
+  },
+  {
+   "id": "kwlhvUEubYI",
+   "title": "Mushrooms Benefits in Winter: सर्दियों में मशरूम खाने से मिलेंगे ये 5 चमत्कारी फायदे | #local18",
+   "channel": "News18 India",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "_ZVnVKTb6iQ",
+   "title": "दुनिया के 8 औषधीय मशरूम 😱 कीमत सुनकर हैरान रह जाएंगे! | Medicinal Mushrooms",
+   "channel": "The Knowledge Path",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "qHdzFgIuFLA",
+   "title": "\"Button Mushroom Mycelium Fast कैसे करें? | Mycelium Slow होने के कारण और Solutions\" #mushroom ",
+   "channel": "sohan mushroom farming",
+   "duration_sec": 156,
+   "made_for_kids": false
+  },
+  {
+   "id": "iRLFxboZDSI",
+   "title": "Compost में सफेद Mycelium क्यों दिखता है? 😱 | Button Mushroom Compost का सही Sign",
+   "channel": "Smart Farming India",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "nffrynBHO6Y",
+   "title": "जहरीले मशरूम हो सकते हैं जानलेवा, ऐसे करें जहरीले मशरूम की पहचान l Edible vs Poisonous Mushrooms",
+   "channel": "Dr. Keshav Rajhansa",
+   "duration_sec": 416,
+   "made_for_kids": false
+  },
+  {
+   "id": "G6MZ8HySQhs",
+   "title": "ओयस्टर मशरूम के बैग खराब या काले क्यों हो जाते है और इससे बचने के उपाय। ||🍄🍄🍄🍄🍄🍄🍄||",
+   "channel": "RHA MUSHROOM 🍄 SPAWN LAB AND TRAINING CENTRE ",
+   "duration_sec": 342,
+   "made_for_kids": false
+  }
+ ]
 }

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-087",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dEJT4FtxH3I",
+   "title": "How to make shade for mushroom farming:मशरूम खेती",
+   "channel": "UKS MUSHROOM farm",
+   "duration_sec": 262,
+   "made_for_kids": false
+  },
+  {
+   "id": "pexVFevR3sg",
+   "title": "🍄Tunnel and bunker for compost | Button mushroom composting unit | Tunnel Bunker Design",
+   "channel": "Pankaj Niranya | Abhay Mushroom Farm\n\n",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "wnhHSKd_BdY",
+   "title": "12 महीने मशरूम की खेती करने के लिए घर के कमरे को बनाया ac mushroom farm #mushroom_farm_setup",
+   "channel": "S.K Farming New Formula",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "UjVXDUvkDZM",
+   "title": "Mushroom Farm Planning & Design || मशरूम फार्म योजना और डिजाइन युक्तियाँ || Cultivation Setup",
+   "channel": "BM MUSHROOM",
+   "duration_sec": 438,
+   "made_for_kids": false
+  },
+  {
+   "id": "6J5FRrxSAH4",
+   "title": "मशरूम के लिए झोपड़ी कैसे तैयार करे//how to prepare mashrum Hut//Rapdiya Farming",
+   "channel": "Rapdiya Farming",
+   "duration_sec": 382,
+   "made_for_kids": false
+  },
+  {
+   "id": "vdxFv8pQ8ps",
+   "title": "मशरूम सूप जो फटाफट बने, ताजगी दे, without Cream-हर मौसम के लिए । Light & Nourishing Mushroom Soup",
+   "channel": "NishaMadhulika",
+   "duration_sec": 325,
+   "made_for_kids": false
+  }
+ ]
+}

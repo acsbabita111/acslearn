@@ -1,0 +1,50 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-026",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "vz_NR6U7tLY",
+   "title": "200 Sq Ft में मशरूम की खेती | कितना खर्च, कितनी कमाई? Masroom farming business plan #latest #new ",
+   "channel": "Prakash Kumar",
+   "duration_sec": 211,
+   "made_for_kids": false
+  },
+  {
+   "id": "E1sfw0panqw",
+   "title": "Investment & Profit in Oyster Mushrooms Cultivation",
+   "channel": "GBS Mushrooms And Agrobusinesses Pvt. Ltd.",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "eRteJ4kw0kw",
+   "title": "MUSHROOM FARMING : कम निवेश में मशरूम का बड़ा कारोबार! 25% तक लागत बचाकर ऐसे तैयार करें फार्म",
+   "channel": "Gaon Junction",
+   "duration_sec": 553,
+   "made_for_kids": false
+  },
+  {
+   "id": "gkZfFtNeUXA",
+   "title": "मशरूम की खेती से कितना कमा सकते हैं ? खर्च और लाभ की पूरी जानकारी, Profit, Loss of  mushroom farming",
+   "channel": "Technical Farming",
+   "duration_sec": 459,
+   "made_for_kids": false
+  },
+  {
+   "id": "acwjE4gYlv8",
+   "title": "Cordyceps Mushroom Farming in 10x10 Room: Setup Cost & ₹1.5 Lakh/kg Truth",
+   "channel": "Farming  with Neelam ",
+   "duration_sec": 343,
+   "made_for_kids": false
+  }
+ ]
+}

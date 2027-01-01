@@ -1,0 +1,50 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-066",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Km3bUefuTRY",
+   "title": "RAG Kya Hai? AI Wrong Answer Kyun Deta Hai 🤯 | RAG Explained in Hindi",
+   "channel": "Stack forge",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "m7s1C7-_8Kc",
+   "title": "AI Hallucination Explained | Why AI Gives Wrong Answers? | Hindi",
+   "channel": "Harkat With Unlimited",
+   "duration_sec": 276,
+   "made_for_kids": false
+  },
+  {
+   "id": "FlgAre739O0",
+   "title": "What is AI? EXPLAINED by Dhruv Rathee⚡️ 01/100 Days of AI Basics✅",
+   "channel": "AI Fiesta",
+   "duration_sec": 155,
+   "made_for_kids": false
+  },
+  {
+   "id": "RPt8E1wZwss",
+   "title": "AI गलत जवाब क्यों देता है? 🤯 | AI Hallucination, RAG & AI Agents Explained in Hindi | Day 6",
+   "channel": "AI Brief with Tanmeet Chattha",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "rJpHL_NxsVg",
+   "title": "AI Hallucination – Why AI Sometimes Gives Wrong Answers | Day 5",
+   "channel": "Let's Code with Sohail",
+   "duration_sec": 387,
+   "made_for_kids": false
+  }
+ ]
+}

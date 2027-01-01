@@ -1,0 +1,78 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-090",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "h4ThS31ppFk",
+   "title": "Mushroom Me Fresh Air Kab Aur Kitna Dena Chahiye? #button #oyster #milky",
+   "channel": "Business For You",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "v4uyRiR5Hns",
+   "title": "Fresh air and ventilation in Ac mushroom growing room",
+   "channel": "gurmail panjeton",
+   "duration_sec": 133,
+   "made_for_kids": false
+  },
+  {
+   "id": "JwxPD0xYY0k",
+   "title": "🔥 Summer Me Mushroom Farming Ka Cooling Setup 🍄",
+   "channel": "KrishiZone",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "1abUNAiMeFE",
+   "title": "Mushroom Room Duct Fitting & Air Flow Setup | डक्ट में होल करने का सही तरीका",
+   "channel": "Aj Expert India ",
+   "duration_sec": 206,
+   "made_for_kids": false
+  },
+  {
+   "id": "Rh4yWdPL7XA",
+   "title": "How to prepare room for mushroom ( in 5 steps)/मशरूम के लिए कमरा कैसे तैयार करें (5 चरणों में)  ",
+   "channel": "Yash Agrihub ",
+   "duration_sec": 256,
+   "made_for_kids": false
+  },
+  {
+   "id": "gQDqqrR5Zow",
+   "title": "Oyster Mushroom Shed में CO2 और Fresh Air कैसे और कब देनी है? Oyster Mushroom Tips | KrishoZone",
+   "channel": "KrishiZone",
+   "duration_sec": 467,
+   "made_for_kids": false
+  },
+  {
+   "id": "IH8_qD1zQPQ",
+   "title": "Mushroom growing chamber is almost ready,, mushroom racks,, mushroom growing room me ac ki jankari",
+   "channel": "PARTH KOLHU",
+   "duration_sec": 513,
+   "made_for_kids": false
+  },
+  {
+   "id": "1cMKx-JF3Vs",
+   "title": "Mushroom farm में fresh air और Co2 कब और कैसे देनी हैं",
+   "channel": "REWA MUSHROOM FARM & KITCHEN",
+   "duration_sec": 470,
+   "made_for_kids": false
+  },
+  {
+   "id": "oKJJ_rxg_B0",
+   "title": "मशरुम  के लिए हवादार घर कैसे बनायें ?  How to Make Mushroom House with Ventilation",
+   "channel": "Business For You",
+   "duration_sec": 485,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-167",
  "language": "hi",
- "checked_on": "2026-12-13",
- "expires_on": "2027-01-12",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -28,7 +28,7 @@
   {
    "id": "JvE7EGSejos",
    "title": "Meesho पर Shipping Charges कैसे कम करें? Meesho Seller Account में Shipping Charges ज्यादा आ रहे हैं",
-   "channel": "family choice ",
+   "channel": "Smart Shetkari",
    "duration_sec": 124,
    "made_for_kids": false
   },

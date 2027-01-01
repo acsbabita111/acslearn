@@ -1,0 +1,64 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-038",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "305h-tOoRX0",
+   "title": "🍄 Mushroom Loan DPR बनाने का आसान तरीका | मशरूम फार्मिंग की DPR कैसे बनाएं ? #mashroom #mashrooms",
+   "channel": "Ansari Farming World",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "pYVKkR7rbiI",
+   "title": "🍄 मशरूम खेती प्रशिक्षण(V11) मशरूम खेती में रोजाना क्या-क्या चेक करें?Daily Management Checklist🚀",
+   "channel": "Atul Dubey Gaaywala",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "rJDDR8XeYRI",
+   "title": "NIRD Mushroom Farming Online Free Training - भारत सरकार की मशरूम खेती की ऑनलाइन फ्री ट्रेनिंग |",
+   "channel": "Tricks Expert",
+   "duration_sec": 176,
+   "made_for_kids": false
+  },
+  {
+   "id": "kB3hyDoesfc",
+   "title": "Mushroom Farming की पूरी जानकारी||",
+   "channel": "Vemosa Skills Pvt. Ltd.",
+   "duration_sec": 562,
+   "made_for_kids": false
+  },
+  {
+   "id": "KhR0niQwW48",
+   "title": "मशरूम की खेती कर शुरू कर आप भी कमा सकते हैं लाखों रुपये",
+   "channel": "ABPLIVE",
+   "duration_sec": 391,
+   "made_for_kids": false
+  },
+  {
+   "id": "0mhWeLcyhlk",
+   "title": "Cultivation Of Mushroom PART :-2 | मशरूम की खेती | Aaj Hum Lagaayege Mushroom 😀",
+   "channel": "MK Vlogs",
+   "duration_sec": 583,
+   "made_for_kids": false
+  },
+  {
+   "id": "aHxOCulQCwE",
+   "title": "Hi Tech Button Mushroom Ac farm at Home ! Ghar pe kheti kare - Full information setup cost & Profit",
+   "channel": "Apna Business",
+   "duration_sec": 553,
+   "made_for_kids": false
+  }
+ ]
+}

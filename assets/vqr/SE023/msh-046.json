@@ -1,0 +1,50 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-046",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uQaVDg7vaBc",
+   "title": "भटकते जीवन से स्थायी जीवन तक: कृषि की शुरुआत|The Entire History Of Agriculture|Epic AI-Generated|4k",
+   "channel": "Timeless Vista",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "U68PF32Zu7Y",
+   "title": "10 भैंसों से पूरा डेयरी फ़ार्म! 🐃 Dairy Farm Plan in Hindi",
+   "channel": "Kushagra Gupta",
+   "duration_sec": 137,
+   "made_for_kids": false
+  },
+  {
+   "id": "m3MHGwhY9cM",
+   "title": "​200 साल पहले ऐसे होती थी खेती! 😱 #shorts #history #farming #aistorylegend501 #history #village",
+   "channel": "AI Story Legend 501",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "GzUelKhR7Hs",
+   "title": "डेयरी फार्म शुरू करने के लिए A.I. सीखना जरूरी है? Dairy Farming Training।How to start dairy farming",
+   "channel": "Veer Dairy and Agriculture Farm",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "xe2k1TIJydI",
+   "title": "Farmer Registry Land Details Add Problem Kaise Solve Kare | How To apply Farmer Registry Through CSC",
+   "channel": "Knowledge of CSC_95",
+   "duration_sec": 581,
+   "made_for_kids": false
+  }
+ ]
+}

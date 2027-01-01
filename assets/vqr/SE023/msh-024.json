@@ -1,0 +1,43 @@
+{
+ "course_id": "SE023",
+ "lesson_id": "msh-024",
+ "language": "hi",
+ "checked_on": "2027-01-02",
+ "expires_on": "2027-02-01",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ygrt_M_toW0",
+   "title": "मशरूम का बिजनेस कैसे शुरू करें ? | Mushroom Ka Business kaise hota hai | Mushroom ki Kheti",
+   "channel": "StartUp Saliq [Business Ideas]",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "wfhmG1dyFpA",
+   "title": "मशरूम की सब्ज़ी इस तरीके से बनाएंगे पुराने सारे तरीके भूल जाएंगे/Mushroom Butter Masala/Chef Ashok",
+   "channel": "Cooking With Chef Ashok",
+   "duration_sec": 482,
+   "made_for_kids": false
+  },
+  {
+   "id": "_wcP7WTfJS4",
+   "title": "मशरूम मसाला करी । Spicy Mushroom Malai Curry | Restaurant Style Mushroom Masala Recipe",
+   "channel": "NishaMadhulika",
+   "duration_sec": 339,
+   "made_for_kids": false
+  },
+  {
+   "id": "FxpDltKTQ14",
+   "title": "मशरुम की मार्केटिंग कैसे करे के बेचा जाये? | Marketing Of Mushrooms | Mushroom Selling | #KrishiZone",
+   "channel": "KrishiZone",
+   "duration_sec": 544,
+   "made_for_kids": false
+  }
+ ]
+}
