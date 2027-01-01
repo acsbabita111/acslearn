@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-10",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "4ZtCQsDqKCg",
+   "title": "कर्ज तुम्हें अमीर बनाएगा या गरीब? 😨 | Good Debt vs Bad Debt Explained in Hindi",
+   "channel": "Hidden Lens",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "e_3E9QE1Nq8",
+   "title": "कर्ज की जानकारी [Awareness of DEBT in Hindi] - Part -1",
+   "channel": "Hindi Financial Education",
+   "duration_sec": 238,
+   "made_for_kids": false
+  },
+  {
+   "id": "uv_P9yJY9jQ",
+   "title": "Debts : Good Debt Vs Bad Debt",
+   "channel": "Student's Life",
+   "duration_sec": 131,
+   "made_for_kids": false
+  },
+  {
+   "id": "92tiK2d7PlU",
+   "title": "Loan लेकर अमीर बनते हैं या गरीब? 😱 Good Debt vs Bad Debt की सच्चाई!",
+   "channel": "Money Matters India",
+   "duration_sec": 347,
+   "made_for_kids": false
+  },
+  {
+   "id": "tsS6HYaAHfo",
+   "title": "Loan से अमीर कैसे बनें? | Good Debt vs Bad Debt in Hindi | अमीर लोग कर्ज क्यों लेते हैं?",
+   "channel": "Mahir Finance Guide",
+   "duration_sec": 508,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-23-02",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "pXAk46kZHJA",
+   "title": "Canada Work Visa 2025: Total Cost from India | Visa, Medical, Flights, Proof of Funds Explained",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 241,
+   "made_for_kids": false
+  },
+  {
+   "id": "0q3GWHkuy24",
+   "title": "Passport और VISA क्या होता है? | अगर कोई बिना VISA के विदेश चला जाए तो क्या होगा?",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "Prdi7MT-hC0",
+   "title": "immigration kitne din me ho jaata hai | visa stumping me kitna paisa lagta hai",
+   "channel": "India Gulf Hindi",
+   "duration_sec": 310,
+   "made_for_kids": false
+  },
+  {
+   "id": "A5mOohZ3IS0",
+   "title": "Dubai k liye visa medical कहाँ से कराये : Full information on Dubai medical Test",
+   "channel": "Desi Vloger",
+   "duration_sec": 558,
+   "made_for_kids": false
+  },
+  {
+   "id": "ONI4IbrNKwY",
+   "title": "ECR Passport vs ECNR Passport in Hindi | ECR Passport | ECNR Passport",
+   "channel": "Sarkari DNA",
+   "duration_sec": 318,
+   "made_for_kids": false
+  },
+  {
+   "id": "JiDUSGQ-XyI",
+   "title": "Singapore जाने का पूरा खर्च | Visa, Flight, होटल, सब कुछ | Singapore Visa कितना लगेगा? Visa फीस",
+   "channel": "VDN Jobs",
+   "duration_sec": 324,
+   "made_for_kids": false
+  }
+ ]
+}

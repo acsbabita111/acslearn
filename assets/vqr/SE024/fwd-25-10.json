@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-25-10",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "kRmuj_Rm57Y",
+   "title": "Hindi Lesson Plan for Jbt/D.el.ed--  हमारे त्यौहार -- Class4 || Lesson Plan 21 || An aspirant !",
+   "channel": "An Aspirant !",
+   "duration_sec": 364,
+   "made_for_kids": false
+  },
+  {
+   "id": "MfRsLWe1k2w",
+   "title": "||पाठ योजना(Lesson-plan-1): Hindi (हिंदी) # BTC/DELED/ अन्य।|#StudyWithSwati",
+   "channel": "Swati Mahi",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Vj2WF2X4kw",
+   "title": "हिंदी पाठ योजना कक्षा - 3 अगर पेड़ भी चलते होते | Hindi Lesson Plan class - 3 | हिंदी पाठ योजना BTC",
+   "channel": "Roshan Ki Class",
+   "duration_sec": 528,
+   "made_for_kids": false
+  },
+  {
+   "id": "RUwDz7NgppM",
+   "title": "Hindi lesson plan class 4 (प्रकृति की सीख) || पाठ योजना हिंदी प्रकरण प्रकृति की सीख || Ajay sirji",
+   "channel": "Ajay sir ji",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "LHc5jKRJekA",
+   "title": "हिंदी पाठ योजना कक्षा - 3 सीखो | Hindi Lesson Plan class - 3 | सीखो पाठ योजना Bed/BTC",
+   "channel": "Roshan Ki Class",
+   "duration_sec": 567,
+   "made_for_kids": false
+  },
+  {
+   "id": "SY3k11vYDjk",
+   "title": "Hindi Lesson Plan Class 6 ( संज्ञा ) || पाठ योजना हिंदी प्रकरण - संज्ञा || Ajay sir ji",
+   "channel": "Ajay sir ji",
+   "duration_sec": 384,
+   "made_for_kids": false
+  }
+ ]
+}

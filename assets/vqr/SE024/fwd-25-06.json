@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-25-06",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "GimchJW_hDU",
+   "title": "Introduction to Japanese | Japanese Language Series | जापानी हिंदी में",
+   "channel": "Japanese Hacks",
+   "duration_sec": 239,
+   "made_for_kids": false
+  },
+  {
+   "id": "BQZC246tDWA",
+   "title": "Learn Japanese in Hindi Lesson1 (Hiragana)",
+   "channel": "Learn Japanese with Yuki Sensei",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "IhUeEh10Xfs",
+   "title": "Lesson 1. Learn Japanese in Urdu and Hindi",
+   "channel": "Japanese Language Channel",
+   "duration_sec": 408,
+   "made_for_kids": false
+  }
+ ]
+}

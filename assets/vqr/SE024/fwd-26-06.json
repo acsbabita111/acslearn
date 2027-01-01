@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-06",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "8mcgiITozfQ",
+   "title": "NRI Account क्या होता है? | What is NRI Account in Hindi? | NRI Account Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 165,
+   "made_for_kids": false
+  },
+  {
+   "id": "i76uQ9liySk",
+   "title": "NRI UPI Explained: How to Use UPI with NRE & NRO Accounts | Full Setup Process",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 247,
+   "made_for_kids": false
+  },
+  {
+   "id": "u9C4xCLXu-w",
+   "title": "Best NRI Banks in India 2026: NRE vs NRO Account Rules | HDFC, ICICI, IDFC FIRST Bank Interest Rates",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 279,
+   "made_for_kids": false
+  },
+  {
+   "id": "gd3W6Uve6_Y",
+   "title": "NRE Account Tax Rules 2025: Will Returning NRI Lose Tax-Free Status? Full FEMA & RBI Update",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 291,
+   "made_for_kids": false
+  },
+  {
+   "id": "A8u53v7Y4GM",
+   "title": "Best bank for NRE account NRI के लिए सबसे अच्छा बैंक कौनसा है ",
+   "channel": "Shriwal ji Tech",
+   "duration_sec": 244,
+   "made_for_kids": false
+  },
+  {
+   "id": "TcsrjnGQYu8",
+   "title": "दुबई से NRI बैंक अकाउंट कैसे खोलें।। एनआरआई बैंक अकाउंट क्यों है जरूरी।NRI bank account from Dubai",
+   "channel": "DBK DUBAI",
+   "duration_sec": 240,
+   "made_for_kids": false
+  },
+  {
+   "id": "ejTUVCBSxmI",
+   "title": "NRI Money Transfer to India Tax Rules Explained | NRE vs NRO, Remittance Tax & FEMA Rules",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 282,
+   "made_for_kids": false
+  },
+  {
+   "id": "vAFAnSNs2_I",
+   "title": "एनआरई खाता क्या है और विदेश से भारत पैसे भेजने में कैसे मदद करता है?",
+   "channel": "India Abroad®",
+   "duration_sec": 123,
+   "made_for_kids": false
+  },
+  {
+   "id": "TqG71ANdtCk",
+   "title": "How to Open NRI Bank Account in India | NRE, NRO, FCNR Explained + Benefits 2025",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 367,
+   "made_for_kids": false
+  },
+  {
+   "id": "NQC7BZzWF6I",
+   "title": "NRI का कौन सा Account सही? NRE vs NRO vs FCNR | Tax और TDS पूरी जानकारी |NRI Bank Account Guide 2026",
+   "channel": "Oneindia Hindi | वनइंडिया हिंदी",
+   "duration_sec": 445,
+   "made_for_kids": false
+  }
+ ]
+}

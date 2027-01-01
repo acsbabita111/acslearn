@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-089",
  "language": "hi",
- "checked_on": "2026-12-12",
- "expires_on": "2027-01-11",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -21,7 +21,7 @@
   {
    "id": "twjSNXec984",
    "title": "Meesho Product Facebook Marketplace Par Kaise Beche? | Step-by-Step Hindi | Meesho Reselling 2026",
-   "channel": " Working Vedios ",
+   "channel": "Social Info Hindi ",
    "duration_sec": 171,
    "made_for_kids": false
   },

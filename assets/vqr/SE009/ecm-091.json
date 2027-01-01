@@ -2,8 +2,8 @@
  "course_id": "SE009",
  "lesson_id": "ecm-091",
  "language": "hi",
- "checked_on": "2026-12-12",
- "expires_on": "2027-01-11",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
  "show": 3,
  "source": "YouTube",
  "robot_version": "vqr-core v0.5.0-pilot",
@@ -20,7 +20,7 @@
   },
   {
    "id": "hCzyeM15fAE",
-   "title": "Instagram DM Auto Reply + Qualify Leads from DMs | AI Se Full Setup (Hindi)",
+   "title": "Instagram DM Auto Reply + Qualify Leads from DMs | Full AI Setup (Hindi)",
    "channel": "Creator Naveen",
    "duration_sec": 555,
    "made_for_kids": false

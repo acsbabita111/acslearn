@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-27-14",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "mO88lLnc2e4",
+   "title": "Learn Car Driving For Beginners in hindi | Car Chalana Sikhe",
+   "channel": "Driving Dynamic",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "gbKmWyrbbTQ",
+   "title": "Steering Control for Beginners | CAR का Steering Control कैसे करें",
+   "channel": "Drive Sense",
+   "duration_sec": 403,
+   "made_for_kids": false
+  },
+  {
+   "id": "XQOjcOb1UAo",
+   "title": "How To Drive Automatic Car || How To Drive Toyota Fortuner For Beginners In Hindi",
+   "channel": "Manraj Roy",
+   "duration_sec": 408,
+   "made_for_kids": false
+  },
+  {
+   "id": "36_yUqfagVg",
+   "title": "DRIVING CLASS 12: Half Clutch सीखो, मास्टर बनो || BEGINNER TO PRO || Car Sikhne Ki Video in Hindi",
+   "channel": "HARYANA DRIVING SCHOOL",
+   "duration_sec": 567,
+   "made_for_kids": false
+  }
+ ]
+}

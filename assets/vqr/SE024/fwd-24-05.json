@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-24-05",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "QkO1ik64wPk",
+   "title": "🚛 DRIVERS’ DRIVING TIME & REST PERIODS | TACHOGRAPH EXPLAINED. EU 561/2006",
+   "channel": "European Drivers Academy",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "Iz2hlyWRnw8",
+   "title": "Techocard Basic information 👍💯#europe #truckdriver 🇪🇺🚛 #reels #trending #trucker #gorakhpur 🇮🇳♥️",
+   "channel": "Famous karo",
+   "duration_sec": 161,
+   "made_for_kids": false
+  },
+  {
+   "id": "FUAuAZIMA-s",
+   "title": "TRUCK DRIVING HOURS TECHO EXPLAINED| UK Trucking| Gaurav Bhardwaj",
+   "channel": "Gaurav Bhardwaj",
+   "duration_sec": 573,
+   "made_for_kids": false
+  },
+  {
+   "id": "SO7mhMQYoDM",
+   "title": "👉 यूरोप में ट्रक ड्राइवर के नियम 🚛 | Driving Hours, Working Time & पूरा सिस्टम Explained",
+   "channel": "RJ kasana vlogs",
+   "duration_sec": 476,
+   "made_for_kids": false
+  },
+  {
+   "id": "LRYp3clJSQ8",
+   "title": "HGV Driver Beginners Guide On How To Use your tacho card and Manual Entry on digital tachograph 2022",
+   "channel": "TRUCKER KEV",
+   "duration_sec": 340,
+   "made_for_kids": false
+  }
+ ]
+}

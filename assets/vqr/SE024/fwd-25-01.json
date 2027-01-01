@@ -1,0 +1,36 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-25-01",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1bu4l8kiWgs",
+   "title": "The REALITY of Your Study Abroad DREAM | Warikoo Careers Hindi",
+   "channel": "warikoo careers",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "B5N9HBMSXO4",
+   "title": "Jobs that need Language Skills || Which Language are in high Demand || Careers with Language",
+   "channel": "Abid Ansari",
+   "duration_sec": 410,
+   "made_for_kids": false
+  },
+  {
+   "id": "c26NuVCm_bo",
+   "title": "French Language Jobs in India | French + 1 High-Demand Skill for ₹20 Lakh + Salary ",
+   "channel": "Language Pathways - PIILs",
+   "duration_sec": 433,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-15",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "MBxTa_YW7Fo",
+   "title": "ITR क्या होता है? | What is Income Tax Return In Hindi? | ITR Filing Benefits? | ITR Explained",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "Co1etYLOzvc",
+   "title": "ITR Filing Mandatory Every Year ?  | एक बार ITR भरने के बाद क्या हर साल ITR भरना जरूरी है ??",
+   "channel": "CA Sumit Sharma",
+   "duration_sec": 233,
+   "made_for_kids": false
+  },
+  {
+   "id": "Xdm-dAI3G0c",
+   "title": "Income Tax Return भरने से किसे है राहत और किसके लिए है जरूरी? यहां जानें | ITR | NDTV Profit Hindi",
+   "channel": "NDTV Profit Hindi",
+   "duration_sec": 218,
+   "made_for_kids": false
+  },
+  {
+   "id": "_V9vfTAcrjQ",
+   "title": "आयकर रिटर्न भरना कब जरूरी होता है ? | When ITR Filing is Mandatory | ITR Filing Condition | ITR file",
+   "channel": "CA Puneet Jain",
+   "duration_sec": 151,
+   "made_for_kids": false
+  },
+  {
+   "id": "v3tuU7P68XI",
+   "title": "Income Tax Return: Zero ITR भरने के ये हैं बड़े फायदे! ऐसे दाखिल करें शून्य आयकर रिटर्न । Amar Ujala",
+   "channel": "Amar Ujala",
+   "duration_sec": 471,
+   "made_for_kids": false
+  },
+  {
+   "id": "gevZRXQCXeE",
+   "title": "What is ITR Income Tax Return | ITR Kya Hota  Hai | ITR Bharane Ke Fayde |  income tax return",
+   "channel": "FinoYogi",
+   "duration_sec": 533,
+   "made_for_kids": false
+  },
+  {
+   "id": "7pwEypUCn0Q",
+   "title": "ITR Kya Hota Hai? ITR Bharne Ke Fayde | Income Tax Kitne Percent Lagta Hai | Tax Return Filing 2024",
+   "channel": "Ajay Kumar Insights",
+   "duration_sec": 495,
+   "made_for_kids": false
+  },
+  {
+   "id": "I0zqHH1IbVE",
+   "title": "Saving Bank Account वालो को अपनी ITR भरना हुआ जरूरी ? | सिर्फ़ Bank Statement से ITR कैसे file करे ?",
+   "channel": "Expert CA Sachin (Financial Education) ",
+   "duration_sec": 480,
+   "made_for_kids": false
+  }
+ ]
+}

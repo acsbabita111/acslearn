@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-22-04",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "gTVgluAKslM",
+   "title": "visit visa hai ya employment visa kaise check kare | चेक करें विजिट वीसा है या एम्प्लॉयमेंट",
+   "channel": "Gulf Travel Information",
+   "duration_sec": 158,
+   "made_for_kids": false
+  },
+  {
+   "id": "31xCa-W1nIQ",
+   "title": "Visa to Switzerland||How to apply||Job study in Switzerland||Swiss life style",
+   "channel": "hOnEy HONEY",
+   "duration_sec": 127,
+   "made_for_kids": false
+  },
+  {
+   "id": "gxs9se3SkwQ",
+   "title": "How To Convert Tourist Visa to Work Visa in 2026 (in Hindi)",
+   "channel": "STARFISHER",
+   "duration_sec": 586,
+   "made_for_kids": false
+  },
+  {
+   "id": "HxZeU4shMBU",
+   "title": "Tourist Visa Vs Visitor Visa || Tourist वीज़ा और  Visitor वीज़ा में क्या फरक है?",
+   "channel": "Bluebird Hindi",
+   "duration_sec": 333,
+   "made_for_kids": false
+  },
+  {
+   "id": "foMB-sFIMFU",
+   "title": "अमेरिका कैसे आ सकते हैं? 🇺🇸 | Tourist, Student & Work Visa Reality (Hindi) #indianinusa #usvisa ",
+   "channel": "Namaste America with Rahul",
+   "duration_sec": 362,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Otd_0nTokI",
+   "title": "visit visa aur employment visa me kya fark hai | different between visit visa and employment visa",
+   "channel": "Gulf Travel Information",
+   "duration_sec": 327,
+   "made_for_kids": false
+  },
+  {
+   "id": "vY5BEMiQOnI",
+   "title": "Is Tourist visa can convert to work visa?क्या इज़राइल आने के बाद काम या कंपनी चेंज कर सकते है क्या ?",
+   "channel": "Chiring k vlogs",
+   "duration_sec": 338,
+   "made_for_kids": false
+  },
+  {
+   "id": "YA2oJSfPl44",
+   "title": "UAE Work Visa vs Visit Visa: Which Path Gets You Hired Fastest?",
+   "channel": "The Artificial Man",
+   "duration_sec": 559,
+   "made_for_kids": false
+  },
+  {
+   "id": "0q3GWHkuy24",
+   "title": "Passport और VISA क्या होता है? | अगर कोई बिना VISA के विदेश चला जाए तो क्या होगा?",
+   "channel": "Viral Khan Sir",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "35w-Pi42fzc",
+   "title": "VISA कितने प्रकार के होते है? | Types of Visa By Ishan Sid",
+   "channel": "ISHAN LLB",
+   "duration_sec": 318,
+   "made_for_kids": false
+  }
+ ]
+}

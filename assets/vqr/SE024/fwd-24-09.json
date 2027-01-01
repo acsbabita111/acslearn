@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-24-09",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dLBTmgTIZ4I",
+   "title": "Australia मे कार🚙 का Licence लेने की प्रोसेस🇦🇺 HOW TO GET AUSTRALIAN DRIVING LICENCE FROM START?",
+   "channel": "Mr & Mrs Patel",
+   "duration_sec": 417,
+   "made_for_kids": false
+  },
+  {
+   "id": "vWuUEqJORlA",
+   "title": "Canada Driver License Rules Changed: Ontario Bill 60 Links License to Visa Status, Impact on Indians",
+   "channel": "NBT Tech-Ed",
+   "duration_sec": 355,
+   "made_for_kids": false
+  },
+  {
+   "id": "7SspGk81WCQ",
+   "title": "How to Get Driving Licence in Perth Australia 🇦🇺 | Full Step by Step Guide 2026",
+   "channel": "Yousaf Malik",
+   "duration_sec": 561,
+   "made_for_kids": false
+  },
+  {
+   "id": "FK6K2ODmdmY",
+   "title": "Reasons for Fail Driving Test in Australia | Australia Driving Test CB&A & VORT || हिन्दी",
+   "channel": "Desi Welt -Vlogs",
+   "duration_sec": 454,
+   "made_for_kids": false
+  },
+  {
+   "id": "tLvkYSt1HmY",
+   "title": "Australia Driving License | Australia yeh kaam jarur karke says, Nahi toh ?? | HINDI",
+   "channel": "Desi Welt -Vlogs",
+   "duration_sec": 356,
+   "made_for_kids": false
+  },
+  {
+   "id": "5Vyd4ZLAC4Q",
+   "title": "How to Get An Australian 🇦🇺 🪪Driving License in 2025 | For Indian 🇮🇳 International Students..",
+   "channel": "Sawan Mehla",
+   "duration_sec": 590,
+   "made_for_kids": false
+  },
+  {
+   "id": "AWACH3MIUz0",
+   "title": "How to Become Uber / Taxi Driver in Australia | Earnings and process explained",
+   "channel": "Mukshit Vlogs Australia",
+   "duration_sec": 466,
+   "made_for_kids": false
+  }
+ ]
+}

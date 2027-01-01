@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-04",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "LjsH3fzZdHo",
+   "title": "घर का बजट कैसे बनाएं? | महीने की पूरी सैलरी संभालने का आसान तरीका | Money Saving Tips in Hindi",
+   "channel": "Tech Net India",
+   "duration_sec": 173,
+   "made_for_kids": false
+  },
+  {
+   "id": "iw8NutM9Cj4",
+   "title": "How to Create Simple Monthly Budget in Microsoft Excel | Monthly Budget in Excel",
+   "channel": "StudySpan",
+   "duration_sec": 259,
+   "made_for_kids": false
+  },
+  {
+   "id": "-9EBT3wcppE",
+   "title": "Monthly Budget Plan for ₹15,000 Salary | Smart Saving Tips | Budget Planning Guide Hindi  #budget",
+   "channel": "Nivesh Tantra",
+   "duration_sec": 189,
+   "made_for_kids": false
+  },
+  {
+   "id": "J0vMOT08lvs",
+   "title": "Monthly Budget कैसे बनाये ताकि पैसे बचने लग जाए | Sagar Sinha Money Bytes",
+   "channel": "Sagar Sinha Money Bytes",
+   "duration_sec": 383,
+   "made_for_kids": false
+  },
+  {
+   "id": "xwsXQYMH_rc",
+   "title": "अपना budget बनाना सीखो | Learn to Make your budget || Make your budget",
+   "channel": "Success and Happiness",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "7iMK-kNeU88",
+   "title": "₹30,000 सैलरी में Perfect Monthly Budget कैसे बनाएं? Monthly Budget Plan + Savings + SIP",
+   "channel": "Paisa Sutra",
+   "duration_sec": 436,
+   "made_for_kids": false
+  },
+  {
+   "id": "fInWQ8R2xPw",
+   "title": "मैं अपने घर का Monthly Budget कैसे बनाती हूं।। How I plan my household monthly budget !!",
+   "channel": "Neelam Singh",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "K4MutQW6wQ0",
+   "title": "Monthly Budget कैसे बनाएं? Step by Step Process 2025",
+   "channel": "Dipti Raorane",
+   "duration_sec": 332,
+   "made_for_kids": false
+  },
+  {
+   "id": "Cp58YD3o_vc",
+   "title": "Monthly Budget कैसे बनाएं? | 50/30/20 Rule से सीखें पैसे मैनेज करना | Simple Budget for Beginners",
+   "channel": "Bachat Mantra",
+   "duration_sec": 460,
+   "made_for_kids": false
+  }
+ ]
+}

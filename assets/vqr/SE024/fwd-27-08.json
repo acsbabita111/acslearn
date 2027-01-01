@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-27-08",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "6CSL-vI9HAY",
+   "title": "वाहन प्रबंधन प्रणाली l Fleet Management Software System l Explained in Hindi | VAMOSYS",
+   "channel": "VAMOSYS",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "92Hby0ev2qg",
+   "title": "(PART 2) Zomato Fleet Partner Full Details Isse Aap Easily Lakho Ka Income Kar Sakte Ho | Don't Miss",
+   "channel": "Gibli Gubli",
+   "duration_sec": 154,
+   "made_for_kids": false
+  },
+  {
+   "id": "2pmrGVz1rXc",
+   "title": "Fleet Management with IMI Noida College for GP Rating | Full Details | 2027",
+   "channel": "Merchant Navy DECODED",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "sTBi4Br3e30",
+   "title": "Intelligent Fleet Management System | Fleet Management Software |  Fleetx",
+   "channel": "fleetx",
+   "duration_sec": 209,
+   "made_for_kids": false
+  },
+  {
+   "id": "OocB-uVWyfk",
+   "title": "FLEET MANAGEMENT SOLUTIONS | TATA MOTORS FLEET CARE | INFORMATION",
+   "channel": "INDIAN TRANSPORT TOUR",
+   "duration_sec": 301,
+   "made_for_kids": false
+  },
+  {
+   "id": "CsM8NwQmNOs",
+   "title": "Job description of Fleet Manager - Role, Responsibilities & Skills",
+   "channel": "Irritating Facts",
+   "duration_sec": 520,
+   "made_for_kids": false
+  }
+ ]
+}

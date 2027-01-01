@@ -1,0 +1,78 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-01",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "wEh5i_3NBn4",
+   "title": "Difference between CTTC and Gross Salary in Hindi",
+   "channel": "Asset World",
+   "duration_sec": 202,
+   "made_for_kids": false
+  },
+  {
+   "id": "xtCwLFLefOc",
+   "title": "Meaning of Gross Salary and Net Salary - How to Calculate - Urdu / Hindi",
+   "channel": "ZPZ Education",
+   "duration_sec": 178,
+   "made_for_kids": false
+  },
+  {
+   "id": "7Hz_s5qQyDA",
+   "title": "Gross Salary क्या है? | What is Gross Salary in Hindi? | Gross Salary Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 175,
+   "made_for_kids": false
+  },
+  {
+   "id": "A_9-_ZpbCkY",
+   "title": "CTC vs GROSS vs NET Salary",
+   "channel": "Bizwiser by LLA",
+   "duration_sec": 210,
+   "made_for_kids": false
+  },
+  {
+   "id": "V3ICw0pl4qc",
+   "title": "Basic Salary क्या होती है? | What is Basic Salary in Hindi? | Basic Salary Explained in Hindi ",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 177,
+   "made_for_kids": false
+  },
+  {
+   "id": "v4OAhvgqmwQ",
+   "title": "Gross vs Net Salary | Difference between Gross & Net Salary",
+   "channel": "5paisa",
+   "duration_sec": 334,
+   "made_for_kids": false
+  },
+  {
+   "id": "mPNw63PUhcg",
+   "title": "Basic Salary, Gross Salary, Net Salary क्या है और वेतन की गणना कैसे करें?",
+   "channel": "WorkerVoice.in",
+   "duration_sec": 437,
+   "made_for_kids": false
+  },
+  {
+   "id": "KO1pvXp-o6o",
+   "title": "CTC, Gross Salary और Net Salary क्या है Salary Slip से समझिए",
+   "channel": "Asset World",
+   "duration_sec": 365,
+   "made_for_kids": false
+  },
+  {
+   "id": "xQHrkK65kA0",
+   "title": "CTC v. In-hand Salary Explained | The Truth Behind Your Salary",
+   "channel": "Priya Jain",
+   "duration_sec": 563,
+   "made_for_kids": false
+  }
+ ]
+}

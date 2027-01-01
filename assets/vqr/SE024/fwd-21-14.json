@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-21-14",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "Ivm6PYt8BEI",
+   "title": " How to Find a Job Outside India 🇮🇳 | Jobs Abroad",
+   "channel": "Mandeep Singapore",
+   "duration_sec": 307,
+   "made_for_kids": false
+  },
+  {
+   "id": "1bu4l8kiWgs",
+   "title": "The REALITY of Your Study Abroad DREAM | Warikoo Careers Hindi",
+   "channel": "warikoo careers",
+   "duration_sec": 575,
+   "made_for_kids": false
+  },
+  {
+   "id": "xsppisqhQmA",
+   "title": "\"Abroad Job\" 🤑 after Hotel Management| Hotel Management jobs abroad| How to get Abroad jobs|",
+   "channel": "Vicky The Hotelier",
+   "duration_sec": 442,
+   "made_for_kids": false
+  },
+  {
+   "id": "4yoEiD7zJA4",
+   "title": "भारतीयों को आसानी से Work VISA देने वाले देश / Countries that Give Easy Work VISA to Indians",
+   "channel": "Touropedia Hindi",
+   "duration_sec": 583,
+   "made_for_kids": false
+  }
+ ]
+}

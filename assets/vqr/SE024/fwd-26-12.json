@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-12",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "1oQpKk6RyHw",
+   "title": "Cyber Fraud में पैसा गया तो वापस मिलेगा? बस ये काम तुरंत करें | 1930 Helpline | Cyber Crime |",
+   "channel": "Zee Uttar Pradesh UttaraKhand",
+   "duration_sec": 146,
+   "made_for_kids": false
+  },
+  {
+   "id": "FKGjVUdFQxY",
+   "title": "New Way Of Cyber Fraud: Bank Account में पैसा भेजकर लोगों को ठग रहे बदमाश, Delhi Police Aware कर रही",
+   "channel": "Navbharat Times नवभारत टाइम्स",
+   "duration_sec": 159,
+   "made_for_kids": false
+  },
+  {
+   "id": "eVqpqDMbnZ8",
+   "title": "Cyber Fraud Guide: Scam के बाद पैसे कैसे बचाएं? 1930 Helpline & Laws | Webkoof Never Be Next",
+   "channel": "NEWS NEXT BIHAR",
+   "duration_sec": 267,
+   "made_for_kids": false
+  },
+  {
+   "id": "qKOmgd1yzNE",
+   "title": "Cyber Fraud में पैसा वापस कैसे पाएँ? #cyberfraud #viral #youtube",
+   "channel": "Criminal Law Hindi",
+   "duration_sec": 201,
+   "made_for_kids": false
+  },
+  {
+   "id": "yOgvAaHA67c",
+   "title": "Live देख लो ऑनलाइन फ्रॉड हुआ पैसे वापस आ गया | Fraud ka paisa wapas kaise laye | 24hrs में पैसा वापस",
+   "channel": "Lucky xhetri",
+   "duration_sec": 496,
+   "made_for_kids": false
+  },
+  {
+   "id": "VyYfAqJLcto",
+   "title": "KYC के नाम पर Fraud. जमाना पैसे का विद अभिषेक गुप्ता, एपिसोड - 38",
+   "channel": "Rajasthan Patrika",
+   "duration_sec": 384,
+   "made_for_kids": false
+  },
+  {
+   "id": "OYlJpJlqd34",
+   "title": "ऑनलाइन ठगी से बचने के 4 नियम\\! गलती हो जाए तो 1-2 घंटे में करें ये काम, बच सकता है पैसा",
+   "channel": "DG creator hindi ",
+   "duration_sec": 308,
+   "made_for_kids": false
+  }
+ ]
+}

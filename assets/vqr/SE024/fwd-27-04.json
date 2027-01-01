@@ -1,0 +1,50 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-27-04",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "fFKK05SwyCI",
+   "title": "driver interview Question and answer Hindi ।।",
+   "channel": "the car expert",
+   "duration_sec": 294,
+   "made_for_kids": false
+  },
+  {
+   "id": "sl7yw0-rnlM",
+   "title": "Pass Your RTO Driving Test In 1st Try! (No Agent Needed)",
+   "channel": "Trakin Auto",
+   "duration_sec": 277,
+   "made_for_kids": false
+  },
+  {
+   "id": "dvkwdhQ1WOY",
+   "title": "बिहार पुलिस ड्राइवर इंटरव्यू |Bihar police driver interview |driving test|driver interview |",
+   "channel": "Sandesh Smart Classes",
+   "duration_sec": 261,
+   "made_for_kids": false
+  },
+  {
+   "id": "SmzlS1xc4ek",
+   "title": "Driver Interview Questions & Answers | Driver Interview Questions & Answers in Hindi",
+   "channel": "MSG_Facility",
+   "duration_sec": 582,
+   "made_for_kids": false
+  },
+  {
+   "id": "pjWDktq4yMY",
+   "title": "truck driver jobs interview",
+   "channel": "Truck Drivers For Europe 🇪🇺",
+   "duration_sec": 541,
+   "made_for_kids": false
+  }
+ ]
+}

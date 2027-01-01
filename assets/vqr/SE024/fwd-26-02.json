@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-02",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tsm0l2AqT5k",
+   "title": "आपकी सैलरी स्लिप में शामिल होती हैं ये चीजें! जानिए पूरी ABC | Money9 Jhatpat",
+   "channel": "Money9",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "Mu6E6Hfyi34",
+   "title": "Monthly Salary Slip in Details",
+   "channel": "अपना मैनेजर ",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "GDRjJoql-vU",
+   "title": "सैलरी स्लिप कैसे बनाते है 2026 में \\\\ How to make salary Slip #loan #slip #payslip #money",
+   "channel": "Deepak Study Channel",
+   "duration_sec": 223,
+   "made_for_kids": false
+  },
+  {
+   "id": "chPGSt4kmp0",
+   "title": "Salary Slip क्या होती है? | Salary Slip में क्या-क्या लिखा होता है | Complete Guide 2026",
+   "channel": "Ravi Tech Store",
+   "duration_sec": 128,
+   "made_for_kids": false
+  },
+  {
+   "id": "CRdxGz5KOsA",
+   "title": "Salary slip Kya hai | Pay Slip Components #payslip #salary #salary #hr",
+   "channel": "HR Mr. Kumar",
+   "duration_sec": 124,
+   "made_for_kids": false
+  },
+  {
+   "id": "JEMMD3az7uU",
+   "title": "सैलरी स्लिप कैसे निकाले | Salary Slip Kaise Nikale 2024 | Salary Slip Download Kaise Kare",
+   "channel": "Tuber Hindi ",
+   "duration_sec": 195,
+   "made_for_kids": false
+  },
+  {
+   "id": "ZYNh9zCnWhA",
+   "title": "Salary slip meaning in Hindi | Salary slip ka matlab kya hota hai | English to hindi",
+   "channel": "Worldwide Spoken English By VS",
+   "duration_sec": 120,
+   "made_for_kids": false
+  },
+  {
+   "id": "MVUdxLFmSsE",
+   "title": "Salary slip ko kaise Editing karen || How to edit Salary slip From Mobile || सैलरी स्लिप कैसे बनाएं",
+   "channel": "Deepak Study Channel",
+   "duration_sec": 188,
+   "made_for_kids": false
+  },
+  {
+   "id": "lHe8KeA7ga0",
+   "title": "Salary slip क्यों जरूरी है। salary slip क्या होती है। what is  S ialary slip",
+   "channel": "Gym Funny Reels",
+   "duration_sec": 341,
+   "made_for_kids": false
+  },
+  {
+   "id": "xQHrkK65kA0",
+   "title": "CTC v. In-hand Salary Explained | The Truth Behind Your Salary",
+   "channel": "Priya Jain",
+   "duration_sec": 563,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-24-06",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "uB5oPPOcduI",
+   "title": "Road Life Europe Truckers Me Aa Gaya SNOW UPDATE! ❄️ | Heavy Snow Me Truck Chalana Mushkil Ho Gaya",
+   "channel": "SIMDRIVE ZONE",
+   "duration_sec": 134,
+   "made_for_kids": false
+  },
+  {
+   "id": "rwBdxdqdl08",
+   "title": "How to drive in Snow | Slipping Cars Accident in Snow | बर्फ में कार स्लिप होने से कैसे बचाएँ",
+   "channel": "Traveling In Snow",
+   "duration_sec": 266,
+   "made_for_kids": false
+  },
+  {
+   "id": "fadeUUt7oF0",
+   "title": "Starting Car in Norwegian Winter | Car Problems in Heavy Snow | Desi lifestyle in Europe |Urdu/Hindi",
+   "channel": "VLOGS | Desi lifestyle in Europe",
+   "duration_sec": 289,
+   "made_for_kids": false
+  },
+  {
+   "id": "duVeYaZ3E74",
+   "title": "Baraf Per Car driving | Crazy | Girl Driving First Time in Snow | Drivng Tips in Winter | Urdu Hindi",
+   "channel": "VLOGS | Desi lifestyle in Europe",
+   "duration_sec": 370,
+   "made_for_kids": false
+  }
+ ]
+}

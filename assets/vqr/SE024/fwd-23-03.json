@@ -1,0 +1,71 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-23-03",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "ByvdT-CDfoE",
+   "title": "Best App to Book Cheapest flight tickets online",
+   "channel": "Dhruv Rathee",
+   "duration_sec": 129,
+   "made_for_kids": false
+  },
+  {
+   "id": "Q3ZalB3yx7U",
+   "title": "How to book cheapest flight tickets | Sabse sasta flight ticket kaise book kare | cheap flight",
+   "channel": "Info Tube",
+   "duration_sec": 293,
+   "made_for_kids": false
+  },
+  {
+   "id": "rfThJpAiOP8",
+   "title": "How to book flight tickets online || flight ticket kaise book kare || Cheap flight booking",
+   "channel": "Flight Information",
+   "duration_sec": 381,
+   "made_for_kids": false
+  },
+  {
+   "id": "v3sq8dmaTG8",
+   "title": "Cheap Flight Tickets Kaise Book Kare?  Best Flight Booking Tips 2026",
+   "channel": "UNBOUND",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "SnKAKxCBmX4",
+   "title": "Flight ticket booking best app 2026 | how to book cheapest flight ticket | Best App For Cheap Flight",
+   "channel": "Flight Information",
+   "duration_sec": 516,
+   "made_for_kids": false
+  },
+  {
+   "id": "GbNIH-Dt_kE",
+   "title": "How to book cheapest flight tickets | how to find cheap flights | How to get cheap flight tickets",
+   "channel": "Flight Information",
+   "duration_sec": 481,
+   "made_for_kids": false
+  },
+  {
+   "id": "pUxu6f7A9us",
+   "title": "google flights || Cheapest Flight tickets || find cheapest flight ticket on google flight",
+   "channel": "Flight Information",
+   "duration_sec": 389,
+   "made_for_kids": false
+  },
+  {
+   "id": "44XmBnCl4fo",
+   "title": "How to book flight tickets online | Flight ticket kaise book kare | Cheap flight booking kaise kare",
+   "channel": "Android Junction",
+   "duration_sec": 391,
+   "made_for_kids": false
+  }
+ ]
+}

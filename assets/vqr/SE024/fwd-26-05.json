@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-26-05",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "dxnQn5Gf1wo",
+   "title": "Emergency Fund क्यों है जरूरी, इसके लिए कितनी और कैसे करें saving? | NDTV Profit Hindi",
+   "channel": "NDTV Profit Hindi",
+   "duration_sec": 229,
+   "made_for_kids": false
+  },
+  {
+   "id": "PUIUtfXhbkw",
+   "title": "Emergency Fund कहाँ रखे? | Sagar Sinha Podcast Clips",
+   "channel": "Sagar Sinha Podcast Clips",
+   "duration_sec": 166,
+   "made_for_kids": false
+  },
+  {
+   "id": "WB0QBBev3c4",
+   "title": "Emergency fund जमा लीजिये बुड़े वक्त में काम आयेगा । Sagar Sinha motivational video । #eksafarwriter",
+   "channel": "ek_safar_writer",
+   "duration_sec": 148,
+   "made_for_kids": false
+  },
+  {
+   "id": "1VKDLTsziq4",
+   "title": "Emergency Fund Kya Hota Hai? Kitna Paisa Zaroori Hai (Step by Step Guide)",
+   "channel": "Rupee Gyaan ",
+   "duration_sec": 194,
+   "made_for_kids": false
+  },
+  {
+   "id": "BLggBg7R-Sg",
+   "title": "Emergency fund क्या होता है | Emergency fund planning | emergency fund kaise banaye | rsamoney",
+   "channel": "RSA MONEY ",
+   "duration_sec": 272,
+   "made_for_kids": false
+  },
+  {
+   "id": "9ewU-FYdjlQ",
+   "title": "Emergency Fund Kya Hai? | Building an Emergency Fund | Financial Planning for Beginners",
+   "channel": "TalkQuest",
+   "duration_sec": 284,
+   "made_for_kids": false
+  },
+  {
+   "id": "Uuz4JpZMbZU",
+   "title": "Emergency Fund — ज़रूरी क्यों और कितना होना चाहिए?",
+   "channel": "Value Research Hindi",
+   "duration_sec": 460,
+   "made_for_kids": false
+  },
+  {
+   "id": "kd-DHPijcjQ",
+   "title": "₹0 से Emergency Fund कैसे बनाएं? | वो गलती मत करो जो 80% Indians करते हैं",
+   "channel": "Ali Wealth ",
+   "duration_sec": 543,
+   "made_for_kids": false
+  },
+  {
+   "id": "o7XzIJbOMsw",
+   "title": "Emergency Fund क्यों जरूरी है? कैसे बनाएं? Complete Guide 2025",
+   "channel": "Dipti Raorane",
+   "duration_sec": 374,
+   "made_for_kids": false
+  },
+  {
+   "id": "rEQU3WuILIY",
+   "title": "Emergency Fund क्या है? आपकी सबसे बड़ी Financial Safety! (Hindi Guide)",
+   "channel": "Nivesh Lok",
+   "duration_sec": 356,
+   "made_for_kids": false
+  }
+ ]
+}

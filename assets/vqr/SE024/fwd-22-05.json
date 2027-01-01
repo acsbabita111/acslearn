@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-22-05",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "9Le9SGVvRMY",
+   "title": "Sponsorship for Visa || क्या होती है Sponsorship और कैसे काम करती है एक वीजा में #travelwithcasaab",
+   "channel": "Travel With CA Saab",
+   "duration_sec": 126,
+   "made_for_kids": false
+  },
+  {
+   "id": "NSI1TBHlZpk",
+   "title": "Australia 482 Visa Sponsor Employer Kaise Dhundein? | Sponsor Jobs in Australia 2025 (Hindi Guide)",
+   "channel": "Chicky Job Talks",
+   "duration_sec": 273,
+   "made_for_kids": false
+  },
+  {
+   "id": "nqHKdyGU2AA",
+   "title": "Australia Visa Sponsorship Jobs 2025 | How to Find & Apply from India #australia ",
+   "channel": "Abroad Jobs With Sakshi",
+   "duration_sec": 251,
+   "made_for_kids": false
+  },
+  {
+   "id": "n5mWMe_orpg",
+   "title": "How to get Sponsorship For American Visa",
+   "channel": "Bobby americawala",
+   "duration_sec": 135,
+   "made_for_kids": false
+  },
+  {
+   "id": "yJCbiOK3QfY",
+   "title": "Norway Work Visa 2026 🇳🇴 | Sponsorship Jobs | Full Process (Hindi)",
+   "channel": "Shanawaz Backpacker",
+   "duration_sec": 401,
+   "made_for_kids": false
+  },
+  {
+   "id": "ybxLlwu4t-s",
+   "title": "UK Self Sponsorship Visa 2026 🇬🇧 | Apni Company Se UK Work Visa? New Home Office Rules Explained!",
+   "channel": "Sumitflix | UK Visa & Job Updates",
+   "duration_sec": 311,
+   "made_for_kids": false
+  },
+  {
+   "id": "FS2f4W3eiXY",
+   "title": "🇱🇺 Luxembourg Work Visa 2027 | Salary Up to ₹8 Lakh Per Month | No IELTS? No Agent? | Full Process",
+   "channel": "Shanawaz Backpacker",
+   "duration_sec": 583,
+   "made_for_kids": false
+  },
+  {
+   "id": "BQ2xvXQupIw",
+   "title": "Finland Work Visa 2027 🇫🇮 | Sponsorship Jobs | No IELTS? | Salary & Full Process",
+   "channel": "Shanawaz Backpacker",
+   "duration_sec": 560,
+   "made_for_kids": false
+  },
+  {
+   "id": "XHtwpZyJnz0",
+   "title": "Visa Sponsorship Jobs 2026 🌍 | विदेश में नौकरी कैसे पाएं? बिना खुद खर्च किए Work Visa पाने का तरीका",
+   "channel": "Global Visa Guide Hindi",
+   "duration_sec": 392,
+   "made_for_kids": false
+  },
+  {
+   "id": "RUPg04_hIoQ",
+   "title": "🔥Australia 🇦🇺  Skills in Demand Visa 2026  | Sponsorship Jobs | Salary Up To ₹9 Lakh/Month",
+   "channel": "Shanawaz Backpacker",
+   "duration_sec": 492,
+   "made_for_kids": false
+  }
+ ]
+}

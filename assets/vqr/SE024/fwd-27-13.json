@@ -1,0 +1,64 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-27-13",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "HY8rVWkJ0ok",
+   "title": "Female Drivers : DTC में महिला ड्राइवरों की नियुक्ति, उनके सामने क्या चुनौतियां हैं? (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "1osMvTrGGKs",
+   "title": "Women Bus Driver: वो औरतें जो एक राज्य की 'जीवनरेखा' बन चुकी हैं (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 136,
+   "made_for_kids": false
+  },
+  {
+   "id": "ehF-4-kdHoU",
+   "title": "Lady Auto Driver : Jaipur में ऑटो चलाकर परिवार संभालने वाली हेमलता कुशवाहा की कहानी (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 217,
+   "made_for_kids": false
+  },
+  {
+   "id": "9dxpmk-nsIE",
+   "title": "Women Auto Drivers : यहां इतनी सारी महिलाएं चलाती हैं ऑटो, कइयों के लिए प्रेरणा बनीं (BBC Hindi)",
+   "channel": "BBC News Hindi",
+   "duration_sec": 254,
+   "made_for_kids": false
+  },
+  {
+   "id": "FjxOTCx8HNo",
+   "title": "भारत की 9 सबसे खुबसूरत और होनहार महिला बस ड्राइवर || India's 9 Most Beautiful Female Bus Drivers",
+   "channel": "Hot Hindi Desk",
+   "duration_sec": 548,
+   "made_for_kids": false
+  },
+  {
+   "id": "3sQTZv1PsD0",
+   "title": "5 कारें जो FEMALE DRIVER को BEST SUIT करती है🌹FEMALE FRIENDLY CAR IN INDIA 2024 #bestcars",
+   "channel": "Arrive2Drive",
+   "duration_sec": 316,
+   "made_for_kids": false
+  },
+  {
+   "id": "rHJljT9NAZ4",
+   "title": "Northern Railway's FIRST Female Train Driver SPILLS SECRETS: Laxmi Lakra's Epic Train Ride Revealed!",
+   "channel": "NEWS STATION",
+   "duration_sec": 537,
+   "made_for_kids": false
+  }
+ ]
+}

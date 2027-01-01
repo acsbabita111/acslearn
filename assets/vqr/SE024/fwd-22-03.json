@@ -1,0 +1,85 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-22-03",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "hteU5s65VRE",
+   "title": "Police Clearance Certificate (PCC) for Long-Term Visa | PCC for Residence Card",
+   "channel": "Ritu Bhardwaj",
+   "duration_sec": 252,
+   "made_for_kids": false
+  },
+  {
+   "id": "GZK1dFU0d7c",
+   "title": "PCC क्या होता है? | What is PCC Certificate in Hindi? | PCC Certificate Explained in Hindi",
+   "channel": "Deepak TechTimes",
+   "duration_sec": 219,
+   "made_for_kids": false
+  },
+  {
+   "id": "RbnaTVtMsQc",
+   "title": "👉 PCC (Police Clearance Certificate) क्या है? | PCC क्यों जरूरी है? Full जानकारी हिंदी में .#pcc",
+   "channel": "Passport Query India",
+   "duration_sec": 122,
+   "made_for_kids": false
+  },
+  {
+   "id": "dznTYD9cHXc",
+   "title": "Passport PCC क्या है? | PCC के Documents | PCC कितने दिन में बनता है | Complete Guide",
+   "channel": "Talks With Rakesh ",
+   "duration_sec": 214,
+   "made_for_kids": false
+  },
+  {
+   "id": "4iqB2o53UTk",
+   "title": "PCC Complete Process | PCC कैसे बनवाएं | PCC बनवाने के लिए क्या डॉक्यूमेंट चाहिए",
+   "channel": "Strong Information",
+   "duration_sec": 220,
+   "made_for_kids": false
+  },
+  {
+   "id": "e091M-gfPpA",
+   "title": "Police Clearance Certificate Online Apply 2026 | PCC Kaise Banaye | Passport PCC Apply Process",
+   "channel": "My Sarkari Guide",
+   "duration_sec": 565,
+   "made_for_kids": false
+  },
+  {
+   "id": "w_tdeX-L17o",
+   "title": "New Portal Se Delhi Police Clearance Certificate | Delhi Police Verification Apply Delhi Police #PCC",
+   "channel": "Rohit gyan channel",
+   "duration_sec": 497,
+   "made_for_kids": false
+  },
+  {
+   "id": "O8N6x-QEJsE",
+   "title": "Delhi Police Verification New Portal 2026 PCC Online Apply कैसे करें | Police Clearance Certificate",
+   "channel": "Rohit gyan channel",
+   "duration_sec": 434,
+   "made_for_kids": false
+  },
+  {
+   "id": "iknKAhT2TVQ",
+   "title": "PCC (Police Clearance Certificate) Kya Hai, How To Make PCC Step By Step, जरुरी जानकारी",
+   "channel": "Abhishek Sahani",
+   "duration_sec": 411,
+   "made_for_kids": false
+  },
+  {
+   "id": "1hwpAm56H1Q",
+   "title": "Police Clearance Certificate Apply | Pcc Apply Online Gujarat | Police Verification Certificate",
+   "channel": "MRATALK",
+   "duration_sec": 342,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-22-15",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "27YzzKQu__w",
+   "title": "How to email the Embassy of India in the US or in any country.",
+   "channel": "Export Gyaan",
+   "duration_sec": 163,
+   "made_for_kids": false
+  },
+  {
+   "id": "SeyoYRaLACk",
+   "title": "क़तर में भारतीयों के लिए अलर्ट, भारतीय मिशन 24 घंटे मदद को तैयार – राजदूत विपुल",
+   "channel": "Dynamite News UP",
+   "duration_sec": 132,
+   "made_for_kids": false
+  },
+  {
+   "id": "iIuyx9kgRrw",
+   "title": "MADAD portal for HELP Contact Embassy  कंपनी वाले मारते  है, लेबर प्रॉब्लम , सैलरी नहीं मिल रहा",
+   "channel": "ＲＪ ＷＯＲＬＤ",
+   "duration_sec": 490,
+   "made_for_kids": false
+  },
+  {
+   "id": "NIRUCFe2enI",
+   "title": "सऊदी में मुसीबत आई तो कौन करेगा मदद? 😮 इंडियन एम्बेसी की ये 10 बातें जरूर जानें",
+   "channel": "Arab Hindi News",
+   "duration_sec": 495,
+   "made_for_kids": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "course_id": "SE024",
+ "lesson_id": "fwd-23-08",
+ "language": "hi",
+ "checked_on": "2027-01-01",
+ "expires_on": "2027-01-31",
+ "show": 3,
+ "source": "YouTube",
+ "robot_version": "vqr-core v0.5.0-pilot",
+ "check_basis": "metadata_only",
+ "order_by": "ACS",
+ "disclosure_hi": "यह सूची ACS ने चुनी है, यह सीधा YouTube का खोज-नतीजा नहीं है। क्रम: पहले छोटे वीडियो (2 से 5 मिनट), फिर YouTube की खोज का क्रम। ACS वीडियो को कोई अंक नहीं देता। रोबोट ने सिर्फ़ YouTube की दी लिखित जानकारी जाँची, वीडियो देखा-सुना नहीं। वीडियो YouTube से चलते हैं।",
+ "list": [
+  {
+   "id": "tCrsfbRPoiY",
+   "title": "Salary का सही Budget कैसे बनाएं? | 50-30-20 Rule Explained in Hindi | EP-2 @SimFinhindi",
+   "channel": "Simple Finance Hindi By Tarun",
+   "duration_sec": 288,
+   "made_for_kids": false
+  },
+  {
+   "id": "1tsei-uV3d4",
+   "title": "My monthly budget fOR EXPENSES IN UK 🇬🇧 | Indian supermarkets & shops in UK | Indian students UK",
+   "channel": "NiKK Sharma",
+   "duration_sec": 502,
+   "made_for_kids": false
+  },
+  {
+   "id": "eUl4tX_0jSs",
+   "title": "My monthly Uk 🇬🇧 budget | real expenses and Cost of living in UK as indian international student",
+   "channel": "NiKK Sharma",
+   "duration_sec": 510,
+   "made_for_kids": false
+  },
+  {
+   "id": "vQbDqedrSYA",
+   "title": "₹30,000 की salary में पूरा महीना कैसे चलाएं (पूरा बजट) | ₹30,000 Salary Monthly Budget",
+   "channel": "The Samrex Effect: Money & Wealth",
+   "duration_sec": 468,
+   "made_for_kids": false
+  },
+  {
+   "id": "-vy81dCGGQw",
+   "title": "₹20,000 Salary में पूरा Monthly Budget कैसे बनाएं? 💰 | Money Management in Hindi",
+   "channel": "Money Gyan ",
+   "duration_sec": 424,
+   "made_for_kids": false
+  },
+  {
+   "id": "r6o5BqHu3ns",
+   "title": "Monthly Expenses & Living Costs in CHINA | Student Budget Guide 2025 🇨🇳",
+   "channel": "Soft Consultants",
+   "duration_sec": 506,
+   "made_for_kids": false
+  }
+ ]
+}
